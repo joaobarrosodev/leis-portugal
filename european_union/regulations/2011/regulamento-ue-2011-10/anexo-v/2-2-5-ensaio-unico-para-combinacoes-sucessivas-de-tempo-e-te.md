@@ -1,0 +1,3 @@
+### 2.2.5. Ensaio único para combinações sucessivas de tempo e temperatura
+
+Se o material ou objeto se destinar a uma aplicação em contacto com alimentos em que é sucessivamente submetido a duas ou mais combinações de tempo e temperatura, pode definir-se um único tempo de contacto para o ensaio de migração, baseado na temperatura de contacto mais elevada para o ensaio prevista no ponto 2.1.3 e/ou 2.1.4, utilizando a equação descrita na alínea f) do ponto 2.1.4. A fundamentação que demonstra que o ensaio único resultante é pelo menos tão severo como as combinações de tempo e temperatura deve ser documentada nos documentos comprovativos previstos no artigo 16.º.

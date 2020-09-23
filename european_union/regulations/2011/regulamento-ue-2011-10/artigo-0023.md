@@ -11,13 +11,3 @@ A disposição do artigo 5.º no que se refere à utilização de aditivos na en
 As disposições do artigo 18.º, n.^os^ 2 e 4, e do artigo 20.º são aplicáveis a partir de 31 de Dezembro de 2012.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável nos Estados-Membros em conformidade com os Tratados.
-
-Feito em Bruxelas, em 14 de Janeiro de 2011.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----

@@ -6,7 +6,7 @@
 
 3. As substâncias indicadas a seguir, não incluídas na lista da União, estão autorizadas, sob reserva das normas previstas nos artigos 8.º, 9.º, 10.º, 11.º e 12.º:
 
-a) Sais (incluindo sais duplos e sais ácidos) de alumínio, amónio, bário, cálcio, cobalto, cobre, ferro, lítio, magnésio, manganês, potássio, sódio e zinco de ácidos, fenóis ou álcoois autorizados;
+a) Todos os sais de substâncias de ácidos, fenóis ou álcoois autorizados, para as quais esteja indicado «sim» na coluna 2 do quadro 1 do anexo II, e sob reserva das restrições indicadas nas colunas 3 e 4 desse quadro;
 
 b) Misturas de substâncias autorizadas em que os componentes não tenham reagido quimicamente entre si;
 

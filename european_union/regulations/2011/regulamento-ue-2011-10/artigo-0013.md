@@ -8,11 +8,11 @@ a) Não respeitar as restrições e especificações previstas no presente regul
 
 b) Ser fabricada com substâncias que não constem da lista da União nem da lista provisória.
 
-3. A migração das substâncias referidas na alínea b) do n.º 2 para os alimentos ou os simuladores alimentares não deve ser detectável quando determinada com certeza estatística por um método de análise tal como estabelecido no artigo 11.º do Regulamento (CE) n.º 882/2004, com um limite de detecção de 0,01 mg/kg. Esse limite deve ser sempre expresso como uma concentração nos alimentos ou nos simuladores alimentares. Aplicar-se-á a um grupo de compostos, desde que estejam estrutural e toxicologicamente relacionados, em especial isómeros ou compostos com o mesmo grupo funcional relevante, e incluirá a eventual transferência proveniente das tintas de impressão ou dos revestimentos externos.
+3. As substâncias referidas no n.º 2, alínea b), não podem migrar para os alimentos ou os simuladores alimentares, em conformidade com o artigo 11.º, n.º 4. O limite de deteção estabelecido no artigo 11.º, n.º 4, segundo parágrafo, é aplicável a grupos de substâncias, desde que estejam estrutural e toxicologicamente relacionadas, incluindo isómeros ou substâncias com o mesmo grupo funcional relevante, ou a substâncias individuais que não estejam relacionadas, e inclui a eventual transferência proveniente das tintas de impressão ou dos revestimentos externos.
 
 4. As substâncias que não constam da lista da União nem da lista provisória referidas na alínea b) do n.º 2 não devem pertencer a nenhuma das seguintes categorias:
 
-a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntr17-L_2011012PT.01000101-E0017);
+a) Substâncias classificadas como «mutagénicas», «cancerígenas» ou «tóxicas para a reprodução», em conformidade com os critérios previstos nas secções 3.5, 3.6 e 3.7 do anexo I do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 b) Substâncias em nanoformas.
 

@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Materiais e objectos de matéria plástica»: a) Os materiais e objectos referidos no artigo 2.º, n.º 1, alíneas a), b) e c); e b) As camadas de plástico referidas no artigo 2.º, n.º 1, alíneas d) e e);
+1. «Materiais e objectos de matéria plástica»:
 
 a) Os materiais e objectos referidos no artigo 2.º, n.º 1, alíneas a), b) e c); e
 
@@ -10,7 +10,7 @@ b) As camadas de plástico referidas no artigo 2.º, n.º 1, alíneas d) e e);
 
 2. «Plástico» ou «matéria plástica», polímero ao qual podem ter sido adicionados aditivos ou outras substâncias, que pode constituir o componente estrutural principal de materiais e objectos finais;
 
-3. «Polímero», qualquer substância macromolecular obtida através de: a) Um processo de polimerização, como a poliadição, a policondensação ou qualquer outra transformação semelhante de monómeros e de outras substâncias iniciadoras; ou b) Modificação química de macromoléculas naturais ou sintéticas; ou c) Fermentação microbiana;
+3. «Polímero», qualquer substância macromolecular obtida através de:
 
 a) Um processo de polimerização, como a poliadição, a policondensação ou qualquer outra transformação semelhante de monómeros e de outras substâncias iniciadoras; ou
 
@@ -22,7 +22,7 @@ c) Fermentação microbiana;
 
 5. «Multimaterial multicamadas», um material ou objecto composto por duas ou mais camadas de diferentes tipos de materiais, sendo pelo menos um deles uma camada de plástico;
 
-6. «Monómero ou outra substância iniciadora»: a) Uma substância submetida a qualquer tipo de processo de polimerização para a fabricação de polímeros; ou b) Uma substância macromolecular natural ou sintética utilizada no fabrico de macromoléculas modificadas; ou c) Uma substância utilizada para modificar macromoléculas existentes, naturais ou sintéticas;
+6. «Monómero ou outra substância iniciadora»:
 
 a) Uma substância submetida a qualquer tipo de processo de polimerização para a fabricação de polímeros; ou
 
@@ -48,8 +48,10 @@ c) Uma substância utilizada para modificar macromoléculas existentes, naturais
 
 15. «Barreira funcional», uma barreira constituída por uma ou mais camadas de qualquer tipo de material que garanta que o material ou objecto final cumpre o disposto no artigo 3.º do Regulamento (CE) n.º 1935/2004 e no presente regulamento;
 
-16. «Alimento não gordo», um alimento relativamente ao qual, para os ensaios de migração, só estejam previstos, no quadro 2 do anexo V, simuladores alimentares que não os simuladores D1 ou D2;
+16. «Alimento não gordo», um alimento relativamente ao qual, para os ensaios de migração, só estejam previstos, no quadro 2 do anexo III, simuladores alimentares que não os simuladores D1 ou D2;
 
 17. «Restrição», limitação da utilização de uma substância, imposição de um limite de migração ou de um teor limite da substância no material ou no objecto;
 
-18. «Especificação», composição de uma substância, critérios de pureza que se lhe aplicam, características físico-químicas da substância, pormenores relativos ao seu processo de fabrico ou informações complementares sobre a expressão dos limites de migração.
+18. «Especificação», composição de uma substância, critérios de pureza que se lhe aplicam, características físico-químicas da substância, pormenores relativos ao seu processo de fabrico ou informações complementares sobre a expressão dos limites de migração;
+
+19. «Enchimento a quente», o enchimento de qualquer objeto com um alimento cuja temperatura não excede 100 °C no momento do enchimento, após o qual o alimento arrefece até atingir uma temperatura de 50 °C ou inferior num período de 60 minutos, ou até atingir uma temperatura de 30 °C ou inferior num período de 150 minutos.

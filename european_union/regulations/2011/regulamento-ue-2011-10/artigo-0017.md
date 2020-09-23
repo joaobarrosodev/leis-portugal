@@ -18,7 +18,7 @@ O presente número não se aplica aos materiais e objectos de matéria plástica
 
 3. Em derrogação ao disposto no n.º 1, no que se refere às tampas, juntas, rolhas e objectos similares de vedação, o limite de migração específica é expresso em:
 
-a) mg/kg, usando o conteúdo real do recipiente a que se destina o vedante ou em mg/dm^2^, aplicando a superfície total de contacto do objecto vedante e do recipiente vedado, se for conhecida a utilização pretendida para o objecto, tendo em conta o disposto no n.º 2;
+a) mg/kg, usando o conteúdo real do recipiente a que se destina o vedante, aplicando a superfície total de contacto do objeto vedante e do recipiente vedado, se for conhecida a utilização pretendida para o objeto, tendo em conta o disposto no n.º 2;
 
 b) mg/objecto, se não for conhecida a utilização pretendida para o objecto.
 

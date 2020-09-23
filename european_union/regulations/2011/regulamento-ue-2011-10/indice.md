@@ -80,42 +80,134 @@
 
 [Artigo 23.º — Entrada em vigor e aplicação](artigo-0023.md)
 
+## ANEXO I
+
+### Substâncias
+
+[1. Lista de monómeros, outras substâncias iniciadoras, macromoléculas obtidas por fermentação microbiana, aditivos e adjuvantes de polimerização autorizados na União Europeia](anexo-i/1-lista-de-monomeros-outras-substancias-iniciadoras-macromol.md)
+
+[2. Restrições de grupo aplicáveis a substâncias](anexo-i/2-restricoes-de-grupo-aplicaveis-a-substancias.md)
+
+[3. Notas sobre a verificação da conformidade](anexo-i/3-notas-sobre-a-verificacao-da-conformidade.md)
+
+[4. Especificações pormenorizadas das substâncias](anexo-i/4-especificacoes-pormenorizadas-das-substancias.md)
+
+## ANEXO II
+
+[Restrições aplicáveis aos materiais e objetos de matéria plástica](anexo-ii/restricoes-aplicaveis-aos-materiais-e-objetos-de-materia-pla.md)
+
+## ANEXO III
+
+### Simuladores alimentares
+
+[1. Simuladores alimentares](anexo-iii/1-simuladores-alimentares.md)
+
+[2. Atribuição geral de simuladores alimentares a alimentos](anexo-iii/2-atribuicao-geral-de-simuladores-alimentares-a-alimentos.md)
+
+[3. Atribuição específica de simuladores alimentares a alimentos para ensaios de migração de materiais e objetos que ainda não se encontram em contacto com alimentos](anexo-iii/3-atribuicao-especifica-de-simuladores-alimentares-a-aliment.md)
+
+[4. Atribuição de simuladores alimentares para os ensaios de migração global](anexo-iii/4-atribuicao-de-simuladores-alimentares-para-os-ensaios-de-m.md)
+
+[5. Derrogação geral à atribuição de simuladores alimentares](anexo-iii/5-derrogacao-geral-a-atribuicao-de-simuladores-alimentares.md)
+
+## ANEXO IV
+
+[Declaração de conformidade](anexo-iv/declaracao-de-conformidade.md)
+
+## ANEXO V
+
+[VERIFICAÇÃO DA CONFORMIDADE](anexo-v/verificacao-da-conformidade.md)
+
+### CAPÍTULO 1
+
+### Ensaios de migração específica de materiais e objectos que já se encontram em contacto com os alimentos
+
+[1.1. Preparação da amostra](anexo-v/1-1-preparacao-da-amostra.md)
+
+[1.2. Condições de ensaio](anexo-v/1-2-condicoes-de-ensaio.md)
+
+[1.3. Análise das substâncias que migraram](anexo-v/1-3-analise-das-substancias-que-migraram.md)
+
+[1.4. Tomada em conta de substâncias com origem noutras fontes](anexo-v/1-4-tomada-em-conta-de-substancias-com-origem-noutras-fontes.md)
+
+### CAPÍTULO 2
+
+### Ensaios de migração específica de materiais e objectos que ainda não se encontram em contacto com os alimentos
+
+[2.1. Método de verificação](anexo-v/2-1-metodo-de-verificacao.md)
+
+[2.1.1. Preparação da amostra](anexo-v/2-1-1-preparacao-da-amostra.md)
+
+[2.1.2. Escolha do simulador alimentar](anexo-v/2-1-2-escolha-do-simulador-alimentar.md)
+
+[2.1.3. Condições de contacto ao usar simuladores alimentares](anexo-v/2-1-3-condicoes-de-contacto-ao-usar-simuladores-alimentares.md)
+
+[2.1.4. Condições específicas aplicáveis a tempos de contacto superiores a 30 dias, à temperatura ambiente ou a temperaturas inferiores](anexo-v/2-1-4-condicoes-especificas-aplicaveis-a-tempos-de-contacto.md)
+
+[2.1.5. Condições específicas para a combinação entre tempos de contacto e temperaturas](anexo-v/2-1-5-condicoes-especificas-para-a-combinacao-entre-tempos-d.md)
+
+[2.1.6. Materiais e objetos reutilizáveis](anexo-v/2-1-6-materiais-e-objetos-reutilizaveis.md)
+
+[2.1.7. Análise das substâncias que migraram](anexo-v/2-1-7-analise-das-substancias-que-migraram.md)
+
+[2.1.8. Verificação da conformidade através da quantidade residual por área superficial em contacto com o alimento (QMA)](anexo-v/2-1-8-verificacao-da-conformidade-atraves-da-quantidade-resi.md)
+
+[2.2. Abordagens de determinação por aproximação](anexo-v/2-2-abordagens-de-determinacao-por-aproximacao.md)
+
+[2.2.1. Substituir a migração específica pela migração global](anexo-v/2-2-1-substituir-a-migracao-especifica-pela-migracao-global.md)
+
+[2.2.2. Quantidade residual](anexo-v/2-2-2-quantidade-residual.md)
+
+[2.2.3. Modelização da migração](anexo-v/2-2-3-modelizacao-da-migracao.md)
+
+[2.2.4. Substitutos de simuladores alimentares](anexo-v/2-2-4-substitutos-de-simuladores-alimentares.md)
+
+[2.2.5. Ensaio único para combinações sucessivas de tempo e temperatura](anexo-v/2-2-5-ensaio-unico-para-combinacoes-sucessivas-de-tempo-e-te.md)
+
+### CAPÍTULO 3
+
+[Ensaios de migração global](anexo-v/ensaios-de-migracao-global.md)
+
+[3.1. Condições de ensaio normalizadas](anexo-v/3-1-condicoes-de-ensaio-normalizadas.md)
+
+[3.2. Ensaios de migração global de substituição dos ensaios com o simulador alimentar D2](anexo-v/3-2-ensaios-de-migracao-global-de-substituicao-dos-ensaios-c.md)
+
+### 3.3. Verificação da conformidade
+
+[3.3.1. Materiais e objetos de uso único](anexo-v/3-3-1-materiais-e-objetos-de-uso-unico.md)
+
+[3.3.2. Materiais e objetos reutilizáveis](anexo-v/3-3-2-materiais-e-objetos-reutilizaveis.md)
+
+[3.4. Abordagens de determinação por aproximação](anexo-v/3-4-abordagens-de-determinacao-por-aproximacao.md)
+
+[3.4.1. Quantidade residual](anexo-v/3-4-1-quantidade-residual.md)
+
+[3.4.2. Substitutos de simuladores alimentares](anexo-v/3-4-2-substitutos-de-simuladores-alimentares.md)
+
+### CAPÍTULO 4
+
+### Factores de correcção aplicados na comparação dos resultados dos ensaios de migração com os limites de migração
+
+[4.1. Correcção da migração específica nos alimentos que contenham mais de 20 % de gordura pelo factor de redução de gorduras (FRG)](anexo-v/4-1-correccao-da-migracao-especifica-nos-alimentos-que-conte.md)
+
+## ANEXO VI
+
+[Quadro de correspondência](anexo-vi/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc1-L_2011012PT.01000101-E0001) [JO L 338 de 13.11.2004, p. 4](http://publications.europa.eu/resource/oj/JOL_2004_338_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 384 de 29.12.2006, p. 75.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc2-L_2011012PT.01000101-E0002) [JO L 220 de 15.8.2002, p. 18](http://publications.europa.eu/resource/oj/JOL_2002_220_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 401 de 30.12.2006, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc3-L_2011012PT.01000101-E0003) [JO L 44 de 15.2.1978, p. 15](http://publications.europa.eu/resource/oj/JOL_1978_044_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 339 de 6.12.2006, p. 16.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc4-L_2011012PT.01000101-E0004) [JO L 135 de 30.5.2009, p. 3](http://publications.europa.eu/resource/oj/JOL_2009_135_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 353 de 31.12.2008, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc5-L_2011012PT.01000101-E0005) [JO L 354 de 31.12.2008, p. 16](http://publications.europa.eu/resource/oj/JOL_2008_354_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 372 de 31.12.1985, p. 14.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc6-L_2011012PT.01000101-E0006) [JO L 354 de 31.12.2008, p. 34](http://publications.europa.eu/resource/oj/JOL_2008_354_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição dos produtos químicos (REACH), que cria a Agência Europeia dos Produtos Químicos, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc7-L_2011012PT.01000101-E0007) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Quando são aplicadas estas condições de ensaio acelerado, a amostra de ensaio não deve sofrer quaisquer alterações físicas ou outras em comparação com as condições reais de utilização, incluindo uma transição de fase do material.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc8-L_2011012PT.01000101-E0008) Parecer do CCAH de 4 de Dezembro de 2002 sobre a introdução de um Coeficiente de redução para (o consumo de) gorduras (CRG) na estimativa da exposição a um migrante proveniente de materiais em contacto com os alimentos.
-
-> http://ec.europa.eu/food/fs/sc/scf/out149_en.pdf
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc9-L_2011012PT.01000101-E0009) Parecer do Painel Científico dos aditivos alimentares, aromatizantes, auxiliares tecnológicos e materiais em contacto com os géneros alimentícios, a pedido da Comissão, relativo à introdução de um coeficiente de redução para (o consumo de) gorduras para lactentes e crianças, *The EFSA Journal* (2004) 103, 1-8.
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc10-L_2011012PT.01000101-E0010) [JO L 297 de 23.10.1982, p. 26](http://publications.europa.eu/resource/oj/JOL_1982_297_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc11-L_2011012PT.01000101-E0011) [JO L 213 de 16.8.1980, p. 42](http://publications.europa.eu/resource/oj/JOL_1980_213_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc12-L_2011012PT.01000101-E0012) [JO L 167 de 24.6.1981, p. 6](http://publications.europa.eu/resource/oj/JOL_1981_167_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc13-L_2011012PT.01000101-E0013) [JO L 165 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_165_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc14-L_2011012PT.01000101-E0014) [JO L 384 de 29.12.2006, p. 75](http://publications.europa.eu/resource/oj/JOL_2006_384_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc15-L_2011012PT.01000101-E0015) [JO L 401 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_401_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc16-L_2011012PT.01000101-E0016) [JO L 339 de 6.12.2006, p. 16](http://publications.europa.eu/resource/oj/JOL_2006_339_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc17-L_2011012PT.01000101-E0017) [JO L 353 de 31.12.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_353_R_TOC).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/84665a0a-f9e5-4eae-aac5-af4fd4c8ac94.0020.03/DOC_1#ntc18-L_2011012PT.01000101-E0018) [JO L 372 de 31.12.1985, p. 14](http://publications.europa.eu/resource/oj/JOL_1985_372_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/4f8a6898-f74b-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) (JO L 95 de 7.4.2017, p. 1).
