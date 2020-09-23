@@ -10,7 +10,7 @@ b) Curriculum vitae.
 
 3 - Após a aprovação do profissional no exame referido no artigo 2.º e no n.º 2 do artigo 13.º e a comprovação da sua experiência nos termos dos mesmos artigos, a entidade gestora do SCE emite o respetivo certificado de qualificações e título profissional e procede ao seu registo como técnico do SCE.
 
-4 - Nos casos dos TIM que acedam à profissão nos termos das alíneas a) e b) do n.º 1 do artigo anterior, a entidade gestora do SCE procede automaticamente à emissão do respetivo título profissional e ao registo dos mesmos enquanto técnicos do SCE na categoria correspondente após receção do certificado de qualificação enviado pela entidade formadora em causa, nos termos do n.º 5 do artigo anterior.
+4 - Nos casos dos TIM que acedam à profissão nos termos das alíneas a) e b) do n.º 1 do artigo anterior, a entidade gestora do SCE procede automaticamente à emissão do respetivo título profissional e ao registo dos mesmos enquanto técnicos do SCE na categoria correspondente, após a apresentação do certificado de qualificação pelo interessado.
 
 5 - No caso dos PQ, a entidade gestora do SCE comprova oficiosamente a inscrição do profissional na associação pública profissional respetiva previamente à realização do exame referido no artigo 2.º
 
@@ -21,3 +21,5 @@ b) Curriculum vitae.
 8 - Os profissionais referidos no número anterior são equiparados a PQ ou a TIM da categoria correspondente, consoante o caso, aplicando-se-lhes todos os requisitos adequados à natureza ocasional e esporádica da sua atividade em território nacional, e todas as referências legais a PQ e a TIM, excetuadas aquelas das quais resulte o contrário.
 
 9 - A entidade gestora do SCE divulga a lista dos técnicos do SCE a operar em território nacional no seu sítio na Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2020 - Diário da República n.º 185/2020, Série I de 2020-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2020-143437624), em vigor a partir de 2020-09-23, produz efeitos a partir de 2020-08-17
