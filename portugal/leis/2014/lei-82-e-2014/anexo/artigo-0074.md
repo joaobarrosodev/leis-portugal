@@ -12,4 +12,10 @@
 
 6 - O exercício da opção prevista no n.º 3 não prejudica que, para efeitos de contagem do prazo de caducidade previsto no artigo 45.º da Lei Geral Tributária, o facto tributário se considere verificado no ano do pagamento ou colocação à disposição dos rendimentos.
 
+7 - A faculdade de opção pelo regime alternativo de tributação de rendimentos a que se refere o n.º 3 deve ser exercida na declaração de rendimentos do ano em que os rendimentos foram pagos ou colocados à disposição.
+
+8 - É aplicável o prazo previsto no n.º 2 do artigo 60.º do presente Código para a entrega das declarações relativas aos anos anteriores, contado a partir do termo do prazo a que se refere o n.º 1 do mesmo artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/48-2020-140950563), em vigor a partir de 2020-09-23
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
