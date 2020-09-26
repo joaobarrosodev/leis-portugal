@@ -46,9 +46,9 @@
 
 [Capítulo II — Órgãos sociais](anexo/capitulo-ii.md)
 
-#### Secção I — Conselho de administração
-
 [Artigo 6.º — Órgãos](anexo/artigo-0006.md)
+
+#### Secção I — Conselho de administração
 
 [Artigo 7.º — Composição e mandato](anexo/artigo-0007.md)
 
@@ -66,7 +66,7 @@
 
 #### Secção II — Fiscal único
 
-[Artigo 14.º — Fiscal único](anexo/artigo-0014.md)
+[Artigo 14.º — Conselho fiscal e revisor oficial de contas](anexo/artigo-0014.md)
 
 [Artigo 15.º — Competências](anexo/artigo-0015.md)
 

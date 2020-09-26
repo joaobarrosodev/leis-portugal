@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Funcionamento do conselho de administração
 
-1 - O conselho de administração reúne, pelo menos, mensalmente e, ainda, sempre que convocado pelo presidente ou por solicitação dos dois vogais ou do fiscal único, sem prejuízo de fixação, pelo próprio conselho, de calendário de reuniões com maior frequência.
+1 - O conselho de administração reúne, pelo menos, mensalmente e, ainda, sempre que convocado pelo presidente ou por solicitação dos dois vogais ou do órgão de fiscalização, sem prejuízo de fixação, pelo próprio conselho, de calendário de reuniões com maior frequência.
 
 2 - As regras de funcionamento do conselho de administração são fixadas pelo próprio conselho na sua primeira reunião e constam do regulamento interno.
 
@@ -11,3 +11,5 @@
 5 - Das reuniões do conselho de administração devem ser lavradas actas assinadas por todos os membros do conselho presentes.
 
 6 - São fixadas em duas o número de faltas a reuniões, seguidas ou interpoladas, sem justificação aceite pelo órgão de administração, as quais conduzem a uma falta definitiva do administrador.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 75/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2020-143741480), em vigor a partir de 2020-09-26
