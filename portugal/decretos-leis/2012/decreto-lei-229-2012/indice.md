@@ -58,7 +58,7 @@
 
 #### Secção II — Fiscalização
 
-[Artigo 19.º — Fiscal único](anexo/artigo-0019.md)
+[Artigo 19.º — Conselho fiscal e revisor oficial de contas](anexo/artigo-0019.md)
 
 [Artigo 20.º — Competência](anexo/artigo-0020.md)
 

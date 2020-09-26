@@ -1,7 +1,11 @@
-###### Artigo 19.º — Fiscal único
+###### Artigo 19.º — Conselho fiscal e revisor oficial de contas
 
-1 - A fiscalização da AICEP, E. P. E., cabe a um fiscal único, que deve ser um revisor oficial de contas ou uma sociedade de revisores oficiais de contas, nomeado por despacho do membro do Governo responsável pela área das finanças, que designa ainda um suplente.
+1 - A fiscalização da atividade social compete a um conselho fiscal, composto por um presidente, dois vogais efetivos e um suplente, e a um revisor oficial de contas ou uma sociedade de revisores oficiais de contas que não seja membro daquele órgão, a designar obrigatoriamente de entre os auditores registados na Comissão do Mercado de Valores Mobiliários.
 
-2 - O suplente do fiscal único, designado nos termos do número anterior, será igualmente um revisor oficial de contas ou uma sociedade de revisores oficiais de contas.
+2 - Os membros do conselho fiscal são nomeados por despacho dos membros do Governo responsáveis pelas áreas das finanças e dos negócios estrangeiros, que fixa a respetiva remuneração, por um período de três anos, renovável nos termos da lei.
 
-3 - A AICEP, E. P. E., pode, em consonância com o fiscal único e sem prejuízo da competência deste, atribuir a auditoria das contas a uma entidade externa de reconhecido mérito, que coadjuva aquele órgão no exercício das suas funções de verificação e certificação das contas.
+3 - O revisor oficial de contas é nomeado, sob proposta fundamentada do conselho fiscal, por despacho dos membros do Governo responsáveis pelas áreas das finanças e dos negócios estrangeiros, que fixa a respetiva remuneração, tendo o mandato a duração de três anos, renovável nos termos da lei.
+
+4 - Cessando o mandato do conselho fiscal e do revisor oficial de contas, mantêm-se os titulares em exercício de funções até à designação dos respetivos substitutos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 75/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2020-143741480), em vigor a partir de 2020-09-26
