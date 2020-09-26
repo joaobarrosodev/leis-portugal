@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-01-31 | Declaração de Rectificação n.º 2/95 |
 | 2002-11-27 | Decreto-Lei n.º 254/2002 |
 | 2010-12-08 | Decreto-Lei n.º 128/2010 |
+| 2020-09-26 | Decreto-Lei n.º 76/2020 |
