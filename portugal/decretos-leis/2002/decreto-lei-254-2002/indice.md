@@ -7,3 +7,5 @@
 [Artigo 2.º — Indicações suplementares](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
+
+[Assinatura](assinatura.md)
