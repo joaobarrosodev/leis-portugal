@@ -68,9 +68,11 @@
 
 [Artigo 14.º — Dissolução do conselho de administração](anexo-i/artigo-0014.md)
 
-#### Secção II — Fiscal único
+#### Secção II — Fiscalização
 
-[Artigo 15.º — Fiscal único](anexo-i/artigo-0015.md)
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 75/2020 - Diário da República n.º 188/2020, Série I de 2020-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2020-143741480), em vigor a partir de 2020-09-26
+
+[Artigo 15.º — Conselho fiscal e revisor oficial de contas](anexo-i/artigo-0015.md)
 
 [Artigo 16.º — Competências](anexo-i/artigo-0016.md)
 
