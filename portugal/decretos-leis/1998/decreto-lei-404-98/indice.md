@@ -82,7 +82,7 @@
 
 ### Capítulo II — Órgãos da empresa, composição, competência e funcionamento
 
-[Artigo 4.º — Órgãos da empresa](anexo-i/artigo-0004.md)
+[Artigo 4.º — Órgãos](anexo-i/artigo-0004.md)
 
 [Artigo 5.º — Conselho de administração](anexo-i/artigo-0005.md)
 
@@ -96,9 +96,9 @@
 
 [Artigo 10.º — Vinculação da empresa](anexo-i/artigo-0010.md)
 
-[Artigo 11.º — Conselho fiscal](anexo-i/artigo-0011.md)
+[Artigo 11.º — Conselho fiscal e revisor oficial de contas](anexo-i/artigo-0011.md)
 
-[Artigo 12.º — Competência e funcionamento](anexo-i/artigo-0012.md)
+[Artigo 12.º — Competências do órgão de fiscalização](anexo-i/artigo-0012.md)
 
 ### Capítulo III — Intervenção do Governo
 
