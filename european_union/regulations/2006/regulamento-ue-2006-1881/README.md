@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-11-28 | REGULAMENTO (UE) 2019/1870 |
 | 2020-04-01 | REGULAMENTO (UE) 2019/1901 |
 | 2020-07-01 | REGULAMENTO (UE) 2020/685 DA COMISSÃO de 20 de maio de 2020 |
+| 2020-09-28 | REGULAMENTO (UE) 2020/1255 |

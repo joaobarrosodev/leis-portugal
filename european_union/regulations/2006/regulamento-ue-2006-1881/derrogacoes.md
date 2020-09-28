@@ -12,14 +12,30 @@ A Finlândia, a Suécia e a Letónia continuam a aplicar as medidas necessárias
 
 A Finlândia e a Suécia comunicam anualmente à Comissão as medidas tomadas para informar plenamente os grupos vulneráveis identificados da população das recomendações alimentares e garantir que peixe e os produtos à base de peixe não conformes com os teores máximos não são comercializados noutros Estados-Membros. Estes Estados-Membros devem, além disso, comprovar a eficácia dessas medidas.
 
-6. Em derrogação ao artigo 1.º, a Irlanda, a Espanha, a Croácia, Chipre, a Letónia, a Polónia, Portugal, a Roménia, a República Eslovaca, a Finlândia, a Suécia e o Reino Unido podem autorizar a colocação nos respetivos mercados de carne e produtos à base de carne fumados de modo tradicional, fumados no seu território e destinados ao consumo no seu território, com teores de PAH superiores aos fixados no ponto 6.1.4 do anexo, desde que esses produtos respeitem os teores máximos aplicáveis antes de 1 de setembro de 2014, ou seja, 5,0 μg/kg para o benzo(a)pireno e 30,0 μg/kg para a soma de benzo(a)pireno, benz(a)antraceno, benzo(b)fluoranteno e criseno.
+6.
 
-Esses Estados-Membros devem continuar a monitorizar a presença de PAH na carne e produtos à base de carne fumados de modo tradicional e devem estabelecer programas para a aplicação de boas práticas de fumagem, quando possível, nos limites do que for economicamente viável e do que for possível sem perder as características organoléticas desses produtos.
+Em derrogação ao artigo 1.º, os seguintes Estados-Membros podem autorizar a colocação nos respetivos mercados dos seguintes tipos de carne fumada e produtos de carne fumados de modo tradicional, fumados no seu território e destinados ao consumo no seu território, com teores de PAH superiores aos fixados no ponto 6.1.4 do anexo, desde que esses produtos respeitem os teores máximos aplicáveis antes de 1 de setembro de 2014, ou seja, 5,0 μg/kg para o benzo(a)pireno e 30,0 μg/kg para a soma de benzo(a)pireno, benz(a)antraceno, benzo(b)fluoranteno e criseno:
 
-No prazo de três anos a contar da aplicação do presente regulamento deve reexaminar-se a situação com base em todas as informações disponíveis, tendo em vista a elaboração de uma lista de carne fumada e produtos à base de carne fumados para os quais a derrogação relativa à produção e ao consumo locais continuará em vigor sem limite de tempo.
+— Irlanda, Croácia, Chipre, Espanha, Polónia e Portugal: carne e produtos à base de carne fumados de modo tradicional;
 
-7. Em derrogação ao artigo 1.º, a Irlanda, a Letónia, a Roménia, a Finlândia, a Suécia e o Reino Unido podem autorizar a colocação nos respetivos mercados de peixe e produtos da pesca fumados de modo tradicional, fumados no seu território e destinados ao consumo no seu território, com teores de PAH superiores aos fixados no ponto 6.1.5 do anexo, desde que esses produtos respeitem os teores máximos aplicáveis antes de 1 de setembro de 2014, ou seja, 5,0 μg/kg para o benzo(a)pireno e 30,0 μg/kg para a soma de benzo(a)pireno, benz(a)antraceno, benzo(b)fluoranteno e criseno.
+— Letónia: carne de porco fumada de modo tradicional, carne de frango fumada a quente, enchidos fumados a quente e carne de caça fumada a quente;
 
-Esses Estados-Membros devem continuar a monitorizar a presença de PAH no peixe e produtos da pesca fumados de modo tradicional e devem estabelecer programas para a aplicação de boas práticas de fumagem, quando possível, nos limites do que for economicamente viável e do que for possível sem perder as características organoléticas desses produtos.
+— Eslováquia: carne salgada fumada de modo tradicional, toucinho fumado de modo tradicional, enchidos fumados de modo tradicional (*klobása*), em que «de modo tradicional» significa a produção de fumo através da queima de madeiras (toros de madeira, serradura de madeira, aparas de madeira) num fumeiro;
 
-No prazo de três anos a contar da aplicação do presente regulamento deve reexaminar-se a situação com base em todas as informações disponíveis, tendo em vista a elaboração de uma lista de peixe fumado e produtos da pesca fumados para os quais a derrogação relativa à produção e ao consumo locais continuará em vigor sem limite de tempo.
+— Finlândia: carne e produtos à base de carne fumados a quente de modo tradicional;
+
+— Suécia: carne e produtos à base de carne fumados sobre madeira incandescente ou outros materiais vegetais.
+
+Estes Estados-Membros e os operadores das empresas do setor alimentar envolvidos devem continuar a monitorizar a presença de PAH em carne fumada e produtos à base de carne fumados de modo tradicional referidos no primeiro parágrafo do presente número e devem assegurar a aplicação, sempre que possível, de boas práticas de fumagem, sem perder as características organoléticas típicas desses produtos.
+
+7.
+
+Em derrogação do artigo 1.º, os seguintes Estados-Membros podem autorizar a colocação nos respetivos mercados dos seguintes tipos de peixe fumado e produtos da pesca fumados de modo tradicional, fumados no seu território e destinados ao consumo no seu território, com teores de PAH superiores aos fixados no ponto 6.1.5 do anexo, desde que esses produtos respeitem os teores máximos aplicáveis antes de 1 de setembro de 2014, ou seja, 5,0 μg/kg para o benzo(a)pireno e 30,0 μg/kg para a soma de benzo(a)pireno, benz(a)antraceno, benzo(b)fluoranteno e criseno:
+
+— Letónia: peixe fumado a quente de modo tradicional;
+
+— Finlândia: peixes pequenos e produtos à base de peixe produzidos a partir de peixes pequenos fumados a quente de modo tradicional;
+
+— Suécia: peixe e produtos da pesca fumados sobre madeira incandescente ou outros materiais vegetais.
+
+Os Estados-Membros e os operadores das empresas do setor alimentar envolvidos devem continuar a monitorizar a presença de PAH em peixe e produtos da pesca fumados de modo tradicional referidos no primeiro parágrafo do presente número e devem assegurar a aplicação, sempre que possível, de boas práticas de fumagem, sem perder as características organoléticas típicas desses produtos.
