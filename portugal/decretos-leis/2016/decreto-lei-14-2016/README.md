@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-03-09 | Decreto-Lei n.º 14/2016 |
+| 2020-09-30 | Decreto-Lei n.º 78/2020 |

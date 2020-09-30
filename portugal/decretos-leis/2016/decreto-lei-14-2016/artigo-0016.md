@@ -1,6 +1,6 @@
-###### Artigo 16.º — Requisitos para as classes da União Europeia de batata-semente da categoria base
+###### Artigo 16.º — Requisitos para as classes da União de batata-semente da categoria base
 
-1 - As classes da União Europeia de batata-semente da categoria base devem satisfazer os seguintes requisitos:
+1 - As classes da União de batata-semente da categoria base devem satisfazer os seguintes requisitos:
 
 a) Classe S:
 
@@ -31,3 +31,5 @@ a) Cinco para a classe S;
 b) Seis para a classe SE;
 
 c) Sete para a classe E.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

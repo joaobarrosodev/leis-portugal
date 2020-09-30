@@ -34,25 +34,27 @@
 
 [Artigo 13.º — Variedades admitidas à certificação](artigo-0013.md)
 
-[Artigo 14.º — Categorias e classes da União Europeia admitidas à certificação](artigo-0014.md)
+[Artigo 14.º — Categorias e classes da União admitidas à certificação](artigo-0014.md)
 
-[Artigo 15.º — Requisitos para as classes da União Europeia de batata-semente da categoria pré-base](artigo-0015.md)
+[Artigo 15.º — Requisitos para as classes da União de batata-semente da categoria pré-base](artigo-0015.md)
 
-[Artigo 16.º — Requisitos para as classes da União Europeia de batata-semente da categoria base](artigo-0016.md)
+[Artigo 16.º — Requisitos para as classes da União de batata-semente da categoria base](artigo-0016.md)
 
-[Artigo 17.º — Requisitos para as classes da União Europeia de batata-semente da categoria certificada](artigo-0017.md)
+[Artigo 17.º — Requisitos para as classes da União de batata-semente da categoria certificada](artigo-0017.md)
 
 [Artigo 18.º — Material a utilizar na multiplicação](artigo-0018.md)
 
 [Artigo 19.º — Dever de inscrição dos campos](artigo-0019.md)
 
-[Artigo 20.º — Mera comunicação prévia](artigo-0020.md)
+[Artigo 20.º — Registo de produtores](artigo-0020.md)
+
+[Artigo 20.º-A — Renovações, cancelamento, alterações e cessação da atividade de produtor](artigo-0020-a.md)
 
 [Artigo 21.º — Controlo dos campos inscritos](artigo-0021.md)
 
 [Artigo 22.º — Cooperação interadministrativa](artigo-0022.md)
 
-[Artigo 23.º — Controlo de materiais](artigo-0023.md)
+[Artigo 23.º — Pós-controlo](artigo-0023.md)
 
 [Artigo 24.º — Escolha, calibragem e armazenamento dos lotes](artigo-0024.md)
 
@@ -60,7 +62,7 @@
 
 [Artigo 26.º — Embalagens](artigo-0026.md)
 
-[Artigo 27.º — Certificados, fecho e selagem das embalagens](artigo-0027.md)
+[Artigo 27.º — Etiquetas oficiais, fecho e selagem das embalagens](artigo-0027.md)
 
 [Artigo 28.º — Controlo a posteriori](artigo-0028.md)
 
@@ -98,6 +100,8 @@
 
 [Artigo 43.º — Norma revogatória](artigo-0043.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos de Qualidade da Batata para Consumo Humano](anexo-i/anexo.md)
 
 [Anexo II — Limites de Defeitos Admitidos nas Tolerâncias de Qualidade](anexo-ii/anexo.md)
@@ -110,4 +114,4 @@
 
 [Anexo IV — Disposições relativas ao material de partida, à produção e qualidade da batata-semente](anexo-iv/anexo.md)
 
-[Anexo V — Disposições relativas aos certificados e etiquetas oficiais a utilizar na certificação](anexo-v/anexo.md)
+[Anexo V — Disposições relativas às etiquetas oficiais a utilizar na certificação](anexo-v/anexo.md)

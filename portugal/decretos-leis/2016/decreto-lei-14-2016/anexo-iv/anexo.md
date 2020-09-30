@@ -24,7 +24,11 @@ i) Vírus X da batateira;
 
 j) Vírus Y da batateira;
 
-l) Viróide do tubérculo em fuso (PSTVd);
+k) Viroide do tubérculo em fuso (PSTVd);
+
+l) Candidatus Liberibacter solanacearum;
+
+m) Candidatus Phytoplasma solani.
 
 1.2 - O cumprimento das exigências referidas no número anterior será verificado através de testagem oficial ou sob supervisão oficial;
 
@@ -32,11 +36,7 @@ l) Viróide do tubérculo em fuso (PSTVd);
 
 2 - Condições exigidas aos campos, às culturas e à batata-semente.
 
-A) Inimigos da cultura cuja presença não é admitida na cultura ou nos campos de batata-semente:
-
-a) Clavibacter michiganensis subsp. sepedonicus (Spieck & Kotth) Davis et al. - causador da podridão anelar da batata;
-
-b) Ralstonia solanacearum (Smith) Yabuuchi et al. - causador da doença do pus ou mal murcho da batateira;
+A) (Revogada.)
 
 B) Tolerâncias relativas a pureza varietal e ocorrência de pés doentes, admitidas quando das inspeções de campo (percentagem de plantas):
 
@@ -64,13 +64,13 @@ i) Categoria base - 1 %;
 
 ii) Categoria certificada - 2 %;
 
-b) Podridões secas e húmidas combinadas, desde que não sejam devidas a Clavibacter michiganensis subsp. sepedonicus ou Ralstonia solanacearum - 0,5 %, não excedendo 0,2 % para a podridão húmida;
+b) Podridões secas e húmidas combinadas, desde que não sejam devidas a Synchytrium endobioticum, Clavibacter michiganensis subsp. sepedonicus ou Ralstonia solanacearum - 0,5 %, não excedendo 0,2 % para a podridão húmida;
 
-c) Sarna comum ou sarna prateada (tubérculos atacados numa superfície superior a um terço da superfície do tubérculo) - 5 %:
+c) Sarna:
 
 i) Sarna comum (tubérculos atacados numa superfície superior a um terço da superfície do tubérculo) - 5 %;
 
-ii) Sarna pulverulenta (tubérculos atacados numa superfície superior a 10 %) - 3 %;
+ii) Sarna pulverulenta (tubérculos atacados numa superfície superior a 10 %) causada pela RNQP Spongospora subterranea (Wallr.) Lagerh. [SPONSU] - 3 %;
 
 d) Defeitos externos (tubérculos disformes ou feridos) - 3 %:
 
@@ -78,15 +78,21 @@ i) Tubérculos disformes ou feridos - 3 %;
 
 ii) Tubérculos enrugados devido a desidratação excessiva ou desidratação causada pela sarna prateada - 1 %;
 
-e) Rizoctónia (quando os esclerotos ocupam mais de 10 % da superfície do tubérculo) - 5 %;
+) Rizoctónia (quando os esclerotos ocupam mais de 10 % da superfície do tubérculo) causada pela RNQP Thanatephorus cucumeris (A.B. Frank) Donk [RHIZSO] - 5 %;
 
-f) Tubérculos de outras variedades:
+f) Outras RNQP ou sintomas causados por essas RNQP:
+
+i) Candidatus Liberibacter solanacearum Liefting et al. [LIBEPS] - 0 %;
+
+ii) Ditylenchus destructor Thorne [DITYDE] - 0 %;
+
+g) Tubérculos de outras variedades:
 
 i) Categoria base - 0 %;
 
 ii) Categoria certificada - 0,05 %;
 
-g) Tolerância total para as alíneas b) a e), inclusive - 6 %:
+h) Tolerância total para as alíneas b) a f), inclusive:
 
 i) Categoria base - 6 %;
 
@@ -102,7 +108,7 @@ c) Sarna:
 
 i) Sarna comum (tubérculos atacados numa superfície superior a um terço da superfície do tubérculo) - 5 %, exceto para a classe PBTC cuja tolerância é zero;
 
-ii) Sarna pulverulenta (tubérculos atacados numa superfície superior a 10 %) - 1 %, exceto para a classe PBTC cuja tolerância é zero;
+ii) Sarna pulverulenta (tubérculos atacados numa superfície superior a 10 %), causada pela RNQP Spongospora subterranea (Wallr.) Lagerh. [SPONSU] - 1 %, exceto para a classe PBTC cuja tolerância é zero;
 
 d) Defeitos externos:
 
@@ -110,13 +116,19 @@ i) Tubérculos disformes ou feridos - 3 %, exceto para a classe PBTC cuja toler�
 
 ii) Tubérculos enrugados devido a desidratação excessiva ou desidratação causada pela sarna prateada - 0,5 %, exceto para a classe PBTC cuja tolerância é zero;
 
-e) Rizoctónia (tubérculos atacados numa superfície superior a 10 %) - 1 %, exceto para a classe PBTC cuja tolerância é zero;
+e) Rizoctónia (tubérculos atacados numa superfície superior a 10 %), causada pela RNQP Thanatephorus cucumeris (A.B. Frank) Donk [RHIZSO] - 1 %, exceto para a classe PBTC cuja tolerância é zero;
 
-f) Tubérculos de outras variedades - 0 %;
+f) Outras RNQP ou sintomas causados por essas RNQP:
 
-g) Tolerância total para as alíneas b) a e), inclusive - 6 %, apenas aplicável à classe PB.
+i) Candidatus Liberibacter solanacearum Liefting et al. [LIBEPS] - 0 %;
 
-C) Organismos nocivos cuja presença não é admitida num lote. - Não é considerada qualquer tolerância para a presença de Clavibacter michiganensis subsp. sepedonicus (Spieck & Kotth) Davis et al., Ralstonia solanacearum (Smith) Yabuuchi et al., Synchytrium endobioticum (Schib.) Perc., Globodera pallida (Stone) Behrens, Globodera rostochiensis (Woll.) Behrens, viroide do tubérculo em fuso (PSTVd) e Phthorimaea operculella (Zeller).
+ii) Ditylenchus destructor Thorne [DITYDE] - 0 %;
+
+g) Tubérculos de outras variedades - 0 %;
+
+h) Tolerância total para as alíneas b) a f), inclusive - 6 %, apenas aplicável à classe PB.
+
+C) (Revogada.)
 
 D) Condições relativas ao calibre dos tubérculos de um lote. - Os tubérculos que constituem um lote de batata-semente deverão satisfazer o seguinte:
 
@@ -127,3 +139,5 @@ b) A diferença máxima permitida entre calibres para os tubérculos de um lote 
 c) No caso de tubérculos de calibre superior a 35 mm em malha quadrada, os limites superior e inferior do calibre dos tubérculos do lote serão expressos em múltiplos de 5;
 
 d) No caso de batata-semente destinada à exportação, as exigências de calibre previstas na alínea c) podem ser estabelecidas livremente, consoante as exigências do Estado importador.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

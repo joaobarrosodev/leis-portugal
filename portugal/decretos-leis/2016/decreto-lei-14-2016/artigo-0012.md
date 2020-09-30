@@ -10,4 +10,6 @@ c) Originário de países exteriores à União Europeia e que beneficiem de deci
 
 d) Originário de países que, embora não dispondo de equivalência por parte da União Europeia, tenham obtido derrogação da União Europeia, e em que seja devidamente autorizada a sua comercialização em Portugal através de portaria do membro do Governo responsável pela área da agricultura, publicada para o efeito.
 
-2 - Só podem intervir no processo de produção de batata-semente as pessoas singulares ou coletivas, públicas ou privadas, que procedam à mera comunicação prévia prevista nos termos do artigo 20.º
+2 - Só podem intervir no processo de produção de batata-semente as pessoas singulares ou coletivas, públicas ou privadas, que se encontrem registadas pela DGAV.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

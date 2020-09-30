@@ -1,8 +1,10 @@
-## Anexo V — Disposições relativas aos certificados e etiquetas oficiais a utilizar na certificação
+## Anexo V — Disposições relativas às etiquetas oficiais a utilizar na certificação
 
-1 - Dimensões mínimas do certificado. - O certificado (etiqueta oficial aposta no exterior das embalagens de batata-semente) deverá ter as dimensões mínimas de 110 mm x 67 mm.
+Disposições relativas às etiquetas oficiais a utilizar na certificação
 
-2 - Cor dos certificados e das etiquetas:
+1 - Dimensões mínimas da etiqueta. - A etiqueta oficial aposta no exterior das embalagens de batata-semente deverá ter as dimensões mínimas de 110 mm x 67 mm.
+
+2 - Cor das etiquetas oficiais:
 
 a) Batata-semente da categoria pré-base - branca, com uma barra de cor violeta na diagonal;
 
@@ -14,11 +16,11 @@ d) Batata-semente comercializada de acordo com o artigo 32.º, quando se tratar 
 
 e) Batata-semente comercializada de acordo com o n.º 12 do artigo 30.º - laranja.
 
-3 - Indicações que deverão ser inscritas no certificado e na etiqueta:
+3 - Indicações que deverão ser inscritas na etiquetagem:
 
-a) Certificado:
+a) Etiqueta oficial:
 
-«Regras e normas CE»;
+«Regras e normas UE»;
 
 País;
 
@@ -34,7 +36,7 @@ Categoria e classe da União;
 
 Indicação clara de a variedade ser geneticamente modificada, quando for o caso;
 
-Categoria e, em caso disso, a classe e, se a batata-semente for abrangida pelo disposto no artigo 16.º, indicação da classe comunitária;
+(Revogada.)
 
 Calibre;
 
@@ -56,7 +58,7 @@ Número de geração de multiplicação (indicação facultativa), sendo aplicá
 
 Indicação de «Variedade ainda não oficialmente incluída no catálogo» e «Só para testes e ensaios», quando seja aplicável a alínea e) do n.º 2;
 
-b) Etiqueta. - Na etiqueta a introduzir nas embalagens de batata-semente deverão constar, pelo menos, as seguintes indicações:
+b) Etiqueta interior. - Na etiqueta a introduzir nas embalagens de batata-semente devem constar, pelo menos, as seguintes indicações:
 
 Serviço responsável pela certificação (nome ou sigla):
 
@@ -68,8 +70,10 @@ Indicação clara de a variedade ser geneticamente modificada, quando for o caso
 
 Categoria e classe da União;
 
-Categoria e, em caso disso, a classe;
+(Revogada.);
 
 Número de referência do lote ou número do produtor;
 
 Ano de produção.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

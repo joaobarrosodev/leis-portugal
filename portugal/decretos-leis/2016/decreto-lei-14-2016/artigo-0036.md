@@ -1,5 +1,7 @@
 ###### Artigo 36.º — Taxas
 
-1 - Pelo controlo e certificação da batata-semente e emissão de etiquetas de certificação são devidos taxas a fixar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
+1 - Pelos serviços prestados relativos à produção, controlo, certificação e comercialização de batata-semente, são devidas as taxas fixadas na Portaria n.º 17/2018, de 16 de janeiro, na sua redação atual.
 
-2 - Até à publicação da portaria referida no número anterior, é aplicável, com as necessárias adaptações, para efeitos da aplicação das taxas ali referidas, a Portaria n.º 984/2008, de 2 de setembro, alterada pelas Portarias n.os 622/2009, de 8 de junho, e 8/2010, de 6 de janeiro.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

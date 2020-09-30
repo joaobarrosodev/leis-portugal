@@ -1,8 +1,8 @@
 ###### Artigo 18.º — Material a utilizar na multiplicação
 
-1 - Na produção de batata-semente de qualquer das categorias referidas no artigo 14.º pode ser utilizada batata-semente quando esta seja:
+1 - Na produção de batata-semente de qualquer das categorias referidas no artigo 14.º pode ser utilizada batata-semente que cumpra as seguintes condições:
 
-a) Proveniente do território nacional, e tenha sido obtida e certificada de acordo com as disposições do presente decreto-lei, ou a descendência de material de partida tenha sido objeto de controlo através de ensaios, testes ou análises, antes da atribuição de classificação definitiva, para verificação do estado sanitário dos tubérculos provenientes de campos aprovados provisoriamente;
+a) Seja proveniente do território nacional, e tenha sido obtida e certificada de acordo com as disposições do presente decreto-lei, ou que seja a descendência direta de material de partida, e tenha em conta os requisitos estabelecidos nos artigos 15.º a 17.º;
 
 b) Cumpra o estabelecido no n.º 1 do anexo IV ao presente decreto-lei; e
 
@@ -18,4 +18,6 @@ b) Cumprir as condições previstas na legislação fitossanitária a que se ref
 
 4 - É proibida a utilização de batata-semente originária de países terceiros na produção de batata-semente nacional.
 
-5 - A utilização de batata-semente que não contenha no respetivo certificado o número da geração de multiplicação considera-se que pertence à última geração permitida na respetiva categoria.
+5 - A batata-semente que não contenha na respetiva etiqueta oficial o número da geração de multiplicação considera-se que pertence à última geração permitida na respetiva categoria.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

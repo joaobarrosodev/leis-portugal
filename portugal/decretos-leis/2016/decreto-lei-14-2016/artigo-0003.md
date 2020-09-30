@@ -4,8 +4,10 @@
 
 2 - Nas fases posteriores à expedição, os produtos podem apresentar, em relação às características estabelecidas nas normas de qualidade, uma ligeira diminuição do estado de frescura e de turgescência e ligeiras alterações, devido à sua evolução e à sua tendência para se deteriorarem.
 
-3 - Os requisitos de qualidade da batata para o consumo humano são aqueles que constam do anexo I ao presente decreto-lei, do qual faz parte integrante.
+3 - Os requisitos de qualidade bem como os limites de defeitos admitidos nas tolerâncias de qualidade da batata são estabelecidos por portaria do membro do Governo responsável pela área da agricultura.
 
-4 - Os limites de defeitos admitidos nas tolerâncias de qualidade constam do anexo II ao presente decreto-lei, do qual faz parte integrante.
+4 - (Revogado.)
 
-5 - As tolerâncias de qualidade referidas no número anterior aplicam-se sem prejuízo do cumprimento das medidas previstas no Decreto-Lei n.º 154/2005, de 6 de setembro, assim como dos diplomas que estabelecem medidas complementares.
+5 - As tolerâncias de qualidade referidas no n.º 3 aplicam-se sem prejuízo do cumprimento das medidas previstas no Regulamento (UE) n.º 2016/2031, do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e legislação de execução complementar.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

@@ -1,6 +1,6 @@
-###### Artigo 20.º — Mera comunicação prévia
+###### Artigo 20.º — Registo de produtores
 
-1 - O início de atividade, bem como dos atos subsequentes, incluindo alterações, renovações, encerramento da atividade e outros, é feito mediante comunicação prévia à DRAP territorialmente competente, por escrito ou por via eletrónica.
+1 - O pedido de registo como produtor de batata-semente, bem como dos atos subsequentes, incluindo alterações, renovações, encerramento da atividade e outros, é dirigido à DRAP territorialmente competente, a qual, com base na avaliação sobre o cumprimento das exigências estabelecidas no presente decreto-lei, emite uma proposta de decisão final.
 
 2 - Para efeitos do número anterior, os interessados na produção da batata semente devem comunicar a existência de:
 
@@ -10,14 +10,18 @@ b) Material adequado para a sua multiplicação;
 
 c) Terrenos, que cumpram os requisitos fitossanitários;
 
-d) Uma pessoa singular responsável pela sua produção, incluindo a instalação e gestão dos campos, assim como pela sua colheita e armazenamento.
+d) Uma pessoa singular responsável pela sua produção, incluindo a instalação e gestão dos campos, assim como pela sua colheita e armazenamento;
 
-3 - Para efeitos do disposto no artigo anterior, o interessado deve proceder à inscrição dos campos destinados à produção de batata-semente na comunicação de início de atividade prevista no presente artigo.
+e) Equipamentos a utilizar para a produção de batata-semente e infraestruturas, próprias ou contratadas, para a receção, escolha e acondicionamento do material produzido, devidamente isolado de outras batatas.
 
-4 - As comunicações feitas por via eletrónica são efetuadas mediante o preenchimento de formulário normalizado e disponibilizado através do Balcão do Empreendedor, a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+3 - Para efeitos do disposto no artigo anterior, o interessado deve proceder à inscrição dos campos destinados à produção de batata-semente aquando do pedido de registo como produtor previsto no presente artigo ou, no caso de posteriores inscrições de campos, por subsequente comunicação prévia.
+
+4 - O pedido de registo é efetuado através da plataforma CERTIGES (CERTIGES) de acesso disponibilizado no sítio na Internet da DGAV, sendo a notificação do produtor sobre a decisão que recai sobre o seu pedido de registo realizada através daquela plataforma.
 
 5 - Quando, por motivo de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto no número anterior, a transmissão da informação em causa pode ser efetuada por qualquer outro meio previsto na lei, nomeadamente através de e-mail para o endereço eletrónico a indicar no sítio na Internet das DRAP.
 
-6 - As comunicações efetuadas por via eletrónica beneficiam de uma redução dos encargos administrativos no valor de 20 % das taxas em vigor.
+6 - Com base na proposta da DRAP, o diretor-geral de Alimentação e Veterinária decide sobre a concessão do registo e, sendo o caso, é atribuído o respetivo número de registo ao interessado.
 
-7 - O benefício referido no número anterior pode ser aumentado através de portaria do membro do Governo responsável pela área da agricultura.
+7 - No caso de uma entidade a registar pretender produzir batata-semente de acordo com o modo de produção biológico, é necessário que esta tenha realizado a respetiva notificação à Direção-Geral de Agricultura e Desenvolvimento Rural.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

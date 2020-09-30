@@ -2,19 +2,23 @@
 
 1 - Sem prejuízo do disposto no Regulamento (UE) n.º 1169/2011, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, na rotulagem da batata para consumo é obrigatória a indicação:
 
-a) Da identificação do embalador e/ou expedidor, nome e morada ou identificação simbólica emitida ou reconhecida pelo serviço competente, assim como o respetivo número de operador económico conforme previsto no n.º 18.5 da secção II da parte A do anexo IV do Decreto-Lei n.º 154/2005, de 6 de setembro;
+a) Da identificação do embalador e/ou expedidor, nome e morada ou identificação simbólica emitida ou reconhecida pelo serviço competente, assim como o respetivo número de registo oficial de operador profissional conforme previsto no Regulamento (UE) n.º 2016/2031, do Parlamento Europeu e do Conselho, de 26 de outubro de 2016;
 
 b) Da identificação da natureza do produto, de acordo com as denominações comerciais previstas no artigo anterior;
 
-c) Do nome da variedade;
+c) Da data da colheita;
 
-d) Da categoria;
+d) Do nome da variedade;
 
-e) Da denominação específica ou nome comercial para as batatas que não respeitam o calibre máximo, se for esse o caso;
+e) Da categoria;
 
-f) Da designação «miúda» ou um nome comercial equivalente, se for esse o caso;
+f) Da denominação específica ou nome comercial para as batatas que não respeitam o calibre máximo, se for esse o caso;
 
-g) Do país de origem do produto e, facultativamente, a zona de produção ou denominação nacional, regional ou local;
+g) Da designação «miúda» ou um nome comercial equivalente, se for esse o caso;
+
+h) Do país de origem do produto e, facultativamente, a zona de produção ou denominação nacional, regional ou local;
+
+i) Do calibre, com exceção das variedades longas de forma irregular, nos seguintes termos:
 
 h) Do calibre, com exceção das variedades longas de forma irregular, nos seguintes termos:
 
@@ -29,3 +33,5 @@ iii) Peso líquido.
 3 - Para as batatas expedidas, a granel, em contentor ou em veículo, as menções obrigatórias constam no documento de acompanhamento da mercadoria, afixado de forma visível no interior do veículo de transporte.
 
 4 - Na fase de venda a retalho, para que um produto possa ser apresentado para venda, o retalhista deve exibir, na proximidade imediata do produto e de forma destacada e legível, de um modo que não induza o consumidor em erro, as menções relativas ao país de origem, à variedade e à denominação de venda e «miúda» ou equivalente, se for esse o caso.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

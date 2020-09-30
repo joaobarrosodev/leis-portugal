@@ -1,6 +1,6 @@
-###### Artigo 15.º — Requisitos para as classes da União Europeia de batata-semente da categoria pré-base
+###### Artigo 15.º — Requisitos para as classes da União de batata-semente da categoria pré-base
 
-1 - As classes da União Europeia de batata-semente da categoria pré-base devem satisfazer os seguintes requisitos:
+1 - As classes da União de batata-semente da categoria pré-base devem satisfazer os seguintes requisitos:
 
 a) Classe PBTC:
 
@@ -17,3 +17,5 @@ i) Derivar de batata-semente da classe PBTC, quando forem utilizados métodos de
 ii) Cumprir o estabelecido nos n.os 2 e 3 do anexo IV ao presente decreto-lei para esta classe e destinar-se a produção de batata-semente da categoria base.
 
 2 - O número máximo de gerações em campo está limitado a quatro.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

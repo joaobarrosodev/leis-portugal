@@ -1,14 +1,14 @@
-###### Artigo 14.º — Categorias e classes da União Europeia admitidas à certificação
+###### Artigo 14.º — Categorias e classes da União admitidas à certificação
 
 1 - São admitidas à certificação as categorias de batata-semente pré-base, base e certificada, de acordo com as condições previstas no presente decreto-lei.
 
-2 - Para a categoria pré-base de batata-semente admitem-se as seguintes classes da União Europeia, nas condições definidas no artigo seguinte:
+2 - Para a categoria pré-base de batata-semente admitem-se as seguintes classes da União, nas condições definidas no artigo seguinte:
 
 a) Classe PBTC;
 
 b) Classe PB.
 
-3 - Para a categoria base de batata-semente são admitidas as seguintes classes da União Europeia, nas condições definidas no artigo seguinte:
+3 - Para a categoria base de batata-semente são admitidas as seguintes classes da União, nas condições definidas no artigo 16.º:
 
 a) Classe S;
 
@@ -16,10 +16,12 @@ b) Classe SE;
 
 c) Classe E.
 
-4 - Na categoria de batata-semente certificada são admitidas as seguintes classes da União Europeia, nas condições definidas no artigo 17.º:
+4 - Na categoria de batata-semente certificada são admitidas as seguintes classes da União, nas condições definidas no artigo 17.º
 
 a) Classe A;
 
 b) Classe B.
 
 5 - Um campo ou lote que não esteja em condições de ser aprovado na categoria e classe a que se propõe pode ser certificado em qualquer outra categoria e classe inferior, desde que preencha as exigências estabelecidas para essa categoria e classe, com exceção do regime previsto para a Região Autónoma dos Açores, em que se aplica o definido no n.º 2 do artigo 16.º para esta região.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
