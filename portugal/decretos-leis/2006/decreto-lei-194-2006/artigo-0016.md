@@ -55,3 +55,5 @@ c) Não forem eliminadas as plantas infectadas da parcela de acordo com os níve
 9 - Sempre que se verificar a não renovação da inscrição de uma parcela de vinha mãe, o facto é comunicado ao IVV.
 
 10 - A anulação da inscrição de uma vinha mãe tem lugar quando, comprovadamente, deixar de cumprir os requisitos do presente decreto-lei.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

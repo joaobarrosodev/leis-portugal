@@ -1,3 +1,17 @@
-###### Artigo 5.º — Catálogo
+###### Artigo 5.º — Catálogo Nacional de Variedades de Videira e lista de clones admitidos à certificação
 
-As variedades de videira e os respectivos clones, se for o caso, são objecto de inscrição no Catálogo Nacional de Variedades de Espécies Agrícolas e de Espécies Hortícolas (CNV), aprovado pelo Decreto-Lei n.º 154/2004, de 30 de Junho, ficando subordinados ao regime de avaliação e de inscrição previsto no presente decreto-lei.
+1 - Apenas podem ser admitidas à produção e comercialização:
+
+a) As variedades inscritas no Catálogo Nacional de Variedades de Videira (CNVV);
+
+b) As variedades que estejam inscritas no Catálogo Comum de Variedades de Videira ou no Catálogo de outro Estado-Membro, sem prejuízo do disposto na Organização Comum de Mercado, no que diz respeito às regras relativas à classificação das variedades de videira.
+
+2 - O CNVV é de livre acesso e é disponibilizado no sítio na Internet da DGAV.
+
+3 - O CNVV é estabelecido com base nas principais características morfológicas e fisiológicas que permitem a diferenciação entre as variedades.
+
+4 - Os clones admitidos oficialmente à certificação em Portugal são objeto de avaliação e de inscrição, pela DGAV, na lista de clones admitidos oficialmente à certificação.
+
+5 - Os clones admitidos à certificação noutro Estado-Membro são admitidos à certificação em Portugal.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

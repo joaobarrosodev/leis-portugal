@@ -13,3 +13,5 @@ c) Ano da inscrição.
 3 - Todas as inscrições e alterações ao CNV são comunicadas pela DGPC ao IVV, aos Estados membros e à Comissão Europeia.
 
 4 - A DGPC edita anualmente o CNV, o qual disponibiliza as informações relativas às variedades e clones de videira inscritos.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

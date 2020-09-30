@@ -1,17 +1,9 @@
 ###### Artigo 21.º — Periodicidade das inspecções
 
-1 - Anualmente, são submetidos a inspecção todos os viveiros inscritos.
+1 - Todas as culturas devem obedecer à periodicidade de inspeções estabelecida no anexo ii.
 
-2 - A inspecção de vinhas mãe de garfos ou de porta-enxertos deve ser realizada:
-
-a) Para as categorias inicial e base, todos os anos pelo menos uma vez no período vegetativo, tendo em conta o definido nas alíneas a) e b) do n.º 2 do artigo 16.º;
-
-b) Para a categoria certificado e por opção do produtor:
-
-i) Ou todos os anos pelo menos uma vez no período vegetativo, tendo em conta o definido na subalínea i) da alínea c) do n.º 2 do artigo 16.º;
-
-ii) Ou pelo menos uma vez em cada três anos, tendo em conta o definido na subalínea ii) da alínea c) do n.º 2 do artigo 16.º;
-
-c) Para a categoria standard, pelo menos uma vez em cada três anos no período vegetativo, tendo em conta o definido na alínea d) do n.º 2 do artigo 16.º
+2 - (Revogado.)
 
 3 - Anualmente, os materiais vitícolas, após colheita, são submetidos a inspecção de forma aleatória em pelo menos 5% dos lotes aprovados.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

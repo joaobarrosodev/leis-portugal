@@ -23,3 +23,5 @@ c) Os bacelos enxertados obtidos pela combinação de porta-enxertos e garfos da
 d) Exceptuam-se do disposto na alínea anterior os bacelos enxertados que consistam na combinação de materiais da categoria inicial enxertados em materiais de categoria base, os quais podem ser, até 31 de Julho de 2010, classificados como materiais da categoria inicial.
 
 3 - Requisitos mais rigorosos definidos para os materiais vitícolas produzidos no território nacional não se aplicam, no caso da enxertia, aos materiais importados nos termos do n.º 1 do artigo 32.º, ou produzidos noutro Estado membro.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

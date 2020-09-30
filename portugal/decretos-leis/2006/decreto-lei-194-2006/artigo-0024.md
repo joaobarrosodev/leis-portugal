@@ -1,15 +1,27 @@
 ###### Artigo 24.º — Laboratórios reconhecidos
 
-1 - As culturas e os materiais víticolas a certificar são submetidos a análises e ensaios a realizar por laboratórios da DGPC ou pertencentes a outras instituições oficiais ou ainda por laboratórios reconhecidos para o efeito.
+1 - Os terrenos, as culturas e os materiais vitícolas a certificar são submetidos a análises e testes a realizar por laboratórios oficiais ou laboratórios reconhecidos.
 
-2 - As análises e ensaios são realizados de acordo com o disposto no presente decreto-lei e com os métodos em vigor e internacionalmente reconhecidos.
+2 - No que diz respeito às análises e testes, os laboratórios devem cumprir o estipulado no n.º 2 do artigo 17.º
 
-3 - Os laboratórios a reconhecer pela DGPC devem dispor:
+3 - Os laboratórios que pretendam o reconhecimento devem submeter, por meios eletrónicos, um pedido à DGAV com os seguintes elementos:
 
-a) De um responsável técnico possuidor de formação ou experiência comprovada nas áreas específicas;
+a) A indicação do tipo de atividade que pretendem desenvolver, especificando os organismos nocivos para os quais pretendem desenvolver o diagnóstico;
 
-b) De instalações e do equipamento adequado para efeitos de ensaios e análises de materiais vitícolas.
+b) O responsável técnico com formação ou experiência comprovada nas boas práticas laboratoriais e na aplicação das metodologias de análises e testes adequados aos fins em vista;
 
-4 - Face ao não cumprimento, pelos laboratórios reconhecidos, das regras que regem as análises e ensaios de materiais vitícolas previstas no presente decreto-lei, o director-geral de Protecção das Culturas pode cancelar a respectiva autorização.
+c) A identificação do pessoal de laboratório possuidor de formação ou experiência necessárias à execução das metodologias de análises e testes;
 
-5 - Além do cancelamento do reconhecimento, pode ser também determinada a anulação da renovação das vinhas mãe e de toda a certificação dos lotes de materiais vitícolas analisados pelo laboratório em infracção, excepto se for demonstrado que os materiais em questão continuam a preencher todos os requisitos exigidos.
+d) A descrição das instalações e do equipamento disponíveis para efeitos de análises e testes;
+
+e) A declaração de garantia de imparcialidade, confidencialidade e de inexistência de conflito de interesses para o exercício das tarefas que se propõem realizar.
+
+4 - Para efeitos da manutenção do reconhecimento do laboratório, os laboratórios reconhecidos são submetidos a monitorização do seu desempenho, baseada em auditorias, testes de proficiência ou outros métodos.
+
+5 - Os relatórios das análises e testes executados devem conter a informação exigida pela DGAV disponibilizados no seu sítio na Internet.
+
+6 - Face ao não cumprimento, pelos laboratórios reconhecidos, das regras que regem as análises e ensaios de materiais vitícolas previstas no presente decreto-lei, o director-geral de Protecção das Culturas pode cancelar a respectiva autorização.
+
+7 - Além do cancelamento do reconhecimento, pode ser também determinada a anulação da renovação das vinhas mãe e de toda a certificação dos lotes de materiais vitícolas analisados pelo laboratório em infracção, excepto se for demonstrado que os materiais em questão continuam a preencher todos os requisitos exigidos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

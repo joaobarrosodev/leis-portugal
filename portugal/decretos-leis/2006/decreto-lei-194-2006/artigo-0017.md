@@ -43,3 +43,5 @@ a) Comprovadamente infectadas por vírus e que foram detectados nos testes sanit
 b) Com sintomas atribuíveis aos vírus assinalados durante a inspecção de campo.
 
 8 - Nas vinhas mãe destinadas à produção de material standard, são admitidos, no máximo, 10% de plantas com sintomas atribuíveis aos vírus referidos nas alíneas a) e b) do n.º 1 da parte B do anexo II.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

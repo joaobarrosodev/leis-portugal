@@ -1,11 +1,19 @@
-###### Artigo 29.º — Validade, renovação e revogação de licenças de fornecedores
+###### Artigo 29.º — Validade, renovação e cancelamento de registos de fornecedores
 
-1 - As licenças de fornecedores são válidas de 1 de Janeiro a 31 de Dezembro de cada ano, sendo renovadas automaticamente, salvo o disposto no número seguinte.
+1 - Os registos de fornecedor de materiais vitícolas são válidos até 31 de dezembro do ano da sua atribuição, sendo renovados automaticamente, por cada ano civil subsequente, mediante o cumprimento das condições previstas no número seguinte.
 
-2 - As licenças são revogadas sempre que os fornecedores:
+2 - Os registos são renovados mediante a verificação, prévia e cumulativa, do cumprimento pelos produtores das condições seguintes:
 
-a) Comprovadamente, deixem de cumprir as exigências previstas no presente decreto-lei, não podendo, neste caso, ser requerida nova licença durante o período de dois anos;
+a) Cumprimento das exigências previstas no presente decreto-lei, nomeadamente as condições estabelecidas no n.º 2 do artigo anterior, no artigo 18.º-A e nos anexos iii a v;
 
-b) Não procedam ao pagamento das respectivas taxas.
+b) Pagamento das taxas a que se refere o artigo 35.º
 
-3 - A desistência do exercício da actividade deve ser comunicada por escrito pelo fornecedor aos serviços oficiais, a qual só produz efeitos a partir da data da sua recepção.
+3 - O cancelamento do registo, em resultado do não cumprimento do disposto na alínea a) do número anterior, não obsta a que os interessados possam proceder à comercialização dos materiais produzidos em data anterior ao cancelamento, desde que se demonstre que os materiais em causa preenchem todos os requisitos exigidos no presente decreto-lei.
+
+4 - O fornecedor a quem foi cancelado o registo em razão do não cumprimento do disposto na alínea b) do n.º 2 só pode realizar novo pedido de registo após pagamento das taxas devidas em falta.
+
+5 - Os fornecedores devem comunicar à DRAP territorialmente competente ou à DGAV a cessação ou alterações no exercício da sua atividade ou, ainda, quaisquer alterações aos dados registados, no prazo de 30 dias contados a partir da respetiva ocorrência.
+
+6 - Os pedidos de alteração de locais de atividade são sujeitos a decisão do diretor-geral de Alimentação e Veterinária, mediante parecer prévio da DRAP territorialmente competente, que notifica o fornecedor da decisão.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

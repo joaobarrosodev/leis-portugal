@@ -1,5 +1,13 @@
-###### Artigo 19.º — Inspecções
+###### Artigo 19.º — Inspeções oficiais
 
-1 - As inspecções têm por objectivo avaliar o cumprimento das normas definidas no presente decreto-lei para a produção e certificação de materiais vitícolas destinados a comercialização.
+1 - O material de propagação produzido nas vinhas-mãe e viveiros deve estar conforme com os requisitos previstos nos n.os 2 a 4 do anexo ii, com base em inspeções oficiais anuais da cultura.
 
-2 - As inspecções são efectuadas às instalações tecnológicas e aos registos da actividade, aos terrenos, às culturas de materiais vitícolas, seja qual for o processo de produção seguido, bem como sobre os materiais vitícolas durante a sua colheita, armazenagem, manipulação, confecção e circulação.
+2 - As inspeções oficiais anuais da cultura devem ser efetuadas pelas entidades competentes mencionadas no artigo 4.º em conformidade com o previsto no n.º 7 do anexo ii.
+
+3 - Podem ser efetuadas inspeções oficiais suplementares à cultura em caso de reclamação do produtor e relativamente a matérias que não interfiram com a qualidade do material de propagação.
+
+4 - Para além das inspeções previstas nos números anteriores, são efetuadas inspeções às instalações tecnológicas e aos registos da atividade, bem como sobre os materiais vitícolas durante a sua colheita, armazenagem, manipulação, confeção, circulação e comercialização.
+
+5 - Para a realização das inspeções deve ser facultado o livre acesso às instalações tecnológicas e aos registos da atividade, às culturas, seja qual for o processo de produção seguido, bem como aos materiais produzidos, durante a sua colheita, armazenagem, manipulação e confeção, circulação e comercialização, sob pena de cancelamento do licenciamento previsto no n.º 1 do artigo 11.º e no n.º 1 do artigo 28.º
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

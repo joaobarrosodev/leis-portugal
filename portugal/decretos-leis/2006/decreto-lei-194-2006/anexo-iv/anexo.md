@@ -33,3 +33,5 @@ b) Raízes - exceptuando as plantas de vaso, cada planta deve ter pelo menos tr�
 c) Soldadura da enxertia - cada planta deve apresentar uma soldadura satisfatória, regular e sólida;
 
 d) Talão - o corte deve ter sido feito a uma distância suficiente abaixo do diafragma de modo a não o danificar, mas nunca a mais de 1 cm.
+
+> Alterado pelo/a Anexo IV do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

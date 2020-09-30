@@ -27,3 +27,5 @@ e) Se constate o incumprimento da legislação fitossanitária referida no artig
 6 - Para as variedades e clones inscritos no CNV, quando a selecção de manutenção é realizada noutro Estado membro, a DGPC fornece a esse país os caracteres morfológicos, fisiológicos e outros, constantes do anexo I, necessários à realização do respectivo controlo varietal.
 
 7 - Para efeitos da realização de controlo de variedades e clones inscritos no CNV, podem ser pedidas amostras ao respectivo responsável pela selecção de manutenção e, em caso de necessidade, estas podem ser colhidas oficialmente.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

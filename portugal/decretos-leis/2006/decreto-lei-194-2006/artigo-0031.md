@@ -4,4 +4,6 @@
 
 2 - As condições a satisfazer, as quantidades necessárias para ultrapassar essas dificuldades e o período em que vigoram estas excepções são definidos por despacho do director-geral de Protecção das Culturas.
 
-3 - Os materiais vitícolas de uma determinada categoria para os quais tenha sido autorizada a comercialização com exigências reduzidas devem ser portadores de etiqueta que, para além de cumprir o definido na parte A do anexo III, seja da mesma cor e tenha impressa a menção «Exigências reduzidas».
+3 - Os materiais vitícolas de uma determinada categoria para os quais tenha sido autorizada a comercialização com exigências reduzidas devem ser portadores de etiqueta que, para além de cumprir o definido na parte A do anexo iv, seja da mesma cor e tenha impressa a menção 'Exigências reduzidas'.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

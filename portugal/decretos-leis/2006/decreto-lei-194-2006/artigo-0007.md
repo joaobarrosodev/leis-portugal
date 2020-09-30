@@ -1,23 +1,23 @@
 ###### Artigo 7.º — Pedido de inscrição
 
-1 - O interessado em apresentar um pedido de inscrição no CNV de uma nova variedade ou clone deve previamente informar a DGPC da data do início dos ensaios, da localização dos mesmos, do respectivo delineamento experimental e das análises e testes que irá realizar, bem como dos objectivos da selecção.
+1 - O interessado em apresentar um pedido de inscrição no CNVV de uma nova variedade deve formular um pedido escrito à DGAV conforme formulário disponibilizado no sítio na Internet desta.
 
-2 - Os ensaios, análises e testes referidos no número anterior são realizados pelo requerente do pedido de inscrição da variedade ou clone, podendo ser sujeitos a acompanhamento e avaliação nos termos referidos no artigo seguinte.
+2 - (Revogado.)
 
-3 - Após conclusão dos ensaios, o interessado ou a entidade por si credenciada para o efeito apresenta o pedido de inscrição da variedade ou dos respectivos clones no CNV, dirigido ao director-geral de Protecção das Culturas, em formulário disponibilizado pela DGPC.
+3 - (Revogado.)
 
-4 - O pedido de inscrição, para além de incluir a designação da variedade ou do clone, se for o caso, e dos respectivos sinónimos utilizados noutros Estados membros, deve ser acompanhado de um processo do qual devem constar:
+4 - O pedido de inscrição, para além de incluir a denominação proposta para a variedade, deve ser acompanhado de um processo do qual devem constar:
 
-a) Objectivos da selecção;
+a) Processo e objetivos da seleção;
 
-b) Documentação comprovativa de que foi satisfeito o disposto no anexo I, relativo às condições a cumprir nos ensaios de variedades de videira a inscrever no CNV e à selecção de manutenção;
+b) No caso de uma variedade geneticamente modificada, as provas de que o organismo geneticamente modificado que está contido na variedade está autorizado para cultivo, nos termos do Decreto-Lei n.º 72/2003, de 10 de abril, na sua redação atual, ou do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de setembro de 2003;
 
-c) Documentação comprovativa de que foi cumprido o disposto no n.º 1 da parte B do anexo II, no que respeita aos resultados dos testes que permitem avaliar o estado sanitário da cepa seleccionada ou das plantas que constituem a sua descendência directa;
+c) Quaisquer outros elementos disponíveis e relevantes para a apreciação do pedido.
 
-d) Quaisquer outros elementos disponíveis e relevantes para a apreciação do pedido.
+5 - (Revogado.)
 
-5 - Para as variedades referidas no n.º 3 do artigo anterior, o pedido de inscrição apenas deve ser acompanhado de uma descrição da variedade e de elementos que permitam localizar a selecção de manutenção da variedade.
+6 - (Revogado.)
 
-6 - A selecção de manutenção é assegurada pela entidade proponente, de acordo com o método proposto para o efeito pelo respectivo requerente do pedido de inscrição, podendo ser controlada pelos serviços oficiais.
+7 - O requerente do pedido de inscrição deve, no ato da sua apresentação, indicar se foi efetuado idêntico pedido noutro Estado-Membro e, se for o caso, se já foi realizada a respetiva inscrição, disponibilizando a respetiva descrição oficial.
 
-7 - O requerente do pedido de inscrição deve, no acto da sua apresentação, indicar se se encontra efectuado idêntico pedido noutro Estado membro e, se for o caso, se já se realizou a respectiva inscrição.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

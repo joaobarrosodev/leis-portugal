@@ -1,5 +1,9 @@
 ###### Artigo 27.º — Legislação fitossanitária
 
-1 - Para além do definido no presente decreto-lei, os materiais vitícolas e respectivas culturas devem apresentar-se isentos de pragas e doenças, em cumprimento do disposto no Decreto-Lei n.º 154/2005, de 6 de Setembro, que cria e define as medidas de protecção fitossanitária destinadas a evitar a introdução e dispersão no território nacional e comunitário, incluindo nas zonas protegidas, de organismos prejudiciais aos vegetais e produtos vegetais qualquer que seja a sua origem ou proveniência.
+1 - Para além do definido no presente decreto-lei, os materiais vitícolas e respetivas culturas devem apresentar-se isentos de pragas de quarentena da União e de pragas provisoriamente classificadas como pragas de quarentena da União e estão sujeitos a requisitos especiais fitossanitários definidos no Regulamento (UE) n.º 2016/2031, do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e legislação de execução complementar.
 
-2 - O passaporte fitossanitário previsto na legislação referida no número anterior integra a etiqueta ou o documento de acompanhamento a que se refere o anexo III.
+2 - Os materiais vitícolas e respetivas culturas devem ainda, ao abrigo do Regulamento (UE) n.º 2016/2031, do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, apresentar-se isentos de pragas regulamentadas não sujeitas a quarentena (RNPQ) ou abaixo dos limiares definidos, ficando sujeitos às medidas adotadas para prevenir a presença dessas pragas, sem prejuízo da adoção de outras previstas no presente decreto-lei.
+
+3 - O passaporte fitossanitário previsto na legislação referida no n.º 1 integra a etiqueta a que se refere o anexo iv.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

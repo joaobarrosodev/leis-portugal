@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-09-27 | Decreto-Lei n.º 194/2006 |
+| 2020-09-30 | Decreto-Lei n.º 78/2020 |
