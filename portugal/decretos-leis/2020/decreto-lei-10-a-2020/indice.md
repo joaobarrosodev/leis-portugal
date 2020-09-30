@@ -160,6 +160,8 @@
 
 [Artigo 35.º-J — Entrada de resíduos destinados a eliminação](artigo-0035-j.md)
 
+[Artigo 35.º-K — Operação estatística](artigo-0035-k.md)
+
 [Artigo 35.º-L — Perícias por junta médica](artigo-0035-l.md)
 
 [Artigo 35.º-M — Operações de gestão de resíduos](artigo-0035-m.md)
@@ -170,6 +172,6 @@
 
 [Artigo 37.º — Produção de efeitos](artigo-0037.md)
 
-[Assinatura](assinatura.md)
-
 [Artigo 37.º-A — Vigência](artigo-0037-a.md)
+
+[Assinatura](assinatura.md)
