@@ -1,11 +1,9 @@
 ###### Artigo 4.º — Isenção de inspecção e condicionantes
 
-1 - Estão isentos de inspecção obrigatória os seguintes equipamentos de aplicação de produtos fitofarmacêuticos autorizados para uso profissional:
+1 - Estão isentos de inspeção obrigatória os pulverizadores de dorso de aplicação manual de produtos fitofarmacêuticos.
 
-a) Os equipamentos utilizados para aplicação em pulverização manual, com excepção daqueles que comportem barra de pulverização que ultrapasse a largura de 3 m;
-
-b) Os equipamentos que não se destinam à aplicação por pulverização.
-
-2 - Para efeitos do disposto na alínea a) do número anterior, entende-se por pulverização manual aquela em que o ou os órgãos de pulverização são utilizados manualmente por um só operador.
+2 - (Revogado.)
 
 3 - O disposto no presente artigo não isenta os utilizadores profissionais de zelarem pela correcta regulação e manutenção periódica dos equipamentos, em particular, pela substituição dos componentes e acessórios desgastados ou danificados, bem como de efectuarem um bom uso dos equipamentos de aplicação de produtos fitofarmacêuticos.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-10-29

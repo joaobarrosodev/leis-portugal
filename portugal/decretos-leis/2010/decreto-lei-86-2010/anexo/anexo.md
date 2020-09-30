@@ -1,4 +1,4 @@
-## Anexo I — Exigências sanitárias, de segurança e ambientais para a inspecção dos equipamentos de aplicação de produtos fitofarmacêuticos
+## Anexo — Exigências sanitárias, de segurança e ambientais para a inspecção dos equipamentos de aplicação de produtos fitofarmacêuticos
 
 1 - Inspecção e objectivos - a inspecção do equipamento de aplicação de produtos fitofarmacêuticos deve cobrir todos os aspectos importantes para alcançar um elevado nível de segurança e protecção da saúde humana e do ambiente. A plena eficácia da operação de aplicação deve ser garantida através do funcionamento adequado dos dispositivos e funcionalidades do equipamento a fim de assegurar que o equipamento de aplicação funcione correctamente e seja utilizado de forma adequada ao fim a que se destina, garantindo que os produtos fitofarmacêuticos sejam rigorosamente doseados e distribuídos; que o equipamento esteja em condições de ser cheio e esvaziado de forma segura, fácil e completa, evitando a fuga do produto fitofarmacêutico; que o equipamento permita uma limpeza fácil e completa e permita a realização de operações seguras, o seu controlo e paragem imediata a partir do assento do aplicador, se for o caso, devendo, sempre que se revelem necessários, serem efectuados ajustamentos simples, precisos e reprodutíveis.
 
@@ -48,4 +48,6 @@ As inspecções têm em consideração o tipo de componentes a inspeccionar e de
 
 3.10 - Ventilador - no equipamento de pulverização assistida por ar o ventilador deve ter resguardo para impossibilitar o contacto do operador com o material móvel, estar em boas condições e assegurar um fluxo de ar fiável e estável.
 
-4 - O cumprimento dos requisitos estabelecidos nas normas NPEN 13790-1 - Máquinas agrícolas. Pulverizadores - Inspecção de pulverizadores em uso. Parte 1: Pulverizadores para culturas baixas e NPEN 13790-2 - Máquinas agrícolas. Pulverizadores - Inspecção de pulverizadores em uso. Parte 2: Pulverizadores de pressão hidráulica assistidos por ar para culturas arbustivas e arbóreas pressupõe a conformidade com as especificações técnicas de inspecção referidas nos números anteriores.
+4 - O cumprimento dos requisitos de inspeção estabelecidos no Boletim Técnico é aplicável à inspeção de pulverizadores e de outros equipamentos de aplicação de produtos fitofarmacêuticos e pressupõe a conformidade com as especificações técnicas de inspeção referidas nos números anteriores.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-10-29

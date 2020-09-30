@@ -14,6 +14,8 @@ b) Instalações, meios e equipamentos adequados à realização das inspecçõe
 
 5 - Aos centros IPP é atribuído um certificado de reconhecimento emitido pela DGADR.
 
-6 - Os centros IPP reconhecidos são objecto de avaliações de acompanhamento, de três em três anos, para a verificação da manutenção dos requisitos de reconhecimento efectuadas pela DGADR de acordo com o definido no guia referido no n.º 3.
+6 - Os centros IPP reconhecidos são objeto de avaliações de acompanhamento para a verificação da manutenção dos requisitos de reconhecimento efetuadas pela DGAV de acordo com o definido no guia referido no n.º 3, não podendo o período entre reconhecimentos e as suas renovações exceder três anos.
 
 7 - O reconhecimento dos centros IPP pode, a todo o tempo, ser revogado a pedido dos próprios ou em consequência da verificação do não cumprimento do disposto no presente decreto-lei.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-10-29
