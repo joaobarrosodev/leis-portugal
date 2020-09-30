@@ -28,4 +28,6 @@ h) Normas adicionais relativas à execução do disposto no n.º 2 do artigo 12.
 
 i) Normas de execução das inspecções oficiais previstas no n.º 1 do artigo 13.º
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
+
 > Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12

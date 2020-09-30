@@ -4,7 +4,7 @@
 
 ### Capítulo I — Âmbito de aplicação e definições
 
-[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -23,6 +23,8 @@
 ### Capítulo IV — Condições a satisfazer pelos fornecedores de material de propagação
 
 [Artigo 7.º — Requisitos gerais](artigo-0007.md)
+
+[Artigo 7.º-A — Renovações, cancelamento, alterações e cessação da atividade de fornecedor](artigo-0007-a.md)
 
 [Artigo 8.º — Requisitos especiais](artigo-0008.md)
 

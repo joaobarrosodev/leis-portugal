@@ -1,5 +1,13 @@
-###### Artigo 1.º — Âmbito de aplicação
+###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1 - O presente diploma transpõe para o direito nacional a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0056" title="Link para Directiva da Comunidade Europeia">98/56/CE</a>, do Conselho, de 20 de Julho, aplicável à produção e comercialização de materiais de propagação de plantas ornamentais, seguidamente designados por materiais de propagação, assim como à produção e comercialização de materiais de propagação cujos produtos não se destinem a fins ornamentais, desde que não abrangidos por legislação própria, estabelecendo ainda as normas aplicáveis à produção e comercialização dos materiais de propagação, sem prejuízo das normas de protecção da flora selvagem definidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R0338" title="Link para Regulamento da Comunidade Europeia">338/97</a>, das normas relativas à introdução no ambiente de espécies não indígenas, constantes do Decreto-Lei n.º 565/99, de 31 de Dezembro, das normas sobre embalagens e resíduos de embalagens, constantes da Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0062" title="Link para Directiva da Comunidade Europeia">94/62/CE</a>, do Parlamento Europeu e do Conselho, bem como, salvo disposição em contrário definida no presente diploma ou com base nele, do Decreto-Lei n.º 14/99, de 12 de Janeiro.
+1 - O presente diploma transpõe para o direito nacional a Diretiva n.º 98/56/CE, do Conselho, de 20 de julho de 1998, aplicável à produção e comercialização de materiais de propagação de plantas ornamentais, seguidamente designados por materiais de propagação.
 
-2 - O presente diploma não se aplica a materiais de propagação que se destinem a países terceiros e se encontrem devidamente identificados e suficientemente isolados.
+2 - O disposto no presente diploma é igualmente aplicável a:
+
+a) Produção e comercialização de materiais de propagação cujos produtos não se destinem a fins ornamentais, desde que não abrangidos por legislação própria;
+
+b) Produção e comercialização de materiais que se encontrem abrangidos por legislação europeia diversa da referida no número anterior, mas cujos produtos se destinem a fins ornamentais.
+
+3 - O presente diploma não se aplica a materiais de propagação que se destinem a países terceiros e se encontrem devidamente identificados e suficientemente isolados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
