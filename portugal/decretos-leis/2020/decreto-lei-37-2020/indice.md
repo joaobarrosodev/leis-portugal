@@ -33,3 +33,5 @@
 [Artigo 11.º — Alteração ao Decreto-Lei n.º 27-B/2020, de 19 de junho](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)
