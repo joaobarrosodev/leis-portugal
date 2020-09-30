@@ -94,6 +94,16 @@ Os campos muito infestados com Cuscuta são reprovados.
 
 Outros organismos nocivos, suscetíveis de reduzir o valor da semente devem estar presentes no mais baixo nível possível.
 
+A cultura deve estar praticamente isenta de quaisquer pragas que reduzam a utilidade e a qualidade das sementes.
+
+A cultura deve também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às RNQP estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
+
+A presença de RNQP na cultura e respetivas categorias deve cumprir os seguintes requisitos, indicados no quadro seguinte:
+
+QUADRO II-A
+
+(ver documento original)
+
 8 - Inspeções de campo:
 
 As inspeções de campo a realizar são no número mínimo e nas épocas a seguir definidas:
@@ -269,5 +279,7 @@ Em «pequena embalagem UE A», ou seja, quando a embalagem contém uma mistura d
 Em «pequena embalagem UE B», ou seja, quando a embalagem contém sementes de espécies forrageiras da categoria base, certificada, comercial ou, desde que não se trate de pequenas embalagens de sementes UE A, uma mistura de sementes com peso líquido máximo de 10 kg, excluindo o peso de produtos fitofarmacêuticos granulados, substâncias de perolização ou outros aditivos sólidos.
 
 2 - As etiquetas ou inscrições nas pequenas embalagens UE devem cumprir o disposto do anexo VIII ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2017 - Diário da República n.º 175/2017, Série I de 2017-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2017-108125021), em vigor a partir de 2017-09-12

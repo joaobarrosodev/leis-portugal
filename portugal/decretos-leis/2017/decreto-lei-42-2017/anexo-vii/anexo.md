@@ -134,7 +134,13 @@ a) Nas culturas para produção de sementes de base de linhas parentais de Gossy
 
 b) Nas culturas para produção de sementes certificadas de variedades híbridas de Gossypium hirsutum e ou Gossypium barbadense, a pureza varietal mínima das linhas parentais feminina e masculina deve ser de 99,5 % quando 5 % ou mais das plantas femininas tenham flores recetivas ao pólen. O grau de esterilidade masculina da linha parental feminina será avaliado por exame da presença de anteras estéreis nas flores e não deve ser inferior a 99,7 %.
 
-6 - A presença de organismos nocivos que diminuam o valor de utilização das sementes deve ser tão reduzida quanto possível. No caso da Glycine max esta condição é aplicável nomeadamente aos organismos Pseudomonas syringae pv. glycinea, Diaporthe phaseolorum var. caulivora e var. sojae, Phialophora gregata e Phytophthora megasperma f.sp. glycinea.
+6 - A cultura deve estar praticamente isenta de quaisquer pragas que reduzam a utilidade e a qualidade do material de propagação. A cultura deve também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às RNQP estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
+
+A presença de RNQP nas culturas deve cumprir os seguintes requisitos, indicados no quadro seguinte:
+
+QUADRO II
+
+(ver documento original)
 
 7 - Em relação às sementes pré-base e base, o cumprimento das outras normas ou condições acima referidas é verificado através de inspeções de campo oficiais e, em relação às sementes certificadas, quer através de inspeções de campo oficiais quer de inspeções realizadas sob supervisão oficial, sendo que estas inspeções de campo são efetuadas nas seguintes condições:
 
@@ -221,3 +227,5 @@ Peso dos lotes e das amostras
 (ver documento original)
 
 Nota. - O peso máximo de um lote não pode ser exedido em mais de 5 %.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

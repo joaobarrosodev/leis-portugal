@@ -1,6 +1,4 @@
-## Anexo II
-
-[a que se referem a alínea ff) do n.º 1 do artigo 2.º, os n.os 2 e 3 do artigo 8.º e os n.os 1 e 2 do artigo 4.º]
+## Anexo II — [a que se referem a alínea ff) do n.º 1 do artigo 2.º, os n.os 2 e 3 do artigo 8.º e os n.os 1 e 2 do artigo 4.º]
 
 Espécies hortícolas
 
@@ -13,6 +11,10 @@ Lista de espécies que devem obedecer aos protocolos de ensaio do Instituto Comu
 Parte B
 
 2- (Revogado).
+
+> Nota: [Artigo 30.º, Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960) As alterações introduzidas pelo presente decreto-lei aos anexos I e II do Decreto-Lei n.º 42/2017, de 6 de abril, apenas são aplicáveis aos exames de variedades de espécies agrícolas e hortícolas iniciados a partir de 1 de junho de 2020.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
 

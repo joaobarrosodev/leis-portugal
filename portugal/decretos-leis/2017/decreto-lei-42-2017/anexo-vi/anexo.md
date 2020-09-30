@@ -42,7 +42,9 @@ Quanto às distâncias de isolamento, os campos de multiplicação de sementes d
 
 3 - O estado cultural do campo de produção e o estado de desenvolvimento da cultura devem permitir um controlo suficiente da identidade e da pureza varietais assim como do estado sanitário.
 
-4 - A presença de doenças e de organismos nocivos que reduzam o valor de utilização de sementes só é tolerada no limite mais baixo possível.
+4 - A cultura deve estar praticamente isenta de quaisquer pragas que reduzam a utilidade e a qualidade do material de propagação.
+
+A cultura deve também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às RNQP estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
 
 QUADRO I
 
@@ -96,9 +98,15 @@ Controlo dos lotes de sementes produzidas
 
 1 - As sementes devem possuir suficiente identidade e pureza varietais.
 
-2 - A presença de organismos nocivos que reduzam o valor das sementes só é tolerada no limite mais baixo possível.
+2 - As sementes devem estar praticamente isentas de quaisquer pragas que reduzam a utilidade e a qualidade do material de propagação.
 
-3 - Nas sementes de leguminosas não devem estar contaminadas pelos seguintes insetos vivos: Acanthoscelides obtectus Sag., Bruchus affinis Froel, Bruchus atomarius L., Bruchus pisorum L. e Bruchus rufimanus Boh.
+As sementes devem também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às RNQP estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
+
+3 - A presença de RNQP em sementes de produtos hortícolas não deve, pelo menos através de uma inspeção visual, exceder os respetivos limiares estabelecidos no seguinte quadro:
+
+QUADRO I-A
+
+(ver documento original)
 
 4 - Não é permitida a presença de ácaros vivos nas sementes.
 
@@ -143,3 +151,5 @@ Acondicionamento das sementes em pequenas embalagens e embalagens de semente sta
 100 g para todas as outras espécies hortícolas.
 
 2 - As etiquetas ou inscrições sobre as pequenas embalagens UE e embalagens das sementes standard são emitidas sob a responsabilidade da entidade que procede ao seu acondicionamento e devem cumprir os requisitos estabelecidos no anexo VIII ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

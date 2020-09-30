@@ -84,15 +84,17 @@ Os campos muito acamados ou contendo infestantes em número excessivo que inviab
 
 5 - Organismos nocivos:
 
-5.1 - Os organismos nocivos suscetíveis de reduzir o valor da semente, em particular do grupo Tilletiaceae e Ustilaginales (cáries e morrões ou carvões), devem estar presentes no nível mais baixo possível, devendo, sempre que seja exequível, as plantas afetadas ser removidas dos campos.
+5.1 - A cultura deve estar praticamente isenta de quaisquer pragas que reduzam a utilidade e a qualidade das sementes.
 
-5.2 - Para Oryza sativa, o número de plantas reconhecíveis como estando manifestamente infetadas por Fusarium fujikuroi não deve exceder:
+A cultura deve também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às pragas regulamentadas não sujeitas a quarentena (RNQP) estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
 
-Produção de semente de base - 2 por 200 m2;
+A presença de RNQP nas culturas deve cumprir os seguintes requisitos, indicados no seguinte quadro:
 
-Produção de semente certificada de 1.ª geração - 4 por 200 m2;
+QUADRO II
 
-Produção de semente certificada de 2.ª geração - 8 por 200 m2.
+(ver documento original)
+
+5.2 - (Revogado).
 
 6 - Inspeção de campo:
 
@@ -278,6 +280,22 @@ Normas para a presença de Claviceps purpurea
 
 (ver documento original)
 
+2.1 - As sementes devem estar praticamente isentas de quaisquer pragas que reduzam a utilidade e a qualidade das sementes.
+
+As sementes devem também cumprir os requisitos relativos às pragas de quarentena da União, às pragas de quarentena de zonas protegidas e às RNQP estabelecidas nos atos de execução adotados nos termos do Regulamento (UE) n.º 2016/2031, bem como as medidas adotadas nos termos do n.º 1 do artigo 30.º, do mesmo regulamento.
+
+A presença de RNQP nas sementes e nas respetivas categorias deve cumprir os seguintes requisitos, indicados no quadro seguinte:
+
+QUADRO II-A
+
+(ver documento original)
+
+2.2 - A presença de corpos de fungos nas sementes e nas respetivas categorias deve cumprir os seguintes requisitos, indicados no quadro:
+
+QUADRO II-B
+
+(ver documento original)
+
 3 - Normas e tolerâncias:
 
 A semente a certificar deve estar de acordo com os limites ou outras condições no que se refere à faculdade germinativa, semente pura e teor máximo em número de sementes de outras espécies de plantas, incluindo grãos vermelhos de arroz, de acordo com o disposto no quadro seguinte:
@@ -305,5 +323,7 @@ O certificado oficial mencionado no n.º 9 do artigo 38.º só pode ser emitido 
 Se durante as inspeções oficiais de campo, se verificar que a cultura está isenta de Avena fatua e, se uma amostra de pelo menos 1 kg, retirada do lote, se apresentar isenta de Avena fatua quando sujeita a um exame oficial; ou
 
 Se quando sujeita a um exame oficial, uma amostra de pelo menos 3 kg retirada do lote, estiver isenta de Avena fatua.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
