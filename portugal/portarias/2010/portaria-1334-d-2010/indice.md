@@ -2,9 +2,9 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Certificado de registo](artigo-0001.md)
+[Artigo 1.º — Certificado de registo e certificado de residência permanente](artigo-0001.md)
 
-[Artigo 2.º — Certificado de residência permanente e cartão de residência de familiar](artigo-0002.md)
+[Artigo 2.º — Cartão de residência de familiares que não tenham a nacionalidade de um Estado-Membro](artigo-0002.md)
 
 [Artigo 3.º — Taxas](artigo-0003.md)
 
