@@ -8,7 +8,11 @@
 
 4 - Caso verifiquem que a entidade beneficiária não preenche as condições estabelecidas no artigo 2.º para poder beneficiar das medidas previstas no artigo anterior, as instituições mutuantes devem informá-lo desse facto no prazo máximo de três dias úteis, mediante o envio de comunicação através do mesmo meio que foi utilizado pela entidade beneficiária para remeter a declaração a que se refere o n.º 1 do presente artigo.
 
-5 - A comunicação de adesão à moratória prevista no n.º 1 é efetuada até 30 de junho de 2020, com possibilidade de prorrogação.
+5 - A distribuição de lucros, sob qualquer forma, o reembolso de créditos aos sócios e a aquisição de ações ou quotas próprias, por parte das entidades beneficiárias, determina a cessação dos efeitos das medidas previstas no presente capítulo.
+
+6 - A comunicação de adesão à moratória prevista no n.º 1 é efetuada até 30 de setembro de 2020.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-09-30
 
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25
 

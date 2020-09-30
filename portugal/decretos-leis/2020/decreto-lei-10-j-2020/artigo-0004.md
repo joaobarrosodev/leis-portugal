@@ -26,4 +26,8 @@ d) Ineficácia ou cessação das garantias concedidas pelas entidades beneficiá
 
 6 - A prorrogação das garantias, designadamente de seguros, de fianças e/ou de avales referidos nos números anteriores não carece de qualquer outra formalidade, parecer, autorização ou ato prévio de qualquer outra entidade previstos noutro diploma legal e são plenamente eficazes e oponíveis a terceiros, devendo o respetivo registo, quando necessário, ser promovido pelas instituições, com base no disposto no presente decreto-lei, sem necessidade de apresentação de qualquer outro documento e com dispensa de trato sucessivo.
 
+7 - As entidades beneficiárias podem beneficiar dos efeitos das medidas previstas no presente artigo por período inferior à duração da moratória, devendo, para o efeito, comunicar essa intenção à instituição no prazo mínimo de 30 dias anteriores à data em que pretendem fazer cessar os respetivos efeitos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-09-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17

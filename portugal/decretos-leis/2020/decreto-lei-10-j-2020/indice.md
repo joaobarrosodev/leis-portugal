@@ -20,6 +20,8 @@
 
 [Artigo 5.º-A — Aplicação da moratória por período adicional](artigo-0005-a.md)
 
+[Artigo 5.º-B — Extensão de maturidade](artigo-0005-b.md)
+
 [Artigo 6.º — Tutela de direitos de crédito](artigo-0006.md)
 
 [Artigo 6.º-A — Dever de prestação de informação](artigo-0006-a.md)
@@ -51,5 +53,7 @@
 [Artigo 13.º-A — Norma interpretativa](artigo-0013-a.md)
 
 [Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
+
+[Anexo — Anexo](anexo/anexo.md)
 
 [Assinatura](anexo/assinatura.md)
