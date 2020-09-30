@@ -15,3 +15,7 @@ b) Não procedam ao pagamento das respetivas taxas, a que se refere o artigo 35.
 5 - Qualquer alteração relevante na atividade do fornecedor, referente aos seus dados de identificação, à forma de exercício da atividade, à finalidade do registo ou à cessação do exercício da atividade, deve ser comunicada, por via eletrónica, pelo fornecedor à DRAP da área territorial onde desenvolve a atividade.
 
 6 - O fornecedor de materiais frutícolas cujo registo foi cancelado ou não foi renovado, pode, solicitar novo registo, devendo cumprir o determinado no artigo 12.º, podendo, após obtenção do registo, retomar a produção e comercialização do material de propagação nos termos previstos no presente decreto-lei.
+
+7 - Os pedidos de alteração de atividade são sujeitos a decisão do diretor-geral de Alimentação e Veterinária, mediante parecer prévio da DRAP territorialmente competente, que notifica o fornecedor dessa decisão.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

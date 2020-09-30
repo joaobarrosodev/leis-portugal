@@ -58,4 +58,4 @@ Controlos e inspeções de culturas
 
 As culturas para a produção de plantas hortícolas de «qualidade UE», devem ao longo do ciclo de produção ser, de uma forma sistemática, submetidas ao controlo a realizar pelo fornecedor de acordo com o definido nos n.os 1 e 2 do artigo 20.º
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488) O presente anexo mantém-se em vigor até à publicação da portaria que aprove o Regulamento técnico da produção de plantas hortícolas de «qualidade UE». As referências feitas em qualquer diploma legal ao presente anexo, consideram-se feitas aos aspetos correspondentes da referida portaria.
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

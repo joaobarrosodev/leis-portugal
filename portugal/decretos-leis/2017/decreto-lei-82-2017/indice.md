@@ -122,6 +122,8 @@
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regulamento técnico da produção de materiais frutícolas](anexo-i/anexo.md)
 
 [Anexo II — Regulamento técnico da produção de plantas hortícolas de «qualidade UE»](anexo-ii/anexo.md)

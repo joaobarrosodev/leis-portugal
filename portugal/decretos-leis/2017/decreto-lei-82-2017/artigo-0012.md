@@ -34,16 +34,18 @@ b) Manter as plantas e os materiais separados por espécie e variedade, bem como
 
 c) Comprovar a origem dos materiais frutícolas ou das plantas hortícolas por si adquiridos para a comercialização, sempre que tal lhes seja solicitado pelas entidades competentes, e manter, pelo menos durante um ano, o registo de todo o movimento, por si realizado, de compra, venda, destruição, e outros.
 
-5 - Os interessados na obtenção do registo oficial de fornecedores devem formular o pedido, por via eletrónica, mediante o preenchimento de formulário normalizado e disponibilizado através do Balcão do Empreendedor, a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e das páginas oficiais eletrónicas da DGAV e das DRAP.
+5 - O pedido de registo é efetuado através da plataforma CERTIGES (CERTIGES) de acesso disponibilizado no sítio na Internet da DGAV, sendo a notificação da decisão que recai sobre o pedido realizada através daquela plataforma.
 
 6 - Quando, por motivo de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto no número anterior, a transmissão da informação em causa pode ser efetuada por qualquer outro meio previsto na lei, nomeadamente através de correio eletrónico para o endereço eletrónico indicado nas páginas oficiais eletrónicas das DRAP.
 
-7 - O pedido de registo é dirigido à DRAP territorialmente competente, a qual, com base na avaliação sobre o cumprimento das exigências estabelecidas nos n.os 2, 3 e 4, conforme aplicável, emite uma proposta de decisão final.
+7 - O pedido de registo é remetido à DRAP territorialmente competente, a qual, com base na avaliação sobre o cumprimento das exigências estabelecidas nos n.os 2, 3 e 4, conforme aplicável, dirige uma proposta de decisão final à DGAV.
 
-8 - Com base na proposta da DRAP, o diretor-geral de Alimentação e Veterinária decide sobre a concessão do registo e, sendo o caso, é atribuído o respetivo número de registo ao interessado, sendo posteriormente fornecido o cartão de registo oficial de fornecedor, emitido pela DGAV, podendo estas competências ser delegadas no Diretor Regional de Agricultura e Pescas.
+8 - Com base na proposta da DRAP, o diretor-geral de Alimentação e Veterinária decide sobre a concessão do registo e, sendo o caso, é atribuído o respetivo número de registo ao interessado, sendo posteriormente emitido o respetivo cartão de registo oficial de fornecedor, de modelo aprovado por despacho do diretor-geral de Alimentação e Veterinária, contendo, nomeadamente, a denominação do fornecedor, o número de registo, o concelho de localização da sede e as atividades cujo exercício foi autorizado.
 
 9 - No caso de uma entidade a registar pretender produzir materiais frutícolas ou plantas hortícolas de acordo com o modo de produção biológico, é necessário que esta tenha realizado a respetiva notificação à Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR).
 
 10 - Os fornecedores que sejam registados para a atividade de produção de materiais frutícolas ou hortícolas estão igualmente habilitados ao exercício da atividade de comercialização ou importação dos referidos materiais.
 
 11 - Os fornecedores que sejam registados para a atividade de comercialização de materiais hortícolas ou frutícolas estão igualmente habilitados ao exercício da atividade de importação dos referidos materiais.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30

@@ -68,7 +68,7 @@ m) Restantes informações respeitantes ao passaporte fitossanitário, quando fo
 
 n) Indicação do país de produção, caso não seja Portugal.
 
-1.3 - No caso de, ao abrigo da legislação fitossanitária referida no artigo 30.º, os materiais deverem ser acompanhados de um passaporte fitossanitário, a etiqueta de certificação constituirá, se o fornecedor assim o desejar, o referido passaporte, sendo, neste caso, obrigatória a inscrição na etiqueta de «passaporte fitossanitário» e «número de registo do operador económico».
+1.3 - Caso os materiais devam ser acompanhados de um passaporte fitossanitário ao abrigo da legislação fitossanitária referida no artigo 30.º, a etiqueta de certificação inclui, se o fornecedor assim o desejar, o referido passaporte, sendo, neste caso, obrigatória a inscrição na etiqueta de «passaporte fitossanitário» e «número de registo do operador económico».
 
 2 - Documento de acompanhamento para materiais certificados:
 
@@ -78,7 +78,7 @@ Para complementar a etiqueta de certificação, e assegurar a sua rastreabilidad
 
 a) Ser constituído, pelo menos, por dois exemplares, original e cópia, sendo o original para o destinatário e a cópia para o fornecedor;
 
-b) Ter impresso ou colado, por forma a deixar vestígios se retirado, o respetivo passaporte fitossanitário, quando for o caso;
+b) (Revogada.)
 
 c) O exemplar do destinatário deve acompanhar a remessa desde o local de expedição até ao local do destino;
 
@@ -118,7 +118,7 @@ k) Número de registo oficial do fornecedor;
 
 l) Data de emissão;
 
-m) Restantes informações respeitantes ao passaporte fitossanitário, quando for o caso;
+m) (Revogada.)
 
 n) Indicação do país de produção, caso não seja Portugal;
 
@@ -164,9 +164,9 @@ k) Indicação do país de produção, caso não seja Portugal;
 
 l) Destinatário (nome e endereço);
 
-m) Restantes informações respeitantes ao passaporte fitossanitário, quando for o caso.
+m) (Revogada.)
 
-1.2 - No caso de, ao abrigo da legislação fitossanitária referida no artigo 30.º do presente decreto-lei, os materiais deverem ser acompanhados de passaporte fitossanitário, este constitui, se o fornecedor assim o desejar, o documento de acompanhamento, sendo, neste caso, obrigatória a menção das informações constantes das alíneas a), e), f), h) e, se for caso disso, da alínea k) do n.º 2.1, devendo estas informações constar do passaporte fitossanitário, mas claramente separadas das restantes informações nele inscritas.
+1.2 - (Revogado.)
 
 1.3 - O documento de acompanhamento para estes materiais deve ter características que não permitam a sua confusão com a etiqueta de certificação ou o documento de acompanhamento dos materiais certificados.
 
@@ -202,8 +202,10 @@ k) Indicação do país de produção, caso não seja Portugal;
 
 l) Restantes informações respeitantes ao passaporte fitossanitário, quando for o caso.
 
-2.2 - No caso de, ao abrigo da legislação fitossanitária referida no artigo 30.º, os materiais deverem ser acompanhados de um passaporte fitossanitário, a etiqueta do fornecedor constituirá, se este o desejar, o referido passaporte, sendo neste caso, obrigatória a inscrição na etiqueta de «passaporte fitossanitário» e «número de registo do operador económico».
+m) A etiqueta deve ter a cor amarela.
 
-2.3 - A etiqueta do fornecedor deve ter características que não permitam a sua confusão com a etiqueta de certificação ou o documento de acompanhamento dos materiais certificados, sendo interdito o recurso à cor azul.
+2.2 - Caso os materiais devam ser acompanhados de um passaporte fitossanitário ao abrigo da legislação fitossanitária referida no artigo 30.º, a etiqueta do fornecedor inclui, se este o desejar, o referido passaporte, sendo, neste caso, obrigatória a inscrição na etiqueta de «passaporte fitossanitário» e «número de registo do operador económico».
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 106/2023 - Diário da República n.º 223/2023, Série I de 2023-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2023-224427488) O presente anexo mantém-se em vigor até à publicação da portaria que aprove o Regulamento técnico das etiquetas de certificação e dos documentos de acompanhamento para materiais frutícolas e plantas hortícolas» As referências feitas em qualquer diploma legal ao presente anexo, consideram-se feitas aos aspetos correspondentes da referida portaria.
+2.3 - A etiqueta do fornecedor deve ter características que não permitam a sua confusão com a etiqueta de certificação ou o documento de acompanhamento dos materiais certificados, sendo a sua forma de utilização a aposição ao material a que respeita, nos termos do n.º 6 do artigo 28.º
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
