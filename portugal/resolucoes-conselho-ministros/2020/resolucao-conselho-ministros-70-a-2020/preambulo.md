@@ -73,3 +73,5 @@ c) A utilização, quando necessário, do sistema de avisos à população pela 
 14 - Revogar as Resoluções do Conselho de Ministros n.os 55-A/2020, de 31 de julho, 63-A/2020, de 14 de agosto, e 68-A/2020, de 28 de agosto.
 
 15 - Determinar que a presente resolução produz efeitos a partir das 00:00 h do dia 1 de outubro de 2020.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 81/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/81-2020-144010961), em vigor a partir de 2020-10-01, produz efeitos a partir de 2020-10-01
