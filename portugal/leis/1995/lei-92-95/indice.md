@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Medidas gerais de protecção](artigo-0001.md)
 
+[Artigo 1.º-A — Medidas cautelares de proteção](artigo-0001-a.md)
+
 ### Capítulo II — Comércio e espectáculos com animais
 
 [Artigo 2.º — Licença municipal](artigo-0002.md)
