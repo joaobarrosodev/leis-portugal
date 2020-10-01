@@ -420,6 +420,8 @@
 
 [Artigo 159.º — Perícias médico-legais e forenses](codigo-de-processo-penal/artigo-0159.md)
 
+[Artigo 159.º-A — Perícias médico-veterinárias legais e forenses](codigo-de-processo-penal/artigo-0159-a.md)
+
 [Artigo 160.º — (Perícia sobre a personalidade)](codigo-de-processo-penal/artigo-0160.md)
 
 [Artigo 160.º-A — Realização de perícias](codigo-de-processo-penal/artigo-0160-a.md)
@@ -484,7 +486,7 @@
 
 [Artigo 185.º — Apreensão de coisas sem valor, perecíveis, perigosas ou deterioráveis](codigo-de-processo-penal/artigo-0185.md)
 
-[Artigo 186.º — (Restituição dos objectos apreendidos)](codigo-de-processo-penal/artigo-0186.md)
+[Artigo 186.º — Restituição de animais, coisas e objetos apreendidos](codigo-de-processo-penal/artigo-0186.md)
 
 ### Capítulo IV — Das escutas telefónicas
 
@@ -1231,10 +1233,6 @@
 [Artigo 486.º — Renovação da instância](codigo-de-processo-penal/artigo-0486.md)
 
 ### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
-
-> Revogado pelo/a Artigo 13.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
-
-> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 [Artigo 487.º — Conteúdo da decisão e início do cumprimento](codigo-de-processo-penal/artigo-0487.md)
 

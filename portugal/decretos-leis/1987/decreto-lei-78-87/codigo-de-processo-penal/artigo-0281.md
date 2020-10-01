@@ -20,7 +20,7 @@ a) Indemnizar o lesado;
 
 b) Dar ao lesado satisfação moral adequada;
 
-c) Entregar ao Estado ou a instituições privadas de solidariedade social certa quantia ou efectuar prestação de serviço de interesse público;
+c) Entregar ao Estado, a instituições privadas de solidariedade social, associação de utilidade pública ou associações zoófilas legalmente constituídas certa quantia ou efetuar prestação de serviço de interesse público;
 
 d) Residir em determinado lugar;
 
@@ -36,7 +36,7 @@ i) Não acompanhar, alojar ou receber certas pessoas;
 
 j) Não frequentar certas associações ou participar em determinadas reuniões;
 
-l) Não ter em seu poder determinados objectos capazes de facilitar a prática de outro crime;
+l) Não ter em seu poder determinados animais, coisas ou objetos capazes de facilitar a prática de outro crime;
 
 m) Qualquer outro comportamento especialmente exigido pelo caso.
 
@@ -53,6 +53,8 @@ m) Qualquer outro comportamento especialmente exigido pelo caso.
 8 - Em processos por crime contra a liberdade e autodeterminação sexual de menor não agravado pelo resultado, o Ministério Público, tendo em conta o interesse da vítima, determina a suspensão provisória do processo, com a concordância do juiz de instrução e do arguido, desde que se verifiquem os pressupostos das alíneas b) e c) do n.º 1.
 
 9 - No caso do artigo 203.º do Código Penal, é dispensada a concordância do assistente prevista na alínea a) do n.º 1 do presente artigo quando a conduta ocorrer em estabelecimento comercial, durante o período de abertura ao público, relativamente à subtração de coisas móveis de valor diminuto e desde que tenha havido recuperação imediata destas, salvo quando cometida por duas ou mais pessoas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 39/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/39-2020-140431165), em vigor a partir de 2020-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

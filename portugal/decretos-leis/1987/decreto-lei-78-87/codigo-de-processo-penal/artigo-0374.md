@@ -6,7 +6,7 @@ a) As indicações tendentes à identificação do arguido;
 
 b) As indicações tendentes à identificação do assistente e das partes civis;
 
-c) A indicação do crime ou dos crimes imputados ao arguido, segundo a acusação, ou pronúncia, se a tiver havido;
+c) A indicação do destino a dar a animais, coisas ou objetos relacionados com o crime, com expressa menção das disposições legais aplicadas;
 
 d) A indicação sumária das conclusões contidas na contestação, se tiver sido apresentada.
 
@@ -25,6 +25,8 @@ d) A ordem de remessa de boletins ao registo criminal;
 e) A data e as assinaturas dos membros do tribunal.
 
 4 - A sentença observa o disposto neste Código e no Regulamento das Custas Processuais em matéria de custas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 39/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/39-2020-140431165), em vigor a partir de 2020-10-01
 
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
