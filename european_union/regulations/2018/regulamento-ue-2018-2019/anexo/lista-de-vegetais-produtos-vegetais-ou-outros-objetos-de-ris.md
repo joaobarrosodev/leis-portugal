@@ -6,7 +6,7 @@ Código NC Descrição
 
 ex 06 02 *Acacia* Mill.
 
-ex 06 02 *Acer* L.
+ex 06 02 [**►M3**](http://publications.europa.eu/resource/celex/32020R1361) *Acer* L., com exceção de vegetais para plantação com um a três anos, com a raiz nua, em dormência, sem folhas, enxertados, de *Acer japonicum* Thunberg, *Acer palmatum* Thunberg e *Acer shirasawanum* Koidzumi originários da Nova Zelândia**◄**
 
 ex 06 02 [**►M2**](http://publications.europa.eu/resource/celex/32020R1214) *Albizia* Durazz., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Albizia julibrissin* Durazzini originários de Israel**◄**
 
@@ -50,7 +50,7 @@ ex 06 02 *Ligustrum* L.
 
 ex 06 02 *Lonicera* L.
 
-ex 06 02 *Malus* Mill.
+ex 06 02 [**►M3**](http://publications.europa.eu/resource/celex/32020R1361) *Malus* Mill., com exceção de vegetais para plantação com um a dois anos, com a raiz nua, em dormência, enxertados, de *Malus domestica* originários da Sérvia**◄**
 
 ex 06 02 *Nerium* L.
 
