@@ -8,4 +8,4 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
-[ANEXO](anexo/anexo.md)
+## ANEXO
