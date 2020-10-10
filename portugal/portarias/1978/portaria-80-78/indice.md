@@ -4,6 +4,8 @@
 
 ### Capítulo I — Fins, sede e delegação da Academia
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º](artigo-0004.md)
 
 ### Capítulo II — Dos académicos e suas categorias
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
 
 [Artigo 5.º](artigo-0005.md)
 
@@ -38,6 +42,8 @@
 
 ### Capítulo III — Dos cargos directivos e das sessões da Academia
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
+
 [Artigo 16.º](artigo-0016.md)
 
 [Artigo 17.º](artigo-0017.md)
@@ -61,6 +67,8 @@
 [Artigo 26.º](artigo-0026.md)
 
 ### Capítulo IV — Administração da Academia
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
 
 [Artigo 27.º](artigo-0027.md)
 

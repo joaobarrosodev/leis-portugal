@@ -28,4 +28,6 @@ g) Académicos jubilados.
 
 § 7.º Os académicos efectivos ou correspondentes nacionais passam a académicos jubilados nas circunstâncias definidas pelo artigo 15.º
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
+
 > Alterado pelo/a [Portaria n.º 297/99 - Diário da República n.º 99/1999, Série I-B de 1999-04-28](https://diariodarepublica.pt/dr/detalhe/portaria/297-1999-531462), em vigor a partir de 1999-05-03

@@ -1,7 +1,5 @@
 ###### Artigo 20.º
 
-Compete ao secretário:
-
 a) Dirigir o expediente;
 
 b) Ler em sessão a correspondência recebida;
@@ -17,3 +15,5 @@ f) Inspeccionar os serviços da secretaria, da biblioteca e dos arquivos.
 § 1.º Na ausência do secretário e do vice-secretário, será convidado a secretariar a reunião o académico efectivo mais moderno dos presentes à sessão.
 
 § 2.º A mesa poderá delegar em qualquer dos académicos que a compõem, ou noutro académico efectivo, a inspecção dos serviços de contabilidade.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10

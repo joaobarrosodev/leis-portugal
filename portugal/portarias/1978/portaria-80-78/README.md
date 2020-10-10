@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-02-10 | Portaria n.º 80/78 |
 | 1999-05-03 | Portaria n.º 297/99 |
+| 2020-10-10 | Portaria n.º 238/2020 |

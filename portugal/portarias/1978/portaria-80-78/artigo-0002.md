@@ -1,7 +1,5 @@
 ###### Artigo 2.º
 
-A Academia Nacional de Belas-Artes tem os seguintes fins:
-
 a) Promover a investigação, estudo e divulgação dos problemas postos pelas artes visuais, designadamente através da realização ou da participação em reuniões científicas, seminários, conferências, exposições e publicações e da utilização de meios áudio-visuais adequados;
 
 b) Emitir parecer, quando consultada oficialmente, sobre assuntos abrangidos pelos seus fins estatutários;
@@ -35,3 +33,5 @@ p) Estabelecer relações com organismos congéneres, nacionais ou estrangeiros,
 q) Colaborar e participar em reuniões científicas nacionais e internacionais da sua especialidade, nomeadamente naquelas em que se incluam assuntos portugueses;
 
 r) Publicar um boletim e demais trabalhos que resultem da actividade académica.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 238/2020 - Diário da República n.º 197/2020, Série I de 2020-10-09](https://diariodarepublica.pt/dr/detalhe/portaria/238-2020-145012186), em vigor a partir de 2020-10-10
