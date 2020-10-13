@@ -18,4 +18,8 @@ b) O exequente aceitar expressamente a cobrança da deslocação.
 
 4 - Para os efeitos do n.º 1, consideram-se despesas comprovadas as que sejam lançadas, de forma automática, pelo sistema informático de suporte à atividade dos agentes de execução na conta corrente do processo, nomeadamente as que resultem de registos de penhora eletrónica, expedição de correio, notificações eletrónicas, transferências e pagamentos eletrónicos.
 
+5 - As faturas das despesas relativas a comissões e serviços bancários são emitidas em nome do exequente, pela entidade que presta o serviço, mediante indicação do agente de execução efetuada através do sistema informático de suporte à respetiva atividade, no qual essas faturas devem ficar disponibilizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 239/2020 - Diário da República n.º 198/2020, Série I de 2020-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/239-2020-145132201), em vigor a partir de 2020-10-13
+
 > Rectificado pelo/a [Declaração de Retificação n.º 45/2013 - Diário da República n.º 208/2013, Série I de 2013-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-2013-502846)
