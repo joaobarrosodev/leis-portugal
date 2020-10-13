@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Condições de idoneidade](artigo-0003.md)
 
-[Artigo 4.º — Prova de declarações](artigo-0004.md)
+[Artigo 4.º — Comunicações](artigo-0004.md)
 
 [Artigo 5.º — Causas de improcedência liminar do pedido](artigo-0005.md)
 
@@ -18,7 +18,7 @@
 
 ### Capítulo II — Resolução de situações de grave carência habitacional
 
-[Artigo 7.º — Seleção das Habitações](artigo-0007.md)
+[Artigo 7.º — Seleção das habitações](artigo-0007.md)
 
 [Artigo 8.º — Arrendamento de habitações pela Região](artigo-0008.md)
 
@@ -42,7 +42,7 @@
 
 [Artigo 17.º — Majorações](artigo-0017.md)
 
-[Artigo 18.º — Segundas candidaturas](artigo-0018.md)
+[Artigo 18.º — Segundas e terceiras candidaturas](artigo-0018.md)
 
 [Artigo 19.º — Cumulação de subsídios](artigo-0019.md)
 
