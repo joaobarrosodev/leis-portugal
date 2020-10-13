@@ -14,7 +14,7 @@
 
 7 - A extrapolação da estrutura temporal das taxas de juro sem risco relevante baseia-se nas taxas de juro sem risco ajustadas nos termos do número anterior.
 
-8 - Para cada país o ajustamento de volatilidade das taxas de juro sem risco referido nos n.os 4 a 7 para a moeda desse país é acrescido, antes da aplicação do fator de 65 %, da diferença entre o spread relativo ao país corrigido do risco e o dobro do spread relativo à moeda corrigido do risco, sempre que essa diferença seja positiva e o spread relativo ao país corrigido do risco seja superior a 100 pontos base.
+8 - Para cada país, o ajustamento de volatilidade das taxas de juro sem risco referido nos n.os 4 a 7 para a moeda desse país é acrescido, antes da aplicação do fator de 65 %, da diferença entre o spread relativo ao país corrigido do risco e o dobro do spread relativo à moeda corrigido do risco, sempre que essa diferença seja positiva e o spread relativo ao país corrigido do risco seja superior a 85 pontos base.
 
 9 - O ajustamento de volatilidade referido no número anterior é aplicável ao cálculo da melhor estimativa das responsabilidades de seguros e de resseguros decorrentes de produtos comercializados nesse país.
 
@@ -27,5 +27,7 @@
 13 - Quando o ajustamento de volatilidade à estrutura temporal das taxas de juro sem risco relevante for definido em ato de execução da Comissão Europeia, as empresas de seguros e de resseguros utilizam essas informações técnicas no cálculo do ajustamento de volatilidade.
 
 14 - Relativamente às moedas e aos mercados nacionais para os quais o ajustamento de volatilidade previsto no número anterior não for adotado em ato de execução da Comissão Europeia, não pode ser aplicado qualquer ajustamento de volatilidade à estrutura temporal das taxas de juro sem risco relevante a utilizar no cálculo da melhor estimativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2020 - Diário da República n.º 198/2020, Série I de 2020-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2020-145132199), em vigor a partir de 2020-10-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

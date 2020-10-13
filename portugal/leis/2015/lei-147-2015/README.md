@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-01-21 | Lei n.º 7/2019 |
 | 2020-07-28 | Lei n.º 27/2020 |
 | 2020-09-01 | Lei n.º 58/2020 |
+| 2020-10-13 | Decreto-Lei n.º 84/2020 |
