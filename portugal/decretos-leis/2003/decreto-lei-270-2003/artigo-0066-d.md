@@ -16,6 +16,8 @@ b) Parte B - a certificação da aceitação das disposições adoptadas pela em
 
 6 - O objectivo do certificado de segurança é comprovar que a empresa ferroviária criou o seu sistema de gestão da segurança e está apta a cumprir os requisitos previstos nas ETI, noutra legislação comunitária aplicável e nas normas de segurança nacionais, a fim de controlar os riscos e de prestar serviços de transporte na rede de forma segura.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 85/2020 - Diário da República n.º 199/2020, Série I de 2020-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), em vigor a partir de 2020-10-14, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-02-22
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

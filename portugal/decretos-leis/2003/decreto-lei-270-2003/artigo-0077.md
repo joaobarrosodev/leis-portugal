@@ -6,7 +6,7 @@ a) A prestação do serviço público de transporte ferroviário de passageiros 
 
 b) Revogada;
 
-c) A realização de serviço de transporte ferroviário sem certificado de segurança;
+c) Revogada;
 
 d) Revogada;
 
@@ -32,7 +32,7 @@ o) Revogada;
 
 p) Revogada;
 
-q) O incumprimento por parte do gestor da infra-estrutura e das empresas de transporte ferroviário das obrigações previstas no n.º 1 do artigo 64.º, nos n.os 1, 3 e 4 do artigo 65.º, no artigo 66.º-A, no artigo 66.º-C e no n.º 1 do artigo 66.º-G;
+q) Revogada;
 
 r) O incumprimento, por parte de entidades sujeitas aos poderes de fiscalização do IMT, I. P., e da AMT, da obrigação de apresentação de toda a documentação exigível, sempre que solicitada, ou a oposição, direta ou indireta, ao exercício daquela fiscalização;
 
@@ -42,17 +42,19 @@ t) Revogada;
 
 u) O incumprimento de decisões da AMT, de recursos ou reclamações;
 
-v) O incumprimento de instruções vinculativas emitidas pelo IMT, I. P., ou pela AMT;
+v) Revogada;
 
-x) O incumprimento, por parte das entidades responsáveis pela manutenção, da obrigação prevista no n.º 5 do artigo 66.º-R;
+x) Revogada;
 
-z) O incumprimento, por parte de qualquer entidade ou agente, das regras nacionais de segurança, sendo que, se se tratar de pessoa singular a contraordenação é punível com coima de (euro) 200 a (euro) 1 000.
+z) Revogada;
 
 2 - Constitui contra-ordenação, punível com coima de (euro) 1000 a (euro) 5000, o incumprimento, por parte das entidades sujeitas aos deveres de informação, das obrigações correspondentes que lhes incumbam por força do presente diploma.
 
 3 - A negligência é punível.
 
 4 - A abertura e instrução de processos por contra-ordenações previstas no presente artigo não depende de reclamação.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 85/2020 - Diário da República n.º 199/2020, Série I de 2020-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), em vigor a partir de 2020-10-14, produz efeitos a partir de 2020-10-31
 
 > Alterado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
 

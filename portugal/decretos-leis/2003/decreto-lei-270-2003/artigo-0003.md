@@ -42,13 +42,13 @@ s) Revogada;
 
 t) Revogada;;
 
-u) «Sistema de gestão da segurança (SGS)» a organização e as disposições adotadas pelo gestor da infraestrutura ou por empresa de transporte ferroviário para garantir a segurança da gestão das suas operações;
+u) Revogada;
 
 v) Revogada;
 
 w) Revogada;
 
-x) «Transporte combinado» o transporte no qual o camião, o reboque, o semirreboque, com ou sem trator, a caixa móvel ou o contentor, sendo este de, pelo menos, 20 pés, utilizem sucessivamente dois ou mais modos de transporte, um dos quais o ferroviário;
+x) Revogada;
 
 y) Revogada;
 
@@ -59,6 +59,8 @@ aa) «Detentor» a pessoa ou entidade que explora um veículo enquanto meio de t
 ab) «Entidade responsável pela manutenção» a entidade responsável pela manutenção de um veículo, registada como tal no RMN;
 
 ac) «Veículo» um veículo ferroviário apto a circular com as suas próprias rodas em linhas férreas, com ou sem tração, sendo composto por um ou mais subsistemas ou partes de subsistemas estruturais e funcionais.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 85/2020 - Diário da República n.º 199/2020, Série I de 2020-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), em vigor a partir de 2020-10-14, produz efeitos a partir de 2020-10-31
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
 

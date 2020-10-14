@@ -9,3 +9,5 @@ b) Responder com prontidão aos pedidos e requerimentos, comunicar os seus pedid
 2 - No desempenho das suas funções a autoridade responsável pela segurança ferroviária pode pedir a assistência técnica ao gestor da infraestrutura e das empresas ferroviárias ou de outros organismos qualificados.
 
 3 - No processo de elaboração do quadro regulamentar nacional, a autoridade responsável pela segurança deve consultar todas as entidades envolvidas e as partes interessadas, incluindo o gestor da infraestrutura, as empresas ferroviárias, os fabricantes e os prestadores de serviços de manutenção, os utentes e os representantes dos trabalhadores.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 85/2020 - Diário da República n.º 199/2020, Série I de 2020-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), em vigor a partir de 2020-10-14, produz efeitos a partir de 2020-10-31

@@ -18,4 +18,6 @@ b) Os requisitos em vigor, incluindo as regras de manutenção e as disposiçõe
 
 7 - Sempre que a entidade responsável pela manutenção for uma empresa ferroviária ou um gestor de infra-estrutura, o cumprimento dos critérios a adoptar ao abrigo do disposto no artigo seguinte deve ser verificado pelo IMTT, I. P., de acordo com os procedimentos referidos nos artigos 66.º-D ou 66.º-G do presente decreto-lei, e ser confirmado nos certificados especificados nesses procedimentos.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 85/2020 - Diário da República n.º 199/2020, Série I de 2020-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352), em vigor a partir de 2020-10-14, produz efeitos a partir de 2020-10-31
+
 > Aditado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 27/2011 - Diário da República n.º 34/2011, Série I de 2011-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843), em vigor a partir de 2011-02-22
