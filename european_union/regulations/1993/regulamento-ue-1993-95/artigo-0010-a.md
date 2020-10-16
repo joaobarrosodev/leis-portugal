@@ -1,6 +1,6 @@
 ###### Artigo 10.º-A
 
-1. Para efeitos do disposto nos artigos 8.º, n.º 2, e 10.º, n.º 2, os coordenadores devem considerar que as faixas horárias atribuídas para o período compreendido entre 1 de março de 2020 e 24 de outubro de 2020 foram utilizadas pela transportadora aérea a que tinham inicialmente sido atribuídas.
+1. Para efeitos do disposto nos artigos 8.º, n.º 2, e 10.º, n.º 2, os coordenadores devem considerar as faixas horárias atribuídas para o período compreendido entre 1 de março de 2020 e 27 de março de 2021 como tendo sido operadas pela transportadora aérea à qual foram inicialmente atribuídas.
 
 2. Para efeitos do disposto nos artigos 8.º, n.º 2, e 10.º, n.º 2, os coordenadores devem considerar que as faixas horárias atribuídas para o período compreendido entre 23 de janeiro de 2020 e 29 de fevereiro de 2020 foram utilizadas pela transportadora aérea a que tinham inicialmente sido atribuídas, no que diz respeito a serviços aéreos entre aeroportos da União e aeroportos da República Popular da China ou da Região Administrativa Especial de Hong Kong da República Popular da China.
 
