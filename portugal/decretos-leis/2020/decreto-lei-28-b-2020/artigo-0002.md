@@ -2,7 +2,7 @@
 
 Durante a situação de alerta, contingência ou calamidade, declarada no âmbito da situação epidemiológica originada pela doença COVID-19, determinada nos termos da Lei de Bases da Proteção Civil, constituem deveres das pessoas singulares e coletivas:
 
-a) A observância das regras de ocupação, permanência e distanciamento físico nos locais abertos ao público, definidas nas declarações das respetivas situações de alerta, contingência ou calamidade;
+a) A observância das regras de ocupação, lotação, permanência, distanciamento físico e existência de mecanismos de marcação prévia nos locais abertos ao público, designadamente nos estabelecimentos de restauração e similares, conforme definidas nas declarações das respetivas situações de alerta, contingência ou calamidade;
 
 b) A obrigatoriedade do uso de máscaras ou viseiras, nos termos do artigo 13.º-B do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual:
 
@@ -31,5 +31,7 @@ h) O cumprimento das regras relativas aos limites de lotação máxima da capaci
 i) O cumprimento das regras aplicáveis ao tráfego aéreo e aos aeroportos, nos termos das declarações das respetivas situações de alerta, contingência ou calamidade;
 
 j) O cumprimento das regras relativas à restrição, suspensão ou encerramento de atividades ou separação de pessoas que não estejam doentes, meios de transporte ou mercadorias, definidas ao abrigo do artigo 17.º da Lei n.º 81/2009, de 21 de agosto, que estabelece o Sistema de Vigilância em Saúde Pública.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87-A/2020 - Diário da República n.º 201/2020, 1º Suplemento, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2020-145589087), em vigor a partir de 2020-10-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37-A/2020 - Diário da República n.º 136/2020, 2º Suplemento, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2020-138054866), em vigor a partir de 2020-07-16

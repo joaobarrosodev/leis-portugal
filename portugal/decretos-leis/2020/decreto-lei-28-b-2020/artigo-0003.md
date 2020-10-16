@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Contraordenações
 
-1 - O incumprimento dos deveres estabelecidos nas alíneas a) a h) e j) do artigo anterior constitui contraordenação, sancionada com coima de (euro) 100,00 a (euro) 500,00, no caso de pessoas singulares, e de (euro) 1 000,00 a (euro) 5 000,00, no caso de pessoas coletivas.
+1 - O incumprimento dos deveres estabelecidos nas alíneas a) a h) e j) do artigo anterior constitui contraordenação, sancionada com coima de (euro) 100,00 a (euro) 500,00, no caso de pessoas singulares, e de (euro) 1 000,00 a (euro) 10 000,00, no caso de pessoas coletivas.
 
 2 - O incumprimento dos deveres estabelecidos na alínea i) do artigo anterior, pelas companhias aéreas ou pelas entidades responsáveis pela gestão dos respetivos aeroportos, consoante aplicável, constitui contraordenação, sancionada:
 
@@ -13,5 +13,7 @@ b) Com coima de (euro) 2 000,00 a (euro) 3 000,00, no caso de incumprimento da o
 4 - Se o mesmo facto constituir simultaneamente crime e contraordenação, será o infrator sempre punido a título de crime, sem prejuízo da aplicação das sanções acessórias previstas para a contraordenação.
 
 5 - O disposto no presente decreto-lei não prejudica a responsabilidade civil do infrator, nos termos gerais de direito.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87-A/2020 - Diário da República n.º 201/2020, 1º Suplemento, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2020-145589087), em vigor a partir de 2020-10-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37-A/2020 - Diário da República n.º 136/2020, 2º Suplemento, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2020-138054866), em vigor a partir de 2020-07-16
