@@ -63,3 +63,5 @@
 [Artigo 21.º — Janela única portuária](artigo-0021.md)
 
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
+
+[Assinatura](assinatura.md)

@@ -17,3 +17,7 @@ f) Pretendam aceder a águas territoriais e a águas interiores, aos que nelas p
 2 - Os navios ou embarcações que peçam arribada estão sempre sujeitos a visita de entrada da Autoridade Marítima.
 
 3 - Salvo por determinação expressa da Autoridade Marítima, a visita de entrada não impede o início da operação comercial do navio ou movimentação de pessoas de e para terra e pode envolver, em qualquer dos casos previstos nos números anteriores, a realização de vistoria técnica a efectuar por perito desta autoridade, sem prejuízo das competências atribuídas ao Instituto Portuário e dos Transportes Marítimos, I. P., em matéria de controlo de navios pelo Estado do porto (port State control).
+
+4 - A Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, nos termos das suas competências e da legislação em vigor, tem ainda acesso ao porto.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 87/2020 - Diário da República n.º 201/2020, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2020-145440390), em vigor a partir de 2020-10-16
