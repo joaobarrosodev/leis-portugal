@@ -46,6 +46,10 @@ q) Coordenar a representação nacional na Rede Europeia para a implementação 
 
 r) Proceder a ações de inspeção a entidades públicas e privadas de modo a acompanhar e a avaliar o cumprimento de normas de proteção radiológica e de segurança nuclear, bem como, nesse âmbito, de instaurar, instruir e decidir processos de contraordenação, nos termos da lei-quadro das contraordenações ambientais, e levantar autos de notícias relativos às restantes infrações.
 
+s) Proceder a ações de inspeção em matérias relacionadas com navios e embarcações, sem prejuízo das atribuições de outras entidades
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 87/2020 - Diário da República n.º 201/2020, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2020-145440390), em vigor a partir de 2020-10-16
+
 > Alterado pelo/a Artigo 202.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 153/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2015-69968711), em vigor a partir de 2015-08-08
