@@ -2,15 +2,17 @@
 
 1 - Sem prejuízo do disposto no número seguinte, as autoridades públicas aceitam, para todos os efeitos legais, a exibição de documentos suscetíveis de renovação cujo prazo de validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores.
 
-2 - O cartão do cidadão, certidões e certificados emitidos pelos serviços de registos e da identificação civil, carta de condução, documentos e vistos relativos à permanência em território nacional, bem como as licenças e autorizações cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores são aceites, nos mesmos termos, até 30 de outubro de 2020.
+2 - O cartão de cidadão, certidões e certificados emitidos pelos serviços de registos e da identificação civil, carta de condução, documentos e vistos relativos à permanência em território nacional, bem como as licenças e autorizações cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores são aceites, nos mesmos termos, até 31 de março de 2021.
 
-3 - Os documentos referidos nos números anteriores continuam a ser aceites nos mesmos termos após 30 de outubro de 2020, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+3 - Os documentos referidos nos números anteriores continuam a ser aceites nos mesmos termos após 31 de março de 2021, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
 
-4 - O cartão de beneficiário familiar de ADSE cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores é aceite até 30 de outubro de 2020.
+4 - O cartão de beneficiário familiar de ADSE cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores é aceite até 31 de março de 2021.
 
 5 - O disposto no número anterior aplica-se independentemente da verificação das situações previstas no artigo 9.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na sua redação atual, quando os beneficiários declarem que não conseguiram, em momento anterior, proceder à marcação dos atos médicos ou que estes foram desmarcados.
 
 6 - O disposto no n.º 2 não é aplicável às licenças de pesca lúdica mensais e anuais que estivessem válidas na data a que se refere o n.º 1, considerando-se as mesmas prorrogadas pelo período equivalente ao da respetiva interdição de exercício da pesca lúdica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87-A/2020 - Diário da República n.º 201/2020, 1º Suplemento, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2020-145589087), em vigor a partir de 2020-10-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30
 

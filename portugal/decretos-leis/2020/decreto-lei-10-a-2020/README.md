@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-08-15 | Decreto-Lei n.º 58-B/2020 |
 | 2020-09-04 | Decreto-Lei n.º 62-A/2020 |
 | 2020-09-30 | Decreto-Lei n.º 78-A/2020 |
+| 2020-10-16 | Decreto-Lei n.º 87-A/2020 |

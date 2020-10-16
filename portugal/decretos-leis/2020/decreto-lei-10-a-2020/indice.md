@@ -168,6 +168,8 @@
 
 [Artigo 35.º-N — Prorrogação da obrigação de adaptação à Lei n.º 76/2019, de 2 de setembro](artigo-0035-n.md)
 
+[Artigo 35.º-O — Veículos de transporte de doentes](artigo-0035-o.md)
+
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
 [Artigo 37.º — Produção de efeitos](artigo-0037.md)
