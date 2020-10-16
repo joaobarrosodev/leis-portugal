@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-05-04 | Regulamento Delegado (UE) 2020/592 da Comissão de 30 de abril de 2020 |
 | 2020-09-14 | REGULAMENTO DELEGADO (UE) 2020/1275 |
+| 2020-10-16 | REGULAMENTO DELEGADO (UE) 2021/95 |
