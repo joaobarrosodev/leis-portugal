@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-12 | Decreto Regulamentar n.º 86/2007 |
+| 2020-10-16 | Decreto-Lei n.º 87/2020 |
