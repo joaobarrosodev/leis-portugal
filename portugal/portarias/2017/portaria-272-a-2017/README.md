@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-09-13 | Portaria n.º 272-A/2017 |
+| 2020-10-17 | Declaração de Retificação n.º 40-A/2020 e mais 1 ato |

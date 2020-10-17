@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Ratio e fórmula de cálculo de assistentes operacionais](artigo-0007.md)
 
-[Artigo 8.º — Alunos com necessidades educativas especiais](artigo-0008.md)
+[Artigo 8.º — Alunos com necessidades educativas específicas](artigo-0008.md)
 
 [Artigo 9.º — Regras específicas](artigo-0009.md)
 
@@ -25,3 +25,5 @@
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)

@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 13 de setembro de 2017. - O Secretário de Estado das Autarquias Locais, Carlos Manuel Soares Miguel, em 13 de setembro de 2017. - A Secretária de Estado Adjunta e da Educação, Alexandra Ludomila Ribeiro Fernandes Leitão, em 12 de setembro de 2017.
