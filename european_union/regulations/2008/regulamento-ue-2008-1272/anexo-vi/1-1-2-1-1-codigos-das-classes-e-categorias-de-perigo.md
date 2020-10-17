@@ -7,12 +7,13 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Classe de perigo | Código das classes e categorias de perigo |
 | --- | --- |
 | Explosivo | Unst. Expl. Expl. 1.1 Expl. 1.2 Expl. 1.3 Expl. 1.4 Expl. 1.5 Expl. 1.6 |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |
+| Gases inflamáveis | Flam. Gas 1A Flam. Gas 1B Flam. Gas 2 Pyr. Gas Chem. Unst. Gas A Chem. Unst. Gas B |
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |
-| Gás inflamável | Flam. Gas 1 Flam. Gas 2 Chem. Unst. Gas A Chem. Unst. Gas B |
 | Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0045) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#E0047) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -24,6 +25,9 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Sólido comburente | Ox. Sol. 1 Ox. Sol. 2 Ox. Sol. 3 |
 | Peróxido orgânico | Org. Perox. A Org. Perox. B Org. Perox. CD Org. Perox. EF Org. Perox. G |
 | Substância ou mistura corrosiva para os metais | Met. Corr. 1 |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |
+| Explosivos dessensibilizados | Desen. Expl. 1 Desen. Expl. 2 Desen. Expl. 3 Desen. Expl. 4 |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Toxicidade aguda | Acute Tox. 1 Acute Tox. 2 Acute Tox. 3 Acute Tox. 4 |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |
 | Corrosão/irritação cutânea | Skin Corr. 1 Skin Corr. 1A Skin Corr. 1B Skin Corr. 1C Skin Irrit. 2 |

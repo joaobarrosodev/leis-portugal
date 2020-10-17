@@ -1,6 +1,6 @@
 ### 3.8.1. Definições e considerações gerais
 
-3.8.1.1. A toxicidade para órgãos-alvo específicos (exposição única) é a toxicidade específica para órgãos-alvo, não mortal, derivada de uma única exposição a uma substância ou mistura. Este conceito abrange todos os efeitos para a saúde significativos susceptíveis de prejudicar o funcionamento, quer sejam reversíveis ou irreversíveis, imediatos e/ou retardados, e não especificamente abordados nos pontos 3.1 a 3.7 e no ponto 3.10 (ver igualmente o ponto 3.8.1.6).
+3.8.1.1. A toxicidade para órgãos-alvo específicos (exposição única) são os efeitos tóxicos específicos, não letais, em órgãos-alvo, que surgem após uma única exposição a uma substância ou mistura. Este conceito abrange todos os efeitos significativos para a saúde suscetíveis de prejudicar o funcionamento, quer sejam reversíveis ou irreversíveis, imediatos e/ou retardados, e não especificamente abordados nos pontos 3.1 a 3.7 e no ponto 3.10 (ver igualmente o ponto 3.8.1.6).
 
 3.8.1.2. Esta classificação identifica a substância ou mistura como um tóxico específico para um órgão-alvo e que, enquanto tal, pode provocar efeitos adversos na saúde das pessoas a ela expostas.
 

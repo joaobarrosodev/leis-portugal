@@ -1,6 +1,6 @@
 ### 3.1.2. Critérios de classificação de substâncias como gravemente tóxicas
 
-3.1.2.1. [**►M12**](http://publications.europa.eu/resource/celex/32016R0918) As substâncias podem ser classificadas numa das quatro categorias de perigo com base na toxicidade aguda por via oral, cutânea ou inalatória, de acordo com os critérios numéricos apresentados no quadro 3.1.1.**◄** Os valores da toxicidade aguda são expressos como valores (aproximados) DL50 (por via oral, cutânea) ou CL50 (por via inalatória), ou como estimativas da toxicidade aguda (ATE). As notas explicativas são apresentadas a seguir ao quadro 3.1.1.
+3.1.2.1. As substâncias podem ser classificadas numa das quatro categorias de perigo, com base na toxicidade aguda por via oral, cutânea ou inalatória, de acordo com os critérios de exclusão numéricos apresentados no quadro que se segue. Os valores da toxicidade aguda são expressos como valores (aproximados) DL50 (por via oral, cutânea) ou CL50 (por via inalatória), ou como estimativas da toxicidade aguda (ATE). Embora alguns métodos *in vivo* determinem, diretamente, os valores LD50/LC50, outros métodos *in vivo* mais recentes (por exemplo, utilizando menos animais) têm em conta outros indicadores de toxicidade aguda, como sinais clínicos significativos de toxicidade, que são utilizados como uma referência para atribuir a categoria de perigo. As notas explicativas são apresentadas a seguir ao quadro 3.1.1.
 
 | Via de exposição | Categoria 1 | Categoria 2 | Categoria 3 | Categoria 4 |
 | --- | --- | --- | --- | --- |
@@ -8,7 +8,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0024)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#E0026)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |

@@ -1,8 +1,8 @@
 ### 3.4.1. Definições e generalidades
 
-3.4.1.1. Um *sensibilizante respiratório* é uma substância que leva à hipersensibilidade das vias respiratórias após inalação da substância.
+3.4.1.1. A sensibilização respiratória é a hipersensibilidade das vias respiratórias, que surge após inalação de uma substância ou de uma mistura.
 
-3.4.1.2. Um *sensibilizante cutâneo* é uma substância que provocará uma reacção alérgica após contacto com a pele.
+3.4.1.2. A sensibilização cutânea é uma reação alérgica, que surge após o contacto da pele com uma substância ou mistura.
 
 3.4.1.3. Para efeitos do ponto 3.4, a sensibilização inclui duas fases: a primeira fase é a indução da memória imunológica especializada num indivíduo por exposição a um alergéneo. A segunda fase é a divulgação, ou seja, a produção de uma reacção alérgica celular ou por formação de anticorpos devido à exposição de um indivíduo sensibilizado a um alergéneo.
 

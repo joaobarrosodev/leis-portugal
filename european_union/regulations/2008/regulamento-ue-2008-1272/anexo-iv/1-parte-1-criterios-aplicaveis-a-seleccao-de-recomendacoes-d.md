@@ -5,24 +5,26 @@
 | (1) | (2) | (3) | (4) | (5) |
 | P101 | Se for necessário consultar um médico, mostre-lhe a embalagem ou o rótulo. | conforme adequado |  | Produtos de consumo |
 | P102 | Manter fora do alcance das crianças. | conforme adequado |  | Produtos de consumo |
-| P103 | Ler o rótulo antes da utilização. | conforme adequado |  | Produtos de consumo |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P103 | Ler atentamente e seguir todas as instruções | conforme adequado |  | Produtos de consumo *— omitir quando o código P202 for usado* |
+| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 
 | Código | Recomendações de prudência — Prevenção | Classe de perigo | Categoria de perigo | Condições de utilização |
 | --- | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) | (5) |
-| P201 | Pedir instruções específicas antes da utilização. | Explosivos (Ponto 2.1) | Explosivo instável |  |
-| Mutagenicidade em células germinativas (Ponto 3.5) | 1A, 1B, 2 |  |  |  |
-| Carcinogenicidade (Ponto 3.6) | 1A, 1B, 2 |  |  |  |
-| Toxicidade reprodutiva (Ponto 3.7) | 1A, 1B, 2 |  |  |  |
-| Toxicidade reprodutiva — efeitos sobre a lactação ou através dela (Ponto 3.7) | Categoria suplementar |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P202 | Não manuseie o produto antes de ter lido e percebido todas as precauções de segurança. | Gases inflamáveis (incluindo gases quimicamente instáveis) (ponto 2.2) | A, B (gases quimicamente instáveis) |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P201 | Pedir instruções específicas antes da utilização. | Explosivos (ponto 2.1) | Explosivo instável |  |
+| Mutagenicidade em células germinativas (ponto 3.5) | 1A, 1B, 2 | Produtos de consumo *— omitir quando o código P202 for usado* |  |  |
+| Carcinogenicidade (ponto 3.6) | 1A, 1B, 2 |  |  |  |
+| Toxicidade reprodutiva (ponto 3.7) | 1A, 1B, 2 |  |  |  |
+| Toxicidade reprodutiva – efeitos sobre a lactação ou através dela (ponto 3.7) | Categoria suplementar |  |  |  |
+| P202 | Não manuseie o produto antes de ter lido e percebido todas as precauções de segurança. | Gases inflamáveis (ponto 2.2) | A, B (gases quimicamente instáveis) |  |
 | Mutagenicidade em células germinativas (ponto 3.5) | 1A, 1B, 2 |  |  |  |
 | Carcinogenicidade (ponto 3.6) | 1A, 1B, 2 |  |  |  |
 | Toxicidade reprodutiva (ponto 3.7) | 1A, 1B, 2 |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32013R0944) |  |  |  |  |
+| Toxicidade reprodutiva – efeitos sobre a lactação ou através dela (ponto 3.7) | Categoria suplementar |  |  |  |
 | P210 | Manter afastado do calor, superfícies quentes, faíscas, chamas abertas e outras fontes de ignição. Não fumar. | Explosivos (ponto 2.1) | Divisões 1.1, 1.2, 1.3, 1.4, 1.5 |  |
-| Gases inflamáveis (ponto 2.2) | 1, 2 |  |  |  |
+| Gases inflamáveis (ponto 2.2) | 1A, 1B, 2 |  |  |  |
 | Aerossóis (ponto 2.3) | 1, 2, 3 |  |  |  |
 | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 |  |  |  |
 | Sólidos inflamáveis (ponto 2.7) | 1, 2 |  |  |  |
@@ -32,30 +34,40 @@
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B, C, D, E, F |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |  |  |
 | P211 | Não pulverizar sobre chama aberta ou outra fonte de ignição. | Aerossóis (ponto 2.3) | 1, 2 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P212 | Evitar o aquecimento em ambiente fechado ou a redução do agente dessensibilizado | Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P220 | Manter afastado da roupa e de outras matérias combustíveis. | Gases comburentes (ponto 2.4) | 1 |  |
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) ————— |  |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P222 | Não deixar entrar em contacto com o ar. | Líquidos pirofóricos (ponto 2.9) | 1 | — Se for considerado necessário destaque da recomendação de perigo |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P222 | Não deixar entrar em contacto com o ar. | Gases inflamáveis (ponto 2.2) | Gás pirofórico | — *se for considerado necessário o destaque da advertência de perigo*. |
+| Líquidos pirofóricos (ponto 2.9) | 1 |  |  |  |
 | Sólidos pirofóricos (ponto 2.10) | 1 |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P223 | Não deixar entrar em contacto com a água. | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (ponto 2.12) | 1, 2 | — Se for considerado necessário destaque da recomendação de perigo |
-| P230 | Manter húmido com… | Explosivos (ponto 2.1) | Divisões 1.1, 1.2, 1.3, 1.5 | — Para substâncias e misturas que são humedecidas, diluídas, dissolvidas ou suspensas com um fleumatizante tendo em vista reduzir ou suprimir as suas propriedades explosivas (explosivos dessensibilizados) …Fabricante/fornecedor deve especificar as matérias adequadas. |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P230 | Manter húmido com … | Explosivos (ponto 2.1) | Divisões 1.1, 1.2, 1.3, 1.5 | Fabricante/fornecedor deve especificar as matérias adequadas — *para substâncias e misturas que são humedecidas, diluídas, dissolvidas ou suspensas com um fleumatizante tendo em vista a eliminar as suas propriedades explosivas* |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 | Fabricante/fornecedor deve especificar as matérias adequadas |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P231 | Manusear e armazenar o conteúdo em atmosfera de gás inerte/… | Líquidos pirofóricos (ponto 2.9) | 1 | *…*Fabricante/fornecedor deve especificar o líquido ou gás adequado, se «gás inerte» não for adequado. |
 | Sólidos pirofóricos (ponto 2.10) | 1 |  |  |  |
 | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (ponto 2.12) | 1, 2, 3 | — Se a substância ou a mistura reagir rapidamente com a humidade presente no ar. *…*Fabricante/fornecedor deve especificar o líquido ou gás adequado, se «gás inerte» não for adequado. |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | P232 | Manter ao abrigo da humidade. | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (Ponto 2.12) | 1, 2, 3 |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
 | P233 | Manter o recipiente bem fechado. | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 | — Se o líquido for volátil e capaz de gerar uma atmosfera explosiva |
 | Líquidos pirofóricos (ponto 2.9) | 1 |  |  |  |
 | Sólidos pirofóricos (ponto 2.10) | 1 |  |  |  |
-| Toxicidade aguda — via inalatória (ponto 3.1) | 1, 2, 3 | — Se o produto químico for volátil e capaz de gerar uma atmosfera perigosa |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
+| Toxicidade aguda – via inalatória (ponto 3.1) | 1, 2, 3 | — Se o produto químico for volátil e capaz de gerar uma atmosfera perigosa |  |  |
 | Toxicidade para órgãos-alvo específicos — exposição única; irritação das vias respiratórias (ponto 3.8) | 3 |  |  |  |
 | Toxicidade para órgãos-alvo específicos — exposição única; efeitos narcóticos (ponto 3.8) | 3 |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P234 | Mantenha sempre o produto na sua embalagem original. | Explosivos (ponto 2.1) | Divisões 1.1, 1.2, 1.3, 1.4, 1.5 |  |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipos A, B, C, D, E, F |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B, C, D, E, F |  |  |  |
@@ -118,8 +130,9 @@
 | P273 | Evitar a libertação para o ambiente. | Perigoso para o ambiente aquático — perigo agudo para o ambiente aquático (Ponto 4.1) | 1 | — Se não for a utilização pretendida. |
 | Perigoso para o ambiente aquático — [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) perigo de longo prazo para o ambiente aquático (ponto 4.1)**◄** | 1, 2, 3, 4 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R0286) ————— |  |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P280 | Usar luvas de proteção/vestuário de proteção/proteção ocular/proteção facial. | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | Fabricante/fornecedor deve especificar o tipo de equipamento adequado. |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P280 | Usar luvas de proteção/vestuário de proteção/proteção ocular/proteção facial/proteção auditiva/… | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | Fabricante/fornecedor deve especificar o tipo adequado de equipamento de proteção individual. |
+| Gases inflamáveis (ponto 2.2) | Gás pirofórico |  |  |  |
 | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 |  |  |  |
 | Sólidos inflamáveis (ponto 2.7) | 1, 2 |  |  |  |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipos A, B, C, D, E, F |  |  |  |
@@ -130,15 +143,16 @@
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B, C, D, E, F |  |  |  |
-| Toxicidade aguda — via cutânea (ponto 3.1) | 1, 2, 3, 4 | — Especificar as luvas/vestuário de proteção Fabricante/fornecedor podem especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
-| Corrosão cutânea (ponto 3.2) | 1, 1A, 1B, 1C | — Especificar as luvas/vestuário de proteção e a proteção ocular/facial Fabricante/fornecedor podem especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
-|  |  | Irritação cutânea (ponto 3.2) | 2 | — Especificar as luvas de proteção. Fabricante/fornecedor podem especificar em mais pormenor o tipo de equipamento, se adequado. |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
+| Toxicidade aguda – via cutânea (ponto 3.1) | 1, 2, 3, 4 | — *Especificar as luvas/vestuário de proteção.* Fabricante/fornecedor pode especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
+| Corrosão cutânea (ponto 3.2) | 1, 1A, 1B, 1C | — *Especificar as luvas/vestuário de proteção e a proteção ocular/facial.* Fabricante/fornecedor pode especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
+| Irritação cutânea (ponto 3.2) | 2 | — *Especificar as luvas de proteção.* Fabricante/fornecedor pode especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
 | Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |  |  |
-| Lesões oculares graves (ponto 3.3) | 1 | — Especificar a proteção ocular/facial. Fabricante/fornecedor podem especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
+| Lesões oculares graves (ponto 3.3) | 1 | — *Especificar a proteção ocular/facial.* Fabricante/fornecedor pode especificar em mais pormenor o tipo de equipamento, se adequado. |  |  |
 | Irritação ocular (ponto 3.3) | 2 |  |  |  |
-|  |  | Mutagenicidade em células germinativas (ponto 3.5) | 1A, 1B, 2 | Fabricante/fornecedor deve especificar o tipo de equipamento adequado. |
-|  |  | Carcinogenicidade (ponto 3.6) | 1A, 1B, 2 |  |
-|  |  | Toxicidade reprodutiva (ponto 3.7) | 1A, 1B, 2 |  |
+| Mutagenicidade em células germinativas (ponto 3.5) | 1A, 1B, 2 | Fabricante/fornecedor deve especificar o tipo adequado de equipamento de proteção individual. |  |  |
+| Carcinogenicidade (ponto 3.6) | 1A, 1B, 2 |  |  |  |
+| Toxicidade reprodutiva (ponto 3.7) | 1A, 1B, 2 |  |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0487) ————— |  |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P282 | Usar luvas de proteção contra o frio e escudo facial ou proteção ocular. | Gases sob pressão (ponto 2.5) | Gás liquefeito refrigerado |  |
@@ -157,16 +171,16 @@
 | Código | Advertência de precaução — Resposta | Classe de perigo | Categoria de perigo | Condições de utilização |
 | --- | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) | (5) |
-| P301 | EM CASO DE INGESTÃO: | Toxicidade aguda — via oral (Ponto 3.1) | 1, 2, 3, 4 |  |
-| Corrosão cutânea (Ponto 3.2) | 1A, 1B, 1C |  |  |  |
-| Perigo de aspiração (Ponto 3.10) | 1 |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P301 | EM CASO DE INGESTÃO: | Toxicidade aguda – via oral (ponto 3.1) | 1, 2, 3, 4 |  |
+| Corrosão cutânea (ponto 3.2) | 1, 1A, 1B, 1C |  |  |  |
+| Perigo de aspiração (ponto 3.10) | 1 |  |  |  |
 | P302 | SE ENTRAR EM CONTACTO COM A PELE: | Líquidos pirofóricos (ponto 2.9) | 1 |  |
 | Sólidos pirofóricos (ponto 2.10) | 1 |  |  |  |
 | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (ponto 2.12) | 1, 2 |  |  |  |
-| Toxicidade aguda — via cutânea (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
-|  |  | Irritação cutânea (ponto 3.2) | 2 |  |
-|  |  | Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |
+| Toxicidade aguda – via cutânea (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
+| Irritação cutânea (ponto 3.2) | 2 |  |  |  |
+| Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | P303 | SE ENTRAR EM CONTACTO COM A PELE (ou o cabelo): | Líquidos inflamáveis (Ponto 2.6) | 1, 2, 3 |  |
 | Corrosão cutânea (Ponto 3.2) | 1A, 1B, 1C |  |  |  |
@@ -232,7 +246,8 @@
 | Corrosão cutânea (Ponto 3.2) | 1A, 1B, 1C |  |  |  |
 | P331 | NÃO provocar o vómito. | Corrosão cutânea (Ponto 3.2) | 1A, 1B, 1C |  |
 | Perigo de aspiração (Ponto 3.10) | 1 |  |  |  |
-| P332 | Em caso de irritação cutânea: | Irritação cutânea (Ponto 3.2) | 2, 3 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P332 | Em caso de irritação cutânea: | Irritação cutânea (ponto 3.2) | 2 | pode ser omitido se P333 for indicado no rótulo. |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |  |  |
 | P333 | Em caso de irritação ou erupção cutânea: | Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
@@ -283,7 +298,7 @@
 | P364 | E lavar antes de voltar a usar. | Toxicidade aguda – via cutânea (ponto 3.1) | 1, 2, 3, 4 |  |
 | Irritação cutânea (ponto 3.2) | 2 |  |  |  |
 | Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
 | P370 | Em caso de incêndio: | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 |  |
 | Gases comburentes (ponto 2.4) | 1 |  |  |  |
 | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 |  |  |  |
@@ -295,9 +310,10 @@
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B, C, D, E, F |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
-| P371 | Em caso de incêndio importante e grandes quantidades: | Líquidos comburentes (Ponto 2.13) | 1 |  |
-| Sólidos comburentes (Ponto 2.14) | 1 |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3 |  |  |  |
+| P371 | Em caso de incêndio importante e grandes quantidades: | Líquidos comburentes (ponto 2.13) | 1 |  |
+| Sólidos comburentes (ponto 2.14) | 1 |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 4 |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P372 | Risco de explosão. | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3 e 1.5 |  |
 | Divisão 1.4 | — Exceto para explosivos da divisão 1.4 (grupo de compatibilidade S) na embalagem de transporte. |  |  |  |
@@ -308,15 +324,17 @@
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipo A |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipo A |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) ————— |  |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
 | P375 | Combater o incêndio à distância, devido ao risco de explosão. | Explosivos (ponto 2.1) | Divisão 1.4 | — Para explosivos da divisão 1.4 (grupo de compatibilidade S) na embalagem de transporte. |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipo B |  |  |  |
 | Líquidos comburentes (ponto 2.13) | 1 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipo B |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | P376 | Deter a fuga se tal puder ser feito em segurança. | Gases comburentes (Ponto 2.4) | 1 |  |
-| P377 | Incêndio por fuga de gás: não apagar, a menos que se possa deter a fuga em segurança. | Gases inflamáveis (Ponto 2.2) | 1, 2 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P377 | Incêndio por fuga de gás: não apagar, a menos que se possa deter a fuga em segurança. | Gases inflamáveis (ponto 2.2) | 1A, 1B, 2 |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P378 | Para extinguir utilizar… | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 | — Caso a água aumente o risco …Fabricante/fornecedor deve especificar os meios adequados |
 | Sólidos inflamáveis (ponto 2.7) | 1, 2 |  |  |  |
@@ -327,12 +345,14 @@
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos B, C, D, E, F |  |  |  |
-| P380 | Evacuar a zona. | Explosivos (ponto 2.1) | Explosivos instáveis Divisões 1.1, 1.2, 1.3, 1.4, 1.5 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P380 | Evacuar a zona. | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 |  |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipos A, B |  |  |  |
 | Líquidos comburentes (ponto 2.13) | 1 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B |  |  |  |
-| P381 | Em caso de fuga, eliminar todas as fontes de ignição. | Gases inflamáveis (ponto 2.2) | 1, 2 |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
+| P381 | Em caso de fuga, eliminar todas as fontes de ignição. | Gases inflamáveis (ponto 2.2) | 1A, 1B, 2 |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | P390 | Absorver o produto derramado a fim de evitar danos materiais. | Corrosivo para os metais (Ponto 2.16) | 1 |  |
 | P391 | Recolher o produto derramado. | Perigoso para o ambiente aquático – perigo agudo para o ambiente aquático (Ponto 4.1) | 1 |  |
@@ -340,8 +360,8 @@
 | [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |  |  |
 | P301 + P310 | EM CASO DE INGESTÃO: Contacte imediatamente um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/… | Toxicidade aguda – via oral (ponto 3.1) | 1, 2, 3 | …Fabricante/fornecedor devem especificar a fonte adequada de aconselhamento médico de emergência. |
 | Perigo de aspiração (ponto 3.10) | 1 |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P301 + P312 | EM CASO DE INGESTÃO: caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/… | Toxicidade aguda — via oral (ponto 3.1) | 4 | … Fabricante/fornecedor deve especificar a fonte adequada de aconselhamento médico de emergência. |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P301 + P312 | EM CASO DE INGESTÃO: caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/… | Toxicidade aguda – via oral (ponto 3.1) | 4 | … Fabricante/fornecedor deve especificar a fonte adequada de aconselhamento médico de emergência. |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) ————— |  |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P302 + P334 | SE ENTRAR EM CONTACTO COM A PELE: mergulhar em água fria ou aplicar compressas húmidas. | Líquidos pirofóricos (ponto 2.9) | 1 |  |
@@ -408,11 +428,12 @@
 | Lesões oculares graves/irritação ocular (ponto 3.3) | 1 |  |  |  |
 | Irritação ocular (ponto 3.3) | 2 |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) ————— |  |  |  |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P370 + P380 + P375 | Em caso de incêndio: evacuar a zona. Combater o incêndio à distância, devido ao risco de explosão. | Explosivos (ponto 2.1) | Divisão 1.4 | — Para explosivos da divisão 1.4 (grupo de compatibilidade S) na embalagem de transporte. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
-| P371 + P380 + P375 | Em caso de incêndio importante e grandes quantidades: evacuar a zona. Combater o incêndio à distância, devido ao risco de explosão. | Líquidos comburentes (Ponto 2.13) | 1 |  |
-| Sólidos comburentes (Ponto 2.14) | 1 |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P370 + P380 + P375 | Em caso de incêndio: Evacuar a zona. Combater o incêndio à distância, devido ao risco de explosão. | Explosivos (ponto 2.1) | Divisão 1.4 | — Para explosivos da divisão 1.4 (grupo de compatibilidade S) na embalagem de transporte. |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3 |  |  |  |
+| P371 + P380 + P375 | Em caso de incêndio importante e grandes quantidades: Evacuar a zona. Combater o incêndio à distância, devido ao risco de explosão. | Líquidos comburentes (ponto 2.13) | 1 |  |
+| Sólidos comburentes (ponto 2.14) | 1 |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 4 |  |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P370 + P372 + P380 + P373 | Em caso de incêndio: risco de explosão. Evacuar a zona. Se o fogo atingir os explosivos, NÃO tentar combatê-lo | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.5 |  |
 | Divisão 1.4 | — Exceto para explosivos da divisão 1.4 (grupo de compatibilidade S) na embalagem de transporte. |  |  |  |
@@ -425,12 +446,13 @@
 | Código | Recomendações de prudência — Armazenamento | Classe de perigo | Categoria de perigo | Condições de utilização |
 | --- | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) | (5) |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P401 | Armazenar em conformidade com… | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | **…** Fabricante/fornecedor deve especificar os regulamentos locais/regionais/nacionais/internacionais, conforme o caso. |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P401 | Armazenar em conformidade com … | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | … Fabricante/fornecedor deve especificar os regulamentos locais/regionais/nacionais/internacionais, conforme o caso. |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
 | P402 | Armazenar em local seco. | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (Ponto 2.12) | 1, 2, 3 |  |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P403 | Armazenar em local bem ventilado. | Gases inflamáveis (ponto 2.2) | 1, 2 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P403 | Armazenar em local bem ventilado. | Gases inflamáveis (ponto 2.2) | 1A, 1B, 2 |  |
 | Gases comburentes (ponto 2.4) | 1 |  |  |  |
 | Gases sob pressão (ponto 2.5) | Gás comprimido |  |  |  |
 | Gás liquefeito |  |  |  |  |
@@ -439,7 +461,7 @@
 | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 | — Para líquidos inflamáveis da categoria 1 e outros líquidos inflamáveis que são voláteis e capazes de gerar uma atmosfera explosiva. |  |  |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipos A, B, C, D, E, F | — Exceto para substâncias e misturas autorreativas ou peróxidos orgânicos com temperatura controlada, uma vez que poderá ter lugar condensação e consequente congelamento. |  |  |
 | Peróxidos orgânicos (ponto 2.15) |  |  |  |  |
-| Toxicidade aguda — via inalatória (ponto 3.1) | 1, 2, 3 | — Se a substância ou mistura for volátil e capaz de gerar uma atmosfera perigosa. |  |  |
+| Toxicidade aguda – via inalatória (ponto 3.1) | 1, 2, 3 | — Se a substância ou mistura for volátil e capaz de gerar uma atmosfera perigosa. |  |  |
 | Toxicidade para órgãos-alvo específicos — exposição única; irritação das vias respiratórias (ponto 3.8) | 3 |  |  |  |
 | Toxicidade para órgãos-alvo específicos — exposição única; efeitos narcóticos (ponto 3.8) | 3 |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |
@@ -490,17 +512,17 @@
 | Código | Recomendações de prudência – Eliminação | Classe de perigo | Categoria de perigo | Condições de utilização |
 | --- | --- | --- | --- | --- |
 | (1) | (2) | (3) | (4) | (5) |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
-| P501 | Eliminar o conteúdo/recipiente em … | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | …Em conformidade com os regulamentos locais/regionais/nacionais/ internacionais (a especificar). Fabricante/fornecedor deve especificar se os requisitos de eliminação se aplicam ao conteúdo, ao recipiente ou a ambos. |
-| Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P501 | Eliminar o conteúdo/recipiente em … | Líquidos inflamáveis (ponto 2.6) | 1, 2, 3 | … em conformidade com os regulamentos locais/regionais/nacionais/internacionais (a especificar). Fabricante/fornecedor deve especificar se os requisitos de eliminação se aplicam ao conteúdo, ao recipiente ou a ambos. |
 | Substâncias e misturas autorreativas (ponto 2.8) | Tipos A, B, C, D, E, F |  |  |  |
 | Substâncias e misturas que, em contacto com a água, libertam gases inflamáveis (ponto 2.12) | 1, 2, 3 |  |  |  |
 | Líquidos comburentes (ponto 2.13) | 1, 2, 3 |  |  |  |
 | Sólidos comburentes (ponto 2.14) | 1, 2, 3 |  |  |  |
 | Peróxidos orgânicos (ponto 2.15) | Tipos A, B, C, D, E, F |  |  |  |
-| Toxicidade aguda — via oral (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
-| Toxicidade aguda — via cutânea (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
-| Toxicidade aguda — via inalatória (ponto 3.1) | 1, 2 |  |  |  |
+| Explosivos dessensibilizados (ponto 2.17) | 1, 2, 3, 4 |  |  |  |
+| Toxicidade aguda – via oral (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
+| Toxicidade aguda – via cutânea (ponto 3.1) | 1, 2, 3, 4 |  |  |  |
+| Toxicidade aguda – via inalatória (ponto 3.1) | 1, 2, 3 |  |  |  |
 | Corrosão cutânea (ponto 3.2) | 1, 1A, 1B, 1C |  |  |  |
 | Sensibilização respiratória (ponto 3.4) | 1, 1A, 1B |  |  |  |
 | Sensibilização cutânea (ponto 3.4) | 1, 1A, 1B |  |  |  |
@@ -514,4 +536,7 @@
 | Perigo de aspiração (ponto 3.10) | 1 |  |  |  |
 | Perigoso para o ambiente aquático — perigo agudo para o ambiente aquático (ponto 4.1) | 1 |  |  |  |
 | Perigoso para o ambiente aquático — perigo crónico para o ambiente aquático (ponto 4.1) | 1, 2, 3, 4 |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0918) |  |  |  |  |
 | P502 | Solicitar ao fabricante ou fornecedor informações relativas à recuperação ou reciclagem | Perigoso para a camada de ozono (ponto 5.1) | 1 |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32019R0521) |  |  |  |  |
+| P503 | Solicitar ao fabricante/fornecedor/… informações relativas à eliminação/recuperação/reciclagem | Explosivos (ponto 2.1) | Explosivos instáveis e divisões 1.1, 1.2, 1.3, 1.4, 1.5 | … Fabricante/fornecedor deve especificar a fonte de informação adequada em conformidade com os regulamentos locais/regionais/nacionais/internacionais, conforme o caso. |

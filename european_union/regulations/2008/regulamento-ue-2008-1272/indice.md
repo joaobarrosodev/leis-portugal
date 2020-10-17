@@ -278,7 +278,7 @@
 
 [2.1.4.2. Procedimento de despistagem](anexo-i/2-1-4-2-procedimento-de-despistagem.md)
 
-### 2.2. Gases inflamáveis (incluindo gases quimicamente instáveis)
+### 2.2. Gases inflamáveis
 
 [2.2.1. Definições](anexo-i/2-2-1-definicoes.md)
 
@@ -429,6 +429,16 @@
 [2.16.3. Comunicação dos perigos](anexo-i/2-16-3-comunicacao-dos-perigos.md)
 
 [2.16.4. Considerações suplementares de classificação](anexo-i/2-16-4-consideracoes-suplementares-de-classificacao.md)
+
+### 2.17. Explosivos dessensibilizados
+
+[2.17.1. Definições e generalidades](anexo-i/2-17-1-definicoes-e-generalidades.md)
+
+[2.17.2. Critérios de classificação](anexo-i/2-17-2-criterios-de-classificacao.md)
+
+[2.17.3. Comunicação dos perigos](anexo-i/2-17-3-comunicacao-dos-perigos.md)
+
+[2.17.4. Considerações suplementares de classificação](anexo-i/2-17-4-consideracoes-suplementares-de-classificacao.md)
 
 ### 3. PARTE 3: PERIGOS PARA A SAÚDE
 
@@ -722,15 +732,13 @@
 
 ### 1.1. Propriedades físicas
 
-[1.1.1. EUH001 – «Explosivo no estado seco»](anexo-ii/1-1-1-euh001-explosivo-no-estado-seco.md)
+[►M19 1.1.1.◄ EUH014 – «Reage violentamente em contacto com a água»](anexo-ii/m19-1-1-1-euh014-reage-violentamente-em-contacto-com-a-agua.md)
 
-[1.1.3. EUH014 – «Reage violentamente em contacto com a água»](anexo-ii/1-1-3-euh014-reage-violentamente-em-contacto-com-a-agua.md)
+[►M19 1.1.2.◄ EUH018 – «Pode formar mistura vapor-ar explosiva/inflamável durante a utilização»](anexo-ii/m19-1-1-2-euh018-pode-formar-mistura-vapor-ar-explosiva-infl.md)
 
-[1.1.4. EUH018 – «Pode formar mistura vapor-ar explosiva/inflamável durante a utilização»](anexo-ii/1-1-4-euh018-pode-formar-mistura-vapor-ar-explosiva-inflamav.md)
+[►M19 1.1.3.◄ EUH019 – «Pode formar peróxidos explosivos»](anexo-ii/m19-1-1-3-euh019-pode-formar-peroxidos-explosivos.md)
 
-[1.1.5. EUH019 – «Pode formar peróxidos explosivos»](anexo-ii/1-1-5-euh019-pode-formar-peroxidos-explosivos.md)
-
-[1.1.6. EUH044 – «Risco de explosão se aquecido em ambiente fechado»](anexo-ii/1-1-6-euh044-risco-de-explosao-se-aquecido-em-ambiente-fecha.md)
+[►M19 1.1.4.◄ EUH044 – «Risco de explosão se aquecido em ambiente fechado»](anexo-ii/m19-1-1-4-euh044-risco-de-explosao-se-aquecido-em-ambiente-f.md)
 
 ### 1.2. Propriedades que afectam a saúde
 
@@ -870,7 +878,7 @@
 
 [1.1.1.3. Número CAS](anexo-vi/1-1-1-3-numero-cas.md)
 
-[1.1.1.4. ►M17 Denominação do produto químico◄](anexo-vi/1-1-1-4-m17-denominacao-do-produto-quimico.md)
+[1.1.1.4. ►M18 Denominação do produto químico◄](anexo-vi/1-1-1-4-m18-denominacao-do-produto-quimico.md)
 
 [1.1.1.5. Entradas relativas a grupos de substâncias](anexo-vi/1-1-1-5-entradas-relativas-a-grupos-de-substancias.md)
 
@@ -912,44 +920,126 @@
 
 [1. Quadro de correspondência](anexo-vii/1-quadro-de-correspondencia.md)
 
+## ANEXO VIII
+
+### Informações harmonizadas relativas à resposta de emergência na área da saúde e às medidas preventivas
+
+#### PARTE A
+
+#### REQUISITOS GERAIS
+
+[1. Aplicação](anexo-viii/1-aplicacao.md)
+
+[2. Objetivo, definições e âmbito de aplicação](anexo-viii/2-objetivo-definicoes-e-ambito-de-aplicacao.md)
+
+[3. Requisitos de submissão](anexo-viii/3-requisitos-de-submissao.md)
+
+[4. Submissão agrupada](anexo-viii/4-submissao-agrupada.md)
+
+[5. Identificador único de fórmula (UFI)](anexo-viii/5-identificador-unico-de-formula-ufi.md)
+
+[6. Formatos e apoio técnico para a submissão de informações](anexo-viii/6-formatos-e-apoio-tecnico-para-a-submissao-de-informacoes.md)
+
+#### PARTE B
+
+#### INFORMAÇÕES CONTIDAS NUMA SUBMISSÃO
+
+### 1. Identificação da mistura e do transmitente
+
+[1.1. Identificador do produto da mistura](anexo-viii/1-1-identificador-do-produto-da-mistura.md)
+
+[1.2. Dados do transmitente e do ponto de contacto](anexo-viii/1-2-dados-do-transmitente-e-do-ponto-de-contacto.md)
+
+[1.3. Nome, número de telefone e endereço de correio eletrónico para um acesso rápido a informações adicionais sobre o produto](anexo-viii/1-3-nome-numero-de-telefone-e-endereco-de-correio-eletronico.md)
+
+[2. Identificação dos perigos e informações adicionais](anexo-viii/2-identificacao-dos-perigos-e-informacoes-adicionais.md)
+
+[2.1. Classificação da mistura](anexo-viii/2-1-classificacao-da-mistura.md)
+
+[2.2. Elementos do rótulo](anexo-viii/2-2-elementos-do-rotulo.md)
+
+[2.3. Informação toxicológica](anexo-viii/2-3-informacao-toxicologica.md)
+
+[2.4. Informações adicionais](anexo-viii/2-4-informacoes-adicionais.md)
+
+### 3. Informações sobre os componentes da mistura
+
+[3.1. Requisitos gerais](anexo-viii/3-1-requisitos-gerais.md)
+
+[3.1.1. Requisitos relativos a misturas para utilização industrial](anexo-viii/3-1-1-requisitos-relativos-a-misturas-para-utilizacao-indust.md)
+
+[3.2. ►M21 Identificação dos componentes da mistura ◄](anexo-viii/3-2-m21-identificacao-dos-componentes-da-mistura.md)
+
+[3.2.1. Substâncias](anexo-viii/3-2-1-substancias.md)
+
+[3.2.2. Mistura em mistura](anexo-viii/3-2-2-mistura-em-mistura.md)
+
+[3.2.3. Identificadores genéricos de produtos](anexo-viii/3-2-3-identificadores-genericos-de-produtos.md)
+
+[3.3. Componentes de misturas sujeitos a requisitos de submissão](anexo-viii/3-3-componentes-de-misturas-sujeitos-a-requisitos-de-submiss.md)
+
+[3.4. Concentração e gamas de concentração dos componentes de misturas](anexo-viii/3-4-concentracao-e-gamas-de-concentracao-dos-componentes-de.md)
+
+[3.4.1. Componentes perigosos de elevada preocupação para a resposta de emergência na área da saúde e medidas preventivas](anexo-viii/3-4-1-componentes-perigosos-de-elevada-preocupacao-para-a-re.md)
+
+[3.4.2. Outros componentes perigosos e componentes não classificados como perigosos](anexo-viii/3-4-2-outros-componentes-perigosos-e-componentes-nao-classif.md)
+
+[3.5. Classificação dos componentes de misturas](anexo-viii/3-5-classificacao-dos-componentes-de-misturas.md)
+
+[4. Atualização da submissão](anexo-viii/4-atualizacao-da-submissao.md)
+
+#### PARTE C
+
+#### FORMATO DE SUBMISSÃO
+
+[1.1. Formato de submissão](anexo-viii/1-1-formato-de-submissao.md)
+
+[1.2. Identificação da mistura e do transmitente](anexo-viii/1-2-identificacao-da-mistura-e-do-transmitente.md)
+
+[1.3. Classificação da mistura, elementos do rótulo e toxicologia](anexo-viii/1-3-classificacao-da-mistura-elementos-do-rotulo-e-toxicolog.md)
+
+[1.4. Identificador do produto dos componentes da mistura](anexo-viii/1-4-identificador-do-produto-dos-componentes-da-mistura.md)
+
 ## Notas
 
 > () JO L 159 de 29.6.1996, p. 1.
 
 > () JO L 114 de 27.4.2006, p. 9.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativo aos detergentes (JO L 104 de 8.4.2004, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativo aos detergentes (JO L 104 de 8.4.2004, p. 1).
 
-> ([^1^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 144 de 4.6.1997, p. 19.
+> ([^1^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 144 de 4.6.1997, p. 19.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 353 de 31.12.2008, p. 1»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 353 de 31.12.2008, p. 1»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 353 de 31.12.2008, p. 1».
+> ([^*2^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 353 de 31.12.2008, p. 1».
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 353 de 31.12.2008, p. 1»
+> ([^*3^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 353 de 31.12.2008, p. 1»
 
-> ([^3^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Até à data, o método de cálculo encontra-se validado para as misturas que contenham menos de 6 componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com excepção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos sulfurosos halogenados e/ou componentes fosfóricos, bem como acrilatos reactivos.
+> ([^3^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0016)) *Até à data, o método de cálculo encontra-se validado para as misturas que contenham até seis componentes voláteis. Esses componentes podem ser líquidos inflamáveis como os hidrocarbonetos, éteres, álcoois, ésteres (com exceção dos acrilatos) e água. Contudo, não se encontra ainda validado para as misturas que contenham compostos halogenados, sulfurosos e/ou fosfóricos, bem como acrilatos reativos.*
 
-> ([^4^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0016)) Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.
+> ([^4^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0017)) *Se o ponto de inflamação calculado exceder em menos de 5 °C o critério de classificação relevante, o método de cálculo não pode ser utilizado e o ponto de inflamação deve ser determinado experimentalmente.*
 
-> ([^4^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0018)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
+> ([^4^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
+> ([^4^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0022)) Ver RTMP da ONU, Manual de Ensaios e Critérios, pontos 28.1, 28.2 e 28.3 e Quadro 28.3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0022)) [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) Conforme determinado pelos ensaios da série E prescritos na Parte II das RTMP da ONU, Manual de Ensaios e Critérios**◄**
+> ([^4^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0023)) [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) Conforme determinado pelos ensaios da série E prescritos na Parte II das RTMP da ONU, Manual de Ensaios e Critérios**◄**
 
-> ([^4^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0025)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
+> ([^5^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0025)) *Os explosivos instáveis, tal como definidos no ponto 2.1, também podem ser estabilizados por dessensibilização e, por conseguinte, podem ser classificados como explosivos dessensibilizados, desde que satisfaçam todos os critérios do ponto 2.17. Neste caso, o explosivo dessensibilizado deve ser ensaiado em conformidade com a série de ensaios 3 (parte I das RTMP da ONU, Manual de Ensaios e Critérios), uma vez que é provável que a informação respeitante à sua sensibilidade a estímulos mecânicos seja importante para determinar as condições de manuseamento e uso seguros. Os resultados devem ser comunicados na ficha de dados de segurança.*
 
-> ([^5^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0033)) Actualmente, não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.
+> ([^5^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0027)) [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Quando as misturas contêm componentes para os quais não se dispõe de dados de toxicidade aguda em relação a todas as vias de exposição, podem extrapolar-se estimativas de toxicidade aguda a partir dos dados disponíveis, aplicados às vias pertinentes (ver ponto 3.1.3.2). Todavia, legislação específica pode exigir que uma determinada via de exposição seja submetida a ensaio. Nestes casos, a classificação é efectuada para essa via, com base nas exigências legais.**◄**
 
-> ([^6^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0034)) Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não deviam ser consideradas sensibilizantes respiratórios.
+> ([^6^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0035)) *Atualmente não existem modelos animais reconhecidos e validados para testar a hipersensibilidade respiratória. Em determinadas circunstâncias, os dados obtidos em estudos com animais podem proporcionar informações úteis para uma avaliação da suficiência da prova.*
 
-> ([^6^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0036)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
+> ([^7^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0036)) *Não se conhecem completamente os mecanismos que levam as substâncias a induzir sintomas de asma. Como medida preventiva, essas substâncias são consideradas sensibilizantes respiratórios. No entanto, se se puder demonstrar, com base em provas, que essas substâncias induzem sintomas de asma por irritação apenas em pessoas com hiper-reactividade brônquica, não devem ser consideradas sensibilizantes respiratórios.*
 
-> ([^7^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0037)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
+> ([^7^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0038)) Reconhece-se que o índice de acasalamento e o índice de fertilidade podem também ser afectados pelo macho.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0042)) JO L 286 de 31.10.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0039)) A Agência Europeia dos Produtos Químicos emitiu orientações específicas sobre o modo como estes dados respeitantes a essas substâncias podem ser usados de modo a respeitarem os requisitos dos critérios de classificação.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#src.E0044)) JO C 146 A de 15.6.1990.
+> ([^9^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0044)) JO L 286 de 31.10.2009, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#src.E0046)) JO C 146 A de 15.6.1990.

@@ -26,4 +26,4 @@
 | Sensibilizante cutâneo Subcategoria 1A |  |  | ≥ 0,01 % (Nota 1) |
 | Sensibilizante cutâneo Subcategoria 1B |  |  | ≥ 0,1 % (Nota 1) |
 
-Utiliza-se geralmente este limite de concentração para a divulgação na aplicação dos requisitos de rotulagem especiais do anexo II, ponto 2.8, a fim de proteger indivíduos já sensibilizados. É necessária uma FDS para a mistura que contenha um componente a um nível igual ou superior a esta concentração. No tocante às substâncias sensibilizantes com um limite de concentração específico inferior a 0,1 %, o limite de concentração para a divulgação deve ser fixado em um décimo do limite de concentração específico.
+Utiliza-se geralmente este limite de concentração para a divulgação na aplicação dos requisitos de rotulagem especiais do anexo II, ponto 2.8, a fim de proteger indivíduos já sensibilizados. É necessária uma FDS para a mistura que contenha um componente a um nível igual ou superior a esta concentração. No tocante às substâncias sensibilizantes com um limite de concentração específico, o limite de concentração para a divulgação deve ser fixado em um décimo do limite de concentração específico.

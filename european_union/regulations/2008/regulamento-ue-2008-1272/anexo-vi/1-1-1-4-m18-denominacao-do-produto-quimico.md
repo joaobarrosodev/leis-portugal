@@ -1,4 +1,4 @@
-### 1.1.1.4. [►M17](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico◄
+### 1.1.1.4. [►M18](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico◄
 
 Sempre que possível, as substâncias perigosas são designadas pelos respectivos nomes IUPAC. No caso das substâncias que figuram no EINECS, na ELINCS ou na lista de «ex-polímeros», utiliza-se a designação constante destas listas. Em alguns casos, também se incluem outros nomes, como o nome vulgar ou habitual. Sempre que possível, os produtos fitofarmacêuticos e os produtos biocidas são designados pelas respectivas designações ISO.
 

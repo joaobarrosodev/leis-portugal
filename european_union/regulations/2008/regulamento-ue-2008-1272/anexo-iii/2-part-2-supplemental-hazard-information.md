@@ -1,34 +1,5 @@
 ### 2. Part 2: supplemental hazard information
 
-| EUH 001 | Língua |  |
-| --- | --- | --- |
-|  | BG | Експлозивен в сухо състояние. |
-|  | ES | Explosivo en estado seco. |
-|  | CS | Výbušný v suchém stavu. |
-|  | DA | Eksplosiv i tør tilstand. |
-|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) In trockenem Zustand explosiv.**◄** |
-|  | ET | Plahvatusohtlik kuivana. |
-|  | EL | Εκρηκτικό σε ξηρή κατάσταση. |
-|  | EN | Explosive when dry. |
-|  | FR | Explosif à l'état sec. |
-|  | GA | Pléascach agus é tirim. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Eksplozivno u suhom stanju. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Esplosivo allo stato secco. |
-|  | LV | Sprādzienbīstams sausā veidā. |
-|  | LT | Sausos būsenos gali sprogti. |
-|  | HU | Száraz állapotban robbanásveszélyes. |
-|  | MT | Jisplodi meta jinxef. |
-|  | NL | In droge toestand ontplofbaar. |
-|  | PL | Produkt wybuchowy w stanie suchym. |
-|  | PT | Explosivo no estado seco. |
-|  | RO | Exploziv în stare uscată. |
-|  | SK | V suchom stave výbušný. |
-|  | SL | Eksplozivno v suhem stanju. |
-|  | FI | Räjähtävää kuivana. |
-|  | SV | Explosivt i torrt tillstånd. |
-
 | EUH 014 | Língua |  |
 | --- | --- | --- |
 |  | BG | Реагира бурно с вода. |

@@ -205,6 +205,33 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | Ei saa suihkuttaa avotuleen tai muuhun sytytyslähteeseen. |
 |  | SV | Spreja inte över öppen låga eller andra antändningskällor. |
 
+| P212 | Língua |  |
+| --- | --- | --- |
+|  | BG | Да се избягва нагряване в затворено пространство или понижаване на съдържанието на десенсибилизиращия агент. |
+|  | ES | Evitar el calentamiento en condiciones de aislamiento o la reducción del agente insensibilizante. |
+|  | CS | Zamezte zahřívání v uzavřeném obalu nebo snížení objemu znecitlivujícího prostředku. |
+|  | DA | Undgå opvarmning under indeslutning eller reduktion af det desensibiliserende middel. |
+|  | DE | Erhitzen unter Einschluss und Reduzierung des Desensibilisierungsmittels vermeiden. |
+|  | ET | Vältida suletuna kuumutamist ja desensibilisaatori vähenemist. |
+|  | EL | Να αποφεύγεται η θέρμανση σε περιορισμένο χώρο και η μείωση του παράγοντα απευαισθητοποίησης. |
+|  | EN | Avoid heating under confinement or reduction of the desensitising agent. |
+|  | FR | Éviter d'échauffer en milieu confiné ou en cas de diminution de la quantité d'agent désensibilisateur. |
+|  | GA | Seachain an téamh i limistéar iata nó i gcás laghdú ar an dí-íogróir. |
+|  | HR | Izbjegavati zagrijavanje u zatvorenom prostoru ili smanjenje udjela desenzitirajućeg agensa. |
+|  | IT | Evitare di riscaldare sotto confinamento o di ridurre l'agente desensibilizzante. |
+|  | LV | Nepieļaut karsēšanu slēgtā vidē vai desensibilizējošā aģenta daudzuma samazināšanos. |
+|  | LT | Vengti kaitimo uždaroje talpykloje arba desensibilizacijos veiksnio poveikio sumažėjimo. |
+|  | HU | Kerülje a hevítést zárt térben vagy a deszenzibilizáló szer mennyiségének csökkenése esetén. |
+|  | MT | Evita t-tisħin fil-magħluq jew it-tnaqqis tal-aġenti disensitizzanti. |
+|  | NL | Vermijd verwarming onder opsluiting of vermindering van de ongevoeligheidsagens. |
+|  | PL | Unikać ogrzewania pod zamknięciem lub w sytuacji zmniejszonej zawartości środka odczulającego. |
+|  | PT | Evitar o aquecimento em ambiente fechado ou a redução do agente dessensibilizado. |
+|  | RO | A se evita încălzirea în mediu confinat sau în caz de scădere a agentului de desensibilizare |
+|  | SK | Zabráňte zahrievaniu v ohraničenom priestore alebo zníženiu obsahu desenzibilizačného činidla. |
+|  | SL | Izogibati se segrevanju v zaprtem prostoru ali zmanjšanju vsebnosti desenzibilizatorja. |
+|  | FI | Vältettävä kuumentamista suljetussa astiassa tai flegmatointiaineen vähentämistä. |
+|  | SV | Undvik uppvärmning i sluten behållare eller reducering av det okänsliggörande ämnet. |
+
 | P220 | Língua |  |
 | --- | --- | --- |
 |  | BG | Да се държи далеч от облекло и други горими материали. |

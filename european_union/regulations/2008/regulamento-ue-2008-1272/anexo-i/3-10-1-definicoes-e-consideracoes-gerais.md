@@ -4,7 +4,7 @@
 
 3.10.1.2. «Aspiração» é a entrada de uma substância ou mistura líquida ou sólida directamente na cavidade bucal ou nasal, ou indirectamente por vómito, na traqueia e nas vias respiratórias inferiores.
 
-3.10.1.3. A toxicidade por aspiração inclui efeitos agudos graves, tais como a pneumonia química, lesões pulmonares de vários níveis ou morte por aspiração.
+3.10.1.3. O perigo de aspiração são os efeitos agudos graves, como a pneumonia química, a lesão pulmonar ou a morte, que surgem após a aspiração de uma substância ou mistura.
 
 3.10.1.4. A aspiração inicia-se no momento da inspiração, quando a matéria em causa se aloja no cruzamento entre as vias respiratórias superiores e o aparelho digestivo, na região laringo-faríngica.
 

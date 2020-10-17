@@ -24,14 +24,16 @@ e) Divisão 1.5 Substâncias ou misturas muito insensíveis que apresentam perig
 
 f) Divisão 1.6 Artigos extremamente insensíveis, não comportando perigo de explosão em massa:
 
-— artigos que só contêm substâncias ou misturas [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) —————**◄** extremamente insensíveis e apresentam uma probabilidade negligenciável de escorvamento ou de propagação acidentais.
+— artigos que contêm predominantemente substâncias ou misturas extremamente insensíveis;
+
+— e que apresentam uma probabilidade negligenciável de escorvamento ou de propagação acidentais.
 
 2.1.2.3. Os explosivos não classificados como explosivos instáveis serão classificados numa das seis divisões referidas no ponto 2.1.2.2 do presente anexo, com base nas Séries de Ensaios 2 a 8 da Parte 1 das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**, Manual de Ensaios e Critérios, de acordo com os resultados dos ensaios constantes do Quadro 2.1.1.
 
 | Categoria | Critérios |
 | --- | --- |
 | Explosivos instáveis ou explosivos das Divisões 1.1 a 1.6 | Em relação aos explosivos das Divisões 1.1 a 1.6, os ensaios essenciais que têm de ser realizados são os seguintes: |
-| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0013) não serão submetidos aos ensaios da série 2 da ONU. |  |
+| Explosibilidade: de acordo com a Série de Ensaios 2 da ONU (secção 12 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). Os explosivos intencionais [()](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#E0014) não serão submetidos aos ensaios da série 2 da ONU. |  |
 | Sensibilidade: de acordo com a Série de Ensaios 3 da ONU (secção 13 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). |  |
 | Estabilidade térmica: de acordo com o ensaio 3.c) da série de Ensaios da ONU (subsecção 13.6.1 do Manual de Ensaios e Critérios das [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) RTMP da ONU**◄**). São necessários mais ensaios para a atribuição da divisão correcta |  |
 | (^1^)Incluem-se substâncias, misturas e artigos fabricados com vista a produzir um efeito prático explosivo ou pirotécnico. |  |

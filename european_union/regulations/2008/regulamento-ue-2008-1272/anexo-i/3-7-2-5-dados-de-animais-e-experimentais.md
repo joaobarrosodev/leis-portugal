@@ -1,6 +1,6 @@
 ### 3.7.2.5. Dados de animais e experimentais
 
-3.7.2.5.1. Entre os vários métodos de ensaio internacionalmente aceites figuram o método de ensaio de toxicidade sobre o desenvolvimento (p. ex. OECD TG 414) e o método de ensaio de toxicidade sobre a reprodução em duas gerações (p. ex. OECD TG 415, 416).
+3.7.2.5.1. Entre os vários métodos de ensaio internacionalmente aceites que estão disponíveis figuram métodos de ensaio de toxicidade sobre o desenvolvimento (p. ex. OECD TG 414) e métodos de ensaio de toxicidade sobre a reprodução em uma ou duas gerações (p. ex. OECD TG 415, 416, 443).
 
 3.7.2.5.2. Podem também utilizar-se os resultados obtidos a partir de ensaios de despistagem (p.ex. OECD G 421 — ensaio de despistagem da toxicidade sobre o desenvolvimento/reprodução e 422 — estudo de toxicidade de dose repetida em conjunto com um ensaio de despistagem da toxicidade sobre o desenvolvimento/reprodução) para justificar a classificação, embora se reconheça que a qualidade destas provas é menos fiável do que a obtida com estudos completos.
 

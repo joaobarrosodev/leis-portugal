@@ -1,0 +1,3 @@
+### 3.5. Classificação dos componentes de misturas
+
+Deve ser facultada a classificação dos componentes das misturas no que respeita aos perigos para a saúde e perigos físicos (classes de perigo, categorias de perigo e frases de perigo). Inclui-se a classificação de, pelo menos, todas as substâncias referidas no ponto 3.2.1 do anexo II do Regulamento (CE) n.º 1907/2006 relativo os requisitos para a elaboração das fichas de dados de segurança. No caso de uma MIM identificada por meio do seu identificador de produto e do seu UFI em conformidade com a parte B, ponto 3.2.2, só deve ser indicada a sua classificação no que respeita aos perigos para a saúde e perigos físicos.
