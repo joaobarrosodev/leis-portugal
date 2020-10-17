@@ -2,7 +2,7 @@
 
 1 - Na educação pré-escolar o ratio de assistentes operacionais é de um por cada grupo de crianças regularmente constituído em sala, em conformidade com o limite definido em despacho normativo de constituição de turmas.
 
-2 - No 1.º ciclo do ensino básico o ratio de assistentes operacionais é de um por cada conjunto de 21 a 48 alunos, acrescendo:
+2 - No 1.º ciclo do ensino básico o ratio de assistentes operacionais é de um por cada conjunto de 18 a 36 alunos, acrescendo:
 
 a) Mais um assistente operacional por cada conjunto adicional de 1 a 48 alunos;
 
@@ -46,11 +46,15 @@ b) Dois assistentes operacionais por pavilhão gimnodesportivo e ou instalaçõe
 
 c) O ratio de assistentes operacionais por conjunto de alunos (RAO) é calculado da seguinte forma:
 
-i) Um assistente operacional por cada conjunto de 100 alunos, se o número de alunos for menor ou igual a 600;
+i) Um assistente operacional por cada conjunto de 90 alunos, se o número de alunos for menor ou igual a 630;
 
-ii) Um assistente operacional por cada conjunto de 120 alunos, se o número de alunos for maior que 600 e menor ou igual a 1000;
+ii) Um assistente operacional por cada conjunto de 100 alunos, se o número de alunos for maior que 630 e menor ou igual a 1000;
 
-iii) Um assistente operacional por cada conjunto de 150 alunos, se o número de alunos for maior que 1000;
+iii) Um assistente operacional por cada conjunto de 110 alunos, se o número de alunos for maior que 1000 e menor ou igual a 1320;
+
+iv) Um assistente operacional por cada conjunto de 120 alunos, se o número de alunos for maior que 1320 e menor ou igual a 1560;
+
+v) Um assistente operacional por cada conjunto de 130 alunos, se o número de alunos for maior que 1560;
 
 d) Dependendo do regime de funcionamento (RF) do estabelecimento de ensino acrescem:
 
@@ -60,13 +64,13 @@ ii) 25 % de assistentes operacionais, se o estabelecimento de ensino funcionar t
 
 e) Um acréscimo de 25 % de assistentes operacionais se a tipologia do edifício (T) do estabelecimento escolar for em blocos/misto;
 
-f) Um acréscimo de 15 % se no estabelecimento de ensino existir oferta formativa de cursos profissionais, cursos de educação e formação, vocacionais e percurso curricular alternativo (CP_CEF) em número de turmas do ensino diurno superior a 25 % da restante oferta formativa da escola;
+f) Um acréscimo de 15 % se no estabelecimento de ensino existir oferta formativa de cursos profissionais, cursos de educação e formação e percurso curricular alternativo (CP_CEF) em número de turmas do ensino diurno superior a 25 % da restante oferta formativa da escola;
 
 g) Uma redução de 25 % de assistentes operacionais se a limpeza (L) do estabelecimento de ensino for efetuada por empresa externa contratada;
 
-h) Dois assistentes operacionais se o estabelecimento de ensino tiver uma sala de unidade de ensino estruturado (UEE), acrescendo mais um assistente operacional por cada sala adicional;
+h) Dois assistentes operacionais se o Centro de Apoio à Aprendizagem acolher a valência de ensino estruturado, acrescendo mais um assistente operacional por cada sala adicional;
 
-i) Dois assistentes operacionais se o estabelecimento de ensino tiver uma sala de unidade de apoio especializado (UAE), acrescendo mais um assistente operacional por cada sala adicional.
+i) Dois assistentes operacionais se o Centro de Apoio à Aprendizagem acolher a valência de apoio especializado, acrescendo mais um assistente operacional por cada sala adicional.
 
 5 - Para efeitos dos números anteriores ter-se-á em consideração o seguinte:
 
@@ -79,3 +83,5 @@ c) Nos estabelecimentos de ensino profissional agrícola, os assistentes operaci
 d) Nos estabelecimentos de ensino artístico especializado da música e da dança, o número de alunos do ensino articulado e supletivo é contabilizado a 50 %, para efeitos da fórmula de cálculo, a acrescer à totalidade dos alunos do ensino integrado e os estabelecimentos de ensino que se encontrem a funcionar ao sábado terão o acréscimo de um assistente operacional.
 
 6 - A coordenação dos assistentes operacionais pode ser efetuada por um encarregado operacional em cada agrupamento de escolas ou escola não agrupada, caso exista a necessidade de coordenar pelo menos 10 assistentes operacionais do respetivo setor de atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 245-A/2020 - Diário da República n.º 202/2020, 1º Suplemento, Série I de 2020-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/245-a-2020-145714385), em vigor a partir de 2020-10-17

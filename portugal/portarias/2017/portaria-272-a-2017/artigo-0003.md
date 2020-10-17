@@ -14,6 +14,8 @@ e) O número de alunos;
 
 f) A oferta educativa/formativa;
 
-g) A existência, nos estabelecimentos de ensino, de unidades de ensino estruturado no âmbito da educação especial;
+g) O Centro de Apoio à Aprendizagem acolher a valência de ensino estruturado, no âmbito da educação inclusiva;
 
-h) A existência, nos estabelecimentos de ensino, de unidades de apoio especializado no âmbito da educação especial.
+h) O Centro de Apoio à Aprendizagem acolher a valência de apoio especializado, no âmbito da educação inclusiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 245-A/2020 - Diário da República n.º 202/2020, 1º Suplemento, Série I de 2020-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/245-a-2020-145714385), em vigor a partir de 2020-10-17
