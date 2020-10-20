@@ -14,12 +14,14 @@ e) Demonstrar que a operação configura um objeto que se concretiza através de
 
 f) Os projetos de renovação ou reabilitação de redes deverão ter por base um relatório técnico que identifique o mau funcionamento do Sistema.
 
-2 - Em casos excecionais, que visem a resolução de situações de incumprimento comunitário, podem ser elegíveis operações que não evidenciem o cumprimento do critério definido na alínea f) do n. 1, caso visem a resolução de situações de contencioso comunitário.
+2 - (Revogado).
 
 3 - Não são elegíveis as intervenções de modernização ou reconversão em infraestruturas intervencionadas anteriormente, com o apoio dos fundos comunitários.
 
 4 - Sem prejuízo do disposto no número anterior, poderão ser objeto de financiamento intervenções que não alterem o fim inicialmente previsto, e que tenham como objetivo o aumento da capacidade de tratamento instalada, ou fases de tratamento adicionais com vista a maximizar os resultados para efeito de cumprimento de normativo.
 
 5 - Poderão ainda ser objeto de financiamento intervenções que contribuam para o aumento de capacidade de reserva ou que resolvam problemas existentes na qualidade de água distribuída.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

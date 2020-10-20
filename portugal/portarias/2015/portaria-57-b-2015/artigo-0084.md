@@ -16,7 +16,7 @@ Sem prejuízo dos critérios gerais de elegibilidade definidos no artigo 5.º do
 
 7) Atestar a conformidade com os PMOT aplicáveis, no caso das operações que preconizem intervenções com expressão territorial;
 
-8) Comprovar que a zona a intervencionar se encontra identificada no WISE, no caso das operações previstas na alínea b) do ponto 2.1 e na alínea b) do ponto 2.2 do n.º 2 do artigo 82.º, quando aplicável;
+8) Comprovar que a zona a intervencionar se encontra identificada no WISE, ou na área de influência direta a montante ou a jusante das zonas críticas, no caso das operações previstas na alínea b) do ponto 2.1 e na alínea b) do ponto 2.2 do n.º 2 do artigo 82.º, quando aplicável;
 
 9) No caso da tipologia de operações previstas nas subalíneas ii), iii) e iv) da alínea a) do ponto 2.1 do n.º 2 do artigo 82.º, sempre que os investimentos realizados tenham sido objeto de apoio noutros períodos de programação, as candidaturas devem apenas incluir intervenções numa lógica de complementaridade, para suprir as necessidades mais profundas;
 
@@ -39,6 +39,8 @@ v) Planos municipais e distritais de defesa da floresta contra incêndios;
 11) No caso da tipologia de operações prevista nas subalíneas iv) e v) da alínea a) do ponto 2.1 do n.º 2 do artigo 82.º as intervenções devem ser realizadas em áreas de Muito Alta e de Média perigosidade a incêndios florestais, identificadas na Avaliação Nacional de Risco, nomeadamente na lista de freguesias oficial correspondente a esta classificação (ICNF/ANPC/2014), áreas integradas no Sistema Nacional de Áreas Classificadas, incluindo a Rede Nacional de Áreas Protegidas e a Rede Natura 2000, áreas florestais submetidas a regime florestal (Matas Nacionais e Perímetros Florestais), Baldios ou outras áreas sob gestão da Administração Pública;
 
 12) No caso da tipologia de operações prevista nas subalíneas iii) e iv) da alínea a) do ponto 2.2 do n.º 2 do artigo 82.º as obrigações definidas nas alíneas 10) e 11) do presente artigo para o Continente, são enquadradas nos planos setoriais regionais e nos instrumentos de gestão territorial da Região Autónoma da Madeira, a identificar em sede de aviso.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 

@@ -52,4 +52,8 @@ i) Ações locais e regionais de proteção contra riscos de incêndios, complem
 
 4 - As operações associadas à promoção e desenvolvimento do património cultural deverão estar devidamente enquadradas em estratégias de promoção turística e o apoio à expansão, remodelação, reabilitação ou construção de novas infraestruturas culturais está condicionado ao mapeamento a aprovar pela Comissão Europeia, nos termos do Acordo de Parceria.
 
+5 - Suspendem-se em 2020 e 2021 as limitações de apoio a iniciativas que não sejam novas, incluindo as limitações em matéria de taxa de cofinanciamento, previstas no n.º 3 deste artigo, tendo presente as exigências acrescidas em matéria de segurança sanitária que estes eventos terão que cumprir, bem como a sua relevância acrescida para mitigar a profunda crise no turismo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

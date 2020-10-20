@@ -8,7 +8,7 @@ i) Intervenções na envolvente opaca dos edifícios, com o objetivo de proceder
 
 ii) Intervenções na envolvente envidraçada dos edifícios, nomeadamente através da substituição de caixilharia com vidro simples, e caixilharia com vidro duplo sem corte térmico, por caixilharia com vidro duplo e corte térmico, ou solução equivalente em termos de desempenho energético e respetivos dispositivos de sombreamento;
 
-iii) Iluminação interior e intervenções nos sistemas técnicos instalados, através da substituição dos sistemas existentes por sistemas de elevada eficiência, ou através de intervenções nos sistemas existentes que visem aumentar a sua eficiência energética, nomeadamente integração de água quente solar, incorporação de microgeração, sistemas de iluminação, aquecimento, ventilação e ar condicionado (AVAC);
+iii) Iluminação interior e intervenções nos sistemas técnicos instalados, através da substituição dos sistemas existentes por sistemas de elevada eficiência, ou através de intervenções nos sistemas existentes que visem aumentar a sua eficiência energética, nomeadamente integração de água quente solar, e de sistemas de iluminação e de aquecimento, ventilação e ar condicionado (AVAC);
 
 iv) Instalação de sistemas e equipamentos que permitam a gestão de consumos de energia, por forma a contabilizar e gerir os consumos de energia, gerando assim economias e possibilitando a sua transferência entre períodos tarifários.
 
@@ -23,6 +23,8 @@ c) Intervenções nos sistemas de iluminação pública, sistemas semafóricos e
 d) Auditorias, diagnósticos e outros trabalhos necessários à realização de investimentos, bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento.
 
 e) Ações de sensibilização, promoção e planeamento territorial, difusão de informação e sensibilização socioeconómica no domínio da eficiência energética.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 

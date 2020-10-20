@@ -144,9 +144,9 @@
 
 #### Secção 8 — Eficiência e diversificação energética nos transportes públicos coletivos e promoção da utilização de transportes ecológicos e da mobilidade sustentável
 
-[Artigo 60.º — Tipologias das operações](artigo-0060.md)
-
 [Artigo 59.º — Objetivos Específicos](artigo-0059.md)
+
+[Artigo 60.º — Tipologias das operações](artigo-0060.md)
 
 [Artigo 61.º — Beneficiários](artigo-0061.md)
 
@@ -168,9 +168,9 @@
 
 #### Secção 10 — Conservação da Natureza
 
-[Artigo 70.º — Tipologias de operações](artigo-0070.md)
-
 [Artigo 69.º — Objetivo específico](artigo-0069.md)
+
+[Artigo 70.º — Tipologias de operações](artigo-0070.md)
 
 [Artigo 71.º — Beneficiários](artigo-0071.md)
 
@@ -196,9 +196,9 @@
 
 #### Secção 12 — Adaptação às Alterações Climáticas e Prevenção e Gestão de Riscos
 
-[Artigo 82.º — Tipologias de operações](artigo-0082.md)
-
 [Artigo 81.º — Objetivos específicos](artigo-0081.md)
+
+[Artigo 82.º — Tipologias de operações](artigo-0082.md)
 
 [Artigo 83.º — Beneficiários](artigo-0083.md)
 
@@ -286,9 +286,9 @@
 
 [Artigo 119.º — Objetivos Específicos](artigo-0119.md)
 
-[Artigo 121.º — Tipologias das Operações](artigo-0121.md)
-
 [Artigo 120.º — Plano de ação de regeneração urbana](artigo-0120.md)
+
+[Artigo 121.º — Tipologias das Operações](artigo-0121.md)
 
 [Artigo 122.º — Beneficiários](artigo-0122.md)
 

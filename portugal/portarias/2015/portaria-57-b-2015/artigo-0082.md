@@ -136,7 +136,9 @@ iii) Desenvolvimento de sistemas de informação e aquisição de equipamento em
 
 3 - A tipologia de operações prevista na subalínea iii) da alínea a) do ponto 2.1 do n.º 2 do presente artigo, referente à aquisição de veículos operacionais de proteção e socorro, visa manter operacional o dispositivo mínimo de segurança previsto no Dispositivo Especial de Combate a Incêndios Florestais (DECIF), respeitando a dotação mínima prevista na Portaria n.º 174/2009, de 18 de fevereiro, alterada pela Portaria n.º 974/2009, de 1 de setembro, podendo incluir a substituição de veículos sinistrados.
 
-4 - A tipologia de operações prevista na subalínea ii) da alínea a) do ponto 2.2 do n.º 2 do presente artigo, referente à aquisição de veículos operacionais de proteção e socorro na RAM, visa manter o dispositivo mínimo de segurança previsto no Programa Operacional de Combate a Incêndios Florestais (POCIF), aprovado nos termos da Resolução do Conselho do Governo Regional da Madeira n.º 280/2016, de 31 de maio, podendo incluir a substituição de veículos sinistrados.
+4 - A tipologia de operações prevista na subalínea ii) da alínea a) do ponto 2.2 do n.º 2 do presente artigo, referente à aquisição de veículos operacionais de proteção e socorro na RAM, visa manter o dispositivo mínimo de segurança previsto no Programa Operacional de Combate a Incêndios Florestais (POCIF), aprovado nos termos da Resolução do Conselho do Governo Regional da Madeira n.º 380/2015, de 18 de maio, revisto e atualizado anualmente, podendo incluir a substituição de veículos sinistrados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
