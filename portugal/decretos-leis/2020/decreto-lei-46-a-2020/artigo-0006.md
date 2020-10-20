@@ -26,8 +26,12 @@ e) Trabalho noturno.
 
 6 - Cada componente remuneratória referida nas alíneas b), c) e e) do n.º 4 considera-se regular quando o trabalhador a tenha recebido em pelo menos 10 meses, no período compreendido entre março de 2019 e fevereiro de 2020, ou em proporção idêntica no caso de o trabalhador estar vinculado ao empregador há menos de 12 meses.
 
-7 - Para efeitos do disposto no n.º 2, o trabalhador que exerça ou venha a exercer atividade remunerada fora da empresa deve comunicar tal facto ao empregador, no prazo de cinco dias a contar do início dessa atividade, para efeitos de eventual redução da compensação retributiva, sob pena de perda do direito à mesma, de constituição do dever de restituição dos montantes recebidos a este título e, ainda, de prática de infração disciplinar grave.
+7 - Nas situações em que a redução do PNT seja superior a 60 %, nos termos previstos na alínea d) do n.º 1 do artigo 5.º, o valor da compensação retributiva é aumentado na medida do estritamente necessário de modo a assegurar que da aplicação conjunta do disposto nos n.os 1 e 2 resulta montante mensal equivalente a 88 % da retribuição normal ilíquida do trabalhador, até ao limite de três vezes o valor da RMMG.
 
-8 - O empregador deve comunicar à segurança social a situação referida no número anterior, no prazo de dois dias a contar da data em que dela teve conhecimento.
+8 - Para efeitos do disposto no n.º 2, o trabalhador que exerça ou venha a exercer atividade remunerada fora da empresa deve comunicar tal facto ao empregador, no prazo de cinco dias a contar do início dessa atividade, para efeitos de eventual redução da compensação retributiva, sob pena de perda do direito à mesma, de constituição do dever de restituição dos montantes recebidos a este título e, ainda, de prática de infração disciplinar grave.
 
-9 - O disposto no n.º 6 é objeto de fiscalização através de verificação oficiosa por parte dos serviços competentes da segurança social.
+9 - O empregador deve comunicar à segurança social a situação referida no número anterior, no prazo de dois dias a contar da data em que dela teve conhecimento.
+
+10 - O disposto no n.º 6 é objeto de fiscalização através de verificação oficiosa por parte dos serviços competentes da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2020-145714398), em vigor a partir de 2020-10-20

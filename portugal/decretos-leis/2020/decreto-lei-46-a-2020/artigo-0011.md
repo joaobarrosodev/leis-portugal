@@ -1,8 +1,8 @@
 ###### Artigo 11.º — Regime de acesso
 
-1 - Para efeitos de acesso ao apoio extraordinário à retoma progressiva de atividade com redução temporária do PNT, o empregador deve remeter requerimento eletrónico, em formulário próprio a disponibilizar pela segurança social, que produz efeitos ao mês da submissão, sem prejuízo do disposto no número seguinte.
+1 - Para efeitos de acesso ao apoio extraordinário à retoma progressiva de atividade com redução temporária do PNT, o empregador deve remeter requerimento eletrónico, em formulário próprio a disponibilizar pela segurança social, até ao final do mês seguinte àquele a que o pedido inicial de apoio ou de prorrogação diz respeito.
 
-2 - Durante o mês de setembro o empregador pode solicitar no requerimento a que se refere o número anterior que o mesmo produza efeitos ao mês de agosto.
+2 - (Revogado.)
 
 3 - O formulário referido no n.º 1 é submetido através da segurança social direta, contendo declaração do empregador e certificação do contabilista certificado que atestem a situação de crise empresarial nos termos do artigo 3.º, sendo acompanhado de listagem nominativa dos trabalhadores a abranger, respetivo número de segurança social, retribuição normal ilíquida calculada nos termos do n.º 4 do artigo 6.º e indicação da redução do PNT a aplicar, em termos médios mensais, por trabalhador.
 
@@ -27,3 +27,5 @@
 13 - Sem prejuízo do disposto nos números anteriores, noutros casos em que, durante o período de concessão do apoio extraordinário à retoma progressiva de atividade e respetivas prorrogações, sejam feitos pagamentos que venham a revelar-se indevidos há lugar a compensação dos mesmos nos valores de apoios que o empregador esteja ou venha a receber, nos termos previstos no Decreto-Lei n.º 133/88, de 20 de abril, na sua redação atual.
 
 14 - Sem prejuízo dos necessários acertos a realizar em sede contributiva, no caso de a quebra de faturação indicada no requerimento ser superior à apurada nos termos do n.º 10, mas permita o acesso ao apoio em modalidade diferente, pode o empregador submeter novo requerimento, comprovando a devolução à segurança social da parcela do valor indevidamente recebido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2020-145714398), em vigor a partir de 2020-10-20

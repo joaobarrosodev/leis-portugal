@@ -39,3 +39,5 @@
 [Artigo 18.º — Avaliação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor produção de efeitos](artigo-0019.md)
+
+[Assinatura](assinatura.md)

@@ -4,8 +4,12 @@
 
 2 - O apoio referido no número anterior corresponde a 70 % da compensação retributiva, sendo suportado pela segurança social e cabendo ao empregador assegurar os remanescentes 30 %.
 
-3 - A segurança social transfere o respetivo apoio ao empregador para pagar a compensação retributiva do trabalhador, não podendo o mesmo ser utilizado para fim diverso.
+3 - Nas situações em que a redução do PNT seja superior a 60 %, nos termos previstos na alínea d) do n.º 1 do artigo 5.º, o apoio referido no n.º 1 corresponde a 100 % da compensação retributiva, sendo suportado pela segurança social.
 
-4 - O pagamento da retribuição, conjuntamente com a compensação retributiva, é efetuado pelo empregador na respetiva data de vencimento.
+4 - A segurança social transfere o respetivo apoio ao empregador para pagar a compensação retributiva do trabalhador, não podendo o mesmo ser utilizado para fim diverso.
 
-5 - O pagamento do apoio financeiro referido no n.º 1 é efetuado, obrigatoriamente, por transferência bancária.
+5 - O pagamento da retribuição, conjuntamente com a compensação retributiva, é efetuado pelo empregador na respetiva data de vencimento.
+
+6 - O pagamento do apoio financeiro referido no n.º 1 é efetuado, obrigatoriamente, por transferência bancária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2020-145714398), em vigor a partir de 2020-10-20
