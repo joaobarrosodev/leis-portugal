@@ -23,3 +23,5 @@ vi) Qualquer outro elemento justificativo do pedido de derrogação;
 vii) Descrição das medidas que o IMTT, I. P., tenciona tomar para promover a interoperabilidade final do projecto. Caso se trate de uma derrogação menor, esta descrição não é necessária.
 
 A documentação deve ser apresentada em papel e também em formato electrónico.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

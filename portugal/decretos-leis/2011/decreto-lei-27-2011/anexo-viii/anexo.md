@@ -24,4 +24,6 @@ c) Aptidão para redigir os certificados, as actas e os relatórios que constitu
 
 7 - O pessoal do organismo está sujeito a sigilo profissional em relação a todas as informações que obtiver no exercício das suas funções no âmbito do presente decreto-lei ou de qualquer disposição de direito nacional que lhe dê efeito (excepto em relação às autoridades administrativas competentes e aos organismos de investigação de acidentes do Estado em que exerce as suas actividades, bem como aos organismos responsáveis pela investigação de acidentes provocados por falhas dos componentes ou subsistemas de interoperabilidade verificados).
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

@@ -19,3 +19,5 @@ b) As características técnicas aplicáveis em substituição da ETI;
 c) Os organismos responsáveis pela aplicação, no caso dessas características, do procedimento de verificação referido no artigo 16.º do presente decreto-lei.
 
 7 - Para os efeitos do presente artigo, considera-se substituição no âmbito da manutenção a substituição de componentes por peças de função e desempenho idênticos no âmbito de operações de manutenção preventiva ou correctiva.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

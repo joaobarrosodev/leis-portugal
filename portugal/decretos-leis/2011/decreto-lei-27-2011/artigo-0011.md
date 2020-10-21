@@ -13,3 +13,5 @@
 6 - Sem prejuízo do disposto no artigo seguinte, a constatação de que a declaração CE de conformidade foi indevidamente emitida obriga o fabricante ou o respectivo mandatário estabelecido na União Europeia, se necessário, a colocar o componente de interoperabilidade em conformidade e a fazer cessar a infracção, nos termos definidos pelo IMTT, I. P.
 
 7 - Se a não conformidade persistir, o IMTT, I. P., deve tomar todas as medidas adequadas para restringir ou proibir a colocação no mercado do componente de interoperabilidade em questão, ou para assegurar a sua retirada do mercado, nos termos do artigo seguinte.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

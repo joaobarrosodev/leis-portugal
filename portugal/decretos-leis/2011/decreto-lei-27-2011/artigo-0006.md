@@ -29,3 +29,5 @@ g) Indicar, para o pessoal envolvido, as condições de qualificação profissio
 7 - O Comité para a Interoperabilidade e Segurança do Sistema Ferroviário da Comunidade pode ser consultado, a pedido do IMTT, I. P., se, após a aprovação de uma ETI, se constatar que esta não satisfaz integralmente os requisitos essenciais.
 
 8 - Para os efeitos do presente decreto-lei, entende-se por veículo um veículo ferroviário que circula com as suas próprias rodas em linhas férreas, com ou sem tracção, sendo composto por um ou mais subsistemas ou partes de subsistemas estruturais e funcionais.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

@@ -7,3 +7,5 @@
 a) No âmbito do procedimento que deu origem à declaração CE de verificação, cujos elementos constam do anexo v do presente decreto-lei; ou
 
 b) Noutros Estados membros, antes ou após a entrada em vigor do presente decreto-lei, a fim de verificar a conformidade com requisitos idênticos em condições de exploração idênticas.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

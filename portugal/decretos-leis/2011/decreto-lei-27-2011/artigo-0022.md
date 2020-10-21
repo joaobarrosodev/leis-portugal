@@ -13,3 +13,5 @@ b) À compatibilidade técnica entre o veículo e a rede em causa;
 c) Às regras nacionais aplicáveis aos pontos em aberto;
 
 d) Às regras nacionais aplicáveis aos casos específicos devidamente identificados nas ETI aplicáveis.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

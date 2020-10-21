@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Requisitos essenciais](artigo-0004.md)
 
 ### Capítulo II — Especificações técnicas de interoperabilidade
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 5.º — Definição de especificação técnica de interoperabilidade e enquadramento](artigo-0005.md)
 
@@ -24,6 +28,8 @@
 
 ### Capítulo III — Componentes de interoperabilidade
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 [Artigo 9.º — Colocação no mercado de componentes de interoperabilidade](artigo-0009.md)
 
 [Artigo 10.º — Conformidade ou aptidão para utilização](artigo-0010.md)
@@ -33,6 +39,8 @@
 [Artigo 12.º — Incumprimento dos requisitos essenciais de componentes de interoperabilidade](artigo-0012.md)
 
 ### Capítulo IV — Subsistemas
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 13.º — Procedimento de entrada em serviço](artigo-0013.md)
 
@@ -47,6 +55,8 @@
 [Artigo 18.º — Entrada em serviço de subsistemas após a sua renovação ou readaptação](artigo-0018.md)
 
 ### Capítulo V — Veículos
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 19.º — Autorização de entrada em serviço de veículos](artigo-0019.md)
 
@@ -70,9 +80,13 @@
 
 ### Capítulo VI — Organismos notificados
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 [Artigo 29.º — Organismos notificados](artigo-0029.md)
 
 ### Capítulo VII — Registos da rede e dos veículos
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 30.º — Sistema de numeração dos veículos](artigo-0030.md)
 
@@ -83,6 +97,8 @@
 [Artigo 33.º — Registo da infra-estrutura](artigo-0033.md)
 
 ### Capítulo VIII — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 34.º — Fiscalização](artigo-0034.md)
 
@@ -97,6 +113,8 @@
 [Artigo 39.º — Aditamento ao Decreto-Lei n.º 270/2003, de 28 de Outubro](artigo-0039.md)
 
 ### Capítulo IX — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
 
 [Artigo 40.º — Disposição transitória](artigo-0040.md)
 

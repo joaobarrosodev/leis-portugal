@@ -27,3 +27,5 @@ f) Entidade responsável pela manutenção de um veículo, registada como tal no
 4 - Enquanto os registos de matrícula nacionais dos Estados membros não estiverem interligados, o IMTT, I. P., actualiza o seu registo com as alterações introduzidas por outro Estado membro no seu próprio registo, no que se refere aos dados que lhe digam respeito.
 
 5 - No caso dos veículos que entraram em serviço pela primeira vez num país terceiro e que foram autorizados para a entrada em serviço em território da União Europeia, é assegurado que os dados enumerados nas alíneas d) a f) do n.º 2 possam ser obtidos através do registo de matrícula nacional, podendo os dados referidos na alínea f) do n.º 2 ser substituídos por dados essenciais de segurança relacionados com o calendário da manutenção.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

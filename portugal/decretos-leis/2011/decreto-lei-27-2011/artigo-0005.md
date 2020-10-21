@@ -17,3 +17,5 @@ a) «Entrada em serviço» o conjunto das operações através das quais um subs
 b) «Readaptação» as obras importantes de alteração de um subsistema ou de parte de um subsistema que melhoram o seu desempenho global;
 
 c) «Renovação» as obras de substituição importantes de um subsistema ou de parte de um subsistema que não alteram o seu desempenho global.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

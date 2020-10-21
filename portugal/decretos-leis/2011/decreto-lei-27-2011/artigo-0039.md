@@ -49,3 +49,5 @@ a) No acto de registo dos veículos nos termos do disposto na regulamentação r
 b) No acto de emissão dos certificados de segurança e das autorizações a empresas ferroviárias e gestores de infra-estrutura nos termos dos artigos 66.º-D e 66.º-G do presente decreto-lei, no que diz respeito à identificação ou certificação da entidade responsável pela manutenção.
 
 6 - As derrogações referidas no número anterior são identificadas e justificadas no relatório anual de segurança referido no artigo 66.º-O do presente decreto-lei.»
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

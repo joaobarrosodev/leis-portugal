@@ -162,6 +162,8 @@ b) Um acesso fácil dos utilizadores às informações.
 
 2.7.5.1. - Devem ser tomadas medidas adequadas a fim de assegurar que os subsistemas de aplicações telemáticas para os serviços de passageiros proporcionem a funcionalidade necessária para garantir acessibilidade às pessoas com deficiência ou com mobilidade reduzida.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 179/2014 - Diário da República n.º 244/2014, Série I de 2014-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2014-65943541), em vigor a partir de 2015-12-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

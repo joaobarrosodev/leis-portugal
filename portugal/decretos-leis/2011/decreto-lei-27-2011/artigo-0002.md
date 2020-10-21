@@ -29,3 +29,5 @@ b) As redes funcionalmente separadas do resto do sistema ferroviário e destinad
 c) As infra-estruturas ferroviárias privadas e veículos exclusivamente utilizados nessas infra-estruturas e destinados ao uso exclusivo do respectivo proprietário para as suas próprias operações de transporte de mercadorias;
 
 d) As infra-estruturas e veículos reservados a uma utilização estritamente local, histórica ou turística.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

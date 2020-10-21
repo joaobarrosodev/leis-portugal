@@ -9,3 +9,5 @@
 4 - No caso de o IMTT, I. P., considerar que um organismo notificado por um outro Estado membro não satisfaz os critérios referidos no anexo viii ao presente decreto-lei, deve informar a Comissão Europeia, de modo a desencadear as alterações necessárias para que os organismos notificados possam conservar o estatuto que lhe foi reconhecido.
 
 5 - Para os efeitos do presente artigo, consideram-se organismos notificados os organismos responsáveis pela avaliação da conformidade ou da aptidão para utilização dos componentes de interoperabilidade ou pela instrução do processo de verificação CE dos subsistemas.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

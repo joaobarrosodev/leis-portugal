@@ -15,3 +15,5 @@ d) Os veículos destinados a uma utilização estritamente local, regional ou hi
 e) Os veículos que tenham como proveniência ou destino países terceiros.
 
 3 - Para cada caso específico, as ETI devem especificar as regras de execução dos elementos das ETI indicadas nas alíneas c) a g) do n.º 1 do artigo anterior.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

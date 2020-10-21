@@ -11,3 +11,5 @@ b) De subsistemas de infra-estrutura, energia e controlo, comando e sinalizaçã
 3 - A autorização de entrada em serviço de veículos cuja utilização está prevista ocasionalmente na parte da rede ainda não abrangida pelas ETI relativamente a essa parte da rede deve ser concedida nos termos dos artigos 19.º a 28.º ou, se for esse o caso, nos termos do artigo 13.º
 
 4 - O IMTT, I. P., pode não aplicar as ETI novas ou revistas aprovadas, no caso de projectos que se encontrem em estado de desenvolvimento avançado ou sejam objecto de contratos em execução quando da publicação do grupo relevante de ETI.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

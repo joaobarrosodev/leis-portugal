@@ -37,3 +37,5 @@ f) Nome e endereço do organismo ou organismos notificados que intervieram no pr
 g) Se aplicável, referência das especificações europeias;
 
 h) Identificação do signatário habilitado para representar o fabricante ou o mandatário deste último estabelecido na Comunidade.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

@@ -17,3 +17,5 @@ b) O nome do fabricante;
 c) As datas, referências e Estados membros emissores das sucessivas autorizações emitidas para este tipo de veículo em todos os Estados membros, incluindo quaisquer restrições ou revogações.
 
 3 - No caso de uma autorização de tipo ser concedida, alterada ou revogada em território português, o IMTT, I. P., deve informar a Agência Ferroviária Europeia para que esta possa actualizar o registo.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

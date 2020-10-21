@@ -9,3 +9,5 @@
 4 - As peças sobressalentes de subsistemas já em serviço no momento da entrada em vigor da ETI correspondente podem ser instaladas nesses subsistemas sem que seja necessário seguir o procedimento referido no n.º 2.
 
 5 - As ETI podem prever um período de transição para os produtos ferroviários por elas identificados como componentes de interoperabilidade que já se encontrem no mercado no momento da sua entrada em vigor, devendo esses componentes satisfazer os requisitos previstos no n.º 1 do artigo anterior.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

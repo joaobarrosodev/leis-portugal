@@ -11,3 +11,5 @@ b) Da aplicação incorrecta das especificações europeias, se for invocada a s
 c) De uma deficiência das especificações europeias.
 
 3 - No caso de um componente de interoperabilidade que disponha da declaração CE de conformidade se revelar não conforme, o IMTT, I. P., deve tomar as medidas adequadas relativamente a quem emitiu a declaração e informar desse facto a Comissão Europeia e os restantes Estados membros.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

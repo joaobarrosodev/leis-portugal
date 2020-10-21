@@ -20,4 +20,6 @@ f) Aos veículos que têm proveniência ou destino em países terceiros cuja bit
 
 4 - Para os efeitos do presente artigo, entende-se por projecto em fase avançada de desenvolvimento qualquer projecto cujo planeamento ou construção se encontre numa fase em que deixa de ser possível aceitar alterações do caderno de encargos, podendo esta impossibilidade ser de natureza jurídica, contratual, económica, financeira, social ou ambiental, e deve ser devidamente justificada.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2014-571935), em vigor a partir de 2014-03-19

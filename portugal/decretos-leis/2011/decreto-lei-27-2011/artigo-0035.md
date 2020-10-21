@@ -19,3 +19,5 @@ g) A entrada em serviço dos subsistemas de carácter estrutural constitutivos d
 h) A renovação ou readaptação dos subsistemas por parte do gestor ou da empresa sem nova autorização de entrada em serviço, quando a ela haja lugar;
 
 i) A não informação imediata ao IMTT, I. P., de qualquer modificação dos dados introduzidos no registo da matrícula nacional, a destruição de um veículo ou a sua decisão de deixar de registar um veículo.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

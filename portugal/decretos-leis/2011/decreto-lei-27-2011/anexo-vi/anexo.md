@@ -142,6 +142,8 @@ INCM, SA - Todos os direitos reservados
 
 Requisitos mínimos: Navegador Internet (Goog
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 216/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2015-70476204), em vigor a partir de 2015-10-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 182/2012 - Diário da República n.º 151/2012, Série I de 2012-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2012-178994), em vigor a partir de 2012-08-07

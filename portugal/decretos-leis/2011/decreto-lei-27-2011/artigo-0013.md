@@ -17,3 +17,5 @@ a) No que diz respeito às infra-estruturas, no quadro da concessão e supervis�
 b) No que diz respeito aos veículos, no quadro da concessão e supervisão dos certificados de segurança nos termos dos artigos 66.º-D e 66.º-E do Decreto-Lei n.º 270/2003, de 28 de Outubro, alterado pelos Decretos-Leis n.os 231/2007, de 14 de Junho, e 62/2010, de 9 de Junho.
 
 5 - Para o efeito referido no número anterior, aplicam-se os procedimentos de avaliação e de verificação previstos nas ETI estruturais e funcionais aplicáveis.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

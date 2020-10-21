@@ -50,4 +50,6 @@ b) As aplicações para os serviços de mercadorias, designadamente os sistemas 
 
 2.8 - Manutenção. - Os procedimentos e os equipamentos conexos, as instalações logísticas de manutenção e as reservas para as manutenções corretiva e preventiva necessárias para assegurar a interoperabilidade do sistema ferroviário e os desempenhos exigidos.
 
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 182/2012 - Diário da República n.º 151/2012, Série I de 2012-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2012-178994), em vigor a partir de 2012-08-07

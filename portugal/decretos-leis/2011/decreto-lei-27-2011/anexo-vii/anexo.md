@@ -99,3 +99,5 @@ O grupo B inclui todas as regras não abrangidas pelo âmbito de aplicação dos
 Grupo C:
 
 O grupo C inclui as regras estritamente necessárias e que estão associadas às características técnicas da infra-estrutura, tendo em vista uma exploração segura e interoperável na rede em causa (por exemplo, o gabarito).
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

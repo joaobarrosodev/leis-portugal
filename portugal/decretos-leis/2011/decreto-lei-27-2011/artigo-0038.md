@@ -123,3 +123,5 @@ d) ...
 e) Sobre as isenções concedidas ao abrigo do disposto nos n.os 4 a 6 do artigo 66.º-S do presente decreto-lei.
 
 3 - ...»
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31

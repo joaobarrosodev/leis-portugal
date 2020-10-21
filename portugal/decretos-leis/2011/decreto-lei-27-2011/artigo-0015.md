@@ -27,3 +27,5 @@ c) Após a publicação da ETI em questão.
 7 - O IMTT, I. P., pode optar por não notificar as normas e restrições de natureza estritamente local, devendo, nesse caso, mencionar essas normas e restrições nos registos de infra-estrutura previstos no artigo 33.º do presente decreto-lei.
 
 8 - O IMTT, I. P., deve assegurar a publicação das normas técnicas de carácter vinculativo e a respectiva disponibilização a todos os gestores de infra-estrutura, empresas ferroviárias e requerentes de autorizações de entrada em serviço, numa linguagem clara que possa ser compreendida pelos interessados.
+
+> Revogado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 91/2020 - Diário da República n.º 204/2020, Série I de 2020-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116), em vigor a partir de 2020-10-21, produz efeitos a partir de 2020-10-31
