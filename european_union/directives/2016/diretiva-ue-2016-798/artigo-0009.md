@@ -4,7 +4,9 @@
 
 2. O sistema de gestão da segurança é documentado em todas as suas partes e descreve, nomeadamente, a repartição das responsabilidades dentro da organização do gestor da infraestrutura ou da empresa ferroviária. O sistema indica o modo como é assegurado o controlo por parte da gestão a diversos níveis, as modalidades de participação do pessoal e dos seus representantes a todos os níveis e o modo como é assegurado o aperfeiçoamento constante do sistema de gestão da segurança. Deve haver um compromisso claro de aplicar com coerência o conhecimento dos fatores e métodos humanos. Através do sistema de gestão da segurança, os gestores de infraestruturas e as empresas ferroviárias promovem uma cultura de confiança mútua e de troca de conhecimentos em que os funcionários são encorajados a contribuir para o desenvolvimento da segurança e em que a confidencialidade é assegurada.
 
-3. O sistema de gestão da segurança compreende os seguintes elementos de base:
+3.
+
+O sistema de gestão da segurança compreende os seguintes elementos de base:
 
 a) Uma política de segurança aprovada pelo diretor executivo da organização e comunicada a todo o pessoal;
 
@@ -36,9 +38,11 @@ Os gestores de infraestruturas e as empresas ferroviárias incluem qualquer outr
 
 Os sistemas de gestão da segurança são desenvolvidos a fim de coordenar os procedimentos de emergência do gestor da infraestrutura com todas as empresas ferroviárias que exploram a sua infraestrutura e com os serviços de emergência, por forma a facilitar a rápida intervenção dos serviços de socorro, e com qualquer outra parte que possa estar implicada numa situação de emergência. Para a infraestrutura transfronteiriça, a cooperação entre os gestores de infraestruturas deve facilitar a necessária coordenação e preparação dos serviços de emergência competentes de ambos os lados da fronteira.
 
-Na sequência de um acidente grave, a empresa ferroviária presta assistência às vítimas, ajudando-as no cumprimento dos procedimentos de reclamação previstos no direito da União, em especial no Regulamento (CE) n.º 1371/2007 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0004)), sem prejuízo das obrigações de outras partes. Essa assistência passa por canais de comunicação com as famílias das vítimas e compreende o apoio psicológico às vítimas de acidentes e às suas famílias.
+Na sequência de um acidente grave, a empresa ferroviária presta assistência às vítimas, ajudando-as no cumprimento dos procedimentos de reclamação previstos no direito da União, em especial no Regulamento (CE) n.º 1371/2007 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bf3fbd1a-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0004)), sem prejuízo das obrigações de outras partes. Essa assistência passa por canais de comunicação com as famílias das vítimas e compreende o apoio psicológico às vítimas de acidentes e às suas famílias.
 
-6. Antes de 31 de maio de cada ano, os gestores de infraestruturas e as empresas ferroviárias apresentam à autoridade nacional de segurança um relatório anual de segurança respeitante ao ano civil anterior. Esse relatório inclui:
+6.
+
+Antes de 31 de maio de cada ano, os gestores de infraestruturas e as empresas ferroviárias apresentam à autoridade nacional de segurança um relatório anual de segurança respeitante ao ano civil anterior. Esse relatório inclui:
 
 a) Informações sobre a forma como os objetivos de segurança da organização e os resultados dos planos de segurança são cumpridos;
 

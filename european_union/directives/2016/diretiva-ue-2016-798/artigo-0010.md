@@ -6,7 +6,9 @@ O objetivo do certificado de segurança único é comprovar que a empresa ferrov
 
 2. No seu pedido de certificado de segurança único, a empresa ferroviária especifica o tipo e o âmbito das operações ferroviárias abrangidas, e a área operacional prevista.
 
-3. O pedido de certificado de segurança único é acompanhado de um processo que contenha prova documental de que a empresa ferroviária:
+3.
+
+O pedido de certificado de segurança único é acompanhado de um processo que contenha prova documental de que a empresa ferroviária:
 
 a) Estabeleceu o seu sistema de gestão da segurança nos termos do artigo 9.º e satisfaz os requisitos estabelecidos nas ETI, nos MCS, nos OCS e noutra legislação aplicável a fim de controlar os riscos e de prestar serviços de transporte com segurança na rede; e
 
@@ -16,7 +18,9 @@ Esse pedido e essas informações sobre todos os pedidos, sobre as fases do proc
 
 4. A Agência ou, nos casos previstos no n.º 8, a autoridade nacional de segurança emite o certificado de segurança único, ou informa o requerente da sua decisão de indeferimento, num prazo razoável predefinido e, em qualquer caso, não superior a quatro meses a contar da data em que o requerente tiver apresentado todas as informações exigidas e as eventuais informações adicionais solicitadas. A Agência ou, nos casos previstos no n.º 8, a autoridade nacional de segurança aplica as disposições práticas sobre o procedimento de certificação a estabelecer num ato de execução, conforme referido no n.º 10.
 
-5. A Agência emite um certificado de segurança único às empresas ferroviárias que tenham uma área operacional num ou mais Estados-Membros. Para efeitos de emissão desses certificados, a Agência:
+5.
+
+A Agência emite um certificado de segurança único às empresas ferroviárias que tenham uma área operacional num ou mais Estados-Membros. Para efeitos de emissão desses certificados, a Agência:
 
 a) Avalia os elementos referidos no n.º 3, alínea a); e
 
@@ -42,13 +46,17 @@ No caso de a Agência discordar de uma avaliação positiva realizada por uma ou
 
 A autoridade nacional de segurança assume plena responsabilidade pelos certificados de segurança únicos que emita.
 
-9. Os Estados-Membros podem autorizar os operadores de países terceiros a efetuar trânsito até uma estação do seu território próxima da sua fronteira, designada para operações transfronteiriças, sem exigir um certificado de segurança único, desde que o nível de segurança adequado seja assegurado por meio de:
+9.
+
+Os Estados-Membros podem autorizar os operadores de países terceiros a efetuar trânsito até uma estação do seu território próxima da sua fronteira, designada para operações transfronteiriças, sem exigir um certificado de segurança único, desde que o nível de segurança adequado seja assegurado por meio de:
 
 a) Um acordo bilateral entre o Estado-Membro em causa e o país terceiro vizinho; ou
 
 b) Cláusulas contratuais entre o operador do país terceiro e a empresa ferroviária ou o gestor de infraestrutura que tenha um certificado de segurança único ou uma autorização de segurança para operar nessa rede, desde que os aspetos de segurança dessas cláusulas sejam devidamente repercutidos no seu sistema de gestão da segurança.
 
-10. Até 16 de junho de 2018, a Comissão adota, por meio de atos de execução, disposições práticas que especifiquem:
+10.
+
+Até 16 de junho de 2018, a Comissão adota, por meio de atos de execução, disposições práticas que especifiquem:
 
 a) De que modo os requisitos para o certificado de segurança único estabelecidos no presente artigo devem ser cumpridos pelo requerente, e a lista dos documentos a apresentar;
 
@@ -58,7 +66,7 @@ c) De que modo os requisitos estabelecidos no presente artigo devem ser cumprido
 
 d) O prazo de validade dos certificados de segurança únicos emitidos pela Agência ou pelas autoridades nacionais de segurança, em particular no caso de atualizações de um certificado de segurança único resultantes de alterações relativas ao tipo, à amplitude e à área operacional.
 
-Estes atos de execução são adotados pelo procedimento de exame a que se refere o artigo 287.º, n.º 3. Estes atos de execução devem ter em conta a experiência adquirida durante a aplicação do Regulamento (CE) n.º 653/2007 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0005)) e do Regulamento (UE) n.º 1158/2010 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0006)), e a experiência adquirida durante a preparação dos acordos de cooperação a que se refere o artigo 11.º, n.º 1.
+Estes atos de execução são adotados pelo procedimento de exame a que se refere o artigo 287.º, n.º 3. Estes atos de execução devem ter em conta a experiência adquirida durante a aplicação do Regulamento (CE) n.º 653/2007 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/bf3fbd1a-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0005)) e do Regulamento (UE) n.º 1158/2010 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/bf3fbd1a-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0006)), e a experiência adquirida durante a preparação dos acordos de cooperação a que se refere o artigo 11.º, n.º 1.
 
 11. Os certificados de segurança únicos especificam o tipo e a amplitude das operações ferroviárias abrangidas e a área operacional. Um certificado de segurança único pode abranger também as vias de manobra que sejam propriedade da empresa ferroviária se essas vias de manobra estiverem incluídas no seu sistema de gestão da segurança.
 

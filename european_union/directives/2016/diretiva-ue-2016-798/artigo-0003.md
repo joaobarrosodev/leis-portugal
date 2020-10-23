@@ -4,7 +4,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 1) «Sistema ferroviário da União»: o sistema ferroviário da União, na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2016/797;
 
-2) «Gestor de infraestrutura»: um gestor de infraestrutura, na aceção do artigo 3.º, ponto 2, da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0001));
+2) «Gestor de infraestrutura»: um gestor de infraestrutura, na aceção do artigo 3.º, ponto 2, da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bf3fbd1a-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 3) «Empresa ferroviária»: uma empresa ferroviária, na aceção do artigo 3.º, ponto 1, da Diretiva 2012/34/UE, e qualquer outra empresa pública ou privada cuja atividade consista em prestar serviços de transporte ferroviário de mercadorias e/ou de passageiros, devendo a tração ser garantida pela empresa; estão igualmente incluídas as empresas que apenas efetuem a tração;
 
@@ -14,7 +14,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 6) «Métodos comuns de segurança» (MCS): os métodos que descrevem a avaliação dos níveis de segurança, a realização dos OCS e o cumprimento dos outros requisitos de segurança;
 
-7) «Autoridade nacional de segurança»: o organismo nacional responsável pelas tarefas relacionadas com a segurança ferroviária nos termos da presente diretiva ou qualquer organismo encarregado dessas tarefas por vários Estados-Membros para garantir um regime de segurança unificado;
+7) «Autoridade nacional de segurança»:: a) o organismo nacional responsável pelas tarefas relacionadas com a segurança ferroviária em conformidade com a presente diretiva, b) qualquer organismo responsável pelas tarefas referidas na alínea a) designado por vários Estados-Membros a fim de assegurar um regime de segurança unificado, ou c) qualquer organismo responsável pelas tarefas referidas na alínea a) designado por um Estado-Membro e um país terceiro a fim de assegurar um regime de segurança unificado, desde que a União tenha celebrado um acordo para o efeito com o país terceiro em causa ou que esse Estado-Membro tenha celebrado esse acordo em conformidade com uma habilitação concedida para esse efeito pela União;
 
 8) «Regras nacionais»: todas as regras de aplicação obrigatória adotadas num Estado-Membro, independentemente do organismo que as emita, que incluam requisitos de segurança ou técnicos no domínio ferroviário diferentes dos definidos pela União ou pelas regras internacionais, e que sejam aplicáveis no território desse Estado-Membro às empresas ferroviárias, aos gestores de infraestruturas ou a terceiros;
 
