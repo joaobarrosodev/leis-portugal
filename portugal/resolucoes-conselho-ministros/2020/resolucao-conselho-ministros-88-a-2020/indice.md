@@ -2,9 +2,15 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Confinamento obrigatório](anexo/artigo-0002.md)
+
+[Artigo 2.º-A — Medidas especiais aplicáveis aos concelhos de Felgueiras, Lousada e Paços de Ferreira](anexo/artigo-0002-a.md)
 
 [Artigo 3.º — Instalações e estabelecimentos encerrados](anexo/artigo-0003.md)
 
