@@ -1,0 +1,5 @@
+### 2. Frequência mínima das informações sobre a faturação ou o consumo
+
+A partir de 25 de outubro de 2020, sempre que tenham sido instalados contadores ou contadores de energia térmica de leitura remota, devem ser facultadas aos utilizadores finais informações sobre a faturação e o consumo com base no consumo efetivo ou nas leituras dos contadores de energia térmica pelo menos trimestralmente, mediante pedido ou sempre que os consumidores finais tenham optado receber faturação eletrónica, ou então duas vezes por ano.
+
+A partir de 1 de janeiro de 2022, caso tenham sido instalados contadores ou contadores de energia térmica de leitura remota, devem ser facultadas a todos os utilizadores finais informações sobre a faturação ou o consumo com base no consumo efetivo ou nas leituras dos contadores de energia térmica pelo menos mensalmente. Estas informações podem ser igualmente disponibilizadas através da Internet e ser atualizadas com a maior frequência possível em função dos dispositivos e sistemas de medição utilizados. Esta condição pode não se aplicar ao aquecimento e ao arrefecimento fora das estações quentes/frias.

@@ -1,8 +1,10 @@
 ###### Artigo 18.º — Serviços energéticos
 
-1. Os Estados-Membros promovem o mercado dos serviços energéticos e o acesso das PME a esse mercado:
+1.
 
-a) Divulgando informações claras e facilmente acessíveis sobre: i) os contratos de serviços energéticos disponíveis e as cláusulas a incluir nesses contratos para assegurar economias de energia e os direitos dos consumidores finais, ii) instrumentos financeiros, incentivos, subvenções e empréstimos destinados a apoiar projetos de serviços no domínio da eficiência energética;
+Os Estados-Membros promovem o mercado dos serviços energéticos e o acesso das PME a esse mercado:
+
+a) Divulgando informações claras e facilmente acessíveis sobre:
 
 i) os contratos de serviços energéticos disponíveis e as cláusulas a incluir nesses contratos para assegurar economias de energia e os direitos dos consumidores finais,
 
@@ -12,15 +14,15 @@ b) Incentivando a criação de rótulos de qualidade, nomeadamente pelas associa
 
 c) Facultando ao público e atualizando regularmente uma lista dos prestadores de serviços energéticos disponíveis qualificados e/ou certificados, com as respetivas qualificações e/ou certificações, nos termos do artigo 16.º, ou disponibilizando uma interface através da qual os prestadores de serviços energéticos possam prestar informações;
 
-d) Apoiando o setor público na análise das ofertas de serviços energéticos, em especial para a renovação de edifícios, mediante: i) o fornecimento de contratos-modelo para a celebração de contratos de desempenho energético que incluam, pelo menos, os elementos enumerados no Anexo XIII, ii) a prestação de informações sobre as melhores práticas em matéria de celebração de contratos de desempenho energético, que incluam uma análise dos custos e benefícios baseada no ciclo de vida, se disponível;
+d) Apoiando o setor público na análise das ofertas de serviços energéticos, em especial para a renovação de edifícios, mediante:
 
 i) o fornecimento de contratos-modelo para a celebração de contratos de desempenho energético que incluam, pelo menos, os elementos enumerados no Anexo XIII,
 
-ii) a prestação de informações sobre as melhores práticas em matéria de celebração de contratos de desempenho energético, que incluam uma análise dos custos e benefícios baseada no ciclo de vida, se disponível;
+ii) a prestação de informações sobre as melhores práticas em matéria de celebração de contratos de desempenho energético, que incluam uma análise dos custos e benefícios baseada no ciclo de vida, se disponível.
 
-e) Facultando, no quadro do Plano de Ação Nacional em matéria de Eficiência Energética, uma análise qualitativa do desenvolvimento – atual e futuro – do mercado dos serviços energéticos.
+2.
 
-2. Os Estados-Membros apoiam o bom funcionamento do mercado dos serviços energéticos, se adequado:
+Os Estados-Membros apoiam o bom funcionamento do mercado dos serviços energéticos, se adequado:
 
 a) Identificando e divulgando o ponto ou pontos de contacto onde os consumidores finais podem obter as informações referidas no n.º 1;
 

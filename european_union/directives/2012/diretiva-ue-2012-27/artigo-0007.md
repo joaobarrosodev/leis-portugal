@@ -1,91 +1,87 @@
-###### Artigo 7.º — Regimes de obrigação de eficiência energética
+###### Artigo 7.º — Obrigação de economias de energia
 
-1. Os Estados-Membros estabelecem regimes de obrigação de eficiência energética. Esses regimes asseguram que os distribuidores de energia e/ou as empresas de venda de energia a retalho que forem designados partes sujeitas a obrigação ao abrigo do n.º 4, e que exerçam a sua atividade no território de um Estado-Membro, atinjam um objetivo cumulativo de economias finais de energia até 31 de dezembro de 2020, sem prejuízo do n.º 2.
+1.
 
-Esse objetivo é pelo menos equivalente à realização anual, de 1 de janeiro de 2014 a 31 de dezembro de 2020, de novas economias que ascendam a 1,5 %, em volume, das vendas anuais de energia aos consumidores finais de todos os distribuidores de energia ou de todas as empresas de venda de energia a retalho, calculadas com base na média do último período de três anos anterior a 1 de janeiro de 2013. As vendas de energia, em volume, utilizada nos transportes podem ser total ou parcialmente excluídas desse cálculo.
+Os Estados-Membros devem atingir economias de energia cumulativas na utilização final equivalentes pelo menos:
 
-Os Estados-Membros determinam de que modo a quantidade estimada de novas economias a que se refere o segundo parágrafo deve ser distribuída ao longo do período.
+a) À realização anual, de 1 de janeiro de 2014 a 31 de dezembro de 2020, de novas economias que correspondam a 1,5 %, em volume, das vendas anuais de energia aos clientes finais, calculadas com base na média do último período de três anos anterior a 1 de janeiro de 2013. As vendas de energia, em volume, utilizada nos transportes podem ser total ou parcialmente excluídas desse cálculo;
 
-2. Sem prejuízo do n.º 3, os Estados-Membros podem:
+b) À realização anual, de 1 de janeiro de 2021 a 31 de dezembro de 2030, de novas economias que ascendam a 0,8 % do consumo anual de energia final, calculadas com base na média do último período de três anos anterior a 1 de janeiro de 2019. Em derrogação desse requisito, Chipre e Malta devem realizar anualmente, entre 1 de janeiro de 2021 e 31 de dezembro de 2030, novas economias equivalentes a 0,24 % do consumo anual de energia final, calculadas com base na média do último período de três anos anterior a 1 de janeiro de 2019.
 
-a) Efetuar o cálculo previsto no n.º 1, segundo parágrafo, utilizando valores iguais a 1 % em 2014 e 2015; 1,25 % em 2016 e 2017; e 1,5 % em 2018, 2019 e 2020;
+Os Estados-Membros podem contabilizar as economias de energia resultantes de medidas políticas, quer tenham sido introduzidas até ou após 31 de dezembro de 2020, desde que tais medidas resultem em novas ações individuais executadas após 31 de dezembro de 2020.
 
-b) Excluir do cálculo a totalidade ou parte das vendas, em volume, da energia utilizada nas atividades industriais enumeradas no Anexo I da Diretiva 2003/87/CE;
+Os Estados-Membros devem continuar a realizar novas economias anuais, nos termos do primeiro parágrafo, alínea a), por períodos de dez anos após 2030, salvo se as análises efetuadas pela Comissão até 2027 e, posteriormente, de 10 em 10 anos, concluírem que tal não é necessário para atingir as metas de longo prazo da União em matéria de energia e clima para 2050.
 
-c) Permitir que as economias de energia obtidas nos setores da transformação, distribuição e transporte de energia, incluindo as infraestruturas de aquecimento e arrefecimento urbano eficiente, graças à aplicação dos requisitos estabelecidos no artigo 14.º, n.º 4 e n.º 5, alínea b), e no artigo 15.º, n.^os^ 1 a 6 e n.º 9, sejam contabilizadas como fazendo parte das economias de energia exigidas nos termos do n.º 1; e
+Os Estados-Membros determinam de que modo repartir a quantidade estimada de novas economias ao longo de cada um dos períodos referidos no primeiro parágrafo, alíneas a) e b), desde que o total das economias de energia cumulativas na utilização final exigidas seja atingido no final de cada período de vigência da obrigação.
 
-d) Contabilizar, como fazendo parte das economias de energia a que se refere o n.º 1, as economias de energia resultantes de ações específicas cuja execução foi iniciada desde 31 de dezembro de 2008 que continuam a produzir efeitos em 2020, e que possam ser medidas e verificadas.
+2.
 
-3. A aplicação do disposto no n.º 2 não pode conduzir a uma redução de mais de 25 % das economias de energia a que se refere o n.º 1. Os Estados-Membros que façam uso das possibilidades previstas no n.º 2 notificam desse facto a Comissão até 5 de junho de 2014, comunicando-lhe nomeadamente os elementos enumerados no n.º 2 que serão aplicados e um cálculo que mostre o seu impacto nas economias de energia a que se refere o n.º 1.
+Desde que os Estados-Membros cumpram a sua obrigação de economias de energia cumulativas na utilização final referidas no n.º 1, primeiro parágrafo, alínea b), podem calcular a quantidade exigida de economias de energia através de um ou mais dos seguintes modos:
 
-4. Sem prejuízo do cálculo de economias de energia para o objetivo referido no segundo parágrafo do n.º 1, os Estados-Membros designam, para efeitos do primeiro parágrafo do n.º 1, com base em critérios objetivos e não discriminatórios, de entre as empresas de distribuição e/ou venda de energia a retalho que operam no seu território, as partes sujeitas a obrigação de eficiência energética, nelas podendo incluir os distribuidores ou revendedores de combustível destinado aos meios de transporte que operam no seu território. A quantidade de economias de energia necessária para cumprir a obrigação imposta é alcançada pelas partes sujeitas a obrigação entre os consumidores finais designados, se for caso disso, pelo Estado-Membro em causa, independentemente do cálculo feito nos termos do n.º 1, ou, se os Estados-Membros assim o decidirem, através de economias certificadas provenientes de outras partes, tal como descrito no n.º 7, alínea b).
+a) Aplicando uma taxa de economias anual sobre a média das vendas de energia a consumidores finais ou sobre o consumo de energia final nos último três anos anteriores a 1 de janeiro de 2019;
 
-5. Os Estados-Membros exprimem a quantidade de economias de energia exigida a cada parte sujeita a obrigação em termos de consumo de energia final ou primária. O método escolhido para exprimir a quantidade exigida de economias de energia deve ser também utilizado para o cálculo das economias declaradas pelas partes sujeitas a obrigação. Aplicam-se os fatores de conversão previstos no Anexo IV.
+b) Excluindo, total ou parcialmente, a energia utilizada nos transportes da base de cálculo;
 
-6. Os Estados-Membros asseguram que as economias resultantes da aplicação dos n.^os^ 1, 2 e 9 do presente artigo e do artigo 20, n.º 6, sejam calculadas em conformidade com o Anexo V, pontos 1 e 2. Estabelecem também sistemas de medição, controlo e verificação independentes no âmbito dos quais pelo menos uma parte estatisticamente significativa e que constitua uma amostra representativa das medidas de melhoria da eficiência energética aplicadas pelas partes sujeitas a obrigação seja objeto de verificação. Esse processo de medição, controlo e verificação é conduzido de forma independente das partes sujeitas a obrigação.
+c) Recorrendo a qualquer das opções previstas no n.º 4.
 
-7. No âmbito do regime de obrigação de eficiência energética, os Estados-Membros podem:
+3.
 
-a) Incluir requisitos com uma finalidade social nas obrigações que impõem em matéria de economias de energia, nomeadamente exigindo que uma parte das medidas de eficiência energética seja aplicada prioritariamente aos agregados familiares afetados pela precariedade energética ou à habitação social;
+Caso os Estados-Membros recorram às opções previstas no n.º 2, alíneas a), b) ou c) devem fixar:
 
-b) Autorizar as partes sujeitas a obrigação a contabilizarem, para esse efeito, as economias de energia certificadas realizadas pelos prestadores de serviços energéticos ou por terceiros, inclusive nos casos em que as partes sujeitas a obrigação promovam, através de outros organismos autorizados pelo Estado ou de autoridades públicas, a adoção de medidas que podem ou não envolver parcerias formais e ser combinadas com outras fontes de financiamento. Caso os Estados-Membros o permitam, asseguram que seja estabelecido um processo de aprovação claro, transparente e aberto a todos os intervenientes no mercado, que vise minimizar os custos da certificação;
+a) A sua própria taxa de economias anual que será aplicada no cálculo das suas economias de energia cumulativas na utilização final, que deve assegurar que a quantidade final das suas economias líquidas de energia não seja inferior ao exigido no n.º 1, primeiro parágrafo, alínea b); e
 
-c) Autorizar as partes sujeitas a obrigação a contabilizarem as economias obtidas num dado ano como tendo sido obtidas num dos quatro anos anteriores ou dos três anos seguintes.
+b) A respetiva base de cálculo que pode excluir, total ou parcialmente, a energia utilizada nos transportes.
 
-8. Uma vez por ano, os Estados-Membros publicam as economias de energia realizadas por cada parte sujeita a obrigação, ou por cada subcategoria de parte sujeita a obrigação, bem como o total a que ascendem no âmbito do regime.
+4.
 
-Os Estados-Membros asseguram que as partes sujeitas a obrigação forneçam, a pedido:
+Sob reserva do n.º 5, cada Estado-Membro pode:
 
-a) Dados estatísticos agregados sobre os seus consumidores finais (identificando as alterações significativas em relação aos dados apresentados anteriormente); e
+a) Efetuar o cálculo previsto no n.º 1, primeiro parágrafo, alínea a), utilizando valores de 1 % em 2014 e 2015; 1,25 % em 2016 e 2017; e 1,5 % em 2018, 2019 e 2020;
 
-b) Dados atualizados sobre o consumo dos consumidores finais, incluindo, se aplicável, perfis de carga, uma segmentação dos consumidores e a sua localização geográfica, preservando simultaneamente a integridade e confidencialidade das informações de caráter privado ou comercialmente sensíveis em conformidade com a legislação aplicável na União.
+b) Excluir do cálculo a totalidade ou parte das vendas de energia utilizada, em volume, no que respeita ao período de vigência da obrigação referido no n.º 1, primeiro parágrafo, alínea a), ou a energia final consumida, relativamente ao período de vigência da obrigação referido no n.º 1, primeiro, parágrafo, alínea b), por atividades industriais enumeradas no anexo I da Diretiva 2003/87/CE;
 
-Esse pedido é feito, no máximo, uma vez por ano.
+c) Contabilizar no cálculo da quantidade exigida de economias de energia, as economias de energia obtidas nos setores da transformação, distribuição e transporte de energia, incluindo nas infraestruturas das redes de aquecimento e arrefecimento urbano eficientes, graças à aplicação dos requisitos estabelecidos no artigo 14.º, n.º 4, no artigo 14.º, n.º 5, alínea b), e no artigo 15.º, n.^os^ 1 a 6 e n.º 9. Os Estados-Membros informam a Comissão sobre as suas medidas políticas projetadas no contexto da presente alínea para o período de 1 de janeiro de 2021 a 31 de dezembro de 2030, como parte dos seus planos nacionais integrados em matéria de energia e clima. O impacto destas medidas deve ser calculado de acordo com o anexo V e incluído nos referidos planos;
 
-9. Em alternativa ao estabelecimento de um regime de obrigação de eficiência energética ao abrigo do n.º 1, os Estados-Membros podem optar por tomar outras medidas políticas destinadas a obter economias de energia entre os consumidores finais, desde que essas medidas políticas satisfaçam os critérios previstos nos n.^os^ 10 e 11. A quantidade anual de novas economias de energia conseguidas graças a esta abordagem deve ser equivalente à quantidade de novas economias de energia exigidas nos termos dos n.^os^ 1, 2 e 3. Desde que a equivalência se mantenha, os Estados-Membros podem combinar regimes obrigatórios com medidas políticas alternativas, incluindo programas nacionais de eficiência energética.
+d) Contabilizar no cálculo da quantidade exigida de economias de energia, economias de energia resultantes de ações específicas executadas desde 31 de dezembro de 2008 que continuam a ter impacto em 2020 no que diz respeito ao período de vigência da obrigação referido no n.º 1, primeiro parágrafo, alínea a), e após 2020 no que diz respeito ao período referido no n.º 1, primeiro parágrafo, alínea b), e que podem ser medidas e verificadas;
 
-Entre as medidas políticas referidas no primeiro parágrafo podem incluir-se as seguintes medidas ou combinações de medidas:
+e) Contabilizar no cálculo da quantidade exigida de economias de energia, as economias de energia resultantes de medidas políticas, desde que seja possível demonstrar que tais medidas resultam em ações específicas empreendidas de 1 de janeiro de 2018 a 31 de dezembro de 2020 que geram economias após 31 de dezembro de 2020;
 
-a) Taxas sobre a energia ou o dióxido de carbono que tenham por efeito reduzir o consumo final de energia;
+f) Excluir do cálculo da quantidade exigida de economias de energia, 30 % da quantidade verificável de energia produzida sobre ou nos edifícios para consumo próprio, em resultado de medidas políticas destinadas a promover novas instalações de tecnologias de energia renovável;
 
-b) Mecanismos e instrumentos de financiamento ou incentivos fiscais que levem à aplicação de tecnologias ou técnicas eficientes do ponto de vista energético e que tenham por efeito reduzir o consumo final de energia;
+g) Contabilizar no cálculo da quantidade exigida de economias de energia, as economias de energia que excedam as economias de energia exigidas para o período de vigência da obrigação de 1 de janeiro de 2014 a 31 de dezembro de 2020, desde que essas economias resultem de ações específicas realizadas ao abrigo das medidas políticas referidas nos artigos 7.º-A e 7.º-B, notificadas pelos Estados-Membros nos seus planos nacionais de ação para a eficiência energética e comunicadas nos seus relatórios intercalares nos termos do artigo 24.º.
 
-c) Disposições regulamentares ou acordos voluntários que levem à aplicação de tecnologias ou técnicas eficientes do ponto de vista energético e que tenham por efeito reduzir o consumo final de energia;
+5.
 
-d) Normas que visem melhorar a eficiência energética dos produtos e serviços, incluindo edifícios e veículos, exceto nos casos em que tenham caráter obrigatório e sejam aplicáveis nos Estados-Membros por força da legislação da União;
+Os Estados-Membros devem aplicar e calcular o efeito das opções tomadas nos termos do n.º 4 para os períodos referidos no n.º 1, primeiro parágrafo, alíneas a) e b), separadamente:
 
-e) Sistemas de rotulagem energética, com exceção dos que tenham caráter obrigatório e sejam aplicáveis nos Estados-Membros por força da legislação da União;
+a) Para calcular a quantidade exigida de economias de energia para o período de vigência da obrigação a que se refere o n.º 1, primeiro parágrafo, alínea a), os Estados-Membros podem aplicar o n.º 4, alíneas a), a d). Consideradas em conjunto, as opções tomadas nos termos do n.º 3 não podem exceder 25 % da quantidade de economias de energia referida no n.º 1, primeiro parágrafo, alínea a);
 
-f) Ações de formação e sensibilização, nomeadamente programas de aconselhamento energético, que levem à aplicação de tecnologias ou técnicas eficientes do ponto de vista energético e que tenham por efeito reduzir o consumo final de energia;
+b) Para calcular a quantidade exigida de economias de energia para o período de vigência da obrigação a que se refere o n.º 1, primeiro parágrafo, alínea b), os Estados-Membros podem aplicar o n.º 4, alíneas b) a g), desde que as ações específicas referidas no n.º 4, alínea d) continuem a ter um impacto verificável e mensurável após 31 de dezembro de 2020. Todas as opções escolhidas nos termos do n.º 4 consideradas em conjunto não podem conduzir a uma redução de mais de 35 % da quantidade das economias de energia calculadas de acordo com os n.^os^ 2 e 3.
 
-Até 5 de dezembro de 2013, os Estados-Membros notificam a Comissão das medidas políticas que tencionam adotar para efeitos do primeiro parágrafo do presente número e do artigo 20, n.º 6, de acordo com o quadro previsto no Anexo V, ponto 4, indicando de que modo contam atingir o nível de economias exigido. No caso das medidas políticas referidas no segundo parágrafo do presente número e no artigo 20, n.º 6, a notificação feita à Comissão deve indicar de que modo são preenchidos os critérios previstos no n.º 10. No caso de medidas políticas não referidas no segundo parágrafo do presente número ou no artigo 20, n.º 6, os Estados-Membros devem explicar de que forma é atingido um nível equivalente de economias, de controlo e de verificação. A Comissão pode apresentar sugestões de alteração no prazo de três meses após a notificação.
+Independentemente de os Estados-Membros excluírem total ou parcialmente a energia utilizada nos transportes da sua base de cálculo ou utilizarem qualquer das opções enumeradas no n.º 4, devem assegurar que a quantidade líquida calculada das novas economias a realizar no consumo de energia final durante o período de vigência da obrigação de 1 de janeiro de 2021 a 31 de dezembro de 2030 não é inferior à quantidade resultante da aplicação da taxa de economias anual referida no n.º 1, primeiro parágrafo, alínea b).
 
-10. Sem prejuízo do n.º 11, os critérios de definição das medidas políticas adotadas nos termos do n.º 9, segundo parágrafo, e do artigo 20, n.º 6, são os seguintes:
+6. Os Estados-Membros devem descrever nos seus planos nacionais integrados de energia e do clima, nos termos do anexo III do Regulamento (UE) 2018/1999, o cálculo da quantidade de economias de energia a realizar durante o período entre 1 de janeiro de 2021 a 31 de dezembro de 2030 referido no n.º 1, primeiro parágrafo, alínea b), do presente artigo e, se for caso disso, explicar como foram definidas a taxa anual de economias e a sua base de cálculo e de que forma e em que medida as opções constantes do n.º 4 do presente artigo que foram aplicadas.
 
-a) As medidas políticas preveem, no mínimo, dois períodos intermédios até 31 de dezembro de 2020, e levam à realização do nível de ambição estabelecido no n.º 1;
+7. As economias de energia realizadas após 31 de dezembro de 2020 não são contabilizadas para efeitos da quantidade das economias cumulativas de energia exigidas para o período de 1 de janeiro de 2014 a 31 de dezembro de 2020.
 
-b) As responsabilidades das partes executantes, das partes intervenientes ou das autoridades públicas de execução, consoante o caso, são definidas;
+8.
 
-c) As economias de energia a obter são determinadas de forma transparente;
+Em derrogação do n.º 1 do presente artigo, os Estados-Membros que autorizam as partes sujeitas a obrigação a utilizar a opção prevista no artigo 7.º-A, n.º 6, alínea b), podem, para efeitos do n.º 1, primeiro parágrafo, alínea a), do presente artigo, contabilizar as economias de energia obtidas num determinado ano após 2010 e antes do período de vigência da obrigação referido no n.º 1, primeiro parágrafo, alínea a), do presente artigo, como se, em vez disso, tivessem sido obtidas essas economias de energia após 31 de dezembro de 2013 e antes de 1 de janeiro de 2021, desde que se verifiquem todas as circunstâncias seguintes:
 
-d) O nível de economias de energia exigido ou a realizar pelas medidas políticas é expresso em consumo de energia final ou de energia primária, utilizando os fatores de conversão previstos no Anexo IV;
+a) O regime de obrigação de eficiência energética vigorou em qualquer momento entre 31 de dezembro de 2009 e 31 de dezembro de 2014 e foi incluído no primeiro plano nacional de ação para a eficiência energética dos Estados-Membros apresentado nos termos do artigo 24.º, n.º 2;
 
-e) As economias de energia são calculadas utilizando os métodos e os princípios previstos no Anexo V, pontos 1 e 2;
+b) As economias foram geradas ao abrigo do regime de obrigação;
 
-f) As economias de energia são calculadas utilizando os métodos e os princípios previstos no Anexo V, ponto 3;
+c) As economias são calculadas de acordo com o anexo V;
 
-g) As partes intervenientes apresentam, a menos que tal seja impossível, um relatório anual sobre as economias de energia realizadas, que é tornado público;
+d) Os anos em que as economias são contabilizadas como tendo sido obtidas tenham sido comunicados nos planos nacionais de ação para a eficiência energética nos termos do artigo 24.º, n.º 2.
 
-h) Os resultados são objeto de acompanhamento, e são previstas medidas adequadas caso os progressos registados não sejam satisfatórios;
+9. Os Estados-Membros asseguram que as economias resultantes das medidas políticas referidas nos artigos 7.º-A, 7.º-B e 20.º, n.º 6, sejam calculadas nos termos do anexo V.
 
-i) É criado um sistema de controlo que inclui a verificação independente de uma proporção estatisticamente significativa das medidas de melhoria da eficiência energética; e
+10. Os Estados-Membros realizam a quantidade de economias de energia exigida por força do n.º 1 do presente artigo estabelecendo o regime de obrigação de eficiência energética a que se refere o artigo 7.º-A ou adotando as medidas políticas alternativas a que se refere o artigo 7.º-B. Os Estados-Membros podem combinar um regime de obrigação de eficiência energética com medidas políticas alternativas.
 
-j) São publicados anualmente dados sobre as tendências anuais em matéria de economias de energia.
+11. Nas medidas estratégicas necessárias para cumprir as suas obrigações de economias de energia, os Estados-Membros tomam em conta a necessidade de aliviar a precariedade energética, de acordo com os critérios por eles estabelecidos e tendo em conta as práticas por eles seguidas neste domínio, exigindo, na medida do adequado, que uma parte das medidas de eficiência energética ao abrigo dos seus regimes nacionais de obrigação de eficiência energética, das medidas políticas alternativas e dos programas ou ações financiados ao abrigo de um fundo nacional para a eficiência energética, seja executada prioritariamente entre os agregados familiares vulneráveis, incluindo os afetados pela precariedade energética e, quando adequado, na habitação social.
 
-11. Os Estados-Membros asseguram que as taxas referidas no n.º 9, segundo parágrafo, alínea a), satisfaçam os critérios estabelecidos no n.º 10, alíneas a), b), c), d), f), h) e j).
+Os Estados-Membros incluem informações sobre o resultado das medidas destinadas a atenuar a precariedade energética no contexto da presente diretiva nos seus relatórios intercalares nacionais integrados nos domínios da energia e do clima, de acordo com o Regulamento (UE) 2018/1999.
 
-Os Estados-Membros asseguram que as disposições regulamentares e os acordos voluntários referidos no n.º 9, segundo parágrafo, alínea c), satisfaçam os critérios estabelecidos no n.º 10, alíneas a), b), c), d), e), g), h), i) e j).
-
-Os Estados-Membros asseguram que as outras medidas políticas referidas no n.º 9, segundo parágrafo, e os Fundos Nacionais de Eficiência Energética a que se refere o artigo 20, n.º 6, satisfaçam os critérios estabelecidos no n.º 10, alíneas a), b), c), d), e), h), i) e j).
-
-12. Os Estados-Membros asseguram que, caso se verifique uma sobreposição do impacto das medidas políticas e das ações específicas, não seja feita uma dupla contabilização das economias de energia.
+12. Os Estados-Membros devem demonstrar que, caso se verifique uma sobreposição do impacto das medidas políticas e das ações específicas, não é efetuada uma dupla contabilização das economias de energia.
