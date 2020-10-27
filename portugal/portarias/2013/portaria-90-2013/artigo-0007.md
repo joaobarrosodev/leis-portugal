@@ -14,6 +14,8 @@ d) Quando, tratando-se de embarcações referidas no n.º 2 do artigo 2.º, haja
 
 3 - Eventuais capturas de espadarte efetuadas após o limite ou a data, referidos nos números anteriores, ficam proibidas de manutenção a bordo, transbordo, desembarque, transporte, armazenagem, exposição ou venda, devendo os espécimes indevidamente capturados ser imediatamente devolvidos ao mar.
 
-4 - Sempre que a pesca de espadarte tenha sido aberta ao abrigo do disposto no n.º 4 do artigo 6.º, as capturas não descarregadas até 31 de dezembro por qualquer embarcação são imputadas à quota da mesma do ano seguinte.
+4 - Sempre que a pesca de espadarte tenha sido aberta ao abrigo do disposto no n.º 4 do artigo 6.º, as capturas não descarregadas até 31 de dezembro por qualquer embarcação são imputadas à quota da mesma do ano seguinte, exceto se a quota da embarcação não estiver integrada na gestão conjunta ou, estando, as capturas realizadas em cada ano não ultrapassem a sua quota individual ou a quota do grupo a que pertença.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2020 - Diário da República n.º 208/2020, Série I de 2020-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/254-2020-146244168), em vigor a partir de 2020-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 271-A/2018 - Diário da República n.º 189/2018, 1º Suplemento, Série I de 2018-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/271-a-2018-116576561), em vigor a partir de 2018-10-02

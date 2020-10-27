@@ -18,6 +18,8 @@
 
 [Artigo 6.º-A — Tamanho mínimo](artigo-0006-a.md)
 
+[Artigo 6.º-B — Paragem de pesca](artigo-0006-b.md)
+
 [Artigo 7.º — Proibição de pesca](artigo-0007.md)
 
 [Artigo 8.º — Norma revogatória](artigo-0008.md)

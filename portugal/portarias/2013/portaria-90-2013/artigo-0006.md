@@ -2,7 +2,7 @@
 
 1 - A repartição de quotas efectuada nos termos da presente Portaria não é constitutiva de direitos, podendo a todo o tempo ser alterada ou retirada, em resultado de decisões nacionais ou comunitárias, no âmbito da conservação dos recursos.
 
-2 - Por despacho do Diretor-geral da DGRM, as quotas das embarcações constantes dos Anexos I e II à presente Portaria que sejam definitivamente retiradas da frota de pesca com recurso a ajuda pública, são repartidas equitativamente pelas restantes embarcações constantes do mesmo anexo que a embarcação retirada da frota.
+2 - Por despacho do Diretor-Geral da DGRM, as quotas das embarcações constantes dos Anexos I e II à presente portaria que sejam definitivamente retiradas da frota de pesca com recurso a ajuda pública ou resultantes de reforço de quota obtidas através de transferência são repartidas igualmente pelas embarcações licenciadas.
 
 3 - Por despacho do Diretor-Geral da DGRM, sempre que as quotas detidas pelas embarcações constantes dos anexos i e ii não tenham sido objeto de transferência nos termos do n.º 2 do artigo 5.º ou as embarcações em causa não tenham sido licenciadas para o exercício da pesca, as respetivas quotas são repartidas equitativamente pelas restantes embarcações do mesmo anexo, exceto se o armador tiver informado a DGRM, o mais tardar até 31 de março, da sua intenção de licenciar a embarcação para o ano em causa.
 
@@ -13,6 +13,8 @@
 6 - Para efeitos do disposto no número anterior, e sem prejuízo da transferência de quotas prevista no artigo 5.º, as organizações de produtores ou associações de profissionais da pesca comunicam à DGRM a identificação das embarcações cujas capturas determinaram o exceder da quota sujeita a gestão conjunta por aquelas, bem como o volume de capturas em excesso.
 
 7 - As embarcações referidas no número anterior, caso saiam da gestão conjunta, ficam obrigadas a compensar a organização de produtores ou associação de profissionais, no ano ou anos seguintes, nas condições fixadas por despacho do Diretor-geral da DGRM.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2020 - Diário da República n.º 208/2020, Série I de 2020-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/254-2020-146244168), em vigor a partir de 2020-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 271-A/2018 - Diário da República n.º 189/2018, 1º Suplemento, Série I de 2018-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/271-a-2018-116576561), em vigor a partir de 2018-10-02
 
