@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-01 | REGULAMENTO (UE) N. o 487/2013 e mais 4 atos |
 | 2019-12-01 | REGULAMENTO (UE) 2015/1221 e mais 7 atos |
 | 2020-10-17 | REGULAMENTO (UE) 2017/542 DA COMISSÃO de 22 de março de 2017 e mais 3 atos |
+| 2020-10-28 | M23 |

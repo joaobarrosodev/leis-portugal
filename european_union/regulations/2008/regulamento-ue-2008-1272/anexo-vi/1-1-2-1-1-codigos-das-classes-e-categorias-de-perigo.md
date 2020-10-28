@@ -13,7 +13,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#E0047) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0047) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |

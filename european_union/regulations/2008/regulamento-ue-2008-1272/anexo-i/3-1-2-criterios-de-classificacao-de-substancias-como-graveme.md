@@ -8,7 +8,7 @@
 | Ver: | Nota a) Nota b) |  |  |  |
 | Cutânea (mg/kg de peso corporal) | ATE ≤ 50 | 50 < ATE ≤ 200 | 200 < ATE ≤ 1 000 | 1 000 < ATE ≤ 2 000 |
 | Ver: | Nota a) Nota b) |  |  |  |
-| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/a1af7207-03f6-11eb-a511-01aa75ed71a1.0020.02/DOC_1#E0026)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
+| Gás (ppmV [(^1^)](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0026)) | ATE ≤ 100 | 100 < ATE ≤ 500 | 500 < ATE ≤ 2 500 | 2 500 < ATE ≤ 20 000 |
 | Ver: | Nota a) Nota b) Nota c) |  |  |  |
 | Vapor (mg/l) | ATE ≤ 0,5 | 0,5 < ATE ≤ 2,0 | 2,0 < ATE ≤ 10,0 | 10,0 < ATE ≤ 20,0 |
 | Ver: | Nota a) Nota b) Nota c) Nota d) |  |  |  |
