@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/4612479b-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -598,11 +598,14 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 300 | (3) | Unicamente polpa de cebola, de alho e de chalota |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 800 | (3) | Unicamente polpa de rábano |  |
 | E 296 | Ácido málico | *quantum satis* |  | Unicamente batata não transformada e descascada pré-embalada |  |
+| [▼M94](http://publications.europa.eu/resource/celex/32020R1419) |  |  |  |  |  |
+| E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir, batata não transformada e descascada pré-embalada e produtos hortícolas de cor branca pré-embalados, destinados a transformação posterior, incluindo o tratamento térmico, antes do consumo |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 300 | Ácido ascórbico | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 302 | Ascorbato de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
-| E 330 | Ácido cítrico | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
+| [▼M94](http://publications.europa.eu/resource/celex/32020R1419) |  |  |  |  |  |
+| E 330 | Ácido cítrico | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir, batata não transformada e descascada pré-embalada e produtos hortícolas de cor branca pré-embalados, destinados a transformação posterior, incluindo o tratamento térmico, antes do consumo |  |
+| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente frutas e produtos hortícolas não transformados, refrigerados, pré-embalados e prontos a consumir e batata não transformada e descascada pré-embalada |  |
