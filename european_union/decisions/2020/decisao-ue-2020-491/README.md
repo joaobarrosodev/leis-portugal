@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-07-27 | leis-portugal (ato por identificar) |
+| 2020-10-29 | DECISÃO (UE) 2020/1573 DA COMISSÃO de 28 de outubro de 2020 |
