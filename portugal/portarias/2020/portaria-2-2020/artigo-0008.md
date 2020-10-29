@@ -4,6 +4,8 @@
 
 2 - Deste requerimento constam os elementos informativos necessários à verificação dos requisitos genéricos estabelecidos para o cuidador informal, bem como os documentos e elementos de prova a apresentar.
 
-3 - O requerimento deve ser instruído com comprovativo do consentimento da pessoa cuidada nos termos do artigo 7.º e atestado médico que certifique que o requerente possui condições físicas e psicológicas adequadas aos cuidados a prestar à pessoa cuidada, nos termos da alínea c) do artigo 4.º
+3 - O requerimento deve ser instruído com comprovativo do consentimento da pessoa cuidada nos termos do artigo 7.º
 
 4 - A não apresentação dos documentos referidos no número anterior determina o indeferimento liminar do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 256/2020 - Diário da República n.º 210/2020, Série I de 2020-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/256-2020-146608649), em vigor a partir de 2020-10-29
