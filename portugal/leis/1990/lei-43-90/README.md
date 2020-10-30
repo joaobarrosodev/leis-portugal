@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-06-09 | Lei n.º 15/2003 |
 | 2007-08-29 | Lei n.º 45/2007 |
 | 2017-07-14 | Lei n.º 51/2017 |
+| 2020-10-30 | Lei n.º 63/2020 |

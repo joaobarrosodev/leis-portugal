@@ -54,9 +54,11 @@
 
 [Artigo 22.º — Diligência conciliadora](artigo-0022.md)
 
-[Artigo 23.º — Sanções](artigo-0023.md)
+[Artigo 23.º — Incumprimento do dever de colaboração](artigo-0023.md)
 
 [Artigo 24.º — Apreciação pelo Plenário](artigo-0024.md)
+
+[Artigo 24.º-A — Apreciação pela comissão](artigo-0024-a.md)
 
 [Artigo 25.º — Não caducidade](artigo-0025.md)
 
