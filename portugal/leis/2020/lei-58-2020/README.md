@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-08-31 | Lei n.º 58/2020 |
+| 2020-10-30 | Declaração de Retificação n.º 41/2020 |

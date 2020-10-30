@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Alteração ao Decreto-Lei n.º 298/92, de 31 de dezembro
 
-Os artigos 81.º, 81.º-A, 116.º-AA e 116.º-AB do Decreto-Lei n.º 298/92, de 31 de dezembro, passam a ter a seguinte redação:
+Os artigos 81.º, 81.º-A, 116.º-AA e 116.º-AB do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado em anexo ao Decreto-Lei n.º 298/92, de 31 de dezembro, passam a ter a seguinte redação:
 
 «Artigo 81.º
 
@@ -117,3 +117,5 @@ Artigo 116.º-AB
 4 - [...]
 
 5 - [...]»
+
+> Alterado pelo/a [Declaração de Retificação n.º 41/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2020-147101680), publicado em 2020-10-30.

@@ -274,8 +274,6 @@
 
 ### Capítulo VI — Deveres específicos das entidades não financeiras
 
-#### Secção I — Disposições gerais
-
 [Artigo 74.º — Deveres das entidades não financeiras](anexo-ii-2/artigo-0074.md)
 
 [Artigo 75.º — Dever específico de formação](anexo-ii-2/artigo-0075.md)
@@ -438,8 +436,6 @@
 
 ##### Subsecção I — Cooperação entre autoridades setoriais
 
-##### Divisão I — Disposições gerais
-
 [Artigo 128.º — Objeto, âmbito e princípio da reciprocidade](anexo-ii-2/artigo-0128.md)
 
 [Artigo 129.º — Dever geral de cooperação](anexo-ii-2/artigo-0129.md)
@@ -527,8 +523,6 @@
 [Artigo 159.º-A — Responsabilidade e punição das pessoas coletivas e entidades equiparadas](anexo-ii-2/artigo-0159-a.md)
 
 #### Secção II — Ilícitos contraordenacionais
-
-##### Subsecção I — Disposições gerais
 
 [Artigo 160.º — Aplicação no espaço](anexo-ii-2/artigo-0160.md)
 
@@ -618,8 +612,6 @@
 
 [Anexo III — Republicação da Lei n.º 89/2017, de 21 de agosto](anexo-iii-3/anexo.md)
 
-### Capítulo I — Disposições gerais
-
 [Artigo 1.º — Objeto](anexo-iii-3/artigo-0001.md)
 
 [Artigo 2.º — Regime Jurídico do Registo Central do Beneficiário Efetivo](anexo-iii-3/artigo-0002.md)
@@ -677,8 +669,6 @@
 [Artigo 25.º — Entrada em vigor](anexo-iii-3/artigo-0025.md)
 
 [Anexo — Regime Jurídico do Registo Central do Beneficiário Efetivo](anexo/anexo.md)
-
-### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Registo Central de Beneficiário Efetivo](anexo/artigo-0001.md)
 
