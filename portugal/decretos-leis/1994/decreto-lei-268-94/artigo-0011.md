@@ -1,3 +1,9 @@
 ###### Artigo 11.º — Obras
 
-Para efeitos da aplicação do disposto nos artigos 9.º, 10.º, 12.º e 165.º do Regulamento Geral das Edificações Urbanas, aprovado pelo Decreto-Lei n.º 38382, de 7 de Agosto de 1961, é suficiente a notificação do administrador do condomínio.
+1 - Para efeito de aplicação do disposto nos artigos 89.º a 91.º do Regime Jurídico da Urbanização e Edificação (RJUE), aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, relativamente a obras necessárias nas partes comuns do edifício, é suficiente a notificação ao administrador do condomínio.
+
+2 - No caso do número anterior, se houver lugar à execução coerciva das obras, cada condómino é responsável pelos encargos com a realização das mesmas na proporção da sua quota, sendo o respetivo pagamento assegurado nos termos dos artigos 108.º e 108.º-B do RJUE.
+
+3 - No caso de edifício em que um dos condóminos é uma entidade pública com atribuições na área da gestão habitacional, as obras necessárias nas partes comuns podem ser determinadas e promovidas por essa entidade nos termos do regime a que se referem os números anteriores, caso em que a notificação e, se necessário, os elementos referidos no n.º 4 do artigo 89.º são por esta remetidos ao município competente, estando a correspondente operação urbanística sujeita a parecer prévio da câmara municipal nos termos do n.º 2 do artigo 7.º do RJUE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

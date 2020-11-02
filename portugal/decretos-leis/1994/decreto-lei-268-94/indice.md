@@ -22,6 +22,10 @@
 
 [Artigo 10.º — Obrigação de constituição da propriedade horizontal e de obtenção da licença de utilização](artigo-0010.md)
 
+[Artigo 10.º-A — Administração provisória](artigo-0010-a.md)
+
 [Artigo 11.º — Obras](artigo-0011.md)
 
 [Artigo 12.º — Direito transitório](artigo-0012.md)
+
+[Assinatura](assinatura.md)
