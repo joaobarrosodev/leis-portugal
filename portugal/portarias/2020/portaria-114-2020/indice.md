@@ -8,7 +8,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo](anexo/anexo.md)
+[Anexo — REGULAMENTO DO REGIME DE APOIO À CESSAÇÃO TEMPORÁRIA DAS ATIVIDADES DE PESCA COM RECURSO A ARTES DE CERCO](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
@@ -23,6 +23,8 @@
 [Artigo 6.º — Elegibilidade dos beneficiários e destinatários dos apoios](anexo/artigo-0006.md)
 
 [Artigo 7.º — Período de paragem](anexo/artigo-0007.md)
+
+[Artigo 7.º-A — Período de paragem compreendido entre 14 de outubro e 31 de dezembro de 2020](anexo/artigo-0007-a.md)
 
 [Artigo 8.º — Natureza e montante do apoio](anexo/artigo-0008.md)
 
