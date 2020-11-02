@@ -216,7 +216,7 @@
 
 [Artigo 82.º — Dotação orçamental](artigo-0082.md)
 
-[Artigo 83.º — Disposições transitórias](artigo-0083.md)
+[Artigo 83.º — Disposições especiais](artigo-0083.md)
 
 [Artigo 84.º — Regulamentação](artigo-0084.md)
 

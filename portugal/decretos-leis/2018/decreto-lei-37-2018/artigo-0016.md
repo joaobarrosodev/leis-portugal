@@ -6,6 +6,8 @@
 
 3 - O apoio referido no número anterior é concedido sob a forma de comparticipação, devendo o IHRU, I. P., destinar até 2 % da dotação anual do 1.º Direito para assegurar o financiamento das despesas com as contratações referidas no número anterior.
 
-4 - Durante o ano de 2019, o apoio técnico referido no número anterior pode exceder 2 % da dotação anual do 1.º Direito, com um limite máximo de (euro) 4 000 000, desde que o montante excedente seja compensado nos anos seguintes.
+4 - O apoio financeiro referido nos números anteriores pode exceder 2/prct. de cada dotação anual do 1.º Direito, com um limite máximo de (euro) 4 000 000,00.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
 
 > Alterado pelo/a Artigo 184.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

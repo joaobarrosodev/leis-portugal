@@ -12,4 +12,18 @@ c) Considerar o pedido como candidatura individualizada.
 
 3 - Os pedidos de apoio nos casos referidos nos artigos 11.º e 12.º devem incluir informação do município quanto às especificidades do projeto que, sendo relativas a características específicas de reabilitação das frações ou dos prédios e ou da respetiva organização espacial, implicam a sua aceitação quanto às propostas de manutenção do existente e de demolições ou ampliações previstas.
 
+4 - Quando a Estratégia Local de Habitação (ELH) preveja soluções habitacionais para pessoas e agregados habitacionais através de financiamento concedido diretamente aos mesmos, o município, no prazo máximo de 90 dias a contar da notificação do IHRU, I. P., de aprovação da concordância da sua ELH, deve enviar uma comunicação a essas pessoas e agregados a informá-los dessa aprovação e da sua condição de beneficiários diretos, dando conhecimento ao IHRU, I. P., aquando da conclusão do envio da totalidade das comunicações.
+
+5 - As pessoas e os agregados dispõem de um prazo de 18 meses, a contar da receção da comunicação a que se refere o número anterior, para apresentar junto do município ou diretamente ao IHRU, I. P., a sua candidatura para acesso a uma solução habitacional adequada, devendo a informação relativa a esta faculdade e ao respetivo prazo constar da referida comunicação.
+
+6 - Nos casos em que as candidaturas de beneficiários lhe sejam apresentadas diretamente, o IHRU, I. P., deve dar conhecimento desse facto ao município competente, dispondo este de um prazo de 30 dias para emitir parecer, considerando-se que o parecer é favorável se nada disser dentro do prazo.
+
+7 - As candidaturas a que se refere o número anterior são instruídas, com apoio técnico do município ou do IHRU, I. P., consoante for o caso, na área própria do município na plataforma eletrónica do 1.º Direito e avaliadas pelo IHRU, I. P., nos termos do artigo 63.º
+
+8 - As candidaturas apresentadas diretamente ao IHRU, I. P., que sejam por este aprovadas e registadas na plataforma eletrónica do 1.º Direito, são consideradas, para todos os efeitos, apoiadas ao abrigo deste programa como uma solução habitacional promovida no âmbito da ELH do correspondente município.
+
+9 - A pessoa ou o agregado que, na sequência da comunicação referida no n.º 4, não apresentar candidatura no prazo de 18 meses perde direito a aceder a uma solução habitacional no âmbito das candidaturas apresentadas pelo município ao abrigo da sua ELH, sem prejuízo de este as poder sinalizar novamente em período subsequente.
+
 > Nota: [Artigo 13.º, Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578) O disposto nos n.os 4 a 9 do artigo 59.º do Decreto-Lei n.º 37/2018, de 4 de junho, na redação dada pelo presente decreto-lei, é aplicável no caso da Estratégia Local de Habitação cuja concordância, à data de entrada em vigor do presente decreto-lei, já tenha sido aprovada pelo IHRU, I. P., devendo a comunicação aos beneficiários diretos prevista no n.º 4 desse artigo 59.º ser efetuada pelos municípios abrangidos no prazo máximo de 120 dias a contar da referida data.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

@@ -1,7 +1,19 @@
-###### Artigo 83.º — Disposições transitórias
+###### Artigo 83.º — Disposições especiais
 
-1 - Até à revisão do regime de habitação de custos controlados, estabelecido pela Portaria n.º 500/97, de 22 de julho, e exceto no caso a que se refere o n.º 13 dessa portaria, os encargos com o terreno não são considerados para efeito dos limites máximos ali previstos, sendo estes limites majorados em 10 % quando a construção incorpore soluções de sustentabilidade ambiental e de acessibilidades.
+1 - (Revogado.)
 
-2 - Até à implementação da funcionalidade do sítio na Internet do Portal da Habitação relativa ao 1.º Direito, os atos cuja realização o presente decreto-lei prevê são realizados por outros meios de comunicação admitidos nos termos legais aplicáveis.
+2 - (Revogado.)
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+3 - Os financiamentos ao abrigo do 1.º Direito que tenham por objeto soluções habitacionais promovidas pelas entidades referidas no artigo 26.º com conclusão ocorrida até 31 de dezembro de 2023 beneficiam de uma majoração do montante a financiar a título de comparticipação de:
+
+a) 7,50 %, quando a conclusão da solução habitacional se verifique até 31 de dezembro de 2021;
+
+b) 5 %, quando se verifique até 31 de dezembro de 2022; e
+
+c) 2,5 %, quando se verifique até 31 de dezembro de 2023.
+
+4 - A parte da comparticipação correspondente à majoração prevista no número anterior não conta para o limite estabelecido no n.º 5 do artigo 19.º e é disponibilizada com a conclusão da solução habitacional, considerando-se como tal a data do início do processo de atribuição das habitações às pessoas e agregados habitacionais a que essa solução habitacional se destina.
+
+5 - A contratação de comparticipações ao abrigo do 1.º Direito após 31 de dezembro de 2024 está sujeita ao procedimento concursal a que se refere o artigo 64.º
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

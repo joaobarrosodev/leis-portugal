@@ -4,6 +4,8 @@
 
 2 - As comparticipações e os empréstimos à aquisição são disponibilizados no ato de celebração das escrituras, sem prejuízo da possibilidade de adiantamento das verbas necessárias para pagamento de quantias devidas a título de sinal ou de princípio de pagamento de contratos-promessa.
 
-3 - O IHRU, I. P., pode fazer depender cada libertação de verbas da apresentação de documentos que comprovem a boa aplicação dos montantes recebidos.
+3 - As despesas elegíveis não abrangidas pelo disposto nos números anteriores, relativas a atos ou contratos complementares do contrato principal, tais como as relativas a prestações de serviços para elaboração de projetos e à constituição de uma cooperativa de habitação e construção ou de uma associação de moradores, podem ser objeto de adiantamento do financiamento.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 116/2025 - Diário da República n.º 207/2025, Série I de 2025-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2025-942401304) As alterações introduzidas ao presente Decreto-Lei são aplicáveis aos atos e contratos a realizar após a data da sua entrada em vigor, bem como às relações jurídicas já constituídas e às candidaturas que tenham sido tempestivamente submetidas ao abrigo do Aviso n.º 01/CO2-i01/2021.
+4 - O IHRU, I. P., pode fazer depender cada libertação de verbas da apresentação de documentos que comprovem a boa aplicação dos montantes recebidos.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
