@@ -24,6 +24,8 @@
 
 [Artigo 7.º — Período de paragem](anexo/artigo-0007.md)
 
+[Artigo 7.º-A — Período de paragem compreendido entre 14 de outubro e 31 de dezembro de 2020](anexo/artigo-0007-a.md)
+
 [Artigo 8.º — Natureza e montante do apoio](anexo/artigo-0008.md)
 
 [Artigo 9.º — Apresentação das candidaturas](anexo/artigo-0009.md)
