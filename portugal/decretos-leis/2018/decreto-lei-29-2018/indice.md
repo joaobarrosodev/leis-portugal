@@ -40,6 +40,8 @@
 
 [Artigo 15.º — Apoio financeiro a habitação permanente](artigo-0015.md)
 
+[Artigo 15.º-A — Apoio ao proprietário de habitação arrendada](artigo-0015-a.md)
+
 [Artigo 16.º — Montantes e condições dos apoios](artigo-0016.md)
 
 [Artigo 17.º — Valores de referência](artigo-0017.md)
@@ -81,3 +83,5 @@
 [Artigo 30.º — Norma revogatória](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
