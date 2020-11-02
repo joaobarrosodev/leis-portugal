@@ -483,3 +483,5 @@
 [Artigo 205.º — Norma revogatória](artigo-0205.md)
 
 [Artigo 206.º — Entrada em vigor](artigo-0206.md)
+
+[Assinatura](assinatura.md)

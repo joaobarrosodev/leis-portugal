@@ -1,6 +1,10 @@
 ###### Artigo 123.º — Alteração simplificada
 
-1 - Estão sujeitas a um regime procedimental simplificado, as alterações de planos intermunicipais e municipais que resultem da necessidade de redefinição do uso do solo, determinada pela cessação de servidões administrativas e de restrições de utilidade pública ou pela desafetação de bens imóveis do domínio público ou dos fins de utilidade pública a que se encontravam adstritos, designadamente os do domínio privado indisponível do Estado.
+1 - Estão sujeitas a um regime procedimental simplificado as alterações de planos intermunicipais e municipais que resultem da necessidade de:
+
+a) Redefinição do uso do solo, determinada pela cessação de servidões administrativas e de restrições de utilidade pública ou pela desafetação de bens imóveis do domínio público ou dos fins de utilidade pública a que se encontravam adstritos, designadamente os do domínio privado indisponível do Estado;
+
+b) Previsão de outra forma de execução de uma unidade operativa de planeamento e gestão, nos casos em que um plano diretor municipal defina que essa execução dependa de plano de urbanização e/ou plano de pormenor, designadamente através de um loteamento de iniciativa municipal, com o acordo das entidades públicas envolvidas, desde que, cumulativamente: i) a propriedade do solo seja exclusivamente pública e o uso predominante seja o habitacional, ii) traduza a execução de Estratégia Local de Habitação, prevista no Decreto-Lei n.º 37/2018, de 4 de junho, de Carta Municipal de Habitação ou de Bolsa de Habitação, previstas na Lei n.º 83/2019, de 3 de setembro.
 
 2 - A integração a que se refere o número anterior é feita por analogia, através da aplicação das normas do plano que são aplicáveis às parcelas confinantes e com as quais, a parcela em causa tenha condições para constituir uma unidade harmoniosa.
 
@@ -13,3 +17,5 @@
 6 - As alterações dos planos intermunicipais e municipais referidas no presente artigo, dependem de parecer não vinculativo da comissão de coordenação e desenvolvimento regional, quanto à conformidade com as disposições legais e regulamentares vigentes e à compatibilidade ou conformidade com os programas e os planos territoriais eficazes, o qual deve ser proferido no prazo de 10 dias a contar da data do envio da proposta.
 
 7 - As alterações simplificadas são aprovadas pela assembleia municipal, pelo conselho metropolitano, pela assembleia intermunicipal ou pelas assembleias municipais dos municípios associados para o efeito, consoante os casos, mediante proposta do executivo, aplicando-se o disposto no capítulo VIII.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
