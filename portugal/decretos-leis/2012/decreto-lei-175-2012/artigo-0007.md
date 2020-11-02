@@ -43,3 +43,5 @@ p) Até três personalidades de reconhecido mérito.
 5 - Os membros do conselho consultivo referidos nas alíneas h) a n) do n.º 2 são designados sob proposta das ordens profissionais ou associações que representam ou por prévia audição das entidades mais representativas do setor.
 
 6 - Sem prejuízo das competências conferidas por lei, compete ao conselho consultivo emitir os pareceres que lhe sejam solicitados pelo IHRU, I. P., designadamente sobre propostas de planos, programas e medidas nos domínios da habitação, da reabilitação urbana e do arrendamento urbano.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
