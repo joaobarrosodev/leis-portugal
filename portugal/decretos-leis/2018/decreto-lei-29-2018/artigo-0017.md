@@ -6,14 +6,14 @@ a) No caso de alojamento em estabelecimento hoteleiro ou similar, o valor diári
 
 b) No caso de arrendamento, o valor mediano das rendas por m2 de alojamentos familiares (euro) do concelho de localização da habitação, relativo ao último ano divulgado pelo INE, I. P., sem prejuízo do disposto no n.º 3;
 
-c) No caso de obras de reabilitação, o valor correspondente ao produto da área bruta objeto da reabilitação pelo valor base por m2 dos prédios edificados (Vc) estabelecido nos termos do artigo 39.º do Código do Imposto Municipal sobre os Imóveis (CIMI);
+c) No caso de obras de reabilitação ou de reconstrução e construção, o preço máximo por metro quadrado aplicável às habitações reabilitadas ou construídas ao abrigo do regime de habitação de custos controlados;
 
-d) No caso de obras de reconstrução e construção, o valor por m2 de área bruta encontrado pela aplicação do coeficiente 1,25 ao valor base por m2 dos prédios edificados (Vc) estabelecido nos termos do artigo 39.º do CIMI;
-
-e) No caso de aquisição ou de aquisição e reabilitação, o valor mediano das vendas por m2 de alojamentos familiares (euro) do concelho de localização da habitação, relativo ao último trimestre divulgado pelo INE, I. P., sem prejuízo do disposto no n.º 3.
+d) (Revogada.)
 
 2 - Os limites máximos de referência indicados nas alíneas c) a e) do número anterior são acrescidos dos montantes relativos às despesas referidas nas alíneas a) e b) do n.º 3 do artigo 15.º e, no caso de obras, podem ser aumentados em até um quarto do seu valor em casos excecionais devidamente fundamentados e aceites pelo IHRU, I. P., designadamente quando as obras devam ser precedidas de trabalhos prévios de demolição, contenção ou similares.
 
 3 - Nos casos de habitações situadas em concelhos não identificados na informação do INE, I. P., a que se referem as alíneas b) e e) do n.º 1, o limite máximo de referência para efeito de apoio à respetiva aquisição é o correspondente ao valor mediano da NUTS III ou, se esse não estiver disponível, da NUTS II.
 
 4 - Sempre que os preços e encargos objeto dos apoios financeiros sejam de valor superior ao valor de referência que lhes é aplicável nos termos do presente artigo, o montante da comparticipação é calculado em função desse valor de referência.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

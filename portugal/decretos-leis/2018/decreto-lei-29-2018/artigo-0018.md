@@ -8,4 +8,8 @@
 
 4 - Quando haja evidência da impossibilidade de obtenção da autorização referida no número anterior, o IHRU, I. P., sob proposta do município competente, pode aceitar o financiamento de uma solução habitacional alternativa para os candidatos.
 
-5 - Cabe ao IHRU, I. P., facultar a informação e o apoio técnico que se revelem necessários à instrução dos processos de candidatura pelo município competente e ou pela Região Autónoma.
+5 - Os atos previstos no presente decreto-lei, incluindo os referidos nos números anteriores, são realizados na Internet, no sítio do Portal da Habitação, salvo quando a utilização da via eletrónica for inviável, designadamente por razões técnicas ou relacionadas com a natureza do ato.
+
+6 - Cabe ao IHRU, I. P., facultar a informação e o apoio técnico que se revelem necessários à instrução dos processos de candidatura pelo município competente e ou pela Região Autónoma.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

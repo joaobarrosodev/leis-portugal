@@ -12,8 +12,14 @@
 
 6 - O regime especial de alienação caduca pelo decurso do prazo, bem como caduca no caso de dação ou de venda executiva da habitação para pagamento de dívidas de empréstimos hipotecários à aquisição ou à realização de obras, sendo a comparticipação paga ao IHRU, I. P., com o remanescente do produto da venda executiva, uma vez satisfeitas aquelas dívidas e as custas processuais.
 
-7 - O regime especial de alienação estabelecido nos números anteriores está sujeito a registo, a requerer pelo IHRU, I. P., sendo efetuado oficiosamente o cancelamento do registo com a caducidade daquele regime pelo decurso do prazo.
+7 - Sem prejuízo do n.º 1 estão sujeitas a um regime especial de alienação de cinco anos a contar da data da aquisição ou da última utilização do financiamento às obras as habitações financiadas com comparticipação de montante igual ou inferior a cinco mil euros.
 
-8 - O cancelamento do registo por outras causas de extinção do regime especial de alienação é efetuado com base em declaração emitida para o efeito pelo IHRU, I. P.
+8 - A habitação dos beneficiários que seja transmitida mortis causa pode ser cedida pelos respetivos herdeiros, durante o prazo estabelecido no n.º 1 do presente artigo, através de arrendamento ao abrigo do Programa de Arrendamento Acessível, estabelecido pelo Decreto-Lei n.º 68/2019, de 22 de maio, estando os restantes casos de transmissão ou cedência sujeitos ao disposto nos números anteriores.
 
-9 - O custo dos registos referidos nos números anteriores é imputado pelo IHRU, I. P., como despesa dos beneficiários, elegível nos termos da alínea b) do n.º 3 do artigo 15.º
+9 - O regime especial de alienação estabelecido nos números anteriores está sujeito a registo, a requerer pelo IHRU, I. P., sendo efetuado oficiosamente o cancelamento do registo com a caducidade daquele regime pelo decurso do prazo.
+
+10 - O cancelamento do registo por outras causas de extinção do regime especial de alienação é efetuado com base em declaração emitida para o efeito pelo IHRU, I. P.
+
+11 - O custo dos registos referidos nos números anteriores é imputado pelo IHRU, I. P., como despesa dos beneficiários, elegível nos termos da alínea b) do n.º 3 do artigo 15.º
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

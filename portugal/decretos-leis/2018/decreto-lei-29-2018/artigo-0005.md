@@ -9,3 +9,7 @@ b) Não disponha de alternativa habitacional adequada; e
 c) Esteja em situação de indisponibilidade financeira imediata, considerando-se como tal a situação da pessoa ou do agregado que, à data do acontecimento imprevisível ou excecional, detém um património mobiliário de valor inferior ao limite estabelecido nos termos dos n.os 4 e 5 do artigo 2.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual.
 
 2 - Para efeitos do disposto na alínea c) do número anterior, considera-se património mobiliário os depósitos bancários e outros valores mobiliários como tal definidos pela lei, designadamente ações, obrigações, certificados de aforro, títulos de participação e unidades de participação em instituições de investimento coletivo.
+
+3 - Quando a pessoa ou o agregado habitacional cumpre os requisitos estabelecidos nos números anteriores e tem a sua residência permanente na habitação danificada titulada por contrato de arrendamento, o apoio ao abrigo do programa Porta de Entrada pode ser concedido ao proprietário da habitação, nos termos estabelecidos no artigo 15.º-A.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

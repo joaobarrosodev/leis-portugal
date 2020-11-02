@@ -12,8 +12,12 @@ b) As soluções habitacionais destinadas a pessoas e agregados que:
 
 i) Aufiram os rendimentos mais baixos;
 
-ii) Sejam maioritariamente compostos por pessoas com mais de 65 anos; ou
+ii) Sejam vítimas de violência doméstica ou de tráfico de seres humanos;
 
-iii) Integrem maior número de dependentes e ou pessoas com deficiência ou doença crónica ou menores de idade.
+iii) Sejam maioritariamente compostos por pessoas com mais de 65 anos; ou
+
+iv) Integrem maior número de dependentes e ou pessoas com deficiência ou doença crónica ou menores de idade.
 
 4 - Nas situações a que se referem os n.os 2 e 3, deve ser reforçada a dotação orçamental para a concessão dos apoios, em montante a decidir por despacho dos membros do Governo responsáveis pelas áreas da habitação e das finanças.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

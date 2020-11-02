@@ -28,6 +28,8 @@ ii) 0,25 a cada dependente ou 0,5 a cada dependente integrado em agregado unitit
 
 iii) 0,25 a cada pessoa com grau de incapacidade igual ou superior a 60 %, a acrescer à ponderação de dependente ou de adulto não dependente;
 
-k) «Dependentes», os menores de idade e as pessoas que, não tendo mais de 25 anos ou tendo mais de 65 anos, aufiram rendimentos iguais ou inferiores à pensão social do regime não contributivo.
+iv) 0,25 ao adulto não dependente que viva sozinho e tenha idade igual ou superior a 65 anos, a acrescer à ponderação de adulto não dependente.
 
-2 - No caso de não ser possível apurar o rendimento anual nos termos previstos na alínea j) do número anterior, o rendimento médio mensal da pessoa ou do agregado é o resultado da divisão do total dos rendimentos referidos no n.º 2 do artigo 3.º da Portaria n.º 311-D/2011, de 27 de dezembro, pelo número de meses em que foram efetivamente auferidos, deduzido dos valores das subalíneas i), ii) e iii) da alínea j) do número anterior aplicáveis ao caso concreto.
+2 - No caso de não ser possível apurar o rendimento anual nos termos previstos na alínea j) do número anterior, o rendimento médio mensal da pessoa ou do agregado é o resultado da divisão do total dos rendimentos referidos no n.º 2 do artigo 3.º da Portaria n.º 311-D/2011, de 27 de dezembro, na sua redação atual, pelo número de meses em que foram efetivamente auferidos, deduzido dos valores das subalíneas i), ii), iii) e iv) da alínea j) do número anterior aplicáveis ao caso concreto.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
