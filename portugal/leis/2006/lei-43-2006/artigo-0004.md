@@ -2,35 +2,43 @@
 
 1 - A Assembleia da República procede ao acompanhamento e à apreciação da participação portuguesa no processo de construção da União Europeia, designadamente, através da realização de:
 
-a) Debate em sessão plenária, com a participação do Primeiro-Ministro, iniciado pela sua intervenção, a realizar antes de cada Conselho Europeu, sem prejuízo das disposições legais e regimentais;
+a) Debate em sessão plenária, com a participação do Primeiro-Ministro, iniciado pela sua intervenção, para preparação e avaliação dos Conselhos Europeus, a realizar duas vezes em cada semestre, sem prejuízo da realização de debate adicional, a pedido da Comissão de Assuntos Europeus, quando circunstâncias excecionais o justifiquem;
 
-b) Debate em sessão plenária, com a participação do Governo, no início de cada presidência do Conselho da União Europeia sobre as respetivas prioridades, podendo também o debate do 2.º semestre incluir a discussão e aprovação do relatório anual enviado pelo Governo, nos termos do disposto no n.º 4 do artigo 5.º;
+b) Debate anual em sessão plenária a realizar no primeiro trimestre de cada ano, com a participação do Governo, sobre a participação de Portugal na Cooperação Estruturada Permanente, nos termos do disposto no n.º 6 do artigo 42.º e do artigo 46.º do Tratado da União Europeia;
 
-c) Debate em sessão plenária, com a participação do Governo, sobre o Estado da União, após o respetivo debate no Parlamento Europeu, a realizar no último trimestre de cada ano;
+c) Debate em sessão plenária, com a participação do Governo, no início de cada presidência do Conselho da União Europeia sobre as respetivas prioridades, podendo também o debate do 2.º semestre incluir a discussão e aprovação do relatório anual enviado pelo Governo, nos termos do disposto no n.º 4 do artigo 5.º;
 
-d) Debate em sessão plenária, com a participação do Governo, sobre os diversos instrumentos da governação económica da União Europeia, que integram o Semestre Europeu, designadamente, sobre o Programa de Estabilidade e Crescimento, no 2.º trimestre do ano;
+d) Debate em sessão plenária, com a participação do Governo, sobre o Estado da União, após o respetivo debate no Parlamento Europeu, a realizar no último trimestre de cada ano;
 
-e) Debate na Comissão de Assuntos Europeus, com a presença de membro do Governo, do Programa de Trabalho da Comissão Europeia, no último trimestre do ano;
+e) Debate em sessão plenária, com a participação do Governo, sobre os diversos instrumentos da governação económica da União Europeia, que integram o Semestre Europeu, designadamente, sobre o Programa de Estabilidade e Crescimento, no 2.º trimestre do ano;
 
-f) Reuniões nas semanas anterior e posterior à data da realização do Conselho Europeu, entre a Comissão de Assuntos Europeus e membro do Governo, exceto quando, nos termos da alínea a), o debate se encontre agendado para sessão plenária;
+2 - A Assembleia da República procede ainda ao acompanhamento e à apreciação da participação portuguesa no processo de construção da União Europeia, através da Comissão de Assuntos Europeus, designadamente, através da realização de:
 
-g) Reuniões conjuntas, sempre que consideradas necessárias, entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente, na semana anterior ou posterior à data da realização do Conselho, nas suas diferentes configurações;
+a) Debate na Comissão de Assuntos Europeus, com a presença de membro do Governo, a realizar antes de cada Conselho Europeu, exceto quando, nos termos da alínea a) do número anterior, o debate se encontre agendado para sessão plenária;
 
-h) Reuniões na Comissão de Assuntos Europeus com membros do Governo sobre iniciativas europeias;
+b) Debate na Comissão de Assuntos Europeus, com a presença de membro do Governo, do Programa de Trabalho da Comissão Europeia, no último trimestre do ano;
 
-i) Audição de personalidades nomeadas ou designadas pelo Governo para cargos da União Europeia.
+c) Reuniões nas semanas posteriores à data da realização do Conselho Europeu, entre a Comissão de Assuntos Europeus e membro do Governo, para avaliação das respetivas conclusões;
 
-j) Reuniões conjuntas, entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente, na semana anterior à data das reuniões do Conselho dos Ministros dos Negócios Estrangeiros, sempre que forem discutidas questões relativas à Cooperação Estruturada Permanente;
+d) Reuniões conjuntas entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente sobre os diversos instrumentos de governação económica da União Europeia, que integram o Semestre Europeu;
 
-k) Debate anual em sessão plenária a realizar no primeiro trimestre de cada ano, com a participação do Governo, sobre a participação de Portugal na Cooperação Estruturada Permanente, nos termos do disposto no n.º 6 do artigo 42.º e do artigo 46.º do Tratado da União Europeia.
+e) Reuniões conjuntas, sempre que consideradas necessárias, entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente, na semana anterior ou posterior à data da realização do Conselho, nas suas diferentes configurações;
 
-2 - A Assembleia da República, por sua iniciativa ou a pedido do Governo e no exercício das suas competências, aprecia, nos termos regimentais, os projetos de orientação das políticas e ações da União Europeia.
+f) Reuniões na Comissão de Assuntos Europeus com membros do Governo sobre iniciativas europeias;
 
-3 - A Assembleia da República aprecia a programação financeira da União Europeia, designadamente no que respeita aos fundos estruturais e ao Fundo de Coesão, nos termos da Lei de Enquadramento Orçamental, das Grandes Opções do Plano, do Plano de Desenvolvimento Regional ou de outros programas nacionais em que se preveja a utilização daqueles fundos.
+g) Audição de personalidades nomeadas ou designadas pelo Governo para cargos da União Europeia.
 
-4 - A Assembleia da República ou o Governo podem ainda, sem prejuízo do disposto nos números anteriores, suscitar o debate sobre todos os assuntos e posições em discussão nas instituições europeias que envolvam matéria da sua competência.
+h) Reuniões conjuntas, entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente, na semana anterior à data das reuniões do Conselho dos Ministros dos Negócios Estrangeiros, sempre que forem discutidas questões relativas à Cooperação Estruturada Permanente;
 
-5 - Nos termos do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexo aos tratados que regem a União Europeia, a Assembleia da República pode, através de resolução, instar o Governo a interpor recurso junto do Tribunal de Justiça da União Europeia com fundamento em violação do princípio da subsidiariedade por ato legislativo da União Europeia.
+3 - A Assembleia da República, por sua iniciativa ou a pedido do Governo e no exercício das suas competências, aprecia, nos termos regimentais, os projetos de orientação das políticas e ações da União Europeia.
+
+4 - A Assembleia da República aprecia a programação financeira da União Europeia, designadamente no que respeita aos fundos estruturais e ao Fundo de Coesão, nos termos da Lei de Enquadramento Orçamental, das Grandes Opções do Plano, do Plano de Desenvolvimento Regional ou de outros programas nacionais em que se preveja a utilização daqueles fundos.
+
+5 - A Assembleia da República ou o Governo podem ainda, sem prejuízo do disposto nos números anteriores, suscitar o debate sobre todos os assuntos e posições em discussão nas instituições europeias que envolvam matéria da sua competência.
+
+6 - Nos termos do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexo aos tratados que regem a União Europeia, a Assembleia da República pode, através de resolução, instar o Governo a interpor recurso junto do Tribunal de Justiça da União Europeia com fundamento em violação do princípio da subsidiariedade por ato legislativo da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2020 - Diário da República n.º 213/2020, Série I de 2020-11-02](https://diariodarepublica.pt/dr/detalhe/lei/64-2020-147096350), em vigor a partir de 2020-11-03
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2018 - Diário da República n.º 84/2018, Série I de 2018-05-02](https://diariodarepublica.pt/dr/detalhe/lei/18-2018-115203957), em vigor a partir de 2018-05-07
 
