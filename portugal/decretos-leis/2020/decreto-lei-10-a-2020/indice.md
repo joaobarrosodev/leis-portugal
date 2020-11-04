@@ -26,9 +26,15 @@
 
 [Artigo 6.º-A — Dispensa de cobrança de taxas moderadoras no âmbito do diagnóstico e tratamento da doença COVID-19](artigo-0006-a.md)
 
+[Artigo 6.º-B — Regime excecional de contratação de profissionais de saúde para as unidades de cuidados intensivos do Serviço Nacional de Saúde](artigo-0006-b.md)
+
+[Artigo 6.º-C — Regime excecional de contratação de enfermeiros para exercício de funções nas unidades de saúde pública das Administrações Regionais de Saúde, I. P., e das Unidades Locais de Saúde, E. P. E.](artigo-0006-c.md)
+
 [Artigo 7.º — Regime excecional em matéria de aquisição de serviços](artigo-0007.md)
 
 [Artigo 8.º — Extensão do âmbito de aplicação do Decreto-Lei n.º 62/79, de 30 de março](artigo-0008.md)
+
+[Artigo 8.º-A — Regime excecional aplicável aos mandatos dos titulares dos órgãos máximos de gestão das unidades de saúde que integram o Serviço Nacional de Saúde](artigo-0008-a.md)
 
 ### Capítulo IV — Suspensão de atividade letivas e não letivas
 
@@ -79,6 +85,10 @@
 ### Capítulo VIII — Medidas de proteção social na doença e na parentalidade
 
 [Artigo 19.º — Isolamento profilático](artigo-0019.md)
+
+[Artigo 19.º-A — Declaração provisória de isolamento profilático](artigo-0019-a.md)
+
+[Artigo 19.º-B — Emissão desmaterializada](artigo-0019-b.md)
 
 [Artigo 20.º — Subsídio de doença](artigo-0020.md)
 
@@ -169,6 +179,8 @@
 [Artigo 35.º-N — Prorrogação da obrigação de adaptação à Lei n.º 76/2019, de 2 de setembro](artigo-0035-n.md)
 
 [Artigo 35.º-O — Veículos de transporte de doentes](artigo-0035-o.md)
+
+[Artigo 35.º-P — Prorrogação do prazo de informação do registo de fundações](artigo-0035-p.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
