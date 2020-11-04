@@ -16,6 +16,10 @@
 
 [Artigo 7.º — Regulamentação](artigo-0007.md)
 
+[Artigo 7.º-B — Simplificação de procedimentos](artigo-0007-b.md)
+
 [Artigo 8.º — Regiões Autónomas](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
