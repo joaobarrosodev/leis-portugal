@@ -32,9 +32,11 @@ i) Referenciação pela rede de prestação de cuidados de saúde primários, pe
 
 ii) Admissão a internamento através da urgência.
 
-n) Atendimento na rede de prestação de cuidados de saúde primários, no seguimento de referenciação pelo Centro de Atendimento do Serviço Nacional de Saúde.
+n) Consultas e todos os exames complementares de diagnóstico e terapêutica prescritos no âmbito da rede de prestação de cuidados de saúde primários.
 
 o) Consultas, bem como atos complementares prescritos no decurso destas no âmbito da prestação de cuidados pelas equipas específicas de cuidados paliativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2020 - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2020-147533138), em vigor a partir de 2020-11-05, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2017 - Diário da República n.º 195/2017, Série I de 2017-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2017-108280429), em vigor a partir de 2017-11-01
 

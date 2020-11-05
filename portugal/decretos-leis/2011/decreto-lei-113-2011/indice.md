@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Cobrança de taxas moderadoras](artigo-0007.md)
 
+[Artigo 7.º-A — Dispensa de cobrança de taxas moderadoras nos cuidados de saúde primários e sempre que a origem da referenciação for o Serviço Nacional de Saúde](artigo-0007-a.md)
+
 [Artigo 8.º — Dispensa de cobrança de taxas moderadoras](artigo-0008.md)
 
 [Artigo 8.º-A — Contraordenação pelo não pagamento de taxas moderadoras devidas pela utilização dos serviços de saúde](artigo-0008-a.md)
