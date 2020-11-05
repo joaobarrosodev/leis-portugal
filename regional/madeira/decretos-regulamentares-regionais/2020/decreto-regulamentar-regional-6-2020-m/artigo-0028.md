@@ -5,3 +5,7 @@
 2 - A transição de serviços a que se refere o n.º 1 é acompanhada, pela correspondente transição do pessoal, sem prejuízo da posterior atualização da lista nominativa referida no artigo 31.º do presente diploma.
 
 3 - Até à aprovação da organização interna dos serviços do Gabinete do Vice-Presidente a que se refere o n.º 2 do artigo 9.º, mantém-se igualmente em vigor a Portaria n.º 419/2018, de 12 de outubro, e demais regulamentos relativos à atual estrutura interna, bem como as comissões de serviço dos respetivos titulares de cargos dirigentes.
+
+4 - Mantêm-se em vigor as comissões de serviços dos titulares dos cargos de direção superior da Direção Regional do Património e Informática até à aprovação dos diplomas orgânicos relativos à Direção Regional do Património e à Direção Regional de Informática e à nomeação dos respetivos novos titulares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 42/2020/M - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/42-2020-147533140), em vigor a partir de 2020-11-05, produz efeitos a partir de 2020-01-18

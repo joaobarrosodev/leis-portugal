@@ -14,7 +14,7 @@ e) Direção Regional do Orçamento e Tesouro;
 
 f) Direção Regional de Estatística da Madeira;
 
-g) Direção Regional de Património;
+g) Direção Regional do Património;
 
 h) Direção Regional de Informática;
 
@@ -31,3 +31,5 @@ l) Inspeção Regional de Finanças.
 3 - Os serviços referidos nas alíneas b) e c) são serviços de acompanhamento, controlo e coordenação geral das políticas nas respetivas áreas de atividade.
 
 4 - Os serviços referidos nas alíneas d) a k) são serviços executivos e o da alínea l) de controlo, de auditoria e de fiscalização, que garantem a prossecução das políticas referidas no artigo 1.º do presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 42/2020/M - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/42-2020-147533140), em vigor a partir de 2020-11-05
