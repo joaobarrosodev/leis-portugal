@@ -21,3 +21,5 @@ b) A utilização de procedimentos não aceites pela ANAC, no âmbito da decisã
 c) A introdução prática de alterações aos sistemas funcionais que são objeto de avaliação, sem aceitação prévia da ANAC, em violação do disposto no n.º 3 do artigo 10.º do Regulamento de Execução (UE) n.º 1034/2011, da Comissão, de 17 de outubro de 2011.
 
 3 - Para efeitos da aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constitui contraordenação aeronáutica civil leve, o incumprimento, por parte das organizações, do dever de comunicar à ANAC todas as alterações previstas em matéria de segurança, em violação do disposto no n.º 2 do artigo 9.º do Regulamento de Execução (UE) n.º 1034/2011, da Comissão, de 17 de outubro de 2011.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 83/2020 - Diário da República n.º 194/2020, Série I de 2020-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2020-144454620), em vigor a partir de 2020-11-05

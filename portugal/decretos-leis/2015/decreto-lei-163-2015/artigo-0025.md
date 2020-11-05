@@ -1,13 +1,17 @@
-###### Artigo 25.º
+###### Artigo 25.º — Contraordenações no âmbito do Regulamento de Execução (UE) 2019/317, da Comissão, de 11 de fevereiro de 2019, que estabelece um sistema de desempenho e um regime de tarifação no âmbito do céu único europeu e que revoga os Regulamentos de Execução (UE) n.os 390/2013 e 391/2013
 
-Contraordenações no âmbito do Regulamento de Execução (UE) n.º 391/2013, da Comissão, de 3 de maio de 2013
+1 - Para efeitos da aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constituem contraordenação aeronáuticas civis muito graves:
 
-1 - Para efeitos da aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constitui contraordenação aeronáutica civil muito grave, o incumprimento, pelos prestadores de serviços de navegação aérea, do dever de facilitar a realização de inspeções e vistorias promovidas pela ANAC ou por uma entidade qualificada que atue em seu nome, em violação do disposto no artigo 20.º do Regulamento de Execução (UE) n.º 391/2013, da Comissão, de 3 de maio de 2013.
+a) O incumprimento, por parte dos prestadores de serviços de navegação aérea, do dever de prestar informações à ANAC, no prazo determinado para o efeito, e de facilitar as tarefas de monitorização desta Autoridade, em violação do disposto no artigo 4.º do Regulamento de Execução (UE) 2019/317, da Comissão, de 11 de fevereiro de 2019;
+
+b) O incumprimento, pelos prestadores de serviços de navegação aérea, operadores e coordenadores de aeroportos e utilizadores do espaço aéreo, do dever de facultarem à Comissão os dados referidos no anexo vi do Regulamento de Execução (UE) 2019/317, da Comissão, de 11 de fevereiro de 2019, em conformidade com os requisitos específicos aplicáveis a cada parte, em violação do disposto no n.º 1 do artigo 36.º do mesmo Regulamento.
 
 2 - Para efeitos da aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constituem contraordenações aeronáuticas civis graves:
 
-a) O incumprimento, pelos prestadores de serviços de navegação aérea mencionados no n.º 2 do artigo 1.º, do dever de estabelecer os custos suportados com a prestação de serviços de navegação aérea no que respeita às instalações e aos serviços previstos e implementados no âmbito do plano regional de navegação aérea da OACI para a região europeia, nas zonas tarifárias sob a sua responsabilidade, em violação do disposto no n.º 1 do artigo 6.º do Regulamento de Execução (UE) n.º 391/2013, da Comissão, de 3 de maio de 2013;
+a) O incumprimento, pelos prestadores de serviços de navegação aérea, operadores e coordenadores de aeroportos e utilizadores do espaço aéreo, do dever de adotar medidas para garantir a qualidade, a validação e a transmissão em tempo útil dos dados referidos no n.º 1 do artigo 36.º do Regulamento de Execução (UE) 2019/317, da Comissão, de 11 de fevereiro de 2019;
 
-b) O incumprimento, por parte dos prestadores de serviços de navegação aérea, das regras relativas à repartição dos custos dos serviços, instalações e atividades elegíveis de uma forma transparente pelas zonas tarifárias pelas quais são efetivamente suportados, em violação do disposto no n.º 1 artigo 8.º do Regulamento de Execução (UE) n.º 391/2013, da Comissão, de 3 de maio de 2013.
+b) O incumprimento, pelos prestadores de serviços de navegação aérea, do dever de, a pedido da Comissão, facultar as informações sobre os seus processos de verificação da qualidade e de validação desses mesmos dados, em violação do disposto no n.º 3 do mesmo artigo 36.º
 
-3 - Para efeitos da aplicação do regime das contraordenações aeronáuticas civis, aprovado pelo Decreto-Lei n.º 10/2004, de 9 de janeiro, constitui contraordenação aeronáutica civil leve, o incumprimento, pelos prestadores de serviços de navegação aérea, do dever de, em caso de concessão de isenções a voos VFR, identificar os custos dos serviços de navegação aérea prestados a voos VFR e separá-los dos custos dos serviços prestados a voos IFR, em violação do disposto no n.º 4 do artigo 8.º do Regulamento de Execução (UE) n.º 391/2013, da Comissão, de 3 de maio de 2013.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2020 - Diário da República n.º 194/2020, Série I de 2020-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2020-144454620), em vigor a partir de 2020-11-05
