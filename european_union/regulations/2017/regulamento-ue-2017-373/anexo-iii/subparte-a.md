@@ -1,0 +1,177 @@
+#### SUBPARTE A — REQUISITOS GERAIS (ATM/ANS.OR.A)
+
+Em conformidade com o artigo 6.º, o presente anexo estabelece os requisitos a cumprir pelos prestadores de serviços.
+
+a) O pedido de certificado de prestador de serviços ou de alteração de um certificado existente deve ser introduzido na forma e do modo estabelecidos pela autoridade competente, tendo em conta os requisitos aplicáveis do presente regulamento.
+
+b) Em conformidade com o artigo 6.º, a fim de obter o certificado, o prestador de serviços deve cumprir:
+
+1) Os requisitos referidos no artigo 8.º-B, n.º 1, do Regulamento (UE) n.º 216/2008;
+
+2) Os requisitos comuns definidos no presente anexo;
+
+3) Os requisitos específicos estabelecidos nos anexos IV a XIII, sempre que esses requisitos sejam aplicáveis tendo em conta os serviços que o prestador de serviços presta ou tenciona prestar.
+
+a) Sem prejuízo do disposto na alínea b), o prestador de serviços de tráfego aéreo pode introduzir um pedido de certificado restrito à prestação de serviços no espaço aéreo sob a responsabilidade do Estado-Membro em que se situa o seu principal local de atividade ou, se for caso disso, a sua sede, sempre que presta ou planeia prestar serviços apenas com respeito a uma ou mais das seguintes categorias:
+
+1) Trabalho aéreo;
+
+2) Aviação geral;
+
+3) Transporte aéreo comercial limitado a aeronaves com massa máxima à descolagem inferior a 10 toneladas ou capacidade inferior a 20 lugares para passageiros;
+
+4) Transporte aéreo comercial com menos de 10 000 movimentos por ano, independentemente da massa máxima à descolagem e do número de lugares para passageiros; para efeitos da presente disposição, entende-se por «movimentos», num determinado ano, a média dos três anos anteriores do número total de descolagens e aterragens.
+
+b) Além disso, os seguintes prestadores de serviços de navegação aérea podem também solicitar um certificado restrito:
+
+1) Os prestadores de serviços de navegação aérea que não sejam prestadores de serviços de tráfego aéreo, com um volume de negócios anual bruto igual ou inferior a 1 000 000 EUR no que respeita aos serviços que presta ou tenciona prestar;
+
+2) Os prestadores de serviços de navegação aérea que prestam serviços de informação de voo de aeródromo mediante a operação regular de não mais de uma posição de trabalho em qualquer aeródromo.
+
+c) Conforme determinado pela autoridade competente, os prestadores de serviços de navegação aérea que introduzem um pedido de certificado restrito em conformidade com as alíneas a) ou b), ponto 1), devem cumprir, no mínimo, os seguintes requisitos:
+
+1) ponto ATM/ANS.OR.B.001 Competência e capacidade operacional e técnica;
+
+2) ponto ATM/ANS.OR.B.005 Sistema de gestão;
+
+3) ponto ATM/ANS.OR.B.020 Requisitos aplicáveis ao pessoal;
+
+4) ponto ATM/ANS.OR.A.075 Prestação de serviços aberta e transparente;
+
+5) anexos IV, V, VI e VIII, sempre que esses requisitos sejam aplicáveis tendo em conta os serviços que o prestador de serviços presta ou tenciona prestar, em conformidade com o artigo 6.º.
+
+d) Conforme determinado pela autoridade competente, o prestador de serviços de navegação aérea que introduz um pedido de certificado restrito em conformidade com alínea b), ponto 2), deve satisfazer, no mínimo, os requisitos estabelecidos na alínea c), pontos 1) a 4), e os requisitos específicos estabelecidos no anexo IV.
+
+e) Um requerente de um certificado restrito deve apresentar um pedido à autoridade competente na forma e do modo estabelecidos pela autoridade competente.
+
+a) Em conformidade com o artigo 7.º, os prestadores de serviços de informação de voo podem declarar a sua capacidade e os meios para assumir as responsabilidades relacionadas com os serviços prestados se respeitarem, para além dos requisitos referidos no artigo 8.º-B, n.º 1, do Regulamento (UE) n.º 216/2008, os seguintes requisitos alternativos:
+
+1) O prestador de serviços de informação de voo presta, ou tenciona prestar, os seus serviços mediante a operação regular de não mais de uma posição de trabalho;
+
+2) Esses serviços são de natureza temporária, por um período acordado com a autoridade competente, na medida do necessário, de forma a assegurar uma garantia de segurança proporcional.
+
+b) Ao declarar as suas atividades, o prestador de serviços de informação de voo deve:
+
+1) Facultar à autoridade competente todas as informações pertinentes antes de dar início às operações, na forma e do modo estabelecidos pela autoridade competente;
+
+2) Fornecer à autoridade competente uma lista dos meios de conformidade alternativos utilizados, em conformidade com o ponto ATM/ANS.OR.A.020;
+
+3) Manter a conformidade com os requisitos aplicáveis e com as informações prestadas na declaração;
+
+4) Notificar a autoridade competente de quaisquer alterações na sua declaração ou dos meios de conformidade utilizados, através da apresentação de uma declaração alterada;
+
+5) Prestar esses serviços em conformidade com o respetivo manual de operações e aplicar todas as disposições pertinentes nele contidas.
+
+c) Ao declarar as suas atividades, antes de cessar a prestação dos seus serviços, o prestador de serviços de informação de voo deve notificar a autoridade competente num prazo determinado pela autoridade competente.
+
+d) Ao declarar as suas atividades, o prestador de serviços de informação de voo deve cumprir os seguintes requisitos, constantes nos seguintes pontos:
+
+1) Ponto ATM/ANS.OR.A.001 Âmbito;
+
+2) Ponto ATM/ANS.OR.A.020 Meios de conformidade;
+
+3) Ponto ATM/ANS.OR.A.035 Demonstração de conformidade;
+
+4) Ponto ATM/ANS.OR.A.040 Alterações — Generalidades;
+
+5) Ponto ATM/ANS.OR.A.045 Alterações do sistema funcional;
+
+6) Ponto ATM/ANS.OR.A.050 Facilitação e cooperação;
+
+7) Ponto ATM/ANS.OR.A.055 Constatações e medidas corretivas;
+
+8) Ponto ATM/ANS.OR.A.060 Resposta imediata a um problema de segurança;
+
+9) Ponto ATM/ANS.OR.A.065 Comunicação de ocorrências;
+
+10) Ponto ATM/ANS.OR.B.001 Competência e capacidade operacional e técnica;
+
+11) Ponto ATM/ANS.OR.B.005 Sistema de gestão;
+
+12) Ponto ATM/ANS.OR.B.020 Requisitos aplicáveis ao pessoal;
+
+13) Ponto ATM/ANS.OR.B.035 Manuais de operações;
+
+14) Ponto ATM/ANS.OR.D.020 Responsabilidade e cobertura de seguro,
+
+15) Anexo IV.
+
+e) Ao declarar as suas atividades, o prestador de serviços de informação de voo só deve dar início às operações depois de receber o aviso de receção da declaração da autoridade competente.
+
+a) O prestador de serviços pode usar meios de conformidade alternativos (AltMOC) aos AMC adotados pela Agência para estabelecer a conformidade com os requisitos do presente regulamento.
+
+b) Caso o prestador de serviços pretenda utilizar um AltMOC deve, antes de o fazer, fornecer à autoridade competente uma descrição completa do mesmo. A descrição deve incluir todas as revisões eventualmente pertinentes de manuais ou procedimentos, bem como uma avaliação para demonstrar o cumprimento do disposto no presente regulamento.
+
+a) O certificado do prestador de serviços permanece válido nas seguintes condições:
+
+1) O prestador de serviços mantém-se em conformidade com os requisitos aplicáveis do presente regulamento, nomeadamente em matéria de facilitação e de cooperação para efeitos do exercício dos poderes das autoridades competentes e das disposições relativas ao tratamento das constatações, tal como especificado nos pontos ATM/ANS.OR.A.050 e ATM/ANS.OR.A.055, respetivamente;
+
+2) O certificado não foi objeto de renúncia, suspensão ou revogação.
+
+b) Em caso de revogação ou de renúncia, o certificado deve ser imediatamente devolvido à autoridade competente.
+
+As declarações apresentadas pelos prestadores de serviços de informação de voo em conformidade com o ponto ATM/ANS.OR.A.015 permanecem válidas sempre que:
+
+a) Os serviços de informação de voo se mantenham em conformidade com os requisitos aplicáveis do presente regulamento, nomeadamente em matéria de facilitação e de cooperação para efeitos do exercício dos poderes das autoridades competentes e das disposições relativas ao tratamento das constatações, tal como especificado nos pontos ATM/ANS.OR.A.050 e ATM/ANS.OR.A.055, respetivamente;
+
+b) A declaração não tenha sido retirada pelo prestador desses serviços ou cancelada pela autoridade competente.
+
+A pedido da autoridade competente, o prestador de serviços deve fornecer todos os elementos de prova necessários para demonstrar que cumpre os requisitos aplicáveis do presente regulamento.
+
+a) A notificação e a gestão de:
+
+1) Uma alteração ao sistema funcional ou uma alteração que afete o sistema funcional deve ser realizada em conformidade com o ponto ATM/ANS.OR.A.045;
+
+2) Uma alteração à prestação do serviço, ao sistema de gestão do prestador de serviços e/ou ao sistema de gestão da segurança, que não afete o sistema funcional, deve ser efetuada em conformidade com a alínea b).
+
+b) Qualquer das alterações a que se refere a alínea a), ponto 2), deve requerer aprovação prévia antes da sua execução, salvo se tais alterações forem notificadas e geridas em conformidade com um procedimento aprovado pela autoridade competente previsto no ponto ATM/ANS.AR.C.025, alínea c).
+
+a) O prestador de serviços que planeie uma alteração do seu sistema funcional deve:
+
+1) Notificar a autoridade competente da alteração;
+
+2) Fornecer à autoridade competente, a pedido, todas as informações suplementares que permitam à autoridade competente decidir se deve ou não rever o argumento da alteração;
+
+3) Informar outros prestadores de serviços e, sempre que possível, as empresas de aviação, afetados pela alteração prevista.
+
+b) Tendo notificado uma alteração, o prestador de serviços deve informar a autoridade competente sempre que as informações fornecidas em conformidade com a alínea a), pontos 1) e 2), são substancialmente alteradas, e os prestadores de serviços e empresas de aviação relevantes, sempre que as informações fornecidas em conformidade com a alínea a), ponto 3), são substancialmente alteradas.
+
+c) O prestador de serviços só permitirá que entrem em serviço operacional as partes da alteração para as quais as atividades exigidas pelos procedimentos referidos na secção ATM/ANS.OR.B.010 foram completadas.
+
+d) Se a alteração for objeto de revisão por parte da autoridade competente, em conformidade com o ponto ATM/ANS.AR.C.035, o prestador de serviços só permitirá que entrem em serviço operacional as partes das alterações relativamente às quais a autoridade competente aprovou o argumento.
+
+e) Quando uma alteração afetar outros prestadores de serviços e/ou empresas de aviação, tal como identificadas na alínea a), ponto 3), o prestador de serviços e esses outros prestadores de serviços, em coordenação, devem determinar:
+
+1) As dependências entre si e, sempre que possível, com as empresas de aviação afetadas;
+
+2) Os pressupostos e as medidas de redução dos riscos que dizem respeito a mais do que um prestador de serviços ou empresa de aviação.
+
+f) Os prestadores de serviços afetados pelos pressupostos e pelas medidas de redução dos riscos a que se refere a alínea e), ponto 2), só devem utilizar, na sua argumentação de apoio à alteração, pressupostos e medidas de redução dos riscos acordadas e concertadas entre si, bem como, sempre que possível, com as empresas de aviação.
+
+O prestador de serviços deve facilitar a realização de inspeções e auditorias pela autoridade competente ou por uma entidade qualificada que atue em seu nome e cooperar, na medida do necessário, para assegurar a eficiência e eficácia do exercício dos poderes das autoridades competentes a que se refere o artigo 5.º.
+
+Após receção da notificação de constatações da parte da autoridade competente, o prestador de serviços deve:
+
+a) Identificar as causas profundas da não conformidade;
+
+b) Definir um plano de medidas corretivas que recolha a aprovação da autoridade competente;
+
+c) Demonstrar que as medidas corretivas foram implementadas a contento da autoridade competente e no prazo proposto pelo prestador de serviços e acordado com a mesma autoridade, conforme definido no ponto ATM/ANS.AR.C.050, alínea e).
+
+O prestador de serviços deve aplicar todas as medidas de segurança, incluindo diretrizes de segurança, exigidas pela autoridade competente, em conformidade com o disposto no ponto ATM/ANS.AR.A.025, alínea c).
+
+a) O prestador de serviços deve comunicar à autoridade competente, e a qualquer outra organização requerida pelo Estado-Membro em que o prestador de serviços fornece os seus serviços, qualquer acidente, incidente grave e ocorrência definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0007)) e no Regulamento (UE) n.º 376/2014.
+
+b) Sem prejuízo do disposto na alínea a), o prestador de serviços deve comunicar à autoridade competente e à organização responsável pelo projeto do sistema e dos componentes, se for diferente do prestador de serviços, qualquer avaria, defeito técnico, superação das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em perigo a segurança dos serviços e que não tenham resultado num acidente ou incidente grave.
+
+c) Sem prejuízo do disposto nos Regulamentos (UE) n.º 996/2010 e (UE) n.º 376/2014, as comunicações a que se referem as alíneas a) e b) são efetuadas na forma e do modo estabelecidos pela autoridade competente e contêm todas as informações pertinentes sobre os acontecimentos que são do conhecimento do prestador de serviços.
+
+d) As comunicações devem ser elaboradas tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após o prestador de serviços ter identificado os detalhes dos acontecimentos a que a comunicação se reporta, salvo circunstâncias excecionais que o impeçam.
+
+e) Sem prejuízo do Regulamento (UE) n.º 376/2014, sempre que pertinente, o prestador de serviços deve elaborar um relatório de acompanhamento com informações detalhadas das medidas que pretende tomar para evitar a ocorrência de situações similares no futuro, assim que tais medidas forem definidas. O relatório deve ser elaborado na forma e do modo estabelecidos pela autoridade competente.
+
+O prestador de serviços deve implantar planos de contingência para todos os serviços por ele prestados para o caso de acontecimentos que resultem numa degradação significativa ou na interrupção dos seus serviços.
+
+a) O prestador de serviços deve prestar os seus serviços de forma aberta e transparente. Deve publicar as condições de acesso aos seus serviços e respetivas alterações e estabelecer um processo de consulta com os utilizadores dos seus serviços, a intervalos regulares ou quando necessário para alterações específicas na prestação de serviços, individual ou coletivamente.
+
+b) O prestador de serviços não deve fazer discriminações com base na nacionalidade ou outras características do utilizador ou categoria de utilizadores dos seus serviços de forma contrária ao direito da União.
