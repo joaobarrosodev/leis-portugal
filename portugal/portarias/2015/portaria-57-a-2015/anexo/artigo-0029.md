@@ -14,9 +14,11 @@ a) Possuir situação líquida positiva;
 
 b) Não ter projetos aprovados nas tipologias identificadas nos n.os 3 e 5 do artigo 21.º;
 
-c) Corresponder a uma empresa criada há menos de dois anos.
+c) Corresponder a uma empresa criada há menos de três anos.
 
 3- Os critérios de elegibilidade dos beneficiários estabelecidos nos números anteriores devem ser reportados à data da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 260/2020 - Diário da República n.º 216/2020, Série I de 2020-11-05](https://diariodarepublica.pt/dr/detalhe/portaria/260-2020-147664205), em vigor a partir de 2020-11-06
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 211-A/2016 - Diário da República n.º 147/2016, 1º Suplemento, Série I de 2016-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/211-a-2016-75082097), em vigor a partir de 2016-08-03, produz efeitos a partir de 2015-03-04
 
