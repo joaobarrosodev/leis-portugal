@@ -18,11 +18,13 @@
 
 9 - À designação dos membros das mesas de voto antecipado em mobilidade aplica-se o disposto nos números anteriores com as seguintes adaptações:
 
-a) Compete aos presidentes da câmara dos municípios capital de distrito, para efeitos do disposto no n.º 2, nomear os membros das mesas de entre os cidadãos inscritos no recenseamento eleitoral das freguesias do seu concelho;
+a) Compete aos presidentes das câmaras municipais, para efeitos do disposto no n.º 2, nomear os membros das mesas de entre os cidadãos inscritos no recenseamento eleitoral das freguesias do seu concelho;
 
-b) O edital a que se refere o n.º 3 é afixado na sede do município capital de distrito.
+b) O edital a que se refere o n.º 3 é afixado no edifício da sede da câmara municipal.
 
-10 - Para efeitos do disposto no n.º 3 do artigo 35.º-A, o presidente da câmara do município capital de distrito pode determinar a constituição de mais de uma mesa de voto antecipado em mobilidade.
+10 - Para efeitos do disposto no n.º 3 do artigo 35.º-A, o presidente da câmara municipal pode determinar a constituição de mais de uma mesa de voto antecipado em mobilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 4/2020 - Diário da República n.º 220/2020, Série I de 2020-11-11](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2020-148214576), em vigor a partir de 2020-11-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
