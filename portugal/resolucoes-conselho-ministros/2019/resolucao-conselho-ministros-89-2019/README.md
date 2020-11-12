@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-06-04 | Resolução do Conselho de Ministros n.º 89/2019 |
+| 2020-11-12 | Resolução do Conselho de Ministros n.º 96/2020 |
