@@ -12,11 +12,13 @@
 
 6 - Os funcionários diplomáticos e outros com acreditação diplomática, alternativamente, podem inscrever-se na comissão recenseadora correspondente ao local onde exercem funções, mediante a apresentação do título de identificação nacional e de documento comprovativo do local de exercício de funções, emitido pela área governativa dos negócios estrangeiros.
 
-7 - A inscrição no recenseamento dos cidadãos referidos no n.º 1, cujo recenseamento seja voluntário, é convertida em inativa quando tenham decorrido 12 meses do termo de validade do último documento de identificação nacional ou passaporte válidos, sem revalidação.
+7 - A inscrição no recenseamento dos cidadãos referidos no artigo 4.º é convertida em inativa quando tenham decorrido 24 meses do termo de validade do último documento de identificação nacional, sem revalidação.
 
-8 - Para os efeitos previstos no número anterior, o eleitor é notificado para a última morada conhecida 60 dias antes do termo daquele prazo.
+8 - Para os efeitos previstos no número anterior, o eleitor é notificado para a última morada conhecida 180 dias antes do termo daquele prazo.
 
 9 - Nos casos referidos no número anterior, a inscrição passa a ativa, oficiosamente, com a obtenção ou revalidação do cartão de cidadão ou com a inscrição voluntária no recenseamento.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 4/2020 - Diário da República n.º 220/2020, Série I de 2020-11-11](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2020-148214576), em vigor a partir de 2020-11-12
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 

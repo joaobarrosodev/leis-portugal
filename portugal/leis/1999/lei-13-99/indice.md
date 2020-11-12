@@ -144,6 +144,8 @@
 
 [Artigo 58.º — Cópias fiéis dos cadernos em período eleitoral](artigo-0058.md)
 
+[Artigo 58.º-A — Cadernos eleitorais desmaterializados](artigo-0058-a.md)
+
 [Artigo 59.º — Período de inalterabilidade](artigo-0059.md)
 
 [Anexo 59-A — Prazos especiais](anexo-59-a/anexo.md)
