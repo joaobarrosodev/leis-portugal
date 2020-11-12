@@ -16,19 +16,21 @@
 
 8 - À designação dos membros das mesas de voto antecipado em mobilidade aplica-se o disposto nos números anteriores com as seguintes adaptações:
 
-a) A reunião a que se refere o n.º 1 é realizada no município sede do círculo eleitoral, mediante convocação do respetivo presidente;
+a) A reunião a que se refere o n.º 1 é realizada na câmara municipal, mediante convocação do respetivo presidente;
 
-b) Compete ao presidente da câmara do município sede do círculo eleitoral, para efeitos do disposto no n.º 3, nomear os membros das mesas em falta de entre os cidadãos inscritos no recenseamento eleitoral das freguesias dos seus concelhos;
+b) Compete ao presidente da câmara municipal, para efeitos do disposto no n.º 3, nomear os membros das mesas em falta de entre os cidadãos inscritos no recenseamento eleitoral das freguesias dos seus concelhos;
 
-c) O edital a que se refere o n.º 4 é afixado no município sede do círculo eleitoral;
+c) O edital a que se refere o n.º 4 é afixado na sede do município;
 
-d) A reclamação a que se refere o n.º 4 é feita perante o presidente da câmara do município sede do círculo eleitoral.
+d) A reclamação a que se refere o n.º 4 é feita perante o presidente da câmara municipal.
 
-9 - Para efeitos do disposto no n.º 3 do artigo 40.º-A, o presidente da câmara do município sede do círculo eleitoral pode determinar a constituição de mais de uma mesa de voto antecipado em mobilidade.
+9 - Para efeitos do disposto no n.º 3 do artigo 40.º-B, o presidente da câmara municipal pode determinar a constituição de mais de uma mesa de voto antecipado em mobilidade.
 
 10 - Tratando-se de assembleias de voto que funcionem no estrangeiro, as competências atribuídas ao presidente da câmara municipal entendem-se atribuídas ao presidente da comissão recenseadora.
 
 11 - Tratando-se de assembleias de voto que funcionem no estrangeiro, o edital previsto no n.º 4 é afixado à porta do local onde as mesmas reúnem no dia da eleição, sendo dispensada a comunicação prevista no n.º 6.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 4/2020 - Diário da República n.º 220/2020, Série I de 2020-11-11](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2020-148214576), em vigor a partir de 2020-11-12
 
 > Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
