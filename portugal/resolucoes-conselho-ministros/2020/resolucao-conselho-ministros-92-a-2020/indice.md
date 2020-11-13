@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo — Regime da situação de calamidade a que se refere o n.º 2 da presente resolução](anexo/anexo.md)
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Confinamento obrigatório](anexo/artigo-0002.md)
@@ -57,3 +61,9 @@
 [Artigo 27.º — Atividades em contexto académico](anexo/artigo-0027.md)
 
 [Artigo 28.º — Medidas especiais aplicáveis aos concelhos referidos no anexo ii](anexo/artigo-0028.md)
+
+[Artigo 29.º — Suspensão de atividades nos concelhos referidos no anexo II](anexo/artigo-0029.md)
+
+[Anexo I — (a que se refere o n.º 1 do artigo 3.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se referem os n.os 1, 6, 8 e 10 do artigo 28.º)](anexo-ii/anexo.md)

@@ -93,3 +93,5 @@ c) A utilização, quando necessário, do sistema de avisos à população pela 
 18 - Determinar que a presente resolução produz efeitos às 00:00 h do dia 4 de novembro de 2020.
 
 > Nota: [Resolução do Conselho de Ministros n.º 96-B/2020 - Diário da República n.º 221/2020, 2º Suplemento, Série I de 2020-11-12](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-b-2020-148444017) A partir das 00:00h do dia 13 de novembro de 2020 até às 23h59 do dia 15 de novembro, vigora disposto no Anexo I da Resolução do Conselho de Ministros n.º 96-B/2020.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-B/2020 - Diário da República n.º 221/2020, 2º Suplemento, Série I de 2020-11-12](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-b-2020-148444017), em vigor a partir de 2020-11-13, produz efeitos a partir de 2020-11-13
