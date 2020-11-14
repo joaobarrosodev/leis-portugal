@@ -1,0 +1,15 @@
+### (A) [►C1](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) Procedimentos e requisitos do teste de desempenho ambiental◄
+
+Os veículos da categoria L podem ser homologados se cumprirem os seguintes [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) requisitos de desempenho ambiental**◄**:
+
+| Tipo de ensaio | Descrição | Requisitos: valores-limite | Critérios de subclassificação para além do artigo 2.º e do Anexo I | Requisitos: métodos de ensaio |
+| --- | --- | --- | --- | --- |
+| I | Emissões do tubo de escape após arranque a frio | Anexo VI (A) | Ponto 4.3 do Anexo II do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo II do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| II | — PI ou híbrido^(5)^ equipado com PI: Emissões com marcha lenta ou com marcha lenta acelerada — CI ou híbrido com motor CI: ensaio de aceleração livre | Diretiva 2009/40/CE(^6^) | Ponto 4.3 do Anexo II do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo III do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| III. | Emissões de gases do cárter | Zero emissões; cárter fechado. As emissões de gases do cárter não podem ser lançadas diretamente para a atmosfera a partir de qualquer veículo durante a sua vida útil | Ponto 3.2 do Anexo XI do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo IV do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| IV | Emissões por evaporação | Anexo VI (C) | Ponto 3.2 do Anexo XI do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo V do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| V | Durabilidade dos dispositivos de controlo da poluição | Anexos VI e VII | SRC-LeCV: ponto 2 do apêndice 1 do anexo VI do Regulamento Delegado da Comissão (UE) n.º 134/2014. USA EPA AMA: ponto 2.1 do apêndice 2 do Anexo VI do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo VI do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| VI | Não foi atribuído um ensaio de tipo VI | Não aplicável | Não aplicável | Não aplicável |
+| VII | Emissões de CO2, consumo de combustível e/ou de energia elétrica e autonomia elétrica | Medição e relatórios, sem valores-limite para efeitos de homologação. | Ponto 4.3 do Anexo II do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo VII do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| VIII | Ensaios ambientais dos sistemas de diagnóstico a bordo (OBD) | Anexo VI (B) | Ponto 4.3 do Anexo II do Regulamento Delegado da Comissão (UE) n.º 134/2014. | Anexo VIII do Regulamento Delegado da Comissão (UE) n.º 134/2014. |
+| IX | Nível sonoro | Anexo VI (D) | Quando os Regulamentos UNECE n.^os^ 9, 41, 63 ou 92 substituírem os regulamentos próprios da UE indicados no ato delegado relativo aos requisitos de desempenho ambiental e de propulsão, serão selecionados os critérios de (sub)classificação previstos naqueles Regulamentos UNECE (Anexo 6), com referência ao ensaio de tipo IX relativos ao nível sonoro. | Anexo IX do Regulamento Delegado da Comissão (UE) n.º 134/2014. |

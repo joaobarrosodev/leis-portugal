@@ -4,7 +4,9 @@
 
 O presente regulamento também se aplica a motociclos de enduro [L3e-AxE (x = 1, 2 ou 3)], motociclos de «trial» [L3e-AxT (x = 1, 2 ou 3)] e motoquatros pesadas de todo o terreno (L7e-B), categorizados no artigo 4.º e no Anexo I.
 
-2. O presente regulamento não é aplicável aos seguintes veículos:
+2.
+
+O presente regulamento não é aplicável aos seguintes veículos:
 
 a) Veículos com uma velocidade máxima de projeto não superior a 6 km/h;
 
@@ -16,7 +18,7 @@ d) Veículos destinados exclusivamente a ser utilizados em competições;
 
 e) Veículos concebidos e construídos para utilização pelos serviços das forças armadas, da proteção civil e dos bombeiros, das forças responsáveis pela manutenção da ordem pública e pelos serviços de emergência médica;
 
-f) Tratores agrícolas ou florestais abrangidos pelo Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado dos veículos agrícolas e florestais [([^22])](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntr22-L_2013060PT.01005201-E0022), máquinas abrangidas pela Diretiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1997, relativa à aproximação das legislações dos Estados-membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias [([^23])](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntr23-L_2013060PT.01005201-E0023), e pela Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas [([^24])](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntr24-L_2013060PT.01005201-E0024), bem como veículos a motor abrangidos pela Diretiva 2007/46/CE;
+f) Tratores agrícolas ou florestais abrangidos pelo Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado dos veículos agrícolas e florestais ([^1^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0001)), máquinas abrangidas pela Diretiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1997, relativa à aproximação das legislações dos Estados-membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias ([^2^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0002)), e pela Diretiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa às máquinas ([^3^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0003)), bem como veículos a motor abrangidos pela Diretiva 2007/46/CE;
 
 g) Veículos concebidos essencialmente para ser utilizados fora das estradas ou em superfícies não pavimentadas;
 

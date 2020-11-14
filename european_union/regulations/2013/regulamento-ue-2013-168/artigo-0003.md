@@ -50,7 +50,7 @@ Para efeitos do presente regulamento e dos atos enumerados no Anexo II, salvo di
 
 24) «Sistema de travagem antibloqueio», um sistema que deteta o grau de deslizamento das rodas e que regula automaticamente a pressão que produz as forças de travagem na(s) roda(s) para limitar o seu grau de deslizamento;
 
-25) «Sistema de travagem combinada»: a) No caso dos veículos das categorias L1e e L3e: um sistema de travagem de serviço em que, pelo menos, dois travões em rodas diferentes sejam acionados em conjunto por um único comando; b) No caso dos veículos da categoria L4e: um sistema de travagem em que os travões, pelo menos, nas rodas da frente e de trás sejam acionados por ação de um único comando (se a roda de trás e a roda do carro lateral travarem com o mesmo sistema de travagem, este é considerado o travão traseiro); c) No caso dos veículos das categorias L2e, L5e, L6e e L7e: um sistema de travagem de serviço em que todos os travões em todas as rodas sejam acionados em conjunto por um único comando;
+25) «Sistema de travagem combinada»:
 
 a) No caso dos veículos das categorias L1e e L3e: um sistema de travagem de serviço em que, pelo menos, dois travões em rodas diferentes sejam acionados em conjunto por um único comando;
 
@@ -64,7 +64,7 @@ c) No caso dos veículos das categorias L2e, L5e, L6e e L7e: um sistema de trava
 
 28) «Dispositivo de controlo da poluição de substituição», um dispositivo de controlo da poluição ou um conjunto de dispositivos dessa natureza destinados a substituir um dispositivo de controlo da poluição de origem e que podem ser homologados enquanto unidades técnicas;
 
-29) Um «lugar sentado»: a) Um selim que acomode quer o condutor, quer um passageiro, montado; ou b) Um lugar suscetível de acomodar, no mínimo, uma pessoa com a envergadura de um manequim antropomórfico equivalente a um homem adulto de percentil 50, no caso do condutor;
+29) Um «lugar sentado»:
 
 a) Um selim que acomode quer o condutor, quer um passageiro, montado; ou
 
@@ -76,7 +76,7 @@ b) Um lugar suscetível de acomodar, no mínimo, uma pessoa com a envergadura de
 
 32) «Veículo híbrido», um veículo a motor equipado com, pelo menos, dois conversores de energia diferentes e dois sistemas diferentes de armazenagem de energia (no veículo) para assegurar a sua propulsão;
 
-33) «Veículo elétrico híbrido», um veículo que, para efeitos de propulsão mecânica, extrai energia a partir de ambas as seguintes fontes de energia/potência armazenadas a bordo do veículo: a) Um combustível consumível; b) Uma bateria, um condensador, um volante de inércia/gerador ou outro dispositivo de armazenamento de energia/potência elétrica; Esta definição inclui também os veículos que extraem energia de um combustível consumível exclusivamente para recarregar o dispositivo de armazenagem de energia/potência eléctrica;
+33) «Veículo elétrico híbrido», um veículo que, para efeitos de propulsão mecânica, extrai energia a partir de ambas as seguintes fontes de energia/potência armazenadas a bordo do veículo:
 
 a) Um combustível consumível;
 
@@ -90,9 +90,9 @@ b) Uma bateria, um condensador, um volante de inércia/gerador ou outro disposit
 
 37) «Dispositivo manipulador», qualquer elemento sensível à temperatura, à velocidade do veículo, à velocidade e/ou carga do motor, às mudanças de velocidade, à depressão no coletor de admissão ou a qualquer outro parâmetro e destinado a ativar, modular, atrasar ou desativar o funcionamento de qualquer parte do sistema de controlo das emissões e do sistema de pós-tratamento dos gases de escape e que reduz a eficácia do controlo das emissões em circunstâncias que seja razoável esperar que se verifiquem durante o funcionamento e a utilização normais do veículo;
 
-38) «Durabilidade», a capacidade de duração de componentes e sistemas, de modo que o desempenho ambiental, na aceção do artigo 23.º e do Anexo V, possa ainda ser cumprido após uma determinada quilometragem, definida no Anexo VII, e que a segurança funcional do veículo seja salvaguardada, se este for usado nas condições normais ou previstas para a sua utilização e se for sujeito às revisões recomendadas pelo fabricante;
+38) «Durabilidade», a capacidade de duração de componentes e sistemas, de modo [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) que os requisitos de desempenho ambiental, na aceção do artigo 23.º e do Anexo V, possam ainda ser cumpridos**◄** após uma determinada quilometragem, definida no Anexo VII, e que a segurança funcional do veículo seja salvaguardada, se este for usado nas condições normais ou previstas para a sua utilização e se for sujeito às revisões recomendadas pelo fabricante;
 
-39) «Cilindrada do motor»: a) No que respeita aos motores de êmbolos de movimento alternado, a cilindrada nominal do motor; b) No que respeita aos motores de êmbolos rotativos (Wankel), o dobro da cilindrada nominal do motor;
+39) «Cilindrada do motor»:
 
 a) No que respeita aos motores de êmbolos de movimento alternado, a cilindrada nominal do motor;
 
@@ -164,7 +164,7 @@ b) No que respeita aos motores de êmbolos rotativos (Wankel), o dobro da cilind
 
 72) «Rodas duplas», duas rodas montadas num mesmo eixo que são consideradas como um só eixo e cuja distância entre os centros das superfícies de contacto dessas rodas com o solo é igual ou inferior a 460 mm;
 
-73) «Modelo de veículo», um grupo de veículos, incluindo as suas variantes e versões, pertencentes a uma mesma categoria, pelo menos, no que diz respeito aos aspetos essenciais especificados em seguida: a) Categoria e subcategoria; b) Fabricante; c) Quadro, armação, subarmação, plataforma ou estrutura a que estão acoplados os componentes principais; d) Designação do modelo indicada pelo fabricante;
+73) «Modelo de veículo», um grupo de veículos, incluindo as suas variantes e versões, pertencentes a uma mesma categoria, pelo menos, no que diz respeito aos aspetos essenciais especificados em seguida:
 
 a) Categoria e subcategoria;
 
@@ -174,7 +174,7 @@ c) Quadro, armação, subarmação, plataforma ou estrutura a que estão acoplad
 
 d) Designação do modelo indicada pelo fabricante;
 
-74) «Variante», um veículo ou um grupo de veículos do mesmo tipo que: a) Têm as mesmas características de base ou forma de carroçaria; b) Têm a mesma propulsão e configuração de propulsão; c) Caso um motor de combustão faça parte da propulsão, têm o mesmo ciclo de funcionamento do motor; d) Têm o mesmo número e a mesma disposição dos cilindros; e) Têm o mesmo tipo de caixa de velocidades; f) A diferença na massa em ordem de marcha entre valor mais baixo e mais elevado não é superior a 20 % do valor mais baixo; g) A diferença na massa máxima admissível entre o valor mais baixo e o mais elevado não é superior a 20 % do valor mais baixo; h) Têm uma unidade de propulsão cuja cilindrada (no caso das unidades de combustão) apresenta, entre o valor mais baixo e o mais elevado, uma variação não superior a 30 % do valor mais baixo; e i) Têm uma unidade de propulsão cuja potência de saída apresenta, entre o valor mais baixo e o mais elevado, uma variação não superior a 30 % do valor mais baixo;
+74) «Variante», um veículo ou um grupo de veículos do mesmo tipo que:
 
 a) Têm as mesmas características de base ou forma de carroçaria;
 
@@ -232,7 +232,7 @@ i) Têm uma unidade de propulsão cuja potência de saída apresenta, entre o va
 
 93) «Biodiesel», um combustível diesel com uma base de óleo vegetal ou de gordura animal, que consiste em ésteres dialquílicos de cadeia longa produzidos de forma sustentável;
 
-94) «Veículo elétrico puro», um veículo alimentado por: a) Um sistema que consiste em um ou mais dispositivos de armazenamento de energia elétrica, um ou mais dispositivos de acondicionamento de energia elétrica, ou uma ou mais máquinas que convertam energia elétrica armazenada em energia mecânica enviada às rodas para a propulsão do veículo; b) Um sistema elétrico de propulsão auxiliar adaptado a um veículo concebido para se pedalar;
+94) «Veículo elétrico puro», um veículo alimentado por:
 
 a) Um sistema que consiste em um ou mais dispositivos de armazenamento de energia elétrica, um ou mais dispositivos de acondicionamento de energia elétrica, ou uma ou mais máquinas que convertam energia elétrica armazenada em energia mecânica enviada às rodas para a propulsão do veículo;
 

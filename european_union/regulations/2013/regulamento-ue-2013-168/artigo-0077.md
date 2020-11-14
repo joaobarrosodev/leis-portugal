@@ -8,6 +8,6 @@
 
 4. As entidades homologadoras devem continuar a conceder a extensão da homologação aos veículos, sistemas, componentes e unidades técnicas referidos no n.º 1 nos termos da Diretiva 2002/24/CE e de qualquer das diretivas enumeradas no artigo 81.º, n.º 1. Porém, tais homologações não devem ser utilizadas para efeitos de obtenção de uma homologação de veículo completo ao abrigo do presente regulamento.
 
-5. Em derrogação do disposto na Diretiva 2002/24/CE, também deve ser concedida homologação a veículos que estejam em conformidade com o presente regulamento e os atos delegados adotados por força do presente regulamento no tocante aos requisitos ambientais e de propulsão enumerados no Anexo II, Parte A, até 31 de dezembro de 2015.
+5. Em derrogação do disposto na Diretiva 2002/24/CE, também deve ser concedida homologação a veículos que estejam em conformidade com o presente regulamento e os atos delegados adotados por força do presente regulamento no tocante [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) aos requisitos de desempenho ambiental e aos requisitos de desempenho de propulsão**◄** enumerados no Anexo II, Parte A, até 31 de dezembro de 2015.
 
 Neste caso, as autoridades nacionais não podem proibir, restringir ou impedir a matrícula, a colocação no mercado ou a entrada em serviço de veículos conformes com o modelo homologado.

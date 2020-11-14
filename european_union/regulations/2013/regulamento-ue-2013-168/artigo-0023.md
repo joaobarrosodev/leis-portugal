@@ -4,19 +4,23 @@
 
 2. Os fabricantes devem assegurar que os veículos, sistemas, componentes e unidades técnicas cumprem os requisitos aplicáveis em matéria de procedimentos e requisitos de ensaio, conforme indicado no Anexo V e dentro dos prazos de candidatura previstos no Anexo IV, a instituir pelo ato delegado adotado por força do n.º 12 do presente artigo.
 
-3. Os fabricantes devem assegurar que os requisitos de homologação destinados a verificar a conformidade em matéria de durabilidade sejam cumpridos. Ao critério do fabricante, deve ser utilizado um dos seguintes procedimentos de ensaio de durabilidade, a fim de comprovar à entidade homologadora que o desempenho ambiental de um veículo homologado é duradouro:
+3.
 
-a) Um ensaio de durabilidade real dos veículos com uma contagem da quilometragem total: Os veículos de ensaio devem, eles próprios, acumular a distância total estabelecida na Parte A do Anexo VII e devem ser testados de acordo com o procedimento previsto no ensaio do tipo V, nos termos do ato delegado adotado por força do n.º 12 do presente artigo. Os resultados do teste de emissões até ter sido percorrida – e incluindo – a distância total definida na Parte A do Anexo VII devem ser inferiores aos limites ambientais previstos na Parte A do Anexo VI;
+Os fabricantes devem assegurar que os requisitos de homologação destinados a verificar a conformidade em matéria de durabilidade sejam cumpridos. Ao critério do fabricante, deve ser utilizado um dos seguintes procedimentos de ensaio de durabilidade, a fim de comprovar à entidade homologadora que o desempenho ambiental de um veículo homologado é duradouro:
 
-b) Um ensaio de durabilidade real dos veículos com uma contagem da quilometragem parcial: Os veículos de ensaio devem, eles próprios, acumular um mínimo de 50 % da distância total estabelecida na Parte A do Anexo VII e devem ser testados de acordo com o procedimento previsto no ensaio do tipo V, nos termos do ato delegado adotado por força do n.º 12 do presente artigo. Conforme especificado nesse ato, os resultados dos ensaios devem ser extrapolados para a distância total fixada na Parte A do Anexo VII. Tanto os resultados do teste como os resultados extrapolados devem ser inferiores aos limites ambientais previstos na Parte A do Anexo VI;
+a) Um ensaio de durabilidade real dos veículos com uma contagem da quilometragem total:
 
-c) Procedimento de durabilidade matemática: Para cada elemento constituinte das emissões, o produto da multiplicação do fator de deterioração definido na Parte B do Anexo VII pelo resultado do teste ambiental de um veículo que tenha acumulado mais de 100 quilómetros depois de ter entrado em circulação logo após a sua saída da cadeia de produção deve ser inferior ao limite ambiental previsto na Parte A do Anexo VI.
+b) Um ensaio de durabilidade real dos veículos com uma contagem da quilometragem parcial:
+
+c) Procedimento de durabilidade matemática:
 
 4. Até 1 de janeiro de 2016, a Comissão deve levar a cabo um estudo de impacto ambiental abrangente. O estudo deve avaliar a qualidade do ar e a percentagem de poluentes correspondente aos veículos da categoria L e deve abranger os requisitos dos ensaios dos tipos I, IV, V, VII e VIII, enumerados no Anexo V.
 
-Deve ainda coligir e avaliar os dados científicos mais recentes, as últimas descobertas científicas, bem como análises de modelização e de custo-eficácia, com o propósito de estabelecer medidas políticas definitivas através da confirmação e fixação definitiva das datas de aplicação dos valores-limite da Euro 5 previstos no Anexo IV, assim como os requisitos ambientais da Euro 5 previstos no Anexo V, nas Partes A2, B2 e C2 do Anexo VI e no Anexo VII relativos à quilometragem relacionada com a durabilidade e os fatores de deterioração.
+Deve ainda coligir e avaliar os dados científicos mais recentes, as últimas descobertas científicas, bem como análises de modelização e de custo-eficácia, com o propósito de estabelecer medidas políticas definitivas através da confirmação e fixação definitiva das datas de aplicação dos valores-limite da Euro 5 previstos no Anexo IV, assim como os [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) requisitos de desempenho ambiental**◄** da Euro 5 previstos no Anexo V, nas Partes A2, B2 e C2 do Anexo VI e no Anexo VII relativos à quilometragem relacionada com a durabilidade e os fatores de deterioração.
 
-5. Com base nos resultados a que se refere o n.º 4, a Comissão deve apresentar, até 31 de dezembro de 2016, um relatório ao Parlamento Europeu e ao Conselho sobre os seguintes aspetos:
+5.
+
+Com base nos resultados a que se refere o n.º 4, a Comissão deve apresentar, até 31 de dezembro de 2016, um relatório ao Parlamento Europeu e ao Conselho sobre os seguintes aspetos:
 
 a) As datas de aplicação dos valores-limite da Euro 5 referidas no Anexo IV;
 
@@ -34,10 +38,10 @@ A Comissão deve apresentar as propostas legislativas adequadas à luz do referi
 
 8. No que diz respeito ao ensaio do tipo I, o limite de emissões aplicável para os motociclos L3e-AxE («enduro», x = 1, 2 ou 3) e L3e-AxT ((«trial», x = 1, 2 ou 3) é a soma dos valores L2 (THC) e L3 (NOx) do Parte A do Anexo VI. Os resultados dos testes das emissões (NOx + THC) devem ser inferiores ou iguais a este limite (L2 + L3).
 
-9. Os veículos da categoria L4e devem cumprir os requisitos ambientais instituídos no Anexo V para os veículos da categoria L3e, sendo que, para os ensaios dos tipos I, IV, VII e VIII do Anexo V, podem ser submetidos a ensaio só o conjunto completo do veículo de base motorizado, com o carro lateral montado, ou apenas o veículo de base motorizado, sem o carro lateral montado, de acordo com o que for mais apropriado.
+9. Os veículos da categoria L4e devem cumprir os [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) requisitos de desempenho ambiental**◄** instituídos no Anexo V para os veículos da categoria L3e, sendo que, para os ensaios dos tipos I, IV, VII e VIII do Anexo V, podem ser submetidos a ensaio só o conjunto completo do veículo de base motorizado, com o carro lateral montado, ou apenas o veículo de base motorizado, sem o carro lateral montado, de acordo com o que for mais apropriado.
 
 10. Os fabricantes devem assegurar que todos os dispositivos de controlo da poluição de substituição comercializados ou que entraram em circulação na União são homologados nos termos do presente regulamento.
 
 11. Os requisitos referidos nos n.^os^ 1 a 10 são aplicáveis a veículos, sistemas, componentes e unidades técnicas, em conformidade com o disposto no Anexo II.
 
-12. A fim de assegurar um elevado nível de proteção do ambiente, a Comissão fica habilitada a adotar, nos termos do artigo 75.º, atos delegados sobre as especificações técnicas pormenorizadas em matéria de proteção do ambiente para os domínios enumerados nos n.^os^ 1, 2, 3, 6 e 7 do presente artigo, incluindo os procedimentos de ensaio.
+12. A fim de assegurar um elevado nível de proteção do ambiente, a Comissão fica habilitada a adotar, nos termos do artigo 75.º, atos delegados sobre as especificações técnicas pormenorizadas [**►C1**](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) em matéria de requisitos de desempenho ambiental**◄** para os domínios enumerados nos n.^os^ 1, 2, 3, 6 e 7 do presente artigo, incluindo os procedimentos de ensaio.

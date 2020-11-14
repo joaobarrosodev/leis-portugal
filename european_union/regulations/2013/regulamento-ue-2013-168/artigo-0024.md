@@ -1,4 +1,4 @@
-###### Artigo 24.º — Requisitos ambientais suplementares relativos a emissões de gases com efeito de estufa, consumo de combustível, consumo de energia elétrica e autonomia elétrica
+###### Artigo 24.º — [►C1](http://publications.europa.eu/resource/celex/32013R0168R%2804%29) Requisitos de desempenho ambiental◄ suplementares relativos a emissões de gases com efeito de estufa, consumo de combustível, consumo de energia elétrica e autonomia elétrica
 
 1. As emissões de CO2 (dióxido de carbono) devem ser determinadas pelo fabricante através do ciclo de ensaios de emissões em laboratório aplicável e por ele comunicadas à entidade homologadora. O consumo de combustível e/ou o consumo de energia elétrica e a autonomia elétrica devem ser calculados quer com base nos resultados de laboratório de ensaios da entidade homologadora, quer medidos, atestados pelo serviço técnico e comunicados a essa entidade.
 

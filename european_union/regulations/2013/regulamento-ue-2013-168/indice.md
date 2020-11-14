@@ -60,7 +60,7 @@
 
 [Artigo 23.º — Requisitos aplicáveis ao desempenho ambiental](artigo-0023.md)
 
-[Artigo 24.º — Requisitos ambientais suplementares relativos a emissões de gases com efeito de estufa, consumo de combustível, consumo de energia elétrica e autonomia elétrica](artigo-0024.md)
+[Artigo 24.º — ►C1 Requisitos de desempenho ambiental◄ suplementares relativos a emissões de gases com efeito de estufa, consumo de combustível, consumo de energia elétrica e autonomia elétrica](artigo-0024.md)
 
 ## CAPÍTULO IV
 
@@ -133,6 +133,8 @@
 [Artigo 43.º — Disponibilização no mercado, matrícula ou entrada em circulação de veículos](artigo-0043.md)
 
 [Artigo 44.º — Disponibilização no mercado, matrícula ou entrada em circulação de veículos em fim de série](artigo-0044.md)
+
+[Artigo 44.º-A — Medidas específicas para veículos de fim de série em resposta à pandemia COVID-19](artigo-0044-a.md)
 
 [Artigo 45.º — Disponibilização no mercado ou entrada em circulação de componentes e unidades técnicas](artigo-0045.md)
 
@@ -238,60 +240,60 @@
 
 [Artigo 82.º — Entrada em vigor e aplicação](artigo-0082.md)
 
+[LISTA DOS ANEXOS](lista-dos-anexos.md)
+
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+## ANEXO V
+
+[(A) ►C1 Procedimentos e requisitos do teste de desempenho ambiental◄](anexo-v/a-c1-procedimentos-e-requisitos-do-teste-de-desempenho-ambie.md)
+
+[(B) Aplicação dos requisitos do teste de desempenho ambiental para efeitos de homologação e extensões](anexo-v/b-aplicacao-dos-requisitos-do-teste-de-desempenho-ambiental.md)
+
+## ANEXO VI
+
+### Valores-limite para emissões poluentes, valores-limite do sistema OBD, valores-limite das emissões sonoras para homologação e conformidade da produção
+
+[(A) Emissões de tubo de escape após arranque a frio](anexo-vi/a-emissoes-de-tubo-de-escape-apos-arranque-a-frio.md)
+
+[(B) Valores-limite das emissões do sistema de diagnóstico a bordo](anexo-vi/b-valores-limite-das-emissoes-do-sistema-de-diagnostico-a-bo.md)
+
+[(C) Valores-limite das emissões por evaporação](anexo-vi/c-valores-limite-das-emissoes-por-evaporacao.md)
+
+[(D) Valores-limite das emissões sonoras — Euro 4 e Euro 5](anexo-vi/d-valores-limite-das-emissoes-sonoras.md)
+
+## ANEXO VII
+
+### Durabilidade dos dispositivos de controlo da poluição
+
+[(A) Quilometragem para a durabilidade dos veículos da categoria L](anexo-vii/a-quilometragem-para-a-durabilidade-dos-veiculos-da-categori.md)
+
+[(B) Factores de deterioração (DF)](anexo-vii/b-factores-de-deterioracao-df.md)
+
+[ANEXO VIII](anexo-viii/anexo.md)
+
+[Notas explicativas dos Anexos I a VIII](anexo-viii/notas-explicativas-dos-anexos-i-a-viii.md)
+
+[ANEXO IX](anexo-ix/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc1-L_2013060PT.01005201-E0001) [JO C 84 de 17.3.2011, p. 30](http://publications.europa.eu/resource/oj/JOC_2011_084_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Ver página 1 do presente Jornal Oficial.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc2-L_2013060PT.01005201-E0002) Posição do Parlamento Europeu de 20 de novembro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 11 de dezembro de 2012.
+> ([^2^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 59 de 27.2.1998, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc3-L_2013060PT.01005201-E0003) [JO L 124 de 9.5.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_124_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 157 de 9.6.2006, p. 24.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc4-L_2013060PT.01005201-E0004) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução (JO L 403 de 30.12.2006, p. 18); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc5-L_2013060PT.01005201-E0005) [JO L 52 de 8.3.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_052_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 24.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc6-L_2013060PT.01005201-E0006) Decisão 97/836/CE do Conselho ([JO L 346 de 17.12.1997, p. 78](http://publications.europa.eu/resource/oj/JOL_1997_346_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 374 de 27.12.2006, p. 10.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc7-L_2013060PT.01005201-E0007) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc8-L_2013060PT.01005201-E0008) [JO L 263 de 9.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_263_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc9-L_2013060PT.01005201-E0009) [JO L 121 de 15.5.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_121_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc10-L_2013060PT.01005201-E0010) [JO L 188 de 29.7.1993, p. 11](http://publications.europa.eu/resource/oj/JOL_1993_188_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc11-L_2013060PT.01005201-E0011) [JO L 188 de 29.7.1993, p. 32](http://publications.europa.eu/resource/oj/JOL_1993_188_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc12-L_2013060PT.01005201-E0012) [JO L 311 de 14.12.1993, p. 76](http://publications.europa.eu/resource/oj/JOL_1993_311_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc13-L_2013060PT.01005201-E0013) [JO L 226 de 18.8.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_226_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc14-L_2013060PT.01005201-E0014) [JO L 106 de 3.5.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_106_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc15-L_2013060PT.01005201-E0015) [JO L 252 de 20.9.2002, p. 20](http://publications.europa.eu/resource/oj/JOL_2002_252_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc16-L_2013060PT.01005201-E0016) [JO L 198 de 30.7.2009, p. 20](http://publications.europa.eu/resource/oj/JOL_2009_198_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc17-L_2013060PT.01005201-E0017) [JO L 222 de 25.8.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_222_R_TOC).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc18-L_2013060PT.01005201-E0018) [JO L 231 de 3.9.2009, p. 8](http://publications.europa.eu/resource/oj/JOL_2009_231_R_TOC).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc19-L_2013060PT.01005201-E0019) [JO L 201 de 1.8.2009, p. 29](http://publications.europa.eu/resource/oj/JOL_2009_201_R_TOC)
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc20-L_2013060PT.01005201-E0020) [JO L 202 de 4.8.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_202_R_TOC).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc21-L_2013060PT.01005201-E0021) [JO L 322 de 9.12.2009, p. 3](http://publications.europa.eu/resource/oj/JOL_2009_322_R_TOC).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc22-L_2013060PT.01005201-E0022) Ver página 1 do presente Jornal Oficial.
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc23-L_2013060PT.01005201-E0023) [JO L 59 de 27.2.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_059_R_TOC).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc24-L_2013060PT.01005201-E0024) [JO L 157 de 9.6.2006, p. 24](http://publications.europa.eu/resource/oj/JOL_2006_157_R_TOC).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc25-L_2013060PT.01005201-E0025) Diretiva 2006/126/CE do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativa à carta de condução ([JO L 403 de 30.12.2006, p. 18](http://publications.europa.eu/resource/oj/JOL_2006_403_R_TOC)); ver definições de desempenho, categorias A1 e A2, no artigo 4.º, n.º 3, alíneas a) e b).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc26-L_2013060PT.01005201-E0026) [JO L 390 de 31.12.2004, p. 24](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc27-L_2013060PT.01005201-E0027) [JO L 374 de 27.12.2006, p. 10](http://publications.europa.eu/resource/oj/JOL_2006_374_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/11d954b5-8256-11e2-89d6-01aa75ed71a1.0019.04/DOC_3#ntc28-L_2013060PT.01005201-E0028) [JO L 199 de 28.7.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_199_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/5f88085d-3415-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 199 de 28.7.2008, p. 1.
