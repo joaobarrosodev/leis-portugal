@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-09-06 | Lei n.º 103/2019 |
+| 2020-11-14 | Lei n.º 71/2020 |
