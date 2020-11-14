@@ -1,6 +1,6 @@
 ### 3. PARTE 3: QUADRO DE CLASSIFICAÇÕES E ROTULAGENS HARMONIZADAS
 
-| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0048) **◄** | Notas |  |  |  |
+| Número de índice | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Denominação do produto químico**◄** | Números CE | Números CAS | Classificação | Rotulagem | [**►M18**](http://publications.europa.eu/resource/celex/32018R1480) Limites de concentração específicos, fatores M e valores ATE [(^*1^)](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0048) **◄** | Notas |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Código(s) das classes e categorias de perigo | Código(s) das advertências de perigo | Código(s) dos pictogramas, palavras-sinal | Código(s) das advertências de perigo | Código(s) das advertências de perigo adicionais |  |  |  |  |  |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
@@ -921,7 +921,7 @@
 | 601-013-00-X | 1,3-butadieno; buta-1,3-dieno | 203-450-8 | 106-99-0 | Flam. Gas 1 Press. Gas Carc. 1A Muta. 1B | H220 H350 H340 | GHS02 GHS04 GHS08 Dgr | H220 H350 H340 |  |  | D U |
 | 601-014-00-5 | isopreno (estabilizado); 2-metil-1,3-butadieno | 201-143-3 | 78-79-5 | Flam. Liq. 1 Carc. 1B Muta. 2 Aquatic Chronic 3 | H224 H350 H341 H412 | GHS02 GHS08 Dgr | H224 H350 H341 H412 |  |  | D |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
-| 601-015-00-0 | acetylene; ethyne | 200-816-9 | 74-86-2 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 | [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) EUH006**◄** |  | U |
+| 601-015-00-0 | acetylene; ethyne | 200-816-9 | 74-86-2 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 | [**►M4**](http://publications.europa.eu/resource/celex/32013R0487) —**◄** |  | U |
 | [▼M16](http://publications.europa.eu/resource/celex/32018R0669) |  |  |  |  |  |  |  |  |  |  |
 | 601-016-00-6 | ciclopropano | 200-847-8 | 75-19-4 | Flam. Gas 1 Press. Gas | H220 | GHS02 GHS04 Dgr | H220 |  |  | U |
 | 601-017-00-1 | ciclo-hexano | 203-806-2 | 110-82-7 | Flam. Liq. 2 Asp. Tox. 1 Skin Irrit. 2 STOT SE 3 Aquatic Acute 1 Aquatic Chronic 1 | H225 H304 H315 H336 H400 H410 | GHS02 GHS08 GHS07 GHS09 Dgr | H225 H304 H315 H336 H410 |  |  |  |
@@ -4465,4 +4465,4 @@
 | 650-049-00-2 | hidrogenomaleato de 2-alcoiloxietilo, em que o grupo alcoílo representa (em massa) 70 % a 85 % de octadecoílo insaturado, 0,5 % a 10 % de octadecoílo saturado e 2 % a 18 % de hexadecoílo saturado | 417-960-5 | — | Skin Irrit. 2 Eye Dam. 1 Skin Sens. 1 Aquatic Acute 1 Aquatic Chronic 1 | H315 H318 H317 H400 H410 | GHS05 GHS07 GHS09 Dgr | H315 H318 H317 H410 |  |  |  |
 | 650-050-00-8 | mistura reacional de: 3,5-[1,1-dimetiletil]-4-hidroxidi-hidrocinamato de 1-metil-3-hidroxipropilo e/ou 3,5-[1,1-dimetiletil]-4-hidroxidi-hidrocinamato de 3-hidroxibutilo; isómeros de bis[3-(3'-(1,1-dimetiletil)-4'-hidroxifenil)propionato] de 1,3-butanodiol; e isómeros de bis[3-(3',5'-(1,1-dimetiletil)-4'-hidroxifenil)propionato] de 1,3-butanodiol | 423-600-8 | — | Aquatic Chronic 2 | H411 | GHS09 | H411 |  |  |  |
 | 650-055-00-5 | hidrogenofosfato de prata, sódio e zircónio | 422-570-3 | 155925-27-2 | Aquatic Acute 1 Aquatic Chronic 1 | H400 H410 | GHS09 Wng | H410 |  |  |  |
-| (^*1^)Os valores ATE da exposição pelas vias dérmica e oral são expressos em mg/kg pc, que significa miligramas por quilograma de peso corporal. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |
+| (^*1^) Os valores ATE da exposição pelas vias dérmica e oral são expressos em mg/kg pc, que significa miligramas por quilograma de peso corporal. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |  |  |  |  |  |  |  |  |

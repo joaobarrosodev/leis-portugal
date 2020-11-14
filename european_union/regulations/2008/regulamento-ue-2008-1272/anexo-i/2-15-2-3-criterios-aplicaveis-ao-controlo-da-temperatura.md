@@ -4,7 +4,7 @@ Não é necessário submeter ao controlo de temperatura os peróxidos orgânicos
 
 a) Peróxidos orgânicos dos Tipos B e C com uma TDAA ≤ 50 ºC;
 
-b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^10^](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0023)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
+b) Peróxidos orgânicos do tipo D que manifestem uma reacção média durante o aquecimento em ambiente fechado ([^10^](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0023)) e com uma TDAA ≤ 50 ºC ou que manifestem uma reacção reduzida ou nula durante o aquecimento em ambiente fechado com uma Tdaa ≤ 45 ºC; e
 
 c) Peróxidos orgânicos dos tipos E e F com uma TDAA ≤ 45 ºC.
 

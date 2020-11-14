@@ -1,9 +1,0 @@
-### 2. Objetivo, definições e âmbito de aplicação
-
-2.1. O presente anexo estabelece os requisitos que os importadores e utilizadores a jusante que colocam misturas no mercado, a seguir «transmitentes», devem cumprir no que respeita à submissão de informações, a fim de que os organismos nomeados tenham à sua disposição as informações necessárias à realização das tarefas que lhes incumbem nos termos do artigo 45.º.
-
-2.2. O presente anexo não é aplicável às misturas para investigação e desenvolvimento científicos nem às misturas para investigação e desenvolvimento orientados para produtos e processos, tal como definidos no artigo 3.º, n.º 22, do Regulamento (CE) n.º 1907/2006. O presente anexo não é aplicável às misturas classificadas apenas num ou mais dos seguintes perigos: 1) Gases sob pressão; 2) Explosivos (explosivos instáveis e explosivos das Divisões 1.1 a 1.6).
-
-2.3. No caso das misturas colocadas no mercado apenas para utilizações industriais, os transmitentes podem optar por uma submissão reduzida, como alternativa aos requisitos gerais de submissão, em conformidade com o ponto 3.1.1 da parte B, desde que esteja disponível um acesso rápido às informações adicionais pormenorizadas sobre os produtos, em conformidade com o ponto 1.3 da parte B.
-
-2.4. Para efeitos do presente anexo, entende-se por: 1) «Mistura para utilização pelos consumidores», uma mistura destinada a ser utilizada pelos consumidores; 2) «Mistura para utilização profissional», uma mistura que se destina a ser utilizada por profissionais, mas não em instalações industriais; 3) «Mistura para utilização industrial», uma mistura destinada a ser utilizada exclusivamente em instalações industriais. As misturas que tenham mais do que uma utilização devem preencher os requisitos exigidos para todas as categorias relevantes de utilização.

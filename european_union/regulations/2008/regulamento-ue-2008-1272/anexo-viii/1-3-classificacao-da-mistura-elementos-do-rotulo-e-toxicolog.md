@@ -1,5 +1,7 @@
 ### 1.3. Classificação da mistura, elementos do rótulo e toxicologia
 
+*Classificação da mistura e elementos do rótulo*
+
 — Classe e categoria de perigo
 
 — Códigos dos pictogramas de perigo (anexo V)
@@ -10,15 +12,19 @@
 
 — Códigos das recomendações de prudência (anexo IV)
 
-— Descrição da toxicidade da mistura ou dos seus componentes [tal como exigido no ponto 11 da ficha de dados de segurança, em conformidade com o anexo II do Regulamento (CE) n.º 1907/2006]
+*Informação toxicológica*
 
-— Cores
+— Descrição da toxicidade da mistura ou dos seus componentes [tal como exigido na secção 11 da ficha de dados de segurança, em conformidade com o anexo II do Regulamento (CE) n.º 1907/2006]
 
-— O pH, se disponível, da mistura fornecida ou, quando a mistura é um sólido, o pH de um líquido ou solução aquosa a uma dada concentração. Deve ser indicada a concentração da mistura de ensaio na água. Se o pH não estiver disponível, devem ser indicadas as razões;
+*Informações adicionais sobre a mistura*
 
-— Estados físicos
+— Cor(es)
 
-— Embalagem (tipos e dimensões)
+— O pH, se disponível, da mistura tal como fornecida ou, quando a mistura é um sólido, o pH de um líquido ou solução aquosa a uma dada concentração. Deve ser indicada a concentração da mistura de ensaio na água. Se o pH não estiver disponível, devem ser indicadas as razões.
+
+— Estado(s) físico(s)
+
+— Embalagem [tipo(s) e dimensão(ões)]
 
 — Utilização prevista (categoria do produto)
 

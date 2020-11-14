@@ -20,10 +20,10 @@
 | --- | --- | --- |
 | Lesões oculares graves | Irritação ocular |  |
 | Categoria 1 | Categoria 2 |  |
-| Subcategoria 1A, 1B, 1C ou categoria 1 de corrosão cutânea + Lesões oculares graves (categoria 1) [()](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0032) | ≥ 3 % | ≥ 1 %, mas < 3 % |
+| Subcategoria 1A, 1B, 1C ou categoria 1 de corrosão cutânea + Lesões oculares graves (categoria 1) [()](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0032) | ≥ 3 % | ≥ 1 %, mas < 3 % |
 | Irritação ocular (categoria 2) |  | ≥ 10 % |
 | 10 × [Subcategoria 1A, 1B, 1C ou categoria 1 de corrosão cutânea + Lesões oculares graves (categoria 1) + Irritação ocular (categoria 2)] |  | ≥ 10 % |
-| (^1^)Se um ingrediente estiver classificado na subcategoria 1A, 1B, 1C ou na categoria 1 de corrosão cutânea e na categoria 1 de lesões oculares graves, a sua concentração é considerada apenas uma vez no cálculo. |  |  |
+| (^1^) Se um ingrediente estiver classificado na subcategoria 1A, 1B, 1C ou na categoria 1 de corrosão cutânea e na categoria 1 de lesões oculares graves, a sua concentração é considerada apenas uma vez no cálculo. |  |  |
 
 | Ingrediente | Concentração | Mistura classificada em: |
 | --- | --- | --- |

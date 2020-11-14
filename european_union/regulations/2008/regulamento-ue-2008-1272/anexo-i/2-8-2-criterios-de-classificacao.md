@@ -10,7 +10,7 @@ c) Seja um peróxido orgânico, segundo os critérios enunciados em 2.15;
 
 d) Tenha um calor de decomposição inferior a 300 J/g; ou
 
-e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^8^](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0019)).
+e) A sua temperatura de decomposição auto-acelerada (TDAA) seja superior a 75 ºC para um pacote de 50 kg ([^8^](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0019)).
 
 2.8.2.2. As misturas de substâncias comburentes que preencham os critérios de classificação como substâncias comburentes e contenham 5 % ou mais de substâncias combustíveis orgânicas e não preencham os critérios enunciados nas alíneas a), c), d) ou e) do ponto 2.8.2.1 estarão sujeitas ao procedimento de classificação das substâncias auto-reactivas.
 

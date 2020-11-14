@@ -13,7 +13,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/b41a63c1-1a31-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0047) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0047) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -44,4 +44,4 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Perigo de aspiração | Asp. Tox. 1 |
 | Perigoso para o ambiente aquático | Aquatic Acute 1 Aquatic Chronic 1 Aquatic Chronic 2 Aquatic Chronic 3 Aquatic Chronic 4 |
 | Perigoso para a camada de ozono | [**►M2**](http://publications.europa.eu/resource/celex/32011R0286) Ozone 1**◄** |
-| (^*1^)Ver Nota U no ponto 1.1.3. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
+| (^*1^) Ver Nota U no ponto 1.1.3. [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |

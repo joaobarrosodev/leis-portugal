@@ -1,0 +1,7 @@
+### 3.5.2. Concentração e gamas de concentração dos componentes agrupados
+
+Em derrogação do primeiro parágrafo do ponto 3.4, os transmitentes devem fornecer as informações indicadas nos pontos 3.4.1 e 3.4.2 para os componentes agrupados num grupo de componentes intermutáveis no que se refere à concentração total de todos os componentes presentes na mistura e agrupados no grupo de componentes intermutáveis.
+
+Quando os componentes da mistura agrupados num grupo de componentes intermutáveis são classificados em conformidade com o presente regulamento em relação a, pelo menos, uma das categorias de perigo enumeradas no ponto 3.4.1., a concentração total dos componentes presentes na mistura e agrupados no grupo dos componentes intermutáveis deve ser expressa em percentagens exatas, por ordem decrescente de massa ou volume. Em alternativa, pode ser apresentada uma gama de percentagens, em conformidade com o quadro 1 do referido ponto.
+
+A concentração total dos componentes perigosos presentes na mistura e agrupados num grupo de componentes intermutáveis que não estão classificados em nenhuma das categorias de perigo enumeradas no ponto 3.4.1 e a concentração total dos componentes identificados presentes na mistura e agrupados num grupo de componentes intermutáveis não classificados como perigosos devem ser expressas, em conformidade com o quadro 2 do ponto 3.4.2, em intervalos de percentagens, por ordem decrescente de massa ou volume. Em alternativa, podem ser dadas percentagens exatas.
