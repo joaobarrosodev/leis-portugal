@@ -62,4 +62,6 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
-[Anexo — MODELO DE DECLARAÇÃO DE RENDIMENTOS, PATRIMÓNIO E INTERESSES](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 1 do artigo 13.º)](anexo/anexo.md)

@@ -44,4 +44,6 @@ iii) Participação em associações profissionais ou representativas de interes
 
 5 - Os serviços administrativos das entidades em que se integrem os titulares de cargos a que se aplica a presente lei comunicam à entidade responsável pela análise e fiscalização das declarações apresentadas a data do início e da cessação das correspondentes funções.
 
-> Nota: [Artigo 8.º, Lei n.º 4/2022 - Diário da República n.º 4/2022, Série I de 2022-01-06](https://diariodarepublica.pt/dr/detalhe/lei/4-2022-177160321) A presente lei entra em vigor no primeiro dia da XV Legislatura.
+6 - A publicitação, nos termos do artigo 17.º, dos elementos constantes do campo do registo de interesses integrado na declaração única deve permitir visualizar autonomamente os cargos, as funções e as atividades exercidos em acumulação com o mandato e aqueles exercidos nos três anos anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2020 - Diário da República n.º 218/2020, Série I de 2020-11-09](https://diariodarepublica.pt/dr/detalhe/lei/69-2020-147814625), em vigor a partir de 2020-11-14
