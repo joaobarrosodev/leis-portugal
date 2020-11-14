@@ -1,0 +1,11 @@
+###### Artigo 25.º — Autorização pelos Estados-Membros de ingredientes agrícolas não biológicos para géneros alimentícios biológicos transformados
+
+1. Sempre que tal seja necessário para garantir o acesso a determinados ingredientes agrícolas e caso tais ingredientes não estejam disponíveis em quantidade suficiente em forma biológica, qualquer Estado-Membro pode, a pedido de um operador, autorizar provisoriamente no seu território a utilização de ingredientes agrícolas não biológicos para a produção de géneros alimentícios biológicos transformados, por um período máximo de 6 meses. Essa autorização é aplicável a todos os operadores no Estado-Membro em causa.
+
+2. O Estado-Membro notifica imediatamente a Comissão e os outros Estados-Membros de qualquer autorização concedida para o respetivo território, através de um sistema informático que permita o intercâmbio eletrónico de documentos e informações posto à disposição pela Comissão nos termos do n.º 1.
+
+3. O Estado-Membro pode prorrogar a autorização prevista no n.º 1 duas vezes no máximo por um período de seis meses cada, se nenhum Estado-Membro tiver levantado objeções indicando, através do sistema referido no n.º 2, que esses ingredientes estão disponíveis, em forma biológica, em quantidade suficiente.
+
+4. As autoridades de controlo ou os organismos de controlo reconhecidos em conformidade com o artigo 46.º, n.º 1, podem conceder, por um período máximo de 6 meses, uma autorização provisória, tal como referida no n.º 1 do presente artigo, aos operadores de países terceiros que a solicitem e que estejam sujeitos a controlos por parte dessas autoridades de controlo ou organismos de controlo, desde que estejam reunidas no país terceiro em causa as condições previstas nesse número. A autorização pode ser prorrogada duas vezes no máximo por um período de seis meses cada.
+
+5. Se, após duas prorrogações de uma autorização provisória, algum Estado-Membro considerar, com base em informações objetivas, que a disponibilidade dos referidos ingredientes em forma biológica continua a ser insuficiente para satisfazer as necessidades dos operadores em termos qualitativos e quantitativos, pode apresentar um pedido à Comissão, em conformidade com o artigo 24.º, n.º 7.

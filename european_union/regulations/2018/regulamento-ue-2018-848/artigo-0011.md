@@ -1,0 +1,9 @@
+###### Artigo 11.º — Proibição de utilização de OGM
+
+1. Na produção biológica, não podem ser utilizados OGM, nem produtos obtidos a partir de OGM, nem produtos obtidos mediante OGM em géneros alimentícios ou alimentos para animais, nem como géneros alimentícios, alimentos para animais, auxiliares tecnológicos, produtos fitofarmacêuticos, fertilizantes, corretivos dos solos, material de reprodução vegetal, microrganismos ou animais.
+
+2. Para efeitos da proibição referida no n.º 1, no que diz respeito aos OGM e produtos obtidos a partir de OGM em géneros alimentícios e alimentos para animais, os operadores podem confiar nos rótulos de um produto, apostos ou fornecidos nos termos da Diretiva 2001/18/CE, do Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/ceebfce8-341d-11eb-b27b-01aa75ed71a1.0020.02/DOC_2#E0018)) ou do Regulamento (CE) n.º 1830/2003 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/ceebfce8-341d-11eb-b27b-01aa75ed71a1.0020.02/DOC_2#E0019)), ou em quaisquer outros documentos de acompanhamento apresentados nesses termos.
+
+3. Os operadores podem partir do princípio de que não foram utilizados OGM nem produtos obtidos a partir de OGM no fabrico dos géneros alimentícios e dos alimentos para animais comprados quando estes não tenham rótulo aposto ou fornecido, ou não sejam acompanhados de um documento apresentado, como previsto nos atos jurídicos referidos no n.º 2, a menos que tenham obtido outra informação que indique que a rotulagem dos produtos em causa não está em conformidade com os referidos atos jurídicos.
+
+4. Para efeitos da proibição prevista no n.º 1 relativamente a produtos que não estejam abrangidos pelos n.^os^ 2 e 3, os operadores que utilizem produtos não biológicos comprados a terceiros exigem do vendedor que confirme que esses produtos não foram obtidos a partir de OGM nem foram obtidos mediante OGM.

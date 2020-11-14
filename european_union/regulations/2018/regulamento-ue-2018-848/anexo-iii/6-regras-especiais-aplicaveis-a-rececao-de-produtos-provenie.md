@@ -1,0 +1,5 @@
+#### 6. Regras especiais aplicáveis à receção de produtos provenientes de países terceiros
+
+Quando forem importados de países terceiros, os produtos biológicos ou em conversão devem ser transportados em embalagens ou contentores apropriados, fechados de modo a impedir a substituição do seu conteúdo e munidos da identificação do exportador e de quaisquer outras marcações e números necessários que sirvam para identificar o lote, e devem ser acompanhados do certificado de inspeção para importação de países terceiros, se for caso disso.
+
+Aquando da receção de um produto biológico ou em conversão importado de um país terceiro, a pessoa singular ou coletiva a quem a remessa importada é entregue e que a recebe para subsequente preparação ou comercialização, deve verificar que a embalagem ou o contentor se encontra fechado e, no caso dos produtos importados em conformidade com o artigo 45.º, n.º 1, alínea b), subalínea iii), que o certificado de inspeção referido nesse artigo cobre o tipo de produto contido na remessa. O resultado dessa verificação deve ser explicitamente mencionado nos registos referidos no artigo 34.º, n.º 5.
