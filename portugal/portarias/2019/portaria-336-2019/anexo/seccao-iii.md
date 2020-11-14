@@ -232,11 +232,11 @@ Folhas da Carta Geológica de Portugal na escala de 1:50 000 em formato analógi
 
 Fotografia aérea. Interpretação apoiada por confirmações no terreno.
 
-Levantamento aerofotogramétrico à escala de 1:2000, realizado pelo à data INAG entre 2001 e 2003 ou outro de boa qualidade e o mais atualizado que esteja disponível.
+Levantamento aerofotogramétrico à escala de 1:2 000, realizado pelo à data INAG entre 2001 e 2003 ou outro de boa qualidade e o mais atualizado que esteja disponível.
 
 Ortofotomapas atualizados com resolução espacial não inferior a 0,5 m no terreno - DGT, CIGeoE. Adicionalmente, deve ser confirmado o seu ajuste rigoroso à melhor base topográfica disponível.
 
-Informação complementar sobre conteúdos litorais e linha de costa - IH; APA, I. P.; IPMA, I. P.; entidades portuárias.
+Topobatimetria e informação complementar sobre conteúdos litorais e linha de costa - IH; APA, I. P.; IPMA, I. P.; entidades portuárias.
 
 Modelos Digitais de Terreno adquiridos com tecnologia LiDAR - Light Detection and Ranging, incluindo informação batimétrica, numa faixa de aproximadamente 1 km de largura ao longo da costa e nos estuários (cerca de 124 500 ha) - DGT, APA, I. P.
 
@@ -963,3 +963,5 @@ Em Lisboa e Vale do Tejo, as áreas com instabilidade de vertentes estendem-se e
 No Alentejo, as áreas com instabilidade de vertentes correspondem essencialmente a episódios isolados, associados a ocorrências geológicas em situação de relevo acidentado, como escarpas de falha e zonas de montanha.
 
 No Algarve, assinalam-se essencialmente as áreas de instabilidade de vertentes no concelho de Alcoutim, maioritariamente localizadas ao longo dos barrancos de Alcoutenejo e dos Ladrões e da ribeira da Foupana.
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 264/2020 - Diário da República n.º 222/2020, Série I de 2020-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/264-2020-148444003), em vigor a partir de 2020-11-14

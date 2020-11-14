@@ -210,6 +210,42 @@ Nestes casos, o valor da Erosão Potencial do Solo é traduzido pela seguinte ex
 
 (ver documento original)
 
+Para efeitos de integração de áreas na REN, deve considerar-se o valor de 25 ton/ha.ano como referência de limite máximo de perda de solo admissível, podendo este valor ser ajustado para limiares superiores ou inferiores, em função da perda relativa do solo no contexto territorial específico desde que devidamente fundamentados, nomeadamente através de outros estudos e/ou de trabalho de campo. Estes ajustamentos devem ser ponderados e aferidos no contexto regional tendo em conta as características geomorfológicas do território, a informação técnica disponível e a necessidade de assegurar a mais correta proteção do recurso em presença.A delimitação das áreas de elevado risco de erosão hídrica do solo apoia-se na identificação da erosão potencial do solo, através da aplicação da Equação Universal de Perda de Solo (EUPS) revista, que considera os fatores naturais: erosividade da precipitação (R), erodibilidade dos solos (K) e topografia (LS), traduzida na expressão:
+
+(ver documento original)
+
+O cálculo deve ser efetuado com base em trabalhos científicos e técnicos desenvolvidos por especialistas. As unidades devem ser as do Sistema Internacional (MJ mm ha(elevado a -1) h(elevado a -1) ano(elevado a -1)).
+
+Na ausência de informação mais detalhada e fiável poderá recorrer-se ao trabalho «Rainfall erosivity in Europe», realizado pelo Joint Research Center/European Soil Data Centre (JRC/ESDAC) e disponibilizado no respetivo sítio eletrónico, com resolução de 500 m e em unidades do Sistema Internacional (MJ mm ha(elevado a -1) h (elevado a -1) ano(elevado a -1)).
+
+Fator relativo à erodibilidade do solo (K)
+
+Os valores a utilizar são os que constam do quadro que está em anexo a Pimenta (1999) (15), pp. 10 a 12, em unidades do Sistema Internacional (t h ha MJ(elevado a -1) ha (elevado a -1) mm(elevado a -1)).
+
+Caso o tipo de solo em causa não conste no quadro referido, recomenda-se a consulta do quadro 4 (p. 8 do mesmo documento), que faz a correspondência entre a classificação da Food and Agriculture Organization of the United Nations (FAO) e do SROA, ressalvando-se que o mesmo se encontra em unidades métricas. Para converter as unidades do Sistema Métrico para o Sistema Internacional é necessário dividir o valor obtido pelo valor da aceleração da gravidade, ou seja, por 9,81 ms(elevado a -2).
+
+No caso dos solos cuja erodibilidade não esteja determinada no estudo, pode recorrer-se a outros estudos técnica e cientificamente sustentados ou estimar o valor por analogia, solução a que apenas se deve recorrer após a verificação dos dois quadros anteriormente mencionados e se comprovada a inexistência de outros estudos. Quando uma mancha integra mais do que um tipo de solo, o seu valor de erodibilidade deve corresponder à média ponderada dos valores respeitantes a cada um dos solos. As unidades terão de ser sempre as do Sistema Internacional (t h ha MJ(elevado a -1) ha (elevado a -1) mm(elevado a -1)).
+
+Na ausência de informação mais detalhada e fiável poderá recorrer-se ao trabalho «Soil Erodibility in Europe», realizado pelo Joint Research Center/European Soil Data Centre (JRC/ESDAC) e disponibilizado no respetivo sítio eletrónico, com resolução de 500 m e em unidades do Sistema Internacional (t h ha MJ(elevado a -1) ha (elevado a -1) mm(elevado a -1)).
+
+Fator Topográfico (LS)
+
+Exprime a importância conjugada do comprimento da vertente (L) e do seu declive (S).
+
+De acordo com a EUPS revista, o fator LS é determinado pela expressão L*S, sendo que:
+
+(ver documento original)
+
+A EUPS foi concebida para avaliar a erosão hídrica superficial dos solos associada ao escoamento não organizado. Assim, é necessário estabelecer um limite máximo ao valor de (lambda) para evitar que sejam considerados setores de vertente com escoamento organizado, fundos de vale ou taludes de acumulação na base das vertentes, ou seja, o valor máximo a considerar deve ser 305 m (valor convertido de pés para metros, 1000 pés correspondem a 304,8 m - Wischmeier e Smith, 1978).
+
+Atualmente existem ferramentas em ambiente de Sistemas de Informação Geográfica (SIG) para efetuar este tipo de análise. Recomenda-se, a título de exemplo, o recurso ao modelo desenvolvido por Mitasova (1996) (16).
+
+Caso se verifique a adoção de práticas agrícolas que comportam a construção de socalcos e/ou muros de contenção de terra com caráter permanente, e uma vez que as mesmas têm um papel significativo na redução da erosão potencial do solo, tais práticas devem ser consideradas como fator de prática agrícola de conservação do solo (P).
+
+Nestes casos, o valor da Erosão Potencial do Solo é traduzido pela seguinte expressão:
+
+(ver documento original)
+
 Para efeitos de integração de áreas na REN, deve considerar-se o valor de 25 ton/ha.ano como referência de limite máximo de perda de solo admissível, podendo este valor ser ajustado para limiares superiores ou inferiores, em função da perda relativa do solo no contexto territorial específico desde que devidamente fundamentados, nomeadamente através de outros estudos e/ou de trabalho de campo. Estes ajustamentos devem ser ponderados e aferidos no contexto regional tendo em conta as características geomorfológicas do território, a informação técnica disponível e a necessidade de assegurar a mais correta proteção do recurso em presença.
 
 5 - Procedimentos metodológicos para a delimitação das áreas de instabilidade de vertentes
@@ -375,3 +411,5 @@ Glossário de termos técnicos
 (19) Lerner, D. N., Issar, A. S., e Simmers, I. (1990) - «Groundwater recharge, a guide to understanding and estimating natural recharge». International Association of Hydrogeologists, Kenilworth, Rep. 8, 345 pp.
 
 112604575
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 264/2020 - Diário da República n.º 222/2020, Série I de 2020-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/264-2020-148444003), em vigor a partir de 2020-11-14
