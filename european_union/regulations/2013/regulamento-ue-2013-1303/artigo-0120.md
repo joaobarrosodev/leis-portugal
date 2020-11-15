@@ -2,13 +2,17 @@
 
 1. A decisão da Comissão que aprova um programa operacional fixa a taxa de cofinanciamento e o montante máximo do apoio dos Fundos para cada eixo prioritário. Caso um eixo prioritário diga respeito a mais do que uma categoria de regiões ou a mais do que um Fundo, a decisão da Comissão fixa, se necessário, a taxa de cofinanciamento por categorias de região e por Fundos.
 
-2. Para cada eixo prioritário, a decisão da Comissão determina se a taxa de cofinanciamento para o eixo prioritário considerado se aplica:
+2.
+
+Para cada eixo prioritário, a decisão da Comissão determina se a taxa de cofinanciamento para o eixo prioritário considerado se aplica:
 
 a) À despesa total elegível, incluindo a despesa pública e privada; ou
 
 b) À despesa pública elegível.
 
-3. A taxa de cofinanciamento para cada eixo prioritário e, se for caso disso, por categorias de região e por Fundos, dos programas operacionais a título do objetivo de Investimento no Crescimento e no Emprego não pode exceder:
+3.
+
+A taxa de cofinanciamento para cada eixo prioritário e, se for caso disso, por categorias de região e por Fundos, dos programas operacionais a título do objetivo de Investimento no Crescimento e no Emprego não pode exceder:
 
 a) 85 %, para o Fundo de Coesão;
 
@@ -36,9 +40,11 @@ A taxa de cofinanciamento máxima nos termos do primeiro parágrafo, alíneas b)
 
 7. Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento de 100 %, no âmbito de um programa operacional, para apoiar operações realizadas através de instrumentos financeiros instituídos pela União e geridos direta ou indiretamente pela Comissão. Nos casos em que seja estabelecida uma prioridade separada com esse objetivo, o apoio do eixo considerado não pode ser executado por outro meio.
 
-8. Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento até 95 %, no âmbito de um programa operacional, para apoiar operações que preencham todas as seguintes condições:
+8.
 
-a) As operações são selecionadas pelas autoridades de gestão em resposta a catástrofes naturais de grandes proporções ou catástrofes naturais regionais importantes, na aceção do artigo 2.º, n.^os^ 2 e 3.º do Regulamento (CE) n.º 2012/2002 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/720e3e0e-d0e7-11ea-adf7-01aa75ed71a1.0020.02/DOC_1#E0026));
+Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento até 95 %, no âmbito de um programa operacional, para apoiar operações que preencham todas as seguintes condições:
+
+a) As operações são selecionadas pelas autoridades de gestão em resposta a catástrofes naturais de grandes proporções ou catástrofes naturais regionais importantes, na aceção do artigo 2.º, n.^os^ 2 e 3.º do Regulamento (CE) n.º 2012/2002 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/b677d059-2360-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0026));
 
 b) As operações visam a reconstrução em resposta à catástrofe natural; e
 

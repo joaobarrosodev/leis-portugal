@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-01 | REGULAMENTO (UE) 2020/460 |
 | 2020-04-24 | REGULAMENTO (UE) 2020/558 |
 | 2020-07-18 | REGULAMENTO (UE) 2020/1041 |
+| 2020-11-15 | REGULAMENTO (UE) 2020/1542 |

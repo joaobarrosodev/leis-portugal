@@ -4,7 +4,9 @@
 
 2. As avaliações *ex ante* são efetuadas sob a tutela da autoridade responsável pela elaboração dos programas. As avaliações *ex ante* são apresentadas à Comissão ao mesmo tempo que o programa e juntamente com um relatório de síntese. As regras específicas dos Fundos podem estabelecer limiares abaixo dos quais é permitido combinar a avaliação *ex ante* com a avaliação de outro programa.
 
-3. As avaliações *ex ante* apreciam os seguintes elementos:
+3.
+
+As avaliações *ex ante* apreciam os seguintes elementos:
 
 a) O contributo para a estratégia da União para um crescimento inteligente, sustentável e inclusivo, tendo em conta determinados objetivos temáticos e prioridades, bem como as necessidades nacionais e regionais e o potencial de desenvolvimento, bem como os ensinamentos tirados de períodos de programação anteriores;
 
@@ -34,4 +36,4 @@ m) A adequação das medidas previstas para promover o desenvolvimento sustentá
 
 n) As medidas previstas para reduzir os encargos administrativos dos beneficiários.
 
-4. As avaliações *ex ante* incluem, se for caso disso, os requisitos de avaliação ambiental estratégica previstos na Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/720e3e0e-d0e7-11ea-adf7-01aa75ed71a1.0020.02/DOC_1#E0024)), tendo em conta as necessidades de mitigação das alterações climáticas.
+4. As avaliações *ex ante* incluem, se for caso disso, os requisitos de avaliação ambiental estratégica previstos na Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/b677d059-2360-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0024)), tendo em conta as necessidades de mitigação das alterações climáticas.
