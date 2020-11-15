@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-01 | DECISÃO DO CONSELHO de 26 de Novembro de 2007 |
 | 2013-01-01 | DECISÃO N. o 1105/2012/UE |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2020-11-15 | DECISÃO (UE) 2018/1674 e mais 1 ato |
