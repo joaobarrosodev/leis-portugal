@@ -1,0 +1,5 @@
+### A. Colheita das uvas
+
+1. Cada amostra deve ser constituída por, pelo menos, 10 kg de uvas maduras da mesma casta. As uvas devem ser colhidas no estado em que se encontrem. A colheita deve ser efetuada durante o período da vindima da parcela em questão. As uvas colhidas devem ser representativas do conjunto da parcela. A amostra de uvas frescas assim colhida, ou o mosto obtido por prensagem, pode ser conservada por congelação até à sua posterior utilização. Apenas no caso de estar prevista a medição do oxigénio-18 da água do mosto, pode ser colhida separadamente e conservada uma alíquota de mosto, depois de prensada toda a amostra de uvas.
+
+2. Aquando da colheita de amostras, deve ser elaborada uma ficha sinalética. Esta ficha compreende uma primeira parte, relativa à colheita das uvas, e uma segunda parte, relativa à vinificação. Deve ser conservada com a amostra e acompanhá-la durante todo o transporte. Deve ser atualizada através da menção de cada tratamento praticado na amostra. A ficha sinalética relativa à colheita da amostra deve ser estabelecida em conformidade com o ponto A do questionário da parte III.
