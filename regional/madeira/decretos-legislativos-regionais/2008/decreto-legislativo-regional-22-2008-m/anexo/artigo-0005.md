@@ -1,21 +1,23 @@
 ###### Artigo 5.º — O conselho diretivo
 
-1 - O conselho diretivo do IASAÚDE, IP-RAM, é composto por um presidente, coadjuvado por um vice-presidente e um vogal, nos termos do artigo 19.º da Lei n.º 3/2004, de 15 de janeiro, na redação que lhe foi conferida pelo Decreto-Lei n.º 5/2012, de 17 de janeiro, equiparados, para todos os efeitos legais, a diretor regional e a subdiretores regionais, cargos de direção superior de 1.º e 2.º graus, respetivamente, a designar por despacho conjunto do Presidente do Governo Regional e do Secretário Regional dos Assuntos Sociais, na sequência de procedimento concursal.
+1 - O conselho diretivo do IASAÚDE, IP-RAM, é composto por um presidente, coadjuvado por um vice-presidente e dois vogais, nos termos do artigo 19.º da Lei n.º 3/2004, de 15 de janeiro, na redação que lhe foi conferida pelo Decreto-Lei n.º 5/2012, de 17 de janeiro, equiparados, para todos os efeitos legais, a diretor regional e a subdiretores regionais, cargos de direção superior de 1.º e 2.º graus, respetivamente, a designar por despacho conjunto do Presidente do Governo Regional e do Secretário Regional de Saúde e Proteção Civil.
 
 2 - Sem prejuízo das competências que lhe forem cometidas por lei ou nele delegadas ou subdelegadas, compete ainda ao conselho diretivo, no âmbito da orientação e gestão do Instituto:
 
-a) Emitir parecer sobre a constituição ou reorganização de unidades de saúde;
+a) Dirigir a atividade do IASAÚDE, IP-RAM, e gerir os seus recursos humanos, materiais e financeiros, tendo em conta os instrumentos de gestão aprovados;
 
-b) Contratualizar os programas e projetos específicos e aquisição de cuidados de saúde com as entidades prestadoras de cuidados de saúde;
+b) Acompanhar e avaliar sistematicamente a atividade desenvolvida, designadamente, responsabilizando os diferentes serviços pela utilização dos meios postos à sua disposição e pelos resultados atingidos;
 
-c) Propor ao Secretário Regional dos Assuntos Sociais a aprovação de planos anuais e plurianuais e dos relatórios de execução das instituições e serviços públicos prestadores de cuidados de saúde;
+c) Praticar os demais atos necessários à prossecução das atribuições e ao exercício das competências do IASAÚDE, IP-RAM;
 
-d) Emitir parecer sobre os orçamentos das instituições e serviços públicos prestadores de cuidados de saúde, bem como dos demais serviços da administração indireta, no domínio da SRAS.
+d) Emitir parecer sobre os orçamentos das instituições e serviços públicos prestadores de cuidados de saúde, bem como dos demais serviços da administração direta no domínio da SRS.
 
-3 - Compete ao presidente do conselho diretivo do IASAÚDE, IP-RAM, exercer as competências previstas na lei para os presidentes dos conselhos diretivos, designadamente presidir às reuniões, orientar trabalhos, garantir a execução das respetivas deliberações, assegurar as relações com os órgãos da tutela e com os demais organismos públicos e, em especial, exercer as funções de autoridade de saúde regional, nos termos da lei.
+3 - Compete ao presidente do conselho diretivo do IASAÚDE, IP-RAM, exercer as competências previstas na lei para os presidentes dos conselhos diretivos, designadamente presidir às reuniões, orientar trabalhos, garantir a execução das respetivas deliberações, assegurar as relações com os órgãos da tutela e com os demais organismos públicos.
 
-4 - O presidente é substituído, nas suas faltas e impedimentos, pelo vice-presidente e na sua falta, pelo vogal.
+4 - O presidente é substituído, nas suas faltas e impedimentos, pelo vice-presidente e, na sua falta, por um dos vogais.
 
-5 - O vice-presidente e o vogal exercem as competências que neles forem delegadas ou subdelegadas pelo presidente, com a faculdade de subdelegação.
+5 - O vice-presidente e os vogais exercem as competências que neles forem delegadas ou subdelegadas pelo presidente, com a faculdade de subdelegação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 15/2020/M - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2020-148599587), em vigor a partir de 2020-11-17
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 14/2012/M - Diário da República n.º 131/2012, Série I de 2012-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2012-179569), em vigor a partir de 2012-07-10
