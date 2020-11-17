@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — CÓDIGO DO PROCEDIMENTO ADMINISTRATIVO](anexo/anexo.md)
 
 ## Parte I — Disposições gerais
@@ -83,6 +85,8 @@
 [Artigo 23.º — Reuniões ordinárias](anexo/artigo-0023.md)
 
 [Artigo 24.º — Reuniões extraordinárias](anexo/artigo-0024.md)
+
+[Artigo 24.º-A — Realização por meios telemáticos](anexo/artigo-0024-a.md)
 
 [Artigo 25.º — Ordem do dia](anexo/artigo-0025.md)
 
@@ -259,6 +263,8 @@
 [Artigo 95.º — Impossibilidade ou inutilidade superveniente](anexo/artigo-0095.md)
 
 [Título II — Procedimento do regulamento e do ato administrativo](anexo/titulo-ii.md)
+
+[Artigo 96.º — Objeto](anexo/artigo-0096.md)
 
 ### Capítulo I — Procedimento do regulamento administrativo
 

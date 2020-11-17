@@ -10,7 +10,7 @@
 
 5 - A notificação por meios eletrónicos considera-se efetuada, no caso de correio eletrónico, no momento em que o destinatário aceda ao específico correio enviado para a sua caixa postal eletrónica, e, no caso de outras notificações por via de transmissão eletrónica de dados, no momento em que o destinatário aceda ao específico correio enviado para a sua conta eletrónica aberta junto da plataforma informática disponibilizada pelo sítio eletrónico institucional do órgão competente.
 
-6 - Em caso de ausência de acesso à caixa postal eletrónica ou à conta eletrónica aberta junto da plataforma informática disponibilizada pelo sítio eletrónico institucional do órgão competente, a notificação considera-se efetuada no vigésimo quinto dia posterior ao seu envio, salvo quando se comprove que o notificando comunicou a alteração daquela, se demonstre ter sido impossível essa comunicação ou que o serviço de comunicações eletrónicas tenha impedido a correta receção, designadamente através de um sistema de filtragem não imputável ao interessado.
+6 - Em caso de ausência de acesso à caixa postal eletrónica ou à conta eletrónica aberta junto da plataforma informática disponibilizada pelo sítio eletrónico institucional do órgão competente, a notificação considera-se efetuada no quinto dia útil posterior ao seu envio ou no primeiro dia útil seguinte a esse quando esse dia não seja útil, salvo quando se comprove que o notificando comunicou a alteração daquela, se demonstre ter sido impossível essa comunicação ou que o serviço de comunicações eletrónicas tenha impedido a correta receção, designadamente através de um sistema de filtragem não imputável ao interessado.
 
 7 - Sem prejuízo do disposto no n.º 5 do número anterior, a notificação por telefone considera-se efetuada na data em que ocorreu a comunicação telefónica.
 
@@ -19,3 +19,5 @@
 9 - A notificação por anúncio considera-se feita no dia em que for publicado o último anúncio.
 
 > Nota: [Artigo 11.º, Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) 3 - O disposto no artigo 113.º do Código do Procedimento Administrativo, na redação que lhes é dada pela presente lei, aplica-se aos procedimentos administrativos em curso à data da sua entrada em vigor.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), em vigor a partir de 2020-11-17

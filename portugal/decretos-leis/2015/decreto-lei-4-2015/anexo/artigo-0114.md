@@ -20,6 +20,8 @@ c) A indicação do órgão competente para apreciar a impugnação administrati
 
 4 - Para efeitos do disposto na alínea c) do n.º 2, o reconhecimento jurisdicional da existência de erro ou omissão na indicação do meio de impugnação administrativa a utilizar contra o ato notificado não prejudica a utilização do referido meio no prazo de 30 dias, a contar do trânsito em julgado da decisão jurisdicional.
 
-5 - Quando não haja prazo fixado na lei, os atos administrativos devem ser notificados no prazo de oito dias.
+5 - Quando não exista prazo fixado na lei, os atos administrativos devem ser notificados no prazo de cinco dias.
 
 > Nota: [Artigo 11.º, Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) O disposto no artigo 114.º do Código do Procedimento Administrativo, na redação que lhes é dada pela presente lei, aplica-se aos procedimentos administrativos que se iniciem após 1 de dezembro de 2020.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), em vigor a partir de 2020-11-17

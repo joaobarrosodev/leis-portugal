@@ -10,13 +10,13 @@ c) Por telefax, telefone, correio eletrónico ou notificação eletrónica autom
 
 d) Por edital, quando seja esta a forma de notificação prescrita por lei ou regulamento ou quando os notificandos forem incertos ou de paradeiro desconhecido;
 
-e) Por anúncio, quando os notificandos forem em número superior a 50.
+e) Por anúncio, quando os notificandos forem em número superior a 25.
 
 2 - As notificações previstas na alínea c) do número anterior podem ter lugar nos seguintes casos:
 
 a) Por iniciativa da Administração, sem necessidade de prévio consentimento, para plataformas informáticas com acesso restrito ou para os endereços de correio eletrónico ou número de telefax ou telefone indicados em qualquer documento apresentado no procedimento administrativo, quando se trate de pessoas coletivas;
 
-b) Mediante o consentimento prévio do notificando, nos restantes casos.
+b) Mediante o consentimento prévio do notificando, prestado no decurso do procedimento, nos restantes casos.
 
 3 - A notificação prevista na alínea d) do n.º 1 é feita por reprodução e publicação do conteúdo do edital na Internet, no sítio institucional da entidade pública, e ainda:
 
@@ -29,3 +29,5 @@ b) No caso de incerteza do lugar onde se encontram as pessoas a notificar, por a
 5 - Sempre que a notificação seja feita por telefone, a mesma é confirmada nos termos da alínea a) do n.º 1, no dia útil imediato, sem prejuízo de a notificação se considerar feita na data da primeira comunicação.
 
 > Nota: [Artigo 11.º, Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583) O disposto no artigo 112.º do Código do Procedimento Administrativo, na redação que lhes é dada pela presente lei, aplica-se aos procedimentos administrativos em curso à data da sua entrada em vigor.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 72/2020 - Diário da República n.º 223/2020, Série I de 2020-11-16](https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583), em vigor a partir de 2020-11-17
