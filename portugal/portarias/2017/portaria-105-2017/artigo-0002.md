@@ -26,4 +26,8 @@ k) «Setor de transformação e comercialização de produtos agrícolas», prev
 
 l) «Território de baixa densidade», nos termos definidos pela Comissão Interministerial de Coordenação do Acordo de Parceria (CIC Portugal 2020), através da Deliberação n.º 55/2015, de 1 de julho, e conforme previsto no Programa Nacional para a Coesão Territorial (PNCT), aprovado pela Resolução do Conselho de Ministros n.º 72/ 2016, de 24 de novembro;
 
-m) «Trabalhadores qualificados», trabalhadores com nível de qualificação igual ou superior a 6, nos termos definidos pelo Quadro Nacional de Qualificações, aprovado pela Portaria n.º 782/2009, de 23 de julho.
+m) «Trabalhadores qualificados», trabalhadores com nível de qualificação igual ou superior a 6, nos termos definidos pelo Quadro Nacional de Qualificações, aprovado pela Portaria n.º 782/2009, de 23 de julho;
+
+n) «Manutenção de postos de trabalho», assegurar o número de postos de trabalho na empresa, durante execução do projeto e até à conclusão da operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/266-2020-148853504), em vigor a partir de 2020-11-19

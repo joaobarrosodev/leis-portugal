@@ -26,7 +26,9 @@ i) Custos com o arrendamento de espaço, incluindo os serviços prestados pelas 
 
 ii) Custos com a construção do stand, incluindo os serviços associados à conceção, construção e montagem de espaços de exposição, nomeadamente aluguer de equipamentos e mobiliário, transporte e manuseamento de mostruários, materiais e outros suportes promocionais;
 
-iii) Custos de funcionamento do stand, incluindo os serviços de deslocação e alojamento dos representantes das empresas e outras despesas de representação, bem como a contratação de tradutores/intérpretes externos à organização das feiras.
+iii) Custos de funcionamento do stand, incluindo os serviços de deslocação e alojamento dos representantes das empresas e outras despesas de representação, bem como a contratação de tradutores/intérpretes externos à organização das feiras;
+
+k) Serviços tecnológicos/digitais, sistemas de qualidade e de certificação.
 
 2 - Para efeitos de criação de emprego, na componente FSE, são elegíveis as despesas com remunerações de postos de trabalho criados, nas seguintes situações:
 
@@ -37,3 +39,5 @@ b) Criação de postos de trabalho para desempregados inscritos há mais de 6 me
 c) Criação de postos de trabalho para jovens até 30 anos à procura do primeiro emprego inscritos no IEFP, I. P., como desempregados há pelo menos 2 meses.
 
 3 - Apenas são elegíveis as despesas realizadas após a data da candidatura e que respeitem o período máximo de execução previsto na alínea b) do n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/266-2020-148853504), em vigor a partir de 2020-11-19

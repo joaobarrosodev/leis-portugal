@@ -10,7 +10,7 @@ c) Estar em conformidade com as disposições legais, nacionais e europeias, inc
 
 d) Estar enquadradas num projeto de criação, expansão ou modernização de empresa que contribua para a diferenciação ou inovação da oferta de bens e serviços do território ou da empresa, tendo em consideração as especificidades do território e a dimensão da empresa e do investimento;
 
-e) Conduzir à criação líquida de emprego.
+e) Conduzir à criação líquida de emprego, com exceção das operações previstas no n.º 4 do presente artigo, em que é exigível a manutenção dos postos de trabalho.
 
 2 - Constituem critérios específicos, na componente do projeto associada às despesas elegíveis no n.º 1 do artigo 10.º, financiadas pelo FEDER:
 
@@ -27,3 +27,15 @@ c) Demonstrar que se encontram asseguradas as fontes de financiamento;
 d) Demonstrar a viabilidade económico-financeira.
 
 3 - Em casos devidamente justificados, os avisos de abertura de candidaturas podem fixar um custo elegível inferior ao identificado na subalínea ii) da alínea a) do n.º 2.
+
+4 - Aos projetos enquadráveis na alínea c) do artigo 6.º são exclusivamente aplicáveis os seguintes critérios de elegibilidade:
+
+a) Os previstos nas alíneas a) a d), dos n.os 1 e 2 do presente artigo;
+
+b) Manter os postos de trabalho;
+
+c) Nos casos devidamente justificados, os avisos de abertura de candidatura, observando o limite máximo, podem fixar um limite diferente do identificado nas subalíneas i) e ii) da alínea a) do n.º 2 do presente artigo.
+
+5 - No âmbito das operações incluídas no número anterior são admitidas intervenções das AG, das CIM/AM ou GAL.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/266-2020-148853504), em vigor a partir de 2020-11-19
