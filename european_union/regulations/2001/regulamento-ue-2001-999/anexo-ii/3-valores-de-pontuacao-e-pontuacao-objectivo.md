@@ -4,7 +4,7 @@ As amostras destinadas à vigilância devem corresponder às pontuações-object
 
 | Subpopulação objecto da vigilância |  |  |  |
 | --- | --- | --- | --- |
-| Abate normal [(^1^)](http://publications.europa.eu/resource/cellar/61cb59c3-bb17-11ea-811c-01aa75ed71a1.0019.02/DOC_1#E0020) | Animais encontrados mortos [(^2^)](http://publications.europa.eu/resource/cellar/61cb59c3-bb17-11ea-811c-01aa75ed71a1.0019.02/DOC_1#E0021) | Abate de emergência [(^3^)](http://publications.europa.eu/resource/cellar/61cb59c3-bb17-11ea-811c-01aa75ed71a1.0019.02/DOC_1#E0022) | Caso clínico suspeito [(^4^)](http://publications.europa.eu/resource/cellar/61cb59c3-bb17-11ea-811c-01aa75ed71a1.0019.02/DOC_1#E0023) |
+| Abate normal [(^1^)](http://publications.europa.eu/resource/cellar/207ed244-291b-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0020) | Animais encontrados mortos [(^2^)](http://publications.europa.eu/resource/cellar/207ed244-291b-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0021) | Abate de emergência [(^3^)](http://publications.europa.eu/resource/cellar/207ed244-291b-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0022) | Caso clínico suspeito [(^4^)](http://publications.europa.eu/resource/cellar/207ed244-291b-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0023) |
 | Idade ≥ 1 ano e < 2 anos |  |  |  |
 | 0,01 | 0,2 | 0,4 | N/D |
 | Idade ≥ 2 anos e < 4 anos (adulto jovem) |  |  |  |
@@ -15,7 +15,7 @@ As amostras destinadas à vigilância devem corresponder às pontuações-object
 | 0,1 | 0,4 | 0,7 | 220 |
 | Idade ≥ 9 anos (idoso) |  |  |  |
 | 0,0 | 0,1 | 0,2 | 45 |
-| (^1^)Bovinos com mais de 36 meses de idade no abate normal. (^2^)Bovinos com mais de 30 meses de idade encontrados mortos ou abatidos nas explorações, durante o transporte ou num matadouro (animais encontrados mortos). (^3^)Bovinos com mais de 30 meses que se mantenham deitados ou imobilizados e sejam incapazes de se levantar ou andar sem ajuda; bovinos com mais de 30 meses de idade enviados para abate de emergência ou com observações anormais na inspecção *ante mortem* (abate de emergência). (^4^)Bovinos com mais de 30 meses de idade com sinais comportamentais ou clínicos compatíveis com a EEB (casos clínicos suspeitos). |  |  |  |
+| (^1^) Bovinos com mais de 36 meses de idade no abate normal. (^2^) Bovinos com mais de 30 meses de idade encontrados mortos ou abatidos nas explorações, durante o transporte ou num matadouro (animais encontrados mortos). (^3^) Bovinos com mais de 30 meses que se mantenham deitados ou imobilizados e sejam incapazes de se levantar ou andar sem ajuda; bovinos com mais de 30 meses de idade enviados para abate de emergência ou com observações anormais na inspecção *ante mortem* (abate de emergência). (^4^) Bovinos com mais de 30 meses de idade com sinais comportamentais ou clínicos compatíveis com a EEB (casos clínicos suspeitos). |  |  |  |
 
 | Pontuação — objetivo para o país ou a região |  |  |
 | --- | --- | --- |

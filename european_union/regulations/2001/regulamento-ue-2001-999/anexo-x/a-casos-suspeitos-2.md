@@ -16,4 +16,4 @@ Os testes rápidos podem ser usados para efeitos de despistagem primária de cas
 
 Se o resultado do teste rápido usado na despistagem primária de casos suspeitos for positivo ou inconclusivo, a amostra deve ser submetida a análise através de um dos exames de confirmação referidos nas alíneas i) a iv) do primeiro parágrafo. Se, para esse efeito, se usar o exame histopatológico e os resultados forem inconclusivos ou negativos, os tecidos devem ser submetidos a novo exame realizado segundo um dos outros métodos e protocolos de confirmação.
 
-Se o resultado de um dos exames de confirmação referidos nas alíneas i) a iv) do primeiro parágrafo for positivo, o animal será considerado um caso positivo de EET e devem efetuar-se análises suplementares, tal como se refere na alínea c).
+Se o resultado de um dos exames de confirmação referidos nas subalíneas i) a iv) do primeiro parágrafo for positivo, o animal será considerado um caso positivo de EET.
