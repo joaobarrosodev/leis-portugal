@@ -1,0 +1,93 @@
+### OBJETIVOS DE EMISSÕES ESPECÍFICAS PARA AUTOMÓVEIS DE PASSAGEIROS
+
+| 1. | No ano civil de 2020 as emissões específicas de CO2 de cada automóvel novo de passageiros, para efeitos dos cálculos previstos no presente ponto e no ponto 2, são determinadas com base na seguinte fórmula: Emissões específicas de CO2 = 95 + a · (M – M0) em que: M = massa do veículo em ordem de marcha, em quilogramas (kg) M0 = 1 379,88 a = 0,0333 |  |
+| --- | --- | --- |
+| M | = | massa do veículo em ordem de marcha, em quilogramas (kg) |
+| M0 | = | 1 379,88 |
+| a | = | 0,0333 |
+
+2. O objetivo de emissões específicas de um fabricante em 2020 é calculado como a média das emissões específicas de CO2, determinadas nos termos do ponto 1, de cada automóvel novo de passageiros matriculado nesse ano civil de que seja o fabricante.
+
+3. O objetivo de emissões específicas de referência de um fabricante em 2021 é calculado do seguinte modo: em que: WLTPCO2 é o valor das emissões médias específicas de CO2 em 2020, determinado nos termos do anexo XXI do Regulamento (UE) 2017/1151 e calculado nos termos do artigo 4.º, n.º 3, segundo travessão, do presente regulamento, sem incluir as reduções de CO2 resultantes da aplicação dos artigos 5.º e 11.º do presente regulamento; NEDCCO2 é o valor das emissões médias específicas de CO2 em 2020, determinado nos termos do Regulamento (UE) 2017/1153 e calculado nos termos do artigo 4.º, n.º 3, segundo travessão, do presente regulamento, sem incluir as reduções de CO2 resultantes da aplicação dos artigos 5.º e 11.º do presente regulamento; NEDCobjetivo2020 é o objetivo de emissões específicas para 2020, calculado de acordo com os pontos 1 e 2.
+
+WLTPCO2 é o valor das emissões médias específicas de CO2 em 2020, determinado nos termos do anexo XXI do Regulamento (UE) 2017/1151 e calculado nos termos do artigo 4.º, n.º 3, segundo travessão, do presente regulamento, sem incluir as reduções de CO2 resultantes da aplicação dos artigos 5.º e 11.º do presente regulamento;
+
+NEDCCO2 é o valor das emissões médias específicas de CO2 em 2020, determinado nos termos do Regulamento (UE) 2017/1153 e calculado nos termos do artigo 4.º, n.º 3, segundo travessão, do presente regulamento, sem incluir as reduções de CO2 resultantes da aplicação dos artigos 5.º e 11.º do presente regulamento;
+
+NEDCobjetivo2020 é o objetivo de emissões específicas para 2020, calculado de acordo com os pontos 1 e 2.
+
+4. Para os anos civis de 2021 a 2024, o objetivo de emissões específicas de um fabricante é calculado do seguinte modo: Objetivo de emissões específicas = WLTPobjetivo de referência + a [(Mø – M0) – (Mø2020 – M0,2020)] em que: WLTPobjetivo de referência é o objetivo de emissões específicas de referência pelo WLTP para 2021, calculado de acordo com o ponto 3; a é 0,0333; Mø é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados no ano-alvo relevante, em quilogramas (kg); M0 é 1 379,88 em 2021 e encontra-se definido no artigo 14.º, n.º 1, alínea a), para os anos 2022, 2023 e 2024; Mø2020 é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados em 2020, em quilogramas (kg); M0,2020 é 1 379,88.
+
+WLTPobjetivo de referência é o objetivo de emissões específicas de referência pelo WLTP para 2021, calculado de acordo com o ponto 3;
+
+a é 0,0333;
+
+Mø é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados no ano-alvo relevante, em quilogramas (kg);
+
+M0 é 1 379,88 em 2021 e encontra-se definido no artigo 14.º, n.º 1, alínea a), para os anos 2022, 2023 e 2024;
+
+Mø2020 é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados em 2020, em quilogramas (kg);
+
+M0,2020 é 1 379,88.
+
+5. No caso dos fabricantes aos quais tenha sido concedida derrogação de um objetivo de emissões específicas baseado no NEDC para 2021, o objetivo derrogado baseado no WLTP é calculado do seguinte modo: em que: WLTPCO2 WLTPCO2 se encontra definido no ponto 3; NEDCCO2 NEDCCO2 se encontra definido no ponto 3; NEDCobjetivo2021 é o objetivo de derrogação para 2021 concedido pela Comissão ao abrigo do artigo 10.º.
+
+WLTPCO2 WLTPCO2 se encontra definido no ponto 3;
+
+NEDCCO2 NEDCCO2 se encontra definido no ponto 3;
+
+NEDCobjetivo2021 é o objetivo de derrogação para 2021 concedido pela Comissão ao abrigo do artigo 10.º.
+
+6. A partir de 1 de janeiro de 2025, os objetivos fixados para a frota da União e os objetivos de emissões específicas de um fabricante devem ser calculados do seguinte modo: 6.0. **Objetivo para a frota da União2021** O objetivo para a frota da União2021 é a média, ponderada pelo número de automóveis novos de passageiros matriculados em 2021, dos valores de referência2021 determinados para cada fabricante aos quais se aplica um objetivo de emissões específicas, nos termos do ponto 4. O valor de referência2021 é determinado, para cada fabricante, do seguinte modo: em que: WLTPCO2,medido é a média, para cada fabricante, das emissões de CO2 medidas combinadas de cada automóvel novo de passageiros matriculado em 2020, tal como determinado e comunicado nos termos do artigo 7.º-A do Regulamento de Execução (UE) 2017/1153; NEDCobjetivo para a frota 2020 é 95 g/km; NEDCCO2 se encontra definido no ponto 3; Mø2021 é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados em 2021, em quilogramas (kg); M0,2021 é a média da massa em ordem de marcha, em quilogramas (kg), de todos os automóveis novos de passageiros matriculados em 2021 dos fabricantes aos quais se aplica um objetivo de emissões específicas, nos termos do ponto 4; a se encontra definido no ponto 4. 6.1. **Objetivos para a frota da União para 2025 e 2030** 6.1.1. **Objetivos para a frota da União para o período entre 2025 e 2029** Objetivo para a frota da União2025 = objetivo para a frota da União2021 · (1 – fator de redução2025) em que: Objetivo para a frota da União2021 é definido no ponto 6.0; Fator de redução2025 é a redução especificada no artigo 1.º, n.º 4, alínea a); 6.1.2. **Objetivo para a frota da União para 2030 e anos seguintes** Objetivo para a frota da União2030 = objetivo para a frota da União2021 · (1 – fator de redução2030) em que: Objetivo para a frota da União2021 se encontra definido no ponto 6.0; Fator de redução2030 é a redução especificada no artigo 1.º, n.º 5, alínea a). 6.2. **Objetivos de emissões específicas de referência para 2025 e anos seguintes** 6.2.1. **Objetivos de emissões específicas de referência para 2025 a 2029** Objetivo de emissões específicas de referência = objetivo para a frota da União2025 + a2025 · (TM – TM0) em que: Objetivo para a frota da União2025 é determinado de acordo com o ponto 6.1.1; a2025 é em que: a2021 é o gradiente da melhor reta resultante da aplicação do método linear dos mínimos quadrados à massa de ensaio (variável independente) e as emissões específicas de CO2 (variável dependente) de cada automóvel novo de passageiros registado em 2021; Emissões médias2021 é a média das emissões específicas de CO2 de todos os automóveis novos de passageiros matriculados em 2021, dos fabricantes para os quais é calculado um objetivo de emissões específicas de acordo com o ponto 4; TM é o valor médio da massa de ensaio, em quilogramas (kg), de todos os automóveis novos de passageiros do fabricante matriculados no ano civil em causa; TM0 é o valor determinado em quilogramas (kg) de acordo com o artigo 14.º, n.º 1, alínea d). 6.2.2. **Objetivos de emissões específicas de referência para 2030 e anos seguintes** Objetivo de emissões específicas de referência = objetivo para a frota da União2030 + a2030 · (TM – TM0) em que: Objetivo para a frota da União2030 é determinado de acordo com o ponto 6.1.2; a2030 é em que: a2021 é o estabelecido no ponto 6.2.1; Emissões médias2021 é o estabelecido no ponto 6.2.1; TM é o estabelecido no ponto 6.2.1; TM0 é o estabelecido no ponto 6.2.1). 6.3. **Objetivos de emissões específicas para 2025 e anos seguintes** Objetivo de emissões específicas = objetivo de emissões específicas de referência fator ZLEV em que: Objetivo de emissões específicas de referência é o objetivo de emissões específicas de CO2 de referência determinado nos termos do ponto 6.2.1, para o período de 2025 a 2029, e do ponto 6.2.2, para 2030 e anos seguintes; Fator ZLEV é (1 + y – x), a não ser que esta soma seja superior a 1,05 ou inferior a 1,0, caso em que o fator ZLEV é fixado em 1,05 ou 1,0, consoante o caso em que: y é a quota de veículos com nível nulo ou baixo de emissões da frota de automóveis novos de passageiros do fabricante, calculada dividindo o número total de veículos novos com nível nulo ou baixo de emissões, cada um deles contabilizado como ZLEVespecífico de acordo com a fórmula seguinte, pelo número total de automóveis novos de passageiros matriculados no ano civil em causa: Para automóveis novos de passageiros matriculados em Estados-Membros com uma frota em que a quota de veículos com nível nulo ou baixo de emissões seja inferior a 60 % da média da União no ano de 2017 ([^4^](http://publications.europa.eu/resource/cellar/18ad1e95-2916-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0004)) e com menos de 1 000 veículos novos com nível nulo ou baixo de emissões matriculados em 2017, o ZLEVespecífico deve, até 2030 inclusive, ser calculado de acordo com a fórmula seguinte: Caso a quota de veículos com nível nulo ou baixo de emissões da frota de automóveis novos de passageiros de um Estado-Membro matriculados num ano entre 2025 e 2030 seja superior a 5 %, esse Estado-Membro não é elegível para a aplicação do multiplicador de 1,85 nos anos seguintes; x é 15 % nos anos de 2025 a 2029 e 35 % a partir de 2030.
+
+WLTPCO2,medido é a média, para cada fabricante, das emissões de CO2 medidas combinadas de cada automóvel novo de passageiros matriculado em 2020, tal como determinado e comunicado nos termos do artigo 7.º-A do Regulamento de Execução (UE) 2017/1153;
+
+NEDCobjetivo para a frota 2020 é 95 g/km;
+
+NEDCCO2 se encontra definido no ponto 3;
+
+Mø2021 é a média da massa em ordem de marcha (M) dos automóveis novos de passageiros do fabricante matriculados em 2021, em quilogramas (kg);
+
+M0,2021 é a média da massa em ordem de marcha, em quilogramas (kg), de todos os automóveis novos de passageiros matriculados em 2021 dos fabricantes aos quais se aplica um objetivo de emissões específicas, nos termos do ponto 4;
+
+a se encontra definido no ponto 4.
+
+Objetivo para a frota da União2021 é definido no ponto 6.0;
+
+Fator de redução2025 é a redução especificada no artigo 1.º, n.º 4, alínea a);
+
+Objetivo para a frota da União2021 se encontra definido no ponto 6.0;
+
+Fator de redução2030 é a redução especificada no artigo 1.º, n.º 5, alínea a).
+
+Objetivo para a frota da União2025 é determinado de acordo com o ponto 6.1.1;
+
+a2025 é
+
+a2021 é o gradiente da melhor reta resultante da aplicação do método linear dos mínimos quadrados à massa de ensaio (variável independente) e as emissões específicas de CO2 (variável dependente) de cada automóvel novo de passageiros registado em 2021;
+
+Emissões médias2021 é a média das emissões específicas de CO2 de todos os automóveis novos de passageiros matriculados em 2021, dos fabricantes para os quais é calculado um objetivo de emissões específicas de acordo com o ponto 4;
+
+TM é o valor médio da massa de ensaio, em quilogramas (kg), de todos os automóveis novos de passageiros do fabricante matriculados no ano civil em causa;
+
+TM0 é o valor determinado em quilogramas (kg) de acordo com o artigo 14.º, n.º 1, alínea d).
+
+Objetivo para a frota da União2030 é determinado de acordo com o ponto 6.1.2;
+
+a2030 é
+
+a2021 é o estabelecido no ponto 6.2.1;
+
+Emissões médias2021 é o estabelecido no ponto 6.2.1;
+
+TM é o estabelecido no ponto 6.2.1;
+
+TM0 é o estabelecido no ponto 6.2.1).
+
+Objetivo de emissões específicas de referência é o objetivo de emissões específicas de CO2 de referência determinado nos termos do ponto 6.2.1, para o período de 2025 a 2029, e do ponto 6.2.2, para 2030 e anos seguintes;
+
+Fator ZLEV é (1 + y – x), a não ser que esta soma seja superior a 1,05 ou inferior a 1,0, caso em que o fator ZLEV é fixado em 1,05 ou 1,0, consoante o caso
+
+y é a quota de veículos com nível nulo ou baixo de emissões da frota de automóveis novos de passageiros do fabricante, calculada dividindo o número total de veículos novos com nível nulo ou baixo de emissões, cada um deles contabilizado como ZLEVespecífico de acordo com a fórmula seguinte, pelo número total de automóveis novos de passageiros matriculados no ano civil em causa: Para automóveis novos de passageiros matriculados em Estados-Membros com uma frota em que a quota de veículos com nível nulo ou baixo de emissões seja inferior a 60 % da média da União no ano de 2017 ([^4^](http://publications.europa.eu/resource/cellar/18ad1e95-2916-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0004)) e com menos de 1 000 veículos novos com nível nulo ou baixo de emissões matriculados em 2017, o ZLEVespecífico deve, até 2030 inclusive, ser calculado de acordo com a fórmula seguinte: Caso a quota de veículos com nível nulo ou baixo de emissões da frota de automóveis novos de passageiros de um Estado-Membro matriculados num ano entre 2025 e 2030 seja superior a 5 %, esse Estado-Membro não é elegível para a aplicação do multiplicador de 1,85 nos anos seguintes;
+
+x é 15 % nos anos de 2025 a 2029 e 35 % a partir de 2030.
