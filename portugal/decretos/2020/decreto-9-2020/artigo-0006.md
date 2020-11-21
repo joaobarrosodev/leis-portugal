@@ -1,0 +1,29 @@
+###### Artigo 6.º — Realização de testes de diagnóstico de SARS-CoV-2
+
+1 - Podem ser sujeitos à realização de testes de diagnóstico de SARS-CoV-2:
+
+a) Os trabalhadores, utentes e visitantes de estabelecimentos de prestação de cuidados de saúde;
+
+b) Os trabalhadores, estudantes e visitantes dos estabelecimentos de educação, de ensino e formação profissional e das instituições de ensino superior;
+
+c) Os trabalhadores, utentes e visitantes de estruturas residenciais para idosos, unidades de cuidados continuados integrados da Rede Nacional de Cuidados Continuados Integrados e de outras respostas dedicadas a pessoas idosas, bem como a crianças, jovens e pessoas com deficiência;
+
+d) No âmbito dos serviços prisionais e dos centros educativos:
+
+i) Os reclusos nos estabelecimentos prisionais e os jovens internados em centros educativos;
+
+ii) As pessoas que pretendam visitar as referidas na alínea anterior;
+
+iii) Os trabalhadores do Corpo da Guarda Prisional e os demais trabalhadores da Direção-Geral de Reinserção e Serviços Prisionais (DGRSP), no exercício das suas funções e por causa delas, para efeitos de acesso e permanência no local de trabalho;
+
+iv) Os trabalhadores do Corpo da Guarda Prisional, sempre que, no exercício das funções e por causa delas, acedam a outros locais ou nele permaneçam a propósito do transporte e guarda de reclusos, designadamente unidades de saúde e tribunais;
+
+v) Os prestadores de serviços e utentes de instalações afetas à atividade da DGRSP, sempre que nelas pretendam entrar ou permanecer.
+
+e) Quem pretenda entrar ou sair do território nacional continental ou das Regiões Autónomas por via aérea ou marítima;
+
+f) Quem pretenda aceder a locais determinados para este efeito pela DGS.
+
+2 - A realização de testes de diagnóstico de SARS-CoV-2 referidos no número anterior é determinada pelo responsável máximo do respetivo estabelecimento ou serviço, salvo no caso da alínea d) em que o é por despacho do diretor-geral de Reinserção e Serviços Prisionais, nos termos de orientação da DGS.
+
+3 - Nos casos em que o resultado dos testes efetuados ao abrigo dos números anteriores impossibilite o acesso de um trabalhador ao respetivo local de trabalho, considera-se a falta justificada.
