@@ -18,4 +18,6 @@
 
 9 - As ARS, I. P., e as Unidades Locais de Saúde, E. P. E., asseguram o apoio logístico e administrativo necessário ao funcionamento das JMAI.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2020 - Diário da República n.º 227-B/2020, Série I de 2020-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108), em vigor a partir de 2020-11-23
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30

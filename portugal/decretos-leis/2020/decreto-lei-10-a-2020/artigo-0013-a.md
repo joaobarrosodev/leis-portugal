@@ -14,6 +14,10 @@ c) A limpeza diária, a desinfeção semanal e a higienização mensal dos veíc
 
 4 - As autoridades de transporte, previstas na Lei n.º 52/2015, de 9 de junho, na sua redação atual, devem proceder à articulação com os respetivos operadores de transportes, no sentido de adequar a oferta à procura e às necessidades de transporte, salvaguardando a continuidade do serviço público essencial e o cumprimento das regras de salvaguarda da saúde pública.
 
+5 - Para cumprimento do disposto no número anterior, às contratações de veículos de transporte rodoviários de passageiros destinadas ao reforço da rede ferroviária e rodoviária, aplica-se o regime previsto no artigo 2.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2020 - Diário da República n.º 227-B/2020, Série I de 2020-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108), em vigor a partir de 2020-11-23
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2020-133879987), em vigor a partir de 2020-05-17

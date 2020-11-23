@@ -30,6 +30,10 @@
 
 [Artigo 6.º-C — Regime excecional de contratação de enfermeiros para exercício de funções nas unidades de saúde pública das Administrações Regionais de Saúde, I. P., e das Unidades Locais de Saúde, E. P. E.](artigo-0006-c.md)
 
+[Artigo 6.º-D — Regime excecional de contratação de médicos por empresas do setor público empresarial do Serviço Nacional de Saúde](artigo-0006-d.md)
+
+[Artigo 6.º-E — Aumento de dias de férias](artigo-0006-e.md)
+
 [Artigo 7.º — Regime excecional em matéria de aquisição de serviços](artigo-0007.md)
 
 [Artigo 8.º — Extensão do âmbito de aplicação do Decreto-Lei n.º 62/79, de 30 de março](artigo-0008.md)
@@ -181,6 +185,10 @@
 [Artigo 35.º-O — Veículos de transporte de doentes](artigo-0035-o.md)
 
 [Artigo 35.º-P — Prorrogação do prazo de informação do registo de fundações](artigo-0035-p.md)
+
+[Artigo 35.º-Q — Doações às entidades públicas empresariais](artigo-0035-q.md)
+
+[Artigo 35.º-U — Apoios autárquicos de combate aos efeitos da pandemia](artigo-0035-u.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
