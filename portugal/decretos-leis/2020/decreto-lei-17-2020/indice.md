@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Relações entre agências de viagens e turismo, operadores de animação turística e os empreendimentos turísticos e os estabelecimentos de alojamento local](artigo-0005.md)
 
+[Artigo 5.º-A — Medidas excecionais aplicáveis aos empreendimentos turísticos](artigo-0005-a.md)
+
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
 [Assinatura](assinatura.md)
