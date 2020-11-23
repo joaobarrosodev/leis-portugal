@@ -26,6 +26,8 @@
 
 [Artigo 9.º — Norma transitória](artigo-0009.md)
 
+[Artigo 9.º-A — Regime extraordinário de diferimento de obrigações fiscais e contributivas relativas aos meses de novembro e dezembro de 2020](artigo-0009-a.md)
+
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
