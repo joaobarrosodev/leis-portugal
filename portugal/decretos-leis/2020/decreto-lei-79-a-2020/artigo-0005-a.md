@@ -16,6 +16,8 @@
 
 8 - O trabalhador em regime de teletrabalho tem os mesmos direitos e deveres dos demais trabalhadores, sem redução de retribuição, nos termos previstos no Código do Trabalho ou em Instrumento de regulamentação coletiva aplicável, nomeadamente no que se refere a limites do período normal de trabalho e outras condições de trabalho, segurança e saúde no trabalho e reparação de danos emergentes de acidente de trabalho ou doença profissional, mantendo ainda o direito a receber o subsídio de refeição que já lhe fosse devido.
 
-9 - O disposto no presente artigo não é aplicável aos trabalhadores de serviços essenciais abrangidos pelo artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, bem como aos integrados nos estabelecimentos a que alude o n.º 3 do artigo 2.º, relativamente aos quais o teletrabalho não é obrigatório.
+9 - O disposto no presente artigo não é aplicável aos trabalhadores de serviços essenciais abrangidos pelo artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, bem como aos integrados nos estabelecimentos a que alude o n.º 4 do artigo 2.º, relativamente aos quais o teletrabalho não é obrigatório.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 99/2020 - Diário da República n.º 227-B/2020, Série I de 2020-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108), em vigor a partir de 2020-11-24
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 94-A/2020 - Diário da República n.º 214/2020, 1º Suplemento, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-a-2020-147533155), em vigor a partir de 2020-11-04
