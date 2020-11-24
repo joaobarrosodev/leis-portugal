@@ -18,4 +18,6 @@
 
 6 - Os rendimentos relevantes devem ser calculados antes da aplicação do imposto sobre o valor acrescentado (IVA), quando aplicável, e não devem incluir as receitas provenientes de outras atividades que não a de prestador de serviços postais, nem as receitas das transações entre entidades do mesmo grupo, entendido este na aceção do Código das Sociedades Comerciais.
 
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 270-A/2020 - Diário da República n.º 228/2020, 1º Suplemento, Série I de 2020-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/270-a-2020-149220145), em vigor a partir de 2020-11-24
+
 > Alterado pelo/a Artigo 8.º do/a [Portaria n.º 296-A/2013 - Diário da República n.º 190/2013, 1º Suplemento, Série I de 2013-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2013-244541), em vigor a partir de 2013-10-03

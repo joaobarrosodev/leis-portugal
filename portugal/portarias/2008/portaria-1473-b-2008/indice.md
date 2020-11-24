@@ -69,3 +69,5 @@
 [Anexo VIII — Taxas de acesso e de exercício da atividade de prestador de serviços de audiotexto e de valor acrescentado baseados no envio de mensagem (n.os 1 e 2 do artigo 11.º do Decreto-Lei n.º 177/99, de 21 de maio)](anexo-viii/anexo.md)
 
 [Anexo IX — Taxas de acesso e exercício da atividade de prestador de serviços postais](anexo-ix/anexo.md)
+
+[Anexo X — Lista de freguesias com redução na aplicação da taxa prevista no n.º 1.4.1 do anexo iv](anexo-x/anexo.md)
