@@ -1,0 +1,59 @@
+# Portaria n.º 271-A/2020
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Aprovação](artigo-0002.md)
+
+[Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+## Anexo — REGULAMENTO ESPECÍFICO DO APOIO À LIQUIDEZ «PROGRAMA APOIAR»
+
+### Capítulo I — Disposições Gerais
+
+[Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
+
+[Artigo 2.º — Definições](anexo/artigo-0002.md)
+
+[Artigo 3.º — Âmbito territorial](anexo/artigo-0003.md)
+
+[Artigo 4.º — Tipologia e prioridades de investimento](anexo/artigo-0004.md)
+
+[Artigo 5.º — Procedimentos de análise, seleção e decisão das candidaturas](anexo/artigo-0005.md)
+
+### Capítulo II — APOIAR.PT
+
+[Artigo 6.º — Beneficiários no APOIAR.PT](anexo/artigo-0006.md)
+
+[Artigo 7.º — Critérios de elegibilidade dos beneficiários e condições de acesso ao APOIAR.PT](anexo/artigo-0007.md)
+
+[Artigo 8.º — Taxa de financiamento e forma de apoio no APOIAR.PT](anexo/artigo-0008.md)
+
+[Artigo 9.º — Pagamentos aos beneficiários no APOIAR.PT](anexo/artigo-0009.md)
+
+### Capítulo III — APOIAR RESTAURAÇÃO
+
+[Artigo 10.º — Beneficiários no APOIAR RESTAURAÇÃO](anexo/artigo-0010.md)
+
+[Artigo 11.º — Critérios de elegibilidade dos beneficiários e condições de acesso ao APOIAR RESTAURAÇÃO](anexo/artigo-0011.md)
+
+[Artigo 12.º — Taxa de financiamento e forma de apoio no APOIAR RESTAURAÇÃO](anexo/artigo-0012.md)
+
+[Artigo 13.º — Pagamentos aos beneficiários no APOIAR RESTAURAÇÃO](anexo/artigo-0013.md)
+
+### Capítulo IV — Disposições comuns
+
+[Artigo 14.º — Obrigações dos beneficiários](anexo/artigo-0014.md)
+
+[Artigo 15.º — Acompanhamento e controlo](anexo/artigo-0015.md)
+
+[Artigo 16.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0016.md)
+
+[Artigo 17.º — Cumulação de auxílios](anexo/artigo-0017.md)
+
+[Anexo A — Lista de Códigos de Atividade Elegíveis no APOIAR.PT](anexo-a/anexo.md)
+
+[Secção I — - Alojamento, Restauração e Similares](anexo-a/seccao-i.md)
+
+[Anexo B — Lista de Códigos de Atividade Elegíveis no APOIAR RESTAURAÇÃO](anexo-b/anexo.md)
