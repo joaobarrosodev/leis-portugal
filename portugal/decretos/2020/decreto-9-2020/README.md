@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-11-21 | Decreto n.º 9/2020 |
+| 2020-11-24 | Declaração de Retificação n.º 47-B/2020 e mais 1 ato |

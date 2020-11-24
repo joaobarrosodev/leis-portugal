@@ -8,7 +8,9 @@
 
 [Artigo 2.º — Aplicação territorial](artigo-0002.md)
 
-### Capítulo II — Disposições gerais aplicáveis a todo o território nacional
+### Capítulo II — Disposições gerais aplicáveis a todo o território nacional continental
+
+> Retificado pelo/a [Declaração de Retificação n.º 47-B/2020 - Diário da República n.º 229/2020, 3º Suplemento, Série I de 2020-11-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-b-2020-149595359), em vigor a partir de 2020-11-24
 
 #### Secção I — Medidas sanitárias e de saúde pública
 
@@ -127,6 +129,8 @@
 [Artigo 52.º — Salvaguarda de medidas](artigo-0052.md)
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 2 do artigo 2.º)](anexo-i/anexo.md)
 
