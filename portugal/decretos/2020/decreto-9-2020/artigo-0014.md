@@ -18,4 +18,6 @@ g) Os postos de abastecimento de combustíveis não abrangidos pela alínea ante
 
 h) Os estabelecimentos de prestação de serviços de aluguer de veículos de mercadorias sem condutor (rent-a-cargo) e de aluguer de veículos de passageiros sem condutor (rent-a-car);
 
-i) Os estabelecimentos situados no interior de aeroportos situados em território nacional, após o controlo de segurança dos passageiros.
+i) Os estabelecimentos situados no interior de aeroportos situados em território nacional continental, após o controlo de segurança dos passageiros.
+
+> Retificado pelo/a [Declaração de Retificação n.º 47-B/2020 - Diário da República n.º 229/2020, 3º Suplemento, Série I de 2020-11-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-b-2020-149595359), em vigor a partir de 2020-11-24
