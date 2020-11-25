@@ -82,9 +82,9 @@
 
 [Artigo 33.º — Cessação](artigo-0033.md)
 
-### Capítulo V — Incumprimento e fiscalização
-
 [Artigo 33.º-A — Acompanhamento e apoio técnico](artigo-0033-a.md)
+
+### Capítulo V — Incumprimento e fiscalização
 
 #### Secção I — Incumprimento
 

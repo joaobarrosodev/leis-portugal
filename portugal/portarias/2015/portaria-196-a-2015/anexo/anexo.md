@@ -148,6 +148,8 @@ Há lugar a uma redução de 10 % na comparticipação familiar mensal quando o 
 
 11.1.2 - O valor da comparticipação familiar mensal determina-se pela aplicação de uma percentagem ao rendimento per capita mensal do agregado familiar, definida pela instituição no respetivo regulamento interno, e quando o mesmo for omisso, aplicam-se supletivamente as seguintes percentagens:
 
+11.1.3 - Nas respostas sociais Creche e Creche Familiar, o pagamento devido aos agregados familiares que se enquadram no 1.º escalão de rendimento da comparticipação familiar e no 2.º escalão, para o segundo ou mais filhos, é suportado pelo Instituto da Segurança Social, I. P.
+
 (ver documento original)
 
 11.2 - Estrutura Residencial para Pessoas Idosas
@@ -177,5 +179,7 @@ Há lugar a uma redução de 10 % na comparticipação familiar mensal quando o 
 11.3.4 - Para efeitos da comparticipação familiar nas respostas sociais de natureza residencial/internamento considera-se, enquanto rendimento do agregado familiar e para determinação do respetivo montante, 80 % do montante da Prestação Social para a Inclusão (PSI) recebida pelo utente, salvo na situação de frequência de residência autónoma em que é considerado 50 % do montante da PSI recebida pelo utente.
 
 11.3.5 - Para efeitos da comparticipação familiar nas respostas sociais não enquadradas no número anterior considera-se, enquanto rendimento do agregado familiar e para determinação do respetivo montante, 50 % do montante da Prestação Social para a Inclusão recebida pelo utente.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 271/2020 - Diário da República n.º 229/2020, Série I de 2020-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/271-2020-149220157), em vigor a partir de 2020-11-25, produz efeitos a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 218-D/2019 - Diário da República n.º 133/2019, 1º Suplemento, Série I de 2019-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/218-d-2019-123183032), em vigor a partir de 2019-07-16, produz efeitos a partir de 2019-07-01
