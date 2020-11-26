@@ -4,7 +4,7 @@
 
 2 - Se a coleção for guardada no domicílio devem ser asseguradas as seguintes medidas de segurança:
 
-a) Armazenamento em cofre, com um nível de segurança mínimo de grau 3, de acordo com a EN 1143-1, ou equivalente;
+a) Armazenamento em cofre, com um nível de segurança mínimo de grau 3, de acordo com a EN 11450-S1, ou equivalente;
 
 b) As portas de acesso ao exterior e ao compartimento onde se encontra o cofre devem ter classe de resistência 3, de acordo com a norma EN 1627, ou equivalente;
 
@@ -13,5 +13,7 @@ c) Janelas e demais aberturas equipadas com gradeamento em ferro ou outro materi
 d) Sistema de deteção de intrusão, de grau 3, de acordo com a EN 50131-1, ou equivalente.
 
 3 - A coleção pode ser guardada e exposta em museus públicos ou privados ou nas instalações dos museus das associações de colecionadores, desde que disponham das condições de segurança mencionadas nos números anteriores ou em instalações pertencentes às forças de segurança ou militares.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 272/2020 - Diário da República n.º 230/2020, Série I de 2020-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/272-2020-149595347), em vigor a partir de 2020-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 224/2017 - Diário da República n.º 141/2017, Série I de 2017-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/224-2017-107731470), em vigor a partir de 2017-07-25
