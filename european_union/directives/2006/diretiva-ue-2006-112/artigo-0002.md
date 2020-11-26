@@ -1,6 +1,8 @@
 ###### Artigo 2.º
 
-1. Estão sujeitas ao IVA as seguintes operações:
+1.
+
+Estão sujeitas ao IVA as seguintes operações:
 
 a) As entregas de bens efectuadas a título oneroso no território de um Estado-Membro por um sujeito passivo agindo nessa qualidade;
 
@@ -15,6 +17,8 @@ iii) Quando se trate de produtos sujeitos a impostos especiais de consumo exigí
 c) As prestações de serviços efectuadas a título oneroso no território de um Estado-Membro por um sujeito passivo agindo nessa qualidade;
 
 d) As importações de bens.
+
+2.
 
 a) Para efeitos da subalínea ii) da alínea b) do n.º 1, entende-se por «meios de transporte» os meios de transporte a seguir enumerados, destinados ao transporte de pessoas ou de mercadorias:
 

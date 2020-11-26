@@ -1,8 +1,10 @@
 ###### Artigo 199.ºA
 
-1. [**►M18**](http://publications.europa.eu/resource/celex/32018L1695) Até 30 de junho de 2022, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
+1.
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^7^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0007)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+[**►M18**](http://publications.europa.eu/resource/celex/32018L1695) Até 30 de junho de 2022, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
+
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^7^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0007)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva;
 
@@ -26,7 +28,9 @@ j) Entregas de metais em bruto e semiacabados, incluindo metais preciosos, não 
 
 1-B. A aplicação do mecanismo previsto no n.º 1 ao fornecimento, entrega ou prestação de qualquer dos bens ou serviços enumerados nas alíneas c) a j) desse número fica subordinada à introdução de obrigações declarativas adequadas e eficazes aplicáveis aos sujeitos passivos que efetuem a entrega de bens ou a prestação de serviços a que o mecanismo previsto no n.º 1 se aplica.
 
-2. Os Estados-Membros informam o Comité do IVA da aplicação do mecanismo previsto no n.º 1 no momento da sua introdução, facultando-lhe as seguintes informações:
+2.
+
+Os Estados-Membros informam o Comité do IVA da aplicação do mecanismo previsto no n.º 1 no momento da sua introdução, facultando-lhe as seguintes informações:
 
 a) O âmbito da medida de aplicação do mecanismo e tipo e características da fraude, bem como uma descrição pormenorizada das medidas de acompanhamento, incluindo as obrigações em matéria declarativa aplicáveis aos sujeitos passivos e as medidas de controlo;
 

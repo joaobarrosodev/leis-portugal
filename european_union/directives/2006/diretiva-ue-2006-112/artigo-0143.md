@@ -1,10 +1,12 @@
 ###### Artigo 143.º
 
-1. Os Estados-Membros isentam as seguintes operações:
+1.
+
+Os Estados-Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^2^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0002)), 83/181/CEE ([^3^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0003)) e 2006/79/CE ([^4^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0004)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^2^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0002)), 83/181/CEE ([^3^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0003)) e 2006/79/CE ([^4^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0004)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -28,7 +30,9 @@ k) As importações de ouro efectuadas pelos bancos centrais;
 
 l) As importações de gás através de uma rede de gás natural ou de qualquer rede a ela ligada ou introduzidas por navio transportador de gás numa rede de gás natural ou numa rede de gasodutos a montante, de electricidade ou de calor ou frio através de redes de aquecimento ou de arrefecimento.
 
-2. A isenção prevista na alínea d) do n.º 1 só se aplica nos casos em que a importação de bens é seguida da entrega de bens isenta ao abrigo do n.º 1 e da alínea c) do n.º 2 do artigo 138.º se, no momento da importação, o importador tiver prestado às autoridades competentes do Estado-Membro de importação pelo menos as seguintes informações:
+2.
+
+A isenção prevista na alínea d) do n.º 1 só se aplica nos casos em que a importação de bens é seguida da entrega de bens isenta ao abrigo do n.º 1 e da alínea c) do n.º 2 do artigo 138.º se, no momento da importação, o importador tiver prestado às autoridades competentes do Estado-Membro de importação pelo menos as seguintes informações:
 
 a) O seu número de identificação para efeitos de IVA emitido no Estado-Membro de importação ou o número de identificação para efeitos de IVA do seu representante fiscal, devedor do imposto, emitido no Estado-Membro de importação;
 

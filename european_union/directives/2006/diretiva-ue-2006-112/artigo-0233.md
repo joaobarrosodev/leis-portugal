@@ -8,8 +8,10 @@ Entende-se por «autenticidade da origem» a comprovação da identidade do forn
 
 Entende-se por «integridade do conteúdo» o facto de o conteúdo exigido nos termos da presente directiva não ter sido alterado.
 
-2. Para além do tipo de controlos de gestão descritos no n.º 1, constituem exemplos das tecnologias que garantem a autenticidade da origem e a integridade do conteúdo de uma factura electrónica:
+2.
 
-a) A assinatura electrónica avançada, na acepção do ponto 2. do artigo 2.º da Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^14^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0014)), baseada num certificado qualificado e criada por um dispositivo seguro de criação de assinaturas, na acepção dos pontos 6. e 10. do artigo 2.º da Directiva 1999/93/CE;
+Para além do tipo de controlos de gestão descritos no n.º 1, constituem exemplos das tecnologias que garantem a autenticidade da origem e a integridade do conteúdo de uma factura electrónica:
 
-b) O intercâmbio electrónico de dados (EDI), tal como definido no artigo 2.º do anexo 1 da Recomendação 94/820/CE da Comissão, de 19 de Outubro de 1994, relativa aos aspectos jurídicos da transferência electrónica de dados ([^15^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0015)), quando o acordo relativo a esse intercâmbio preveja a utilização de procedimentos que garantam a autenticidade da origem e a integridade dos dados.
+a) A assinatura electrónica avançada, na acepção do ponto 2. do artigo 2.º da Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^14^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0014)), baseada num certificado qualificado e criada por um dispositivo seguro de criação de assinaturas, na acepção dos pontos 6. e 10. do artigo 2.º da Directiva 1999/93/CE;
+
+b) O intercâmbio electrónico de dados (EDI), tal como definido no artigo 2.º do anexo 1 da Recomendação 94/820/CE da Comissão, de 19 de Outubro de 1994, relativa aos aspectos jurídicos da transferência electrónica de dados ([^15^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0015)), quando o acordo relativo a esse intercâmbio preveja a utilização de procedimentos que garantam a autenticidade da origem e a integridade dos dados.
