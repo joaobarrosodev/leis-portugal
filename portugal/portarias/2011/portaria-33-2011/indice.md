@@ -10,4 +10,6 @@
 
 [Artigo 4.º — Revisão da lista de munições de calibres obsoletos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º)](anexo-i/anexo.md)
