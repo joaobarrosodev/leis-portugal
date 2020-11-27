@@ -116,6 +116,12 @@
 
 [Artigo 43.º — Faltas](artigo-0043.md)
 
+[Artigo 43.º-A — Licença de reestruturação familiar](artigo-0043-a.md)
+
+[Artigo 43.º-B — Subsídio de reestruturação familiar](artigo-0043-b.md)
+
+[Artigo 43.º-C — Responsabilidade pelo pagamento do subsídio de reestruturação familiar](artigo-0043-c.md)
+
 [Artigo 44.º — Instrumentos de regulamentação colectiva de trabalho](artigo-0044.md)
 
 [Artigo 45.º — Apoio ao arrendamento](artigo-0045.md)

@@ -18,4 +18,8 @@ g) Participar na definição da estratégia nacional para o combate à violênci
 
 h) Assegurar a recolha e o tratamento dos dados estatísticos relativos à violência doméstica, no âmbito das suas competências.
 
+i) Proceder ao reconhecimento do direito, à atribuição e ao pagamento do subsídio de reestruturação familiar das vítimas de violência doméstica, da responsabilidade do sistema de segurança social, nos termos definidos no artigo 43.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2020 - Diário da República n.º 231/2020, Série I de 2020-11-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2020-149707128), em vigor a partir de 2020-11-27
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03
