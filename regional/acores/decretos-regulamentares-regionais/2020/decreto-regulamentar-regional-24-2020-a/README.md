@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-11-19 | Decreto Regulamentar Regional n.º 24/2020/A |
 | 2020-11-25 | Decreto Regulamentar Regional n.º 25/2020/A |
+| 2020-11-28 | Decreto Regulamentar Regional n.º 26/2020/A |
