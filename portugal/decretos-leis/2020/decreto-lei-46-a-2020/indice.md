@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Situação de crise empresarial](artigo-0003.md)
 
+[Artigo 3.º-A — Situação de crise empresarial por limitação à atividade por decisão do Governo](artigo-0003-a.md)
+
 [Artigo 4.º — Apoio extraordinário à retoma progressiva de atividade com redução temporária de período normal de trabalho](artigo-0004.md)
 
 [Artigo 5.º — Limites máximos de redução do período normal de trabalho](artigo-0005.md)
