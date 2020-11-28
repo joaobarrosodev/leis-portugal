@@ -1,9 +1,3 @@
-Decreto-Lei n.º 10-K/2020
-
-de 26 de março
-
-Sumário: Estabelece um regime excecional e temporário de faltas justificadas motivadas por assistência à família, no âmbito da pandemia da doença COVID-19.
-
 A Organização Mundial de Saúde qualificou, no passado dia 11 de março de 2020, a emergência de saúde pública ocasionada pela doença COVID-19 como uma pandemia internacional, constituindo uma calamidade pública. A situação tem evoluído muito rapidamente em todo o mundo e, em particular, na União Europeia.
 
 Atendendo à situação excecional que o país atravessa, o Governo decretou a suspensão das atividades letivas e não letivas e formativas com presença de estudantes em estabelecimentos públicos, particulares e cooperativos e do setor social e solidário de educação pré-escolar, básica, secundária e do ensino superior.
