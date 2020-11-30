@@ -100,7 +100,7 @@ b) [...]
 
 2 - [...]
 
-3 - As petições são agendadas para Plenário no prazo máximo de 30 dias após o seu envio ao Presidente da Assembleia da República, nos termos do número anterior, descontados os períodos de funcionamento da Assembleia da República ou aqueles em que não forem convocadas reuniões plenárias por período superior a uma semana, seguindo-se a ordem de admissão das petições, com exceção dos casos em que o relatório recomendar o seu agendamento urgente para não prejudicar a atualidade do debate.
+3 - As petições são agendadas para Plenário no prazo máximo de 30 dias após o seu envio ao Presidente da Assembleia da República, nos termos do número anterior, descontados os períodos de suspensão do funcionamento da Assembleia da República ou aqueles em que não forem convocadas reuniões plenárias por período superior a uma semana, seguindo-se a ordem de admissão das petições, com exceção dos casos em que o relatório recomendar o seu agendamento urgente para não prejudicar a atualidade do debate.
 
 4 - [...]
 
@@ -113,3 +113,5 @@ b) [...]
 8 - Sempre que for agendado debate em Plenário cuja matéria seja idêntica a petição pendente, que reúna as condições estabelecidas no n.º 1, esta pode igualmente ser avocada, desde que o autor do agendamento e os peticionários manifestem o seu acordo.
 
 9 - [...].»
+
+> Alterado pelo/a [Declaração de Retificação n.º 48/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/48-2020-149948185), publicado em 2020-11-30.
