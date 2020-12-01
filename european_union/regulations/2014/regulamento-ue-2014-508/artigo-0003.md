@@ -2,7 +2,9 @@
 
 1. Para efeitos do presente regulamento, e sem prejuízo do n.º 2 do presente artigo, são aplicáveis as definições do artigo 4.º do Regulamento (UE) n.º 1380/2013, do artigo 5.º do Regulamento (UE) n.º 1379/2013, do artigo 4.º do Regulamento (CE) n.º 1224/2009 e do artigo 2.º do Regulamento (UE) n.º 1303/2013.
 
-2. Para efeitos do presente regulamento, entende-se por:
+2.
+
+Para efeitos do presente regulamento, entende-se por:
 
 1) «Ambiente comum de partilha da informação» (CISE): uma rede de sistemas com uma estrutura descentralizada, criada para o intercâmbio de informações entre os utilizadores a fim de melhorar o conhecimento da situação das atividades no mar;
 
@@ -18,7 +20,7 @@
 
 7) «Pesca interior»: atividades de pesca efetuadas com fins comerciais em águas interiores por navios ou por outros engenhos, incluindo os utilizados para a pesca no gelo;
 
-8) «Gestão integrada das zonas costeiras»: estratégias e medidas como as descritas na Recomendação 2002/413/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0001));
+8) «Gestão integrada das zonas costeiras»: estratégias e medidas como as descritas na Recomendação 2002/413/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0001));
 
 9) «Governação marítima integrada»: a gestão coordenada de todas as políticas setoriais ao nível da União relativas aos oceanos, aos mares e às regiões costeiras;
 
@@ -30,6 +32,6 @@
 
 13) «Medida»: um conjunto de operações;
 
-14) «Pequena pesca costeira»: a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros que não utilizam artes de pesca rebocadas constantes do Anexo I, quadro 3, do Regulamento (CE) n.º 26/2004 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0002));
+14) «Pequena pesca costeira»: a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros que não utilizam artes de pesca rebocadas constantes do Anexo I, quadro 3, do Regulamento (CE) n.º 26/2004 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0002));
 
 15) «Navios que operam exclusivamente em águas interiores»: navios que exercem atividades de pesca comercial em águas interiores, não incluídos no ficheiro da frota de pesca da União.

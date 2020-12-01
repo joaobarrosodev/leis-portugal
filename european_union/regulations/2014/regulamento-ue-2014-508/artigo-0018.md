@@ -1,6 +1,8 @@
 ###### Artigo 18.º — Conteúdo do programa operacional
 
-1. Para além dos elementos referidos no artigo 27.º do Regulamento (UE) n.º 1303/2013, o programa operacional deve incluir:
+1.
+
+Para além dos elementos referidos no artigo 27.º do Regulamento (UE) n.º 1303/2013, o programa operacional deve incluir:
 
 a) Uma análise da situação em termos de pontos fortes e fracos, de oportunidades e de ameaças, e a identificação das necessidades a que deve ser dada resposta na zona geográfica, incluindo, quando pertinente, as bacias marítimas, abrangida pelo programa.
 
@@ -12,7 +14,7 @@ ii) a seleção das medidas pertinentes decorre logicamente de cada prioridade d
 
 iii) os recursos financeiros atribuídos às prioridades da União incluídas no programa são justificados e adequados para alcançar os objetivos fixados;
 
-c) Quando adequado, as necessidades específicas das zonas Natura 2000, tal como estabelecidas na Diretiva 92/43/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0007)), e o contributo do programa para a criação de uma rede coerente de zonas de recuperação de unidades populacionais de peixes, tal como estabelecido no artigo 8.º do Regulamento (UE) n.º 1380/2013;
+c) Quando adequado, as necessidades específicas das zonas Natura 2000, tal como estabelecidas na Diretiva 92/43/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0007)), e o contributo do programa para a criação de uma rede coerente de zonas de recuperação de unidades populacionais de peixes, tal como estabelecido no artigo 8.º do Regulamento (UE) n.º 1380/2013;
 
 d) A avaliação das condicionalidades específicas *ex ante* referidas no artigo 9.º e no Anexo IV do presente regulamento e, quando exigido, das ações referidas no artigo 19.º, n.º 2, do Regulamento (UE) n.º 1303/2013;
 

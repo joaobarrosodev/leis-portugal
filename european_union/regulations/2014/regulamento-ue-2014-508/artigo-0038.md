@@ -1,6 +1,8 @@
 ###### Artigo 38.º — Limitação do impacto da pesca no meio marinho e adaptação da pesca à proteção das espécies
 
-1. A fim de reduzir o impacto da pesca no meio marinho, de fomentar a eliminação gradual das devoluções e de facilitar a transição para uma exploração sustentável dos recursos biológicos marinhos vivos nos termos do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1380/2013, o FEAMP pode apoiar investimentos:
+1.
+
+A fim de reduzir o impacto da pesca no meio marinho, de fomentar a eliminação gradual das devoluções e de facilitar a transição para uma exploração sustentável dos recursos biológicos marinhos vivos nos termos do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1380/2013, o FEAMP pode apoiar investimentos:
 
 a) Em equipamentos que melhorem a seletividade das artes de pesca em termos de tamanho e de espécies;
 
@@ -8,7 +10,7 @@ b) A bordo ou em equipamentos que eliminem as devoluções evitando e reduzindo 
 
 c) Em equipamentos que limitem e, quando possível, eliminem os impactos físicos e biológicos da pesca no ecossistema ou no fundo do mar;
 
-d) Em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0011)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
+d) Em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0012)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
 
 2. Em derrogação do artigo 11.º, alínea a), nas regiões ultraperiféricas, o apoio referido no n.º 1 pode ser concedido a dispositivos de concentração de peixe ancorados, desde que esses dispositivos contribuam para uma pesca sustentável e seletiva.
 
@@ -16,7 +18,9 @@ d) Em equipamentos que protejam as artes de pesca e as capturas contra os mamíf
 
 4. O apoio só pode ser concedido se puder ser demonstrado que a arte de pesca ou outro equipamento a que se refere o n.º 1 permite uma melhor seleção por tamanho ou tem menor impacto no ecossistema e nas espécies não-alvo do que as artes de pesca normalizadas ou outros equipamentos autorizados pelo direito da União ou pelo direito nacional aplicável adotado no contexto da regionalização prevista no Regulamento (UE) n.º 1380/2013.
 
-5. É concedido apoio a:
+5.
+
+É concedido apoio a:
 
 a) Proprietários de navios de pesca da União registados como navios ativos e que tenham exercido atividades de pesca no mar durante, pelo menos, 60 dias nos dois anos civis anteriores à data de apresentação do pedido de apoio;
 

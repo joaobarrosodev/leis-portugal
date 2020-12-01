@@ -2,7 +2,9 @@
 
 1. O FEAMP pode apoiar a execução do regime de controlo, inspeção e execução da União previsto no artigo 36.º do Regulamento (UE) n.º 1380/2013 e definido mais pormenorizadamente no Regulamento (CE) n.º 1224/2009.
 
-2. São elegíveis, nomeadamente, os seguintes tipos de operações:
+2.
+
+São elegíveis, nomeadamente, os seguintes tipos de operações:
 
 a) A compra, a instalação e/ou o desenvolvimento de tecnologia, incluindo equipamento e programas informáticos, sistemas de deteção de navios (VDS), câmaras de televisão em circuito fechado (sistemas CCTV) e redes informáticas que permitam a compilação, administração, validação, análise, gestão de risco, apresentação (através de sítios Web ligados ao controlo) e intercâmbio de dados relativos à pesca e o desenvolvimento de métodos de amostragem desses dados, bem como a interconexão com sistemas intersectoriais de intercâmbio de dados;
 
@@ -24,7 +26,7 @@ i) A análise de custo/benefício e as avaliações das auditorias realizadas e 
 
 j) As iniciativas, incluindo a organização de seminários e a utilização dos meios de comunicação, destinadas a sensibilizar melhor os pescadores e outras partes interessadas, nomeadamente inspetores, representantes do ministério público e juízes, assim como o público em geral, para a necessidade de lutar contra a pesca ilegal, não declarada e não regulamentada e para a execução das regras da PCP;
 
-k) Os custos operacionais decorrentes do controlo reforçado das unidades populacionais sujeitas a programas específicos de controlo e inspeção estabelecidos nos termos do artigo 95.º do Regulamento (CE) n.º 1224/2009 e sujeitas à coordenação do controlo nos termos do artigo 15.º do Regulamento (CE) n.º 768/2005 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0021));
+k) Os custos operacionais decorrentes do controlo reforçado das unidades populacionais sujeitas a programas específicos de controlo e inspeção estabelecidos nos termos do artigo 95.º do Regulamento (CE) n.º 1224/2009 e sujeitas à coordenação do controlo nos termos do artigo 15.º do Regulamento (CE) n.º 768/2005 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0022));
 
 l) Os programas relacionados com a execução de um plano de ação estabelecido em conformidade com o artigo 102.º, n.º 4, do Regulamento (CE) n.º 1224/2009, incluindo quaisquer custos operacionais daí decorrentes.
 

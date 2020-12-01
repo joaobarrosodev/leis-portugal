@@ -1,8 +1,10 @@
 ###### Artigo 114.º — Relatório anual de execução
 
-1. Até 31 de maio de 2016, e até 31 de maio de cada ano subsequente, até 2023, inclusive, os Estados-Membros apresentam à Comissão um relatório anual de execução do programa operacional no ano civil anterior. O relatório apresentado em 2016 abrange os anos civis de 2014 e 2015.
+1. Até 31 de maio de 2016, e até 31 de maio de cada ano subsequente, até 2024, inclusive, os Estados-Membros apresentam à Comissão um relatório anual da execução do programa operacional no ano civil anterior. O relatório apresentado em 2016 abrange os anos civis de 2014 e 2015.
 
-2. Para além do disposto no artigo 50.º do Regulamento (UE) n.º 1303/2013, os relatórios anuais de execução devem incluir:
+2.
+
+Para além do disposto no artigo 50.º do Regulamento (UE) n.º 1303/2013, os relatórios anuais de execução devem incluir:
 
 a) Informações sobre as autorizações financeiras e as despesas por medida;
 

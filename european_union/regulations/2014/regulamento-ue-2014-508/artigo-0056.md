@@ -1,8 +1,10 @@
 ###### Artigo 56.º — Medidas de saúde e bem-estar animal
 
-1. A fim de promover a saúde e o bem-estar dos animais em empresas aquícolas, nomeadamente em termos de prevenção e biossegurança, o FEAMP pode apoiar:
+1.
 
-a) Os custos do controlo e erradicação de doenças na aquicultura, nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0019)), incluindo os custos operacionais necessários para cumprir as obrigações previstas num plano de erradicação;
+A fim de promover a saúde e o bem-estar dos animais em empresas aquícolas, nomeadamente em termos de prevenção e biossegurança, o FEAMP pode apoiar:
+
+a) Os custos do controlo e erradicação de doenças na aquicultura, nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0020)), incluindo os custos operacionais necessários para cumprir as obrigações previstas num plano de erradicação;
 
 b) O estabelecimento de boas práticas gerais e específicas por espécie, ou de códigos de conduta relativos à biossegurança ou às necessidades de saúde e bem-estar animal na aquicultura;
 

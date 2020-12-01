@@ -1,6 +1,8 @@
 ###### Artigo 68.º — Medidas de comercialização
 
-1. O FEAMP pode apoiar medidas de comercialização dos produtos da pesca e da aquicultura destinadas a:
+1.
+
+O FEAMP pode apoiar medidas de comercialização dos produtos da pesca e da aquicultura destinadas a:
 
 a) Criar organizações de produtores, associações de organizações de produtores ou organizações interprofissionais a reconhecer nos termos do Capítulo II, Secção II, do Regulamento (UE) n.º 1379/2013;
 
@@ -14,7 +16,7 @@ iii) os produtos da pesca e da aquicultura obtidos por métodos de reduzido impa
 
 c) Promover a qualidade e o valor acrescentado, facilitando:
 
-i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0020)),
+i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0021)),
 
 ii) a certificação e a promoção de produtos da pesca e da aquicultura sustentáveis, incluindo de produtos provenientes da pequena pesca costeira, e de métodos de transformação respeitadores do ambiente,
 
