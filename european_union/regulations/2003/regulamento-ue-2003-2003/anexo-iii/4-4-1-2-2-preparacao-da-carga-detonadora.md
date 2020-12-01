@@ -1,0 +1,3 @@
+### 4.4.1.2.2. Preparação da carga detonadora
+
+Introduzir o explosivo (4.3.1) no cilindro (4.3.8) colocado na posição vertical sobre uma superfície plana e a seguir empurrar o explosivo para baixo utilizando um cunho de madeira que permita dar-lhe uma forma cilíndrica com uma cavidade central. Introduzir o comprimido nesta cavidade. Cobrir o explosivo moldado em cilindro e contendo o comprimido com um disco de madeira (4.3.10) que tenha um furo central de 7,0 a 7,3 mm de diâmetro com vista à colocação de um detonador. Fixar o disco de madeira e o cilindro em conjunto com fita adesiva colocada em cruz. Assegurar que o furo feito no disco e a cavidade no comprimido são coaxiais pela introdução da haste de madeira (4.3.11).

@@ -1,0 +1,3 @@
+### 6.2.1. Adubos sólidos a granel ou adubos fluidos em recipientes de mais de 100 kg
+
+Dividir simbolicamente o lote em partes aproximadamente iguais. Escolher ao acaso um número de partes que corresponda ao número de amostras elementares previsto no ponto 5.2 e colher pelo menos uma amostra em cada uma destas partes. Quando não seja possível respeitar os requisitos do ponto 5.1 aquando da amostragem dos adubos a granel ou dos adubos fluidos em recipientes de mais de 100 kg, a amostragem deve ser efectuada quando o lote estiver a ser movimentado (carga ou descarga). Neste caso, as amostras serão colhidas nas partes simbolicamente delimitadas, escolhidas ao acaso como indicado anteriormente, quando são movimentadas.

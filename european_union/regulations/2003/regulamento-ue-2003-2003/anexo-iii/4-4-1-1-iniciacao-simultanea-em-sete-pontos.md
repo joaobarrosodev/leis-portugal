@@ -1,0 +1,11 @@
+### 4.4.1.1. Iniciação simultânea em sete pontos
+
+A carga detonadora, pronta para utilização, está representada na figura 1.
+
+4.4.1.1.1. Perfurar o disco de madeira (4.3.10), paralelamente ao seu eixo, no centro e em seis pontos repartidos simetricamente sobre uma circunferência concêntrica de diâmetro de 55 mm. O diâmetro dos furos deve ser de 6 a 7 mm (ver corte A-B na figura 1), dependendo do diâmetro do fio detonador utilizado (4.3.2).
+
+4.4.1.1.2. Cortar sete pedaços de fio detonador flexível (4.3.2) com 400 mm de comprimento cada um, evitando qualquer perda de explosivo nas extremidades por meio de corte rápido e vedação imediata com cola. Enfiar os sete pedaços de fio nos sete furos do disco de madeira (4.3.10) até que as suas extremidades ultrapassem em alguns centímetros o outro lado do disco. De seguida, inserir transversalmente no revestimento têxtil do fio, a uma distância compreendida entre 5 e 6 mm a partir de cada uma das extremidades, um pequeno alfinete de costureira (4.3.12), e aplicar cola em torno do exterior dos fios numa extensão de 2 cm adjacente a cada alfinete. Finalmente, puxar a extremidade longa de cada pedaço de fio para levar o alfinete ao contacto com o disco de madeira.
+
+4.4.1.1.3. Dar ao explosivo plástico (4.3.1) a forma de um cilindro de 92 a 96 mm de diâmetro, dependendo do diâmetro do cilindro (4.3.8). Colocar este cilindro na vertical, sobre uma superfície plana, e inserir o cilindro de explosivo. O disco de madeira ([^7^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0012)) munido dos seus sete pedaços de fio detonador é, de seguida, introduzido no topo do cilindro e empurrado para o explosivo. A altura do cilindro (64-67 mm) deve ser ajustada de modo a que o seu bordo superior não ultrapasse o nível da madeira. Finalmente, fixar o cilindro, por exemplo com agrafos ou pequenos pregos, ao longo de todo o seu contorno, ao disco de madeira.
+
+4.4.1.1.4. Agrupar as extremidades livres dos sete pedaços de fio detonador sobre o contorno da haste de madeira (4.3.11), de modo a ficarem num plano perpendicular à mesma, após o que se prendem em feixe, com fita adesiva, em torno da haste ([^8^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0013)).
