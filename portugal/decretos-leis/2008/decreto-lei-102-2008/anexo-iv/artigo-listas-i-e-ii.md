@@ -280,6 +280,8 @@ e) Medição e controlo para evitar ou reduzir as diversas formas de poluição.
 
 3.1 - Prestações de serviços de alimentação e bebidas.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2020 - Diário da República n.º 187/2020, Série I de 2020-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2020-143616729), em vigor a partir de 2020-12-01
+
 > Retificado pelo/a [Declaração de Retificação n.º 6/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2019-120454102), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 270.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
