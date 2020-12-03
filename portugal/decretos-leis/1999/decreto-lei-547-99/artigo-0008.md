@@ -6,4 +6,6 @@
 
 3 - Os dados recolhidos sobre as pessoas ao abrigo do artigo 4.º não podem ser conservados para além de sete dias, contados após o fim das respectivas viagens.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Retificado pelo/a [Declaração de Rectificação n.º 4-H/2000 - Diário da República n.º 25/2000, 1º Suplemento, Série I-A de 2000-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-h-2000-596730), produz efeitos a partir de 1999-12-15

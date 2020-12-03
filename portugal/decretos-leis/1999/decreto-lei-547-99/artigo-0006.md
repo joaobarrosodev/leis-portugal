@@ -7,3 +7,5 @@
 3 - Compete ao IMP conceder as isenções previstas nos números anteriores, mediante requerimento fundamentado das companhias e sempre que não se mostrar prejudicada a segurança das pessoas embarcadas.
 
 4 - As isenções serão concedidas a título provisório, por um período de nove meses, findo o qual caducarão se não forem prorrogadas por idêntico período ou convertidas em definitivas.
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03

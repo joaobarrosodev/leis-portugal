@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-12-14 | Decreto-Lei n.º 547/99 |
 | 2005-03-02 | Decreto-Lei n.º 51/2005 |
+| 2020-12-03 | Decreto-Lei n.º 93/2020 |
