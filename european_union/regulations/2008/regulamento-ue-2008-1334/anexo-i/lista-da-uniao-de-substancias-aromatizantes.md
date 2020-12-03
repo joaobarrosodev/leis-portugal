@@ -2,20 +2,6 @@
 
 O quadro 1 contém as seguintes informações:
 
-Coluna 1 (N.º FL): número de identificação único da substância
-
-Coluna 2 (Denominação química): nome da substância
-
-Coluna 3 (N.º CAS): número de registo CAS (Chemical Abstracts Service)
-
-Coluna 4 (N.º CMPAA): número do Comité Misto FAO/OMS de Peritos em Aditivos Alimentares (CMPAA)
-
-Coluna 5 (N.º CdE): número do Conselho da Europa (CdE)
-
-Coluna 6 (Pureza da substância referida, no mínimo 95 %, salvo especificação em contrário): a pureza da substância aromatizante referida deve ser no mínimo de 95 %; se for inferior, a composição da substância aromatizante deve ser indicada nesta coluna.
-
-Coluna 7 (Restrições de utilização): a utilização das substâncias aromatizantes está autorizada em conformidade com boas práticas de fabrico, salvo restrição específica indicada nesta coluna. As substâncias aromatizantes que são objeto de restrições de utilização só podem ser adicionadas às categorias de géneros alimentícios indicadas e nas condições de utilização especificadas. Para efeitos das restrições, devem utilizar-se as seguintes categorias de géneros alimentícios, tal como definidas no anexo II do Regulamento (CE) n.º 1333/2008:
-
 | Categoria n.º | Categorias de géneros alimentícios |
 | --- | --- |
 | 1 | Produtos lácteos e seus sucedâneos |
@@ -31,26 +17,22 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/5bf6dab3-33df-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/5bf6dab3-33df-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
-| (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
+| (^1^) JO L 124 de 20.5.2009, p. 21. (^2^) JO L 183 de 12.7.2002, p. 51. |  |
 
-Coluna 8 (Notas): A nota «1» é atribuída às substâncias aromatizantes cuja avaliação tem de ser completada pela Autoridade. As notas «2» a «4» referem-se aos prazos fixados aos requerentes para cumprirem os pedidos da Autoridade, tal como expressos nos pareceres publicados. Se as informações necessárias não forem fornecidas no prazo fixado, a substância aromatizante em questão será retirada da lista da União. A Autoridade deve avaliar os dados apresentados no prazo de nove meses a contar da sua receção. As substâncias já avaliadas pelo CMPAA podem ser reconhecidas através da menção do número CMPAA na coluna 4.
+( 1 ) Avaliação a completar pela Autoridade.
 
-(^1^) Avaliação a completar pela Autoridade.
+( 2 ) Dados científicos adicionais a apresentar até 31 de dezembro de 2012.
 
-(^2^) Dados científicos adicionais a apresentar até 31 de dezembro de 2012.
+( 3 ) Dados científicos adicionais a apresentar até 30 de junho de 2013.
 
-(^3^) Dados científicos adicionais a apresentar até 30 de junho de 2013.
-
-(^4^) Dados científicos adicionais a apresentar até 31 de dezembro de 2013.
-
-Coluna 9 (Referência): Referência ao organismo científico que efetuou a avaliação.
+( 4 ) Dados científicos adicionais a apresentar até 31 de dezembro de 2013.
 
 *Observação 1*: Os sais de amónio, sódio, potássio e cálcio assim como os cloretos, carbonatos e sulfatos estão abrangidos pelas substâncias genéricas, desde que apresentem propriedades aromatizantes.
 
@@ -893,10 +875,12 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.128 | Di-hidrocarvona | 7764-50-3 | 377 | 11703 | No mínimo 77 %; componentes secundários: 10-15 % de di-hidrocarveol; 5-6 % de carvona; 2-3 % de carveol |  |  | CMPAA |
 | 07.129 | 3-Metil-5-propilciclo-hex-2-en-1-ona | 3720-16-9 | 1113 |  |  |  |  | AESA |
-| 07.130 | delta-Damascona | 57378-68-4 | 386 |  |  |  | 2 | CMPAA/ AESA |
+| [▼M25](http://publications.europa.eu/resource/celex/32020R1681) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.131 | Di-hidro-beta-ionona | 17283-81-7 | 394 | 11060 |  |  |  | CMPAA |
 | 07.132 | Di-hidro-alfa-ionona | 31499-72-6 | 393 | 11059 |  |  |  | CMPAA |
-| 07.134 | alfa-Damascona | 43052-87-5 | 385 | 11053 |  |  | 2 | CMPAA/AESA |
+| [▼M25](http://publications.europa.eu/resource/celex/32020R1681) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.135 | 2,4-Di-hidroxiacetofenona | 28631-86-9 | 729 | 11884 | 23-25 % de isómero 2,3; 19-22 % de isómero 2,4; 19-20 % de isómero 2,5; 20-21 % de isómero 3,4 e 15-18 % de isómero 3,5 |  |  | AESA |
 | 07.136 | 4,4a,5,6-Tetra-hidro-7-metilnaftalen-2(3H)-ona | 34545-88-5 | 1405 |  |  |  | 2 | AESA |
 | 07.137 | Pentadecan-2-ona | 2345-28-0 | 299 | 11808 |  |  |  | CMPAA |
@@ -968,10 +952,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.219 | trans-3-Metil-2-(2-pentenil)-2-ciclopenten-1-ona | 6261-18-3 |  |  |  |  | 2 | AESA |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 07.224 | trans-1-(2,6,6-Trimetil-1-ciclo-hexen-1-il)but-2-en-1-ona | 23726-91-2 |  |  | No mínimo 90 %; componentes secundários: 2-4 % de alfa-damascona e 2-4 % de delta-damascona |  |  | EFSA |
+| [▼M25](http://publications.europa.eu/resource/celex/32020R1681) ————— |  |  |  |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 07.225 | cis-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 23726-94-5 |  |  | No mínimo 92 %; componente secundário: 4 % do isómero *trans* |  | 2 | AESA |
-| 07.226 | trans-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 24720-09-0 |  |  |  |  | 2 | AESA |
-| 07.231 | alfa-Damascenona | 35044-63-4 |  |  |  |  | 2 | AESA |
 | 07.234 | 1-(4-Hidroxi-3-metoxifenil)-3-decanona | 27113-22-0 | 2021 |  |  |  |  | AESA |
 | 07.236 | (Z)-5-Octen-2-ona | 22610-86-2 |  | 11171 |  |  |  | AESA |
 | 07.238 | 3-Hidroxi-2-octanona | 37160-77-3 |  |  |  |  |  | AESA |
