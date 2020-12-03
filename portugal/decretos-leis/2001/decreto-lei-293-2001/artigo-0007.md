@@ -30,4 +30,6 @@ c) (Revogado.)
 
 4 - Antes que os navios de bandeira nacional das classes C e D possam iniciar viagens domésticas regulares num Estado de acolhimento, o Instituto Portuário e dos Transportes Marítimos (IPTM) deve acordar com esse Estado as regras exigíveis àquelas embarcações, tendo em conta as eventuais condições específicas dos locais onde pretendam operar.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2003 - Diário da República n.º 187/2003, Série I-A de 2003-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2003-659920), em vigor a partir de 2003-08-19

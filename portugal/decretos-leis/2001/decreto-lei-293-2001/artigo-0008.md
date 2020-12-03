@@ -14,4 +14,6 @@ c) As embarcações cumpram integralmente as prescrições do 'Code of Safety fo
 
 4 - As embarcações de passageiros de alta velocidade, de bandeira nacional, construídas antes de 1 de Janeiro de 1996 e que não cumpram as prescrições do Código das Embarcações de Alta Velocidade não podem efectuar viagens domésticas, salvo se já as efectuavam num Estado-Membro à data de entrada em vigor do presente diploma, caso em que poderão ser autorizadas a continuar a efectuá-las nesse Estado-Membro, devendo no entanto cumprir os requisitos previstos no Código de Segurança para Embarcações de Sustentação Hidrodinâmica.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2012 - Diário da República n.º 78/2012, Série I de 2012-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2012-552809), em vigor a partir de 2012-04-24

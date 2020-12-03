@@ -16,4 +16,6 @@ c) Não obstante o disposto nas alíneas a) e b), os navios de passageiros novos
 
 d) Os navios de passageiros novos das classes A, B, C e D devem ter um convés corrido.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2003 - Diário da República n.º 187/2003, Série I-A de 2003-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2003-659920), em vigor a partir de 2003-08-19

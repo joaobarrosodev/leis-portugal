@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-12-11 | Decreto-Lei n.º 210/2005 |
 | 2012-04-24 | Decreto-Lei n.º 93/2012 |
 | 2017-10-20 | Decreto-Lei n.º 134/2017 |
+| 2020-12-03 | Decreto-Lei n.º 93/2020 |

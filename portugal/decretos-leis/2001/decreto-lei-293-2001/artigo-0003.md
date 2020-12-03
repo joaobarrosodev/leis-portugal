@@ -62,6 +62,8 @@ dd) 'Idade' a idade do navio, expressa em número de anos após a data de entreg
 
 ee) 'Passageiro com mobilidade reduzida' qualquer pessoa com dificuldades específicas na utilização dos transportes públicos, incluindo pessoas de idade, pessoas com deficiências sensoriais e utilizadores de cadeiras de rodas, mulheres grávidas e pessoas com crianças de colo.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2012 - Diário da República n.º 78/2012, Série I de 2012-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2012-552809), em vigor a partir de 2012-04-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 210/2005 - Diário da República n.º 233/2005, Série I-A de 2005-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2005-489558), em vigor a partir de 2005-12-11
