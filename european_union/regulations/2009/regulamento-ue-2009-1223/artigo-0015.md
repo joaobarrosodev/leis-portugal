@@ -2,11 +2,13 @@
 
 1. É proibida a utilização em produtos cosméticos de substâncias classificadas como substâncias CMR da categoria 2 nos termos da parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008. Todavia, uma substância pertencente à categoria 2 pode ser utilizada em produtos cosméticos caso tenha sido avaliada pelo CCSC e considerada segura para utilização em produtos cosméticos. Para o efeito, a Comissão aprova as medidas necessárias pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 32.º do presente regulamento.
 
-2. É proibida a utilização em produtos cosméticos de substâncias classificadas como substâncias CMR das categorias 1A ou 1B nos termos da parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008.
+2.
+
+É proibida a utilização em produtos cosméticos de substâncias classificadas como substâncias CMR das categorias 1A ou 1B nos termos da parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008.
 
 Todavia, as referidas substâncias podem ser usadas excepcionalmente em produtos cosméticos se, após a sua classificação como substâncias CMR das categorias 1A ou 1B nos termos da Parte 3 do Anexo VI do Regulamento (CE) n.º 1272/2008, forem respeitadas as seguintes condições:
 
-a) Essas substâncias cumprem os requisitos de segurança dos géneros alimentícios definidos no Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios [([^14])](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntr14-L_2009342PT.01005901-E0014);
+a) Essas substâncias cumprem os requisitos de segurança dos géneros alimentícios definidos no Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^2^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 b) Não existem substâncias alternativas adequadas, tal como comprovado numa análise de alternativas;
 

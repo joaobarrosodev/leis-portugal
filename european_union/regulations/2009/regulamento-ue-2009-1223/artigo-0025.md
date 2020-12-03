@@ -1,6 +1,8 @@
 ###### Artigo 25.º — Incumprimento por parte da pessoa responsável
 
-1. Sem prejuízo do n.º 4, as autoridades competentes devem exigir que a pessoa responsável tome todas as medidas adequadas, nomeadamente acções correctivas que tornem o produto cosmético conforme, a sua retirada do mercado ou a sua recolha, dentro de um prazo expressamente previsto, em função da natureza do risco, sempre que se verificar o incumprimento de um dos seguintes requisitos:
+1.
+
+Sem prejuízo do n.º 4, as autoridades competentes devem exigir que a pessoa responsável tome todas as medidas adequadas, nomeadamente acções correctivas que tornem o produto cosmético conforme, a sua retirada do mercado ou a sua recolha, dentro de um prazo expressamente previsto, em função da natureza do risco, sempre que se verificar o incumprimento de um dos seguintes requisitos:
 
 a) As boas práticas de fabrico a que se refere o artigo 8.º;
 
@@ -32,7 +34,9 @@ l) Os requisitos de informação sobre as substâncias a que se refere o artigo 
 
 4. Em caso de riscos graves para a saúde humana, sempre que a autoridade competente considerar que o incumprimento não se limita ao território do Estado-Membro em que o produto cosmético é disponibilizado no mercado, deve informar a Comissão e as autoridades competentes dos demais Estados-Membros das medidas que exigiu que a pessoa responsável tomasse.
 
-5. A autoridade competente deve tomar todas as medidas adequadas para proibir ou restringir a disponibilização no mercado de um produto cosmético ou para proceder à sua retirada do mercado ou à sua recolha nas seguintes situações:
+5.
+
+A autoridade competente deve tomar todas as medidas adequadas para proibir ou restringir a disponibilização no mercado de um produto cosmético ou para proceder à sua retirada do mercado ou à sua recolha nas seguintes situações:
 
 a) Sempre que sejam necessárias acções imediatas em caso de risco grave para a saúde humana; ou
 
@@ -42,6 +46,8 @@ Em caso de risco grave para a saúde humana, a autoridade competente deve inform
 
 6. Se não existir risco grave para a saúde humana, caso a pessoa responsável não tome todas as medidas adequadas, a autoridade competente deve informar imediatamente a autoridade competente do Estado-Membro em que a pessoa responsável está estabelecida das medidas tomadas.
 
-7. Para efeitos da aplicação dos n.^os^ 4 e 5 do presente artigo, é aplicável o sistema de troca rápida de informação previsto no n.º 1 do artigo 12.º da Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos [([^16])](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntr16-L_2009342PT.01005901-E0016).
+7.
 
-São igualmente aplicáveis os n.^os^ 2, 3 e 4 do artigo 12.º da Directiva 2001/95/CE e o artigo 23.º do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos [([^17])](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntr17-L_2009342PT.01005901-E0017).
+Para efeitos da aplicação dos n.^os^ 4 e 5 do presente artigo, é aplicável o sistema de troca rápida de informação previsto no n.º 1 do artigo 12.º da Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001, relativa à segurança geral dos produtos ([^4^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0004)).
+
+São igualmente aplicáveis os n.^os^ 2, 3 e 4 do artigo 12.º da Directiva 2001/95/CE e o artigo 23.º do Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^5^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0005)).

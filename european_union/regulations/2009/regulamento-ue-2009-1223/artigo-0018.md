@@ -1,6 +1,8 @@
 ###### Artigo 18.º — Ensaios em animais
 
-1. Sem prejuízo das obrigações gerais decorrentes do artigo 3.º, são proibidas as seguintes operações:
+1.
+
+Sem prejuízo das obrigações gerais decorrentes do artigo 3.º, são proibidas as seguintes operações:
 
 a) A colocação no mercado de produtos cosméticos cuja formulação final, para cumprir os requisitos do presente regulamento, tenha sido objecto de ensaios em animais mediante a utilização de um método que não seja um método alternativo já validado e aprovado a nível comunitário, tendo em devida consideração o desenvolvimento da validação no âmbito da OCDE;
 
@@ -8,9 +10,11 @@ b) A colocação no mercado de produtos cosméticos que contenham ingredientes o
 
 c) A realização, na Comunidade, de ensaios de produtos cosméticos acabados em animais, para cumprir os requisitos do presente regulamento;
 
-d) A realização, na Comunidade, de ensaios de ingredientes ou combinações de ingredientes em animais, para cumprir os requisitos do presente regulamento, após a data em que seja exigida a substituição desses ensaios por um ou mais métodos alternativos validados enumerados no Regulamento (CE) n.º 440/2008 da Comissão, de 30 de Maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) [([^15])](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntr15-L_2009342PT.01005901-E0015), ou no anexo VIII do presente regulamento.
+d) A realização, na Comunidade, de ensaios de ingredientes ou combinações de ingredientes em animais, para cumprir os requisitos do presente regulamento, após a data em que seja exigida a substituição desses ensaios por um ou mais métodos alternativos validados enumerados no Regulamento (CE) n.º 440/2008 da Comissão, de 30 de Maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) ([^3^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0003)), ou no anexo VIII do presente regulamento.
 
-2. A Comissão, após consulta do CCSC e do Centro Europeu para a Validação de Métodos Alternativos (CEVMA), e tendo em devida consideração o desenvolvimento da validação no âmbito da OCDE, estabeleceu calendários para a aplicação do disposto nas alíneas a), b) e d) do n.º 1, incluindo os prazos para a supressão gradual dos diferentes ensaios. Os calendários foram colocados à disposição do público em 1 de Outubro de 2004 e enviados ao Parlamento Europeu e ao Conselho. O prazo de aplicação relativamente às alíneas a), b) e d) do n.º 1 foi limitado a 11 de Março de 2009.
+2.
+
+A Comissão, após consulta do CCSC e do Centro Europeu para a Validação de Métodos Alternativos (CEVMA), e tendo em devida consideração o desenvolvimento da validação no âmbito da OCDE, estabeleceu calendários para a aplicação do disposto nas alíneas a), b) e d) do n.º 1, incluindo os prazos para a supressão gradual dos diferentes ensaios. Os calendários foram colocados à disposição do público em 1 de Outubro de 2004 e enviados ao Parlamento Europeu e ao Conselho. O prazo de aplicação relativamente às alíneas a), b) e d) do n.º 1 foi limitado a 11 de Março de 2009.
 
 No que se refere aos ensaios relativos à toxicidade de dose repetida, à toxicidade reprodutiva e à toxicocinética para os quais ainda não existam métodos alternativos em estudo, o prazo de aplicação do disposto nas alíneas a) e b) do n.º 1 termina em 11 de Março de 2013.
 
@@ -32,7 +36,9 @@ A decisão relativa à autorização, as respectivas condições e o resultado f
 
 As medidas referidas no sexto parágrafo, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 32.º.
 
-3. Para efeitos do presente artigo e do artigo 20.º, entende-se por:
+3.
+
+Para efeitos do presente artigo e do artigo 20.º, entende-se por:
 
 a) «Produto cosmético acabado», o produto cosmético na sua formulação final, tal como é colocado no mercado e disponibilizado ao utilizador final, ou o seu protótipo;
 

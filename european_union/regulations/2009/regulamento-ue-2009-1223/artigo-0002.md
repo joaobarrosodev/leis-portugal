@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 a) «Produto cosmético», qualquer substância ou mistura destinada a ser posta em contacto com as partes externas do corpo humano (epiderme, sistemas piloso e capilar, unhas, lábios e órgãos genitais externos) ou com os dentes e as mucosas bucais, tendo em vista, exclusiva ou principalmente, limpá-los, perfumá-los, modificar-lhes o aspecto, protegê-los, mantê-los em bom estado ou corrigir os odores corporais;
 
@@ -20,7 +22,7 @@ h) «Colocação no mercado», a primeira disponibilização de um produto cosm�
 
 i) «Importador», uma pessoa singular ou colectiva estabelecida na Comunidade que coloque um produto cosmético proveniente de um país terceiro no mercado comunitário;
 
-j) «Norma harmonizada», uma norma aprovada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação [([^13])](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntr13-L_2009342PT.01005901-E0013), com base em pedido apresentado pela Comissão nos termos do artigo 6.º da mesma directiva;
+j) «Norma harmonizada», uma norma aprovada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0001)), com base em pedido apresentado pela Comissão nos termos do artigo 6.º da mesma directiva;
 
 k) «Nanomaterial», um material insolúvel ou biopersistente, fabricado intencionalmente e dotado de uma ou mais dimensões externas ou de uma estrutura interna, numa escala de 1 a 100 nm;
 

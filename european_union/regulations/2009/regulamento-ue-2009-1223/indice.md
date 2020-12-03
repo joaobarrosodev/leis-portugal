@@ -122,38 +122,104 @@
 
 [Artigo 40.º — Entrada em vigor e data de aplicação](artigo-0040.md)
 
+## ANEXO I
+
+[RELATÓRIO DE SEGURANÇA DO PRODUTO COSMÉTICO](anexo-i/relatorio-de-seguranca-do-produto-cosmetico.md)
+
+### PARTE A – Informação sobre a segurança do produto cosmético
+
+[1. Composição qualitativa e quantitativa do produto cosmético](anexo-i/1-composicao-qualitativa-e-quantitativa-do-produto-cosmetico.md)
+
+[2. Características físico-químicas e estabilidade do produto cosmético](anexo-i/2-caracteristicas-fisico-quimicas-e-estabilidade-do-produto.md)
+
+[3. Qualidade microbiológica](anexo-i/3-qualidade-microbiologica.md)
+
+[4. Impurezas, vestígios, informações sobre o material de embalagem](anexo-i/4-impurezas-vestigios-informacoes-sobre-o-material-de-embala.md)
+
+[5. Utilização normal e razoavelmente previsível](anexo-i/5-utilizacao-normal-e-razoavelmente-previsivel.md)
+
+[6. Exposição ao produto cosmético](anexo-i/6-exposicao-ao-produto-cosmetico.md)
+
+[7. Exposição às substâncias](anexo-i/7-exposicao-as-substancias.md)
+
+[8. Perfil toxicológico das substâncias](anexo-i/8-perfil-toxicologico-das-substancias.md)
+
+[9. Efeitos indesejáveis e efeitos indesejáveis graves](anexo-i/9-efeitos-indesejaveis-e-efeitos-indesejaveis-graves.md)
+
+[10. Informação sobre o produto cosmético](anexo-i/10-informacao-sobre-o-produto-cosmetico.md)
+
+### PARTE B – Avaliação da segurança do produto cosmético
+
+[1. Conclusão da avaliação](anexo-i/1-conclusao-da-avaliacao.md)
+
+[2. Advertências e instruções de utilização a inscrever no rótulo](anexo-i/2-advertencias-e-instrucoes-de-utilizacao-a-inscrever-no-rot.md)
+
+[3. Fundamentação](anexo-i/3-fundamentacao.md)
+
+[4. Credenciais do avaliador e aprovação da parte B](anexo-i/4-credenciais-do-avaliador-e-aprovacao-da-parte-b.md)
+
+[Preâmbulo aos Anexos II a VI](anexo-i/preambulo-aos-anexos-ii-a-vi.md)
+
+## ANEXO II
+
+[LISTA DAS SUBSTÂNCIAS PROIBIDAS NOS PRODUTOS COSMÉTICOS](anexo-ii/lista-das-substancias-proibidas-nos-produtos-cosmeticos.md)
+
+## ANEXO III
+
+[LISTA DAS SUBSTÂNCIAS QUE OS PRODUTOS COSMÉTICOS NÃO PODEM CONTER FORA DAS RESTRIÇÕES PREVISTAS](anexo-iii/lista-das-substancias-que-os-produtos-cosmeticos-nao-podem-c.md)
+
+## ΑΝΕΧΟ ΙV
+
+### LISTA DOS CORANTES AUTORIZADOS NOS PRODUTOS COSMÉTICOS
+
+[Preâmbulo](anexo-iii/preambulo.md)
+
+## ANEXO V
+
+### LISTA DOS CONSERVANTES AUTORIZADOS NOS PRODUTOS COSMÉTICOS
+
+[Preâmbulo](anexo-v/preambulo.md)
+
+## ANEXO VI
+
+[LISTA DOS FILTROS PARA RADIAÇÕES ULTRAVIOLETAS AUTORIZADOS NOS PRODUTOS COSMÉTICOS](anexo-vi/lista-dos-filtros-para-radiacoes-ultravioletas-autorizados-n.md)
+
+## ANEXO VII
+
+### SÍMBOLOS A UTILIZAR NAS EMBALAGENS/RECIPIENTES
+
+### 1. Referência a informação junta ou anexa
+
+### 2. Período após abertura
+
+### 3. Data de durabilidade mínima
+
+## ANEXO VIII
+
+[LISTA DE MÉTODOS VALIDADOS ALTERNATIVOS À EXPERIMENTAÇÃO ANIMAL](anexo-viii/lista-de-metodos-validados-alternativos-a-experimentacao-ani.md)
+
+## ANEXO IX
+
+### PARTE A
+
+[Directiva revogada e suas alterações sucessivas](anexo-ix/directiva-revogada-e-suas-alteracoes-sucessivas.md)
+
+### PARTE B
+
+[Lista dos prazos de transposição para o direito nacional e de aplicação](anexo-ix/lista-dos-prazos-de-transposicao-para-o-direito-nacional-e-d.md)
+
+## ANEXO X
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-x/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc1-L_2009342PT.01005901-E0001) [JO C 27 de 3.2.2009, p. 34](http://publications.europa.eu/resource/oj/JOC_2009_027_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 204 de 21.7.1998, p. 37.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc2-L_2009342PT.01005901-E0002) Parecer do Parlamento Europeu de 24 de Março de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 20 de Novembro de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 31 de 1.2.2002, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc3-L_2009342PT.01005901-E0003) [JO L 262 de 27.9.1976, p. 169](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 142 de 31.5.2008, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc4-L_2009342PT.01005901-E0004) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 11 de 15.1.2002, p. 4.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc5-L_2009342PT.01005901-E0005) [JO L 192 de 11.7.1987, p. 49](http://publications.europa.eu/resource/oj/JOL_1987_192_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc6-L_2009342PT.01005901-E0006) [JO L 196 de 2.8.2003, p. 7](http://publications.europa.eu/resource/oj/JOL_2003_196_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc7-L_2009342PT.01005901-E0007) [JO L 157 de 30.4.2004, p. 45](http://publications.europa.eu/resource/oj/JOL_2004_157_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc8-L_2009342PT.01005901-E0008) [JO L 241 de 10.9.2008, p. 21](http://publications.europa.eu/resource/oj/JOL_2008_241_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc9-L_2009342PT.01005901-E0009) [JO L 353 de 31.12.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_353_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc10-L_2009342PT.01005901-E0010) [JO L 358 de 18.12.1986, p. 1](http://publications.europa.eu/resource/oj/JOL_1986_358_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc11-L_2009342PT.01005901-E0011) [JO L 149 de 11.6.2005, p. 22](http://publications.europa.eu/resource/oj/JOL_2005_149_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc12-L_2009342PT.01005901-E0012) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc13-L_2009342PT.01005901-E0013) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc14-L_2009342PT.01005901-E0014) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc15-L_2009342PT.01005901-E0015) [JO L 142 de 31.5.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_142_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc16-L_2009342PT.01005901-E0016) [JO L 11 de 15.1.2002, p. 4](http://publications.europa.eu/resource/oj/JOL_2002_011_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/4100396c-575c-4150-8d92-e7c23ab1ce97.0019.02/DOC_1#ntc17-L_2009342PT.01005901-E0017) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 218 de 13.8.2008, p. 30.
