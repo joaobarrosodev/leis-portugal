@@ -147,6 +147,10 @@
 | Bromexina | NÃO SE APLICA | Bovinos, suínos, aves de capoeira | LMR não exigido | NÃO SE APLICA | Não utilizar em animais produtores de leite ou ovos para consumo humano | NENHUMA ENTRADA |
 | Bronopol | NÃO SE APLICA | Peixes de barbatana | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Brotizolam | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilizações terapêuticas | NENHUMA ENTRADA |
+| [▼M83](http://publications.europa.eu/resource/celex/32020R1685) |  |  |  |  |  |  |
+| Bupivacaína | NÃO SE APLICA | Suínos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização em leitões até aos sete dias de idade. Exclusivamente para uso cutâneo e epilesional. | Anestésico local |
+| Bovinos | Exclusivamente para utilização em vitelos até aos dois meses de idade. Exclusivamente para uso cutâneo e epilesional. |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Buserelina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M33](http://publications.europa.eu/resource/celex/32014R0020) |  |  |  |  |  |  |
 | Butafosfano | NÃO APLICÁVEL | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO APLICÁVEL | NENHUMA ENTRADA | Trato digestivo e metabolismo/sais minerais |
