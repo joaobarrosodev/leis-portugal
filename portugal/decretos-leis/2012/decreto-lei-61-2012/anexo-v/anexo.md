@@ -124,4 +124,10 @@ Lista de certificados e documentos
 
 48 - Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição causada por combustível de bancas (Convenção Internacional sobre a Responsabilidade Civil por Danos resultantes da Poluição causada por Combustível de Bancas, 2001).
 
+49 - Certificado de inventário de matérias perigosas ou declaração de conformidade, consoante aplicável, nos termos do Regulamento (UE) n.º 1257/2013, do Parlamento Europeu e do Conselho, de 20 de novembro de 2013.
+
+50 - Documento de conformidade emitido ao abrigo do Regulamento (UE) n.º 2015/757, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo, e que altera a Diretiva 2009/16/CE.
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07

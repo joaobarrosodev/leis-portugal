@@ -42,6 +42,8 @@
 
 [Artigo 15.º — Inspecção inicial](artigo-0015.md)
 
+[Artigo 15.º-A — Inspeção de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares](artigo-0015-a.md)
+
 [Artigo 16.º — Inspecção mais detalhada](artigo-0016.md)
 
 [Artigo 17.º — Inspecção expandida](artigo-0017.md)
@@ -114,11 +116,11 @@
 
 [Anexo III — Determinação do perfil de risco do navio](anexo-iii/anexo.md)
 
-[Anexo V — Lista de certificados e documentos](anexo-v/anexo.md)
-
 [Anexo IV — Comunicação](anexo-iv/anexo.md)
 
-[Anexo — Exemplos de «motivos inequívocos»](anexo-vi/anexo.md)
+[Anexo V — Lista de certificados e documentos](anexo-v/anexo.md)
+
+[Anexo VI — Exemplos de «motivos inequívocos»](anexo-vi/anexo.md)
 
 [Anexo VII — Procedimentos para a inspecção dos navios](anexo-vii/anexo.md)
 
@@ -133,3 +135,5 @@
 [Anexo XII — Critérios mínimos para os inspectores](anexo-xii/anexo.md)
 
 [Anexo XIII — Dados a fornecer no âmbito da execução da monitorização](anexo-xiii/anexo.md)
+
+[Anexo XIV — Inspeção de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade em serviços regulares](anexo-xiv/anexo.md)
