@@ -6,7 +6,7 @@
 
 3 - Nos pedidos de alteração submetidos nos termos dos números anteriores devem ainda ser consideradas as seguintes especificidades:
 
-a) No caso de transmissão da titularidade, os transmissários devem reunir as condições para ser beneficiários, manter os pressupostos de aprovação da candidatura individual ou conjunta e assumir os compromissos e as obrigações do beneficiário transmitente;
+a) No caso de transmissão da titularidade, os transmissários devem reunir as condições para ser beneficiários, manter os pressupostos de aprovação da candidatura individual ou conjunta e assumir os compromissos e as obrigações do beneficiário transmitente devendo a candidatura, em nome do transmissário, ficar numa classe de pontuação igual ou superior à classe pro rata, da hierarquização da campanha, só se alterando o valor de ajuda aprovada no caso em que a nova pontuação for inferior à pontuação inicialmente obtida;
 
 b) No caso de um ou mais proponentes de uma candidatura agrupada serem excluídos, desistirem ou apresentarem um pedido de alteração da área antes da apresentação do pedido de pagamento, conduzindo a que a candidatura não cumpra a área mínima de 20 ha, é admissível a apresentação de uma reformulação à candidatura agrupada podendo, para tal, os viticultores que ainda não tenham apresentado pedido de pagamento repor a área em falta, para que a candidatura agrupada recupere as condições mínimas de admissibilidade;
 
@@ -20,8 +20,8 @@ a) A alteração das castas, sem prejuízo do disposto na alínea d) do número 
 
 b) A alteração dos porta-enxertos;
 
-c) A alteração do compasso, desde que tal não implique uma redução do valor do apoio;
+c) A alteração do compasso, desde que tal não implique uma redução do valor do apoio.
 
-d) A alteração dos locais de investimento, desde que situados na mesma parcela de referência do iSIP.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2017-07-17

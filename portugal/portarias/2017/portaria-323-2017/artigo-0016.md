@@ -30,12 +30,16 @@ c) Se a diferença exceder 50 %, não é concedido apoio à operação em causa.
 
 10 - O incumprimento do disposto no n.º 1 do artigo 8.º determina a exclusão do apoio para a parcela em questão.
 
-11 - Sempre que, em sede de controlo, se constatar que o beneficiário não cumpriu um ou mais critérios de prioridade, procede-se a nova avaliação da candidatura, sendo a ajuda atribuída em função da nova pontuação, nos seguintes termos:
+11 - A não instalação do sistema de suporte em sistemas de condução onde o mesmo se aplique implica uma redução de 40 % no montante do apoio para a parcela em questão.
+
+12 - Sempre que, em sede de controlo, se constatar que o beneficiário não cumpriu um ou mais critérios de prioridade, procede-se a nova avaliação da candidatura, sendo a ajuda atribuída em função da nova pontuação, nos seguintes termos:
 
 a) Se a candidatura diminuir a pontuação obtida com base nos critérios de prioridade mas, ainda assim, se enquadrar numa classe de pontuação em que as candidaturas ficaram aprovadas, reunirá condições para pagamento das ajudas;
 
 b) Se a candidatura perder pontuação, mas ficar na classe de pontuação pro-rata, aplica-se o cálculo das ajudas com a taxa pro-rata;
 
 c) Se a candidatura perder pontuação e ficar numa classe que não teve dotação, a candidatura perderá condições de elegibilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17

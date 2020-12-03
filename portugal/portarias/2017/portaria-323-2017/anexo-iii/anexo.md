@@ -36,11 +36,13 @@ i) Em 10 % relativamente às áreas reestruturadas com base em direitos ou autor
 
 ii) Em 10 % relativamente à opção pela manutenção da vinha velha;
 
-iii) Em 30 % no caso de utilização dos materiais em segunda mão utilizados no sistema de suporte.
+iii) Em 30 % no caso de utilização dos materiais em segunda mão utilizados no sistema de suporte, ou para sistemas de condução que não utilizem sistema de suporte;
 
-iv) Em 10 % no caso de plantação apenas com utilização de garfos em pé-franco;
+iv) Em 40 % se o sistema de suporte não tiver sido instalado, em sistemas de condução onde o mesmo se aplique;
 
-v) Em 10 % no caso do sistema de suporte se encontrar incompleto.
+v) Em 10 % no caso de o sistema de suporte se encontrar incompleto;
+
+vi) Em 10 % no caso de plantação apenas com utilização de garfos em pé-franco.
 
 2.2 - Nas candidaturas conjuntas, os valores constantes em «Instalação da vinha» são acrescidos em 10 %.
 
@@ -55,5 +57,7 @@ i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 % em pelo m
 ii) Quando a parcela possua mais de 50 % da sua superfície com declive inferior a 15 %, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
 
 6 - No caso da Região Demarcada do Douro, a alteração de perfil com terraceamento ou manutenção dos socalcos do Douro aplica-se à abertura sistemática dos terraços ou manutenção dos socalcos do Douro, em pelo menos 50 % da sua área total, entendendo-se por socalcos do Douro as plataformas horizontais ou inclinadas suportadas por muros em «pedra posta».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17

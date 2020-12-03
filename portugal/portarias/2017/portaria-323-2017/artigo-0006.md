@@ -16,6 +16,10 @@ f) Quando aplicável, apresentem os pareceres relativos às parcelas de vinha a 
 
 g) Declarem respeitar as disposições de incidência ambiental previstas na legislação em vigor, no que se refere a áreas protegidas, Rede Natura e Despacho Conjunto n.º 473/2004, de 30 de julho, relativo à movimentação de terras no Alto Douro Vinhateiro.
 
+h) Quando aplicável, apresentem os documentos que comprovem o início do processo de certificação em modo de produção biológico;
+
+i) Quando aplicável, sejam detentores do título de reconhecimento do Estatuto da Agricultura Familiar, obtido nos termos da Portaria n.º 73/2019, de 7 de março.
+
 2 - As plantações de vinha a efetuar ao abrigo do presente regime de apoio podem ser realizadas com recurso a qualquer autorização de plantação elegível, independentemente destas terem como origem ou destino outras parcelas ou regiões vitícolas.
 
 3 - Excecionam-se do número anterior as plantações de vinha na Região Demarcada do Douro, que só podem ser efetuadas ao abrigo de autorizações de plantação que tenham como origem e destino parcelas da mesma Região.
@@ -28,6 +32,8 @@ b) Candidaturas conjuntas, candidaturas apresentadas por uma pluralidade de viti
 
 i) Grupo de três ou mais viticultores, cujos projetos de investimento envolvem parcelas contíguas, desde que a área mínima de cada uma das parcelas de cada viticultor respeite os limites definidos no anexo i da presente portaria, da qual faz parte integrante, não devendo cada viticultor deter mais de 50 % da área total a reestruturar;
 
-ii) Entidades promotoras de projetos de emparcelamento, no âmbito do Decreto-Lei n.º 103/90, de 22 de março, em representação dos viticultores;
+ii) Entidades promotoras de projetos de emparcelamento, no âmbito do Decreto-Lei n.º 103/90, de 22 de março, em representação dos viticultores e projetos de interesse nacional devidamente reconhecidos;
 
-iii) Agrupada, apresentada por três ou mais viticultores, podendo as parcelas ser contíguas ou não, independentemente da área de cada uma delas, desde que o total da área a reestruturar seja igual ou superior a 20 hectares e os candidatos forneçam a sua produção a uma estrutura associativa ou empresa comercial, que a vinifique e que se constitua como representante das respetivas candidaturas, sem prejuízo das regras aplicáveis aos produtos com DO ou IG.
+iii) Agrupada, apresentada por cinco ou mais viticultores, podendo as parcelas ser contíguas ou não, independentemente da área de cada uma delas, desde que o total da área a reestruturar seja igual ou superior a 20 hectares e os candidatos forneçam a sua produção a uma estrutura associativa ou empresa comercial, que a vinifique e que se constitua como representante das respetivas candidaturas, sem prejuízo das regras aplicáveis aos produtos com DO ou IG.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03

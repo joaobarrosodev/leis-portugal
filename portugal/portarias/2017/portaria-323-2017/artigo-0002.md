@@ -38,4 +38,8 @@ q) «Vinha estreme», a parcela de vinha com um número de árvores dispersas, n
 
 r) 'Sistema de suporte', a estrutura fixa de sustentação da vegetação, constituída por esteios e arames, em número variável, de acordo com o sistema de condução utilizado.
 
+s) 'Vinhas históricas', vinhas que não tenham chegado ao fim do seu ciclo de vida natural e cuja presença é reportada numa determinada área/parcela antes da replantação aquando da filoxera ou vinhas cujo cultivo visa suplantar constrangimentos ao ambiente físico e climático local com fortes ligações com os sistemas sociais e económicos regionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17
