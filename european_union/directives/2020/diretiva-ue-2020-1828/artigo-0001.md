@@ -1,0 +1,7 @@
+###### Artigo 1.º — Objeto e finalidade
+
+1. A presente diretiva estabelece normas que asseguram que esteja disponível em todos os Estados-Membros um meio processual de ação coletiva para proteção dos interesses coletivos dos consumidores, prevendo simultaneamente salvaguardas adequadas para evitar a litigância de má-fé. A finalidade da presente diretiva é, graças à consecução de um elevado nível de defesa dos consumidores, contribuir para o bom funcionamento do mercado interno através da aproximação de certos aspetos das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às ações coletivas. Para o efeito, a presente diretiva visa igualmente melhorar o acesso à justiça por parte dos consumidores.
+
+2. A presente diretiva não prejudica a adoção ou a manutenção em vigor pelos Estados-Membros de meios processuais que visem a proteção dos interesses coletivos dos consumidores à escala nacional. Contudo, os Estados-Membros devem assegurar que pelo menos um meio processual que permita que as entidades qualificadas intentem ações coletivas para medidas inibitórias e de reparação cumpra o disposto na presente diretiva. A aplicação da presente diretiva não constitui motivo para a redução da proteção dos consumidores em domínios abrangidos pelo âmbito de aplicação dos atos jurídicos enumerados no anexo I.
+
+3. As entidades qualificadas são livres de escolher quaisquer meios processuais de entre aqueles de que disponham ao abrigo do direito da União ou nacional para proteção dos interesses coletivos dos consumidores.
