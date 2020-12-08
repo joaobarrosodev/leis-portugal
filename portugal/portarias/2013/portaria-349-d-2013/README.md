@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-02 | Portaria n.º 349-D/2013 |
 | 2019-01-31 | Portaria n.º 42/2019 |
+| 2020-12-08 | Decreto-Lei n.º 101-D/2020 |
