@@ -74,7 +74,7 @@ b) Exercer as funções de Autoridade Nacional competente no âmbito do Comérci
 
 c) Exercer as funções de autoridade nacional designada para implementar os mecanismos de flexibilidade do Protocolo de Quioto e de entidade competente pelo Sistema Nacional de Inventário de Emissões por Fontes e Remoção por Sumidouros de Poluentes Atmosféricos (SNIERPA);
 
-d) Promover uma política de gestão da qualidade do ar, visando a proteção da saúde pública e a qualidade de vida das populações, nomeadamente assegurando o acompanhamento das matérias relacionadas com a poluição atmosférica, a proteção da camada de ozono e a qualidade do ar interior, com vista ao cumprimento das obrigações europeias e internacionais relevantes;
+d) Promover uma política de gestão da qualidade do ar ambiente, visando a proteção da saúde pública e a qualidade de vida das populações, nomeadamente assegurando o acompanhamento das matérias relacionadas com a poluição atmosférica e a proteção da camada de ozono, com vista ao cumprimento das obrigações europeias e internacionais relevantes;
 
 e) Coordenar o Sistema Nacional de Políticas e Medidas e assegurar o respetivo funcionamento.
 
@@ -133,6 +133,8 @@ i) Propor a adoção de legislação e regulamentação no domínio da proteçã
 j) Assegurar as competências enquanto autoridade nacional para efeitos do disposto na Convenção sobre Proteção Física de Materiais Nucleares da Agência Internacional de Energia Atómica das Nações Unidas;
 
 k) Prosseguir as demais atribuições previstas no Decreto-Lei n.º 108/2018, de 3 de dezembro, e legislação complementar.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 > Alterado pelo/a Artigo 203.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
