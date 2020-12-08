@@ -29,3 +29,5 @@
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo — Alojamento no navio ou embarcação de pesca](anexo/anexo.md)

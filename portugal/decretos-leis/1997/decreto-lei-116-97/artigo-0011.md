@@ -1,5 +1,7 @@
 ###### Artigo 11.º — Controlo e fiscalização
 
-1 - O controlo e a fiscalização do cumprimento do disposto no presente diploma e na portaria referida no artigo 9.º são cometidos, no âmbito das suas competências, ao Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, à Direcção-Geral de Portos, Navegação e Transportes Marítimos e ao Sistema de Autoridade Marítima.
+1 - O controlo e a fiscalização do cumprimento do disposto no presente diploma são cometidos, no âmbito das suas competências, à ACT, à DGRM e aos órgãos locais da AMN.
 
-2 - Sempre que a Direcção-Geral de Portos, Navegação e Transportes Marítimos ou o Sistema de Autoridade Marítima detectarem, no exercício da respectiva actividade, situações que constituam contra-ordenação punível nos termos do n.º 2 do artigo 10.º, devem participá-las ao Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, para efeitos de processamento e aplicação das correspondentes coimas.
+2 - Sempre que a DGRM ou os órgãos locais da AMN detetarem, no exercício da respetiva atividade, situações que constituam contraordenação punível nos termos do artigo anterior devem participá-las à ACT para efeitos de processamento e aplicação das correspondentes coimas.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

@@ -4,9 +4,9 @@ Para efeitos do presente diploma, entende-se por:
 
 a) «Navio de pesca» o navio que arvore bandeira nacional e seja utilizado com fins comerciais para a captura ou para a captura e processamento de peixe ou de outros recursos vivos do mar;
 
-b) «Comprimento entre perpendiculares», a seguir designado «comprimento», a distância medida nos termos do n.º 8) do artigo 2.º da Convenção Internacional sobre a Arqueação dos Navios, aprovada pelo Decreto do Governo n.º 4/87, de 15 de Janeiro;
+b) 'Comprimento entre perpendiculares (LPP)' a distância medida entre a perpendicular de vante e a perpendicular de ré sobre a linha de flutuação, definida nos termos do n.º 8) do artigo 2.º da Convenção Internacional sobre a Arqueação dos Navios, aprovada pelo Decreto do Governo n.º 4/87, de 15 de janeiro, ou o comprimento medido da face de vante da roda de proa até ao eixo da madre do leme naquela linha de flutuação, se este comprimento for maior;
 
-c) «Navio de pesca novo» o navio de pesca, com comprimento igual ou superior a 15 m, relativamente ao qual, depois da entrada em vigor da portaria referida no artigo 9.º:
+c) 'Navio ou embarcação de pesca novo' o navio ou embarcação de pesca, com comprimento igual ou superior a 15 m, relativamente ao qual:
 
 i) Seja celebrado um contrato de construção ou de transformação que altere as suas dimensões principais; ou
 
@@ -21,3 +21,5 @@ e) «Trabalhador» a pessoa que exerça uma actividade profissional a bordo de u
 f) «Armador» o proprietário registado de um navio, o afretador a casco nu ou a pessoa singular ou colectiva que assegure a gestão, total ou parcial, de um navio nos termos de um acordo de gestão e que detenha a responsabilidade e a direcção do processo produtivo;
 
 g) «Comandante, mestre ou arrais», adiante designado «comandante», o trabalhador que comanda ou é responsável pelo navio de pesca, de acordo com a legislação aplicável.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
