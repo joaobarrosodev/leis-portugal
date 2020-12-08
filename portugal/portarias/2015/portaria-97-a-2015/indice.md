@@ -308,7 +308,9 @@
 
 [Artigo 117.º — Beneficiários](anexo/artigo-0117.md)
 
-#### Secção IX — Português para Todos
+#### Secção IX — Português Língua de Acolhimento
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 279/2020 - Diário da República n.º 237/2020, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/279-2020-150509329), em vigor a partir de 2020-12-08, produz efeitos a partir de 2020-08-06
 
 [Artigo 118.º — Objetivos](anexo/artigo-0118.md)
 
