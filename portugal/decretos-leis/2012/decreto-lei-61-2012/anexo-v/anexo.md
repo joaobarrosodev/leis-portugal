@@ -128,6 +128,14 @@ Lista de certificados e documentos
 
 50 - Documento de conformidade emitido ao abrigo do Regulamento (UE) n.º 2015/757, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo à monitorização, comunicação e verificação das emissões de dióxido de carbono provenientes do transporte marítimo, e que altera a Diretiva 2009/16/CE.
 
+51 - Documento de conformidade das condições de vida e de trabalho a bordo de navio ou embarcação de pesca (Convenção n.º 188).
+
+52 - Certificado ou documento equivalente da garantia financeira para o repatriamento (MLC, 2006, emendada).
+
+53 - Certificado ou documento equivalente da garantia financeira relativa à responsabilidade dos armadores (MLC, 2006, emendada).
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
+
 > Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 93/2020 - Diário da República n.º 214/2020, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2020-147432950), em vigor a partir de 2020-12-03
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2015-66443116), em vigor a partir de 2015-02-07
