@@ -1,12 +1,12 @@
 ### 2. Método de processamento
 
-a) O teor de matéria seca do chorume deve ser determinado com recurso ao método CEN EN 12880:2000 ([^4^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0004))«Caracterização de lamas. Determinação do resíduo seco e do teor de água».
+a) O teor de matéria seca do chorume deve ser determinado com recurso ao método CEN EN 12880:2000 ([^4^](http://publications.europa.eu/resource/cellar/56be353a-3943-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0004))«Caracterização de lamas. Determinação do resíduo seco e do teor de água».
 
 b) A quantidade de cal a adicionar deve ser determinada de forma a ser alcançada uma das combinações de tempo e temperatura estabelecidas na alínea f);
 
 c) A dimensão das partículas dos subprodutos animais a processar não deve ser superior a 12 mm.
 
-d) O chorume deve ser misturado com cal viva (CaO) que tenha uma reactividade média a elevada de menos de seis minutos para alcançar um aumento de 40 °C de temperatura, segundo o critério no ensaio de reactividade 5.10 no método CEN EN 459-2:2002 ([^5^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0005)).
+d) O chorume deve ser misturado com cal viva (CaO) que tenha uma reactividade média a elevada de menos de seis minutos para alcançar um aumento de 40 °C de temperatura, segundo o critério no ensaio de reactividade 5.10 no método CEN EN 459-2:2002 ([^5^](http://publications.europa.eu/resource/cellar/56be353a-3943-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 i) possuir um diâmetro de parafuso sem fim de 0,55 m e um comprimento de parafuso sem fim de 3,5 m,
 

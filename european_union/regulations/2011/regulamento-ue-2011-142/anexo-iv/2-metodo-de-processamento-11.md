@@ -42,7 +42,7 @@ iii) no caso da glicerina derivada de matérias de categoria 1 e de categoria 2 
 
 — transformadas em biogás, e nesse caso os resíduos da digestão podem ser aplicados no solo no território nacional do Estado-Membro produtor, sob reserva da decisão da autoridade competente, ou
 
-— utilizadas para desnitrificação numa estação de tratamento de águas residuais, e nesse caso os resíduos da desnitrificação podem ser aplicados no solo em conformidade com a Diretiva 91/271/CEE ([^6^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0006)),
+— utilizadas para desnitrificação numa estação de tratamento de águas residuais, e nesse caso os resíduos da desnitrificação podem ser aplicados no solo em conformidade com a Diretiva 91/271/CEE ([^6^](http://publications.europa.eu/resource/cellar/56be353a-3943-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0006)),
 
 iv) no caso de glicerina derivada de matérias da categoria 3:
 
