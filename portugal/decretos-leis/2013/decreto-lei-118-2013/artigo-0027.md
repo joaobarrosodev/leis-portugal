@@ -17,3 +17,5 @@ c) No caso de o sistema solar térmico se destinar adicionalmente à climatizaç
 5 - O valor das necessidades nominais anuais de energia primária (Ntc) de um edifício de habitação novo, calculado de acordo com o definido pela DGEG, não pode exceder o valor máximo das necessidades nominais anuais de energia primária (Nt) definido em portaria do membro do Governo responsável pela área da energia.
 
 6 - As moradias unifamiliares novas com uma área útil inferior a 50 m2 estão dispensadas da do cumprimento do disposto no número anterior.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08

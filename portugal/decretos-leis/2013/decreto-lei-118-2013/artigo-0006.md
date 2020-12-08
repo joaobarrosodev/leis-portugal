@@ -20,4 +20,6 @@ b) As medidas relativas a componentes individuais do edifício, independentement
 
 8 - O certificado SCE indica onde o proprietário ou o inquilino pode obter informações mais pormenorizadas, inclusive quanto à rentabilidade das recomendações constantes do certificado SCE, cuja avaliação deve basear-se num conjunto de condições-padrão, tais como o cálculo das poupanças de energia, os preços da energia subjacentes e uma previsão preliminar dos custos, contendo igualmente informações sobre as medidas a tomar para pôr em prática as recomendações.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15

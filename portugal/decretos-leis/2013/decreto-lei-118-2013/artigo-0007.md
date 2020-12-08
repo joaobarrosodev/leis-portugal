@@ -15,3 +15,5 @@
 7 - Pode ainda ser feita por semelhança, atestada pelo PQ, a certificação de conjuntos de edifícios convizinhos de conceção e dimensões semelhantes e com um desempenho energético semelhante, designadamente no caso de conjuntos destinados a habitação social ou de conjuntos de construção contemporânea uniforme.
 
 8 - Há semelhança entre edifícios ou entre frações quando, de acordo com a experiência e o conhecimento técnico do PQ, seja de todo improvável que esses edifícios ou frações pertençam a classes energéticas diferentes, sendo tal pertença aferida, nomeadamente, em função da homogeneidade nas soluções construtivas e nos sistemas técnicos instalados.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08

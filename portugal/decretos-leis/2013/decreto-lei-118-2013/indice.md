@@ -4,19 +4,27 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Sistema de Certificação Energética dos Edifícios
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 3.º — Âmbito de aplicação positivo](artigo-0003.md)
 
 [Artigo 4.º — Âmbito de aplicação negativo](artigo-0004.md)
 
 #### Secção II — Certificação e recomendações
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 5.º — Pré-certificado e certificado](artigo-0005.md)
 
@@ -29,6 +37,8 @@
 [Artigo 9.º — Recomendações](artigo-0009.md)
 
 #### Secção III — Organização e funcionamento
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 10.º — Fiscalização do Sistema de Certificação Energética dos Edifícios](artigo-0010.md)
 
@@ -52,9 +62,13 @@
 
 #### Secção IV — Verificações
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 19.º — Garantia da qualidade do Sistema de Certificação Energética dos Edifícios](artigo-0019.md)
 
 #### Secção V — Contraordenações
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 20.º — Contraordenações](artigo-0020.md)
 
@@ -62,7 +76,11 @@
 
 ### Capítulo III — Regulamento de Desempenho Energético dos Edifícios de Habitação
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 #### Secção I — Objetivo e âmbito de aplicação
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 22.º — Objetivo](artigo-0022.md)
 
@@ -70,19 +88,27 @@
 
 #### Secção II — Princípios gerais
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 24.º — Comportamento térmico](artigo-0024.md)
 
 [Artigo 25.º — Eficiência dos sistemas técnicos](artigo-0025.md)
 
 #### Secção III — Requisitos específicos
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 ##### Subsecção I — Edifícios novos
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 26.º — Comportamento térmico](artigo-0026.md)
 
 [Artigo 27.º — Eficiência dos sistemas técnicos](artigo-0027.md)
 
 ##### Subsecção II — Edifícios sujeitos a intervenção
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
 
@@ -94,21 +120,31 @@
 
 ##### Subsecção III — Edifícios existentes
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 30.º — Comportamento térmico e eficiência dos sistemas técnicos](artigo-0030.md)
 
 #### Secção IV — Controlo prévio
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 31.º — Edificação e utilização](artigo-0031.md)
 
 ### Capítulo IV — Regulamento de Desempenho Energético dos Edifícios de Comércio e Serviços
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 #### Secção I — Objetivo e âmbito de aplicação
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 32.º — Objetivo](artigo-0032.md)
 
 [Artigo 33.º — Âmbito de aplicação](artigo-0033.md)
 
 #### Secção II — Princípios gerais
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 34.º — Comportamento térmico](artigo-0034.md)
 
@@ -120,7 +156,11 @@
 
 #### Secção III — Requisitos específicos
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 ##### Subsecção I — Edifícios novos
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 38.º — Comportamento térmico](artigo-0038.md)
 
@@ -131,6 +171,8 @@
 [Artigo 41.º — Instalação, condução e manutenção de sistemas técnicos](artigo-0041.md)
 
 ##### Subsecção II — Edifícios sujeitos a intervenção
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 194/2015 - Diário da República n.º 179/2015, Série I de 2015-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2015-70280719), em vigor a partir de 2015-09-15
 
@@ -144,6 +186,8 @@
 
 ##### Subsecção III — Edifícios existentes
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 46.º — Comportamento térmico](artigo-0046.md)
 
 [Artigo 47.º — Eficiência dos sistemas técnicos](artigo-0047.md)
@@ -154,9 +198,13 @@
 
 #### Secção IV — Controlo prévio
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 [Artigo 50.º — Edificação e utilização](artigo-0050.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
 
 [Artigo 51.º — Balcão único](artigo-0051.md)
 

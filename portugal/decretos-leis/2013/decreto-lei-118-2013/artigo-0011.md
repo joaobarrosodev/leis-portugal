@@ -21,3 +21,5 @@ g) Fazer e divulgar recomendações sobre a substituição, a alteração e a av
 h) Promover o SCE e incentivar a utilização dos seus resultados na promoção da eficiência energética dos edifícios.
 
 3 - O disposto no número anterior é regulamentado por portaria do membro do Governo responsável pela área da energia.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08

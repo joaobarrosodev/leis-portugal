@@ -9,3 +9,5 @@ b) Os edifícios referidos no n.º 3 do artigo 3.º abrangidos pelo SCE;
 c) Os edifícios de comércio e serviços referidos no n.º 4 do artigo 3.º, sempre que apresentem uma área interior útil de pavimento superior a 500 m2 e, a partir de 1 de julho de 2015, superior a 250 m2.
 
 2 - O certificado SCE é afixado na entrada do edifício ou da fração, em conformidade com o artigo 6.º.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08

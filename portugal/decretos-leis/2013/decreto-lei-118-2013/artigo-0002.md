@@ -122,6 +122,8 @@ ggg) (Revogada).
 
 hhh) «Redes urbanas de aquecimento» ou «Redes urbanas de arrefecimento», a distribuição de energia térmica sob a forma de vapor, de água quente ou de líquidos refrigerados a partir de uma fonte de produção central através de um sistema de transporte e distribuição para múltiplos edifícios ou locais, para o aquecimento ou arrefecimento de espaços ou processos industriais.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2016 - Diário da República n.º 119/2016, Série I de 2016-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858), em vigor a partir de 2016-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2015-71100900), em vigor a partir de 2015-11-26

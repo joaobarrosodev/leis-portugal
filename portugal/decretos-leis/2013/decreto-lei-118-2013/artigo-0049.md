@@ -25,3 +25,5 @@ a) Os edifícios existentes com uma potência térmica nominal para climatizaç�
 b) Edifícios que, à data da avaliação a realizar para efeitos de emissão do respetivo certificado SCE, não se encontrem em funcionamento e os seus sistemas técnicos estejam desativados.
 
 6 - Os valores de potência nominal de climatização instalada ou prevista instalar referidos na alínea a) do número anterior, podem ser atualizados por portaria a aprovar por membro do Governo responsável pela área da energia.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08

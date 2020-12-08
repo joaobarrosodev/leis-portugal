@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-06-24 | Decreto-Lei n.º 28/2016 |
 | 2018-08-21 | Lei n.º 52/2018 |
 | 2019-11-15 | Decreto-Lei n.º 95/2019 |
+| 2020-12-08 | Decreto-Lei n.º 101-D/2020 |
