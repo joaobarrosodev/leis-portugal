@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-04 | Portaria n.º 353-A/2013 |
 | 2014-02-05 | Declaração de Retificação n.º 2/2014 |
+| 2020-12-08 | Decreto-Lei n.º 101-D/2020 |
