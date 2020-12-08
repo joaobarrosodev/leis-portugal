@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-05-31 | Lei n.º 15/97 |
 | 1999-12-01 | Lei n.º 114/99 |
 | 2018-08-01 | Lei n.º 29/2018 |
+| 2020-12-08 | Decreto-Lei n.º 101-F/2020 |

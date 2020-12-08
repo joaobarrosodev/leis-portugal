@@ -17,3 +17,7 @@ e) O subsídio de viagem;
 f) O subsídio de gases ou compensação por serviços tóxicos;
 
 g) Qualquer outra prestação similar decorrente dos usos e costumes ou de instrumento de regulamentação colectiva de trabalho.
+
+3 - A pedido do tripulante, o pagamento da retribuição pode ser efetuado, no todo ou em parte, a pessoa a quem este designar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

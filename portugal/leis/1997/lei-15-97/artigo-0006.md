@@ -10,8 +10,16 @@ c) A data de celebração do contrato e do início dos seus efeitos;
 
 d) A duração do contrato ou, no caso de contrato a termo incerto, o nome do marítimo substituído ou a indicação da actividade da pesca sazonal para que o marítimo foi contratado e, no caso de campanha, o local de pesca;
 
-e) O instrumento de regulamentação colectiva de trabalho aplicável, quando seja o caso.
+e) O instrumento de regulamentação colectiva de trabalho aplicável, quando seja o caso;
+
+f) Os restantes elementos constantes no anexo à presente lei e da qual faz parte integrante, salvo se já estiverem assegurados por lei ou por instrumento de regulamentação coletiva de trabalho.
 
 2 - Encontra-se igualmente sujeita à observância da forma escrita a prorrogação do contrato a termo.
 
 3 - O não cumprimento da exigência de forma escrita, prevista nos números anteriores, é imputável ao armador e a respectiva nulidade só é invocável pelo marítimo.
+
+4 - O tripulante dispõe do prazo de três dias para analisar o contrato de trabalho e aconselhar-se sobre o seu conteúdo de modo a ficar informado sobre o mesmo antes da sua celebração.
+
+5 - O contrato de trabalho, cuja cópia deve ser entregue ao tripulante, deve ser conservado a bordo, em formato eletrónico ou em suporte papel, e estar à disposição do mesmo, bem como, em conformidade com a legislação especial aplicável, de outras partes interessadas que o solicitem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

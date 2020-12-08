@@ -4,7 +4,7 @@
 
 2 - O trabalho suplementar deve ser remunerado com acréscimos sobre a retribuição de acordo com o convencionado pelas partes para os diferentes tipos de pesca, em regulamentação colectiva de trabalho ou em contrato individual de trabalho.
 
-3 - Não é considerado trabalho suplementar, mesmo que executado para além do período normal de trabalho:
+3 - Não é considerado trabalho suplementar nem está sujeito aos limites do artigo anterior, mesmo que fora do período normal de trabalho:
 
 a) O trabalho ordenado pelo comandante, mestre ou arrais com vista à segurança da embarcação, do pescado ou dos marítimos quando circunstâncias de força maior o imponham;
 
@@ -13,3 +13,7 @@ b) O trabalho ordenado pelo comandante, mestre ou arrais com o fim de prestar as
 c) Os exercícios de salva-vidas, de extinção de incêndios e outros similares previstos pela Convenção Internacional para a Salvaguarda da Vida Humana no Mar;
 
 d) O trabalho exigido por formalidades aduaneiras, quarentena ou outras disposições sanitárias.
+
+4 - Logo que as situações descritas no número anterior fiquem normalizadas deve ser assegurado aos tripulantes um período de descanso adequado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

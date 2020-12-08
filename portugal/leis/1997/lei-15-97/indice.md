@@ -24,9 +24,15 @@
 
 [Artigo 9.º — Direitos e deveres do comandante](artigo-0009.md)
 
+[Artigo 9.º-A — Aptidão física e psíquica do tripulante](artigo-0009-a.md)
+
 [Artigo 10.º — Garantias do marítimo](artigo-0010.md)
 
 [Artigo 10.º-A — Conselhos de empresa europeus](artigo-0010-a.md)
+
+[Artigo 10.º-B — Procedimento de queixa a bordo](artigo-0010-b.md)
+
+[Artigo 10.º-C — Afixação de documentos](artigo-0010-c.md)
 
 [Artigo 11.º — Transferência de embarcação](artigo-0011.md)
 
@@ -40,6 +46,8 @@
 
 [Artigo 16.º — Formação profissional](artigo-0016.md)
 
+[Artigo 16.º-A — Serviços de recrutamento e colocação](artigo-0016-a.md)
+
 ### Capítulo III — Duração e organização do tempo de trabalho
 
 [Artigo 17.º — Competência do armador](artigo-0017.md)
@@ -49,6 +57,8 @@
 [Artigo 19.º — Isenção de horário de trabalho](artigo-0019.md)
 
 [Artigo 20.º — Descanso mínimo diário](artigo-0020.md)
+
+[Artigo 20.º-A — Limites de tempo de trabalho e de descanso](artigo-0020-a.md)
 
 [Artigo 21.º — Trabalho suplementar](artigo-0021.md)
 
@@ -92,12 +102,32 @@
 
 [Artigo 36.º — Períodos de descanso](artigo-0036.md)
 
-### Capítulo IX — Violação da lei
+### Capítulo IX — Responsabilidades do Estado de bandeira e do Estado do porto
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
+
+[Artigo 36.º-A — Cumprimento da Convenção n.º 188 em navio ou embarcação de pesca que arvora a Bandeira Portuguesa](artigo-0036-a.md)
+
+[Artigo 36.º-B — Inspeção e certificação por organizações reconhecidas](artigo-0036-b.md)
+
+[Artigo 36.º-C — Inspeções](artigo-0036-c.md)
+
+[Artigo 36.º-D — Documento de conformidade das condições de vida e de trabalho a bordo de navio ou embarcação de pesca](artigo-0036-d.md)
+
+[Artigo 36.º-E — Inspeção de navios ou embarcações de pesca de bandeira estrangeira](artigo-0036-e.md)
+
+### Capítulo X — Violação da lei
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
 
 [Artigo 37.º — Contra-ordenações](artigo-0037.md)
 
-### Capítulo X — Entrada em vigor
+### Capítulo XI — Entrada em vigor
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — (a que se refere o artigo 4.º)](anexo-i/anexo.md)
