@@ -20,6 +20,8 @@ g) Para os efeitos do artigo 29.º-A.
 
 3 - Todas as operações urbanísticas devem cumprir os requisitos de eficiência energética e de qualidade térmica estabelecidos nos termos da presente portaria, do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado pelo Decreto-Lei n.º 68-A/2015, de 30 de abril, pelo Decreto-Lei n.º 194/2015, de 14 de setembro, pelo Decreto-Lei n.º 251/2015, de 25 de novembro, pelo Decreto-Lei n.º 28/2016, de 23 de junho, pela Lei n.º 52/2018, de 20 de agosto e pelo Decreto-Lei n.º 95/2019, de 18 de julho e demais regulamentos.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08, produz efeitos a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 297/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/297-2019-124539913), em vigor a partir de 2019-11-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2019 - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/98-2019-121854639), em vigor a partir de 2019-04-03

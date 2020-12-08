@@ -64,4 +64,6 @@ a) A relação entre os valores das necessidades nominais e limite de energia pr
 
 b) Os demais requisitos devem ser iguais às alíneas b), c), d), e) e f) do n.º 3.2.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08, produz efeitos a partir de 2021-07-01
+
 > Aditado pelo/a Anexo II do/a [Portaria n.º 297/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/297-2019-124539913), em vigor a partir de 2019-11-15
