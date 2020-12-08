@@ -11,3 +11,7 @@ c) Em caso de acidente ou motivo de força maior, logo que a embarcação tenha 
 d) Estando a embarcação admitida à livre prática, fundeada, amarrada ou descarregada no porto onde o contrato deva terminar, salvo estipulação em contrário.
 
 2 - O contrato também caduca quando os factos referidos nas alíneas b) e c) do número anterior ocorrerem antes do termo do prazo convencionado.
+
+3 - O disposto nos n.os 1 e 2 é aplicável sem prejuízo do disposto no artigo 21.º-C da presente lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

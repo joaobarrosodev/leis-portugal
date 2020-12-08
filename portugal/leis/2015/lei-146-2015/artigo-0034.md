@@ -28,7 +28,11 @@ l) Cuidados médicos a bordo;
 
 m) Procedimento de queixa a bordo;
 
-n) Pagamento de retribuições.
+n) Pagamento de retribuições;
+
+o) Garantia financeira para o repatriamento;
+
+p) Garantia financeira relativa à responsabilidade dos armadores.
 
 2 - A inspeção para emissão de certificado de trabalho marítimo deve ser feita durante o prazo de validade do certificado provisório de trabalho marítimo e está sujeita ao disposto no número anterior.
 
@@ -49,3 +53,5 @@ c) Emitem a parte i da declaração de conformidade do trabalho marítimo e cert
 5 - Os modelos de certificado e da declaração a que se referem os números anteriores constam dos anexos i a iii à presente lei, da qual fazem parte integrante.
 
 6 - A autoridade com competência para a certificação de navios e marítimos nacionais mantém o registo público dos certificados e declarações emitidos e dos navios a que respeitam.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

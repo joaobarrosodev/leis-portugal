@@ -8,7 +8,7 @@ b) Doença, acidente ou outra situação de natureza clínica que seja prejudica
 
 c) Naufrágio;
 
-d) Pirataria;
+d) Atos de pirataria ou de assalto à mão armada contra o navio onde presta trabalho;
 
 e) Suspensão do contrato de trabalho por não pagamento pontual da retribuição;
 
@@ -40,7 +40,7 @@ f) Os custos administrativos decorrentes de controlo de fronteira e eventual esc
 
 6 - A autoridade portuguesa competente mais próxima do local de desembarque deve organizar e custear o repatriamento:
 
-a) Caso o armador não o faça, em relação a marítimo que preste serviço em navio de bandeira portuguesa;
+a) Caso o armador não o faça, em relação a marítimo que preste serviço em navio de bandeira portuguesa, sem prejuízo do disposto na presente lei quanto à garantia financeira para o repatriamento;
 
 b) Caso o armador ou o Estado de bandeira de um navio não o faça em relação a marítimo português, bem como a marítimo estrangeiro que deva ser repatriado a partir do território nacional.
 
@@ -48,6 +48,8 @@ b) Caso o armador ou o Estado de bandeira de um navio não o faça em relação 
 
 8 - Na situação referida no número anterior e enquanto o pagamento não for efetuado, a DGRM pode proceder à detenção dos navios do armador envolvido, tendo em conta os instrumentos internacionais aplicáveis, ou solicitar à autoridade competente de outro Estado que proceda à mesma.
 
-9 - Para garantir o pagamento referido no número anterior, o armador deve constituir uma caução no valor correspondente a três meses da retribuição mínima mensal garantida por cada trabalhador a bordo, que no total não pode ser inferior a 100 meses, mediante depósito, garantia bancária ou contrato de seguro a favor do serviço competente do ministério responsável pela área do mar.
+9 - (Revogado.)
 
-10 - Constitui contraordenação grave a violação do disposto nos n.os 3 ou 9.
+10 - Constitui contraordenação grave a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

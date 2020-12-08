@@ -6,8 +6,12 @@
 
 a) A Diretiva 1999/63/CE, do Conselho, de 21 de junho de 1999, respeitante ao acordo relativo à organização do tempo de trabalho dos marítimos, celebrado pela Associação de Armadores da Comunidade Europeia (ECSA) e pela Federação dos Sindicatos dos Transportes da União Europeia (FST);
 
-b) A Diretiva 2009/13/CE, do Conselho, de 16 de fevereiro de 2009, que aplica o Acordo celebrado pela ECSA e pela Federação Europeia dos Trabalhadores dos Transportes (ETF), relativo à Convenção sobre Trabalho Marítimo, 2006, e que altera a Diretiva 1999/63/CE;
+b) A Diretiva 2009/13/CE do Conselho, de 16 de fevereiro de 2009, que aplica o Acordo celebrado pela ECSA e pela Federação Europeia dos Trabalhadores dos Transportes (ETF), relativo à Convenção sobre Trabalho Marítimo, 2006, na redação que lhe foi dada pela Diretiva (UE) 2018/131 do Conselho, de 23 de janeiro de 2018, e que altera a Diretiva 1999/63/CE;
 
 c) A Diretiva 2012/35/UE, do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que altera a Diretiva 2008/106/CE relativa ao nível mínimo de formação de marítimos;
 
-d) A Diretiva 2013/54/UE, do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativa a certas responsabilidades do Estado de bandeira no cumprimento e aplicação da Convenção.
+d) A Diretiva 2013/54/UE, do Parlamento Europeu e do Conselho, de 20 de novembro de 2013, relativa a certas responsabilidades do Estado de bandeira no cumprimento e aplicação da Convenção;
+
+e) A Diretiva (UE) 2015/1794 do Parlamento Europeu e do Conselho, de 6 de outubro de 2015, que altera as Diretivas 2008/94/CE, 2009/38/CE e 2002/14/CE do Parlamento Europeu e do Conselho e as Diretivas 98/59/CE e 2001/23/CE do Conselho, no que respeita aos marítimos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

@@ -50,7 +50,19 @@
 
 [Artigo 20.º — Repatriamento](artigo-0020.md)
 
+[Artigo 20.º-A — Garantia financeira para o repatriamento](artigo-0020-a.md)
+
+[Artigo 20.º-B — Prestação de assistência em caso de abandono](artigo-0020-b.md)
+
+[Artigo 20.º-C — Sub-rogação e direito de regresso contra terceiros](artigo-0020-c.md)
+
 [Artigo 21.º — Doença e acidente](artigo-0021.md)
+
+[Artigo 21.º-A — Garantia financeira relativa à responsabilidade dos armadores](artigo-0021-a.md)
+
+[Artigo 21.º-B — Requisitos da garantia financeira relativa à responsabilidade dos armadores](artigo-0021-b.md)
+
+[Artigo 21.º-C — Proteção em caso de pirataria ou assalto à mão armada contra navios](artigo-0021-c.md)
 
 [Artigo 22.º — Caducidade do contrato de trabalho a termo](artigo-0022.md)
 
@@ -92,11 +104,11 @@
 
 [Artigo 38.º — Inspeção de navios de bandeira estrangeira](artigo-0038.md)
 
+## Título IV — Disposições complementares, transitórias e finais
+
 [Artigo 38.º-A — Conselhos de empresa europeus](artigo-0038-a.md)
 
 [Artigo 38.º-B — Transmissão da empresa armadora](artigo-0038-b.md)
-
-## Título IV — Disposições complementares, transitórias e finais
 
 [Artigo 39.º — Cuidados de saúde urgentes](artigo-0039.md)
 
@@ -107,6 +119,8 @@
 [Artigo 42.º — Taxas e reembolso de despesas](artigo-0042.md)
 
 [Artigo 43.º — Responsabilidade contraordenacional](artigo-0043.md)
+
+[Artigo 43.º-A — Contraordenações aplicáveis a empresas de seguros](artigo-0043-a.md)
 
 [Artigo 44.º — Duração do período de férias](artigo-0044.md)
 
@@ -129,3 +143,7 @@
 [Anexo II — (a que se refere o n.º 5 do artigo 34.º)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o n.º 5 do artigo 34.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 3 do artigo 20.º-A)](anexo-iv/anexo.md)
+
+[Anexo V — (a que se refere o n.º 5 do artigo 21.º-A)](anexo-v/anexo.md)

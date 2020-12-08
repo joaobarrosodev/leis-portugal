@@ -16,6 +16,10 @@ f) «Navio», qualquer embarcação pertencente a entidade pública ou privada h
 
 g) «Repatriamento», o regresso do marítimo ao local acordado pelas partes ou, na sua falta, ao país de residência, país de naturalidade ou ao porto de recrutamento, desde que aí seja aceite, e segundo opção do marítimo, nas circunstâncias previstas na presente lei e a expensas do armador, desde que em conformidade com a legislação que regula a entrada, saída, permanência e afastamento do território português.
 
+h) 'Pirataria', quaisquer dos atos referidos no artigo 101.º da Convenção das Nações Unidas sobre o Direito do Mar, 1982;
+
+i) 'Assalto à mão armada contra navios', qualquer ato ilícito de violência ou de detenção, ou qualquer ato de depredação ou ameaça que não seja um ato de pirataria, para fins privados, e dirigido contra um navio ou contra pessoas ou bens a bordo dos navios, nas águas interiores de um Estado, águas arquipelágicas e no mar territorial, ou qualquer ato de incitar ou facilitar intencionalmente um ato descrito acima.
+
 2 - Sem prejuízo do disposto nos números seguintes, não se consideram marítimos, designadamente, os seguintes trabalhadores:
 
 a) Os pilotos do porto, inspetores, auditores, superintendentes e outros, cujo trabalho não é parte do negócio de rotina do navio;
@@ -37,3 +41,5 @@ c) A localização da sede principal do trabalho da pessoa;
 d) A finalidade do trabalho da pessoa a bordo;
 
 e) A semelhança das condições de trabalho e em matéria social das pessoas em causa com o que está previsto na Convenção.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08

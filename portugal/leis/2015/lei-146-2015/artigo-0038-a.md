@@ -10,4 +10,6 @@
 
 5 - Na impossibilidade de participação em reunião, deve ser ponderada a viabilidade de utilização de tecnologias de informação e de comunicação.
 
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 29/2018 - Diário da República n.º 135/2018, Série I de 2018-07-16](https://diariodarepublica.pt/dr/detalhe/lei/29-2018-115698899), em vigor a partir de 2018-08-01

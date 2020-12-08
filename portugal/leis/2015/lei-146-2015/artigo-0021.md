@@ -10,7 +10,7 @@
 
 5 - Compete ao armador assegurar os pagamentos de cuidados de saúde prestados em caso de doença natural ou acidente que não seja de trabalho, ao abrigo do número anterior.
 
-6 - O regime de reparação de acidentes de trabalho e de doenças profissionais consta de legislação específica.
+6 - O regime de reparação de acidentes de trabalho e de doenças profissionais consta de legislação própria, sem prejuízo do estipulado na presente lei.
 
 7 - Em caso de doença ou acidente do marítimo a bordo que o impossibilite de prestar atividade, o armador deve pagar àquele:
 
@@ -23,3 +23,5 @@ b) Após o período referido na alínea anterior e caso o marítimo não tenha d
 9 - Caso o marítimo que efetue serviço de quartos sofra problemas de saúde decorrentes da prestação de trabalho noturno, verificados em exame médico periódico ou ocasional, o armador deve, logo que possível, transferi-lo para um posto de trabalho diurno adequado.
 
 10 - Constitui contraordenação grave a violação do disposto nos n.os 1, 2, 5 ou 9 e constitui contraordenação muito grave a violação do disposto no n.º 7.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 101-F/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706), em vigor a partir de 2020-12-08
