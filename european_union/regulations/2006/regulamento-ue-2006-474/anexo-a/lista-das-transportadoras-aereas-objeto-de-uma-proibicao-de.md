@@ -1,4 +1,4 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/732b9ef9-aff8-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0001))
+### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/cb35c227-4f5e-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0001))
 
 | Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») ou número da licença de exploração | Código da companhia aérea da OACI com três letras | Estado do operador |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Afeganistão responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Afeganistão** |
 | *ARIANA AFGHAN AIRLINES* | COA 009 | AFG | Afeganistão |
 | *KAM AIR* | COA 001 | KMF | Afeganistão |
-| **Todas as transportadoras aéreas certificadas pelas autoridades de Angola responsáveis pela supervisão regulamentar, à exceção da *TAAG Angola Airlines* e *Heli Malongo*, incluindo:** |  |  | **Angola** |
+| **Todas as transportadoras aéreas certificadas pelas autoridades de Angola responsáveis pela supervisão regulamentar, à exceção da *TAAG Angola Airlines* e da *Heli Malongo*, incluindo:** |  |  | **Angola** |
 | *AEROJET* | AO-008/11-07/17 TEJ | TEJ | Angola |
 | *GUICANGO* | AO-009/11-06/17 YYY | Desconhecido | Angola |
 | *AIR JET* | AO-006/11-08/18 MBC | MBC | Angola |
@@ -21,7 +21,7 @@
 | *SONAIR* | AO-002/11-08/17 SOR | SOR | Angola |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Arménia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Arménia** |
 | *AIRCOMPANY ARMENIA* | AM COA 065 | NGT | Arménia |
-| *ARMENIA AIRWAYS* | AM AOC 063 | AMW | Arménia |
+| *ARMENIA AIRWAYS* | AM COA 063 | AMW | Arménia |
 | *ARMENIAN HELICOPTERS* | AM COA 067 | KAV | Arménia |
 | *ATLANTIS ARMENIAN AIRLINES* | AM COA 068 | AEU | Arménia |
 | *ATLANTIS EUROPEAN AIRWAYS* | AM COA 017 | LUR | Arménia |
@@ -58,7 +58,7 @@
 | *AVIA TRAFFIC COMPANY* | 23 | AVJ | Quirguistão |
 | *SKY KG AIRLINES* | 41 | KGK | Quirguistão |
 | *TEZ JET* | 46 | TEZ | Quirguistão |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da Libéria responsáveis pela supervisão regulamentar** |  |  | **Libéria** |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da Libéria responsáveis pela supervisão regulamentar.** |  |  | **Libéria** |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Líbia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Líbia** |
 | *AFRIQIYAH AIRWAYS* | 007/01 | AAW | Líbia |
 | *AIR LIBYA* | 004/01 | TLR | Líbia |
@@ -68,7 +68,7 @@
 | *LIBYAN AIRLINES* | 001/01 | LAA | Líbia |
 | *LIBYAN WINGS AIRLINES* | 029/15 | LWA | Líbia |
 | *PETRO AIR* | 025/08 | PEO | Líbia |
-| **Todas as transportadoras aéreas certificadas pelas autoridades da Moldávia responsáveis pela supervisão regulamentar, à exceção da *Air Moldova*, *Fly One* e *Aerotranscargo*, incluindo:** |  |  | **Moldávia** |
+| **Todas as transportadoras aéreas certificadas pelas autoridades da Moldávia responsáveis pela supervisão regulamentar, à exceção da *Air Moldova*, da *Fly One* e da *Aerotranscargo*, incluindo:** |  |  | **Moldávia** |
 | *Î.M «VALAN ICC» SRL* | MD009 | VLN | Moldávia |
 | *CA «AIM AIR» SRL* | MD015 | AAM | Moldávia |
 | *CA «AIR STORK» SRL* | MD018 | MSB | Moldávia |
