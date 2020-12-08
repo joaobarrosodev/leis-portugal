@@ -6,6 +6,8 @@ a) O incumprimento das obrigações previstas nos n.os 1, 4, 5, 6, 7 e 8 do arti
 
 b) O incumprimento das obrigações previstas nos n.os 1 e 2 do artigo 13.º
 
+c) O incumprimento das obrigações previstas nos n.os 2, 3, 4 e 5 do artigo 16.º, no que respeita aos contadores individuais de aquecimento, arrefecimento e água quente para uso doméstico, no artigo 16.º-A, no artigo 16.º-B, no artigo 17.º-A e no artigo 18.º-A.
+
 2 - A negligência é punível, sendo os limites mínimos e máximos das coimas, previstos no número anterior, reduzidos para metade.
 
 3 - Em função da gravidade da infração e da culpa do infrator, podem ser aplicadas as sanções acessórias previstas no n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
@@ -19,3 +21,5 @@ a) 60 % para o Estado;
 b) 40 % para o Fundo de Eficiência Energética.
 
 6 - As sanções aplicadas aos profissionais são comunicadas à respetiva ordem ou associação profissional, quando exista.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
