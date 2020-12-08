@@ -54,6 +54,8 @@ b) A data de emissão do novo certificado SCE não seja posterior a um ano após
 
 8 - A Direção-Geral de Energia e Geologia, na qualidade de entidade fiscalizadora do SCE, procede à avaliação do impacte no SCE da aplicação do desconto referido no n.º 5 através de relatório anual dirigido ao membro do Governo responsável pela área da energia, no qual sugere o ajustamento dos valores previstos no n.º 1.1 do presente anexo, quando a manutenção do desconto mencionado assim o exija, de forma a garantir a sustentabilidade do SCE.
 
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 101-D/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704), em vigor a partir de 2020-12-08
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 39/2016 - Diário da República n.º 46/2016, Série I de 2016-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/39-2016-73788170), em vigor a partir de 2016-03-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 115/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/115-2015-67072252), em vigor a partir de 2015-04-25
