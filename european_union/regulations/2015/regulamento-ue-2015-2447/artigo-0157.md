@@ -1,0 +1,11 @@
+###### Artigo 157.º
+
+Monitorização do montante de referência pelas autoridades aduaneiras
+
+(Artigo 89.º, n.º 6, do Código)
+
+1. A monitorização da parte do montante de referência que cobre [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) o montante dos direitos de importação ou de exportação e de outras imposições devidas pela importação ou exportação de mercadorias,**◄** que passará a ser devida no que se refere às mercadorias introduzidas em livre prática deve ser garantida para cada declaração aduaneira no momento da sujeição das mercadorias ao regime. No caso de declarações aduaneiras de introdução em livre prática apresentadas em conformidade com uma autorização prevista no artigo 166.º, n.º 2, ou no artigo 182.º do Código, a monitorização da parte relevante do montante de referência deve ser assegurada com base nas declarações complementares ou, se for caso disso, com base nas indicações inscritas nos registos.
+
+2. A monitorização da parte do montante de referência que cobre [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) o montante dos direitos de importação ou de exportação e de outras imposições devidas pela importação ou exportação de mercadorias,**◄** que passará a ser devida no que se refere às mercadorias sujeitas ao regime de trânsito da União, deve ser garantida através do sistema eletrónico previsto no artigo 273.º, n.º 1, do presente regulamento para cada declaração aduaneira no momento da sujeição das mercadorias ao regime. Essa monitorização não se aplica às mercadorias sujeitas ao regime de trânsito da União utilizando a simplificação referida no artigo 233.º, n.º 4, alínea e), do Código, quando a declaração aduaneira não é tratada pelo sistema eletrónico a que se refere o artigo 273.º, n.º 1, do presente regulamento.
+
+3. A monitorização da parte do montante de referência que cobre [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) o montante dos direitos de importação ou de exportação e de outras imposições devidas pela importação ou exportação de mercadorias que devem ser cobertos pela garantia, que se constituirão ou sejam suscetíveis de se vir a constituir em casos distintos**◄** dos referidos nos n.ºs 1 e 2, deve ser assegurada através de auditorias regulares e adequadas.

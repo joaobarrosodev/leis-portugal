@@ -1,0 +1,9 @@
+### II. Aprovação da estância de garantia
+
+Estância de garantia …
+
+Compromisso da entidade garante aceite em …
+
+…
+
+(Carimbo e assinatura)

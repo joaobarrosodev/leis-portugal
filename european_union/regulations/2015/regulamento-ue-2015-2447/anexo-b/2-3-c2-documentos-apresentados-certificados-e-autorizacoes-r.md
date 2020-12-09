@@ -1,0 +1,5 @@
+### 2/3. [►C2](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) Documentos apresentados, certificados e autorizações, referências adicionais ◄
+
+a) Documentos, certificados e autorizações da União ou internacionais, apresentados em apoio da declaração, [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) e referências adicionais devem ser indicados sob forma de um código tal como definido no Título I,**◄** seguido de um número de identificação ou de uma outra referência reconhecível. A lista dos documentos, certificados, autorizações e referências adicionais, bem como os respetivos códigos, figura na base de dados TARIC.
+
+b) Documentos, certificados e autorizações nacionais, apresentados em apoio da declaração, [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) e referências adicionais devem ser indicados sob forma de um código tal como definido no Título I,**◄** (Ex.: 2123, 34d5), eventualmente seguido de um número de identificação ou de uma outra referência reconhecível. Os quatro caracteres que constituem os códigos são estabelecidos de acordo com a nomenclatura de cada Estado-Membro.

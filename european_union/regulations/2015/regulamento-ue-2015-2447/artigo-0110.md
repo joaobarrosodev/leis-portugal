@@ -1,0 +1,21 @@
+###### Artigo 110.º
+
+Verificação a posteriori dos certificados de origem, formulário A, e das declarações na fatura
+
+(Artigo 64.º, n.º 1, do Código)
+
+1. A verificação a posteriori dos certificados de origem, formulário A, e das declarações na fatura efetua-se por amostragem ou sempre que as autoridades aduaneiras dos Estados-Membros tenham dúvidas fundamentadas quanto à autenticidade dos documentos, ao caráter originário dos produtos em causa ou ao cumprimento dos outros requisitos da presente subsecção, das subsecções 3 a 9 da presente secção e das subsecções 2 e 3 da secção 2, capítulo 1, título II, do Regulamento Delegado (UE) 2015/2446.
+
+2. Quando solicitam uma verificação a posteriori, as autoridades aduaneiras dos Estados-Membros devolvem o certificado de origem, formulário A, e a fatura, se esta tiver sido apresentada, a declaração na fatura, ou uma cópia desses documentos, às autoridades centrais competentes do país de exportação beneficiário, comunicando-lhes, se necessário, as razões que justificam a realização de um inquérito. Em apoio ao pedido de verificação a posteriori devem ser enviados todos os documentos e informações obtidas que levem a supor que as menções inscritas na prova de origem são inexatas.
+
+Se as autoridades aduaneiras dos Estados-Membros decidirem suspender a concessão das preferências pautais até serem conhecidos os resultados da verificação, concedem a introdução em livre prática dos produtos ao importador, sob reserva da aplicação das medidas cautelares consideradas necessárias.
+
+3. Quando for solicitada uma verificação *a posteriori*, essa verificação deve ser realizada e o seu resultado comunicado às autoridades aduaneiras do Estado-Membro num prazo máximo de seis meses, com exceção dos pedidos feitos à Noruega ou à Suíça para efeitos de verificação de provas de origem de substituição emitidas nos seus territórios com base num certificado de origem, formulário A, ou numa declaração na fatura emitidos num país beneficiário, casos em que o prazo deve ser alargado para oito meses a contar da data de envio do pedido. Os resultados devem permitir determinar se a prova de origem em causa se aplica aos produtos efetivamente exportados e se estes podem ser considerados como produtos originários do país beneficiário.
+
+4. No caso de certificados de origem, formulário A, emitidos ao abrigo da acumulação bilateral, a resposta deve incluir uma cópia do(s) certificado(s) de circulação de mercadorias EUR.1 ou, se necessário, da(s) declaração(ões) na fatura correspondente(s).
+
+5. Se, nos casos de dúvidas fundamentadas, não for recebida resposta no prazo de seis meses fixado no n.º 3, ou se a resposta não contiver informações suficientes para apurar a autenticidade do documento em causa ou a verdadeira origem dos produtos, é enviada às autoridades em questão uma segunda comunicação. Se, após esta segunda comunicação, não forem transmitidos os resultados da verificação às autoridades requerentes no prazo de quatro meses a partir da data do envio da segunda comunicação, ou se esses resultados não permitirem apurar a autenticidade do documento em causa ou a verdadeira origem dos produtos, as autoridades requerentes recusam o benefício das preferências pautais, salvo se se tratar de circunstâncias excecionais.
+
+6. Quando o procedimento de verificação ou quaisquer outras informações disponíveis parecerem indicar que as regras de origem estão a ser violadas, o país de exportação beneficiário, por sua própria iniciativa ou a pedido das autoridades aduaneiras dos Estados-Membros, efetua os inquéritos necessários ou toma medidas para a realização de tais inquéritos com a devida urgência, a fim de identificar e evitar tais violações. Para este efeito, a Comissão ou as autoridades aduaneiras dos Estados-Membros podem participar nos inquéritos.
+
+7. Para efeitos da verificação a posteriori dos certificados de origem, formulário A, os exportadores conservam todos os documentos apropriados comprovativos do caráter originário dos produtos em causa, e as autoridades centrais competentes do país de exportação beneficiário conservam as cópias dos certificados, bem como os respetivos documentos de exportação. Estes documentos devem ser conservados pelo menos durante três anos a contar do fim do ano em que tiver sido emitido o certificado de origem, formulário A.

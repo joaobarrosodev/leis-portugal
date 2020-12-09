@@ -1,0 +1,3 @@
+###### Artigo 348.º — Disposições transitórias relativas à autorização de saída das mercadorias
+
+Quando as mercadorias tiverem sido declaradas para introdução em livre prática, entreposto aduaneiro, aperfeiçoamento ativo, transformação sob controlo aduaneiro, importação temporária, destino especial, trânsito, exportação ou aperfeiçoamento passivo, em conformidade com o Regulamento (CEE) n.º 2913/92, antes de 1 de maio de 2016, e não tiverem sido objeto de autorização de saída até essa data, as mercadorias são sujeitas ao regime indicado na declaração, em conformidade com as disposições pertinentes do Código, do Regulamento Delegado (UE) 2015/2446 e do presente regulamento.
