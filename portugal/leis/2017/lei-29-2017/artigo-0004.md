@@ -14,7 +14,11 @@ e) As despesas de viagem, alimentação ou alojamento são asseguradas ou reembo
 
 f) A natureza da atividade do trabalhador;
 
-g) Os anteriores destacamentos daquele trabalhador ou outro para o mesmo posto de trabalho.
+g) Os anteriores destacamentos daquele trabalhador ou outro para o mesmo posto de trabalho;
+
+h) A existência e condições de alojamento, quando disponibilizadas pelo empregador;
+
+i) A retribuição, os subsídios e abonos inerentes ao destacamento, presumindo-se que estes são pagos a título de reembolso de despesas de viagem, de alimentação e de alojamento, quando não se determinem quais os elementos que são pagos a título de retribuição.
 
 2 - Para verificar se uma empresa exerce atividades que ultrapassam o âmbito da gestão interna ou administrativa no Estado membro em que está estabelecida, a autoridade competente considera, nomeadamente, os seguintes elementos que caracterizam essa atividade:
 
@@ -31,3 +35,7 @@ e) O número de contratos executados, o montante do volume de negócios realizad
 f) A natureza da atividade da empresa e das atividades realizadas pelo trabalhador.
 
 3 - A ausência de um ou mais elementos previstos nos números anteriores não impede que uma situação seja caracterizada como destacamento.
+
+4 - Se a autoridade competente apurar que uma empresa, de forma abusiva ou fraudulenta, criou a impressão de que o enquadramento de um trabalhador é suscetível de ser considerado como destacamento, deve assegurar que esse trabalhador não pode, em caso algum, ficar sujeito a condições de trabalho menos favoráveis do que as aplicáveis aos trabalhadores destacados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-E/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-e-2020-150570705), em vigor a partir de 2020-12-09

@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Defesa dos direitos
 
-1 - Em caso de incumprimento das condições de trabalho previstas no artigo 7.º do Código do Trabalho, o trabalhador destacado em território português tem direito:
+1 - Em caso de incumprimento das condições de trabalho previstas no artigo 7.º do Código do Trabalho e no artigo 3.º-A da presente lei, o trabalhador destacado em território português tem direito:
 
 a) A apresentar queixa contra o empregador, junto da autoridade competente; e
 
@@ -19,3 +19,5 @@ b) Por quaisquer pagamentos em atraso ou reembolsos de impostos ou contribuiçõ
 c) Pelo reembolso de quaisquer montantes em relação à retribuição líquida ou do alojamento, retidos ou deduzidos da retribuição para pagamento do alojamento fornecido pelo empregador;
 
 d) Pelas quotizações do empregador devidas a fundos comuns ou a organizações de parceiros sociais, se for caso disso, indevidamente retidas das retribuições do trabalhador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-E/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-e-2020-150570705), em vigor a partir de 2020-12-09

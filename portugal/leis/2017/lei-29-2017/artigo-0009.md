@@ -20,7 +20,7 @@ b) Conservar cópias, em papel ou em formato eletrónico:
 
 i) Do contrato de trabalho, ou documento escrito com informação sobre os aspetos relevantes do contrato de trabalho previsto no Código do Trabalho;
 
-ii) Dos recibos de retribuição;
+ii) Dos recibos de retribuição, contendo a discriminação dos seus elementos constitutivos, incluindo os subsídios, abonos e reembolsos de despesas inerentes ao destacamento;
 
 iii) Dos registos de tempos de trabalho com indicação do início, do fim e da duração do tempo de trabalho diário;
 
@@ -45,3 +45,5 @@ c) Na base de operações ou o veículo com o qual o serviço é fornecido.
 5 - O disposto neste artigo aplica-se, com as devidas adaptações, ao destacamento de trabalhadores em território português por prestador de serviços estabelecido num Estado que não seja Estado membro.
 
 6 - Constitui contraordenação grave a violação do disposto nos n.os 1, 3 e 4 e contraordenação leve a comunicação da declaração em violação do disposto no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-E/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-e-2020-150570705), em vigor a partir de 2020-12-09

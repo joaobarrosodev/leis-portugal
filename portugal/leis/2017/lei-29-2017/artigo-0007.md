@@ -6,6 +6,10 @@ a) Até dois dias úteis a contar da data de receção do pedido, nos casos urge
 
 b) Até 25 dias úteis a contar da data de receção do pedido, em relação a todos os outros pedidos de informação, exceto quando seja mutuamente acordado um prazo mais curto.
 
-2 - Os registos em que os prestadores estão inscritos no território nacional, incluídos no Sistema de Informação do Mercado Interno (IMI), estabelecido pelo Regulamento (UE) n.º 1024/2012, do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, e aos quais as autoridades nacionais têm acesso, podem também ser consultados, nas mesmas condições, pelas autoridades competentes equivalentes do Estado membro requerente.
+2 - Em caso de verificação de atrasos persistentes na resposta aos pedidos de informação solicitados pela autoridade competente do Estado-Membro em cujo território o trabalhador está destacado, a ACT deve observar o disposto nos n.os 3 e 4 do artigo anterior.
 
-3 - As informações trocadas, para efeitos da aplicação da presente lei, entre a autoridade competente e as autoridades competentes equivalentes de outros Estados membros, devem ser exclusivamente utilizadas para o fim, ou fins, para que foram solicitadas.
+3 - Os registos em que os prestadores estão inscritos no território nacional, incluídos no Sistema de Informação do Mercado Interno (IMI), estabelecido pelo Regulamento (UE) n.º 1024/2012, do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, e aos quais as autoridades nacionais têm acesso, podem também ser consultados, nas mesmas condições, pelas autoridades competentes equivalentes do Estado membro requerente.
+
+4 - As informações trocadas, para efeitos da aplicação da presente lei, entre a autoridade competente e as autoridades competentes equivalentes de outros Estados membros, devem ser exclusivamente utilizadas para o fim, ou fins, para que foram solicitadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-E/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-e-2020-150570705), em vigor a partir de 2020-12-09

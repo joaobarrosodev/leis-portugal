@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Acesso à informação
 
-1 - As informações relativas às condições de trabalho a que o trabalhador destacado em território português tem direito, previstas no artigo 7.º do Código do Trabalho, são divulgadas em sítio oficial na Internet a nível nacional, segundo formatos e normas que assegurem o acesso a pessoas com deficiência.
+1 - As informações relativas às condições de trabalho a que o trabalhador destacado em território português tem direito, previstas no artigo 7.º do Código do Trabalho e nos artigos 3.º-A, 3.º-B e 3.º-C da presente lei, são divulgadas em sítio oficial na Internet a nível nacional, segundo formatos e normas que assegurem o acesso a pessoas com deficiência.
 
 2 - A divulgação de informação referida no número anterior deve ser feita de forma clara e exaustiva.
 
@@ -14,7 +14,15 @@ c) A divulgação, no sítio oficial na Internet e por outros meios adequados, d
 
 d) A disponibilização gratuita, em português e nas línguas mais pertinentes em função da procura no mercado de trabalho, de informações sobre direitos e deveres laborais aos trabalhadores destacados e prestadores de serviços;
 
-e) O acesso, de forma gratuita, a informações mais pormenorizadas sobre condições laborais e sociais aplicáveis aos trabalhadores destacados, incluindo em matéria de segurança e saúde no local de trabalho;
+e) O acesso, de forma gratuita, a informações mais pormenorizadas sobre condições laborais e sociais aplicáveis aos trabalhadores destacados, nomeadamente em matéria de:
+
+i) Segurança e saúde no local trabalho;
+
+ii) Retribuição, incluindo os seus elementos constitutivos, nos termos da lei ou de regulamentação coletiva de trabalho de eficácia geral aplicável;
+
+iii) Condições de trabalho aplicáveis no âmbito de destacamentos de duração efetiva superior a 12 meses, ou a 18 meses, quando aplicável, nos termos do artigo 3.º-C;
+
+iv) Condições de trabalho que respeitem a cedência de trabalhadores por parte de empresa de trabalho temporário;
 
 f) A indicação no sítio oficial na Internet do contacto do serviço e da pessoa, ou pessoas, responsáveis pela prestação de informações, no âmbito da autoridade competente;
 
@@ -29,3 +37,5 @@ b) Ao método de cálculo das remunerações; e
 c) Aos critérios de classificação nas diferentes categorias salariais, quando pertinente.
 
 5 - As informações previstas na alínea d) do n.º 3 podem ser disponibilizadas em formato de folheto, no qual sejam resumidas as principais condições de trabalho aplicáveis, incluindo a descrição dos procedimentos para apresentação de queixas e, se solicitado, em formatos acessíveis às pessoas com deficiência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-E/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-e-2020-150570705), em vigor a partir de 2020-12-09

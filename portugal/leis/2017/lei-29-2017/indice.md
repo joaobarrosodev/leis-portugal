@@ -10,6 +10,12 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
+[Artigo 3.º-A — Condições de trabalho de trabalhador destacado](artigo-0003-a.md)
+
+[Artigo 3.º-B — Trabalho temporário](artigo-0003-b.md)
+
+[Artigo 3.º-C — Destacamento de longa duração](artigo-0003-c.md)
+
 [Artigo 4.º — Verificação de situações de destacamento](artigo-0004.md)
 
 [Artigo 5.º — Acesso à informação](artigo-0005.md)
@@ -61,3 +67,5 @@
 [Artigo 23.º — Regiões autónomas](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
