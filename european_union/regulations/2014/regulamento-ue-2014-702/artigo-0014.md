@@ -4,7 +4,9 @@
 
 2. Os investimentos podem ser realizados por um ou mais beneficiários ou dizer respeito a um bem corpóreo ou incorpóreo utilizado por um ou mais agricultores.
 
-3. Os investimentos devem visar, pelo menos, um dos seguintes objetivos:
+3.
+
+Os investimentos devem visar, pelo menos, um dos seguintes objetivos:
 
 a) Melhoramento do desempenho global e sustentabilidade da exploração agrícola, designadamente através da redução dos custos de produção ou da melhoria e reorientação da produção;
 
@@ -32,7 +34,9 @@ Os Estados-Membros devem estabelecer limiares para as proporções máximas de c
 
 5. Os investimentos devem ser conformes com a legislação da União e com a legislação nacional do Estado-Membro em causa, em matéria de proteção do ambiente. Para os investimentos que exigem uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE, o auxílio deve ser sujeito à condição de que essa avaliação tenha sido realizada e que o desenvolvimento do projeto de investimento em causa tenha sido autorizado, antes da data de concessão do auxílio individual.
 
-6. Os auxílios abrangem as seguintes despesas elegíveis:
+6.
+
+Os auxílios abrangem as seguintes despesas elegíveis:
 
 a) Custos de construção, aquisição, incluindo a locação financeira, ou melhoramento de bens imóveis, e os terrenos, exceto os terrenos para construção, são elegíveis até um limite não superior a 10 % das despesas totais elegíveis da operação em causa;
 
@@ -46,7 +50,7 @@ e) Despesas de investimentos não produtivos em ligação com os objetivos enunc
 
 f) No caso da irrigação, os custos para investimentos que preencham as seguintes condições:
 
-i) um plano de gestão de bacia hidrográfica, conforme exigido nos termos do artigo 13.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0012)), que deve ter sido notificado à Comissão em relação à totalidade da área abrangida pelo investimento, bem como noutras áreas cujo ambiente possa ser afetado pelo investimento. No programa de medidas estabelecido para o plano de gestão de bacia hidrográfica, em conformidade com o artigo 11.º da referida diretiva, foram especificadas as medidas que tenham efeito e sejam pertinentes para o setor agrícola. Deve ter sido instalado, ou será instalado, como parte do investimento, um sistema que permita medir, através de um contador, o consumo de água correspondente ao investimento beneficiário do auxílio;
+i) um plano de gestão de bacia hidrográfica, conforme exigido nos termos do artigo 13.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8a3ecc48-566c-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0012)), que deve ter sido notificado à Comissão em relação à totalidade da área abrangida pelo investimento, bem como noutras áreas cujo ambiente possa ser afetado pelo investimento. No programa de medidas estabelecido para o plano de gestão de bacia hidrográfica, em conformidade com o artigo 11.º da referida diretiva, foram especificadas as medidas que tenham efeito e sejam pertinentes para o setor agrícola. Deve ter sido instalado, ou será instalado, como parte do investimento, um sistema que permita medir, através de um contador, o consumo de água correspondente ao investimento beneficiário do auxílio;
 
 ii) o investimento deve permitir uma redução do consumo de água de, pelo menos, 25 %.
 
@@ -60,7 +64,9 @@ O capital de exploração não deve ser considerado despesa elegível.
 
 8. A partir de 1 de janeiro de 2017, no caso da irrigação, unicamente pagarão o auxílio os Estados-Membros que garantirem, no que se refere à bacia hidrográfica em que se realize o investimento, uma contribuição adequada das diversas utilizações da água para a recuperação dos custos dos serviços de abastecimento de água por parte do setor agrícola em conformidade com o artigo 9.º, n.º 1, primeiro travessão, da Diretiva 2000/60/CE, tendo em conta, sempre que necessário, as consequências sociais, ambientais e económicas da amortização, bem como as condições geográficas e climáticas da região ou regiões afetadas:
 
-9. Não devem ser concedidos auxílios:
+9.
+
+Não devem ser concedidos auxílios:
 
 a) À compra de direitos de produção, de direitos ao pagamento e plantas anuais;
 
@@ -76,7 +82,9 @@ e) À aquisição de animais, à exceção dos auxílios concedidos a favor de i
 
 11. Os auxílios referidos no n.º 1 não devem ser concedidos infringindo eventuais proibições ou restrições impostas pelo Regulamento (UE) n.º 1308/2013, mesmo que essas proibições e restrições só digam respeito ao apoio da União previsto nesse regulamento.
 
-12. A intensidade de auxílio é limitada a:
+12.
+
+A intensidade de auxílio é limitada a:
 
 a) 75 % do montante das despesas elegíveis nas regiões ultraperiféricas;
 
@@ -86,7 +94,9 @@ c) 50 % do montante das despesas elegíveis nas regiões menos desenvolvidas e e
 
 d) 40 % do montante das despesas elegíveis nas outras regiões.
 
-13. As taxas previstas no n.º 11 podem ser acrescidas de 20 %, desde que o auxílio máximo combinado não exceda 90 %, nos seguintes casos:
+13.
+
+As taxas previstas no n.º 11 podem ser acrescidas de 20 %, desde que o auxílio máximo combinado não exceda 90 %, nos seguintes casos:
 
 a) Jovens agricultores ou agricultores que já se tenham estabelecido durante os cinco anos anteriores à data do pedido de auxílio;
 

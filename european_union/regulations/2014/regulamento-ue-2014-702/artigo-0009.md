@@ -4,7 +4,9 @@
 
 Nos 10 dias seguintes à receção do resumo, a Comissão deve enviar um aviso de receção ao Estado-Membro acompanhado de um número de identificação.
 
-2. O Estado-Membro em causa deve assegurar a publicação num vasto sítio *web* dedicado aos auxílios estatais, a nível nacional ou regional:
+2.
+
+O Estado-Membro em causa deve assegurar a publicação num vasto sítio *web* dedicado aos auxílios estatais, a nível nacional ou regional:
 
 a) O resumo das informações a que se refere o n.º 1, ou uma ligação *web* às mesmas;
 
@@ -16,7 +18,9 @@ i) 60 000 EUR para os beneficiários que se dedicam à produção agrícola prim
 
 ii) 500 000 EUR para os beneficiários que se dedicam à transformação e à comercialização de produtos agrícolas, silvicultura ou atividades não abrangidas pelo âmbito do artigo 42.º do Tratado.
 
-3. Para os regimes de auxílios sob a forma de benefícios fiscais, essa condição deve ser considerada preenchida se os Estados-Membros publicam as informações exigidas sobre os montantes de auxílio individuais nos seguintes intervalos, em milhões de EUR:
+3.
+
+Para os regimes de auxílios sob a forma de benefícios fiscais, essa condição deve ser considerada preenchida se os Estados-Membros publicam as informações exigidas sobre os montantes de auxílio individuais nos seguintes intervalos, em milhões de EUR:
 
 a) 0,06 — 0,5 só para a produção agrícola primária;
 
@@ -36,10 +40,14 @@ g) 30 e mais.
 
 5. O texto completo do regime ou da medida de auxílio *ad hoc* mencionado no n.º 1 deve incluir, em particular, uma referência explícita ao presente regulamento, citando o seu título e a referência de publicação no *Jornal Oficial da União Europeia*, assim como às disposições específicas do capítulo III respeitantes a esse ato ou, sempre que aplicável, à legislação nacional que garante o cumprimento das disposições pertinentes do presente regulamento. O texto deve ser acompanhado das disposições de execução e respetivas alterações.
 
-6. A Comissão deve publicar no seu sítio *web*:
+6.
+
+A Comissão deve publicar no seu sítio *web*:
 
 a) O resumo das informações a que se refere o n.º 1.
 
 b) As ligações aos sítios *web* sobre auxílios estatais, de todos os Estados-Membros, a que se refere o n.º 2.
 
 7. Os Estados-Membros devem cumprir o disposto nos n.^os^ 2, 3 e 4, o mais tardar no prazo de dois anos a contar da data de entrada em vigor do presente regulamento.
+
+8. Em derrogação do disposto nos n.^os^ 1, 2 e 6, caso um Estado-Membro pretenda prorrogar medidas relativamente às quais tenham sido apresentadas informações resumidas à Comissão, considera-se que as informações resumidas relativas à prorrogação dessas medidas foram comunicadas à Comissão e publicadas, desde que não sejam efetuadas alterações substantivas às medidas em causa, além de um reforço do orçamento.

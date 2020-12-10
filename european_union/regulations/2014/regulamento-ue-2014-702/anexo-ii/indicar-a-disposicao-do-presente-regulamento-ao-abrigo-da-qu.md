@@ -1,6 +1,6 @@
 ### Indicar a disposição do presente regulamento ao abrigo da qual a medida de auxílio é aplicada.
 
-| **Objetivos principais** [(^1^)](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0032) | **Intensidade máxima de auxílios em%** | **Montante máximo do auxílio em moeda nacional (em montantes totais)** |
+| **Objetivos principais** [(^1^)](http://publications.europa.eu/resource/cellar/8a3ecc48-566c-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0032) | **Intensidade máxima de auxílios em%** | **Montante máximo do auxílio em moeda nacional (em montantes totais)** |
 | --- | --- | --- |
 | &#x2610; **Auxílios aos investimentos em ativos corpóreos ou incorpóreos nas empresas agrícolas ligadas à produção agrícola primária (artigo 14.º)** |  |  |
 | &#x2610; **Auxílios ao emparcelamento agrícola (artigo 15.º)** |  |  |
@@ -42,4 +42,4 @@
 | &#x2610; **Auxílios à transferência de conhecimentos e a ações de informação a favor das PME nas zonas rurais (artigo 47.º)** |  |  |
 | &#x2610; **Auxílios à primeira participação dos agricultores ativos em regimes de qualidade para o algodão e dos géneros alimentícios (artigo 48.º)** |  |  |
 | &#x2610; **Auxílios às atividades de informação e promoção do algodão e dos géneros alimentícios abrangidos por um regime de qualidade (artigo 49.º)** |  |  |
-| (^1^)São possíveis objetivos múltiplos; nesse caso, indicar todos os objetivos. |  |  |
+| (^1^) São possíveis objetivos múltiplos; nesse caso, indicar todos os objetivos. |  |  |

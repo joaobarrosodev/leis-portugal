@@ -2,7 +2,9 @@
 
 1. Os auxílios às PME que se dedicam à produção agrícola primária pelas despesas realizadas no quadro da prevenção, controlo e erradicação de doenças dos animais ou parasitas das plantas e os auxílios destinados a compensar estas empresas pelas perdas causadas pelas doenças dos animais ou parasitas das plantas são compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, alínea c), do Tratado e estão isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado se satisfizerem as condições previstas nos n.^os^ 2 a 13 do presente artigo e no capítulo I.
 
-2. O auxílio só é pago:
+2.
+
+O auxílio só é pago:
 
 a) Em relação a doenças dos animais ou parasitas das plantas relativamente aos quais existam, a nível da União ou nacional, disposições legislativas, regulamentares ou administrativas; e
 
@@ -18,7 +20,7 @@ O programa e as medidas, a que se refere a alínea b), devem incluir uma descri�
 
 3. Os auxílios não devem dizer respeito a medidas em relação às quais a legislação da União preveja que as despesas correspondentes devem ser suportadas pelo beneficiário, a menos que as despesas com essas medidas sejam inteiramente compensadas por encargos obrigatórios a pagar pelos beneficiários.
 
-4. No que respeita às doenças dos animais, os auxílios só são concedidos para as doenças mencionadas na lista de doenças dos animais estabelecida pelo Gabinete Internacional das Epizootias e que figura nos anexos I e II do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0020)).
+4. No que respeita às doenças dos animais, os auxílios só são concedidos para as doenças mencionadas na lista de doenças dos animais estabelecida pelo Gabinete Internacional das Epizootias e que figura nos anexos I e II do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/8a3ecc48-566c-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0020)).
 
 5. Os auxílios devem ser pagos diretamente à empresa em causa ou a um agrupamento ou organização de produtores do qual a empresa seja membro.
 
@@ -28,7 +30,9 @@ Se os auxílios forem pagos a um agrupamento ou a uma organização de produtore
 
 Os auxílios devem ser pagos nos quatro anos seguintes a essa data.
 
-7. No caso das medidas de prevenção, o auxílio abrange as seguintes despesas elegíveis:
+7.
+
+No caso das medidas de prevenção, o auxílio abrange as seguintes despesas elegíveis:
 
 a) Controlos sanitários;
 
@@ -40,7 +44,9 @@ d) Compra, armazenamento, administração e distribuição de vacinas, medicamen
 
 e) O abate preventivo ou eliminação seletiva de animais ou a destruição de produtos de origem animal e de plantas e a limpeza e desinfeção da exploração e do equipamento.
 
-8. No caso das medidas de erradicação, os auxílios abrangem as seguintes despesas elegíveis:
+8.
+
+No caso das medidas de erradicação, os auxílios abrangem as seguintes despesas elegíveis:
 
 a) Testes e outras medidas de rastreio, no caso das doenças dos animais, incluindo testes de deteção de EET e EEB;
 
@@ -48,7 +54,9 @@ b) Compra, armazenamento, administração e distribuição de vacinas, medicamen
 
 c) O abate ou eliminação seletiva e destruição de animais, bem como a destruição de produtos a eles ligadas, ou destruição de plantas, incluindo os que morrem ou são destruídos na sequência de vacinações ou outras medidas ordenadas pelas autoridades competentes e limpeza e desinfeção da exploração e do equipamento.
 
-9. No caso dos auxílios destinados a compensar os danos provocados por doenças dos animais ou parasitas das plantas, a compensação deve ser calculada unicamente em relação:
+9.
+
+No caso dos auxílios destinados a compensar os danos provocados por doenças dos animais ou parasitas das plantas, a compensação deve ser calculada unicamente em relação:
 
 a) Ao valor de mercado dos animais abatidos ou eliminados seletivamente ou mortos ou os produtos com eles relacionados ou plantas destruídas:
 
@@ -60,7 +68,9 @@ b) A perda de rendimentos devida às obrigações de quarentena, dificuldades de
 
 Esse montante deve ser reduzido das despesas não diretamente incorridas devido a doenças dos animais ou parasitas das plantas, que de outro modo teriam sido efetuadas pelo beneficiário.
 
-10. Os auxílios destinados a remediar os danos causados por doenças dos animais ou parasitas das plantas devem limitar-se aos custos e danos causados por doenças dos animais e parasitas das plantas relativamente aos quais a autoridade competente:
+10.
+
+Os auxílios destinados a remediar os danos causados por doenças dos animais ou parasitas das plantas devem limitar-se aos custos e danos causados por doenças dos animais e parasitas das plantas relativamente aos quais a autoridade competente:
 
 a) Tenham oficialmente reconhecido um surto, no caso de doenças dos animais; ou
 

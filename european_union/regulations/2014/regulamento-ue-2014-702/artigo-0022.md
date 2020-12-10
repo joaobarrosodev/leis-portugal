@@ -4,7 +4,9 @@
 
 2. Os auxílios destinam-se a ajudar as empresas ativas no setor agrícola e os jovens agricultores a tirarem proveito da utilização de serviços de aconselhamento, a fim de que as suas explorações ou investimentos tenham melhores resultados económicos e ambientais, sejam menos prejudiciais para o clima e mais resistentes às alterações climáticas.
 
-3. O aconselhamento está associado a, pelo menos, uma das prioridades da União em matéria de desenvolvimento rural, em conformidade com o artigo 5.º do Regulamento (UE) n.º 1305/2013, e abrange, no mínimo, um dos seguintes elementos:
+3.
+
+O aconselhamento está associado a, pelo menos, uma das prioridades da União em matéria de desenvolvimento rural, em conformidade com o artigo 5.º do Regulamento (UE) n.º 1305/2013, e abrange, no mínimo, um dos seguintes elementos:
 
 a) Obrigações resultantes dos requisitos de gestão ou normas em matéria de boas condições agrícolas e ambientais previstos no título VI, capítulo I, do Regulamento (UE) n.º 1306/2013;
 
@@ -14,7 +16,7 @@ c) Medidas destinadas à modernização, consolidação da competitividade, inte
 
 d) Requisitos definidos pelos Estados-Membros para aplicar o artigo 11.º, n.º 3, da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho;
 
-e) Requisitos definidos pelos Estados-Membros para execução do artigo 55.º do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0018))e, em especial, a conformidade com os princípios gerais da proteção integrada referidos no artigo 14.º da Diretiva 2009/128/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0019));
+e) Requisitos definidos pelos Estados-Membros para execução do artigo 55.º do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8a3ecc48-566c-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0018))e, em especial, a conformidade com os princípios gerais da proteção integrada referidos no artigo 14.º da Diretiva 2009/128/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8a3ecc48-566c-11eb-b59f-01aa75ed71a1.0019.03/DOC_1#E0019));
 
 f) Se aplicáveis, as normas de segurança no trabalho ou as normas de segurança relacionadas com a exploração agrícola;
 
