@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-01-31 | Declaração de Retificação n.º 9/2019 e mais 1 ato |
 | 2019-07-20 | Portaria n.º 227/2019 |
 | 2020-03-19 | Portaria n.º 76-A/2020 |
+| 2020-12-10 | Portaria n.º 281-A/2020 |
