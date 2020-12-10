@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-06-28 | Regulamento (UE) n. ° 717/2014 da Comissão, de 27 de junho de 2014 |
+| 2020-12-10 | REGULAMENTO (UE) 2020/2008 |

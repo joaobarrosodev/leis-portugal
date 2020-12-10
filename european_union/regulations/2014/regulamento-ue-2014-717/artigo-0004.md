@@ -4,7 +4,9 @@
 
 2. Os auxílios incluídos em subvenções ou bonificações de juros são considerados como auxílios *de minimis* transparentes.
 
-3. Os auxílios incluídos em empréstimos são considerados auxílios *de minimis* transparentes se:
+3.
+
+Os auxílios incluídos em empréstimos são considerados auxílios *de minimis* transparentes se:
 
 a) O beneficiário não estiver sujeito a processo de insolvência nem preencher os critérios estabelecidos pela lei nacional aplicável para ficar sujeito a processo de insolvência, a pedido dos seus credores. No caso de grandes empresas, a beneficiária deve, pelo menos, estar numa situação comparável a uma notação do risco de crédito de B-; e
 
@@ -16,7 +18,9 @@ c) O equivalente-subvenção bruto tiver sido calculado com base na taxa de refe
 
 5. Os auxílios incluídos em medidas de financiamento de risco que assumam a forma de investimentos de capital ou quase-capital só são considerados auxílios *de minimis* transparentes se o capital fornecido a uma empresa única não exceder o limite *de minimis* estabelecido no artigo 3.º, n.º 2.
 
-6. Os auxílios incluídos em garantias são tratados como auxílios *de minimis* transparentes se:
+6.
+
+Os auxílios incluídos em garantias são tratados como auxílios *de minimis* transparentes se:
 
 a) O beneficiário não estiver sujeito a processo de insolvência nem preencher os critérios estabelecidos pela lei nacional aplicável para ficar sujeito a processo de insolvência, a pedido dos seus credores. No caso de grandes empresas, a beneficiária deve, pelo menos, estar numa situação comparável a uma notação do risco de crédito de B-; e
 
@@ -24,7 +28,7 @@ b) A garantia não exceder 80 % do empréstimo subjacente e o montante garantido
 
 c) O equivalente-subvenção bruto tiver sido calculado com base nos prémios de limiar de segurança estabelecidos numa comunicação da Comissão; ou
 
-d) Antes de ser implementada, i) a metodologia usada para o cálculo do equivalente-subvenção bruto da garantia tiver sido notificada à Comissão ao abrigo de outro regulamento adotado pela Comissão no domínio dos auxílios estatais aplicável à data, e aceite pela Comissão como observando a Comunicação relativa aos auxílios estatais sob forma de garantias ou qualquer Comunicação posterior; e ii) a metodologia aprovada tratar expressamente o tipo de garantias e o tipo de transação subjacente em causa no contexto da aplicação do presente regulamento.
+d) Antes de ser implementada,
 
 i) a metodologia usada para o cálculo do equivalente-subvenção bruto da garantia tiver sido notificada à Comissão ao abrigo de outro regulamento adotado pela Comissão no domínio dos auxílios estatais aplicável à data, e aceite pela Comissão como observando a Comunicação relativa aos auxílios estatais sob forma de garantias ou qualquer Comunicação posterior; e
 
