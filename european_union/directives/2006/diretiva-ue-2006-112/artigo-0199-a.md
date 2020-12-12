@@ -4,7 +4,7 @@
 
 [**►M18**](http://publications.europa.eu/resource/celex/32018L1695) Até 30 de junho de 2022, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^7^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0007)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^9^](http://publications.europa.eu/resource/cellar/0a969258-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva;
 

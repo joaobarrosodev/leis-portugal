@@ -28,4 +28,4 @@ c) O valor total, líquido de IVA, das prestações a que se refere a alínea b)
 
 5. Os Estados-Membros tomam as medidas adequadas para controlar o cumprimento pelo sujeito passivo das condições referidas nos n.^os^ 2, 3 e 4.
 
-6. O contravalor em moeda nacional do montante a que se refere o n.º 2, alínea c), é calculado aplicando a taxa de câmbio publicada pelo Banco Central Europeu na data de adoção da Diretiva (UE) 2017/2455 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/18407cf8-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0001)).
+6. O contravalor em moeda nacional do montante a que se refere o n.º 2, alínea c), é calculado aplicando a taxa de câmbio publicada pelo Banco Central Europeu na data de adoção da Diretiva (UE) 2017/2455 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0a969258-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0001)).

@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-06-01 | DIRETIVA (UE) 2016/856 DO CONSELHO de 25 de maio de 2016 |
 | 2020-01-01 | DIRETIVA (UE) 2016/1065 DO CONSELHO de 27 de junho de 2016 e mais 8 atos |
 | 2020-11-26 | DIRETIVA (UE) 2020/1756 |
+| 2020-12-12 | DIRETIVA (UE) 2020/2020 DO CONSELHO de 7 de dezembro de 2020 |
