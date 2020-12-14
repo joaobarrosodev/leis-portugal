@@ -8,9 +8,9 @@ Salvo indicação em contrário, os termos utilizados no título II do presente 
 
 (3) «Autoridade competente»: a autoridade ou autoridades designadas por um Estado-Membro em conformidade com o disposto no artigo 18.º da Diretiva 2003/87/CE;
 
-(4) «Plataforma externa de negociação»: qualquer tipo de intercâmbio multilateral que reúne ou facilita a reunião de múltiplos interesses de compra e venda de terceiros, conforme definido no artigo 4.º da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#E0001)), quando os interesses comprados e vendidos são licenças ou unidades de Quioto;
+(4) «Plataforma externa de negociação»: qualquer tipo de intercâmbio multilateral que reúne ou facilita a reunião de múltiplos interesses de compra e venda de terceiros, conforme definido no artigo 4.º da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0001)), quando os interesses comprados e vendidos são licenças ou unidades de Quioto;
 
-(5) «Verificador»: um verificador conforme definido no artigo 3.º, n.º 3, do Regulamento (UE) n.º 600/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#E0002));
+(5) «Verificador»: um verificador conforme definido no artigo 3.º, n.º 3, do Regulamento (UE) n.º 600/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 (6) «Unidades de quantidade atribuída» («UQA, em inglês AAU»): as unidades emitidas em conformidade com o artigo 7.º, n.º 3, da Decisão n.º 280/2004/CE;
 
@@ -38,7 +38,7 @@ Salvo indicação em contrário, os termos utilizados no título II do presente 
 
 (18) «Retirada»: a contabilização de uma unidade de Quioto por uma Parte no Protocolo de Quioto para a cobertura das emissões comunicadas dessa Parte;
 
-(19) «Branqueamento de capitais»: o branqueamento de capitais como definido no artigo 1.º, n.º 2, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#E0003));
+(19) «Branqueamento de capitais»: o branqueamento de capitais como definido no artigo 1.º, n.º 2, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 (20) «Crime grave»: um crime grave como definido no artigo 3.º, n.º 5, da Diretiva 2005/60/CE;
 

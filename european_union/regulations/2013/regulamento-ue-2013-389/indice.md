@@ -246,6 +246,20 @@
 
 [Artigo 73.º-A — Transferência de RCE e URE trocadas no âmbito do RCLE da UE](artigo-0073-a.md)
 
+[Artigo 73.º-B — Emissão e depósito de UQA](artigo-0073-b.md)
+
+[Artigo 73.º-C — Transferência e utilização de unidades](artigo-0073-c.md)
+
+[Artigo 73.º-D — Anulação de unidades](artigo-0073-d.md)
+
+[Artigo 73.º-E — Retirada de unidades](artigo-0073-e.md)
+
+[Artigo 73.º-F — Reporte no registo da União](artigo-0073-f.md)
+
+[Artigo 73.º-G — Mecanismos de compensação](artigo-0073-g.md)
+
+[Artigo 73.º-H — Mecanismo de compensação para países que não são partes num acordo de cumprimento conjunto](artigo-0073-h.md)
+
 ## TÍTULO 4
 
 ### DISPOSIÇÕES ESPECÍFICAS PARA AS OPERAÇÕES CONTABILÍSTICAS NOS TERMOS DA DECISÃO N.º 406/2009
@@ -440,18 +454,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0001)) JO L 145 de 30.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0002)) JO L 181 de 12.7.2012, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 181 de 12.7.2012, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0003)) JO L 309 de 25.11.2005, p. 15.
+> ([^3^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 309 de 25.11.2005, p. 15.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0004)) JO L 290 de 6.11.2010, p. 39.
+> ([^4^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 290 de 6.11.2010, p. 39.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0005)) JO L 87 de 31.3.2009, p. 109.
+> ([^5^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 87 de 31.3.2009, p. 109.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0006)) JO L 140 de 5.6.2009, p. 63.
+> ([^6^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 140 de 5.6.2009, p. 63.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0007)) JO L 96 de 12.4.2003, p. 16.
+> ([^7^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0008)) JO L 121 de 15.5.2009, p. 37.
+> ([^8^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Decisão (UE) 2015/1339 do Conselho, de 13 de julho de 2015, relativa à celebração, em nome da União Europeia, da Emenda de Doa ao Protocolo de Quioto à Convenção-Quadro das Nações Unidas sobre Alterações Climáticas e ao cumprimento conjunto dos respetivos compromissos (JO L 207 de 4.8.2015, p. 1).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Decisão 2010/634/UE da Comissão, de 22 de outubro de 2010, que ajusta a quantidade de licenças de emissão a nível da União a conceder no âmbito do regime da União para 2013, e revoga a Decisão 2010/384/UE (JO L 279 de 23.10.2010, p. 34).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 96 de 12.4.2003, p. 16.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/55822482-7b7e-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 121 de 15.5.2009, p. 37.
