@@ -2,11 +2,11 @@
 
 1 - Um produtor do produto, embalador ou fornecedor de embalagens de serviço, no caso do fluxo específico de embalagens e resíduos de embalagens, que esteja estabelecido noutro Estado-Membro da União Europeia, pode nomear uma pessoa singular ou coletiva estabelecida em Portugal como sendo o seu representante autorizado, o qual é responsável pelo cumprimento das obrigações enquanto produtor nos termos previstos no presente decreto-lei.
 
-2 - Um produtor do produto, embalador ou fornecedor de embalagens de serviço, no caso do fluxo de embalagens e resíduos de embalagens, estabelecido noutro Estado-Membro da União Europeia ou num país terceiro e que venda produtos através de técnicas de comunicação à distância diretamente a utilizadores particulares ou não particulares em Portugal, deve nomear uma pessoa singular ou coletiva estabelecida em Portugal como seu representante autorizado, o qual é responsável pelo cumprimento das obrigações enquanto produtor nos termos previstos no presente decreto-lei.
+2 - Um produtor do produto, embalador ou fornecedor de embalagens de serviço estabelecido noutro Estado-Membro da União Europeia ou num país terceiro e que venda produtos através de técnicas de comunicação à distância diretamente a utilizadores finais em Portugal deve nomear uma pessoa singular ou coletiva estabelecida em Portugal como seu representante autorizado, o qual é responsável pelo cumprimento das obrigações nos termos previstos no presente decreto-lei.
 
-3 - Um produtor do produto, embalador ou fornecedor de embalagens de serviço, no caso do fluxo específico de embalagens e resíduos de embalagens, estabelecido em Portugal e que venda produtos através de técnicas de comunicação à distância diretamente a utilizadores particulares ou não particulares noutro Estado-Membro da União Europeia no qual não esteja estabelecido, deve nomear um representante autorizado estabelecido nesse país como sendo a pessoa responsável pelo cumprimento das obrigações enquanto produtor do produto no território desse Estado-Membro.
+3 - Um produtor do produto, embalador ou fornecedor de embalagens de serviço estabelecido em Portugal e que venda produtos através de técnicas de comunicação à distância diretamente a utilizadores finais noutro Estado-Membro da União Europeia no qual não esteja estabelecido deve nomear um representante autorizado estabelecido nesse país como sendo a pessoa responsável pelo cumprimento das obrigações enquanto produtor do produto no território desse Estado-Membro.
 
-4 - A nomeação de um representante autorizado é efetuada mediante mandato escrito, a apresentar à APA, I. P., com o mínimo de 15 dias de antecedência face à data da sua vigência.
+4 - A nomeação de um representante autorizado é efetuada mediante mandato escrito, acompanhado de documentos comprovativos das formalidades da outorga d
 
 5 - O mandato previsto no número anterior deve respeitar o modelo constante do anexo VII ao presente decreto-lei, do qual faz parte integrante, e assegurar que o representante autorizado é legalmente responsável pelo cumprimento das obrigações nele previstas.
 
@@ -21,3 +21,5 @@ a) Fornecer, no âmbito do registo de produtor, embalador ou fornecedor de embal
 b) Disponibilizar aos agentes económicos previstos no número anterior uma declaração que comprove a desoneração das obrigações que lhes assistiriam enquanto produtores.
 
 9 - As entidades gestoras dos sistemas integrados, bem como quaisquer outras entidades cuja atividade seja suscetível de gerar conflitos de interesse com as funções em causa, estão impedidas de assumir o papel de representante autorizado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

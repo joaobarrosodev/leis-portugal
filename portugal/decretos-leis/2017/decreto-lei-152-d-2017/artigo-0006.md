@@ -8,9 +8,9 @@
 
 4 - No caso específico dos REEE, a armazenagem e o transporte dos resíduos de equipamentos elétricos e eletrónicos de regulação da temperatura que contêm substâncias que empobrecem a camada de ozono devem ser realizados de acordo com as condições previstas no Decreto-Lei n.º 152/2005, de 31 de agosto, na sua redação atual.
 
-5 - Os pontos de recolha e os pontos de retoma não estão sujeitos aos requisitos de licenciamento ou registo, nos termos, respetivamente, dos artigos 23.º e 45.º do RGGR, devendo, no caso específico dos REEE, dos pneus usados e das baterias automóveis e industriais, satisfazer os requisitos de armazenagem previstos no n.º 1 do anexo III ao presente decreto-lei, do qual faz parte integrante.
+5 - Revogado
 
-6 - Excluem-se do disposto no número anterior os pontos de retoma de REEE que procedem à recolha de resíduos a título voluntário, não decorrente das obrigações legais previstas na alínea a) e b) do n.º 4 do artigo 13.º, quando essa recolha não ocorra no âmbito de uma relação contratual com uma entidade gestora licenciada nos termos do mesmo artigo.
+6 - Revogado
 
 7 - No caso específico dos VFV, o transporte deste resíduo a partir dos operadores de desmantelamento é acompanhado de cópia do respetivo certificado de destruição ou de um documento único que contenha informação relativa aos VFV transportados, nomeadamente a matrícula, o número de chassis e o número do respetivo certificado de destruição.
 
@@ -19,3 +19,5 @@
 9 - O transporte de VFV pode ser realizado por entidades licenciadas para a atividade de pronto-socorro.
 
 10 - As disposições referidas nos números anteriores não são aplicáveis às situações em que o veículo é conduzido pelo respetivo proprietário ou detentor para um centro de receção ou para operador de desmantelamento.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

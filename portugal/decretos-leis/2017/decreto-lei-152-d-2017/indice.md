@@ -60,19 +60,23 @@
 
 [Artigo 21.º — Responsabilidade pela gestão das embalagens e resíduos de embalagens](artigo-0021.md)
 
-[Artigo 22.º — Sistemas de gestão das embalagens e resíduos de embalagens](artigo-0022.md)
+[Artigo 22.º — Sistemas de Gestão de Embalagens e resíduos de embalagens não reutilizáveis](artigo-0022.md)
 
 [Artigo 23.º — Sistemas de gestão de embalagens reutilizáveis](artigo-0023.md)
 
 [Artigo 23.º-A — Sistema de incentivo à devolução de embalagens de bebidas em plástico não reutilizáveis](artigo-0023-a.md)
 
-[Artigo 23.º-B — Área assinalada e dedicada a bebidas em embalagens reutilizáveis ou 100 % biodegradáveis](artigo-0023-b.md)
+[Artigo 23.º-B — Áreas dedicadas a bebidas em embalagens reutilizáveis e a produtos a granel](artigo-0023-b.md)
 
-[Artigo 23.º-C — Sistema de depósito de embalagens não reutilizáveis de bebidas em plástico, vidro, metais ferrosos e alumínio não reutilizáveis](artigo-0023-c.md)
+[Artigo 23.º-C — Sistema de depósito de embalagens não reutilizáveis de bebidas em plástico, vidro, metais ferrosos e alumínio](artigo-0023-c.md)
 
-[Artigo 24.º — Rede de recolha própria das entidades gestoras de embalagens e resíduos de embalagens](artigo-0024.md)
+[Artigo 24.º — Rede de recolha própria das entidades gestoras de sistemas integrados de gestão de embalagens e resíduos de embalagens](artigo-0024.md)
 
 [Artigo 25.º — Prevenção](artigo-0025.md)
+
+[Artigo 25.º-A — Reutilização de embalagens](artigo-0025-a.md)
+
+[Artigo 25.º-B — Reutilização de embalagens no regime de pronto a comer](artigo-0025-b.md)
 
 [Artigo 26.º — Requisitos essenciais das embalagens](artigo-0026.md)
 
@@ -81,6 +85,8 @@
 [Artigo 28.º — Símbolo](artigo-0028.md)
 
 [Artigo 29.º — Objetivos de valorização](artigo-0029.md)
+
+[Artigo 29.º-A — Metas de gestão de embalagens reutilizáveis de bebidas](artigo-0029-a.md)
 
 [Artigo 30.º — Normas de execução e especificações técnicas](artigo-0030.md)
 
@@ -142,6 +148,8 @@
 
 [Artigo 55.º — Princípios de conceção e gestão de equipamentos elétricos e eletrónicos](artigo-0055.md)
 
+[Artigo 55.º-A — Responsabilidade pela gestão de resíduos de equipamentos elétricos e eletrónicos perigosos](artigo-0055-a.md)
+
 [Artigo 56.º — Objetivos e metas anuais de recolha de equipamentos elétricos e eletrónicos](artigo-0056.md)
 
 [Artigo 57.º — Objetivos nacionais de valorização de equipamentos elétricos e eletrónicos](artigo-0057.md)
@@ -162,6 +170,8 @@
 
 [Artigo 65.º — Responsabilidade pela recolha de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores particulares](artigo-0065.md)
 
+[Artigo 65.º-A — Financiamento da gestão de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores particulares](artigo-0065-a.md)
+
 [Artigo 66.º — Responsabilidade pela recolha de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores não particulares](artigo-0066.md)
 
 [Artigo 67.º — Financiamento da gestão de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores não particulares](artigo-0067.md)
@@ -173,6 +183,8 @@
 #### Secção V — Pilhas a acumuladores
 
 [Artigo 70.º — Obrigações dos fabricantes de pilhas ou acumuladores e dos fabricantes dos aparelhos que os contêm](artigo-0070.md)
+
+[Artigo 70.º-A — Responsabilidade pela gestão de resíduos de pilhas e acumuladores perigosos](artigo-0070-a.md)
 
 [Artigo 71.º — Metas anuais de recolha de resíduos de pilhas e acumuladores portáteis](artigo-0071.md)
 
@@ -234,6 +246,8 @@
 
 [Artigo 97.º — Dever de colaboração e apresentação de documentação](artigo-0097.md)
 
+[Artigo 97.º-A — Obrigações de informação à Comissão Europeia](artigo-0097-a.md)
+
 [Artigo 98.º — Regiões autónomas](artigo-0098.md)
 
 [Artigo 99.º — Avaliação da aplicação do regime](artigo-0099.md)
@@ -256,7 +270,7 @@
 
 [Anexo IV — (a que se refere o n.º 8 do artigo 6.º)](anexo-iv/anexo.md)
 
-[Anexo V — [a que se refere a alínea b) do n.º 4 do artigo 19.º]](anexo-v/anexo.md)
+[Anexo V — [a que se refere a alínea a) do n.º 6 do artigo 19.º]](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o n.º 5 do artigo 19.º)](anexo-vi/anexo.md)
 

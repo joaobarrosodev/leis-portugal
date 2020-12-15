@@ -15,3 +15,5 @@
 7 - Os EEE pertencentes às categorias definidas na alínea e) do n.º 1 do artigo 2.º, cuja lista indicativa é a constante do anexo I, estão abrangidos pelo disposto no presente decreto-lei a partir de 15 de agosto de 2018.
 
 8 - O disposto nos n.os 2, 3 e 4 do artigo 6.º e nas alíneas d) do n.º 1 e c) do n.º 2 do artigo 11.º do Decreto-Lei n.º 366-A/97, de 20 de dezembro, que estabelece os princípios e as normas aplicáveis à gestão de embalagens e resíduos de embalagens, mantém os seus efeitos até 31 de dezembro de 2018.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

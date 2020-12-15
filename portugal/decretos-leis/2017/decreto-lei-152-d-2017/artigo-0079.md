@@ -12,4 +12,8 @@ c) As funções da entidade gestora no âmbito da gestão de resíduos de pilhas
 
 d) Os efeitos sobre o ambiente e a saúde humana decorrentes da presença de substâncias perigosas nos resíduos de pilhas e acumuladores;
 
-e) O significado do símbolo referido no artigo 75.º, bem como dos símbolos químicos do mercúrio (Hg), do cádmio (Cd) e do chumbo (Pb).
+e) O significado do símbolo referido no n.º 1 do artigo 75.º, bem como dos símbolos químicos do mercúrio (Hg), do cádmio (Cd) e do chumbo (Pb);
+
+f) A prevenção da deposição de lixo em espaços públicos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
