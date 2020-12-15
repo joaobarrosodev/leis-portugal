@@ -12,15 +12,23 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO REGISTO NACIONAL DO ASSOCIATIVISMO JOVEM
+
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Organização](anexo/artigo-0002.md)
 
 [Artigo 3.º — Inscrição](anexo/artigo-0003.md)
 
-[Artigo 4.º — Procedimentos das associações de jovens e equiparadas a associações juvenis sem personalidade jurídica](anexo/artigo-0004.md)
+[Artigo 4.º — Procedimentos das associações sem personalidade jurídica](anexo/artigo-0004.md)
 
-[Artigo 5.º — Procedimentos das associações de jovens e equiparadas a associações juvenis com personalidade jurídica](anexo/artigo-0005.md)
+[Artigo 5.º — Procedimentos das associações com personalidade jurídica](anexo/artigo-0005.md)
+
+[Artigo 5.º-A — Procedimentos das associações de caráter juvenil](anexo/artigo-0005-a.md)
+
+[Artigo 5.º-B — Associações juvenis com sede fora do território nacional](anexo/artigo-0005-b.md)
 
 [Artigo 6.º — Procedimentos dos grupos informais](anexo/artigo-0006.md)
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-11-15 | Portaria n.º 1228/2006 |
+| 2020-12-15 | Portaria n.º 286/2020 |

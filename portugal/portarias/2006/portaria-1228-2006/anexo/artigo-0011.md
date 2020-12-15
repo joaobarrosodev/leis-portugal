@@ -12,10 +12,14 @@ c) Um representante das associações juvenis;
 
 d) Um representante das associações de estudantes;
 
-e) Um representante das associações equiparadas a associações juvenis.
+e) Um representante das associações de caráter juvenil;
+
+f) Um representante do IPDJ, I. P.
 
 3 - À comissão compete analisar os relatórios de execução do RNAJ, no prazo de 15 dias a contar da data da sua recepção.
 
 4 - A avaliação é feita sob a forma de parecer não vinculativo, a enviar, naquele prazo, à comissão executiva do IPJ.
 
 5 - A comissão de acompanhamento do Registo reúne ordinariamente uma vez por ano, no decorrer do 2.º semestre.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15
