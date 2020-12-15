@@ -2,6 +2,8 @@
 
 Podem candidatar-se ao PAJ:
 
-a) As associações juvenis e organizações equiparadas nos termos do disposto no n.º 3 do artigo 3.º da Lei n.º 23/2006, de 26 de Junho, sediadas em território nacional para os apoios financeiros pontual, anual e bienal;
+a) As associações juvenis e respetivas federações e organizações equiparadas a associações juvenis nos termos do n.º 3 do artigo 3.º da Lei n.º 23/2006, de 23 de junho, aos apoios financeiros pontual, anual e bienal;
 
-b) As associações juvenis sediadas fora do território nacional, os grupos informais e as entidades equiparadas a associações juvenis nos termos do disposto no n.º 4 do artigo 3.º da Lei n.º 23/2006, de 23 de Junho, para o apoio financeiro pontual.
+b) Os grupos informais de jovens, ao apoio financeiro pontual.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15

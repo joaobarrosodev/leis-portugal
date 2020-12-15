@@ -2,6 +2,8 @@
 
 Podem candidatar-se às modalidades de apoio bienal e anual do PAI:
 
-a) As associações juvenis e as organizações equiparadas a associações juvenis previstas no n.º 3 do artigo 3.º da Lei n.º 23/2006, de 23 de Junho, para efeito dos termos definidos na medida n.º 1 prevista na alínea a) no n.º 4 do artigo 40.º da Lei n.º 23/2006, de 23 de Junho;
+a) As associações de jovens e as respetivas federações e as organizações equiparadas a associações juvenis nos termos do n.º 3 do artigo 3.º da Lei n.º 23/2006, para efeito dos termos definidos na medida n.º 1 prevista na alínea a) no n.º 4 do artigo 40.º da Lei n.º 23/2006, de 23 de junho;
 
-b) As associações de jovens nos termos definidos na medida n.º 2 prevista na alínea b) no n.º 4 do artigo 40.º da Lei n.º 23/2006, de 23 de Junho, bem como as organizações equiparadas a associações juvenis previstas no n.º 3 do artigo 3.º da Lei n.º 23/2006, de 23 de Junho.
+b) As associações de jovens e as respetivas federações, nos termos definidos na medida n.º 2 prevista na alínea b) do n.º 4 do artigo 40.º da Lei n.º 23/2006, de 23 de junho, bem como as equiparadas a associações juvenis.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15

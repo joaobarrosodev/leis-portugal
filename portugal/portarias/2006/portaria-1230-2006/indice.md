@@ -36,11 +36,11 @@
 
 [Artigo 8.º — Dotações do Programa](anexo/artigo-0008.md)
 
-[Artigo 9.º — Método de atribuição do apoio bienal](anexo/artigo-0009.md)
+[Artigo 9.º — Fórmula do apoio bienal](anexo/artigo-0009.md)
 
-[Artigo 10.º — Método de atribuição do apoio anual](anexo/artigo-0010.md)
+[Artigo 10.º — Fórmula do apoio anual](anexo/artigo-0010.md)
 
-[Artigo 11.º — Reorçamentação](anexo/artigo-0011.md)
+[Artigo 11.º — Atribuição do valor de apoio e reorçamentação](anexo/artigo-0011.md)
 
 [Artigo 12.º — Limites ao apoio financeiro](anexo/artigo-0012.md)
 
@@ -86,7 +86,7 @@
 
 [Artigo 31.º — Apoio pontual](anexo/artigo-0031.md)
 
-[Artigo 32.º — Reorçamentação](anexo/artigo-0032.md)
+[Artigo 32.º — Atribuição do valor de apoio e reorçamentação](anexo/artigo-0032.md)
 
 [Artigo 33.º — Limites ao apoio financeiro](anexo/artigo-0033.md)
 
@@ -99,6 +99,32 @@
 [Artigo 37.º — Reembolso](anexo/artigo-0037.md)
 
 [Artigo 38.º — Auditorias](anexo/artigo-0038.md)
+
+#### Secção IV — Programa de Apoio às Associações de Caráter Juvenil (PAACJ)
+
+> Aditado pelo/a Artigo 7.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15
+
+[Artigo 38.º-A — Âmbito](anexo/artigo-0038-a.md)
+
+[Artigo 38.º-B — Candidatos](anexo/artigo-0038-b.md)
+
+[Artigo 38.º-C — Apoio Anual](anexo/artigo-0038-c.md)
+
+[Artigo 38.º-D — Método de atribuição do apoio anual](anexo/artigo-0038-d.md)
+
+[Artigo 38.º-E — Método de atribuição do apoio pontual](anexo/artigo-0038-e.md)
+
+[Artigo 38.º-F — Limites ao apoio financeiro](anexo/artigo-0038-f.md)
+
+[Artigo 38.º-G — Atribuição do valor de apoio e reorçamentação](anexo/artigo-0038-g.md)
+
+[Artigo 38.º-H — Transferência dos apoios financeiros](anexo/artigo-0038-h.md)
+
+[Artigo 38.º-I — Avaliação](anexo/artigo-0038-i.md)
+
+[Artigo 38.º-J — Reembolso](anexo/artigo-0038-j.md)
+
+[Artigo 38.º-K — Dotações do Programa](anexo/artigo-0038-k.md)
 
 ### Capítulo III — Disposições finais
 

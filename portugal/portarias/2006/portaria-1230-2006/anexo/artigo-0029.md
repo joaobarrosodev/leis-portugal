@@ -6,4 +6,6 @@ a) Plano de actividades para um ano económico, que discrimine os objectivos a a
 
 b) Orçamento detalhado para as actividades a decorrer no ano civil em causa.
 
-2 - Os documentos referidos nos números anteriores são entregues nos serviços centrais do IPJ por depósito ou carta registada com aviso de recepção.
+2 - Os documentos referidos nos números anteriores são entregues nos serviços do IPDJ, I. P., por depósito, por carta registada com aviso de receção ou por via eletrónica.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15
