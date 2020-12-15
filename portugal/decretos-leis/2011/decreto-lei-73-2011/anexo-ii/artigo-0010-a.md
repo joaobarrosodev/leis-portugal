@@ -7,3 +7,5 @@
 3 - A aplicação do disposto nos números anteriores está dependente da exequibilidade técnica e da viabilidade económica, dos impactes globais no ambiente, na saúde humana e sociais e do respeito pelo funcionamento adequado do mercado interno.
 
 4 - A responsabilidade do produtor do produto pela gestão dos resíduos provenientes dos seus próprios produtos pode ser assumida a título individual ou transferida para um sistema integrado, nos termos da lei, ou ainda através da celebração de acordos voluntários entre o produtor do produto e a ANR.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

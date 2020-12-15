@@ -19,3 +19,5 @@ c) A uma entidade licenciada responsável por sistemas de gestão de fluxos espe
 6 - A responsabilidade pela gestão dos resíduos, conforme definido nos n.os 1 e 3 do presente artigo, extingue-se pela transferência para uma das entidades referidas nas alíneas b) e c) do número anterior.
 
 7 - As pessoas singulares ou colectivas que procedem, a título profissional, à recolha ou transporte de resíduos devem entregar os resíduos recolhidos e transportados em operadores licenciados para o tratamento de resíduos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

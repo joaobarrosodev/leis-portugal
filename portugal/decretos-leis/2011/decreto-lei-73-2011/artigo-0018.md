@@ -13,3 +13,5 @@ d) Os artigos 19.º e 25.º, os n.os 2 do artigo 28.º e 4 do artigo 31.º, as a
 e) O n.º 3 do artigo 23.º e o artigo 24.º do Decreto-Lei n.º 6/2009, de 6 de Janeiro;
 
 f) Os n.os 2 e 3 do artigo 19.º do Decreto-Lei n.º 210/2009, de 3 de Setembro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

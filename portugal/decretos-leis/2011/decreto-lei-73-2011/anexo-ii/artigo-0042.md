@@ -7,3 +7,5 @@
 3 - Nos casos a que se refere o número anterior, a entidade coordenadora do procedimento de licenciamento envia a documentação exigível nos termos dos artigos 27.º e 32.º do presente decreto-lei à entidade competente para emitir parecer, determinada nos termos do artigo 24.º
 
 4 - A entidade competente emite parecer vinculativo prévio à licença de instalação no prazo de 30 dias.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

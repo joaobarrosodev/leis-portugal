@@ -15,3 +15,5 @@ d) Se verifique um aumento superior a 20 % da quantidade de resíduos geridos.
 3 - Sempre que as alterações introduzidas consubstanciem um novo pedido nos termos do número anterior, o pedido é instruído, com as necessárias adaptações, nos termos do disposto nos artigos 27.º e 32.º
 
 4 - Os termos da alteração da licença são averbados no alvará original.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

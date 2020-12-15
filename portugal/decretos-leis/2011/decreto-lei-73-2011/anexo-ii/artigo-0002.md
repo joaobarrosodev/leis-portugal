@@ -27,3 +27,5 @@ b) Resíduos resultantes da prospecção, extracção, tratamento e armazenagem 
 c) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro, com excepção dos destinados à incineração, à deposição em aterros ou à utilização numa unidade de biogás ou de compostagem;
 
 d) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1069" title="Link para Regulamento da Comunidade Europeia">1069/2009</a>, do Parlamento Europeu e do Conselho, de 21 de Outubro.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

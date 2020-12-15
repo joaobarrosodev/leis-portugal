@@ -19,3 +19,5 @@
 9 - As certidões provisórias emitidas ao abrigo do despacho n.º 24571/2002 (2.ª série), de 18 de Novembro, mantêm-se válidas durante o prazo nelas fixado.
 
 10 - Até à entrada em vigor das portarias regulamentares previstas no presente decreto-lei, mantêm-se em vigor as Portarias n.os 335/97, de 16 de Maio, e 792/98, de 22 de Setembro, e demais actos complementares.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

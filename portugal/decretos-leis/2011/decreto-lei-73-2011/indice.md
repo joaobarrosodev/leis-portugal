@@ -42,13 +42,19 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 4.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 19.º)](anexo-ii/anexo.md)
 
 ## Título I — Disposições e princípios gerais
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 1.º — Objecto](anexo-ii/artigo-0001.md)
 
@@ -57,6 +63,8 @@
 [Artigo 3.º — Definições](anexo-ii/artigo-0003.md)
 
 ### Capítulo II — Princípios gerais da gestão de resíduos
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 4.º — Princípio da auto-suficiência e da proximidade](anexo-ii/artigo-0004.md)
 
@@ -76,7 +84,11 @@
 
 ## Título II — Regulação da gestão de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Planeamento da gestão de resíduos
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 11.º — Autoridade Nacional dos Resíduos](anexo-ii/artigo-0011.md)
 
@@ -102,6 +114,8 @@
 
 ### Capítulo II — Normas técnicas das actividades de tratamento de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 [Artigo 20.º — Normas técnicas](anexo-ii/artigo-0020.md)
 
 [Artigo 21.º — Transporte de resíduos](anexo-ii/artigo-0021.md)
@@ -116,7 +130,11 @@
 
 ### Capítulo III — Licenciamento das actividades de tratamento de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 23.º — Sujeição e licenciamento](anexo-ii/artigo-0023.md)
 
@@ -129,6 +147,8 @@
 [Artigo 26.º-A — Plataforma electrónica de gestão dos processos de licenciamento](anexo-ii/artigo-0026-a.md)
 
 #### Secção II — Procedimento
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 27.º — Pedido de licenciamento](anexo-ii/artigo-0027.md)
 
@@ -148,6 +168,8 @@
 
 #### Secção III — Vicissitudes da licença e controlo da operação licenciada
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 [Artigo 34.º — Adaptabilidade da licença](anexo-ii/artigo-0034.md)
 
 [Artigo 35.º — Renovação da licença](anexo-ii/artigo-0035.md)
@@ -163,6 +185,8 @@
 [Artigo 40.º — Cessação da actividade](anexo-ii/artigo-0040.md)
 
 #### Secção IV — Outros regimes de licenciamento
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 41.º](anexo-ii/artigo-0041.md)
 
@@ -188,7 +212,11 @@
 
 ## Título III — Registo de informação e acompanhamento da gestão de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Sistema integrado de registo electrónico de resíduos
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 45.º — Registo electrónico](anexo-ii/artigo-0045.md)
 
@@ -206,6 +234,8 @@
 
 ### Capítulo II — Acompanhamento da gestão de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 [Artigo 50.º — Comissão de Acompanhamento da Gestão de Resíduos](anexo-ii/artigo-0050.md)
 
 [Artigo 51.º — Comissões de acompanhamento local](anexo-ii/artigo-0051.md)
@@ -214,7 +244,11 @@
 
 ## Título IV — Regime económico e financeiro da gestão de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Taxas
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 52.º — Taxas gerais de licenciamento](anexo-ii/artigo-0052.md)
 
@@ -238,6 +272,8 @@
 
 ### Capítulo II — Mercado de resíduos
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 [Artigo 61.º — Liberdade de comércio](anexo-ii/artigo-0061.md)
 
 [Artigo 62.º — Mercado organizado de resíduos](anexo-ii/artigo-0062.md)
@@ -250,7 +286,11 @@
 
 ## Título V — Regime contra-ordenacional e disposições finais e transitórias
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 ### Capítulo I — Fiscalização e contra-ordenações
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 66.º — Fiscalização](anexo-ii/artigo-0066.md)
 
@@ -267,6 +307,8 @@
 [Artigo 72.º](anexo-ii/artigo-0072.md)
 
 ### Capítulo II — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
 
 [Artigo 72.º-A — Relatório e informação à Comissão Europeia](anexo-ii/artigo-0072-a.md)
 

@@ -45,3 +45,5 @@ b) A possibilidade de acolhimento da instalação em causa através de procedime
 15 - No caso previsto no número anterior é permitida a laboração da instalação a título provisório pelo prazo de dois anos a contar da notificação da decisão final, findo o qual, não se verificando a conclusão do procedimento referido no número anterior, a entidade licenciadora notifica o operador para o encerramento da instalação nos termos do número seguinte.
 
 16 - Sempre que se verifique o disposto no número anterior, a entidade licenciadora define um prazo para o encerramento da instalação, a fixar entre o mínimo de 3 e o máximo de 12 meses, bem como as condições técnicas necessárias e adequadas para o efeito.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

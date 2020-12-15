@@ -33,3 +33,5 @@ o) A Portaria n.º 613/2005, de 27 de Julho;
 p) O despacho n.º 24 571/2002 (2.ª série), de 18 de Novembro.
 
 2 - As remissões legais e regulamentares para os diplomas identificados no número anterior consideram-se feitas para o presente decreto-lei e para a legislação e regulamentação complementar nele previstas.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

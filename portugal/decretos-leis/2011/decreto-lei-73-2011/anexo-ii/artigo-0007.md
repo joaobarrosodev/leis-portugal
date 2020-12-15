@@ -31,3 +31,5 @@ b) Um aumento mínimo para 70 % em peso relativamente à preparação para a reu
 8 - Com vista à concretização das metas previstas no n.º 6, sempre que tecnicamente exequível, é obrigatória a utilização de pelo menos 5 % de materiais reciclados ou que incorporem materiais reciclados relativamente à quantidade total de matérias-primas usadas em obra, no âmbito da contratação de empreitadas de construção e de manutenção de infra-estruturas ao abrigo do Códigos dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro.
 
 9 - Os materiais referidos no número anterior devem ser certificados pelas entidades competentes, nacionais ou europeias, de acordo com a legislação aplicável.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

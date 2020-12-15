@@ -5,3 +5,5 @@
 2 - A ANR, em colaboração com as demais entidades licenciadoras, garante a interoperabilidade da plataforma electrónica de gestão dos processos de licenciamento com outras plataformas electrónicas de licenciamento, nomeadamente a que suporta o licenciamento do exercício da actividade industrial.
 
 3 - A actualização da plataforma electrónica de gestão dos processos de licenciamento, incluindo designadamente a emissão, renovação, alteração ou transmissão de licenças, bem como as respectivas suspensões ou revogações, é da competência das entidades licenciadoras definidas nos termos do artigo 24.º
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

@@ -15,3 +15,5 @@ a) A conformidade ou desconformidade da instalação e ou equipamento com o proj
 b) O cumprimento das condições previamente estabelecidas.
 
 6 - A não realização da vistoria no prazo de 20 dias após a recepção do pedido equivale à verificação da conformidade da instalação ou equipamento com o projecto inicialmente apresentado.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

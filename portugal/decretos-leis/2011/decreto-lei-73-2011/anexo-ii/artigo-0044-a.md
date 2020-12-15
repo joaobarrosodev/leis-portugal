@@ -15,3 +15,5 @@ d) A substância ou objecto cumprir os requisitos relevantes como produto em mat
 3 - Para que determinada substância ou objecto possa ser considerado subproduto, os interessados, através das respectivas associações sectoriais ou individualmente, apresentam um pedido junto da ANR, o qual é decidido no prazo de 90 dias.
 
 4 - A ANR publicita no seu sítio na Internet os critérios referidos no n.º 2, a lista dos interessados que obtiveram decisão favorável, bem como a informação relevante para a decisão adoptada.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

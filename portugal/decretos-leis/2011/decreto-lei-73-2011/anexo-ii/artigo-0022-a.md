@@ -7,3 +7,5 @@
 3 - Os óleos usados são recolhidos selectivamente, sempre que tecnicamente exequível, e tratados em conformidade com os princípios da hierarquia de gestão de resíduos e da protecção da saúde humana e do ambiente.
 
 4 - É proibida a mistura de óleos usados de características diferentes bem como a mistura de óleos usados com outros tipos de resíduos ou substâncias se tecnicamente exequível e economicamente viável e quando a mistura em causa impeça o tratamento dos óleos usados.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
