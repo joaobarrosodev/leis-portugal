@@ -8,7 +8,7 @@ b) 60 dias, incluindo eventuais períodos de paragem anteriormente apoiados ao a
 
 2 - São contabilizadas, para efeitos do cômputo de 30 dias referido no número anterior, as paragens iniciadas desde 14 de outubro, que tenham ocorrido em, pelo menos, 5 dias consecutivos.
 
-3 - As paragens a realizar posteriormente a 2 de novembro de 2020 devem ter uma duração mínima de 14 dias consecutivos cada, mediando entre elas, desde que facultativas, um período não inferior a 5 dias consecutivos.
+3 - As paragens a realizar posteriormente a 10 de dezembro de 2020 devem ter uma duração mínima de 5 dias consecutivos cada.
 
 4 - O armador fica obrigado a informar a Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos (DGRM) do período de paragem da embarcação objeto da candidatura, através do endereço de correio eletrónico covidcessacao@dgrm.mm.gov.pt, nos seguintes prazos:
 
@@ -21,5 +21,7 @@ b) No caso de paragem a realizar após 1 de novembro de 2020, com três dias út
 6 - A cessação temporária de atividade da embarcação é elegível quando confirmada pela DGRM.
 
 7 - Às paragens enquadráveis no presente artigo não se aplica a condição prevista no n.º 3 do artigo 9.º, o que não invalida que a operação só possa ser aprovada quando tenha enquadramento orçamental.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 286-A/2020 - Diário da República n.º 241/2020, 1º Suplemento, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804), em vigor a partir de 2020-12-15
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 258/2020 - Diário da República n.º 213/2020, Série I de 2020-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352), em vigor a partir de 2020-11-02

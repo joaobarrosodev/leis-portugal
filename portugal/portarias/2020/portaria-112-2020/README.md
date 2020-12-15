@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-05-09 | Portaria n.º 112/2020 |
 | 2020-08-26 | Declaração de Retificação n.º 40/2020 |
 | 2020-11-02 | Portaria n.º 258/2020 |
+| 2020-12-15 | Portaria n.º 286-A/2020 |
