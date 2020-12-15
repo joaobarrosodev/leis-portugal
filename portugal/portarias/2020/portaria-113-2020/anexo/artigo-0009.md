@@ -1,12 +1,6 @@
 ###### Artigo 9.º — Apresentação das candidaturas
 
-1 - As candidaturas são apresentadas online pelos armadores através do Balcão 2020, acessível em www.balcao.portugal2020.pt, nos termos e condições previstos em anúncio divulgado no portal do Portugal 2020, em www.portugal2020.pt, e no portal do Mar 2020, e nos seguintes prazos:
-
-a) No caso de paragem a realizar após a entrada em vigor do presente regulamento, no prazo de 20 dias úteis contados do seu início;
-
-b) No caso de paragem já iniciada, no prazo de 20 dias úteis contados da data da entrada em vigor do presente regime de apoio.
-
-c) No caso de paragem já iniciada que resulte de obrigação estabelecida pelas autoridades de saúde competentes, no prazo de 20 dias úteis contados da data da entrada em vigor da presente alteração.
+1 - As candidaturas são apresentadas online pelos armadores através do Balcão 2020, acessível em www.balcao.portugal2020.pt, nos termos e condições previstos em anúncio divulgado no portal do Portugal 2020, em www.portugal2020.pt, e no portal do Mar 2020.
 
 2 - O anúncio de abertura de candidaturas é aprovado pelo gestor do programa Mar 2020 e pode, sem prejuízo do disposto no presente regulamento, prever, nomeadamente:
 
@@ -14,7 +8,7 @@ a) Fases de decisão de candidaturas;
 
 b) A dotação orçamental a atribuir;
 
-c) Prazo específico de submissão das candidaturas que envolvam um ou mais períodos de paragem compreendidos entre 14 de outubro e 31 de dezembro de 2020.
+c) Prazo específico de submissão de candidaturas.
 
 3 - A paragem a iniciar após a data da entrada em vigor do presente regulamento deve ser precedida de pedido de confirmação pelo armador de que tem enquadramento orçamental.
 
@@ -29,6 +23,8 @@ c) Cópia da inscrição dos tripulantes na Segurança Social, exigida na alíne
 5 - Quando se justifique, pode ser solicitada a apresentação das declarações mensais de remunerações dos tripulantes e/ou os respetivos contratos de trabalho, os quais identificam a respetiva situação profissional.
 
 6 - Na impossibilidade de apresentação imediata de algum dos documentos previstos nas alíneas a) a c) do n.º 4, pode, em coerência com o disposto na parte inicial do artigo 13.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, ser diferida a sua apresentação até ao primeiro pedido de pagamento, contanto que a candidatura seja instruída com declaração do beneficiário, sob compromisso de honra, em como estão cumpridos os requisitos previstos nas alíneas b) e c) do n.º 1 do artigo 6.º
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 286-A/2020 - Diário da República n.º 241/2020, 1º Suplemento, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804), em vigor a partir de 2020-12-15
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 258/2020 - Diário da República n.º 213/2020, Série I de 2020-11-02](https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352), em vigor a partir de 2020-11-02
 
