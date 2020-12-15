@@ -1,0 +1,3 @@
+###### Artigo 25.º-A
+
+Sem prejuízo das disposições sobre acordos de assistência administrativa mútua ou protocolos sobre questões aduaneiras concluídos entre a União e países terceiros, o Conselho pode autorizar a Comissão a negociar com países terceiros acordos que prevêem o reconhecimento mútuo dos controlos das exportações de produtos de dupla utilização abrangidos pelo presente regulamento e, em particular, a eliminar requisitos de autorização para reexportações no território da União. Estas negociações devem ser conduzidas nos termos dos procedimentos estabelecidos no artigo 207.º, n.º 3, do Tratado sobre o Funcionamento da União Europeia e do Tratado que institui a Comunidade Europeia da Energia Atómica, se for o caso.
