@@ -4,11 +4,11 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Publicação dos estatutos](artigo-0002.md)
+[Artigo 2.º — Publicitação dos estatutos](artigo-0002.md)
 
-[Artigo 3.º — Processo de publicação para as associações juvenis e equiparadas](artigo-0003.md)
+[Artigo 3.º — Processo de reconhecimento das associações juvenis e equiparadas](artigo-0003.md)
 
-[Artigo 4.º — Processo da publicação para as associações de estudantes](artigo-0004.md)
+[Artigo 4.º — Processo de publicitação das associações de estudantes](artigo-0004.md)
 
 [Artigo 5.º — Federações de associações](artigo-0005.md)
 
@@ -29,3 +29,5 @@
 [Artigo 13.º — Aplicação subsidiária](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
