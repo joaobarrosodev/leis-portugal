@@ -14,4 +14,8 @@
 
 6 - Cabe ao Ministério da Educação financiar as candidaturas apresentadas pelas associações das escolas secundárias do ensino público, de acordo com os seguintes procedimentos:
 
-O IPJ, até 31 de Março de cada ano, comunica ao Ministério da Educação (Gabinete de Gestão Financeira) e a cada um dos estabelecimentos de ensino que tenham associação de estudantes com candidatura aprovada a verba a atribuir à respectiva associação com contrapartida em receitas próprias não consignadas.
+a) O IPJ, até 31 de Março de cada ano, comunica ao Ministério da Educação (Gabinete de Gestão Financeira) e a cada um dos estabelecimentos de ensino que tenham associação de estudantes com candidatura aprovada a verba a atribuir à respectiva associação com contrapartida em receitas próprias não consignadas.
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15
+
+> Retificado pelo/a [Declaração de Rectificação n.º 22/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2007-520474), produz efeitos a partir de 2007-02-10

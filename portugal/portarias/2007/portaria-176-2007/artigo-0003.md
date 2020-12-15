@@ -19,3 +19,5 @@ b) Orçamento detalhado correspondente ao ano civil em que decorrem as actividad
 7 - As candidaturas apresentadas pelas associações de estudantes do ensino secundário das escolas públicas são decididas por despacho conjunto dos membros do Governo responsáveis pelas áreas da juventude e da educação.
 
 8 - Após despacho dos membros do Governo correspondentes, o IPJ comunica a decisão ao utilizador via endereço electrónico.
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15

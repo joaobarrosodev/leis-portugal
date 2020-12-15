@@ -13,3 +13,5 @@ b) Elaborar um relatório final até 1 de Março do ano seguinte acompanhado dos
 4 - Sempre que se verifique mudança ou alteração da direcção, no ano civil em que decorrem as actividades aprovadas, deve ser preenchido, no prazo máximo de 20 dias após a tomada de posse da nova direcção e com carácter especial, um relatório intercalar.
 
 5 - O disposto no número anterior não tem aplicação sempre que a mudança de direcção decorra em tempo útil de entrega do relatório intercalar referido na alínea a) do n.º 1 do presente artigo.
+
+> Revogado pelo/a Artigo 9.º do/a [Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061), em vigor a partir de 2020-12-15
