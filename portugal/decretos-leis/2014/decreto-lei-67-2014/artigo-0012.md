@@ -10,4 +10,6 @@
 
 5 - A APA, I. P., pode propor a realização de acordos com os setores económicos envolvidos de forma a incentivar as entidades que efetuem operações de tratamento a introduzir sistemas certificados de gestão ambiental, nos termos do Regulamento (CE) n.º <a href="eurlex.asp?ano=2009&id=309R1221" title="Link para Regulamento da Comunidade Europeia">1221/2009</a>, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), e do Decreto-Lei n.º 95/2012, de 20 de abril.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

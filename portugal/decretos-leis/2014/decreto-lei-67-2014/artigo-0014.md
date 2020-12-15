@@ -18,4 +18,6 @@ e) Informação adequada aos utilizadores.
 
 4 - Nas atividades de preparação para reutilização para fins sociais ou humanitários, realizadas exclusivamente no âmbito de contratos com as entidades gestoras dos sistemas coletivos de gestão de REEE, o licenciamento previsto no n.º 1 do artigo anterior pode ser substituído por uma garantia de conformidade com os requisitos exigidos à preparação para reutilização definidos nos termos do n.º 3 do mesmo artigo, desde que seja previamente comunicado à APA, I. P., mediante a apresentação, pela entidade gestora, do respetivo contrato e da garantia de conformidade.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

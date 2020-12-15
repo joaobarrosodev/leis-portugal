@@ -70,4 +70,6 @@ k) O incumprimento da manutenção de registos cronológicos nos termos do dispo
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181) É revogada a alínea g) do n.º 3 do artigo 41.º do Decreto-Lei n.º 67/2014, de 7 de maio, na parte que se refere ao incumprimento da obrigação da informação prevista no seu artigo 39.º
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
+
 > Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
