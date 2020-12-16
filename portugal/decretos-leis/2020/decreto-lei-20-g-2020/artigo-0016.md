@@ -6,6 +6,8 @@ a) Ter por objetivo a realização de um investimento de valor em despesa elegí
 
 b) Não estar iniciado à data de apresentação da candidatura;
 
-c) Ter uma duração máxima de execução de seis meses, a contar da data de notificação da decisão favorável, tendo como data limite 31 de dezembro de 2020;
+c) Ter uma duração máxima de execução de nove meses, a contar da data de notificação da decisão favorável, tendo como data limite 31 de março de 2021;
 
 d) Estar em conformidade com as disposições legais e regulamentares que lhes forem aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103/2020 - Diário da República n.º 242/2020, Série I de 2020-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2020-151064868), em vigor a partir de 2020-12-16
