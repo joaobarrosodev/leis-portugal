@@ -2,7 +2,9 @@
 
 1. O presente regulamento aplica-se aos produtos e partes de produtos de origem vegetal e animal enumerados no anexo I, destinados a ser utilizados como géneros alimentícios ou como alimentos para animais, frescos, transformados e/ou compostos, no interior ou à superfície dos quais possam estar presentes resíduos de pesticidas.
 
-2. O presente regulamento não se aplica aos produtos enumerados no anexo I quando for possível provar, de forma adequada, que se destinam:
+2.
+
+O presente regulamento não se aplica aos produtos enumerados no anexo I quando for possível provar, de forma adequada, que se destinam:
 
 a) Ao fabrico de produtos que não sejam géneros alimentícios nem alimentos para animais; ou
 
@@ -12,4 +14,4 @@ c) As actividades autorizadas pela legislação nacional para o ensaio de subst�
 
 3. Os limites máximos de resíduos de pesticidas fixados de acordo com o presente regulamento não são aplicáveis aos produtos enumerados no anexo I que se destinem a ser exportados para países terceiros e tratados antes da exportação, quando tenha sido provado de forma adequada que o país terceiro de destino requer ou aceita esse tratamento específico, a fim de evitar a introdução de organismos prejudiciais no seu território.
 
-4. O presente regulamento é aplicável sem prejuízo das Directivas 98/8/CE ([^1^](http://publications.europa.eu/resource/cellar/f3198399-f1ed-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0001)) e 2002/32/CE e do Regulamento (CEE) n.º 2377/90 ([^2^](http://publications.europa.eu/resource/cellar/f3198399-f1ed-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0002)).
+4. O presente regulamento é aplicável sem prejuízo das Directivas 98/8/CE ([^1^](http://publications.europa.eu/resource/cellar/2bd7c271-1df7-11eb-b57e-01aa75ed71a1.0019.02/DOC_2#E0001)) e 2002/32/CE e do Regulamento (CEE) n.º 2377/90 ([^2^](http://publications.europa.eu/resource/cellar/2bd7c271-1df7-11eb-b57e-01aa75ed71a1.0019.02/DOC_2#E0002)).
