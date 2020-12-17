@@ -2,4 +2,4 @@
 
 (ver documento original)
 
-O Ministro do Trabalho, Solidariedade e Segurança Social, José António Fonseca Vieira da Silva, em 8 de novembro de 2017.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 287/2020 - Diário da República n.º 243/2020, Série I de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/287-2020-151323087), em vigor a partir de 2020-12-17
