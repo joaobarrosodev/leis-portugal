@@ -1,595 +1,321 @@
-## Anexo 12 — Modelo de divulgação e envio à CMVM da carteira dos organismos de investimento coletivo
+## Anexo 12 — Composição discriminada da carteira de organismos de investimento coletivo em valores mobiliários de organismos de investimento alternativo em valores mobiliários e de organismos de investimento em ativos não financeiros
 
-(informação prevista no artigo 78.º)
+O presente Anexo é preenchido nos termos do Regulamento da CMVM n.º 3/2016.
 
-12.1 - Organismos de Investimento Coletivo em Valores Mobiliários, Organismos de Investimento Alternativo em Valores Mobiliários e Organismos de Investimento em Ativos não Financeiros.
+Quanto ao nome do ficheiro:
 
-A - Composição discriminada da carteira dos Organismos de Investimento Coletivo (OIC)
+(ver documento original)
 
-1 - Instrumentos financeiros negociados em mercado regulamentado
+Quanto à estrutura e conteúdo do ficheiro de dados:
 
-1.1 - Mercados regulamentados nacionais
+As especificações técnicas relativas ao ficheiro "CFM" a enviar à CMVM constam do documento "2020_reporte_CFM_schemas.zip" ou em versões atualizadas do mesmo, disponível no sítio da internet da CMVM.
 
-1.1.1 - Títulos de dívida pública
+Opção de reporte com conteúdo
 
-1.1.2 - Outros fundos públicos e equiparados
+No conteúdo a reportar o elemento ConteudoReporte do cabeçalho deve conter a indicação "REPO" e o elemento identificador de reporte nulo do corpo do ficheiro não deve ser preenchido, sendo preenchidos os restantes elementos do corpo do ficheiro de acordo com as instruções infra.
 
-1.1.3 - Obrigações diversas
+Bloco de informação n.º 1: Informação sobre instrumentos financeiros admitidos, em processo de admissão ou não admitidos à negociação em plataformas de negociação, com os seguintes campos:
 
-1.1.4 - Ações
+Código de categoria (Campo 1): Campo que identifica o código de categoria do instrumento financeiro, sendo preenchido com o código da tabela 1.
 
-1.1.5 - Títulos de participação
+Código do instrumento financeiro 1 (Campo 2): Campo que identifica o código do instrumento financeiro que integra a carteira sob gestão, sendo preenchido com:
 
-1.1.6 - Unidades de participação de organismos de investimento coletivo
+O International Standard Identification Number (ISIN), nos termos definidos na Norma ISO 6166, sempre que aplicável, e
 
-1.1.7 - Direitos
+"NA" caso não exista ISIN.
 
-1.1.8 - Warrants Autónomos
+Código do instrumento financeiro 2 (Campo 3): Campo que identifica código adicional do instrumento financeiro que integra a carteira sob gestão, sendo preenchido com o Classification of Financial Instruments (CFI), nos termos definidos na Norma ISO 10962.
 
-1.1.9 - Opções
+Descrição do instrumento financeiro (Campo 4): Campo que identifica a designação do instrumento financeiro.
 
-1.1.10 - Outros instrumentos financeiros
+Código do mercado (Campo 5): Campo que identifica a plataforma de negociação onde o instrumento financeiro se encontra admitido à negociação ou no qual será admitido para os instrumentos financeiros em processo de admissão, sendo preenchido com:
 
-1.2 - Sistemas de negociação multilateral nacionais
+O respetivo Market Identifier Code (MIC), nos termos definidos na Norma ISO 10383, para os instrumentos financeiros admitidos, ou em processo de admissão, à negociação em mercado regulamentado, em sistema de negociação multilateral ou em sistema de negociação organizada.
 
-1.2.1 - Títulos de dívida pública
+Caso o instrumento se encontre admitido em mais do que uma plataforma de negociação, o campo deve ser preenchido com o MIC Code do mercado onde o mesmo é normalmente transacionado pela entidade responsável pela gestão.
 
-1.2.2 - Outros fundos públicos e equiparados
+"XXXX", para os instrumentos financeiros não admitidos à negociação.
 
-1.2.3 - Obrigações diversas
+Tipo de OIC (Campo 6): Campo que é preenchido com:
 
-1.2.4 - Ações
+"S", tratando-se de OICVM estabelecidos ou não em território nacional;
 
-1.2.5 - Títulos de participação
+"N", tratando-se de OIC, que não sejam OICVM estabelecidos ou não em território nacional;
 
-1.2.6 - Unidades de participação de organismos de investimento coletivo
+"NA", quando não aplicável (para os códigos de categoria (campo 1) que não sejam CC05, CC18 e CC31).
 
-1.2.7 - Direitos
+País do emitente (Campo 7): Campo que identifica o país do emitente do instrumento financeiro.
 
-1.2.8 - Warrants Autónomos
+Código do emitente (Campo 8): Campo que identifica o código LEI relativo ao emitente do instrumento financeiro. Caso não seja aplicável, este campo deverá ser preenchido com "NA".
 
-1.2.9 - Opções
+Descrição do emitente (Campo 9): Campo que identifica o nome ou denominação do emitente do instrumento financeiro.
 
-1.2.10 - Outros instrumentos financeiros
+Descrição do ativo subjacente (Campo 10): Campo que identifica a designação do(s) ativo(s) subjacente(s) (qualquer que seja o instrumento financeiro derivado).
 
-1.3 - Mercados regulamentados de Estado-Membro
+Notação de risco da emissão ou do emitente (Campo 11): Campo que é preenchido com:
 
-1.3.1 - Títulos de dívida pública
+A notação de risco da emissão do título de dívida, ou na sua inexistência, notação do risco do emitente à data da carteira, atribuído por agências internacionalmente reconhecidas. No caso da existência de duas ou mais notações, corresponde à notação mais baixa.
 
-1.3.2 - Outros fundos públicos e equiparados
+"NA", no caso de inexistência de notação de risco da emissão ou do emitente.
 
-1.3.3 - Obrigações diversas
+Tipo de notação de risco (Campo 12): Campo que é preenchido com:
 
-1.3.4 - Ações
+"O", se o campo anterior tiver sido preenchido com notação de risco da emissão;
 
-1.3.5 - Títulos de participação
+"E", se o campo anterior tiver sido preenchido com notação de risco do emitente;
 
-1.3.6 - Unidades de participação de organismos de investimento coletivo
+"NA", se o campo anterior tiver sido preenchido com "NA".
 
-1.3.7 - Direitos
+Grupo (Campo 13): Campo que é preenchido com "S" ou "N", consoante o instrumento financeiro seja ou não:
 
-1.3.8 - Warrants Autónomos
+a) Emitido ou garantido por entidade previstas nas alíneas a) a h) do artigo 147.º do RGOIC;
 
-1.3.9 - Opções
+b) Emitido por organismo de investimento coletivo gerido pela entidade responsável pela gestão do organismo objeto de reporte ou gerido por entidade que com ela se encontre em relação de grupo para efeitos de consolidação de contas, na aceção referida no n.º 13 do artigo 176.º do RGOIC; ou
 
-1.3.10 - Outros instrumentos financeiros
+c) Emitido por entidade em relação de grupo para efeitos de consolidação de contas, na aceção referida no n.º 13 do artigo 176.º do RGOIC, com outro emitente de outro ativo em carteira.
 
-1.4 - Sistemas de negociação multilateral de Estado-Membro da União Europeia
+Entidade de grupo (Campo 14): Campo que é preenchido caso o campo "Grupo" ser igual a "S", do seguinte modo:
 
-1.4.1 - Títulos de dívida pública
+Estando em causa situação prevista na alínea a) do campo "Grupo", é inserida a abreviatura "SG", "DP" ou "OUT" consoante a entidade que tenha emitido ou garantido o ativo ou passivo esteja relacionada com a entidade responsável pela gestão, com o depositário ou com outra entidade, respetivamente. No caso de a entidade ser enquadrável em mais do que uma opção deverá ser utilizada a abreviatura "SG" em detrimento de "DP" e "OUT" ou "DP" em detrimento de "OUT".
 
-1.4.2 - Outros fundos públicos e equiparados
+Estando em causa a situação prevista na alínea b) do campo "Grupo", é inserida a abreviatura "OIC".
 
-1.4.3 - Obrigações diversas
+Estando em causa a situação prevista na alínea c) do campo "Grupo", é inserido o código de identificação do ativo, utilizando para o efeito a abreviatura "G" seguida de um número sequencial (com início em "00001" para o primeiro grupo até "nnnnn" para o grupo "n"), que estabeleça uma relação historicamente inequívoca e constante com o grupo. Esta identificação deverá ser igual para todos os fundos geridos por uma entidade responsável pela gestão.
 
-1.4.4 - Ações
+Código da moeda (Campo 15): Campo que identifica a moeda em que o preço do instrumento financeiro originariamente se encontra expresso, sendo preenchido nos termos da norma ISO 4217.
 
-1.4.5 - Títulos de participação
+Quantidade do instrumento financeiro (Campo 16): Campo que identifica a quantidade ou valor nominal do instrumento financeiro em carteira.
 
-1.4.6 - Unidades de participação de organismos de investimento coletivo
+Preço do instrumento financeiro (Campo 17): Campo que é preenchido com o valor unitário do ativo em carteira na moeda em que foi adquirido ou em percentagem quando se trate de instrumento representativo de dívida.
 
-1.4.7 - Direitos
+Indicação do preço do instrumento financeiro (Campo 18): Campo preenchido com "V", caso o campo anterior tenha sido preenchido com valor, "P", caso tenha sido preenchido em percentagem.
 
-1.4.8 - Warrants Autónomos
+Tipo de preço do instrumento financeiro (Campo 19): Campo que identifica o tipo de preço do instrumento financeiro sendo preenchido com:
 
-1.4.9 - Opções
+"N", caso o preço tenha por base, o preço praticado no mercado em que o instrumento financeiro se encontre admitido à negociação;
 
-1.4.10 - Outros instrumentos financeiros
+"B", caso o preço tenha por base o valor médio das ofertas de compra e venda firmes;
 
-1.5 - Mercados regulamentados de países terceiros
+"O", caso o preço tenha por base o valor médio das ofertas de compra e venda definidas através de entidades especializadas;
 
-1.5.1 - Títulos de dívida pública
+"V", caso o preço tenha por base o valor médio das ofertas de compra difundidas através de entidades especializadas;
 
-1.5.2 - Outros fundos públicos e equiparados
+"A", caso o preço tenha por base os modelos de avaliação utilizados e reconhecidos universalmente nos mercados financeiros;
 
-1.5.3 - Obrigações diversas
+"U", caso o preço tenha por base o último valor da unidade de participação divulgado ao mercado pela respetiva entidade responsável pela gestão.
 
-1.5.4 - Ações
+Data do preço do instrumento financeiro (Campo 20): Campo que identifica a data do preço do instrumento financeiro.
 
-1.5.5 - Títulos de participação
+Montante total (Campo 21): Campo que identifica o montante total do instrumento financeiro na carteira, incluindo juros corridos se aplicável, em euros.
 
-1.5.6 - Unidades de participação de organismos de investimento coletivo
+Montante total na moeda de referência da carteira (Campo 22): Campo que identifica o montante total do instrumento financeiro na carteira, incluindo juros corridos se aplicável, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-1.5.7 - Direitos
+(ver documento original)
 
-1.5.8 - Warrants Autónomos
+TABELA 1
 
-1.5.9 - Opções
+Códigos de categoria dos ativos em carteira nos OICVM, OIAVM e OIAnF
 
-1.5.10 - Outros instrumentos financeiros
+(ver documento original)
 
-1.6 - Sistemas de negociação multilateral de países terceiros
+Bloco de informação n.º 2: Informação sobre ativos não financeiros da carteira, com os seguintes campos:
 
-1.6.1 - Títulos de dívida pública
+Código de categoria (Campo 1): Campo que identifica o código de categoria do ativo, sendo preenchido com o código da tabela 2.
 
-1.6.2 - Outros fundos públicos e equiparados
+Descrição do ativo (Campo 2): Campo que identifica a designação do ativo.
 
-1.6.3 - Obrigações diversas
+Grupo (Campo 3): Campo que é preenchido com "S" ou "N", consoante o ativo seja ou não:
 
-1.6.4 - Ações
+a) Emitido ou garantido por entidades previstas nas alíneas a) a h) do artigo 147.º do RGOIC;
 
-1.6.5 - Títulos de participação
+b) Emitido por organismo de investimento coletivo gerido pela entidade responsável pela gestão do organismo objeto de reporte ou gerido por entidade que com ela se encontre em relação de grupo para efeitos de consolidação de contas, na aceção referida no n.º 13 do artigo 176.º do RGOIC; ou
 
-1.6.6 - Unidades de participação de organismo de investimento coletivo
+c) Emitido por entidade em relação de grupo para efeitos de consolidação de contas, na aceção referida no n.º 13 do artigo 176.º do RGOIC, com outro emitente de outro ativo em carteira.
 
-1.6.7 - Direitos
+Entidade de grupo (Campo 4): Campo que é preenchido caso o campo "Grupo" ser igual a "S", do seguinte modo:
 
-1.6.8 - Warrants Autónomos
+Estando em causa situação prevista na alínea a) do campo "Grupo", é inserida a abreviatura "SG", "DP" ou "OUT" consoante a entidade que tenha emitido ou garantido o ativo ou passivo esteja relacionada com a entidade responsável pela gestão, com o depositário ou com outra entidade, respetivamente. No caso de a entidade ser enquadrável em mais do que uma opção deverá ser utilizada a abreviatura "SG" em detrimento de "DP" ou "OUT".
 
-1.6.9 - Opções
+Estando em causa a situação prevista na alínea b) do campo "Grupo", é inserida a abreviatura "OIC", ou
 
-1.6.10 - Outros instrumentos financeiros
+Estando em causa a situação prevista na alínea c) do campo "Grupo", é inserido o código de identificação do ativo, utilizando para o efeito a abreviatura "G" seguida de um número sequencial (com início em "00001" para o primeiro grupo até "nnnnn" para o grupo "n"), que estabeleça uma relação historicamente inequívoca e constante com o grupo. Esta identificação deverá ser igual para todos os fundos geridos por uma entidade responsável pela gestão.
 
-1.7 - Em processo de admissão em mercado nacional
+Código da moeda (Campo 5): Campo que identifica a moeda em que o preço do ativo originariamente se encontra expresso, sendo preenchido nos termos da norma ISO 4217.
 
-1.7.1 - Títulos de dívida pública
+Quantidade do ativo (Campo 6): Campo que identifica a quantidade do ativo em carteira.
 
-1.7.2 - Outros fundos públicos e equiparados
+Montante total (Campo 7): Campo que identifica o montante total do ativo na carteira, em euros.
 
-1.7.3 - Obrigações diversas
+Montante total na moeda de referência da carteira (Campo 8): Campo que identifica o montante total do ativo na carteira, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-1.7.4 - Ações
+(ver documento original)
 
-1.7.5 - Títulos de participação
+TABELA 2
 
-1.7.6 - Unidades de participação de organismo de investimento coletivo
+Códigos de categoria dos ativos em carteira nos OICVM, OIAVM, OIAnF
 
-1.7.7 - Direitos
+(ver documento original)
 
-1.7.8 - Warrants Autónomos
+Bloco de informação n.º 3: Informação sobre outros ativos e passivos da carteira, com os seguintes campos:
 
-1.7.9 - Opções
+Código de categoria (Campo 1): Campo que identifica o código de categoria dos outros ativos e passivos, sendo preenchido com o código da tabela 3.
 
-1.7.10 - Outros instrumentos financeiros
+Descrição do ativo ou passivo (Campo 2): Campo que identifica a designação do ativo ou passivo.
 
-1.8 - Em processo de admissão em mercado estrangeiro
+Código da entidade relevante (Campo 3): Campo que identifica a entidade junto da qual a entidade responsável pela gestão contratou os ativos e passivos, sendo preenchido com:
 
-1.8.1 - Títulos de dívida pública
+O código LEI, quando aplicável;
 
-1.8.2 - Outros fundos públicos e equiparados
+"NA", quando não aplicável.
 
-1.8.3 - Obrigações diversas
+Descrição da entidade relevante (Campo 4): Campo que identifica o nome ou denominação da entidade junto da qual a entidade responsável pela gestão contratou os ativos e passivos, sendo preenchido com:
 
-1.8.4 - Ações
+O nome ou denominação da entidade, quando aplicável;
 
-1.8.5 - Títulos de participação
+"NA", quando não aplicável.
 
-1.8.6 - Unidades de participação de organismo de investimento coletivo
+Data de emissão (Campo 5): Campo que identifica a data de contratação do ativo ou passivo, se aplicável.
 
-1.8.7 - Direitos
+Data de maturidade (Campo 6): Campo que identifica a data na qual o valor ativo ou passivo se vence, se aplicável.
 
-1.8.8 - Warrants Autónomos
+Grupo (Campo 7): Campo que é preenchido com "S" ou "N", consoante o ativo ou o passivo seja ou não:
 
-1.8.9 - Opções
+a) Emitido ou garantido por entidade previstas nas alíneas a) a h) do artigo 147.º do RGOIC;
 
-1.8.10 - Outros instrumentos financeiros
+b) Emitido por entidade em relação de grupo para efeitos de consolidação de contas, na aceção referida no n.º 13 do artigo 176.º do RGOIC, com outro emitente de outro ativo em carteira.
 
-2 - Outros valores
+Entidade de grupo (Campo 8): Campo que é preenchido caso o campo "Grupo" ser igual a "S", do seguinte modo:
 
-2.1 - Instrumentos financeiros nacionais não negociados em mercado regulamentado
+Estando em causa situação prevista na alínea a) do campo "Grupo", é inserida a abreviatura "SG", "DP" ou "OUT" consoante a entidade que tenha emitido ou garantido o ativo ou passivo esteja relacionada com a entidade responsável pela gestão, com o depositário ou com outra entidade, respetivamente. No caso de a entidade ser enquadrável em mais do que uma opção deverá ser utilizada a abreviatura "SG" em detrimento de "DP" e "OUT" ou "DP" em detrimento de "OUT".
 
-2.1.1 - Títulos de dívida pública
+Estando em causa a situação prevista na alínea b) do campo "Grupo", é inserida a abreviatura "OIC", ou
 
-2.1.2 - Outros fundos públicos e equiparados
+Estando em causa a situação prevista na alínea c) do campo "Grupo", é inserido o código de identificação do ativo, utilizando para o efeito a abreviatura "G" seguida de um número sequencial (com início em "00001" para o primeiro grupo até "nnnnn" para o grupo "n"), que estabeleça uma relação historicamente inequívoca e constante com o grupo. Esta identificação deverá ser igual para todos os fundos geridos por uma entidade responsável pela gestão.
 
-2.1.3 - Obrigações diversas
+Tipo de outros valores (Campo 9): Campo que identifica no caso de organismos de investimento coletivo em valores mobiliários, de organismos de investimento alternativo em valores mobiliários e de organismo de investimento em ativos não financeiros, sob a forma societária autogerida, sendo preenchido com:
 
-2.1.4 - Ações
+"I", caso respeite a outros valores ativos e passivos relativos à carteira de investimento;
 
-2.1.5 - Títulos de participação
+"N", caso respeite a outros valores necessários ao desenvolvimento da atividade do organismo;
 
-2.1.6 - [Eliminado]
+Código da moeda (Campo 10): Campo que identifica a moeda em que o ativo ou passivo originariamente se encontra expresso, sendo preenchido nos termos da norma ISO 4217.
 
-2.1.7 - Direitos
+Montante total (Campo 11): Campo que identifica o montante total do valor do ativo ou
 
-2.1.8 - Warrants Autónomos
+Montante total na moeda de referência da carteira (Campo 12): Campo que identifica o montante total do ativo ou passivo na carteira, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-2.1.9 - Opções
+(ver documento original)
 
-2.1.10 - Outros instrumentos financeiros
+TABELA 3
 
-2.2 - Instrumentos financeiros estrangeiros não negociados em mercado regulamentado
+Códigos de categoria dos outros ativos e passivos dos OICVM, OIAVM e OIAnF
 
-2.2.1 - Títulos de dívida pública
+(ver documento original)
 
-2.2.2 - Outros fundos públicos e equiparados
+Bloco de informação n.º 4: Informação adicional sobre a carteira, com os seguintes campos:
 
-2.2.3 - Obrigações diversas
+Código da moeda de referência da carteira (Campo 1): Campo que identifica a moeda de referência da carteira, sendo preenchido nos termos da norma ISO 4217 (apenas no caso de ser diferente do euro).
 
-2.2.4 - Ações
+Valor líquido global (Campo 2): Campo que identifica o valor líquido global, em euros.
 
-2.2.5 - Títulos de participação
+N.º Unidades de participação total (Campo 3): Campo que identifica o total de unidades de participação em circulação.
 
-2.2.6 - [Eliminado]
+Valor líquido global na moeda de referência da carteira (Campo 4): Campo que identifica o valor líquido global na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-2.2.7 - Direitos
+Ativo sob gestão (Campo 5): Campo que identifica o ativo sob gestão (AUM), em euros, sendo calculado nos termos definidos no Regulamento Delegado (EU) n.º 231/2013 da Comissão de 19 de dezembro de 2012.
 
-2.2.8 - Warrants Autónomos
+Ativo sob gestão na moeda de referência da carteira (Campo 6): Campo que identifica o ativo sob gestão (AUM), na moeda de referência da carteira (apenas no caso de ser diferente do euro), sendo calculado nos termos definidos no Regulamento Delegado (EU) n.º 231/2013 da Comissão de 19 de dezembro de 2012.
 
-2.2.9 - Opções
+Ativos líquidos (Campo 7): Campo que identifica o valor total de ativos líquidos, em euros; por ativos líquidos entendem-se os previstos no n.º 1 do artigo 416.º do Regulamento (EU) n.º 575/2013, excluindo a condição prevista na alínea d) do n.º 3 do referido artigo e as disponibilidades e aplicações em outras instituições de crédito com prazo residual inferior a 30 dias ou mobilizáveis sem penalização num prazo máximo de 30 dias.
 
-2.2.10 - Outros instrumentos financeiros
+Ativos líquidos na moeda de referência da carteira (Campo 8): Campo que identifica o valor total de ativos líquidos, na moeda de referência da carteira (apenas no caso de ser diferente do euro), por ativos líquidos entendem-se os previstos no n.º 1 do artigo 416.º do Regulamento (EU) n.º 575/2013, excluindo a condição prevista na alínea d) do n.º 3 do referido artigo e as disponibilidades e aplicações em outras instituições de crédito com prazo residual inferior a 30 dias ou mobilizáveis sem penalização num prazo máximo de 30 dias.
 
-2.3 - Outros instrumentos de dívida
+Valor de posições equivalentes nos ativos subjacentes relativamente a instrumentos financeiros derivados detidos (Campo 9): Campo que identifica o valor das posições equivalentes nos ativos subjacentes a instrumentos financeiros derivados detidos, em euros.
 
-2.3.1 - [Eliminado]
+Valor de posições equivalentes nos ativos subjacentes relativamente a instrumentos financeiros derivados detidos na moeda de referência da carteira (Campo 10): Campo que identifica o valor das posições equivalentes nos ativos subjacentes a instrumentos financeiros derivados detidos, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-2.3.2 - Papel comercial
+Valor do investimento noutros OIC geridos pela entidade responsável pela gestão (Campo 11): Campo que identifica o valor do investimento noutros OIC detidos pela entidade responsável pela gestão, em euros.
 
-2.3.3 - Outros valores
+Valor do investimento noutros OIC geridos pela entidade responsável pela gestão na moeda de referência da carteira (Campo 12): Campo que identifica o valor do investimento noutros OIC detidos pela entidade responsável pela gestão, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-3 - Unidades de participação de organismos de investimento coletivo
+(ver documento original)
 
-3.1 - Organismos de investimento coletivo autorizados em Portugal
+Bloco de informação n.º 5: Informação sobre as unidades de participação, com os seguintes campos:
 
-3.2 - Organismos de investimento coletivo da União Europeia
+Categoria de unidades de participação (Campo 1): Campo de preenchimento obrigatório que identifica as diferentes categorias de unidades de participação, sendo preenchido com:
 
-3.3 - Organismos de investimento alternativo de país terceiro
+"C", seguido de 1 ou 2 carateres, que correspondem à identificação da categoria nos documentos constitutivos;
 
-4 - Outros ativos da carteira
+"NA", sempre que não existam categorias de unidades de participação.
 
-4.1 - Ativos não Financeiros
+N.º Unidades de participação por categoria (Campo 2): Campo que identifica o n.º de unidades de participação por categoria de unidades de participação existente.
 
-4.2 - Ativos Imobiliários
+Pré-aviso de resgate (Campo 3): Campo que identifica o pré-aviso de resgate em número dias para cada categoria de unidades de participação existente.
 
-4.2.1 - Imóveis
+(ver documento original)
 
-4.2.2 - Participações em Organismos de Investimento Imobiliário
+Bloco de informação n.º 6: Informação sobre as responsabilidades extrapatrimoniais, com os seguintes campos:
 
-4.2.3 - Ações Emitidas por Sociedades Imobiliárias
+Código de categoria (Campo 1): Campo que identifica o código de categoria das responsabilidades extrapatrimoniais, sendo preenchido com o código da tabela 4.
 
-4.4 - Outros Ativos
+Código do instrumento financeiro 1 (Campo 2): Campo que identifica o código do instrumento financeiro que integra a carteira sob gestão, sendo preenchido com:
 
-7 - Liquidez
+O International Standard Identification Number (ISIN), nos termos definidos na Norma ISO 6166, sempre que aplicável;
 
-7.1 - À vista
+"NA" caso não exista ISIN.
 
-7.1.1 - Numerário
+Código do instrumento financeiro 2 (Campo 3): Campo que identifica adicionalmente o código do instrumento financeiro que integra a carteira sob gestão, sendo preenchido com o Classification of Financial Instruments (CFI), nos termos definidos na Norma ISO 10962.
 
-7.1.2 - Depósitos à ordem
+Descrição do instrumento financeiro (Campo 4): Campo que identifica a designação do instrumento financeiro.
 
-7.2 - A prazo
+Mercado (Campo 5): Campo que identifica a plataforma de negociação onde o instrumento financeiro se encontra admitido à negociação ou no qual será admitido para os instrumentos financeiros em processo de admissão, sendo preenchido com:
 
-7.2.1 - Depósitos com pré aviso e a prazo
+O respetivo Market Identifier Code (MIC), nos termos definidos na Norma ISO 10383, para os instrumentos financeiros admitidos à negociação em mercado regulamentado, em sistema de negociação multilateral ou em sistema de negociação organizada.
 
-7.2.2 - Aplicações nos mercados monetários
+"XXXX", para os instrumentos financeiros não admitidos à negociação.
 
-8 - Empréstimos
+Descrição do ativo subjacente (Campo 6): Campo que identifica a designação do(s) ativo(s) subjacente(s).
 
-8.1 - Empréstimos Obtidos
+Data de maturidade (Campo 7): Campo que identifica a data na qual o instrumento financeiro se vence, se aplicável.
 
-8.2 - Descobertos
+Código da moeda (Campo 8): Campo que identifica a moeda em que o instrumento originariamente se encontra expresso, sendo preenchido nos termos da norma ISO 4217.
 
-9 - Outros valores a regularizar
+Quantidade do instrumento financeiro (Campo 9): Campo que identifica a quantidade do instrumento financeiro em carteira. As posições vendedoras deverão ser precedidas de sinal negativo no campo de valor total (com exceção dos derivados cambiais em que o subjacente é a moeda de referência do fundo, nos quais as posições compradoras deverão ser precedidas de sinal negativo no campo de valor total).
 
-9.1 - Valores ativos
+Preço do instrumento financeiro (Campo 10): Campo que é preenchido com a valorização do instrumento financeiro.
 
-9.2 - Valores passivos
+Tipo de preço do instrumento financeiro (Campo 11): Campo que identifica o tipo de preço sendo preenchido com:
 
-B - Valor líquido global do OIC
+"N", caso o preço tenha por base, o preço praticado no mercado em que o ativo se encontre admitido à negociação;
 
-C - Responsabilidades extrapatrimoniais
+"B", caso o preço tenha por base o valor médio das ofertas de compra e venda firmes;
 
-10 - Operações cambiais
+"O", caso o preço tenha por base o valor médio das ofertas de compra e venda definidas através de entidades especializadas;
 
-10.1.1 - Em mercado regulamentado
+"V", caso o preço tenha por base o valor médio das ofertas de compra difundidas através de entidades especializadas;
 
-10.1.1.1 - Futuros
+"A", caso o preço tenha por base os modelos de avaliação utilizados e reconhecidos universalmente nos mercados financeiros.
 
-10.1.1.2 - Opções
+Data do preço (Campo 12): Campo que identifica a data do preço utilizado.
 
-10.1.1.3 - Outros
+Exposição (Campo 13): Campo que identifica a exposição inerente aos instrumentos financeiros derivados, expresso em euros. As posições vendedoras deverão ser precedidas de sinal negativo (com exceção dos derivados cambiais em que o subjacente é a moeda de referência do fundo, nos quais as posições compradoras deverão ser precedidas de sinal negativo no campo de valor total).
 
-10.1.2 - Fora de mercado regulamentado
+Objetivo do derivado (Campo 14): Campo que identifica o objetivo que o instrumento financeiro derivado em carteira pretenda concretizar sendo preenchido com:
 
-10.1.2.1 - Forwards
+''C", caso se destina a cobertura de riscos;
 
-10.1.2.2 - Opções
+"O", outros.
 
-10.1.2.3 - Swaps
+Montante total (Campo 15): Campo que identifica o montante total da responsabilidade extrapatrimonial incluindo juros decorridos, em euros.
 
-10.1.2.4 - Outros
+Montante total na moeda de referência da carteira (Campo 16): Campo que identifica o montante total do valor integrante da carteira, na moeda de referência da carteira (apenas no caso de ser diferente do euro).
 
-11 - Operações sobre taxas de juro
+(ver documento original)
 
-11.1.1 - Em mercado regulamentado
+TABELA 4
 
-11.1.1.1 - Futuros
+Códigos de categoria de informação sobre as responsabilidades extrapatrimoniais dos OICVM, OIAVM e OIAnF
 
-11.1.1.2 - Opções
+(ver documento original)
 
-11.1.1.3 - Outros
-
-11.1.2 - Fora de mercado regulamentado
-
-11.1.2.1 - FRA
-
-11.1.2.2 - Opções
-
-11.1.2.3 - Swaps
-
-11.1.2.4 - Outros
-
-12 - Operações sobre cotações
-
-12.1.1 - Em mercado regulamentado
-
-12.1.1.1 - Futuros
-
-12.1.1.2 - Opções
-
-12.1.1.3 - Outros
-
-12.1.2 - Fora de mercado regulamentado
-
-12.1.2.1 - Opções
-
-12.1.2.2 - Swaps
-
-12.1.2.3 - Outros
-
-13 - Compromissos com e de terceiros
-
-13.1.1 - Reportes de Valores do OIC
-
-13.1.2 - Empréstimos de Valores do OIC
-
-13.1.3 - Outros
-
-14 - Derivados de crédito
-
-14.1 - Credit Default Swaps
-
-14.2 - Outros
-
-D - Número de unidades de participação em circulação
-
-D.1 - Categoria A
-
-D.2 - Categoria B
-
-[...]
-
-D.n - Categoria n
-
-E - Ativos sob Gestão Ajustado do OIC
-
-E.1 - Valor dos ativos sob gestão do OIC
-
-E.2 - Valor de posições equivalentes nos ativos subjacentes relativamente a instrumentos financeiros derivados detidos pelo OIC
-
-E.3 - Valor do investimento noutros OIC geridos pela entidade responsável pela gestão
-
-12.2 - Organismos de investimento imobiliário
-
-A - Composição discriminada da carteira de ativos dos organismos de investimento imobiliário
-
-1 - Imóveis situados em estados da União Europeia
-
-1.1 - Terrenos
-
-1.1.1 - Urbanizados
-
-1.1.2 - Não Urbanizados
-
-1.2 - Projetos de Construção de Reabilitação
-
-1.3 - Outros Projetos de Construção
-
-1.4 - Construções Acabadas
-
-1.4.1 - Arrendadas
-
-1.4.2 - Não arrendadas
-
-1.5 - Direitos
-
-2 - Imóveis situados fora da União Europeia
-
-2.1 - Terrenos
-
-2.1.1 - Urbanizados
-
-Arrendados
-
-Não arrendados
-
-2.1.2 - Não urbanizados
-
-Arrendados
-
-Não arrendados
-
-2.2 - Projetos de Construção de Reabilitação
-
-Habitação
-
-Comércio
-
-Serviços
-
-Outros
-
-2.3 - Outros Projetos de Construção
-
-Habitação
-
-Comércio
-
-Serviços
-
-Outros
-
-2.4 - Construções Acabadas
-
-2.4.1 - Arrendadas
-
-Habitação
-
-Comércio
-
-Serviços
-
-Outros
-
-2.4.2 - Não arrendadas
-
-Habitação
-
-Comércio
-
-Serviços
-
-Outros
-
-2.5 - Direitos
-
-Arrendamento
-
-Concessão
-
-Exploração
-
-Superfície
-
-Outros
-
-3 - Unidades de participação
-
-3.1 - Domiciliados em Estados da União Europeia
-
-3.1.1 - Fundos de investimento imobiliário
-
-3.1.2 - Outros
-
-3.2 - Domiciliados fora da União Europeia
-
-3.2.1 - Fundos de investimento imobiliário
-
-3.2.2 - Outros
-
-4 - Participações em sociedades imobiliárias
-
-4.1 - Sedeadas em Estados da União Europeia
-
-4.1.1 - Ações
-
-4.1.2 - Quotas
-
-4.1.3 - Direitos de subscrição
-
-4.1.4 - Outras participações
-
-4.2 - Domiciliadas fora da União Europeia
-
-4.2.1 - Ações
-
-4.2.2 - Quotas
-
-4.2.3 - Direitos de subscrição
-
-4.2.4 - Outras participações
-
-7 - Liquidez
-
-7.1 - À vista
-
-7.1.1 - Numerário
-
-7.1.2 - Depósitos à ordem
-
-7.1.3 - Organismos do mercado monetário e do mercado monetário de curto prazo
-
-7.2 - A prazo
-
-7.2.1 - Depósitos com pré-aviso e a prazo
-
-7.2.2 - Certificados de depósito
-
-7.2.3 - Valores mobiliários com prazo de vencimento residual inferior a 12 meses
-
-8 - Empréstimos
-
-8.1 - Empréstimos obtidos
-
-8.2 - Descobertos
-
-9 - Outros valores a regularizar
-
-9.1 - Valores ativos
-
-9.1.1 - Adiantamentos por conta de imóveis
-
-9.1.2 - Adiantamentos por conta de sociedades imobiliárias
-
-9.1.3 - Valores a receber por conta de transações de imóveis
-
-9.1.4 - Rendas em dívida
-
-9.1.5 - Outros
-
-9.2 - Valores passivos
-
-9.2.1 - Recebimentos por conta de imóveis
-
-9.2.2 - Recebimentos por conta de sociedades imobiliárias
-
-9.2.3 - Valores a pagar por conta de transações de imóveis
-
-9.2.4 - Cauções
-
-9.2.5 - Rendas adiantadas
-
-9.2.6 - Outros
-
-B - Valor Líquido Global do Fundo (VLGF)
-
-C - Responsabilidades extrapatrimoniais
-
-11 - Compromissos com e de terceiros
-
-11.0.1 - Direitos de Arrendamento
-
-11.0.2 - Direitos de Concessão
-
-11.0.3 - Direitos de Exploração
-
-11.0.4 - Direitos de Superfície
-
-11.0.5 - Outros Direitos
-
-D - Informação relativa às unidades de participação
-
-Em circulação
-
-Emitidas no período
-
-Resgatadas no período
-
-E - Ativos sob Gestão Ajustado do organismo de investimento coletivo (OIC)
-
-E.1 - Valor dos ativos sob gestão do OIC
-
-E.2 - Valor de posições equivalentes nos ativos subjacentes relativamente a instrumentos financeiros derivados detidos pelo OIC
-
-E.3 - Valor do investimento noutros OIC geridos pela entidade responsável pela gestão
+> Alterado pelo/a Artigo 3.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

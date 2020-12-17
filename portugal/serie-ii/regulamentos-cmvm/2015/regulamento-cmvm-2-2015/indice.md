@@ -196,13 +196,13 @@
 
 [Artigo 77.º — Informação sobre o património](artigo-0077.md)
 
-[Artigo 78.º — Conteúdo da informação sobre o património](artigo-0078.md)
+[Artigo 78.º — Informação sobre a carteira](artigo-0078.md)
 
 [Artigo 79.º — Informação sobre a atividade](artigo-0079.md)
 
 [Artigo 80.º — Relatório anual do depositário](artigo-0080.md)
 
-[Artigo 81.º — Modo de envio de informação à CMVM](artigo-0081.md)
+[Artigo 81.º — Outra informação a reportar à CMVM](artigo-0081.md)
 
 ### Capítulo IV — Informação relativa a fundos de pensões abertos de adesão individual
 
@@ -266,7 +266,33 @@
 
 [Artigo 105.º — Produção de efeitos da cisão](artigo-0105.md)
 
+## Título VI-A — Informação a reportar à CMVM no âmbito das atividades de intermediação financeira por SGOIC
+
+> Aditado pelo/a Artigo 20.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
+
+[Artigo 105.º-A — Envio de informação à CMVM sobre atividades de intermediação financeira](artigo-0105-a.md)
+
 ## Título VII — Disposições transitórias e finais
+
+[Artigo 106.º — Norma revogatória](artigo-0106.md)
+
+[Artigo 107.º — Regime transitório](artigo-0107.md)
+
+[Artigo 108.º — Entrada em vigor](artigo-0108.md)
+
+[Anexo 1 — Caracterização da rentabilidade e risco dos organismos de investimento coletivo de índice](anexo-1/anexo.md)
+
+[Anexo 2 — Realização de operações em instrumentos financeiros derivados e cálculo da exposição global em instrumentos financeiros derivados](anexo-2/anexo.md)
+
+[Anexo 3 — Realização de operações de empréstimo](anexo-3/anexo.md)
+
+[Anexo 4 — Realização de operações de reporte](anexo-4/anexo.md)
+
+[Anexo 5 — Reporte à CMVM de erros ocorridos no cálculo e divulgação do valor da unidade de participação](anexo-5/anexo.md)
+
+[Anexo 6 — Modelo de divulgação de erros ocorridos na determinação do valor das unidades de participação](anexo-6/anexo.md)
+
+[Anexo 7 — Modelo de prospeto](anexo-7/anexo.md)
 
 [Parte I — Regulamento de gestão do OIC](anexo-7/parte-i.md)
 
@@ -284,8 +310,36 @@
 
 [Anexo 11 — (informação prevista no artigo 76.º)](anexo-11/anexo.md)
 
-[Anexo 12 — Modelo de divulgação e envio à CMVM da carteira dos organismos de investimento coletivo](anexo-12/anexo.md)
+[Anexo 12 — Composição discriminada da carteira de organismos de investimento coletivo em valores mobiliários de organismos de investimento alternativo em valores mobiliários e de organismos de investimento em ativos não financeiros](anexo-12/anexo.md)
 
-[Anexo 13 — Informação e enviar à CMVM](anexo-13/anexo.md)
+[Anexo 13 — Informação sobre a atividade de organismos de investimento coletivo](anexo-13/anexo.md)
 
 [Anexo 14 — Realização de operações sobre ativos admitidos à negociação em mercado regulamentado ou sistema de negociação multilateral, fora de mercado regulamentado](anexo-14/anexo.md)
+
+[Anexo 15 — Composição discriminada da carteira de organismos de investimento imobiliário](anexo-15/anexo.md)
+
+[Anexo 16 — Valor das unidades de participação de organismos de investimento coletivo](anexo-16/anexo.md)
+
+[Anexo 17 — Documentos constitutivos e outra informação relevante sobre organismos de investimento coletivo](anexo-17/anexo.md)
+
+[Anexo 18 — Relatórios específicos no âmbito da atividade de gestão de organismos de investimento coletivo](anexo-18/anexo.md)
+
+[Anexo 19 — Riscos e encargos de organismos de investimento coletivo](anexo-19/anexo.md)
+
+[Anexo 20 — Informação financeira relativa ao balanço e demonstração dos resultados de organismos de investimento coletivo](anexo-20/anexo.md)
+
+[Anexo 21 — Informação relativa aos documentos de prestação de contas semestrais e anuais dos organismos de investimento coletivo](anexo-21/anexo.md)
+
+[Anexo 22 — Informação relativa ao relatório de auditoria dos organismos de investimento coletivo](anexo-22/anexo.md)
+
+[Anexo 23 — Informação sobre participações em organismos de investimento coletivo estrangeiros comercializados em Portugal](anexo-23/anexo.md)
+
+[Anexo 24 — Receção e transmissão de ordens por conta de outrem](anexo-24/anexo.md)
+
+[Anexo 25 — Gestão de carteiras por conta de outrem](anexo-25/anexo.md)
+
+[Anexo 26 — Informação relativa ao registo e depósito de unidades de participação por conta de outrem](anexo-26/anexo.md)
+
+[Anexo 27 — Modelo de divulgação da carteira de organismos de investimento coletivo em valores mobiliários de organismos de investimento alternativo em valores mobiliários e de organismos de investimento em ativos não financeiros](anexo-27/anexo.md)
+
+[Anexo 28 — Modelo de divulgação da carteira de organismos de investimento imobiliário](anexo-28/anexo.md)

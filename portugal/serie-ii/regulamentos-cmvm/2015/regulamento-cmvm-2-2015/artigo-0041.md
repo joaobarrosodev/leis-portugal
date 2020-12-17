@@ -20,6 +20,14 @@ b) O prejuízo sofrido, por participante, seja superior a (euro) 5.
 
 6 - A entidade responsável pela gestão compensa os organismos de investimento coletivo, no prazo referido no n.º 4, pelos prejuízos sofridos em resultado de erros ocorridos na valorização do património do organismo de investimento coletivo, no cálculo ou na divulgação do valor da unidade de participação ou na afetação das subscrições e resgates, que lhe sejam imputáveis.
 
-7 - A entidade responsável pela gestão comunica imediatamente à CMVM os erros detetados, nos termos do Anexo 5.
+7 - A entidade responsável pela gestão envia à CMVM a informação relativa aos riscos e outros elementos da atividade de gestão do organismo de investimento coletivo, nos termos do Anexo 19 ao presente regulamento, nos seguintes prazos:
+
+a) Mensalmente, informação relativa ao Value at risk, até ao 10.º dia útil do mês subsequente àquele a que a informação respeite;
+
+b) Informação relativa à alteração da rotação média da carteira e ao indicador sintético de risco e remuneração, até ao 10.º dia útil após o dia 30 de abril de cada ano, ou sempre que, nos termos da legislação aplicável, seja promovida a sua alteração;
+
+c) Quanto à demais informação ali prevista, no prazo legalmente definido.
 
 8 - A entidade responsável pela gestão divulga, até ao décimo dia útil após a deteção e apuramento do erro e através dos meios utilizados para a divulgação do valor da unidade de participação, a informação constante do Anexo 6, bem como a medida em que os participantes podem ser ressarcidos por eventuais prejuízos sofridos.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

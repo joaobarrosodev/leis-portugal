@@ -28,8 +28,6 @@ f) Identificação da entidade referida no n.º 4 do artigo 23.º que seja emite
 
 g) Identificação das entidades referidas no n.º 4 do artigo 23.º que emitem ou garantem os ativos aceite a título de garantia que excedam 20 % do valor líquido global do organismo de investimento coletivo.
 
-3 - As entidades responsáveis pela gestão enviam à CMVM, até ao décimo dia útil subsequente ao final de cada trimestre:
+3 - (Revogado)
 
-a) Uma listagem das operações de empréstimo efetuadas no trimestre, de acordo com o Anexo 3;
-
-b) Uma listagem das operações de reporte, e reporte inverso, efetuadas no trimestre, de acordo com o Anexo 4.
+> Alterado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

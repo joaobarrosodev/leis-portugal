@@ -6,11 +6,7 @@
 
 3 - Para efeitos do número anterior, a entidade responsável pela gestão adota critérios que tenham por base o valor das ofertas de compra firmes ou, na impossibilidade da sua obtenção, o valor médio das ofertas de compra difundidas através de entidades especializadas.
 
-4 - Apenas são elegíveis para efeitos do número anterior:
-
-a) As ofertas de compra firmes de entidades que não se encontrem em relação de domínio ou de grupo, nos termos previstos nos artigos 20.º e 21.º do Código dos Valores Mobiliários, com a entidade responsável pela gestão;
-
-b) As médias que não incluam valores resultantes de ofertas das entidades referidas na alínea anterior ou cuja composição e critérios de ponderação sejam conhecidos.
+4 -(Revogado)
 
 5 - Na impossibilidade de aplicação do n.º 3, a entidade responsável pela gestão recorre a modelos de avaliação independentes, utilizados e reconhecidos nos mercados financeiros, assegurando-se que os pressupostos utilizados na avaliação têm aderência a valores de mercado.
 
@@ -39,3 +35,5 @@ b) A entidade responsável pela gestão defina e examine periodicamente os press
 a) Desde que a data de divulgação do mesmo não diste mais de 3 meses da data de referência; ou
 
 b) Desde que, distando a data de divulgação do mesmo mais de 3 meses da data de referência, o regulamento de gestão preveja essa possibilidade atendendo às especificidades dos organismos de investimento coletivo em que invista, com fundamento de que tal valor é o que reflete o justo valor.
+
+> Alterado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

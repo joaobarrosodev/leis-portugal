@@ -1,17 +1,25 @@
 ###### Artigo 79.º — Informação sobre a atividade
 
-1 - As entidades responsáveis pela gestão enviam à CMVM, conforme Anexo 13:
+1 - A entidade responsável pela gestão envia mensalmente à CMVM, até ao 5.º dia útil do mês subsequente àquele a que a informação respeite e nos termos do Anexo 13 ao presente regulamento, a informação relativa à atividade dos:
 
-a) Mensalmente, informação relativa a participantes, imóveis, transações, encargos, depósitos e empréstimos, até ao décimo dia útil subsequente ao mês a que informação respeite; e
+a) Organismos de investimento coletivo em valores mobiliários;
 
-b) Diariamente, informação relativa a comercialização, no dia útil subsequente ao dia a que a informação respeite.
+b) Organismos de investimento alternativo em valores mobiliários;
 
-2 - O registo previsto no n.º 4 do artigo 84.º do Regime Geral é organizado e atualizado nos termos previstos no Anexo 14.
+c) Organismos de investimento em ativos não financeiros;
 
-3 - A entidade responsável pela gestão envia à CMVM, nos termos definidos em instrução, informação relativa a:
+d) Organismos de investimento imobiliário.
 
-a) Valor da unidade de participação e respetivos rendimentos distribuídos, com a periodicidade correspondente à divulgação do valor da unidade de participação;
+2 - (Revogado.)
 
-b) Rotação da carteira e comissões aplicáveis aos organismos de investimento coletivo, no prazo aplicável à atualização da taxa de encargos correntes nos documentos constitutivos.
+3 - A entidade responsável pela gestão envia à CMVM informação relativa ao valor da unidade de participação, rendimento distribuído e amortização de capital nos termos do Anexo 16 ao presente regulamento, dos:
 
-c) Reservas e ênfases constantes do relatório do auditor, no prazo de 10 dias úteis após a publicação do mesmo.
+a) Organismos de investimento coletivo abertos, até às 20 horas do dia útil seguinte à data em que o mesmo é considerado para efeitos de subscrição e resgate; e
+
+b) Organismos de investimento coletivo fechados, até às 20 horas do quinto dia útil seguinte ao último dia de cada mês, salvo se a CMVM autorizar o envio desta informação noutra periodicidade, caso em que o mesmo prazo se aplica com referência ao último dia do período de reporte.
+
+c) (Revogada.)
+
+4 - Os reportes previstos no presente artigo aplicam-se às entidades gestoras da União Europeia que giram organismos de investimento coletivo constituídos em Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
