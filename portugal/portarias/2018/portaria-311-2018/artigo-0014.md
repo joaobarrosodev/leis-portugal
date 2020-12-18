@@ -20,6 +20,10 @@ g) Assegurar que o registo no sistema de identificação de beneficiários junto
 
 h) Garantir que todos os pagamentos e recebimentos referentes à candidatura são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto nas situações definidas nas normas complementares de aplicação referidas no artigo 3.º;
 
-i) Apresentar o relatório de execução final até 90 dias seguidos após a data limite do período de execução material, e previamente ao pedido de pagamento submetido ao OP, nos termos a definir nas normas complementares de aplicação referidas no artigo 3.º
+i) Submeter o relatório de execução final à EG até 90 dias seguidos após a data limite do período de execução material, e previamente ao último pedido de pagamento submetido ao OP, nos termos a definir nas normas complementares de aplicação referidas no artigo 3.º;
+
+j) Na situação em que o beneficiário opte por não submeter o segundo pedido de pagamento, o relatório de execução final, deve ser submetido até 90 dias seguidos após a data limite do período de execução material.
 
 > Nota: [Artigo 5.º, Portaria n.º 291/2020 - Diário da República n.º 244/2020, Série I de 2020-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/291-2020-151323165) O disposto na presente portaria produz efeitos para os concursos abertos após o dia 18 de dezembro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 291/2020 - Diário da República n.º 244/2020, Série I de 2020-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/291-2020-151323165), em vigor a partir de 2020-12-18

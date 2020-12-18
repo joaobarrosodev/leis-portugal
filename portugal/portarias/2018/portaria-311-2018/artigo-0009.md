@@ -14,6 +14,8 @@ e) Custos administrativos do beneficiário;
 
 f) O imposto sobre o valor acrescentado (IVA) não recuperável, desde que seja definitivamente suportado pelo beneficiário e devidamente comprovado pelo responsável técnico pela contabilidade do beneficiário.
 
+g) Criação, reestruturação ou tradução de portais eletrónicos.
+
 2 - A elegibilidade dos custos das ações será avaliada com base em tabelas normalizadas de custos unitários ou em documentos comprovativos apresentados pelo beneficiário, conforme definido nas normas complementares de aplicação, referidas no artigo 3.º
 
 3 - As despesas não elegíveis são estabelecidas nas normas complementares de aplicação referidas no artigo 3.º
@@ -24,7 +26,7 @@ a) Valor dos vinhos consumidos nas ações de promoção, exceto nas ações rea
 
 b) Transportes públicos e refeições isoladas, quando referentes a intervenientes na ação para as quais estejam previstas despesas diárias elegíveis ao apoio;
 
-c) Criação e desenvolvimento de marcas: aquisição de patentes, licenças, copyrights e registo de marcas coletivas;
+c) Aquisição de patentes, licenças, copyrights e registo de marcas coletivas;
 
 d) Descontos comerciais ou com efeito equivalente;
 
@@ -36,8 +38,10 @@ g) Perdas resultantes do câmbio de moedas;
 
 h) Imposto sobre o valor acrescentado que incida sobre as despesas elegíveis quando recuperável pelo beneficiário;
 
-i) Criação, manutenção ou tradução de portais eletrónicos.
+i) [Revogada.]
 
 5 - Os requisitos dos comprovativos das despesas para efeitos de pagamento do apoio são definidos pelo OP através das normas complementares referidas no artigo 3.º
 
 > Nota: [Artigo 5.º, Portaria n.º 291/2020 - Diário da República n.º 244/2020, Série I de 2020-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/291-2020-151323165) O disposto na presente portaria produz efeitos para os concursos abertos após o dia 18 de dezembro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 291/2020 - Diário da República n.º 244/2020, Série I de 2020-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/291-2020-151323165), em vigor a partir de 2020-12-18
