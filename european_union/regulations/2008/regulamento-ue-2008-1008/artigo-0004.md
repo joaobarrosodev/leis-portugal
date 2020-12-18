@@ -6,7 +6,7 @@ Uma autoridade de licenciamento competente de um Estado-Membro só concede uma l
 
 a) O seu estabelecimento principal se situar nesse Estado-Membro;
 
-b) For titular de um COA válido emitido de acordo com o Regulamento (UE) n.º 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ba0dcb63-aa6b-11ea-bb7a-01aa75ed71a1.0020.03/DOC_1#E0001)) por uma autoridade nacional de um Estado-Membro, por várias autoridades nacionais de Estados-Membros que atuem conjuntamente em conformidade com o artigo 62.º, n.º 5, desse mesmo regulamento, ou pela Agência da União Europeia para a Segurança da Aviação;
+b) For titular de um COA válido emitido de acordo com o Regulamento (UE) n.º 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/90aeda4a-5a4a-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0001)) por uma autoridade nacional de um Estado-Membro, por várias autoridades nacionais de Estados-Membros que atuem conjuntamente em conformidade com o artigo 62.º, n.º 5, desse mesmo regulamento, ou pela Agência da União Europeia para a Segurança da Aviação;
 
 c) Dispuser de uma ou mais aeronaves de que seja proprietária ou em regime de locação sem tripulação;
 
