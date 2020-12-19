@@ -6,7 +6,7 @@
 
 a) A verificação do cumprimento da obrigação de manutenção do nível de emprego é efetuada oficiosamente, designadamente com base na informação prestada pelo ISS, I. P., ao IEFP, I. P.;
 
-b) Não são contabilizados, para efeitos de verificação da obrigação de manutenção do nível de emprego, os contratos de trabalho que cessem, mediante comprovação pelo empregador:
+b) Não são contabilizados, para efeitos de verificação da obrigação de manutenção do nível de emprego, os contratos de trabalho que cessem, mediante comprovação pelo empregador, sempre que solicitado pelos serviços do IEFP, I. P., sem prejuízo do disposto na alínea anterior:
 
 i) Por caducidade de contratos a termo;
 
@@ -17,3 +17,5 @@ iii) Em caso de reforma do trabalhador, por velhice ou invalidez;
 iv) Na sequência de despedimento com justa causa promovido pelo empregador;
 
 c) Não relevam as situações em que a variação do nível de emprego decorra de transmissão de estabelecimento, de parte de estabelecimento, ou equivalente, quando concomitantemente haja garantia, legal ou convencional, da manutenção pelo transmissionário dos contratos de trabalho abrangidos pela transmissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 294-B/2020 - Diário da República n.º 245/2020, 1º Suplemento, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/294-b-2020-151658533), em vigor a partir de 2020-12-19, produz efeitos a partir de 2020-07-14

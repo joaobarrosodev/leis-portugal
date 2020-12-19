@@ -18,6 +18,10 @@
 
 [Artigo 8.º — Pagamento do apoio](artigo-0008.md)
 
+[Artigo 8.º-A — Alteração da modalidade de apoio](artigo-0008-a.md)
+
+[Artigo 8.º-B — Desistência](artigo-0008-b.md)
+
 [Artigo 9.º — Incumprimento](artigo-0009.md)
 
 [Artigo 10.º — Cumulação e sequencialidade de apoios](artigo-0010.md)
