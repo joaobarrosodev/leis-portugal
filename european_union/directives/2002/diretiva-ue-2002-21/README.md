@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-06-30 | REGULAMENTO (CE) N. o 717/2007 |
 | 2009-07-02 | REGULAMENTO (CE) N. o 544/2009 |
 | 2009-12-19 | DIRECTIVA 2009/140/CE |
+| 2020-12-21 | leis-portugal (ato por identificar) |
