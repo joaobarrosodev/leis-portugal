@@ -122,23 +122,11 @@
 
 #### PARTE A
 
-#### Medidas para impedir a presença de RNQP em sementes de espécies forrageiras
-
-[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura.md)
-
-[2. Amostragem e testagem de sementes de espécies forrageiras](anexo-v/2-amostragem-e-testagem-de-sementes-de-especies-forrageiras.md)
-
-[3. Medidas adicionais para determinadas espécies](anexo-v/3-medidas-adicionais-para-determinadas-especies.md)
+[Medidas para impedir a presença de RNQP em sementes de espécies forrageiras](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec.md)
 
 #### PARTE B
 
-#### Medidas relativas a sementes de cereais
-
-[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura-2.md)
-
-[2. Amostragem e testagem de sementes de cereais](anexo-v/2-amostragem-e-testagem-de-sementes-de-cereais.md)
-
-[3. Medidas adicionais para sementes de Oryza sativa L.](anexo-v/3-medidas-adicionais-para-sementes-de-oryza-sativa-l.md)
+[Medidas relativas a sementes de cereais](anexo-v/medidas-relativas-a-sementes-de-cereais.md)
 
 #### PARTE C
 
@@ -146,15 +134,11 @@
 
 #### PARTE D
 
-#### Medidas para impedir a presença de RNQP em material florestal de reprodução, com exceção de sementes
-
-[1. Inspeções visuais](anexo-v/1-inspecoes-visuais.md)
-
-[2. Requisitos por género ou espécie e categoria](anexo-v/2-requisitos-por-genero-ou-especie-e-categoria.md)
+[Medidas para impedir a presença de RNQP em material florestal de reprodução, com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-floresta.md)
 
 #### PARTE E
 
-[Medidas para impedir a presença de RNQP em sementes de espécies hortícolas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec.md)
+[Medidas para impedir a presença de RNQP em sementes de espécies hortícolas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec-2.md)
 
 #### PARTE F
 
@@ -162,13 +146,7 @@
 
 #### PARTE G
 
-#### Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas
-
-[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura-3.md)
-
-[2. Amostragem e testagem de sementes de espécies oleaginosas e fibrosas](anexo-v/2-amostragem-e-testagem-de-sementes-de-especies-oleaginosas.md)
-
-[3. Medidas adicionais para as sementes de espécies oleaginosas e fibrosas](anexo-v/3-medidas-adicionais-para-as-sementes-de-especies-oleaginosa.md)
+[Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec-3.md)
 
 #### PARTE H
 

@@ -1,4 +1,31 @@
-### 3. Medidas adicionais para as sementes de espécies oleaginosas e fibrosas
+#### Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas
+
+(1) A autoridade competente, ou o operador profissional sob supervisão oficial da autoridade competente, deve realizar inspeções de campo na cultura a partir da qual são produzidas as sementes de espécies oleaginosas e fibrosas, a fim de garantir que a presença das RNQP não excede os limiares estabelecidos no seguinte quadro:
+
+| **Fungos e oomicetas** |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares para a produção de semente pré-base | Limiares para a produção de semente base | Limiares para a produção de semente certificada |
+| *Plasmopara halstedii* (Farlow) Berlese & de Toni [PLASHA] | *Helianthus annuus* L. | 0 % | 0 % | 0 % |
+
+(2) Essas inspeções de campo devem ser realizadas quando o estado da cultura e o seu desenvolvimento permitirem uma inspeção adequada.
+
+(3) A autoridade competente deve determinar a dimensão, o número e a distribuição dos talhões a inspecionar de acordo com métodos adequados.
+
+(1) A autoridade competente deve:
+
+a) Colher oficialmente amostras de sementes de lotes de sementes de espécies oleaginosas e fibrosas;
+
+b) Autorizar os técnicos de amostragem de sementes a realizar a amostragem em seu nome e sob a sua supervisão oficial;
+
+c) Comparar as amostras de sementes colhidas por si com as do mesmo lote de sementes colhidas pelos técnicos de amostragem de sementes sob supervisão oficial;
+
+d) Supervisionar o desempenho dos técnicos de amostragem de sementes, tal como disposto na alínea b).
+
+(2) A autoridade competente ou o operador profissional sob supervisão oficial deve proceder à amostragem e testagem das sementes de espécies oleaginosas e fibrosas de acordo com métodos internacionais atualizados.
+
+(3) No caso da amostragem automática, devem ser aplicados procedimentos adequados e assegurada supervisão oficial.
+
+(4) Para o exame das sementes para certificação e o exame das sementes comerciais, as amostras devem ser colhidas de lotes homogéneos. No que diz respeito ao peso do lote e da amostra, é aplicável o quadro do anexo III da Diretiva 2002/57/CE.
 
 A autoridade competente, ou o operador profissional sob a supervisão oficial da autoridade competente, deve realizar as seguintes inspeções adicionais e tomar quaisquer outras medidas de modo a assegurar o cumprimento dos requisitos relativos às respetivas RNQP e vegetais para plantação:
 
