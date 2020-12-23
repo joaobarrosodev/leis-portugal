@@ -11,7 +11,7 @@
 | [▼M88](http://publications.europa.eu/resource/celex/32020R0268) |  |  |  |
 | E 200 | Ácido sórbico | 2 500 mg/kg na preparação | Preparações corantes líquidas, para venda ao consumidor final, para coloração decorativa de cascas de ovos |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0040) |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0040) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | E 338 | Ácido fosfórico | 40 000 mg/kg, estremes ou em combinação, na preparação (expresso em P2O5) | Preparações do corante E 163 antocianinas |
@@ -55,7 +55,7 @@
 | E 943b | Isobutano | 1 mg/kg no género alimentício final | Preparações de corantes dos grupos II e III, tal como definidos no anexo II, parte C (exclusivamente para uso profissional) |
 | E 944 | Propano | 1 mg/kg no género alimentício final | Preparações de corantes dos grupos II e III, tal como definidos no anexo II, parte C (exclusivamente para uso profissional) |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| (^1^)Excepto enzimas autorizadas como aditivos alimentares (^2^)O aditivo E 163 antocianinas pode conter até 100 000 mg/kg de sulfitos. Os aditivos E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia podem conter 2 000 mg/kg, de acordo com os critérios de pureza (Directiva 2008/128/CE) |  |  |  |
+| (^1^) Excepto enzimas autorizadas como aditivos alimentares (^2^) O aditivo E 163 antocianinas pode conter até 100 000 mg/kg de sulfitos. Os aditivos E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia podem conter 2 000 mg/kg, de acordo com os critérios de pureza (Directiva 2008/128/CE) |  |  |  |
 
 (1) Os aditivos alimentares constantes da parte 6, quadro 1, do presente anexo, geralmente autorizados em géneros alimentícios ao abrigo do princípio geral *quantum satis*, inscritos no anexo II, parte C, ponto 1, grupo I, foram incluídos como aditivos alimentares, com excepção dos agentes de transporte, nos aditivos alimentares ao abrigo do princípio geral *quantum satis*, salvo indicação em contrário.
 

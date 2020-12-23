@@ -1,6 +1,8 @@
 ###### Artigo 23.º — Rotulagem de aditivos alimentares destinados à venda ao consumidor final
 
-1. Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^5^](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
+1.
+
+Sem prejuízo do disposto na Directiva 2000/13/CE e na Directiva n.º 89/396/CEE, do Conselho de 14 de Junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício ([^5^](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0005)), e no Regulamento (CE) n.º 1829/2003, os aditivos alimentares comercializados separadamente ou misturados com outros aditivos e/ou com outros ingredientes alimentares destinados à venda ao consumidor final só podem ser comercializados se as suas embalagens contiverem as seguintes informações:
 
 a) O nome e o número E estabelecidos no presente regulamento para cada aditivo alimentar ou uma denominação de venda que inclua o nome e o número E de cada aditivo alimentar;
 
@@ -8,7 +10,9 @@ b) A menção «para alimentos», ou a menção «utilização limitada em alime
 
 2. Em derrogação ao disposto na alínea a) do n.º 1, a denominação de venda dos edulcorantes de mesa deve conter a menção «edulcorante de mesa à base de …», utilizando o(s) nome(s) do(s) edulcorante(s) utilizado(s) na sua composição.
 
-3. A rotulagem dos edulcorantes de mesa que contenham polióis e/ou aspartame e/ou sal de aspartame e acessulfame deve comportar as seguintes menções de aviso:
+3.
+
+A rotulagem dos edulcorantes de mesa que contenham polióis e/ou aspartame e/ou sal de aspartame e acessulfame deve comportar as seguintes menções de aviso:
 
 a) Polióis: «o seu consumo excessivo pode ter efeitos laxativos»;
 

@@ -21,7 +21,7 @@
 | E 140 | Clorofilas e clorofilinas |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas |
 | E 142 | Verde S |
-| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0019) |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0019) |
 | E 150b | Caramelo sulfítico cáustico |
 | E 150c | Caramelo de amónia |
 | E 150d | Caramelo sulfítico de amónia |
@@ -39,7 +39,7 @@
 | E 160d | Licopeno |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
-| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0020) |
+| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | E 162 | Vermelho de beterraba, betanina |
 | E 163 | Antocianinas |
 | E 170 | Carbonato de cálcio |
@@ -49,4 +49,4 @@
 | E 174 | Prata |
 | E 175 | Ouro |
 | E 180 | Litol-rubina BK |
-| (^1^)O termo caramelo está relacionado com produtos de cor castanha mais ou menos intensa usados como corantes. Não corresponde ao produto açucarado aromático obtido pelo aquecimento dos açúcares e usado como aroma (por exemplo, em produtos de confeitaria e pastelaria ou em bebidas alcoólicas). (^*1^)A cantaxantina não está autorizada nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Directiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). |  |
+| (^1^) O termo caramelo está relacionado com produtos de cor castanha mais ou menos intensa usados como corantes. Não corresponde ao produto açucarado aromático obtido pelo aquecimento dos açúcares e usado como aroma (por exemplo, em produtos de confeitaria e pastelaria ou em bebidas alcoólicas). (^*1^) A cantaxantina não está autorizada nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Directiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). |  |

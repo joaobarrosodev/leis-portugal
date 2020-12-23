@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/553952ee-12db-11eb-9a54-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -2377,24 +2377,24 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.2** | **Peixe e produtos da pesca transformados, incluindo moluscos e crustáceos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
-| [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 500 | (84) | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
+| [▼M95](http://publications.europa.eu/resource/celex/32020R1819) |  |  |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente surimi e produtos semelhantes e sucedâneos de salmão à base de *Theragra chalcogramma*, *Pollachius virens* e *Clupea harengus* |  |
+| Grupo III | Corantes com um teor máximo em combinação | 500 | (84) | Unicamente surimi e produtos semelhantes e sucedâneos de salmão à base de *Theragra chalcogramma*, *Pollachius virens* e *Clupea harengus* |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 100 | Curcumina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 102 | Tartarazina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (63) | Unicamente em sucedâneos de salmão à base de *Theragra chalcogramma* e *Pollachius virens* |  |
+| [▼M95](http://publications.europa.eu/resource/celex/32020R1819) |  |  |  |  |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 200 | (63) | Unicamente sucedâneos de salmão à base de *Theragra chalcogramma, Pollachius virens* e *Clupea harengus* |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
 | [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 | Ácido carmínico, carmina**◄** | 100 | (35) (85) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 122 | Azorubina, carmosina | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (63) | Unicamente em sucedâneos de salmão à base de *Theragra chalcogramma* e *Pollachius virens* |  |
+| [▼M95](http://publications.europa.eu/resource/celex/32020R1819) |  |  |  |  |  |
+| E 124 | *Ponceau* 4R, vermelho cochonilha A | 200 | (63) | Unicamente sucedâneos de salmão à base de *Theragra chalcogramma, Pollachius virens* e *Clupea harengus* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 140 | Clorofilas e clorofilinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
@@ -2469,7 +2469,9 @@
 | E 172 | Óxidos e hidróxidos de ferro | quantum satis |  | Unicamente peixe fumado |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* | (37) | Unicamente peixe fumado |  |
-| E 160d | Licopeno | 10 |  | Unicamente sucedâneos de salmão |  |
+| [▼M95](http://publications.europa.eu/resource/celex/32020R1819) |  |  |  |  |  |
+| E 160d | Licopeno | 10 |  | Unicamente sucedâneos de salmão à base de *Theragra chalcogramma, Pollachius virens* e *Clupea harengus* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Unicamente pastas de peixe e de crustáceos, crustáceos pré-cozidos, surimi, peixe fumado |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | *Aspic* |  |
@@ -4437,4 +4439,4 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| (^1^)JO L 347 de 20.12.2013, p. 67. |  |  |  |  |  |
+| (^1^) JO L 347 de 20.12.2013, p. 67. |  |  |  |  |  |
