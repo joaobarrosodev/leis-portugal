@@ -1,0 +1,3 @@
+###### Artigo 15.º-H — Participações em instrumentos de fundos próprios adicionais de nível 1 e de nível 2
+
+A metodologia referida nos artigos 15.º-A a 15.º-F do presente regulamento é aplicável, *mutatis mutandis*, aos instrumentos de fundos próprios adicionais de nível 1 para efeitos do artigo 56.º, alíneas a), c) e d), do Regulamento (UE) n.º 575/2013, e de fundos próprios de nível 2 para efeitos do artigo 66.º, alíneas a), c) e d), do mesmo regulamento, sendo que as referências a instrumentos de fundos próprios principais de nível 1 devem ser entendidas como referências a instrumentos de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, conforme aplicável.

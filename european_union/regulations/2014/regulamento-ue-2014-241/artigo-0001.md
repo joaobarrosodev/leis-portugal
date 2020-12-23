@@ -12,7 +12,7 @@ d) A natureza das limitações ao reembolso necessárias nos casos em que a recu
 
 e) A especificação mais aprofundada do conceito de lucro na venda de acordo com o artigo 32.º, n.º 2, do Regulamento (UE) n.º 575/2013;
 
-f) A aplicação das deduções aos elementos dos instrumentos de fundos próprios principais de nível 1 e outras deduções aos fundos próprios principais de nível 1, fundos próprios adicionais de nível 1 e fundos próprios de nível 2 de acordo com o artigo 36.º, n.º 2, do Regulamento (UE) n.º 575/2013;
+f) A aplicação das deduções aos elementos dos instrumentos de fundos próprios principais de nível 1 e outras deduções aos fundos próprios principais de nível 1, fundos próprios adicionais de nível 1 e fundos próprios de nível 2, de acordo com o artigo 36.º, n.^os^ 2 e 4, do Regulamento (UE) n.º 575/2013;
 
 g) Os critérios segundo os quais as autoridades competentes devem autorizar as instituições a reduzir o montante dos ativos dos fundos de pensões de benefício definido, de acordo com o artigo 41.º, n.º 2, do Regulamento (UE) n.º 575/2013;
 
@@ -28,4 +28,8 @@ l) Os tipos de ativos que podem relacionar-se com as operações de uma entidade
 
 m) As condições pormenorizadas relativas aos ajustamentos aos fundos próprios ao abrigo das disposições transitórias, de acordo com o artigo 481.º, n.º 6, do Regulamento (UE) n.º 575/2013;
 
-n) As condições aplicáveis aos elementos excluídos dos direitos adquiridos no que se refere aos elementos dos fundos próprios principais de nível 1 e dos fundos próprios adicionais de nível 1 noutros elementos dos fundos próprios, de acordo com o artigo 487.º, n.º 3, do Regulamento (UE) n.º 575/2013.
+n) As condições aplicáveis aos elementos excluídos dos direitos adquiridos no que se refere aos elementos dos fundos próprios principais de nível 1 e dos fundos próprios adicionais de nível 1 noutros elementos dos fundos próprios, de acordo com o artigo 487.º, n.º 3, do Regulamento (UE) n.º 575/2013;
+
+o) As condições em que os índices são considerados elegíveis como índices alargados de acordo com o artigo 73.º, n.º 7, do Regulamento (UE) n.º 575/2013;
+
+p) O cálculo de subconsolidação exigido nos termos do artigo 84.º, n.º 2, e dos artigos 85.º e 87.º do Regulamento (UE) n.º 575/2013, de acordo com o artigo 84.º, n.º 4, do mesmo regulamento.

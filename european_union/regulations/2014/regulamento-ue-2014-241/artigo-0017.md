@@ -1,6 +1,8 @@
 ###### Artigo 17.º — Outras deduções aos instrumentos de fundos próprios das instituições financeiras para efeitos do artigo 36.º, n.º 3, do Regulamento (UE) n.º 575/2013
 
-1. As detenções de instrumentos de fundos próprios de instituições financeiras na aceção do artigo 4.º, n.º 26, do Regulamento (UE) n.º 575/2013 devem ser deduzidas de acordo com os seguintes cálculos:
+1.
+
+As detenções de instrumentos de fundos próprios de instituições financeiras na aceção do artigo 4.º, n.º 26, do Regulamento (UE) n.º 575/2013 devem ser deduzidas de acordo com os seguintes cálculos:
 
 a) Devem ser deduzidos aos elementos dos fundos próprios principais de nível 1 todos os instrumentos que possam ser considerados fundos próprios nos termos do direito das sociedades aplicável à instituição financeira que os emitiu e, nos casos em que a instituição financeira está sujeita a requisitos de solvência, que estão incluídos no nível de qualidade mais elevada dos fundos próprios regulamentares sem quaisquer limites;
 
@@ -14,12 +16,14 @@ e) Devem ser deduzidos aos elementos dos fundos próprios principais de nível 1
 
 2. Nos casos previstos no n.º 3, as instituições devem aplicar as deduções previstas no Regulamento (UE) n.º 575/2013 às suas participações em instrumentos de fundos próprios com base num método de dedução correspondente. Para efeitos do presente número, entende-se por método de dedução correspondente um método que aplica a dedução ao mesmo elemento dos fundos próprios que poderia ser considerado se fosse emitido pela própria instituição.
 
-3. As deduções referidas no n.º 1 não se aplicam nos seguintes casos:
+3.
+
+As deduções referidas no n.º 1 não se aplicam nos seguintes casos:
 
 a) A instituição financeira está autorizada e supervisionada por uma autoridade competente e sujeita a requisitos prudenciais equivalentes aos aplicáveis às instituições nos termos do Regulamento (UE) n.º 575/2013. Esta abordagem só deve ser aplicada às instituições financeiras de países terceiros depois de ter sido realizada uma avaliação da equivalência do regime prudencial do país terceiro em causa nos termos desse regulamento e nos casos em que se tenha concluído que tal regime é pelo menos equivalente ao aplicado na União;
 
-b) Nos casos em que a instituição financeira é uma instituição de moeda eletrónica na aceção do artigo 2.º da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0010)) e não beneficia das isenções facultativas previstas no artigo 9.º da referida diretiva;
+b) Nos casos em que a instituição financeira é uma instituição de moeda eletrónica na aceção do artigo 2.º da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0006)) e não beneficia das isenções facultativas previstas no artigo 9.º da referida diretiva;
 
-c) Nos casos em que a instituição financeira é uma instituição de pagamento na aceção do artigo 4.º da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0011)) e não beneficia de uma derrogação nos termos do artigo 26.º da referida diretiva;
+c) Nos casos em que a instituição financeira é uma instituição de pagamento na aceção do artigo 4.º da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0007)) e não beneficia de uma derrogação nos termos do artigo 26.º da referida diretiva;
 
-d) Nos casos em que a instituição financeira é gestora de fundos de investimento alternativos na aceção do artigo 4.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0012)) ou uma sociedade de gestão na aceção do artigo 2.º, n.º 1, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0013)).
+d) Nos casos em que a instituição financeira é gestora de fundos de investimento alternativos na aceção do artigo 4.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0008)) ou uma sociedade de gestão na aceção do artigo 2.º, n.º 1, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0009)).

@@ -1,8 +1,10 @@
 ###### Artigo 34.º-B — Cálculo do capital elegível de, pelo menos, um quarto das despesas gerais fixas do ano anterior para efeitos do artigo 97.º, n.º 1, do Regulamento (UE) n.º 575/2013
 
-1. Para efeitos do presente capítulo, por «empresa» entende-se uma entidade referida no artigo 4.º, n.º 1, ponto 2, alínea c), do Regulamento (UE) n.º 575/2013 que presta os serviços ou exerce as atividades de investimento enumerados no anexo I, secção A, pontos 2 e 4, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/802fa71a-532b-47b4-90ea-44a27a3ede5c.0015.02/DOC_1#E0014)) ou uma empresa de investimento.
+1. Para efeitos do presente capítulo, por «empresa» entende-se uma entidade referida no artigo 4.º, n.º 1, ponto 2, alínea c), do Regulamento (UE) n.º 575/2013 que presta os serviços ou exerce as atividades de investimento enumerados no anexo I, secção A, pontos 2 e 4, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/428288cd-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0010)) ou uma empresa de investimento.
 
-2. Para efeitos do artigo 97.º, n.º 1, do Regulamento (UE) n.º 575/2013, as empresas devem calcular as suas despesas gerais fixas do ano anterior, utilizando valores resultantes do quadro contabilístico aplicável, mediante a dedução das seguintes rubricas das despesas totais, após a distribuição dos lucros aos acionistas nas suas mais recentes demonstrações financeiras anuais auditadas ou, quando as demonstrações auditadas não estiverem disponíveis, nas demonstrações financeiras anuais validadas pelos supervisores nacionais:
+2.
+
+Para efeitos do artigo 97.º, n.º 1, do Regulamento (UE) n.º 575/2013, as empresas devem calcular as suas despesas gerais fixas do ano anterior, utilizando valores resultantes do quadro contabilístico aplicável, mediante a dedução das seguintes rubricas das despesas totais, após a distribuição dos lucros aos acionistas nas suas mais recentes demonstrações financeiras anuais auditadas ou, quando as demonstrações auditadas não estiverem disponíveis, nas demonstrações financeiras anuais validadas pelos supervisores nacionais:
 
 a) prémios ao pessoal totalmente discricionários;
 
@@ -20,7 +22,9 @@ g) juros pagos a clientes relativos a fundos dos clientes;
 
 h) despesas pontuais de atividades extraordinárias.
 
-3. No caso de despesas fixas que tenham sido efetuadas em nome das empresas por terceiros que não os agentes vinculados, e quando estas despesas fixas não estiverem já incluídas nas despesas totais referidas no n.º 2, as empresas devem tomar uma das seguintes medidas:
+3.
+
+No caso de despesas fixas que tenham sido efetuadas em nome das empresas por terceiros que não os agentes vinculados, e quando estas despesas fixas não estiverem já incluídas nas despesas totais referidas no n.º 2, as empresas devem tomar uma das seguintes medidas:
 
 a) no caso de estar disponível uma discriminação das despesas desses terceiros, as empresas devem determinar o montante das despesas fixas que esses terceiros incorreram em seu nome e devem acrescentar esse montante ao valor resultante da aplicação do n.º 2;
 
