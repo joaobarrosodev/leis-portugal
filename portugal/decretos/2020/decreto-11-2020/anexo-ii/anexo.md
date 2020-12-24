@@ -2,186 +2,188 @@
 
 Concelhos de risco elevado
 
-1 - Alcácer do Sal.
+1 - Abrantes
 
-2 - Alcobaça.
+2 - Alandroal
 
-3 - Alcochete.
+3 - Alcácer do Sal
 
-4 - Alenquer.
+4 - Alcanena
 
-5 - Almeida.
+5 - Alcochete
 
-6 - Almeirim.
+6 - Alijó
 
-7 - Alter do Chão.
+7 - Amadora
 
-8 - Amadora.
+8 - Arruda dos Vinhos
 
-9 - Arganil.
+9 - Aveiro
 
-10 - Arraiolos.
+10 - Batalha
 
-11 - Arronches.
+11 - Belmonte
 
-12 - Arruda dos Vinhos.
+12 - Cabeceiras de Basto
 
-13 - Barrancos.
+13 - Caldas da Rainha
 
-14 - Carregal do Sal.
+14 - Campo Maior
 
-15 - Cascais.
+15 - Cantanhede
 
-16 - Castelo de Vide.
+16 - Carregal do Sal
 
-17 - Castro Daire.
+17 - Cartaxo
 
-18 - Celorico da Beira.
+18 - Cascais
 
-19 - Coimbra.
+19 - Castanheira de Pera
 
-20 - Elvas.
+20 - Castelo de Paiva
 
-21 - Entroncamento.
+21 - Castro Daire
 
-22 - Évora.
+22 - Celorico da Beira
 
-23 - Faro.
+23 - Celorico de Basto
 
-24 - Figueira de Castelo Rodrigo.
+24 - Coimbra
 
-25 - Fronteira.
+25 - Condeixa-a-Nova
 
-26 - Fundão.
+26 - Covilhã
 
-27 - Golegã.
+27 - Elvas
 
-28 - Grândola.
+28 - Faro
 
-29 - Lagoa.
+29 - Figueira da Foz
 
-30 - Lagos.
+30 - Fundão
 
-31 - Leiria.
+31 - Golegã
 
-32 - Lousã.
+32 - Gouveia
 
-33 - Mação.
+33 - Leiria
 
-34 - Mafra.
+34 - Loulé
 
-35 - Marinha Grande.
+35 - Loures
 
-36 - Mealhada.
+36 - Lourinhã
 
-37 - Mêda.
+37 - Lousã
 
-38 - Melgaço.
+38 - Macedo de Cavaleiros
 
-39 - Mértola.
+39 - Mafra
 
-40 - Mesão Frio.
+40 - Manteigas
 
-41 - Mira.
+41 - Marinha Grande
 
-42 - Mogadouro.
+42 - Mira
 
-43 - Moita.
+43 - Mirandela
 
-44 - Monção.
+44 - Mogadouro
 
-45 - Monchique.
+45 - Moimenta da Beira
 
-46 - Montalegre.
+46 - Montemor-o-Velho
 
-47 - Montemor-o-Novo.
+47 - Nisa
 
-48 - Montemor-o-Velho.
+48 - Óbidos
 
-49 - Montijo.
+49 - Odemira
 
-50 - Nelas.
+50 - Odivelas
 
-51 - Odivelas.
+51 - Oeiras
 
-52 - Oeiras.
+52 - Oliveira do Bairro
 
-53 - Oleiros.
+53 - Ourém
 
-54 - Oliveira do Hospital.
+54 - Palmela
 
-55 - Ourém.
+55 - Penedono
 
-56 - Palmela.
+56 - Penela
 
-57 - Penalva do Castelo.
+57 - Peniche
 
-58 - Penamacor.
+58 - Pombal
 
-59 - Penedono.
+59 - Portimão
 
-60 - Penela.
+60 - Reguengos de Monsaraz
 
-61 - Peniche.
+61 - Ribeira de Pena
 
-62 - Peso da Régua.
+62 - Rio Maior
 
-63 - Pinhel.
+63 - Sabrosa
 
-64 - Pombal.
+64 - Salvaterra de Magos
 
-65 - Portimão.
+65 - Santa Comba Dão
 
-66 - Odemira.
+66 - Santarém
 
-67 - Reguengos de Monsaraz.
+67 - São João da Pesqueira
 
-68 - Resende.
+68 - São Pedro do Sul
 
-69 - Sabrosa.
+69 - Sátão
 
-70 - Santa Marta de Penaguião.
+70 - Seixal
 
-71 - Santarém.
+71 - Sesimbra
 
-72 - São Pedro do Sul.
+72 - Setúbal
 
-73 - Seixal.
+73 - Sever do Vouga
 
-74 - Sesimbra.
+74 - Sintra
 
-75 - Setúbal.
+75 - Sobral de Monte Agraço
 
-76 - Sever do Vouga.
+76 - Soure
 
-77 - Sines.
+77 - Tarouca
 
-78 - Sintra.
+78 - Tondela
 
-79 - Sobral de Monte Agraço.
+79 - Torres Novas
 
-80 - Terras de Bouro.
+80 - Torres Vedras
 
-81 - Tomar.
+81 - Trancoso
 
-82 - Torres Novas.
+82 - Vagos
 
-83 - Trancoso.
+83 - Vale de Cambra
 
-84 - Vagos.
+84 - Valença
 
-85 - Vila do Bispo.
+85 - Vendas Novas
 
-86 - Vila Franca de Xira.
+86 - Viana do Castelo
 
-87 - Vila Nova de Cerveira.
+87 - Vila Flor
 
-88 - Vila Nova de Foz Côa.
+88 - Vila Franca de Xira
 
-89 - Vila Nova de Poiares.
+89 - Vila Velha de Ródão
 
-90 - Vinhais.
+90 - Vinhais
 
-91 - Viseu.
+91 - Vizela
 
-92 - Vouzela.
+92 - Vouzela
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 11-A/2020 - Diário da República n.º 246/2020, 2º Suplemento, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/decreto/11-a-2020-151904698), em vigor a partir de 2020-12-24

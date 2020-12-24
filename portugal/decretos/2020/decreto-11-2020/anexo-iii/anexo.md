@@ -2,158 +2,162 @@
 
 Concelhos de risco muito elevado
 
-1 - Águeda.
+1 - Águeda
 
-2 - Aguiar da Beira.
+2 - Albergaria-a-Velha
 
-3 - Alandroal.
+3 - Alenquer
 
-4 - Albergaria-a-Velha.
+4 - Alfândega da Fé
 
-5 - Alcanena.
+5 - Almada
 
-6 - Alfândega da Fé.
+6 - Almeida
 
-7 - Alijó.
+7 - Amarante
 
-8 - Almada.
+8 - Amares
 
-9 - Amarante.
+9 - Anadia
 
-10 - Amares.
+10 - Ansião
 
-11 - Anadia.
+11 - Arouca
 
-12 - Ansião.
+12 - Azambuja
 
-13 - Arcos de Valdevez.
+13 - Baião
 
-14 - Arouca.
+14 - Barreiro
 
-15 - Aveiro.
+15 - Boticas
 
-16 - Azambuja.
+16 - Braga
 
-17 - Baião.
+17 - Caminha
 
-18 - Barreiro.
+18 - Castelo Branco
 
-19 - Boticas.
+19 - Chamusca
 
-20 - Bragança.
+20 - Cinfães
 
-21 - Caminha.
+21 - Espinho
 
-22 - Cantanhede.
+22 - Estarreja
 
-23 - Cartaxo.
+23 - Évora
 
-24 - Castelo Branco.
+24 - Fafe
 
-25 - Castelo de Paiva.
+25 - Felgueiras
 
-26 - Celorico de Basto.
+26 - Figueira de Castelo Rodrigo
 
-27 - Chamusca.
+27 - Figueiró dos Vinhos
 
-28 - Cinfães.
+28 - Freixo de Espada à Cinta
 
-29 - Condeixa-a-Nova.
+29 - Gondomar
 
-30 - Covilhã.
+30 - Grândola
 
-31 - Crato.
+31 - Guarda
 
-32 - Cuba.
+32 - Idanha-a-Nova
 
-33 - Estarreja.
+33 - Ílhavo
 
-34 - Figueira da Foz.
+34 - Lamego
 
-35 - Gondomar.
+35 - Lisboa
 
-36 - Gouveia.
+36 - Lousada
 
-37 - Guarda.
+37 - Maia
 
-38 - Ílhavo.
+38 - Marco de Canaveses
 
-39 - Lamego.
+39 - Matosinhos
 
-40 - Lisboa.
+40 - Mealhada
 
-41 - Loures.
+41 - Mértola
 
-42 - Maia.
+42 - Mesão Frio
 
-43 - Manteigas.
+43 - Miranda do Corvo
 
-44 - Marco de Canaveses.
+44 - Miranda do Douro
 
-45 - Matosinhos.
+45 - Moita
 
-46 - Miranda do Douro.
+46 - Monção
 
-47 - Mirandela.
+47 - Montalegre
 
-48 - Mortágua.
+48 - Montemor-o-Novo
 
-49 - Mourão.
+49 - Montijo
 
-50 - Murça.
+50 - Murça
 
-51 - Murtosa.
+51 - Murtosa
 
-52 - Oliveira de Azeméis.
+52 - Nelas
 
-53 - Oliveira do Bairro.
+53 - Oliveira do Hospital
 
-54 - Ovar.
+54 - Ovar
 
-55 - Pampilhosa da Serra.
+55 - Paços de Ferreira
 
-56 - Penacova.
+56 - Paredes
 
-57 - Ponte da Barca.
+57 - Penacova
 
-58 - Ponte de Lima.
+58 - Penafiel
 
-59 - Porto.
+59 - Peso da Régua
 
-60 - Rio Maior.
+60 - Ponte da Barca
 
-61 - Sabugal.
+61 - Ponte de Lima
 
-62 - Sardoal.
+62 - Portalegre
 
-63 - Sátão.
+63 - Porto
 
-64 - Seia.
+64 - Porto de Mós
 
-65 - Serpa.
+65 - Resende
 
-66 - Soure.
+66 - Sabugal
 
-67 - Tarouca.
+67 - Santa Maria da Feira
 
-68 - Torre de Moncorvo.
+68 - Santo Tirso
 
-69 - Torres Vedras.
+69 - São João da Madeira
 
-70 - Vale de Cambra.
+70 - Seia
 
-71 - Valongo.
+71 - Sernancelhe
 
-72 - Viana do Castelo.
+72 - Serpa
 
-73 - Vila Nova de Gaia.
+73 - Terras de Bouro
 
-74 - Vila Nova de Paiva.
+74 - Torre de Moncorvo
 
-75 - Vila Pouca de Aguiar.
+75 - Valongo
 
-76 - Vila Real.
+76 - Vila Nova de Gaia
 
-77 - Vila Verde.
+77 - Vila Real
 
-78 - Vimioso.
+78 - Vila Verde
+
+79 - Viseu
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 11-A/2020 - Diário da República n.º 246/2020, 2º Suplemento, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/decreto/11-a-2020-151904698), em vigor a partir de 2020-12-24

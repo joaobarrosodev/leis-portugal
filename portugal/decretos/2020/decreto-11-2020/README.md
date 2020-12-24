@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-12-06 | Decreto n.º 11/2020 |
+| 2020-12-24 | Decreto n.º 11-A/2020 |

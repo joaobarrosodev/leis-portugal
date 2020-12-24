@@ -124,9 +124,13 @@
 
 [Artigo 49.º — Proibição de circulação nos dias 31 de dezembro e 1 de janeiro](artigo-0049.md)
 
+[Artigo 49.º-A — Proibição de circulação na via pública nos dias 31 de dezembro e 1 a 3 de janeiro](artigo-0049-a.md)
+
+[Artigo 49.º-B — Atividades de comércio a retalho e de prestação de serviços](artigo-0049-b.md)
+
 [Artigo 50.º — Dever geral de recolhimento domiciliário nos dias 31 de dezembro e 1 de janeiro](artigo-0050.md)
 
-[Artigo 51.º — Horários no setor da restauração nos dias 31 de dezembro e 1 de janeiro](artigo-0051.md)
+[Artigo 51.º — Horários no setor da restauração no dia 31 de dezembro](artigo-0051.md)
 
 [Artigo 52.º — Festas e celebrações nos dias 31 de dezembro e 1 de janeiro](artigo-0052.md)
 
@@ -151,6 +155,8 @@
 [Artigo 61.º — Disposição transitória](artigo-0061.md)
 
 [Artigo 62.º — Entrada em vigor e vigência](artigo-0062.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 2 do artigo 2.º)](anexo-i/anexo.md)
 

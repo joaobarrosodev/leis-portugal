@@ -2,148 +2,158 @@
 
 Concelhos de risco moderado
 
-1 - Abrantes.
+1 - Albufeira
 
-2 - Albufeira.
+2 - Alcobaça
 
-3 - Alcoutim.
+3 - Alcoutim
 
-4 - Aljezur.
+4 - Aljezur
 
-5 - Aljustrel.
+5 - Aljustrel
 
-6 - Almodôvar.
+6 - Almeirim
 
-7 - Alpiarça.
+7 - Almodôvar
 
-8 - Alvaiázere.
+8 - Alpiarça
 
-9 - Alvito.
+9 - Alvaiázere
 
-10 - Avis.
+10 - Alvito
 
-11 - Batalha.
+11 - Arcos de Valdevez
 
-12 - Beja.
+12 - Arganil
 
-13 - Benavente.
+13 - Arraiolos
 
-14 - Bombarral.
+14 - Arronches
 
-15 - Borba.
+15 - Avis
 
-16 - Cadaval.
+16 - Barrancos
 
-17 - Caldas da Rainha.
+17 - Beja
 
-18 - Campo Maior.
+18 - Benavente
 
-19 - Carrazeda de Ansiães.
+19 - Bombarral
 
-20 - Castanheira de Pera.
+20 - Borba
 
-21 - Castro Marim.
+21 - Cadaval
 
-22 - Castro Verde.
+22 - Carrazeda de Ansiães
 
-23 - Constância.
+23 - Castro Marim
 
-24 - Coruche.
+24 - Castro Verde
 
-25 - Estremoz.
+25 - Constância
 
-26 - Ferreira do Alentejo.
+26 - Coruche
 
-27 - Ferreira do Zêzere.
+27 - Cuba
 
-28 - Figueiró dos Vinhos.
+28 - Entroncamento
 
-29 - Fornos de Algodres.
+29 - Estremoz
 
-30 - Góis.
+30 - Ferreira do Alentejo
 
-31 - Idanha-a-Nova.
+31 - Ferreira do Zêzere
 
-32 - Loulé.
+32 - Fornos de Algodres
 
-33 - Lourinhã.
+33 - Fronteira
 
-34 - Mangualde.
+34 - Góis
 
-35 - Moimenta da Beira.
+35 - Lagoa
 
-36 - Monforte.
+36 - Lagos
 
-37 - Mora.
+37 - Mação
 
-38 - Moura.
+38 - Mangualde
 
-39 - Nazaré.
+39 - Mêda
 
-40 - Óbidos.
+40 - Melgaço
 
-41 - Olhão.
+41 - Monchique
 
-42 - Oliveira de Frades.
+42 - Mora
 
-43 - Ourique.
+43 - Moura
 
-44 - Paredes de Coura.
+44 - Nazaré
 
-45 - Pedrógão Grande.
+45 - Oleiros
 
-46 - Ponte de Sor.
+46 - Olhão
 
-47 - Portel.
+47 - Oliveira de Frades
 
-48 - Porto de Mós.
+48 - Ourique
 
-49 - Proença-a-Nova.
+49 - Pampilhosa da Serra
 
-50 - Redondo.
+50 - Paredes de Coura
 
-51 - Ribeira de Pena.
+51 - Pedrógão Grande
 
-52 - Salvaterra de Magos.
+52 - Penalva do Castelo
 
-53 - Santa Comba Dão.
+53 - Ponte de Sor
 
-54 - Santiago do Cacém.
+54 - Portel
 
-55 - São Brás de Alportel.
+55 - Proença-a-Nova
 
-56 - São João da Pesqueira.
+56 - Redondo
 
-57 - Sernancelhe.
+57 - Santiago do Cacém
 
-58 - Sertã.
+58 - São Brás de Alportel
 
-59 - Silves.
+59 - Sardoal
 
-60 - Sousel.
+60 - Sertã
 
-61 - Tábua.
+61 - Silves
 
-62 - Tabuaço.
+62 - Sines
 
-63 - Tavira.
+63 - Sousel
 
-64 - Tondela.
+64 - Tábua
 
-65 - Vendas Novas.
+65 - Tavira
 
-66 - Viana do Alentejo.
+66 - Tomar
 
-67 - Vidigueira.
+67 - Viana do Alentejo
 
-68 - Vila de Rei.
+68 - Vidigueira
 
-69 - Vila Flor.
+69 - Vila de Rei
 
-70 - Vila Nova da Barquinha.
+70 - Vila do Bispo
 
-71 - Vila Real de Santo António.
+71 - Vila Nova da Barquinha
 
-72 - Vila Velha de Ródão.
+72 - Vila Nova de Cerveira
 
-73 - Vila Viçosa.
+73 - Vila Nova de Foz Côa
+
+74 - Vila Nova de Paiva
+
+75 - Vila Nova de Poiares
+
+76 - Vila Real de Santo António
+
+77 - Vila Viçosa
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 11-A/2020 - Diário da República n.º 246/2020, 2º Suplemento, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/decreto/11-a-2020-151904698), em vigor a partir de 2020-12-24
