@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros podem autorizar a utilização de línguas diferentes das previstas nos anexos no quadro das operações de transporte realizadas no seu território.
 
+2.
+
 a) Desde que não se comprometa a segurança, os Estados-Membros podem requerer derrogações à secção I.1 do anexo I, à secção II.1 do anexo II e à secção III.1 do anexo III, para o transporte de pequenas quantidades de determinadas mercadorias perigosas no seu território, à excepção de matérias de média e alta radioactividade, na condição de as prescrições aplicáveis a esses transportes não serem mais severas que as estabelecidas naqueles anexos;
 
 b) Desde que não se comprometa a segurança, os Estados-Membros podem igualmente requerer derrogações à secção I.1 do anexo I, à secção II.1 do anexo II e à secção III.1 do anexo III, para o transporte de mercadorias perigosas no seu território, nos casos seguintes:
