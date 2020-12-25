@@ -1,10 +1,12 @@
 ###### Artigo 10.º — Entrada em vigor e produção de efeitos
 
-1 - A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos até 31 de dezembro de 2020, sem prejuízo do disposto nos números seguintes.
+1 - A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos até 30 de junho de 2021, sem prejuízo do disposto nos números seguintes.
 
 2 - Após a data referida no número anterior, a entidade pode ainda apresentar pedidos ao abrigo do artigo 5.º-A, no prazo de 30 dias úteis após a data de fim do projeto.
 
-3 - Os pedidos efetuados ao abrigo do disposto no artigo 7.º-A devem ser apresentados até 31 de dezembro de 2020, podendo produzir efeitos após essa data.
+3 - Os pedidos efetuados ao abrigo do disposto no artigo 7.º-A devem ser apresentados até 30 de junho de 2021, podendo produzir efeitos após essa data
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2020 - Diário da República n.º 249/2020, Série I de 2020-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940), em vigor a partir de 2020-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
 

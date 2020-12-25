@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Regime de acesso](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Regime extraordinário de majoração das bolsas mensais dos CEI/CEI+ em projetos na área de cuidados de saúde ou de apoio social](artigo-0007.md)
 
 [Artigo 7.º-A — Incentivo de emergência à substituição de trabalhadores ausentes ou temporariamente impedidos de trabalhar](artigo-0007-a.md)
 

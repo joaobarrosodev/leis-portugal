@@ -8,9 +8,15 @@
 
 4 - Os projetos referidos nos números anteriores desenvolvem-se no âmbito definido no n.º 1, enquadram-se no conceito de trabalho socialmente útil e têm uma duração inicial de um a três meses completos, sendo prorrogáveis por períodos de um, dois ou três meses, com efeitos até à data de cessação da produção de efeitos da presente portaria, nos termos dispostos no artigo 10.º, mediante requerimento a remeter ao Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.).
 
-5 - São ainda elegíveis à medida prevista no n.º 1 do artigo 1.º, na qualidade de entidades promotoras, os centros de investigação e as instituições do ensino superior que, nos termos do número anterior, desenvolvam projetos de contenção da propagação da doença COVID-19, designadamente em equipamentos sociais e de saúde.
+5 - Sem prejuízo do disposto no número anterior, os projetos com data de cessação prevista para o último mês de produção de efeitos da presente portaria, podem ser prorrogados por período inferior a um mês, com data limite de 30 de junho de 2021.
 
-6 - Para efeitos de acesso ao incentivo previsto no n.º 3 do artigo 1.º, são elegíveis os empregadores de natureza jurídica privada, com ou sem fins lucrativos, que desenvolvam atividade nas áreas referidas no n.º 1.
+6 - São ainda elegíveis à medida prevista no n.º 1 do artigo 1.º, na qualidade de entidades promotoras, os centros de investigação e as instituições do ensino superior que, nos termos do n.º 4, desenvolvam projetos de contenção da propagação da doença COVID-19, designadamente em equipamentos sociais e de saúde, ou projetos de capacitação de estudantes de ensino superior no âmbito da resposta de emergência para equipamentos sociais e de saúde, a realizar nos termos definidos em protocolo ou acordo celebrado para o efeito com o IEFP, I. P., e com o Instituto da Segurança Social, I. P. (ISS, I. P.).
+
+7 - Os estudantes abrangidos pelos projetos de capacitação no âmbito da resposta de emergência para equipamentos sociais e de saúde referidos no número anterior podem, mediante articulação entre a entidade promotora e o ISS, I. P., prestar atividade em instituição diversa da promotora do projeto, desde que no âmbito estabelecido no n.º 1 do presente artigo.
+
+8 - Para efeitos de acesso ao incentivo previsto no n.º 3 do artigo 1.º, são elegíveis os empregadores de natureza jurídica privada, com ou sem fins lucrativos, que desenvolvam atividade nas áreas referidas no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2020 - Diário da República n.º 249/2020, Série I de 2020-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940), em vigor a partir de 2020-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
 

@@ -12,7 +12,7 @@ b) No caso dos destinatários referidos nas alíneas b) a h) do n.º 1 do artigo
 
 4 - A entidade promotora deve garantir aos destinatários integrados nos projetos:
 
-a) Alimentação;
+a) Alimentação ou subsídio de alimentação, de acordo com o praticado para a generalidade dos trabalhadores da entidade promotora ou ainda, na sua ausência, subsídio de valor idêntico ao montante fixado para a generalidade dos trabalhadores que exercem funções públicas;
 
 b) Transporte entre a residência habitual e o local onde decorre a atividade, ou subsídio de transporte até ao valor de 10 % do IAS, mediante comprovativo da despesa, sem prejuízo do pagamento de valor superior em casos devidamente justificados e comprovados;
 
@@ -23,6 +23,10 @@ d) Equipamento de proteção individual adequado à realização da atividade pr
 e) Proporcionar formação profissional adequada.
 
 5 - Os direitos e deveres dos destinatários no âmbito da atividade socialmente útil a desenvolver nos projetos constam de contrato a celebrar com a entidade promotora, cujo modelo é definido pelo IEFP, I. P.
+
+6 - Os estudantes abrangidos pelos projetos de capacitação no âmbito da resposta de emergência para equipamentos sociais previstos nos n.os 6 e 7 do artigo 2.º têm direito a uma bolsa mensal no valor de 0,5 IAS, não acumulável com os apoios previstos no n.º 1, bem como aos apoios previstos no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 302/2020 - Diário da República n.º 249/2020, Série I de 2020-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940), em vigor a partir de 2020-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
 
