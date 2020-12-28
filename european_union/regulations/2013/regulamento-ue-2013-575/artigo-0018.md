@@ -1,42 +1,44 @@
 ###### Artigo 18.º — Métodos de consolidação prudencial
 
-1. As instituições que sejam obrigadas a cumprir os requisitos a que se refere a Secção 1 com base na sua situação consolidada procedem a uma consolidação integral de todas as instituições e instituições financeiras que são suas filiais ou, se for caso disso, filiais da mesma companhia financeira-mãe ou companhia financeira mista-mãe. Não são aplicáveis os n.^os^ 2 a 8 do presente artigo quando for aplicável a Parte VI com base na situação consolidada da instituição.
+1. As instituições, companhias financeiras e companhias financeiras mistas que sejam obrigadas a cumprir os requisitos a que se refere o presente capítulo, secção 1, com base na sua situação consolidada procedem a uma consolidação integral de todas as instituições e instituições financeiras que sejam suas filiais. Os n.^os^ 3 a 6 e 9 do presente artigo não se aplicam caso seja aplicável a parte VI e o artigo 430.º, n.º 1, alínea d), com base na situação consolidada de uma instituição, companhia financeira ou companhia financeira mista, ou com base na situação subconsolidada de um subgrupo de liquidez, tal como definido nos artigos 8.º e 10.º.
 
 Para efeitos do artigo 11.º, n.º 3-A, as instituições obrigadas a cumprir os requisitos a que se refere o artigo 92.º-A ou o artigo 92.º-B em base consolidada procedem a uma consolidação integral de todas as instituições e instituições financeiras que sejam suas filiais nos grupos de resolução relevantes.
 
-2.
+2. As empresas de serviços auxiliares são incluídas na consolidação nos casos e de acordo com os métodos previstos no presente artigo.
 
-No entanto, as autoridades competentes podem, numa base casuística, autorizar a consolidação proporcional de acordo com a participação de capital que a empresa-mãe detenha na filial. A consolidação proporcional só pode ser autorizada se se verificarem cumulativamente as seguintes condições:
+3. Caso existam relações entre as empresas na aceção do artigo 22.º, n.º 7, da Diretiva 2013/34/UE, as autoridades competentes determinam as modalidades da consolidação.
 
-a) A responsabilidade da empresa-mãe está limitada à parte de capital que a empresa-mãe detenha na filial tendo em conta a responsabilidade dos outros acionistas ou membros;
+4. A autoridade responsável pela supervisão em base consolidada exige a consolidação proporcional de acordo com a parte de capital detida nas participações em instituições e instituições financeiras geridas por uma empresa incluída na consolidação em conjunto com uma ou mais empresas não incluídas na consolidação, caso a responsabilidade dessas empresas esteja limitada à parte do capital que detêm.
 
-b) A solvência dos outros acionistas ou membros é satisfatória;
-
-c) A responsabilidade dos outros acionistas e membros está claramente definida de forma juridicamente vinculativa.
-
-3. Caso existam relações entre as empresas na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE, as autoridades competentes determinam as modalidades da consolidação.
-
-4. A autoridade responsável pela supervisão em base consolidada exige a consolidação proporcional de acordo com a parte de capital detido nas participações em instituições e instituições financeiras geridas por uma empresa incluída na consolidação em conjunto com uma ou mais empresas não incluídas na consolidação, sempre que a responsabilidade dessas empresas esteja limitada à parte do capital que detêm.
-
-[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 5. No caso de participações ou de outros vínculos de capital diferentes dos referidos nos n.ºs 1 e 4, as autoridades competentes determinam**◄** se e sob que forma a consolidação deve ser efetuada. Podem, designadamente, autorizar ou exigir a utilização do método de equivalência. Esse método não constitui, todavia, uma inclusão das empresas em causa na supervisão em base consolidada.
+5. No caso de participações ou de outros vínculos de capital diferentes dos referidos nos n.^os^ 1 e 4, as autoridades competentes determinam se e sob que forma a consolidação deve ser efetuada. Podem, designadamente, autorizar ou exigir a utilização do método de equivalência. Esse método não constitui, todavia, uma inclusão das empresas em causa na supervisão em base consolidada.
 
 6.
 
 As autoridades competentes determinam se e sob que forma a consolidação deve ser efetuada nos seguintes casos:
 
-a) Quando, na opinião das autoridades competentes, uma instituição exerce uma influência significativa numa ou mais instituições ou instituições financeiras, sem todavia deter uma participação ou outros vínculos de capital nessas instituições; e
+a) Se, na opinião das autoridades competentes, uma instituição exercer uma influência significativa numa ou mais instituições ou instituições financeiras, sem, todavia, deter uma participação ou outros vínculos de capital nessas instituições; e
 
-b) Quando duas ou mais instituições ou instituições financeiras estiverem sob direção única sem que esta tenha sido estabelecida por contrato ou por cláusulas estatutárias.
+b) Se duas ou mais instituições ou instituições financeiras estiverem sob direção única sem que esta tenha sido estabelecida por contrato ou por cláusulas estatutárias.
 
-As autoridades competentes podem, designadamente, autorizar ou exigir a utilização do método previsto no artigo 12.º da Diretiva 83/349/CEE. Esse método não constitui, todavia, uma inclusão das empresas em causa na supervisão em base consolidada.
+As autoridades competentes podem, designadamente, autorizar ou exigir a utilização do método previsto no artigo 22.º, n.^os^ 7, 8 e 9, da Diretiva 2013/34/UE. Esse método não constitui, todavia, uma inclusão das empresas em causa na supervisão em base consolidada.
 
-7. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições em que a consolidação deve ser realizada nos casos previstos nos n.^os^ 2 a 6 do presente artigo.
+7. Caso uma instituição tenha uma filial que seja uma empresa distinta de uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares, ou detenha uma participação em tal empresa, aplica o método de equivalência a essa filial ou participação. Esse método não constitui, todavia, uma inclusão das empresas em causa na supervisão em base consolidada.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2016.
+Em derrogação do primeiro parágrafo, as autoridades competentes podem autorizar ou exigir que as instituições apliquem um método diferente a essas filiais ou participações, incluindo o método exigido pelo quadro contabilístico aplicável, desde que:
 
-São conferidas à Comissão competências para adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+a) A instituição não aplique já o método de equivalência em 28 de dezembro de 2020;
 
-8. Quando a supervisão em base consolidada for obrigatória por força do artigo 111.º da Diretiva 2013/36/UE, as empresas de serviços auxiliares e as sociedades de gestão de ativos na aceção do artigo 2.º, ponto 5, da Diretiva 2002/87/CE são incluídas na consolidação nos casos e de acordo com os métodos previstos no presente artigo.
+b) A aplicação do método de equivalência constitua um ónus excessivo ou o método de equivalência não reflita adequadamente os riscos que a empresa a que se refere o primeiro parágrafo representa para a instituição; e
+
+c) O método aplicado não se traduza na consolidação integral ou proporcional dessa empresa.
+
+8.
+
+As autoridades competentes podem exigir a consolidação integral ou proporcional de uma filial ou de uma empresa na qual uma instituição detenha uma participação caso essa filial ou essa empresa não seja uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares e caso estejam cumulativamente reunidas as seguintes condições:
+
+a) A empresa não é uma empresa de seguros, uma empresa de seguros de um país terceiro, uma empresa de resseguros, uma empresa de resseguros de um país terceiro, uma sociedade gestora de participações no setor dos seguros nem uma empresa excluída do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva;
+
+b) Há um risco importante de a instituição decidir prestar apoio financeiro a essa empresa em condições de esforço, na ausência de qualquer obrigação contratual de prestar esse apoio, ou indo além de qualquer obrigação contratual nesse sentido.
 
 9. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições em que se deve realizar a consolidação nos casos previstos nos n.^os^ 3 a 6 e no n.º 8.
 

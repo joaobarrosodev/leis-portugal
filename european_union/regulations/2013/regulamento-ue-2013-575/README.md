@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-06-27 | Regulamento (UE) n. ° 575/2013 do Parlamento Europeu e do Conselho 26 de junho de 2013 relativo aos requisitos prudenciais |
 | 2020-06-27 | REGULAMENTO DELEGADO (UE) 2015/62 e mais 9 atos |
+| 2020-12-28 | leis-portugal (ato por identificar) |

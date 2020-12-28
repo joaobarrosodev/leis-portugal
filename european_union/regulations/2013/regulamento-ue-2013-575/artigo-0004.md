@@ -18,11 +18,11 @@ c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anex
 
 4) "Empresa local": uma empresa que negoceia por conta própria nos mercados de futuros sobre instrumentos financeiros, de opções ou de outros instrumentos derivados, e nos mercados à vista, com a única finalidade de cobrir posições nos mercados de instrumentos derivados, ou que negoceia por conta de outros membros desses mercados e se encontra coberta pela garantia de membros compensadores dos referidos mercados, quando a garantia de boa execução dos contratos celebrados pela empresa é prestada por membros compensadores dos mesmos mercados;
 
-5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^4^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0004));
+5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^4^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 6) "Empresa de resseguros": uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
-7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0005)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0006));
+7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0005)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0006));
 
 8) "Entidade do setor público: um organismo administrativo não comercial que responde perante as administrações centrais, as administrações regionais ou as autoridades locais ou as autoridades que exerçam as mesmas responsabilidades que as administrações regionais e as autoridades regionais e locais ou uma empresa não comercial detida, ou estabelecida e patrocinada, pelas administrações centrais, pelas administrações regionais ou pelas autoridades locais e que dispõe de acordos específicos de garantia e incluem organismos com autonomia administrativa que estejam sob supervisão pública;
 
@@ -34,7 +34,7 @@ c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anex
 
 12) "Risco do modelo": o risco do modelo na aceção do artigo 3.º, n.º 1, ponto 11 da 2013/36/UE;
 
-13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^7^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0007));
+13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^7^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 14) "Patrocinador": um patrocinador na aceção do artigo 2.º, ponto 5, do Regulamento (UE) 2017/2402;
 
@@ -76,7 +76,7 @@ b) Serem autorizadas num país terceiro;
 
 c) Estarem sujeitas a regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as estabelecidas no presente regulamento ou na Diretiva 2013/36/UE e cumprirem essas regras;
 
-26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma companhia financeira, uma companhia financeira mista, uma instituição de pagamento, na aceção do artigo 4.º, ponto 4), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0008)), e uma sociedade de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações no setor dos seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), respetivamente, da Diretiva 2009/138/CE;
+26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma companhia financeira, uma companhia financeira mista, uma instituição de pagamento, na aceção do artigo 4.º, ponto 4), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0008)), e uma sociedade de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações no setor dos seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), respetivamente, da Diretiva 2009/138/CE;
 
 27) "Entidade do setor financeiro":
 
@@ -232,7 +232,7 @@ ii) fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou 
 
 72) "Bolsa reconhecida": uma bolsa que satisfaz cumulativamente as seguintes condições:
 
-a) É um mercado regulamentado ou um mercado de um país terceiro considerado equivalente a um mercado regulamentado nos termos do procedimento definido no artigo 25.º, n.º 4, alínea a), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0009));
+a) É um mercado regulamentado ou um mercado de um país terceiro considerado equivalente a um mercado regulamentado nos termos do procedimento definido no artigo 25.º, n.º 4, alínea a), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerados no Anexo II estão sujeitos a requisitos de margens diárias que garantem, na opinião das autoridades competentes, uma proteção adequada;
 
@@ -292,7 +292,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 97) "Obrigação de referência": uma obrigação utilizada para determinar o valor de liquidação em numerário de um derivado de crédito;
 
-98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^10^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0010)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
+98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^10^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0010)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
 
 99) "ECAI reconhecida": uma ECAI designada por uma instituição;
 
@@ -394,7 +394,7 @@ c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.�
 
 137) "Instrumento de recapitalização interna" (*bail in*): um instrumento de recapitalização interna na aceção do artigo 2.º, n.º 1, ponto 57), da Diretiva 2014/59/UE;
 
-138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0011));
+138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0011));
 
 139) "Operação de financiamento através de valores mobiliários" ou "OFVM": uma operação de recompra, uma operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou uma operação de empréstimo com imposição de margem;
 
@@ -442,7 +442,7 @@ d) O valor total dos seus ativos em base individual ou, se aplicável, com base 
 
 148) "Instituição não cotada": uma instituição que não emitiu valores mobiliários que estejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na aceção do artigo 4.º, n.º 1, ponto 21), da Diretiva 2014/65/UE;
 
-149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0012)).
+149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0012)).
 
 [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 2. As referências no presente regulamento a bens imóveis, a imóveis destinados à habitação, a imóveis para fins comerciais ou a hipotecas sobre esses bens imóveis incluem as ações de empresas finlandesas de construção de imóveis destinados à habitação, que atuem de acordo com a Lei finlandesa da construção de habitações, de 1991, ou legislação posterior equivalente. Os Estados-Membros ou respetivas autoridades competentes podem permitir que as ações que constituam uma detenção indireta equivalente de bens imóveis sejam tratadas como uma detenção direta de bens imóveis, desde que**◄** essa detenção indireta esteja expressamente regulada no direito nacional do Estado-Membro em causa e que, quando dada em garantia, proporcione uma proteção equivalente aos credores.
 

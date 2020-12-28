@@ -48,7 +48,7 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 
 3.
 
-A EBA elabora projetos de normas técnicas de regulamentação para especificar os tipos de instrumentos de fundos próprios das instituições financeiras e, em consulta com a Autoridade de Supervisão Europeia (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010 ([^13^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0013)), das empresas de seguros e resseguros de países terceiros, bem como das empresas excluídas do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva, que são deduzidos aos seguintes elementos dos fundos próprios:
+A EBA elabora projetos de normas técnicas de regulamentação para especificar os tipos de instrumentos de fundos próprios das instituições financeiras e, em consulta com a Autoridade de Supervisão Europeia (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010 ([^13^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0013)), das empresas de seguros e resseguros de países terceiros, bem como das empresas excluídas do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva, que são deduzidos aos seguintes elementos dos fundos próprios:
 
 a) Elementos de fundos próprios principais de nível 1;
 

@@ -1,16 +1,6 @@
 ###### Artigo 493.º — Disposições transitórias em matéria de grandes riscos
 
-1. As disposições relativas aos grandes riscos, estabelecidas nos artigos 387.º a 403.º, não se aplicam às empresas de investimento cuja atividade principal consiste exclusivamente na prestação de serviços de investimento ou em atividades relacionadas com os instrumentos financeiros enumerados no Anexo I, Secção C, pontos 5, 6, 7, 9 e 10 da Diretiva 2004/39/CE, e aos quais a Diretiva 93/22/CEE do Conselho, de 10 de maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^24^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0024)) não era aplicável em 31 de dezembro de 2006. [**►M2**](http://publications.europa.eu/resource/celex/32016R1014) Esta isenção é válida até 31 de dezembro de 2020 ou até à data da entrada em vigor de quaisquer alterações por força do n.º 2 do presente artigo, consoante a data que ocorrer primeiro.**◄**
-
-2.
-
-Até 31 de dezembro de 2015, a Comissão apresenta ao Parlamento Europeu e ao Conselho, com base numa consulta pública e à luz do debate realizado com as autoridades competentes, um relatório sobre:
-
-a) Um regime adequado de supervisão prudencial das empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços de investimento ou no exercício de atividades de investimento relacionados com os derivados de mercadorias ou com os contratos de derivados relativos a mercadorias enunciados no Anexo I, Secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2004/39/CE;
-
-b) A conveniência de alterar a Diretiva 2004/39/CE para criar uma nova categoria de empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços de investimento ou no exercício de atividades de investimento relacionados com os instrumentos financeiros enunciados no Anexo I, Secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2004/39/CE, relativos ao aprovisionamento energético.
-
-Com base nesse relatório, a Comissão pode apresentar propostas de alteração ao presente regulamento.
+1. [**►M9**](http://publications.europa.eu/resource/celex/32019R2033) Até 26 de junho de 2021, as disposições relativas aos grandes riscos estabelecidas nos artigos 387.º a 403.º do presente regulamento não se aplicam às empresas de investimento cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento relacionados com os instrumentos financeiros indicados no anexo I, secção C, pontos 5), 6), 7), 9), 10) e 11), da Diretiva 2014/65/UE, e aos quais a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0024)) não se aplicava em 31 de dezembro de 2006.**◄**
 
 3.
 
