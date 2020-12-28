@@ -1,8 +1,10 @@
 ###### Artigo 27.º — Autoridades com direito de acesso às indicações
 
-1. O acesso aos dados inseridos no SIS II, bem como o direito de os consultar directamente ou por meio de uma cópia dos dados do SIS II, é exclusivamente reservado às entidades competentes para a identificação de nacionais de países terceiros para efeitos de:
+1.
 
-a) Controlo de fronteiras, nos termos do Regulamento (CE) n.º 562/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, que estabelece o código comunitário relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) ([^3^](http://publications.europa.eu/resource/cellar/31f321a0-32dd-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0003));
+O acesso aos dados inseridos no SIS II, bem como o direito de os consultar directamente ou por meio de uma cópia dos dados do SIS II, é exclusivamente reservado às entidades competentes para a identificação de nacionais de países terceiros para efeitos de:
+
+a) Controlo de fronteiras, nos termos do Regulamento (CE) n.º 562/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, que estabelece o código comunitário relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) ([^3^](http://publications.europa.eu/resource/cellar/1619b37f-394d-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 b) Outras verificações policiais e aduaneiras efectuadas no interior do Estado-Membro em causa, bem como a respectiva coordenação pelas autoridades designadas.
 
