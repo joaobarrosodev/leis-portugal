@@ -7,3 +7,5 @@ a) Tenham adaptado o respetivo Plano Diretor Municipal ao conteúdo do plano reg
 b) Disponham de um gabinete técnico florestal.
 
 2 - Reunidos os pressupostos previstos no número anterior, os municípios comunicam esse facto ao ICNF, I. P., solicitando-lhe o envio dos processos pendentes nessa data.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
