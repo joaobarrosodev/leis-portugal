@@ -20,10 +20,12 @@ h) As normas e boas práticas de preparação de solo, bem como as condicionante
 
 2 - A decisão de autorização deve ainda estabelecer e fundamentar as condicionantes aplicáveis, incluindo o período de realização das ações de arborização e rearborização.
 
-3 - Compete ao conselho diretivo do ICNF, I. P., a decisão do procedimento de autorização a que se refere o presente decreto-lei, bem como a aprovação do programa de recuperação a que se refere o artigo 14.º
+3 - A decisão do procedimento de autorização, na redação introduzida pelo presente decreto-lei, compete ao conselho diretivo do ICNF, I. P., com possibilidade de delegação no seu presidente, com faculdade de subdelegação, ou ao presidente da câmara municipal.
 
-4 - As competências estabelecidas no número anterior são delegáveis no presidente do conselho diretivo do ICNF, I.P., com a faculdade de subdelegação.
+4 - A aprovação do programa de recuperação a que se refere o artigo 14.º compete ao conselho diretivo do ICNF, I. P., com possibilidade de delegação no seu presidente, com faculdade de subdelegação.
 
 5 - O ICNF, I. P., avalia, de forma aleatória, 20 % das comunicações prévias e sobre elas emite decisão de rejeição, se aplicável, no prazo máximo de 45 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13

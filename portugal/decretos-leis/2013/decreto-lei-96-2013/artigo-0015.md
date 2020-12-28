@@ -2,7 +2,7 @@
 
 1 - As infrações abaixo elencadas constituem contraordenações puníveis com coima entre 1 000,00 EUR e 3 740,98 EUR:
 
-a) A realização de ações de arborização ou rearborização, sem autorização, salvo quando dela dispensados nos termos dos artigos 5.º e 6.º, ou quando executadas fora do prazo referido no n.º 2 do artigo 4.º;
+a) A realização de ações de arborização ou rearborização sem autorização, salvo quando dela dispensados nos termos dos artigos 5.º e 6.º, ou quando executadas fora do prazo referido no n.º 3 do artigo 4.º;
 
 b) A realização de ações de arborização e de rearborização não comunicadas previamente nos termos do artigo 5.º ou, tendo sido comunicadas nos termos legais, quando executadas fora do prazo referido no n.º 3 do artigo 5.º;
 
@@ -14,7 +14,7 @@ e) O incumprimento do programa de recuperação aprovado pelo ICNF, I.P., a que 
 
 f) A falta de apresentação do programa de recuperação dentro do prazo determinado pelo ICNF, I. P.;
 
-g) A falta de comunicação do início e da conclusão da execução das ações conforme disposto no n.º 8 do artigo 3.º-A, no n.º 3 do artigo 4.º, no n.º 5 do artigo 5.º, no n.º 6 do artigo 13.º e no n.º 7 do artigo 14.º;
+g) A falta de comunicação do início e da conclusão da execução das ações conforme disposto no n.º 8 do artigo 3.º-A, no n.º 4 do artigo 4.º, no n.º 5 do artigo 5.º, no n.º 6 do artigo 13.º e no n.º 7 do artigo 14.º;
 
 h) As falsas declarações prestadas no termo de responsabilidade emitido pelo autor do projeto ou na ficha simplificada de projeto relativamente à observância das normas legais e técnicas aplicáveis;
 
@@ -37,6 +37,8 @@ n) O incumprimento da verificação a que se refere o n.º 1 do artigo 14.º-B.
 5 - Volvidos 180 dias sobre o incumprimento do prazo das decisões do ICNF, I. P., previstas nos artigos 12.º-A, 13.º e 14.º, os limites mínimos das coimas são elevados para o dobro.
 
 6 - Em caso de reincidência, e desde que não tenham decorrido cinco anos entre as decisões condenatórias, os limites mínimos das contraordenações previstas nos n.os 1 e 2 são elevados para o dobro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 

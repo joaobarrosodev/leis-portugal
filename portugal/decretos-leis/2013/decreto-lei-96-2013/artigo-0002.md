@@ -10,7 +10,9 @@ b) Enquadradas em operações urbanísticas sujeitas a controlo prévio e em inf
 
 c) Que isoladas ou agregadas a outras áreas arborizadas, rearborizadas ou provenientes de regeneração natural não formem povoamento florestal.
 
-3 - Às ações de arborização e rearborização previstas no presente decreto-lei, bem como as integradas nos projetos ou objeto dos procedimentos a que se referem, respetivamente, os n.os 1 e 3 do artigo 6.º, não é aplicável o Decreto-Lei n.º 139/89, de 28 de abril.
+3 - Às ações de arborização e rearborização previstas no presente decreto-lei não é aplicável o Decreto-Lei n.º 139/89, de 28 de abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467), em vigor a partir de 2020-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705), em vigor a partir de 2019-01-22
 
