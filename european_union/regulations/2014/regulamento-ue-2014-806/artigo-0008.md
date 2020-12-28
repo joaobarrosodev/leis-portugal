@@ -8,11 +8,11 @@
 
 4. Para efeitos do n.º 1 do presente artigo, as autoridades nacionais de resolução transmitem ao CUR todas as informações necessárias para elaborar e executar os planos de resolução, tal como foram por elas obtidas nos termos dos artigos 11.º e 13.º, n.º 1, da Diretiva 2014/59/UE, sem prejuízo do capítulo 5 do presente título.
 
-5. O plano de resolução prevê as opções para a aplicação dos instrumentos e o exercício dos poderes de resolução referidos no presente regulamento às entidades e grupos a que se refere o n.º 1.
+5. O plano de resolução prevê as opções para a aplicação dos instrumentos de resolução e o exercício dos poderes de resolução referidos no presente regulamento às entidades a que se refere o n.º 1.
 
-6. Os planos de resolução preveem as medidas de resolução que o CUR pode adotar quando uma entidade ou um grupo referido no n.º 1 reúne as condições para desencadear a resolução.
+6. [**►M1**](http://publications.europa.eu/resource/celex/32019R0877) O plano de resolução prevê as medidas de resolução que o CUR pode adotar quando uma entidade referida no n.º 1 reúne as condições para desencadear a resolução.
 
-As informações referidas no n.º 9 são transmitidas à entidade em causa.
+As informações referidas no n.º 9, alínea a), são transmitidas à entidade em causa.**◄**
 
 Ao elaborar e atualizar o plano de resolução, o CUR identifica os eventuais impedimentos significativos à resolubilidade e, se necessário e proporcionado, descreve as medidas pertinentes para reduzir esses impedimentos, nos termos do artigo 10.º.
 
@@ -30,7 +30,9 @@ c) Qualquer cedência de liquidez por um banco central efetuada em condições n
 
 8. O CUR pode requerer que as instituições o assistam na elaboração e atualização dos planos.
 
-9. O plano de resolução de cada entidade inclui de forma quantificada, sempre que adequado e possível:
+9.
+
+O plano de resolução de cada entidade inclui de forma quantificada, sempre que adequado e possível:
 
 a) Uma síntese dos principais elementos do plano;
 
@@ -66,29 +68,41 @@ m) Uma análise do impacto do plano sobre os trabalhadores da instituição, inc
 
 n) Um plano de comunicação com os meios de comunicação social e com o público;
 
-o) O requisito mínimo de fundos próprios e de passivos elegíveis exigidos nos termos do artigo 12.º e um prazo para atingir esse nível, se for caso disso;
+o) Os requisitos a que se referem os artigos 12.º-F e 12.º-G e um prazo para atingir esse nível, em conformidade com o artigo 12.º-K;
 
-p) O requisito mínimo de fundos próprios e os instrumentos contratuais de recapitalização interna exigidos nos termos do artigo 12.º e um prazo para atingir esse nível, se for caso disso;
+p) Caso o CUR aplique o artigo 12.º-C, n.^os^ 4, 5 ou 7, o calendário para a entidade de resolução assegurar o cumprimento, em conformidade com o artigo 12.º-K;
 
 q) Uma descrição das operações e sistemas essenciais para manter o funcionamento contínuo dos processos operacionais da instituição;
 
 r) Se aplicável, qualquer opinião expressa pela instituição relativamente ao plano de resolução.
 
-10. Os planos de resolução a nível do grupo incluem um plano para a resolução do grupo, liderado pela empresa-mãe da União estabelecida num Estado-Membro participante, no seu todo, quer através da resolução a nível da empresa-mãe da União, quer através da separação e resolução das filiais. O plano de resolução a nível do grupo identifica medidas destinadas à resolução:
+10.
 
-a) Da empresa-mãe da União;
+Os planos de resolução a nível do grupo incluem um plano para a resolução do grupo a que se refere o n.º 1, liderado pela empresa-mãe na União estabelecida num Estado-Membro participante, e identificam as medidas a tomar em relação:
 
-b) Das filiais que fazem parte do grupo e estão estabelecidas na União;
+a) À empresa-mãe na União;
 
-c) Das entidades referidas no artigo 2.º, alínea b); e
+b) Às filiais que fazem parte do grupo e estão estabelecidas na União;
 
-d) Sem prejuízo do disposto no artigo 33.º, das filiais que fazem parte do grupo e estão estabelecidas fora da União.
+c) Às entidades referidas no artigo 2.º, alínea b); e
 
-11. O plano de resolução a nível do grupo:
+d) Sob reserva do disposto no artigo 33.º, às filiais que fazem parte do grupo e estão estabelecidas fora da União.
 
-a) Define as medidas de resolução a adotar relativamente às entidades do grupo, tanto através de medidas de resolução para as entidades a que se refere o artigo 2.º, alínea b), e as instituições filiais, como através de medidas de resolução coordenadas para as instituições filiais, nos cenários previstos no n.º 6;
+Em conformidade com as medidas a que se refere o primeiro parágrafo, o plano de resolução identifica, para cada grupo, as entidades de resolução e os grupos de resolução.
 
-b) Analisa em que medida os instrumentos e poderes de resolução podem ser aplicados e exercidos de forma coordenada em relação a entidades do grupo estabelecidas na União, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de atividades ou segmentos de atividade separados realizados por várias entidades do grupo ou por uma determinada entidade do grupo, bem como identificar qualquer potencial impedimento a uma resolução coordenada;
+11.
+
+O plano de resolução a nível do grupo:
+
+a) Define as medidas de resolução a tomar relativamente às entidades de resolução nos cenários a que se refere o n.º 6 e as implicações de tais medidas de resolução relativamente a outras entidades do grupo, para a empresa-mãe e para as instituições filiais, a que se refere o n.º 1;
+
+a-A) Caso um grupo a que se refere o n.º 1 seja constituído por mais do que um grupo de resolução, define as medidas de resolução a tomar relativamente às entidades de resolução de cada grupo de resolução e as implicações dessas medidas para ambos os casos seguintes:
+
+i) outras entidades do grupo que pertençam ao mesmo grupo de resolução,
+
+ii) outros grupos de resolução;
+
+b) Analisa em que medida podem os instrumentos de resolução ser aplicados, e os poderes de resolução ser exercidos, em relação a entidades de resolução estabelecidas na União de forma coordenada, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de linhas de negócio ou atividades separadas desenvolvidas por várias entidades do grupo, ou de determinadas entidades do grupo ou grupos de resolução, bem como identificar qualquer potencial impedimento a uma resolução coordenada;
 
 c) Inclui uma descrição pormenorizada da avaliação da resolubilidade realizada nos termos do artigo 10.º;
 
@@ -111,5 +125,9 @@ O plano de resolução a nível do grupo não deve ter um impacto desproporciona
 12. O CUR determina a data até à qual os primeiros planos de resolução são elaborados. Os planos de resolução e os planos de resolução a nível do grupo são analisados e, se necessário, atualizados, no mínimo, anualmente e após qualquer alteração significativa da estrutura jurídica ou organizacional ou das atividades ou da posição financeira da entidade ou, no caso dos planos de resolução a nível do grupo, do grupo, incluindo qualquer entidade do grupo, que possa ter um efeito significativo na eficácia do plano ou que por outra razão torne necessária uma revisão do plano de resolução.
 
 Para efeitos da revisão ou atualização dos planos de resolução a que se refere o primeiro parágrafo, as instituições, o BCE ou as autoridades nacionais competentes comunicam imediatamente ao CUR qualquer alteração que torne necessária essa revisão ou atualização.
+
+A análise, a que se refere o primeiro parágrafo do presente número, é realizada após a execução das medidas de resolução ou após o exercício dos poderes a que se refere o artigo 21.º.
+
+Aquando da fixação dos prazos referidos no n.º 9, alíneas o) e p), do presente artigo, nas circunstâncias a que se refere o terceiro parágrafo do presente número, o CUR tem em conta o prazo para o cumprimento do requisito a que se refere o artigo 104.º-B da Diretiva 2013/36/UE.
 
 13. O CUR transmite os planos de resolução e as eventuais alterações dos mesmos ao BCE ou às autoridades nacionais competentes relevantes.

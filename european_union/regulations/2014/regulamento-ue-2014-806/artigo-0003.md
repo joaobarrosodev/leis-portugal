@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos do presente regulamento, aplicam-se as seguintes definições:
+1.
+
+Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 1) «Autoridade nacional competente», qualquer autoridade nacional competente na aceção do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1024/2013;
 
@@ -42,13 +44,31 @@
 
 20) «Empresa-mãe», uma empresa-mãe na aceção do artigo 4.º, n.º 1, ponto 15, alínea a), do Regulamento (UE) n.º 575/2013;
 
-21) «Filial», uma filial na aceção do artigo 4.º, n.º 1, ponto 16, do Regulamento (UE) n.º 575/2013;
+21) «Filial», uma filial na aceção do artigo 4.º, n.º 1, ponto 16, do Regulamento (UE) n.º 575/2013, e, para efeitos da aplicação do artigo 8.º, do artigo 10.º, n.º 10, dos artigos 12.º a 12.º-K, 21.º e 53.º do presente regulamento, aos grupos de resolução a que se refere o ponto 24-B, alínea b) do presente número, se e conforme adequado, as instituições de crédito associadas de modo permanente a um organismo central, o próprio organismo central, e as respetivas filiais, tendo em conta a forma como esses grupos de resolução cumprem o artigo 12.º-F, n.º 3, do presente regulamento;
+
+21-A) «Filial importante», uma filial importante na aceção do artigo 4.º, n.º 1, ponto 135, do Regulamento (UE) n.º 575/2013;
 
 22) «Sucursal», uma sucursal na aceção do artigo 4.º, n.º 1, ponto 17, do Regulamento (UE) n.º 575/2013;
 
 23) «Grupo», uma empresa-mãe e as respetivas filiais, que são entidades conforme referidas no artigo 2.º;
 
 24) «Grupo transfronteiriço», um grupo que tem entidades conforme referidas no artigo 2.º, estabelecidas em mais do que um Estado-Membro participante;
+
+24-A) «Entidade de resolução», uma pessoa coletiva estabelecida num Estado-Membro participante, que, em conformidade com o artigo 8.º, é identificada pelo CUR como uma entidade em relação à qual o plano de resolução prevê medidas de resolução;
+
+24-B) «Grupo de resolução»,
+
+a) uma entidade de resolução, em conjunto com as suas filiais que não sejam:
+
+i) elas próprias entidades de resolução,
+
+ii) filiais de outras entidades de resolução, ou
+
+iii) entidades estabelecidas num país terceiro que não estejam incluídas no grupo de resolução ao abrigo do plano de resolução e respetivas filiais, ou
+
+b) instituições de crédito que estejam associadas de modo permanente a um organismo central e o próprio organismo central, quando pelo menos uma dessas instituições de crédito ou o organismo central for uma entidade de resolução, e respetivas filiais;
+
+24-C) «Instituição de importância sistémica global» ou «G-SII», uma G-SII na aceção do artigo 4.º, n.º 1, ponto 133, do Regulamento (UE) n.º 575/2013;
 
 25) «Base consolidada», com base na situação consolidada definida no artigo 4.º, n.º 1, ponto 47, do Regulamento (UE) n.º 575/2013;
 
@@ -92,22 +112,30 @@
 
 45) «Instrumentos de fundos próprios principais de nível 1», instrumentos de capital que cumprem as condições estabelecidas no artigo 28.º, n.^os^ 1 a 4, no artigo 29.º, n.^os^ 1 a 5, ou no artigo 31.º, n.º 1, do Regulamento (UE) n.º 575/2013;
 
+45-A) «Fundos próprios principais de nível 1», os fundos próprios principais de nível 1 calculados nos termos do artigo 50.º do Regulamento (UE) n.º 575/2013;
+
 46) «Instrumentos de fundos próprios adicionais de nível 1», instrumentos de capital que cumprem as condições estabelecidas no artigo 52.º, n.º 1, do Regulamento (UE) n.º 575/2013;
 
 47) «Instrumentos de fundos próprios de nível 2», instrumentos de capital ou empréstimos subordinados que cumprem as condições estabelecidas no artigo 63.º do Regulamento (UE) n.º 575/2013;
 
-48) «Montante agregado», o montante agregado em que a autoridade de resolução considera que os passivos elegíveis devem ser reduzidos ou convertidos, nos termos do artigo 27.º, n.º 13;
+48) «Montante agregado», o montante agregado em que a autoridade de resolução considera que os [**►M1**](http://publications.europa.eu/resource/celex/32019R0877) passivos incluídos no âmbito da recapitalização interna**◄** devem ser reduzidos ou convertidos, nos termos do artigo 27.º, n.º 13;
 
-49) «Passivos elegíveis», os passivos e os instrumentos de capital que não se qualifiquem como instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2 de uma entidade a que se refere o artigo 2.º não excluídos do âmbito de aplicação do instrumento de recapitalização interna por força do artigo 27.º, n.º 3;
+49) «Passivos incluídos no âmbito da recapitalização interna», os passivos e os instrumentos de capital que não se qualifiquem como instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2 de uma entidade a que se refere o artigo 2.º e não excluídos do âmbito de aplicação do instrumento de recapitalização interna por força do artigo 27.º, n.º 3;
+
+49-A) «Passivos elegíveis», os passivos incluídos no âmbito da recapitalização interna que cumprem, consoante o caso, as condições do artigo 12.º-C ou do artigo 12.º-G, n.º 2, alínea a), do presente regulamento, e os instrumentos de fundos próprios de nível 2 que cumprem as condições do artigo 72.º-A, n.º 1, alínea b), do Regulamento (UE) n.º 575/2013;
+
+49-B) «Instrumentos elegíveis subordinados», os instrumentos que cumprem todas as condições referidas no artigo 72.º-A do Regulamento (UE) n.º 575/2013, com exceção do artigo 72.º-B, n.^os^ 3 a 5, desse regulamento;
 
 50) «Sistema de garantia de depósitos», um sistema de garantia de depósitos criado e oficialmente reconhecido por um Estado-Membro, nos termos do artigo 4.º da Diretiva 2014/49/UE;
 
 51) «Instrumentos de capital relevantes», os instrumentos de fundos próprios adicionais de nível 1 e os instrumentos de fundos próprios de nível 2;
 
-52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#E0001));
+52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ab95518a-54b7-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0001));
 
 53) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#E0002)).
+54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ab95518a-54b7-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0002));
+
+55) «Requisito combinado de reservas de fundos próprios», o requisito combinado de reservas de fundos próprios, na aceção do artigo 128.º, ponto 6, da Diretiva 2013/36/UE.
 
 2. Na falta de uma definição relevante no n.º 1 do presente artigo, aplicam-se as definições a que se refere o artigo 2.º da Diretiva 2014/59/UE. Na falta de uma definição relevante no n.º 1 do presente artigo ou no artigo 2.º da Diretiva 2014/59/UE, aplicam-se as definições a que se refere o artigo 3.º Diretiva 2014/36/UE.

@@ -2,7 +2,9 @@
 
 1. O CUR é responsável pelo funcionamento eficaz e coerente do MUR.
 
-2. Sem prejuízo das disposições referidas no artigo 31.º, n.º 1, o CUR é responsável por elaborar os planos de resolução e adotar todas as decisões relacionadas com a resolução:
+2.
+
+Sem prejuízo das disposições referidas no artigo 31.º, n.º 1, o CUR é responsável por elaborar os planos de resolução e adotar todas as decisões relacionadas com a resolução:
 
 a) Para as entidades referidas no artigo 2.º que não fazem parte de um grupo e para os grupos:
 
@@ -12,7 +14,9 @@ ii) em relação aos quais o BCE tenha decidido, nos termos do artigo 6.º, n.º
 
 b) Para outros grupos transfronteiriços.
 
-3. Em relação às entidades e grupos que não os referidos no n.º 2 sem prejuízo das responsabilidades do CUR relativamente às funções que lhe são conferidas pelo presente regulamento, as autoridades nacionais de resolução desempenham e são responsáveis pelas seguintes funções:
+3.
+
+Em relação às entidades e grupos que não os referidos no n.º 2 sem prejuízo das responsabilidades do CUR relativamente às funções que lhe são conferidas pelo presente regulamento, as autoridades nacionais de resolução desempenham e são responsáveis pelas seguintes funções:
 
 a) Adoção dos planos de resolução e avaliação da resolubilidade nos termos dos artigos 8.º e 10.º e do procedimento previsto no artigo 9.º;
 
@@ -20,7 +24,7 @@ b) Adoção de medidas durante a intervenção precoce nos termos do artigo 13.�
 
 c) Aplicação de obrigações simplificadas ou isenção da obrigação de elaborar um plano de resolução nos termos do artigo 11.º;
 
-d) Estabelecimento do nível do requisito mínimo de fundos próprios e de passivos elegíveis nos termos do artigo 12.º;
+d) Determinação do nível do requisito mínimo de fundos próprios e passivos elegíveis nos termos dos artigos 12.º a 12.º-K;
 
 e) Adoção de decisões de resolução e aplicação dos instrumentos de resolução previstos no presente regulamento, em conformidade com os procedimentos e salvaguardas aplicáveis, desde que a medida de resolução não requeira a utilização do Fundo e seja financiada exclusivamente pelos instrumentos a que se referem os artigos 21.º e 24.º a 27.º e/ou pelo sistema de garantia de depósitos, nos termos do artigo 79.º, e em conformidade com o procedimento previsto no artigo 31.º;
 
@@ -36,7 +40,9 @@ As autoridades nacionais de resolução informam o CUR das medidas referidas no 
 
 As autoridades nacionais de resolução apresentam ao CUR os planos de resolução referidos no artigo 9.º, bem como todas as atualizações, acompanhados de uma avaliação fundamentada da resolubilidade da entidade ou grupo em causa nos termos do artigo 10.º.
 
-4. Se necessário para assegurar a aplicação coerente de elevados padrões de resolução ao abrigo do presente regulamento, o CUR pode:
+4.
+
+Se necessário para assegurar a aplicação coerente de elevados padrões de resolução ao abrigo do presente regulamento, o CUR pode:
 
 a) No seguimento da notificação de uma medida nos termos do n.º 3 do presente artigo por uma autoridade nacional de resolução, ao abrigo do artigo 31.º, n.º 1, e dentro do prazo adequado atendendo à urgência das circunstâncias, emitir uma advertência dirigida à autoridade nacional de resolução competente, sempre que o CUR considerar que o projeto de decisão relativa a qualquer entidade ou grupo referido no n.º 3 do presente artigo não cumpre o presente regulamento ou as suas instruções gerais a que se refere o artigo 31.º, n.º 1, alínea a);
 

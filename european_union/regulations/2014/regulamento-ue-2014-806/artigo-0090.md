@@ -1,6 +1,6 @@
 ###### Artigo 90.º — Acesso aos documentos
 
-1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#E0015)) é aplicável aos documentos na posse do CUR.
+1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/ab95518a-54b7-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0016)) é aplicável aos documentos na posse do CUR.
 
 2. No prazo de seis meses a contar da data da sua primeira reunião, o CUR adota as regras práticas de execução do Regulamento (CE) n.º 1049/2001.
 

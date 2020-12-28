@@ -12,13 +12,15 @@ a) A natureza da atividade da instituição ou grupo, a sua estrutura acionista,
 
 b) A sua participação num sistema de proteção institucional ou noutros sistemas cooperativos de solidariedade mútua a que se refere o artigo 113.º, n.º 7, do Regulamento (UE) n.º 575/2013;
 
-c) Qualquer exercício de serviços ou atividades de investimento na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2fe7b19e-7a0f-410f-80ff-cd2931d7c028.0010.03/DOC_1#E0003)); e
+c) Qualquer exercício de serviços ou atividades de investimento na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ab95518a-54b7-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0003)); e
 
 d) Se a sua situação de insolvência e subsequente entrada em liquidação, ao abrigo dos processos normais de insolvência, seria suscetível de afetar negativamente e de forma significativa os mercados financeiros, outras instituições, as condições de financiamento ou a economia em geral.
 
 O CUR efetua a avaliação a que se refere o primeiro parágrafo após consulta, se for caso disso, da autoridade macroprudencial nacional e, se for caso disso, do ESRB.
 
-4. Quando aplicar obrigações simplificadas, o CUR determina:
+4.
+
+Quando aplicar obrigações simplificadas, o CUR determina:
 
 a) O teor e os pormenores dos planos de resolução previstos no artigo 7.º;
 

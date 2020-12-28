@@ -1,10 +1,12 @@
 ###### Artigo 18.º — Procedimento de resolução
 
-1. O CUR só pode adotar um programa de resolução nos termos do n.º 6 em relação às entidades e grupos a que se refere o artigo 7.º, n.º 2, e às entidades e grupos a que se refere o artigo 7.º, n.º 4, alínea b), e n.º 5, se estiverem preenchidas as condições para aplicação desses números, quando avaliar, na sua sessão executiva, após receção de uma comunicação nos termos do quarto parágrafo ou por sua própria iniciativa, que se verificam as seguintes condições:
+1.
+
+O CUR só pode adotar um programa de resolução nos termos do n.º 6 em relação às entidades e grupos a que se refere o artigo 7.º, n.º 2, e às entidades e grupos a que se refere o artigo 7.º, n.º 4, alínea b), e n.º 5, se estiverem preenchidas as condições para aplicação desses números, quando avaliar, na sua sessão executiva, após receção de uma comunicação nos termos do quarto parágrafo ou por sua própria iniciativa, que se verificam as seguintes condições:
 
 a) A entidade encontra-se em situação ou em risco de insolvência;
 
-b) Tendo em conta os prazos e outras circunstâncias relevantes, não existe nenhuma perspetiva razoável de que uma ação alternativa do setor privado, incluindo medidas tomadas por um SPI, ou uma ação de supervisão, incluindo medidas de intervenção precoce ou de redução ou conversão de instrumentos de capital relevantes, nos termos do artigo 21.º, adotadas em relação à entidade, impediriam a sua insolvência num prazo razoável;
+b) Tendo em conta os prazos e outras circunstâncias relevantes, não existe nenhuma perspetiva razoável de que uma ação alternativa do setor privado, incluindo medidas tomadas por um SPI, ou uma ação de supervisão, incluindo medidas de intervenção precoce ou de redução ou conversão dos instrumentos de capital relevantes e dos passivos elegíveis nos termos do artigo 21.º, n.º 1, realizadas em relação à entidade, impediriam a situação de insolvência da entidade num prazo razoável;
 
 c) É necessária uma medida de resolução para defesa do interesse público de acordo com o n.º 5.
 
@@ -14,11 +16,15 @@ Caso o BCE considere que está preenchida a condição referida no primeiro par�
 
 É efetuada uma avaliação da condição referida no primeiro parágrafo, alínea b), pelo CUR, na sua sessão executiva ou, se for caso disso, pelas autoridades nacionais de resolução em estreita cooperação com o BCE. O BCE pode também informar o CUR ou as autoridades nacionais de resolução em causa de que considera que a condição prevista nessa alínea está preenchida.
 
+1-A. O CUR pode adotar um programa de resolução em conformidade com o n.º 1, em relação a um organismo central e a todas as instituições de crédito a ele associadas de modo permanente que façam parte do mesmo grupo de resolução, quando esse grupo de resolução cumpra, no seu conjunto, as condições previstas no n.º 1, primeiro parágrafo.
+
 2. Sem prejuízo dos casos em que o BCE tenha decidido exercer diretamente as funções de supervisão em relação às instituições de crédito ao abrigo do artigo 6.º, n.º 5, alínea b), do Regulamento (UE) n.º 1024/2013, no caso da receção de uma comunicação nos termos do n.º 1 ou caso o CUR tencione proceder a uma avaliação ao abrigo do n.º 1 por sua própria iniciativa, em relação a uma entidade ou grupo referido no artigo 7.º, n.º 3, o CUR comunica sem demora a sua avaliação ao BCE.
 
 3. A adoção prévia de uma medida nos termos do artigo 16.º do Regulamento (UE) n.º 1024/2013, do artigo 27.º, n.º 1, do artigo 28.º ou 29.º da Diretiva 2014/59/UE ou do artigo 104.º da Diretiva 2013/36/UE não é condição para adotar uma medida de resolução.
 
-4. Para efeitos do n.º 1, alínea a), considera-se que uma entidade se encontra em situação ou em risco de insolvência quando se verificar uma ou mais das seguintes circunstâncias:
+4.
+
+Para efeitos do n.º 1, alínea a), considera-se que uma entidade se encontra em situação ou em risco de insolvência quando se verificar uma ou mais das seguintes circunstâncias:
 
 a) A entidade deixou de cumprir, ou existem elementos objetivos que permitem concluir que a instituição irá deixar de cumprir, dentro de pouco tempo, os requisitos necessários à continuidade da sua autorização, a tal ponto que se justificaria a retirada dessa autorização pelo BCE, nomeadamente, mas não exclusivamente, devido ao facto de a instituição ter sofrido ou ir provavelmente sofrer perdas que levarão ao esgotamento total, ou de uma parte significativa, dos seus fundos próprios;
 
@@ -42,7 +48,9 @@ Se apresentar uma proposta legislativa ao abrigo do artigo 32.º, n.º 4, da Dir
 
 5. Para efeitos do n.º 1, alínea c), do presente artigo, considera-se que uma medida de resolução é de interesse público se for proporcionada e necessária para a prossecução de um ou mais dos objetivos da resolução referidos no artigo 14.º que um processo de liquidação da entidade no quadro dos processos normais de insolvência não permitiria atingir.
 
-6. Se as condições previstas no n.º 1 estiverem satisfeitas, o CUR adota um programa de resolução. O programa de resolução:
+6.
+
+Se as condições previstas no n.º 1 estiverem satisfeitas, o CUR adota um programa de resolução. O programa de resolução:
 
 a) Coloca a entidade sob resolução;
 
