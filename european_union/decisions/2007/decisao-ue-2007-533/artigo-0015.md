@@ -2,7 +2,9 @@
 
 1. Decorrido um período transitório, uma autoridade de gestão («autoridade de gestão»), financiada pelo orçamento geral da União Europeia, é responsável pela gestão operacional do SIS II Central. A autoridade de gestão deve assegurar que, em cooperação com os Estados-Membros, o SIS II Central recorra permanentemente à melhor tecnologia disponível, sob reserva de uma análise custo-benefício.
 
-2. A autoridade de gestão é responsável por todas as atribuições relativas à infraestrutura de comunicação, em particular as seguintes:
+2.
+
+A autoridade de gestão é responsável por todas as atribuições relativas à infraestrutura de comunicação, em particular as seguintes:
 
 a) Supervisão;
 
@@ -22,9 +24,11 @@ A autoridade de gestão apresenta periodicamente à Comissão um relatório sobr
 
 A Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório periódico sobre os problemas encontrados no que respeita à qualidade dos dados.
 
-4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^1^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0001)), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
+4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^1^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0001)), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
 
-5. Os organismos públicos nacionais referidos no n.º 4 devem obedecer, em especial, aos seguintes critérios de selecção:
+5.
+
+Os organismos públicos nacionais referidos no n.º 4 devem obedecer, em especial, aos seguintes critérios de selecção:
 
 a) Demonstrar ter uma longa experiência de gestão de um sistema de informação em grande escala com as funcionalidades referidas no n.º 4 do artigo 4.º;
 

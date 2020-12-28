@@ -1,8 +1,10 @@
 ###### Artigo 40.º — Autoridades com direito de acesso às indicações
 
-1. O acesso aos dados inseridos no SIS II, bem como o direito de os consultar directamente ou por meio de uma cópia dos dados do SIS II, é exclusivamente reservado às entidades competentes para:
+1.
 
-a) O controlo de fronteiras, nos termos do Regulamento (CE) n.º 562/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, que estabelece o código comunitário relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) ([^2^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0002));
+O acesso aos dados inseridos no SIS II, bem como o direito de os consultar directamente ou por meio de uma cópia dos dados do SIS II, é exclusivamente reservado às entidades competentes para:
+
+a) O controlo de fronteiras, nos termos do Regulamento (CE) n.º 562/2006 do Parlamento Europeu e do Conselho, de 15 de Março de 2006, que estabelece o código comunitário relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) ([^2^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 b) outras verificações policiais e aduaneiras efectuadas no interior do Estado-Membro em causa e para a coordenação dessas verificações pelas autoridades designadas.
 

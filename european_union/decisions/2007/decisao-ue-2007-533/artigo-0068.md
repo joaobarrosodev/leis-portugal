@@ -2,7 +2,9 @@
 
 1. No que respeita aos domínios que se inscrevem no âmbito de aplicação do Tratado UE, a presente decisão substitui, na data a que se refere o n.º 2 do artigo 71.º, o disposto nos artigos 64.º e 92.º a 119.º da Convenção de Schengen, com excepção do artigo 102.º-A.
 
-2. No que respeita aos domínios que se inscrevem no âmbito de aplicação do Tratado UE, a presente decisão substitui, na data a que se refere o n.º 2 do artigo 71.º, as seguintes disposições do Acervo de Schengen que dão execução a esses artigos ([^6^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0006)):
+2.
+
+No que respeita aos domínios que se inscrevem no âmbito de aplicação do Tratado UE, a presente decisão substitui, na data a que se refere o n.º 2 do artigo 71.º, as seguintes disposições do Acervo de Schengen que dão execução a esses artigos ([^6^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0006)):
 
 a) Decisão do Comité Executivo, de 14 de Dezembro de 1993, relativa ao Regulamento Financeiro referente às despesas relativas à instalação e à função de apoio técnico do C.SIS [SCH/Com-ex (93) 16];
 

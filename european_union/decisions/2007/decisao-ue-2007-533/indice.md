@@ -60,7 +60,7 @@
 
 [Artigo 21.º — Proporcionalidade](artigo-0021.md)
 
-[Artigo 22.º — Disposições específicas aplicáveis a fotografias e impressões digitais](artigo-0022.md)
+[Artigo 22.º — Regras específicas para a introdução, verificação ou consulta com recurso a fotografias e impressões digitais](artigo-0022.md)
 
 [Artigo 23.º — Requisito de inserção de indicações](artigo-0023.md)
 
@@ -204,14 +204,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 248 de 16.9.2002, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 105 de 13.4.2006, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 105 de 13.4.2006, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
+> ([^3^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+> ([^5^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 239 de 22.9.2000, p. 439.
+> ([^6^](http://publications.europa.eu/resource/cellar/e0ce6387-3949-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 239 de 22.9.2000, p. 439.
