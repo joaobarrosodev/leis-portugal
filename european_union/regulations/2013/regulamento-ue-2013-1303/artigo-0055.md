@@ -36,4 +36,4 @@ m) A adequação das medidas previstas para promover o desenvolvimento sustentá
 
 n) As medidas previstas para reduzir os encargos administrativos dos beneficiários.
 
-4. As avaliações *ex ante* incluem, se for caso disso, os requisitos de avaliação ambiental estratégica previstos na Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/b677d059-2360-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0024)), tendo em conta as necessidades de mitigação das alterações climáticas.
+4. As avaliações *ex ante* incluem, se for caso disso, os requisitos de avaliação ambiental estratégica previstos na Diretiva 2001/42/CE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/b8adcea7-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0024)), tendo em conta as necessidades de mitigação das alterações climáticas.

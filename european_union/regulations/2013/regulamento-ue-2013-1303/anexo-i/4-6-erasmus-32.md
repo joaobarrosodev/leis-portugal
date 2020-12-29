@@ -1,7 +1,0 @@
-### 4.6. Erasmus+ ([^32^](http://publications.europa.eu/resource/cellar/b677d059-2360-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0032))
-
-1. Os Estados-Membros devem procurar utilizar os FEEI para integrar os instrumentos e os métodos desenvolvidos e testados com êxito pelo programa «Erasmus +», de modo a maximizar o impacto social e económico do investimento nas pessoas e, entre outros, impulsionar as iniciativas dos jovens e as ações dos cidadãos.
-
-2. Os Estados-Membros devem promover e assegurar, em conformidade com o artigo 4.º, uma coordenação efetiva entre os FEEI e o Erasmus+ a nível nacional, através de uma clara distinção entre os tipos de investimentos e dos principais grupos apoiados. Os Estados-Membros devem procurar a complementaridade no que diz respeito ao financiamento das ações de mobilidade.
-
-3. A coordenação deve ser alcançada através da instauração de mecanismos de cooperação adequados entre as autoridades de gestão e as agências nacionais instituídas ao abrigo Erasmus+, que possam fomentar uma comunicação transparente e acessível com os cidadãos da União, a nível nacional e regional.
