@@ -1,8 +1,10 @@
 ###### Artigo 62.º — Competências da Comissão em matéria de controlos
 
-1. A fim de assegurar que os controlos são correta e eficientemente aplicados e que as condições de elegibilidade são verificadas de modo eficiente, coerente e não discriminatório, que proteja os interesses financeiros da União, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 115.º, que estabeleçam, nomeadamente, sempre que exigido por necessidades específicas da gestão adequada do sistema, requisitos suplementares no que respeita aos regimes aduaneiros estabelecidos, designadamente aos do Regulamento (CE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ee6283de-64a0-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0004)).
+1. A fim de assegurar que os controlos são correta e eficientemente aplicados e que as condições de elegibilidade são verificadas de modo eficiente, coerente e não discriminatório, que proteja os interesses financeiros da União, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 115.º, que estabeleçam, nomeadamente, sempre que exigido por necessidades específicas da gestão adequada do sistema, requisitos suplementares no que respeita aos regimes aduaneiros estabelecidos, designadamente aos do Regulamento (CE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1c4dc91e-6180-11eb-aeb5-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
-2. A Comissão adota atos de execução que estabelecem as normas necessárias à aplicação uniforme do presente capítulo, nomeadamente:
+2.
+
+A Comissão adota atos de execução que estabelecem as normas necessárias à aplicação uniforme do presente capítulo, nomeadamente:
 
 a) Normas relativas aos controlos administrativos e no local a conduzir pelos Estados-Membros sobre o cumprimento de obrigações, compromissos e critérios de elegibilidade decorrentes da aplicação do direito da União;
 

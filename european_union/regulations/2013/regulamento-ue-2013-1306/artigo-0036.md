@@ -4,13 +4,17 @@
 
 2. Sob reserva das disponibilidades orçamentais, a Comissão, tendo em conta as reduções ou suspensões aplicadas ao abrigo do artigo 41.º, faz pagamentos intermédios para o reembolso das despesas efetuadas pelos organismos pagadores acreditados para a execução dos programas.
 
-3. Cada pagamento intermédio é efetuado pela Comissão sob reserva do cumprimento dos seguintes requisitos:
+3.
+
+Cada pagamento intermédio é efetuado pela Comissão sob reserva do cumprimento dos seguintes requisitos:
 
 a) Transmissão à Comissão de uma declaração de despesas assinada pelo organismo pagador acreditado, nos termos do artigo 102.º, n.º 1, alínea c);
 
 b) Respeito do montante total da contribuição do FEADER para cada medida relativamente a todo o período abrangido pelo programa em questão;
 
 c) Transmissão à Comissão do último relatório de execução anual relativo à aplicação do programa de desenvolvimento rural.
+
+O primeiro parágrafo, alínea b), aplica-se, *mutatis mutandis*, aos recursos adicionais referidos no artigo 58.º-A do Regulamento (UE) n.º 1305/2013.
 
 4. Se um dos requisitos estabelecidos no n.º 3 não for cumprido, a Comissão informa imediatamente o organismo pagador acreditado ou o organismo de coordenação, se este tiver sido designado. Se um dos requisitos estabelecidos no n.º 3, alíneas a) ou c), não for cumprido, a declaração de despesas não é admissível.
 

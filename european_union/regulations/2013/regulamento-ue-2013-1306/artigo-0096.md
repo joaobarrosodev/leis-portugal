@@ -4,13 +4,15 @@
 
 Os Estados-Membros podem utilizar os sistemas de gestão e de controlo de que já disponham para garantir o cumprimento das regras relativas à condicionalidade.
 
-Esses sistemas, nomeadamente o sistema de identificação e registo de animais estabelecido nos termos da Diretiva 2008/71/CE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ee6283de-64a0-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0012)) e dos Regulamentos (CE) n.º 1760/2000 e (CE) n.º 21/2004, devem ser compatíveis com o sistema integrado referido no Título V, Capítulo II, do presente regulamento.
+Esses sistemas, nomeadamente o sistema de identificação e registo de animais estabelecido nos termos da Diretiva 2008/71/CE do Conselho ([^14^](http://publications.europa.eu/resource/cellar/1c4dc91e-6180-11eb-aeb5-01aa75ed71a1.0020.02/DOC_1#E0014)) e dos Regulamentos (CE) n.º 1760/2000 e (CE) n.º 21/2004, devem ser compatíveis com o sistema integrado referido no Título V, Capítulo II, do presente regulamento.
 
 2. Consoante os requisitos, normas, atos ou domínios abrangidos pela condicionalidade, os Estados-Membros podem decidir proceder a controlos administrativos, nomeadamente aos já previstos no âmbito dos sistemas de controlo aplicáveis ao requisito, norma, ato ou domínio abrangido pela condicionalidade em causa.
 
 3. Os Estados-Membros procedem a verificações no local para verificar o cumprimento, pelos beneficiários, das obrigações estabelecidas no presente título.
 
-4. A Comissão adota atos de execução que estabelecem normas sobre a realização dos controlos destinados a verificar o cumprimento das obrigações ao abrigo do presente título, nomeadamente normas que permitam ter em conta, na análise de risco, os seguintes fatores:
+4.
+
+A Comissão adota atos de execução que estabelecem normas sobre a realização dos controlos destinados a verificar o cumprimento das obrigações ao abrigo do presente título, nomeadamente normas que permitam ter em conta, na análise de risco, os seguintes fatores:
 
 a) A participação dos agricultores no sistema de aconselhamento agrícola previsto no Título III do presente regulamento;
 
