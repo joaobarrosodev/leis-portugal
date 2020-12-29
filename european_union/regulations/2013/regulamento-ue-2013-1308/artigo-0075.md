@@ -1,6 +1,8 @@
 ###### Artigo 75.º — Estabelecimento e teor
 
-1. Podem aplicar-se normas de comercialização a um ou mais dos seguintes setores e produtos:
+1.
+
+Podem aplicar-se normas de comercialização a um ou mais dos seguintes setores e produtos:
 
 a) Azeite e azeitonas de mesa;
 
@@ -22,7 +24,9 @@ i) Lúpulo.
 
 2. A fim de ter em conta as expectativas dos consumidores e de melhorar as condições económicas de produção e comercialização, assim como a qualidade dos produtos agrícolas abrangidos pelos n.º 1 e 4 do presente artigo, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, no que respeita às normas de comercialização por setores ou produtos, em todos os estádios da comercialização, bem como derrogações e isenções dessas normas, a fim de promover a adaptação às condições do mercado em constante mutação, às novas exigências dos consumidores, à evolução das normas internacionais pertinentes e de evitar a criação de obstáculos à inovação em matéria de produtos.
 
-3. Sem prejuízo do artigo 26.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0010)), as normas de comercialização a que se refere o n.º 1 podem abranger um ou mais das a seguir indicadas, a determinar em função de cada setor ou produto e das características de cada setor, da necessidade de regular a colocação no mercado e das condições definidas no n.º 5 do presente artigo:
+3.
+
+Sem prejuízo do artigo 26.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0010)), as normas de comercialização a que se refere o n.º 1 podem abranger um ou mais das a seguir indicadas, a determinar em função de cada setor ou produto e das características de cada setor, da necessidade de regular a colocação no mercado e das condições definidas no n.º 5 do presente artigo:
 
 a) Definições técnicas, designações e denominações de venda para setores que não sejam os estabelecidos no artigo 78.º;
 
@@ -52,7 +56,9 @@ m) Condições que regem o escoamento, a detenção, a circulação e a utiliza�
 
 4. Em complemento do n.º 1, as normas de comercialização podem ser aplicáveis ao setor vitivinícola. O n.º 3, alíneas f), g), h), k) e m), é aplicável a esse setor.
 
-5. As normas de comercialização por setores ou produtos adotadas nos termos do n.º 1 do presente artigo são estabelecidas sem prejuízo dos artigos 84.º a 88.º e do Anexo IX e têm em conta:
+5.
+
+As normas de comercialização por setores ou produtos adotadas nos termos do n.º 1 do presente artigo são estabelecidas sem prejuízo dos artigos 84.º a 88.º e do Anexo IX e têm em conta:
 
 a) As características específicas do produto em causa;
 

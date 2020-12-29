@@ -18,7 +18,7 @@ iv) o artigo 118.º-S, n.º 5, até 30 de junho de 2017;
 
 b-A) Artigo 111.º, até 31 de março de 2015;
 
-[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) c) O artigo 113.º-A, n.º 4, os artigos 114.º, 115.º e 116.º, o artigo 117.º, n.ºs 1 a 4, e o artigo 121.º, alínea e), subalínea iv), assim como o Anexo XIV, Parte A, ponto IV, Parte B, pontos I.2, I.3 e III.1, e Parte C, e o Anexo XV, pontos II.1, II.3, II.5, II.6 e IV.2, para efeitos da aplicação dos referidos artigos,**◄** até à data de aplicação das regras de comercialização correspondentes a estabelecer nos termos dos atos delegados previstos no artigo 75.º, n.º 2, no artigo 76.º, n.º 4, no artigo 78.º, n.^os^ 3 e 4, no artigo 79.º, n.º 1, artigo 80.º, n.º 4, no artigo 83.º, n.º 4, no artigo 86.º, no artigo 87.º, n.º 2, no artigo 88.º, n.º 3, e no artigo 89.º do presente regulamento;
+►C3 c) O artigo 113.º-A, n.º 4, os artigos 114.º, 115.º e 116.º, o artigo 117.º, n.ºs 1 a 4, e o artigo 121.º, alínea e), subalínea iv), assim como o Anexo XIV, Parte A, ponto IV, Parte B, pontos I.2, I.3 e III.1, e Parte C, e o Anexo XV, pontos II.1, II.3, II.5, II.6 e IV.2, para efeitos da aplicação dos referidos artigos,**◄** até à data de aplicação das regras de comercialização correspondentes a estabelecer nos termos dos atos delegados previstos no artigo 75.º, n.º 2, no artigo 76.º, n.º 4, no artigo 78.º, n.^os^ 3 e 4, no artigo 79.º, n.º 1, artigo 80.º, n.º 4, no artigo 83.º, n.º 4, no artigo 86.º, no artigo 87.º, n.º 2, no artigo 88.º, n.º 3, e no artigo 89.º do presente regulamento;
 
 c-A) Artigo 125.º-A, n.º 1, alínea e), e n.º 2, e, no referente ao setor das frutas e dos produtos hortícolas, Anexo XVI-A, até à data de aplicação das regras correspondentes a serem estabelecidas nos termos dos atos delegados previstos no artigo 173.º, n.º 1, alíneas b) e i);
 
@@ -34,7 +34,7 @@ g) O artigo 182.º, n.º 7, até 31 de março de 2014;
 
 h) O Anexo XV, Parte III, ponto 3, até 31 de dezembro de 2015;
 
-i) O Anexo XX, até à data de entrada em vigor do ato legislativo que substitui o Regulamento (CE) n.º 1216/2009 e o Regulamento (CE) n.º 614/2009 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0028)).
+i) O Anexo XX, até à data de entrada em vigor do ato legislativo que substitui o Regulamento (CE) n.º 1216/2009 e o Regulamento (CE) n.º 614/2009 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0028)).
 
 2. As referências ao Regulamento (CE) n.º 1234/2007 devem entender-se como sendo feitas para o presente regulamento e para o Regulamento (UE) n.º 1306/2013 e ler-se de acordo com a tabela de correspondência constante do Anexo XIV do presente regulamento.
 

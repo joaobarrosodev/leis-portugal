@@ -1,4 +1,20 @@
-### III. Leite de consumo
+#### Leite para consumo humano do código NC 0401
+
+Para efeitos da presente parte, entende-se por:
+
+a) «Leite»: o produto proveniente da ordenha de uma ou mais vacas;
+
+b) «Leite de consumo»: qualquer dos produtos indicados no ponto III que se destinem a ser entregues em estado inalterado ao consumidor;
+
+c) «Teor de matéria gorda»: a relação, em massa, das partes de matéria gorda láctea por cada 100 partes do leite em questão;
+
+d) «Teor de proteínas»: a relação, em massa, das partes proteicas do leite por cada 100 partes do leite em questão (obtida multiplicando por 6,38 o teor total de azoto do leite, expresso em percentagem mássica).
+
+1. Só o leite que satisfaça as exigências estabelecidas para o leite de consumo pode ser entregue ou vendido sem transformação ao consumidor final, quer diretamente, quer por intermédio de restaurantes, hospitais, cantinas ou outros estabelecimentos de restauração coletiva similares.
+
+2. As denominações de venda do leite em causa são as indicadas no ponto III. Essas denominações são reservadas aos produtos referidos nesse ponto, sem prejuízo da sua utilização em denominações compostas.
+
+3. Os Estados-Membros adotam medidas para informar o consumidor da natureza ou da composição dos produtos, sempre que a omissão dessas informações possa confundir o consumidor.
 
 1. São considerados leites de consumo os seguintes produtos:
 
@@ -18,7 +34,7 @@ d) Leite desnatado ou leite magro: leite tratado termicamente cujo teor de maté
 
 a) A fim de respeitar os teores de matéria gorda prescritos para o leite de consumo, modificação do teor natural de matéria gorda do leite por eliminação ou adição de nata ou por adição de leite gordo (ou leite inteiro), leite parcialmente desnatado (ou leite meio-gordo), ou leite desnatado (ou leite magro);
 
-b) Enriquecimento do leite em proteínas lácteas, sais minerais ou vitaminas, nos termos do Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0044));
+b) Enriquecimento do leite em proteínas lácteas, sais minerais ou vitaminas, nos termos do Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0044));
 
 c) Redução do teor de lactose por conversão desta em glicose e galactose.
 

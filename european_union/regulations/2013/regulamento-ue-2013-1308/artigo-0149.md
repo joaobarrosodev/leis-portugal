@@ -2,7 +2,9 @@
 
 1. Uma organização de produtores do setor do leite e dos produtos lácteos reconhecida ao abrigo do artigo 161.º, n.º 1, pode negociar em nome dos seus membros agricultores, relativamente a uma parte ou à totalidade da sua produção conjunta, os contratos para a entrega de leite cru por um agricultor a um transformador de leite cru ou a um recoletor na aceção do artigo 148.º, n.º 1, terceiro parágrafo.
 
-2. As negociações pela organização de produtores podem realizar-se:
+2.
+
+As negociações pela organização de produtores podem realizar-se:
 
 a) Com ou sem transferência da propriedade do leite cru, pelos agricultores, para a organização de produtores;
 
@@ -34,9 +36,11 @@ No que se refere a negociações que envolvam mais do que um Estado-Membro, a de
 
 As decisões referidas no presente número não são aplicáveis antes da data da sua notificação às empresas em causa.
 
-7. Para efeitos do presente artigo, entende-se por:
+7.
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0022));
+Para efeitos do presente artigo, entende-se por:
+
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0022));
 
 b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 

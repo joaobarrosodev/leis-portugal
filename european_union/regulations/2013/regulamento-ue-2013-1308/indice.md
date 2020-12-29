@@ -518,6 +518,8 @@
 
 [Artigo 167.º — Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum vitivinícola](artigo-0167.md)
 
+[Artigo 167.º-A — Regras de comercialização para melhorar e estabilizar o funcionamento do mercado comum no setor do azeite](artigo-0167-a.md)
+
 ## Secção 5
 
 ### Sistemas de contratualização
@@ -892,53 +894,17 @@
 
 [A. Qualidade-tipo do arroz com casca (arroz paddy)](anexo-iii/a-qualidade-tipo-do-arroz-com-casca-arroz-paddy.md)
 
-### B. Qualidade-tipo do açúcar
-
-[I. Qualidade-tipo da beterraba sacarina](anexo-iii/i-qualidade-tipo-da-beterraba-sacarina.md)
-
-[II Qualidade-tipo do açúcar branco](anexo-iii/ii-qualidade-tipo-do-acucar-branco.md)
-
-[III. Qualidade-tipo do açúcar bruto](anexo-iii/iii-qualidade-tipo-do-acucar-bruto.md)
+[B. Qualidade-tipo do açúcar](anexo-iii/b-qualidade-tipo-do-acucar.md)
 
 ## ANEXO IV
 
 ### GRELHAS DA UNIÃO PARA A CLASSIFICAÇÃO DE CARCAÇAS A QUE SE REFERE O ARTIGO 10.º
 
-### A. Grelha da União para a classificação das carcaças de bovinos com oito meses ou mais de idade
+[A. Grelha da União para a classificação das carcaças de bovinos com oito meses ou mais de idade](anexo-iv/a-grelha-da-uniao-para-a-classificacao-das-carcacas-de-bovin.md)
 
-[I. Definições](anexo-iv/i-definicoes.md)
+[B. Grelha da União para a classificação das carcaças de suínos](anexo-iv/b-grelha-da-uniao-para-a-classificacao-das-carcacas-de-suino.md)
 
-[II. Categorias](anexo-iv/ii-categorias.md)
-
-[III. Classificação](anexo-iv/iii-classificacao.md)
-
-[IV. Apresentação](anexo-iv/iv-apresentacao.md)
-
-[V. Classificação e identificação](anexo-iv/v-classificacao-e-identificacao.md)
-
-### B. Grelha da União para a classificação das carcaças de suínos
-
-[I. Definição](anexo-iv/i-definicao.md)
-
-[II. Classificação](anexo-iv/ii-classificacao.md)
-
-[III. Apresentação](anexo-iv/iii-apresentacao.md)
-
-[IV. Teor de carne magra](anexo-iv/iv-teor-de-carne-magra.md)
-
-[V. Identificação das carcaças](anexo-iv/v-identificacao-das-carcacas.md)
-
-### C. Grelha da União para a classificação das carcaças de ovinos
-
-[I. Definição](anexo-iv/i-definicao-2.md)
-
-[II. Categorias](anexo-iv/ii-categorias-2.md)
-
-[III. Classificação](anexo-iv/iii-classificacao-2.md)
-
-[IV. Apresentação](anexo-iv/iv-apresentacao-2.md)
-
-[V. Identificação das carcaças](anexo-iv/v-identificacao-das-carcacas-2.md)
+[C. Grelha da União para a classificação das carcaças de ovinos](anexo-iv/c-grelha-da-uniao-para-a-classificacao-das-carcacas-de-ovino.md)
 
 ## ANEXO V
 
@@ -948,7 +914,9 @@
 
 [Categoria II](anexo-v/categoria-ii.md)
 
-[ANEXO VI](anexo-vi/anexo.md)
+## ANEXO VI
+
+[LIMITES ORÇAMENTAIS PARA OS PROGRAMAS DE APOIO A QUE SE REFERE O Artigo 44.º, N.º 1](anexo-vi/limites-orcamentais-para-os-programas-de-apoio-a-que-se-refe.md)
 
 ## ANEXO VII
 
@@ -956,57 +924,11 @@
 
 #### PARTE I
 
-#### Carne de bovinos de idade inferior a doze meses
-
-[I. Definição](anexo-vii/i-definicao.md)
-
-[II. Classificação dos bovinos de idade inferior a doze meses no matadouro](anexo-vii/ii-classificacao-dos-bovinos-de-idade-inferior-a-doze-meses.md)
-
-[III. Denominações de venda](anexo-vii/iii-denominacoes-de-venda.md)
-
-[IV. Indicação obrigatória que deve constar do rótulo](anexo-vii/iv-indicacao-obrigatoria-que-deve-constar-do-rotulo.md)
-
-[V. Registo](anexo-vii/v-registo.md)
-
-[VI. Controlos oficiais](anexo-vii/vi-controlos-oficiais.md)
+[Carne de bovinos de idade inferior a doze meses](anexo-vii/carne-de-bovinos-de-idade-inferior-a-doze-meses.md)
 
 #### PARTE II
 
-#### Categorias de produtos vitivinícolas
-
-[1) Vinho](anexo-vii/1-vinho.md)
-
-[2) Vinho novo ainda em fermentação](anexo-vii/2-vinho-novo-ainda-em-fermentacao.md)
-
-[3) Vinho licoroso](anexo-vii/3-vinho-licoroso.md)
-
-[4) Vinho espumante natural](anexo-vii/4-vinho-espumante-natural.md)
-
-[5) Vinho espumante de qualidade](anexo-vii/5-vinho-espumante-de-qualidade.md)
-
-[6) Vinho espumante de qualidade aromático](anexo-vii/6-vinho-espumante-de-qualidade-aromatico.md)
-
-[7) Vinho espumante gaseificado](anexo-vii/7-vinho-espumante-gaseificado.md)
-
-[8) Vinho frisante natural](anexo-vii/8-vinho-frisante-natural.md)
-
-[9) Vinho frisante gaseificado](anexo-vii/9-vinho-frisante-gaseificado.md)
-
-[10) Mosto de uvas](anexo-vii/10-mosto-de-uvas.md)
-
-[11) Mosto de uvas parcialmente fermentado](anexo-vii/11-mosto-de-uvas-parcialmente-fermentado.md)
-
-[12) Mosto de uvas parcialmente fermentado extraído de uvas passas](anexo-vii/12-mosto-de-uvas-parcialmente-fermentado-extraido-de-uvas-pa.md)
-
-[13) Mosto de uvas concentrado](anexo-vii/13-mosto-de-uvas-concentrado.md)
-
-[14) Mosto de uvas concentrado retificado](anexo-vii/14-mosto-de-uvas-concentrado-retificado.md)
-
-[15) Vinho proveniente de uvas passas](anexo-vii/15-vinho-proveniente-de-uvas-passas.md)
-
-[16) Vinho de uvas sobreamadurecidas](anexo-vii/16-vinho-de-uvas-sobreamadurecidas.md)
-
-[17) Vinagres de vinho](anexo-vii/17-vinagres-de-vinho.md)
+[Categorias de produtos vitivinícolas](anexo-vii/categorias-de-produtos-vitivinicolas.md)
 
 #### PARTE III
 
@@ -1014,13 +936,7 @@
 
 #### PARTE IV
 
-#### Leite para consumo humano do código NC 0401
-
-[I. Definições](anexo-vii/i-definicoes.md)
-
-[II. Entrega ou venda ao consumidor final](anexo-vii/ii-entrega-ou-venda-ao-consumidor-final.md)
-
-[III. Leite de consumo](anexo-vii/iii-leite-de-consumo.md)
+[Leite para consumo humano do código NC 0401](anexo-vii/leite-para-consumo-humano-do-codigo-nc-0401.md)
 
 #### PARTE V
 
@@ -1028,37 +944,15 @@
 
 #### PARTE VI
 
-#### Ovos de galinhas da espécie Gallus gallus
-
-[I. Âmbito de aplicação](anexo-vii/i-ambito-de-aplicacao.md)
-
-[II. Classificação em função da qualidade e do peso](anexo-vii/ii-classificacao-em-funcao-da-qualidade-e-do-peso.md)
-
-[III. Marcação dos ovos](anexo-vii/iii-marcacao-dos-ovos.md)
+[Ovos de galinhas da espécie Gallus gallus](anexo-vii/ovos-de-galinhas-da-especie-gallus-gallus.md)
 
 #### PARTE VII
 
-#### Matérias gordas para barrar
-
-[I. Denominações de venda](anexo-vii/i-denominacoes-de-venda.md)
-
-[II. Terminologia](anexo-vii/ii-terminologia.md)
+[Matérias gordas para barrar](anexo-vii/materias-gordas-para-barrar.md)
 
 #### PARTE VIII
 
 [Designações e definições dos azeites e óleos de bagaço de azeitona](anexo-vii/designacoes-e-definicoes-dos-azeites-e-oleos-de-bagaco-de-az.md)
-
-[1) AZEITES VIRGENS](anexo-vii/1-azeites-virgens.md)
-
-[2) AZEITE REFINADO](anexo-vii/2-azeite-refinado.md)
-
-[3) AZEITE – COMPOSTO POR AZEITE REFINADO E AZEITE VIRGEM](anexo-vii/3-azeite-composto-por-azeite-refinado-e-azeite-virgem.md)
-
-[4) ÓLEO DE BAGAÇO DE AZEITONA BRUTO](anexo-vii/4-oleo-de-bagaco-de-azeitona-bruto.md)
-
-[5) ÓLEO DE BAGAÇO DE AZEITONA REFINADO](anexo-vii/5-oleo-de-bagaco-de-azeitona-refinado.md)
-
-[6) ÓLEO DE BAGAÇO DE AZEITONA](anexo-vii/6-oleo-de-bagaco-de-azeitona.md)
 
 ## Apêndice I
 
@@ -1072,27 +966,11 @@
 
 #### PARTE I
 
-#### Enriquecimento, acidificação e desacidificação em certas zonas vitícolas
-
-[A. Limites para o enriquecimento](anexo-viii/a-limites-para-o-enriquecimento.md)
-
-[B. Tratamentos de enriquecimento](anexo-viii/b-tratamentos-de-enriquecimento.md)
-
-[C. Acidificação e desacidificação](anexo-viii/c-acidificacao-e-desacidificacao.md)
-
-[D. Tratamentos](anexo-viii/d-tratamentos.md)
+[Enriquecimento, acidificação e desacidificação em certas zonas vitícolas](anexo-viii/enriquecimento-acidificacao-e-desacidificacao-em-certas-zona.md)
 
 #### PARTE II
 
-#### Restrições
-
-[A. Generalidades](anexo-viii/a-generalidades.md)
-
-[B. Uvas frescas, mosto de uvas e sumo de uvas](anexo-viii/b-uvas-frescas-mosto-de-uvas-e-sumo-de-uvas.md)
-
-[C. Lotação de vinhos](anexo-viii/c-lotacao-de-vinhos.md)
-
-[D. Subprodutos](anexo-viii/d-subprodutos.md)
+[Restrições](anexo-viii/restricoes.md)
 
 ## ANEXO IX
 
@@ -1174,74 +1052,74 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (Ver página 608 do presente Jornal Oficial).
+> [**►C7**](http://publications.europa.eu/resource/celex/32013R1308R%2818%29) ([^1^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (ver página 608 do presente Jornal Oficial).**◄**
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (Ver página 487 do presente Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e que revoga o Regulamento (CE) n.º 1698/2005 do Conselho (Ver página 487 do presente Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu e ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu e ao Fundo de Coesão e o Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (Ver página 85 do presente Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu e ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu e ao Fundo de Coesão e o Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (Ver página 85 do presente Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16).
+> ([^4^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aditivos alimentares (JO L 354 de 31.12.2008, p. 16).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0006)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^6^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0007)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
+> ([^7^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0008)) JO C 244 de 1.10.2004, p. 2.
+> ([^8^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO C 244 de 1.10.2004, p. 2.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho (JO L 39 de 13.2.2008, p. 16).
+> ([^9^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho (JO L 39 de 13.2.2008, p. 16).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, que altera os Regulamentos (CE) n.º 1924/2006 e (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho e revoga as Diretivas 87/250/CEE da Comissão, 90/496/CEE do Conselho, 1999/10/CE da Comissão, 2000/13/CE do Parlamento Europeu e do Conselho, 2002/67/CE e 2008/5/CE da Comissão e o Regulamento (CE) n.º 608/2004 da Comissão (JO L 304 de 22.11.2011, p. 18).
+> ([^10^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à prestação de informação aos consumidores sobre os géneros alimentícios, que altera os Regulamentos (CE) n.º 1924/2006 e (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho e revoga as Diretivas 87/250/CEE da Comissão, 90/496/CEE do Conselho, 1999/10/CE da Comissão, 2000/13/CE do Parlamento Europeu e do Conselho, 2002/67/CE e 2008/5/CE da Comissão e o Regulamento (CE) n.º 608/2004 da Comissão (JO L 304 de 22.11.2011, p. 18).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0011)) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37).
+> ([^11^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0012)) Diretiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios (JO L 109 de 6.5.2000, p. 29).
+> ([^12^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios (JO L 109 de 6.5.2000, p. 29).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0013)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 39 de 13.2.2008, p. 16).
+> ([^13^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 39 de 13.2.2008, p. 16).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0014)) Diretiva 2008/95/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 299 de 8.11.2008, p. 25).
+> ([^14^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 2008/95/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 299 de 8.11.2008, p. 25).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0015)) Regulamento (CE) n.º 207/2009 do Conselho, de 26 de fevereiro de 2009, sobre a marca comunitária (JO L 78 de 24.3.2009, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (CE) n.º 207/2009 do Conselho, de 26 de fevereiro de 2009, sobre a marca comunitária (JO L 78 de 24.3.2009, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de maio de 1999, que estabelece a organização comum do mercado vitivinícola (JO L 179 de 14.7.1999, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de maio de 1999, que estabelece a organização comum do mercado vitivinícola (JO L 179 de 14.7.1999, p. 1).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 753/2002 da Comissão, de 29 de abril de 2002, que fixa certas normas de execução do Regulamento (CE) n.º 1493/1999 do Conselho no que diz respeito à designação, denominação, apresentação e proteção de determinados produtos vitivinícolas (JO L 118 de 4.5.2002, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Regulamento (CE) n.º 753/2002 da Comissão, de 29 de abril de 2002, que fixa certas normas de execução do Regulamento (CE) n.º 1493/1999 do Conselho no que diz respeito à designação, denominação, apresentação e proteção de determinados produtos vitivinícolas (JO L 118 de 4.5.2002, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0018)) JO C 116 de 14.4.2011, p. 12.
+> ([^18^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0018)) JO C 116 de 14.4.2011, p. 12.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0019)) Diretiva 89/396/CEE do Conselho, de 14 de junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício (JO L 186 de 30.6.1989, p. 21).
+> ([^19^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Diretiva 89/396/CEE do Conselho, de 14 de junho de 1989, relativa às menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício (JO L 186 de 30.6.1989, p. 21).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0020)) Diretiva 2007/45/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece as regras relativas às quantidades nominais dos produtos pré-embalados, revoga as Diretivas 75/106/CEE e 80/232/CEE do Conselho e altera a Diretiva 76/211/CEE do Conselho (JO L 247 de 21.9.2007, p. 17).
+> ([^20^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Diretiva 2007/45/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece as regras relativas às quantidades nominais dos produtos pré-embalados, revoga as Diretivas 75/106/CEE e 80/232/CEE do Conselho e altera a Diretiva 76/211/CEE do Conselho (JO L 247 de 21.9.2007, p. 17).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0021)) Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2006 do Conselho (JO L 78 de 20.3.2013, p. 23).
+> ([^21^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União e revoga o Regulamento (CE) n.º 247/2006 do Conselho (JO L 78 de 20.3.2013, p. 23).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0022)) Regulamento (CE) n.º 1/2003 do Conselho, de 16 de dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 101.º e 102.º do Tratado (JO L 1 de 4.1.2003, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0022)) Regulamento (CE) n.º 1/2003 do Conselho, de 16 de dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 101.º e 102.º do Tratado (JO L 1 de 4.1.2003, p. 1).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0023)) Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de outubro de 1992, que estabelece o Código Aduaneiro Comunitário (JO L 302 de 19.10.1992, p. 1).
+> ([^23^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0023)) Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de outubro de 1992, que estabelece o Código Aduaneiro Comunitário (JO L 302 de 19.10.1992, p. 1).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0024)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
+> ([^24^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0025)) Regulamento (CE) n.º 260/2009 do Conselho, de 26 de fevereiro de 2009, relativo ao regime comum aplicável às importações (JO L 84 de 31.3.2009, p. 1).
+> ([^25^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0025)) Regulamento (CE) n.º 260/2009 do Conselho, de 26 de fevereiro de 2009, relativo ao regime comum aplicável às importações (JO L 84 de 31.3.2009, p. 1).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0026)) Regulamento (CE) n.º 625/2009 do Conselho, de 7 de julho de 2009, relativo ao regime comum aplicável às importações de certos países terceiros (JO L 185 de 17.7.2009, p. 1).
+> ([^26^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0026)) Regulamento (CE) n.º 625/2009 do Conselho, de 7 de julho de 2009, relativo ao regime comum aplicável às importações de certos países terceiros (JO L 185 de 17.7.2009, p. 1).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0027)) Regulamento (CE) n.º 1216/2009 do Conselho, de 30 de novembro de 2009, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas (JO L 328 de 15.12.2009, p. 10).
+> ([^27^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0027)) Regulamento (CE) n.º 1216/2009 do Conselho, de 30 de novembro de 2009, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas (JO L 328 de 15.12.2009, p. 10).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0028)) Regulamento (CE) n.º 614/2009 do Conselho, de 7 de julho de 2009, relativo ao regime comum de trocas comerciais para a ovalbumina e para a lactoalbumina (JO L 181 de 14.7.2009, p. 8).
+> ([^28^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0028)) Regulamento (CE) n.º 614/2009 do Conselho, de 7 de julho de 2009, relativo ao regime comum de trocas comerciais para a ovalbumina e para a lactoalbumina (JO L 181 de 14.7.2009, p. 8).
 
-> ([^29^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0038)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
+> ([^29^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0038)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0039)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+> ([^30^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0039)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0040)) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de organização dos controlos oficiais de produtos de origem animal destinados ao consumo humano (JO L 139 de 30.4.2004, p. 206).
+> ([^31^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0040)) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de organização dos controlos oficiais de produtos de origem animal destinados ao consumo humano (JO L 139 de 30.4.2004, p. 206).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0041)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino (JO L 204 de 11.8.2000, p. 1).
+> ([^32^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0041)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino (JO L 204 de 11.8.2000, p. 1).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0042)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
+> ([^33^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0042)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
 
-> ([^34^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0043)) Diretiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à publicidade enganosa e comparativa (JO L 376 de 27.12.2006, p. 21).
+> ([^34^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0043)) Diretiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à publicidade enganosa e comparativa (JO L 376 de 27.12.2006, p. 21).
 
-> ([^35^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0044)) Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativo à adição de vitaminas, minerais e determinadas outras substâncias aos alimentos (JO L 404 de 30.12.2006, p. 26).
+> ([^35^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0044)) Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, relativo à adição de vitaminas, minerais e determinadas outras substâncias aos alimentos (JO L 404 de 30.12.2006, p. 26).
 
-> ([^36^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#src.E0045)) Diretiva 89/108/CEE do Conselho, de 21 de dezembro de 1988, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos ultracongelados destinados à alimentação humana (JO L 40 de 11.2.1999, p. 34).
+> ([^36^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#src.E0045)) Diretiva 89/108/CEE do Conselho, de 21 de dezembro de 1988, relativa à aproximação das legislações dos Estados-Membros respeitantes aos alimentos ultracongelados destinados à alimentação humana (JO L 40 de 11.2.1999, p. 34).

@@ -1,6 +1,8 @@
 ###### Artigo 87.º — Menções reservadas facultativas adicionais
 
-1. Só são elegíveis para serem reservadas enquanto menções reservadas facultativas adicionais as menções que satisfaçam cumulativamente os seguintes requisitos:
+1.
+
+Só são elegíveis para serem reservadas enquanto menções reservadas facultativas adicionais as menções que satisfaçam cumulativamente os seguintes requisitos:
 
 a) A menção diz respeito a uma característica de um produto ou a um atributo de produção ou transformação, e diz respeito a um setor ou produto;
 
@@ -8,7 +10,7 @@ b) A utilização da menção permite uma comunicação mais clara do valor acre
 
 c) Aquando da colocação do produto no mercado, a característica ou o atributo a que se refere a alínea a) é identificável pelos consumidores em vários Estados-Membros;
 
-d) As condições e a utilização da menção estão em conformidade com a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0012)) ou com o Regulamento (UE) n.º 1169/2011.
+d) As condições e a utilização da menção estão em conformidade com a Diretiva 2000/13/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0012)) ou com o Regulamento (UE) n.º 1169/2011.
 
 Ao introduzir uma menção reservada facultativa adicional, a Comissão tem em conta as normas internacionais pertinentes e as menções reservadas existentes para os produtos ou setores em questão.
 

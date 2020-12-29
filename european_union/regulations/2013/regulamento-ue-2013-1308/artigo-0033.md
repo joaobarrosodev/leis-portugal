@@ -1,6 +1,8 @@
 ###### Artigo 33.º — Programas operacionais
 
-1. Os programas operacionais no setor das frutas e produtos hortícolas têm uma duração mínima de três anos e máxima de cinco anos. Prosseguem pelo menos dois dos objetivos referidos no artigo 152.º, n.º 1, alínea c), ou dois dos seguintes objetivos:
+1.
+
+Os programas operacionais no setor das frutas e produtos hortícolas têm uma duração mínima de três anos e máxima de cinco anos. Prosseguem pelo menos dois dos objetivos referidos no artigo 152.º, n.º 1, alínea c), ou dois dos seguintes objetivos:
 
 a) Planeamento da produção, incluindo a previsão e o acompanhamento da produção e do consumo;
 
@@ -16,6 +18,10 @@ f) Prevenção e gestão de crises, incluindo o acompanhamento de outras organiz
 
 Os programas operacionais são apresentados aos Estados-Membros para aprovação.
 
+Os programas operacionais para os quais deve ser aprovada uma prorrogação, em conformidade com a duração máxima de cinco anos referida no primeiro parágrafo, após 29 de dezembro de 2020 só podem ser prorrogados até 31 de dezembro de 2022.
+
+Em derrogação do primeiro parágrafo, os novos programas operacionais aprovados após 29 de dezembro de 2020 têm uma duração máxima de três anos.
+
 2. As associações de organizações de produtores podem igualmente apresentar um programa operacional global ou parcial, que envolva ações identificadas, mas não aplicadas, pelas organizações membros nos respetivos programas operacionais. Os programas operacionais das associações de organizações de produtores estão sujeitos às mesmas regras que os programas operacionais das organizações de produtores e são examinados com os programas operacionais das organizações membros.
 
 Para tal, os Estados-Membros asseguram que:
@@ -26,7 +32,9 @@ b) As ações e a participação financeira correspondente sejam identificadas n
 
 c) Não haja duplicação do financiamento.
 
-3. A prevenção e gestão de crises referida no n.º 1, primeiro parágrafo, alínea f), consiste em evitar e resolver as crises nos mercados das frutas e produtos hortícolas e abrange, neste contexto:
+3.
+
+A prevenção e gestão de crises referida no n.º 1, primeiro parágrafo, alínea f), consiste em evitar e resolver as crises nos mercados das frutas e produtos hortícolas e abrange, neste contexto:
 
 a) Investimentos que permitam gerir mais eficazmente os volumes colocados no mercado;
 
@@ -54,13 +62,17 @@ As medidas de prevenção e gestão de crises, nomeadamente o reembolso do capit
 
 As organizações de produtores podem contrair empréstimos em condições comerciais para financiar as medidas de prevenção e gestão de crises. Nesse caso, o reembolso do capital e dos juros dos empréstimos pode inscrever-se no quadro do programa operacional, podendo assim ser elegível para assistência financeira da União ao abrigo do artigo 34.º. As ações específicas no âmbito da prevenção e gestão de crises podem ser financiadas através de tais empréstimos ou diretamente, ou ambos.
 
-4. Para efeitos da presente secção, entende-se por:
+4.
+
+Para efeitos da presente secção, entende-se por:
 
 a) «Colheita em verde», a colheita completa, numa determinada superfície, de produtos não amadurecidos e não comercializáveis que não tenham sido danificados antes da colheita em verde, por razões climáticas, fitossanitárias ou outras;
 
 b) «Não colheita», a interrupção do ciclo de produção em curso na superfície em causa apesar de o produto estar bem desenvolvido e ter qualidade sã, leal e comercial. A destruição dos produtos causada por fenómenos climáticos ou por doenças não é considerada como não colheita.
 
-5. Os Estados-Membros asseguram que:
+5.
+
+Os Estados-Membros asseguram que:
 
 a) Os programas operacionais incluam duas ou mais ações ambientais; ou
 

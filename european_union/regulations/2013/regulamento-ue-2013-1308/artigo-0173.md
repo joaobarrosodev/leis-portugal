@@ -1,6 +1,8 @@
 ###### Artigo 173.º — Poderes delegados
 
-1. A fim de assegurar que os objetivos e responsabilidades das organizações de produtores, das associações de organizações de produtores e das organizações interprofissionais são claramente definidos de modo a contribuir para a eficácia das ações dessas organizações e associações, sem resultar em encargos administrativos desnecessários e sem comprometer o princípio da liberdade de associação, em especial em relação aos não membros das referidas organizações, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, relativamente às seguintes matérias no que respeita às organizações de produtores, às associações de organizações de produtores, e às organizações interprofissionais para um ou mais dos setores referidos no artigo 1.º, n.º 2, ou produtos específicos desses setores:
+1.
+
+A fim de assegurar que os objetivos e responsabilidades das organizações de produtores, das associações de organizações de produtores e das organizações interprofissionais são claramente definidos de modo a contribuir para a eficácia das ações dessas organizações e associações, sem resultar em encargos administrativos desnecessários e sem comprometer o princípio da liberdade de associação, em especial em relação aos não membros das referidas organizações, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, relativamente às seguintes matérias no que respeita às organizações de produtores, às associações de organizações de produtores, e às organizações interprofissionais para um ou mais dos setores referidos no artigo 1.º, n.º 2, ou produtos específicos desses setores:
 
 a) Os objetivos específicos que podem, devem ser ou não devem ser prosseguidos por tais organizações e associações e, se for caso disso, acrescentados aos estabelecidos nos artigos 152.º a 163.º;
 
@@ -12,7 +14,7 @@ d) As organizações e associações transnacionais, incluindo as regras referid
 
 e) As regras relativas ao estabelecimento e às condições da assistência administrativa a prestar pelas autoridades competentes no caso da cooperação transnacional;
 
-[**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) f) Os setores aos quais se aplica o artigo 155.º,**◄** as condições para a externalização de atividades, a natureza das atividades suscetíveis de serem externalizadas e o fornecimento de meios técnicos pelas organizações ou associações;
+►C3 f) Os setores aos quais se aplica o artigo 155.º,**◄** as condições para a externalização de atividades, a natureza das atividades suscetíveis de serem externalizadas e o fornecimento de meios técnicos pelas organizações ou associações;
 
 g) A base de cálculo do volume ou valor mínimos da produção comercializável das organizações e associações;
 
@@ -22,7 +24,9 @@ i) A extensão de certas regras das organizações previstas no artigo 164.º a 
 
 j) Exigências suplementares em termos de representatividade das organizações referidas no artigo 164.º, circunscrições económicas em causa, incluindo exame da sua definição pela Comissão, períodos mínimos durante os quais as regras são aplicáveis antes da sua extensão, pessoas ou organizações às quais as regras ou contribuições podem ser aplicadas, e as circunstâncias em que a Comissão pode exigir que a extensão das regras ou contribuições obrigatórias seja recusada ou retirada.
 
-2. Em derrogação do n.º 1, a fim de assegurar que os objetivos e responsabilidades das organizações de produtores, das associações de organizações de produtores e das organizações interprofissionais do setor do leite e dos produtos lácteos são claramente definidos, de modo a contribuir para a eficácia das ações dessas organizações sem impor encargos indevidos, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, que estabeleçam:
+2.
+
+Em derrogação do n.º 1, a fim de assegurar que os objetivos e responsabilidades das organizações de produtores, das associações de organizações de produtores e das organizações interprofissionais do setor do leite e dos produtos lácteos são claramente definidos, de modo a contribuir para a eficácia das ações dessas organizações sem impor encargos indevidos, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, que estabeleçam:
 
 a) As condições para o reconhecimento das organizações transnacionais de produtores e das associações transnacionais de organizações de produtores;
 

@@ -2,7 +2,7 @@
 
 I. Entende-se por «arroz com casca» («arroz paddy»), «arroz descascado», «arroz semibranqueado», «arroz branqueado», «arroz de grãos redondos», «arroz de grãos médios», «arroz de grãos longos da categoria A ou da categoria B» e «trincas» os produtos a seguir definidos:
 
-a) «Arroz com casca» («arroz paddy»): o arroz provido da sua casca, após a debulha;
+1. a) «Arroz com casca» («arroz paddy»): o arroz provido da sua casca, após a debulha;
 
 b) «Arroz descascado»: o arroz paddy a que apenas foi retirada a casca. Esta designação abrange, nomeadamente, o arroz comercialmente denominado «arroz castanho», «arroz cargo», «arroz loonzain» e «riso sbramato»;
 
@@ -10,7 +10,7 @@ c) «Arroz semibranqueado»: o arroz paddy a que foram retiradas a casca, uma pa
 
 d) «Arroz branqueado»: o arroz paddy a que foram retiradas a casca, a totalidade das camadas exteriores e interiores do pericarpo e a totalidade do germe, no caso do arroz de grãos longos e de grãos médios, ou pelo menos uma parte, no caso do arroz de grãos redondos, mas em que podem subsistir estrias brancas longitudinais em 10 % dos grãos, no máximo;
 
-a) «Arroz de grãos redondos»: o arroz cujos grãos têm um comprimento inferior ou igual a 5,2 mm e cuja relação comprimento/largura é inferior a 2;
+2. a) «Arroz de grãos redondos»: o arroz cujos grãos têm um comprimento inferior ou igual a 5,2 mm e cuja relação comprimento/largura é inferior a 2;
 
 b) «Arroz de grãos médios»: o arroz cujos grãos têm um comprimento superior a 5,2 mm e inferior ou igual a 6,0 mm e cuja relação comprimento/largura é inferior ou igual a 3;
 

@@ -1,3 +1,0 @@
-### 12) Mosto de uvas parcialmente fermentado extraído de uvas passas
-
-Por «mosto de uvas parcialmente fermentado extraído de uvas passas» entende-se o produto proveniente da fermentação parcial de um mosto de uvas obtido a partir de uvas passas cujo teor total de açúcar antes da fermentação seja, no mínimo, de 272 gramas por litro e cujo título alcoométrico natural e adquirido não seja inferior a 8 % vol. No entanto, determinados vinhos, a determinar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, que correspondem a estas especificações não são considerados mostos de uvas parcialmente fermentados extraídos de uvas passas.

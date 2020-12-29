@@ -8,13 +8,15 @@ Todavia, no caso de organizações de produtores, essa percentagem pode ser aume
 
 No caso de associações de organizações de produtores, essa percentagem pode ser aumentada para 4,7 % do valor da produção comercializada, desde que o montante que ultrapasse 4,1 % do valor dessa produção seja utilizado exclusivamente para medidas de prevenção e gestão de crises aplicadas pelas associações de organizações de produtores em nome dos seus membros.
 
-3. A pedido de uma organização de produtores, o limite de 50 % previsto no n.º 1 é aumentado para 60 % no caso de um programa operacional ou de uma parte de um programa operacional que satisfaça, pelo menos, uma das seguintes condições:
+3.
+
+A pedido de uma organização de produtores, o limite de 50 % previsto no n.º 1 é aumentado para 60 % no caso de um programa operacional ou de uma parte de um programa operacional que satisfaça, pelo menos, uma das seguintes condições:
 
 a) Ser apresentado por várias organizações de produtores da União que participem em ações transnacionais em diversos Estados-Membros;
 
 b) Ser apresentado por uma ou mais organizações de produtores que participem em ações de caráter interprofissional;
 
-c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0005));
+c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 d) Ser o primeiro apresentado por uma organização de produtores reconhecida que resulte de uma fusão entre duas organizações de produtores reconhecidas;
 
@@ -24,7 +26,9 @@ f) Ser apresentado por organizações de produtores de Estados-Membros nos quais
 
 g) Ser apresentado por uma organização de produtores de uma região ultraperiférica referida no artigo 349.º do TFUE.
 
-4. O limite de 50 % fixado no n.º 1 é aumentado para 100 % nos seguintes casos:
+4.
+
+O limite de 50 % fixado no n.º 1 é aumentado para 100 % nos seguintes casos:
 
 a) Retiradas de frutas e produtos hortícolas do mercado que não excedam 5 % do volume da produção comercializada por cada organização de produtores e que sejam escoadas:
 
