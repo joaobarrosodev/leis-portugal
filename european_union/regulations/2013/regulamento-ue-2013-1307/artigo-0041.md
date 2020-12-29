@@ -1,8 +1,8 @@
 ###### Artigo 41.º — Regras gerais
 
-1. Os Estados-Membros podem decidir, até 1 de agosto de qualquer ano, conceder, a partir do ano seguinte, um pagamento anual aos agricultores que têm direito a um pagamento ao abrigo do regime de pagamento de base referido no Capítulo 1, Secções 1, 2, 3 e 5, ou ao abrigo do regime de pagamento único por superfície referido Capítulo 1, Secção 4 ("pagamento redistributivo").
+1. Os Estados-Membros podem decidir, até 1 de agosto de qualquer ano, conceder, a partir do ano seguinte, um pagamento anual aos agricultores que têm direito a um pagamento ao abrigo do regime de pagamento de base referido nas secções 1, 2, 3 e 5 do capítulo 1 ou ao abrigo do regime de pagamento único por superfície referido na secção 4 do capítulo 1 («o pagamento redistributivo»). Os Estados-Membros podem tomar essa decisão até 19 de fevereiro de 2021 para o ano civil de 2021 e até 1 de agosto de 2021 para o ano civil de 2022. Os Estados-Membros que já apliquem o pagamento redistributivo podem rever a sua decisão de conceder tais pagamentos ou os detalhes do regime até 19 de fevereiro de 2021 para o ano civil de 2021 e até 1 de agosto de 2021 para o ano civil de 2022.
 
-Os Estados-Membros notificam à Comissão as decisões até à data referida no primeiro parágrafo.
+Os Estados-Membros devem notificar a Comissão dessa decisão até à data pertinente referida no primeiro parágrafo.
 
 2. Os Estados-Membros que tenham decidido aplicar o regime de pagamento de base a nível regional, nos termos do artigo 23.º, podem aplicar o pagamento redistributivo a nível regional.
 

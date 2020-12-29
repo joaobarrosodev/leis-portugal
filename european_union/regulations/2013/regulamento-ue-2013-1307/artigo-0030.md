@@ -12,7 +12,9 @@
 
 6. Os Estados-Membros utilizam as suas reservas nacionais ou regionais para atribuir direitos ao pagamento, com caráter prioritário, a jovens agricultores e a agricultores que iniciam a sua atividade agrícola.
 
-7. Os Estados-Membros podem utilizar as suas reservas nacionais ou regionais para:
+7.
+
+Os Estados-Membros podem utilizar as suas reservas nacionais ou regionais para:
 
 a) Atribuir direitos ao pagamento a agricultores a fim de evitar o abandono das terras, inclusive em zonas sujeitas a programas de reestruturação ou de desenvolvimento no âmbito de uma forma de intervenção pública;
 
@@ -34,12 +36,16 @@ O valor da média nacional ou regional é calculada dividindo o limite máximo n
 
 Os Estados-Membros fixam as etapas para as alterações progressivas anuais do valor dos direitos ao pagamento atribuídos a partir da reserva nacional ou das reservas regionais, tendo em conta as alterações dos limites máximos nacionais e regionais para o regime de pagamento de base estabelecidos nos termos, respetivamente, do artigo 22.º, n.º 1, e do artigo 23.º, n.º 2, que resultam das variações no nível dos limites máximos nacionais fixados no Anexo II.
 
+Em relação aos direitos atribuídos a partir da reserva nacional ou das reservas regionais em 2021 e 2022, o montante a excluir da reserva nacional ou das reservas regionais em conformidade com o segundo parágrafo do presente número é ajustado em conformidade com o artigo 22.º, n.º 5, segundo parágrafo. Em relação aos direitos atribuídos a partir da reserva nacional ou das reservas regionais em 2021 e 2022, não se aplica o terceiro parágrafo do presente número.
+
 9. Sempre que um agricultor tenha direito a direitos ao pagamento ou ao aumento do valor dos existentes por força de uma decisão judicial definitiva ou de um ato administrativo definitivo da autoridade competente de um Estado-Membro, o agricultor recebe o número e o valor dos direitos ao pagamento estabelecidos na decisão ou no ato em causa numa data a fixar pelo Estado-Membro. No entanto, essa data não pode ser posterior ao último dia do prazo para a apresentação de pedidos ao abrigo do regime de pagamento de base seguinte à data da decisão judicial ou do ato administrativo, tendo em conta a aplicação dos artigos 32.º e 33.º.
 
 10. Ao aplicar o n.º 6, o n.º 7, alíneas a) e b), e o n.º 9, os Estados-Membros podem atribuir novos direitos ou aumentar o valor unitário de todos os direitos existentes de um agricultor, até ao valor da média nacional ou regional.
 
-11. Para efeitos do presente artigo, entende-se por:
+11.
 
-a) **"Jovens agricultores"**: os agricultores que preencham as condições previstas no artigo 50.º, n.º 2, e, se for caso disso, as condições referidas no artigo 50.º, n.ºs 3 e 11.
+Para efeitos do presente artigo, entende-se por:
 
-b) **"Agricultores que iniciam a sua atividade agrícola"**: as pessoas singulares ou coletivas que, nos cinco anos anteriores ao início da atividade agrícola, não tenham desenvolvido qualquer atividade agrícola em seu nome e por sua conta, nem tenham exercido o controlo de uma pessoa coletiva dedicada a uma atividade agrícola. No caso das pessoas coletivas, a pessoa singular ou as pessoas singulares que exerçam o controlo da pessoa coletiva não devem ter desenvolvido qualquer atividade agrícola em seu nome e por sua conta ou não devem ter exercido o controlo de uma pessoa coletiva dedicada a uma atividade agrícola nos cinco anos anteriores ao início da atividade agrícola pela pessoa coletiva; os Estados-Membros podem estabelecer os seus próprios critérios de elegibilidade objetivos e não discriminatórios adicionais para esta categoria de agricultores, no que se refere às qualificações, experiência ou educação apropriadas.
+a) "Jovens agricultores": os agricultores que preencham as condições previstas no artigo 50.º, n.º 2, e, se for caso disso, as condições referidas no artigo 50.º, n.ºs 3 e 11.
+
+b) "Agricultores que iniciam a sua atividade agrícola": as pessoas singulares ou coletivas que, nos cinco anos anteriores ao início da atividade agrícola, não tenham desenvolvido qualquer atividade agrícola em seu nome e por sua conta, nem tenham exercido o controlo de uma pessoa coletiva dedicada a uma atividade agrícola. No caso das pessoas coletivas, a pessoa singular ou as pessoas singulares que exerçam o controlo da pessoa coletiva não devem ter desenvolvido qualquer atividade agrícola em seu nome e por sua conta ou não devem ter exercido o controlo de uma pessoa coletiva dedicada a uma atividade agrícola nos cinco anos anteriores ao início da atividade agrícola pela pessoa coletiva; os Estados-Membros podem estabelecer os seus próprios critérios de elegibilidade objetivos e não discriminatórios adicionais para esta categoria de agricultores, no que se refere às qualificações, experiência ou educação apropriadas.

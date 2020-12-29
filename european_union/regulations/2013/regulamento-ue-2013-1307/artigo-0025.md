@@ -29,3 +29,13 @@ Para assegurar o cumprimento da percentagem fixa a que se refere o n.º 1 do pre
 Para assegurar o cumprimento da percentagem fixa a que se refere o n.º 1 do presente artigo, o valor de todos os direitos ao pagamento deve ser ajustado linearmente.
 
 10. Em 2015, os Estados-Membros informam os agricultores do valor dos seus direitos a pagamento calculado nos termos do presente artigo e dos artigos 26.º e 27.º para cada ano do período abrangido pelo presente regulamento.
+
+11.
+
+Após terem aplicado o ajustamento referido no artigo 22.º, n.º 5, os Estados-Membros que recorreram à derrogação prevista no n.º 4 do presente artigo podem decidir que o valor unitário dos direitos ao pagamento detidos pelos agricultores em 31 de dezembro de 2019, de valor inferior ao valor unitário nacional ou regional em 2020, calculado em conformidade com o segundo parágrafo do presente número, seja aumentado para o valor unitário nacional ou regional em 2020. O aumento é calculado em conformidade com as seguintes condições:
+
+a) O método de cálculo decidido pelo Estado-Membro em causa para efetuar o aumento baseia-se em critérios objetivos e não discriminatórios;
+
+b) Para financiar o aumento, são reduzidos a totalidade ou parte dos direitos ao pagamento a título de propriedade ou de arrendamento detidos pelos agricultores em 31 de dezembro de 2019 e que tenham valor superior ao valor unitário nacional ou regional em 2020, calculado em conformidade com o segundo parágrafo. Essa redução aplica-se à diferença entre o valor desses direitos e o valor unitário nacional ou regional em 2020. A aplicação dessa redução baseia-se em critérios objetivos e não discriminatórios, que podem incluir a fixação de uma diminuição máxima.
+
+12. Para os anos civis de 2021 e 2022, os Estados-Membros podem decidir reforçar a convergência interna aplicando as disposições do n.º 11 ao ano em causa.

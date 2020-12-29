@@ -6,7 +6,9 @@
 
 3. O apoio associado só pode ser concedido aos setores ou às regiões de um Estado-Membro em que tipos específicos de agricultura ou setores agrícolas específicos que são particularmente importantes por motivos económicos, sociais e/ou ambientais, enfrentam certas dificuldades.
 
-4. Em derrogação do n.º 3, o apoio associado também pode ser concedido a agricultores que:
+4.
+
+Em derrogação do n.º 3, o apoio associado também pode ser concedido a agricultores que:
 
 a) Em 31 de dezembro de 2014, tenham direitos de pagamento concedidos nos termos do Título III, Capítulo 3, Secção 2, e do artigo 71.º-M do Regulamento (CE) n.º 1782/2003 e nos termos do artigo 60.º e do artigo 65.º, quarto parágrafo, do Regulamento (CE) n.º 73/2009; e
 
@@ -18,10 +20,12 @@ b) Não disponham de hectares elegíveis para a ativação de direitos de pagame
 
 8. Qualquer apoio associado concedido ao abrigo do presente artigo deve ser coerente com as outras medidas e políticas da União.
 
-9. A fim de assegurar uma utilização eficiente e focalizada dos fundos da União e evitar o duplo financiamento ao abrigo de outros instrumentos de apoio similares, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 70.º, que estabeleçam:
+9.
+
+A fim de assegurar uma utilização eficiente e focalizada dos fundos da União e evitar o duplo financiamento ao abrigo de outros instrumentos de apoio similares, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 70.º, que estabeleçam:
 
 a) As condições de concessão de apoio associado;
 
 b) As regras sobre a coerência com outras medidas da União e sobre o cúmulo de apoio.
 
-10. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 70.º, que complementem o presente regulamento relativamente a medidas destinadas a evitar que os beneficiários de apoio associado voluntário sejam afetados por desequilíbrios estruturais do mercado num setor. Esses atos delegados permitem que os Estados-Membros decidam que esse apoio pode continuar a ser pago até 2020 com base nas unidades de produção para as quais tenha sido concedido apoio associado voluntário num período de referência anterior.
+10. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 70.º que complementem o presente regulamento relativamente a medidas destinadas a evitar que os beneficiários de apoio associado voluntário sejam afetados por desequilíbrios estruturais do mercado num setor. Esses atos delegados podem permitir que os Estados-Membros decidam que esse apoio pode continuar a ser pago até 2022 com base nas unidades de produção para as quais tenha sido concedido apoio associado voluntário num período de referência anterior.

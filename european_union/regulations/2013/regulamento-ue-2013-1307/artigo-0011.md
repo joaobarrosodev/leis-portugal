@@ -17,3 +17,5 @@ Caso um Estado-Membro decida conceder aos agricultores um pagamento redistributi
 Os Estados-Membros notificam a Comissão das decisões tomadas nos termos do presente artigo, e do produto estimado das reduções para os anos que vão até 2019, até 1 de agosto do ano que precede a aplicação dessas decisões, mas a última data possível para essa notificação é 1 de agosto de 2018.
 
 Em relação ao exercício de 2020, os Estados-Membros devem notificar à Comissão, até 31 de dezembro de 2019, as decisões tomadas em conformidade com o presente artigo e o produto estimado de eventuais reduções.
+
+Os Estados-Membros notificam à Comissão, até 19 de fevereiro de 2021 para o ano de 2021 e até 1 de agosto de 2021 para o ano de 2022, as decisões tomadas em conformidade com o presente artigo e o produto estimado de eventuais reduções.

@@ -1,6 +1,6 @@
 ###### Artigo 51.º — Disposições financeiras
 
-1. A fim de financiar o pagamento para os jovens agricultores, os Estados-Membros utilizam uma percentagem, que não pode ser superior a 2 %, do limite máximo nacional anual fixado no Anexo II. Os Estados-Membros notificam à Comissão, até 1 de agosto de 2014, a percentagem estimada necessária para financiar esse pagamento.
+1. A fim de financiar o pagamento para os jovens agricultores, os Estados-Membros utilizam uma percentagem, que não pode ser superior a 2 %, do limite máximo nacional anual fixado no Anexo II. Os Estados-Membros notificam à Comissão, até 1 de agosto de 2014, a percentagem estimada necessária para financiar esse pagamento. Até 19 de fevereiro de 2021, os Estados-Membros devem comunicar à Comissão as percentagens estimadas necessárias para financiar esse pagamento nos anos civis de 2021 e 2022.
 
 Os Estados-Membros podem rever anualmente, até 1 de agosto, a sua percentagem estimada, com efeitos a partir do ano seguinte. Notificam à Comissão a percentagem revista, até 1 de agosto do ano que precede a sua aplicação.
 
