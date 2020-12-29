@@ -1,6 +1,8 @@
 ###### Artigo 57.º — Troca de informações com organismos de supervisão
 
-1. Não obstante o disposto nos artigos 53.º, 54.º e 55.º, os Estados-Membros podem autorizar trocas de informações entre as autoridades competentes e as autoridades responsáveis pela supervisão:
+1.
+
+Não obstante o disposto nos artigos 53.º, 54.º e 55.º, os Estados-Membros asseguram que possa ter lugar a troca de informações entre as autoridades competentes e as autoridades responsáveis pela supervisão:
 
 a) Dos organismos intervenientes em processos de liquidação e insolvência de instituições e outros processos análogos;
 
@@ -8,7 +10,9 @@ b) Dos sistemas de proteção contratual ou institucional a que se refere o arti
 
 c) Das pessoas encarregadas da revisão oficial das contas de instituições, empresas de seguros e instituições financeiras.
 
-2. Nos casos a que se refere o n.º 1, os Estados-Membros exigem o cumprimento das seguintes condições mínimas:
+2.
+
+Nos casos a que se refere o n.º 1, os Estados-Membros exigem o cumprimento das seguintes condições mínimas:
 
 a) As informações destinarem-se ao exercício das funções a que se refere o n.º 1;
 

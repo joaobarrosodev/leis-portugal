@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos da presente diretiva, entende-se por:
+1.
+
+Para efeitos da presente diretiva, entende-se por:
 
 1) "Instituição de crédito": uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1), do Regulamento (UE) n.º 575/2013;
 
@@ -118,6 +120,28 @@
 
 58) "Instituição externa de avaliação de crédito ou ECAI": uma instituição externa de avaliação de crédito ou ECAI na aceção do artigo 4.º, n.º 1, ponto 98), do Regulamento (UE) n.º 575/2013;
 
-59) "Métodos internos": o método das notações internas, a que se refere o artigo 143.º, n.º 1, o método dos modelos internos, a que se refere o artigo 221.º, o método das estimativas próprias, a que se refere o artigo 225.º, o método de medição avançada, a que se refere o artigo 312.º, n.º 2, o método do modelo interno, a que se referem os artigos 283.º e 363.º, e o método da avaliação interna, a que se refere o artigo 259.º, n.º 3, do Regulamento (UE) n.º 575/2013.
+59) "Métodos internos": o método das notações internas, a que se refere o artigo 143.º, n.º 1, o método dos modelos internos, a que se refere o artigo 221.º, o método das estimativas próprias, a que se refere o artigo 225.º, o método de medição avançada, a que se refere o artigo 312.º, n.º 2, o método do modelo interno, a que se referem os artigos 283.º e 363.º, e o método da avaliação interna, a que se refere o artigo 259.º, n.º 3, do Regulamento (UE) n.º 575/2013;
+
+60) «Autoridade de resolução»: uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0002));
+
+61) «Instituição de importância sistémica global» ou «G-SII»: uma G-SII na aceção do artigo 4.º, n.º 1, ponto 133, do Regulamento (UE) n.º 575/2013;
+
+62) «Instituição de importância sistémica global extra-UE» ou «G-SII extra-UE»: uma G-SII extra-UE na aceção do artigo 4.º, n.º 1, ponto 134, do Regulamento (UE) n.º 575/2013;
+
+63) «Grupo»: um grupo na aceção do artigo 4.º, n.º 1, ponto 138, do Regulamento (UE) n.º 575/2013;
+
+64) «Grupo de um país terceiro»: um grupo cuja empresa-mãe está estabelecida num país terceiro;
+
+65) «Política de remuneração neutra do ponto de vista do género»: uma política de remuneração baseada na igualdade de remuneração entre trabalhadores masculinos e femininos por trabalho igual ou de valor igual.
 
 2. Nos casos em que na presente diretiva se faz referência ao órgão de administração e, nos termos do direito nacional, a função de gestão e a função de fiscalização do órgão de administração são atribuídas a órgãos diferentes ou a membros diferentes do mesmo órgão, o Estado-Membro deve identificar o órgão ou o membro responsáveis nos termos da legislação nacional, salvo disposição em contrário da presente diretiva.
+
+3.
+
+A fim de assegurar que os requisitos ou os poderes de supervisão previstos na presente diretiva ou no Regulamento (UE) n.º 575/2013 sejam aplicáveis numa base consolidada ou subconsolidada, nos termos da presente diretiva e do referido regulamento, os termos «instituição», «instituição-mãe num Estado-Membro», «instituição-mãe na UE» e «empresa-mãe» incluem igualmente:
+
+a) Companhias financeiras e companhias financeiras mistas às quais foi concedida aprovação nos termos do artigo 21.º-A da presente diretiva;
+
+b) Instituições designadas controladas por uma companhia financeira-mãe na UE, uma companhia financeira mista-mãe na UE, uma companhia financeira-mãe num Estado-Membro ou uma companhia financeira mista-mãe num Estado-Membro, caso a empresa-mãe pertinente não esteja sujeita a aprovação nos termos do artigo 21.º-A, n.º 4 da presente diretiva; e
+
+c) Companhias financeiras, companhias financeiras mistas ou instituições designadas nos termos do artigo 21.º-A, n.º 6, alínea d), da presente diretiva.

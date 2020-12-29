@@ -1,12 +1,14 @@
 ###### Artigo 143.º — Requisitos gerais de divulgação
 
-1. As autoridades competentes publicam as seguintes informações:
+1.
+
+As autoridades competentes publicam as seguintes informações:
 
 a) Os textos das disposições legais, regulamentares e administrativas e as orientações de caráter geral aprovadas nos respetivos Estados-Membros no domínio da regulação prudencial;
 
 b) A forma de exercer as faculdades e opções previstas no direito da União;
 
-c) Os critérios e metodologias gerais que utilizam na revisão e avaliação a que se refere o artigo 97.º;
+c) Os critérios e as metodologias gerais utilizados na revisão e avaliação a que se refere o artigo 97.º, incluindo os critérios para a aplicação do princípio da proporcionalidade, a que se refere o artigo 97.º, n.º 4;
 
 d) Sem prejuízo do disposto no Título VII, Capítulo 1, Secção II, da presente diretiva e nos artigos 54.º e 58.º da Diretiva 2004/39/CE, dados estatísticos agregados relativos aos aspetos fundamentais da aplicação do regime prudencial em cada Estado-Membro, incluindo o número e a natureza das medidas de supervisão tomadas nos termos do artigo 102.º, n.º 1, alínea a), bem como das sanções administrativas impostas ao abrigo do artigo 65.º.
 

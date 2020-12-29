@@ -2,7 +2,7 @@
 
 1. Se uma companhia financeira mista for objeto de disposições equivalentes ao abrigo da presente diretiva e da Diretiva 2002/87/CE, designadamente em termos de supervisão em função do risco, a autoridade responsável pela supervisão em base consolidada pode, após consulta das outras autoridades competentes responsáveis pela supervisão das filiais, aplicar apenas a Diretiva 2002/87/CE a essa companhia financeira mista.
 
-2. Se uma companhia financeira mista for objeto de disposições equivalentes ao abrigo da presente diretiva e da Diretiva 2009/138/CE, designadamente em termos de supervisão em função do risco, a autoridade responsável pela supervisão em base consolidada pode, de acordo com o supervisor do grupo no setor dos seguros, aplicar a essa companhia financeira mista apenas as disposições da presente diretiva relativas ao setor financeiro mais significativo, na aceção do artigo 3.º, n.º 2, da Diretiva 2002/87/CE.
+2. Se uma companhia financeira mista for objeto de disposições equivalentes ao abrigo da presente diretiva e da Diretiva 2009/138/CE, designadamente em termos de supervisão em função do risco, a autoridade responsável pela supervisão em base consolidada pode, com o acordo do supervisor do grupo no setor dos seguros, aplicar a essa companhia financeira mista apenas as disposições da diretiva relativas ao setor financeiro mais significativo, na aceção do artigo 3.º, n.º 2, da Diretiva 2002/87/CE.
 
 3. A autoridade responsável pela supervisão em base consolidada informa a EBA e a EIOPA das decisões tomadas ao abrigo dos n.^os^ 1 e 2.
 

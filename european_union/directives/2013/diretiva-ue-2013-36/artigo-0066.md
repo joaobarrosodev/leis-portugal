@@ -1,6 +1,8 @@
 ###### Artigo 66.º — Sanções administrativas e outras medidas administrativas a aplicar por incumprimento das condições de autorização e dos requisitos de aquisição de participações qualificadas
 
-1. Os Estados-Membros asseguram que as suas disposições legais, regulamentares e administrativas prevejam sanções administrativas e outras medidas administrativas aplicáveis pelo menos:
+1.
+
+Os Estados-Membros asseguram que as suas disposições legais, regulamentares e administrativas prevejam sanções administrativas e outras medidas administrativas aplicáveis pelo menos:
 
 a) Ao exercício da atividade de aceitação de depósitos ou de outros fundos reembolsáveis provenientes do público, por entidades que não sejam instituições de crédito, em infração ao artigo 3.º;
 
@@ -8,9 +10,13 @@ b) Ao início da atividade como instituição de crédito sem obtenção da auto
 
 c) À aquisição direta ou indireta de uma participação qualificada numa instituição de crédito ou ao aumento direto ou indireto dessa participação qualificada numa instituição de crédito, em resultado da qual a percentagem de direitos de voto ou de participação no capital passe a ser igual ou superior aos limiares a que se refere o artigo 22.º, n.º 1, ou de modo a que a instituição de crédito se torne sua filial, sem notificação desse facto, por escrito, às autoridades competentes da instituição de crédito em que se pretende adquirir ou aumentar a participação qualificada, durante o prazo de apreciação, ou apesar da oposição das autoridades competentes, em infração ao artigo 22.º, n.º 1;
 
-d) À alienação direta ou indireta de uma participação qualificada numa instituição de crédito ou à redução de uma participação qualificada de modo a que a percentagem de direitos de voto ou de participação no capital passe a ser inferior aos limiares a que se refere o artigo 25.º, ou que a instituição de crédito deixe de ser uma filial, sem notificação desse facto, por escrito, às autoridades competentes.
+d) À alienação direta ou indireta de uma participação qualificada numa instituição de crédito ou à redução de uma participação qualificada de modo a que a percentagem de direitos de voto ou de participação no capital passe a ser inferior aos limiares a que se refere o artigo 25.º, ou que a instituição de crédito deixe de ser uma filial, sem notificação desse facto, por escrito, às autoridades competentes;
 
-2. Os Estados-Membros asseguram que, nos casos a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que podem ser aplicadas incluam, pelo menos, os seguintes elementos:
+e) À não solicitação da aprovação, em violação do artigo 21.º-A, ou a qualquer outro incumprimento dos requisitos estabelecidos nesse artigo.
+
+2.
+
+Os Estados-Membros asseguram que, nos casos a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que podem ser aplicadas incluam, pelo menos, os seguintes elementos:
 
 a) Uma declaração pública que identifique a pessoa singular, a instituição, a companhia financeira ou a companhia financeira mista responsável e a natureza da infração;
 

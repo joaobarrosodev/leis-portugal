@@ -1,5 +1,0 @@
-###### Artigo 132.º — Reporte
-
-1. A Comissão apresenta ao Parlamento Europeu e ao Conselho, até 31 de dezembro de 2015, um relatório, com base na evolução a nível internacional e num parecer da EBA, sobre a possibilidade de alargar o regime das G-SII a novos tipos de instituições de importância sistémica na União, acompanhado, se for caso disso, de uma proposta legislativa.
-
-2. A Comissão apresenta ao Parlamento Europeu e ao Conselho, até 31 de dezembro de 2016 e após consulta do ESRB e da EBA, um relatório sobre a conveniência de alterar as disposições relativas a G-SII constantes do artigo 131.º, acompanhado, se for caso disso, o de uma proposta legislativa. Qualquer proposta nesse sentido deve ter em conta a evolução regulamentar a nível internacional, e rever, se for caso disso, o método de atribuição de reservas de O-SII específicas por instituição dentro de um grupo tendo em consideração um eventual impacto negativo na aplicação de medidas de separação estrutural nos Estados-Membros.

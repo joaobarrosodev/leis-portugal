@@ -1,6 +1,8 @@
 ###### Artigo 98.º — Critérios técnicos para a revisão e a avaliação
 
-1. Para além dos riscos de crédito, de mercado e operacionais, a revisão e avaliação realizadas pelas autoridades competentes por força do artigo 97.º incluem pelo menos:
+1.
+
+Para além dos riscos de crédito, de mercado e operacionais, a revisão e avaliação realizadas pelas autoridades competentes por força do artigo 97.º incluem pelo menos:
 
 a) Os resultados do teste de esforço realizado pelas instituições nos termos do artigo 177.º do Regulamento (UE) n.º 575/2013 com base na aplicação do método das notações internas;
 
@@ -33,3 +35,19 @@ j) A avaliação do risco sistémico, de acordo com os critérios estabelecidos 
 6. A revisão e avaliação efetuadas pelas autoridades competentes devem abranger a exposição das instituições ao risco de alavancagem excessiva refletido pelos indicadores de alavancagem excessiva, incluindo o rácio de alavancagem determinado nos termos do artigo 429.º do Regulamento (UE) n.º 575/2013. Ao determinar a adequação do rácio de alavancagem das instituições e das disposições, estratégias, processos e mecanismos aplicados pelas instituições para gerir o risco de alavancagem excessiva, as autoridades competentes devem ter em conta o modelo de negócio dessas instituições.
 
 7. A revisão e avaliação efetuadas pelas autoridades competentes devem abranger as disposições de governo das instituições, a sua cultura e valores empresariais e a capacidade dos membros do órgão de administração para desempenhar as suas funções. Ao efetuar esta revisão e avaliação, as autoridades competentes devem, pelo menos, ter acesso às agendas de trabalho e aos documentos de apoio relativos às reuniões do órgão de administração e dos respetivos comités, bem como aos resultados da avaliação interna ou externa do desempenho do órgão de administração.
+
+8. A EBA avalia a eventual inclusão dos riscos ambientais, sociais e de governação (riscos ASG) na revisão e na avaliação efetuadas pelas autoridades competentes.
+
+Para efeitos do primeiro parágrafo, a avaliação da EBA deve incluir, pelo menos, o seguinte:
+
+a) A elaboração de uma definição uniforme dos riscos ASG, incluindo os riscos físicos e os riscos de transição; estes últimos compreendem os riscos relacionados com a depreciação de ativos devido a alterações da regulamentação;
+
+b) O estabelecimento de critérios qualitativos e quantitativos adequados para avaliar o impacto dos riscos ASG na estabilidade financeira das instituições a curto, médio e longo prazo; tais critérios incluem processos de testes de esforço e análises de cenários para avaliar o impacto dos riscos ASG em cenários de gravidade diferente;
+
+c) As disposições, os processos, os mecanismos e as estratégias que as instituições devem implementar para identificar, avaliar e gerir os riscos ASG;
+
+d) Os métodos e os instrumentos de análise que permitem avaliar o impacto dos riscos ASG nas atividades de concessão de crédito e de intermediação financeira das instituições.
+
+A EBA apresenta um relatório sobre as suas conclusões à Comissão, ao Parlamento Europeu e ao Conselho até 28 de junho de 2021.
+
+Com base nas conclusões do seu relatório, a EBA pode, se for caso disso, emitir orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, no que respeita à inclusão uniforme dos riscos ASG no processo de revisão e avaliação para fins de supervisão realizado pelas autoridades competentes.

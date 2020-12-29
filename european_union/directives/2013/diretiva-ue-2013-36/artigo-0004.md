@@ -14,4 +14,4 @@
 
 7. Os Estados-Membros asseguram que as funções de supervisão nos termos da presente diretiva e do Regulamento (UE) n.º 575/2013e quaisquer outras funções das autoridades competentes sejam distintas e independentes das funções relativas à resolução. Os Estados-Membros informam do facto a Comissão e a EBA, indicando qualquer eventual repartição de funções.
 
-8. Os Estados-Membros asseguram que, sempre que as autoridades investidas do poder de resolução sejam distintas das autoridades competentes, as primeiras cooperem estreitamente e consultem as autoridades competentes no que se refere à preparação de planos de resolução.
+8. Os Estados-Membros asseguram que, sempre que as autoridades investidas do poder de resolução sejam distintas das autoridades competentes, as primeiras cooperem estreitamente e consultem as autoridades competentes no que se refere à preparação de planos de resolução e em todos os outros casos em que essa cooperação e consulta sejam exigidas pela presente diretiva, pela Diretiva 2014/59/UE ou pelo Regulamento (UE) n.º 575/2013.

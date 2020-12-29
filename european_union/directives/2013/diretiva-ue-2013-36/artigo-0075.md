@@ -1,8 +1,8 @@
 ###### Artigo 75.º — Supervisão das políticas de remuneração
 
-1. As autoridades competentes recolhem as informações divulgadas de acordo com os critérios de divulgação estabelecidos no artigo 435.º, n.º 1, alíneas g), h) e i) do Regulamento (UE) n.º 575/2013 e utilizam-nas para aferir as tendências e práticas de remuneração. As autoridades competentes comunicam essas informações à EBA.
+1. As autoridades competentes recolhem as informações divulgadas de acordo com os critérios de divulgação estabelecidos no artigo 450.º, n.º 1, alíneas g), h), i) e k), do Regulamento (UE) n.º 575/2013, bem como as informações fornecidas pelas instituições sobre a disparidade salarial entre homens e mulheres, e utilizam essas informações para aferir as tendências e práticas de remuneração. As autoridades competentes comunicam essas informações à EBA.
 
-2. A EBA emite orientações em matéria de políticas de remuneração sãs que respeitem os princípios estabelecidos nos artigos 92.º a 95.º. As orientações têm igualmente em conta os princípios relativos a políticas de remuneração sãs estabelecidos na Recomendação 2009/384/CE da Comissão, de 30 de abril de 2009, relativa às políticas de remuneração no setor dos serviços financeiros [([^29])](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntr29-L_2013176PT.01033801-E0029).
+2. A EBA emite orientações em matéria de políticas de remuneração sãs que respeitem os princípios estabelecidos nos artigos 92.º a 95.º. As orientações têm igualmente em conta os princípios relativos a políticas de remuneração sãs estabelecidos na Recomendação 2009/384/CE da Comissão, de 30 de abril de 2009, relativa às políticas de remuneração no setor dos serviços financeiros ([^15^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0015)).
 
 A ESMA coopera estreitamente com a EBA na elaboração de orientações sobre políticas de remuneração relativas a categorias de pessoal envolvido na prestação de serviços e atividades de investimento, na aceção do artigo 4.º, n.º 1, ponto 2, da Diretiva 2004/39/CE.
 

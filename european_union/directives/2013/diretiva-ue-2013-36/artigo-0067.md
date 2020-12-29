@@ -1,6 +1,8 @@
 ###### Artigo 67.º — Outras disposições
 
-1. O presente artigo aplica-se pelo menos em qualquer das seguintes situações:
+1.
+
+O presente artigo aplica-se pelo menos em qualquer das seguintes situações:
 
 a) A instituição ter obtido uma autorização por meio de falsas declarações ou de qualquer outra forma irregular;
 
@@ -28,13 +30,17 @@ l) A instituição ficar exposta ao risco de crédito de uma posição de titula
 
 m) A instituição não divulgar informações, ou divulgar informações incompletas ou inexatas. em infração ao artigo 431.º, n.^os^ 1, 2 e 3, ou ao artigo 451.º, n.º 1, do Regulamento (UE) n.º 575/2013,
 
-n) A instituição efetuar pagamentos a detentores de instrumentos incluídos nos fundos próprios da instituição, em infração ao artigo 141.º da presente diretiva ou nos casos em que os artigos 28.º, 51.º ou 63.º do Regulamento (UE) n.º 575/2013 proíbem esses pagamentos a detentores de instrumentos incluídos nos fundos próprios.
+n) A instituição efetuar pagamentos a detentores de instrumentos incluídos nos fundos próprios da instituição, em infração ao artigo 141.º da presente diretiva [**►C2**](http://publications.europa.eu/resource/celex/32013L0036R%2802%29) ou nos casos em que os artigos 28.º, 52.º ou 63.º do Regulamento (UE) n.º 575/2013 proíbem esses pagamentos a detentores de instrumentos incluídos nos fundos próprios.**◄**
 
 o) A instituição ser considerada responsável por uma infração grave às disposições legais nacionais aprovadas por força da Diretiva 2005/60/CE;
 
-p) A instituição permitir que uma ou mais pessoas que não cumprem o disposto no artigo 91.º se tornem ou continuem a ser membros do órgão de administração.
+p) A instituição permitir que uma ou mais pessoas que não cumprem o disposto no artigo 91.º se tornem ou continuem a ser membros do órgão de administração;
 
-2. Os Estados-Membros asseguram que, nas situações a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que podem ser aplicadas incluam, pelo menos, os seguintes elementos:
+q) Uma instituição-mãe, uma companhia financeira-mãe ou uma companhia financeira mista-mãe não ter tomado medidas que possam ser necessárias para assegurar o cumprimento dos requisitos prudenciais previstos nas partes III, IV, VI ou VII do Regulamento (UE) n.º 575/2013 ou impostos pelo artigo 104.º, n.º 1, alínea a), ou pelo artigo 105.º da presente diretiva em base consolidada ou subconsolidada.
+
+2.
+
+Os Estados-Membros asseguram que, nas situações a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que podem ser aplicadas incluam, pelo menos, os seguintes elementos:
 
 a) Uma declaração pública que identifique a pessoa singular, instituição, companhia financeira ou companhia financeira mista responsável e a natureza da infração;
 

@@ -6,8 +6,6 @@ a) O modelo de negócio da instituição;
 
 b) As disposições, os processos e os mecanismos da instituição a que se referem a Secção II e especialmente o artigo 86.º;
 
-c) Os resultados da avaliação e avaliação efetuadas nos termos do artigo 97.º;
-
-d) Um risco sistémico de liquidez que ameace a integridade dos mercados financeiros do Estado-Membro interessado.
+c) Os resultados da avaliação e avaliação efetuadas nos termos do artigo 97.º.
 
 Em especial, e sem prejuízo do artigo 67.º, as autoridades competentes deverão ponderar a necessidade de aplicar sanções administrativas ou outras medidas administrativas, nomeadamente taxas prudenciais, cujo nível esteja em geral relacionado com a disparidade entre a posição real de liquidez de uma instituição e os requisitos de liquidez e de financiamento estável estabelecidos a nível nacional ou da União.

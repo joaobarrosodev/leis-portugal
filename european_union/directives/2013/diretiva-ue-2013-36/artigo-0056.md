@@ -8,11 +8,15 @@ b) Autoridades ou organismos responsáveis pela manutenção da estabilidade do 
 
 c) Organismos ou autoridades responsáveis por reorganizações destinadas a preservar a estabilidade do sistema financeiro;
 
-d) Sistemas de proteção contratual ou institucional a que se refere o artigo 113.º, n.º 7, do Regulamento (UE) n.º 575/2013,;
+d) Sistemas de proteção contratual ou institucional a que se refere o artigo 113.º, n.º 7, do Regulamento (UE) n.º 575/2013;
 
 e) Organismos intervenientes em processos de liquidação ou insolvência de instituições e noutros processos análogos;
 
-f) Pessoas encarregadas da revisão oficial das contas de instituições, empresas de seguros e instituições financeiras.
+f) Pessoas encarregadas da revisão oficial das contas de instituições, empresas de seguros e instituições financeiras;
+
+g) Autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0009)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1 e 2, daquela diretiva, e unidades de informação financeira;
+
+h) Autoridades competentes ou organismos responsáveis pela aplicação das regras relativas à separação estrutural dentro de um grupo bancário.
 
 O artigo 53.º, n.º 1, e o artigo 54.º não obstam à divulgação, aos organismos que têm a seu cargo a gestão de sistemas de garantia de depósitos e de regimes de indemnização de investidores, das informações necessárias ao exercício das suas funções.
 

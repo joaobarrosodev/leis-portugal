@@ -1,10 +1,12 @@
 ###### Artigo 135.º — Orientações do ESRB sobre a fixação de percentagens de reserva contracíclica de fundos próprios
 
-1. O ESRB pode, através de recomendações nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010, dar orientações às autoridades designadas pelos Estados-Membros ao abrigo do artigo 136.º, n.º 1, sobre a fixação de percentagens de reserva contracíclica de fundos próprios, nomeadamente sobre:
+1.
+
+O ESRB pode, através de recomendações nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010, dar orientações às autoridades designadas pelos Estados-Membros ao abrigo do artigo 136.º, n.º 1, sobre a fixação de percentagens de reserva contracíclica de fundos próprios, nomeadamente sobre:
 
 a) Princípios destinados a orientar as autoridades designadas na apreciação da percentagem de reserva contracíclica de fundos próprios adequada, a assegurar que as autoridades adotem uma abordagem sólida dos ciclos macroeconómicos relevantes e a promover uma tomada de decisões sólida e coerente nos vários Estados-Membros;
 
-b) Orientações gerais relativas: i) à medição e ao cálculo do desvio das tendências de longo prazo dos rácios de crédito em relação ao produto interno bruto (PIB), ii) ao cálculo dos referenciais de reserva exigidos pelo artigo 136.º, n.º 2;
+b) Orientações gerais relativas:
 
 i) à medição e ao cálculo do desvio das tendências de longo prazo dos rácios de crédito em relação ao produto interno bruto (PIB),
 

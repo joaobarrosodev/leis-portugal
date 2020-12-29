@@ -8,7 +8,7 @@ b) Tenha obtido a autorização por meio de falsas declarações ou por qualquer
 
 c) Deixe de reunir as condições de concessão da autorização;
 
-d) Deixe de cumprir os requisitos prudenciais enunciados nas Partes III, IV ou VI do Regulamento (UE) n.º 575/2013 ou impostos por força do artigo 104.º, n.º 1, alínea a), ou do artigo 105.º da presente diretiva, ou deixe de oferecer garantias de poder cumprir as suas obrigações para com os seus credores e, em especial, deixe de garantir a segurança dos ativos que lhe tenham sido confiados pelos seus depositantes;
+d) Deixe de cumprir os requisitos prudenciais enunciados nas partes III, IV ou VI, exceto os requisitos previstos nos artigos 92.º-A e 92.º-B do Regulamento (UE) n.º 575/2013 ou impostos por força do artigo 104.º, n.º 1, alínea a), ou do artigo 105.º da presente diretiva, ou deixe de oferecer garantias de poder cumprir as suas obrigações para com os seus credores e, em especial, deixe de garantir a segurança dos ativos que lhe tenham sido confiados pelos seus depositantes;
 
 e) Se encontre em qualquer outra situação em que o direito nacional preveja a revogação; ou
 

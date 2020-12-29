@@ -36,7 +36,7 @@
 
 [Artigo 9.º — Proibição da atividade de aceitação do público de depósitos ou outros fundos reembolsáveis por pessoas ou empresas que não sejam instituições de crédito](artigo-0009.md)
 
-[Artigo 10.º — Programa de atividades e estrutura organizativa](artigo-0010.md)
+[Artigo 10.º — Programa de atividades, estrutura organizativa e sistemas de governo](artigo-0010.md)
 
 [Artigo 11.º — Necessidades económicas](artigo-0011.md)
 
@@ -59,6 +59,10 @@
 [Artigo 20.º — Notificação da autorização e da revogação da autorização](artigo-0020.md)
 
 [Artigo 21.º — Isenções para as instituições de crédito filiadas de modo permanente num organismo central](artigo-0021.md)
+
+[Artigo 21.º-A — Aprovação das companhias financeiras e das companhias financeiras mistas](artigo-0021-a.md)
+
+[Artigo 21.º-B — Empresa-mãe intermédia na UE](artigo-0021-b.md)
 
 ## CAPÍTULO 2
 
@@ -174,6 +178,8 @@
 
 [Artigo 54.º — Utilização de informações confidenciais](artigo-0054.md)
 
+[Artigo 54.º-A](artigo-0054-a.md)
+
 [Artigo 55.º — Acordos de cooperação](artigo-0055.md)
 
 [Artigo 56.º — Troca de informações entre autoridades](artigo-0056.md)
@@ -181,6 +187,8 @@
 [Artigo 57.º — Troca de informações com organismos de supervisão](artigo-0057.md)
 
 [Artigo 58.º — Transmissão de informações relativas aos aspetos monetário de garantia de depósitos, sistémico e de pagamento](artigo-0058.md)
+
+[Artigo 58.º-A — Transmissão de informações a organismos internacionais](artigo-0058-a.md)
 
 [Artigo 59.º — Transmissão de informações a outras entidades](artigo-0059.md)
 
@@ -310,9 +318,13 @@
 
 [Artigo 102.º — Medidas de supervisão](artigo-0102.md)
 
-[Artigo 103.º — Aplicação de medidas de supervisão a instituições com perfis de risco semelhantes](artigo-0103.md)
-
 [Artigo 104.º — Poderes de supervisão](artigo-0104.md)
+
+[Artigo 104.º-A — Requisito de fundos próprios adicionais](artigo-0104-a.md)
+
+[Artigo 104.º-B — Orientações sobre fundos próprios adicionais](artigo-0104-b.md)
+
+[Artigo 104.º-C — Cooperação com as autoridades de resolução](artigo-0104-c.md)
 
 [Artigo 105.º — Requisitos específicos de liquidez](artigo-0105.md)
 
@@ -392,11 +404,9 @@
 
 [Artigo 131.º — Instituições de importância sistémica global e outras instituições de importância sistémica](artigo-0131.md)
 
-[Artigo 132.º — Reporte](artigo-0132.md)
-
 [Artigo 133.º — Requisito de manutenção de uma reserva para risco sistémico](artigo-0133.md)
 
-[Artigo 134.º — Reconhecimento da percentagem de uma reserva para risco sistémico](artigo-0134.md)
+[Artigo 134.º — Reconhecimento de uma percentagem da reserva para risco sistémico](artigo-0134.md)
 
 ## Secção II
 
@@ -419,6 +429,8 @@
 ### Medidas de conservação de fundos próprios
 
 [Artigo 141.º — Restrições às distribuições](artigo-0141.md)
+
+[Artigo 141.º-A — Incumprimento do requisito combinado de reservas de fundos próprios](artigo-0141-a.md)
 
 [Artigo 142.º — Plano de conservação de fundos próprios](artigo-0142.md)
 
@@ -476,6 +488,12 @@
 
 [Artigo 159.º — Verificações in loco](artigo-0159.md)
 
+## CAPÍTULO 1-A
+
+### Disposições transitórias relativas às companhias financeiras e às companhias financeiras mistas
+
+[Artigo 159.º-A — Disposições transitórias relativas à aprovação das companhias financeiras e das companhias financeiras mistas](artigo-0159-a.md)
+
 ## CAPÍTULO 2
 
 ### Disposições transitórias relativas às reservas de fundos próprios
@@ -496,66 +514,52 @@
 
 [Artigo 165.º — Destinatários](artigo-0165.md)
 
+## ANEXO I
+
+[LISTA DAS OPERAÇÕES QUE BENEFICIAM DE RECONHECIMENTO MÚTUO](anexo-i/lista-das-operacoes-que-beneficiam-de-reconhecimento-mutuo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2013176PT.01033801-E0001) [JO C 105 de 11.4.2012, p. 1](http://publications.europa.eu/resource/oj/JOC_2012_105_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2013176PT.01033801-E0002) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2013176PT.01033801-E0003) [JO L 177 de 30.6.2006, p. 201](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0003)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2013176PT.01033801-E0004) Ver página 1 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2013176PT.01033801-E0005) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2013176PT.01033801-E0006) [JO L 331 de 15.12.2010, p. 12](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0006)) JO L 309 de 25.11.2005, p. 15.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2013176PT.01033801-E0007) Decisão-Quadro 2009/315/JAI do Conselho, de 26 de fevereiro de 2009, relativa à organização e ao conteúdo do intercâmbio de informações extraídas do registo criminal entre os Estados-Membros ([JO L 93 de 7.4.2009, p. 23](http://publications.europa.eu/resource/oj/JOL_2009_093_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0007)) JO L 9 de 15.1.2003, p. 3.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2013176PT.01033801-E0008) Decisão 2009/316/JAI do Conselho, de 6 de abril de 2009, relativa à criação do sistema europeu de informação sobre os registos criminais (ECRIS) em aplicação do artigo 11. o da Decisão-Quadro 2009/315/JAI ([JO L 93 de 7.4.2009, p. 33](http://publications.europa.eu/resource/oj/JOL_2009_093_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0008)) JO L 331 de 15.12.2010, p. 84.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2013176PT.01033801-E0009) [JO L 125 de 5.5.2001, p. 15](http://publications.europa.eu/resource/oj/JOL_2001_125_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2013176PT.01033801-E0010) [JO L 331 de 15.12.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0010)) JO L 331 de 15.12.2010, p. 48.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2013176PT.01033801-E0011) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2013176PT.01033801-E0012) [JO L 35 de 11.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_035_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0012)) JO L 157 de 9.6.2006, p. 87.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2013176PT.01033801-E0013) [JO L 319 de 5.12.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_319_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0013)) JO L 222 de 14.8.1978, p. 11.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2013176PT.01033801-E0014) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0014)) JO L 193 de 18.7.1983, p. 1.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2013176PT.01033801-E0015) [JO L 267 de 10.10.2009, p. 7](http://publications.europa.eu/resource/oj/JOL_2009_267_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0015)) JO L 120 de 15.5.2009, p. 22.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2013176PT.01033801-E0016) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0016)) Diretiva 2006/73/CE da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício de atividade das empresas de investimento e aos conceitos definidos para efeitos de referida diretiva (JO L 241 de 2.9.2006, p. 26).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc17-L_2013176PT.01033801-E0017) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0017)) Diretiva (UE) 2018/843 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, que altera a Diretiva (UE) 2015/849 relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo e que altera as Diretivas 2009/138/CE e 2013/36/UE (JO L 156 de 19.6.2018, p. 43).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc18-L_2013176PT.01033801-E0018) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0018)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc19-L_2013176PT.01033801-E0019) [JO C 175 de 19.6.2012, p1](http://publications.europa.eu/resource/oj/JOC_2012_175_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0019)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc20-L_2013176PT.01033801-E0020) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0020)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc21-L_2013176PT.01033801-E0021) [JO L 309 de 25.11.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc22-L_2013176PT.01033801-E0022) [JO L 9 de 15.1.2003, p. 3](http://publications.europa.eu/resource/oj/JOL_2003_009_R_TOC).
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc23-L_2013176PT.01033801-E0023) [JO L 3 de 7.1.2004, p. 36](http://publications.europa.eu/resource/oj/JOL_2004_003_R_TOC).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc24-L_2013176PT.01033801-E0024) [JO L 331 de 15.12.2010, p. 84](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc25-L_2013176PT.01033801-E0025) [JO L 331 de 15.12.2010, p. 48](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc26-L_2013176PT.01033801-E0026) [JO L 157 de 9.6.2006, p. 87](http://publications.europa.eu/resource/oj/JOL_2006_157_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc27-L_2013176PT.01033801-E0027) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc28-L_2013176PT.01033801-E0028) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc29-L_2013176PT.01033801-E0029) [JO L 120 de 15.5.2009, p. 22](http://publications.europa.eu/resource/oj/JOL_2009_120_R_TOC).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc30-L_2013176PT.01033801-E0030) Diretiva 2006/73/CE da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício de atividade das empresas de investimento e aos conceitos definidos para efeitos de referida diretiva ([JO L 241 de 2.9.2006, p. 26](http://publications.europa.eu/resource/oj/JOL_2006_241_R_TOC)).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/2ff66fd7-df0b-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc31-L_2013176PT.01033801-E0031) [JO L 124 de 20.5.2003, p. 36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0021)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p 35.)

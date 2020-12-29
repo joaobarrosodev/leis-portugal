@@ -8,52 +8,56 @@
 
 4. O artigo 34.º e o Título VII, Capítulo 3, aplicam-se às companhias financeiras, às companhias financeiras mistas e às companhias mistas com sede na União.
 
-5. A presente diretiva não se aplica:
+5.
 
-1) Ao acesso à atividade das empresas de investimento, na medida em que seja regulado pela Diretiva 2004/39/CE;
+A presente diretiva não se aplica:
 
-2) Aos bancos centrais;
+1) Ao acesso à atividade das empresas de investimento, na medida em que seja regulado pela Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0001)),
+
+2) Aos bancos centrais,
 
 3) Aos serviços de cheques postais,
 
-4) Na Bélgica, ao "Institut de Réescompte et de Garantie/Herdiscontering-en Waarborginstituut",
+4) Na Dinamarca, ao «Eksport Kredit Fonden», ao «Eksport Kredit Fonden A/S», ao «Danmarks Skibskredit A/S» e ao «KommuneKredit»,
 
-5) Na Dinamarca, ao "Eksport Kredit Fonden", ao "Eksport Kredit Fonden A/S", ao "Danmarks Skibskredit A/S" e ao "KommuneKredit",
+5) Na Alemanha, à «Kreditanstalt für Wiederaufbau», ao «Landwirtschaftliche Rentenbank», ao «Bremer Aufbau-Bank GmbH», ao «Hamburgische Investitions– und Förderbank», ao «Investitionsbank Berlin», ao «Investitionsbank des Landes Brandenburg», ao «Investitionsbank Schleswig-Holstein», ao «Investitions– und Förderbank Niedersachsen – NBank», ao «Investitions– und Strukturbank Rheinland-Pfalz», ao «Landeskreditbank Baden-Württemberg – Förderbank», ao «LfA Förderbank Bayern», ao «NRW.BANK», ao «Saarländische Investitionskreditbank AG», ao «Sächsische Aufbaubank – Förderbank», ao «Thüringer Aufbaubank», às empresas que, nos termos da «Wohnungsgemeinnützigkeitsgesetz», são reconhecidos como órgãos da política nacional no domínio da habitação e cujas operações bancárias não constituem a atividade preponderante, bem como empresas que, ao abrigo da mesma lei, são reconhecidos como empresas sem fins lucrativos no domínio da habitação,
 
-6) Na Alemanha, à "Kreditanstalt für Wiederaufbau", aos organismos que, nos termos do "Wohnungsgemeinnützigkeitsgesetz", são reconhecidos como órgãos da política nacional no domínio da habitação e cujas operações bancárias não constituem a atividade preponderante, bem como aos organismos que, ao abrigo da mesma lei, são reconhecidos como organismos não lucrativos no domínio da habitação,
+6) Na Estónia, ao «hoiu-laenuühistud», enquanto sociedades cooperativas reconhecidas ao abrigo do «hoiu-laenuühistu seadus»,
 
-7) Na Estónia, ao "hoiu-laenuühistud", enquanto sociedades cooperativas reconhecidas ao abrigo do "hoiu-laenuühistu seadus",
+7) Na Irlanda, à «Strategic Banking Corporation of Ireland», às «credit unions» e às «friendly societies»,
 
-8) Na Irlanda, às "Credit Unions" e às "Friendly Societies",
+8) Na Grécia, ao «Ταμείο Παρακαταθηκών και Δανείων» (Tamio Parakatathikon kai Danion),
 
-9) Na Grécia, ao "Ταμείο Παρακαταθηκών και Δανείων" (Tamio Parakatathikon kai Danion),
+9) Em Espanha, ao «Instituto de Crédito Oficial»,
 
-10) Em Espanha, ao "Instituto de Crédito Oficial",
+10) Em França, à «Caisse des dépôts et consignations»,
 
-11) Em França, à "Caisse des dépôts et consignations",
+11) Na Croácia, à «kreditne unije» e ao «Hrvatska banka za obnovu i razvitak»,
 
-12) Em Itália, à "Cassa Depositi e Prestiti",
+12) Em Itália, à «Cassa Depositi e Prestiti»,
 
-13) Na Letónia, às "krćjaizdevu sabiedrļbas", sociedades reconhecidas no âmbito do "krćjaizdevu sabiedrļbu likums" como sociedades cooperativas que prestam serviços financeiros apenas aos seus membros,
+13) Na Letónia, às «krćjaizdevu sabiedrļbas», sociedades reconhecidas no âmbito do «krćjaizdevu sabiedrļbu likums» como sociedades cooperativas que prestam serviços financeiros apenas aos seus membros,
 
-14) Na Lituânia, aos "kredito unijos", excluindo o "Centrinė kredito unija",
+14) Na Lituânia, aos «kredito unijos», excluindo os «centrinės kredito unijos»,
 
-15) Na Hungria, ao "MFB Magyar Fejlesztési Bank Zártkörűen Működő Részvénytársaság" e ao "Magyar Export-Import Bank Zártkörűen Működő Részvénytársaság",
+15) Na Hungria, ao «MFB Magyar Fejlesztési Bank Zártkörűen Működő Részvénytársaság» e ao «Magyar Export-Import Bank Zártkörűen Működő Részvénytársaság»,
 
-16) Nos Países Baixos, ao "Nederlandse Investeringsbank voor Ontwikkelingslanden NV", à "NV Noordelijke Ontwikkelingsmaatschappij", ao "NV Industriebank Limburgs Instituut voor ontwikkeling en financiering" e à "Overijsselse Ontwikkelingsmaatschappji NV",
+16) Em Malta, ao «The Malta Development Bank»,
 
-17) Na Áustria, às empresas reconhecidas como associações de interesse público para habitação e ao "Österreichische Kontrollbank AG",
+17) Nos Países Baixos, ao «Nederlandse Investeringsbank voor Ontwikkelingslanden NV», à «NV Noordelijke Ontwikkelingsmaatschappij», ao «NV Limburgs Instituut voor Ontwikkeling en Financiering», à «Ontwikkelingsmaatschappij Oost-Nederland NV» e às kredietunies,
 
-18) Na Polónia, ao "Spółdzielcze Kasy Oszczędnościowo — Kredytowe" e ao "Bank Gospodarstwa Krajowego",
+18) Na Áustria, às empresas reconhecidas como associações de interesse público para habitação e ao «Österreichische Kontrollbank AG»,
 
-19) Em Portugal, às "Caixas Económicas" existentes em 1 de janeiro de 1986, excetuando, por um lado, as que revestem a forma de sociedades anónimas e, por outro, a "Caixa Económica Montepio Geral",
+19) Na Polónia, ao «Spółdzielcze Kasy Oszczędnościowo — Kredytowe» e ao «Bank Gospodarstwa Krajowego»,
 
-20) Na Eslovénia, ao "SID-Slovenska izvozna in razvojna banka, d.d. Ljubljana",
+20) Em Portugal, às «Caixas Económicas» existentes em 1 de janeiro de 1986, excetuando, por um lado, as que revestem a forma de sociedades anónimas e, por outro, a «Caixa Económica Montepio Geral»,
 
-21) Na Finlândia, à "Teollisen yhteistyön rahasto Oy/Fonden för industriellt samarbete AB" e à "Finnvera Oyj/Finnvera Abp",
+21) Na Eslovénia, ao «SID-Slovenska izvozna in razvojna banka, d.d. Ljubljana»,
 
-22) Na Suécia, à "Svenska Skeppshypotekslassan",
+22) Na Finlândia, à «Teollisen yhteistyön rahasto Oy/Fonden för industriellt samarbete AB» e à «Finnvera Oyj/Finnvera Abp»,
 
-23) No Reino Unido, ao "National Savings Bank", à "Commonwealth Development Finance Company Ltd", à "Agricultural Mortgage Corporation Ltd", à "Scottish Agricultural Securities Corporation Ltd", aos "Crown Agents for Overseas Governments and Administrations", às "Credit Unions", e aos "Municipal Banks".
+23) Na Suécia, à «Svenska Skeppshypotekslassan»,
 
-6. As entidades a que se refere o n.º 5, ponto 1 e pontos 3 a 23, do presente artigo são consideradas instituições financeiras para efeitos do disposto no artigo 34.º e no Título VII, Capítulo 3.
+24) No Reino Unido, ao «National Savings and Investments (NS&I)», ao «CDC Group plc», à «Agricultural Mortgage Corporation Ltd», aos «Crown Agents for Overseas Governments and Administrations», às «Credit Unions», e aos «Municipal Banks».
+
+6. As entidades a que se refere o n.º 5, ponto 1 e pontos 3 a 24, do presente artigo são consideradas instituições financeiras para efeitos do disposto no artigo 34.º e no título VII, capítulo 3.

@@ -16,11 +16,19 @@ e) O presidente do órgão de administração na sua função de fiscalização 
 
 Os Estados-Membros asseguram que o órgão de administração acompanhe e avalie periodicamente a eficácia dos sistemas de governo da instituição e tome medidas adequadas para corrigir quaisquer deficiências.
 
+Os Estados-Membros asseguram que os dados relativos aos empréstimos a membros do órgão de administração e respetivas partes relacionadas sejam devidamente documentados e disponibilizados às autoridades competentes mediante pedido.
+
+Para efeitos do presente artigo, por «parte relacionada» entende-se:
+
+a) O cônjuge ou o parceiro registado nos termos do direito nacional, um filho ou um progenitor de um membro do órgão de administração;
+
+b) Uma sociedade na qual um membro do órgão de administração, ou um seu familiar próximo a que se refere a alínea a), detém uma participação qualificada igual ou superior a 10 % do capital ou dos direitos de voto nessa sociedade ou na qual essas pessoas podem exercer uma influência significativa ou na qual essas pessoas ocupam lugares de direção de topo ou são membros do órgão de administração.
+
 2. Os Estados-Membros asseguram que as instituições significativas em termos de dimensão, organização interna e natureza, âmbito e complexidade das suas atividades criem um comité de nomeação composto por membros do órgão de administração que não desempenhem funções executivas na instituição em causa.
 
 O comité de nomeação deve:
 
-a) Identificar e recomendar, para aprovação pelo órgão de administração ou pela assembleia geral, os candidatos a vagas do órgão de administração, apreciar o equilíbrio do órgão de administração em termos de conhecimentos, competências, diversidade e experiência, elaborar uma descrição das funções e qualificações para uma determinada nomeação e avaliar o tempo a consagrar ao exercício da função; O comité de nomeação também deve fixar um objetivo para a representação do género sub-representado no órgão de administração e conceber uma política sobre a forma de aumentar o número de pessoas desse género no órgão de administração, a fim de atingir o referido objetivo. O objetivo, a política e a respetiva aplicação devem ser publicados nos termos do artigo 435.º, n.º 2, alínea c), do Regulamento (UE) n.º 575/2013.
+a) Identificar e recomendar, para aprovação pelo órgão de administração ou pela assembleia geral, os candidatos a vagas do órgão de administração, apreciar o equilíbrio do órgão de administração em termos de conhecimentos, competências, diversidade e experiência, elaborar uma descrição das funções e qualificações para uma determinada nomeação e avaliar o tempo a consagrar ao exercício da função;
 
 b) Avaliar regularmente, pelo menos uma vez por ano, a estrutura, a dimensão, a composição e o desempenho do órgão de administração e formular recomendações ao órgão de administração em relação a quaisquer alterações;
 

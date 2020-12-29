@@ -1,51 +1,35 @@
 ###### Artigo 104.º — Poderes de supervisão
 
-1. Para efeitos do artigo 97.º, do artigo 98.º, n.º 4, do artigo 101.º, n.º 4, e dos artigos 102.º e 103.º e da aplicação do Regulamento (UE) n.º 575/2013 as autoridades competentes devem dispor, pelo menos, de poderes para:
+1.
 
-a) Exigir que as instituições detenham fundos próprios superiores aos previstos nos requisitos estabelecidos no Capítulo 4 do presente título e no Regulamento (UE) n.º 575/2013 relacionados com os elementos dos riscos e os riscos não cobertos pelo artigo 1.º do referido regulamento;
+Para efeitos do artigo 97.º, do artigo 98.º, n.^os^ 4 e 5, do artigo 101.º, n.º 4, e do artigo 102.º da presente diretiva e da aplicação do Regulamento (UE) n.º 575/2013, as autoridades competentes dispõem, pelo menos, de poderes para:
 
-b) Exigir o reforço das disposições, processos, mecanismos e estratégias aplicados nos termos dos artigos 73.º e 74.º;
+a) Exigir que as instituições tenham fundos próprios adicionais superiores aos requisitos previstos no Regulamento (UE) n.º 575/2013, de acordo com as condições estabelecidas no artigo 104.º-A da presente diretiva;
 
-c) Exigir que as instituições apresentem um plano para restabelecer a conformidade com os requisitos de supervisão da presente diretiva e do Regulamento (UE) n.º 575/2013 e fixar um prazo para a sua execução, incluindo melhorias a esse plano no que se refere ao âmbito e ao prazo;
+b) Exigir o reforço dos sistemas, dos processos, dos mecanismos e das estratégias aplicados nos termos dos artigos 73.º e 74.º;
 
-d) Exigir que as instituições apliquem uma política específica de constituição de provisões ou de tratamento de ativos em termos de requisitos de fundos próprios;
+c) Exigir que as instituições apresentem um plano para restabelecer o cumprimento dos requisitos de supervisão da presente diretiva e do Regulamento (UE) n.º 575/2013 e fixar um prazo para a sua execução, incluindo melhorias desse plano no que se refere ao âmbito e ao prazo;
 
-e) Restringir ou limitar as atividades, operações ou redes de balcões de instituições ou solicitar o desinvestimento de atividades que apresentem riscos excessivos para a solidez de uma instituição;
+d) Exigir que as instituições apliquem uma política específica de constituição de provisões ou de tratamento dos ativos em termos de requisitos de fundos próprios;
 
-f) Exigir a redução do risco inerente às atividades, aos produtos e aos sistemas das instituições;
+e) Restringir ou limitar as atividades, operações ou redes de estabelecimentos das instituições ou solicitar que desinvistam de atividades que apresentem riscos excessivos para a solidez de uma instituição;
 
-g) Exigir que as instituições limitem a remuneração variável em termos de percentagem dos lucros líquidos, caso essa remuneração não seja consentânea com a manutenção de uma base sólida de fundos próprios;
+f) Exigir a redução do risco inerente às atividades, aos produtos e aos sistemas das instituições, incluindo as atividades subcontratadas;
 
-h) Exigir que as instituições utilizem os lucros líquidos para reforçar a base de fundos próprios;
+g) Exigir que as instituições limitem a remuneração variável em termos de percentagem da receita líquida, caso essa remuneração não seja consentânea com a manutenção de uma base sólida de fundos próprios;
 
-i) Limitar ou proibir as distribuições ou os pagamentos de juros por uma instituição aos acionistas, sócios ou detentores de instrumentos de fundos próprios adicionais de nível 1 caso a proibição não constitua um caso de incumprimento da instituição;
+h) Exigir que as instituições utilizem os lucros líquidos para reforçar os fundos próprios;
 
-j) Impor requisitos de reporte de informação adicional ou mais frequente, nomeadamente sobre a posição de capital e liquidez;
+i) Limitar ou proibir as distribuições ou os pagamentos de dividendos por uma instituição aos acionistas, sócios ou detentores de instrumentos de fundos próprios adicionais de nível 1, caso a proibição não constitua um caso de incumprimento da instituição;
 
-k) Impor requisitos específicos de liquidez, nomeadamente restrições aos desfasamentos dos prazos de vencimento entre ativos e passivos;
+j) Impor requisitos de reporte de informação adicional ou mais frequente, inclusive sobre fundos próprios, liquidez e alavancagem;
+
+k) Impor requisitos específicos de liquidez, incluindo restrições aos desfasamentos dos prazos de vencimento entre ativos e passivos;
 
 l) Exigir divulgações adicionais.
 
-2. Os requisitos de fundos próprios adicionais a que se refere o n.º 1, alínea a), devem ser impostos pelas autoridades competentes pelo menos nas seguintes situações:
+2. Para efeitos do n.º 1, alínea j), as autoridades competentes só podem impor requisitos de reporte de informação adicional ou mais frequente às instituições quando os requisitos em questão forem apropriados e proporcionados em relação aos fins para os quais são exigidas as informações e as informações solicitadas não forem redundantes.
 
-a) A instituição não cumprir os requisitos estabelecidos nos artigos 73.º e 74.º da presente diretiva ou no artigo 393.º do Regulamento (UE) n.º 575/2013;
+Para efeitos dos artigos 97.º a 102.º, qualquer informação adicional que possa ser exigida às instituições é considerada redundante quando a mesma informação ou informação substancialmente idêntica já tiver sido comunicada de outro modo à autoridade competente ou possa ser produzida por essa autoridade.
 
-b) Os riscos ou elementos dos riscos não estarem cobertos pelos requisitos de fundos próprios estabelecidos no Capítulo 4 do presente título ou no Regulamento (UE) n.º 575/2013;
-
-c) A aplicação de outras medidas administrativas não se afigurar suficiente, por si só, para melhorar satisfatoriamente as disposições, os processos, os mecanismos e as estratégias num prazo adequado;
-
-d) A revisão a que se refere o artigo 98.º, n.º 4, e o artigo 101.º, n.º 4, revelar que o incumprimento dos requisitos para a aplicação do respetivo método é suscetível de conduzir a requisitos de fundos próprios inadequados;
-
-e) Ser provável que os riscos sejam subestimados apesar do cumprimento dos requisitos aplicáveis estabelecidos pela presente diretiva e pelo Regulamento (UE) n.º 575/2013; ou
-
-f) A instituição comunicar à autoridade competente, nos termos do artigo 377.º, n.º 5, do Regulamento (UE) n.º 575/2013, que os resultados dos testes de esforço a que se refere o mesmo artigo excedem significativamente os seus requisitos de fundos próprios para a carteira de negociação de correlação.
-
-3. Para efeitos da determinação do nível adequado de fundos próprios com base na revisão e avaliação realizadas nos termos da Secção III, as autoridades competentes avaliam a necessidade de imposição de um requisito de fundos próprios adicional, superior ao requisito de fundos próprios, para captar os riscos a que a instituição está ou pode vir a estar exposta, tendo em consideração o seguinte:
-
-a) Os aspetos quantitativos e qualitativos do processo de avaliação das instituições a que se refere o artigo 73.º;
-
-b) As disposições, os processos e os mecanismos da instituição a que se refere o artigo 74.º;
-
-c) O resultado da revisão e avaliação realizadas nos termos dos artigos 97.º ou 101.º;
-
-d) A avaliação do risco sistémico.
+A autoridade competente não pode exigir que uma instituição comunique informação adicional se já a tiver recebido num formato ou nível de detalhes diferentes e se essa diferença de formato ou de detalhe não a impedir de produzir informação com o mesmo grau de qualidade e fiabilidade que a produzida com base na informação adicional que seria comunicada de outro modo.

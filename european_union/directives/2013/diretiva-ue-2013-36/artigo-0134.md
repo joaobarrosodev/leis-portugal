@@ -1,9 +1,11 @@
-###### Artigo 134.º — Reconhecimento da percentagem de uma reserva para risco sistémico
+###### Artigo 134.º — Reconhecimento de uma percentagem da reserva para risco sistémico
 
-1. Os outros Estados-Membros podem reconhecer a percentagem da reserva para risco sistémico fixada nos termos do artigo 133.º e aplicar essa percentagem às instituições autorizadas a nível interno em relação às posições em risco situadas no Estado-Membro que fixou a referida percentagem.
+1. Os outros Estados-Membros podem reconhecer uma percentagem da reserva para risco sistémico fixada nos termos do artigo 133.º e podem aplicar essa percentagem às instituições autorizadas a nível nacional em relação às posições em risco situadas no Estado-Membro que fixa essa percentagem.
 
-2. Os Estados-Membros que reconhecerem a percentagem da reserva para risco sistémico para as instituições autorizadas a nível interno devem notificar a Comissão, o ESRB, a EBA e o Estado-Membro que tiver fixado a referida percentagem para a reserva para risco sistémico.
+2. Caso os Estados-Membros reconheçam uma percentagem da reserva para risco sistémico para as instituições autorizadas a nível nacional nos termos do n.º 1, devem notificar o ESRB. O ESRB transmite sem demora essas notificações à Comissão, à EBA e ao Estado-Membro que fixa essa percentagem.
 
-3. Quando chamados a decidir sobre o reconhecimento da percentagem de uma reserva para risco sistémico, os Estados-Membros devem ter em conta as informações apresentadas pelo Estado-Membro que tiver fixado a referida percentagem, nos termos do artigo 133.º, n.^os^ 11, 12 e 13.
+3. Ao decidir sobre o reconhecimento de uma percentagem da reserva para risco sistémico nos termos do n.º 1, os Estados-Membros devem ter em conta as informações apresentadas pelo Estado-Membro que fixa essa percentagem nos termos do artigo 133.º, n.^os^ 9 e 13.
 
-4. Os Estados-Membros que fixarem a percentagem de uma reserva para risco sistémico nos termos do artigo 133.º podem solicitar ao ESRB que emita uma recomendação nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010 dirigida a um ou mais Estados-Membros que possam reconhecer a referida percentagem da reserva para risco sistémico.
+4. Caso os Estados-Membros reconheçam uma percentagem da reserva para risco sistémico para as instituições autorizadas a nível nacional, essa reserva para risco sistémico pode ser cumulativa relativamente à reserva para risco sistémico aplicada nos termos do artigo 133.º, desde que as reservas façam face a riscos diferentes. Se as reservas fizerem face aos mesmos riscos, só é aplicável a reserva mais elevada.
+
+5. Os Estados-Membros que fixarem uma percentagem da reserva para risco sistémico nos termos do artigo 133.º da presente diretiva podem solicitar ao ESRB que emita uma recomendação a que se refere o artigo 16.º do Regulamento (UE) n.º 1092/2010 dirigida a um ou mais Estados-Membros suscetíveis de reconhecer a percentagem da reserva para risco sistémico.

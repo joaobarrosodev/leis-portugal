@@ -1,85 +1,129 @@
 ###### Artigo 133.º — Requisito de manutenção de uma reserva para risco sistémico
 
-1. Os Estados-Membros podem introduzir uma reserva para risco sistémico de fundos próprios principais de nível 1 para o setor financeiro ou para um ou mais subconjuntos desse setor, a fim de prevenir e reduzir os riscos sistémico ou macroprudencial não cíclico a longo prazo não cobertos pelo Regulamento (UE) n.º 575/2013 na aceção de um risco de perturbação do sistema financeiro suscetível de ter consequências negativas graves para o sistema financeiro e a economia real de um dado Estado-Membro.
+1. Cada Estado-Membro pode introduzir uma reserva para risco sistémico de fundos próprios principais de nível 1 para o setor financeiro ou para um ou mais subconjuntos desse setor aplicável à totalidade ou a um subconjunto das posições em risco a que se refere o n.º 5 do presente artigo, a fim de prevenir e reduzir os riscos macroprudenciais ou sistémicos não cobertos pelo Regulamento (UE) n.º 575/2013 nem pelos artigos 130.º e 131.º da presente diretiva, na aceção de um risco de perturbação do sistema financeiro suscetível de ter consequências negativas graves para o sistema financeiro e a economia real de um dado Estado-Membro.
 
-2. Para efeitos do n.º 1, os Estados-Membros devem designar a autoridade encarregada de fixar a reserva para risco sistémico e de identificar os conjuntos de instituições a que a mesma é aplicável. Essa autoridade é a autoridade competente ou a autoridade designada.
+2.
 
-3. Para efeitos do n.º 1, as instituições podem ser obrigadas a manter, para além dos fundos próprios principais de nível 1 mantidos para cumprir o requisito de fundos próprios imposto pelo artigo 92.º do Regulamento (UE) n.º 575/2013, uma reserva para risco sistémico de fundos próprios principais de nível 1 de pelo menos 1 % com base nas posições em risco a que a reserva para risco sistémico se aplica nos termos do n.º 8 do presente artigo, em base individual, consolidada ou subconsolidada, consoante aplicável nos termos da Parte I, Título II, do mesmo regulamento. A autoridade competente ou a autoridade designada pode exigir que as instituições mantenham a reserva para risco sistémico em base individual e consolidada.
+As instituições calculam a reserva para risco sistémico do seguinte modo:
 
-4. As instituições não podem utilizar os fundos próprios principais de nível 1 mantidos para cumprir o requisito constante do n.º 3 para satisfazer os requisitos impostos nos termos do artigo 92.º do Regulamento (UE) n.º 575/2013 e dos artigos 129.º e 130.º da presente diretiva, nem quaisquer requisitos impostos nos termos dos artigos 102.º e 104.º da presente diretiva. Se um grupo identificado como instituição de importância sistémica sujeito a uma reserva de G-SII ou a uma reserva de O-SII em base consolidada nos termos do artigo 131.º estiver também sujeito a uma reserva para risco sistémico em base consolidada nos termos do presente artigo, aplica-se a reserva de fundos próprios mais elevada. Se uma instituição, em base individual ou subconsolidada, estiver sujeita a uma reserva de O-SII nos termos do artigo 131.º e a uma reserva para risco sistémico nos termos do presente artigo, aplica-se a reserva de fundos próprios mais elevada.
+em que:
 
-5. Não obstante o disposto no n.º 4, se a reserva para risco sistémico se aplicar a todas as posições em risco situadas no Estado-Membro que fixa essa reserva de fundos próprios para fazer face ao risco macroprudencial desse Estado-Membro, mas não se aplicar às posições em risco fora desse Estado-Membro, a reserva para risco sistémico deve ser cumulativa com a reserva de O-SII ou G-SII aplicada nos termos do artigo 131.º.
+BSR = reserva para risco sistémico
 
-6. Se se aplicar o n.º 4 e uma instituição fizer parte de um grupo ou subgrupo a que pertença uma G-SII ou uma O-SII, tal não implica que essa instituição esteja, em base individual, sujeita a um requisito combinado de reservas de fundos próprios inferior à soma da reserva de conservação de fundos próprios, da reserva contracíclica de fundos próprios e da reserva mais elevada entre a reserva de O-SII e a reserva para risco sistémico aplicáveis a essa instituição em base individual.
+rT = percentagem da reserva aplicável ao montante total das posições em risco de uma instituição;
 
-7. Se se aplicar o n.º 5 e uma instituição fizer parte de um grupo ou subgrupo a que pertença uma G-SII ou uma O-SII, tal não implica que essa instituição esteja, em base individual, sujeita a um requisito combinado de reservas de fundos próprios inferior à soma da reserva de conservação de fundos próprios, da reserva contracíclica de fundos próprios e da soma da reserva de O-SII e da reserva para risco sistémico aplicáveis a essa instituição em base individual.
+ET = montante total das posições em risco de uma instituição, calculado nos termos do artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013;
 
-8. A reserva para risco sistémico pode aplicar-se às posições em risco situadas no Estado-Membro que fixou essa reserva de fundos próprios e pode igualmente aplicar-se às posições em risco em países terceiros. A reserva para risco sistémico pode também aplicar-se às posições em risco situadas noutros Estados-Membros, sem prejuízo dos n.^os^ 15 e 18.
+i = índice que designa o subconjunto de posições em risco a que se refere o n.º 5;
 
-9. A reserva para risco sistémico aplica-se a todas as instituições, ou a um ou mais subconjuntos dessas instituições, em relação às quais as autoridades dos Estados-Membros interessados são competentes nos termos da presente diretiva, sendo fixada em intervalos de ajustamento gradual ou acelerado de 0,5 ponto percentual. Podem ser introduzidos diferentes requisitos para diferentes subconjuntos do setor.
+ri = percentagem da reserva aplicável ao montante das posições em risco do subconjunto de posições em risco i; e
 
-10. Ao exigir a manutenção de uma reserva para risco sistémico, a autoridade competente ou a autoridade designada devem respeitar o seguinte:
+Ei = montante das posições em risco de uma instituição correspondente ao subconjunto de posições em risco i, calculado nos termos do artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013.
 
-a) A reserva para risco sistémico não pode implicar efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao funcionamento do mercado interno;
+3. Para efeitos do n.º 1, os Estados-Membros designam uma autoridade responsável por fixar a reserva para risco sistémico e por identificar as posições em risco e os subconjuntos de instituições a que essa reserva é aplicável. Essa autoridade é a autoridade competente ou a autoridade designada.
 
-b) A reserva para risco sistémico deve ser revista pela autoridade competente ou pela autoridade designada pelo menos de dois em dois anos.
+4. Para efeitos do n.º 1 do presente artigo, a autoridade competente ou a autoridade designada relevante, consoante aplicável, pode exigir que as instituições mantenham uma reserva para risco sistémico de fundos próprios principais de nível 1 calculada nos termos do n.º 2 do presente artigo, em base individual, consolidada ou subconsolidada, consoante aplicável, nos termos da parte I, título II, do Regulamento (UE) n.º 575/2013.
 
-11. Antes de fixar ou de voltar a fixar uma percentagem para a reserva para risco sistémico até 3 %, a autoridade competente ou a autoridade designada deve notificar a Comissão, o ESRB, a EBA e as autoridades competentes e designadas dos Estados-Membros interessados um mês antes da publicação da decisão a que se refere o n.º 16. Se a reserva de fundos próprios se aplicar às posições em risco situadas em países terceiros, a autoridade competente ou a autoridade designada deve notificar igualmente as autoridades de supervisão desses países terceiros. A notificação deve descrever detalhadamente:
+5.
 
-a) O risco sistémico ou macroprudencial no Estado-Membro;
+Pode aplicar-se uma reserva para risco sistémico:
 
-b) Os motivos pelos quais a dimensão dos riscos sistémico e macroprudencial constitui uma ameaça para a estabilidade do sistema financeiro a nível nacional que justifique a percentagem da reserva para risco sistémico;
+a) A todas as posições em risco situadas no Estado-Membro que fixa essa reserva;
 
-c) As razões pelas quais se considera que a reserva para risco sistémico pode ser eficaz e proporcionada para atenuar o risco;
+b) Às seguintes posições em risco setoriais situadas no Estado-Membro que fixa essa reserva:
+
+i) todas as posições em risco sobre a carteira de retalho de pessoas singulares garantidas por imóveis destinados a habitação,
+
+ii) todas as posições em risco sobre pessoas coletivas garantidas por hipotecas sobre bens imóveis para fins comerciais,
+
+iii) todas as posições em risco sobre pessoas coletivas com exceção das especificadas na subalínea ii),
+
+iv) todas as posições em risco sobre pessoas singulares com exceção das especificadas na subalínea i);
+
+c) A todas as posições em risco situadas noutros Estados-Membros, sob reserva dos n.^os^ 12 e 15;
+
+d) Às posições em risco setoriais, consoante identificadas na alínea b) do presente número, situadas noutros Estados-Membros exclusivamente para permitir o reconhecimento de uma percentagem de reserva fixada por outro Estado-Membro nos termos do artigo 134.º;
+
+e) Às posições em risco situadas em países terceiros;
+
+f) Aos subconjuntos de qualquer das categorias de posições em risco identificadas na alínea b).
+
+6. A EBA, após consulta do ESRB, emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, até 30 de junho de 2020, sobre os subconjuntos de posições em risco apropriados a que a autoridade competente ou a autoridade designada podem aplicar uma reserva para risco sistémico nos termos do n.º 5, alínea f), do presente artigo.
+
+7. Aplica-se uma reserva para risco sistémico a todas as posições em risco, ou a um subconjunto das posições em risco a que se refere o n.º 5 do presente artigo, de todas as instituições, ou a um ou mais subconjuntos das instituições em relação às quais as autoridades do Estado-Membro em causa são competentes nos termos da presente diretiva, sendo essa reserva fixada em intervalos de ajustamento de 0,5 pontos percentuais ou de múltiplos desse valor. Podem ser introduzidos diferentes requisitos para diferentes subconjuntos de instituições e de posições em risco. A reserva para risco sistémico não pode fazer face a riscos cobertos pelos artigos 130.º e 131.º.
+
+8.
+
+Ao exigir a manutenção de uma reserva para risco sistémico, a autoridade competente ou a autoridade designada deve respeitar o seguinte:
+
+a) A reserva para risco sistémico não implica efeitos adversos desproporcionais para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao bom funcionamento do mercado interno;
+
+b) A reserva para risco sistémico deve ser revista pela autoridade competente ou pela autoridade designada pelo menos de dois em dois anos;
+
+c) A reserva para risco sistémico não pode ser utilizada para fazer face a riscos cobertos pelos artigos 130.º e 131.º.
+
+9. A autoridade competente ou a autoridade designada, consoante aplicável, notifica o ESRB antes da publicação da decisão a que se refere o n.º 13. O ESRB deve transmitir sem demora essas notificações à Comissão, à EBA e às autoridades competentes e designadas dos Estados-Membros em causa.
+
+Caso a instituição a que se aplica uma ou mais percentagens da reserva para risco sistémico seja uma filial cuja empresa-mãe esteja estabelecida noutro Estado-Membro, a autoridade competente ou a autoridade designada deve notificar também as autoridades desse Estado-Membro.
+
+Caso se aplique uma percentagem da reserva para risco sistémico às posições em risco situadas em países terceiros, a autoridade competente ou a autoridade designada, consoante aplicável, notifica igualmente o ESRB. O ESRB transmite sem demora essas notificações às autoridades de supervisão desses países terceiros.
+
+Essas notificações devem descrever detalhadamente:
+
+a) Os riscos macroprudenciais ou sistémicos no Estado-Membro;
+
+b) Os motivos pelos quais a dimensão dos riscos macroprudenciais ou sistémicos constitui uma ameaça para a estabilidade do sistema financeiro a nível nacional que justifica a percentagem da reserva para risco sistémico;
+
+c) As razões pelas quais se considera que a reserva para risco sistémico pode ser eficaz e proporcional para atenuar o risco;
 
 d) A avaliação do provável impacto positivo ou negativo da reserva para risco sistémico sobre o mercado interno, com base nas informações ao dispor do Estado-Membro;
 
-e) As razões pelas quais nenhuma das medidas constantes da presente diretiva ou do Regulamento (UE) n.º 575/2013 com exceção dos artigos 458.º e 459.º do referido regulamento, isolada ou conjuntamente, é suficiente para fazer face aos riscos macroprudenciais ou sistémicos identificados, tendo em conta a eficácia relativa dessas medidas;
+e) A percentagem ou percentagens da reserva para risco sistémico que a autoridade competente ou a autoridade designada, consoante aplicável, pretende impor e as posições em risco às quais se aplicam essas percentagens, bem como as instituições sujeitas às mesmas;
 
-f) A percentagem da reserva para risco sistémico que o Estado-Membro pretende impor.
+f) Caso a percentagem da reserva para risco sistémico se aplique a todas as posições em risco, as razões pelas quais a autoridade considera que a reserva para risco sistémico não constitui uma duplicação do funcionamento da reserva de O-SII prevista no artigo 131.º.
 
-12. Antes de fixar ou de voltar a fixar uma percentagem para a reserva para risco sistémico superior a 3 %, a autoridade competente ou a autoridade designada deve notificar a Comissão, o ESRB, a EBA e as autoridades competentes e designadas dos Estados-Membros interessados. Se a reserva de fundos próprios se aplicar às posições em risco situadas em países terceiros, a autoridade competente ou a autoridade designada deve notificar igualmente as autoridades de supervisão desses países terceiros. Essa notificação deve descrever detalhadamente:
+Caso a decisão de fixar a percentagem da reserva para risco sistémico resulte numa diminuição ou na manutenção da percentagem da reserva anteriormente fixada, a autoridade competente ou a autoridade designada, consoante aplicável, cumpre exclusivamente o disposto no presente número.
 
-a) O risco sistémico ou macroprudencial nesse Estado-Membro;
+10. Caso a fixação ou nova fixação de uma percentagem ou percentagens da reserva para risco sistémico aplicáveis a qualquer conjunto ou subconjunto de posições em risco a que se refere o n.º 5, sujeitas a uma ou mais reservas para risco sistémico, não resulte numa percentagem combinada da reserva para risco sistémico superior a 3 % para qualquer dessas posições em risco, a autoridade competente ou a autoridade designada, consoante aplicável, notifica o ESRB, nos termos do n.º 9, um mês antes da publicação da decisão a que se refere o n.º 13.
 
-b) Os motivos pelos quais a dimensão dos riscos sistémico e macroprudencial constitui uma ameaça para a estabilidade do sistema financeiro a nível nacional que justifique a percentagem da reserva para risco sistémico;
+Para efeitos do presente número, o reconhecimento de uma percentagem da reserva para risco sistémico fixada por outro Estado-Membro nos termos do artigo 134.º não conta para o limiar de 3 %.
 
-c) As razões pelas quais se considera que a reserva para risco sistémico pode ser eficaz e proporcionada para atenuar o risco;
+11. Caso a fixação ou nova fixação de uma percentagem ou percentagens da reserva para risco sistémico aplicáveis a qualquer conjunto ou subconjunto de posições em risco a que se refere o n.º 5, sujeitas a uma ou mais reservas para risco sistémico, resulte numa percentagem combinada da reserva para risco sistémico superior a 3 % e inferior a 5 % para qualquer dessas posições em risco, a autoridade competente ou a autoridade designada do Estado-Membro que fixa essa reserva solicita o parecer da Comissão na notificação efetuada nos termos do n.º 9. A Comissão dá o seu parecer no prazo de um mês a contar da data de receção da notificação.
 
-d) A avaliação do provável impacto positivo ou negativo da reserva para risco sistémico sobre o mercado interno, com base nas informações ao dispor do Estado-Membro;
+Se o parecer da Comissão for negativo, a autoridade competente ou a autoridade designada, consoante aplicável, do Estado-Membro que fixa essa reserva para risco sistémico deve acatar esse parecer ou explicar os motivos pelos quais não o faz.
 
-e) As razões pelas quais nenhuma das medidas constantes da presente diretiva ou do Regulamento (UE) n.º 575/2013 com exceção dos artigos 458.º e 459.º do referido regulamento, isolada ou conjuntamente, é suficiente para fazer face aos riscos macroprudenciais ou sistémicos identificados, tendo em conta a eficácia relativa dessas medidas;
+Caso uma instituição a que se aplique uma ou mais percentagens da reserva para risco sistémico seja uma filial cuja empresa-mãe esteja estabelecida noutro Estado-Membro, a autoridade competente ou a autoridade designada deve solicitar, na notificação efetuada nos termos do n.º 9, uma recomendação da Comissão e do ESRB.
 
-f) A percentagem da reserva para risco sistémico que o Estado-Membro pretende impor.
+A Comissão e o ESRB, respetivamente, apresentam as suas recomendações no prazo de seis semanas a contar da data de receção da notificação.
 
-13. A partir de 1 de janeiro de 2015, a autoridade competente ou a autoridade designada pode fixar ou voltar a fixar uma percentagem para a reserva para risco sistémico até 5 % aplicável às posições em risco situadas no Estado-Membro que fixa a referida reserva de fundos próprios e que pode igualmente ser aplicável às posições em risco em países terceiros, e seguir o procedimento estabelecido no n.º 11. Quando se fixar ou voltar a fixar uma percentagem para a reserva para risco sistémico superior a 5 %, devem respeitar-se os procedimentos estabelecidos no n.º 12.
+Caso as autoridades da filial e da empresa-mãe discordem da percentagem ou percentagens da reserva para risco sistémico aplicáveis a essa instituição e em caso de recomendação negativa tanto da Comissão como do ESRB, a autoridade competente ou a autoridade designada, consoante aplicável, pode submeter a questão à EBA e requerer a sua assistência, nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010. A decisão de fixar a percentagem ou percentagens da reserva para risco sistémico para essas posições em risco fica suspensa até a EBA tomar uma decisão.
 
-14. Caso a percentagem para a reserva para risco sistémico deva ser fixada entre 3 % e 5 % nos termos do n.º 13, a autoridade competente ou a autoridade designada do Estado-Membro que estabeleça a referida reserva de fundos próprios deve sempre notificar do facto a Comissão e aguardar o parecer desta antes de adotar as medidas em questão.
+12. Caso a fixação ou nova fixação de uma percentagem ou percentagens da reserva para risco sistémico aplicáveis a qualquer conjunto ou subconjunto de posições em risco a que se refere o n.º 5, sujeitas a uma ou mais reservas para risco sistémico, resulte numa percentagem combinada da reserva para risco sistémico superior a 5 % para qualquer dessas posições em risco, a autoridade competente ou a autoridade designada, consoante aplicável, solicita a autorização da Comissão antes de aplicar uma reserva para risco sistémico.
 
-Se o parecer da Comissão for negativo, a autoridade competente ou a autoridade designada do Estado-Membro que estabeleceu a referida reserva de fundos próprios deve respeitar esse parecer ou explicar os motivos que a levaram a não o fazer.
+No prazo de seis semanas a contar da data de receção da notificação a que se refere o n.º 9 do presente artigo, o ESRB apresenta à Comissão um parecer sobre a adequação da reserva para risco sistémico. A EBA pode igualmente dar o seu parecer à Comissão sobre a referida reserva para risco sistémico, nos termos do artigo 34.º, n.º 1, do Regulamento (UE) n.º 1093/2010.
 
-Caso um subconjunto do setor financeiro inclua uma filial cuja empresa-mãe esteja estabelecida noutro Estado-Membro, a autoridade competente ou a autoridade designada deve notificar as autoridades desse Estado-Membro, a Comissão e o ESRB. No prazo de um mês a contar da notificação, a Comissão e o ESRB emitem uma recomendação sobre as medidas tomadas nos termos do presente número. Caso as autoridades discordem, e em caso de parecer negativo tanto da Comissão como do ESRB, a autoridade competente ou a autoridade designada pode remeter o assunto para a EBA e requerer a sua assistência, nos termos do artigo 19.º do Regulamento (UE) n.º 1093/2010. A decisão de estabelecer a reserva para as referidas posições em risco é suspensa até a EBA decidir.
+No prazo de três meses a contar da data de receção da notificação a que se refere o n.º 9, a Comissão, tendo em conta a avaliação do ESRB e, se aplicável, da EBA, e se considerar que a percentagem ou percentagens da reserva para risco sistémico não implicam efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao bom funcionamento do mercado interno, adota um ato que autoriza a autoridade competente ou a autoridade designada, consoante aplicável, a tomar a medida proposta.
 
-15. No prazo de um mês a contar da notificação a que se refere o n.º 12, o ESRB apresenta à Comissão um parecer indicando se a reserva para risco sistémico é considerada adequada. A EBA pode igualmente dar parecer à Comissão sobre a reserva de fundos próprios, nos termos do artigo 34.º, n.º 1, do Regulamento (UE) n.º 1093/2010.
+13.
 
-No prazo de dois meses a contar da notificação, a Comissão, tendo em conta a avaliação do ESRB e, se for o caso, da EBA, e depois de se ter certificado de que a reserva para risco sistémico não implica efeitos adversos desproporcionados para a totalidade ou parte do sistema financeiro de outros Estados-Membros ou da União no seu todo que constituam ou criem um obstáculo ao bom funcionamento do mercado interno, adota um ato de execução autorizando a autoridade competente ou a autoridade designada a tomar a medida proposta.
+Cada autoridade competente ou a autoridade designada, consoante aplicável, anunciam a fixação ou nova fixação de uma ou mais percentagens da reserva para risco sistémico mediante publicação num sítio Web adequado. Essa publicação inclui pelo menos as seguintes informações:
 
-16. As autoridades competentes ou autoridades designadas anunciam a fixação da reserva para risco sistémico mediante publicação num sítio web adequado. Esse anúncio deve incluir, pelo menos, as seguintes informações:
-
-a) A percentagem da reserva para risco sistémico;
+a) A percentagem ou percentagens da reserva para risco sistémico;
 
 b) As instituições a que se aplica a reserva para risco sistémico;
 
-c) A justificação para a reserva para risco sistémico;
+c) As posições em risco a que se aplica a percentagem ou percentagens da reserva para risco sistémico;
 
-d) A data a partir da qual as instituições devem aplicar ou voltar a aplicar a reserva para risco sistémico e
+d) A justificação para fixar ou voltar a fixar a percentagem ou percentagens da reserva para risco sistémico;
 
-e) Os nomes dos países onde estão situadas posições em risco reconhecidas na reserva para risco sistémico.
+e) A data a partir da qual as instituições aplicam o nível fixado ou a nova fixação da reserva para risco sistémico; e
 
-Caso a publicação a que se refere a alínea c) possa pôr em risco a estabilidade do sistema financeiro, a informação requerida naquela alínea não é incluída no anúncio.
+f) Os nomes dos países onde estão situadas posições em risco reconhecidas na reserva para risco sistémico.
 
-17. Se uma instituição não cumprir plenamente o requisito definido no n.º 1 do presente artigo, fica sujeita às restrições de distribuições definidas no artigo 141.º, n.^os^ 2 e 3.
+Caso a publicação da informação a que se refere a alínea d) do primeiro parágrafo possa pôr em risco a estabilidade do sistema financeiro, essa informação não é incluída na publicação.
 
-Se a aplicação dessas restrições às distribuições levar a uma melhoria pouco satisfatória dos fundos próprios principais de nível 1 da instituição à luz do risco sistémico relevante, as autoridades competentes podem tomar medidas suplementares nos termos do artigo 64.º.
+14. Se uma instituição não cumprir integralmente o requisito estabelecido no n.º 1 do presente artigo, fica sujeita às restrições às distribuições estabelecidas no artigo 141.º, n.^os^ 2 e 3.
 
-18. Na sequência da notificação prevista no n.º 11, os Estados-Membros podem aplicar a reserva de fundos próprios a todas as posições em risco. Caso a autoridade competente ou autoridade designada decida fixar a reserva de fundos próprios até ao limite de 3 % com base em posições em risco noutros Estados-Membros, a referida reserva deve ser definida ao mesmo nível para todas as posições em risco situadas na União.
+Se a aplicação das restrições às distribuições se traduzir numa melhoria insatisfatória dos fundos próprios principais de nível 1 da instituição à luz do risco sistémico relevante, as autoridades competentes podem tomar medidas suplementares nos termos do artigo 64.º.
+
+15. Caso a autoridade competente ou a autoridade designada, consoante aplicável, decida fixar a reserva para risco sistémico com base em posições em risco situadas noutros Estados-Membros, a reserva é fixada de forma igual para todas as posições em risco situadas na União, salvo se for fixada para reconhecer a percentagem da reserva para risco sistémico fixada por outro Estado-Membro nos termos do artigo 134.º.

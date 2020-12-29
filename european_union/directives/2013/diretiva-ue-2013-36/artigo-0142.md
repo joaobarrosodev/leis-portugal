@@ -2,9 +2,11 @@
 
 1. Se uma instituição não conseguir satisfazer o seu requisito combinado de reserva de fundos próprios, deve elaborar um plano de conservação de fundos próprios e apresentá-lo à autoridade competente no prazo de cinco dias úteis a contar da data em que verifique que não estava a cumprir esse requisito, salvo se a autoridade competente autorizar um prazo mais longo, não superior a dez dias.
 
-As autoridades competentes só concedem esta autorização com base na situação individual da instituição de crédito e tendo em conta a escala e a complexidade das suas atividades.
+[**►C2**](http://publications.europa.eu/resource/celex/32013L0036R%2802%29) As autoridades competentes só concedem esta autorização com base na situação individual de uma instituição**◄** e tendo em conta a escala e a complexidade das suas atividades.
 
-2. O plano de conservação dos fundos próprios deve incluir os seguintes elementos:
+2.
+
+O plano de conservação dos fundos próprios deve incluir os seguintes elementos:
 
 a) Estimativas de receitas e despesas e um balanço previsional;
 
@@ -16,7 +18,9 @@ d) Outras informações que a autoridade competente considere necessárias para 
 
 3. A autoridade competente avalia o plano de conservação de fundos próprios e só o aprova se considerar que, a ser executado, o plano permitirá, com uma probabilidade razoável, manter ou obter capital suficiente para a instituição poder satisfazer o seu requisito combinado de reserva de fundos próprios num prazo que a autoridade competente considere adequado.
 
-4. Se a autoridade competente não aprovar o plano de conservação de fundos próprios nos termos do n.º 3, impõe uma das seguintes medidas, ou ambas:
+4.
+
+Se a autoridade competente não aprovar o plano de conservação de fundos próprios nos termos do n.º 3, impõe uma das seguintes medidas, ou ambas:
 
 a) Exigir que a instituição aumente os fundos próprios para níveis determinados, segundo um calendário determinado;
 

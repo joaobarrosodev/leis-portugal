@@ -1,6 +1,8 @@
 ###### Artigo 89.º — Comunicação discriminada por país
 
-1. A partir de 1 de janeiro de 2015, os Estados-Membros exigem que cada instituição divulgue anualmente as seguintes informações em base consolidada para o exercício financeiro, desagregadas por Estado-Membro e por país terceiro em que tenha um estabelecimento:
+1.
+
+A partir de 1 de janeiro de 2015, os Estados-Membros exigem que cada instituição divulgue anualmente as seguintes informações em base consolidada para o exercício financeiro, desagregadas por Estado-Membro e por país terceiro em que tenha um estabelecimento:
 
 a) Denominação, natureza das atividades e localização geográfica;
 
@@ -23,3 +25,7 @@ Caso identifique, no seu relatório, efeitos negativos significativos, a Comiss�
 4. As informações a que se refere o n.º 1 devem ser objeto de auditoria nos termos da Diretiva 2006/43/CE e publicadas, se possível, como anexo às demonstrações financeiras anuais ou, se for o caso, às demonstrações financeiras consolidadas da instituição interessada.
 
 5. Na medida em que futuros atos legislativos da União prevejam obrigações de divulgação mais exigentes do que as estabelecidas no presente artigo, este deixa de ser aplicável e deve, por conseguinte, ser suprimido.
+
+6. Até 1 de janeiro de 2021, a Comissão, após consulta da EBA, da EIOPA e da ESMA, analisa se as informações referidas no n.º 1, alíneas a) a f), ainda são adequadas, tendo em conta as avaliações de impacto anteriores, os acordos internacionais e a evolução legislativa na União, e se podem ser acrescentados mais requisitos de informação pertinentes ao n.º 1.
+
+Até 30 de junho de 2021, a Comissão, com base na consulta da EBA, da EIOPA e da ESMA, apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a avaliação a que se refere o presente número e, se for caso disso, apresenta-lhes uma proposta legislativa.
