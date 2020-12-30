@@ -75,3 +75,5 @@
 [Artigo 29.º — Aplicação no tempo](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
