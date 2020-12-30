@@ -8,6 +8,10 @@ a) Quando não haja declaração de IRS cuja liquidação se encontre disponíve
 
 b) Quando ocorra, após o primeiro semestre do ano civil anterior à data de registo da candidatura, alguma modificação relevante na fonte de rendimento regular, designadamente em virtude do início ou cessação de contrato de trabalho, da alteração da situação profissional ou da aquisição ou cessação de bolsa ou prestação social.
 
-3 - Nos casos previstos no artigo anterior, a quantia mensal e os candidatos aí referidos não são considerados no cálculo do RA.
+3 - Na determinação do RA a que se refere o número anterior, podem ser incluídos os valores de bolsas, subsídios ou subvenções já atribuídos cujo pagamento se inicie até seis meses após a data de registo da candidatura e possua a duração mínima prevista de nove meses.
 
-4 - O rendimento médio mensal (RMM) do agregado habitacional corresponde a 1/12 do RA.
+4 - Nos casos previstos no artigo anterior, a quantia mensal e os candidatos aí referidos não são considerados no cálculo do RA.
+
+5 - O rendimento médio mensal (RMM) do agregado habitacional corresponde a 1/12 do RA.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-12-30
