@@ -8,7 +8,9 @@
 
 [Artigo 3.º — Atribuição de financiamento através do Programa de Apoio à Redução Tarifária](artigo-0003.md)
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Atribuição de financiamento através do Programa de Apoio à Densificação e Reforço da Oferta de Transporte Público](artigo-0004.md)
+
+[Artigo 4.º-A — Financiamento do Programa de Apoio à Densificação e Reforço da Oferta de Transporte Público](artigo-0004-a.md)
 
 [Artigo 5.º — Indemnizações compensatórias no âmbito do passe 4_18@escola.tp, do passe sub23@superior.tp e do passe Social +](artigo-0005.md)
 
