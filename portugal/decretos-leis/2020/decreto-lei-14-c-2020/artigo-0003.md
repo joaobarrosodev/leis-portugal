@@ -12,6 +12,8 @@ c) Os níveis de oferta que se mantêm em operação para assegurar os serviços
 
 3 - As comunidades intermunicipais e as áreas metropolitanas podem utilizar a totalidade das verbas destinadas ao PART não utilizadas em 2019 para fazer face à falta de liquidez durante o período em que vigore o estado de emergência ou a situação de calamidade.
 
-4 - O valor previsto no número anterior não pode aumentar o orçamento do PART de 2020, tendo de ser restituído ao Fundo Ambiental até ao final do ano de 2020.
+4 - Revogado.
+
+> Alterado pelo/a Artigo 440.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2020-12-31
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17, produz efeitos a partir de 2020-06-30
