@@ -14,7 +14,7 @@
 
 [Artigo 5.º-A — Teletrabalho](artigo-0005-a.md)
 
-[Artigo 5.º-B](artigo-0005-b.md)
+[Artigo 5.º-B — Teletrabalho em situações específicas](artigo-0005-b.md)
 
 [Artigo 6.º — Competência de fiscalização](artigo-0006.md)
 
