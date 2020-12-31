@@ -26,6 +26,12 @@
 
 [Artigo 8.º-A — Dever de comunicação e proposta de acordo](artigo-0008-a.md)
 
+[Artigo 8.º-B — Estabelecimentos que permanecem encerrados a 1 de janeiro de 2021](artigo-0008-b.md)
+
+[Artigo 8.º-C — Apoios a fundo perdido](artigo-0008-c.md)
+
+[Artigo 8.º-D — Redução da remuneração fixa ou mínima](artigo-0008-d.md)
+
 [Artigo 9.º — Cessação do contrato ou outras penalidades](artigo-0009.md)
 
 [Artigo 10.º — Outras formas contratuais](artigo-0010.md)

@@ -18,9 +18,11 @@ c) O pagamento é efetuado em 24 prestações sucessivas, de valor correspondent
 
 3 - Para efeitos do disposto na alínea b) do número anterior, o montante total em dívida exclui as rendas vencidas e já pagas, as quais se consideram, para todos os efeitos, liquidadas.
 
-4 - Sem prejuízo do disposto no n.º 3, o arrendatário pode, a qualquer altura, proceder ao pagamento total ou parcial das prestações em dívida.
+4 - Sem prejuízo do disposto no n.º 2, o arrendatário pode, a qualquer altura, proceder ao pagamento total ou parcial das prestações em dívida.
 
-5 - Os senhorios cujos arrendatários deixem de pagar as rendas nos termos dos n.os 1 a 3 podem solicitar a concessão de uma linha de crédito com custos reduzidos, a regulamentar, para suportar a diferença entre o valor da renda mensal devida e o valor resultante da aplicação ao rendimento mensal ou à faturação mensal do senhorio, de uma taxa de esforço máxima de 35 %, cuja demonstração é efetuada nos termos da portaria a aprovar pelo membro do governo responsável pela área da economia.
+5 - Os senhorios cujos arrendatários deixem de pagar as rendas nos termos dos n.os 1 e 2 podem solicitar a concessão de uma linha de crédito com custos reduzidos, a regulamentar, para suportar a diferença entre o valor da renda mensal devida e o valor resultante da aplicação ao rendimento mensal ou à faturação mensal do senhorio, de uma taxa de esforço máxima de 35 %, cuja demonstração é efetuada nos termos da portaria a aprovar pelo membro do Governo responsável pela área da economia.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2020 - Diário da República n.º 198/2020, Série I de 2020-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2020-145132198), em vigor a partir de 2020-08-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2020 - Diário da República n.º 162/2020, Série I de 2020-08-20](https://diariodarepublica.pt/dr/detalhe/lei/45-2020-140631236), em vigor a partir de 2020-08-21
 
