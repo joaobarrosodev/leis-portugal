@@ -10,8 +10,10 @@
 
 5 - O disposto no n.os 2 e 4 não se aplica aos trabalhadores que possam recorrer a mecanismos alternativos de prestação de trabalho, nomeadamente o teletrabalho.
 
-6 - Nos casos previstos no número anterior, na sequência do contacto com o SNS24, pode ser emitida uma declaração comprovativa da existência de uma situação de risco para a saúde pública para fundamentar a ausência do local de trabalho.
+6 - Nos casos previstos no número anterior, na sequência do contacto com o SNS24, pode ser emitida uma declaração comprovativa da existência de uma situação de risco para a saúde pública para fundamentar a ausência do local de trabalho, a ser enviada, por via eletrónica, à segurança social.
 
 7 - Para efeitos do disposto no presente artigo, a impossibilidade de realização de teletrabalho é atestada por uma declaração da entidade patronal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821), em vigor a partir de 2020-12-31
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 94-A/2020 - Diário da República n.º 214/2020, 1º Suplemento, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-a-2020-147533155), em vigor a partir de 2020-11-04

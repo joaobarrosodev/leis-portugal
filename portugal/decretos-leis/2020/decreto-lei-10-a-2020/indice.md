@@ -96,6 +96,8 @@
 
 [Artigo 20.º — Subsídio de doença](artigo-0020.md)
 
+[Artigo 20.º-A — Doença profissional](artigo-0020-a.md)
+
 [Artigo 21.º — Subsídios de assistência a filho e a neto](artigo-0021.md)
 
 [Artigo 22.º — Faltas do trabalhador](artigo-0022.md)
@@ -189,6 +191,10 @@
 [Artigo 35.º-Q — Doações às entidades públicas empresariais](artigo-0035-q.md)
 
 [Artigo 35.º-U — Apoios autárquicos de combate aos efeitos da pandemia](artigo-0035-u.md)
+
+[Artigo 35.º-V — Revisão anual das declarações dos trabalhadores independentes relativas a 2019](artigo-0035-v.md)
+
+[Artigo 35.º-W — Prorrogação de contratos de concessão](artigo-0035-w.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
