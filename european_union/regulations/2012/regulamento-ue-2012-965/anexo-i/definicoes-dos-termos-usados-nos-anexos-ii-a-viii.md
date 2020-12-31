@@ -70,6 +70,12 @@ b) Um RVR inferior a 200 m, mas não inferior a 75 m;
 
 ►M1 23. ◄ «Partilha de códigos», um acordo através do qual um operador atribui o seu código de identificação a um voo operado por outro operador e comercializa e emite bilhetes para esse voo;
 
+23-A. «Competência», uma dimensão do desempenho humano utilizada para prever de forma fiável o desempenho em funções bem sucedido e que é manifestada e observada através de comportamentos que mobilizam os conhecimentos, as competências e as atitudes relevantes para a realização de atividades ou funções em condições especificadas;
+
+23-B. «Formação baseada nas competências», programas de avaliação e formação caracterizados por uma orientação para o desempenho, pela ênfase nas normas de desempenho e na sua medição e pelo desenvolvimento da formação de acordo com as normas de desempenho especificadas;
+
+23-C. «Quadro de competências», um conjunto completo de competências identificadas que são desenvolvidas, treinadas e avaliadas no programa do operador de formação baseada em evidências com a utilização de cenários relevantes para as operações e que é suficientemente abrangente para preparar o piloto para ameaças e erros tanto previstos como imprevistos;
+
 ►M1 24. ◄ «Área congestionada», relativamente a uma cidade, vila ou aglomeração, qualquer área utilizada em grande parte para fins residenciais, comerciais ou de lazer;
 
 25. «Pista contaminada», uma pista em que uma parte significativa da superfície (em zonas isoladas ou não), dentro do comprimento e da largura necessários, está coberta por uma ou mais das substâncias enumeradas nos descritores das condições da superfície da pista;
@@ -116,6 +122,8 @@ b) Uma ocorrência relacionada com o transporte de mercadorias perigosas, que co
 
 42-C. «Sistema EFB», o equipamento informático (incluindo qualquer bateria, disposições de conectividade, componentes de entrada/saída) e *software* (incluindo bases de dados e o sistema operativo) necessários para suportar as aplicações EFB previstas;
 
+42-D. «Módulo EBT», uma combinação de sessões num dispositivo de treino de simulação de voo qualificado como parte do período trienal de avaliação e formação periódicas;
+
 43. «Aeronave ELA 1», qualquer das seguintes aeronaves ligeiras europeias (*European Light Aircraft*) tripuladas:
 
 a) Um avião com uma massa máxima à descolagem (MTOM) de 1 200 kg, ou inferior, não classificado como aeronave a motor complexa;
@@ -143,6 +151,18 @@ d) Um giroavião ultraleve com uma MTOM de 600 kg, ou inferior, de conceção si
 ►M1 46. ◄ «Aeródromo alternativo em rota (ERA)», um aeródromo adequado ao longo da rota, que pode ser necessário na fase de planeamento;
 
 ►M1 47. ◄ «Sistema de visibilidade melhorada (EVS)», um sistema que permite visualizar em tempo real imagens eletrónicas do ambiente exterior, mediante utilização de sensores de imagem;
+
+47-A. «Inscrição», a ação administrativa executada pelo operador sempre que um piloto participa no programa EBT do operador;
+
+47-B. «Piloto inscrito», o piloto que participa no programa de formação periódica de EBT;
+
+47-C. «Equivalência de abordagens», todas as abordagens que colocam dificuldades adicionais a uma tripulação competente, independentemente de serem ou não utilizadas nos módulos EBT;
+
+47-D. «Equivalência de avarias», todas as avarias que causam dificuldades consideráveis a uma tripulação competente, independentemente de serem ou não utilizadas nos módulos EBT;
+
+47-E. «Fase de avaliação», uma das fases de um módulo EBT que consiste num cenário de voo orientado para a linha representativo do ambiente do operador durante o qual há uma ou mais ocorrências para avaliar elementos-chave do quadro de competências definido;
+
+47-F. «Formação baseada em evidências (EBT)», a avaliação e a formação baseadas em dados operacionais e que se caracterizam pelo desenvolvimento e avaliação das capacidades globais de um piloto numa gama de competências (quadro de competências), em vez de pela medição do desempenho em eventos ou manobras individuais;
 
 ►M1 48. ◄ «Área de aproximação final e descolagem (FATO)», uma área definida para operações de helicóptero, sobre a qual se completa a fase final da manobra de aproximação até ao voo estacionário ou à aterragem e a partir da qual se inicia a manobra de descolagem. No caso dos helicópteros que realizam operações da classe de desempenho 1, a área definida inclui a área disponível para a descolagem interrompida;
 
@@ -222,11 +242,25 @@ ii) as partes de uma área congestionada que não dispõem de zonas para efetuar
 
 69-A. «Interface homem-máquina (IHM)», um componente de determinados dispositivos capaz de lidar com as interações homem-máquina. A interface consiste em *hardware* e *software* que analisam os dados dos utilizadores, devolvendo-lhes os resultados necessários;
 
+69-B. «Instrução no lugar», uma técnica utilizada na fase de formação de manobras ou na fase de formação baseada em cenários, em que os instrutores podem:
+
+a) dar instruções simples a um piloto; ou
+
+b) executar exercícios predeterminados agindo, no lugar de piloto, como piloto de voo (PF) ou de monitorização (PM) para:
+
+1) demonstração de técnicas; e/ou
+
+2) levar o outro piloto a intervir ou interagir;
+
+69-C. «Concordância do instrutor», a coerência ou estabilidade das pontuações entre diferentes instrutores de EBT que revela a pontuação (ou pontuações) da homogeneidade ou consenso existentes nas classificações atribuídas pelos instrutores (avaliadores);
+
 ►M1 70. ◄ «Ponto de decisão de aterragem (LDP)», o ponto usado para determinar o desempenho à aterragem, a partir do qual, caso seja detetada uma falha de motor, se pode prosseguir uma aterragem em segurança ou iniciar uma aterragem interrompida;
 
 70-A. «Distância para aterragem à chegada (LDTA)», uma distância para aterragem viável em operações normais com base em dados de desempenho à aterragem e nos procedimentos correlatos determinados para as condições existentes no momento da aterragem;
 
 ►M1 71. ◄ «Distância disponível para aterragem (LDA)», o comprimento da pista declarado disponível pelo Estado do aeródromo e adequado para a corrida no solo de um avião quando da aterragem;
+
+72-A. «Cenário de voo orientado para a linha», a avaliação e a formação que implicam uma simulação realista e em tempo real de cenários representativos das operações de linha;
 
 ►M1 72. ◄ «Avião terrestre», uma aeronave de asa fixa concebida para descolar e aterrar em terra, incluindo os anfíbios operados como aviões terrestres;
 
@@ -238,7 +272,7 @@ ii) as partes de uma área congestionada que não dispõem de zonas para efetuar
 
 ►M1 76. ◄ «Operação da categoria I abaixo da norma (LTS CAT I)», operação de aproximação e aterragem por instrumentos da categoria I, que utiliza uma DH da categoria I, com um RVR inferior ao normalmente associado à DH aplicável, mas não inferior a 400 m;
 
-76-A. «Voo de verificação de manutenção (“MCF”)», um voo de uma aeronave com um certificado de aeronavegabilidade ou com uma licença de voo, efetuado para efeitos de deteção de deficiências ou para verificar o funcionamento de um ou mais sistemas, peças ou equipamentos após manutenção, se o funcionamento dos sistemas, peças ou equipamentos não puder ser estabelecido durante os controlos no solo, realizado em qualquer das seguintes situações:
+76-A. «Voo de verificação de manutenção («MCF»)», um voo de uma aeronave com um certificado de aeronavegabilidade ou com uma licença de voo, efetuado para efeitos de deteção de deficiências ou para verificar o funcionamento de um ou mais sistemas, peças ou equipamentos após manutenção, se o funcionamento dos sistemas, peças ou equipamentos não puder ser estabelecido durante os controlos no solo, realizado em qualquer das seguintes situações:
 
 a) tal como exigido pelo manual de manutenção da aeronave («AMM») ou quaisquer outros dados de manutenção emitidos pelo titular da certificação de projeto responsável pela aeronavegabilidade permanente da aeronave;
 
@@ -247,6 +281,10 @@ b) após a manutenção, tal como exigido pelo operador ou proposto pela entidad
 c) tal como requerido pela entidade de manutenção para efeitos de controlo de uma retificação de deficiências bem sucedida;
 
 d) com a finalidade de contribuir para a deteção ou a resolução de avarias;
+
+76-B. «Fase de treino de manobras», uma fase de um módulo EBT durante a qual, de acordo com a geração de aeronaves, as tripulações têm tempo para praticar e melhorar o desempenho em exercícios baseados em competências globalmente psicomotoras através da realização de uma trajetória de voo prescrita ou executando um evento prescrito para um resultado prescrito;
+
+76-C. «Programa EBT misto», um programa de formação periódica e controlos do operador, tal como previsto na secção ORO.FC.230, parte do qual é dedicada à aplicação de EBT, mas que não substitui as verificações de proficiência do apêndice 9 do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011;
 
 ►M1 77. ◄ «Configuração operacional máxima de lugares de passageiros (MOPSC)», a capacidade máxima de lugares de passageiros de uma aeronave específica, com exceção dos lugares da tripulação, estabelecida para fins operacionais e especificada no manual de operações. Tomando como base a configuração operacional máxima estabelecida durante o processo de certificação para emissão do certificado de tipo (TC) e do certificado de tipo suplementar (STC) ou para alteração do TC ou STC, conforme pertinente para a aeronave em causa, a MOPSC pode fixar um número igual ou inferior de lugares, dependendo das restrições operacionais;
 
@@ -308,11 +346,11 @@ b) Um RVR igual ou superior a 350 m;
 
 ►M1 95. ◄ «Aviões da classe de desempenho C», aviões a motor alternativo, com uma MOPSC superior a nove lugares de passageiros ou uma massa máxima à descolagem superior a 5 700 kg;
 
-95-A. «Sistema de dispositivos de transporte de pessoal (“PCDS”)», um sistema que inclui um ou mais dispositivos montados num guincho ou gancho de carga ou numa aeronave de asas rotativas durante operações de carga externa humana («HEC») ou operações de helicóptero com guincho («HHO»). Esses dispositivos têm a capacidade estrutural e as características necessárias para transportar os ocupantes no exterior do helicóptero, por exemplo, com arnês de segurança, com ou sem libertação rápida e estropo com um conector, um cesto rígido ou uma gaiola;
+95-A. «Sistema de dispositivos de transporte de pessoal («PCDS»)», um sistema que inclui um ou mais dispositivos montados num guincho ou gancho de carga ou numa aeronave de asas rotativas durante operações de carga externa humana («HEC») ou operações de helicóptero com guincho («HHO»). Esses dispositivos têm a capacidade estrutural e as características necessárias para transportar os ocupantes no exterior do helicóptero, por exemplo, com arnês de segurança, com ou sem libertação rápida e estropo com um conector, um cesto rígido ou uma gaiola;
 
-95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
+95-B. «Sistema de dispositivo simples de transporte de pessoal («PCDS» simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/80c4e2a8-e188-11ea-ad25-01aa75ed71a1.0019.02/DOC_2#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/80c4e2a8-e188-11ea-ad25-01aa75ed71a1.0019.02/DOC_2#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -328,6 +366,8 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 ►M1 98. ◄ «Atribuição de prioridade nas inspeções na plataforma de estacionamento», a afetação de uma quantidade adequada do total de inspeções efetuadas anualmente na plataforma de estacionamento por ou em nome de uma autoridade competente, conforme previsto na Parte-ARO;
 
+98-A. «Proficiente», que demonstrou as competências, o conhecimento e as atitudes necessários para executar as tarefas definidas com a qualidade prescrita;
+
 ►M1 99. ◄ «Sítio de interesse público (PIS)», um local utilizado exclusivamente para realizar operações de interesse público;
 
 ►M1 100. ◄ «Inspeção na plataforma de estacionamento», a inspeção efetuada a aeronaves, qualificações da tripulação de voo e de cabina e documentação de voo para verificar a conformidade com os requisitos aplicáveis;
@@ -340,13 +380,15 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/80c4e2a8-e188-11ea-ad25-01aa75ed71a1.0019.02/DOC_2#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 
 ►M1 104. ◄ «Alcance visual da pista (RVR)», a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
 ►M1 105. ◄ «Aterragem forçada segura», uma aterragem ou amaragem inevitável com uma razoável expectativa de não causar ferimentos nas pessoas a bordo ou na superfície;
+
+105-B. «Fase de formação baseada em cenários», uma fase de um módulo EBT centrada no desenvolvimento de competências, sendo o piloto treinado para atenuar os riscos mais críticos identificados para a geração de aeronaves. Deve incluir a gestão de ameaças e erros específicos para o operador, num ambiente orientado para a linha em tempo real;
 
 ►M1 106. ◄ «Hidroavião», uma aeronave de asa fixa concebida para descolar e aterrar na água, incluindo os anfíbios operados como hidroaviões;
 

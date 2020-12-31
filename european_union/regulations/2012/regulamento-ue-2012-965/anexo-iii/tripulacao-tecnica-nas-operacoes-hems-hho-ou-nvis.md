@@ -1,0 +1,71 @@
+#### TRIPULAÇÃO TÉCNICA NAS OPERAÇÕES HEMS, HHO OU NVIS
+
+A presente subparte estabelece os requisitos a cumprir pelos operadores quando realizam operações de aeronaves com tripulação técnica no caso dos serviços de emergência médica com helicópteros de transporte aéreo comercial (HEMS), das operações com recurso a sistemas de visão noturna (NVIS) ou das operações com guincho (HHO).
+
+a) Os membros da tripulação técnica envolvidos em operações de transporte aéreo comercial HEMS, HHO ou NVIS só devem ter atribuídas funções se:
+
+1) Tiverem no mínimo 18 anos de idade;
+
+2) Estiverem aptos, do ponto de vista físico e mental, a desempenhar em segurança as obrigações e responsabilidades que lhes foram atribuídas;
+
+3) Tiverem concluído toda a formação prevista na presente subparte para o bom desempenho das funções que lhes foram atribuídas;
+
+4) Tiverem um nível de proficiência adequado para o desempenho de todas as funções atribuídas em conformidade com os procedimentos especificados no manual de operações;
+
+b) Antes de atribuir funções aos membros da tripulação técnica que prestam serviços por conta própria, como independentes e/ou a tempo parcial, o operador deve verificar o cumprimento de todos os requisitos aplicáveis da presente subparte, tendo em conta todos os serviços prestados pelo tripulante técnico a outros operadores, de modo a determinar, designadamente:
+
+1) Os tipos e variantes de aeronaves em que desempenha funções;
+
+2) As limitações ao tempo de voo e de serviço aplicáveis e os requisitos em matéria de repouso.
+
+a) O operador deve estabelecer um programa de formação em conformidade com os requisitos aplicáveis da presente subparte, que deve abranger as obrigações e as responsabilidades que incumbem à tripulação técnica;
+
+b) Após a conclusão da formação inicial, da formação de conversão do operador, da formação em diferenças e da formação periódica, os tripulantes técnicos devem ainda ser submetidos a controlos para demonstrar a sua proficiência na execução de procedimentos normais e de emergência;
+
+c) A formação e os controlos relativos a cada curso devem ser conduzidos por pessoal devidamente qualificado e com experiência das matérias a tratar. O operador deve comunicar à autoridade competente o pessoal responsável pela realização dos controlos.
+
+Antes de frequentar a formação de conversão do operador, os tripulantes técnicos devem completar uma formação inicial, que inclui:
+
+a) Conhecimentos teóricos gerais sobre aviação e regulamentação aplicável, incluindo todos os módulos pertinentes para as obrigações e responsabilidades atribuídas à tripulação técnica;
+
+b) Formação sobre incêndios e fumos;
+
+c) Formação de sobrevivência em terra e na água, adequada aos tipos e áreas de operação;
+
+d) Aspetos da medicina aeronáutica e primeiros socorros;
+
+e) Comunicação e módulos CRM pertinentes previstos nas secções ORO.FC.115 e ORO.FC.215.
+
+Todos os tripulantes técnicos devem completar:
+
+a) Uma formação de conversão do operador, incluindo os módulos de CRM pertinentes:
+
+1) Antes de serem nomeados pela primeira vez pelo operador como membros da tripulação técnica; ou
+
+2) Ao mudarem de tipo ou classe de aeronave, se os equipamentos ou procedimentos referidos na alínea b) forem diferentes;
+
+b) A formação de conversão do operador deve incluir:
+
+1) A localização e utilização do equipamento de segurança e de sobrevivência de bordo;
+
+2) Todos os procedimentos normais e de emergência;
+
+3) O equipamento de bordo usado para, em voo ou no solo, prestar assistência ao piloto no âmbito de operações HEMS, HHO ou NVIS.
+
+a) Caso o equipamento ou os procedimentos para os tipos ou variantes de aparelhos correntemente operados sejam alterados, a tripulação técnica deve completar uma formação em diferenças;
+
+b) O operador deve indicar no manual de operações em que circunstâncias é necessário efetuar uma formação em diferenças.
+
+Uma vez concluída a formação de conversão do operador, os tripulantes técnicos devem efetuar voos de familiarização previamente à realização de operações HEMS, HHO ou NVIS como membros da tripulação técnica.
+
+a) De 12 em 12 meses, a tripulação técnica deve receber formação periódica pertinente para o tipo ou classe da aeronave e do equipamento que opera. Todas as fases adequadas da formação periódica devem incluir módulos de CRM;
+
+b) A formação periódica deve incluir uma componente teórica e uma componente prática, bem como experiência em contexto real de trabalho.
+
+a) Os tripulantes técnicos que não tenham desempenhado funções nos seis meses anteriores devem completar a formação de atualização especificada no manual de operações;
+
+b) Todos os tripulantes técnicos que não tenham desempenhado funções de voo num determinado tipo ou classe de aeronave nos seis meses anteriores devem, antes de serem nomeados para operar esse tipo ou classe de aeronave, completar:
+
+1) Uma formação de atualização sobre o tipo ou classe em causa; ou
+
+2) Dois setores de familiarização no tipo ou classe de aeronave.

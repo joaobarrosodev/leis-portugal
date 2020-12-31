@@ -1,5 +1,7 @@
 ###### Artigo 2.º — Definições
 
+Para efeitos do presente regulamento, entende-se por:
+
 1) «Avião», uma aeronave mais pesada do que o ar, com motor e asas fixas, cuja sustentação em voo se obtém devido a reações aerodinâmicas do ar contra as suas asas;
 
 1-A) «Helicóptero», uma aeronave mais pesada do que o ar, cuja sustentação em voo se obtém principalmente devido a reações aerodinâmicas sobre um ou mais rotores que giram impulsionados por um motor em torno de eixos aproximadamente verticais;
@@ -26,7 +28,7 @@
 
 8) «Operação comercial especializada de alto risco», qualquer operação comercial especializada de uma aeronave conduzida numa área em que a segurança de terceiros em terra possa ficar comprometida em caso de emergência ou, conforme determinado pela autoridade competente do local em que é realizada a operação, qualquer operação comercial especializada de uma aeronave que, devido à sua natureza específica e ao contexto local em que é realizada, representa um risco elevado, nomeadamente para terceiros em terra;
 
-9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/80c4e2a8-e188-11ea-ad25-01aa75ed71a1.0019.02/DOC_2#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
+9) «Voo de iniciação», qualquer operação realizada contra remuneração ou outro tipo de retribuição, que consista numa viagem aérea de curta duração, tendo em vista atrair novos formandos ou novos membros, proposta por uma organização de formação referida no artigo 10.º-A do Regulamento (UE) n.º 1178/2011 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0001)) ou por uma organização criada com o objetivo de promover os desportos aeronáuticos ou a aviação de recreio;
 
 10) «Voo de competição», qualquer atividade aérea em que a aeronave é utilizada em corridas ou competições aéreas, incluindo os casos em que aeronave é utilizada nos treinos de corridas ou competições aéreas e nas deslocações para e desde o local de realização dessas corridas ou competições;
 

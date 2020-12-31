@@ -4,7 +4,9 @@
 
 Um Estado-Membro, que não seja destinatário da Decisão C(2009) 7633, que pretenda recorrer à derrogação prevista nesta decisão deve comunicar a sua intenção à Comissão e à Agência previamente à sua aplicação. A Comissão e a Agência devem avaliar em que medida a alteração ou a utilização prevista se desviam das condições da Decisão C(2009) 7633 ou colidem com a avaliação da segurança inicial efetuada no contexto dessa decisão. Se a avaliação demonstrar que a alteração ou a utilização prevista não correspondem à avaliação da segurança inicialmente efetuada no contexto da Decisão C(2009) 7633, o Estado-Membro em causa deve apresentar um novo pedido de derrogação em conformidade com o artigo 14.º, n.º 6, do Regulamento (CE) n.º 216/2008.
 
-3. Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/80c4e2a8-e188-11ea-ad25-01aa75ed71a1.0019.02/DOC_2#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
+3.
+
+Em derrogação ao disposto no artigo 5.º do presente regulamento, e sem prejuízo do disposto no artigo 18.º, n.º 2, alínea b), do Regulamento (UE) 2018/1139, e na subparte P do anexo I do Regulamento (UE) n.º 748/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0002)), relativamente à licença de voo, os voos a seguir indicados devem continuar a ser explorados de acordo com os requisitos especificados no direito nacional do Estado-Membro em que o operador tem o seu estabelecimento principal ou, se o operador não tiver estabelecimento principal, do lugar onde o operador está estabelecido ou reside:
 
 a) Voos relacionados com a introdução ou a modificação dos tipos de aviões ou helicópteros por entidades de projeto ou de produção no quadro das suas prerrogativas;
 
@@ -12,7 +14,9 @@ b) Voos de aviões ou helicópteros efetuados sem passageiros nem carga, para ef
 
 4. Sem prejuízo do disposto no artigo 5.º, até 30 de junho de 2018, os Estados-Membros podem continuar a exigir uma aprovação específica e aplicar requisitos adicionais no que respeita aos procedimentos operacionais, ao equipamento, à qualificação e à formação da tripulação no caso das operações CAT de helicópteros no mar, em conformidade com a legislação nacional. Os Estados-Membros devem notificar à Comissão e à Agência os requisitos adicionais aplicados para emissão dessas aprovações específicas. Esses requisitos não devem ser menos restritivos do que os previstos nos anexos III e IV.
 
-4.-A Em derrogação ao disposto no artigo 5.º, n.^os^ 1 e 6, as operações com aviões e helicópteros diferentes dos aviões e helicópteros a motor complexos, a seguir enumeradas, podem ser realizadas em conformidade com o anexo VII:
+4.-A
+
+Em derrogação ao disposto no artigo 5.º, n.^os^ 1 e 6, as operações com aviões e helicópteros diferentes dos aviões e helicópteros a motor complexos, a seguir enumeradas, podem ser realizadas em conformidade com o anexo VII:
 
 a) voos a custos partilhados por particulares, desde que o custo direto seja partilhado por todos os ocupantes da aeronave, incluindo o piloto, e o número de pessoas que partilham os custos diretos seja limitado a seis;
 
