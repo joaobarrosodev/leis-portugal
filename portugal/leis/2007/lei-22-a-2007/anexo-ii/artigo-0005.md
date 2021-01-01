@@ -48,9 +48,11 @@ a) Os veículos da categoria D, quando autorizados ou licenciados para o transpo
 
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma;
 
-c) Os veículos de categoria C, com peso bruto superior a 3500 kg, em relação aos quais os sujeitos passivos do imposto exerçam a título principal a atividade de diversão itinerante, e desde que os veículos se encontrem exclusivamente afetos a essa atividade.
+c) Os veículos de categoria C, com peso bruto superior a 3500 kg, em relação aos quais os sujeitos passivos do imposto exerçam a título principal a atividade de diversão itinerante ou das artes do espetáculo, e desde que os veículos se encontrem exclusivamente afetos a essa atividade.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 395.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 354.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
