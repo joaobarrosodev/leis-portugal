@@ -2,8 +2,10 @@
 
 1 - A presente portaria estabelece o regime de comparticipação do Estado no preço dos tratamentos termais prescritos nos Cuidados de Saúde Primários do Serviço Nacional de Saúde (SNS).
 
-2 - O regime de comparticipação a que se refere o número anterior assume a forma de um projeto-piloto.
+2 - O regime de comparticipação a que se refere o número anterior é válido durante o ano de 2021 e assume a forma de um projeto-piloto.
 
-3 - O projeto-piloto referido no número anterior é válido até apresentação do relatório de avaliação previsto no n.º 2 do artigo 8.º
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 443.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 396.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
