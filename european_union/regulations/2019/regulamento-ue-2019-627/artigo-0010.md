@@ -1,0 +1,9 @@
+###### Artigo 10.º — Obrigações do veterinário oficial no que se refere aos controlos dos documentos
+
+1. O veterinário oficial deve verificar os resultados dos controlos e da avaliação das informações relativas à cadeia alimentar comunicados pelo operador do matadouro em conformidade com o anexo II, secção III, do Regulamento (CE) n.º 853/2004. Ao realizar as inspeções *ante mortem* e *post mortem*, o veterinário oficial deve ter em conta esses controlos e avaliações, bem como quaisquer outras informações pertinentes dos registos da exploração de proveniência dos animais.
+
+2. Ao efetuar inspeções *ante mortem* e *post mortem*, o veterinário oficial deve ter em conta os certificados oficiais apresentados em conformidade com o artigo 29.º do Regulamento de Execução (UE) 2019/628 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/560650da-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0009)), bem como quaisquer declarações dos veterinários que efetuam controlos oficiais ou outros controlos a nível da produção primária.
+
+3. No caso de abate de emergência de ungulados domésticos fora do matadouro, o veterinário oficial do matadouro deve examinar a certificação apresentada em conformidade com o artigo 29.º do Regulamento de Execução (UE) 2019/628 e emitida pelo veterinário oficial que efetuou a inspeção *ante mortem* em conformidade com o anexo III, secção I, capítulo VI, ponto 6, do Regulamento (CE) n.º 853/2004, bem como quaisquer outras informações relevantes fornecidas pelo operador da empresa do setor alimentar.
+
+4. No caso da caça grossa selvagem, o veterinário oficial do estabelecimento de manuseamento de caça deve examinar e ter em conta a declaração que acompanha a carcaça do animal, emitida por uma pessoa devidamente formada em conformidade com o anexo III, secção IV, capítulo II, ponto 4, alínea a), do Regulamento (CE) n.º 853/2004.
