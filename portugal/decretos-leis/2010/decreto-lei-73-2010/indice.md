@@ -250,7 +250,7 @@
 
 [Artigo 89.º — Isenções](anexo/artigo-0089.md)
 
-[Artigo 90.º — Isenção para os biocombustíveis](anexo/artigo-0090.md)
+[Artigo 90.º — Isenção para os biocombustíveis e gases de origem renovável](anexo/artigo-0090.md)
 
 [Artigo 91.º — Base tributável](anexo/artigo-0091.md)
 
