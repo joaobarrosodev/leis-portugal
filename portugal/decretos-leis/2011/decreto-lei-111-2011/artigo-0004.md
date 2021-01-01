@@ -1,10 +1,10 @@
 ###### Artigo 4.º — Isenções e descontos na cobrança de taxas de portagem
 
-1 - Sem prejuízo do disposto no n.º 2 do artigo 14.º, as pessoas singulares e as pessoas colectivas que tenham residência ou sede na área de influência das auto-estradas referidas no artigo anterior:
+1 - Os utilizadores dos lanços e sublanços das autoestradas referidas no artigo anterior:
 
-a) Ficam isentas do pagamento de taxas de portagem nas primeiras 10 transações mensais que efectuem na respectiva auto-estrada;
+a) Usufruem de um desconto de 50 % no valor da taxa de portagem, aplicável em cada transação;
 
-b) Usufruem de um desconto de 15 % no valor da taxa de portagem aplicável em cada transacção que não beneficie da isenção prevista na alínea anterior.
+b) Usufruem de um desconto de 75 % no valor da taxa de portagem aplicável em cada transação, para veículos elétricos e não poluentes.
 
 2 - Para efeitos do disposto no número anterior, a área de influência de cada auto-estrada encontra-se descrita no anexo ao presente decreto-lei e que dele faz parte integrante, e corresponde à área dos concelhos inseridos numa nomenclatura das unidades territoriais estatísticas de nível 3 (NUTS III), nos termos definidos no Decreto-Lei n.º 68/2008, de 14 de Abril, alterado pelo Decreto-Lei n.º 85/2009, de 3 de Abril, e pela Lei n.º 21/2010, de 23 de Agosto, em que qualquer parte do território dessa NUTS fique a menos de 20 km dos lanços e sublanços da auto-estrada.
 
@@ -15,3 +15,5 @@ b) Usufruem de um desconto de 15 % no valor da taxa de portagem aplicável em ca
 5 - O membro do Governo responsável pela área das infra-estruturas rodoviárias pode definir, por portaria, a introdução de descontos no valor das taxas de portagem aplicáveis, nomeadamente através da modulação horária, em benefício dos veículos afectos ao transporte rodoviário de mercadorias.
 
 > Nota: [Artigo 426.º, Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825) Em 2021, o Governo fica autorizado a proceder às alterações orçamentais necessárias para compensar a eventual perda de receita resultante da redação dada pela presente lei ao artigo 4.º do Decreto-Lei n.º 111/2011, de 28 de novembro, que sujeita os lanços e sublanços das autoestradas SCUT do Algarve, da Beira Interior, do Interior Norte e da Beira Litoral/Beira Alta ao regime de cobrança de taxas de portagem aos utilizadores
+
+> Alterado pelo/a Artigo 426.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01, produz efeitos a partir de 2021-07-01

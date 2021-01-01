@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-11-28 | Decreto-Lei n.º 111/2011 |
 | 2011-12-12 | Declaração de Rectificação n.º 34/2011 |
+| 2021-01-01 | Lei n.º 75-B/2020 |
