@@ -62,4 +62,4 @@ País de expedição Percentagem das despesas de transporte aéreo a incorporar 
 
 ***Zona P*** Albânia, Bielorrússia, Bósnia-Herzegovina, Ilhas Faroé [**►M3**](http://publications.europa.eu/resource/celex/32019R1394) —**◄**, Kosovo, Moldávia, Montenegro, [**►M3**](http://publications.europa.eu/resource/celex/32019R1394) Macedónia do Norte**◄**, Noruega, Sérvia, Turquia **15**
 
-***Zona Q*** Suíça **5**
+***Zona Q*** Suíça [**►M6**](http://publications.europa.eu/resource/celex/32020R2038), Reino Unido, com exceção da Irlanda do Norte**◄** **5**

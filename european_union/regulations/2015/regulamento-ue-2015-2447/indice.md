@@ -1156,55 +1156,7 @@
 
 #### TÍTULO II
 
-#### Códigos relativos aos requisitos comuns em matéria de dados para pedidos e decisões
-
-[1. INTRODUÇÃO](anexo-a/1-introducao.md)
-
-### 2. CÓDIGOS
-
-[1/1. Tipo de código de pedido/decisão](anexo-a/1-1-tipo-de-codigo-de-pedido-decisao.md)
-
-[1/3. Tipo de pedido](anexo-a/1-3-tipo-de-pedido.md)
-
-[1/4 Validade geográfica — União](anexo-a/1-4-validade-geografica.md)
-
-[1/6. Número de referência da decisão](anexo-a/1-6-numero-de-referencia-da-decisao.md)
-
-[1/7. Autoridade aduaneira de decisão](anexo-a/1-7-autoridade-aduaneira-de-decisao.md)
-
-[5/8. Identificação das mercadorias](anexo-a/5-8-identificacao-das-mercadorias.md)
-
-[6/2. Condições económicas](anexo-a/6-2-condicoes-economicas.md)
-
-[7/3. Tipo de declaração](anexo-a/7-3-tipo-de-declaracao.md)
-
-[8/6. Garantia](anexo-a/8-6-garantia.md)
-
-[II/9. Motivo de anulação](anexo-a/ii-9-motivo-de-anulacao.md)
-
-[IV/3. Função(ões) do requerente na cadeia de abastecimento internacional](anexo-a/iv-3-funcao-oes-do-requerente-na-cadeia-de-abastecimento-int.md)
-
-[VI/3. Nível de garantia](anexo-a/vi-3-nivel-de-garantia.md)
-
-[VI/4. Forma da garantia](anexo-a/vi-4-forma-da-garantia.md)
-
-[VI/6. Prazo de pagamento](anexo-a/vi-6-prazo-de-pagamento.md)
-
-[VII/1. Tipo de diferimento do pagamento](anexo-a/vii-1-tipo-de-diferimento-do-pagamento.md)
-
-[VIII/9. Base jurídica](anexo-a/viii-9-base-juridica.md)
-
-[IX/1. Circulação de mercadorias](anexo-a/ix-1-circulacao-de-mercadorias.md)
-
-[X/1. ►C2 Estado(s)-Membro(s) envolvido(s) no serviço de linha regular ◄](anexo-a/x-1-c2-estado-s-membro-s-envolvido-s-no-servico-de-linha-reg.md)
-
-[XIII/8. Código do estatuto do representante fiscal](anexo-a/xiii-8-codigo-do-estatuto-do-representante-fiscal.md)
-
-[XVI/1. Atividade económica](anexo-a/xvi-1-atividade-economica.md)
-
-[XVIII/1. Sistema de trocas comerciais padrão](anexo-a/xviii-1-sistema-de-trocas-comerciais-padrao.md)
-
-[XVIII/2. Produtos de substituição](anexo-a/xviii-2-produtos-de-substituicao.md)
+[Códigos relativos aos requisitos comuns em matéria de dados para pedidos e decisões](anexo-a/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
 
 ## ANEXO B
 
@@ -1216,97 +1168,7 @@
 
 #### TÍTULO II
 
-#### Códigos relativos aos requisitos comuns em matéria de dadospara declarações e notificações
-
-[1. INTRODUÇÃO](anexo-b/1-introducao.md)
-
-### 2. CÓDIGOS
-
-[1/1. Tipo de declaração](anexo-b/1-1-tipo-de-declaracao.md)
-
-[1/2. Tipo de declaração adicional](anexo-b/1-2-tipo-de-declaracao-adicional.md)
-
-[1/3. ►C2 Tipo de declaração de trânsito/Tipo de prova de estatuto aduaneiro ◄](anexo-b/1-3-c2-tipo-de-declaracao-de-transito-tipo-de-prova-de-estat.md)
-
-[1/7. Indicador de circunstância específica](anexo-b/1-7-indicador-de-circunstancia-especifica.md)
-
-[1/10. Regime](anexo-b/1-10-regime.md)
-
-[1/11. Regime adicional](anexo-b/1-11-regime-adicional.md)
-
-[2/1. Declaração simplificada/Documento precedente](anexo-b/2-1-declaracao-simplificada-documento-precedente.md)
-
-[1. O primeiro componente (an..3)](anexo-b/1-o-primeiro-componente-an-3.md)
-
-[2. O segundo componente (an..35)](anexo-b/2-o-segundo-componente-an-35.md)
-
-[3. O terceiro componente (n..5)](anexo-b/3-o-terceiro-componente-n-5.md)
-
-[2/2. Informações adicionais](anexo-b/2-2-informacoes-adicionais.md)
-
-[2/3. ►C2 Documentos apresentados, certificados e autorizações, referências adicionais ◄](anexo-b/2-3-c2-documentos-apresentados-certificados-e-autorizacoes-r.md)
-
-[2/7. Identificação do entreposto](anexo-b/2-7-identificacao-do-entreposto.md)
-
-[3/1. Exportador](anexo-b/3-1-exportador.md)
-
-[3/2. N.º de identificação do exportador](anexo-b/3-2-n-o-de-identificacao-do-exportador.md)
-
-[3/9. Destinatário](anexo-b/3-9-destinatario.md)
-
-[3/21. ►C2 Código do estatuto de representante ◄](anexo-b/3-21-c2-codigo-do-estatuto-de-representante.md)
-
-[3/37. N.º de identificação do(s) interveniente(s) adicional/is na ►C2 cadeia logística◄](anexo-b/3-37-n-o-de-identificacao-do-s-interveniente-s-adicional-is.md)
-
-[1. Código da função](anexo-b/1-codigo-da-funcao.md)
-
-[2. N.º de identificação da parte](anexo-b/2-n-o-de-identificacao-da-parte.md)
-
-[3/40. N.º de identificação das referências fiscais adicionais](anexo-b/3-40-n-o-de-identificacao-das-referencias-fiscais-adicionais.md)
-
-[1. Código da função](anexo-b/1-codigo-da-funcao-2.md)
-
-[2. O número de identificação do IVA está estruturado do seguinte modo:](anexo-b/2-o-numero-de-identificacao-do-iva-esta-estruturado-do-segui.md)
-
-[4/1. Condições de entrega](anexo-b/4-1-condicoes-de-entrega.md)
-
-[4/2. Método de pagamento das despesas de transporte](anexo-b/4-2-metodo-de-pagamento-das-despesas-de-transporte.md)
-
-[4/3. Cálculo das imposições — Tipo de imposição](anexo-b/4-3-calculo-das-imposicoes.md)
-
-[4/8. Cálculo das imposições — Método de pagamento](anexo-b/4-8-calculo-das-imposicoes.md)
-
-[4/9. Acréscimos e deduções](anexo-b/4-9-acrescimos-e-deducoes.md)
-
-[4/13. Indicadores de avaliação](anexo-b/4-13-indicadores-de-avaliacao.md)
-
-[4/16. Método de avaliação](anexo-b/4-16-metodo-de-avaliacao.md)
-
-[4/17. Preferência](anexo-b/4-17-preferencia.md)
-
-[1. O primeiro dígito do código](anexo-b/1-o-primeiro-digito-do-codigo.md)
-
-[2. Os dois dígitos seguintes do código](anexo-b/2-os-dois-digitos-seguintes-do-codigo.md)
-
-[5/6. Estância de destino (e país)](anexo-b/5-6-estancia-de-destino-e-pais.md)
-
-[5/23. Localização das mercadorias](anexo-b/5-23-localizacao-das-mercadorias.md)
-
-[7/2. Contentor](anexo-b/7-2-contentor.md)
-
-[7/4. Modo de transporte na fronteira](anexo-b/7-4-modo-de-transporte-na-fronteira.md)
-
-[7/6. Identificação do meio de transporte efetivo que atravessa a fronteira](anexo-b/7-6-identificacao-do-meio-de-transporte-efetivo-que-atravess.md)
-
-[7/7. Identificação do meio de transporte à partida](anexo-b/7-7-identificacao-do-meio-de-transporte-a-partida.md)
-
-[7/11. Dimensões e tipo do contentor](anexo-b/7-11-dimensoes-e-tipo-do-contentor.md)
-
-[7/12. ►C2 Estado de acondicionamento do contentor ◄](anexo-b/7-12-c2-estado-de-acondicionamento-do-contentor.md)
-
-[7/13. Código do tipo de fornecedor do contentor](anexo-b/7-13-codigo-do-tipo-de-fornecedor-do-contentor.md)
-
-[8/2. Tipo de garantia](anexo-b/8-2-tipo-de-garantia.md)
+[Códigos relativos aos requisitos comuns em matéria de dadospara declarações e notificações](anexo-b/codigos-relativos-aos-requisitos-comuns-em-materia-de-dadosp.md)
 
 #### TÍTULO III
 
@@ -1324,21 +1186,7 @@
 
 #### TÍTULO II
 
-#### Códigos relativos aos requisitos comuns em matéria de dadospara registo dos operadores económicos e de outras pessoas
-
-[1. INTRODUÇÃO](anexo-12-01/1-introducao.md)
-
-### 2. CÓDIGOS
-
-[1 Número EORI](anexo-12-01/1-numero-eori.md)
-
-[4 Estabelecimento no território aduaneiro da União](anexo-12-01/4-estabelecimento-no-territorio-aduaneiro-da-uniao.md)
-
-[9 Consentimento para a divulgação dos dados pessoais enumerados nos pontos 1, 2 e 3](anexo-12-01/9-consentimento-para-a-divulgacao-dos-dados-pessoais-enumera.md)
-
-[12 Tipo de pessoa](anexo-12-01/12-tipo-de-pessoa.md)
-
-[13 Principal atividade económica](anexo-12-01/13-principal-atividade-economica.md)
+[Códigos relativos aos requisitos comuns em matéria de dadospara registo dos operadores económicos e de outras pessoas](anexo-12-01/codigos-relativos-aos-requisitos-comuns-em-materia-de-dadosp.md)
 
 ## ANEXO 12-02
 
@@ -1516,11 +1364,7 @@
 
 ### Compromisso da entidade garante — Garantia isolada sob a forma de títulos
 
-#### REGIME DE TRÂNSITO COMUM/DA UNIÃO
-
-[I. Compromisso da entidade garante](anexo-32-02/i-compromisso-da-entidade-garante.md)
-
-[II. Aprovação da estância de garantia](anexo-32-02/ii-aprovacao-da-estancia-de-garantia.md)
+[REGIME DE TRÂNSITO COMUM/DA UNIÃO](anexo-32-02/regime-de-transito-comum-da-uniao.md)
 
 ## ANEXO 32-03
 
@@ -1594,42 +1438,6 @@
 
 [PARTE I](anexo-72-04/parte-i.md)
 
-#### PARTE II
-
-[1. Carimbo N.º 1](anexo-72-04/1-carimbo-n-o-1.md)
-
-[2. Carimbo N.º 2](anexo-72-04/2-carimbo-n-o-2.md)
-
-[1. Definição](anexo-72-04/1-definicao.md)
-
-[2. Formulário da lista de carga](anexo-72-04/2-formulario-da-lista-de-carga.md)
-
-### 1. Quadro
-
-[1.1. Parte superior](anexo-72-04/1-1-parte-superior.md)
-
-[1.2. Parte inferior](anexo-72-04/1-2-parte-inferior.md)
-
-### 2. Colunas
-
-[2.1. Número de ordem](anexo-72-04/2-1-numero-de-ordem.md)
-
-[2.2. Marcas, números, quantidade e natureza dos volumes, designação das mercadorias](anexo-72-04/2-2-marcas-numeros-quantidade-e-natureza-dos-volumes-designa.md)
-
-[2.3. País de expedição/exportação](anexo-72-04/2-3-pais-de-expedicao-exportacao.md)
-
-[2.4. Massa bruta (kg)](anexo-72-04/2-4-massa-bruta-kg.md)
-
-[1. Menções a inscrever no rosto dos certificados](anexo-72-04/1-mencoes-a-inscrever-no-rosto-dos-certificados.md)
-
-[1.1. ►C2 Código de moeda ◄](anexo-72-04/1-1-c2-codigo-de-moeda.md)
-
-[1.2. Menções específicas](anexo-72-04/1-2-mencoes-especificas.md)
-
-[1.3. Anotação dos certificados em caso de prorrogação do prazo de validade](anexo-72-04/1-3-anotacao-dos-certificados-em-caso-de-prorrogacao-do-praz.md)
-
-[2. Menções a indicar no verso dos certificados. Pessoas habilitadas a assinar as declarações de trânsito](anexo-72-04/2-mencoes-a-indicar-no-verso-dos-certificados-pessoas-habili.md)
-
-[3. Requisitos técnicos](anexo-72-04/3-requisitos-tecnicos.md)
+[PARTE II](anexo-72-04/parte-ii.md)
 
 [Notas](anexo-72-04/notas.md)
