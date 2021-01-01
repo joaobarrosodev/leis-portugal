@@ -1,0 +1,3 @@
+###### Artigo 4.º — Presunção de conformidade
+
+Presume-se que os verificadores que provem estar conformes com os critérios estabelecidos nas normas harmonizadas aplicáveis na aceção do artigo 2.º, n.º 9, do Regulamento (CE) n.º 765/2008, ou em partes destas, cuja referência tenha sido publicada no *Jornal Oficial da União Europeia*, com exceção do artigo 7.º, n.^os^ 1 e 4, do artigo 22.º, do artigo 27.º, n.º 1, e dos artigos 28.º, 31.° e 32.° do presente regulamento, cumprem os requisitos previstos nos capítulos II e III do presente regulamento, contanto que aquelas normas harmonizadas contemplem estes requisitos.

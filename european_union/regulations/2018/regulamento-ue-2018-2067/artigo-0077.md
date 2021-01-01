@@ -1,0 +1,13 @@
+###### Artigo 77.º — Notificação pelos verificadores
+
+1.
+
+Para permitir que o organismo nacional de acreditação elabore o programa de trabalho e o relatório de gestão em matéria de acreditação referidos no artigo 71.º, o verificador deve transmitir, até 15 de novembro de cada ano, as seguintes informações ao organismo nacional de acreditação que o acreditou:
+
+a) A data e o local previstos das verificações que deverá realizar;
+
+b) O endereço e os contactos dos operadores de instalação ou de aeronave cujos relatórios sobre as emissões, relatórios relativos às toneladas-quilómetro, relatórios de dados de referência, relatórios de dados de novo operador ou relatórios anuais sobre o nível de atividade está incumbido de verificar;
+
+c) Os nomes dos membros da equipa de verificação e o âmbito da acreditação que abrange a atividade exercida pelo operador de instalação ou de aeronave.
+
+2. Se as informações referidas no n.º 1 sofrerem alterações, o verificador deve notificá-las ao organismo nacional de acreditação no prazo acordado com esse organismo.
