@@ -1,29 +1,31 @@
 #### Nota técnica:
 
-*Em 9A115.a., por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*A «dimensão da secção de ensaio» é o diâmetro do círculo ou o lado do quadrado ou o comprimento do retângulo, medidos no local da maior secção de ensaio.*
 
-b. Veículos para transporte, movimentação, controlo, ativação ou lançamento concebidos ou modificados para veículos lançadores espaciais especificados em 9A004, foguetes-sonda especificados em 9A104 ou «mísseis».
+b. Dispositivos para simular ambientes de escoamento a velocidades superiores a Mach 5, incluindo túneis de disparo quente, túneis de arco de plasma, tubos de ondas de choque, túneis de ondas de choque, túneis de gás e pistolas de gás leve; ou
 
-9A116Veículos de reentrada, utilizáveis em «mísseis», e equipamentos concebidos ou modificados para os mesmos, como se segue:
+c. Túneis ou dispositivos aerodinâmicos, exceto os bidimensionais, capazes de simular escoamentos com números de Reynolds superiores a 25 × 10^6^.
 
-a. Veículos de reentrada;
+9B006Equipamentos de ensaio de vibrações acústicas capazes de produzir níveis de pressão sonora iguais ou superiores a 160 dB (com referência a 20 μPa), com uma potência de saída nominal igual ou superior a 4 kW a uma temperatura da célula de ensaio superior a 1 273 K (1 000 °C), e dispositivos de aquecimento a quartzo especialmente concebidos para os mesmos.
 
-b. Blindagens térmicas e seus componentes, fabricados com materiais cerâmicos ou ablativos;
+*N.B.* *VER TAMBÉM 9B106.*
 
-c. Dissipadores de calor e seus componentes, fabricados com materiais ligeiros, de elevada capacidade térmica;
+9B007Equipamentos especialmente concebidos para a inspeção da integridade de propulsores de foguete através de técnicas de ensaio não destrutivo que não a análise planar por raios X ou a análise física ou química básicas.
 
-d. Equipamentos eletrónicos especialmente concebidos para os veículos de reentrada.
+9B008Transdutores de medição direta do atrito no revestimento da parede especialmente concebidos para funcionar a uma temperatura total de fluxo de ensaio (estagnação) superior a 833 K (560 °C).
 
-9A117Mecanismos de separação de andares, mecanismos de separação e dispositivos interandares, utilizáveis em «mísseis».
+9B009Ferramentas especialmente concebidas para a produção de componentes rotativos para motores de turbina a gás obtidos através de processos da metalurgia dos pós, com todas as seguintes características:
 
-*N.B.* *VER TAMBÉM 9A121.*
+a. Concebidas para funcionar a níveis de tensão iguais ou superiores a 60 % da Tensão de Rotura à Tração (UTS), medida à temperatura de 873 K (600 °C); e
 
-9A118Dispositivos de regulação da combustão utilizáveis nos motores especificados em 9A011 ou 9A111 que podem ser utilizados nos «mísseis» ou nos veículos aéreos não tripulados especificados em 9A012 ou 9A112.a.
+b. Concebidas para funcionar a uma temperatura igual ou superior a 873 K (600 °C).
 
-9A119Andares de foguete, utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, diferentes dos especificados em 9A005, 9A007, 9A009, 9A105, 9A107 e 9A109.
+*Nota:* *9B009 não abrange as ferramentas para a produção de pós.*
 
-9A120Tanques de propelente líquido ou gel, exceto os especificados em 9A006, especialmente concebidos para propelentes especificados em 1C111 ou «outros propelentes líquidos ou gel» utilizados em sistemas de foguetes capazes de transportar pelo menos uma carga útil de 500 kg a uma distância de, pelo menos, 300 km.
+9B010Equipamentos especialmente concebidos para a produção de produtos especificados em 9A012.
 
-*Nota:* *Em 9A120, a expressão «outros propelentes líquidos ou gel» inclui, mas não se limita a, propelentes especificados na LISTA DE MATERIAL DE GUERRA.*
+9B105«Instalações de ensaio de aerodinâmica» para velocidades iguais ou superiores a Mach 0,9, utilizáveis em «mísseis» e seus subsistemas.
 
-9A121Conectores elétricos umbilicais e interandares especialmente concebidos para «mísseis», veículos lançadores espaciais especificados em 9A004 ou foguetes-sonda especificados em 9A104.
+*N.B.* *VER TAMBÉM 9B005.*
+
+*Nota:* *9B105 não abrange os túneis aerodinâmicos para velocidades iguais ou inferiores a Mach 3 com «dimensão da secção transversal de ensaio» igual ou inferior a 250 mm.*

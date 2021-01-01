@@ -1,59 +1,25 @@
 #### Nota técnica:
 
-*O «coeficiente de eficiência estrutural (PV/W)» é o quociente entre o produto da pressão de rotura (P) pelo volume (V) do recipiente sob pressão e o peso total (W) deste.*
+*Para efeitos de 9A011, «motores de ciclo combinado» combinam dois ou mais dos seguintes tipos de motores:*
 
-c. Tubeiras com níveis de impulso que excedam 45 kN ou velocidades de erosão da garganta inferiores a 0,075 mm/s;
+— *Motores de turbina a gás (turbojato, turbo-hélice e turboventilador);*
 
-d. Tubeiras móveis ou sistemas de controlo do vetor de impulso por injeção secundária de fluido, capazes de:
+— *Estatorreatores ou estatorreatores de combustão supersónica;*
 
-1. Movimentos omniaxiais superiores a ±5 °;
+— *Propulsor ou motor de foguete (propelente líquido/gel/sólido e híbrido).*
 
-2. Velocidades angulares do vetor de 20 °/s ou mais; ou
+9A012«Veículos aéreos não tripulados» («UAV»), «dirigíveis» não tripulados, equipamento e componentes conexos, como se segue:
 
-3. Acelerações angulares do vetor de 40 °/s^2^ ou mais.
+*N.B. 1:* *VER TAMBÉM 9A112.*
 
-9A009Sistemas de propulsão constituídos por foguetes híbridos que possuam qualquer das seguintes características:
+*N.B. 2:* *Para «UAV» são «suborbitais», ver 9A004.h.*
 
-*N.B.* *VER TAMBÉM 9A109 E 9A119.*
+a. «UAV» ou «dirigíveis» não tripulados, concebidos para voo controlado fora do campo de «visão natural» direta do «operador» e com qualquer das seguintes características:
 
-a. Capacidade total de impulso superior a 1,1 MNs; ou
+1. Com todas as seguintes características:
 
-b. Níveis de impulso superiores a 220 kN em condições de descarga no vácuo.
+a. «Autonomia» máxima igual ou superior a 30 minutos, mas inferior a 1 hora; e
 
-9A010Componentes, sistemas e estruturas especialmente concebidos para veículos lançadores, seus sistemas de propulsão ou «espaçonaves», como se segue:
+b. Concebidos para descolar e ter um voo estável e controlado com rajadas de vento iguais ou superiores a 46,3 km/h (25 nós); ou
 
-*N.B.* *VER TAMBÉM 1A002 E 9A110.*
-
-a. Componentes e estruturas que excedam 10 Kg cada e especialmente concebidos para veículos lançadores fabricados com qualquer dos seguintes materiais:
-
-1. Materiais «compósitos» compostos de «materiais fibrosos ou filamentosos» especificados em 1C010.e. e resinas especificadas em 1C008 ou 1C009.b.;
-
-2. Materiais «compósitos» de «matriz» metálica reforçados com qualquer dos seguintes materiais:
-
-a. Materiais especificados em 1C007;
-
-b. «Materiais fibrosos ou filamentosos» especificados em 1C010; ou
-
-c. Aluminetos especificados em 1C002.a.; ou
-
-3. Materiais «compósitos» de «matriz» cerâmica especificados em 1C007;
-
-*Nota:* *A limitação de peso não se aplica aos cones de ogiva.*
-
-b. Componentes e estruturas especialmente concebidos para os sistemas de propulsão dos veículos lançadores especificados em 9A005 a 9A009 fabricados com qualquer dos seguintes materiais:
-
-1. «Materiais fibrosos ou filamentosos» especificados em 1C010.e. e resinas especificadas em 1C008 ou 1C009.b.;
-
-2. Materiais «compósitos» de «matriz» metálica reforçados com qualquer dos seguintes materiais:
-
-a. Materiais especificados em 1C007;
-
-b. «Materiais fibrosos ou filamentosos» especificados em 1C010; ou
-
-c. Aluminetos especificados em 1C002.a.; ou
-
-3. Materiais «compósitos» de «matriz» cerâmica especificados em 1C007;
-
-c. Componentes estruturais e sistemas de isolamento especialmente concebidos para um controlo ativo da resposta dinâmica ou da distorção das estruturas das «espaçonaves»;
-
-d. Propulsores de foguete de propelente líquido por impulsos com relações impulsão/peso iguais ou superiores a 1 kN/kg e «tempo de resposta» inferior a 30 ms.
+2. «Autonomia» máxima igual ou superior a 1 hora;

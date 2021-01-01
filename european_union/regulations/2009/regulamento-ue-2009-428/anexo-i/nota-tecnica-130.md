@@ -1,11 +1,21 @@
 #### Nota técnica:
 
-*Para efeitos de 7A005.b., os «sistemas de antenas adaptativas» geram dinamicamente um ou mais nulos espaciais numa antena multielementos por processamento de sinais no domínio do tempo ou no domínio da frequência.*
+*Os «equipamentos ou sistemas de medição inercial» especificados em 7A103.a. incorporam acelerómetros ou giroscópios para medir alterações na velocidade e orientação a fim de determinar ou manter o rumo ou a posição que não precisam de uma referência externa uma vez alinhados.*
 
-7A006Altímetros de bordo que operem fora da banda de frequências de 4,2 a 4,4 GHz e com qualquer das seguintes características:
+*Nota:* *Os «equipamentos ou sistemas de medição inercial» em 7A103.a. incluem:*
 
-*N.B.* *VER TAMBÉM 7A106.*
+— *Sistemas de referência de atitude e de rumo (AHRS);*
 
-a. «Gestão de potência»; ou
+— *Bússolas giroscópicas;*
 
-b. Que utilizem modulação por deslocamento de fase.
+— *Unidades de medição inercial (IMU);*
+
+— *Sistemas de navegação inercial (INS);*
+
+— *Sistemas de referência inerciais (IRS);*
+
+— *Unidades de referência inerciais (IRS).*
+
+b. Sistemas de instrumentos de voo integrados, incluindo giroestabilizadores ou pilotos automáticos, concebidos ou modificados para utilização em «mísseis»;
+
+c. «Sistemas de navegação integrados» concebidos ou modificados para «mísseis» e capazes de proporcionar uma precisão de navegação igual ou inferior a 200 m de «CEP».

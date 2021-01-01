@@ -1,53 +1,87 @@
 #### Nota técnica:
 
-*Um «circuito integrado de leitura» («ROIC») é um circuito integrado concebido para subjazer ou estar ligado a uma «matriz de plano focal» e utilizado para ler (ou seja, extrair e registar) sinais produzidos pelos elementos detetores. No mínimo, o «ROIC» lê a carga dos elementos detetores extraindo-a e aplicando uma função de multiplexagem de forma a conservar a informação relativa de posicionamento e de orientação dos elementos detetores para processamento dentro ou fora do «ROIC».*
+*«Espelhos deformáveis» são espelhos com qualquer das seguintes características:*
 
-6A003Câmaras, sistemas ou equipamentos, e componentes dos mesmos, como se segue:
+a. *Uma única superfície ótica refletora contínua que é deformada de forma dinâmica pela aplicação de binários ou forças individuais para compensar distorções na onda ótica incidente no espelho; ou*
 
-*N.B.* *VER TAMBÉM 6A203.*
+b. *Elementos óticos refletores múltiplos que podem ser individual e dinamicamente reposicionados pela aplicação de binários ou forças para compensar distorções na onda ótica incidente no espelho.*
 
-a. Aparelhos de captação e registo de imagens e componentes especialmente concebidos para as mesmas, como se segue:
+*Os «espelhos deformáveis» são também conhecidos por espelhos óticos adaptativos.*
 
-*Nota:* *Os aparelhos de captação e registo de imagens especificados em 6A003.a.3. a 6A003.a.5. com estruturas modulares devem ser avaliados com base na sua capacidade máxima, usando módulos de expansão disponíveis, em conformidade com as instruções do fabricante dos aparelhos.*
+2. Espelhos monolíticos leves de «densidade equivalente» média inferior a 30 kg/m^2^ e massa total superior a 10 kg;
 
-1. Não utilizado;
+*Nota:* *6A004.a.2. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.*
 
-2. Não utilizado;
+3. Estruturas especulares «compósitas» ou celulares leves de «densidade equivalente» média inferior a 30 kg/m^2^ e massa total superior a 2 kg;
 
-3. Câmaras eletrónicas de registo contínuo com resolução temporal superior a 50 ns;
+*Nota:* *6A004.a.3. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.*
 
-4. Câmaras eletrónicas de imagens separadas com velocidade de registo superior a 1 000 000 de imagens/s;
+4. Espelhos especialmente concebidos para suportes de espelhos direcionadores de feixes especificados em 6A004.d.2.a. cujo plano ótico não apresente desvios superiores a λ/10 (λ corresponde a 633 nm) e com qualquer das seguintes características:
 
-5. Câmaras eletrónicas com todas as seguintes características:
+a. Diâmetro ou comprimento do eixo principal igual ou superior a 100 mm; ou
 
-a. Velocidade de obturação eletrónica (capacidade de disparo) inferior a 1 μs por fotograma completo; e
+b. Com todas as seguintes características:
 
-b. Tempo de leitura que permita velocidades de registo de imagem superiores a 125 fotogramas completos por segundo;
+1. Diâmetro ou comprimento do eixo principal superior a 50 mm mas inferior a 100 mm; e
 
-6. Módulos de expansão com todas as seguintes características:
+2. Um dos limiares de danos induzidos por laser seguintes:
 
-a. Especialmente concebidos para os aparelhos de captação e registo de imagens com estrutura modular especificados em 6A003.a.; e
+a. Superior a 10 kW/cm^2^ com um «laser contínuo»; ou
 
-b. Adequados para fazer com que essas câmaras satisfaçam as características especificadas em 6A003.a.3, 6A003.a.4. ou 6A003.a.5., de acordo com as especificações do fabricante;
+b. Superior a 20 J/cm^2^ utilizando impulsos «laser» de 20 ns com uma frequência de repetição de 20 Hz;
 
-b. Câmaras de imagem, como se segue:
+b. Componentes óticos de selenieto de zinco (ZnSe) ou de sulfureto de zinco (ZnS) transmissores na gama de comprimentos de onda superiores a 3 000 nm, mas não superiores a 25 000 nm, que possuam qualquer das seguintes características:
 
-*Nota:* *6A003.b. não abrange as câmaras de vídeo ou de televisão especialmente concebidas para radiodifusão televisiva.*
+1. Volume superior a 100 cm^3^; ou
 
-1. Câmaras de vídeo com sensores de semicondutores com pico de resposta na gama de comprimentos de onda superiores a 10 nm, mas não superiores a 30 000 nm, e que possuam todas as seguintes características:
+2. Diâmetro ou comprimento do eixo principal superior a 80 mm e espessura (profundidade) superior a 20 mm;
 
-a. Com qualquer das seguintes características:
+c. Componentes de sistemas óticos «qualificados para uso espacial», como se segue:
 
-1. No que se refere às câmaras monocromáticas (preto e branco), mais de 4 × 10^6^«píxeis ativos» por matriz de semicondutores;
+1. Componentes tornados mais leves, até menos de 20 %, em termos de «densidade equivalente», relativamente a uma peça maciça de referência de abertura e espessura idênticas;
 
-2. No que se refere às câmaras a cores com três matrizes de semicondutores, mais de 4 × 10^6^«píxeis ativos» por matriz de semicondutores; ou
+2. Substratos em bruto e substratos tratados com revestimentos superficiais (monocamada ou em camadas múltiplas, metálicos ou dielétricos, condutores, semicondutores ou isolantes) ou com películas protetoras;
 
-3. No que se refere às câmaras a cores com uma matriz de semicondutores, mais de 12 × 10^6^«píxeis ativos»; e
+3. Segmentos ou conjuntos de espelhos concebidos para serem montados no espaço de forma a constituírem um sistema ótico de abertura coletora equivalente ou superior ao de uma ótica única com 1 metro de diâmetro;
 
-b. Com qualquer das seguintes características:
+4. Componentes fabricados a partir de materiais «compósitos» de coeficiente de dilatação térmica linear, em qualquer direção de coordenadas, igual ou inferior a 5 × 10^–6^/K;
 
-1. Espelhos óticos especificados em 6A004.a.;
+d. Equipamentos óticos de controlo, como se segue:
 
-2. Equipamentos óticos de controlo especificados em 6A004.d.; ou
+1. Equipamento especialmente concebido para manter a qualidade da superfície ou a orientação dos componentes «qualificados para uso espacial» especificados em 6A004.c.1 ou 6A004.c.3.;
 
-3. Capacidade para anotar «dados de orientação da câmara» gerados internamente;
+2. Equipamento de direcionamento, seguimento, estabilização ou de alinhamento do ressoador, como se segue:
+
+a. Suportes de espelhos direcionadores de feixes concebidos para espelhos de diâmetro ou comprimento do eixo principal superior a 50 mm e com todas as seguintes características, e os equipamentos de controlo eletrónicos especialmente concebidos para os mesmos:
+
+1. Deslocação angular máxima igual ou superior a ±26 mrad;
+
+2. Frequência de ressonância mecânica igual ou superior a 500 Hz; e
+
+3. «Precisão» angular igual ou inferior (melhor) a 10 μrad (microrradianos);
+
+b. Equipamentos de alinhamento de ressoadores com larguras de banda iguais ou superiores a 100 Hz e «precisão» igual ou inferior (melhor) a 10 μrad;
+
+3. Suspensões por cardãs com todas as seguintes características:
+
+a. Movimento giratório máximo superior a 5 °;
+
+b. Largura de banda igual ou superior a 100 Hz;
+
+c. Erros de apontamento angular iguais ou inferiores a 200 μrad (microrradianos); e
+
+d. Com qualquer das seguintes características:
+
+1. Diâmetro ou comprimento do eixo principal superior a 0,15 m, mas não superior a 1 m e capacidade para acelerações angulares superiores a 2 rad (radianos)/s^2^; ou
+
+2. Diâmetro ou comprimento do eixo principal superior a 1 m e capacidade para acelerações angulares superiores a 0,5 rad (radianos)/s^2^;
+
+4. Não utilizado.
+
+e. «Elementos óticos asféricos» com todas as seguintes características:
+
+1. Dimensão máxima da abertura ótica superior a 400 mm;
+
+2. Rugosidade da superfície inferior a 1 nm (rms) para comprimentos da amostra iguais ou superiores a 1 mm; e
+
+3. Valor absoluto do coeficiente de dilatação térmica linear inferior a 3×10^–6^/K a 25 °C.

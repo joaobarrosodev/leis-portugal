@@ -1,25 +1,25 @@
 #### Nota técnica:
 
-*Para efeitos de 9A011, «motores de ciclo combinado» combinam dois ou mais dos seguintes tipos de motores:*
+*Exemplos de métodos utilizados para conseguir o controlo do vetor de impulso especificado em 9A108.c.:*
 
-— *Motores de turbina a gás (turbojato, turbo-hélice e turboventilador);*
+1. *Tubeira flexível;*
 
-— *Estatorreatores ou estatorreatores de combustão supersónica;*
+2. *Injeção de fluido ou de gás secundário;*
 
-— *Propulsor ou motor de foguete (propelente líquido/gel/sólido e híbrido).*
+3. *Motor ou tubeira orientáveis;*
 
-9A012«Veículos aéreos não tripulados» («UAV»), «dirigíveis» não tripulados, equipamento e componentes conexos, como se segue:
+4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
 
-*N.B. 1:* *VER TAMBÉM 9A112.*
+5. *Compensadores de impulso.*
 
-*N.B. 2:* *Para «UAV» são «suborbitais», ver 9A004.h.*
+9A109Propulsores de foguete híbridos e componentes especialmente concebidos para os mesmos, como se segue:
 
-a. «UAV» ou «dirigíveis» não tripulados, concebidos para voo controlado fora do campo de «visão natural» direta do «operador» e com qualquer das seguintes características:
+a. Propulsores de foguete híbridos utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A009, com uma capacidade total de impulso igual ou superior a 0,841 MNs, e componentes especialmente concebidos para os mesmos;
 
-1. Com todas as seguintes características:
+b. Componentes especialmente concebidos para propulsores de foguete híbridos especificados em 9A009 utilizáveis em «mísseis».
 
-a. «Autonomia» máxima igual ou superior a 30 minutos, mas inferior a 1 hora; e
+*N.B.* *VER TAMBÉM 9A009 E 9A119.*
 
-b. Concebidos para descolar e ter um voo estável e controlado com rajadas de vento iguais ou superiores a 46,3 km/h (25 nós); ou
+9A110Estruturas e laminados compósitos e respetivos produtos, exceto os especificados em 9A010, especialmente concebidos para utilização em «mísseis» ou nos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
 
-2. «Autonomia» máxima igual ou superior a 1 hora;
+*N.B.* *VER TAMBÉM 1A002.*

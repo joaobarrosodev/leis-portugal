@@ -1,43 +1,31 @@
 #### Nota técnica:
 
-*Para efeitos de 6A006, a «sensibilidade» (nível de ruído) é a média quadrática do ruído de fundo limitado aos dispositivos, que é o sinal mais fraco que pode ser medido.*
+*As antenas multielementos de varrimento eletrónico são também conhecidas por antenas multielementos eletronicamente orientáveis.*
 
-6A007Medidores de gravidade (gravímetros) e gradiómetros de gravidade, como se segue:
+f. Possibilidade de determinação da altura de alvos não cooperativos;
 
-*N.B.* *VER TAMBÉM 6A107.*
+g. Especialmente concebidos para funcionamento a bordo (montados em balões ou em células de aeronaves) e com capacidade de «processamento de sinais» Doppler para a deteção de alvos em movimento;
 
-a. Gravímetros concebidos ou modificados para utilização terrestre e com «precisão» estática inferior a (melhor que) 10 μGal;
+h. Com sistemas de processamento de sinais de radar que utilizem:
 
-*Nota:* *6A007.a. não abrange os gravímetros para utilização terrestre com elemento de quartzo (tipo Worden).*
+1. Técnicas de «espetro de radar alargado»; ou
 
-b. Gravímetros concebidos para plataformas móveis, com todas as seguintes características:
+2. Técnicas de «agilidade de frequência de radar»;
 
-1. «Precisão» estática inferior a (melhor que) 0,7 mGal; e
+i. Possibilidade de funcionamento terrestre com «cobertura efetiva do radar» superior a 185 km;
 
-2. «Precisão» em serviço (operacional) inferior a (melhor que) 0,7 mGal, atingindo o «registo em estado estacionário» em menos de 2 minutos, sob qualquer combinação de compensações corretivas e influências dinâmicas associadas;
+*Nota:* *6A008.i. não abrange:*
 
-c. Gradiómetros de gravidade.
+a. *Os radares de vigilância de zonas de pesca;*
 
-6A008Sistemas, equipamentos e conjuntos de radar com qualquer das seguintes características, bem como componentes especialmente concebidos para os mesmos:
+b. *Os equipamentos de radar terrestres especialmente concebidos para o controlo do tráfego aéreo em voo, e com todas as seguintes características:*
 
-*N.B.* *VER TAMBÉM 6A108.*
+1. *«Cobertura efetiva do radar» máxima igual ou inferior a 500 km;*
 
-*Nota:* *6A008 não abrange:*
+2. *Equipamento configurado de tal modo que os dados dos alvos do radar só possam ser transmitidos num sentido, do equipamento de radar para um ou mais centros civis de controlo do tráfego aéreo;*
 
-— *Radares de vigilância secundários (SSR);*
+3. *Sem possibilidade de controlo remoto da velocidade de varrimento do radar a partir do centro de controlo do tráfego aéreo em voo; e*
 
-— *Radares civis instalados em automóveis;*
+4. *Instalação fixa;*
 
-— *Visores ou monitores utilizados no controlo do tráfego aéreo (CTA);*
-
-— *Radares meteorológicos;*
-
-— *Equipamentos de radar de aproximação de precisão (PAR) conformes com as normas da ICAO e que utilizam agregados lineares (unidimensionais) eletronicamente orientáveis ou antenas passivas mecanicamente posicionáveis.*
-
-a. Funcionamento a frequências compreendidas entre 40 GHz e 230 GHz e com qualquer das seguintes características:
-
-1. Potência de saída média superior a 100 mW; ou
-
-2. «Rigor» de localização igual ou inferior a (melhor que) 1 m em distância e igual ou inferior a (melhor que) 0,2 graus em azimute;
-
-b. Banda sintonizável de largura superior a ±6,25 % da «frequência central de funcionamento»;
+c. *Os radares de seguimento de balões meteorológicos.*

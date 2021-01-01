@@ -1,4 +1,4 @@
-#### Exportações para: Austrália, Canadá, Japão, Nova Zelândia, Noruega, Suíça, incluindo o Listenstaine, e Estados Unidos da América
+#### Exportações para: Austrália, Canadá, Japão, Nova Zelândia, Noruega, Suíça, incluindo o Listenstaine, Reino Unido e Estados Unidos da América
 
 A presente autorização geral de exportação abrange todos os produtos de dupla utilização especificados no anexo I do presente regulamento, com exceção dos enumerados no anexo II-G.
 
@@ -15,6 +15,8 @@ A presente autorização de exportação é válida em toda a União para export
 — Nova Zelândia,
 
 — Confederação Suíça, incluindo o Principado do Listenstaine,
+
+— Reino Unido (sem prejuízo da aplicação do presente regulamento ao Reino Unido e no seu território, no que respeita à Irlanda do Norte, em conformidade com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte (o «Protocolo») anexo ao Acordo de Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^12^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#E0013)), que enumera as disposições do direito da União a que se refere o artigo 5.º, n.º 4 do Protocolo),
 
 — Estados Unidos da América.
 

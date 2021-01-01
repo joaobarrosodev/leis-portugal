@@ -1,49 +1,77 @@
 #### Nota técnica:
 
-*Em 6A108.b., por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*O termo Gy (silício) refere-se à energia, em Joules por kg, absorvida por uma amostra de silício não protegida exposta a radiações ionizantes.*
 
-c. Radomes concebidos para resistir a um choque térmico superior a 4,184 × 10^6^ J/m^2^ combinado com um pico de sobrepressão superior a 50 kPa e utilizáveis em «mísseis» para proteção contra efeitos nucleares (por exemplo, impulsos eletromagnéticos (EMP), raios X, efeitos de sopro e térmico combinados).
+6A205«Lasers», amplificadores e osciladores para «lasers» não especificados em 0B001.g.5., 0B001.h.6. e 6A005, como se segue:
 
-6A202Tubos fotomultiplicadores com ambas as seguintes características:
+*N.B.* *Para os lasers de vapor de cobre, ver 6A005.b.*
 
-a. Superfície do fotocátodo superior a 20 cm^2^; e
+a. «Lasers» iónicos de árgon com ambas as seguintes características:
 
-b. Tempo de subida do impulso anódico inferior a 1 ns.
+1. Funcionamento a comprimentos de onda compreendidos entre 400 nm e 515 nm; e
 
-6A203Câmaras e componentes, exceto os especificados em 6A003, como se segue:
+2. «Potência de saída média» superior a 40 W;
 
-*N.B.1.* *O «software» especialmente concebido para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a., 6A203.b. ou 6A203.c. está especificado em 6D203.*
+b. Osciladores para lasers de corantes de modo único pulsados sintonizáveis, com todas as seguintes características:
 
-*N.B.2.* *A «tecnologia» sob a forma de códigos ou chaves para melhorar ou libertar o desempenho de câmaras ou dispositivos de imagem para satisfazer as características de 6A203.a., 6A203.b. ou 6A203.c. está especificada em 6E203.*
+1. Funcionamento a comprimentos de onda compreendidos entre 300 nm e 800 nm;
 
-*Nota:* *6A203.a. a 6A203.c. não abrangem câmaras ou dispositivos de imagem se tiverem condicionamentos em termos de hardware, «software» ou «tecnologia» que limitem o desempenho a um nível inferior ao especificado infra, na condição de preencherem qualquer das seguintes características:*
+2. «Potência de saída média» superior a 1 W;
 
-1. *Devem ser devolvidos ao fabricante original para proceder a melhorias ou libertar os condicionamentos;*
+3. Frequência de repetição superior a 1 kHz; e
 
-2. *Necessitam de «software» como especificado em 6D203 para melhorar ou libertar o desempenho a fim de satisfazer as características de 6A203; ou*
+4. Duração do impulso inferior a 100 ns;
 
-3. *Necessitam de «tecnologia» sob a forma de códigos ou chaves como especificado em 6E203 para melhorar ou libertar o desempenho a fim de satisfazer as características de 6A203.*
+c. Amplificadores e osciladores para lasers de corantes pulsados sintonizáveis, com todas as seguintes características:
 
-a. Câmaras de registo contínuo, e componentes especialmente concebidos para as mesmas, como se segue:
+1. Funcionamento a comprimentos de onda compreendidos entre 300 nm e 800 nm;
 
-1. Câmaras de registo contínuo com velocidades de registo superiores a 0,5 mm/μs;
+2. «Potência de saída média» superior a 30 W;
 
-2. Câmaras eletrónicas de registo contínuo com resolução temporal igual ou inferior a 50 ns;
+3. Frequência de repetição superior a 1 kHz; e
 
-3. Tubos de registo contínuo para as câmaras especificadas em 6A203.a.2.;
+4. Duração do impulso inferior a 100 ns;
 
-4. Módulos de expansão especialmente concebidos para utilização em câmaras de registo contínuo com estruturas modulares e que permitem as especificações de desempenho em 6A203.a.1. ou 6A203.a.2.;
+*Nota:* *6A205.c. não abrange os osciladores de modo único.*
 
-5. Unidades sincronizadoras eletrónicas e conjuntos de rotor constituídos por turbinas, espelhos e chumaceiras, especialmente concebidos para as câmaras especificadas em 6A203.a.1.;
+d. «Lasers» pulsados de dióxido de carbono (CO2) com todas as seguintes características:
 
-b. Câmaras de imagens separadas, e componentes especialmente concebidos para as mesmas, como se segue:
+1. Funcionamento a comprimentos de onda compreendidos entre 9 000 nm e 11 000 nm;
 
-1. Câmaras de imagens separadas com velocidades de registo superiores a 225 000 imagens por segundo;
+2. Frequência de repetição superior a 250 Hz;
 
-2. Câmaras de imagens separadas com tempo de exposição por imagem igual ou inferior a 50 ns;
+3. «Potência de saída média» superior a 500 W; e
 
-3. Tubos de imagens separadas e dispositivos de imagem de semicondutores com um tempo de seleção de imagem rápida (obturador) igual ou inferior a 50 ns, especialmente concebidos para as câmaras especificadas em 6A203.b.1. ou 6A203.b.2.;
+4. Duração do impulso inferior a 200 ns;
 
-4. Módulos de expansão especialmente concebidos para utilização em câmaras de imagens separadas com estruturas modulares e que permitem as especificações de desempenho em 6A203.b.1. ou 6A203.b.2.;
+e. Conversores Raman de para-hidrogénio concebidos para funcionar com um comprimento de onda de saída de 16 μm e uma frequência de repetição superior a 250 Hz;
 
-5. Unidades sincronizadoras eletrónicas e conjuntos de rotor constituídos por turbinas, espelhos e chumaceiras, especialmente concebidos para as câmaras especificadas em 6A203.b.1. ou 6A203.b.2.;
+f. «Lasers» dopados com neodímio (que não de vidro), com comprimento de onda de saída entre 1 000 nm e 1 100 nm, com uma das seguintes características:
+
+1. Excitados por impulsos e de Q comutado com uma duração de impulso igual ou superior a 1 ns, e com uma das seguintes características:
+
+a. Saída em modo transversal único com uma «potência de saída média» superior a 40 W; ou
+
+b. Saída em modo transversal múltiplo com uma potência média de saída superior a 50 W; ou
+
+2. Duplicação de frequência incorporada para proporcionar um comprimento de onda de saída entre 500 e 550 nm com uma «potência de saída média» superior a 40 W;
+
+g. «Lasers» pulsados de monóxido de carbono (CO), exceto os especificados em 6A005.d.2., com todas as seguintes características:
+
+1. Funcionamento a comprimentos de onda compreendidos entre 5 000 nm e 6 000 nm;
+
+2. Frequência de repetição superior a 250 Hz;
+
+3. «Potência de saída média» superior a 200 W; e
+
+4. Duração do impulso inferior a 200 ns.
+
+6A225Interferómetros de velocidade para medição de velocidades superiores a 1 km/s durante períodos inferiores a 10 microssegundos.
+
+*Nota:* *6A225 abrange interferómetros de velocidade como os VISAR (Velocity Interferometer System for Any Reflec tor), DLI (Doppler Laser Interferometers) PDV (Photonic Doppler Velocimeters), também conhecidos como Het-V (Heterodyne Velocimeters).*
+
+6A226Sensores de pressão, como se segue:
+
+a. Manómetros de pressão de choque capazes de medir pressões superiores a 10 GPa, incluindo manómetros de manganina, itérbio e fluoreto de polivinilideno (PVDF) / difluoreto de polivinilideno (PVF2);
+
+b. Transdutores de pressão de quartzo para pressões superiores a 10 GPa.

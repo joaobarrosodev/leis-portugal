@@ -1,5 +1,7 @@
 #### Nota técnica:
 
-*Por «forte ligação mecânica» entende-se uma força de ligação igual ou superior à força do propelente.*
+*Para efeitos de 9A010.d., «tempo de resposta» é o tempo necessário após o arranque para atingir 90 % do impulso total previsto.*
 
-b. Corpos de propulsor em filamentos «compósitos» enrolados de diâmetro superior a 0,61 m ou com «coeficientes de eficiência estrutural (PV/W)» superiores a 25 km;
+9A011Estatorreatores, estatorreatores de combustão supersónica ou «motores de ciclo combinado» e componentes especialmente concebidos para os mesmos.
+
+*N.B.* *VER TAMBÉM 9A111 E 9A118.*

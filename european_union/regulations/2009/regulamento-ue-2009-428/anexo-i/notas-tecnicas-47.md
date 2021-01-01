@@ -34,23 +34,21 @@ a. Detetores óticos, como se segue:
 
 1. Detetores semicondutores «qualificados para uso espacial», como se segue:
 
-*Nota:* *Para efeitos de 6A002.a.1., os detetores semicondutores incluem as «matrizes de plano focal».*
+a. Detetores semicondutores «qualificados para uso espacial» com todas as seguintes características:
 
-a. *Detetores semicondutores «qualificados para uso espacial» com todas as seguintes características:*
+1. Pico de resposta na gama de comprimentos de onda superiores a 10 nm, mas não superiores a 300 nm; e
 
-1. *Pico de resposta na gama de comprimentos de onda superiores a 10 nm, mas não superiores a 300 nm; e*
+2. Resposta inferior a 0,1 %, relativamente ao pico de resposta, nos comprimentos de onda superiores a 400 nm;
 
-2. *Resposta inferior a 0,1 %, relativamente ao pico de resposta, nos comprimentos de onda superiores a 400 nm;*
+b. Detetores semicondutores «qualificados para uso espacial» com todas as seguintes características:
 
-b. *Detetores semicondutores «qualificados para uso espacial» com todas as seguintes características:*
+1. Pico de resposta na gama de comprimentos de onda superiores a 900 nm, mas não superiores a 1 200 nm; e
 
-1. *Pico de resposta na gama de comprimentos de onda superiores a 900 nm, mas não superiores a 1 200 nm; e*
+2. «Constante de tempo» de resposta igual ou inferior a 95 ns;
 
-2. *«Constante de tempo» de resposta igual ou inferior a 95 ns;*
+c. Detetores semicondutores «qualificados para uso espacial» com um pico de resposta na gama de comprimentos de onda superiores a 1 200 nm, mas não superiores a 30 000 nm;
 
-c. *Detetores semicondutores «qualificados para uso espacial» com um pico de resposta na gama de comprimentos de onda superiores a 1 200 nm, mas não superiores a 30 000 nm;*
-
-d. *«Matrizes de plano focal»«qualificadas para uso espacial» que possuam mais de 2 048 elementos por matriz e um pico de resposta na gama de comprimentos de onda superiores a 300 nm mas não superiores a 900 nm;*
+d. «Matrizes de plano focal»«qualificadas para uso espacial» que possuam mais de 2 048 elementos por matriz e um pico de resposta na gama de comprimentos de onda superiores a 300 nm mas não superiores a 900 nm;
 
 2. Tubos intensificadores de imagem e componentes especialmente concebidos esses tubos, como se segue:
 

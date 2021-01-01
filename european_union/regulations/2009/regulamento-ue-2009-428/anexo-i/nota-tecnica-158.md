@@ -1,21 +1,15 @@
 #### Nota técnica:
 
-*Em 9A111, os motores de detonação utilizam a detonação para produzir um aumento da pressão efetiva na câmara de combustão. São exemplos de motores de detonação os motores de detonação pulsada, os motores de detonação rotativa ou os motores de ondas de detonação contínuas.*
+*Os conectores interandares referidos em 9A121 incluem também os conectores elétricos instalados entre o «míssil», o veículo lançador espacial ou o foguete-sonda e a respetiva carga útil.*
 
-9A112«Veículos aéreos não tripulados» («UAV»), exceto os especificados em 9A012, como se segue:
+9A350Sistemas de pulverização ou de vaporização, especialmente concebidos ou modificados para instalação em aeronaves, «veículos mais leves do que o ar» ou veículos aéreos não tripulados, e componentes especialmente concebidos para os mesmos, como se segue:
 
-a. «Veículos aéreos não tripulados» («UAV»), capazes de um alcance de 300 km;
+a. Sistemas completos de pulverização ou de vaporização capazes de emitir, a partir de uma suspensão líquida, uma gotícula inicial de «DMV» inferior a 50 μm com um débito superior a dois litros por minuto;
 
-b. «Veículos aéreos não tripulados» («UAV»), com todas as seguintes características:
+b. Bombas pulverizadoras ou baterias de unidades geradoras de aerossóis capazes de emitir, a partir de uma suspensão líquida, uma gotícula inicial de «DMV» inferior a 50 μm com um débito superior a dois litros por minuto;
 
-1. Com qualquer das seguintes características:
+c. Unidades geradoras de aerossóis especialmente concebidas para serem integradas nos sistemas especificados em 9A350.a. e.b.
 
-a. Capacidade de comando de voo e navegação autónomos; ou
+*Nota:* *As unidades geradoras de aerossóis são dispositivos especialmente concebidos ou modificados para instalação em aeronaves, tais como bicos de projeção, atomizadores de tambor rotativo e dispositivos similares.*
 
-b. Capacidade de voo controlado fora do campo de visão direta com a intervenção de um operador humano; e
-
-2. Com qualquer das seguintes características:
-
-a. Com um sistema/mecanismo de pulverização de aerossóis de capacidade superior a 20 litros; ou
-
-b. Concebidos ou modificados de forma a incluir um sistema/mecanismo de pulverização de aerossóis com capacidade superior a 20 litros.
+*Nota:* *9A350 não abrange os sistemas de pulverização ou de vaporização e respetivos componentes, em relação aos quais tenha sido demonstrado que não são capazes de disseminar agentes biológicos sob a forma de aerossóis infecciosos.*

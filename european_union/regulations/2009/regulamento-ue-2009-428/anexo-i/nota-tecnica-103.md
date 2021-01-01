@@ -1,87 +1,17 @@
 #### Nota técnica:
 
-*«Espelhos deformáveis» são espelhos com qualquer das seguintes características:*
+*«Pulsados não repetitivos» refere-se aos «lasers» que ou produzem um único impulso de saída ou cujo intervalo entre impulsos excede um minuto.*
 
-a. *Uma única superfície ótica refletora contínua que é deformada de forma dinâmica pela aplicação de binários ou forças individuais para compensar distorções na onda ótica incidente no espelho; ou*
+*Nota 3:* *6A005 abrange os «lasers» de fibras.*
 
-b. *Elementos óticos refletores múltiplos que podem ser individual e dinamicamente reposicionados pela aplicação de binários ou forças para compensar distorções na onda ótica incidente no espelho.*
+*Nota 4:* *O estatuto dos «lasers» que incorporam conversores de frequências (ou seja, alterações do comprimento de onda) por outros meios que não o bombeamento de um «laser» por outro «laser» é determinado pela aplicação dos parâmetros de controlo tanto à saída do «laser» de bombeamento como à saída ótica após a conversão de frequência.*
 
-*Os «espelhos deformáveis» são também conhecidos por espelhos óticos adaptativos.*
+*Nota 5:* *6A005 não abrange os seguintes «lasers»:*
 
-2. Espelhos monolíticos leves de «densidade equivalente» média inferior a 30 kg/m^2^ e massa total superior a 10 kg;
+a. *de rubis com uma energia de saída inferior a 20 J;*
 
-*Nota:* *6A004.a.2. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.*
+b. *de azoto;*
 
-3. Estruturas especulares «compósitas» ou celulares leves de «densidade equivalente» média inferior a 30 kg/m^2^ e massa total superior a 2 kg;
+c. *de crípton.*
 
-*Nota:* *6A004.a.3. não abrange os espelhos especialmente concebidos para a radiação solar direta de instalações heliostáticas terrestres.*
-
-4. Espelhos especialmente concebidos para suportes de espelhos direcionadores de feixes especificados em 6A004.d.2.a. cujo plano ótico não apresente desvios superiores a λ/10 (λ corresponde a 633 nm) e com qualquer das seguintes características:
-
-a. Diâmetro ou comprimento do eixo principal igual ou superior a 100 mm; ou
-
-b. Com todas as seguintes características:
-
-1. Diâmetro ou comprimento do eixo principal superior a 50 mm mas inferior a 100 mm; e
-
-2. Um dos limiares de danos induzidos por laser seguintes:
-
-a. Superior a 10 kW/cm^2^ com um «laser contínuo»; ou
-
-b. Superior a 20 J/cm^2^ utilizando impulsos «laser» de 20 ns com uma frequência de repetição de 20 Hz;
-
-b. Componentes óticos de selenieto de zinco (ZnSe) ou de sulfureto de zinco (ZnS) transmissores na gama de comprimentos de onda superiores a 3 000 nm, mas não superiores a 25 000 nm, que possuam qualquer das seguintes características:
-
-1. Volume superior a 100 cm^3^; ou
-
-2. Diâmetro ou comprimento do eixo principal superior a 80 mm e espessura (profundidade) superior a 20 mm;
-
-c. Componentes de sistemas óticos «qualificados para uso espacial», como se segue:
-
-1. Componentes tornados mais leves, até menos de 20 %, em termos de «densidade equivalente», relativamente a uma peça maciça de referência de abertura e espessura idênticas;
-
-2. Substratos em bruto e substratos tratados com revestimentos superficiais (monocamada ou em camadas múltiplas, metálicos ou dielétricos, condutores, semicondutores ou isolantes) ou com películas protetoras;
-
-3. Segmentos ou conjuntos de espelhos concebidos para serem montados no espaço de forma a constituírem um sistema ótico de abertura coletora equivalente ou superior ao de uma ótica única com 1 metro de diâmetro;
-
-4. Componentes fabricados a partir de materiais «compósitos» de coeficiente de dilatação térmica linear, em qualquer direção de coordenadas, igual ou inferior a 5 × 10^–6^/K;
-
-d. Equipamentos óticos de controlo, como se segue:
-
-1. Equipamento especialmente concebido para manter a qualidade da superfície ou a orientação dos componentes «qualificados para uso espacial» especificados em 6A004.c.1 ou 6A004.c.3.;
-
-2. Equipamento de direcionamento, seguimento, estabilização ou de alinhamento do ressoador, como se segue:
-
-a. Suportes de espelhos direcionadores de feixes concebidos para espelhos de diâmetro ou comprimento do eixo principal superior a 50 mm e com todas as seguintes características, e os equipamentos de controlo eletrónicos especialmente concebidos para os mesmos:
-
-1. Deslocação angular máxima igual ou superior a ±26 mrad;
-
-2. Frequência de ressonância mecânica igual ou superior a 500 Hz; e
-
-3. «Precisão» angular igual ou inferior (melhor) a 10 μrad (microrradianos);
-
-b. Equipamentos de alinhamento de ressoadores com larguras de banda iguais ou superiores a 100 Hz e «precisão» igual ou inferior (melhor) a 10 μrad;
-
-3. Suspensões por cardãs com todas as seguintes características:
-
-a. Movimento giratório máximo superior a 5 °;
-
-b. Largura de banda igual ou superior a 100 Hz;
-
-c. Erros de apontamento angular iguais ou inferiores a 200 μrad (microrradianos); e
-
-d. Com qualquer das seguintes características:
-
-1. Diâmetro ou comprimento do eixo principal superior a 0,15 m, mas não superior a 1 m e capacidade para acelerações angulares superiores a 2 rad (radianos)/s^2^; ou
-
-2. Diâmetro ou comprimento do eixo principal superior a 1 m e capacidade para acelerações angulares superiores a 0,5 rad (radianos)/s^2^;
-
-4. Não utilizado.
-
-e. «Elementos óticos asféricos» com todas as seguintes características:
-
-1. Dimensão máxima da abertura ótica superior a 400 mm;
-
-2. Rugosidade da superfície inferior a 1 nm (rms) para comprimentos da amostra iguais ou superiores a 1 mm; e
-
-3. Valor absoluto do coeficiente de dilatação térmica linear inferior a 3×10^–6^/K a 25 °C.
+*Nota 6:* *Para efeitos de 6A005.a. e 6A005.b., «modo transversal único» refere-se a «lasers» com um perfil de feixe integrando um fator M^2^ inferior a 1,3, ao passo que o «modo transversal múltiplo» se refere aos «lasers» com um perfil de feixe integrando um fator M^2^ igual ou superior a 1,3.*

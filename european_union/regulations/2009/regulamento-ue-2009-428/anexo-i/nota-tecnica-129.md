@@ -1,15 +1,17 @@
 #### Nota técnica:
 
-*Os «seguidores de estrelas» são também referidos como sensores de atitude estelar ou giroastrobússolas.*
+*«Gestão de potência» — Alteração da potência transmitida do sinal do altímetro, de forma que a potência recebida à altitude da «aeronave» esteja sempre ao nível mínimo necessário para determinar a altitude.*
 
-7A005Equipamentos de receção para «sistema de navegação por satélite» com qualquer das seguintes características e componentes especialmente concebidos para os mesmos:
+7A008Sistemas de navegação acústica subaquática, que utilizem registos de velocidade de Doppler ou de correlação da velocidade integrados com uma fonte de rumo, com uma «precisão» de posicionamento igual ou inferior a (melhor que) 3 % da distância percorrida de «erro circular provável» («CEP»), e componentes especialmente concebidos para os mesmos.
 
-*N.B.* *VER TAMBÉM 7A105.*
+*Nota:* *7A008 não abrange sistemas de controlo especialmente concebidos para serem instalados em navios de superfície ou sistemas que exigem balizas ou boias acústicas para fornecer dados de posicionamento.*
 
-*N.B.* *Para os equipamentos especialmente concebidos para uso militar, VER A LISTA DE MATERIAL DE GUERRA.*
+*N.B.* *Ver 6A001.a. para sistemas acústicos, e 6A001.b. para equipamentos de registo com sonar de correlação da velocidade e de velocidade de Doppler.*
 
-a. Que utilizem um algoritmo de decifragem especialmente concebido ou modificado para uso governamental para aceder ao código telemétrico de posição e tempo; ou
+7A101Acelerómetros lineares, exceto os especificados em 7A001, concebidos para serem utilizados em sistemas de navegação inercial ou em sistemas de orientação de todos os tipos, utilizáveis em «mísseis», com todas as seguintes características e componentes especialmente concebidos para os mesmos:
 
-b. Que utilizem «sistemas de antenas adaptativas».
+a. «Repetibilidade» de «polarização» inferior a (melhor que) 1 250 micro g; e
 
-*Nota:* *7A005.b. não abrange os equipamentos de receção para «sistemas de navegação por satélite» que só utilizam componentes concebidos para filtrar, comutar ou combinar sinais provenientes de múltiplas antenas omnidirecionais que não implementam técnicas de antenas adaptativas.*
+b. «Repetibilidade» de «fator de escala» inferior a (melhor que) 1 250 ppm;
+
+*Nota:* *7A101 não abrange os acelerómetros especialmente concebidos e desenvolvidos como sensores de medição durante a perfuração para utilização em operações de perfuração de poços.*

@@ -506,29 +506,29 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-99.md)
 
+[Notas técnicas:](anexo-i/notas-tecnicas-48.md)
+
+[Notas técnicas:](anexo-i/notas-tecnicas-49.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-100.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-101.md)
 
-[Notas técnicas:](anexo-i/notas-tecnicas-48.md)
-
-[Notas técnicas:](anexo-i/notas-tecnicas-49.md)
+[Notas técnicas:](anexo-i/notas-tecnicas-50.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-102.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-103.md)
 
-[Notas técnicas:](anexo-i/notas-tecnicas-50.md)
-
 [Nota técnica:](anexo-i/nota-tecnica-104.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-105.md)
 
+[Notas técnicas:](anexo-i/notas-tecnicas-51.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-106.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-107.md)
-
-[Notas técnicas:](anexo-i/notas-tecnicas-51.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-108.md)
 
@@ -544,43 +544,43 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-114.md)
 
+[Notas técnicas:](anexo-i/notas-tecnicas-52.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-115.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-116.md)
-
-[Notas técnicas:](anexo-i/notas-tecnicas-52.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-117.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-118.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-119.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-120.md)
-
 [6BEquipamentos de ensaio, de inspeção e de produção](anexo-i/6bequipamentos-de-ensaio-de-inspecao-e-de-producao.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-121.md)
+[Nota técnica:](anexo-i/nota-tecnica-119.md)
 
 [6CMateriais](anexo-i/6cmateriais.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-122.md)
+[Nota técnica:](anexo-i/nota-tecnica-120.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-53.md)
 
 [6DSoftware](anexo-i/6dsoftware.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-123.md)
+[Nota técnica:](anexo-i/nota-tecnica-121.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-124.md)
+[Nota técnica:](anexo-i/nota-tecnica-122.md)
 
 [6ETecnologia](anexo-i/6etecnologia.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-125.md)
+[Nota técnica:](anexo-i/nota-tecnica-123.md)
 
 ### CATEGORIA 7 — NAVEGAÇÃO E AVIÓNICA
 
 [7ASistemas, equipamentos e componentes](anexo-i/7asistemas-equipamentos-e-componentes.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-124.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-125.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-126.md)
 
@@ -590,23 +590,19 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-129.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-130.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-131.md)
-
 [Notas técnicas:](anexo-i/notas-tecnicas-54.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-55.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-132.md)
+[Nota técnica:](anexo-i/nota-tecnica-130.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-56.md)
 
+[Nota técnica:](anexo-i/nota-tecnica-131.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-132.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-133.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-134.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-135.md)
 
 [7BEquipamentos de ensaio, de inspeção e de produção](anexo-i/7bequipamentos-de-ensaio-de-inspecao-e-de-producao.md)
 
@@ -616,9 +612,13 @@
 
 [7DSoftware](anexo-i/7dsoftware.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-136.md)
+[Nota técnica:](anexo-i/nota-tecnica-134.md)
 
 [7ETecnologia](anexo-i/7etecnologia.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-135.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-136.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-137.md)
 
@@ -628,37 +628,37 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-140.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-141.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-142.md)
-
 ### CATEGORIA 8 — ENGENHARIA NAVAL
 
 [8ASistemas, equipamentos e componentes](anexo-i/8asistemas-equipamentos-e-componentes.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-58.md)
 
+[Nota técnica:](anexo-i/nota-tecnica-141.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-142.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-143.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-144.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-145.md)
 
 [8BEquipamentos de ensaio, de inspeção e de produção](anexo-i/8bequipamentos-de-ensaio-de-inspecao-e-de-producao.md)
 
 [8CMateriais](anexo-i/8cmateriais.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-146.md)
+[Nota técnica:](anexo-i/nota-tecnica-144.md)
 
 [8DSoftware](anexo-i/8dsoftware.md)
 
 [8ETecnologia](anexo-i/8etecnologia.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-147.md)
+[Nota técnica:](anexo-i/nota-tecnica-145.md)
 
 ### CATEGORIA 9 — AEROSPAÇO E PROPULSÃO
 
 [9ASistemas, equipamentos e componentes](anexo-i/9asistemas-equipamentos-e-componentes.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-146.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-147.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-148.md)
 
@@ -670,35 +670,31 @@
 
 [Nota técnica:](anexo-i/nota-tecnica-152.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-153.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-154.md)
-
 [Notas técnicas:](anexo-i/notas-tecnicas-59.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-60.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-61.md)
 
+[Nota técnica:](anexo-i/nota-tecnica-153.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-154.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-155.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-156.md)
+
+[Notas técnicas:](anexo-i/notas-tecnicas-62.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-157.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-158.md)
 
-[Notas técnicas:](anexo-i/notas-tecnicas-62.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-159.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-160.md)
-
 [Notas técnicas:](anexo-i/notas-tecnicas-63.md)
 
 [9BEquipamentos de ensaio, de inspeção e de produção](anexo-i/9bequipamentos-de-ensaio-de-inspecao-e-de-producao.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-161.md)
+[Nota técnica:](anexo-i/nota-tecnica-159.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-64.md)
 
@@ -706,37 +702,37 @@
 
 [Notas técnicas:](anexo-i/notas-tecnicas-66.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-162.md)
+[Nota técnica:](anexo-i/nota-tecnica-160.md)
 
 [9CMaterials](anexo-i/9cmaterials.md)
 
 [9DSoftware](anexo-i/9dsoftware.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-163.md)
+[Nota técnica:](anexo-i/nota-tecnica-161.md)
 
 [9ETecnologia](anexo-i/9etecnologia.md)
 
-[Nota técnica:](anexo-i/nota-tecnica-164.md)
+[Nota técnica:](anexo-i/nota-tecnica-162.md)
 
 [Notas técnicas:](anexo-i/notas-tecnicas-67.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-163.md)
+
+[Nota técnica:](anexo-i/nota-tecnica-164.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-165.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-166.md)
 
+[Notas técnicas:](anexo-i/notas-tecnicas-68.md)
+
 [Nota técnica:](anexo-i/nota-tecnica-167.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-168.md)
 
-[Notas técnicas:](anexo-i/notas-tecnicas-68.md)
-
 [Nota técnica:](anexo-i/nota-tecnica-169.md)
 
 [Nota técnica:](anexo-i/nota-tecnica-170.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-171.md)
-
-[Nota técnica:](anexo-i/nota-tecnica-172.md)
 
 ## ANEXO II-A
 
@@ -744,7 +740,7 @@
 
 ### (a que se refere o artigo 9.º, n.º 1, do presente regulamento)
 
-[Exportações para: Austrália, Canadá, Japão, Nova Zelândia, Noruega, Suíça, incluindo o Listenstaine, e Estados Unidos da América](anexo-ii-a/exportacoes-para-australia-canada-japao-nova-zelandia-norueg.md)
+[Exportações para: Austrália, Canadá, Japão, Nova Zelândia, Noruega, Suíça, incluindo o Listenstaine, Reino Unido e Estados Unidos da América](anexo-ii-a/exportacoes-para-australia-canada-japao-nova-zelandia-norueg.md)
 
 ## ANEXO II-B
 
@@ -830,26 +826,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 335 de 13.12.2008, p. 99.
+> ([^1^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 335 de 13.12.2008, p. 99.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 82 de 22.3.1997, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0002)) JO L 82 de 22.3.1997, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 281 de 23.11.1995, p. 31.
+> ([^3^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0003)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 8 de 12.1.2001, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 145 de 31.5.2001, p. 43.
+> ([^5^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0005)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0006)) https://www.australiagroup.net/
+> ([^6^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0006)) https://www.australiagroup.net/
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0007)) http://mtcr.info/
+> ([^7^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0007)) http://mtcr.info/
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0008)) http://www.nuclearsuppliersgroup.org/
+> ([^8^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0008)) http://www.nuclearsuppliersgroup.org/
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0009)) http://www.wassenaar.org/
+> ([^9^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0009)) http://www.wassenaar.org/
 
-> ([^10^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0010)) https://www.opcw.org/chemical-weapons-convention
+> ([^10^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0010)) https://www.opcw.org/chemical-weapons-convention
 
-> ([^11^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
+> ([^11^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0011)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/a4117581-6ae3-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0013)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.
+> ([^12^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0013)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0014)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.

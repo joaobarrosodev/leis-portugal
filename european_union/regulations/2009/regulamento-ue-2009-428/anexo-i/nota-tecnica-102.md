@@ -1,19 +1,11 @@
 #### Nota técnica:
 
-*Para efeitos de 6A004.a., o limiar de danos induzidos por laser (LIDT) é medido de acordo com a norma ISO 21254-1:2011.*
+*Para efeitos de 6A004.f., «frequência de registo» é uma frequência à qual todos os «píxeis ativos» na «matriz de plano focal» estão integrados para gravar imagens projetadas pela ótica dos sensores de frente de onda.*
 
-*N.B.* *Para os espelhos óticos especialmente concebidos para equipamento litográfico, ver 3B001.*
+6A005«Lasers», exceto os especificados em 0B001.g.5. ou 0B001.h.6., componentes e equipamentos óticos, como se segue:
 
-1. «Espelhos deformáveis» com uma abertura ótica ativa superior a 10 mm e com qualquer das seguintes características, e componentes especialmente concebidos para os mesmos;
+*N.B.* *VER TAMBÉM 6A205.*
 
-a. Com todas as seguintes características:
+*Nota 1*: *Os «lasers» pulsados abrangem os que funcionam num modo de ondas contínuas com sobreposição de impulsos.*
 
-1. Frequência de ressonância mecânica igual ou superior a 750 Hz; e
-
-2. Mais de 200 atuadores; ou
-
-b. Um dos limiares de danos induzidos por laser seguintes:
-
-1. Superior a 1 kW/cm^2^ com um «laser contínuo»; ou
-
-2. Superior a 2 J/cm^2^ utilizando impulsos «laser» de 20 ns com uma frequência de repetição de 20 Hz;
+*Nota 2:* *Os «lasers» de excímeros, de semicondutores, químicos, de CO, de CO2 bem como os «lasers» de Nd:vidro «pulsados não repetitivos» são especificados apenas em 6A005.d.*

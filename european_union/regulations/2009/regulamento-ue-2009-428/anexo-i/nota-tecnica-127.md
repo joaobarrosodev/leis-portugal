@@ -1,5 +1,15 @@
 #### Nota técnica:
 
-*Os parâmetros de desempenho em 7A003.a.1., 7A003.a.2. e 7A003.a.3. aplicam-se normalmente a «equipamentos ou sistemas de medição inercial» concebidos para «aeronaves», veículos e navios, respetivamente. Estes parâmetros resultam da utilização de referências especializadas de ajuda não relacionadas com o posicionamento (por exemplo, altímetro, odómetro, registo da velocidade). Em consequência, os valores de desempenho especificados não podem ser facilmente convertidos entre estes parâmetros. Os equipamentos concebidos para múltiplas plataformas são avaliados em relação a cada entrada aplicável — 7A003.a.1., 7A003.a.2. ou 7A003.a.3.*
+*Os «seguidores de estrelas» são também referidos como sensores de atitude estelar ou giroastrobússolas.*
 
-b. Concebidos para «aeronaves», veículos terrestres ou navios, com uma «referência de ajuda ao posicionamento» integrada e indicando a posição após a perda de todas as «referências de ajuda ao posicionamento» por um período até 4 minutos, com uma «precisão» inferior a (melhor que) 10 metros «CEP»;
+7A005Equipamentos de receção para «sistema de navegação por satélite» com qualquer das seguintes características e componentes especialmente concebidos para os mesmos:
+
+*N.B.* *VER TAMBÉM 7A105.*
+
+*N.B.* *Para os equipamentos especialmente concebidos para uso militar, VER A LISTA DE MATERIAL DE GUERRA.*
+
+a. Que utilizem um algoritmo de decifragem especialmente concebido ou modificado para uso governamental para aceder ao código telemétrico de posição e tempo; ou
+
+b. Que utilizem «sistemas de antenas adaptativas».
+
+*Nota:* *7A005.b. não abrange os equipamentos de receção para «sistemas de navegação por satélite» que só utilizam componentes concebidos para filtrar, comutar ou combinar sinais provenientes de múltiplas antenas omnidirecionais que não implementam técnicas de antenas adaptativas.*

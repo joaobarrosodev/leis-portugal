@@ -1,31 +1,49 @@
 #### Nota técnica:
 
-*As «alterações anormais do estado da aeronave» incluem danos estruturais em voo, perda de impulso do motor, avaria das superfícies de controlo ou movimentos da carga que provocam desestabilização.*
+*O objetivo de 8A002.a.4. não deve ser contrariado pela exportação de «espumas sintáticas» especificadas em 8C001 quando tenha sido efetuada uma etapa intermédia do processo de fabrico e o componente não se encontre ainda na sua forma final.*
 
-3. Desempenha as funções especificadas em 7E004.b.5.; ou
+b. Sistemas especialmente concebidos ou modificados para o controlo automático dos movimentos de veículos submersíveis especificados em 8A001 que utilizem dados de navegação, disponham de servocomandos em circuito fechado e possuam qualquer das seguintes características:
 
-*Nota:* *7E004.b.7.b.3. não abrange os pilotos automáticos.*
+1. Permitam movimentar o veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água;
 
-4. Permite à «aeronave» realizar um voo estável e controlado, exceto durante a descolagem ou a aterragem, com um ângulo de ataque superior a 18 graus, 15 graus de ângulo de derrapagem, 15 graus/segundo de velocidade de picada ou de guinada ou 90 graus/segundo de velocidade rolamento;
+2. Permitam manter a posição do veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água; ou
 
-8. «Tecnologia»«necessária» para estabelecer os requisitos funcionais dos «sistemas de controlo de voo por sinais elétricos» para reunir todas as seguintes características:
+3. Permitam manter a posição do veículo num raio de 10 m em relação a um cabo assente ou enterrado no fundo marinho;
 
-a. Não haver perda de controlo da «aeronave» no caso de uma sequência consecutiva de duas anomalias separadas no «sistema de controlo de voo por sinais elétricos»; e
+c. Dispositivos de fibras óticas para penetração de cascos pressurizados;
 
-b. Probabilidade de perda de controlo da «aeronave» ser inferior a (melhor que) 1 × 10^–9^ anomalias por hora de voo;
+d. Sistemas de visão subaquáticos com todas as seguintes características:
 
-*Nota:* *7E004.b. não abrange a «tecnologia» associada a elementos e utilitários informáticos comuns (por exemplo, aquisição do sinal de entrada, transmissão do sinal de saída, carregamento de programas informáticos e de dados, teste integrado, mecanismos de programação de tarefas) que não fornecem uma função específica de controlo de voo.*
+1. Especialmente concebidos ou modificados para comando à distância com um veículo subaquático; e
 
-c. «Tecnologia» para o «desenvolvimento» de sistemas de helicópteros, como se segue:
+2. Utilizam uma das seguintes técnicas para minimizar os efeitos da retrodifusão:
 
-1. Comandos de voo multiaxiais que utilizem sinais elétricos ou sinais optoeletrónicos e que combinem num só elemento de comando as funções de dois ou mais dos seguintes comandos:
+a. Dispositivos tomoscópicos de impulsos luminosos; ou
 
-a. Comandos do passo coletivo;
+b. Sistemas laser tomoscópicos;
 
-b. Comandos do passo cíclico;
+e. Não utilizado;
 
-c. Comandos de guinada;
+f. Não utilizado;
 
-2. «Sistemas antitorque ou sistemas de controlo direcional controlados por circulação»;
+g. Sistemas de iluminação especialmente concebidos ou modificados para utilização subaquática, como se segue:
 
-3. Pás de rotor que incorporem «perfis aerodinâmicos de geometria variável» utilizados em sistemas com controlo individual das pás.
+1. Sistemas de iluminação estroboscópicos capazes de produzir uma energia luminosa superior a 300 J por flash e uma velocidade de flash superior a 5 flashes por segundo;
+
+2. Sistemas de iluminação de arco de árgon especialmente concebidos para utilização a profundidades superiores a 1 000 m;
+
+h. «Robôs» especialmente concebidos para utilização subaquática, comandados por computadores específicos e com qualquer das seguintes características:
+
+1. Sistemas de comando do «robô» fazendo uso de informações provenientes de sensores que meçam a força ou o binário aplicados a um objeto exterior, a distância a um objeto exterior ou a perceção tátil de um objeto exterior pelo «robô»; ou
+
+2. Possibilidade de exercerem uma força igual ou superior a 250 N ou um binário igual ou superior a 250 Nm e que utilizem ligas de titânio ou «materiais fibrosos ou filamentosos»«compósitos» nos seus elementos estruturais;
+
+i. Manipuladores articulados comandados à distância especialmente concebidos ou modificados para serem utilizados com veículos submersíveis e com qualquer das seguintes características:
+
+1. Sistemas de comando do manipulador fazendo uso de informações provenientes de sensores que medem qualquer dos seguintes parâmetros:
+
+a. O binário ou a força aplicada a um objeto exterior; ou
+
+b. A perceção tátil de um objeto exterior pelo manipulador; ou
+
+2. Comandados por técnicas mestre-escravo proporcionais e com cinco ou mais graus de «liberdade de movimento»;

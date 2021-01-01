@@ -1,25 +1,21 @@
 #### Nota técnica:
 
-*Exemplos de métodos utilizados para conseguir o controlo do vetor de impulso especificado em 9A108.c.:*
+*Em 9A111, os motores de detonação utilizam a detonação para produzir um aumento da pressão efetiva na câmara de combustão. São exemplos de motores de detonação os motores de detonação pulsada, os motores de detonação rotativa ou os motores de ondas de detonação contínuas.*
 
-1. *Tubeira flexível;*
+9A112«Veículos aéreos não tripulados» («UAV»), exceto os especificados em 9A012, como se segue:
 
-2. *Injeção de fluido ou de gás secundário;*
+a. «Veículos aéreos não tripulados» («UAV»), capazes de um alcance de 300 km;
 
-3. *Motor ou tubeira orientáveis;*
+b. «Veículos aéreos não tripulados» («UAV»), com todas as seguintes características:
 
-4. *Deflexão do fluxo de gases de escape (palhetas ou sondas); ou*
+1. Com qualquer das seguintes características:
 
-5. *Compensadores de impulso.*
+a. Capacidade de comando de voo e navegação autónomos; ou
 
-9A109Propulsores de foguete híbridos e componentes especialmente concebidos para os mesmos, como se segue:
+b. Capacidade de voo controlado fora do campo de visão direta com a intervenção de um operador humano; e
 
-a. Propulsores de foguete híbridos utilizáveis em sistemas completos de foguetes ou em veículos aéreos não tripulados, capazes de um alcance de 300 km, exceto os especificados em 9A009, com uma capacidade total de impulso igual ou superior a 0,841 MNs, e componentes especialmente concebidos para os mesmos;
+2. Com qualquer das seguintes características:
 
-b. Componentes especialmente concebidos para propulsores de foguete híbridos especificados em 9A009 utilizáveis em «mísseis».
+a. Com um sistema/mecanismo de pulverização de aerossóis de capacidade superior a 20 litros; ou
 
-*N.B.* *VER TAMBÉM 9A009 E 9A119.*
-
-9A110Estruturas e laminados compósitos e respetivos produtos, exceto os especificados em 9A010, especialmente concebidos para utilização em «mísseis» ou nos subsistemas especificados em 9A005, 9A007, 9A105, 9A106.c., 9A107, 9A108.c., 9A116 ou 9A119.
-
-*N.B.* *VER TAMBÉM 1A002.*
+b. Concebidos ou modificados de forma a incluir um sistema/mecanismo de pulverização de aerossóis com capacidade superior a 20 litros.

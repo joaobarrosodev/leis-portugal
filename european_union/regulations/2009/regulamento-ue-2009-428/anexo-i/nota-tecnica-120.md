@@ -1,77 +1,69 @@
 #### Nota técnica:
 
-*O termo Gy (silício) refere-se à energia, em Joules por kg, absorvida por uma amostra de silício não protegida exposta a radiações ionizantes.*
+*Por «fração molar» entende-se a razão entre o número de moles de ZnTe e o número total de moles de CdTe e ZnTe presentes no cristal.*
 
-6A205«Lasers», amplificadores e osciladores para «lasers» não especificados em 0B001.g.5., 0B001.h.6. e 6A005, como se segue:
+6C004Materiais óticos, como se segue:
 
-*N.B.* *Para os lasers de vapor de cobre, ver 6A005.b.*
+a. «Substratos em bruto» de selenieto de zinco (ZnSe) e de sulfureto de zinco (ZnS) obtidos por deposição química em fase vapor, com qualquer das seguintes características:
 
-a. «Lasers» iónicos de árgon com ambas as seguintes características:
+1. Volume superior a 100 cm^3^; ou
 
-1. Funcionamento a comprimentos de onda compreendidos entre 400 nm e 515 nm; e
+2. Diâmetro superior a 80 mm e espessura igual ou superior a 20 mm;
 
-2. «Potência de saída média» superior a 40 W;
+b. Materiais eletro-óticos e materiais óticos não lineares, como se segue:
 
-b. Osciladores para lasers de corantes de modo único pulsados sintonizáveis, com todas as seguintes características:
+1. Arsenato de potássio e titanilo (KTA) (CAS 59400-80-5);
 
-1. Funcionamento a comprimentos de onda compreendidos entre 300 nm e 800 nm;
+2. Selenieto de prata e gálio (AgGaSe2, também designado por AGSE) (CAS 12002-67-4);
 
-2. «Potência de saída média» superior a 1 W;
+3. Selenieto de tálio e arsénio (Tl3AsSe3, também designado por TAS) (CAS 16142-89-5);
 
-3. Frequência de repetição superior a 1 kHz; e
+4. Fosforeto de germânio e zinco (ZnGeP2, também designado por ZGP, bifosforeto de germânio e zinco ou difosfoforeto de germânio e zinco); ou
 
-4. Duração do impulso inferior a 100 ns;
+5. Selenieto de gálio (GaSe) (CAS 12024-11-2);
 
-c. Amplificadores e osciladores para lasers de corantes pulsados sintonizáveis, com todas as seguintes características:
+c. Materiais óticos não lineares, exceto os especificados em 6C004.b., com qualquer das seguintes características:
 
-1. Funcionamento a comprimentos de onda compreendidos entre 300 nm e 800 nm;
+1. Com todas as seguintes características:
 
-2. «Potência de saída média» superior a 30 W;
+a. Suscetibilidade não linear de terceira ordem dinâmica (também conhecida como não estacionária) (χ^(3)^, chi 3) de 10^–6^ m^2^/V^2^ ou mais; e
 
-3. Frequência de repetição superior a 1 kHz; e
+b. Tempo de resposta inferior a 1 ms; ou
 
-4. Duração do impulso inferior a 100 ns;
+2. Suscetibilidade não linear de segunda ordem (χ^(2)^, chi 2) de 3,3×10^–11^ m/V ou mais;
 
-*Nota:* *6A205.c. não abrange os osciladores de modo único.*
+d. «Substratos em bruto» de carboneto de silício ou depósitos berílio/berílio (Be/Be) de diâmetro ou comprimento do eixo principal superior a 300 mm;
 
-d. «Lasers» pulsados de dióxido de carbono (CO2) com todas as seguintes características:
+e. Vidro, incluindo sílica fundida, vidro fosfatado, vidro fluorofosfatado, fluoreto de zircónio (ZrF4) (CAS 7783-64-4) e fluoreto de háfnio (HfF4 ) (CAS 13709-52-9), com todas as seguintes características:
 
-1. Funcionamento a comprimentos de onda compreendidos entre 9 000 nm e 11 000 nm;
+1. Concentração do ião hidroxilo (OH-) inferior a 5 ppm;
 
-2. Frequência de repetição superior a 250 Hz;
+2. Teor de impurezas metálicas inferior a 1 ppm; e
 
-3. «Potência de saída média» superior a 500 W; e
+3. Grande homogeneidade (em termos de variação do índice de refração), inferior a 5 × 10^–6^;
 
-4. Duração do impulso inferior a 200 ns;
+f. Diamantes artificiais, com taxa de absorção inferior a 10^–5^ cm^–1^ nos comprimentos de onda superiores a 200 nm, mas não superiores a 14 000 nm.
 
-e. Conversores Raman de para-hidrogénio concebidos para funcionar com um comprimento de onda de saída de 16 μm e uma frequência de repetição superior a 250 Hz;
+6C005Materiais para «laser», como se segue:
 
-f. «Lasers» dopados com neodímio (que não de vidro), com comprimento de onda de saída entre 1 000 nm e 1 100 nm, com uma das seguintes características:
+a. Materiais cristalinos artificiais para «lasers» em formas brutas, como se segue:
 
-1. Excitados por impulsos e de Q comutado com uma duração de impulso igual ou superior a 1 ns, e com uma das seguintes características:
+1. Safiras dopadas com titânio;
 
-a. Saída em modo transversal único com uma «potência de saída média» superior a 40 W; ou
+2. Não utilizado.
 
-b. Saída em modo transversal múltiplo com uma potência média de saída superior a 50 W; ou
+b. Fibras com duplo revestimento dopadas com metais de terras raras com qualquer das seguintes características:
 
-2. Duplicação de frequência incorporada para proporcionar um comprimento de onda de saída entre 500 e 550 nm com uma «potência de saída média» superior a 40 W;
+1. Comprimento de onda «laser» nominal de 975 nm a 1 150 nm e com todas as seguintes características:
 
-g. «Lasers» pulsados de monóxido de carbono (CO), exceto os especificados em 6A005.d.2., com todas as seguintes características:
+a. Diâmetro médio do núcleo igual ou superior a 25 μm; e
 
-1. Funcionamento a comprimentos de onda compreendidos entre 5 000 nm e 6 000 nm;
+b. «Abertura numérica» do núcleo («NA») inferior a 0,065; ou
 
-2. Frequência de repetição superior a 250 Hz;
+*Nota:* *6C005.b.1. não abrange fibras com duplo revestimento com um revestimento interior de vidro de diâmetro superior a 150 μm mas não superior a 300 μm.*
 
-3. «Potência de saída média» superior a 200 W; e
+2. Comprimento de onda «laser» nominal superior a 1 530 nm e com todas as seguintes características:
 
-4. Duração do impulso inferior a 200 ns.
+a. Diâmetro médio do núcleo igual ou superior a 20 μm; e
 
-6A225Interferómetros de velocidade para medição de velocidades superiores a 1 km/s durante períodos inferiores a 10 microssegundos.
-
-*Nota:* *6A225 abrange interferómetros de velocidade como os VISAR (Velocity Interferometer System for Any Reflec tor), DLI (Doppler Laser Interferometers) PDV (Photonic Doppler Velocimeters), também conhecidos como Het-V (Heterodyne Velocimeters).*
-
-6A226Sensores de pressão, como se segue:
-
-a. Manómetros de pressão de choque capazes de medir pressões superiores a 10 GPa, incluindo manómetros de manganina, itérbio e fluoreto de polivinilideno (PVDF) / difluoreto de polivinilideno (PVF2);
-
-b. Transdutores de pressão de quartzo para pressões superiores a 10 GPa.
+b. «Abertura numérica» do núcleo («NA») inferior a 0,1;

@@ -1,15 +1,9 @@
 #### Nota técnica:
 
-*Para efeitos de 9E003.a.1., os ensaios de vida útil à rotura sob tensão, são, regra geral, efetuados numa amostra.*
+*«Temperatura do fluxo de gás» é a temperatura total global média do fluxo de gás (estagnação) no plano do bordo de ataque do componente da turbina quando o motor funciona em «modo estacionário» à temperatura de funcionamento máxima contínua certificada ou especificada.*
 
-2. Câmaras de combustão com qualquer das seguintes características:
+6. Combinações perfil aerodinâmico-disco de lâminas que utilizem uniões em estado sólido;
 
-a. «Camisas termicamente desacopladas» concebidas para operar a uma «temperatura de saída da câmara de combustão» superior a 1 883 K (1 610 °C);
+7. Não utilizado;
 
-b. Camisas não metálicas;
-
-c. Cascas não metálicas; ou
-
-d. Camisas concebidas para operar a uma «temperatura de saída da câmara de combustão» superior a 1 883 K (1 610 °C) e com furos que satisfazem os parâmetros especificados em 9E003.c.;
-
-*Nota:* *A «tecnologia»«necessária» para os furos em 9E003.a.2. limita-se à derivação da geometria e localização dos furos.*
+8. Componentes rotativos de motores de turbina a gás «tolerantes a danos» que utilizem materiais obtidos através de processos da metalurgia dos pós especificados em 1C002.b.; ou

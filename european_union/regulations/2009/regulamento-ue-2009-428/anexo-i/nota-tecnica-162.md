@@ -1,9 +1,15 @@
 #### Nota técnica:
 
-*Em 9B116, por «mísseis» entende-se os sistemas completos de foguetes e os sistemas de veículos aéreos não tripulados capazes de um alcance superior a 300 km.*
+*Para efeitos de 9E003.a.1., os ensaios de vida útil à rotura sob tensão, são, regra geral, efetuados numa amostra.*
 
-9B117Bancos de ensaio para foguetes ou propulsores de foguete de propelente sólido ou líquido, com uma das seguintes características:
+2. Câmaras de combustão com qualquer das seguintes características:
 
-a. Capacidade para suportar um impulso superior a 68 kN; ou
+a. «Camisas termicamente desacopladas» concebidas para operar a uma «temperatura de saída da câmara de combustão» superior a 1 883 K (1 610 °C);
 
-b. Aptos a medir simultaneamente as três componentes axiais do impulso.
+b. Camisas não metálicas;
+
+c. Cascas não metálicas; ou
+
+d. Camisas concebidas para operar a uma «temperatura de saída da câmara de combustão» superior a 1 883 K (1 610 °C) e com furos que satisfazem os parâmetros especificados em 9E003.c.;
+
+*Nota:* *A «tecnologia»«necessária» para os furos em 9E003.a.2. limita-se à derivação da geometria e localização dos furos.*

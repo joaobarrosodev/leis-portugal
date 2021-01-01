@@ -1,31 +1,61 @@
 #### Nota técnica:
 
-*Em 7A105, «sistema de navegação por satélite» inclui Sistemas Globais de Navegação por Satélite (GNSS); p. ex., GPS, GLONASS, Galileo ou BeiDou) e Sistemas Regionais de Navegação por Satélite (SRNS; p. ex., NavIC, QZSS).*
+*Os sistemas de referência de atitude e de rumo «AHRS» diferem geralmente dos sistemas de navegação inercial (INS) porque fornecem informações de atitude e de rumo e, habitualmente, não fornecem informações relativas à aceleração, velocidade e posição, associadas aos sistemas de navegação inercial.*
 
-7A106Altímetros, diferentes dos especificados em 7A006, do tipo radar ou radar a laser, concebidos ou modificados para utilização em veículos lançadores espaciais especificados em 9A004 ou em foguetes-sonda especificados em 9A104.
+7D003Outro «*software*», como se segue:
 
-7A115Sensores passivos para determinação do rumo em relação a uma fonte eletromagnética específica (equipamento de radiogoniometria) ou às características do terreno, concebidos ou modificados para utilização em veículos lançadores espaciais especificados em 9A004, ou em foguetes-sonda especificados em 9A104.
+a. «*Software*» especialmente concebido ou modificado para melhorar o comportamento operacional ou reduzir o erro de navegação dos sistemas até aos níveis especificados em 7A003, 7A004 ou 7A008;
 
-*Nota:* *Os equipamentos especificados em 7A105, 7A106, e 7A115 incluem o seguinte:*
+b. «Código-fonte» para sistemas integrados híbridos que melhoram o comportamento operacional ou reduzem o erro de navegação dos sistemas até ao nível especificado em 7A003 ou 7A008, através da combinação contínua de dados do rumo com quaisquer dos seguintes dados:
 
-a. *Equipamentos de cartografia do contorno de terrenos;*
+1. Dados de velocidade fornecidos por radar ou sonar Doppler;
 
-b. *Equipamentos de cartografia de cena e correlação (analógica e digital);*
+2. Dados de referência do «sistema de navegação por satélite»; ou
 
-c. *Equipamentos de radar para navegação por efeito Doppler;*
+3. Dados fornecidos por «sistemas de navegação referenciada com recurso a bases de dados» («DBRN»);
 
-d. *Equipamentos com interferómetros passivos;*
+c. Não utilizado;
 
-e. *Equipamentos com sensores para imagiologia (ativos e passivos).*
+d. Não utilizado;
 
-7A116Sistemas de controlo de voo e servoválvulas, como se segue, concebidos ou modificados para utilização em veículos lançadores espaciais especificados em 9A004, em foguetes-sonda especificados em 9A104 ou em «mísseis».
+e. «*Software*» de Conceção Assistida por Computador (CAD) especialmente concebido para o «desenvolvimento» de «sistemas de controlo ativo de voo», comandos de voo multiaxiais que utilizem sinais elétricos (*fly-by-wire*) ou optoeletrónicos (*fly-by-light*) para helicópteros ou «sistemas antitorque ou sistemas de controlo direcional controlados por circulação» para helicópteros, cuja «tecnologia» seja especificada em 7E004.b.1., 7E004.b.3. a 7E004.b.5., 7E004.b.7., 7E004.b.8., 7E004.c.1. ou 7E004.c.2.
 
-a. Sistemas de controlo de voo pneumáticos, hidráulicos, mecânicos, eletro-óticos ou eletromecânicos [incluindo sistemas de controlo do tipo por sinais elétricos (*fly-by-wire*) ou optoeletrónicos (*fly-by-light*)];
+7D004«Código-fonte» que incorpora a «tecnologia» de «desenvolvimento» especificada em 7E004.a.2., 7E004.a.3., 7E004.a.5., 7E004.a.6. ou 7E004.b., para qualquer um dos sistemas seguintes:
 
-b. Equipamentos de controlo da atitude;
+a. Sistemas digitais de gestão de voo para «controlo total de voo»;
 
-c. Servoválvulas de controlo de voo concebidas ou modificadas para os sistemas especificados em 7A116.a. ou 7A116.b. e concebidas ou modificadas para funcionar em ambiente vibratório de mais de 10 g rms entre 20 Hz e 2 kHz.
+b. Sistemas integrados de comando da propulsão e do voo;
 
-*Nota:* *Para a conversão de aeronaves tripuladas para funcionarem como «mísseis», 7A116 inclui os sistemas, equipamentos e válvulas concebidos ou modificados para permitir a operação de aeronaves tripuladas como veículos aéreos não tripulados.*
+c. «Sistemas por sinais elétricos (*fly-by-wire*)» ou «sistemas por sinais optoeletrónicos (*fly-by-light*)»;
 
-7A117«Conjuntos de orientação», utilizáveis em «mísseis» capazes de uma precisão de sistema igual ou inferior a 3,33 % da distância (p. ex., valor «CEP» igual ou inferior a 10 km num alcance de 300 km).
+d. «Sistemas de controlo ativo de voo» tolerantes a avarias ou autorreconfiguráveis;
+
+e. Não utilizado;
+
+f. Sistemas de dados aéreos baseados em dados estáticos de superfície; ou
+
+g. Visores tridimensionais.
+
+*Nota:* *7D004 não abrange o «código-fonte» associado a elementos e utilitários informáticos comuns (por exemplo, aquisição do sinal de entrada, transmissão do sinal de saída, carregamento de programas informáticos e de dados, teste integrado, mecanismos de programação de tarefas) que não fornecem uma função específica de controlo de voo.*
+
+7D005«*Software*» especialmente concebido para decifrar o código telemétrico de «sistemas de navegação por satélite» concebidos para uso governamental.
+
+7D101«*Software*» especialmente concebido ou modificado para a «utilização» de equipamentos especificados em 7A001 a 7A006, 7A101 a 7A106, 7A115, 7A116.a., 7A116.b., 7B001, 7B002, 7B003, 7B102 ou 7B103.
+
+7D102«*Software*» de integração, como se segue:
+
+a. «*Software*» de integração para os equipamentos especificados em 7A103.b.;
+
+b. «*Software*» de integração especialmente concebido para os equipamentos especificados em 7A003 ou 7A103.a.;
+
+c. «*Software*» de integração concebido ou modificado para os equipamentos especificados em 7A103.c.
+
+*Nota:* *Uma forma comum de «software» de integração utiliza filtragem Kalman.*
+
+7D103«*Software*» especialmente concebido para modelização ou simulação, dos «conjuntos de orientação» especificados em 7A117 ou para a sua integração na conceção com os veículos lançadores espaciais especificados em 9A004 ou os foguetes-sonda especificados em 9A104.
+
+*Nota:* *O «software» especificado em 7D103 continua sujeito a controlo quando combinado com o hardware especialmente concebido especificado em 4A102.*
+
+7D104«*Software*» especialmente concebido ou modificado para a operação ou a manutenção dos «conjuntos de orientação» especificados em 7A117.
+
+*Nota:* *7D104 inclui «software» especialmente concebido ou modificado para melhorar o desempenho dos «conjuntos de orientação» a fim de permitir alcançar ou exceder a precisão especificada em 7A117.*

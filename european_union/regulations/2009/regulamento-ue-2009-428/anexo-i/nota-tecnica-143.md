@@ -1,49 +1,25 @@
 #### Nota técnica:
 
-*O objetivo de 8A002.a.4. não deve ser contrariado pela exportação de «espumas sintáticas» especificadas em 8C001 quando tenha sido efetuada uma etapa intermédia do processo de fabrico e o componente não se encontre ainda na sua forma final.*
+*Os «sistemas ativos de redução ou de anulação do ruído» incorporam sistemas eletrónicos de controlo, capazes de reduzir ativamente as vibrações dos equipamentos através da geração de sinais antirruído ou antivibração dirigidos à fonte.*
 
-b. Sistemas especialmente concebidos ou modificados para o controlo automático dos movimentos de veículos submersíveis especificados em 8A001 que utilizem dados de navegação, disponham de servocomandos em circuito fechado e possuam qualquer das seguintes características:
+p. Sistemas de propulsão por jato com todas as seguintes características:
 
-1. Permitam movimentar o veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água;
+1. Potência de saída superior a 2,5 MW; e
 
-2. Permitam manter a posição do veículo num raio de 10 m em relação a um ponto predeterminado da coluna de água; ou
+2. Fazem uso de técnicas que utilizem tubeiras divergentes e palhetas de condicionamento do fluxo para melhorar o rendimento da propulsão ou reduzir o ruído subaquático gerado pelo sistema de propulsão;
 
-3. Permitam manter a posição do veículo num raio de 10 m em relação a um cabo assente ou enterrado no fundo marinho;
+q. Equipamento de mergulho e natação subaquática, como se segue:
 
-c. Dispositivos de fibras óticas para penetração de cascos pressurizados;
+1. Em circuito fechado (equipamento de reciclagem do ar);
 
-d. Sistemas de visão subaquáticos com todas as seguintes características:
+2. Em circuito semifechado (equipamento de reciclagem do ar);
 
-1. Especialmente concebidos ou modificados para comando à distância com um veículo subaquático; e
+*Nota:* *8A002.q. não abrange o equipamento de reciclagem do ar individual para uso pessoal quando acompanhe o respetivo utilizador.*
 
-2. Utilizam uma das seguintes técnicas para minimizar os efeitos da retrodifusão:
+*N.B.* *Para os equipamentos e os dispositivos especialmente concebidos para uso militar, VER A LISTA DE MATERIAL DE GUERRA.*
 
-a. Dispositivos tomoscópicos de impulsos luminosos; ou
+r. Sistemas acústicos com efeito dissuasivo sobre mergulhadores especificamente concebidos ou modificados para perturbar os mergulhadores e com um nível de pressão sonora igual ou superior a 190 dB (referida a 1 μPa a 1 m) a frequências iguais ou inferiores a 200 Hz.
 
-b. Sistemas laser tomoscópicos;
+*Nota 1:* *8A002.r. não abrange os sistemas de dissuasão de mergulhadores baseados em engenhos explosivos subaquáticos, pistolas de ar comprimido ou fontes combustíveis.*
 
-e. Não utilizado;
-
-f. Não utilizado;
-
-g. Sistemas de iluminação especialmente concebidos ou modificados para utilização subaquática, como se segue:
-
-1. Sistemas de iluminação estroboscópicos capazes de produzir uma energia luminosa superior a 300 J por flash e uma velocidade de flash superior a 5 flashes por segundo;
-
-2. Sistemas de iluminação de arco de árgon especialmente concebidos para utilização a profundidades superiores a 1 000 m;
-
-h. «Robôs» especialmente concebidos para utilização subaquática, comandados por computadores específicos e com qualquer das seguintes características:
-
-1. Sistemas de comando do «robô» fazendo uso de informações provenientes de sensores que meçam a força ou o binário aplicados a um objeto exterior, a distância a um objeto exterior ou a perceção tátil de um objeto exterior pelo «robô»; ou
-
-2. Possibilidade de exercerem uma força igual ou superior a 250 N ou um binário igual ou superior a 250 Nm e que utilizem ligas de titânio ou «materiais fibrosos ou filamentosos»«compósitos» nos seus elementos estruturais;
-
-i. Manipuladores articulados comandados à distância especialmente concebidos ou modificados para serem utilizados com veículos submersíveis e com qualquer das seguintes características:
-
-1. Sistemas de comando do manipulador fazendo uso de informações provenientes de sensores que medem qualquer dos seguintes parâmetros:
-
-a. O binário ou a força aplicada a um objeto exterior; ou
-
-b. A perceção tátil de um objeto exterior pelo manipulador; ou
-
-2. Comandados por técnicas mestre-escravo proporcionais e com cinco ou mais graus de «liberdade de movimento»;
+*Nota 2:* *8A002.r. inclui os sistemas acústicos com efeito dissuasivo sobre mergulhadores que utilizam fontes do tipo centelhador, também conhecidas por fontes sonoras de plasma.*
