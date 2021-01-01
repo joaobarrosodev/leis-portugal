@@ -1,5 +1,5 @@
 ###### Artigo 21.º
 
-1. A Comunidade Europeia é um dos participantes no sistema de certificação do Processo de Kimberley.
+1. A União, incluindo a Gronelândia, é participante no sistema de certificação PK.
 
-2. A Comissão, que representa a Comunidade no sistema de certificação do Processo de Kimberley, procurará garantir uma aplicação óptima do sistema de certificação PK, em particular através da cooperação com os participantes. Para o efeito, a Comissão deve em particular trocar informações com os participantes relativas ao comércio internacional de diamantes em bruto e, sempre que oportuno, cooperar nas actividades de supervisão e na resolução de eventuais litígios.
+2. A Comissão, que representa a União, incluindo a Gronelândia, no sistema de certificação PK, procura garantir uma aplicação ótima do sistema de certificação PK, designadamente através da cooperação com os participantes. Para o efeito, a Comissão deve, em especial, trocar informações com os participantes sobre o comércio internacional de diamantes em bruto e, sempre que oportuno, cooperar nas atividades de supervisão e na resolução de eventuais litígios.

@@ -1,8 +1,14 @@
 ###### Artigo 12.º
 
-1. A autoridade comunitária pode emitir um certificado comunitário a um exportador se tiver estabelecido que:
+1.
 
-a) O exportador forneceu elementos de prova suficientes de que os diamantes em bruto para os quais é solicitado o certificado foram importados licitamente em conformidade com o disposto no artigo 3.o;
+A autoridade comunitária pode emitir um certificado comunitário a um exportador se tiver estabelecido que:
+
+a) O exportador forneceu elementos de prova suficientes de que:
+
+i) os diamantes em bruto para os quais é solicitado um certificado foram importados legalmente nos termos do artigo 3.º, ou
+
+ii) os diamantes em bruto para os quais é solicitado um certificado foram extraídos na Gronelândia, caso não tenham sido objeto de exportação prévia para um participante que não a União.
 
 b) As restantes informações que devem constar do certificado estão correctas;
 
@@ -12,7 +18,9 @@ d) Os diamantes em bruto serão transportados num contentor inviolável.
 
 2. A autoridade comunitária só deve validar um certificado comunitário após ter verificado que o conteúdo do contentor corresponde aos dados constantes do respectivo certificado e que o contentor inviolável no qual se encontram os diamantes em bruto foi seguidamente selado sob a responsabilidade dessa autoridade.
 
-3. A autoridade comunitária pode optar por um dos seguintes métodos para verificar se o conteúdo de um contentor corresponde aos dados constantes do respectivo certificado:
+3.
+
+A autoridade comunitária pode optar por um dos seguintes métodos para verificar se o conteúdo de um contentor corresponde aos dados constantes do respectivo certificado:
 
 a) Verificar o conteúdo de cada contentor; ou
 

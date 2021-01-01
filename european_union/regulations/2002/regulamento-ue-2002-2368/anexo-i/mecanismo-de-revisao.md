@@ -1,0 +1,3 @@
+#### MECANISMO DE REVISÃO
+
+20. Os participantes pretendem que o sistema de certificação seja sujeito a revisões periódicas, para que possam efectuar uma análise aprofundada de todos os seus elementos. A revisão deve avaliar a pertinência da manutenção de um tal sistema, tendo em conta o parecer dos participantes e de organizações internacionais, nomeadamente as Nações Unidas, em relação à ameaça que os diamantes de guerra possam ainda constituir nessa altura. A primeira revisão deve decorrer o mais tardar três anos a contar da data de entrada em vigor do sistema de certificação. A reunião de revisão coincide em princípio com a reunião plenária anual, salvo acordo em contrário.

@@ -1,0 +1,3 @@
+###### Artigo 18.º
+
+As disposições dos artigos 4.º, 11.º, 12.º e 14.º não se aplicam aos diamantes em bruto que entram no território da Comunidade ou da Gronelândia unicamente para efeitos de trânsito com destino a um participante fora desses territórios, desde que o contentor original em que são transportados os diamantes em bruto não tenha sido violado e o que certificado de acompanhamento original emitido pela autoridade competente de um participante não tenha sido falsificado à entrada ou à saída do território da Comunidade ou da Gronelândia e que o certificado de acompanhamento ateste claramente que se encontram em trânsito.
