@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Regulamentação](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 2 do artigo 4.º do presente diploma)](anexo/anexo.md)
