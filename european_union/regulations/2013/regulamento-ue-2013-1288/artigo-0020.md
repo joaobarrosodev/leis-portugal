@@ -1,9 +1,0 @@
-###### Artigo 20.º — Mecanismo de Garantia para Empréstimos a Estudantes
-
-1. O Mecanismo de Garantia para Empréstimos a Estudantes fornece garantias parciais aos intermediários financeiros referentes a empréstimos concedidos nas condições mais favoráveis possíveis, destinados aos estudantes do segundo ciclo do ensino superior, nomeadamente mestrandos, numa instituição de ensino superior reconhecida num país do Programa, nos termos do artigo 24.º, n.º 1, que não seja nem o país de residência, nem o país onde obtiveram a qualificação que dá acesso ao Programa de mestrado.
-
-2. As garantias fornecidas através do Mecanismo de Garantia para Empréstimos a Estudantes abrangem os novos empréstimos elegíveis a estudantes num montante máximo de 12 000 EUR, para um programa de mestrado de um ano, e num máximo de 18 000 EUR para um programa de mestrado de dois anos, ou um montante equivalente na moeda local.
-
-3. A gestão do Mecanismo de Garantia para Empréstimos a Estudantes a nível da União é confiada ao Fundo Europeu de Investimento (FEI), nos termos do Regulamento (UE, Euratom) n.º 966/2012, com base numa convenção de delegação com a Comissão, que define as regras e requisitos pormenorizados para a aplicação do Mecanismo de Garantia para Empréstimos a Estudantes e das obrigações de cada uma das partes. Nesta ótica, o FEI celebra acordos com os intermediários financeiros, tais como bancos, instituições nacionais e/ou regionais que concedem empréstimos a estudantes ou outras instituições financeiras reconhecidas, e zela pela seleção de um intermediário financeiro de cada país do Programa, a fim de garantir que os estudantes de todos os países do Programa tenham acesso ao Mecanismo de Garantia para Empréstimos a Estudantes de forma coerente e não discriminatória.
-
-4. As informações técnicas sobre o funcionamento do Mecanismo de Garantia para Empréstimos a Estudantes constam do Anexo II.
