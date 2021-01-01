@@ -207,3 +207,9 @@
 ## ANEXO XIV
 
 [Lista de vegetais, produtos vegetais e outros objetos para cuja introdução e circulação em determinadas zonas protegidas é exigido um passaporte fitossanitário com a menção «PZ»](anexo-xiv/lista-de-vegetais-produtos-vegetais-e-outros-objetos-para-cu.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/ebb807e7-7090-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/ebb807e7-7090-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Estado-Membro incluem o Reino Unido no que diz respeito à Irlanda do Norte.
