@@ -1,6 +1,6 @@
 ## ANEXO I
 
-| País [(^1^)](http://publications.europa.eu/resource/cellar/96ae7442-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0002) | Autoridade | Espécies referidas nas seguintes diretivas |
+| País [(^1^)](http://publications.europa.eu/resource/cellar/a5c273f6-a211-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0002) | Autoridade | Espécies referidas nas seguintes diretivas |
 | --- | --- | --- |
 | 1 | 2 | 3 |
 | AR | Instituto Nacional de Semillas (INASE) Av. Paseo Colón 922, 3 Piso 1063 BUENOS AIRES | 66/401/CEE 66/402/CEE 2002/57/CE |
@@ -10,6 +10,8 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012D1105) |  |  |
 | CA | Canadian Food Inspection Agency, Seed Section, Plant Health & Biosecurity Directorate 59 Camelot Drive, Room 250, OTTAWA, ON K1A 0Y9 | 66/401/CEE 66/402/CEE 2002/57/CE |
 | CL | Ministerio de Agricultura Servicio Agricola y Ganadero, División de Semillas Casilla 1167, Paseo Bulnes 140 – SANTIAGO DE CHILE | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
+| [▼M10](http://publications.europa.eu/resource/celex/32021D0537) |  |  |
+| GB [(^2^)](http://publications.europa.eu/resource/cellar/a5c273f6-a211-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0003) | Department for Environment, Food & Rural Affairs (DEFRA) Eastbrook Shaftesbury Road Cambridge CB2 8DU | 66/401/CEE66/402/CEE2002/54/CE 2002/57/CE |
 | [▼M7](http://publications.europa.eu/resource/celex/32013R0517) ————— |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012D1105) |  |  |
 | IL | Ministry of Agriculture & Rural Development Plant Protection and Inspection Services P.O. BOX 78, BEIT-DAGAN 50250 | 66/401/CEE 66/402/CEE 2002/57/CE |
@@ -26,4 +28,4 @@
 | US | USDA – Agricultural Marketing Service Seed Regulatory & Testing Branch 801 Summit Crossing, Suite C, GASTONIA NC 28054 | 2002/54/CE 66/401/CEE 66/402/CEE 2002/57/CE |
 | UY | Instituto Nacional de Semillas (INASE) Cno. Bertolotti s/n y Ruta 8 km 29 91001 PANDO – CANELONES | 66/401/CEE 66/402/CEE 2002/57/CE |
 | ZA | National Department of Agriculture, C/O S.A.N.S.O.R. Lynnwood Ridge, P.O. BOX 72981, 0040 PRETORIA | 66/401/CEE 66/402/CEE – apenas para *Zea mays* e *Sorghum* spp. 2002/57/CE |
-| (^1^) AR – Argentina, AU – Austrália, [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) BR – Brasil,**◄** CA – Canadá, CL – Chile, [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) —**◄** IL – Israel, MA – Marrocos, [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) MD – República da Moldávia,**◄** NZ – Nova Zelândia, RS – Sérvia, TR – Turquia, [**►M9**](http://publications.europa.eu/resource/celex/32020D1544) UA – Ucrânia,**◄** US – Estados Unidos, UY – Uruguai, ZA – África do Sul. |  |  |
+| (^1^) AR – Argentina, AU – Austrália, [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) BR – Brasil,**◄** CA – Canadá, CL – Chile, [**►M10**](http://publications.europa.eu/resource/celex/32021D0537) GB — Reino Unido,**◄** [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) —**◄** IL – Israel, MA – Marrocos, [**►M8**](http://publications.europa.eu/resource/celex/32018D1674) MD – República da Moldávia,**◄** NZ – Nova Zelândia, RS – Sérvia, TR – Turquia, [**►M9**](http://publications.europa.eu/resource/celex/32020D1544) UA – Ucrânia,**◄** US – Estados Unidos, UY – Uruguai, ZA – África do Sul. (^2^) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Reino Unido não incluem a Irlanda do Norte.; |  |  |
