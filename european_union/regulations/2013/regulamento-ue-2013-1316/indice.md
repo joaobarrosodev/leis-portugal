@@ -58,6 +58,12 @@
 
 [Artigo 16.º — Ações em países terceiros](artigo-0016.md)
 
+## CAPÍTULO V-A
+
+### Financiamento misto
+
+[Artigo 16.º-A — Mecanismos de financiamento misto do MIE](artigo-0016-a.md)
+
 ## CAPÍTULO VI
 
 ### Programação, execução e controlo
@@ -126,61 +132,9 @@
 
 [Objetivo e fundamentação](anexo-i/objetivo-e-fundamentacao.md)
 
-### I. Instrumento de dívida
+[I. Instrumento de dívida](anexo-i/i-instrumento-de-divida.md)
 
-[1) Disposições gerais](anexo-i/1-disposicoes-gerais.md)
-
-[a) Instrumento de partilha de riscos para empréstimos e garantias](anexo-i/a-instrumento-de-partilha-de-riscos-para-emprestimos-e-garan.md)
-
-[b) Iniciativa Obrigações para Projetos](anexo-i/b-iniciativa-obrigacoes-para-projetos.md)
-
-[2. Parâmetros financeiros e alavancagem](anexo-i/2-parametros-financeiros-e-alavancagem.md)
-
-[3. Combinação com outras fontes de financiamento](anexo-i/3-combinacao-com-outras-fontes-de-financiamento.md)
-
-[4. Execução](anexo-i/4-execucao.md)
-
-[5. Utilização da contribuição da União](anexo-i/5-utilizacao-da-contribuicao-da-uniao.md)
-
-[6. Partilha de tarifas, riscos e receitas](anexo-i/6-partilha-de-tarifas-riscos-e-receitas.md)
-
-[7. Procedimento de pedido e de aprovação](anexo-i/7-procedimento-de-pedido-e-de-aprovacao.md)
-
-[8. Vigência do Instrumento de Dívida](anexo-i/8-vigencia-do-instrumento-de-divida.md)
-
-[9. Caducidade](anexo-i/9-caducidade.md)
-
-[10. Reporte](anexo-i/10-reporte.md)
-
-[11. Acompanhamento, controlo e avaliação](anexo-i/11-acompanhamento-controlo-e-avaliacao.md)
-
-[12. Ações de apoio](anexo-i/12-acoes-de-apoio.md)
-
-### II. Instrumento de capital
-
-[1. Disposições gerais](anexo-i/1-disposicoes-gerais-2.md)
-
-[2. Parâmetros financeiros e alavancagem](anexo-i/2-parametros-financeiros-e-alavancagem-2.md)
-
-[3. Combinação com outras fontes de financiamento](anexo-i/3-combinacao-com-outras-fontes-de-financiamento-2.md)
-
-[4. Execução](anexo-i/4-execucao-2.md)
-
-[5. Utilização da contribuição da União](anexo-i/5-utilizacao-da-contribuicao-da-uniao-2.md)
-
-[6. Partilha de tarifas, riscos e receitas](anexo-i/6-partilha-de-tarifas-riscos-e-receitas-2.md)
-
-[7. Procedimento de pedido e de aprovação](anexo-i/7-procedimento-de-pedido-e-de-aprovacao-2.md)
-
-[8. Vigência do Instrumento de Capital](anexo-i/8-vigencia-do-instrumento-de-capital.md)
-
-[9. Caducidade](anexo-i/9-caducidade-2.md)
-
-[10. Reporte](anexo-i/10-reporte-2.md)
-
-[11. Acompanhamento, controlo e avaliação](anexo-i/11-acompanhamento-controlo-e-avaliacao-2.md)
-
-[12. Ações de apoio](anexo-i/12-acoes-de-apoio-2.md)
+[II. Instrumento de capital](anexo-i/ii-instrumento-de-capital.md)
 
 ### PARTE IV
 
@@ -192,11 +146,7 @@
 
 ### PARTE VI
 
-#### PRIORIDADES DE FINANCIAMENTO NO SETOR DOS TRANSPORTES PARA EFEITOS DOS PROGRAMAS DE TRABALHO PLURIANUAIS E ANUAIS
-
-[1. Prioridades de financiamento para efeitos dos programas de trabalho plurianuais](anexo-i/1-prioridades-de-financiamento-para-efeitos-dos-programas-de.md)
-
-[2. Prioridades de financiamento para efeitos dos programas de trabalho anuais](anexo-i/2-prioridades-de-financiamento-para-efeitos-dos-programas-de.md)
+[PRIORIDADES DE FINANCIAMENTO NO SETOR DOS TRANSPORTES PARA EFEITOS DOS PROGRAMAS DE TRABALHO PLURIANUAIS E ANUAIS](anexo-i/prioridades-de-financiamento-no-setor-dos-transportes-para-e.md)
 
 ## ANEXO II
 
@@ -204,14 +154,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações e que revoga a Decisão n.º 1336/97/CE (JO L 86 de 21.3.2014, p. 14).
+> ([^1^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 283/2014 do Parlamento Europeu e do Conselho, de 11 de março de 2014, relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações e que revoga a Decisão n.º 1336/97/CE (JO L 86 de 21.3.2014, p. 14).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) n.º 1311/2013 do Conselho, de 2 de dezembro de 2013, que estabelece o quadro financeiro plurianual para o período 2014 2020 (JO L 347 de 20.12.2013, p. 884).
+> ([^2^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE, Euratom) n.º 1311/2013 do Conselho, de 2 de dezembro de 2013, que estabelece o quadro financeiro plurianual para o período 2014 2020 (JO L 347 de 20.12.2013, p. 884).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0003)) Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes (JO L 204 de 5.8.2010, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes (JO L 204 de 5.8.2010, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0004)) Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho, de 25 de junho de 2015, que cria o Fundo Europeu para Investimentos Estratégicos, a Plataforma Europeia de Aconselhamento ao Investimento e o Portal Europeu de Projetos de Investimento e que altera os Regulamentos (UE) n.º 1291/2013 e (UE) n.º 1316/2013 — Fundo Europeu para Investimentos Estratégicos (JO L 169 de 1.7.2015, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2015/1017 do Parlamento Europeu e do Conselho, de 25 de junho de 2015, que cria o Fundo Europeu para Investimentos Estratégicos, a Plataforma Europeia de Aconselhamento ao Investimento e o Portal Europeu de Projetos de Investimento e que altera os Regulamentos (UE) n.º 1291/2013 e (UE) n.º 1316/2013 — Fundo Europeu para Investimentos Estratégicos (JO L 169 de 1.7.2015, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0005)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, UE n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#src.E0006)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
+> ([^6^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).

@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Orçamento
 
-1. O enquadramento financeiro para a execução do MIE para o período de 2014-2020 é de 30 192 259 000 EUR a preços correntes. Este montante é repartido do seguinte modo:
+1.
+
+O enquadramento financeiro para a execução do MIE para o período de 2014-2020 é de 30 192 259 000 EUR a preços correntes. Este montante é repartido do seguinte modo:
 
 a) Setor dos transportes: 24 050 582 000 EUR, dos quais 11 305 500 000 EUR são transferidos do Fundo de Coesão para serem aplicados, nos termos do presente regulamento, exclusivamente nos Estados-Membros elegíveis para financiamento pelo Fundo de Coesão;
 
@@ -8,9 +10,11 @@ b) Setor das telecomunicações: 1 066 602 000 EUR;
 
 c) Setor da energia: 5 075 075 000 EUR.
 
-Estes montantes aplicam-se sem prejuízo do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#E0002)).
+Estes montantes aplicam-se sem prejuízo do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
-2. O enquadramento financeiro para a execução do MIE abrange despesas referentes a:
+2.
+
+O enquadramento financeiro para a execução do MIE abrange despesas referentes a:
 
 a) Ações que contribuam para projetos de interesse comum e ações de apoio ao programa nos termos do artigo 7.º;
 

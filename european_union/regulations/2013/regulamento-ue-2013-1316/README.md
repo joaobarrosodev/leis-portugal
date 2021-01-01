@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-07-04 | REGULAMENTO (UE) 2015/1017 |
 | 2017-11-04 | REGULAMENTO (UE) 2017/1953 |
 | 2017-12-30 | REGULAMENTO (UE) 2017/2396 |
+| 2021-01-01 | REGULAMENTO (UE, Euratom) 2018/1046 e mais 1 ato |

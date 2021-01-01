@@ -2,7 +2,9 @@
 
 1. Só são elegíveis para apoio através da assistência financeira da União, nomeadamente sob a forma de subvenções, contratos públicos e instrumentos financeiros, as ações que contribuam para projetos de interesse comum nos termos dos Regulamentos (UE) n.º 1315/2013, (UE) n.º 347/2013 e (UE) n.º 283/2014.
 
-2. No setor dos transportes, só são elegíveis para apoio através da assistência financeira da União sob a forma de contratos públicos e de instrumentos financeiros ao abrigo do presente regulamento, as ações que contribuam para projetos de interesse comum nos termos do Regulamento (UE) n.º 1315/2013 e as ações de apoio ao programa. Sob a forma de subvenções, só podem beneficiar de assistência financeira da União, ao abrigo do presente regulamento, as seguintes ações:
+2.
+
+No setor dos transportes, só são elegíveis para apoio através da assistência financeira da União sob a forma de contratos públicos e de instrumentos financeiros ao abrigo do presente regulamento, as ações que contribuam para projetos de interesse comum nos termos do Regulamento (UE) n.º 1315/2013 e as ações de apoio ao programa. Sob a forma de subvenções, só podem beneficiar de assistência financeira da União, ao abrigo do presente regulamento, as seguintes ações:
 
 a) Ações de execução da rede principal nos termos do Capítulo III do Regulamento (UE) n.º 1315/2013, incluindo a implantação de novas tecnologias e produtos de inovação nos termos do artigo 33.º desse regulamento, e projetos e prioridades horizontais identificados no Anexo I, Parte I, do presente regulamento;
 
@@ -10,7 +12,7 @@ b) Ações de execução da rede geral nos termos do Capítulo II do Regulamento
 
 c) Estudos para projetos de interesse comum nos termos definidos no artigo 8.º, n.º 1, alíneas b) e c) do Regulamento (UE) No 1315/2013;
 
-d) Estudos para projetos transfronteiriços prioritários definidos no Anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#E0003));
+d) Estudos para projetos transfronteiriços prioritários definidos no Anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8f658aea-15d0-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 e) Ações de apoio a projetos de interesse comum, conforme definidas no artigo 8.º, n.º 1, alíneas a), d) e e), do Regulamento (UE) n.º 1315/2013;
 
@@ -26,7 +28,9 @@ j) Ações de apoio ao programa;
 
 k) Ações de implantação de infraestruturas seguras em conformidade com o artigo 34.º do Regulamento (UE) n.º 1315/2013;
 
-l) Ações de apoio às autoestradas do mar, nos termos do artigo 21.º do Regulamento (UE) n.º 1315/2013.
+l) Ações de apoio às autoestradas do mar, nos termos do artigo 21.º do Regulamento (UE) n.º 1315/2013;
+
+m) Ações de adaptação das infraestruturas de transporte para efeitos de segurança e controlo nas fronteiras externas.
 
 As ações no domínio dos transportes que envolvam um troço transfronteiriço ou parte desse troço só são elegíveis para beneficiar de assistência financeira da União se existir um acordo escrito entre os Estados-Membros envolvidos, ou entre os Estados-Membros e os países terceiros envolvidos, sobre a conclusão do troço transfronteiriço em causa.
 
@@ -34,7 +38,9 @@ As ações no domínio dos transportes que envolvam um troço transfronteiriço 
 
 Para permitir a utilização mais eficiente do orçamento da União a fim de aumentar o efeito multiplicador da assistência financeira da União, a Comissão fornece prioritariamente assistência financeira sob a forma de instrumentos financeiros, sempre que adequado, sob reserva de adoção pelo mercado e respeitando o limite máximo para a utilização de instrumentos financeiros em conformidade com o artigo 14.º, n.º 2, e com o artigo 21.º, n.º 4.
 
-4. No setor das telecomunicações, as ações que deem execução a projetos de interesse comum e as ações de apoio ao programa identificadas no Regulamento (UE) n.º 283/2014 que preencham os critérios de elegibilidade previstos e/ou as condições estabelecidas em conformidade com o mesmo regulamento, podem beneficiar de assistência financeira da União a título do presente regulamento, nos seguintes termos:
+4.
+
+No setor das telecomunicações, as ações que deem execução a projetos de interesse comum e as ações de apoio ao programa identificadas no Regulamento (UE) n.º 283/2014 que preencham os critérios de elegibilidade previstos e/ou as condições estabelecidas em conformidade com o mesmo regulamento, podem beneficiar de assistência financeira da União a título do presente regulamento, nos seguintes termos:
 
 a) Os serviços genéricos, as plataformas de serviços centrais e as ações de apoio ao programa são financiados através de subvenções e/ou contratos públicos;
 

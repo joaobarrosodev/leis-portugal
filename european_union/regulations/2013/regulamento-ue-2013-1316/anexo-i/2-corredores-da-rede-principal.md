@@ -1,4 +1,4 @@
-### 2) Corredores da rede principal
+#### 2) Corredores da rede principal
 
 Gdynia – Gdańsk – Katowice/Sławków
 
@@ -228,6 +228,8 @@ Aveiro – Valladolid – Vitoria – Bergara – Bilbao/Bordeaux – Paris – 
 | Le Havre | porto, via férrea | Estudos e obras sobre a capacidade do porto, autoestradas do mar e ligações |
 
 Belfast – Baile Átha Cliath/Dublin – Corcaigh/Cork
+
+Shannon Foynes/Baile Átha Cliath/Dublim/Corcaigh/Cork-Le Havre/Calais/ /Dunkerque/Zeebrugge/Terneuzen/Gent/Antwerpen/Rotterdam/Amsterdam
 
 Glasgow/Edinburgh – Liverpool/Manchester – Birmingham
 
