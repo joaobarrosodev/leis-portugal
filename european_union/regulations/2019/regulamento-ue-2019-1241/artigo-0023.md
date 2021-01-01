@@ -1,0 +1,11 @@
+###### Artigo 23.º — Projetos-piloto sobre a documentação completa das capturas e devoluções
+
+1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 29.º do presente regulamento e do artigo 18.º do Regulamento (UE) n.º % 1380/2013, em complemento do presente regulamento, que definam projetos-piloto que desenvolvam um sistema de documentação completa das capturas e devoluções com base em objetivos e metas mensuráveis, para efeitos de uma gestão das pescas baseada em resultados.
+
+2. Os projetos-piloto referidos no n.º % 1 podem derrogar às medidas estabelecidas na parte B dos anexos V a XI para uma zona específica e durante um período máximo de um ano, desde que se possa demonstrar que esses projetos-piloto contribuem para a consecução dos objetivos e metas definidos nos artigos 3.º e 4.° e, em particular, visam melhorar a seletividade das artes ou práticas de pesca em causa ou reduzir, de outro modo, o seu impacto ambiental. Esse período de um ano pode ser prorrogado por mais um ano nas mesmas condições. Deve ser limitado a 5 % no máximo dos navios existentes nesse *métier* por Estado-Membro.
+
+3. Sempre que os Estados-Membros apresentem recomendações comuns para o estabelecimento de projetos-piloto nos termos do n.º % 1, devem apresentar provas científicas em apoio da sua adoção. O CCTEP deve apreciar essas recomendações comuns e tornar públicas essas avaliações. No prazo de seis meses a contar da data de conclusão do projeto, os Estados-Membros devem apresentar um relatório à Comissão descrevendo os resultados, incluindo uma avaliação pormenorizada das alterações na seletividade e outros impactos ambientais.
+
+4. O CCTEP deve avaliar o relatório a que se refere o n.º % 3. No caso de uma avaliação positiva do contributo das novas artes ou práticas em relação ao objetivo referido no n.º % 2, a Comissão pode apresentar uma proposta em conformidade com o TFUE a fim de permitir a utilização generalizada das artes ou práticas em causa. A avaliação do CCTEP deve ser tornada pública.
+
+5. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 29.º, em complemento do presente regulamento, que definam as especificações técnicas do sistema de documentação completa das capturas e das devoluções a que se refere o n.º % 1 do presente artigo.

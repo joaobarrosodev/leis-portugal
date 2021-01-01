@@ -1,0 +1,34 @@
+#### Tamanhos mínimos de referência de conservação
+
+| Espécie | Toda a zona |
+| --- | --- |
+| Robalo-legítimo (*Dicentrarchus labrax*) | 25 cm |
+| Sargo-alcorraz (*Diplodus annularis*) | 12 cm |
+| Sargo-bicudo (*Diplodus puntazzo*) | 18 cm |
+| Sargo-legítimo (*Diplodus sargus*) | 23 cm |
+| Sargo-safia (*Diplodus vulgaris*) | 18 cm |
+| Biqueirão (*Engraulis encrasicolus*) | 9 cm [(^1^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0052) |
+| Garoupas e meros (*Epinephelus* spp.) | 45 cm |
+| Ferreira (*Lithognathus mormyrus*) | 20 cm |
+| Pescada (*Merluccius merluccius*) | 20 cm |
+| Salmonetes (*Mullus* spp.) | 11 cm |
+| Besugo (*Pagellus acarne*) | 17 cm |
+| Goraz (*Pagellus bogaraveo*) | 33 cm |
+| Bica (*Pagellus erythrinus*) | 15 cm |
+| Goraz comum (*Pagrus pagrus*) | 18 cm |
+| Cherne-comum (*Polyprion americanus*) | 45 cm |
+| Sardinha (*Sardina pilchardus*) | 11 cm [(^2^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0053), [(^4^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0055) |
+| Sarda/cavala (*Scomber* spp.) | 18 cm |
+| Linguado-legítimo (*Solea vulgaris*) | 20 cm |
+| Dourada (*Sparus aurata*) | 20 cm |
+| Carapaus (*Trachurus* spp.) | 15 cm |
+| Lagostim (*Nephrops norvegicus*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |
+| 70 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |  |
+| Lavagante (*Homarus gammarus*) | 105 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |
+| 300 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |  |
+| Lagostas (*Palinuridae*) | 90 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |
+| Gamba-branca (*Parapenaeus longisrostris*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0054) |
+| Vieira (*Pecten jacobeus*) | 10 cm |
+| Ameijoas (*Venerupis* spp.) | 25 mm |
+| Venerídeos (*Venus* spp.) | 25 mm |
+| (^1^) Os Estados-Membros podem converter o tamanho mínimo de referência de conservação em 110 indivíduos por kg. (^2^) Os Estados-Membros podem converter o tamanho mínimo de referência de conservação em 55 indivíduos por kg. (^3^) CC – comprimento da carapaça; CT – comprimento total. (^4^) Este tamanho mínimo de referência de conservação não é aplicável aos juvenis de sardinha desembarcados para consumo humano que tenham sido capturados com redes envolventes-arrastantes de alar para bordo ou redes envolventes-arrastantes de alar para a praia e cuja captura seja autorizada em conformidade com as disposições nacionais estabelecidas no âmbito de um plano de gestão referido no artigo 19.o do Regulamento (CE) n.o 1967/2006, desde que a população de sardinhas em causa se encontre dentro dos limites biológicos de segurança. |  |
