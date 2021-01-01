@@ -1,9 +1,0 @@
-###### Artigo 22.º — Proteção dos interesses financeiros da União
-
-1. No quadro da execução das ações financiadas ao abrigo da iniciativa Voluntários para a Ajuda da UE, a Comissão deve tomar medidas adequadas que garantem a proteção dos interesses financeiros da União mediante a aplicação de medidas preventivas contra a fraude, a corrupção e outras atividades ilegais, a realização de controlos eficazes e, se forem detetadas irregularidades, a recuperação dos montantes pagos indevidamente e, se for caso disso, a aplicação de sanções efetivas, proporcionadas e dissuasivas.
-
-2. A Comissão, ou os seus representantes, e o Tribunal de Contas dispõem de poderes para auditar, com base em documentos ou no local, os beneficiários de subvenções, contratantes e subcontratantes que tenham recebido fundos da União ao abrigo da iniciativa Voluntários para a Ajuda da UE.
-
-3. O Organismo Europeu de Luta Antifraude (OLAF) é autorizado a efetuar inspeções e verificações no local em relação aos operadores económicos direta ou indiretamente abrangidos por tais financiamentos, em conformidade com os procedimentos previstos no Regulamento (Euratom, CE) n.º 2185/96 e no Regulamento (UE, Euratom) n.º 883/2013, a fim de verificar a existência de fraudes, atos de corrupção ou quaisquer outras atividades ilegais que prejudiquem os interesses financeiros da União e estejam ligados a uma convenção ou uma decisão de subvenção ou a um contrato financiado ao abrigo da iniciativa Voluntários para a Ajuda da UE.
-
-4. Sem prejuízo dos n.^os^ 1 e 2, os acordos de cooperação com países terceiros e organizações internacionais, as convenções e decisões de subvenção e os contratos resultantes da execução do presente regulamento devem conferir expressamente à Comissão, ao Tribunal de Contas e ao OLAF poderes para proceder às referidas auditorias, inspeções e verificações no local, respeitando devidamente todas as garantias processuais relevantes.
