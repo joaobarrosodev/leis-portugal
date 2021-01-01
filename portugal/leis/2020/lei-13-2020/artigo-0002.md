@@ -22,8 +22,12 @@ iii) Outros estabelecimentos e unidades de saúde do setor privado ou social, de
 
 iv) Entidades com fins caritativos ou filantrópicos, aprovadas previamente para o efeito e identificadas em lista a aprovar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da saúde e do trabalho, da solidariedade e da segurança social.
 
+v) Instituições científicas e de ensino superior com parecer favorável do Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P., para o diagnóstico SARS-CoV-2 que desenvolvam atividade relacionada com a contenção da propagação da doença COVID-19 no âmbito dos protocolos com o Estado.
+
 2 - As faturas, emitidas nos termos do Código do IVA, que titulem as transmissões de bens isentas nos termos do número anterior devem fazer menção à presente lei, como motivo justificativo da não liquidação de imposto.
 
 3 - Pode deduzir-se, para efeitos do disposto na alínea b) do n.º 1 do artigo 20.º do Código do IVA, o imposto que tenha incidido sobre os bens ou serviços adquiridos, importados ou utilizados pelo sujeito passivo para a realização das transmissões de bens isentas nos termos do n.º 1.
 
-> Nota: [Artigo 10.º, Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619) A vigência do presente artigo, na sua redação atual, é prorrogada até ao dia 30 de junho de 2022.
+4 - As entidades referidas na subalínea v) da alínea d) do n.º 1 apenas beneficiam da isenção de IVA prevista no presente artigo relativamente aos reagentes e outros bens necessários ao cumprimento dos protocolos celebrados com o Estado.
+
+> Alterado pelo/a Artigo 441.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
