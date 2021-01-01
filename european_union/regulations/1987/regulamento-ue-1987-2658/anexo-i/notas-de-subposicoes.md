@@ -154,7 +154,7 @@ c) «Pelos grosseiros», os pelos dos animais não mencionados anteriormente, ex
 | **5106 10 10** | – – Crus | 3,8 | — |
 | **5106 10 90** | – – Outros | 3,8 | — |
 | **5106 20** | **– Que contenham menos de 85 %, em peso, de lã:** |  |  |
-| **5106 20 10** | – – Que contenham pelo menos 85 %, em peso, de lã e de pelos finos | 4 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0167) | — |
+| **5106 20 10** | – – Que contenham pelo menos 85 %, em peso, de lã e de pelos finos | 4 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0168) | — |
 |  | – – Outros: |  |  |
 | **5106 20 91** | – – – Crus | 4 | — |
 | **5106 20 99** | – – – Outros | 4 | — |
@@ -213,7 +213,7 @@ c) «Pelos grosseiros», os pelos dos animais não mencionados anteriormente, ex
 | **5112 90 91** | – – – De peso não superior a 200 g/m^2^ | 8 | m^2^ |
 | **5112 90 98** | – – – De peso superior a 200 g/m^2^ | 8 | m^2^ |
 | **5113 00 00** | **Tecidos de pelos grosseiros ou de crina** | 5,3 | m^2^ |
-| (^1^)Taxa do direito autónomo: 3,8. |  |  |  |
+| (^1^) Taxa do direito autónomo: 3,8. |  |  |  |
 
 1. Na aceção das subposições 5209 42 e 5211 42, consideram-se «tecidos denominados *Denim*» os tecidos de fios de diversas cores, em ponto sarjado cuja relação de textura não seja superior a 4, compreendendo o sarjado quebrado (às vezes denominado cetim de 4), com urdidura pelo lado direito, apresentando os fios da urdidura uma mesma e única cor e os da trama crus, branqueados ou tingidos de cinzento ou de uma tonalidade mais clara do que a dos fios de urdidura.
 
@@ -458,8 +458,8 @@ c) «Pelos grosseiros», os pelos dos animais não mencionados anteriormente, ex
 | **5306** | **Fios de linho:** |  |  |
 | **5306 10** | **– Simples:** |  |  |
 |  | – – Não acondicionados para venda a retalho: |  |  |
-| **5306 10 10** | – – – Com 833,3 decitex ou mais (número métrico não superior a 12) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0168) | — |
-| **5306 10 30** | – – – Com menos de 833,3 decitex, mas não menos de 277,8 decitex (número métrico superior a 12, mas não superior a 36) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0168) | — |
+| **5306 10 10** | – – – Com 833,3 decitex ou mais (número métrico não superior a 12) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0169) | — |
+| **5306 10 30** | – – – Com menos de 833,3 decitex, mas não menos de 277,8 decitex (número métrico superior a 12, mas não superior a 36) | 4 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0169) | — |
 | **5306 10 50** | – – – Com menos de 277,8 decitex (número métrico superior a 36) | 3,8 | — |
 | **5306 10 90** | – – Acondicionados para venda a retalho | 5 | — |
 | **5306 20** | **– Retorcidos ou retorcidos múltiplos:** |  |  |
@@ -496,7 +496,7 @@ c) «Pelos grosseiros», os pelos dos animais não mencionados anteriormente, ex
 | **5311 00** | **Tecidos de outras fibras têxteis vegetais; tecidos de fios de papel:** |  |  |
 | **5311 00 10** | – Tecidos de rami | 8 | m^2^ |
 | **5311 00 90** | – Outros | 5,8 | m^2^ |
-| (^1^)Contingente pautal OMC. |  |  |  |
+| (^1^) Contingente pautal OMC. |  |  |  |
 
 1. Na Nomenclatura, a expressão «fibras sintéticas ou artificiais» refere-se a fibras descontínuas e filamentos, de polímeros orgânicos obtidos industrialmente:
 
@@ -1274,7 +1274,7 @@ b) Os artigos têxteis (com exceção dos incluídos nas posições 5908 a 5910 
 | **5910 00 00** | **Correias transportadoras ou de transmissão, de matérias têxteis, mesmo impregnadas, revestidas ou recobertas, de plástico, ou estratificadas com plástico ou reforçadas com metal ou com outras matérias** | 5,1 | — |
 | **5911** | **Produtos e artigos, de matérias têxteis, para usos técnicos, indicados na Nota 7 do presente Capítulo:** |  |  |
 | **5911 10 00** | **– Tecidos, feltros e tecidos forrados de feltro, combinados com uma ou mais camadas de borracha, couro ou de outras matérias, do tipo utilizado na fabricação de guarnições de cardas, e produtos análogos para outros usos técnicos, incluindo as fitas de veludo, impregnadas de borracha, para recobrimento de cilindros de teares** | 5,3 | — |
-| **5911 20 00** | **– Gazes e telas para peneirar, mesmo confecionadas [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0169)** | 4,6 | — |
+| **5911 20 00** | **– Gazes e telas para peneirar, mesmo confecionadas [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0170)** | 4,6 | — |
 |  | **– Tecidos e feltros, sem fim ou com dispositivos de união, do tipo utilizado nas máquinas para fabricação de papel ou máquinas semelhantes (por exemplo, para pasta ou fibrocimento):** |  |  |
 | **5911 31** | **– – De peso inferior a 650 g/m^2^:** |  |  |
 |  | – – – De seda, de fibras sintéticas ou artificiais: |  |  |
@@ -1292,7 +1292,7 @@ b) Os artigos têxteis (com exceção dos incluídos nas posições 5908 a 5910 
 |  | – – Outros: |  |  |
 | **5911 90 91** | – – – Artigos de polimento autoadesivos, circulares, do tipo utilizado na fabricação de *wafers* semicondutores | Isenção | — |
 | **5911 90 99** | – – – Outros | 6 | — |
-| (^1^)A classificação nesta subposição das gazes e telas para peneiras, não confecionadas, está sujeita às condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
+| (^1^) A classificação nesta subposição das gazes e telas para peneiras, não confecionadas, está sujeita às condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1584,12 +1584,12 @@ b) Quer num «conjunto de esqui», isto é, um jogo de vestuário compreendendo 
 | **6110 19 10** | – – – De uso masculino | 12 | p/st |
 | **6110 19 90** | – – – De uso feminino | 12 | p/st |
 | **6110 20** | **– De algodão:** |  |  |
-| **6110 20 10** | – – *Sous-pulls* | 12 | p/st |
+| **6110 20 10** | – – Sous-pulls | 12 | p/st |
 |  | – – Outros: |  |  |
 | **6110 20 91** | – – – De uso masculino | 12 | p/st |
 | **6110 20 99** | – – – De uso feminino | 12 | p/st |
 | **6110 30** | **– De fibras sintéticas ou artificiais:** |  |  |
-| **6110 30 10** | – – *Sous-pulls* | 12 | p/st |
+| **6110 30 10** | – – Sous-pulls | 12 | p/st |
 |  | – – Outros: |  |  |
 | **6110 30 91** | – – – De uso masculino | 12 | p/st |
 | **6110 30 99** | – – – De uso feminino | 12 | p/st |
@@ -2182,14 +2182,17 @@ b) Calçado, chapéus e artigos de uso semelhante, de qualquer matéria, exceto 
 | **6307 90 91** | – – – De feltro | 6,3 | — |
 |  | – – – Outros: |  |  |
 | **6307 90 92** | – – – – Lençóis descartáveis confecionados com matérias da posição 5603, do tipo utilizado durante as intervenções cirúrgicas | 6,3 | — |
-| [▼M220](http://publications.europa.eu/resource/celex/32020R1369) |  |  |  |
-| **6307 90 98** | – – – – Outros [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0170) | 6,3 | — |
-| [▼M218](http://publications.europa.eu/resource/celex/32019R1776) |  |  |  |
-| **6308 00 00** | **Sortidos constituídos por cortes de tecido e fios, mesmo com acessórios, para confeção de tapetes, tapeçarias, toalhas de mesa ou guardanapos, bordados, ou artigos têxteis semelhantes, em embalagens para venda a retalho** | 12 | — |
+|  | – – – – Máscaras de proteção: |  |  |
+| [▼M223](http://publications.europa.eu/resource/celex/32020R2159) |  |  |  |
+| **★6307 90 93** | – – – – – – Peças faciais filtrantes (FFP), de acordo com a norma EN149; outras máscaras em conformidade com norma semelhante para máscaras como aparelhos de proteção respiratória para proteção de partículas [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0171) | 6,3 | p/st |
+| **★6307 90 95** | – – – – – – Outros [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0171) | 6,3 | p/st |
+| [▼M222](http://publications.europa.eu/resource/celex/32020R1577) |  |  |  |
+| **■6307 90 98** | – – – – Outros | 6,3 | — |
 |  | **II. SORTIDOS** |  |  |
+| **6308 00 00** | **Sortidos constituídos por cortes de tecido e fios, mesmo com acessórios, para confeção de tapetes, tapeçarias, toalhas de mesa ou guardanapos, bordados, ou artigos têxteis semelhantes, em embalagens para venda a retalho** | 12 | — |
 |  | **III. ARTIGOS DE MATÉRIAS TÊXTEIS E ARTIGOS DE USO SEMELHANTE, USADOS; TRAPOS** |  |  |
 | **6309 00 00** | **Artigos de matérias têxteis e artigos de uso semelhante, usados** | 5,3 | — |
 | **6310** | **Trapos, cordéis, cordas e cabos, de matérias têxteis, em forma de desperdícios ou de artigos inutilizados:** |  |  |
 | **6310 10 00** | **– Escolhidos** | Isenção | — |
 | **6310 90 00** | **– Outros** | Isenção | — |
-| (^1^)Códigos TARIC estatísticos: Ver anexo 10. |  |  |  |
+| (^1^) Códigos estatísticos TARIC: Ver anexo 10. |  |  |  |

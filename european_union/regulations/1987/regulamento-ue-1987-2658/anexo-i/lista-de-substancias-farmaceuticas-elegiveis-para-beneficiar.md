@@ -388,6 +388,7 @@
 |  | 54845-95-3 | icomucret |
 |  | 57808-63-6 | ácido cicloxílico |
 |  | 68635-50-7 | deloxolona |
+|  | 78919-13-8 | iloprost |
 |  | 81093-37-0 | pravastatina |
 |  | 111149-90-7 | lodelaben |
 |  | 121009-77-6 | tenivastatina |
@@ -608,9 +609,9 @@
 |  | 57653-27-7 | droprenilamina |
 |  | 64015-58-3 | trimexilina |
 |  | 65472-88-0 | naftifina |
-|  | 78628-80-5 | terbinafina |
 |  | 79617-96-2 | sertralina |
 |  | 86939-10-8 | indatralina |
+|  | 91161-71-6 | terbinafina |
 |  | 101828-21-1 | butenafina |
 |  | 106650-56-0 | sibutramina |
 |  | 119386-96-8 | mofegilina |
@@ -1264,7 +1265,6 @@
 |  | 1693-37-4 | parapropamol |
 |  | 2276-90-6 | ácido iotalamico |
 |  | 2277-92-1 | oxiclozanida |
-|  | 2444-46-4 | nonivamida |
 |  | 2521-01-9 | enciprato |
 |  | 2577-72-2 | metabromsalano |
 |  | 2618-25-9 | ácido ioglicamico |
@@ -1304,7 +1304,6 @@
 |  | 6376-26-7 | salverina |
 |  | 6620-60-6 | proglumida |
 |  | 6673-35-4 | practolol |
-|  | 6961-46-2 | idrocilamida |
 |  | 7199-29-3 | cieptamida |
 |  | 7225-61-8 | metrizoato sódico |
 |  | 7246-21-1 | tiropanoato de sódio |
@@ -2100,6 +2099,7 @@
 |  | 97240-79-4 | topiramato |
 |  | 98383-18-7 | ecomustina |
 |  | 105618-02-8 | galamustina |
+|  | 105674-77-9 | lanproston |
 |  | 114870-03-0 | fondaparinux sódico |
 |  | 114977-28-5 | docetaxelo |
 |  | 116818-99-6 | isalsteína |
@@ -2694,7 +2694,6 @@
 |  | 15378-99-1 | anazocina |
 |  | 15387-10-7 | niprofazona |
 |  | 15500-66-0 | brometo de pancurónio |
-|  | 15585-43-0 | rivaniclina |
 |  | 15599-26-5 | droxipropina |
 |  | 15686-68-7 | volazocina |
 |  | 15686-87-0 | pifenato |
@@ -3113,27 +3112,23 @@
 |  | 793655-64-8 | vapitadina |
 |  | 861151-12-4 | rosonabant |
 | **2933 41 00** | 77-07-6 | levorfanol |
-| **2933 49 10** | 85-79-0 | cincocaina |
-|  | 132-60-5 | cincofene |
+| **2933 49 10** | 132-60-5 | cincofene |
 |  | 485-34-7 | neocincofeno |
 |  | 485-89-2 | oxicincofene |
 |  | 1698-95-9 | proquinolato |
 |  | 5486-03-3 | buquinolato |
 |  | 13997-19-8 | nequinato |
 |  | 17230-85-2 | anquinato |
+|  | 18507-89-6 | decoquinato |
 |  | 19485-08-6 | ciproquinato |
 |  | 91524-15-1 | irloxacino |
 |  | 96187-53-0 | brequinar |
 |  | 108437-28-1 | binfloxacino |
-|  | 113079-82-6 | terbequinilo |
-|  | 127779-20-8 | saquinavir |
-|  | 143224-34-4 | telinavir |
-|  | 154612-39-2 | palinavir |
-|  | 174636-32-9 | talnetanto |
 | **2933 49 30** | 125-71-3 | dextrometorfane |
 | **2933 49 90** | 54-05-7 | cloroquina |
 |  | 72-80-0 | clorquinaldol |
 |  | 83-73-8 | diiodo-hidroxiquinolina |
+|  | 85-79-0 | cincocaina |
 |  | 86-42-0 | amodiaquina |
 |  | 86-75-9 | benzoxiquina |
 |  | 86-78-2 | pentaquina |
@@ -3157,7 +3152,6 @@
 |  | 548-84-5 | cloreto de pirvinio |
 |  | 549-68-8 | octaverina |
 |  | 550-81-2 | amopiroquina |
-|  | 574-77-6 | papaverolina |
 |  | 635-05-2 | pamaquina |
 |  | 1131-64-2 | debrisoquina |
 |  | 1531-12-0 | norlevorfanol |
@@ -3192,7 +3186,6 @@
 |  | 15686-38-1 | carbazocina |
 |  | 18429-69-1 | memotina |
 |  | 18429-78-2 | famotina |
-|  | 18507-89-6 | decoquinato |
 |  | 19056-26-9 | quindecamina |
 |  | 21738-42-1 | oxamniquina |
 |  | 22407-74-5 | bisobrina |
@@ -3242,26 +3235,31 @@
 |  | 106635-80-7 | tafenoquina |
 |  | 106819-53-8 | cloreto de doxacurio |
 |  | 106861-44-3 | cloreto de mivacurio |
+|  | 113079-82-6 | terbequinilo |
 |  | 114417-20-8 | alilusem |
 |  | 120443-16-5 | verlukast |
 |  | 127254-12-0 | sitafloxacino |
 |  | 127294-70-6 | balofloxacino |
+|  | 127779-20-8 | saquinavir |
 |  | 128253-31-6 | veliflapon |
 |  | 136668-42-3 | quiflapon |
 |  | 139233-53-7 | zelandopam |
 |  | 139314-01-5 | quilostigmina |
 |  | 141388-76-3 | besifloxacina |
 |  | 141725-88-4 | cetefloxacino |
+|  | 143224-34-4 | telinavir |
 |  | 143383-65-7 | premafloxacino |
 |  | 143664-11-3 | elacridar |
 |  | 146362-70-1 | meclinertant |
 |  | 147511-69-1 | pitavastatina |
 |  | 149759-26-2 | pinocalanto |
 |  | 151096-09-2 | moxifloxacino |
+|  | 154612-39-2 | palinavir |
 |  | 154652-83-2 | tezampanel |
 |  | 158966-92-8 | montelukast |
 |  | 159989-64-7 | nelfinavir |
 |  | 167887-97-0 | olamufloxacina |
+|  | 174636-32-9 | talnetanto |
 |  | 185055-67-8 | ferroquina |
 |  | 194804-75-6 | garenoxacina |
 |  | 195532-12-8 | pradofloxacina |
@@ -4388,7 +4386,6 @@
 |  | 71675-85-9 | amisulprida |
 |  | 71680-63-2 | dametralast |
 |  | 72702-95-5 | ponalrestat |
-|  | 72741-87-8 | tridolgosir |
 |  | 72956-09-3 | carvedilol |
 |  | 73384-60-8 | sulmazole |
 |  | 73758-06-2 | indorenato |
@@ -5068,7 +5065,6 @@
 |  | 16759-59-4 | benoxafos |
 |  | 16781-39-8 | etasulina |
 |  | 16985-03-8 | nonabina |
-|  | 17176-17-9 | ademetionina |
 |  | 17692-22-7 | metizolina |
 |  | 17692-24-9 | bisoxatina |
 |  | 17692-35-2 | etofuradina |
@@ -5124,7 +5120,6 @@
 |  | 26513-90-6 | letimida |
 |  | 26615-21-4 | zotepina |
 |  | 26629-87-8 | oxaflozano |
-|  | 26833-87-4 | mepesuccinato de omacetaxina |
 |  | 26839-75-8 | timolol |
 |  | 27060-91-9 | flutazolam |
 |  | 27199-40-2 | pifexole |
@@ -5138,6 +5133,7 @@
 |  | 29053-27-8 | meseclazona |
 |  | 29218-27-7 | toloxatona |
 |  | 29462-18-8 | bentazepam |
+|  | 29908-03-0 | ademetionina |
 |  | 29936-79-6 | mofoxima |
 |  | 30271-85-3 | razinodil |
 |  | 30516-87-1 | zidovudina |
@@ -5385,7 +5381,6 @@
 |  | 82239-52-9 | moxiraprina |
 |  | 82419-36-1 | ofloxacin |
 |  | 82650-83-7 | tenilapina |
-|  | 82857-82-7 | ilepcimida |
 |  | 83153-39-3 | tiprinast |
 |  | 83386-35-0 | tifluadom |
 |  | 83573-53-9 | tizabrina |
@@ -5526,7 +5521,6 @@
 |  | 114686-12-3 | imitrodast |
 |  | 114716-16-4 | pemedolaco |
 |  | 114776-28-2 | bepafanto |
-|  | 114899-77-3 | trabectedina |
 |  | 115103-54-3 | tiagabina |
 |  | 115464-77-2 | elopiprazol |
 |  | 115550-35-1 | marbofloxacino |
@@ -6213,6 +6207,7 @@
 |  | 129566-95-6 | somfasepor |
 | **2937 12 00** | 11061-68-0 | insulina, humana |
 | **2937 19 00** | 0-00-0 | corticorelina |
+|  | 0-00-0 | insulina defalano |
 |  | 50-56-6 | oxitocine |
 |  | 50-57-7 | lipressine |
 |  | 56-59-7 | felipresina |
@@ -6230,7 +6225,6 @@
 |  | 9004-10-8 | insulina dalanatada |
 |  | 9007-12-9 | calcitonina |
 |  | 11000-17-2 | inyetable de vasopresina |
-|  | 11091-62-6 | insulina defalano |
 |  | 11118-25-5 | calcitonina, rato |
 |  | 12279-41-3 | seractida |
 |  | 12321-44-7 | calcitonina, suína |
@@ -6648,7 +6642,6 @@
 |  | 73647-73-1 | viprostol |
 |  | 74176-31-1 | alfaprostol |
 |  | 77287-05-9 | rioprostilo |
-|  | 78919-13-8 | iloprost |
 |  | 79360-43-3 | nocloprost |
 |  | 79672-88-1 | piriprost |
 |  | 80225-28-1 | tilsuprost |
@@ -6666,7 +6659,6 @@
 |  | 90243-98-4 | dimoxaprost |
 |  | 90693-76-8 | eptaloprost |
 |  | 95722-07-9 | cicaprost |
-|  | 105674-77-9 | lanproston |
 |  | 108945-35-3 | taprosteno |
 |  | 110845-89-1 | remiprostol |
 |  | 120373-36-6 | unoprostona |
@@ -6771,10 +6763,7 @@
 | **2939 42 00** | 90-82-4 | pseudoefedrina |
 | **2939 43 00** | 492-39-7 | catina |
 | **2939 44 00** | 14838-15-4 | fenilpropanolamina |
-| **2939 49 00** | 54-49-9 | metaraminol |
-|  | 365-26-4 | oxilofrina |
-|  | 7681-79-0 | etafedrina |
-|  | 26652-09-5 | ritodrina |
+| **2939 49 00** | 26652-09-5 | ritodrina |
 | **2939 51 00** | 3736-08-1 | fenetilina |
 | **2939 59 00** | 314-35-2 | etamifilina |
 |  | 317-34-0 | aminofilina |
@@ -6877,6 +6866,7 @@
 |  | 50-55-5 | reserpina |
 |  | 52-88-0 | metonitrato de atropina |
 |  | 53-18-9 | bietaserpina |
+|  | 54-49-9 | metaraminol |
 |  | 57-22-7 | vincristina |
 |  | 57-94-3 | cloreto de tubocurarina |
 |  | 80-49-9 | metilbrometo de homatropina |
@@ -6889,6 +6879,7 @@
 |  | 131-01-1 | desserpidina |
 |  | 143-92-0 | brometo de tropenzilina |
 |  | 357-70-0 | galantamina |
+|  | 365-26-4 | oxilofrina |
 |  | 428-07-9 | atromepina |
 |  | 477-30-5 | demecolcina |
 |  | 495-83-0 | tigloidina |
@@ -6899,6 +6890,7 @@
 |  | 530-54-1 | metoxifedrina |
 |  | 533-08-4 | tropiglina |
 |  | 546-06-5 | conessina |
+|  | 574-77-6 | papaverolina |
 |  | 585-14-8 | posquina |
 |  | 602-40-4 | cieptropina |
 |  | 602-41-5 | tiocolchicosido |
@@ -6910,6 +6902,7 @@
 |  | 1178-28-5 | metoserpato |
 |  | 1242-69-9 | decitropina |
 |  | 1617-90-9 | vincamina |
+|  | 2444-46-4 | nonivamida |
 |  | 2589-47-1 | bitartarato de praimalio |
 |  | 3735-85-1 | mefeserpina |
 |  | 3784-89-2 | cloreto de fenactropinio |
@@ -6921,14 +6914,17 @@
 |  | 5610-40-2 | securinina |
 |  | 5627-46-3 | clobenztropina |
 |  | 5868-06-4 | brometo de fentónio |
+|  | 6961-46-2 | idrocilamida |
 |  | 7008-24-4 | cloroserpidina |
 |  | 7008-42-6 | acronina |
 |  | 7009-65-6 | prampina |
+|  | 7681-79-0 | etafedrina |
 |  | 10405-02-4 | cloreto de trospio |
 |  | 15130-91-3 | sultropónio |
 |  | 15180-03-7 | cloreto de alcurónio |
 |  | 15228-71-4 | vinrosidina |
 |  | 15351-09-4 | metamfepramona |
+|  | 15585-43-0 | rivaniclina |
 |  | 15790-02-0 | tropodifeno |
 |  | 17127-48-9 | glaziovina |
 |  | 19410-02-7 | tropirina |
@@ -6938,6 +6934,7 @@
 |  | 24815-24-5 | rescinamina |
 |  | 25573-43-7 | eseridina |
 |  | 25775-90-0 | zucapsaicina |
+|  | 26833-87-4 | mepesuccinato de omacetaxina |
 |  | 29025-14-7 | brometo de butropio |
 |  | 30286-75-0 | brometo de oxitropio |
 |  | 33335-58-9 | cloreto de dimetiltubocurarinio |
@@ -6965,6 +6962,7 @@
 |  | 79467-19-9 | brometo de sintropio |
 |  | 81571-28-0 | vinleucinol |
 |  | 81600-06-8 | vintriptol |
+|  | 82857-82-7 | ilepcimida |
 |  | 83482-77-3 | vinmegalato |
 |  | 85181-40-4 | tropanserina |
 |  | 88199-75-1 | mesilato de sevitropio |
@@ -6991,6 +6989,8 @@
 |  | 256411-32-2 | belotecan |
 |  | 292618-32-7 | gimatecan |
 |  | 850607-58-8 | brometo de darotrópio |
+| **2939 80 00** | 72741-87-8 | tridolgosir |
+|  | 114899-77-3 | trabectedina |
 | **2940 00 00** | 488-69-7 | fosfrutose |
 |  | 585-86-4 | lactitol |
 |  | 4618-18-2 | lactulose |
@@ -7764,7 +7764,7 @@
 | **3003 49 00** | 8012-34-8 | mercurofilina |
 |  | 8069-64-5 | meralurida |
 |  | 60135-06-0 | mercumatilina sódica |
-| **3003 90 00** | 57-50-1 | sucralox |
+| **3003 90 00** | 0-00-0 | sucralox |
 |  | 5779-59-9 | triclofenato de alazanina |
 |  | 8002-90-2 | quiniofon |
 |  | 8026-10-6 | solução de cloreto sódico composta |
@@ -8256,11 +8256,11 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 | **2909.49** | clorfenesine | carbamato de clorfenesine | 2924.29 | 886-74-8 |
 | **2907.29** | dienestrol | diacetato de dienestrol | 2915.39 | 84-19-5 |
 | **2907.29** | dietilestilbestrol | dibutirato de dietilestilbestrol | 2915.60 | 74664-03-2 |
-|  | diprópionato de dietilestilbestrol | 2915.50.00 | 130-80-3 |  |
+|  |  | diprópionato de dietilestilbestrol | 2915.50.00 | 130-80-3 |
 | **2918.99** | enoxolona | di-hidrogenofosfato de enoxolona | 2919.90 | 18416-35-8 |
 | **2905.51** | etclorvinol | carbomato de etclorvinol | 2924.19 | 74283-25-3 |
 | **2907.29** | hexestrol | dibutirato de hexestrol | 2915.60 | 36557-18-3 |
-|  | diprópionato de hexestrol | 2915.50.00 | 59386-02-6 |  |
+|  |  | diprópionato de hexestrol | 2915.50.00 | 59386-02-6 |
 | **2934.91** | fenemetrazina | teoclato de fenemetrazina | 2939.59 | 13931-75-4 |
 
 | Código NC | CAS RN | Denominação |
@@ -8929,7 +8929,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 152146-59-3 | ácido 4-(2-butil-5-formilimidazole-1-ilmetil)benzoico |
 |  | 178982-67-7 | 2-[(benziloxi)metil]-4-isopropilimidazole |
 |  | 244191-88-6 | *N*-acetil-O-*ter*-butil-*L*-tirosil-O-*ter*-butil-*L*-treonil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-*N* ^1^-tritil-*L*-histidil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-α-*L*-glutamil-α-*L*-glutamil-O-*ter*-butil-*L*-seril-*N*-tritil-*L*-glutaminil-*N*-tritil-*L*-asparaginil-*N*-tritil-*L*-glutaminil-*L*-glutamina, éster 10,11-di-*ter*-butílico |
-|  | 244244-26-6 | *N*-acetil-O-*ter*-butil-*L*-tirosil-O-*ter*-butil-*L*-treonil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-*N* ^1^-tritil-*L*-histidil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-α-*L*-glutamil-α-*L*-glutamil-O-*ter*-butil-*L*-seril-*N*-tritil-*L*-glutaminil-*N*-tritil-*L*-asparaginil-*N*-tritil-*L*-glutaminil-*L*-glutaminil-α- *L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-( *ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster hepta-*ter*-butílico |
+|  | 244244-26-6 | *N*-acetil-O-*ter*-butil-*L*-tirosil-O-*ter*-butil-*L*-treonil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-*N* ^1^-tritil-*L*-histidil-O-*ter*-butil-*L*-seril-*L*-leucil-*L*-isoleucil-α-*L*-glutamil-α-*L*-glutamil-O-*ter*-butil-*L*-seril-*N*-tritil-*L*-glutaminil-*N*-tritil-*L*-asparaginil-*N*-tritil-*L*-glutaminil-*L*-glutaminil-α-*L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster hepta-*ter*-butílico |
 |  | 451470-33-0 | 3′-(2-metil-4,5-di-hidro-1H-imidazol-1-il)bifenil-3-carboxilato de metilo |
 |  | 781666-30-6 | tetra-acetato de L-α-aspartil-L-α-glutamil-L-asparaginil-L-prolil-L-valil-L-valil-L-histidil-L-fenilalanil-L-fenilalanil-L-lisil-L-asparaginil-L-isoleucil-L-valil-L-treonil-L-prolil-L-arginil-L-treonina |
 |  | 1000164-35-1 | 3-(1,1-dimetiletil)-N-[(9H-fluoren-9-ilmetoxi)carbonil]-1-(trifenilmetil)-L-histidil-2-metilalanil-L-α-glutamilglicina |
@@ -9093,12 +9093,10 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 105956-96-5 | ácido 7-[3-(*ter*-butoxicarbonilamino)pirrolidina-1-il]-1-ciclopropil-8-cloro-6-fluoro-4-oxo-1,4-di-hidroquinolina-3-carboxílico |
 |  | 112811-72-0 | ácido 1-ciclopropil-6,7-difluoro-8-metoxi-4-oxo-1,4-di-hidroquinolina-3-carboxílico |
 |  | 119916-34-6 | ácido 7-bromo-1-ciclopropil-6-fluoro-5-metil-4-oxo-1,4-di-hidroquinolina-3-carboxílico |
-|  | 136465-98-0 | *N*-(2-quinolilcarbonil)-*L*-asparagina |
 |  | 136465-99-1 | *N*-(2-quinolilcarboniloxi)succinimida |
 |  | 170143-39-2 | hidrogeno-7-cloro-1,4-di-hidro-4-oxoquinolina-2,3-dicarboxilato de 3-metilo |
 |  | 194804-45-0 | 1-ciclopropil-8-(difluorometoxi)-7-((1*R*)-1-metil-2-tritilisoindolin-5-il)-4-oxo-1,4-di-hidroquinolina-3-carboxilato de etilo |
 |  | 194805-07-7 | 7-bromo-1-ciclopropil-8-(difluorometoxi)-4-oxo-1,4-di-hidroquinolina-3-carboxilato de etilo |
-|  | 417716-92-8 | 4-{3-cloro-4-[(ciclopropilcarbamoíl)amino]fenoxi}-7-metoxiquinolina-6-carboxamida |
 | **2933 49 90** | 0-00-0 | 2-[(3R)-3-{3-[(E)-2-(7-clorquinolin-2-il)etenil]fenil}-3-({[1-(hidroximetil)ciclopropil]metil}sulfanil)propil]benzoato de metilo, cloridrato |
 |  | 1087-69-0 | (9*S*,13*S*,14*S*)-3-metoximorfinano, cloridrato |
 |  | 4965-33-7 | 7-cloro-2-metilquinolina |
@@ -9116,6 +9114,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 120578-03-2 | 3-[(E)-2-(7-cloro-2-quinolil)vinil]benzaldeído |
 |  | 134388-95-7 | ácido (3S,4aS,8aR)-2-(metoxicarbonil)-6-oxodeca-hidroisoquinolina-3-carboxílico-(1R)-1-feniletanamina (1:1) |
 |  | 136465-81-1 | (3*S*,4a*S*,8a*S*)-*N*-*ter*-butildeca-hidroisoquinolina-3-carboxamida |
+|  | 136465-98-0 | *N*-(2-quinolilcarbonil)-*L*-asparagina |
 |  | 136522-17-3 | (3*S*,4a*S*,8a*S*)-2-[(2*R*,3*S*)-3-amino-4-fenil-2-hidroxibutil]-*N*-*ter*-butildeca-hidroisoquinolina-3-carboxamida |
 |  | 142522-81-4 | (*R*)-1-[(1-{3-[2-(7-cloro-2-quinolil)vinil]fenil}-3-[2-(1-hidroxi-1-metiletil)fenil]propil)tiometil]ciclopropilacetato de sódio |
 |  | 149057-17-0 | (*S*)-*N*-*ter*-butil-1,2,3,4-tetra-hidroisoquinolina-3-carboxamida, cloridrato |
@@ -9135,6 +9134,7 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 220998-08-3 | {2,7-dicloro-6-metil-4-[(4-metilpiperidin-1-il)metil]quinolin-3-il}metanol |
 |  | 287930-77-2 | (1*S*)-1-{3-[(E)-2-(7-cloroquinolin-2-il)vinil]fenil}-3-[2-(1-hidroxi-1-metiletil)fenil]propan-1-ol |
 |  | 287930-78-3 | hidrato de 2-((3*S*)-3-{3-[(E)-2-(7-cloroquinolin-2-il)vinil]fenil}-3-hidroxipropil)benzoato de metilo |
+|  | 417716-92-8 | 4-{3-cloro-4-[(ciclopropilcarbamoíl)amino]fenoxi}-7-metoxiquinolina-6-carboxamida |
 |  | 474645-93-7 | [2-etil-6-(trifluorometil)-1,2,3,4-tetra-hidroquinolina-4-il]carbamato de metilo |
 |  | 503290-66-2 | ácido (3S,4aS,6S,8aR)-6-[3-cloro-2-(2H-tetrazol-5-il)fenoxi]deca-hidro-3-isoquinolinacarboxílico, cloridrato |
 |  | 503291-53-0 | 4-metilbenzenossulfonato de (3S,4aS,6S,8aR)-6-[3-cloro-2-(1H-tetrazol-5-il)fenoxi]deca-hidro-3-isoquinolinacarboxilatode 2-etilbutilo |
@@ -9476,8 +9476,8 @@ DCINQ: o nome químico ou sistemático da Denominação Comum Internacional (DCI
 |  | 239463-85-5 | (2R,3R)-2,3-di-hidroxibutanodioato de benzoato de 3-{5-[(2R)-2-aminopropil]-7-ciano-2,3-di-hidro-1H-indol-1-il}propilo |
 |  | 244191-95-5 | α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster *ter*-butílico |
 |  | 244191-96-6 | *N*-[(9*H*-fluoren-9-ilmetoxi)carbonil]-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofano, éster 1-*ter*-butílico |
-|  | 244244-29-9 | *N*-[(9*H*-fluoren-9-ilmetoxi)carbonil]-α-*L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O- *ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster penta-*ter*-butílico |
-|  | 244244-31-3 | α-*L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil- *N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster penta-*ter*-butílico, monocloridrato |
+|  | 244244-29-9 | *N*-[(9*H*-fluoren-9-ilmetoxi)carbonil]-α-*L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster penta-*ter*-butílico |
+|  | 244244-31-3 | α-*L*-glutamil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N*-tritil-*L*-asparaginil-α-*L*-glutamil-*N*-tritil-*L*-glutaminil-α-*L*-glutamil-*L*-leucil-*L*-leucil-α-*L*-glutamil-*L*-leucil-α-*L*-aspartil-*N* ^6^-(*ter*-butoxicarbonil)-*L*-lisil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-alanil-O-*ter*-butil-*L*-seril-*L*-leucil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*N*-tritil-*L*-asparaginil-*N* ^1^-(*ter*-butoxicarbonil)-*L*-triptofil-*L*-fenilalaninamida, éster penta-*ter*-butílico, monocloridrato |
 |  | 251579-55-2 | monoacetato de (*N*-acetil-*N*-metilglicil)glicilvalil-*D*-aloisoleuciltreonilnorvalilisoleucilarginil(*N*-etilprolinamida) (sal) |
 |  | 252742-72-6 | 5-(clorometil)-1,2-di-hidro-3*H*-1,2,4-triazol-3-ona |
 |  | 259793-88-9 | 6-bromo-3-oxo-3,4-di-hidropirazina-2-carboxamida |

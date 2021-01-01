@@ -160,7 +160,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8406 90 10** | – – Aletas, pás e rotores | 2,7 | — |
 | **8406 90 90** | – – Outros | 2,7 | — |
 | **8407** | **Motores de pistão, alternativo ou rotativo, de ignição por faísca (centelha) (motores de explosão):** |  |  |
-| **8407 10 00** | **– Motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8407 10 00** | **– Motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 |  | **– Motores para propulsão de embarcações:** |  |  |
 | **8407 21** | **– – Do tipo fora-de-borda:** |  |  |
 | **8407 21 10** | – – – De cilindrada não superior a 325 cm^3^ | 6,2 | p/st |
@@ -177,7 +177,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8407 33 20** | – – – De cilindrada superior a 250 cm^3^, mas não superior a 500 cm^3^ | 2,7 | p/st |
 | **8407 33 80** | – – – De cilindrada superior a 500 cm^3^, mas não superior a 1 000 cm^3^ | 2,7 | p/st |
 | **8407 34** | **– – De cilindrada superior a 1 000 cm^3^:** |  |  |
-| **8407 34 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | 2,7 | p/st |
+| **8407 34 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | 2,7 | p/st |
 |  | – – – Outros: |  |  |
 | **8407 34 30** | – – – – Usados | 4,2 | p/st |
 |  | – – – – Novos, de cilindrada: |  |  |
@@ -186,42 +186,42 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8407 90** | **– Outros motores:** |  |  |
 | **8407 90 10** | – – De cilindrada não superior a 250 cm^3^ | 2,7 | p/st |
 |  | – – De cilindrada superior a 250 cm^3^: |  |  |
-| **8407 90 50** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | 2,7 | p/st |
+| **8407 90 50** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | 2,7 | p/st |
 |  | – – – Outros: |  |  |
 | **8407 90 80** | – – – – De potência não superior a 10 kW | 4,2 | p/st |
 | **8407 90 90** | – – – – De potência superior a 10 kW | 4,2 | p/st |
 | **8408** | **Motores de pistão, de ignição por compressão (motores diesel ou semidiesel):** |  |  |
 | **8408 10** | **– Motores para propulsão de embarcações:** |  |  |
 |  | – – Usados: |  |  |
-| **8408 10 11** | – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 11** | – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 19** | – – – Outros | 2,7 | p/st |
 |  | – – Novos, de potência: |  |  |
 |  | – – – Não superior a 50 kW: |  |  |
-| **8408 10 23** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 23** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 27** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 50 kW, mas não superior a 100 kW: |  |  |
-| **8408 10 31** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 31** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 39** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 100 kW, mas não superior a 200 kW: |  |  |
-| **8408 10 41** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 41** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 49** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 200 kW, mas não superior a 300 kW: |  |  |
-| **8408 10 51** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 51** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 59** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 300 kW, mas não superior a 500 kW: |  |  |
-| **8408 10 61** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 61** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 69** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 500 kW, mas não superior a 1 000 kW: |  |  |
-| **8408 10 71** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 71** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 79** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 1 000 kW, mas não superior a 5 000 kW: |  |  |
-| **8408 10 81** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 81** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 89** | – – – – Outros | 2,7 | p/st |
 |  | – – – Superior a 5 000 kW: |  |  |
-| **8408 10 91** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | Isenção | p/st |
+| **8408 10 91** | – – – – Destinados às embarcações para navegação marítima das posições 8901 a 8906, aos rebocadores da subposição 8904 00 10 e aos navios de guerra da subposição 8906 10 00 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | Isenção | p/st |
 | **8408 10 99** | – – – – Outros | 2,7 | p/st |
 | **8408 20** | **– Motores do tipo utilizado para propulsão de veículos do Capítulo 87:** |  |  |
-| **8408 20 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 500 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | 2,7 | p/st |
+| **8408 20 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de cilindrada inferior a 2 500 cm^3^, de veículos automóveis da posição 8705 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | 2,7 | p/st |
 |  | – – Outros: |  |  |
 |  | – – – Para tratores agrícolas e florestais de rodas, de potência: |  |  |
 | **8408 20 31** | – – – – Não superior a 50 kW | 4,2 | p/st |
@@ -248,7 +248,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8408 90 85** | – – – – Superior a 1 000 kW, mas não superior a 5 000 kW | 4,2 | p/st |
 | **8408 90 89** | – – – – Superior a 5 000 kW | 4,2 | p/st |
 | **8409** | **Partes reconhecíveis como exclusiva ou principalmente destinadas aos motores das posições 8407 ou 8408:** |  |  |
-| **8409 10 00** | **– De motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | — |
+| **8409 10 00** | **– De motores para aviação** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | — |
 |  | **– Outras:** |  |  |
 | **8409 91 00** | **– – Reconhecíveis como exclusiva ou principalmente destinadas aos motores de pistão, de ignição por faísca (centelha)** | 2,7 | — |
 | **8409 99 00** | **– – Outras** | 2,7 | — |
@@ -260,16 +260,16 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8410 90 00** | **– Partes, incluindo os reguladores** | 4,5 | — |
 | **8411** | **Turborreatores, turbopropulsores e outras turbinas a gás:** |  |  |
 |  | **– Turborreatores:** |  |  |
-| **8411 11 00** | **– – De impulso (empuxo) não superior a 25 kN** | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8411 11 00** | **– – De impulso (empuxo) não superior a 25 kN** | 3,2 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 | **8411 12** | **– – De impulso (empuxo) superior a 25 kN:** |  |  |
-| **8411 12 10** | – – – De impulso superior a 25 kN, mas não superior a 44 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
-| **8411 12 30** | – – – De impulso superior a 44 kN, mas não superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
-| **8411 12 80** | – – – De impulso superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8411 12 10** | – – – De impulso superior a 25 kN, mas não superior a 44 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
+| **8411 12 30** | – – – De impulso superior a 44 kN, mas não superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
+| **8411 12 80** | – – – De impulso superior a 132 kN | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 |  | **– Turbopropulsores:** |  |  |
-| **8411 21 00** | **– – De potência não superior a 1 100 kW** | 3,6 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8411 21 00** | **– – De potência não superior a 1 100 kW** | 3,6 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 | **8411 22** | **– – De potência superior a 1 100 kW:** |  |  |
-| **8411 22 20** | – – – De potência superior a 1 100 kW, mas não superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
-| **8411 22 80** | – – – De potência superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8411 22 20** | – – – De potência superior a 1 100 kW, mas não superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
+| **8411 22 80** | – – – De potência superior a 3 730 kW | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 |  | **– Outras turbinas a gás:** |  |  |
 | **8411 81 00** | **– – De potência não superior a 5 000 kW** | 4,1 | p/st |
 | **8411 82** | **– – De potência superior a 5 000 kW:** |  |  |
@@ -277,10 +277,10 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8411 82 60** | – – – De potência superior a 20 000 kW, mas não superior a 50 000 kW | 4,1 | p/st |
 | **8411 82 80** | – – – De potência superior a 50 000 kW | 4,1 | p/st |
 |  | **– Partes:** |  |  |
-| **8411 91 00** | **– – De turborreatores ou de turbopropulsores** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | — |
+| **8411 91 00** | **– – De turborreatores ou de turbopropulsores** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | — |
 | **8411 99 00** | **– – Outras** | 4,1 | — |
 | **8412** | **Outros motores e máquinas motrizes:** |  |  |
-| **8412 10 00** | **– Propulsores a reação, excluindo os turborreatores** | 2,2 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | p/st |
+| **8412 10 00** | **– Propulsores a reação, excluindo os turborreatores** | 2,2 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | p/st |
 |  | **– Motores hidráulicos:** |  |  |
 | **8412 21** | **– – De movimento retilíneo (cilindros):** |  |  |
 | **8412 21 20** | – – – Sistemas hidráulicos | 2,7 | — |
@@ -297,7 +297,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8412 80 10** | – – Máquinas a vapor de água ou a outros vapores | 2,7 | — |
 | **8412 80 80** | – – Outros | 4,2 | — |
 | **8412 90** | **– Partes:** |  |  |
-| **8412 90 20** | – – De propulsores a reação, excluindo os turborreatores | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0181) | — |
+| **8412 90 20** | – – De propulsores a reação, excluindo os turborreatores | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0182) | — |
 | **8412 90 40** | – – De motores hidráulicos | 2,7 | — |
 | **8412 90 80** | – – Outras | 2,7 | — |
 | **8413** | **Bombas para líquidos, mesmo com dispositivo medidor; elevadores de líquidos:** |  |  |
@@ -843,7 +843,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8443 17 00** | **– – Máquinas e aparelhos de impressão, heliográficos** | 1,7 | p/st |
 | **8443 19** | **– – Outros:** |  |  |
 | **8443 19 20** | – – – Para impressão de matérias têxteis | 1,7 | p/st |
-| **8443 19 40** | – – – Utilizados na produção de semicondutores [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0182) | 1,7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0183) | p/st |
+| **8443 19 40** | – – – Utilizados na produção de semicondutores [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0183) | 1,7 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0184) | p/st |
 | **8443 19 70** | – – – Outros | 1,7 | p/st |
 |  | **– Outras impressoras, aparelhos de copiar e aparelhos de telecopiar (fax), mesmo combinados entre si:** |  |  |
 | **8443 31 00** | **– – Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede** | Isenção | p/st |
@@ -1142,7 +1142,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8466 10 38** | – – – – Outros | 1,2 | — |
 | **8466 10 80** | – – Fieiras de abertura automática | 1,2 | — |
 | **8466 20** | **– Porta-peças:** |  |  |
-| **8466 20 20** | – – Montagens de fabricação e seus conjuntos de componentes *standard* | 1,2 | — |
+| **8466 20 20** | – – Montagens de fabricação e seus conjuntos de componentes standard | 1,2 | — |
 |  | – – Outros: |  |  |
 | **8466 20 91** | – – – Para tornos | 1,2 | — |
 | **8466 20 98** | – – – Outros | 1,2 | — |
@@ -1233,7 +1233,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8472 30 00** | **– Máquinas para selecionar, dobrar, envelopar ou cintar correspondência, máquinas para abrir, fechar ou lacrar correspondência e máquinas para colar ou obliterar selos** | 2,2 | p/st |
 | **8472 90** | **– Outros:** |  |  |
 | **8472 90 10** | – – Máquinas para selecionar, contar ou empacotar moedas | Isenção | p/st |
-| **★8472 90 80** | – – Outros | Isenção | — |
+| **8472 90 80** | – – Outros | Isenção | — |
 | **8473** | **Partes e acessórios (exceto estojos, capas e semelhantes) reconhecíveis como exclusiva ou principalmente destinados às máquinas ou aparelhos das posições 8470 a 8472:** |  |  |
 |  | **– Partes e acessórios das máquinas da posição 8470:** |  |  |
 | **8473 21** | **– – Das calculadoras eletrónicas das subposições 8470 10, 8470 21 ou 8470 29:** |  |  |
@@ -1264,8 +1264,8 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8474 90** | **– Partes:** |  |  |
 | **8474 90 10** | – – Vazadas ou moldadas, de ferro fundido, ferro ou aço | Isenção | — |
 | **8474 90 90** | – – Outras | Isenção | — |
-| **8475** | **Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrónicos, ou de lâmpadas de luz relâmpago *(flash)*, que tenham invólucro de vidro; máquinas para fabricação ou trabalho a quente do vidro ou das suas obras:** |  |  |
-| **8475 10 00** | **– Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrónicos, ou de lâmpadas de luz relâmpago *(flash)*, que tenham invólucro de vidro** | 1,7 | — |
+| **8475** | **Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrónicos, ou de lâmpadas de luz relâmpago (flash), que tenham invólucro de vidro; máquinas para fabricação ou trabalho a quente do vidro ou das suas obras:** |  |  |
+| **8475 10 00** | **– Máquinas para montagem de lâmpadas, tubos ou válvulas, elétricos ou eletrónicos, ou de lâmpadas de luz relâmpago (flash), que tenham invólucro de vidro** | 1,7 | — |
 |  | **– Máquinas para fabricação ou trabalho a quente do vidro ou das suas obras:** |  |  |
 | **8475 21 00** | **– – Máquinas para fabricação de fibras óticas e de seus esboços** | Isenção | — |
 | **8475 29 00** | **– – Outras** | 1,7 | — |
@@ -1461,7 +1461,7 @@ D) Ressalvadas as disposições da Nota 1 da Secção XVI e da Nota 1 do Capítu
 | **8487 90 57** | – – – De ferro ou aço, forjado ou estampado | 1,7 | — |
 | **8487 90 59** | – – – Outras | 1,7 | — |
 | **8487 90 90** | – – Outras | 1,7 | — |
-| (^1^)A cobrança deste direito é suspensa provisoriamente para os artigos importados e destinados a serem montados nos aeródinos que beneficiaram da franquia de direitos ou que são construídos na União Europeia. O benefício desta suspensão está sujeito ao respeito das modalidades e condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^3^)Taxa do direito autónomo: isenção. |  |  |  |
+| (^1^) A cobrança deste direito é suspensa provisoriamente para os artigos importados e destinados a serem montados nos aeródinos que beneficiaram da franquia de direitos ou que são construídos na União Europeia. O benefício desta suspensão está sujeito ao respeito das modalidades e condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^3^) Taxa do direito autónomo: isenção. |  |  |  |
 
 1. Este Capítulo não compreende:
 
@@ -1487,7 +1487,7 @@ b) Outros aparelhos de peso máximo de 20 kg, excluindo os ventiladores e exaust
 
 5. Na aceção da posição 8523:
 
-a) Entende-se por «dispositivos de armazenamento de dados não voláteis à base de semicondutores» (por exemplo, «cartões de memória flash» ou «cartões de memória eletrónica flash»), os dispositivos de armazenamento que tenham uma ficha (plugue) de conexão, que comportem no mesmo invólucro uma ou mais memórias *flash* (por exemplo, «flash E^2^PROM») na forma de circuitos integrados, montados numa placa de circuitos impressos. Podem comportar um controlador que se apresenta com a forma de circuito integrado e elementos discretos passivos, tais como os condensadores e as resistências.
+a) Entende-se por «dispositivos de armazenamento de dados não voláteis à base de semicondutores» (por exemplo, «cartões de memória flash» ou «cartões de memória eletrónica flash»), os dispositivos de armazenamento que tenham uma ficha (plugue) de conexão, que comportem no mesmo invólucro uma ou mais memórias flash (por exemplo, «flash E^2^PROM») na forma de circuitos integrados, montados numa placa de circuitos impressos. Podem comportar um controlador que se apresenta com a forma de circuito integrado e elementos discretos passivos, tais como os condensadores e as resistências.
 
 b) Entende-se por «cartões inteligentes» os cartões que comportem, embebidos na massa, um ou mais circuitos integrados eletrónicos (um microprocessador, uma memória de acesso aleatório (RAM) ou uma memória somente de leitura (ROM)), em forma de chips. Estes cartões podem apresentar-se munidos de contactos, de uma pista (tarja) magnética ou de uma antena embebida, mas que não contenham outros elementos de circuito ativos ou passivos.
 
@@ -1517,7 +1517,7 @@ b) Circuitos integrados:
 
 3)
 
-a) Os «sensores à base de silício» consistem em estruturas microeletrónicas ou mecânicas criadas na massa ou na superfície de um semicondutor e cuja função é detetar quantidades físicas ou químicas e fazer a transdução destas em sinais elétricos, quando ocorrem variações de propriedades elétricas ou um deslocamento da estrutura mecânica. As «quantidades físicas ou químicas» referem-se a fenómenos reais, tais como pressão, ondas acústicas, aceleração, vibração, movimento, orientação, deformação, intensidade de campo magnético, intensidade de campo elétrico, luz, radioatividade, humidade, caudal (vazão), concentração de produtos químicos, etc.
+a) Os «sensores à base de silício» consistem em estruturas microeletrónicas ou mecânicas criadas na massa ou na superfície de um semicondutor e cuja função é detetar quantidades físicas ou químicas e fazer a transdução destas em sinais elétricos, quando ocorrem variações de propriedades elétricas ou um deslocamento da estrutura mecânica. As "quantidades físicas ou químicas" referem-se a fenómenos reais, tais como pressão, ondas acústicas, aceleração, vibração, movimento, orientação, deformação, intensidade de campo magnético, intensidade de campo elétrico, luz, radioatividade, humidade, caudal (vazão), concentração de produtos químicos, etc.
 
 b) Os «atuadores à base de silício» consistem em estruturas microeletrónicas e mecânicas criadas na massa ou na superfície de um semicondutor e cuja função é converter sinais elétricos em movimento físico.
 
@@ -1626,14 +1626,15 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8504 40 84** | – – – – – De potência não superior a 7,5 kVA | Isenção | — |
 | **8504 40 88** | – – – – – De potência superior a 7,5 kVA | Isenção | — |
 | **8504 40 90** | – – – – Outros | Isenção | — |
-| **★8504 50 00** | **– Outras bobinas de reactância e de autoindução** | Isenção | — |
+| **8504 50 00** | **– Outras bobinas de reactância e de autoindução** | Isenção | — |
 | **8504 90** | **– Partes:** |  |  |
 |  | – – De transformadores, bobinas de reactância e de autoindução: |  |  |
 | **8504 90 11** | – – – Núcleos de ferrite | Isenção | — |
-| **★8504 90 19** | – – – Outras | Isenção | — |
-| **★8504 90 90** | – – De conversores estáticos | Isenção | — |
-| **8505** | **Eletroímanes; ímanes permanentes e artigos destinados a tornarem-se ímanes permanentes após magnetização; placas, mandris e dispositivos semelhantes, magnéticos ou eletromagnéticos, de fixação; acoplamentos, embraiagens, variadores de velocidade e travões (freios), eletromagnéticos; cabeças de elevação eletromagnéticas:** |  |  |
-|  | **– Ímanes permanentes e artigos destinados a tornarem-se ímanes permanentes após magnetização:** |  |  |
+| **★8504 90 13** | – – – Laminados e núcleos de aço, mesmo empilhados ou enrolados | Isenção | — |
+| **★8504 90 17** | – – – Outras | Isenção | — |
+| **8504 90 90** | – – De conversores estáticos | Isenção | — |
+| **8505** | **Eletroímanes; ímanes permanentes e artigos destinados a tornar-se ímanes permanentes após magnetização; placas, mandris e dispositivos semelhantes, magnéticos ou eletromagnéticos, de fixação; acoplamentos, embraiagens, variadores de velocidade e travões (freios), eletromagnéticos; cabeças de elevação eletromagnéticas:** |  |  |
+|  | **– Ímanes permanentes e artigos destinados a tornar-se ímanes permanentes após magnetização:** |  |  |
 | **8505 11 00** | **– – De metal** | 2,2 | — |
 | **8505 19** | **– – Outros:** |  |  |
 | **8505 19 10** | – – – Ímanes permanentes de ferrite aglomerada | 2,2 | — |
@@ -1802,13 +1803,13 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8517 69 90** | – – – Outros | Isenção | — |
 | **8517 70 00** | **– Partes** | Isenção | — |
 | **8518** | **Microfones e seus suportes; altifalantes (alto-falantes), mesmo montados nas suas colunas (caixas); auscultadores e auriculares (fones de ouvido), mesmo combinados com um microfone, e conjuntos ou sortidos constituídos por um microfone e um ou mais altifalantes (alto-falantes); amplificadores elétricos de audiofrequência; aparelhos elétricos de amplificação de som:** |  |  |
-| **★8518 10 00** | **– Microfones e seus suportes** | Isenção | — |
+| **8518 10 00** | **– Microfones e seus suportes** | Isenção | — |
 |  | **– Altifalantes (alto-falantes), mesmo montados nas suas colunas (caixas):** |  |  |
 | **8518 21 00** | **– – Altifalante (alto-falante) único montado na sua coluna (caixa)** | Isenção | p/st |
 | **8518 22 00** | **– – Altifalantes (alto-falantes) múltiplos montados na mesma coluna (caixa)** | Isenção | p/st |
-| **★8518 29 00** | **– – Outros** | Isenção | p/st |
-| **★8518 30 00** | **– Auscultadores e auriculares (Fones de ouvido), mesmo combinados com um microfone, e conjuntos ou sortidos constituídos por um microfone e um ou mais altifalantes (alto-falantes)** | Isenção | — |
-| **★8518 40 00** | **– Amplificadores elétricos de audiofrequência** | Isenção | p/st |
+| **8518 29 00** | **– – Outros** | Isenção | p/st |
+| **8518 30 00** | **– Auscultadores e auriculares (Fones de ouvido), mesmo combinados com um microfone, e conjuntos ou sortidos constituídos por um microfone e um ou mais altifalantes (alto-falantes)** | Isenção | — |
+| **8518 40 00** | **– Amplificadores elétricos de audiofrequência** | Isenção | p/st |
 | **8518 50 00** | **– Aparelhos elétricos de amplificação de som** | Isenção | p/st |
 | **8518 90 00** | **– Partes** | Isenção | — |
 | **8519** | **Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som:** |  |  |
@@ -1820,17 +1821,17 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8519 30 00** | **– Pratos de gira-discos (toca-discos)** | 2 | p/st |
 | **8519 50 00** | **– Atendedores telefónicos (Secretárias electrônicas)** | Isenção | p/st |
 |  | **– Outros aparelhos:** |  |  |
-| **★8519 81 00** | **– – Que utilizem um suporte magnético, ótico ou de semicondutor** | Isenção | p/st |
+| **8519 81 00** | **– – Que utilizem um suporte magnético, ótico ou de semicondutor** | Isenção | p/st |
 | **8519 89 00** | **– – Outros** | Isenção | p/st |
 | **[8520 ]** |  |  |  |
 | **8521** | **Aparelhos de gravação ou de reprodução de vídeo, mesmo incorporando um recetor de televisão:** |  |  |
 | **8521 10** | **– De fita magnética:** |  |  |
 | **8521 10 20** | – – Que utilizem fitas de largura não superior a 1,3 cm e permitam a gravação ou a reprodução com uma velocidade de passagem não superior a 50 mm por segundo | Isenção | p/st |
 | **8521 10 95** | – – Outros | Isenção | p/st |
-| **8521 90 00** | **– Outros** | 7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0184) | p/st |
+| **8521 90 00** | **– Outros** | 5,2 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0185) | p/st |
 | **8522** | **Partes e acessórios reconhecíveis como sendo exclusiva ou principalmente destinados aos aparelhos das posições 8519 ou 8521:** |  |  |
 | **8522 10 00** | **– Fonocaptores** | 4 | — |
-| **★8522 90 00** | **– Outros** | Isenção | — |
+| **8522 90 00** | **– Outros** | Isenção | — |
 | **8523** | **Discos, fitas, dispositivos de armazenamento de dados não voláteis à base de semicondutores, «cartões inteligentes» e outros suportes para gravação de som ou para gravações semelhantes, mesmo gravados, incluindo as matrizes e moldes galvânicos para fabricação de discos, exceto os produtos do Capítulo 37:** |  |  |
 |  | **– Suportes magnéticos:** |  |  |
 | **8523 21 00** | **– – Cartões com pista (tarja) magnética** | Isenção | p/st |
@@ -1867,10 +1868,10 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8525 80** | **– Câmaras de televisão, câmaras fotográficas digitais e câmaras de vídeo:** |  |  |
 |  | – – Câmaras de televisão: |  |  |
 | **8525 80 11** | – – – Que contenham pelo menos três tubos de tomada de vistas | Isenção | p/st |
-| **8525 80 19** | – – – Outros | 1,6 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0185) | p/st |
+| **8525 80 19** | – – – Outros | 0,8 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0186) | p/st |
 | **8525 80 30** | – – Câmaras fotográficas digitais | Isenção | p/st |
 |  | – – Câmaras de vídeo: |  |  |
-| **8525 80 91** | – – – Que permitam unicamente o registo de som e de imagens obtidos pela câmara de televisão | 1,6 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0185) | p/st |
+| **8525 80 91** | – – – Que permitam unicamente o registo de som e de imagens obtidos pela câmara de televisão | 0,8 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0186) | p/st |
 | **8525 80 99** | – – – Outros | Isenção | p/st |
 | **8526** | **Aparelhos de radiodeteção e de radiossondagem (radar), aparelhos de radionavegação e aparelhos de radiotelecomando:** |  |  |
 | **8526 10 00** | **– Aparelhos de radiodeteção e de radiossondagem (radar)** | Isenção | — |
@@ -1881,25 +1882,25 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8526 92 00** | **– – Aparelhos de radiotelecomando** | Isenção | — |
 | **8527** | **Aparelhos recetores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio:** |  |  |
 |  | **– Aparelhos recetores de radiodifusão suscetíveis de funcionarem sem fonte externa de energia:** |  |  |
-| **★8527 12 00** | **– – Rádios-leitores de cassetes (Rádios toca-fitas) de bolso** | Isenção | p/st |
-| **★8527 13 00** | **– – Outros aparelhos combinados com um aparelho de gravação ou de reprodução de som** | Isenção | p/st |
+| **8527 12 00** | **– – Rádios-leitores de cassetes (Rádios toca-fitas) de bolso** | Isenção | p/st |
+| **8527 13 00** | **– – Outros aparelhos combinados com um aparelho de gravação ou de reprodução de som** | Isenção | p/st |
 | **8527 19 00** | **– – Outros** | Isenção | p/st |
 |  | **– Aparelhos recetores de radiodifusão que só funcionem com fonte externa de energia, do tipo utilizado em veículos automóveis:** |  |  |
 | **8527 21** | **– – Combinados com um aparelho de gravação ou de reprodução de som:** |  |  |
 |  | – – – Capazes de receber e descodificar sinais RDS (sistema de informações rodoviárias): |  |  |
-| **8527 21 20** | – – – – De sistema de leitura por raio laser | 7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0186) | p/st |
+| **8527 21 20** | – – – – De sistema de leitura por raio laser | 5,3 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0187) | p/st |
 |  | – – – – Outros: |  |  |
-| **8527 21 52** | – – – – – De cassetes e de sistema de leitura analógico e digital | 7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0186) | p/st |
-| **8527 21 59** | – – – – – Outros | 5 [(^4^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0187) | p/st |
+| **8527 21 52** | – – – – – De cassetes e de sistema de leitura analógico e digital | 5,3 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0187) | p/st |
+| **8527 21 59** | – – – – – Outros | 3,8 [(^4^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0188) | p/st |
 |  | – – – Outros: |  |  |
 | **8527 21 70** | – – – – De sistema de leitura por raio laser | 14 | p/st |
 |  | – – – – Outros: |  |  |
 | **8527 21 92** | – – – – – De cassetes e de sistema de leitura analógico e digital | 14 | p/st |
 | **8527 21 98** | – – – – – Outros | 10 | p/st |
-| **8527 29 00** | **– – Outros** | 6 [(^5^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0188) | p/st |
+| **8527 29 00** | **– – Outros** | 4,5 [(^5^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0189) | p/st |
 |  | **– Outros:** |  |  |
-| **★8527 91 00** | **– – Combinados com um aparelho de gravação ou de reprodução de som** | Isenção | p/st |
-| **★8527 92 00** | **– – Não combinados com um aparelho de gravação ou de reprodução de som, mas combinados com um relógio** | Isenção | p/st |
+| **8527 91 00** | **– – Combinados com um aparelho de gravação ou de reprodução de som** | Isenção | p/st |
+| **8527 92 00** | **– – Não combinados com um aparelho de gravação ou de reprodução de som, mas combinados com um relógio** | Isenção | p/st |
 | **8527 99 00** | **– – Outros** | Isenção | p/st |
 | **8528** | **Monitores e projetores, que não incorporem aparelho recetor de televisão; aparelhos recetores de televisão, mesmo que incorporem um aparelho recetor de radiodifusão ou um aparelho de gravação ou de reprodução de som ou de imagens:** |  |  |
 |  | **– Monitores com tubo de raios catódicos:** |  |  |
@@ -1909,8 +1910,8 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8528 52** | **– – Capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 8471 e concebidos para serem utilizados com esta máquina:** |  |  |
 | **8528 52 10** | – – – Do tipo utilizado exclusiva ou principalmente num sistema automático para processamento de dados da posição 8471 | Isenção | p/st |
 |  | – – – Outros: |  |  |
-| **8528 52 91** | – – – – Com monitor da tecnologia de ecrã de cristais líquidos (LCD) | 14 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0189) | p/st |
-| **8528 52 99** | – – – – Outros | 14 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0189) | p/st |
+| **8528 52 91** | – – – – Com monitor da tecnologia de ecrã de cristais líquidos (LCD) | 14 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0190) | p/st |
+| **8528 52 99** | – – – – Outros | 14 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0190) | p/st |
 | **8528 59 00** | **– – Outros** | 14 | p/st |
 |  | **– Projetores:** |  |  |
 | **8528 62 00** | **– – Capazes de serem conectados diretamente a uma máquina automática para processamento de dados da posição 8471 e concebidos para serem utilizados com esta máquina** | Isenção | p/st |
@@ -1922,10 +1923,10 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 |  | – – – Recetores videofónicos de sinais (*tuners*): |  |  |
 | **8528 71 11** | – – – – Montagens eletrónicas para incorporação numa máquina automática para processamento de dados | Isenção | p/st |
 | **8528 71 15** | – – – – Aparelhos com um dispositivo baseado num microprocessador que incorporam um modem para acesso à Internet e com uma função de intercâmbio de informações interativo, capazes de receber sinais de televisão (descodificadores com uma função de comunicação, incluindo os que incorporem um dispositivo com a função de gravação ou de reprodução, desde que conservem a sua característica essencial de um descodificador com uma função de comunicação) | Isenção | p/st |
-| **8528 71 19** | – – – – Outros | 7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0186) | p/st |
+| **8528 71 19** | – – – – Outros | 5,3 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0187) | p/st |
 |  | – – – Outros: |  |  |
 | **8528 71 91** | – – – – Aparelhos com um dispositivo baseado num microprocessador que incorporam um modem para acesso à Internet e com uma função de intercâmbio de informações interativo, capazes de receber sinais de televisão (descodificadores com uma função de comunicação, incluindo os que incorporem um dispositivo com a função de gravação ou de reprodução, desde que conservem a sua característica essencial de um descodificador com uma função de comunicação) | Isenção | p/st |
-| **8528 71 99** | – – – – Outros | 7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0186) | p/st |
+| **8528 71 99** | – – – – Outros | 5,3 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0187) | p/st |
 | **8528 72** | **– – Outros, a cores:** |  |  |
 | **8528 72 10** | – – – Teleprojetores | 14 | p/st |
 | **8528 72 20** | – – – Aparelhos que incorporem um aparelho videofónico de gravação ou de reprodução | 14 | p/st |
@@ -1939,7 +1940,7 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8529 10** | **– Antenas e refletores de antenas de qualquer tipo; partes reconhecíveis como de utilização conjunta com esses artigos:** |  |  |
 |  | – – Antenas: |  |  |
 | **8529 10 11** | – – – Antenas telescópicas e antenas de chicote para aparelhos portáteis ou para aparelhos a instalar em veículos automóveis | Isenção | — |
-| **★8529 10 30** | – – – Antenas exteriores para recetores de radiodifusão e de televisão | Isenção | — |
+| **8529 10 30** | – – – Antenas exteriores para recetores de radiodifusão e de televisão | Isenção | — |
 | **8529 10 65** | – – – Antenas interiores para recetores de radiodifusão e de televisão, incluindo as de incorporar | Isenção | — |
 | **8529 10 69** | – – – Outras | Isenção | — |
 | **8529 10 80** | – – Filtros e separadores de antenas | Isenção | — |
@@ -1952,12 +1953,12 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 |  | – – – – Móveis e caixas: |  |  |
 | **8529 90 41** | – – – – – De madeira | Isenção | — |
 | **8529 90 49** | – – – – – De outras matérias | Isenção | — |
-| **8529 90 65** | – – – – Montagens eletrónicas | 1,5 [(^7^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0190) | — |
+| **8529 90 65** | – – – – Montagens eletrónicas | 1,1 [(^7^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0191) | — |
 |  | – – – – Outras: |  |  |
 | **8529 90 91** | – – – – – Módulos de retroiluminação de díodos emissores de luz (LED), que são fontes luminosas constituídas por um ou mais LED e um ou mais conectores montados num circuito impresso ou noutro substrato semelhante, e outros componentes passivos, mesmo combinados com componentes óticos ou díodos de proteção, e utilizados como retroiluminação para dispositivos de visualização de cristais líquidos (LCD) | Isenção | — |
 |  | – – – – – Outras: |  |  |
-| **8529 90 92** | – – – – – – De câmaras de televisão das subposições 8525 80 11 e 8525 80 19 e de aparelhos das posições 8527 e 8528 | 2,5 [(^8^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0191) | — |
-| **8529 90 97** | – – – – – – Outras | 1,5 [(^7^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0190) | — |
+| **8529 90 92** | – – – – – – De câmaras de televisão das subposições 8525 80 11 e 8525 80 19 e de aparelhos das posições 8527 e 8528 | 1,9 [(^8^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0192) | — |
+| **8529 90 97** | – – – – – – Outras | 1,1 [(^7^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0191) | — |
 | **8530** | **Aparelhos elétricos de sinalização (excluindo os de transmissão de mensagens), de segurança, de controlo e de comando, para vias-férreas ou semelhantes, vias terrestres ou fluviais, para áreas ou parques de estacionamento, instalações portuárias ou para aeródromos (exceto os da posição 8608 ):** |  |  |
 | **8530 10 00** | **– Aparelhos para vias-férreas ou semelhantes** | 1,7 | — |
 | **8530 80 00** | **– Outros aparelhos** | 1,7 | — |
@@ -2053,7 +2054,7 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8536 90 01** | – – Elementos pré-fabricados para canalizações elétricas | Isenção | — |
 | **8536 90 10** | – – Conexões e elementos de contacto para fios e cabos | Isenção | — |
 | **8536 90 40** | – – Garras de fixação para baterias do tipo utilizado nos veículos automóveis das posições 8702, 8703, 8704, ou 8711 | 2,3 | — |
-| **■8536 90 95** | – – Outros | Isenção | — |
+| **8536 90 95** | – – Outros | Isenção | — |
 | **8537** | **Quadros, painéis, consolas, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 8535 ou 8536, para comando elétrico ou distribuição de energia elétrica, incluindo os que incorporem instrumentos ou aparelhos do Capítulo 90, bem como os aparelhos de comando numérico, exceto os aparelhos de comutação da posição 8517:** |  |  |
 | **8537 10** | **– Para uma tensão não superior a 1 000 V:** |  |  |
 | **8537 10 10** | – – Armários de comando numérico que incorporem uma máquina automática para processamento de dados | 2,1 | — |
@@ -2068,8 +2069,8 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8538 10 00** | **– Quadros, painéis, consolas, cabinas, armários e outros suportes, da posição 8537, desprovidos dos seus aparelhos** | Isenção | — |
 | **8538 90** | **– Outras:** |  |  |
 |  | – – Para estações de teste de *wafers* semicondutores: |  |  |
-| **8538 90 11** | – – – Montagens eletrónicas | 3,2 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0189) | — |
-| **8538 90 19** | – – – Outras | 1,7 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0189) | — |
+| **8538 90 11** | – – – Montagens eletrónicas | 3,2 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0190) | — |
+| **8538 90 19** | – – – Outras | 1,7 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0190) | — |
 |  | – – Outras: |  |  |
 | **8538 90 91** | – – – Montagens eletrónicas | 3,2 | — |
 | **8538 90 99** | – – – Outras | 1,7 | — |
@@ -2246,4 +2247,4 @@ d) Os «osciladores à base de silício» são componentes ativos que consistem 
 | **8548 90 20** | – – Memórias em formas de combinações múltiplas, tais como, por exemplo, pilhas (*stack*) D-RAM ou módulos | Isenção | — |
 | **8548 90 30** | – – Módulos de retroiluminação de díodos emissores de luz (LED), que são fontes luminosas constituídas por um ou mais LED e um ou mais conectores montados num circuito impresso ou noutro substrato semelhante, e outros componentes passivos, mesmo combinados com componentes óticos ou díodos de proteção, e utilizados como retroiluminação para dispositivos de visualização de cristais líquidos (LCD) | Isenção | — |
 | **8548 90 90** | – – Outras | 2,7 | — |
-| (^1^) — De 1 de julho a 31 de dezembro: 5,2. (^2^) — De 1 de julho a 31 de dezembro: 0,8. (^3^) — De 1 de julho a 31 de dezembro: 5,3. (^4^) — De 1 de julho a 31 de dezembro: 3,8. (^5^) — De 1 de julho a 31 de dezembro: 4,5. (^6^)Taxa do direito autónomo: isenção. (^7^) — De 1 de julho a 31 de dezembro: 1,1. (^8^) — De 1 de julho a 31 de dezembro: 1,9. |  |  |  |
+| (^1^) — De 1 de julho a 31 de dezembro: 3,5. (^2^) — De 1 de julho a 31 de dezembro: isenção. (^3^) — De 1 de julho a 31 de dezembro: 3,5. (^4^) — De 1 de julho a 31 de dezembro: 2,5. (^5^) — De 1 de julho a 31 de dezembro: 3. (^6^) Taxa do direito autónomo: isenção. (^7^) — De 1 de julho a 31 de dezembro: 0,8. (^8^) — De 1 de julho a 31 de dezembro: 1,3. |  |  |  |

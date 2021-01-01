@@ -244,29 +244,29 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8707 90 90** | – – Outros | 4,5 | p/st |
 | **8708** | **Partes e acessórios dos veículos automóveis das posições 8701 a 8705:** |  |  |
 | **8708 10** | **– Para-choques e suas partes:** |  |  |
-| **8708 10 10** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 10 10** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 | **8708 10 90** | – – Outros | 4,5 | — |
 |  | **– Outras partes e acessórios de carroçarias (incluindo as de cabinas):** |  |  |
 | **8708 21** | **– – Cintos de segurança:** |  |  |
-| **8708 21 10** | – – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | p/st |
+| **8708 21 10** | – – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | p/st |
 | **8708 21 90** | – – – Outros | 4,5 | p/st |
 | **8708 29** | **– – Outros:** |  |  |
-| **8708 29 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel), de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 29 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel), de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 | **8708 29 90** | – – – Outros | 4,5 | — |
 | **8708 30** | **– Travões (freios) e servo-freios; suas partes:** |  |  |
-| **8708 30 10** | – – Destinadas à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 30 10** | – – Destinadas à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – Outros: |  |  |
 | **8708 30 91** | – – – Para travões de disco | 4,5 | — |
 | **8708 30 99** | – – – Outros | 4,5 | — |
 | **8708 40** | **– Caixas de velocidades (marchas) e suas partes:** |  |  |
-| **8708 40 20** | – – Destinadas à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 40 20** | – – Destinadas à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – Outras: |  |  |
 | **8708 40 50** | – – – Caixas de velocidades (marchas) | 4,5 | — |
 |  | – – – Partes: |  |  |
 | **8708 40 91** | – – – – De aço estampado | 4,5 | — |
 | **8708 40 99** | – – – – Outros | 3,5 | — |
 | **8708 50** | **– Eixos motores com diferencial, mesmo providos de outros órgãos de transmissão e eixos não motores; suas partes:** |  |  |
-| **8708 50 20** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 50 20** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – Outros: |  |  |
 | **8708 50 35** | – – – Eixos motores com diferencial, mesmo providos de outros órgãos de transmissão e eixos não motores | 4,5 | — |
 |  | – – – Partes: |  |  |
@@ -275,13 +275,13 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8708 50 91** | – – – – – Para eixos não motores | 4,5 | — |
 | **8708 50 99** | – – – – – Outros | 3,5 | — |
 | **8708 70** | **– Rodas, suas partes e acessórios:** |  |  |
-| **8708 70 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 70 10** | – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – Outros: |  |  |
 | **8708 70 50** | – – – Rodas de alumínio, partes e acessórios de rodas, de alumínio | 4,5 | — |
 | **8708 70 91** | – – – Partes de rodas fundidas numa só peça em forma de estrela, de ferro fundido, ferro ou aço | 3 | — |
 | **8708 70 99** | – – – Outros | 4,5 | — |
 | **8708 80** | **– Sistemas de suspensão e suas partes (incluindo os amortecedores de suspensão):** |  |  |
-| **8708 80 20** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 80 20** | – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – Outros: |  |  |
 | **8708 80 35** | – – – Amortecedores de suspensão | 4,5 | — |
 | **8708 80 55** | – – – Barras estabilizadoras; barras de torção | 3,5 | — |
@@ -290,36 +290,36 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8708 80 99** | – – – – Outros | 3,5 | — |
 |  | **– Outras partes e acessórios:** |  |  |
 | **8708 91** | **– – Radiadores e suas partes:** |  |  |
-| **8708 91 20** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 91 20** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – – Outros: |  |  |
 | **8708 91 35** | – – – – Radiadores | 4,5 | — |
 |  | – – – – Partes: |  |  |
 | **8708 91 91** | – – – – – De aço estampado | 4,5 | — |
 | **8708 91 99** | – – – – – Outros | 3,5 | — |
 | **8708 92** | **– – Silenciosos e tubos de escape; suas partes:** |  |  |
-| **8708 92 20** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 92 20** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – – Outros: |  |  |
 | **8708 92 35** | – – – – Silenciosos e tubos de escape | 4,5 | — |
 |  | – – – – Partes: |  |  |
 | **8708 92 91** | – – – – – De aço estampado | 4,5 | — |
 | **8708 92 99** | – – – – – Outros | 3,5 | — |
 | **8708 93** | **– – Embraiagens e suas partes:** |  |  |
-| **8708 93 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 93 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 | **8708 93 90** | – – – Outras | 4,5 | — |
 | **8708 94** | **– – Volantes, colunas e caixas, de direção; suas partes:** |  |  |
-| **8708 94 20** | – – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 94 20** | – – – Destinados à indústria de montagem: de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – – Outros: |  |  |
 | **8708 94 35** | – – – – Volantes, colunas e caixas, de direção | 4,5 | — |
 |  | – – – – Partes: |  |  |
 | **8708 94 91** | – – – – – De aço estampado | 4,5 | — |
 | **8708 94 99** | – – – – – Outros | 3,5 | — |
 | **8708 95** | **– – Bolsas insufláveis de segurança com sistema de insuflação (airbags); suas partes:** |  |  |
-| **8708 95 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | p/st |
+| **8708 95 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | p/st |
 |  | – – – Outros: |  |  |
 | **8708 95 91** | – – – – De aço estampado | 4,5 | — |
 | **8708 95 99** | – – – – Outros | 3,5 | — |
 | **8708 99** | **– – Outros:** |  |  |
-| **8708 99 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10,de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0192) | 3 | — |
+| **8708 99 10** | – – – Destinados à indústria de montagem: de motocultores da subposição 8701 10, de veículos automóveis da posição 8703, de veículos automóveis da posição 8704 com motor de pistão de ignição por compressão (diesel ou semidiesel) de cilindrada não superior a 2 500 cm^3^ ou com motor de pistão de ignição por faísca (centelha) de cilindrada não superior a 2 800 cm^3^, de veículos automóveis da posição 8705 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0193) | 3 | — |
 |  | – – – Outros: |  |  |
 | **8708 99 93** | – – – – De aço estampado | 4,5 | — |
 | **8708 99 97** | – – – – Outros | 3,5 | — |
@@ -410,7 +410,7 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8716 90 30** | – – Carroçarias | 1,7 | — |
 | **8716 90 50** | – – Eixos | 1,7 | — |
 | **8716 90 90** | – – Outras partes | 1,7 | — |
-| (^1^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
 
 1. Considera-se «sem carga (vazios)», para aplicação das subposições 8802 11 a 8802 40, o peso dos aparelhos em ordem normal de voo, excluindo o peso do pessoal, do combustível e dos diversos equipamentos, exceto os fixados com caráter permanente.
 
@@ -433,16 +433,16 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8802 60 19** | – – – Outros | 4,2 | p/st |
 | **8802 60 90** | – – Veículos de lançamento e veículos suborbitais | 4,2 | p/st |
 | **8803** | **Partes dos veículos e aparelhos das posições 8801 ou 8802:** |  |  |
-| **8803 10 00** | **– Hélices e rotores, e suas partes** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0193) | — |
-| **8803 20 00** | **– Trens de aterragem (aterrissagem) e suas partes** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0193) | — |
-| **8803 30 00** | **– Outras partes de aviões ou de helicópteros** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0193) | — |
+| **8803 10 00** | **– Hélices e rotores, e suas partes** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0194) | — |
+| **8803 20 00** | **– Trens de aterragem (aterrissagem) e suas partes** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0194) | — |
+| **8803 30 00** | **– Outras partes de aviões ou de helicópteros** | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0194) | — |
 | **8803 90** | **– Outras:** |  |  |
 | **8803 90 10** | – – De papagaios | 1,7 | — |
 |  | – – De veículos espaciais (incluindo os satélites): |  |  |
 | **8803 90 21** | – – – De satélites de telecomunicações | Isenção | — |
 | **8803 90 29** | – – – Outros | 1,7 | — |
 | **8803 90 30** | – – De veículos de lançamento e veículos suborbitais | 1,7 | — |
-| **8803 90 90** | – – Outras | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0193) | — |
+| **8803 90 90** | – – Outras | 2,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0194) | — |
 | **8804 00 00** | **Paraquedas (incluindo os paraquedas dirigíveis e os parapentes) e os paraquedas giratórios; suas partes e acessórios** | 2,7 | — |
 | **8805** | **Aparelhos e dispositivos para lançamento de veículos aéreos; aparelhos e dispositivos para aterragem (aterrissagem) de veículos aéreos em porta-aviões e aparelhos e dispositivos semelhantes; aparelhos de treinamento de voo em terra; suas partes:** |  |  |
 | **8805 10** | **– Aparelhos e dispositivos para lançamento de veículos aéreos, e suas partes; aparelhos e dispositivos para aterragem (aterrissagem) de veículos aéreos em porta-aviões e aparelhos e dispositivos semelhantes, e suas partes:** |  |  |
@@ -451,7 +451,7 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 |  | **– Aparelhos de treinamento de voo em terra e suas partes:** |  |  |
 | **8805 21 00** | **– – Simuladores de combate aéreo e suas partes** | Isenção | — |
 | **8805 29 00** | **– – Outros** | Isenção | — |
-| (^1^)A cobrança deste direito é suspensa provisoriamente para os artigos importados e destinados a serem montados nos aeródinos que beneficiaram da franquia de direitos ou que são construídos na União Europeia. O benefício desta suspensão está sujeito ao respeito das modalidades e condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) A cobrança deste direito é suspensa provisoriamente para os artigos importados e destinados a serem montados nos aeródinos que beneficiaram da franquia de direitos ou que são construídos na União Europeia. O benefício desta suspensão está sujeito ao respeito das modalidades e condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
 
 1. As embarcações incompletas ou por acabar e os cascos de embarcações, mesmo desmontados ou por montar, bem como as embarcações completas, desmontadas ou por montar, classificam-se, em caso de dúvida sobre a natureza das embarcações a que dizem respeito, na posição 8906.
 
@@ -525,5 +525,5 @@ b) Os discos e placas móveis e os semáforos, os aparelhos de comando para pass
 | **8907** | **Outras estruturas flutuantes (por exemplo, balsas, reservatórios, caixões, boias de amarração, boias de sinalização e semelhantes):** |  |  |
 | **8907 10 00** | **– Balsas insufláveis** | 2,7 | p/st |
 | **8907 90 00** | **– Outras** | 2,7 | p/st |
-| **8908 00 00** | **Embarcações e outras estruturas flutuantes, para desmantelar [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0194)** | Isenção | — |
-| (^1^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| **8908 00 00** | **Embarcações e outras estruturas flutuantes, para desmantelar [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0195)** | Isenção | — |
+| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |

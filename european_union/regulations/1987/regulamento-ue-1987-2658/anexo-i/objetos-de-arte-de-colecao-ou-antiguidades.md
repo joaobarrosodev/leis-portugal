@@ -42,7 +42,7 @@ c) *Correspondam a um modelo ou a um tipo que tenha deixado de ser produzido.*
 | **9705 00 00** | **Coleções e espécimes para coleções, de zoologia, botânica, mineralogia, anatomia, ou apresentando interesse histórico, arqueológico, paleontológico, etnográfico ou numismático** | Isenção | — |
 | **9706 00 00** | **Antiguidades com mais de 100 anos** | Isenção | — |
 
-*Os Regulamentos (UE) n.* *º* *113/2010* ([^24^](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0203))*de* *9 de fevereiro de 2010* *e (CE) n.* *º* *1982/2004* ([^25^](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0204))*de* *18 de novembro de 2004* *da Comissão preveem a possibilidade de os Estados-Membros aplicarem um procedimento simplificado para registo das exportações e das chegadas ou expedições de conjuntos industriais nas estatísticas do comércio externo e intra-UE da União. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
+*Os Regulamentos (UE) n.* *º* *113/2010* ([^23^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0204))*de* *9 de fevereiro de 2010* *e (CE) n.* *º* *1982/2004* ([^24^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0205))*de* *18 de novembro de 2004* *da Comissão preveem a possibilidade de os Estados-Membros aplicarem um procedimento simplificado para registo das exportações e das chegadas ou expedições de conjuntos industriais nas estatísticas do comércio externo e intra-UE da União. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
 
 Estado-Membro Nome e endereço do serviço competente
 
@@ -50,11 +50,11 @@ Estado-Membro Nome e endereço do serviço competente
 
 *Bulgária* Национална агенция за приходите бул. Дондуков № 52 гр. София, 1000
 
-*República Checa* Český statistický úřad Na padesátém 3268/81 100 82 Praha 10 – Strašnice
+*Chéquia* Český statistický úřad Na padesátém 3268/81 100 82 Praha 10 – Strašnice
 
 *Dinamarca* Toldstyrelsen Slet Parkvej 1-3 8310 Tranbjerg
 
-*Alemanha* Statistisches Bundesamt Gruppe G3 — Außenhandel 65180 Wiesbaden
+*Alemanha* Statistisches Bundesamt Gruppe G3 – Außenhandel 65180 Wiesbaden
 
 *Estónia* Maksu- ja Tolliamet Lõõtsa 8a 15176 Tallinn Statistikaamet Tatari 51 10134 Tallinn
 
@@ -64,7 +64,7 @@ Estado-Membro Nome e endereço do serviço competente
 
 *França* Direction générale des douanes et droits indirects Département des statistiques et des études économiques 11, rue des Deux Communes 93558 Montreuil Cedex
 
-*Croácia* Ministarstvo financija Carinska uprava Alexandera von Humboldta 4a HR - 10000 Zagreb Državni zavod za statistiku Ilica 3 HR - 10000 Zagreb
+*Croácia* Ministarstvo financija Carinska uprava Alexandera von Humboldta 4a HR-10000 Zagreb Državni zavod za statistiku Ilica 3 HR-10000 Zagreb
 
 *Itália* Agenzia Dogane e Monopoli Direzione Dogane Ufficio Tariffa e classificazione Via Mario Carucci, 71 00143 Roma Istituto Nazionale di Statistica Servizio Commercio con l'Estero Via Cesare Balbo 16 00184 Roma
 
@@ -84,11 +84,11 @@ Estado-Membro Nome e endereço do serviço competente
 
 *Países Baixos* Belastingdienst/Douane Postbus 3070 6401 DN Heerlen
 
-*Áustria* Zollamt des Bundeslandes, in dem der Anmeldepflichtige seinen Sitz oder Wohnsitz hat ou Bundesanstalt Statistik Austria Guglgasse 13 1110 Wien
+*Áustria* Zollamt Österreich ou Bundesanstalt Statistik Austria Guglgasse 13 1110 Wien
 
 *Polónia* Właściwy dyrektor izby administracji skarbowej
 
-*Portugal* Autoridade Tributária e Aduaneira Direção de Serviços de Tributação Aduaneira Rua da Alfândega, n.º 5, r/c 1149-006 Lisboa Instituto Nacional de Estatística DEE/CII - Departamento de Estatísticas Económicas Serviço de Estatísticas do Comércio Internacional e Construção Av. António José de Almeida 1000-043 Lisboa
+*Portugal* Autoridade Tributária e Aduaneira Direção de Serviços de Tributação Aduaneira Rua da Alfândega, n.º 5, r/c 1149-006 Lisboa Instituto Nacional de Estatística DEE/CII – Departamento de Estatísticas Económicas Serviço de Estatísticas do Comércio Internacional e Construção Av. António José de Almeida 1000-043 Lisboa
 
 *Roménia* Institutul Național de Statistică Bd. Libertății 16 București Sector 5
 
@@ -100,13 +100,11 @@ Estado-Membro Nome e endereço do serviço competente
 
 *Suécia* Tullverket Box 12854 SE-112 98 Stockholm Statistiska centralbyrån Box 24300 SE-104 51 Stockholm
 
-*Reino Unido* Head of Compilation: Operations Statistics and Analysis of Trade Unit HM Revenue and Customs 3rd floor, Alexander House 21 Victoria Avenue Southend-on-Sea SS99 1AA
-
 Código NC Designação das mercadorias
 
 Componentes dos conjuntos industriais no quadro do comércio externo (Regulamento (UE) n.º 113/2010 da Comissão, de 9 de fevereiro de 2010) e do comércio intra-UE (Regulamento (CE) n.º 1982/2004 da Comissão, de 18 de novembro de 2004):
 
-**9880** **XX 00** A codificação das mercadorias é a seguinte: — os quatro primeiros algarismos são 9880, — o quinto e o sexto algarismos correspondem ao Capítulo da NC a que pertencem as mercadorias da componente, — o sétimo e o oitavo algarismos são 0.
+**9880 XX 00** A codificação das mercadorias é a seguinte: — os quatro primeiros algarismos são 9880, — o quinto e o sexto algarismos correspondem ao Capítulo da NC a que pertencem as mercadorias da componente, — o sétimo e o oitavo algarismos são 0.
 
 *1.* *As disposições deste Subcapítulo apenas se aplicam à circulação de mercadorias nele previstas.*
 
@@ -118,36 +116,34 @@ Componentes dos conjuntos industriais no quadro do comércio externo (Regulament
 | --- | --- | --- |
 | 1 | 2 | 3 |
 |  | **Mercadorias, previstas no Regulamento (CE) n.º 1186/2009 do Conselho (importação e exportação):** |  |
-| **9905 00 00** | – Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual | [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0205) |
-| **9919 00 00** | – Mercadorias, com exceção das anteriormente mencionadas: |  |
-|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0205) |
-|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0205) |
-|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0205) |
-|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0205) |
-| (^1^)Na importação, a admissão a esta subposição e a isenção dos direitos de importação estão sujeitas às condições estabelecidas no Regulamento (CE) n.º 1186/2009 do Conselho. |  |  |
+| **9905 00 00** | **– Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+| **9919 00 00** | **– Mercadorias, com exceção das anteriormente mencionadas:** |  |
+|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+| (^1^) Na importação, a admissão a esta subposição e a isenção dos direitos de importação estão sujeitas às condições estabelecidas no Regulamento (CE) n.º 1186/2009 do Conselho. |  |  |
 
-*1.* *O Regulamento (UE) n.º 113/2010 da Comissão, de 9 de fevereiro de 2010, que aplica o Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias do comércio externo com países terceiros, no que diz respeito à cobertura do comércio, à definição dos dados, à compilação de estatísticas sobre o comércio segundo as características das empresas e a moeda de faturação, bem como a bens e movimentos especiais* ([^26^](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0206))*e o Regulamento (CE) n.º 1982/2004 da Comissão, de 18 de novembro de 2004, que aplica o Regulamento (CE) n.º 638/2004 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias sobre as trocas de bens entre Estados-Membros e que revoga os Regulamentos (CE) n.º 1901/2000 e (CEE) n.º 3590/92 da Comissão* ([^27^](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0207))*permitem aos Estados-Membros utilizar um sistema de codificação simplificado para determinados bens no âmbito das estatísticas do comércio extracomunitário e intracomunitário.*
+*1.* *O Regulamento (UE) n.º 113/2010 da Comissão, de 9 de fevereiro de 2010, que aplica o Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias do comércio externo com países terceiros, no que diz respeito à cobertura do comércio, à definição dos dados, à compilação de estatísticas sobre o comércio segundo as características das empresas e a moeda de faturação, bem como a bens e movimentos especiais ([^25^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0207)) e o Regulamento (CE) n.º 1982/2004 da Comissão, de 18 de novembro de 2004, que aplica o Regulamento (CE) n.º 638/2004 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias sobre as trocas de bens entre Estados-Membros e que revoga os Regulamentos (CE) n.º 1901/2000 e (CEE) n.º 3590/92 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0208)) permitem aos Estados-Membros utilizar um sistema de codificação simplificado para determinados bens no âmbito das estatísticas do comércio extracomunitário e intracomunitário.*
 
 *2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento (UE) n.º 113/2010 e no Regulamento (CE) n.º 1982/2004.*
 
 Código NC Designação
 
-1 2
-
 **9930** **Mercadorias destinadas a provisões de bordo e de paiol:**
 
-**9930 24 00** – Mercadorias dos Capítulos 1 a 24 da NC
+**9930 24 00** **– Mercadorias dos Capítulos 1 a 24 da NC**
 
-**9930 27 00** – Mercadorias do Capítulo 27 da NC
+**9930 27 00** **– Mercadorias do Capítulo 27 da NC**
 
-**9930 99 00** – Outras
+**9930 99 00** **– Outras**
 
 **9931** **Mercadorias destinadas às pessoas que exploram instalações de alto mar ou necessárias ao funcionamento dos motores, máquinas e outros aparelhos de tais instalações:**
 
-**9931 24 00** – Mercadorias dos Capítulos 1 a 24
+**9931 24 00** **– Mercadorias dos Capítulos 1 a 24**
 
-**9931 27 00** – Mercadorias do Capítulo 27
+**9931 27 00** **– Mercadorias do Capítulo 27**
 
-**9931 99 00** – Outras
+**9931 99 00** **– Outras**
 
 **9950 00 00** **Código utilizado apenas no comércio de mercadorias entre Estados-Membros para transações individuais cujo valor seja inferior a 200 € e para declarar produtos em alguns casos residuais**

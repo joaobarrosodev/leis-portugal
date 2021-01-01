@@ -4,7 +4,7 @@ A) Qualquer produto (exceto os minérios de metais radioativos) que corresponda 
 
 B) Ressalvado o disposto na alínea A) acima, qualquer produto que corresponda às especificações dos textos de uma das posições 2843, 2846 ou 2852, deverá classificar-se por uma destas posições e não por qualquer outra posição da presente Secção.
 
-2. Ressalvadas as disposições da Nota 1 acima, qualquer produto que, em razão da sua apresentação em doses ou do seu acondicionamento para venda a retalho, se inclua numa das posições 3004, 3005, 3006, 3212, 3303, 3304, 3305, 3306, 3307, 3506, 3707 ou 3808, deverá classificar se por uma destas posições e não por qualquer outra posição da Nomenclatura.
+2. Ressalvadas as disposições da Nota 1 acima, qualquer produto que, em razão da sua apresentação em doses ou do seu acondicionamento para venda a retalho, se inclua numa das posições 3004, 3005, 3006, 3212, 3303, 3304, 3305, 3306, 3307, 3506, 3707 ou 3808, deverá classificar-se por uma destas posições e não por qualquer outra posição da Nomenclatura.
 
 3. Os produtos apresentados em sortidos compostos de diversos elementos constitutivos distintos, classificáveis, no todo ou em parte, pela presente Secção e reconhecíveis como destinados, depois de misturados, a constituir um produto das Secções VI ou VII, devem classificar-se na posição correspondente a este último produto, desde que esses elementos constitutivos sejam:
 
@@ -99,21 +99,25 @@ f) Os produtos radioativos residuais, utilizáveis ou não.
 | **2802 00 00** | **Enxofre sublimado ou precipitado; enxofre coloidal** | 4,6 | — |
 | **2803 00 00** | **Carbono (negros de fumo e outras formas de carbono não especificadas nem compreendidas noutras posições)** | Isenção | — |
 | **2804** | **Hidrogénio, gases raros e outros elementos não metálicos:** |  |  |
-| **2804 10 00** | **– Hidrogénio** | 3,7 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
+| **2804 10 00** | **– Hidrogénio** | 3,7 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
 |  | **– Gases raros:** |  |  |
-| **2804 21 00** | **– – Árgon (argónio)** | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
+| **2804 21 00** | **– – Árgon (argónio)** | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
 | **2804 29** | **– – Outros:** |  |  |
-| **2804 29 10** | – – – Hélio | Isenção | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
-| **2804 29 90** | – – – Outros | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
-| **2804 30 00** | **– Azoto (nitrogénio)** | 5,5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
-| **2804 40 00** | **– Oxigénio** | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0131) |
+| **2804 29 10** | – – – Hélio | Isenção | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
+| **2804 29 90** | – – – Outros | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
+| **2804 30 00** | **– Azoto (nitrogénio)** | 5,5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
+| **2804 40 00** | **– Oxigénio** | 5 | m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0130) |
 | **2804 50** | **– Boro; telúrio:** |  |  |
 | **2804 50 10** | – – Boro | 5,5 | — |
 | **2804 50 90** | – – Telúrio | 2,1 | — |
 |  | **– Silício:** |  |  |
 | **2804 61 00** | **– – Que contenham, em peso, pelo menos 99,99 % de silício** | Isenção | — |
 | **2804 69 00** | **– – Outro** | 5,5 | — |
-| **2804 70 00** | **– Fósforo** | 5,5 | — |
+| **2804 70** | **– Fósforo:** |  |  |
+| [▼C59](http://publications.europa.eu/resource/celex/32020R1577R%2801%29) |  |  |  |
+| **★2804 70 10** | – – Fósforo vermelho | 5,5 | — |
+| **★2804 70 90** | – – Outro | 5,5 | — |
+| [▼M222](http://publications.europa.eu/resource/celex/32020R1577) |  |  |  |
 | **2804 80 00** | **– Arsénio** | 2,1 | — |
 | **2804 90 00** | **– Selénio** | Isenção | — |
 | **2805** | **Metais alcalinos ou alcalinoterrosos; metais de terras raras, escândio e ítrio, mesmo misturados ou ligados entre si; mercúrio:** |  |  |
@@ -124,11 +128,11 @@ f) Os produtos radioativos residuais, utilizáveis ou não.
 | **2805 19 10** | – – – Estrôncio e bário | 5,5 | — |
 | **2805 19 90** | – – – Outros | 4,1 | — |
 | **2805 30** | **– Metais de terras raras, escândio e ítrio, mesmo misturados ou ligados entre si:** |  |  |
-| **2805 30 10** | – – Misturados ou ligados entre si [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0132) | 5,5 | — |
+| **2805 30 10** | – – Misturados ou ligados entre si [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0131) | 5,5 | — |
 |  | – – Outros: |  |  |
 |  | – – – De pureza, em peso, igual ou superior a 95%: |  |  |
-| **2805 30 20** | – – – – Cério, lantânio, praseodímio, neodímio e samário [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0132) | 2,7 | — |
-| **2805 30 30** | – – – – Európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio e ítrio [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0132) | 2,7 | — |
+| **2805 30 20** | – – – – Cério, lantânio, praseodímio, neodímio e samário [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0131) | 2,7 | — |
+| **2805 30 30** | – – – – Európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio e ítrio [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0131) | 2,7 | — |
 | **2805 30 40** | – – – – Escândio | 2,7 | — |
 | **2805 30 80** | – – – Outros | 2,7 | — |
 | **2805 40** | **– Mercúrio:** |  |  |
@@ -422,7 +426,7 @@ f) Os produtos radioativos residuais, utilizáveis ou não.
 | **2844 30 55** | – – – – Em formas brutas; desperdícios, resíduos e sucata (*Euratom*) | Isenção | — |
 |  | – – – – Trabalhado: |  |  |
 | **2844 30 61** | – – – – – Barras, perfis, fios, chapas, folhas e tiras (*Euratom*) | Isenção | — |
-| **2844 30 69** | – – – – – Outros (*Euratom*) | 1,5 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0133) | — |
+| **2844 30 69** | – – – – – Outros (*Euratom*) | 1,5 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0132) | — |
 |  | – – Compostos de urânio empobrecido em U^235^, compostos de tório, mesmo misturados entre si: |  |  |
 | **2844 30 91** | – – – De urânio empobrecido em U^235^, de tório, mesmo misturados entre si (*Euratom*), excluindo dos sais de tório | Isenção | — |
 | **2844 30 99** | – – – Outros | Isenção | — |
@@ -441,8 +445,8 @@ f) Os produtos radioativos residuais, utilizáveis ou não.
 | **2846** | **Compostos, inorgânicos ou orgânicos, dos metais das terras raras, de ítrio ou de escândio ou das misturas destes metais:** |  |  |
 | **2846 10 00** | **– Compostos de cério** | 3,2 | — |
 | **2846 90** | **– Outros:** |  |  |
-| **2846 90 10** | – – Compostos de lantânio, praseodímio, neodímio ou samário [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0132) | 3,2 | — |
-| **2846 90 20** | – – Compostos de európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio ou ítrio [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0132) | 3,2 | — |
+| **2846 90 10** | – – Compostos de lantânio, praseodímio, neodímio ou samário [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0131) | 3,2 | — |
+| **2846 90 20** | – – Compostos de európio, gadolínio, térbio, disprósio, hólmio, érbio, túlio, itérbio, lutécio ou ítrio [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0131) | 3,2 | — |
 | **2846 90 30** | – – Compostos de escândio | 3,2 | — |
 | **2846 90 90** | – – Compostos de misturas de metais | 3,2 | — |
 | **2847 00 00** | **Peróxido de hidrogénio (água oxigenada), mesmo solidificado com ureia** | 5,5 | kg H2O2 |
@@ -469,7 +473,7 @@ f) Os produtos radioativos residuais, utilizáveis ou não.
 | **2853 90 10** | – – Águas destiladas, de condutibilidade ou de igual grau de pureza | 2,7 | — |
 | **2853 90 30** | – – Ar líquido (incluindo o ar líquido cujos gases raros foram eliminados); ar comprimido | 4,1 | — |
 | **2853 90 90** | – – Outros | 5,5 | — |
-| (^1^)A uma pressão de 1 013 milibares, medida a uma temperatura de 15 °C. (^2^)Códigos TARIC estatísticos: ver anexo 10. (^3^)Taxa do direito autónomo: isenção. |  |  |  |
+| (^1^) A uma pressão de 1 013 milibares, medida a uma temperatura de 15 °C. (^2^) Códigos TARIC estatísticos: ver anexo 10. (^3^) Taxa do direito autónomo: isenção. |  |  |  |
 
 1. Ressalvadas as disposições em contrário, as posições do presente Capítulo apenas compreendem:
 
@@ -597,12 +601,12 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 |  | – – – Fluoretos saturados: |  |  |
 | **2903 39 21** | – – – – Difluorometano | 5,5 | — |
 | **2903 39 23** | – – – – Trifluorometano | 5,5 | — |
-| **2903 39 24** | – – – – Pentafluoroetano e 1,1,1-trifluoroetano | 5,5 | — |
+| **2903 39 24** | – – – – Pentafluoroetano e 1,1,1-trifluoroetano [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0133) | 5,5 | — |
 | **2903 39 25** | – – – – 1,1-Difluoroetano | 5,5 | — |
 | **2903 39 26** | – – – – 1,1,1,2-Tetrafluoroetano | 5,5 | — |
-| **2903 39 27** | – – – – Pentafluoropropanos, hexafluoropropanos e heptafluoropropanos [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0134) | 5,5 | — |
+| **2903 39 27** | – – – – Pentafluoropropanos, hexafluoropropanos e heptafluoropropanos [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0133) | 5,5 | — |
 | **2903 39 28** | – – – – Fluoretos saturados perfluorados | 5,5 | — |
-| **2903 39 29** | – – – – Outros fluoretos saturados [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0134) | 5,5 | — |
+| **2903 39 29** | – – – – Outros fluoretos saturados [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0133) | 5,5 | — |
 |  | – – – Fluoretos insaturados: |  |  |
 | **2903 39 31** | – – – – 2,3,3,3-Tetrafluoropropeno | 5,5 | — |
 | **2903 39 35** | – – – – 1,3,3,3-Tetrafluoropropeno | 5,5 | — |
@@ -678,7 +682,7 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2905 39** | **– – Outros:** |  |  |
 | **2905 39 20** | – – – Butano-1,3-diol | Isenção | — |
 |  | – – – Butano-1,4-diol: |  |  |
-| **2905 39 26** | – – – – Butano-1,4-diol ou tetrametilenoglicol (1,4-butanodiol) com um teor de carbono biológico [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0135) de 100 %, em massa | 5,5 | — |
+| **2905 39 26** | – – – – Butano-1,4-diol ou tetrametilenoglicol (1,4-butanodiol) com um teor de carbono biológico [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0134) de 100 %, em massa | 5,5 | — |
 | **2905 39 28** | – – – – Outros | 5,5 | — |
 | **2905 39 30** | – – – 2,4,7,9-Tetrametildec-5-ino-4,7-diol | Isenção | — |
 | **2905 39 95** | – – – Outros | 5,5 | — |
@@ -689,10 +693,10 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2905 44** | **– – D-glucitol (sorbitol):** |  |  |
 |  | – – – Em solução aquosa: |  |  |
 | **2905 44 11** | – – – – Que contenha D-manitol numa proporção inferior ou igual a 2 %, em peso, calculada sobre o seu teor em D-glucitol | 7,7 + 16,1 €/100 kg/net | — |
-| **2905 44 19** | – – – – Outro | 9,6 + 37,8 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0136) | — |
+| **2905 44 19** | – – – – Outro | 9,6 + 37,8 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0135) | — |
 |  | – – – Outro: |  |  |
 | **2905 44 91** | – – – – Que contenha D-manitol numa proporção inferior ou igual a 2 %, em peso, calculada sobre o seu teor em D-glucitol | 7,7 + 23 €/100 kg/net | — |
-| **2905 44 99** | – – – – Outro | 9,6 + 53,7 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0136) | — |
+| **2905 44 99** | – – – – Outro | 9,6 + 53,7 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0135) | — |
 | **2905 45 00** | **– – Glicerol** | 3,8 | — |
 | **2905 49 00** | **– – Outros** | 5,5 | — |
 |  | **– Derivados halogenados, sulfonados, nitrados ou nitrosados dos álcoois acíclicos:** |  |  |
@@ -748,7 +752,7 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2909 30 10** | – – Éter difenílico (óxido de difenilo) | Isenção | — |
 |  | – – Derivados halogenados unicamente com bromo: |  |  |
 | **2909 30 31** | – – – Éter pentabromodifenílico; 1,2,4,5-tetrabromo-3,6-bis(pentabromofenoxi) benzeno | Isenção | — |
-| **2909 30 35** | – – – 1,2-Bis(2,4,6-tribromofenoxi)etano, destinado ao fabrico de acrilonitrilo-butadieno-estireno (ABS) [(^4^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0137) | Isenção | — |
+| **2909 30 35** | – – – 1,2-Bis(2,4,6-tribromofenoxi)etano, destinado ao fabrico de acrilonitrilo-butadieno-estireno (ABS) [(^4^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0136) | Isenção | — |
 | **2909 30 38** | – – – Outros | 5,5 | — |
 | **2909 30 90** | – – Outros | 5,5 | — |
 |  | **– Éteres-álcoois e seus derivados halogenados, sulfonados, nitrados ou nitrosados:** |  |  |
@@ -872,7 +876,7 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2917 14 00** | **– – Anidrido maleico** | 6,5 | — |
 | **2917 19** | **– – Outros:** |  |  |
 | **2917 19 10** | – – – Ácido malónico, seus sais e seus ésteres | 6,5 | — |
-| **2917 19 20** | – – – Ácido etano-1,2-dicarboxílico ou ácido butanodioico (ácido succínico) com um teor de carbono biológico [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0135) de 100 %, em massa | 6,3 | — |
+| **2917 19 20** | – – – Ácido etano-1,2-dicarboxílico ou ácido butanodioico (ácido succínico) com um teor de carbono biológico [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0134) de 100 %, em massa | 6,3 | — |
 | **2917 19 80** | – – – Outros | 6,3 | — |
 | **2917 20 00** | **– Ácidos policarboxílicos ciclânicos, ciclénicos ou cicloterpénicos, seus anidridos, halogenetos, peróxidos, peroxiácidos e seus derivados** | 6 | — |
 |  | **– Ácidos policarboxílicos aromáticos, seus anidridos, halogenetos, peróxidos, peroxiácidos e seus derivados:** |  |  |
@@ -1197,7 +1201,7 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2937 29 00** | **– – Outros** | Isenção | g |
 | **2937 50 00** | **– Prostaglandinas, tromboxanos e leucotrienos, seus derivados e análogos estruturais** | Isenção | g |
 | **2937 90 00** | **– Outros** | Isenção | g |
-|  | **XII. HETERÓSIDOS E ALCALOIDES, NATURAIS OU REPRODUZIDOS POR SÍNTESE, SEUS SAIS, ÉTERES, ÉSTERES E OUTROS DERIVADOS** |  |  |
+|  | **XII.- HETERÓSIDOS E ALCALOIDES, NATURAIS OU REPRODUZIDOS POR SÍNTESE, SEUS SAIS, ÉTERES, ÉSTERES E OUTROS DERIVADOS** |  |  |
 | **2938** | **Heterósidos, naturais ou reproduzidos por síntese, seus sais, éteres, ésteres e outros derivados:** |  |  |
 | **2938 10 00** | **– Rutósido (rutina) e seus derivados** | 6,5 | — |
 | **2938 90** | **– Outros:** |  |  |
@@ -1242,7 +1246,7 @@ b) A expressão «utilizados principalmente como hormonas» aplica-se não só a
 | **2941 50 00** | **– Eritromicina e seus derivados; sais destes produtos** | Isenção | — |
 | **2941 90 00** | **– Outros** | Isenção | — |
 | **2942 00 00** | **Outros compostos orgânicos** | 6,5 | — |
-| (^1^)Códigos TARIC estatísticos: ver anexo 10. (^2^)Definição de acordo com a norma EN 16575. (^3^)Direito reduzido para 9 % (suspensão autónoma) por um período indeterminado. (^4^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) Códigos TARIC estatísticos: ver anexo 10. (^2^) Definição de acordo com a norma EN 16575. (^3^) Direito reduzido para 9 % (suspensão autónoma) por um período indeterminado. (^4^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1346,11 +1350,17 @@ d) *O modo de administração.*
 |  | **– Antissoros, outras frações do sangue e produtos imunológicos, mesmo modificados ou obtidos por via biotecnológica:** |  |  |
 | **3002 11 00** | **– – Estojos de diagnóstico do paludismo (malária)** | Isenção | — |
 | **3002 12 00** | **– – Antissoros e outras frações do sangue** | Isenção | — |
-| **3002 13 00** | **– – Produtos imunológicos, não misturados, não apresentados em doses nem acondicionados para venda a retalho** | Isenção | — |
-| **3002 14 00** | **– – Produtos imunológicos, misturados, não apresentados em doses nem acondicionados para venda a retalho** | Isenção | — |
-| **3002 15 00** | **– – Produtos imunológicos, apresentados em doses ou acondicionados para venda a retalho** | Isenção | — |
+| [▼M223](http://publications.europa.eu/resource/celex/32020R2159) |  |  |  |
+| **3002 13 00** | – – Produtos imunológicos, não misturados, não apresentados em doses nem acondicionados para venda a retalho [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0138) | Isenção | — |
+| **3002 14 00** | – – Produtos imunológicos, misturados, não apresentados em doses nem acondicionados para venda a retalho [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0138) | Isenção | — |
+| **3002 15 00** | – – Produtos imunológicos, apresentados em doses ou acondicionados para venda a retalho [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0138) | Isenção | — |
+| [▼M222](http://publications.europa.eu/resource/celex/32020R1577) |  |  |  |
 | **3002 19 00** | **– – Outros** | Isenção | — |
-| **3002 20 00** | **– Vacinas para medicina humana** | Isenção | — |
+| [▼M223](http://publications.europa.eu/resource/celex/32020R2159) |  |  |  |
+| **3002 20** | – Vacinas para medicina humana: |  |  |
+| **★3002 20 10** | – – Vacinas contra coronavírus relacionados com a SARS (da espécie SARS-CoV) | Isenção | p/st [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0139) |
+| **★3002 20 90** | – – Outros | Isenção | — |
+| [▼M222](http://publications.europa.eu/resource/celex/32020R1577) |  |  |  |
 | **3002 30 00** | **– Vacinas para medicina veterinária** | Isenção | — |
 | **3002 90** | **– Outros:** |  |  |
 | **3002 90 10** | – – Sangue humano | Isenção | — |
@@ -1397,18 +1407,18 @@ d) *O modo de administração.*
 | **3006** | **Preparações e artigos farmacêuticos indicados na Nota 4 deste Capítulo:** |  |  |
 | **3006 10** | **– Categutes esterilizados, materiais esterilizados semelhantes para suturas cirúrgicas (incluindo os fios absorvíveis esterilizados para cirurgia ou odontologia) e adesivos esterilizados para tecidos orgânicos, utilizados em cirurgia para fechar ferimentos; laminárias esterilizadas; hemostáticos absorvíveis esterilizados para cirurgia ou odontologia; barreiras antiaderentes esterilizadas para cirurgia ou odontologia, absorvíveis ou não:** |  |  |
 | **3006 10 10** | – – Categutes esterilizados | Isenção | — |
-| **3006 10 30** | – – Barreiras antiaderentes esterilizadas para cirurgia ou odontologia, absorvíveis ou não | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0138) | — |
+| **3006 10 30** | – – Barreiras antiaderentes esterilizadas para cirurgia ou odontologia, absorvíveis ou não | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0137) | — |
 | **3006 10 90** | – – Outros | Isenção | — |
 | **3006 20 00** | **– Reagentes destinados à determinação dos grupos ou dos fatores sanguíneos** | Isenção | — |
 | **3006 30 00** | **– Preparações opacificantes para exames radiográficos; reagentes de diagnóstico concebidos para serem administrados ao paciente** | Isenção | — |
 | **3006 40 00** | **– Cimentos e outros produtos para obturação dentária; cimentos para reconstituição óssea** | Isenção | — |
 | **3006 50 00** | **– Estojos e caixas de primeiros socorros, guarnecidos** | Isenção | — |
 | **3006 60 00** | **– Preparações químicas contracetivas à base de hormonas, de outros produtos da posição 2937 ou de espermicidas** | Isenção | — |
-| **3006 70 00** | **– Preparações sob a forma de gel, concebidas para uso em medicina humana ou veterinária, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como meio de ligação entre o corpo e os instrumentos médicos** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0138) | — |
+| **3006 70 00** | **– Preparações sob a forma de gel, concebidas para uso em medicina humana ou veterinária, como lubrificante para determinadas partes do corpo em intervenções cirúrgicas ou exames médicos, ou como meio de ligação entre o corpo e os instrumentos médicos** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0137) | — |
 |  | **– Outros:** |  |  |
-| **3006 91 00** | **– – Equipamentos identificáveis para ostomia** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0138) | — |
+| **3006 91 00** | **– – Equipamentos identificáveis para ostomia** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0137) | — |
 | **3006 92 00** | **– – Desperdícios farmacêuticos** | Isenção | — |
-| (^1^)Taxa do direito autónomo: isenção. |  |  |  |
+| (^1^) Taxa do direito autónomo: isenção. (^2^) Códigos estatísticos TARIC: Ver anexo 10. (^3^) Dose (dose para adultos, no caso de recipientes multidose). |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1495,7 +1505,7 @@ b) Os adubos (fertilizantes) que consistam em misturas entre si de produtos indi
 | **3102 40** | **– Misturas de nitrato de amónio com carbonato de cálcio ou com outras matérias inorgânicas desprovidas de poder fertilizante:** |  |  |
 | **3102 40 10** | – – De teor em azoto não superior a 28 %, em peso | 6,5 | kg N |
 | **3102 40 90** | – – De teor em azoto superior a 28 %, em peso | 6,5 | kg N |
-| **3102 50 00** | **– Nitrato de sódio** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0139) | kg N |
+| **3102 50 00** | **– Nitrato de sódio** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0140) | kg N |
 | **3102 60 00** | **– Sais duplos e misturas de nitrato de cálcio e nitrato de amónio** | 6,5 | kg N |
 | **3102 80 00** | **– Misturas de ureia com nitrato de amónio em soluções aquosas ou amoniacais** | 6,5 | kg N |
 | **3102 90 00** | **– Outros, incluindo as misturas não mencionadas nas subposições precedentes** | 6,5 | kg N |
@@ -1523,9 +1533,9 @@ b) Os adubos (fertilizantes) que consistam em misturas entre si de produtos indi
 | **3105 59 00** | **– – Outros** | 6,5 | — |
 | **3105 60 00** | **– Adubos (fertilizantes) minerais ou químicos, que contenham os dois elementos fertilizantes: fósforo e potássio** | 3,2 | — |
 | **3105 90** | **– Outros:** |  |  |
-| **3105 90 20** | – – De teor em azoto superior a 10 %, em peso, do produto anidro no estado seco | 6,5 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0140) | — |
-| **3105 90 80** | – – Outros | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0140) | — |
-| (^1^)Taxa do direito para «nitrato de sódio natural do Chile» (código TARIC 3102500010 ): isenção. Este tratamento pautal favorável está sujeito ao cumprimento das formalidades e condições previstas no título II, letra F, das disposições preliminares. (^2^)Taxa do direito para «nitrato de sódio potássico natural do Chile, consistindo numa mistura natural de nitrato de sódio e de nitrato de potássio (podendo a proporção de nitrato de potássio atingir 44 %) de um teor global em azoto não superior, em peso, a 16,3 % do produto no estado seco» (código TARIC 3105902010 e 3105908010 ): isenção. Este tratamento pautal favorável está sujeito ao cumprimento das formalidades e condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
+| **3105 90 20** | – – De teor em azoto superior a 10 %, em peso, do produto anidro no estado seco | 6,5 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0141) | — |
+| **3105 90 80** | – – Outros | 3,2 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0141) | — |
+| (^1^) Taxa do direito para «nitrato de sódio natural do Chile» (código TARIC 3102500010 ): isenção. Este tratamento pautal favorável está sujeito ao cumprimento das formalidades e condições previstas no título II, letra F, das disposições preliminares. (^2^) Taxa do direito para «nitrato de sódio potássico natural do Chile, consistindo numa mistura natural de nitrato de sódio e de nitrato de potássio (podendo a proporção de nitrato de potássio atingir 44 %) de um teor global em azoto não superior, em peso, a 16,3 % do produto no estado seco» (código TARIC 3105902010 e 3105908010 ): isenção. Este tratamento pautal favorável está sujeito ao cumprimento das formalidades e condições previstas no título II, letra F, das disposições preliminares. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1549,12 +1559,12 @@ a) Pós metálicos impalpáveis (mesmo de metais preciosos) ou pigmentos, aglome
 
 b) Metais (mesmo preciosos) ou pigmentos, depositados sobre uma folha de qualquer matéria, que lhes serve de suporte.
 
-| Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
+|  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **3201** | **Extratos tanantes de origem vegetal; taninos e seus sais, éteres, ésteres e outros derivados:** |  |  |
 | **3201 10 00** | **– Extrato de quebracho** | Isenção | — |
-| **3201 20 00** | **– Extrato de mimosa** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0141) | — |
+| **3201 20 00** | **– Extrato de mimosa** | 6,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0142) | — |
 | **3201 90** | **– Outros:** |  |  |
 | **3201 90 20** | – – Extratos de sumagre, de valonado, de carvalho ou de castanheiro | 5,8 | — |
 | **3201 90 90** | – – Outros | 5,3 | — |
@@ -1586,7 +1596,7 @@ b) Metais (mesmo preciosos) ou pigmentos, depositados sobre uma folha de qualque
 | **3206 41 00** | **– – Ultramar e suas preparações** | 6,5 | — |
 | **3206 42 00** | **– – Litopónio, outros pigmentos e preparações à base de sulfureto de zinco** | 6,5 | — |
 | **3206 49** | **– – Outras:** |  |  |
-| **3206 49 10** | – – – Magnetite | 4,9 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0142) | — |
+| **3206 49 10** | – – – Magnetite | 4,9 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0143) | — |
 | **3206 49 70** | – – – Outras | 6,5 | — |
 | **3206 50 00** | **– Produtos inorgânicos do tipo utilizado como luminóforos** | 5,3 | — |
 | **3207** | **Pigmentos, opacificantes e cores preparados, composições vitrificáveis, engobos, esmaltes metálicos (polimentos) líquidos e preparações semelhantes, do tipo utilizado nas indústrias da cerâmica, do esmalte e do vidro; fritas de vidro e outros vidros, em pó, em grânulos, em lamelas ou em flocos:** |  |  |
@@ -1638,7 +1648,7 @@ b) Metais (mesmo preciosos) ou pigmentos, depositados sobre uma folha de qualque
 | **3215 90** | **– Outras:** |  |  |
 | **3215 90 20** | – – Cartuchos de tinta (sem cabeça de impressão integrada) para inserção em aparelhos das subposições 8443 31, 8443 32 ou 8443 39 e que incorporem componentes mecânicos ou elétricos; tinta sólida em formas trabalhadas para inserção em aparelhos das subposições 8443 31, 8443 32 ou 8443 39 | Isenção | — |
 | **3215 90 70** | – – Outras | 6,5 | — |
-| (^1^)Direito reduzido para 3 % (suspensão autónoma) por um período indeterminado. (^2^)Taxa do direito autónomo: isenção. |  |  |  |
+| (^1^) Direito reduzido para 3 % (suspensão autónoma) por um período indeterminado. (^2^) Taxa do direito autónomo: isenção. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1654,7 +1664,7 @@ c) As essências de terebintina, de pinheiro ou provenientes da fabricação da 
 
 4. Consideram-se «produtos de perfumaria ou de toucador preparados e preparações cosméticas», na aceção da posição 3307, entre outros, os seguintes produtos: saquinhos que contenham partes de planta aromática; preparações odoríferas que atuem por combustão; papéis perfumados e papéis impregnados ou revestidos de cosméticos; soluções líquidas para lentes de contacto ou para olhos artificiais; pastas (*ouates*), feltros e falsos tecidos, impregnados, revestidos ou recobertos de perfume ou de cosméticos; produtos de toucador preparados, para animais.
 
-| Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
+|  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **3301** | **Óleos essenciais (desterpenizados ou não), incluindo os chamados «concretos» ou «absolutos»; resinoides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpénicos residuais da desterpenização dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais:** |  |  |
@@ -1678,13 +1688,13 @@ c) As essências de terebintina, de pinheiro ou provenientes da fabricação da 
 | **3301 29** | **– – Outros:** |  |  |
 |  | – – – De cravo-da-índia, de niaúli, de ilang-ilang: |  |  |
 | **3301 29 11** | – – – – Não desterpenizados | Isenção | — |
-| **3301 29 31** | – – – – Desterpenizados | 2,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0143) | — |
+| **3301 29 31** | – – – – Desterpenizados | 2,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0144) | — |
 |  | – – – Outros: |  |  |
 | **3301 29 41** | – – – – Não desterpenizados | Isenção | — |
 |  | – – – – Desterpenizados: |  |  |
 | **3301 29 71** | – – – – – De gerânio; de jasmim; de vetiver | 2,3 | — |
 | **3301 29 79** | – – – – – De alfazema ou de lavanda | 2,9 | — |
-| **3301 29 91** | – – – – – Outras | 2,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0143) | — |
+| **3301 29 91** | – – – – – Outras | 2,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0144) | — |
 | **3301 30 00** | **– Resinoides** | 2 | — |
 | **3301 90** | **– Outros:** |  |  |
 | **3301 90 10** | – – Subprodutos terpénicos residuais da desterpenização dos óleos essenciais | 2,3 | — |
@@ -1696,10 +1706,10 @@ c) As essências de terebintina, de pinheiro ou provenientes da fabricação da 
 | **3302 10** | **– Do tipo utilizado para as indústrias alimentares ou de bebidas:** |  |  |
 |  | – – Do tipo utilizado para as indústrias de bebidas: |  |  |
 |  | – – – Preparações que contenham todos os agentes aromatizantes que caracterizam uma bebida: |  |  |
-| **3302 10 10** | – – – – De teor alcoólico adquirido superior a 0,5 % vol | 17,3 MIN 1 €/% vol/hl | — [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0144) |
+| **3302 10 10** | – – – – De teor alcoólico adquirido superior a 0,5 % vol | 17,3 MIN 1 €/% vol/hl | — [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0145) |
 |  | – – – – Outros: |  |  |
 | **3302 10 21** | – – – – – Que não contenham matérias gordas provenientes do leite, sacarose, isoglicose, glicose, amido ou fécula, ou que contenham, em peso, menos de 1,5 % de matérias gordas provenientes do leite, menos de 5 % de sacarose ou de isoglicose, menos de 5 % de glicose ou amido ou fécula | 12,8 | — |
-| **3302 10 29** | – – – – – Outras | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0145) | — |
+| **3302 10 29** | – – – – – Outras | 9 + EA [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0146) | — |
 | **3302 10 40** | – – – Outras | Isenção | — |
 | **3302 10 90** | – – Do tipo utilizado para as indústrias alimentares | Isenção | — |
 | **3302 90** | **– Outras:** |  |  |
@@ -1732,7 +1742,7 @@ c) As essências de terebintina, de pinheiro ou provenientes da fabricação da 
 | **3307 41 00** | **– – Agarbate e outras preparações odoríferas que atuem por combustão** | 6,5 | — |
 | **3307 49 00** | **– – Outras** | 6,5 | — |
 | **3307 90 00** | **– Outros** | 6,5 | — |
-| (^1^)Taxa do direito autónomo: 2,3. (^2^)Na importação para a União Europeia, a unidade suplementar aplicada para efeitos de direitos é l alc. 100 %. (^3^)Ver anexo 1. |  |  |  |
+| (^1^) Taxa do direito autónomo: 2,3. (^2^) Na importação para a União Europeia, a unidade suplementar aplicada para efeitos de direitos é l alc. 100 %. (^3^) Ver anexo 1. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1748,7 +1758,7 @@ c) Os champôs, dentífricos (dentifrícios), cremes e espumas de barbear e prep
 
 a) Originam um líquido transparente ou translúcido ou uma emulsão estável sem separação da matéria insolúvel; e
 
-b) Reduzem a tensão superficial da água a 4,5 x 10^-2^N/m (45 dines/cm) ou menos.
+b) Reduzem a tensão superficial da água a 4,5 x 10^-2^ N/m (45 dines/cm) ou menos.
 
 4. A expressão «óleos de petróleo ou de minerais betuminosos» usada no texto da posição 3403 refere-se aos produtos definidos na Nota 2 do Capítulo 27.
 
@@ -1798,7 +1808,7 @@ d) As ceras misturadas, dispersas ou dissolvidas em meio líquido (posições 34
 | **3403 11 00** | **– – Preparações para tratamento de matérias têxteis, couros, peles com pelo ou de outras matérias** | 4,6 | — |
 | **3403 19** | **– – Outras:** |  |  |
 | **3403 19 10** | – – – Que contenha, em peso, 70 % ou mais de óleos de petróleo ou de minerais betuminosos não considerados como constituintes de base | 6,5 | — |
-| **3403 19 20** | – – – Lubrificantes com um teor de carbono biológico [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0146) de, pelo menos 25 % em massa, e que sejam biodegradáveis a um nível de, pelo menos, 60 % | 4,6 | — |
+| **3403 19 20** | – – – Lubrificantes com um teor de carbono biológico [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0147) de, pelo menos 25 % em massa, e que sejam biodegradáveis a um nível de, pelo menos, 60 % | 4,6 | — |
 | **3403 19 80** | – – – Outras | 4,6 | — |
 |  | **– Outras:** |  |  |
 | **3403 91 00** | **– – Preparações para tratamento de matérias têxteis, couros, peles com pelo ou de outras matérias** | 4,6 | — |
@@ -1816,7 +1826,7 @@ d) As ceras misturadas, dispersas ou dissolvidas em meio líquido (posições 34
 | **3405 90 90** | – – Outros | Isenção | — |
 | **3406 00 00** | **Velas, pavios, círios e artigos semelhantes** | Isenção | — |
 | **3407 00 00** | **Massas ou pastas para modelar, incluindo as próprias para recreação de crianças; «ceras para dentistas» apresentadas em sortidos, em embalagens para venda a retalho ou em placas, ferraduras, varetas ou formas semelhantes; outras composições para dentistas à base de gesso** | Isenção | — |
-| (^1^)Definição de acordo com a norma EN 16575. |  |  |  |
+| (^1^) Definição de acordo com a norma EN 16575. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -1841,8 +1851,8 @@ f) Os produtos das artes gráficas em suporte de gelatina (Capítulo 49).
 | 1 | 2 | 3 | 4 |
 | **3501** | **Caseínas, caseinatos e outros derivados das caseínas; colas de caseína:** |  |  |
 | **3501 10** | **– Caseínas:** |  |  |
-| **3501 10 10** | – – Destinadas à fabricação de fibras têxteis artificiais [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0147) | Isenção | — |
-| **3501 10 50** | – – Destinadas a usos industriais, exceto fabricação de produtos alimentares ou forrageiros [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0147) | 3,2 | — |
+| **3501 10 10** | – – Destinadas à fabricação de fibras têxteis artificiais [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0148) | Isenção | — |
+| **3501 10 50** | – – Destinadas a usos industriais, exceto fabricação de produtos alimentares ou forrageiros [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0148) | 3,2 | — |
 | **3501 10 90** | – – Outras | 9 | — |
 | **3501 90** | **– Outros:** |  |  |
 | **3501 90 10** | – – Colas de caseína | 8,3 | — |
@@ -1850,19 +1860,19 @@ f) Os produtos das artes gráficas em suporte de gelatina (Capítulo 49).
 | **3502** | **Albuminas (incluindo os concentrados de várias proteínas de soro de leite, que contenham, em peso, calculado sobre a matéria seca, mais de 80 % de proteínas de soro de leite), albuminatos e outros derivados das albuminas:** |  |  |
 |  | **– Ovalbumina:** |  |  |
 | **3502 11** | **– – Seca:** |  |  |
-| **3502 11 10** | – – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0148) | Isenção | — |
-| **3502 11 90** | – – – Outra | 123,5 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0149) | — |
+| **3502 11 10** | – – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0149) | Isenção | — |
+| **3502 11 90** | – – – Outra | 123,5 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0150) | — |
 | **3502 19** | **– – Outra:** |  |  |
-| **3502 19 10** | – – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0148) | Isenção | — |
-| **3502 19 90** | – – – Outra | 16,7 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0149) | — |
+| **3502 19 10** | – – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0149) | Isenção | — |
+| **3502 19 90** | – – – Outra | 16,7 €/100 kg/net [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0150) | — |
 | **3502 20** | **– Lactalbumina, incluindo os concentrados de duas ou mais proteínas de soro de leite:** |  |  |
-| **3502 20 10** | – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0148) | Isenção | — |
+| **3502 20 10** | – – Imprópria ou tornada imprópria para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0149) | Isenção | — |
 |  | – – Outra: |  |  |
 | **3502 20 91** | – – – Seca (em folhas, escamas, cristais, pós, etc.) | 123,5 €/100 kg/net | — |
 | **3502 20 99** | – – – Outra | 16,7 €/100 kg/net | — |
 | **3502 90** | **– Outros:** |  |  |
 |  | – – Albuminas, exceto ovalbumina e lactalbumina: |  |  |
-| **3502 90 20** | – – – Impróprias ou tornadas impróprias para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0148) | Isenção | — |
+| **3502 90 20** | – – – Impróprias ou tornadas impróprias para alimentação humana [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0149) | Isenção | — |
 | **3502 90 70** | – – – Outras | 6,4 | — |
 | **3502 90 90** | – – Albuminatos e outros derivados das albuminas | 7,7 | — |
 | **3503 00** | **Gelatinas (incluindo as apresentadas em folhas de forma quadrada ou retangular, mesmo trabalhadas na superfície ou coradas) e seus derivados; ictiocola; outras colas de origem animal, exceto colas de caseína da posição 3501:** |  |  |
@@ -1894,7 +1904,7 @@ f) Os produtos das artes gráficas em suporte de gelatina (Capítulo 49).
 | **3507 90** | **– Outras:** |  |  |
 | **3507 90 30** | – – Lipoproteína lipase; aspergilo alcalino protease | Isenção | — |
 | **3507 90 90** | – – Outras | 6,3 | — |
-| (^1^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^)A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^3^)Contingente pautal OMC. |  |  |  |
+| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) A classificação nesta subposição está sujeita às condições previstas no título II, letra F, das disposições preliminares. (^3^) Contingente pautal OMC. |  |  |  |
 
 1. O presente Capítulo não compreende os produtos de constituição química definida apresentados isoladamente, exceto, porém, os indicados nas Notas 2 a) ou 2 b) abaixo.
 
@@ -1950,7 +1960,7 @@ c) Os archotes e tochas de resina, as acendalhas e semelhantes.
 | **3702 10 00** | **– Para raios X** | 6,5 | m^2^ |
 |  | **– Outros filmes, não perfurados, de largura não superior a 105 mm:** |  |  |
 | **3702 31** | **– – Para fotografia a cores (policromo):** |  |  |
-| **3702 31 91** | – – – Negativos de películas a cores: — de largura igual ou superior a 75 mm, mas não superior a 105 mm e — de comprimento igual ou superior a 100 m destinados ao fabrico de películas para aparelhos fotográficos de revelação instantânea [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0150) | Isenção | m |
+| **3702 31 91** | – – – Negativos de películas a cores: — de largura igual ou superior a 75 mm, mas não superior a 105 mm e — de comprimento igual ou superior a 100 m destinados ao fabrico de películas para aparelhos fotográficos de revelação instantânea [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0151) | Isenção | m |
 | **3702 31 97** | – – – Outras | 6,5 | m |
 | **3702 32** | **– – Outros, que contenham uma emulsão de halogenetos de prata:** |  |  |
 |  | – – – De largura não superior a 35 mm: |  |  |
@@ -1990,18 +2000,18 @@ c) Os archotes e tochas de resina, as acendalhas e semelhantes.
 | **3706** | **Filmes cinematográficos impressionados e revelados, que contenham ou não gravação de som ou que contenham apenas gravação de som:** |  |  |
 | **3706 10** | **– De largura igual ou superior a 35 mm:** |  |  |
 | **3706 10 20** | – – Que contenham apenas gravação de som; negativos; positivos intermédios de trabalho | Isenção | m |
-| **3706 10 99** | – – Outros positivos | 6,5 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0151) | m |
+| **3706 10 99** | – – Outros positivos | 6,5 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0152) | m |
 | **3706 90** | **– Outros:** |  |  |
 | **3706 90 52** | – – Que contenham apenas gravação de som; negativos; positivos intermédios de trabalho; filmes de atualidades | Isenção | m |
 |  | – – Outros, de largura: |  |  |
 | **3706 90 91** | – – – Inferior a 10 mm | Isenção | m |
-| **3706 90 99** | – – – Igual ou superior a 10 mm | 5,4 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0152) | m |
+| **3706 90 99** | – – – Igual ou superior a 10 mm | 5,4 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0153) | m |
 | **3707** | **Preparações químicas para usos fotográficos, exceto vernizes, colas, adesivos e preparações semelhantes; produtos não misturados, quer doseados tendo em vista usos fotográficos, quer acondicionados para venda a retalho para esses mesmos usos e prontos para utilização:** |  |  |
 | **3707 10 00** | **– Emulsões para sensibilização** | 6 | — |
 | **3707 90** | **– Outros:** |  |  |
-| **★3707 90 20** | – – Reveladores e fixadores | Isenção | — |
+| **3707 90 20** | – – Reveladores e fixadores | Isenção | — |
 | **3707 90 90** | – – Outros | Isenção | — |
-| (^1^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^)Taxa do direito autónomo: 5 €/100 m. (^3^)Taxa do direito autónomo: 3,5 €/100 m. |  |  |  |
+| (^1^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) Taxa do direito autónomo: 5 €/100 m. (^3^) Taxa do direito autónomo: 3,5 €/100 m. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -2073,7 +2083,7 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 
 4. Na aceção das subposições 3825 41 e 3825 49, consideram-se «resíduos de solventes orgânicos» os resíduos que contenham principalmente solventes orgânicos, impróprios no estado em que se encontram para a sua utilização original, quer sejam ou não destinados à recuperação dos solventes.
 
-| Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
+|  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **3801** | **Grafite artificial; grafite coloidal ou semicoloidal; preparações à base de grafite ou de outros carbonos, em pastas, blocos, lamelas ou outros produtos intermediários:** |  |  |
@@ -2208,7 +2218,9 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 | **3819 00 00** | **Fluidos para travões (freios) hidráulicos e outros líquidos preparados para transmissões hidráulicas, que não contenham óleos de petróleo nem de minerais betuminosos, ou que os contenham em proporção inferior a 70 %, em peso** | 6,5 | — |
 | **3820 00 00** | **Preparações anticongelantes e líquidos preparados para descongelamento** | 6,5 | — |
 | **3821 00 00** | **Meios de cultura preparados para o desenvolvimento e a manutenção de microrganismos (incluindo os vírus e os organismos similares) ou de células vegetais, humanas ou animais** | 5 | — |
-| **3822 00 00** | **Reagentes de diagnóstico ou de laboratório em qualquer suporte e reagentes de diagnóstico ou de laboratório preparados, mesmo apresentados num suporte, exceto os das posições 3002 ou 3006; materiais de referência certificados** | Isenção | — |
+| [▼M223](http://publications.europa.eu/resource/celex/32020R2159) |  |  |  |
+| **3822 00 00** | Reagentes de diagnóstico ou de laboratório em qualquer suporte e reagentes de diagnóstico ou de laboratório preparados, mesmo apresentados num suporte, exceto os das posições 3002 ou 3006; materiais de referência certificados [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | Isenção | — |
+| [▼M222](http://publications.europa.eu/resource/celex/32020R1577) |  |  |  |
 | **3823** | **Ácidos gordos (graxos) monocarboxílicos industriais; óleos ácidos de refinação; álcoois gordos (graxos) industriais:** |  |  |
 |  | **– Ácidos gordos (graxos) monocarboxílicos industriais; óleos ácidos de refinação:** |  |  |
 | **3823 11 00** | **– – Ácido esteárico** | 5,1 | — |
@@ -2229,10 +2241,10 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 | **3824 60** | **– Sorbitol, exceto o da subposição 2905 44:** |  |  |
 |  | – – Em solução aquosa: |  |  |
 | **3824 60 11** | – – – Que contenha D-manitol numa proporção inferior ou igual a 2 %, em peso, calculada sobre o seu teor em D-glucitol | 7,7 + 16,1 €/100 kg/net | — |
-| **3824 60 19** | – – – Outro | 9,6 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0153) | — |
+| **3824 60 19** | – – – Outro | 9,6 + 37,8 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0154) | — |
 |  | – – Outro: |  |  |
 | **3824 60 91** | – – – Que contenha D-manitol numa proporção inferior ou igual a 2 %, em peso, calculada sobre o seu teor em D-glucitol | 7,7 + 23 €/100 kg/net | — |
-| **3824 60 99** | – – – Outro | 9,6 + 53,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0153) | — |
+| **3824 60 99** | – – – Outro | 9,6 + 53,7 €/100 kg/net [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0154) | — |
 |  | **– Misturas que contenham derivados halogenados do metano, do etano ou do propano:** |  |  |
 | **3824 71 00** | **– – Que contenham clorofluorocarbonetos (CFC), mesmo que contenham hidroclorofluorocarbonetos (HCFC), perfluorocarbonetos (PFC) ou hidrofluorocarbonetos (HFC)** | 6,5 | — |
 | **3824 72 00** | **– – Que contenham bromoclorodifluorometano, bromotrifluorometano ou dibromotetrafluoroetanos** | 6,5 | — |
@@ -2242,12 +2254,12 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 | **3824 76 00** | **– – Que contenham 1,1,1-tricloroetano (metilclorofórmio)** | 6,5 | — |
 | **3824 77 00** | **– – Que contenham bromometano (brometo de metilo) ou bromoclorometano** | 6,5 | — |
 | **3824 78** | **– – Que contenham perfluorocarbonetos (PFC) ou hidrofluorocarbonetos (HFC), mas que não contenham clorofluorocarbonetos (CFC), ou hidroclorofluorocarbonetos (HCFC):** |  |  |
-| **3824 78 10** | – – – Que contenham unicamente 1,1,1-trifluoroetano e pentafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
-| **3824 78 20** | – – – Que contenham unicamente 1,1,1-trifluoroetano, pentafluoroetano e 1,1,1,2-tetrafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
-| **3824 78 30** | – – – Que contenham unicamente difluorometano e pentafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
-| **3824 78 40** | – – – Que contenham unicamente difluorometano, pentafluoroetano e 1,1,1,2-tetrafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
-| **3824 78 80** | – – – Que contenham hidrofluorocarbonetos insaturados [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
-| **3824 78 90** | – – – Outros [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0154) | 6,5 | — |
+| **3824 78 10** | – – – Que contenham unicamente 1,1,1-trifluoroetano e pentafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
+| **3824 78 20** | – – – Que contenham unicamente 1,1,1-trifluoroetano, pentafluoroetano e 1,1,1,2-tetrafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
+| **3824 78 30** | – – – Que contenham unicamente difluorometano e pentafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
+| **3824 78 40** | – – – Que contenham unicamente difluorometano, pentafluoroetano e 1,1,1,2-tetrafluoroetano [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
+| **3824 78 80** | – – – Que contenham hidrofluorocarbonetos insaturados [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
+| **3824 78 90** | – – – Outros [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0155) | 6,5 | — |
 | **3824 79 00** | **– – Outras** | 6,5 | — |
 |  | **– Mercadorias mencionadas na Nota de subposições 3 do presente Capítulo:** |  |  |
 | **3824 81 00** | **– – Que contenham oxirano (óxido de etileno)** | 6,5 | — |
@@ -2275,7 +2287,7 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 | **3824 99 57** | – – – – – Outros | 6,5 | — |
 | **3824 99 58** | – – – – Adesivos de nicotina (administrados por via subcutânea), destinados a ajudar os fumadores a deixar de fumar | Isenção | — |
 |  | – – – – Produtos e preparações para usos farmacêuticos ou cirúrgicos: |  |  |
-| **3824 99 61** | – – – – – Produtos intermédios do fabrico de antibióticos, provenientes da fermentação de *Streptomyces tenebrarius*, mesmo secos, destinados ao fabrico de medicamentos da posição 3004 para a medicina humana [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0155) | Isenção | — |
+| **3824 99 61** | – – – – – Produtos intermédios do fabrico de antibióticos, provenientes da fermentação de *Streptomyces tenebrarius*, mesmo secos, destinados ao fabrico de medicamentos da posição 3004 para a medicina humana [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0156) | Isenção | — |
 | **3824 99 62** | – – – – – Produtos intermédios do fabrico dos sais de monensine | Isenção | — |
 | **3824 99 64** | – – – – – Outros | 6,5 | — |
 | **3824 99 65** | – – – – Produtos auxiliares do tipo utilizado nas fundições (exceto os referidos na subposição 3824 10 00 ) | 6,5 | — |
@@ -2306,4 +2318,4 @@ d) Os outros resíduos das indústrias químicas ou das indústrias conexas.
 | **3826 00** | **Biodiesel e suas misturas, que não contenham ou que contenham menos de 70 %, em peso, de óleos de petróleo ou de óleos minerais betuminosos:** |  |  |
 | **3826 00 10** | – Ésteres monoalquílicos de ácidos gordos (FAMAE), que contenham, em peso, 96,5 % ou mais de ésteres | 6,5 | — |
 | **3826 00 90** | – Outros | 6,5 | — |
-| (^1^)Direito reduzido para 9 % (suspensão autónoma) por um período indeterminado. (^2^)Códigos TARIC estatísticos: ver anexo 10. (^3^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) Direito reduzido para 9 % (suspensão autónoma) por um período indeterminado. (^2^) Códigos TARIC estatísticos: ver anexo 10. (^3^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |

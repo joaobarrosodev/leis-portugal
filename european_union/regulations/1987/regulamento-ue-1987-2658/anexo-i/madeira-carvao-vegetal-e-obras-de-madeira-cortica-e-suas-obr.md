@@ -61,7 +61,9 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4401 12 00** | **– – De não coníferas** | Isenção | — |
 |  | **– Madeira em estilhas ou em partículas:** |  |  |
 | **4401 21 00** | **– – De coníferas** | Isenção | — |
-| **4401 22 00** | **– – De não coníferas** | Isenção | — |
+| **4401 22** | **– – De não coníferas:** |  |  |
+| **★4401 22 10** | – – – –De eucalipto (*Eucalyptus* spp.) | Isenção | — |
+| **★4401 22 90** | – – – Outra | Isenção | — |
 |  | **– Serradura (serragem), desperdícios e resíduos, de madeira, aglomerados em toros (toras), briquetes, *pellets* ou em formas semelhantes:** |  |  |
 | **4401 31 00** | **– – *Pellets* de madeira** | Isenção | — |
 | **4401 39 00** | **– – Outros** | Isenção | — |
@@ -132,45 +134,45 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4407 19 90** | – – – Outra | Isenção | m^3^ |
 |  | **– De madeiras tropicais:** |  |  |
 | **4407 21** | **– – Mahogany (Mogno) (*Swietenia* spp.):** |  |  |
-| **4407 21 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 21 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 21 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
+| **4407 21 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
 | **4407 21 99** | – – – – Outra | Isenção | m^3^ |
 | **4407 22** | **– – Virola, Imbuia e Balsa:** |  |  |
-| **4407 22 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 22 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 22 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
+| **4407 22 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
 | **4407 22 99** | – – – – Outra | Isenção | m^3^ |
 | **4407 25** | **– – Dark Red Meranti, Light Red Meranti e Meranti Bakau:** |  |  |
-| **4407 25 10** | – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 25 10** | – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 25 30** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
-| **4407 25 50** | – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 25 30** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
+| **4407 25 50** | – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 | **4407 25 90** | – – – – Outra | Isenção | m^3^ |
 | **4407 26** | **– – White Lauan, White Meranti, White Seraya, Yellow Meranti e Alan:** |  |  |
-| **4407 26 10** | – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 26 10** | – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 26 30** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
-| **4407 26 50** | – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 26 30** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
+| **4407 26 50** | – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 | **4407 26 90** | – – – – Outra | Isenção | m^3^ |
 | **4407 27** | **– – Sapelli:** |  |  |
-| **4407 27 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 27 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 27 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
+| **4407 27 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
 | **4407 27 99** | – – – – Outra | Isenção | m^3^ |
 | **4407 28** | **– – Iroko:** |  |  |
-| **4407 28 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 28 10** | – – – Lixada; unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – Outra: |  |  |
-| **4407 28 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
+| **4407 28 91** | – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
 | **4407 28 99** | – – – – Outra | Isenção | m^3^ |
 | **4407 29** | **– – Outras:** |  |  |
 |  | – – – Abura, acajou d'Afrique, afrormosia, ako, andiroba, aningré, avodiré, azobé, balau, bossé clair, bossé foncé, cativo, cedro, dabema, dibétou, doussié, framiré, freijo, fromager, fuma, geronggang, ilomba, ipé, jaboty, jelutong, jequitiba, jongkong, kapur, kempas, keruing, kosipo, kotibé, koto, limba, louro, maçaranduba, makoré, mandioqueira, mansonia, mengkulang, merawan, merbau, merpauh, mersawa, moabi, niangon, nyatoh, obeche, okoumé, onzabili, orey, ovengkol, ozigo, padauk, paldao, palissandre de Guatemala, palissandre de Para, palissandre de Rio, palissandre de Rose, pau Amarelo, pau marfim, pulai, punah, quaruba, ramin, saqui-saqui, sepetir, sipo, sucupira, suren, tauari, teak, tiama, tola: |  |  |
-| **4407 29 15** | – – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 29 15** | – – – – Unida pelas extremidades, mesmo aplainada ou lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 |  | – – – – Outra: |  |  |
-| **4407 29 20** | – – – – – Palissandre de Para, Palissandre de Rio e Palissandre de Rose, aplainada | 4,9 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
+| **4407 29 20** | – – – – – Palissandre de Para, Palissandre de Rio e Palissandre de Rose, aplainada | 4,9 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
 |  | – – – – – Outra: |  |  |
-| **4407 29 83** | – – – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0160) | m^3^ |
-| **4407 29 85** | – – – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | m^3^ |
+| **4407 29 83** | – – – – – – Aplainada | 4 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0161) | m^3^ |
+| **4407 29 85** | – – – – – – Lixada | 4,9 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | m^3^ |
 | **4407 29 95** | – – – – – – Outra | Isenção | m^3^ |
 |  | – – – Outras, de madeiras tropicais: |  |  |
 | **4407 29 96** | – – – – Aplainada; unida pelas extremidades, mesmo aplainada ou lixada | Isenção | m^3^ |
@@ -220,7 +222,7 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4408 10** | **– De coníferas:** |  |  |
 | **4408 10 15** | – – Aplainadas; lixadas; unidas pelas extremidades, mesmo aplainadas ou lixadas | 3 | m^3^ |
 |  | – – Outras: |  |  |
-| **4408 10 91** | – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0161) | Isenção | m^3^ |
+| **4408 10 91** | – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0162) | Isenção | m^3^ |
 | **4408 10 98** | – – – Outras | 4 | m^3^ |
 |  | **– De madeiras tropicais:** |  |  |
 | **4408 31** | **– – Dark Red Meranti, Light Red Meranti e Meranti Bakau:** |  |  |
@@ -238,14 +240,14 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 |  | – – – Outras: |  |  |
 | **4408 39 55** | – – – – Aplainadas; lixadas; unidas pelas extremidades, mesmo aplainadas ou lixadas | 3 | m^3^ |
 |  | – – – – Outras: |  |  |
-| **4408 39 70** | – – – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0161) | Isenção | m^3^ |
+| **4408 39 70** | – – – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0162) | Isenção | m^3^ |
 |  | – – – – – Outras: |  |  |
 | **4408 39 85** | – – – – – – De espessura não superior a 1 mm | 4 | m^3^ |
 | **4408 39 95** | – – – – – – De espessura superior a 1 mm | 4 | m^3^ |
 | **4408 90** | **– Outras:** |  |  |
 | **4408 90 15** | – – Aplainadas; lixadas; unidas pelas extremidades, mesmo aplainadas ou lixadas | 3 | m^3^ |
 |  | – – Outras: |  |  |
-| **4408 90 35** | – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0161) | Isenção | m^3^ |
+| **4408 90 35** | – – – Pequenas tábuas destinadas à fabricação de lápis [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0162) | Isenção | m^3^ |
 |  | – – – Outras: |  |  |
 | **4408 90 85** | – – – – De espessura não superior a 1 mm | 4 | m^3^ |
 | **4408 90 95** | – – – – De espessura superior a 1 mm | 4 | m^3^ |
@@ -302,7 +304,7 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4412 31 90** | – – – Outras | 7 | m^3^ |
 | **4412 33 00** | **– – Outras, com, pelo menos, uma camada exterior de madeira não conífera, das espécies amieiro (*Alnus* spp.), freixo (*Fraxinus* spp.), faia (*Fagus* spp.), bétula (vidoeiro) (*Betula* spp.), prunóidea (*Prunus* spp.), castanheiro (*Castanea* spp.), olmo (*Ulmus* spp.), eucalipto (*Eucalyptus* spp.), nogueira (*Carya* spp.), castanheiro-da-índia (*Aesculus* spp.), tília (*Tilia* spp.), bordo (ácer) (*Acer* spp.), carvalho (*Quercus* spp.), plátano (*Platanus* spp.), choupo (álamo) (*Populus* spp.), robinia (falsa-acácia) (*Robinia* spp.), tulipeiro (*Liriodendron* spp.) ou nogueira (*Juglans* spp.)** | 7 | m^3^ |
 | **4412 34 00** | **– – Outras, com, pelo menos, uma camada exterior de madeira não conífera, não especificadas na subposição 4412 33** | 7 | m^3^ |
-| **4412 39 00** | **– – Outras, com ambas as camadas exteriores de madeira de coníferas** | 7 [(^4^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0162) | m^3^ |
+| **4412 39 00** | **– – Outras, com ambas as camadas exteriores de madeira de coníferas** | 7 [(^4^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0163) | m^3^ |
 |  | **– Outras:** |  |  |
 | **4412 94** | **– – Com alma aglomerada, alveolada ou lamelada:** |  |  |
 | **4412 94 10** | – – – Com pelo menos uma face exterior de madeira não conífera | 10 | m^3^ |
@@ -313,10 +315,10 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 |  | – – – – Com pelo menos uma face exterior de madeira não conífera: |  |  |
 | **4412 99 40** | – – – – – De Ácer, Amieiro, Bétula, Carpa, Carvalho, Castanheiro, Castanheiro-da-índia, Prunóidea, Choupo, Faia, Freixo, Nogueira, Nogueira Americana, Olmo, Plátano-americano, Robinia (Falsa Acácia), Tília ou Tulipeiro | 10 | m^3^ |
 | **4412 99 50** | – – – – – Outras | 10 | m^3^ |
-| **4412 99 85** | – – – – Outras | 10 [(^4^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0162) | m^3^ |
+| **4412 99 85** | – – – – Outras | 10 [(^4^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0163) | m^3^ |
 | **4413 00 00** | **Madeira densificada, em blocos, pranchas, lâminas ou perfis** | Isenção | m^3^ |
-| **4414 00** | **Molduras de madeira para quadros, fotografias, espelhos ou objetos semelhantes:** |  |  |
-| **4414 00 10** | – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 5,1 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0159) | — |
+| **4414 00** | **Molduras de madeira para quadros, fotografias, espelhos ou objetos semelhantes**: |  |  |
+| **4414 00 10** | – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 5,1 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0160) | — |
 | **4414 00 90** | – De outras madeiras | Isenção | — |
 | **4415** | **Caixotes, caixas, engradados, barricas e embalagens semelhantes, de madeira; carretéis para cabos, de madeira; paletes simples, paletes-caixas e outros estrados para carga, de madeira; taipais de paletes de madeira:** |  |  |
 | **4415 10** | **– Caixotes, caixas, engradados, barricas e embalagens semelhantes; carretéis para cabos:** |  |  |
@@ -329,13 +331,13 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4417 00 00** | **Ferramentas, armações e cabos, de ferramentas, de escovas e de vassouras, de madeira; formas, alargadeiras e esticadores, para calçado, de madeira** | Isenção | — |
 | **4418** | **Obras de marcenaria e peças de carpintaria para construções, incluindo os painéis celulares, os painéis montados para revestimento de pavimentos (pisos) e as fasquias para telhados (*shingles* e *shakes*), de madeira:** |  |  |
 | **4418 10** | **– Janelas, janelas de sacada e respetivos caixilhos e alizares:** |  |  |
-| **4418 10 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0163) |
-| **4418 10 50** | – – De coníferas | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0163) |
-| **4418 10 90** | – – Outras | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0163) |
+| **4418 10 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0164) |
+| **4418 10 50** | – – De coníferas | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0164) |
+| **4418 10 90** | – – Outras | 3 | p/st [(^5^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0164) |
 | **4418 20** | **– Portas e respetivos caixilhos, alizares e soleiras:** |  |  |
-| **4418 20 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0164) | p/st [(^7^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0165) |
-| **4418 20 50** | – – De coníferas | Isenção | p/st [(^7^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0165) |
-| **4418 20 80** | – – De outras madeiras | Isenção | p/st [(^7^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0165) |
+| **4418 20 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0165) | p/st [(^7^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0166) |
+| **4418 20 50** | – – De coníferas | Isenção | p/st [(^7^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0166) |
+| **4418 20 80** | – – De outras madeiras | Isenção | p/st [(^7^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0166) |
 | **4418 40 00** | **– Cofragens (armações) para betão (concreto)** | Isenção | — |
 | **4418 50 00** | **– Fasquias para telhados (*shingles* e *shakes*)** | Isenção | — |
 | **4418 60 00** | **– Postes e vigas** | Isenção | — |
@@ -357,16 +359,16 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 | **4419 12 00** | **– – Pauzinhos (hashi ou fachi)** | Isenção | — |
 | **4419 19 00** | **– – Outros** | Isenção | — |
 | **4419 90** | **– Outros:** |  |  |
-| **4419 90 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 3 [(^8^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0166) | — |
+| **4419 90 10** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 3 [(^8^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0167) | — |
 | **4419 90 90** | – – De outras madeiras | Isenção | — |
 | **4420** | **Madeira marchetada e madeira incrustada; estojos e guarda-joias, para joalharia e ourivesaria, e obras semelhantes, de madeira; estatuetas e outros objetos de ornamentação, de madeira; artigos de mobiliário, de madeira, que não se incluam no Capítulo 94:** |  |  |
 | **4420 10** | **– Estatuetas e outros objetos de ornamentação, de madeira:** |  |  |
-| **4420 10 11** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0164) | — |
+| **4420 10 11** | – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0165) | — |
 | **4420 10 19** | – – De outras madeiras | Isenção | — |
 | **4420 90** | **– Outros:** |  |  |
 | **4420 90 10** | – – Madeira marchetada e madeira incrustada | 4 | m^3^ |
 |  | – – Outros: |  |  |
-| **4420 90 91** | – – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0164) | — |
+| **4420 90 91** | – – – De madeiras tropicais referidas na Nota complementar 2 do presente Capítulo | 6 [(^6^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0165) | — |
 | **4420 90 99** | – – – Outros | Isenção | — |
 | **4421** | **Outras obras em madeira:** |  |  |
 | **4421 10 00** | **– Cabides para vestuário** | Isenção | p/st |
@@ -377,7 +379,7 @@ r) Os artigos do Capítulo 97 (por exemplo, objetos de arte).
 |  | – – – Outros: |  |  |
 | **4421 99 91** | – – – – Caixões | Isenção | p/st |
 | **4421 99 99** | – – – – Outros | Isenção | — |
-| (^1^)Taxa do direito autónomo: 2,5. (^2^)Taxa do direito autónomo: 2. (^3^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^4^)Contingente pautal OMC. (^5^)Uma janela ou janela de sacada com ou sem os seus caixilhos ou alizares é considerada uma peça. (^6^)Taxa do direito autónomo: 3. (^7^)Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. (^8^)Taxa do direito autónomo: isenção. |  |  |  |
+| (^1^) Taxa do direito autónomo: 2,5. (^2^) Taxa do direito autónomo: 2. (^3^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^4^) Contingente pautal OMC. (^5^) Uma janela ou janela de sacada com ou sem os seus caixilhos ou alizares é considerada uma peça. (^6^) Taxa do direito autónomo: 3. (^7^) Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. (^8^) Taxa do direito autónomo: isenção. |  |  |  |
 
 1. O presente Capítulo não compreende:
 

@@ -248,18 +248,18 @@ e) Aço siliciomanganês:
 | **7202 11 80** | – – – Outro | 2,7 | — |
 | **7202 19 00** | **– – Outras** | 2,7 | — |
 |  | **– Ferrossilício:** |  |  |
-| **7202 21 00** | **– – Que contenham, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
+| **7202 21 00** | **– – Que contenham, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
 | **7202 29** | **– – Outras:** |  |  |
-| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
-| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
-| **7202 30 00** | **– Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
+| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
+| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
+| **7202 30 00** | **– Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
 |  | **– Ferrocrómio:** |  |  |
 | **7202 41** | **– – Que contenham, em peso, mais de 4 % de carbono:** |  |  |
 | **7202 41 10** | – – – Que contenham, em peso, mais de 4 %, mas não mais de 6 % de carbono | 4 | — |
 | **7202 41 90** | – – – Que contenham, em peso, mais de 6 % de carbono | 4 | — |
 | **7202 49** | **– – Outras:** |  |  |
-| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
-| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0172) | — |
+| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
+| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0173) | — |
 | **7202 49 90** | – – – Que contenham, em peso, mais de 0,5 %, mas não mais de 4 % de carbono | 7 | — |
 | **7202 50 00** | **– Ferrossiliciocrómio** | 2,7 | — |
 | **7202 60 00** | **– Ferroníquel** | Isenção | — |
@@ -784,7 +784,7 @@ e) Aço siliciomanganês:
 | **7229 90 20** | – – De aço de corte rápido | Isenção | — |
 | **7229 90 50** | – – Que contenham, em peso, de 0,9 % até 1,15 %, inclusive, de carbono e de 0,5 % até 2 %, inclusive, de crómio e, eventualmente, 0,5 % ou menos de molibdénio | Isenção | — |
 | **7229 90 90** | – – Outros | Isenção | — |
-| (^1^)Contingente pautal OMC. |  |  |  |
+| (^1^) Contingente pautal OMC. |  |  |  |
 
 1. Neste Capítulo, consideram-se de «ferro fundido» os produtos obtidos por moldação, nos quais o ferro predomina em peso sobre cada um dos outros elementos, e que não correspondam à composição química dos aços referida na Nota 1 d) do Capítulo 72.
 
@@ -924,8 +924,8 @@ e) Aço siliciomanganês:
 | **7307 11 10** | – – – Para tubos do tipo utilizado para canalizações sob pressão | 3,7 | — |
 | **7307 11 90** | – – – Outros | 3,7 | — |
 | **7307 19** | **– – Outros:** |  |  |
-| **■7307 19 10** | – – – De ferro fundido | 3,7 | — |
-| **■7307 19 90** | – – – Outros | 3,7 | — |
+| **7307 19 10** | – – – De ferro fundido | 3,7 | — |
+| **7307 19 90** | – – – Outros | 3,7 | — |
 |  | **– Outros, de aço inoxidável:** |  |  |
 | **7307 21 00** | **– – Flanges** | 3,7 | — |
 | **7307 22** | **– – Cotovelos, curvas e mangas (luvas), roscados:** |  |  |
@@ -952,10 +952,10 @@ e) Aço siliciomanganês:
 | **7307 99** | **– – Outros:** |  |  |
 | **7307 99 10** | – – – Roscados | 3,7 | — |
 | **7307 99 80** | – – – Outros | 3,7 | — |
-| **7308** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, comportas, torres, pórticos, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, portas de correr, balaustradas), de ferro fundido, ferro ou aço, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de ferro fundido, ferro ou aço, próprios para construções:** |  |  |
+| **7308** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, comportas, torres, pórticos, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, portas de correr, balaustradas), de ferro fundido, ferro ou aço, exceto as construções prefabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de ferro fundido, ferro ou aço, próprios para construções:** |  |  |
 | **7308 10 00** | **– Pontes e elementos de pontes** | Isenção | — |
 | **7308 20 00** | **– Torres e pórticos** | Isenção | — |
-| **7308 30 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0173) |
+| **7308 30 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0174) |
 | **7308 40 00** | **– Material para andaimes, para cofragens (armações) ou para escoramentos** | Isenção | — |
 | **7308 90** | **– Outros:** |  |  |
 |  | – – Única ou principalmente em chapa: |  |  |
@@ -1156,8 +1156,8 @@ e) Aço siliciomanganês:
 |  | **– Outras:** |  |  |
 | **7325 91 00** | **– – Esferas e artigos semelhantes, para moinhos** | 2,7 | — |
 | **7325 99** | **– – Outras:** |  |  |
-| **■7325 99 10** | – – – De ferro fundido | 2,7 | — |
-| **■7325 99 90** | – – – Outras | 2,7 | — |
+| **7325 99 10** | – – – De ferro fundido | 2,7 | — |
+| **7325 99 90** | – – – Outras | 2,7 | — |
 | **7326** | **Outras obras de ferro ou aço:** |  |  |
 |  | **– Simplesmente forjadas ou estampadas:** |  |  |
 | **7326 11 00** | **– – Esferas e artigos semelhantes, para moinhos** | 2,7 | — |
@@ -1175,7 +1175,7 @@ e) Aço siliciomanganês:
 | **7326 90 94** | – – – Estampadas | 2,7 | — |
 | **7326 90 96** | – – – Sinterizadas | 2,7 | — |
 | **7326 90 98** | – – – Outras | 2,7 | — |
-| (^1^)Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. |  |  |  |
+| (^1^) Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. |  |  |  |
 
 1. Neste Capítulo consideram-se:
 
@@ -1184,7 +1184,7 @@ a) Cobre afinado (refinado):
 | Elemento | Teor limite % em peso |  |
 | --- | --- | --- |
 | Ag | Prata | 0,25 |
-| As | Arsénico | 0,5 |
+| As | Arsénio | 0,5 |
 | Cd | Cádmio | 1,3 |
 | Cr | Crómio | 1,4 |
 | Mg | Magnésio | 0,8 |
@@ -1194,8 +1194,8 @@ a) Cobre afinado (refinado):
 | Te | Telúrio | 0,8 |
 | Zn | Zinco | 1 |
 | Zr | Zircónio | 0,3 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0174), cada um | 0,3 |  |
-| (^1^)Outros elementos, por exemplo, Al, Be, Co, Fe, Mn, Ni, Si. |  |  |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0175), cada um | 0,3 |  |
+| (^1^) Outros elementos, por exemplo, Al, Be, Co, Fe, Mn, Ni, Si. |  |  |
 
 b) Ligas de cobre:
 
@@ -1429,8 +1429,8 @@ a) Alumínio não ligado:
 | Elemento | Teor limite % em peso |
 | --- | --- |
 | Fe + Si (total de ferro e silício) | 1 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0175), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0176) |
-| (^1^)Outros elementos, por exemplo, Cr, Cu, Mg, Mn, Ni, Zn. (^2^)Admite-se um teor de cobre superior a 0,1 %, mas não superior a 0,2 % desde que o teor de crómio e o de manganês não exceda 0,05 %. |  |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0176), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0177) |
+| (^1^) Outros elementos, por exemplo, Cr, Cu, Mg, Mn, Ni, Zn. (^2^) Admite-se um teor de cobre superior a 0,1 %, mas não superior a 0,2 % desde que o teor de crómio e o de manganês não exceda 0,05 %. |  |
 
 b) Ligas de alumínio:
 
@@ -1456,7 +1456,7 @@ b) Ligas de alumínio:
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **7601** | **Alumínio em formas brutas:** |  |  |
-| **7601 10 00** | **– Alumínio não ligado** | 6 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0177) | — |
+| **7601 10 00** | **– Alumínio não ligado** | 6 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0178) | — |
 | **7601 20** | **– Ligas de alumínio:** |  |  |
 | **7601 20 20** | – – Chapas e *billets* | 6 | — |
 | **7601 20 80** | – – Outros | 6 | — |
@@ -1526,8 +1526,8 @@ b) Ligas de alumínio:
 | **7608 20 81** | – – – Simplesmente extrudidos a quente | 7,5 | — |
 | **7608 20 89** | – – – Outros | 7,5 | — |
 | **7609 00 00** | **Acessórios para tubos (por exemplo, uniões, cotovelos, mangas (luvas)), de alumínio** | 5,9 | — |
-| **7610** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções:** |  |  |
-| **7610 10 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0178) |
+| **7610** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções prefabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções:** |  |  |
+| **7610 10 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0179) |
 | **7610 90** | **– Outros:** |  |  |
 | **7610 90 10** | – – Pontes e elementos de pontes, torres, pórticos ou pilones | 7 | — |
 | **7610 90 90** | – – Outros | 6 | — |
@@ -1555,7 +1555,7 @@ b) Ligas de alumínio:
 | **7616 99** | **– – Outras:** |  |  |
 | **7616 99 10** | – – – Vazadas ou moldadas | 6 | — |
 | **7616 99 90** | – – – Outras | 6 | — |
-| (^1^)Taxa do direito autónomo: 3. (^2^)Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. |  |  |  |
+| (^1^) Taxa do direito autónomo: 3. (^2^) Uma porta ou janela com ou sem os seus caixilhos, alizares ou soleiras é considerada uma peça. |  |  |  |
 
 1. Neste Capítulo consideram-se:
 
@@ -1596,9 +1596,9 @@ e) Tubos:
 | **7801** | **Chumbo em formas brutas:** |  |  |
 | **7801 10 00** | **– Chumbo afinado (refinado)** | 2,5 | — |
 |  | **– Outros:** |  |  |
-| **7801 91 00** | **– – Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0179) | — |
+| **7801 91 00** | **– – Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0180) | — |
 | **7801 99** | **– – Outros:** |  |  |
-| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0180) | Isenção | — |
+| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0181) | Isenção | — |
 | **7801 99 90** | – – – Outros | 2,5 | — |
 | **7802 00 00** | **Desperdícios e resíduos, e sucata, de chumbo** | Isenção | — |
 | **[7803 ]** |  |  |  |
@@ -1611,7 +1611,7 @@ e) Tubos:
 | **7806 00** | **Outras obras de chumbo:** |  |  |
 | **7806 00 10** | – Embalagens providas de blindagem de proteção, de chumbo, contra as radiações, para transporte ou armazenagem de matérias radioativas (*Euratom*) | Isenção | — |
 | **7806 00 80** | – Outras | 5 | — |
-| (^1^)Direitos aduaneiros suspensos, numa base autónoma, por um período indeterminado, no que respeita ao chumbo que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (chumbo de obra) (código TARIC 7801910010 ). A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^)A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
+| (^1^) Direitos aduaneiros suspensos, numa base autónoma, por um período indeterminado, no que respeita ao chumbo que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (chumbo de obra) (código TARIC 7801910010 ). A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). (^2^) A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria (ver artigo 254.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho (JO L 269 de 10.10.2013, p. 1)). |  |  |  |
 
 1. Neste Capítulo consideram-se:
 
@@ -1952,7 +1952,7 @@ d) De matérias abrasivas em suporte de metais comuns, desde que se trate de fer
 | **8212 20 00** | **– Lâminas de barbear de segurança, incluindo os esboços em tiras** | 2,7 | 1 000 p/st |
 | **8212 90 00** | **– Outras partes** | 2,7 | — |
 | **8213 00 00** | **Tesouras e suas lâminas** | 4,2 | — |
-| **8214** | **Outros artigos de cutelaria (por exemplo, máquinas de cortar o cabelo ou tosquiar, fendeleiras, cutelos, incluindo os de açougue e de cozinha, e cortapapéis (espátulas)); utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas):** |  |  |
+| **8214** | **Outros artigos de cutelaria (por exemplo, máquinas de cortar o cabelo ou tosquiar, fendeleiras, cutelos, incluindo os de açougue e de cozinha, e corta-papéis (espátulas)); utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas):** |  |  |
 | **8214 10 00** | **– Corta-papéis (espátulas), abre-cartas, raspadeiras, apara-lápis (apontadores de lápis) e suas lâminas** | 2,7 | — |
 | **8214 20 00** | **– Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluindo as limas para unhas)** | 2,7 | — |
 | **8214 90 00** | **– Outros** | 2,7 | — |

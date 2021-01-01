@@ -17,7 +17,7 @@
 |  | Lista dos sinais, abreviaturas e símbolos |
 |  | Lista das unidades suplementares |
 | SEGUNDA PARTE — TABELA DE DIREITOS |  |
-| Capítulo |  |
+| CapítuloPágina |  |
 | Secção I |  |
 | Animais vivos e produtos do reino animal |  |
 | 1 | Animais vivos |
@@ -169,7 +169,7 @@
 | Anexo 5 | Sais, ésteres e hidratos da DCI que não estão classificados na mesma posição SH da DCI correspondente e que estão isentos de direitos |
 | Anexo 6 | Lista de produtos farmacêuticos intermédios, ou seja, compostos utilizados no fabrico de produtos farmacêuticos acabados, que estão isentos de direitos |
 | Secção III |  |
-| Anexo 7 | [**►C57**](http://publications.europa.eu/resource/celex/32019R1776R%2807%29) (Reservado para uma eventual utilização futura)**◄** |
+| Anexo 7 | (*Reservado para uma eventual utilização futura no Sistema Harmonizado*) |
 | Secção IV — Tratamento pautal favorável em função da natureza das mercadorias |  |
 | Anexo 8 | Mercadorias impróprias para a alimentação (lista dos desnaturantes) |
 | Anexo 9 | Certificados |

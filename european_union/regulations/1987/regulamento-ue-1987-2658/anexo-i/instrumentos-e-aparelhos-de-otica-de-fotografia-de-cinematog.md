@@ -56,7 +56,7 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 
 *1.* *Consideram-se como «instrumentos e aparelhos eletrónicos», na aceção das subposições 9015 30 10, 9025 80 40, 9026 10 21, 9026 10 29, 9026 20 20, 9026 80 20, 9027 10 10 e 9032 10 20, os instrumentos e aparelhos que contenham um ou mais artigos das posições 8540, 8541 ou 8542. Todavia, para aplicação desta disposição, não são tomados em consideração os artigos das posições 8540, 8541 ou 8542 que desempenhem apenas a função de retificadores de corrente ou que se apresentem apenas na parte desses instrumentos ou aparelhos que se destine a alimentação dos mesmos.*
 
-2. Para efeitos da subposição 9021 10 10, entende-se por «artigos e aparelhos ortopédicos», os artigos e aparelhos especialmente concebidos para uma função ortopédica determinada, por oposição aos artigos que podem ser utilizados para fins diversos (por exemplo, artigos para articulações, ligamentos ou tendões sujeitos a fortes tensões resultantes de atividades desportivas, datilografia, bem como os artigos que se destinam simplesmente a aliviar a dor da parte do corpo deficiente ou incapacitada, causada, por exemplo, por uma inflamação).
+*2.* *Para efeitos da subposição 9021 10 10, entende-se por «artigos e aparelhos ortopédicos», os artigos e aparelhos especialmente concebidos para uma função ortopédica determinada, por oposição aos artigos que podem ser utilizados para fins diversos (por exemplo, artigos para articulações, ligamentos ou tendões sujeitos a fortes tensões resultantes de atividades desportivas, datilografia, bem como os artigos que se destinam simplesmente a aliviar a dor da parte do corpo deficiente ou incapacitada, causada, por exemplo, por uma inflamação).*
 
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
@@ -81,13 +81,13 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9001 50 41** | – – – – Unifocais | 2,9 | p/st |
 | **9001 50 49** | – – – – Outras | 2,9 | p/st |
 | **9001 50 80** | – – – Outras | 2,9 | p/st |
-| **9001 90 00** | **– Outros** | 1 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0195) | — |
+| **9001 90 00** | **– Outros** | 0,5 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0196) | — |
 | **9002** | **Lentes, prismas, espelhos e outros elementos de ótica, de qualquer matéria, montados, para instrumentos ou aparelhos, exceto os de vidro não trabalhado oticamente:** |  |  |
 |  | **– Objetivas:** |  |  |
 | **9002 11 00** | **– – Para câmaras, para projetores ou para aparelhos fotográficos ou cinematográficos, de ampliação ou de redução** | 6,7 | p/st |
 | **9002 19 00** | **– – Outras** | Isenção | p/st |
 | **9002 20 00** | **– Filtros** | Isenção | p/st |
-| **9002 90 00** | **– Outros** | 3,4 [(^2^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0196) | — |
+| **9002 90 00** | **– Outros** | 2,5 [(^2^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0197) | — |
 | **9003** | **Armações para óculos e artigos semelhantes, e suas partes:** |  |  |
 |  | **– Armações:** |  |  |
 | **9003 11 00** | **– – De plástico** | 2,2 | p/st |
@@ -140,15 +140,15 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9010 90 20** | – – De aparelhos e equipamento das subposições 9010 50 00 ou 9010 60 00 | Isenção | — |
 | **9010 90 80** | – – Outros | 2,7 | — |
 | **9011** | **Microscópios óticos, incluindo os microscópios para fotomicrografia, cinefotomicrografia ou microprojeção:** |  |  |
-| **★9011 10 00** | **– Microscópios estereoscópicos** | Isenção | p/st |
+| **9011 10 00** | **– Microscópios estereoscópicos** | Isenção | p/st |
 | **9011 20** | **– Outros microscópios, para fotomicrografia, cinefotomicrografia ou microprojeção:** |  |  |
 | **9011 20 10** | – – Microscópios fotomicrográficos com equipamento especificamente destinado à movimentação e transporte de *wafers* semicondutores ou de retículos | Isenção | p/st |
 | **9011 20 90** | – – Outros | 6,7 | p/st |
 | **9011 80 00** | **– Outros microscópios** | Isenção | p/st |
-| **★9011 90 00** | **– Partes e acessórios** | Isenção | — |
+| **9011 90 00** | **– Partes e acessórios** | Isenção | — |
 | **9012** | **Microscópios, exceto óticos; difratógrafos:** |  |  |
-| **★9012 10 00** | **– Microscópios, exceto óticos; difratógrafos** | Isenção | — |
-| **★9012 90 00** | **– Partes e acessórios** | Isenção | — |
+| **9012 10 00** | **– Microscópios, exceto óticos; difratógrafos** | Isenção | — |
+| **9012 90 00** | **– Partes e acessórios** | Isenção | — |
 | **9013** | **Dispositivos de cristais líquidos que não constituam artigos compreendidos mais especificamente noutras posições; lasers, exceto díodos laser; outros aparelhos e instrumentos de ótica, não especificados nem compreendidos em outras posições do presente Capítulo:** |  |  |
 | **9013 10** | **– Miras telescópicas para armas; periscópios; lunetas para máquinas, aparelhos ou instrumentos do presente Capítulo ou da Secção XVI:** |  |  |
 | **9013 10 10** | – – Lunetas para máquinas, aparelhos ou instrumentos do presente Capítulo ou da Secção XVI | Isenção | — |
@@ -171,12 +171,12 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9014 80 00** | **– Outros aparelhos e instrumentos** | Isenção | — |
 | **9014 90 00** | **– Partes e acessórios** | Isenção | — |
 | **9015** | **Instrumentos e aparelhos de geodesia, topografia, agrimensura, nivelamento, fotogrametria, hidrografia, oceanografia, hidrologia, meteorologia ou de geofísica, exceto bússolas; telémetros:** |  |  |
-| **★9015 10 00** | **– Telémetros** | Isenção | — |
-| **★9015 20 00** | **– Teodolitos e taqueómetros** | Isenção | — |
+| **9015 10 00** | **– Telémetros** | Isenção | — |
+| **9015 20 00** | **– Teodolitos e taqueómetros** | Isenção | — |
 | **9015 30** | **– Níveis:** |  |  |
 | **9015 30 10** | – – Eletrónicos | 3,7 | — |
 | **9015 30 90** | – – Outros | 2,7 | — |
-| **★9015 40 00** | **– Instrumentos e aparelhos de fotogrametria** | Isenção | — |
+| **9015 40 00** | **– Instrumentos e aparelhos de fotogrametria** | Isenção | — |
 | **9015 80** | **– Outros instrumentos e aparelhos:** |  |  |
 | **9015 80 20** | – – De meteorologia, de hidrologia e de geofísica | Isenção | — |
 | **9015 80 40** | – – De geodesia, de topografia, de agrimensura, de nivelamento e de hidrografia | Isenção | — |
@@ -202,7 +202,7 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9018** | **Instrumentos e aparelhos para medicina, cirurgia, odontologia e veterinária, incluindo os aparelhos para cintilografia e outros aparelhos eletromédicos, bem como os aparelhos para testes visuais:** |  |  |
 |  | **– Aparelhos de eletrodiagnóstico (incluindo os aparelhos de exploração funcional e os de verificação de parâmetros fisiológicos):** |  |  |
 | **9018 11 00** | **– – Eletrocardiógrafos** | Isenção | — |
-| **9018 12 00** | **– – Aparelhos de diagnóstico por varredura ultrassónica *(scanners)*** | Isenção | — |
+| **9018 12 00** | **– – Aparelhos de diagnóstico por varredura ultrassónica (scanners)** | Isenção | — |
 | **9018 13 00** | **– – Aparelhos de diagnóstico de imagem por ressonância magnética** | Isenção | — |
 | **9018 14 00** | **– – Aparelhos de cintilografia** | Isenção | — |
 | **9018 19** | **– – Outros:** |  |  |
@@ -238,8 +238,13 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9019 10** | **– Aparelhos de mecanoterapia; aparelhos de massagem; aparelhos de psicotécnica:** |  |  |
 | **9019 10 10** | – – Vibromassajadores elétricos | Isenção | — |
 | **9019 10 90** | – – Outros | Isenção | — |
-| **9019 20 00** | **– Aparelhos de ozonoterapia, de oxigenoterapia, de aerossolterapia, aparelhos respiratórios de reanimação e outros aparelhos de terapia respiratória** | Isenção | — |
-| **9020 00 00** | **Outros aparelhos respiratórios e máscaras contra gases, exceto as máscaras de proteção desprovidas de mecanismo e de elemento filtrante amovível** | 1,7 | — |
+| **9019 20** | **– Aparelhos de ozonoterapia, de oxigenoterapia, de aerossolterapia, aparelhos respiratórios de reanimação e outros aparelhos de terapia respiratória:** |  |  |
+| **★9019 20 10** | – – Aparelhos de ventilação mecânica, capazes de fornecer ventilação invasiva | Isenção | p/st |
+| **★9019 20 20** | – – Aparelhos de ventilação mecânica, não invasivos | Isenção | p/st |
+| **★9019 20 90** | – – Outros, incluindo partes e acessórios | Isenção | — |
+| **9020** | **Outros aparelhos respiratórios e máscaras contra gases, exceto as máscaras de proteção desprovidas de mecanismo e de elemento filtrante amovível:** |  |  |
+| **★9020 00 10** | – Máscaras contra gases | 1,7 | p/st |
+| **★9020 00 90** | – Outros, incluindo partes e acessórios | 1,7 | — |
 | **9021** | **Artigos e aparelhos ortopédicos, incluindo as cintas e ligaduras (fundas) médico-cirúrgicas e as muletas; talas, goteiras e outros artigos e aparelhos para fraturas; artigos e aparelhos de prótese; aparelhos para facilitar a audição dos surdos e outros aparelhos para compensar uma deficiência ou uma incapacidade, destinados a serem transportados à mão ou sobre as pessoas ou a serem implantados no organismo:** |  |  |
 | **9021 10** | **– Artigos e aparelhos ortopédicos ou para fraturas:** |  |  |
 | **9021 10 10** | – – Artigos e aparelhos ortopédicos | Isenção | — |
@@ -259,8 +264,8 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9021 90** | **– Outros:** |  |  |
 | **9021 90 10** | – – Partes e acessórios de aparelhos para facilitar a audição dos surdos | Isenção | — |
 | **9021 90 90** | – – Outros | Isenção | — |
-| **9022** | **Aparelhos de raios X e aparelhos que utilizem radiações alfa, beta ou gama, mesmo para usos médicos, cirúrgicos, odontológicos ou veterinários, incluindo os aparelhos de radiofotografia ou de radioterapia, os tubos de raios X e outros dispositivos geradores de raios X, os geradores de tensão, as mesas de comando, as telas de visualização, as mesas, poltronas e suportes semelhantes para exame ou tratamento:** |  |  |
-|  | **– Aparelhos de raios X, mesmo para usos médicos, cirúrgicos, odontológicos ou veterinários, incluindo os aparelhos de radiofotografia ou de radioterapia:** |  |  |
+| **9022** | **Aparelhos de raios-X e aparelhos que utilizem radiações alfa, beta ou gama, mesmo para usos médicos, cirúrgicos, odontológicos ou veterinários, incluindo os aparelhos de radiofotografia ou de radioterapia, os tubos de raios-X e outros dispositivos geradores de raios-X, os geradores de tensão, as mesas de comando, as telas de visualização, as mesas, poltronas e suportes semelhantes para exame ou tratamento:** |  |  |
+|  | **– Aparelhos de raios-X, mesmo para usos médicos, cirúrgicos, odontológicos ou veterinários, incluindo os aparelhos de radiofotografia ou de radioterapia:** |  |  |
 | **9022 12 00** | **– – Aparelhos de tomografia computadorizada** | Isenção | p/st |
 | **9022 13 00** | **– – Outros, para odontologia** | Isenção | p/st |
 | **9022 14 00** | **– – Outros, para usos médicos, cirúrgicos ou veterinários** | Isenção | p/st |
@@ -268,9 +273,9 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 |  | **– Aparelhos que utilizem radiações alfa, beta ou gama, mesmo para usos médicos, cirúrgicos, odontológicos ou veterinários, incluindo os aparelhos de radiofotografia ou de radioterapia:** |  |  |
 | **9022 21 00** | **– – Para usos médicos, cirúrgicos, odontológicos ou veterinários** | Isenção | p/st |
 | **9022 29 00** | **– – Para outros usos** | Isenção | p/st |
-| **9022 30 00** | **– Tubos de raios X** | Isenção | p/st |
+| **9022 30 00** | **– Tubos de raios-X** | Isenção | p/st |
 | **9022 90** | **– Outros, incluindo as partes e acessórios:** |  |  |
-| **9022 90 20** | – – Partes e acessórios de aparelhos de raios X | Isenção | — |
+| **9022 90 20** | – – Partes e acessórios de aparelhos de raios-X | Isenção | — |
 | **9022 90 80** | – – Outros | 2,1 | — |
 | **9023 00** | **Instrumentos, aparelhos e modelos, concebidos para demonstração (por exemplo, no ensino e nas exposições), não suscetíveis de outros usos:** |  |  |
 | **9023 00 10** | – Para o ensino da física, da química ou da técnica | Isenção | — |
@@ -280,14 +285,14 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9024 10 20** | – – Universais e para ensaios de tração | Isenção | — |
 | **9024 10 40** | – – Para ensaios de dureza | Isenção | — |
 | **9024 10 80** | – – Outros | Isenção | — |
-| **★9024 80 00** | **– Outras máquinas e aparelhos** | Isenção | — |
+| **9024 80 00** | **– Outras máquinas e aparelhos** | Isenção | — |
 | **9024 90 00** | **– Partes e acessórios** | Isenção | — |
 | **9025** | **Densímetros, areómetros, pesa-líquidos e instrumentos flutuantes semelhantes, termómetros, pirómetros, barómetros, higrómetros e psicrómetros, registadores ou não, mesmo combinados entre si:** |  |  |
 |  | **– Termómetros e pirómetros, não combinados com outros instrumentos:** |  |  |
 | **9025 11** | **– – De líquido, de leitura direta:** |  |  |
 | **9025 11 20** | – – – Médicos ou veterinários | Isenção | p/st |
 | **9025 11 80** | – – – Outros | 2,8 | p/st |
-| **★9025 19 00** | **– – Outros** | Isenção | p/st |
+| **9025 19 00** | **– – Outros** | Isenção | p/st |
 | **9025 80** | **– Outros instrumentos:** |  |  |
 | **9025 80 20** | – – Barómetros, não combinados com outros instrumentos | 2,1 | p/st |
 |  | – – Outros: |  |  |
@@ -320,17 +325,17 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9027 50 00** | **– Outros aparelhos e instrumentos que utilizem radiações óticas (UV, visíveis, IV)** | Isenção | — |
 | **9027 80** | **– Outros instrumentos e aparelhos:** |  |  |
 | **9027 80 05** | – – Indicadores de tempo de exposição | Isenção | — |
-| **★9027 80 20** | – – pHmetros, rHmetros e outros aparelhos para medir a condutividade | Isenção | — |
-| **★9027 80 80** | – – Outros | Isenção | — |
-| **★9027 90 00** | **– Micrótomos; partes e acessórios** | Isenção | — |
+| **9027 80 20** | – – pHmetros, rHmetros e outros aparelhos para medir a condutividade | Isenção | — |
+| **9027 80 80** | – – Outros | Isenção | — |
+| **9027 90 00** | **– Micrótomos; partes e acessórios** | Isenção | — |
 | **9028** | **Contadores de gases, de líquidos ou de eletricidade, incluindo os aparelhos para sua aferição:** |  |  |
 | **9028 10 00** | **– Contadores de gases** | 2,1 | p/st |
 | **9028 20 00** | **– Contadores de líquidos** | 2,1 | p/st |
 | **9028 30** | **– Contadores de eletricidade:** |  |  |
 |  | – – Para corrente alterna: |  |  |
-| **9028 30 11** | – – – Monofásica | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0197) | p/st |
-| **9028 30 19** | – – – Polifásica | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0197) | p/st |
-| **9028 30 90** | – – Outros | 0,7 [(^3^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0197) | p/st |
+| **9028 30 11** | – – – Monofásica | 0,4 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0198) | p/st |
+| **9028 30 19** | – – – Polifásica | 0,4 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0198) | p/st |
+| **9028 30 90** | – – Outros | 0,4 [(^3^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0198) | p/st |
 | **9028 90** | **– Partes e acessórios:** |  |  |
 | **9028 90 10** | – – De contadores de eletricidade | Isenção | — |
 | **9028 90 90** | – – Outros | Isenção | — |
@@ -350,13 +355,13 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9030 32 00** | **– – Multímetros, com dispositivo registador** | Isenção | — |
 | **9030 33** | **– – Outros, sem dispositivo registador:** |  |  |
 | **9030 33 20** | – – – Instrumentos de medição da resistência | 2,1 | — |
-| **★9030 33 70** | – – – Outros | Isenção | — |
+| **9030 33 70** | – – – Outros | Isenção | — |
 | **9030 39 00** | **– – Outros, com dispositivo registador** | Isenção | — |
 | **9030 40 00** | **– Outros instrumentos e aparelhos, especialmente concebidos para telecomunicações (por exemplo, diafonómetros, medidores de ganho, distorciómetros, psofómetros)** | Isenção | — |
 |  | **– Outros instrumentos e aparelhos:** |  |  |
 | **9030 82 00** | **– – Para medida ou controlo de *wafers* ou de dispositivos, semicondutores** | Isenção | — |
 | **9030 84 00** | **– – Outros, com dispositivo registador** | Isenção | — |
-| **★9030 89 00** | **– – Outros** | Isenção | — |
+| **9030 89 00** | **– – Outros** | Isenção | — |
 | **9030 90 00** | **– Partes e acessórios** | Isenção | — |
 | **9031** | **Instrumentos, aparelhos e máquinas de medida ou controlo, não especificados nem compreendidos noutras posições do presente Capítulo; projetores de perfis:** |  |  |
 | **9031 10 00** | **– Máquinas de equilibrar (balancear) peças mecânicas** | Isenção | — |
@@ -382,7 +387,7 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9033 00** | **Partes e acessórios não especificados nem compreendidos noutras posições do presente Capítulo, para máquinas, aparelhos, instrumentos ou artigos do Capítulo 90:** |  |  |
 | **9033 00 10** | – Módulos de retroiluminação de díodos emissores de luz (LED), que são fontes luminosas constituídas por um ou mais LED e um ou mais conectores montados num circuito impresso ou noutro substrato semelhante, e outros componentes passivos, mesmo combinados com componentes óticos ou díodos de proteção, e utilizados como retroiluminação para dispositivos de visualização de cristais líquidos (LCD) | Isenção | — |
 | **9033 00 90** | – Outros | 3,7 | — |
-| (^1^) — De 1 de julho a 31 de dezembro: 0,5. (^2^) — De 1 de julho a 31 de dezembro: 2,5. (^3^) — De 1 de julho a 31 de dezembro: 0,4. |  |  |  |
+| (^1^) — De 1 de julho a 31 de dezembro: isenção. (^2^) — De 1 de julho a 31 de dezembro: 1,7. (^3^) — De 1 de julho a 31 de dezembro: isenção. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -470,7 +475,7 @@ g) Os artigos do Capítulo 85, ainda não montados entre si ou com outros elemen
 | **9111 10 00** | **– Caixas de metais preciosos ou de metais folheados ou chapeados de metais preciosos (plaqué)** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 20 00** | **– Caixas de metais comuns, mesmo dourados ou prateados** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 80 00** | **– Outras caixas** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
-| **9111 90 00** | **– Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0198) |
+| **9111 90 00** | **– Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0199) |
 | **9112** | **Caixas e semelhantes de artigos de relojoaria, e suas partes:** |  |  |
 | **9112 20 00** | **– Caixas e semelhantes** | 2,7 | p/st |
 | **9112 90 00** | **– Partes** | 2,7 | — |
@@ -485,7 +490,7 @@ g) Os artigos do Capítulo 85, ainda não montados entre si ou com outros elemen
 | **9114 30 00** | **– Quadrantes** | 2,7 | — |
 | **9114 40 00** | **– Platinas e pontes** | 2,7 | — |
 | **9114 90 00** | **– Outras** | 2,7 | — |
-| (^1^)Na importação para a União Europeia, a unidade suplementar utilizada para efeitos de direitos aduaneiros é p/st. |  |  |  |
+| (^1^) Na importação para a União Europeia, a unidade suplementar utilizada para efeitos de direitos aduaneiros é p/st. |  |  |  |
 
 1. O presente Capítulo não compreende:
 
@@ -501,7 +506,7 @@ e) Os instrumentos e aparelhos com características de objetos de coleção ou d
 
 2. Os arcos, baquetas e artigos semelhantes, para instrumentos musicais das posições 9202 ou 9206, apresentados em quantidades compatíveis com os instrumentos a que se destinem, seguem o regime dos respetivos instrumentos.
 
-| Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
+|  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **9201** | **Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado:** |  |  |

@@ -148,7 +148,7 @@ g) Os dentes artificiais de cerâmica (posição 9021 );
 
 h) Os artigos do Capítulo 91 (por exemplo, caixas e semelhantes de artigos de relojoaria);
 
-ij) Os artigos do Capítulo 94 (por exemplo, móveis, aparelhos de iluminação, construções prefabricadas);
+ij) Os artigos do Capítulo 94 (por exemplo, móveis, aparelhos de iluminação, construções pré-fabricadas);
 
 k) Os artigos do Capítulo 95 (por exemplo, brinquedos, jogos, material de desporto);
 
@@ -159,7 +159,7 @@ m) Os artigos do Capítulo 97 (objetos de arte, por exemplo).
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-|  | **I. PRODUTOS DE FARINHAS SILICIOSAS FÓSSEIS OU DE TERRAS SILICIOSAS SEMELHANTES E PRODUTOS REFRATÁRIOS** |  |  |
+|  | **I. - PRODUTOS DE FARINHAS SILICIOSAS FÓSSEIS OU DE TERRAS SILICIOSAS SEMELHANTES E PRODUTOS REFRATÁRIOS** |  |  |
 | **6901 00 00** | **Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis (por exemplo,*kieselguhr*, tripolite, diatomite) ou de terras siliciosas semelhantes** | 2 | — |
 | **6902** | **Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes:** |  |  |
 | **6902 10 00** | **– Que contenham, em peso, mais de 50 % dos elementos Mg, Ca ou Cr, tomados isoladamente ou em conjunto, expressos em MgO, CaO ou Cr2O3** | 2 | — |
@@ -445,7 +445,7 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 |  | – – Imitações de pedras preciosas ou semipreciosas: |  |  |
 | **7018 10 51** | – – – Lapidadas e polidas mecanicamente | Isenção | — |
 | **7018 10 59** | – – – Outras | 3 | — |
-| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/d348c2dc-0d83-11eb-bc07-01aa75ed71a1.0019.02/DOC_1#E0171) | — |
+| **7018 10 90** | – – Outros | 3 [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0172) | — |
 | **7018 20 00** | **– Microsferas de vidro, de diâmetro não superior a 1 mm** | 3 | — |
 | **7018 90** | **– Outros:** |  |  |
 | **7018 90 10** | – – Olhos de vidro; vidrilhos | 3 | — |
@@ -476,4 +476,4 @@ b) As lãs minerais cujo teor de sílica (SiO2), em peso, seja inferior a 60 %, 
 | **7020 00 10** | – – De quartzo ou de outras sílicas fundidos | 3 | — |
 | **7020 00 30** | – – De vidro com um coeficiente de dilatação linear não superior a 5 × 10^–6^ por Kelvin, entre 0 °C e 300 °C | 3 | — |
 | **7020 00 80** | – – Outras | 3 | — |
-| (^1^)Contingente pautal OMC. |  |  |  |
+| (^1^) Contingente pautal OMC. |  |  |  |
