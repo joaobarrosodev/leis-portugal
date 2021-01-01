@@ -26,6 +26,8 @@ e) Organizações não governamentais para o desenvolvimento;
 
 f) Outras entidades promotoras de iniciativas de auxílio a populações carecidas de ajuda humanitária, em consequência de catástrofes naturais ou de outras situações de calamidade internacional, reconhecidas pelo Estado Português, mediante despacho conjunto do Ministro das Finanças e do Ministro dos Negócios Estrangeiros.
 
+g) Entidades hospitalares EPE.
+
 4 - Os donativos referidos no número anterior são levados a custos em valor correspondente a 130 % do respectivo total ou a 140 % no caso de se destinarem a custear as seguintes medidas:
 
 a) Apoio à infância ou à terceira idade;
@@ -85,6 +87,8 @@ c) 140 %, quando atribuídos às creches, lactários e jardins-de-infância prev
 11 - No caso de donativos em espécie, incluindo bens alimentares, o valor a considerar, para efeitos do cálculo da dedução ao lucro tributável, é o valor fiscal que os bens tiverem no exercício em que forem doados, deduzido, quando for caso disso, das depreciações ou provisões efetivamente praticadas e aceites como custo fiscal ao abrigo da legislação aplicável.
 
 12 - A dedução a efetuar nos termos dos n.os 3 a 8 não pode ultrapassar na sua globalidade 8/1000 do volume de vendas ou dos serviços prestados realizados pela empresa no exercício.
+
+> Alterado pelo/a Artigo 396.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

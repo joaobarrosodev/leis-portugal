@@ -94,3 +94,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-08-10 | Lei n.º 43/2018 |
 | 2019-01-01 | Declaração de Retificação n.º 6/2019 e mais 1 ato |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2021-01-01 | Lei n.º 75-B/2020 |
