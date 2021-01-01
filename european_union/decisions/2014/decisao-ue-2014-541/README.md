@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-05-27 | Decisão n. ° 541/2014/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014 |
 | 2018-08-02 | REGULAMENTO (UE, Euratom) 2018/1046 |
+| 2021-01-01 | leis-portugal (ato por identificar) |
