@@ -22,6 +22,8 @@ b) Licenciamento para o exercício da actividade da pesca e respectivas artes, s
 
 9 - Assim que possível, os pedidos referidos nos artigos 70.º, 72.º, 73.º e 74.º podem ser apresentados de forma desmaterializada, através de sítio na Internet da DGRM, acessível através do balcão único eletrónico a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho, e do Portal do Cidadão.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 15/2007 - Diário da República n.º 62/2007, Série I de 2007-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2007-520253), produz efeitos a partir de 2007-01-01

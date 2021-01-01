@@ -34,6 +34,8 @@ b) No banco Chaucer.
 
 10 - Fora das regiões referidas nos números anteriores as embarcações de pesca costeira só podem operar a partir de bases, flutuantes ou em terra, de navios-mãe ou em frotas combinadas.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 16/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/16-2015-70309904), em vigor a partir de 2015-09-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04

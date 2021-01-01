@@ -36,4 +36,6 @@ c) Envidar todos os esforços para recobrar artes de pesca que tenham perdido e,
 
 d) Tentar recobrar as artes que tenham feito perder por colisão ou qualquer outra forma de interferência, ficando responsáveis pelo pagamento de todos os prejuízos, excepto se as artes não estavam marcadas conforme se dispõe no presente regulamento.
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958)

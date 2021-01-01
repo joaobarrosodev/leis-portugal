@@ -4,15 +4,21 @@
 
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ## Título II — Da pesca em águas oceânicas e em águas interiores marítimas
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 ### Capítulo I — Métodos de pesca
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
@@ -92,6 +98,8 @@
 
 ### Capítulo II — Sinalização e exercício da pesca
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 [Artigo 40.º — Sinalização exercício da pesca](artigo-0040.md)
@@ -112,6 +120,8 @@
 
 ### Capítulo III — Disposições comuns
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
 [Artigo 48.º — Tamanhos mínimos dos peixes, crustáceos e moluscos](artigo-0048.md)
@@ -125,6 +135,8 @@
 [Artigo 51.º-A — Outros condicionalismos ao exercício da pesca](artigo-0051-a.md)
 
 ## Título III — Da pesca em águas interiores não marítimas
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 7/2000 - Diário da República n.º 125/2000, Série I-B de 2000-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958), em vigor a partir de 2000-06-04
 
@@ -150,6 +162,8 @@
 
 ## Título IV — Das áreas de operação, requisitos e características das embarcações
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 [Artigo 62.º — Classificação das embarcações](artigo-0062.md)
 
 [Artigo 63.º — Embarcações de pesca local](artigo-0063.md)
@@ -168,7 +182,11 @@
 
 ## Título V — Do regime de autorização e licenciamento
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 ### Capítulo I — Autorizações
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
 
 [Artigo 70.º — Autorização para aquisição, construção e modificação de embarcações de pesca](artigo-0070.md)
 
@@ -179,6 +197,8 @@
 [Artigo 73.º — Autorização para o exercício da actividade e para o uso de artes](artigo-0073.md)
 
 ### Capítulo II — Licenciamento
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
 
 [Artigo 74.º — Licenciamento](artigo-0074.md)
 
@@ -200,9 +220,13 @@
 
 ## Título VI — Das contra-ordenações
 
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
+
 [Artigo 82.º — Contra-ordenações](artigo-0082.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 52.º do/a [Decreto-Lei n.º 73/2020 - Diário da República n.º 186/2020, Série I de 2020-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213), em vigor a partir de 2021-01-01
 
 [Artigo 83.º — Obtenção do livrete de actividade](artigo-0083.md)
 
