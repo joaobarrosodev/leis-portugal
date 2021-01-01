@@ -2,7 +2,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Acidente grave», em relação a uma instalação ou a uma infraestrutura conectada: a) Um acidente envolvendo uma explosão, um incêndio, uma perda de controlo das sondagens, ou uma fuga de petróleo, gás ou de substâncias perigosas, que resulte ou possa seriamente resultar em mortes ou ferimentos pessoais graves; b) Um incidente que conduza a graves danos para a instalação ou a infraestrutura conectada e que resulte, ou possa seriamente resultar, em mortes ou ferimentos pessoais graves; c) Qualquer outro incidente que provoque a morte ou ferimentos graves em cinco ou mais pessoas presentes na instalação *offshore* na origem do acidente ou a trabalhar em operações *offshore* de petróleo e gás na instalação ou na infraestrutura conectada, ou em ligação com elas; ou d) Qualquer incidente ambiental grave que resulte de incidentes a que se referem as alíneas a), b) e c). Para efeitos da qualificação de um incidente como acidente grave na aceção das alíneas a), b) ou d), uma instalação que funcione habitualmente sem pessoal, é considerada como se a instalação estivesse com pessoal;
+1) «Acidente grave», em relação a uma instalação ou a uma infraestrutura conectada:
 
 a) Um acidente envolvendo uma explosão, um incêndio, uma perda de controlo das sondagens, ou uma fuga de petróleo, gás ou de substâncias perigosas, que resulte ou possa seriamente resultar em mortes ou ferimentos pessoais graves;
 
@@ -50,7 +50,7 @@ d) Qualquer incidente ambiental grave que resulte de incidentes a que se referem
 
 20) «Instalação de produção», uma instalação utilizada para a produção;
 
-21) «Infraestrutura conectada», dentro da zona de segurança ou de uma zona próxima a maior distância da instalação, ao critério do Estado-Membro: a) qualquer sondagem e estruturas associadas, unidades e dispositivos suplementares ligados à instalação; b) qualquer equipamento colocado ou fixado na estrutura principal da instalação; c) um oleoduto/gasoduto ou mecanismo ligado à instalação;
+21) «Infraestrutura conectada», dentro da zona de segurança ou de uma zona próxima a maior distância da instalação, ao critério do Estado-Membro:
 
 a) qualquer sondagem e estruturas associadas, unidades e dispositivos suplementares ligados à instalação;
 
@@ -74,7 +74,7 @@ c) um oleoduto/gasoduto ou mecanismo ligado à instalação;
 
 29) «Verificação independente», uma avaliação e confirmação da validade de determinadas declarações escritas, por uma entidade ou parte organizacional do operador ou do proprietário que não esteja sob o controlo ou a influência da entidade ou parte organizacional que utiliza essas declarações;
 
-30) «Alteração substantiva», a) Em relação a relatórios sobre riscos graves, uma alteração das bases de aceitação do relatório inicial, incluindo, nomeadamente, modificações físicas, disponibilidade de novos conhecimentos ou tecnologias e alterações ao nível da gestão operacional; b) Em relação a notificações de uma operação numa sondagem ou de uma operação combinada, uma alteração das bases em que assentou a submissão da notificação inicial, incluindo, nomeadamente, modificações físicas, substituição de uma instalação por outra, disponibilidade de novos conhecimentos ou tecnologias e alterações ao nível da gestão operacional;
+30) «Alteração substantiva»,
 
 a) Em relação a relatórios sobre riscos graves, uma alteração das bases de aceitação do relatório inicial, incluindo, nomeadamente, modificações físicas, disponibilidade de novos conhecimentos ou tecnologias e alterações ao nível da gestão operacional;
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-28 | Diretiva 2013/30/UE do Parlamento Europeu e do Conselho, de 12 de junho de 2013 |
+| 2021-01-01 | REGULAMENTO (UE) 2018/1999 |

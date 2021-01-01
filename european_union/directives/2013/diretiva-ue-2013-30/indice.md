@@ -126,50 +126,76 @@
 
 [Artigo 44.º — Destinatários](artigo-0044.md)
 
+## ANEXO I
+
+### Informações a incluir nos documentos a submeter à autoridade competente nos termos do artigo 11.º
+
+[1. INFORMAÇÕES A SUBMETER NA NOTIFICAÇÃO DA CONCEÇÃO OU DESLOCALIZAÇÃO DE UMA INSTALAÇÃO DE PRODUÇÃO](anexo-i/1-informacoes-a-submeter-na-notificacao-da-concecao-ou-deslo.md)
+
+[2. INFORMAÇÕES A SUBMETER NUM RELATÓRIO SOBRE RISCOS GRAVES PARA O FUNCIONAMENTO DE UMA INSTALAÇÃO DE PRODUÇÃO](anexo-i/2-informacoes-a-submeter-num-relatorio-sobre-riscos-graves-p.md)
+
+[3. INFORMAÇÕES A SUBMETER NUM RELATÓRIO SOBRE RISCOS GRAVES PARA UMA INSTALAÇÃO DE NÃO-PRODUÇÃO](anexo-i/3-informacoes-a-submeter-num-relatorio-sobre-riscos-graves-p.md)
+
+[4. INFORMAÇÕES A SUBMETER NUMA NOTIFICAÇÃO DE OPERAÇÕES DE SONDAGEM](anexo-i/4-informacoes-a-submeter-numa-notificacao-de-operacoes-de-so.md)
+
+[5. INFORMAÇÕES A SUBMETER RELATIVAMENTE AO MECANISMO DE VERIFICAÇÃO](anexo-i/5-informacoes-a-submeter-relativamente-ao-mecanismo-de-verif.md)
+
+[6. INFORMAÇÕES A FORNECER A RESPEITO DE UMA ALTERAÇÃO SUBSTANTIVA NUMA INSTALAÇÃO, INCLUINDO A REMOÇÃO DE UMA INSTALAÇÃO FIXA](anexo-i/6-informacoes-a-fornecer-a-respeito-de-uma-alteracao-substan.md)
+
+[7. INFORMAÇÕES A SUBMETER NUMA NOTIFICAÇÃO DE OPERAÇÕES COMBINADAS](anexo-i/7-informacoes-a-submeter-numa-notificacao-de-operacoes-combi.md)
+
+[8. INFORMAÇÕES A SUBMETER NO QUE DIZ RESPEITO À POLÍTICA DE EMPRESA RELATIVA À PREVENÇÃO DE ACIDENTES GRAVES](anexo-i/8-informacoes-a-submeter-no-que-diz-respeito-a-politica-de-e.md)
+
+[9. INFORMAÇÕES A SUBMETER RELATIVAMENTE AO SISTEMA DE GESTÃO AMBIENTAL E DE SEGURANÇA](anexo-i/9-informacoes-a-submeter-relativamente-ao-sistema-de-gestao.md)
+
+[10. INFORMAÇÕES A SUBMETER NUM PLANO INTERNO DE RESPOSTA A EMERGÊNCIAS](anexo-i/10-informacoes-a-submeter-num-plano-interno-de-resposta-a-em.md)
+
+## ANEXO II
+
+[Relatório sobre operações de sondagem a submeter nos termos do artigo 15.º, n.º 4](anexo-ii/relatorio-sobre-operacoes-de-sondagem-a-submeter-nos-termos.md)
+
+## ANEXO III
+
+### Disposições relativas à designação e funcionamento da autoridade competente, nos termos dos artigos 8.º e 9.º
+
+[1. DISPOSIÇÕES RELATIVAS AOS ESTADOS-MEMBROS](anexo-iii/1-disposicoes-relativas-aos-estados-membros.md)
+
+[2. DISPOSIÇÕES RELATIVAS AO FUNCIONAMENTO DA AUTORIDADE COMPETENTE](anexo-iii/2-disposicoes-relativas-ao-funcionamento-da-autoridade-compe.md)
+
+## ANEXO IV
+
+[Disposições adotadas pelos operadores e pelos proprietários para prevenir acidentes graves, nos termos do artigo 19.º](anexo-iv/disposicoes-adotadas-pelos-operadores-e-pelos-proprietarios.md)
+
+## ANEXO V
+
+[Escolha do verificador independente e a conceção do mecanismo de verificação independente nos termos do artigo 17.º, n.º 3](anexo-v/escolha-do-verificador-independente-e-a-concecao-do-mecanism.md)
+
+## ANEXO VI
+
+[Informações relativas às prioridades para a cooperação entre operadores e proprietários e as autoridades competentes, nos termos do artigo 19.º, n.º 7](anexo-vi/informacoes-relativas-as-prioridades-para-a-cooperacao-entre.md)
+
+## ANEXO VII
+
+[Informação a apresentar em planos externos de resposta a emergências nos termos do artigo 29.º](anexo-vii/informacao-a-apresentar-em-planos-externos-de-resposta-a-eme.md)
+
+## ANEXO VIII
+
+[Elementos a incluir nos planos externos de resposta a emergências nos termos do artigo 29.º](anexo-viii/elementos-a-incluir-nos-planos-externos-de-resposta-a-emerge.md)
+
+## ANEXO IX
+
+[Partilha de informações e transparência](anexo-ix/partilha-de-informacoes-e-transparencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2013178PT.01006601-E0001) [JO C 143 de 22.5.2012, p. 125](http://publications.europa.eu/resource/oj/JOC_2012_143_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente (JO L 41 de 14.2.2003, p. 26).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2013178PT.01006601-E0002) Posição do Parlamento Europeu de 21 de maio de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 10 de junho de 2013.
+> ([^2^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição) (JO L 334 de 17.12.2010, p. 17).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2013178PT.01006601-E0003) [JO L 164 de 25.6.2008, p. 19](http://publications.europa.eu/resource/oj/JOL_2008_164_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 206 de 22.7.1992, p. 7.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2013178PT.01006601-E0004) [JO L 164 de 30.6.1994, p. 3](http://publications.europa.eu/resource/oj/JOL_1994_164_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 20 de 26.1.2010, p. 7.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2013178PT.01006601-E0005) [JO L 143 de 30.4.2004, p. 56](http://publications.europa.eu/resource/oj/JOL_2004_143_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2013178PT.01006601-E0006) [JO L 124 de 17.5.2005, p. 4](http://publications.europa.eu/resource/oj/JOL_2005_124_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2013178PT.01006601-E0007) [JO L 197 de 21.7.2001, p. 30](http://publications.europa.eu/resource/oj/JOL_2001_197_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2013178PT.01006601-E0008) [JO L 156 de 25.6.2003, p. 17](http://publications.europa.eu/resource/oj/JOL_2003_156_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2013178PT.01006601-E0009) [JO L 26 de 28.1.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_026_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2013178PT.01006601-E0010) [JO L 197 de 24.7.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_197_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2013178PT.01006601-E0011) [JO L 348 de 28.11.1992, p. 9](http://publications.europa.eu/resource/oj/JOL_1992_348_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2013178PT.01006601-E0012) [JO L 183 de 29.6.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_183_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2013178PT.01006601-E0013) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2013178PT.01006601-E0014) Decisão da Comissão, de 19 de janeiro de 2012, relativa à criação do Grupo de Autoridades do Petróleo e do Gás *Offshore* da União Europeia ([JO C 18 de 21.1.2012, p. 8](http://publications.europa.eu/resource/oj/JOC_2012_018_R_TOC)).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2013178PT.01006601-E0015) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima ([JO L 208 de 5.8.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_208_R_TOC)).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2013178PT.01006601-E0016) [JO L 314 de 1.12.2007, p. 9](http://publications.europa.eu/resource/oj/JOL_2007_314_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc17-L_2013178PT.01006601-E0017) Decisão do Conselho, de 17 de dezembro de 2012, relativa à adesão da União Europeia ao Protocolo relativo à Proteção do Mar Mediterrâneo contra a poluição resultante da pesquisa e da exploração da plataforma continental, do fundo do mar e do seu subsolo ([JO L 4 de 9.1.2013, p. 13](http://publications.europa.eu/resource/oj/JOL_2013_004_R_TOC)).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc18-L_2013178PT.01006601-E0018) [JO L 240 de 19.9.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_240_R_TOC).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc19-L_2013178PT.01006601-E0019) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([JO L 41 de 14.2.2003, p. 26](http://publications.europa.eu/resource/oj/JOL_2003_041_R_TOC)).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc20-L_2013178PT.01006601-E0020) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais (prevenção e controlo integrados da poluição) ([JO L 334 de 17.12.2010, p. 17](http://publications.europa.eu/resource/oj/JOL_2010_334_R_TOC)).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc21-L_2013178PT.01006601-E0021) [JO L 206 de 22.7.1992, p. 7](http://publications.europa.eu/resource/oj/JOL_1992_206_R_TOC).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc22-L_2013178PT.01006601-E0022) [JO L 20 de 26.1.2010, p. 7](http://publications.europa.eu/resource/oj/JOL_2010_020_R_TOC).
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/31df3ef0-dff2-11e2-9165-01aa75ed71a1.0018.03/DOC_1#ntc23-L_2013178PT.01006601-E0023) [JO L 328 de 6.12.2008, p. 28](http://publications.europa.eu/resource/oj/JOL_2008_328_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/d6374bc8-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 328 de 6.12.2008, p. 28.
