@@ -6,7 +6,7 @@
 
 a) Indicar o seu número de identificação para efeitos de IVA, ou o do seu representante fiscal na acepção do artigo 30.º do Código do IVA, emitido em território nacional;
 
-b) Indicar o número de identificação para efeitos de IVA do adquirente atribuído noutro Estado membro ou, no caso de os bens serem objecto de transmissão nos termos da alínea c) do artigo 14.º, o seu próprio número de identificação para efeitos de IVA no Estado membro de chegada da expedição ou transporte dos bens;
+b) Indicar o número de identificação para efeitos de IVA do adquirente atribuído noutro Estado-Membro ou, no caso de os bens serem objeto de transmissão nos termos da alínea c) do n.º 1 do artigo 14.º, o seu próprio número de identificação para efeitos de IVA no Estado-Membro de chegada da expedição ou transporte dos bens;
 
 c) Fizer prova de que os bens importados se destinam a ser transportados ou expedidos com destino a outro Estado membro.
 
@@ -17,6 +17,8 @@ c) Fizer prova de que os bens importados se destinam a ser transportados ou expe
 5 - Sempre que não sejam prestadas as informações ou efectuada a prova referidas no n.º 2, a Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo exige uma garantia, que é mantida pelo prazo máximo de 30 dias.
 
 6 - Se até ao final do prazo referido no número anterior não forem prestadas as informações ou feita a prova aí mencionada, é exigido imposto pela importação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01
 

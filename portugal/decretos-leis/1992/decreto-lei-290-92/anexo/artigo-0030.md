@@ -10,7 +10,9 @@ b) Até ao dia 20 do mês seguinte ao final do trimestre civil a que respeitam a
 
 3 - As transmissões de bens isentas de imposto nos termos das alíneas d) a m) e v) do n.º 1 do artigo 14.º do Código do IVA não devem constar da declaração recapitulativa a que se refere o n.º 1, quando o adquirente dos bens seja um sujeito passivo registado para efeitos de IVA em outro Estado membro, que tenha utilizado o respectivo número de identificação para efectuar a aquisição, ainda que os bens sejam expedidos ou transportados para outro Estado membro.
 
-4 - A obrigação declarativa a que se refere o n.º 1 só se verifica relativamente aos períodos em que ocorram as operações referidas na alínea c) do n.º 1 do artigo 23.º
+4 - A obrigação declarativa a que se refere o n.º 1 só se verifica relativamente aos períodos em que ocorram as operações referidas na alínea c) do n.º 1 do artigo 23.º ou alterações das informações prestadas relativamente às transferências de bens abrangidas pelos n.os 1 a 3 do artigo 7.º-A.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564), produz efeitos a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

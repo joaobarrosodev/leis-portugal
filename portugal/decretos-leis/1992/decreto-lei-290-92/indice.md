@@ -46,6 +46,8 @@
 
 [Artigo 7.º — Operações assimiladas a transmissão de bens a título oneroso](anexo/artigo-0007.md)
 
+[Artigo 7.º-A — Regime de vendas à consignação em transferências intracomunitárias de bens](anexo/artigo-0007-a.md)
+
 [Artigo 8.º — Localização das aquisições intracomunitárias de bens](anexo/artigo-0008.md)
 
 [Artigo 9.º — Localização das transmissões de bens com instalação ou montagem](anexo/artigo-0009.md)
