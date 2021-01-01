@@ -10,6 +10,12 @@
 
 5. Os compromissos no âmbito desta medida são assumidos por um período de cinco a sete anos. Contudo, se necessário, a fim de obter ou manter os benefícios ambientais pretendidos, os Estados-Membros podem fixar um período mais longo nos seus programas de desenvolvimento rural para determinados tipos de compromissos, nomeadamente prevendo a sua prorrogação anual após o termo do período inicial. No caso dos novos compromissos surgidos na sequência direta do compromisso inicial, os Estados-Membros podem fixar um período mais curto nos seus programas de desenvolvimento rural.
 
+Para os novos compromissos a assumir a partir de 2021, os Estados-Membros fixam um período mais curto, de um a três anos, nos seus programas de desenvolvimento rural.
+
+Se os Estados-Membros previrem uma prorrogação anual dos compromissos após o termo do período inicial fixado em conformidade com o primeiro parágrafo, a partir de 2022 a prorrogação não pode exceder um ano.
+
+Em derrogação do segundo parágrafo, para os novos compromissos a assumir em 2021 e em 2022, os Estados-Membros podem determinar um período superior a três anos nos seus programas de desenvolvimento rural, com base na natureza dos compromissos e nos objetivos ambientais e climáticos pretendidos.
+
 6. Os pagamentos são concedidos anualmente e compensam os beneficiários, total ou parcialmente, pelos custos adicionais e a perda de rendimentos resultantes dos compromissos assumidos. Se necessário, podem também abranger os custos de transação até ao máximo de 20 % do prémio pago pelos compromissos ligados ao agroambiente e ao clima. Caso os compromissos sejam assumidos por agrupamentos de agricultores ou por agrupamentos de agricultores e outros gestores de terras, o nível máximo eleva-se a 30 %.
 
 Ao calcular os pagamentos referidos no primeiro parágrafo, os Estados-Membros deduzem o montante necessário para excluir o duplo financiamento das práticas referidas no artigo 43.º do Regulamento (UE) n.º 1307/2013. Os Estados-Membros podem calcular a dedução como um montante médio fixo aplicado a todos os beneficiários em causa que efetuem esse tipo de operação.
@@ -24,7 +30,9 @@ Não pode ser concedido apoio no âmbito desta medida para compromissos abrangid
 
 9. Pode ser concedido apoio com vista à conservação e à utilização e desenvolvimento sustentáveis dos recursos genéticos na agricultura, incluindo os recursos não indígenas, relativamente a operações não abrangidas pelo disposto nos n.^os^ 1 a 8. Esses compromissos podem ser cumpridos por beneficiários não referidos no n.º 2.
 
-10. A fim de assegurar que os compromissos relativos ao agroambiente e ao clima estejam definidos em consonância com as prioridades da União para o desenvolvimento rural, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º, no que diz respeito:
+10.
+
+A fim de assegurar que os compromissos relativos ao agroambiente e ao clima estejam definidos em consonância com as prioridades da União para o desenvolvimento rural, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 83.º, no que diz respeito:
 
 a) Às condições aplicáveis aos compromissos respeitantes à extensificação da produção animal;
 

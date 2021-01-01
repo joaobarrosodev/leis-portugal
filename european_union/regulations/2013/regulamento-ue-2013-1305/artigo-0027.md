@@ -1,6 +1,8 @@
 ###### Artigo 27.º — Criação de agrupamentos e organizações de produtores
 
-1. O apoio no âmbito desta medida é concedido a fim de facilitar a criação de agrupamentos e organizações de produtores nos setores agrícola e florestal para efeitos de:
+1.
+
+O apoio no âmbito desta medida é concedido a fim de facilitar a criação de agrupamentos e organizações de produtores nos setores agrícola e florestal para efeitos de:
 
 a) Adaptação da produção e dos resultados dos membros desses agrupamentos ou organizações às exigências do mercado;
 
@@ -20,4 +22,4 @@ No primeiro ano, os Estados-Membros podem pagar ao agrupamento ou organização 
 
 4. O apoio é limitado às taxas e montantes máximos fixados no Anexo II.
 
-5. Os Estados-Membros podem continuar a prestar apoio ao estabelecimento de agrupamentos de produtores mesmo depois de estes terem sido reconhecidos como organizações de produtores nas condições previstas no Regulamento (UE) n.º 1308/2013 ([^10^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#E0010)).
+5. Os Estados-Membros podem continuar a prestar apoio ao estabelecimento de agrupamentos de produtores mesmo depois de estes terem sido reconhecidos como organizações de produtores nas condições previstas no Regulamento (UE) n.º 1308/2013 ([^10^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0010)).

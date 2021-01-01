@@ -6,6 +6,12 @@
 
 Tais compromissos são assumidos durante um período renovável de um a sete anos.
 
+Para os novos compromissos a assumir a partir de 2021, os Estados-Membros fixam um período mais curto, de um a três anos, nos seus programas de desenvolvimento rural.
+
+Se os Estados-Membros previrem a renovação anual dos compromissos após o termo do período inicial fixado em conformidade com o segundo parágrafo, a partir de 2022 a renovação não pode exceder um ano.
+
+Em derrogação do terceiro parágrafo, para os novos compromissos a assumir em 2021 e em 2022, os Estados-Membros podem determinar um período superior a três anos nos seus programas de desenvolvimento rural, com base na natureza dos compromissos e nos benefícios pretendidos do bem-estar dos animais.
+
 3. Os pagamentos são concedidos anualmente e compensam os agricultores pela totalidade ou por parte dos custos adicionais e pela perda de rendimentos resultantes do compromisso assumido. Se necessário, estes pagamentos podem abranger também os custos de transação até, no máximo, 20 % do prémio pago pelos compromissos assumidos em matéria de bem-estar dos animais.
 
 O apoio é limitado ao montante máximo fixado no Anexo II.

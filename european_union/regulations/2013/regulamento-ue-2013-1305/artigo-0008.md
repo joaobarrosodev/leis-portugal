@@ -1,6 +1,8 @@
 ###### Artigo 8.º — Conteúdo dos programas de desenvolvimento rural
 
-1. Além dos elementos referidos no artigo 27.º do Regulamento (UE) n.º 1303/2013, cada programa de desenvolvimento rural inclui:
+1.
+
+Além dos elementos referidos no artigo 27.º do Regulamento (UE) n.º 1303/2013, cada programa de desenvolvimento rural inclui:
 
 a) A avaliação *ex ante* referida no artigo 55.º do Regulamento (UE) n.º 1303/2013;
 
@@ -30,9 +32,9 @@ g) O plano de avaliação referido no artigo 56.º do Regulamento (UE) n.º 1303
 
 h) Um plano de financiamento que compreende:
 
-i) um quadro que indica, em conformidade com o artigo 58.º, n.º 4, a contribuição total do FEADER prevista para cada ano. Se for caso disso, este quadro indica também, separadamente, as dotações destinadas às regiões menos desenvolvidas e os fundos transferidos para o FEADER em aplicação do artigo 7.º, n.º 2, do Regulamento (UE) n.º 1307/2013. A contribuição anual do FEADER prevista é compatível com o quadro financeiro plurianual;
+i) um quadro que especifica, em conformidade com o artigo 58.º, n.º 4, e o artigo 58.º-A, n.º 2, do presente regulamento, a contribuição total do FEADER prevista para cada ano. Esse quadro indica separadamente os recursos adicionais a que se refere o artigo 58.º-A, n.º 2, do presente regulamento. Se for caso disso, o quadro indica também separadamente, no âmbito da contribuição total do FEADER, as dotações destinadas às regiões menos desenvolvidas e os fundos transferidos para o FEADER ao abrigo do artigo 7.º, n.º 2, do Regulamento (UE) n.º 1307/2013. A contribuição anual prevista do FEADER é compatível com o quadro financeiro plurianual;
 
-ii) um quadro que especifica, para cada medida, para cada tipo de operação que beneficia de uma taxa de contribuição específica do Feader, para o tipo de operação referida no artigo 37.º, n.º 1, e no artigo 39.º-A, e para assistência técnica, a contribuição total prevista da União e a taxa de contribuição do Feader aplicável. Se for caso disso, este quadro indica também, separadamente, a taxa de contribuição do Feader para as regiões menos desenvolvidas e para outras regiões;
+ii) um quadro que especifica, para cada medida, para cada tipo de operação que beneficia de uma taxa de contribuição específica do FEADER, para o tipo de operação referida no artigo 37.º, n.º 1, e no artigo 39.º-A, para o tipo de operação referido no artigo 38.º, n.º 3, e no artigo 39.º, n.º 1, quando um Estado-Membro aplica uma percentagem inferior a 30 %, e para assistência técnica, a contribuição total prevista da União e a taxa de contribuição do FEADER aplicável. Se for caso disso, este quadro indica também, separadamente, a taxa de contribuição do FEADER prevista para as regiões menos desenvolvidas e para outras regiões;
 
 i) Um plano dos indicadores, discriminados por domínios, que compreende os objetivos referidos no artigo 8.º, n.º 1, alínea c), e os resultados e as despesas previstas para cada medida de desenvolvimento rural escolhida em relação a um domínio correspondente;
 
@@ -58,7 +60,9 @@ n) as ações empreendidas no sentido de envolver os parceiros referidos no arti
 
 o) Se for caso disso, a estrutura da rede rural nacional referida no artigo 54.º, n.º 3, e as disposições relativas à sua gestão, que constituem a base dos planos de ação anuais.
 
-2. Sempre que um programa de desenvolvimento rural inclua subprogramas temáticos, cada subprograma compreende:
+2.
+
+Sempre que um programa de desenvolvimento rural inclua subprogramas temáticos, cada subprograma compreende:
 
 a) Uma análise específica da situação com base em metodologia SWOT e a identificação das necessidades a que o subprograma deve dar resposta;
 

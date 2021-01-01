@@ -172,6 +172,8 @@
 
 [Artigo 58.º — Recursos e sua distribuição](artigo-0058.md)
 
+[Artigo 58.º-A — Recursos para a recuperação do setor agrícola e das zonas rurais da União](artigo-0058-a.md)
+
 [Artigo 59.º — Contribuição do FEADER](artigo-0059.md)
 
 [Artigo 60.º — Elegibilidade das despesas](artigo-0060.md)
@@ -286,7 +288,13 @@
 
 ## ANEXO I
 
-[REPARTIÇÃO DO APOIO DA UNIÃO AO DESENVOLVIMENTO RURAL (2014 A 2020)](anexo-i/reparticao-do-apoio-da-uniao-ao-desenvolvimento-rural-2014-a.md)
+[PARTE 1: REPARTIÇÃO DO APOIO DA UNIÃO AO DESENVOLVIMENTO RURAL (2014 A 2020)](anexo-i/parte-1-reparticao-do-apoio-da-uniao-ao-desenvolvimento-rura.md)
+
+[SEGUNDA PARTE: REPARTIÇÃO DO APOIO DA UNIÃO AO DESENVOLVIMENTO RURAL (2021 E 2022)](anexo-i/segunda-parte-reparticao-do-apoio-da-uniao-ao-desenvolviment.md)
+
+## ANEXO Ia
+
+[REPARTIÇÃO DOS RECURSOS ADICIONAIS POR ESTADO-MEMBRO, COMO REFERIDO NO ARTIGO 58.º-A](anexo-ia/reparticao-dos-recursos-adicionais-por-estado-membro-como-re.md)
 
 [ANEXO II](anexo-ii/anexo.md)
 
@@ -306,28 +314,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (Ver página 549 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (Ver página 549 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Decisão 2009/470/CE do Conselho, de 25 de maio de 2009, relativa a determinadas despesas no domínio veterinário (JO L 155 de 18.6.2009, p. 30).
+> ([^3^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Decisão 2009/470/CE do Conselho, de 25 de maio de 2009, relativa a determinadas despesas no domínio veterinário (JO L 155 de 18.6.2009, p. 30).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho (JO L 39 de 13.12.2008, p. 16).
+> ([^6^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1576/89 do Conselho (JO L 39 de 13.12.2008, p. 16).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (CE) n.º 1601/91 do Conselho, de 10 de junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 149 de 14.6.1991, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Regulamento (CE) n.º 1601/91 do Conselho, de 10 de junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 149 de 14.6.1991, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
+> ([^9^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu e revoga o Regulamento (CE) n.º 1405/2006 do Conselho (JO L 78 de 20.3.2013, p. 41).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001, (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
+> ([^10^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001, (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Regulamento (UE) 2017/825 do Parlamento Europeu e do Conselho, de 17 de maio de 2017, relativo à criação do Programa de Apoio às Reformas Estruturais para o período 2017-2020 e que altera os Regulamentos (UE) n.º 1303/2013 e (UE) n.º 1305/2013 (JO L 129 de 19.5.2017, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Regulamento (UE) 2020/2220 do Parlamento Europeu e do Conselho, de 23 de dezembro de 2020, que estabelece determinadas disposições transitórias para o apoio do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e do Fundo Europeu Agrícola de Garantia (FEAGA) em 2021 e 2022 e que altera os Regulamentos (UE) n.º 1305/2013, (UE) n.º 1306/2013 e (UE) n.º 1307/2013 no respeitante aos recursos e à aplicação em 2021 e 2022, bem como o Regulamento (UE) n.º 1308/2013 no respeitante aos recursos e à sua distribuição em relação a 2021 e 2022 (JO L 437 de 28.12.2020, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Regulamento (UE) 2017/825 do Parlamento Europeu e do Conselho, de 17 de maio de 2017, relativo à criação do Programa de Apoio às Reformas Estruturais para o período 2017-2020 e que altera os Regulamentos (UE) n.º 1303/2013 e (UE) n.º 1305/2013 (JO L 129 de 19.5.2017, p. 1).**◄**
 
-> ([^13^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0013)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0014)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0015)) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia para apoiar a recuperação na sequência da crise de COVID-19 (JO L 433 de 22.12.2020, p. 23).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#src.E0016)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).

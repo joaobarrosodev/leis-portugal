@@ -1,6 +1,6 @@
 ###### Artigo 75.º — Relatório anual de execução
 
-1. Até 30 de junho de 2016 e até 30 de junho de cada ano subsequente, até 2024 inclusive, os Estados-Membros apresentam à Comissão um relatório anual relativo à execução do programa de desenvolvimento rural no ano civil anterior. O relatório apresentado em 2016 abrange os anos civis de 2014 e 2015.
+1. Até 30 de junho de 2016 e até 30 de junho de cada ano subsequente, até 2026 inclusive, os Estados-Membros apresentam à Comissão o relatório anual relativo à execução do programa de desenvolvimento rural no ano civil anterior. O relatório apresentado em 2016 abrange os anos civis de 2014 e 2015.
 
 2. Para além de cumprirem os requisitos do artigo 50.º do Regulamento (UE) n.º 1303/2013, os relatórios anuais de execução devem incluir informações sobre, nomeadamente, os compromissos financeiros e as despesas por medida e uma síntese das atividades empreendidas relacionadas com o plano de avaliação.
 

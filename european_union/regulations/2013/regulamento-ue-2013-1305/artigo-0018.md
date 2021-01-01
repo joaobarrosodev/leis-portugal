@@ -1,6 +1,8 @@
 ###### Artigo 18.º — Restabelecimento do potencial de produção agrícola afetado por catástrofes naturais e acontecimentos catastróficos e introdução de medidas de prevenção adequadas
 
-1. O apoio concedido no âmbito desta medida abrange:
+1.
+
+O apoio concedido no âmbito desta medida abrange:
 
 a) Os investimentos em medidas de prevenção destinadas a atenuar as consequências de eventuais catástrofes naturais, fenómenos climáticos adversos e acontecimentos catastróficos;
 
@@ -8,7 +10,7 @@ b) Os investimentos destinados à recuperação de terras agrícolas e ao restab
 
 2. O apoio é concedido aos agricultores ou a agrupamentos de agricultores. Pode também ser concedido a entidades públicas se for estabelecida uma relação entre os investimentos realizados por essas entidades e o potencial de produção agrícola.
 
-3. O apoio previsto no n.º 1, alínea b), está sujeito ao reconhecimento oficial, pelas autoridades públicas competentes dos Estados-Membros, da ocorrência de uma catástrofe natural e de que esta, ou as medidas adotadas em conformidade com a Diretiva 2000/29/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#E0008)) para erradicar ou circunscrever uma doença das plantas ou uma praga, provocaram a destruição de, pelo menos, 30 % do potencial agrícola considerado.
+3. O apoio previsto no n.º 1, alínea b), está sujeito ao reconhecimento oficial, pelas autoridades públicas competentes dos Estados-Membros, da ocorrência de uma catástrofe natural e de que esta, ou as medidas adotadas em conformidade com a Diretiva 2000/29/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0008)) para erradicar ou circunscrever uma doença das plantas ou uma praga, provocaram a destruição de, pelo menos, 30 % do potencial agrícola considerado.
 
 4. Não é concedido apoio no âmbito desta medida pela perda de rendimentos decorrente da catástrofe natural ou do acontecimento catastrófico.
 
