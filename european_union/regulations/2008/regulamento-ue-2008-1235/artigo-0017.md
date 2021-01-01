@@ -4,7 +4,7 @@
 
 2. Relativamente à forma e ao teor dos documentos e informações referidos nos artigos 32.º e 33.º do Regulamento (CE) n.º 834/2007 e no presente regulamento, a Comissão definirá directrizes, modelos e questionários, sempre que necessário, e pô-los-á à disposição no sistema informático referido no n.º 1 do presente artigo. Tais directrizes, modelos e questionários são adaptados e actualizados pela Comissão após ter informado os Estados-Membros e as autoridades competentes dos países terceiros, bem como os organismos e autoridades de controlo reconhecidos em conformidade com o presente regulamento.
 
-3. Os sistemas informáticos previstos no n.º 1 devem possibilitar a recolha dos pedidos, documentos e informações referidos no presente regulamento, sempre que necessário, incluindo as autorizações concedidas nos termos do artigo 19.º
+3. O sistema informático previsto no n.º 1 deve possibilitar a recolha dos pedidos, documentos e informações referidos no presente regulamento, sempre que necessário.
 
 4. Os documentos comprovativos referidos nos artigos 32.º e 33.º do Regulamento (CE) n.º 834/2007 e no presente regulamento, nomeadamente nos artigos 4.º, 8.º e 11.º, são mantidos pelas autoridades competentes dos países terceiros e pelos organismos ou autoridades de controlo à disposição da Comissão e dos Estados-Membros durante, pelo menos, os três anos seguintes àquele em que se realizaram os controlos ou em que foram emitidos os certificados de inspecção ou as provas documentais.
 

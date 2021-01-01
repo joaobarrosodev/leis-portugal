@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-12 | Regulamento (CE) n. o 1235/2008 da Comissão, de 8 de Dezembro de 2008 |
+| 2021-01-01 | M1 e mais 36 atos |

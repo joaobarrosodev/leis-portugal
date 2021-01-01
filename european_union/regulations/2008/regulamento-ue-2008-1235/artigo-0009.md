@@ -1,8 +1,10 @@
 ###### Artigo 9.º — Gestão e revisão da lista de países terceiros
 
-1. A Comissão só é obrigada a examinar um pedido de inclusão se o país terceiro se comprometer a aceitar as seguintes condições:
+1.
 
-a) Se, após a inclusão de um país terceiro na lista, se registarem alterações no que respeita às medidas em vigor no país terceiro ou à aplicação dessas medidas, em especial no que se refere ao sistema de controlo do país terceiro, este informa a Comissão do facto. Os pedidos de alteração das informações respeitantes ao país terceiro referidas no n.º 2 do artigo 7.º também são comunicados à Comissão;
+A Comissão só é obrigada a examinar um pedido de inclusão se o país terceiro se comprometer a aceitar as seguintes condições:
+
+a) Se, após a inclusão de um país terceiro na lista, se registarem alterações no que respeita às medidas em vigor no país terceiro ou à aplicação dessas medidas, em especial no que se refere ao sistema de controlo do país terceiro, este informa a Comissão do facto sem demora. Quaisquer alterações às informações referidas nas alíneas d), e) e f) do n.º 2 do artigo 7.º devem ser imediatamente comunicadas à Comissão através do sistema informático referido no artigo 94.º, n.º 1, do Regulamento (CE) n.º 889/2008;
 
 b) O relatório anual referido no n.º 2 do artigo 33.º do Regulamento (CE) n.º 834/2007 actualiza as informações do processo técnico referido no n.º 2 do artigo 8.º do presente regulamento e descreve, nomeadamente, as actividades de acompanhamento e supervisão realizadas pela autoridade competente do país terceiro, os resultados obtidos e as medidas correctivas tomadas;
 

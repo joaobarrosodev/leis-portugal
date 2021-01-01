@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Procedimento a seguir para solicitar a inclusão na lista de países terceiros
 
-1. A Comissão pondera a inclusão de um país terceiro na lista prevista no artigo 7.º após recepção de um pedido de inclusão, apresentado pela representação do país terceiro em causa.
+1. A Comissão pondera a inclusão de um país terceiro na lista prevista no artigo 7.º após receção de um pedido de inclusão, apresentado pela representação do país terceiro em causa, desde que o pedido seja apresentado antes de 1 de julho de 2014.
 
 2. A Comissão só é obrigada a examinar os pedidos de inclusão que satisfaçam as condições prévias abaixo indicadas.
 
@@ -24,4 +24,8 @@ h) Quaisquer outras informações consideradas pertinentes pelo país terceiro o
 
 3. Aquando do exame de um pedido de inclusão na lista de países terceiros reconhecidos, bem como em qualquer momento após a inclusão, a Comissão pode solicitar quaisquer informações complementares, incluindo a apresentação de um ou mais relatórios de exames no local elaborados por peritos independentes. Além disso, a Comissão pode, com base numa análise dos riscos e em caso de suspeita de irregularidades, organizar um exame no local por peritos por si designados.
 
-4. A Comissão avalia o carácter satisfatório do processo técnico referido no n.º 2 e das informações referidas no n.º 3, e pode decidir em seguida reconhecer o país terceiro e incluí-lo na lista. A decisão é tomada de acordo com o procedimento previsto no n.º 2 do artigo 37.º do Regulamento (CE) n.º 834/2007.
+A Comissão pode convidar peritos de outros países terceiros, reconhecidos nos termos do artigo 33.º, n.º 2, do Regulamento (CE) n.º 834/2007, a participarem como observadores no exame no local.
+
+4. A Comissão avalia o caráter satisfatório do processo técnico referido no n.º 2 e das informações referidas no n.º 3, e pode decidir em seguida reconhecer o país terceiro e incluí-lo na lista durante um período de três anos. Se a Comissão considerar que as condições estabelecidas no Regulamento (CE) n.º 834/2007 e no presente regulamento continuam a ser preenchidas, pode decidir prorrogar a inclusão do país terceiro em causa após esse período de três anos.
+
+A decisão referida no primeiro parágrafo é tomada de acordo com o procedimento previsto no artigo 37.º, n.º 2, do Regulamento (CE) n.º 834/2007.

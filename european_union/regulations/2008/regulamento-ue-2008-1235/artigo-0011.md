@@ -1,16 +1,18 @@
 ###### Artigo 11.º — Procedimento a seguir para solicitar a inclusão na lista dos organismos e autoridades de controlo reconhecidos para efeitos de equivalência
 
-1. A Comissão pondera a inclusão de um organismo ou autoridade de controlo na lista referida no artigo 10.º após recepção de um pedido de inclusão, apresentado pelo representante do organismo ou autoridade de controlo em causa e conforme ao modelo de pedido disponibilizado pela Comissão em aplicação do n.º 2 do artigo 17.º Na elaboração da primeira lista só serão examinados os pedidos completos recebidos até 31 de Outubro de 2009. Nos anos civis seguintes, a Comissão procederá regularmente às actualizações da lista que sejam necessárias, com base nos pedidos completos recebidos anualmente antes de 31 de Outubro.
+1. A Comissão pondera a inclusão de um organismo ou autoridade de controlo na lista referida no artigo 10.º após receção de um pedido de inclusão na mesma apresentado pelo representante do organismo ou autoridade de controlo em causa e conforme ao modelo de pedido disponibilizado pela Comissão em aplicação do artigo 17.º, n.º 2. Na atualização da lista só serão tidos em conta os pedidos completos apresentados até 30 de junho de 2020.
 
 2. O pedido pode ser apresentado por organismos e autoridades de controlo estabelecidos na Comunidade ou num país terceiro.
 
-3. O pedido de inclusão é constituído por um processo técnico que inclua todas as informações necessárias para permitir à Comissão assegurar-se de que as condições estabelecidas no n.º 3 do artigo 33.º do Regulamento (CE) n.º 834/2007 estão preenchidas relativamente aos produtos destinados à exportação para a Comunidade, nomeadamente:
+3.
+
+O pedido de inclusão é constituído por um processo técnico que inclua todas as informações necessárias para permitir à Comissão assegurar-se de que as condições estabelecidas no n.º 3 do artigo 33.º do Regulamento (CE) n.º 834/2007 estão preenchidas relativamente aos produtos destinados à exportação para a Comunidade, nomeadamente:
 
 a) Uma panorâmica das actividades do organismo ou da autoridade de controlo no ou nos países terceiros, incluindo uma estimativa do número de operadores envolvidos e a natureza e quantidade previstas de produtos agrícolas e géneros alimentícios destinados à exportação para a Comunidade ao abrigo do regime definido nos n.^os^ 1 e 3 do artigo 33.º do Regulamento (CE) n.º 834/2007;
 
 b) Uma descrição das normas de produção e medidas de controlo aplicadas nos países terceiros, incluindo uma avaliação da equivalência entre essas normas e medidas, por um lado, e os títulos III, IV e V do Regulamento (CE) n.º 834/2007 e correspondentes normas de execução estabelecidas pelo Regulamento (CE) n.º 889/2008, por outro;
 
-c) Uma cópia do relatório de avaliação referido no n.º 3, quarto parágrafo, do artigo 33.º do Regulamento (CE) n.º 834/2007: i) que prove que foi avaliada de forma satisfatória a capacidade do organismo ou da autoridade de controlo de preencher as condições definidas nos n.^os^ 1 e 3 do artigo 33.º do Regulamento (CE) n.º 834/2007, ii) que confirme que o organismo ou autoridade de controlo executou efectivamente as suas actividades em conformidade com essas condições, iii) que demonstre e confirme a equivalência das normas de produção e medidas de controlo referidas na alínea b) do presente número;
+c) Uma cópia do relatório de avaliação referido no n.º 3, quarto parágrafo, do artigo 33.º do Regulamento (CE) n.º 834/2007:
 
 i) que prove que foi avaliada de forma satisfatória a capacidade do organismo ou da autoridade de controlo de preencher as condições definidas nos n.^os^ 1 e 3 do artigo 33.º do Regulamento (CE) n.º 834/2007,
 
