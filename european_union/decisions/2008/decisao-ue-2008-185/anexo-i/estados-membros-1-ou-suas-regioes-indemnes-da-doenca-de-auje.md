@@ -1,4 +1,4 @@
-### Estados-Membros ou suas regiões indemnes da doença de Aujeszky em que é proibida a vacinação
+### Estados-Membros ([^1^](http://publications.europa.eu/resource/cellar/43b05af4-5bf8-11eb-b487-01aa75ed71a1.0019.02/DOC_1#E0001))ou suas regiões indemnes da doença de Aujeszky em que é proibida a vacinação
 
 | **Código ISO** | **Estado-Membro** | **Regiões** |
 | --- | --- | --- |
@@ -19,4 +19,6 @@
 | SK | Eslováquia | Todas as regiões |
 | FI | Finlândia | Todas as regiões |
 | SE | Suécia | Todas as regiões |
-| UK | Reino Unido | Todas as regiões |
+| [▼M16](http://publications.europa.eu/resource/celex/32020D2109) |  |  |
+| UK(NI) | Reino Unido (Irlanda do Norte) | Irlanda do Norte. |
+| [▼M15](http://publications.europa.eu/resource/celex/32019D1970) |  |  |

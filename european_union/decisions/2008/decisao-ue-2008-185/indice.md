@@ -24,7 +24,7 @@
 
 ## ANEXO I
 
-[Estados-Membros ou suas regiões indemnes da doença de Aujeszky em que é proibida a vacinação](anexo-i/estados-membros-ou-suas-regioes-indemnes-da-doenca-de-aujesz.md)
+[Estados-Membros (^1^)ou suas regiões indemnes da doença de Aujeszky em que é proibida a vacinação](anexo-i/estados-membros-1-ou-suas-regioes-indemnes-da-doenca-de-auje.md)
 
 ## ANEXO II
 
@@ -41,3 +41,7 @@
 [ANEXO V](anexo-v/anexo.md)
 
 [ANEXO VI](anexo-vi/anexo.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/43b05af4-5bf8-11eb-b487-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
