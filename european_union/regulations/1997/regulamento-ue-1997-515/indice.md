@@ -228,24 +228,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0002)) Previsto na alínea a) do n.º 2 do artigo 22.º do Regulamento (CE) n.º 2073/2004 do Conselho, de 16 de Novembro de 2004, relativo à cooperação administrativa no domínio dos impostos especiais de consumo (JO L 359 de 4.12.2004, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Previsto na alínea a) do n.º 2 do artigo 22.º do Regulamento (CE) n.º 2073/2004 do Conselho, de 16 de Novembro de 2004, relativo à cooperação administrativa no domínio dos impostos especiais de consumo (JO L 359 de 4.12.2004, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0003)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0004)) Diretiva 92/84/CEE do Conselho, de 19 de outubro de 1992, relativa à aproximação das taxas do imposto especial sobre o consumo de álcool e bebidas alcoólicas (JO L 316 de 31.10.1992, p. 29).
+> ([^4^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 92/84/CEE do Conselho, de 19 de outubro de 1992, relativa à aproximação das taxas do imposto especial sobre o consumo de álcool e bebidas alcoólicas (JO L 316 de 31.10.1992, p. 29).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0005)) Diretiva 2011/64/UE do Conselho, de 21 de junho de 2011, relativa à estrutura e taxas dos impostos especiais sobre o consumo de tabacos manufaturados (JO L 176 de 5.7.2011, p. 24).
+> ([^5^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2011/64/UE do Conselho, de 21 de junho de 2011, relativa à estrutura e taxas dos impostos especiais sobre o consumo de tabacos manufaturados (JO L 176 de 5.7.2011, p. 24).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0006)) Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51).
+> ([^6^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2003/96/CE do Conselho, de 27 de outubro de 2003, que reestrutura o quadro comunitário de tributação dos produtos energéticos e da eletricidade (JO L 283 de 31.10.2003, p. 51).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1)
+> ([^7^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1)
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0008)) JO L 309 de 25.11.2005, p. 9.
+> ([^8^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 309 de 25.11.2005, p. 9.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0009)) Decisão 2009/917/JAI do Conselho, de 30 de novembro de 2009, relativa à utilização da informática no domínio aduaneiro (JO L 323 de 10.12.2009, p. 20).
+> ([^9^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Decisão 2009/917/JAI do Conselho, de 30 de novembro de 2009, relativa à utilização da informática no domínio aduaneiro (JO L 323 de 10.12.2009, p. 20).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0010)) JO C 316 de 27.11.1995, p. 33.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^10^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

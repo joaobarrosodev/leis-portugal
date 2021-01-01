@@ -1,8 +1,10 @@
 ###### Artigo 2.º
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
 
-— *«regulamentação aduaneira»*, a legislação aduaneira na aceção do artigo 5.º, ponto 2, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0001)),
+Para efeitos do presente regulamento, entende-se por:
+
+— *«regulamentação aduaneira»*, a legislação aduaneira na aceção do artigo 5.º, ponto 2, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0001)),
 
 — *regulamentação agrícola*, o conjunto das disposições adoptadas no âmbito da política agrícola comum e das regulamentações específicas adoptadas em relação a mercadorias resultantes da transformação de produtos agrícolas,
 

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-16 | REGULAMENTO (CE) N. o 807/2003 e mais 1 ato |
 | 2015-10-08 | REGULAMENTO (UE) 2015/1525 |
 | 2016-09-01 | leis-portugal (ato por identificar) |
+| 2021-01-01 | REGULAMENTO (UE) 2021/785 |

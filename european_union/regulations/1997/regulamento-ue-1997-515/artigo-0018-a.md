@@ -2,15 +2,19 @@
 
 1. Sem prejuízo da competência dos Estados-Membros e a fim de ajudar as autoridades a que se refere o artigo 29.º a detetar os movimentos de mercadorias que sejam objeto de operações suscetíveis de violar as regulamentações aduaneira e agrícola, bem como os meios de transporte, incluindo os contentores, utilizados para esse efeito, a Comissão cria e gere um repertório de dados comunicados pelos transportadores («repertório de transportes»). Essas autoridades têm acesso direto ao repertório de transportes. Podem utilizar o repertório de transportes, nomeadamente para analisar dados e trocar informações, unicamente para efeitos do presente regulamento.
 
-2. No âmbito da gestão do repertório de transportes, a Comissão fica a habilitada a:
+2.
+
+No âmbito da gestão do repertório de transportes, a Comissão fica a habilitada a:
 
 a) Aceder ou extrair e a armazenar o conteúdo dos dados, independentemente do meio ou da forma por que o fizer, e a utilizar os dados respeitando a legislação aplicável aos direitos de propriedade intelectual. A Comissão estabelece as salvaguardas adequadas, incluindo medidas técnicas e organizativas e requisitos de transparência relativamente aos titulares dos dados. Os titulares dos dados têm o direito de aceder aos dados e de os retificar;
 
-b) A comparar e examinar os dados acessíveis no repertório de transportes ou dele extraídos, a indexá-los, a enriquecê-los através de outras fontes de dados e a analisá-los nos termos do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0003));
+b) A comparar e examinar os dados acessíveis no repertório de transportes ou dele extraídos, a indexá-los, a enriquecê-los através de outras fontes de dados e a analisá-los nos termos do Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 c) A pôr os dados do repertório de transportes à disposição das autoridades a que se refere o artigo 29.º do presente regulamento, utilizando meios eletrónicos de tratamento de dados.
 
-3. Os dados a que se refere o presente artigo dizem especialmente respeito aos movimentos de contentores e/ou dos meios de transporte, e às mercadorias e pessoas que intervêm nestes movimentos. Devem incluir, quando disponíveis, os dados seguintes:
+3.
+
+Os dados a que se refere o presente artigo dizem especialmente respeito aos movimentos de contentores e/ou dos meios de transporte, e às mercadorias e pessoas que intervêm nestes movimentos. Devem incluir, quando disponíveis, os dados seguintes:
 
 a) Para os movimentos de contentores:
 
@@ -58,7 +62,9 @@ c) Para as pessoas que intervêm nos movimentos a que se referem as alíneas a) 
 
 d) Para as empresas que intervêm nos movimentos a que se referem as alíneas a) e b): firma, denominação comercial, endereço da empresa, número de registo, número de identificação de IVA e número de identificação para efeitos de impostos especiais de consumo e endereço dos proprietários, expedidores, destinatários, transitários, transportadores e outros intermediários ou pessoas que intervêm na cadeia logística internacional.
 
-4. Relativamente aos movimentos de contentores referidos no n.º 3 do presente artigo, a Comissão cria e gere um repertório de mensagens sobre a situação dos contentores («repertório CSM»). As autoridades a que se refere o artigo 29.º têm acesso direto ao repertório CSM. Os transportadores referidos no n.º 1 do presente artigo, que armazenem dados sobre os movimentos e a situação dos contentores ou que tenham acesso a esses dados armazenados em seu nome, comunicam as mensagens sobre a situação dos contentores («Container Status Messages» ou «CSM») às autoridades aduaneiras dos Estados-Membros em caso de:
+4.
+
+Relativamente aos movimentos de contentores referidos no n.º 3 do presente artigo, a Comissão cria e gere um repertório de mensagens sobre a situação dos contentores («repertório CSM»). As autoridades a que se refere o artigo 29.º têm acesso direto ao repertório CSM. Os transportadores referidos no n.º 1 do presente artigo, que armazenem dados sobre os movimentos e a situação dos contentores ou que tenham acesso a esses dados armazenados em seu nome, comunicam as mensagens sobre a situação dos contentores («Container Status Messages» ou «CSM») às autoridades aduaneiras dos Estados-Membros em caso de:
 
 a) Contentores destinados a ser transportados por navio marítimo de um país terceiro para o território aduaneiro da União, com exclusão de:
 
@@ -68,15 +74,17 @@ a) Contentores destinados a ser transportados por navio marítimo de um país te
 
 b) Expedição de mercadorias em contentores que deixem por navio marítimo o território aduaneiro da União com destino a um país terceiro e que estejam abrangidos:
 
-— pelo artigo 2.º da Diretiva 92/84/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0004)),
+— pelo artigo 2.º da Diretiva 92/84/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0004)),
 
-— pelo artigo 2.º da Diretiva 2011/64/UE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0005)), ou
+— pelo artigo 2.º da Diretiva 2011/64/UE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0005)), ou
 
-— pelo artigo 2.º, n.º 1, da Diretiva 2003/96/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0006)).
+— pelo artigo 2.º, n.º 1, da Diretiva 2003/96/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 Os transportadores transmitem os dados diretamente ao repertório CSM.
 
-5. A comunicação das CSM é feita:
+5.
+
+A comunicação das CSM é feita:
 
 a) A partir do momento em que se regista que o contentor está vazio antes de ser transportado para o território aduaneiro da União, ou antes de deixar o território aduaneiro da União, até que se registe que está de novo vazio;
 
@@ -84,7 +92,9 @@ b) Pelo menos três meses antes da chegada física ao território aduaneiro da U
 
 c) Pelo menos três meses após a saída do território aduaneiro da União, nos casos em que as CSM específicas necessárias para identificar ocorrências relativas ao contentor vazio relevante não estejam disponíveis nos registos eletrónicos do transportador.
 
-6. Os transportadores comunicam as CSM relativas às seguintes ocorrências, ou a ocorrências equivalentes, na medida em que sejam do conhecimento do transportador que as comunica e em que os dados relativos a essas ocorrências tenham sido gerados, recolhidos ou conservados nos respetivos registos eletrónicos:
+6.
+
+Os transportadores comunicam as CSM relativas às seguintes ocorrências, ou a ocorrências equivalentes, na medida em que sejam do conhecimento do transportador que as comunica e em que os dados relativos a essas ocorrências tenham sido gerados, recolhidos ou conservados nos respetivos registos eletrónicos:
 
 — confirmação da reserva,
 

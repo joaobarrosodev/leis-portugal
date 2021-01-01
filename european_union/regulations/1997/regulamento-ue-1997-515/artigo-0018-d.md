@@ -1,6 +1,8 @@
 ###### Artigo 18.º-D
 
-1. A Comissão cria e gere um repertório («repertório de importação, exportação e trânsito») que contém dados sobre mercadorias:
+1.
+
+A Comissão cria e gere um repertório («repertório de importação, exportação e trânsito») que contém dados sobre mercadorias:
 
 a) Importadas;
 
@@ -14,7 +16,7 @@ ii) pelo artigo 2.º da Diretiva 2011/64/UE, ou
 
 iii) pelo artigo 2.º, n.º 1, da Diretiva 2003/96/CE.
 
-O repertório de importação, exportação e trânsito deve ser gerido de acordo com o disposto nos anexos 37 e 38 do Regulamento (CEE) n.º 2454/93 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0007)).
+O repertório de importação, exportação e trânsito deve ser gerido de acordo com o disposto nos anexos 37 e 38 do Regulamento (CEE) n.º 2454/93 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 A Comissão reproduz sistematicamente os dados obtidos a partir das fontes por si geridas com base no Regulamento (UE) n.º 952/2013 no repertório de importação, exportação e trânsito. Os Estados-Membros podem fornecer à Comissão dados relativos ao trânsito de mercadorias no interior de um Estado-Membro e à exportação direta, em função da disponibilidade dos dados e da infraestrutura informática de cada Estados-Membro.
 

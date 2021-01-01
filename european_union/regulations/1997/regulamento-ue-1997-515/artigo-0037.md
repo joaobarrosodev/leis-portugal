@@ -12,4 +12,4 @@ Nos termos das respectivas legislações nacionais, as autoridades de controlo d
 
 4. A Autoridade Europeia para a Protecção de Dados convoca uma reunião pelo menos uma vez por ano com todas as autoridades de controlo nacionais competentes para questões relacionadas com o controlo do SIA.
 
-5. A Autoridade Europeia para a Proteção de Dados assegura a coordenação com a Autoridade Supervisora Comum, criada pela Decisão 2009/917/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d3dd71d4-5d18-4d8f-9306-a5807fd25f95.0015.02/DOC_1#E0009)), no exercício das respetivas competências, a fim de garantir a supervisão e as auditorias coordenadas do SIA.
+5. A Autoridade Europeia para a Proteção de Dados assegura a coordenação com a Autoridade Supervisora Comum, criada pela Decisão 2009/917/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/97b4bb0f-d36a-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0009)), no exercício das respetivas competências, a fim de garantir a supervisão e as auditorias coordenadas do SIA.
