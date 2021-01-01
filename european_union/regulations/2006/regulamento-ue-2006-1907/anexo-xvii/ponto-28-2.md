@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- |
 | Berílio | 004-001-00-7 | 231-150-7 | 7440-41-7 |  |
 | Compostos de berílio com excepção dos silicatos duplos de alumínio e berílio | 004-002-00-2 |  |  |  |
-| Óxido de berílio | 004-003-00-8 | 215-133-1 | 1304-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Óxido de berílio | 004-003-00-8 | 215-133-1 | 1304-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Sulfalato (ISO); dietilditiocarbamato de 2-cloroalilo | 006-038-00-4 | 202-388-9 | 95-06-7 |  |
 | Cloreto de dimetilcarbamoilo | 006-041-00-0 | 201-208-6 | 79-44-7 |  |
 | Diazometano | 006-068-00-8 | 206-382-7 | 334-88-3 |  |
@@ -12,11 +12,11 @@
 | *N*-Etoxi carboniltiocarbamato de *O*-isobutilo | 006-094-00-X | 434-350-4 | 103122-66-3 |  |
 | *N*-Etoxicarboniltiocarbamato de *O*-hexilo | 006-102-00-1 | 432-750-3 | — |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Hidrazina | 007-008-00-3 | 206-114-9 | 302-01-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Hidrazina | 007-008-00-3 | 206-114-9 | 302-01-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | N, N-dimetilidrazina | 007-012-00-5 | 200-316-0 | 57-14-7 |  |
-| 1,2-Dimetil-hidrazina | 007-013-00-0 |  | 540-73-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 1,2-Dimetil-hidrazina | 007-013-00-0 |  | 540-73-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Sais de hidrazina | 007-014-00-6 |  |  |  |
-| Nitrito de isobutilo | 007-017-00-2 | 208-819-7 | 542-56-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Nitrito de isobutilo | 007-017-00-2 | 208-819-7 | 542-56-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Hidrazobenzeno | 007-021-00-4 | 204-563-5 | 122-66-7 |  |
 | Bis(3-carboxi-4-hidroxibenzenossulfonato) de hidrazina | 007-022-00-X | 405-030-1 |  |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
@@ -28,12 +28,12 @@
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Fosforeto de índio | 015-200-00-3 | 244-959-5 | 22398-80-7 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Sulfato de dimetilo | 016-023-00-4 | 201-058-1 | 77-78-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Sulfato de dimetilo | 016-023-00-4 | 201-058-1 | 77-78-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Sulfato de dietilo | 016-027-00-6 | 200-589-6 | 64-67-5 |  |
 | 1,3-Propanossultona | 016-032-00-3 | 214-317-9 | 1120-71-4 |  |
 | Cloreto de dimetilssulfamoilo | 016-033-00-9 | 236-412-4 | 13360-57-1 |  |
-| Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Dicromato de sódio | 024-004-00-7 | 234-190-3 | 10588-01-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) ————— |  |  |  |  |
@@ -44,9 +44,9 @@
 | Cromato de estrôncio | 024-009-00-4 | 232-142-6 | 7789-06-2 |  |
 | Cromato de crómio III; cromato crómico; sal de crómio III do ácido crómico VI | 024-010-00-X | 246-356-2 | 24613-89-6 |  |
 | Compostos de crómio (VI), com excepção do cromato de bário e dos expressamente designados no [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) anexo VI do Regulamento (CE) n.º 1272/2008**◄** | 024-017-00-8 | — | — |  |
-| Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Dicloreto de cobalto | 027-004-00-5 | 231-589-4 | 7646-79-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Sulfato de cobalto | 027-005-00-0 | 233-334-2 | 10124-43-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Dicloreto de cobalto | 027-004-00-5 | 231-589-4 | 7646-79-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Sulfato de cobalto | 027-005-00-0 | 233-334-2 | 10124-43-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Acetato de cobalto | 027-006-00-6 | 200-755-8 | 71-48-7 |  |
 | Nitrato de cobalto | 027-009-00-2 | 233-402-1 | 10141-05-6 |  |
@@ -55,12 +55,12 @@
 | Arsenieto de gálio | 031-001-00-4 | 215-114-8 | 1303-00-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Bromato de potássio | 035-003-00-6 | 231-829-8 | 7758-01-2 |  |
-| Óxido de cádmio | 048-002-00-0 | 215-146-2 | 1306-19-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Sulfureto de cádmio | 048-010-00-4 | 215-147-8 | 1306-23-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Cádmio (pirofórico) | 048-011-00-X | 231-152-8 | 7440-43-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Óxido de cádmio | 048-002-00-0 | 215-146-2 | 1306-19-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Sulfureto de cádmio | 048-010-00-4 | 215-147-8 | 1306-23-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Cádmio (pirofórico) | 048-011-00-X | 231-152-8 | 7440-43-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Carbonato de cádmio | 048-012-00-5 | 208-168-9 | 513-78-0 |  |
 | Hidróxido de cádmio; di-hidróxido de cádmio | 048-013-00-0 | 244-168-5 | 21041-95-2 |  |
@@ -79,7 +79,7 @@
 | Dibenze[a, h]antraceno | 601-041-00-2 | 200-181-8 | 53-70-3 |  |
 | Criseno | 601-048-00-0 | 205-923-4 | 218-01-9 |  |
 | Benzo[e]pireno | 601-049-00-6 | 205-892-7 | 192-97-2 |  |
-| 1,2-Dibromoetano; dibrometo de etileno | 602-010-00-6 | 203-444-5 | 106-93-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 1,2-Dibromoetano; dibrometo de etileno | 602-010-00-6 | 203-444-5 | 106-93-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 1,2-Dicloroetano; cloreto de etileno | 602-012-00-7 | 203-458-1 | 107-06-2 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | 1,2-Dicloropropano; dicloreto de propileno; | 602-020-00-0 | 201-152-2 | 78-87-5 |  |
@@ -87,24 +87,24 @@
 | 1,2-Dibromo-3-cloropropano | 602-021-00-6 | 202-479-3 | 96-12-8 |  |
 | Bromoetileno | 602-024-00-2 | 209-800-6 | 593-60-2 |  |
 | Tricloroetileno; Tricloroeteno | 602-027-00-9 | 201-167-4 | 79-01-6 |  |
-| Cloropreno (estabilizado) 2-cloro-1,3-butadieno | 602-036-00-8 | 204-818-0 | 126-99-8 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552), E**◄** |
-| α-Clorotolueno; Cloreto de benzilo | 602-037-00-3 | 202-853-6 | 100-44-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Cloropreno (estabilizado) 2-cloro-1,3-butadieno | 602-036-00-8 | 204-818-0 | 126-99-8 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| α-Clorotolueno; Cloreto de benzilo | 602-037-00-3 | 202-853-6 | 100-44-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | α,α,α-Triclorotolueno; cloreto de benzenilo | 602-038-00-9 | 202-634-5 | 98-07-7 |  |
 | 1,2,3-Tricloropropano | 602-062-00-X | 202-486-1 | 96-18-4 | D |
 | 1,3-Dicloro-2-propanol | 602-064-00-0 | 202-491-9 | 96-23-1 |  |
 | Hexaclorobenzeno | 602-065-00-6 | 204-273-9 | 118-74-1 |  |
-| 1,4-Diclorobut-2-eno | 602-073-00-X | 212-121-8 | 764-41-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 2,3-Dibromopropano-1-ol; 2,3-dibromo-1-propanol | 602-088-00-1 | 202-480-9 | 96-13-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| α, α, α 4-Tetraclorotolueno tricloreto de p-clorobenzilo | 602-093-00-9 | 226-009-1 | 5216-25-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 1,4-Diclorobut-2-eno | 602-073-00-X | 212-121-8 | 764-41-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 2,3-Dibromopropano-1-ol; 2,3-dibromo-1-propanol | 602-088-00-1 | 202-480-9 | 96-13-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| α, α, α 4-Tetraclorotolueno tricloreto de p-clorobenzilo | 602-093-00-9 | 226-009-1 | 5216-25-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Óxido de etileno; oxirano | 603-023-00-X | 200-849-9 | 75-21-8 |  |
 | 1-Cloro-2,3-epoxipropano; epicloridrina | 603-026-00-6 | 203-439-8 | 106-89-8 |  |
-| Óxido de propileno; 1,2-epoxipropano; metiloxirano | 603-055-00-4 | 200-879-2 | 75-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Óxido de propileno; 1,2-epoxipropano; metiloxirano | 603-055-00-4 | 200-879-2 | 75-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,2'-Bioxirano; 1,2:3,4-diepoxibutano | 603-060-00-1 | 215-979-1 | 1464-53-5 |  |
-| 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Éter fenil glicídico; Éter 2,3-epoxipropil fenílico; 1,2-Époxi-3-fenoxipropano | 603-067-00-X | 204-557-2 | 122-60-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Éter fenil glicídico; Éter 2,3-epoxipropil fenílico; 1,2-Époxi-3-fenoxipropano | 603-067-00-X | 204-557-2 | 122-60-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Óxido de estireno; (epoxietil)benzeno; feniloxirano | 603-084-00-2 | 202-476-7 | 96-09-3 |  |
-| Furano | 603-105-00-5 | 203-727-3 | 110-00-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| R-2,3-epoxi-1-propanol | 603-143-00-2 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Furano | 603-105-00-5 | 203-727-3 | 110-00-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| R-2,3-epoxi-1-propanol | 603-143-00-2 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | (R)-1-cloro-2,3-epoxipropano | 603-166-00-8 | 424-280-2 | 51594-55-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Cloreto de 2,3-epoxipropiltrimetilamónio a … %; Cloreto de glicidiltrimetilamónio a … % | 603-211-00-1 | 221-221-0 | 3033-77-0 | B |
@@ -116,7 +116,7 @@
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Formaldeído a … % | 605-001-00-5 | 200-001-8 | 50-00-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| 5-Alil-1,3-benzodioxole; safrole | 605-020-00-9 | 202-345-4 | 94-59-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 5-Alil-1,3-benzodioxole; safrole | 605-020-00-9 | 202-345-4 | 94-59-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 3-Propanolida; 1,3-propiolactona | 606-031-00-1 | 200-340-1 | 57-57-8 |  |
 | 4,4'-Bis(dimetilamino)benzofenona cetona de Michler | 606-073-00-0 | 202-027-5 | 90-94-8 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
@@ -132,7 +132,7 @@
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | N,N′-metilenodimorfolina; N,N′-metilenobismorfolina; [formaldeído libertado por N,N′-metilenobismorfolina]; [MBM] | 607-721-00-5 | 227-062-3 | 5625-90-1 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Acrilonitrilo | 608-003-00-4 | 203-466-5 | 107-13-1 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552), E**◄** |
+| Acrilonitrilo | 608-003-00-4 | 203-466-5 | 107-13-1 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2-Nitropropano | 609-002-00-1 | 201-209-1 | 79-46-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | 2,4-Dinitrotolueno; [1] | 609-007-00-9 | 204-450-0 [1] | 121-14-2 [1] |  |
@@ -143,14 +143,14 @@
 | 4-Nitrobifenilo | 609-039-00-3 | 202-204-7 | 92-93-3 |  |
 | Nitrofene (ISO); éter 2,4-diclorofenílo 4-nitrofenílico | 609-040-00-9 | 217-406-0 | 1836-75-5 |  |
 | 2-Nitroanisole | 609-047-00-7 | 202-052-1 | 91-23-6 |  |
-| 2,6-Dinitrotolueno | 609-049-00-8 | 210-106-0 | 606-20-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 2,3-Dinitrotolueno | 609-050-00-3 | 210-013-5 | 602-01-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 3,4-Dinitrotolueno | 609-051-00-9 | 210-222-1 | 610-39-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 3,5-Dinitrotolueno | 609-052-00-4 | 210-566-2 | 618-85-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2,6-Dinitrotolueno | 609-049-00-8 | 210-106-0 | 606-20-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 2,3-Dinitrotolueno | 609-050-00-3 | 210-013-5 | 602-01-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 3,4-Dinitrotolueno | 609-051-00-9 | 210-222-1 | 610-39-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 3,5-Dinitrotolueno | 609-052-00-4 | 210-566-2 | 618-85-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Hidrazina-tri-nitrometano | 609-053-00-X | 414-850-9 | — |  |
-| 2,5-Dinitrotolueno | 609-055-00-0 | 210-581-4 | 619-15-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 2-Nitrotolueno | 609-065-00-5 | 201-853-3 | 88-72-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Azobenzeno | 611-001-00-6 | 203-102-5 | 103-33-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2,5-Dinitrotolueno | 609-055-00-0 | 210-581-4 | 619-15-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 2-Nitrotolueno | 609-065-00-5 | 201-853-3 | 88-72-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Azobenzeno | 611-001-00-6 | 203-102-5 | 103-33-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Acetato de metil-ONN-azoximetilo; acetato de metil azoximetil | 611-004-00-2 | 209-765-7 | 592-62-1 |  |
 | {5-[(4'-((2,6-dihidroxi-3-((2-hidroxi-5-sulfofenil)azo)fenil)azo)(1,1'-bifenil)-4-il)azo]salicilato(4-)}cuprato(2-)de dissódio | 611-005-00-8 | 240-221-1 | 16071-86-6 |  |
 | 4-o-tolilazo-o-toluídina; 4-amino-2',3-dimetilazobenzeno; granada fixo, GBC base; AAT | 611-006-00-3 | 202-591-2 | 97-56-3 |  |
@@ -166,21 +166,21 @@
 | Formato de (6-(4-hidroxi-3-(2-metoxifenilazo)-2-sulfonato-7-naftilamino)-1,3,5-triazina-2,4-diil)bis[(amino-1-metiletil)amónio] | 611-058-00-7 | 402-060-7 | 108225-03-2 |  |
 | [4'-(8-Acetilamino-3,6-dissulfonato-2-naftilazo)-4''-(6-benzoilamino-3-sulfonato-2-naftilazo)-bifenil-1,3',3'',1'''-tetraolato-O, O', O'', O''']cobre(II) de trissódio | 611-063-00-4 | 413-590-3 | 164058-22-4 |  |
 | Dicloreto de (metilenobis(4,1-fenilenazo(1-(3-(dimetilamino)-propil)-1,2-dihidro-6-hidroxi-4-metil-2-oxopiridina-5,3-diil)))-1,1'-dipiridínio, dicloridrato | 611-099-00-0 | 401-500-5 | — |  |
-| Fenilhidrazina [1] | 612-023-00-9 | 202-873-5 [1] | 100-63-0 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Fenilhidrazina [1] | 612-023-00-9 | 202-873-5 [1] | 100-63-0 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Cloreto de fenilhidrazina [2] | 200-444-7 [2] | 59-88-1 [2] |  |  |
 | Hidrocloreto de fenilhidrazina [3] | 248-259-0 [3] | 27140-08-5 [3] |  |  |
 | Sulfato de fenilidrazina (1:2) [4] | 257-622-2 [4] | 52033-74-6 [4] |  |  |
-| 2-Metoxianilina; o-anisidina | 612-035-00-4 | 201-963-1 | 90-04-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2-Metoxianilina; o-anisidina | 612-035-00-4 | 201-963-1 | 90-04-0 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 3,3'-Dimetoxibenzidina; o-dianisidina | 612-036-00-X | 204-355-4 | 119-90-4 |  |
 | Sais de 3,3'-dimetoxibenzidina; sais de o-dianisidina | 612-037-00-5 |  |  |  |
 | 3,3'-Dimetilbenzidina; o-tolidina | 612-041-00-7 | 204-358-0 | 119-93-7 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | *N,N'*-diacetilbenzidina | 612-044-00-3 | 210-338-2 | 613-35-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| 4,4'-Diaminodifenilmetano | 612-051-00-1 | 202-974-4 | 101-77-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 4,4'-Diaminodifenilmetano | 612-051-00-1 | 202-974-4 | 101-77-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 3,3'-Diclorobenzidina | 612-068-00-4 | 202-109-0 | 91-94-1 |  |
 | Sais de 3,3'-Diclorobenzidina | 612-069-00-X | 210-323-0[1] 265-293-1[2] 277-822-3[3] | 612-83-9[1] 64969-34-2[2] 74332-73-3[3] |  |
-| Dimetilnitrosamina; N-nitrosodimetilamina | 612-077-00-3 | 200-549-8 | 62-75-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Dimetilnitrosamina; N-nitrosodimetilamina | 612-077-00-3 | 200-549-8 | 62-75-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,2'-Dicloro-4,4'-metilenodianilina; 4,4'-Metileno-bis(2-cloroanilina) | 612-078-00-9 | 202-918-9 | 101-14-4 |  |
 | Sais de 2,2'-dicloro-4,4'-metilenodianilina; sais de 4,4'-metileno-bis(2-cloroanilina) | 612-079-00-4 |  |  |  |
 | Sais de 3,3'-dimetilbenzidina; sais de o-tolidina | 612-081-00-5 | 210-322-5[1] 265-294-7[2] 277-985-0[3] | 612-82-8[1] 64969-36-4[2] 74753-18-7[3] |  |
@@ -197,14 +197,14 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Metilfenilenodiamina; Diaminotolueno; [Produto técnico – massa de reação de 4-metil-*m*-fenilenodiamina (n.º CE 202-453-1) e 2-metil-*m*-fenilenodiamina (n.º CE 212-513-9)] | 612-151-00-5 | — | — |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| 4-Cloro-o-toluidina [1] Cloridrato de 4-cloro-o-toluidina [2] | 612-196-00-0 | 202-441-6 [1] 221-627-8 [2] | 95-69-2 [1] 3165-93-3 [2] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 2,4,5-Trimetilanilina [1] Cloridrato de 2,4,5-trimetilanilina [2] | 612-197-00-6 | 205-282-0 [1]- [2] | 137-17-7 [1] 21436-97-5 [2] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 4,4'-Tiodianilina [1] e seus sais | 612-198-00-1 | 205-370-9 [1] | 139-65-1 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 4,4'-Oxidianilina [1] e seus sais Éter p-aminofenílico [1] | 612-199-00-7 | 202-977-0 [1] | 101-80-4 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 4-Cloro-o-toluidina [1] Cloridrato de 4-cloro-o-toluidina [2] | 612-196-00-0 | 202-441-6 [1] 221-627-8 [2] | 95-69-2 [1] 3165-93-3 [2] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 2,4,5-Trimetilanilina [1] Cloridrato de 2,4,5-trimetilanilina [2] | 612-197-00-6 | 205-282-0 [1]- [2] | 137-17-7 [1] 21436-97-5 [2] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 4,4'-Tiodianilina [1] e seus sais | 612-198-00-1 | 205-370-9 [1] | 139-65-1 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 4,4'-Oxidianilina [1] e seus sais Éter p-aminofenílico [1] | 612-199-00-7 | 202-977-0 [1] | 101-80-4 [1] | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,4-Diaminoanisole [1] 4-Metoxi-m-fenilenodiamina Sulfato de 2,4-diaminoanisole [2] | 612-200-00-0 | 210-406-1 [1] 254-323-9 [2] | 615-05-4 [1] 39156-41-7 [2] |  |
 | N, N, N', N'-Netrametil-4,4'-metilenodianilina | 612-201-00-6 | 202-959-2 | 101-61-1 |  |
-| Violeta básico C.I. n.º 3 com teor de cetona de Michler não superior a 0,1 % (n.º CE 202-027-5) | 612-205-00-8 | 208-953-6 | 548-62-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| 6-Metoxi-m-toluidina p-cresidina | 612-209-00-X | 204-419-1 | 120-71-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Violeta básico C.I. n.º 3 com teor de cetona de Michler não superior a 0,1 % (n.º CE 202-027-5) | 612-205-00-8 | 208-953-6 | 548-62-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| 6-Metoxi-m-toluidina p-cresidina | 612-209-00-X | 204-419-1 | 120-71-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Bifenil-3,3',4,4'-tetrailtetramina; Diaminobenzidina | 612-239-00-3 | 202-110-6 | 91-95-2 |  |
 | Cloreto de (2-cloroetil)(3-hidroxipropil)amónio | 612-246-00-1 | 429-740-6 | 40722-80-3 |  |
@@ -215,7 +215,7 @@
 | Metil-hidrazina | 612-292-00-2 | 200-471-4 | 60-34-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Etilenoimina; aziridina | 613-001-00-1 | 205-793-9 | 151-56-4 |  |
-| 2-Metilaziridina; propilenimina | 613-033-00-6 | 200-878-7 | 75-55-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2-Metilaziridina; propilenimina | 613-033-00-6 | 200-878-7 | 75-55-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Captafol (ISO); 1,2,3,6-tetrahidro-N-(1,1,2,2-tetracloroetiltio)ftalimida | 613-046-00-7 | 219-363-3 | 2425-06-1 |  |
 | Carbadox (DCI); 1,4-dióxido de 3-(quinoxalina-2-ilmetilen)carbazato de metil; 1,4-dióxido de 2-(metoxicarbonilhidrazonometil)quinoxalina | 613-050-00-9 | 229-879-0 | 6804-07-5 |  |
 | Mistura de: 1,3,5-tris(3-aminometilfenil)-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona; mistura de oligómeros de 3,5-bis(3-aminometilfenil)-1-poli[3,5-bis(3-aminometilfenil)-2,4,6-trioxo-1,3,5-(1H,3H,5H)-triazin-1-il]-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona | 613-199-00-X | 421-550-1 | — |  |
@@ -330,7 +330,7 @@
 | Óleo de creosoto; [Combinação complexa de hidrocarbonetos obtida por destilação de alcatrão de carvão. É constituída principalmente por hidrocarbonetos aromáticos e pode conter quantidades apreciáveis de ácidos do alcatrão e de bases do alcatrão. Destila no intervalo de aproximadamente 200 °C a 325 °C (392 °F a 617 °F).] | 648-099-00-5 | 263-047-8 | 61789-28-4 | M |
 | Óleo de creosoto, destilado de alto ponto de ebulição; Óleo de lavagem; [Fração de destilação com alto ponto de ebulição obtida por carbonização a alta temperatura de carvão betuminoso e posterior refinação para remoção do excesso de sais cristalinos. É constituída principalmente por óleo de creosoto, sem alguns dos sais aromáticos policíclicos normalmente constituintes dos destilados de alcatrão de carvão. Não apresenta cristais a aproximadamente 5 °C (41 °F).] | 648-100-00-9 | 274-565-9 | 70321-79-8 | M |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Creosoto | 648-101-00-4 | 232-287-5 | 8001-58-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
+| Creosoto | 648-101-00-4 | 232-287-5 | 8001-58-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Resíduos de extração (carvão), óleo de creosoto ácido; Resíduo de extração de óleo de lavagem; [Combinação complexa de hidrocarbonetos da fração liberta de bases da destilação de alcatrão de carvão, que destila no intervalo de aproximadamente 250 °C a 280 °C (482 °F a 536 °F). É constituída predominantemente por bifenilo e difenilnaftalenos isoméricos.] | 648-102-00-X | 310-189-4 | 122384-77-4 | M |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -390,12 +390,12 @@
 | Destilados (carvão), médios do *hidrocracking* da extracção com solvente; [Destilado obtido do *hidrocracking* de extracto ou solução de carvão produzidos pelos processos de extracção com solvente líquido ou extracção com fluido supercrítico e que destila no intervalo de aproximadamente 180 °C a 300 °C. É constituído principalmente por compostos aromáticos bicíclicos, aromáticos hidrogenados e nafténicos, os seus derivados alquilo e alcanos com números de átomos de carbono predominantemente na gama de C9 até C14. Também estão presentes compostos contendo azoto, enxofre e oxigénio.] | 648-152-00-2 | 302-692-2 | 94114-56-4 | J |
 | Destilados (carvão), médios hidrogenados do *hidrocracking* da extracção com solvente; [Destilado da hidrogenação do destilado médio do *hidrocracking* do extracto ou solução de carvão produzidos pelos processos de extracção com solvente líquido ou extracção com fluido supercrítico e que destila no intervalo de aproximadamente 180 °C a 280 °C. É constituído principalmente por compostos de carbono bicíclicos hidrogenados e pelos seus derivados alquilo com números de átomos de carbono predominantemente na gama de C9 até C14.] | 648-153-00-8 | 302-693-8 | 94114-57-5 | J |
 | Óleo leve (carvão), processo de semi-*coking*; óleo fresco [O líquido orgânico volátil condensado do gás liberto na destilação destrutiva do carvão a temperatura baixa (inferior a 700 °C). É constituído principalmente por hidrocarbonetos em C6-10.] | 648-156-00-4 | 292-635-7 | 90641-11-5 | J |
-| Extractos (petróleo), de solvente de destilado nafténico leve | 649-001-00-3 | 265-102-1 | 64742-03-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
-| Extractos (petróleo), de solvente de destilado parafínico pesado | 649-002-00-9 | 265-103-7 | 64742-04-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
-| Extractos (petróleo), de solvente de destilado parafínico leve | 649-003-00-4 | 265-104-2 | 6472-05-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
-| Extractos (petróleo), de solvente de destilado nafténico pesado | 649-004-00-X | 265-111-0 | 64742-11-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
-| Extractos (petróleo), de solvente de gasóleo leve de vácuo | 649-005-00-5 | 295-341-7 | 91995-78-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
-| Hidrocarbonetos, C26-55, ricos em aromáticos | 649-006-00-0 | 307-753-7 | 97722-04-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) H**◄** |
+| Extractos (petróleo), de solvente de destilado nafténico leve | 649-001-00-3 | 265-102-1 | 64742-03-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Extractos (petróleo), de solvente de destilado parafínico pesado | 649-002-00-9 | 265-103-7 | 64742-04-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Extractos (petróleo), de solvente de destilado parafínico leve | 649-003-00-4 | 265-104-2 | 6472-05-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Extractos (petróleo), de solvente de destilado nafténico pesado | 649-004-00-X | 265-111-0 | 64742-11-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Extractos (petróleo), de solvente de gasóleo leve de vácuo | 649-005-00-5 | 295-341-7 | 91995-78-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Hidrocarbonetos, C26-55, ricos em aromáticos | 649-006-00-0 | 307-753-7 | 97722-04-8 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Resíduos (petróleo), da coluna atmosférica; fuelóleo [Um resíduo complexo da destilação atmosférica de petróleo bruto. É constituído de hidrocarbonetos com números de átomos de carbono predominantemente superiores a C20 e destila acima de aproximadamente 350 °C. Este produto contém geralmente 5 % em peso ou mais hidrocarbonetos aromáticos polinucleares com 4 a 6 membros.] | 649-008-00-1 | 265-045-2 | 64741-45-3 |  |
 | Gasóleos (petróleo) pesados de vácuo; fuelóleo [Uma combinação complexa de hidrocarbonetos produzida pela destilação de vácuo de resíduo de destilação atmosférica de petróleo bruto. É constituída por hidrocarbonetos com números de átomos de carbono predominantemente na gama de C20 até C50 e destila no intervalo de aproximadamente 350 °C a 600 °C. Este produto contém geralmente 5 % em peso ou mais de hidrocarbonetos aromáticos polinucleares com 4 a 6 membros.] | 649-009-00-7 | 265-058-3 | 64741-57-7 |  |
 | Destilados (petróleo), pesados do *cracking* catalítico; fuelóleo [Uma combinação complexa de hidrocarbonetos produzida pela destilação de produtos de um processo de *cracking* catalítico. É constituída por hidrocarbonetos com números de átomos de carbono predominantemente na gama de C15 até C35 e destila no intervalo de aproximadamente 260 °C a 500 °C. Esta fracção contém geralmente 5 % em peso ou mais de hidrocarbonetos aromáticos polinucleares com 4 a 6 membros.] | 649-010-00-2 | 265-063-0 | 64741-61-3 |  |

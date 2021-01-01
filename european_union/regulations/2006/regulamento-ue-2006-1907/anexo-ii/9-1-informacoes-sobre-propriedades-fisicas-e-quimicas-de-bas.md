@@ -1,49 +1,39 @@
 ### 9.1. Informações sobre propriedades físicas e químicas de base
 
-Devem ser claramente identificadas as propriedades indicadas a seguir, incluindo, se for caso disso, uma referência aos métodos de ensaio usados e a especificação das unidades de medida adequadas e/ou das condições de referência. Se for relevante para a interpretação do valor numérico, deve ser igualmente identificado o respetivo método de determinação (por exemplo, ponto de inflamação em vaso aberto/vaso fechado):
+Cada ficha de dados de segurança deve incluir as características seguidamente mencionadas. Se, relativamente a uma propriedade determinada, se afirmar que esta não se aplica ou que a informação não está disponível, isso deve ser claramente indicado, bem como os motivos de tal circunstância.
 
-a) Aspeto:
+a) *Estado físico*
 
-b) Odor:
+b) *Cor*
 
-c) Limiar olfativo;
+c) *Odor*
 
-d) pH:
+d) *Ponto de fusão/ponto de congelação*
 
-e) Ponto de fusão/ponto de congelação;
+e) *Ponto de ebulição ou ponto de ebulição inicial e intervalo de ebulição*
 
-f) Ponto de ebulição inicial e intervalo de ebulição;
+f) *Inflamabilidade*
 
-g) Ponto de inflamação;
+g) *Limite superior e inferior de explosividade* ([^39^](http://publications.europa.eu/resource/cellar/acc6857d-3945-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0039))
 
-h) Taxa de evaporação;
+h) *Ponto de inflamação*
 
-i) Inflamabilidade (sólido, gás);
+i) *Temperatura de autoignição*
 
-j) Limite superior/inferior de inflamabilidade ou de explosividade;
+j) *Temperatura de decomposição*
 
-k) Pressão de vapor;
+k) *pH*
 
-l) Densidade de vapor;
+l) *Viscosidade cinemática*
 
-m) Densidade relativa;
+m) *Solubilidade*
 
-n) Solubilidade(s);
+n) *Coeficiente de partição n-octanol/água (valor logarítmico)*
 
-o) [**►C6**](http://publications.europa.eu/resource/celex/32015R0830R%2802%29) Coeficiente de partição: n-octanol/água;**◄**
+o) *Pressão de vapor*
 
-p) Temperatura de autoignição;
+p) *Densidade e/ou densidade relativa*
 
-q) Temperatura de decomposição;
+q) *Densidade relativa do vapor*
 
-r) Viscosidade;
-
-s) Propriedades explosivas;
-
-t) Propriedades comburentes.
-
-Se, relativamente a uma propriedade determinada, se afirmar que esta não se aplica ou que a informação não está disponível, devem indicar-se os motivos de tal circunstância.
-
-Para que possam ser tomadas medidas de controlo adequadas, devem fornecer-se todas as informações relevantes sobre a substância ou mistura. As informações constantes desta secção devem ser coerentes com as fornecidas no registo, se este for exigido.
-
-No caso de uma mistura, as entradas devem conter uma indicação clara sobre a que substância na mistura os dados se aplicam, a menos que as informações sejam válidas para a mistura no seu todo.
+r) *Características das partículas*

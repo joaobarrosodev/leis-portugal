@@ -8,8 +8,8 @@
 | Lamas e sedimentos, da refinação eletrolítica de cobre, das quais foi removido o cobre | 028-015-00-8 | 305-433-1 | 94551-87-8 |  |
 | Ácido silícico, sal de chumbo e níquel | 028-050-00-9 | — | 68130-19-8 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Compostos de chumbo, com excepção dos expressamente referidos no presente anexo | 082-001-00-6 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552), E**◄** |
-| Alquilos de chumbo | 082-002-00-1 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552), E**◄** |
+| Compostos de chumbo, com excepção dos expressamente referidos no presente anexo | 082-001-00-6 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Alquilos de chumbo | 082-002-00-1 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Azida de chumbo: azoteto de chumbo | 082-003-00-7 | 236-542-1 | 13424-46-9 |  |
 | Cromato de chumbo | 082-004-00-2 | 231-846-0 | 7758-97-6 |  |
 | Di(acetato) de chumbo | 082-005-00-8 | 206-104-4 | 301-04-2 |  |
@@ -24,7 +24,7 @@
 | Chumbo maciço: [diâmetro das partículas ≥ 1 mm] | 082-014-00-7 | 231-100-4 | 7439-92-1 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 1,2-Dibromo-3-cloropropano | 602-021-00-6 | 202-479-3 | 96-12-8 |  |
-| 2-Bromopropano | 602-085-00-5 | 200-855-1 | 75-26-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2-Bromopropano | 602-085-00-5 | 200-855-1 | 75-26-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Warfarina (ISO); 4-hidroxi-3-(3-oxo-1-fenilbutil)-2H-cromen-2-ona; [1] (S)-4-hidroxi-3-(3-oxo-1-fenilbutil)-2-benzopirona; [2] (R)-4-hidroxi-3-(3-oxo-1-fenilbutil)-2-benzopirona [3] | 607-056-00-0 | 201-377-6 [1] 226-907-3 [2] 226-908-9 [3] | 81-81-2 [1] 5543-57-7 [2] 5543-58-8 [3] |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |

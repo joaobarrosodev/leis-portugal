@@ -1,6 +1,6 @@
 ### 2.1. Classificação da substância ou mistura
 
-Deve apresentar-se a classificação da substância ou da mistura decorrente da aplicação dos critérios de classificação mencionados no Regulamento (CE) n.º 1272/2008. Se o fornecedor tiver notificado informações sobre a substância para efeitos do inventário de classificação e rotulagem em conformidade com o disposto no artigo 40.º do Regulamento (CE) n.º 1272/2008, a classificação apresentada na ficha de dados de segurança deve ser a mesma que a classificação constante daquela notificação.
+Deve apresentar-se a classificação da substância ou da mistura decorrente da aplicação dos critérios de classificação mencionados no Regulamento (CE) n.º 1272/2008. Se o fornecedor tiver notificado informações sobre a substância para efeitos do inventário de classificação e rotulagem em conformidade com o disposto no artigo 40.º do Regulamento (CE) n.º 1272/2008, ou se tiver fornecido essas informações no âmbito de um registo nos termos do presente regulamento, a classificação apresentada na ficha de dados de segurança deve ser a mesma que a classificação constante daquela notificação.
 
 Se a mistura não preencher os critérios de classificação em conformidade com o Regulamento (CE) n.º 1272/2008, tal deve estar claramente indicado.
 

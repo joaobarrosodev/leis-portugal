@@ -10,7 +10,9 @@ Se quaisquer outros elementos do pedido inicial tiverem sido alterados, apresent
 
 Caso seja apresentada informação actualizada de acordo com o presente número, a decisão de alterar ou revogar a autorização no âmbito da revisão é tomada nos termos do artigo 64.º, com as devidas adaptações.
 
-2. As autorizações podem ser revistas em qualquer altura se:
+2.
+
+As autorizações podem ser revistas em qualquer altura se:
 
 a) As circunstâncias da autorização inicial tiverem alterado de forma a afectar o risco para a saúde humana ou para o ambiente ou o impacto socioeconómico; ou
 
@@ -26,4 +28,4 @@ Nos casos em que haja um risco grave e imediato para a saúde humana ou para o a
 
 5. Se não forem cumpridos os objectivos ambientais referidos no n.º 1 do artigo 4.º da Directiva 2000/60/CE, podem rever-se as autorizações concedidas para a utilização da substância em causa na bacia hidrográfica relevante.
 
-6. Se uma utilização de uma substância tiver sido subsequentemente proibida ou de alguma forma restringida nos termos do Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes ([^26^](http://publications.europa.eu/resource/cellar/fee00501-e6d8-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0026)), a Comissão revoga a autorização para essa utilização.
+6. Se uma utilização de uma substância tiver sido subsequentemente proibida ou de alguma forma restringida nos termos do Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes ([^26^](http://publications.europa.eu/resource/cellar/acc6857d-3945-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0026)), a Comissão revoga a autorização para essa utilização.

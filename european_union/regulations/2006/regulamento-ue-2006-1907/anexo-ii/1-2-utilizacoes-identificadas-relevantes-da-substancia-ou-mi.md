@@ -1,6 +1,6 @@
 ### 1.2. Utilizações identificadas relevantes da substância ou mistura e utilizações desaconselhadas
 
-Devem indicar-se, no mínimo, as utilizações identificadas da substância ou mistura que sejam relevantes para o ou os destinatários. Tal indicação consiste numa breve descrição da função desempenhada pela substância ou mistura, por exemplo: «retardador de chama», «antioxidante».
+Deve ser dada pelo menos uma breve descrição das utilizações identificadas (por exemplo, limpeza de pavimentos ou utilização industrial na produção de polímeros ou ainda utilização profissional em agentes de limpeza) pertinentes para o(s) destinatário(s) da substância ou mistura.
 
 Se for caso disso, deve constar uma indicação das utilizações desaconselhadas pelo fornecedor e as razões para tal. Não é necessária uma lista exaustiva.
 

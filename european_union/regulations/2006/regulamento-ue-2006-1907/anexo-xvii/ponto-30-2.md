@@ -38,10 +38,10 @@
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Octaborato dissódico anidro; [1] Octaborato dissódico tetra-hidratado [2] | 005-020-00-3 | 234-541-0 [1] 234-541-0 [2] | 12008-41-2 [1] 12280-03-4 [2] |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Linurão (ISO) 3-(3,4-diclorofenil)-1-metoxi-1-metilureia | 006-021-00-1 | 206-356-5 | 330-55-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Linurão (ISO) 3-(3,4-diclorofenil)-1-metoxi-1-metilureia | 006-021-00-1 | 206-356-5 | 330-55-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 6-(2-Cloroetil)-6(2-metoxietoxi)-2,5,7,10-tetraoxa-6-silaundecano; etacelasil | 014-014-00-X | 253-704-7 | 37894-46-5 |  |
-| Flusilazol (ISO); Bis(4-flurofenil)(metil)(1 H-1,2,4-triazol-1-ilmetil)silano | 014-017-00-6 | — | 85509-19-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Mistura de: 4-[[bis-(4-fluorofenil)metilsilil]-metil]-4H-1,2,4-triazole; 1-[[bis-(4-fluorofenil)metilsilil]metil]-1H-1,2,4-triazole | 014-019-00-7 | 403-250-2 | — | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Flusilazol (ISO); Bis(4-flurofenil)(metil)(1 H-1,2,4-triazol-1-ilmetil)silano | 014-017-00-6 | — | 85509-19-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Mistura de: 4-[[bis-(4-fluorofenil)metilsilil]-metil]-4H-1,2,4-triazole; 1-[[bis-(4-fluorofenil)metilsilil]metil]-1H-1,2,4-triazole | 014-019-00-7 | 403-250-2 | — | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | (4-Etoxifenil)(3-(4-fluoro-3-fenoxifenil)propil)dimetilsilano | 014-036-00-X | 405-020-7 | 105024-66-6 |  |
 | Fosfato de tris(2-cloroetilo) | 015-102-00-0 | 204-118-5 | 115-96-8 |  |
@@ -49,13 +49,13 @@
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Fosfato de trixililo | 015-201-00-9 | 246-677-8 | 25155-23-1 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Dicromato de potássio | 024-002-00-6 | 231-906-6 | 7778-50-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Dicromato de amónio | 024-003-00-1 | 232-143-1 | 7789-09-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Dicromato de sódio | 024-004-00-7 | 234-190-3 | 10588-01-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) ————— |  |  |  |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Dicloreto de cobalto | 027-004-00-5 | 231-589-4 | 7646-79-9 |  |
 | Sulfato de cobalto | 027-005-00-0 | 233-334-2 | 10124-43-3 |  |
@@ -138,9 +138,9 @@
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Arsenieto de gálio | 031-001-00-4 | 215-114-8 | 1303-00-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
-| Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Fluoreto de cádmio | 048-006-00-2 | 232-222-0 | 7790-79-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Cloreto de cádmio | 048-008-00-3 | 233-296-7 | 10108-64-2 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Compostos de tributilestanho, com exceção dos expressamente referidos no presente anexo | 050-008-00-3 | — | — |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -162,10 +162,10 @@
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Tetra-hidro-2-furil-metanol; álcool tetra-hidrofurfurílico | 603-061-00-7 | 202-625-6 | 97-99-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
-| 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2-Metoxipropanol | 603-106-00-0 | 216-455-5 | 1589-47-5 |  |
 | Éter bis(2-metoxietílico) | 603-139-00-0 | 203-924-4 | 111-96-6 |  |
-| R-2,3-epoxi-1-propanol | 603-143-002 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| R-2,3-epoxi-1-propanol | 603-143-002 | 404-660-4 | 57044-25-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 1,2-Bis(2-metoxietoxi)etano TEGDME; Éter dimetílico de trietilenoglicol; Triglime | 603-176-00-2 | 203-977-3 | 112-49-2 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | 2-(2-Aminoetilamino)etanol (AEEA) | 603-194-00-0 | 203-867-5 | 111-41-1 |  |
@@ -203,10 +203,10 @@
 | Acetato de 2-metoxipropilo | 607-251-00-0 | 274-724-2 | 70657-70-4 |  |
 | Fluazifope-butilo (ISO); (RS)-2-[4-[[5-(trifluorometil)-2-piridil]oxi]fenoxi]propionato de butilo | 607-304-00-8 | 274-125-6 | 69806-50-4 |  |
 | Vinclozolina (ISO); N-3,5-diclorofenil-5-metil-5-vinil-1,3-oxazolidina-2,4-diona | 607-307-00-4 | 256-599-6 | 50471-44-8 |  |
-| Ácido metoxiacético | 607-312-00-1 | 210-894-6 | 625-45-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| Ácido metoxiacético | 607-312-00-1 | 210-894-6 | 625-45-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Ftalato de bis(2-etilhexilo); Flalato de di(2-ethilhexilo); DEHP | 607-317-00-9 | 204-211-0 | 117-81-7 |  |
 | Ftalato de dibutilo; DBP | 607-318-00-4 | 201-557-4 | 84-74-2 |  |
-| (+/-) (R)-2-[4-(6-cloroquinoxalina-2-iloxi)-feniloxi]propionato de tetrahidrofurfurilo | 607-373-00-4 | 414-200-4 | 119738-06-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| (+/-) (R)-2-[4-(6-cloroquinoxalina-2-iloxi)-feniloxi]propionato de tetrahidrofurfurilo | 607-373-00-4 | 414-200-4 | 119738-06-6 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Flocumafena (ISO); mistura reacional de: cis-4-hidroxi-3-(1,2,3,4-tetra-hidro-3-(4-(4-trifluorometilbenziloxi)fenil)-1-naftil)cumarina e trans-4-hidroxi-3-(1,2,3,4-tetra-hidro-3-(4-(4-trifluorometilbenziloxi)fenil)-1-naftil)cumarina | 607-375-00-5 | 421-960-0 | 90035-08-8 |  |
 | [▼M21](http://publications.europa.eu/resource/celex/32013R0126) |  |  |  |  |
@@ -292,10 +292,10 @@
 | Tiaclopride (ISO); (Z)-3-(6-cloro-3-piridilmetil)-1,3-tiazolidin-2- ilidenocianamida; {(2Z)-3-[(6-cloropiridin-3-il)metil]-1,3-tiazolidin-2-ilideno}cianamida | 613-325-00-3 | — | 111988-49-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
-| N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Formamida | 616-052-00-8 | 200-842-0 | 75-12-7 |  |
 | N-metilacetamida | 616-053-00-3 | 201-182-6 | 79-16-3 |  |
-| N-metilformamida | 616-056-00-X | 204-624-6 | 123-39-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) E**◄** |
+| N-metilformamida | 616-056-00-X | 204-624-6 | 123-39-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | *N*-[6,9-Di-hidro-9-[[2-hidroxi-1-(hidroximetil)etoxi]metil]-6-oxo-1*H*-purin-2-il]acetamida | 616-148-00-X | 424-550-1 | 84245-12-5 |  |
 | Cloridrato de *N,N*-(dimetilamino)tioacetamida | 616-180-00-4 | 435-470-1 | 27366-72-9 |  |

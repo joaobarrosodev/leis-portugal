@@ -4,9 +4,11 @@
 
 2. Sem prejuízo do n.º 3, é concedida uma autorização se o risco da utilização da substância para a saúde humana ou para o ambiente, decorrente das propriedades intrínsecas especificadas no Anexo XIV, estiver devidamente controlado, em conformidade com o ponto 6.4 do Anexo I, e documentado no relatório de segurança química do requerente, tendo em conta o parecer do Comité da Avaliação de Riscos referido na alínea a) do n.º 4 do artigo 64.º Ao conceder a autorização e em todas as condições aí impostas, a Comissão tem em conta todas as descargas, emissões e perdas, incluindo os riscos de utilização difusa ou dispersiva, conhecidas à data da decisão.
 
-A Comissão não toma em consideração os riscos para a saúde humana decorrentes da utilização de uma substância num dispositivo médico regulamentado pela Directiva 90/385/CEE do Conselho, de 20 de Junho de 1990, relativa à aproximação das legislações dos Estados-Membros respeitantes aos dispositivos medicinais implantáveis activos ([^23^](http://publications.europa.eu/resource/cellar/fee00501-e6d8-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0023)), pela Directiva 93/42/CEE do Conselho, de 14 de Junho de 1993, relativa aos dispositivos médicos ([^24^](http://publications.europa.eu/resource/cellar/fee00501-e6d8-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0024)), ou pela Directiva 98/79/CE do Parlamento Europeu e do Conselho, de 27 de Outubro de 1998, relativa aos dispositivos médicos de diagnóstico *in vitro* ([^25^](http://publications.europa.eu/resource/cellar/fee00501-e6d8-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0025)).
+A Comissão não toma em consideração os riscos para a saúde humana decorrentes da utilização de uma substância num dispositivo médico regulamentado pela Directiva 90/385/CEE do Conselho, de 20 de Junho de 1990, relativa à aproximação das legislações dos Estados-Membros respeitantes aos dispositivos medicinais implantáveis activos ([^23^](http://publications.europa.eu/resource/cellar/acc6857d-3945-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0023)), pela Directiva 93/42/CEE do Conselho, de 14 de Junho de 1993, relativa aos dispositivos médicos ([^24^](http://publications.europa.eu/resource/cellar/acc6857d-3945-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0024)), ou pela Directiva 98/79/CE do Parlamento Europeu e do Conselho, de 27 de Outubro de 1998, relativa aos dispositivos médicos de diagnóstico *in vitro* ([^25^](http://publications.europa.eu/resource/cellar/acc6857d-3945-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0025)).
 
-3. O n.º 2 não é aplicável:
+3.
+
+O n.º 2 não é aplicável:
 
 a) Às substâncias que cumpram os critérios estabelecidos nas alíneas a), b), c) ou f) do artigo 57.4º para as quais não seja possível determinar um limiar nos termos do ponto 6.4 do Anexo I;
 
@@ -14,7 +16,9 @@ b) Às substâncias que cumpram os critérios estabelecidos nas alíneas d) ou e
 
 c) Às substâncias identificadas na alínea f) do artigo 57.º que tenham propriedades persistentes, bioacumuláveis e tóxicas ou propriedades muito persistentes e muito bioacumuláveis.
 
-4. Se não for possível conceder uma autorização nos termos do n.º 2, ou às substâncias enumeradas no n.º 3, a autorização apenas pode ser concedida se se demonstrar que os benefícios socioeconómicos são superiores ao risco para a saúde humana ou para o ambiente decorrente da utilização da substância e se não existirem substâncias nem tecnologias alternativas adequadas. Essa decisão é tomada depois de considerados, em conjunto, os seguintes elementos e tendo em conta os pareceres do Comité da Avaliação de Riscos e do Comité da Análise Socioeconómica, referidos nas alíneas a) e b) do n.º 4 do artigo 64.º:
+4.
+
+Se não for possível conceder uma autorização nos termos do n.º 2, ou às substâncias enumeradas no n.º 3, a autorização apenas pode ser concedida se se demonstrar que os benefícios socioeconómicos são superiores ao risco para a saúde humana ou para o ambiente decorrente da utilização da substância e se não existirem substâncias nem tecnologias alternativas adequadas. Essa decisão é tomada depois de considerados, em conjunto, os seguintes elementos e tendo em conta os pareceres do Comité da Avaliação de Riscos e do Comité da Análise Socioeconómica, referidos nas alíneas a) e b) do n.º 4 do artigo 64.º:
 
 a) Risco colocado pelas utilizações da substância, incluindo a adequação e a eficácia das medidas de gestão de riscos propostas;
 
@@ -24,7 +28,9 @@ c) Análise das alternativas, apresentada pelo requerente ao abrigo da alínea e
 
 d) Informações disponíveis sobre os riscos para a saúde humana ou para o ambiente de quaisquer substâncias ou tecnologias alternativas.
 
-5. Quando da avaliação da existência de substâncias ou tecnologias alternativas, todos os aspectos relevantes são tomados em consideração pela Comissão, nomeadamente:
+5.
+
+Quando da avaliação da existência de substâncias ou tecnologias alternativas, todos os aspectos relevantes são tomados em consideração pela Comissão, nomeadamente:
 
 a) Se o recurso a alternativas resultaria num menor risco global para a saúde humana e para o ambiente, tendo em conta a adequação e a eficácia das medidas de gestão de riscos;
 
@@ -36,7 +42,9 @@ b) A viabilidade técnica e económica de alternativas para o requerente.
 
 8. As autorizações estão sujeitas a um período de revisão limitado, sem prejuízo de qualquer decisão sobre um futuro período de revisão, e dependem normalmente da satisfação de certas condições, incluindo o controlo. A duração do período limitado de revisão é determinada caso a caso tendo em conta todas as informações relevantes, incluindo os elementos constantes das alíneas a) a d) do n.º 4, consoante o caso.
 
-9. A autorização especifica os seguintes elementos:
+9.
+
+A autorização especifica os seguintes elementos:
 
 a) Pessoa ou pessoas a quem a autorização é concedida;
 
