@@ -48,7 +48,7 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 
 17 - O disposto no presente artigo não é aplicável relativamente às despesas ou encargos de estabelecimento estável situado fora do território português e relativos à atividade exercida por seu intermédio.
 
-18 - No caso de viaturas ligeiras de passageiros híbridas plug-in, as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 5 %, 10 % e 17,5 %.
+18 - No caso de viaturas ligeiras de passageiros híbridas plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 50 km e emissões oficiais inferiores a 50 gCO(índice 2)/km, as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 5 %, 10 % e 17,5 %.
 
 19 - No caso de viaturas ligeiras de passageiros movidas a GNV, as taxas referidas nas alíneas a), b) e c) do n.º 3 são, respetivamente, de 7,5 %, 15 % e 27,5 %.
 
@@ -59,6 +59,8 @@ b) Os gastos ou encargos relativos a bónus e outras remunerações variáveis p
 22 - A liquidação das tributações autónomas em IRC é efetuada nos termos previstos no artigo 89.º e tem por base os valores e as taxas que resultem do disposto nos números anteriores, não sendo efetuadas quaisquer deduções ao montante global apurado, ainda que essas deduções resultem de legislação especial.
 
 > Nota: [Artigo 5.º, Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083) O disposto no n.º 3 do artigo 88.º, com a redação dada pela presente lei, aplica-se aos períodos de tributação que se iniciem em ou após 1 de janeiro de 2015.
+
+> Alterado pelo/a Artigo 373.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
