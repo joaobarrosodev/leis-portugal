@@ -1,3 +1,0 @@
-###### Artigo 29.º — Encerramento de contas de depósito de operador de aeronave
-
-As contas de depósito de operador de aeronave só devem ser encerradas pelo administrador nacional se este tiver recebido instruções da autoridade competente nesse sentido pelo facto de a autoridade competente ter tido conhecimento de que se verificou uma fusão do operador de aeronave com outro operador de aeronave ou que o operador de aeronave cessou permanentemente todas as suas atividades abrangidas pelo anexo I da Diretiva 2003/87/CE, quer através de uma notificação apresentada pelo titular da conta quer por qualquer outro meio de prova.

@@ -1,9 +1,0 @@
-###### Artigo 20.º — Abertura de contas de plataforma externa de negociação no Registo da União
-
-1. As plataformas externas de negociação podem apresentar um pedido de abertura de conta de plataforma externa de negociação no Registo da União. O referido pedido deve ser apresentado ao administrador nacional. A pessoa que requer a abertura da conta deve facultar as informações solicitadas pelo administrador nacional. Estas informações devem incluir, no mínimo, as informações definidas no anexo IV e prova de que a plataforma externa de negociação garante um nível de segurança equivalente ou superior ao assegurado pelo Registo da União de acordo com o disposto no presente regulamento e que dispõe de dispositivos de segurança que oferecem, no mínimo, um nível de proteção equivalente ao garantido pela aprovação de um representante de conta adicional exigida no artigo 23.º, n.º 3.
-
-2. Os administradores nacionais devem assegurar que as plataformas externas de negociação cumpram os requisitos de segurança descritos nas especificações técnicas e de intercâmbio de dados previstas no artigo 105.º.
-
-3. No prazo de 20 dias úteis a contar da data de receção de um conjunto completo de informações em conformidade com o n.º 1 do presente artigo e com o artigo 24.º, o administrador nacional deve abrir uma conta de plataforma externa de negociação no Registo da União ou informar o administrador central ou a pessoa que solicita a abertura da conta da recusa de abertura da mesma, nos termos estabelecidos no artigo 22.º. O administrador nacional em causa deve notificar a Comissão sem demora da abertura dessas contas.
-
-4. Não deve ser exigida a aprovação de um representante autorizado adicional ao abrigo do artigo 23.º, n.º 3, para dar início a uma operação quando se trata de operações iniciadas por plataformas externas de negociação.

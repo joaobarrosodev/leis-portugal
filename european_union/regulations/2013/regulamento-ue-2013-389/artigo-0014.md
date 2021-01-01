@@ -1,7 +1,0 @@
-###### Artigo 14.º — Abertura de contas da plataforma administrativa nacional no Registo da União
-
-1. A partir de 1 de janeiro de 2014, um administrador nacional pode apresentar um pedido de abertura de conta da plataforma administrativa nacional no Registo da União. O referido pedido deve ser apresentado ao administrador central. O administrador nacional deve facultar as informações solicitadas pelo administrador central. Estas informações devem incluir, pelo menos, as informações previstas no anexo III e prova de que a plataforma administrativa nacional garante um nível de segurança equivalente ou superior ao garantido pelo Registo da União de acordo com o presente regulamento, tendo em conta os requisitos de segurança descritos nas especificações técnicas e de intercâmbio de dados previstas no artigo 105.º.
-
-2. No prazo de 20 dias úteis a contar da receção de um conjunto completo de informações em conformidade com o n.º 1, o administrador central deve proceder à abertura de uma conta da plataforma administrativa nacional no Registo da União ou informar o administrador nacional da recusa de abrir a conta se o nível de proteção assegurado pela plataforma administrativa nacional não for suficiente tendo em conta os requisitos estabelecidos no n.º 1.
-
-3. O administrador nacional designado em conformidade com o artigo 8.º, n.º 1, atua como representante autorizado da conta da plataforma administrativa nacional.

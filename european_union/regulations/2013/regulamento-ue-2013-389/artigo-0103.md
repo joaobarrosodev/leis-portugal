@@ -1,5 +1,0 @@
-###### Artigo 103.º — Reconciliação - Deteção de inconsistências pelo DOUE
-
-1. O administrador central deve assegurar que o DOUE inicia periodicamente a reconciliação de dados a fim de garantir que os registos de contas do DOUE e os depósitos de unidades de Quioto e de licenças de emissão correspondem aos registos desses depósitos no Registo da União. O administrador central deve assegurar que o DOUE regista todos os processos.
-
-2. Se, durante o processo de reconciliação de dados referido no n.º 1, o DOUE detetar uma inconsistência devido à qual as informações relativas a contas e depósitos de unidades de Quioto e de licenças de emissão facultadas pelo Registo da União no âmbito do processo periódico de reconciliação diferem das informações constantes no DOUE, o administrador central deve assegurar que o DOUE adota medidas para evitar que possam ser completados mais processos com qualquer das contas, licenças de emissão ou unidades de Quioto na origem da inconsistência. O administrador central deve assegurar que o DOUE informa imediatamente o administrador central e os administradores das contas relevantes de qualquer inconsistência.

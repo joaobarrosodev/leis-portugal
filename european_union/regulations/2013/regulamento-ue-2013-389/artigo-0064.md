@@ -1,7 +1,0 @@
-###### Artigo 64.º — Leilão de licenças de emissão
-
-1. No momento oportuno, a Comissão deve dar instruções ao administrador central para proceder à transferência, a pedido do leiloeiro relevante nomeado em conformidade com o Regulamento (UE) n.º 1031/2010, das licenças de emissão gerais da conta de leilões UE e/ou da conta de licenças de emissão da aviação a partir da conta de leilões da aviação UE para a conta de entrega de leilões relevante, em conformidade com as tabelas de leilões. Relativamente às licenças de emissão criadas com vista à sua venda em leilão nos termos do artigo 10.º, n.º 1, do Regulamento (UE) n.º 1031/2010, a Comissão deve dar instruções, no momento oportuno, ao administrador central para a transferência de licenças de emissão, a pedido do leiloeiro relevante, a partir da conta em que as licenças de emissão foram criadas para a conta estabelecida para a entrega de leilões conforme indicado na tabela de leilões relevante. O fornecimento da tabela de leilões em conformidade com o artigo 62.º constitui o pedido.
-
-2. O titular da conta de entrega de leilões relevante deve assegurar a transferência das licenças de emissão leiloadas para os licitantes vencedores ou os seus legítimos sucessores, em conformidade com o Regulamento (UE) n.º 1031/2010.
-
-3. De acordo com o estabelecido no Regulamento (UE) n.º 1031/2010, pode ser solicitada ao representante autorizado de uma conta de entrega de leilões a transferência das licenças de emissão que não foram entregues da conta de entrega de leilões para a conta de leilões da UE.
