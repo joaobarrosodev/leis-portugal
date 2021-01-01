@@ -1,3 +1,0 @@
-###### Artigo 15.º — Disposições financeiras
-
-As regras financeiras aplicáveis à Agência são aprovadas pelo Conselho de Administração após consulta à Comissão. Essas regras apenas podem divergir do Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro-Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^13^](http://publications.europa.eu/resource/cellar/7e641a77-ae46-44cb-8f0f-a309632c438d.0016.02/DOC_1#E0013)), se as exigências específicas do funcionamento da Agência a isso obrigarem e com o consentimento prévio da Comissão.

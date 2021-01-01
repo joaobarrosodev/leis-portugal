@@ -1,7 +1,0 @@
-###### Artigo 22.º-A — Conflitos de interesses
-
-1. Os membros do Conselho de Administração e do Comité de Acreditação de Segurança, o Diretor Executivo e os peritos nacionais e os observadores destacados devem fazer uma declaração de compromisso e uma declaração de interesses, indicando a ausência ou a existência de quaisquer interesses, diretos ou indiretos, que possam ser considerados prejudiciais à sua independência. Essas declarações devem ser precisas e completas. As declarações são feitas por escrito aquando da entrada em funções e renovadas anualmente. São atualizadas sempre que necessário, em particular em caso de alteração relevante da situação pessoal das pessoas em causa.
-
-2. Antes de qualquer reunião em que devam participar, os membros do Conselho de Administração e do Comité de Acreditação de Segurança, o Diretor Executivo, bem como os peritos nacionais e os observadores destacados e os peritos externos que façam parte de grupos *ad hoc*, devem declarar, de forma precisa e completa, a ausência ou existência de qualquer interesse que possa ser considerado prejudicial à sua independência em relação aos pontos da ordem de trabalhos, **e** abster-se de participar nos debates e na votação desses pontos.
-
-3. O Conselho de Administração e o Comité de Acreditação de Segurança devem definir, no seu regulamento interno, as modalidades práticas aplicáveis à regra de declaração de interesses referida nos n.^os^ 1 e 2 e à prevenção e gestão dos conflitos de interesses.
