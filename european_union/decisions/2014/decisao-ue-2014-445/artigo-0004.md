@@ -6,4 +6,4 @@ Caso uma cidade candidata inclua a sua zona envolvente, a candidatura deve ser a
 
 2. Cada candidatura deve ser baseada num programa cultural com uma forte dimensão europeia.
 
-Esse programa deve abranger o ano do título e ser especificamente criado para o título, em conformidade com os critérios estabelecidos no artigo 5.º.
+O programa cultural abrange o ano do título e é criado especificamente para o título, de acordo com os critérios estabelecidos no artigo 5.º. No entanto, as cidades detentoras do título em 2020 podem continuar a realizar o seu programa cultural até 30 de abril de 2021.

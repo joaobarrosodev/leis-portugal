@@ -4,9 +4,9 @@
 
 2. O número de cidades detentoras do título em cada ano («ano do título») não pode exceder três.
 
-O título é atribuído anualmente a uma cidade, no máximo, de cada um dos dois Estados-Membros constantes do calendário constante do anexo («calendário») e, nos anos previstos, a uma cidade de um país pertencente à Associação Europeia de Comércio Livre e que seja Parte no Acordo sobre o Espaço Económico Europeu («país EFTA/EEE»), de um país candidato ou potencial candidato, ou ainda a uma cidade de um país que adira à União nas circunstâncias previstas no n.º 5.
+O título deve ser atribuído anualmente a uma cidade, no máximo, de cada um dos dois Estados-Membros constantes do calendário estabelecido no anexo («calendário») e, nos anos previstos, a uma cidade de um país da Associação Europeia de Comércio Livre que seja parte no Acordo sobre o Espaço Económico Europeu (país EFTA/EEE), de um país candidato ou de um potencial candidato, ou ainda a uma cidade de um país que adira à União nas circunstâncias descritas no n.º 5. Contudo, uma cidade, no máximo, de cada um dos três Estados-Membros constantes do calendário deterá o título em 2023.
 
-3. As cidades dos Estados-Membros têm direito a ser deter o título, por um ano, em conformidade com a ordem dos Estados-Membros que figuram no calendário.
+3. As cidades dos Estados-Membros têm direito a deter o título por um ano, de acordo com a ordem dos Estados-Membros constante do calendário. As cidades detentoras do título em 2020 podem continuar a deter o título até 30 de abril de 2021, sem que o ano de designação seja alterado.
 
 4. As cidades situadas em países EFTA/EEE, em países candidatos e em países potenciais candidatos que participem no programa Europa Criativa ou em programas subsequentes da União de apoio à cultura à data de publicação do convite à apresentação de candidaturas referido no artigo 10.º, n.º 2, podem concorrer ao título por um ano, no âmbito de um concurso aberto organizado em conformidade com o calendário constante do anexo.
 

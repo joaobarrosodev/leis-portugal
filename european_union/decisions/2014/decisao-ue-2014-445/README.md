@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-05-03 | Decisão n. ° 445/2014/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014 |
 | 2017-10-05 | DECISÃO (UE) 2017/1545 |
+| 2021-01-01 | DECISÃO (UE) 2020/2229 |

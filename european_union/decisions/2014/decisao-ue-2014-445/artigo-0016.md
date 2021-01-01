@@ -4,7 +4,7 @@
 
 A Comissão estabelece orientações e indicadores comuns para as cidades em causa, com base nos objetivos referidos no artigo 2.º e nos critérios, a fim de assegurar uma abordagem coerente do processo de avaliação.
 
-As cidades em causa redigem os seus relatórios de avaliação e transmitem-nos à Comissão até 31 de dezembro do ano seguinte ao ano do título.
+As cidades em causa redigem os seus relatórios de avaliação e transmitem-nos à Comissão até 31 de dezembro do ano seguinte ao ano do título. No entanto, as cidades detentoras do título em 2020 devem elaborar os seus relatórios de avaliação e transmiti-los à Comissão até 30 de abril de 2022.
 
 A Comissão publica os relatórios de avaliação no seu sítio *web*.
 
