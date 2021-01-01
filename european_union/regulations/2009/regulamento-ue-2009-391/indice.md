@@ -56,10 +56,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/09b91f8a-ebac-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 46 de 17.2.1997, p. 25.
+> ([^1^](http://publications.europa.eu/resource/cellar/b13007f6-2d4e-11f1-906d-01aa75ed71a1.0021.02/DOC_1#src.E0001)) JO L 46 de 17.2.1997, p. 25.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/09b91f8a-ebac-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Ver página 57 do presente Jornal Oficial.
+> ([^2^](http://publications.europa.eu/resource/cellar/b13007f6-2d4e-11f1-906d-01aa75ed71a1.0021.02/DOC_1#src.E0002)) Ver página 57 do presente Jornal Oficial.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/09b91f8a-ebac-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 324 de 29.11.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/b13007f6-2d4e-11f1-906d-01aa75ed71a1.0021.02/DOC_1#src.E0003)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/09b91f8a-ebac-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/b13007f6-2d4e-11f1-906d-01aa75ed71a1.0021.02/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.

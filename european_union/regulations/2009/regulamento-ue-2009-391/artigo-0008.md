@@ -1,6 +1,6 @@
 ###### Artigo 8.º
 
-1. Todas as organizações reconhecidas são objecto de avaliação pela Comissão, feita em conjunto com o Estado-Membro que tiver apresentado o pedido relevante de reconhecimento, numa base regular e pelo menos de dois em dois anos, a fim de verificar se cumprem as suas obrigações nos termos do presente regulamento e satisfazem os critérios mínimos estabelecidos no anexo I. A avaliação deve restringir-se às actividades das organizações reconhecidas abrangidas pelo âmbito de aplicação do presente regulamento.
+1. Todas as organizações reconhecidas são objeto de avaliação pela Comissão, feita em conjunto com o Estado-Membro ou os Estados-Membros que as tiverem autorizado nos termos do artigo 3.º, n.º 2, da Diretiva 2009/15/CE, numa base regular e pelo menos de dois em dois anos, a fim de verificar se cumprem as suas obrigações nos termos do presente regulamento e satisfazem os critérios mínimos estabelecidos no anexo I do presente regulamento. A avaliação deve restringir-se às atividades das organizações reconhecidas abrangidas pelo âmbito de aplicação do presente regulamento.
 
 2. Ao seleccionar as organizações reconhecidas a avaliar, a Comissão presta particular atenção ao desempenho da organização em matéria de segurança e de prevenção da poluição, ao número de acidentes e aos relatórios elaborados pelos Estados-Membros nos termos do artigo 10.º da Directiva 2009/15/CE.
 

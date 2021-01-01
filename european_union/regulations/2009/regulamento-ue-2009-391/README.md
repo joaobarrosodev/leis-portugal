@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-17 | leis-portugal (ato por identificar) |
 | 2015-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1355/2014 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2021-01-01 | REGULAMENTO (UE) 2019/492 |
