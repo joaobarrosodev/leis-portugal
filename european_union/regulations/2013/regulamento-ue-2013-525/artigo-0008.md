@@ -1,5 +1,0 @@
-###### Artigo 8.º — Inventários aproximados das emissões de gases com efeito de estufa
-
-1. Até 31 de julho de cada ano («ano X»), os Estados-Membros transmitem à Comissão, sempre que possível, inventários aproximados das emissões de gases com efeito de estufa em relação ao ano X-1. A Comissão elabora anualmente, com base nos inventários aproximados das emissões de gases com efeito de estufa dos Estados-Membros ou, se um Estado-Membro não tiver comunicado o respetivo inventário aproximado até essa data, com base nas suas próprias estimativas, um inventário aproximado das emissões de gases com efeito de estufa da União. A Comissão disponibiliza essas informações ao público até 30 de setembro de cada ano.
-
-2. A Comissão adota atos de execução para estabelecer a estrutura, o modelo e o processo de apresentação, pelos Estados-Membros, dos inventários aproximados de gases com efeito de estufa, nos termos do n.º 1. Os referidos atos de execução são adotados pelo procedimento de exame referido no artigo 26.º, n.º 2.

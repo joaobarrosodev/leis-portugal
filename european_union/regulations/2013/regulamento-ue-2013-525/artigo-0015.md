@@ -1,3 +1,0 @@
-###### Artigo 15.º — Comunicação de medidas de adaptação nacionais
-
-Até 15 de março de 2015 e, posteriormente, em cada período de quatro anos adaptado aos calendários previstos para a comunicação à CQNUAC, os Estados-Membros comunicam à Comissão informações sobre os seus planos e estratégias nacionais de adaptação, indicando as medidas já aplicadas ou programadas para facilitar a adaptação às alterações climáticas. Essas informações incluem os principais objetivos e a categoria visada de impacto nas alterações climáticas, tais como inundações, subida do nível do mar, temperaturas extremas, secas e outros fenómenos meteorológicos extremos.
