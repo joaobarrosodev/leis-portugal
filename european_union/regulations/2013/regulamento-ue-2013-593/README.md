@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-22 | Regulamento de Execução (UE) n. ° 593/2013 da Comissão, de 21 de junho de 2013 |
+| 2021-01-01 | leis-portugal (ato por identificar) |
