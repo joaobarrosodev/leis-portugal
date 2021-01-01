@@ -2,9 +2,11 @@
 
 1. Em caso de ocorrência ou de iminência de ocorrência de uma catástrofe fora da União, os países afetados podem pedir assistência através do CCRE. A assistência pode também ser solicitada pelas Nações Unidas, ou por seu intermédio, ou por uma das suas agências ou por uma organização internacional competente. O pedido de assistência prescreve após um período máximo de 90 dias, a menos que sejam apresentados ao CCRE novos elementos que justifiquem a necessidade de assistência continuada ou adicional.
 
-2. As intervenções realizadas nos termos do presente artigo podem ser levadas a efeito como uma intervenção de assistência autónoma ou como contributo para uma operação liderada por uma organização internacional. A coordenação por parte da União será completamente integrada na coordenação global realizada pelo Gabinete de Coordenação dos Assuntos Humanitários (OCHA) das Nações Unidas e respeita o papel de liderança desempenhado por esta organização. Em caso de catástrofes de origem humana ou de situações de emergência complexas, a Comissão assegura a coerência com o consenso europeu em matéria de ajuda humanitária ([^2^](http://publications.europa.eu/resource/cellar/bf1e9344-5b64-11e9-9c52-01aa75ed71a1.0019.03/DOC_1#E0002)), e o respeito dos princípios humanitários.
+2. As intervenções realizadas nos termos do presente artigo podem ser levadas a efeito como uma intervenção de assistência autónoma ou como contributo para uma operação liderada por uma organização internacional. A coordenação por parte da União será completamente integrada na coordenação global realizada pelo Gabinete de Coordenação dos Assuntos Humanitários (OCHA) das Nações Unidas e respeita o papel de liderança desempenhado por esta organização. Em caso de catástrofes de origem humana ou de situações de emergência complexas, a Comissão assegura a coerência com o consenso europeu em matéria de ajuda humanitária ([^4^](http://publications.europa.eu/resource/cellar/b5730861-d8e4-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0004)), e o respeito dos princípios humanitários.
 
-3. A Comissão procura assegurar a coerência da assistência prestada por meio das seguintes ações:
+3.
+
+A Comissão procura assegurar a coerência da assistência prestada por meio das seguintes ações:
 
 a) Manutenção de um diálogo com os pontos de contacto dos Estados-Membros, a fim de garantir que a resposta da União a catástrofes contribua com eficácia e coerência, ao abrigo do Mecanismo da União, para a prestação geral de socorro, nomeadamente:
 

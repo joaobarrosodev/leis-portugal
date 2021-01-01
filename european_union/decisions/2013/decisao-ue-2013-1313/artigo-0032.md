@@ -1,6 +1,8 @@
 ###### Artigo 32.º — Atos de execução
 
-1. A Comissão adotará atos de execução nas seguintes matérias:
+1.
+
+A Comissão adotará atos de execução nas seguintes matérias:
 
 a) A interação entre o CCRE e os pontos de contacto dos Estados-Membros nos termos do artigo 8.º, alínea b), do artigo 15.º, n.º 3, e do artigo 16.º, n.º 3, alínea a), e os procedimentos operacionais de resposta a situações de catástrofe no território da União nos termos do artigo 15.º, bem como fora do seu território nos termos do artigo 16.º, incluindo a identificação das organizações internacionais relevantes.
 
@@ -22,6 +24,6 @@ h-A) As categorias de riscos com baixa probabilidade de ocorrência mas de eleva
 
 h-B) Os critérios e procedimentos de reconhecimento da dedicação de longa data e dos contributos extraordinários para a proteção civil da União referidos no artigo 20.º, alínea a); e
 
-i) A organização do apoio ao transporte dos meios de assistência, nos termos dos artigos 18.º e 23.º;
+i) A organização do apoio aos recursos logísticos e de transporte, nos termos dos artigos 18.º e 23.º.
 
 2. Os referidos atos de execução são adotados de acordo com o procedimento de exame a que se refere o artigo 33.º, n.º 2.

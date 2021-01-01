@@ -4,7 +4,9 @@
 
 Os Estados-Membros identificam previamente os módulos, outras capacidades de resposta, bem como os peritos no âmbito dos seus serviços competentes, nomeadamente os serviços de proteção civil e outros serviços de emergência, que possam ser disponibilizados para intervenções a pedido da parte interessada, através do Mecanismo da União. Têm em conta que a composição dos módulos ou outras capacidades de resposta pode depender do tipo de catástrofe e das necessidades específicas a ela associadas.
 
-2. Os módulos devem ser constituídos por recursos de um ou mais Estados-Membros e:
+2.
+
+Os módulos devem ser constituídos por recursos de um ou mais Estados-Membros e:
 
 a) Ser capazes de desempenhar missões predefinidas nos domínios de intervenção, em conformidade com as diretrizes definidas internacionalmente e, como tal, estar aptos para:
 
@@ -43,3 +45,7 @@ b) Ser capazes de colaborar com outros organismos da União e instituições int
 8. Os Estados-Membros tomam as devidas medidas de preparação para facilitar o apoio do país anfitrião.
 
 9. Os Estados-Membros, apoiados pela Comissão, nos termos do artigo 23.º, tomam as medidas adequadas para garantir o transporte atempado da assistência que disponibilizarem.
+
+10. Quando os serviços de emergência forem prestados pelo Galileo, o Copernicus, o GOVSATCOM ou outros componentes do Programa Espacial criado pelo Regulamento (UE) 2021/696 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b5730861-d8e4-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)), cada Estado-Membro pode decidir utilizá-los.
+
+Sempre que um Estado-Membro decidir utilizar os serviços de emergência prestados pelo Galileo referidos no primeiro parágrafo, deve identificar as autoridades nacionais competentes para utilizar esses serviços de emergência e comunicá-lo à Comissão.

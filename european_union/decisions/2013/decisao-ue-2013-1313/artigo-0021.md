@@ -1,6 +1,8 @@
 ###### Artigo 21.º — Ações de prevenção e preparação elegíveis
 
-1. Podem beneficiar de assistência financeira as seguintes ações de prevenção e preparação:
+1.
+
+Podem beneficiar de assistência financeira as seguintes ações de prevenção e preparação:
 
 a) Cofinanciamento de projetos, estudos, seminários, pesquisas e outras ações e atividades similares a que se refere o artigo 5.º;
 
@@ -14,7 +16,7 @@ e) Criação e manutenção do SCCIE e de ferramentas que permitam a comunicaç�
 
 f) Contribuição para o desenvolvimento dos sistemas transnacionais de deteção, alerta e alerta precoce de interesse a nível europeu, a fim de possibilitar uma resposta rápida, e promover a interligação entre os sistemas nacionais de alerta e alerta precoce e a sua articulação com o CCRE e o SCCIE. Esses sistemas têm em conta e utilizam como base as fontes e os sistemas de informação, supervisão e deteção já existentes e futuros;
 
-g) Planeamento das operações de resposta no âmbito do Mecanismo da União, nos termos do artigo 10.º;
+g) Planeamento da gestão do risco de catástrofes, nos termos do artigo 10.º;
 
 h) Apoio às atividades de preparação a que se refere o artigo 13.º;
 
@@ -28,7 +30,9 @@ l) Facilitação da coordenação entre os Estados-Membros no pré-posicionament
 
 m) Apoio à prestação de consultoria no domínio das medidas de prevenção e preparação por meio do envio de uma equipa de peritos para o terreno, a pedido de um Estado-Membro, de um país terceiro, das Nações Unidas ou de uma das suas agências, nos termos do artigo 5.º, n.º 2, e do artigo 13.º, n.º 3.
 
-2. A elegibilidade para a assistência financeira para a ação a que se refere o n.º 1, alínea i), fica limitada:
+2.
+
+A elegibilidade para a assistência financeira para a ação a que se refere o n.º 1, alínea i), fica limitada:
 
 a) Aos custos incorridos a nível da União para criar e gerir a [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**, bem como os processos associados previstos no artigo 11.º.
 
@@ -40,14 +44,10 @@ i) 75 % dos custos elegíveis em caso de adaptação, desde que esse montante n�
 
 ii) 75 % dos custos elegíveis em caso de reparação.
 
-3. A assistência financeira à ação referida no n.º 1, alínea j), cobre os custos necessários para assegurar a disponibilidade e a faculdade de mobilização das capacidades rescEU no âmbito do Mecanismo da União em conformidade com o segundo parágrafo do presente número.
-
-A Comissão assegura que a assistência financeira referida no presente número corresponde no mínimo a 80 %, e no máximo a 90 %, do custo total estimado necessário para assegurar a disponibilidade e a faculdade de mobilização das capacidades rescEU no âmbito do Mecanismo da União. O montante remanescente é suportado pelos Estados-Membros nos quais as capacidades rescEU estão baseadas. O custo total estimado para cada tipo de capacidade da rescEU é definido por meio de atos de execução adotados nos termos do artigo 32.º, n.º 1, alínea g). Os custos totais estimados são calculados tendo em conta as categorias de custos elegíveis constantes do anexo I-A.
+3. A assistência financeira à ação referida no n.º 1, alínea j), cobre todos os custos necessários para assegurar a disponibilidade e a faculdade de mobilização das capacidades do rescEU no âmbito do Mecanismo da União em conformidade com o segundo parágrafo do presente número. As categorias de custos elegíveis necessárias para assegurar a disponibilidade e a mobilização das capacidades do rescEU são as estabelecidas no anexo I-A.
 
 A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 30.º, a fim de alterar o anexo I-A relativo às categorias de custos elegíveis.
 
-A assistência financeira referida no presente número pode ser executada por meio de programas de trabalho plurianuais. No caso das ações com duração superior a um ano, as autorizações orçamentais podem ser repartidas em prestações anuais.
-
-4. No caso das capacidades criadas para fazer face a riscos com pouca probabilidade de ocorrência mas grande impacto, definidas por meio de atos de execução adotados nos termos do artigo 32.º, n.º 1, alínea h-A), a assistência financeira da União cobre todos os custos necessários para assegurar a disponibilidade e a faculdade de mobilização.
+3-A. A assistência financeira referida no presente artigo pode ser executada por meio de programas de trabalho plurianuais. No caso das ações com duração superior a um ano, as autorizações orçamentais podem ser repartidas em prestações anuais.
 
 5. Os custos a que se refere o n.º 3 podem consistir em custos por unidade, montantes fixos ou taxas fixas determinados por categoria ou tipo de capacidade, consoante o caso.

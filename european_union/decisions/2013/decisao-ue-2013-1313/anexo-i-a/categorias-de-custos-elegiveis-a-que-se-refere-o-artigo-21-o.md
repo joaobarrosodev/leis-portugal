@@ -1,4 +1,4 @@
-### Categorias de custos elegíveis relativamente ao cálculo dos custos totais estimados nos termos do artigo 21.º, n.º 3
+### Categorias de custos elegíveis a que se refere o artigo 21.º, n.º 3
 
 1. Custos de equipamento
 

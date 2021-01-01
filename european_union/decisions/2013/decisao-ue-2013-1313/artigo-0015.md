@@ -4,11 +4,13 @@
 
 2. Em situações excecionais de risco acrescido, os Estados-Membros podem também pedir assistência sob a forma de um pré-posicionamento e temporário de capacidades de resposta.
 
-3. Ao receber um pedido de assistência, a Comissão deve, consoante o caso e sem demora:
+3.
+
+Ao receber um pedido de assistência, a Comissão deve, consoante o caso e sem demora:
 
 a) Encaminhar o pedido para os pontos de contacto de outros Estados-Membros;
 
-b) Reunir informações validadas sobre a situação, em colaboração com os Estados-Membros afetados, e comunicá-las aos Estados-Membros;
+b) Reunir e analisar informações validadas sobre a situação, em colaboração com o Estado-Membro afetado, com o objetivo de gerar um conhecimento comum da situação e da correspondente resposta, e comunicá-las diretamente aos Estados-Membros;
 
 c) Formular recomendações, em consulta com o Estado-Membro requerente, para a prestação de assistência através do Mecanismo da União, com base nas necessidades no terreno e em quaisquer planos preestabelecidos relevantes a que se refere o artigo 10.º, n.º 1, convidar os Estados-Membros a mobilizar capacidades específicas e a facilitar a coordenação da assistência requerida; e
 

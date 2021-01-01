@@ -10,6 +10,8 @@ Para efeitos da presente decisão entende-se por:
 
 4. "Prevenção": qualquer ação que tenha em vista reduzir os riscos ou minorar as consequências adversas das catástrofes para as pessoas, o ambiente e os bens, incluindo o património cultural;
 
+4-A. "Objetivos da União em matéria de resiliência às catástrofes": objetivos não vinculativos estabelecidos no domínio da proteção civil para apoiar ações de prevenção e de preparação com o objetivo de melhorar a capacidade de resistência da União e dos seus Estados-Membros em face dos efeitos de uma catástrofe que cause, ou seja suscetível de causar, efeitos transnacionais em diversos países;
+
 5. "Alerta precoce": a comunicação efetiva e atempada de informações que permitam tomar medidas para evitar ou reduzir os riscos e as consequências adversas de catástrofes e facilitar a preparação para uma resposta eficaz;
 
 6. "Módulo": uma combinação predefinida, autossuficiente e autónoma de capacidades dos Estados-Membros, disponibilizadas em função de missões e necessidades, ou uma equipa operacional móvel dos Estados-Membros constituída por um conjunto de meios humanos e materiais, definida em termos da sua capacidade de intervenção ou das missões a desempenhar;
