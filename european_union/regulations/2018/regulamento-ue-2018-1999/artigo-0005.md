@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Processo de fixação dos contributos dos Estados-Membros no domínio da energia renovável
 
-1. Nos seus contributos para a sua quota de energia de fontes renováveis no consumo final bruto de energia em 2030 e no último ano do período abrangido pelos planos nacionais subsequentes, nos termos no artigo 4.º, alínea a), ponto 2, cada Estado-Membro deve ter em conta todos os seguintes elementos:
+1.
+
+Nos seus contributos para a sua quota de energia de fontes renováveis no consumo final bruto de energia em 2030 e no último ano do período abrangido pelos planos nacionais subsequentes, nos termos no artigo 4.º, alínea a), ponto 2, cada Estado-Membro deve ter em conta todos os seguintes elementos:
 
 a) As medidas previstas na Diretiva (UE) 2018/2001;
 
@@ -10,7 +12,7 @@ c) Outras medidas existentes para promover a energia renovável no Estado-Membro
 
 d) A meta vinculativa nacional da energia de fontes renováveis para 2020 no seu consumo final bruto de energia, fixada no anexo I da Diretiva (UE) 2018/2001.
 
-e) Quaisquer circunstâncias relevantes que afetem a implantação de energia renovável, como: i) implantação equitativa em toda a União, ii) condições económicas e potencial económico, incluindo o PIB per capita, iii) potencial para uma implantação custo-eficaz da energia renovável, iv) barreiras geográficas, ambientais e naturais, incluindo os de zonas e regiões não interconectadas, v) o nível de interligação de energia entre Estados-Membros, vi) outras circunstâncias relevantes, em particular os esforços precoces.
+e) Quaisquer circunstâncias relevantes que afetem a implantação de energia renovável, como:
 
 i) implantação equitativa em toda a União,
 

@@ -164,74 +164,184 @@
 
 [Artigo 59.º — Entrada em vigor](artigo-0059.md)
 
+## ANEXO I
+
+### REGIME GERAL PARA OS PLANOS NACIONAIS INTEGRADOS EM MATÉRIA DE ENERGIA E DE CLIMA
+
+#### Parte 1
+
+[Regime geral](anexo-i/regime-geral.md)
+
+#### Parte 2
+
+[Lista dos parâmetros e variáveis a comunicar na Secção B dos planos nacionais (^28^) (^29^) (^30^) (^31^)](anexo-i/lista-dos-parametros-e-variaveis-a-comunicar-na-seccao-b-dos.md)
+
+## ANEXO II
+
+[CONTRIBUTOS NACIONAIS PARA A QUOTA DE ENERGIA DE FONTES RENOVÁVEIS NO CONSUMO FINAL BRUTO DE ENERGIA EM 2030](anexo-ii/contributos-nacionais-para-a-quota-de-energia-de-fontes-reno.md)
+
+## ANEXO III
+
+[NOTIFICAÇÃO DAS MEDIDAS E METODOLOGIAS DOS ESTADOS-MEMBROS PARA APLICAR O ARTIGO 7.º DA DIRETIVA 2012/27/UE](anexo-iii/notificacao-das-medidas-e-metodologias-dos-estados-membros-p.md)
+
+[1. Cálculo do nível do requisito de economias de energia a alcançar em todo o período de 1 de janeiro de 2021 a 31 de dezembro de 2030, que mostre o modo como são tidos em consideração os seguintes elementos:](anexo-iii/1-calculo-do-nivel-do-requisito-de-economias-de-energia-a-al.md)
+
+[2. Os Estados-Membros que decidam utilizar uma das possibilidades previstas no artigo 7.º, n.º 2, da Diretiva 2012/27/UE devem também notificar o seu cálculo do nível do requisito de economias de energia a alcançar em todo o período de 1 de janeiro de 2021 a 31 de dezembro de 2030, que mostre o modo como são tidos em consideração os seguintes elementos:](anexo-iii/2-os-estados-membros-que-decidam-utilizar-uma-das-possibilid.md)
+
+[3. Medidas políticas destinadas a cumprir o requisito em matéria de economias a que se refere o artigo 7.º, n.º 1, da Diretiva 2012/27/UE:](anexo-iii/3-medidas-politicas-destinadas-a-cumprir-o-requisito-em-mate.md)
+
+[4. Metodologia de cálculo para as medidas notificadas no âmbito dos artigos 7.º-A e 7.º-B e do artigo 20.º, n.º 6, da Diretiva 2012/27/UE (exceto para as medidas de tributação):](anexo-iii/4-metodologia-de-calculo-para-as-medidas-notificadas-no-ambi.md)
+
+[5. Monitorização e verificação](anexo-iii/5-monitorizacao-e-verificacao.md)
+
+## ANEXO IV
+
+### QUADRO GERAL DAS ESTRATÉGIAS DE LONGO PRAZO
+
+[1. PANORAMA E PROCESSO DE DESENVOLVIMENTO DAS ESTRATÉGIAS](anexo-iv/1-panorama-e-processo-de-desenvolvimento-das-estrategias.md)
+
+[2. CONTEÚDO](anexo-iv/2-conteudo.md)
+
+[3. FINANCIAMENTO](anexo-iv/3-financiamento.md)
+
+#### 4. AVALIAÇÃO DE IMPACTO DOS ASPETOS SOCIOECONÓMICOS
+
+[5. ANEXOS (conforme necessário)](anexo-iv/5-anexos-conforme-necessario.md)
+
+## ANEXO V
+
+### INFORMAÇÕES DOS INVENTÁRIOS DE GEE
+
+[Parte 1](anexo-v/parte-1.md)
+
+[Parte 2](anexo-v/parte-2.md)
+
+#### Parte 3
+
+[Metodologias para a monitorização e a comunicação no setor LULUCF](anexo-v/metodologias-para-a-monitorizacao-e-a-comunicacao-no-setor-l.md)
+
+#### Parte 4
+
+[Indicadores do inventário](anexo-v/indicadores-do-inventario.md)
+
+## ANEXO VI
+
+[INFORMAÇÕES SOBRE POLÍTICAS E MEDIDAS NO DOMÍNIO DAS EMISSÕES DE GEE](anexo-vi/informacoes-sobre-politicas-e-medidas-no-dominio-das-emissoe.md)
+
+## ANEXO VII
+
+[INFORMAÇÕES SOBRE PROJEÇÕES NO DOMÍNIO DAS EMISSÕES DE GEE](anexo-vii/informacoes-sobre-projecoes-no-dominio-das-emissoes-de-gee.md)
+
+## ANEXO VIII
+
+### INFORMAÇÕES SOBRE AS AÇÕES DE ADAPTAÇÃO NACIONAIS, O APOIO FINANCEIRO E TECNOLÓGICO PRESTADO A PAÍSES EM DESENVOLVIMENTO E AS RECEITAS DAS VENDAS EM LEILÃO
+
+#### Parte 1
+
+[Apresentação de relatórios sobre ações de adaptação](anexo-viii/apresentacao-de-relatorios-sobre-acoes-de-adaptacao.md)
+
+#### Parte 2
+
+[Apresentação de relatórios sobre o apoio prestado a países em desenvolvimento](anexo-viii/apresentacao-de-relatorios-sobre-o-apoio-prestado-a-paises-e.md)
+
+#### Parte 3
+
+[Apresentação de relatórios sobre as receitas provenientes das vendas em leilão](anexo-viii/apresentacao-de-relatorios-sobre-as-receitas-provenientes-da.md)
+
+## ANEXO IX
+
+### OBRIGAÇÕES DE COMUNICAÇÃO DE INFORMAÇÕES SUPLEMENTARES
+
+#### Parte 1
+
+[Obrigações de comunicação de informações suplementares no domínio da energia renovável](anexo-ix/obrigacoes-de-comunicacao-de-informacoes-suplementares-no-do.md)
+
+#### Parte 2
+
+[Obrigações de comunicação de informações suplementares no domínio da eficiência energética](anexo-ix/obrigacoes-de-comunicacao-de-informacoes-suplementares-no-do-2.md)
+
+## ANEXO X
+
+[RELATÓRIO SOBRE A SUSTENTABILIDADE DA BIOENERGIA DA UNIÃO](anexo-x/relatorio-sobre-a-sustentabilidade-da-bioenergia-da-uniao.md)
+
+## ANEXO XI
+
+[REGIMES VOLUNTÁRIOS RELATIVAMENTE AOS QUAIS A COMISSÃO ADOTOU UMA DECISÃO NOS TERMOS DO ARTIGO 30.º N.º 4, DA DIRETIVA 2018/2001](anexo-xi/regimes-voluntarios-relativamente-aos-quais-a-comissao-adoto.md)
+
+## ANEXO XII
+
+[SISTEMAS DE INVENTÁRIO NACIONAIS](anexo-xii/sistemas-de-inventario-nacionais.md)
+
+## ANEXO XIII
+
+[TABELA DE CORRESPONDÊNCIA](anexo-xiii/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2018328PT.01000101-E0001) [JO C 246 de 28.7.2017, p. 34](http://publications.europa.eu/resource/oj/JOC_2017_246_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2009/125/CE do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativa à criação de um quadro para definir os requisitos de conceção ecológica dos produtos relacionados com o consumo de energia (JO L 285 de 31.10.2009, p. 10).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2018328PT.01000101-E0002) [JO C 342 de 12.10.2017, p. 111](http://publications.europa.eu/resource/oj/JOC_2017_342_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho, de 4 de julho de 2017, que estabelece um regime de etiquetagem energética e que revoga a Diretiva 2010/30/UE (JO L 198 de 28.7.2017, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2018328PT.01000101-E0003) Posição do Parlamento Europeu de 13 de novembro de 2018 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 4 de dezembro de 2018.
+> ([^*1^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).».
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2018328PT.01000101-E0004) Diretiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção da utilização de energia proveniente de fontes renováveis que altera e subsequentemente revoga as Diretivas 2001/77/CE e 2003/30/CE ([JO L 140 de 5.6.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC)).
+> ([^*2^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).»;
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2018328PT.01000101-E0005) Diretiva 2012/27/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativa à eficiência energética, que altera as Diretivas 2009/125/CE e 2010/30/UE e revoga as Diretivas 2004/8/CE e 2006/32/CE ([JO L 315 de 14.11.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_315_R_TOC)).
+> ([^*3^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).».
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2018328PT.01000101-E0006) Decisão (UE) 2016/1841 do Conselho, de 5 de outubro de 2016, relativa à celebração, em nome da União Europeia, do Acordo de Paris adotado no âmbito da Convenção-Quadro das Nações Unidas sobre Alterações Climáticas ([JO L 282 de 19.10.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_282_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Garantir a coerência com estratégias de longo prazo nos termos do artigo 15.º.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2018328PT.01000101-E0007) Decisão 2002/358/CE do Conselho, de 25 de abril de 2002, relativa à aprovação, em nome da Comunidade Europeia, do Protocolo de Quioto da Convenção-Quadro das Nações Unidas sobre as alterações climáticas e ao cumprimento conjunto dos respetivos compromissos ([JO L 130 de 15.5.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_130_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) De acordo com o Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias e que revoga a Decisão n.º 1364/2006/CE e altera os Regulamentos (CE) n.º 713/2009, (CE) n.º 714/2009 e (CE) n.º 715/2009 (JO L 115 de 25.4.2013, p. 39).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2018328PT.01000101-E0008) Diretiva (UE) 2016/2284 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa à redução das emissões nacionais de certos poluentes atmosféricos, que altera a Diretiva 2003/35/CE e revoga a Diretiva 2001/81/CE ([JO L 344 de 17.12.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_344_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) No planeamento dessas medidas, os Estados-Membros deverão ter em conta o fim do ciclo de vida das instalações existentes e o potencial para repotenciação.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2018328PT.01000101-E0009) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE ([JO L 165 de 18.6.2013, p. 13](http://publications.europa.eu/resource/oj/JOL_2013_165_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Nos termos do artigo 2.º-A da Diretiva 2010/31/UE.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2018328PT.01000101-E0010) Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade e que altera a Diretiva 96/61/CE do Conselho ([JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Nos termos do artigo 18.º da Diretiva 2012/27/UE.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2018328PT.01000101-E0011) Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho, de 18 de janeiro de 2006, relativo ao Registo Europeu das Emissões e Transferências de Poluentes e que altera as Diretivas 91/689/CEE e 96/61/CE do Conselho ([JO L 33 de 4.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_033_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Nos termos do artigo 8.º da Diretiva 2012/27/UE.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc12-L_2018328PT.01000101-E0012) Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia ([JO L 304 de 14.11.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_304_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Nos termos dos artigos 12.º e 17.º da Diretiva 2012/27/UE.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc13-L_2018328PT.01000101-E0013) Regulamento (UE) n.º 517/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos gases fluorados com efeito de estufa e que revoga o Regulamento (CE) n.º 842/2006 ([JO L 150 de 20.5.2014, p. 195](http://publications.europa.eu/resource/oj/JOL_2014_150_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Nos termos do artigo 19.º da Diretiva 2012/27/UE.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc14-L_2018328PT.01000101-E0014) Diretiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente ([JO L 197 de 21.7.2001, p. 30](http://publications.europa.eu/resource/oj/JOL_2001_197_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Nos termos do artigo 15.º, n.º 2 da Diretiva 2012/27/UE.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc15-L_2018328PT.01000101-E0015) Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias e que revoga a Decisão n.º 1364/2006/CE e altera os Regulamentos (CE) n.º 713/2009, (CE) n.º 714/2009 e (CE) n.º 715/2009 ([JO L 115 de 25.4.2013, p. 39](http://publications.europa.eu/resource/oj/JOL_2013_115_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0015)) As políticas e medidas devem refletir o princípio da prioridade à eficiência energética.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc16-L_2018328PT.01000101-E0016) Regulamento (UE) 2018/842 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo às reduções anuais obrigatórias das emissões de gases com efeito de estufa pelos Estados-Membros entre 2021 e 2030 como contributo para a ação climática a fim de cumprir os compromissos assumidos no âmbito do Acordo de Paris e que altera o Regulamento (UE) n.º 525/2013 ([JO L 156 de 19.6.2018, p. 26](http://publications.europa.eu/resource/oj/JOL_2018_156_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Será garantida a coerência com os planos preventivos de ação e de emergência no âmbito do Regulamento (UE) 2017/1938 do Parlamento Europeu e Conselho, de 25 de outubro de 2017, relativo a medidas destinadas a garantir a segurança do aprovisionamento de gás e que revoga o Regulamento (UE) n.º 994/2010 (JO L 280 de 28.10.2017, p. 1) e os planos de preparação para os riscos no âmbito do Regulamento (UE) 2018/2001 [proposta COM(2016) 862 relativo à preparação para os riscos no setor da eletricidade e que revoga a Diretiva 2005/89/CE].
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc17-L_2018328PT.01000101-E0017) Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à inclusão das emissões e remoções de gases com efeito de estufa resultantes das atividades relacionadas com o uso do solo, a alteração do uso do solo e as florestas no quadro relativo ao clima e à energia para 2030 e que altera o Regulamento (UE) n.º 525/2013 e a Decisão n.º 529/2013/UE ([JO L 156 de 19.6.2018, p. 1](http://publications.europa.eu/resource/oj/JOL_2018_156_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0017)) As políticas e medidas devem refletir o princípio da prioridade à eficiência energética.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc18-L_2018328PT.01000101-E0018) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias ([JO L 87 de 31.3.2009, p. 164](http://publications.europa.eu/resource/oj/JOL_2009_087_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Que não os grupos regionais PIC estabelecidos no âmbito do Regulamento (UE) n.º 347/2013.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc19-L_2018328PT.01000101-E0019) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia proveniente de fontes renováveis (ver página 82 do presente Jornal Oficial).
+> ([^16^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Que não os grupos regionais PIC estabelecidos no âmbito do Regulamento (UE) n.º 347/2013.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc20-L_2018328PT.01000101-E0020) Regulamento (UE) n.º 377/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, que cria o programa Copernicus e revoga o Regulamento (UE) n.º 911/2010 ([JO L 122 de 24.4.2014, p. 44](http://publications.europa.eu/resource/oj/JOL_2014_122_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0020)) De acordo com o artigo 15.º, n.º 8 da Diretiva 2012/27/UE.
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc21-L_2018328PT.01000101-E0021) Decisão n.º 406/2009/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa aos esforços a realizar pelos Estados-Membros para redução das suas emissões de gases com efeito de estufa a fim de respeitar os compromissos de redução das emissões de gases com efeito de estufa da Comunidade até 2020 ([JO L 140 de 5.6.2009, p. 136](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Consulte a parte 2 para obter uma lista detalhada dos parâmetros e variáveis a comunicar na secção B do plano.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc22-L_2018328PT.01000101-E0022) [JO L 123 de 12.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_123_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0022)) A situação atual deve refletir a data de apresentação do plano nacional (ou a data disponível mais recente). As políticas e medidas existentes compreendem as políticas e medidas aplicadas e as adotadas. As políticas e medidas adotadas são aquelas que foram objeto de uma decisão governamental oficial na data de apresentação do plano nacional, existindo um compromisso claro para avançar com a sua aplicação. As políticas e medidas aplicadas são aquelas às quais, na data de apresentação do plano nacional integrado em matéria de energia e de clima ou do relatório nacional integrado de progresso em matéria de energia e de clima, se aplicam uma ou mais das seguintes afirmações: está em vigor legislação europeia ou legislação nacional diretamente aplicável, foram celebrados um ou mais acordos voluntários, foram atribuídos recursos financeiros, foram mobilizados recursos humanos.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc23-L_2018328PT.01000101-E0023) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^20^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0023)) A seleção de fatores exógenos pode ser baseada nas hipóteses efetuadas no cenário de referência da UE de 2016 ou noutros cenários posteriores para as mesmas variáveis. Para além disso, os resultados específicos dos Estados-Membros para o cenário de referência da UE de 2016, bem como os resultados dos cenários posteriores, podem ainda ser uma fonte de informação útil para a elaboração de projeções nacionais com base nas políticas e medidas e avaliações de impacto existentes.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc24-L_2018328PT.01000101-E0024) Diretiva 94/22/CE do Parlamento Europeu e do Conselho, de 30 de maio de 1994, relativa às condições de concessão e de utilização das autorizações de prospeção, pesquisa e produção de hidrocarbonetos ([JO L 164 de 30.6.1994, p. 3](http://publications.europa.eu/resource/oj/JOL_1994_164_R_TOC)).
+> ([^21^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0024)) Nos termos do artigo 14.º, n.º 1, da Diretiva 2012/27/UE.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc25-L_2018328PT.01000101-E0025) Diretiva 98/70/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 1998, relativa à qualidade da gasolina e do combustível para motores diesel e que altera a Diretiva 93/12/CEE do Conselho ([JO L 350 de 28.12.1998, p. 58](http://publications.europa.eu/resource/oj/JOL_1998_350_R_TOC)).
+> ([^22^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0025)) Esta projeção de referência baseada no *statu quo* deve constituir a base para a meta de consumo de energia final e primária para 2030, que é descrita no ponto 2.3., e para os fatores de conversão.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc26-L_2018328PT.01000101-E0026) Diretiva 2009/31/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa ao armazenamento geológico de dióxido de carbono e que altera a Diretiva 85/337/CEE do Conselho, as Diretivas 2000/60/CE, 2001/80/CE, 2004/35/CE, 2006/12/CE e 2008/1/CE e o Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho ([JO L 140 de 5.6.2009, p. 114](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC)).
+> ([^23^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0026)) Com referência aos panoramas das infraestruturas de transporte existentes realizados pelos operadores de redes de transporte (ORT).
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc27-L_2018328PT.01000101-E0027) Regulamento (CE) n.º 663/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece um programa de concessão de apoio financeiro comunitário a projetos no domínio da energia para o relançamento da economia ([JO L 200 de 31.7.2009, p. 31](http://publications.europa.eu/resource/oj/JOL_2009_200_R_TOC)).
+> ([^24^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0027)) Com referência aos planos nacionais de desenvolvimento da rede e aos planos de investimento regionais dos ORT.
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc28-L_2018328PT.01000101-E0028) Regulamento (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo às condições de acesso às redes de transporte de gás natural e que revoga o Regulamento (CE) n.º 1775/2005 ([JO L 211 de 14.8.2009, p. 36](http://publications.europa.eu/resource/oj/JOL_2009_211_R_TOC)).
+> ([^25^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0028)) Com referência aos panoramas das infraestruturas de transporte existentes realizados pelos ORT.
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc29-L_2018328PT.01000101-E0029) Diretiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece regras comuns para o mercado interno do gás natural e que revoga a Diretiva 2003/55/CE ([JO L 211 de 14.8.2009, p. 94](http://publications.europa.eu/resource/oj/JOL_2009_211_R_TOC)).
+> ([^26^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0029)) Com referência aos planos nacionais de desenvolvimento da rede e aos planos de investimento regionais dos ORT.
 
-> [(^30^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc30-L_2018328PT.01000101-E0030) Diretiva 2009/119/CE do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e/ou de produtos petrolíferos ([JO L 265 de 9.10.2009, p. 9](http://publications.europa.eu/resource/oj/JOL_2009_265_R_TOC)).
+> ([^27^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0030)) As políticas e medidas planeadas são opções em discussão, sendo realista a hipótese de serem adotadas e aplicadas após a data de apresentação do plano nacional. As projeções resultantes descritas na secção 5.1.i deverão, por conseguinte, incluir não só as políticas e medidas aplicadas e adotadas (projeções com base nas políticas e medidas existentes), mas também as políticas e medidas planeadas.
 
-> [(^31^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc31-L_2018328PT.01000101-E0031) Diretiva 2010/31/UE do Parlamento Europeu e do Conselho, de 19 de maio de 2010, relativa ao desempenho energético dos edifícios ([JO L 153 de 18.6.2010, p. 13](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC)).
+> ([^28^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Para o plano que abrange o período 2021-2030: as tendências de cada parâmetro/variável da lista para 2005-2040 (2005-2050 se aplicável), incluindo o ano de 2030 em intervalos de cinco anos, devem ser comunicadas nas secções 4 e 5. Indicar o parâmetro baseado em hipóteses exógenas vs. o resultante da modelização.
 
-> [(^32^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc32-L_2018328PT.01000101-E0032) Diretiva 2013/30/UE do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativa à segurança das operações *offshore* de petróleo e gás e que altera a Diretiva 2004/35/CE ([JO L 178 de 28.6.2013, p. 66](http://publications.europa.eu/resource/oj/JOL_2013_178_R_TOC)).
+> ([^29^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0032)) Na medida do possível, os dados e as projeções comunicados devem ter como base os dados EUROSTAT e a metodologia utilizada para comunicar as estatísticas europeias no âmbito do direito setorial aplicável, e devem ser coerentes com esses dados e essa metodologia, uma vez que as estatísticas europeias são a fonte principal dos dados estatísticos utilizados para a apresentação de relatórios e a monitorização, de acordo com o Regulamento (CE) n.º 223/2009 relativo às Estatísticas Europeias.
 
-> [(^33^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc33-L_2018328PT.01000101-E0033) Diretiva (UE) 2015/652 do Conselho, de 20 de abril de 2015, que estabelece métodos de cálculo e requisitos em matéria de apresentação de relatórios nos termos da Diretiva 98/70/CE do Parlamento Europeu e do Conselho relativa à qualidade da gasolina e do combustível para motores diesel ([JO L 107 de 25.4.2015, p. 26](http://publications.europa.eu/resource/oj/JOL_2015_107_R_TOC)).
+> ([^30^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0033)) Nota: todas as projeções devem ser realizadas com base em preços constantes (preços de 2016 como ano de base).
 
-> [(^34^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc34-L_2018328PT.01000101-E0034) Diretiva 2009/125/CE do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativa à criação de um quadro para definir os requisitos de conceção ecológica dos produtos relacionados com o consumo de energia ([JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC)).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntc35-L_2018328PT.01000101-E0035) Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho, de 4 de julho de 2017, que estabelece um regime de etiquetagem energética e que revoga a Diretiva 2010/30/UE ([JO L 198 de 28.7.2017, p. 1](http://publications.europa.eu/resource/oj/JOL_2017_198_R_TOC)).
+> ([^31^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0034)) A Comissão irá fornecer recomendações para os parâmetros principais a utilizar nas projeções, pelo menos no respeitante aos preços de importação do petróleo, do gás e do carvão, bem como os preços do carbono no CELE.

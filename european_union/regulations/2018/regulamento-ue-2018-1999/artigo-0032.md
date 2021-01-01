@@ -14,13 +14,15 @@ No domínio da eficiência energética, a Comissão deve propor medidas e exerce
 
 No domínio da eficiência energética, essas medidas adicionais podem, em particular, aumentar a eficiência energética de:
 
-a) Produtos, de acordo com a Diretiva 2009/125/CE do Parlamento Europeu e do Conselho [([^34])](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntr34-L_2018328PT.01000101-E0034) e o Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho [([^35])](http://publications.europa.eu/resource/cellar/c6980a60-04e7-11e9-adde-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2018328PT.01000101-E0035);
+a) Produtos, de acordo com a Diretiva 2009/125/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0001)) e o Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 b) Edifícios, de acordo com as Diretivas 2010/31/UE e 2012/27/UE; e
 
 c) Transportes.
 
-3. Se, no domínio da energia renovável a Comissão concluir, com base na sua avaliação nos termos do artigo 29.º, n.^os^ 1 e 2, que em 2022, 2025 e 2027 não foram atingidos um ou mais dos pontos de referência da trajetória indicativa da União referidos no artigo 29.º, n.º 2, os Estados-Membros que nesses anos não tiverem atingido um ou mais dos pontos de referência nacionais referidos no artigo 4.º, n.º 2, alínea a), devem garantir a aplicação de medidas adicionais no prazo de um ano a contar da data de receção da avaliação da Comissão, a fim de corrigir o desvio em relação ao seu ponto de referência nacional, tais como:
+3.
+
+Se, no domínio da energia renovável a Comissão concluir, com base na sua avaliação nos termos do artigo 29.º, n.^os^ 1 e 2, que em 2022, 2025 e 2027 não foram atingidos um ou mais dos pontos de referência da trajetória indicativa da União referidos no artigo 29.º, n.º 2, os Estados-Membros que nesses anos não tiverem atingido um ou mais dos pontos de referência nacionais referidos no artigo 4.º, n.º 2, alínea a), devem garantir a aplicação de medidas adicionais no prazo de um ano a contar da data de receção da avaliação da Comissão, a fim de corrigir o desvio em relação ao seu ponto de referência nacional, tais como:
 
 a) Medidas nacionais para aumentar a implantação da energia renovável;
 

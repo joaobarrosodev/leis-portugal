@@ -40,7 +40,7 @@ Entende-se por:
 
 19) «Plano SET», o Plano Estratégico para as Tecnologias Energéticas definido na Comunicação da Comissão, de 15 de setembro de 2015, intitulada «Rumo a um Plano Estratégico Integrado para as Tecnologias Energéticas (SET): Acelerar a Transformação do Sistema Energético Europeu»;
 
-20) «Esforços precoces»: a) No contexto da avaliação de potenciais desvios entre as metas da União para 2030 em matéria de energia de fontes renováveis e os contributos coletivos dos Estados-Membros, o facto de um Estado-Membro atingir uma quota de energia de fontes renováveis superior à sua meta nacional vinculativa para 2020, como estabelecido no anexo I da Diretiva (UE) 2018/2001 ou o rápido avanço de um Estado-Membro no sentido do cumprimento da sua meta nacional vinculativa para 2020; b) No contexto das recomendações da Comissão baseadas na avaliação nos termos do artigo 29.º, n.º 1, alínea b), referente à energia de fontes renováveis, o rápido contributo de um Estado-Membro para a meta vinculativa da União de, pelo menos, 32 % de energia renovável em 2030, medida em relação aos pontos de referência nacionais para a energia renovável;
+20) «Esforços precoces»:
 
 a) No contexto da avaliação de potenciais desvios entre as metas da União para 2030 em matéria de energia de fontes renováveis e os contributos coletivos dos Estados-Membros, o facto de um Estado-Membro atingir uma quota de energia de fontes renováveis superior à sua meta nacional vinculativa para 2020, como estabelecido no anexo I da Diretiva (UE) 2018/2001 ou o rápido avanço de um Estado-Membro no sentido do cumprimento da sua meta nacional vinculativa para 2020;
 
