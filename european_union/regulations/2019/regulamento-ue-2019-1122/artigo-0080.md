@@ -6,7 +6,9 @@ O primeiro parágrafo aplica-se igualmente a quaisquer informações recolhidas 
 
 2. O administrador central e os administradores nacionais asseguram que todas as pessoas que estão ou estiveram ao seu serviço ou as entidades em quem são delegadas tarefas, bem como os peritos por elas mandatados, estão sujeitas à obrigação de sigilo profissional, não podendo divulgar quaisquer informações confidenciais que recebam no exercício das suas funções, sem prejuízo dos requisitos do direito penal ou fiscal nacional ou das outras disposições do presente regulamento.
 
-3. O administrador central ou o administrador nacional pode fornecer dados armazenados no Registo da União e no DOUE ou recolhidos nos termos do presente regulamento às seguintes entidades:
+3.
+
+O administrador central ou o administrador nacional pode fornecer dados armazenados no Registo da União e no DOUE ou recolhidos nos termos do presente regulamento às seguintes entidades:
 
 a) A polícia ou outra autoridade judicial ou responsável pela aplicação da lei e as autoridades fiscais de um Estado-Membro;
 
@@ -22,9 +24,9 @@ f) As autoridades competentes a que se refere o artigo 67.º da Diretiva (UE) n.
 
 g) As autoridades competentes a que se refere o artigo 22.º do Regulamento (UE) n.º 596/2014;
 
-h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho [([^22])](http://publications.europa.eu/resource/cellar/dec1f30b-9c9a-11e9-9d01-01aa75ed71a1.0018.03/DOC_1#ntr22-L_2019177PT.01000301-E0022);
+h) A Autoridade Europeia dos Valores Mobiliários e dos Mercados criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0006));
 
-i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/dec1f30b-9c9a-11e9-9d01-01aa75ed71a1.0018.03/DOC_1#ntr23-L_2019177PT.01000301-E0023);
+i) A Agência de Cooperação dos Reguladores da Energia criada pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 j) As autoridades de supervisão nacionais competentes;
 
@@ -46,7 +48,7 @@ O presente artigo não impede o administrador central e os administradores nacio
 
 6. A pedido destas, o administrador central pode facultar o acesso a dados de operação, que não permitam a identificação direta de pessoas específicas, às entidades referidas no n.º 3 para fins de investigação de padrões de operação suspeitos. As entidades a quem tenha sido concedido acesso podem comunicar padrões de transações suspeitos a outras entidades enumeradas no n.º 3.
 
-7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União e no DOUE para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/dec1f30b-9c9a-11e9-9d01-01aa75ed71a1.0018.03/DOC_1#ntr24-L_2019177PT.01000301-E0024). A Europol mantém a Comissão informada da utilização que fizer dos dados.
+7. A Europol obtém acesso permanente, só de leitura, aos dados armazenados no Registo da União e no DOUE para efeitos do artigo 18.º do Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e8143948-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0008)). A Europol mantém a Comissão informada da utilização que fizer dos dados.
 
 8. Os administradores nacionais disponibilizam, por meios protegidos, a todos os outros administradores nacionais e ao administrador central, o nome, a nacionalidade e a data e local de nascimento das pessoas a quem tenham recusado a abertura de uma conta em conformidade com o artigo 19.º, n.º 2, alíneas a), b) e c), ou cuja nomeação como representante autorizado tenham recusado em conformidade com o artigo 21.º, n.º 5, alíneas a) e b), bem como o nome, a nacionalidade e a data de nascimento dos titulares e dos representantes autorizados das contas às quais tenha sido suspenso o acesso em conformidade com o artigo 30.º, n.º 1, alínea c), n.º 2, alínea a), n.º 3, alíneas a) e b), e n.º 4, ou das contas que tenham sido encerradas em conformidade com o artigo 28.º. Os administradores nacionais asseguram que as informações são atualizadas e deixam de ser partilhadas quando os motivos que dão origem à partilha deixarem de se verificar. As informações não podem ser partilhadas durante mais de cinco anos.
 
