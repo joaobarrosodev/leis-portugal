@@ -38,9 +38,7 @@
 
 [2. CÓDIGO DE REFERÊNCIA ADMINISTRATIVO](anexo-ii/2-codigo-de-referencia-administrativo.md)
 
-[3. ESTADOS-MEMBROS](anexo-ii/3-estados-membros.md)
-
-[4. CÓDIGOS DOS PAÍSES](anexo-ii/4-codigos-dos-paises.md)
+[3. CÓDIGOS DOS PAÍSES](anexo-ii/3-codigos-dos-paises.md)
 
 [5. NÚMERO DE REFERÊNCIA DA ESTÂNCIA ADUANEIRA (COR)](anexo-ii/5-numero-de-referencia-da-estancia-aduaneira-cor.md)
 
@@ -62,6 +60,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3c4c7aaa-57ba-11ea-8b81-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/2faac03b-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3c4c7aaa-57ba-11ea-8b81-01aa75ed71a1.0019.03/DOC_1#src.E0008)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.
+> ([^2^](http://publications.europa.eu/resource/cellar/2faac03b-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento de Execução (UE) 2020/1470 da Comissão, de 12 de outubro de 2020, relativo à nomenclatura dos países e territórios para as estatísticas europeias sobre o comércio internacional de mercadorias e à discriminação geográfica de outras estatísticas das empresas (JO L 334 de 13.10.2020, p. 2).
