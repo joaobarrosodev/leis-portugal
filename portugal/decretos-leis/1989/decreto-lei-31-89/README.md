@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-07-01 | Decreto-Lei n.º 232/91 |
 | 1993-01-01 | Decreto-Lei n.º 290/92 |
 | 2009-01-01 | Lei n.º 64-A/2008 |
+| 2021-01-01 | Lei n.º 47/2020 |
