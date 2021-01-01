@@ -8,4 +8,6 @@
 
 4 - Com exceção dos abrangidos pelo n.º 1 do artigo anterior, os enfermeiros que se encontrem nomeados em regime de comissão de serviço ou detenham um contrato em comissão de serviço para o exercício de funções de chefia, mantêm o direito ao suplemento remuneratório no montante de (euro) 200, fixado no n.º 1 do artigo 4.º do Decreto-Lei n.º 122/2010, de 11 de novembro, alterado pelo Decreto-Lei n.º 27/2018, de 27 de abril, até que venha a ser desenvolvido, e concluído, um procedimento de seleção destinado à ocupação do posto de trabalho para a categoria de enfermeiro gestor, cuja caraterização corresponda às funções que presentemente desenvolvem.
 
-> Nota: [Artigo 8.º, Lei n.º 51/2025 - Diário da República n.º 68/2025, Série I de 2025-04-07](https://diariodarepublica.pt/dr/detalhe/lei/51-2025-913947253) A alteração introduzida ao presente artigo entra em vigor com o Orçamento do Estado para 2026.
+5 - Para efeitos do disposto no n.º 3 do artigo anterior, os trabalhadores enfermeiros são posicionados na respetiva tabela remuneratória, em nível remuneratório não inferior ao da primeira posição da categoria de enfermeiro especialista para que transitam, correspondente ao somatório da remuneração base auferida acrescida do montante de 150 (euro).
+
+> Alterado pelo/a Artigo 438.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
