@@ -34,6 +34,8 @@ p) As mais-valias resultantes da transmissão onerosa de partes de capital ou de
 
 2 - Entende-se por estabelecimento estável qualquer instalação fixa ou representação permanente através da qual seja exercida uma das atividades previstas no artigo 3.º
 
-3 - É aplicável ao IRS o disposto nos n.os 4 e 5 do artigo 4.º e nos n.os 2 a 9 do artigo 5.º ambos do Código do IRC, com as necessárias adaptações.
+3 - É aplicável ao IRS o disposto nos n.os 4 e 5 do artigo 4.º e nos n.os 2 a 11 do artigo 5.º, ambos do Código do IRC, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 364.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
