@@ -2,7 +2,7 @@
 
 1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. O poder de adotar os atos delegados a que se refere o artigo 6.º, n.^os^ 5 e 6, o artigo 12.º, n.º 5, o artigo 17.º, n.º 2, terceiro parágrafo, o artigo 17.º, n.º 3, [**►M1**](http://publications.europa.eu/resource/celex/32016R1011) artigo 19.º, n.^os^ 13 e 14.º, e artigo 38.º **◄**, é conferido à Comissão por um prazo indeterminado a partir de 2 de julho de 2014.
+2. O poder de adotar atos delegados referido no artigo 6.º, n.º ^s^ 5 e 6, no artigo 12.º, n.º 5, no artigo 17.º, n.º 2, terceiro parágrafo, no artigo 17.º, n.º 3, no artigo 19.º, n.º ^s^ 13 e 14 e no artigo 38.º, é conferido à Comissão por um prazo de cinco anos a contar de 31 de dezembro de 2019. A Comissão elabora um relatório relativo à delegação de poderes pelo menos nove meses antes do final do prazo de cinco anos. A delegação de poderes é tacitamente prorrogada por períodos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada prazo.
 
 3. A delegação de poderes a que se refere o artigo 6.º, n.^os^ 5 e 6, o artigo 12.º, n.º 5, o artigo 17.º, n.º 2, terceiro parágrafo, o artigo 17.º, n.º 3 [**►M1**](http://publications.europa.eu/resource/celex/32016R1011) artigo 19.º, n.^os^ 13 e 14.º, e artigo 38.º **◄**, pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 

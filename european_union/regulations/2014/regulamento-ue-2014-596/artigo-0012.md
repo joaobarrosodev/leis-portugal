@@ -1,6 +1,8 @@
 ###### Artigo 12.º — Manipulação de mercado
 
-1. Para efeitos do presente regulamento, manipulação de mercado engloba as seguintes atividades:
+1.
+
+Para efeitos do presente regulamento, manipulação de mercado engloba as seguintes atividades:
 
 a) Realizar uma operação, colocar uma ordem ou qualquer outra conduta que:
 
@@ -14,11 +16,13 @@ c) Divulgar informações através dos meios de comunicação social, incluindo 
 
 d) Transmitir informações falsas ou enganosas ou facultar dados falsos ou enganosos relativamente a um índice de referência, quando a pessoa que transmitiu a informação ou facultou os dados sabia ou devia saber que eram falsos ou enganosos, ou qualquer outra conduta que manipule o cálculo de um índice de referência.
 
-2. Considera-se como manipulação de mercado, entre outros, a seguinte conduta:
+2.
+
+Considera-se como manipulação de mercado, entre outros, a seguinte conduta:
 
 a) O facto de uma pessoa, ou pessoas agindo de forma concertada, assegurarem uma posição dominante sobre a oferta [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) ou a procura de um instrumento financeiro, contratos de mercadorias à vista com ele relacionados ou produtos leiloados**◄** baseados em licenças de emissão, tendo, ou sendo idónea para ter, por efeito a fixação, de forma direta ou indireta, de preços de compra ou de venda ou que crie, ou seja idónea para criar, outras condições de negociação não equitativas;
 
-[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) b) Comprar ou vender instrumentos financeiros no momento da abertura ou do fecho do mercado tendo, ou sendo idónea para ter, por efeito induzir em erro**◄** os investidores que agem com base nos preços apresentados, incluindo os preços de abertura ou de fecho;
+►C2 b) Comprar ou vender instrumentos financeiros no momento da abertura ou do fecho do mercado tendo, ou sendo idónea para ter, por efeito induzir em erro**◄** os investidores que agem com base nos preços apresentados, incluindo os preços de abertura ou de fecho;
 
 c) Colocar ordens numa plataforma de negociação, incluindo o seu cancelamento ou alteração, por meio de qualquer mecanismo de negociação, incluindo meios eletrónicos como estratégias de negociação algorítmica e de alta frequência [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), tendo um dos efeitos referidos no n.º 1, alíneas a) ou b), ao:**◄**
 

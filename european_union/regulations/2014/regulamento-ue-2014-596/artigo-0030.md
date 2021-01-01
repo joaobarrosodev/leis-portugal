@@ -1,6 +1,8 @@
 ###### Artigo 30.º — Sanções administrativas e outras medidas administrativas
 
-1. Sem prejuízo de quaisquer sanções penais e sem prejuízo dos poderes de supervisão das autoridades competentes, em conformidade com o artigo 23.º, os Estados-Membros devem, em conformidade com a legislação nacional, atribuir às autoridades competentes os poderes para aplicarem sanções e outras medidas administrativas adequadas, pelo menos, no caso das seguintes infrações:
+1.
+
+Sem prejuízo de quaisquer sanções penais e sem prejuízo dos poderes de supervisão das autoridades competentes, em conformidade com o artigo 23.º, os Estados-Membros devem, em conformidade com a legislação nacional, atribuir às autoridades competentes os poderes para aplicarem sanções e outras medidas administrativas adequadas, pelo menos, no caso das seguintes infrações:
 
 a) Violação dos deveres previstos nos artigos 14.º e 15.º, artigo 16.º, n.^os^ 1 e 2, artigo 17.º, n.^os^ 1, 2, 4, 5 e 8, artigo 18.º, n.^os^ 1 a 6, artigo 19.º, n.^os^ 1, 2, 3, 5, 6, 7 e 11, e artigo 20.º, n.º 1; e
 
@@ -10,7 +12,9 @@ Os Estados-Membros podem decidir não prever regras em matéria de sanções adm
 
 Até 3 de julho de 2016, os Estados-Membros devem notificar detalhadamente a Comissão e a ESMA as regras a que se referem o primeiro e o segundo parágrafos. Devem notificar, de imediato, a Comissão e a ESMA sobre qualquer alteração subsequente às mesmas.
 
-2. Os Estados-Membros devem, em conformidade com a legislação nacional, atribuir às autoridades competentes poderes para aplicarem as seguintes sanções administrativas e adotarem pelo menos as seguintes medidas administrativas, no caso de uma infração referida no n.º 1, primeiro parágrafo, alínea a):
+2.
+
+Os Estados-Membros devem, em conformidade com a legislação nacional, atribuir às autoridades competentes poderes para aplicarem as seguintes sanções administrativas e adotarem pelo menos as seguintes medidas administrativas, no caso de uma infração referida no n.º 1, primeiro parágrafo, alínea a):
 
 a) Ordenar que a pessoa responsável pela violação cesse a conduta e se abstenha de a repetir;
 
@@ -46,6 +50,6 @@ iii) 1 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, 
 
 A referência à autoridade competente no presente número não prejudica a capacidade de a autoridade competente exercer as suas funções de qualquer uma das formas referidas no artigo 23.º, n.º 1.
 
-[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) Para efeitos do primeiro parágrafo, alínea j), subalíneas i) e ii), se a pessoa coletiva for uma empresa-mãe**◄** ou uma filial de uma empresa-mãe obrigada a elaborar contas financeiras consolidadas por força da Diretiva 2013/34/UE ([^11^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0011)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos das diretivas contabilísticas pertinentes, a Diretiva 86/635/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0012)), para os bancos, e a Diretiva 91/674/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0013)), para as companhias de seguros, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe.
+[**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) Para efeitos do primeiro parágrafo, alínea j), subalíneas i) e ii), se a pessoa coletiva for uma empresa-mãe**◄** ou uma filial de uma empresa-mãe obrigada a elaborar contas financeiras consolidadas por força da Diretiva 2013/34/UE ([^13^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0013)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos das diretivas contabilísticas pertinentes, a Diretiva 86/635/CEE do Conselho ([^14^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0014)), para os bancos, e a Diretiva 91/674/CEE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0015)), para as companhias de seguros, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe.
 
 3. Os Estados-Membros podem prever que as autoridades competentes disponham de outros poderes sancionatórios na legislação nacional para além dos previstos no n.º 2 e podem prever níveis de sanções mais elevados do que os estabelecidos nesse número.

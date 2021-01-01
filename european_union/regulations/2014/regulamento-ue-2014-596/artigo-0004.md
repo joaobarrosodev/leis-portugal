@@ -10,7 +10,9 @@ Os operadores de mercado e as empresas de investimento devem também comunicar �
 
 2. As autoridades competentes da plataforma de negociação comunicam sem demora à ESMA as notificações recebidas nos termos do n.º 1. [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) A ESMA deve publicar essas notificações de imediato, no seu sítio *web*, sob a forma de uma lista.**◄** A ESMA deve atualizar esta lista logo que receba uma notificação de uma autoridade competente de uma plataforma de negociação. A lista não limita o âmbito de aplicação do presente regulamento.
 
-3. A lista inclui a seguinte informação:
+3.
+
+A lista inclui a seguinte informação:
 
 a) A designação e identificador dos instrumentos financeiros que são objeto de um pedido de admissão à negociação, admitidos à negociação ou negociados pela primeira vez nos mercados regulamentados, MTF e OTF;
 
@@ -20,7 +22,9 @@ c) Informação detalhada sobre as plataformas de negociação em que os instrum
 
 d) A data e momento em que o instrumento financeiro deixa de ser negociado ou de estar admitido à negociação.
 
-4. Para garantir a coerência do presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação, a fim de determinar:
+4.
+
+Para garantir a coerência do presente artigo, a ESMA elabora projetos de normas técnicas de regulamentação, a fim de determinar:
 
 a) O conteúdo das notificações nos termos do n.º 1; e
 
@@ -28,7 +32,7 @@ b) A forma e condições de compilação, publicação e manutenção da lista n
 
 A ESMA deve apresentar à Comissão esses projetos de normas técnicas de regulamentação até 3 de julho de 2015.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0006)).
+É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0006)).
 
 5. Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução com vista a determinar a data, o formato e o modelo da apresentação das notificações nos termos dos n.^os^ 1 e 2.
 

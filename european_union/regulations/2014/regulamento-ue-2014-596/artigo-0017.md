@@ -2,7 +2,7 @@
 
 1. Um emitente informa o público, o mais rapidamente possível, da informação privilegiada que diga diretamente respeito a esse emitente.
 
-O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0007)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
+O emitente assegura que a informação privilegiada é divulgada ao público de forma a permitir um acesso rápido e uma avaliação completa, correta e oportuna da informação pelo público e, se for caso disso, no mecanismo oficialmente nomeado, referido no artigo 21.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0009)). O emitente não deve combinar a divulgação de informação privilegiada ao público com a promoção das suas atividades. O emitente publica e mantém no seu sítio *web* durante um período de, pelo menos, cinco anos, todas as informações privilegiadas que devem ser tornadas públicas.
 
 [**►C1**](http://publications.europa.eu/resource/celex/32014R0596R%2801%29) O presente artigo aplica-se aos emitentes que solicitaram ou aprovaram a admissão dos seus instrumentos financeiros**◄** à negociação num mercado regulamentado de um Estado-Membro ou, caso se trate de instrumentos negociados exclusivamente num MTF ou OTF [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29), aos emitentes que aprovaram a negociação dos seus instrumentos financeiros num MTF ou num OTF, ou que solicitaram a admissão dos seus instrumentos financeiros à negociação num MTF num Estado-Membro.**◄**
 
@@ -14,7 +14,9 @@ A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, 
 
 3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 35.º, especificando a autoridade competente para as notificações do presente artigo, n.^os^ 4 e 5, do presente artigo.
 
-4. Um emitente ou um participante no mercado das licenças de emissão pode, sob sua responsabilidade, diferir a divulgação pública de informação privilegiada, desde que estejam verificadas todas as seguintes condições:
+4.
+
+Um emitente ou um participante no mercado das licenças de emissão pode, sob sua responsabilidade, diferir a divulgação pública de informação privilegiada, desde que estejam verificadas todas as seguintes condições:
 
 a) A divulgação imediata é suscetível de prejudicar os interesses legítimos do emitente ou do participante no mercado de licenças de emissão;
 
@@ -26,7 +28,11 @@ No caso de um processo continuado no tempo, que ocorra por etapas, destinado a c
 
 No caso em que um emitente ou um participante no mercado das licenças de emissão tenha diferido a divulgação de informação privilegiada ao abrigo do presente número, ele deve informar desse diferimento a autoridade competente, especificada ao abrigo do n.º 3, e apresentar por escrito uma explicação sobre o cumprimento das condições previstas no presente número, imediatamente após a divulgação ao público da informação. Os Estados-Membros podem prever, em alternativa, que o registo de tal explicação seja apresentado apenas a pedido da autoridade competente especificada ao abrigo do n.º 3.
 
-5. A fim de preservar a estabilidade do sistema financeiro, um emitente que seja uma instituição de crédito ou outra instituição financeira, pode, sob sua responsabilidade, diferir a divulgação pública de uma informação privilegiada, incluindo informação relacionada com um problema temporário de liquidez e, em especial, a necessidade de receber assistência temporária sob a forma de liquidez de um banco central ou entidade financiadora de última instância, desde que estejam verificadas todas as seguintes condições:
+Em derrogação do terceiro parágrafo do presente número, um emitente cujos instrumentos financeiros sejam admitidos à negociação apenas num mercado de PME em crescimento só deve apresentar uma explicação por escrito à autoridade competente especificada no n.º 3 se tal lhe for solicitado. Desde que o emitente possa justificar a sua decisão de diferimento, não lhe é exigido que guarde registo dessa explicação.
+
+5.
+
+A fim de preservar a estabilidade do sistema financeiro, um emitente que seja uma instituição de crédito ou outra instituição financeira, pode, sob sua responsabilidade, diferir a divulgação pública de uma informação privilegiada, incluindo informação relacionada com um problema temporário de liquidez e, em especial, a necessidade de receber assistência temporária sob a forma de liquidez de um banco central ou entidade financiadora de última instância, desde que estejam verificadas todas as seguintes condições:
 
 a) A divulgação da informação privilegiada comporta o risco de comprometer a estabilidade financeira do emitente e do sistema financeiro;
 
@@ -36,9 +42,11 @@ c) Pode assegurar-se a confidencialidade dessa informação; bem como
 
 d) A autoridade competente especificada ao abrigo do n.º 3 consentiu no diferimento com base na verificação das condições referidas nas alíneas a), b) e c).
 
-6. Para efeitos das alíneas a) a d) do n.º 5, o emitente deve notificar a autoridade competente, especificada ao abrigo do n.º 3, da sua intenção de diferir a divulgação da informação privilegiada e deve facultar elementos que demonstrem a verificação das condições previstas nas alíneas a), b) e c) do n.º 5. A autoridade competente, especificada ao abrigo do n.º 3, deve consultar, consoante o caso, o banco central nacional, a autoridade macroprudencial, se existir, ou, em alternativa, as seguintes autoridades:
+6.
 
-a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/9180cec2-a042-45fe-a192-2694604cf5ea.0016.02/DOC_4#E0008));
+Para efeitos das alíneas a) a d) do n.º 5, o emitente deve notificar a autoridade competente, especificada ao abrigo do n.º 3, da sua intenção de diferir a divulgação da informação privilegiada e deve facultar elementos que demonstrem a verificação das condições previstas nas alíneas a), b) e c) do n.º 5. A autoridade competente, especificada ao abrigo do n.º 3, deve consultar, consoante o caso, o banco central nacional, a autoridade macroprudencial, se existir, ou, em alternativa, as seguintes autoridades:
+
+a) Se o emitente for uma instituição de crédito ou uma empresa de investimento, a autoridade designada nos termos do artigo 133.º, n.º 1, da Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0010));
 
 b) Nos restantes casos, qualquer outra autoridade nacional responsável pela supervisão do emitente.
 
@@ -58,7 +66,9 @@ O presente número abrange os casos em que um rumor diz respeito, explicitamente
 
 9. A informação privilegiada relativa a emitentes de instrumentos financeiros admitidos à negociação num mercado de PME em crescimento pode ser publicada na plataforma de negociação no seu sítio *web*, em vez do sítio *web* do emitente, se a plataforma de negociação optar por conceder esta possibilidade aos emitentes naquele mercado.
 
-10. Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução com vista a determinar:
+10.
+
+Para garantir condições uniformes de aplicação do presente artigo, a ESMA elabora projetos de normas técnicas de execução com vista a determinar:
 
 a) As modalidades técnicas para a divulgação pública adequada da informação privilegiada referida nos n.^os^ 1, 2, 8 e 9; e
 

@@ -1,6 +1,8 @@
 ###### Artigo 11.º — Sondagens de mercado
 
-1. Uma sondagem de mercado inclui a comunicação de informação, antes do anúncio de uma operação, de modo a avaliar o interesse de investidores potenciais numa possível operação e as condições relacionadas com esta como a sua potencial dimensão ou fixação de preço, a um ou mais investidores potenciais por:
+1.
+
+Uma sondagem de mercado inclui a comunicação de informação, antes do anúncio de uma operação, de modo a avaliar o interesse de investidores potenciais numa possível operação e as condições relacionadas com esta como a sua potencial dimensão ou fixação de preço, a um ou mais investidores potenciais por:
 
 a) Um emitente;
 
@@ -10,7 +12,11 @@ c) Um participante no mercado das licenças de emissão; ou
 
 d) Um terceiro atuando em seu nome ou por conta de qualquer das pessoas referidas nas alíneas a), b) ou c).
 
-2. Sem prejuízo do artigo 23.º, n.º 3, a transmissão de informação privilegiada por uma pessoa que tenciona efetuar uma oferta pública de aquisição dos valores mobiliários de uma sociedade ou uma fusão com uma sociedade a partes com direito aos valores mobiliários também constitui uma sondagem de mercado, desde que:
+1-A. Caso uma oferta de valores mobiliários seja exclusivamente dirigida a investidores qualificados na aceção do artigo 2.º, alínea e), do Regulamento (UE) 2017/1129 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0007)), a comunicação de informação a esses investidores qualificados para efeitos da negociação dos termos e condições contratuais da sua participação numa emissão de obrigações por um emitente que tenha instrumentos financeiros admitidos à negociação numa plataforma de negociação, ou por qualquer pessoa que atue em seu nome ou por sua conta, não constitui uma sondagem de mercado. Essa comunicação considera-se como tendo sido efetuada no exercício normal da atividade, da profissão ou das funções de uma pessoa nos termos do artigo 10.º, n.º 1, do presente regulamento, pelo que não constitui uma transmissão ilícita de informação privilegiada. Esse emitente ou a pessoa que atue em seu nome ou por sua conta deve garantir que os investidores qualificados que recebem a informação têm conhecimento e reconhecem por escrito as obrigações legais e regulamentares conexas e estão conscientes das sanções aplicáveis em caso de abuso de informação privilegiada e de transmissão ilícita de informação privilegiada.
+
+2.
+
+Sem prejuízo do artigo 23.º, n.º 3, a transmissão de informação privilegiada por uma pessoa que tenciona efetuar uma oferta pública de aquisição dos valores mobiliários de uma sociedade ou uma fusão com uma sociedade a partes com direito aos valores mobiliários também constitui uma sondagem de mercado, desde que:
 
 a) A informação seja necessária para permitir às partes com direito aos valores mobiliários a formação de uma opinião quanto à sua vontade de oferecer os seus valores mobiliários; e
 
@@ -20,7 +26,9 @@ b) A vontade das partes com direito aos valores mobiliários de oferecer os seus
 
 4. Para os efeitos do artigo 10.º, n.º 1, deve considerar-se que uma transmissão de informação privilegiada realizada no decurso de [**►C2**](http://publications.europa.eu/resource/celex/32014R0596R%2802%29) uma sondagem de mercado foi efetuada no exercício normal da atividade, profissão ou função de uma pessoa quando o participante no mercado que transmite a informação cumpre o disposto nos n.^os^ 3 e 5 do presente artigo.**◄**
 
-5. Para efeitos da aplicação do n.º 4, o participante no mercado que transmite a informação deve, antes de a transmitir:
+5.
+
+Para efeitos da aplicação do n.º 4, o participante no mercado que transmite a informação deve, antes de a transmitir:
 
 a) Obter o consentimento da pessoa objeto da sondagem de mercado no sentido de receber informação privilegiada;
 
@@ -52,7 +60,9 @@ A ESMA deve apresentar à Comissão os projetos de normas técnicas de execuçã
 
 É atribuída à Comissão competência para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, em conformidade com o artigo 15.º do Regulamento (UE) n.º 1095/2010.
 
-11. A ESMA deve emitir orientações dirigidas às pessoas objeto da sondagem de mercado, em conformidade com o artigo 16.º do Regulamento (UE) n.º 1095/2010, sobre:
+11.
+
+A ESMA deve emitir orientações dirigidas às pessoas objeto da sondagem de mercado, em conformidade com o artigo 16.º do Regulamento (UE) n.º 1095/2010, sobre:
 
 a) Os fatores que uma pessoa objeto da sondagem de mercado deve ter em conta quando a informação lhe é facultada como parte de uma sondagem de mercado a fim de ponderar se a informação constitui informação privilegiada;
 

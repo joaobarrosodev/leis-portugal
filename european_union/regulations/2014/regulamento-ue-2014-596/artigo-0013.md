@@ -2,7 +2,9 @@
 
 1. A proibição no artigo 15.º não se aplica às atividades indicadas no artigo 12.º, n.º 1, alínea a), desde que a pessoa que realiza uma operação, coloca uma ordem ou pratique qualquer outra conduta comprove que essa operação, ordem ou conduta ocorreram por razões legítimas e se encontram em conformidade com as práticas de mercado aceites, definidas nos termos do presente artigo.
 
-2. As autoridades competentes podem definir uma prática de mercado aceite com base nos seguintes critérios:
+2.
+
+As autoridades competentes podem definir uma prática de mercado aceite com base nos seguintes critérios:
 
 a) A prática de mercado tem um nível de transparência significativo para o mercado;
 
@@ -45,3 +47,23 @@ A ESMA deve apresentar à Comissão esses projetos de normas técnicas de regula
 11. As autoridades competentes devem notificar à ESMA as práticas de mercado aceites que definiram antes de 2 de julho de 2014, no prazo de três meses a contar da entrada em vigor das normas técnicas de regulamentação referidas no n.º 7.
 
 As práticas de mercado aceites a que se refere o primeiro parágrafo do presente número devem continuar a aplicar-se no Estado-Membro em causa até a autoridade competente ter tomado uma decisão quanto à manutenção desta prática na sequência do parecer da ESMA nos termos do n.º 4.
+
+12.
+
+Sem prejuízo das práticas de mercado aceites estabelecidas nos termos dos n.º ^s^ 1 a 11 do presente artigo, um emitente de instrumentos financeiros admitidos à negociação num mercado de PME em crescimento pode celebrar um contrato de liquidez para as suas ações, desde que sejam satisfeitas todas as seguintes condições:
+
+a) os termos e as condições do contrato de liquidez cumprem os critérios estabelecidos no n.º 2 do presente artigo e no Regulamento Delegado (UE) 2016/908 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/1e681b82-3ef9-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0008));
+
+b) o contrato de liquidez é elaborado de acordo com o modelo da União referido no n.º 13 do presente artigo;
+
+c) o prestador de liquidez está devidamente autorizado pela autoridade competente, de acordo com a Diretiva 2014/65/UE, e está registado como membro do mercado junto do operador do mercado ou da empresa de investimento que opera o mercado de PME em crescimento;
+
+d) o operador do mercado ou a empresa de investimento que opera o mercado de PME em crescimento confirma por escrito ao emitente, a receção de uma cópia do contrato de liquidez e a aceitação dos termos e das condições do mesmo.
+
+O emitente a que se refere o primeiro parágrafo do presente número deve poder demonstrar, em qualquer momento, que as condições em que o contrato foi celebrado são cumpridas em permanência. Esse emitente e operador de mercado ou a empresa de investimento que opera o mercado de PME em crescimento devem fornecer às autoridades competentes relevantes, a pedido destas, uma cópia do contrato de liquidez.
+
+13. A ESMA elabora projetos de normas técnicas de regulamentação para redigir um modelo de contrato a utilizar para efeitos da celebração de um contrato de liquidez nos termos do n.º 12, a fim de garantir o cumprimento dos critérios estabelecidos no n.º 2, incluindo no que se refere à transparência para o mercado e ao desempenho em matéria de fornecimento de liquidez.
+
+A ESMA apresenta à Comissão os referidos projetos de normas técnicas de regulamentação até 1 de setembro de 2020.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo do presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
