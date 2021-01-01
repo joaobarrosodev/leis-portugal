@@ -34,7 +34,9 @@
 
 [Artigo 13.º — Invalidade e inexigibilidade do contrato de crédito](artigo-0013.md)
 
-[Artigo 14.º — Informação a prestar durante a vigência do contrato de créditol](artigo-0014.md)
+[Artigo 14.º — Informação a prestar durante a vigência do contrato de crédito](artigo-0014.md)
+
+[Artigo 14.º-A — Renegociação do contrato de crédito](artigo-0014-a.md)
 
 [Artigo 15.º — Informação nos contratos de crédito sob a forma de facilidade de descoberto](artigo-0015.md)
 
@@ -53,6 +55,8 @@
 [Artigo 22.º — Utilização de títulos de crédito com função de garantia](artigo-0022.md)
 
 [Artigo 23.º — Ultrapassagem de crédito](artigo-0023.md)
+
+[Artigo 23.º-A — Limitação à cobrança de comissões associadas aos contratos de crédito](artigo-0023-a.md)
 
 ### Capítulo IV — Taxa anual de encargos efectiva global
 
