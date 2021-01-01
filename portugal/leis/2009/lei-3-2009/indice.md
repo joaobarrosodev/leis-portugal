@@ -54,4 +54,6 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Coeficientes actuariais para cálculo do acréscimo vitalício de pensão](anexo/anexo.md)
