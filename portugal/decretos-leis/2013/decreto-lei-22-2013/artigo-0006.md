@@ -7,3 +7,9 @@
 3 - Sem prejuízo do disposto no artigo 8.º, o exercício da função delegada é objeto de monitorização, fiscalização e avaliação pelo IFAP, I.P., de forma sistemática e periódica, para aferir do seu integral cumprimento e conformidade com o protocolo outorgado e a legislação nacional e europeia aplicável.
 
 4 - O IFAP, I.P., divulga e mantém atualizado no seu site oficial as entidades reconhecidas e os termos dos protocolos celebrados ao abrigo do presente decreto-lei.
+
+5 - Os protocolos a que se refere o presente artigo podem ser excecionalmente prorrogados até à entrada em vigor da regulamentação europeia aplicável ao novo período, até ao limite máximo de um ano, quando o termo fixado no n.º 1 ocorra durante o último semestre que antecede o final de um período de programação da Política Agrícola Comum ou no decurso do respetivo período de transição e não tenha sido publicada a regulamentação europeia aplicável ao novo período.
+
+6 - Os encargos financeiros decorrentes dos protocolos referidos no presente artigo são assegurados por dotações a inscrever no orçamento do IFAP, I. P., sendo assegurado o seu enquadramento no âmbito da Assistência Técnica co-financiada pelo FEADER, nos limites e condições estabelecidas na regulamentação comunitária aplicável nesta matéria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2020 - Diário da República n.º 253/2020, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2020-152639803), em vigor a partir de 2021-01-01, produz efeitos a partir de 2020-12-31
