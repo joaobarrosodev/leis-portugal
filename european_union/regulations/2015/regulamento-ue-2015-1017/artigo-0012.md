@@ -2,7 +2,9 @@
 
 1. É criado um fundo de garantia da UE ("fundo de garantia"), que constitui uma reserva de liquidez a partir da qual o BEI é pago em caso de acionamento da garantia da UE.
 
-2. O fundo de garantia é aprovisionado por meio de:
+2.
+
+O fundo de garantia é aprovisionado por meio de:
 
 a) Contribuições do orçamento geral da União;
 
@@ -12,13 +14,15 @@ c) Montantes recuperados junto de devedores em incumprimento, de acordo com o pr
 
 d) Receitas e outros pagamentos recebidos pela União nos termos do Acordo FEIE.
 
-3. As dotações do fundo de garantia previstas no n.º 2, alíneas b), c) e d), do presente artigo constituem receitas afetadas internas nos termos do artigo 21.º, n.º 4, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ed0cdbd8-7dff-4453-8441-3746eb65143a.0016.02/DOC_1#E0004)).
+3. As dotações do fundo de garantia previstas no n.º 2, alíneas b), c) e d), do presente artigo constituem receitas afetadas internas nos termos do artigo 21.º, n.º 4, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/d8b3803c-a214-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 4. Os recursos do fundo de garantia que lhe são fornecidos nos termos do n.º 2 são geridos diretamente pela Comissão e investidos de acordo com o princípio da boa gestão financeira, respeitando normas prudenciais adequadas.
 
 5. As dotações do fundo de garantia a que se refere o n.º 2 são utilizadas para se atingir um nível adequado ("montante-objetivo") que tenha em conta o total das obrigações de garantia da UE. O montante-objetivo é fixado em 35 % do total das obrigações de garantia da UE.
 
-6. Na sequência de uma avaliação da adequação do nível do fundo de garantia nos termos do relatório previsto no artigo 16.º, n.º 6, são efetuados os seguintes pagamentos:
+6.
+
+Na sequência de uma avaliação da adequação do nível do fundo de garantia nos termos do relatório previsto no artigo 16.º, n.º 6, são efetuados os seguintes pagamentos:
 
 a) Os excedentes são transferidos para o orçamento geral da União como receitas afetadas internas, nos termos do artigo 21.º, n.º 4, do Regulamento (UE, Euratom) n.º 966/2012, para as rubricas orçamentais que possam ter sido utilizadas como fonte de reafetação para o fundo de garantia;
 
