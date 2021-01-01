@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-12-29 | REGULAMENTO (UE) 2017/2392 |
 | 2018-04-08 | DIRETIVA (UE) 2018/410 |
 | 2020-01-01 | DECISÃO DELEGADA (UE) 2020/1071 e mais 1 ato |
+| 2021-01-01 | REGULAMENTO DELEGADO (UE) 2021/1416 |
