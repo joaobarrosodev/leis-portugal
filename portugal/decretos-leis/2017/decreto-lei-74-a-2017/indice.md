@@ -58,7 +58,7 @@
 
 ### Capítulo VI — Informação e direitos relativos aos contratos de crédito
 
-[Artigo 22.º — Informação a prestar durante a vigência do contrato de crédito](artigo-0022.md)
+[Artigo 22.º — Informação a prestar durante a vigência e após o termo do contrato de crédito](artigo-0022.md)
 
 [Artigo 23.º — Reembolso antecipado](artigo-0023.md)
 
@@ -71,6 +71,8 @@
 [Artigo 27.º — Incumprimento do contrato de crédito](artigo-0027.md)
 
 [Artigo 28.º — Retoma do contrato de crédito](artigo-0028.md)
+
+[Artigo 28.º-A — Limitação à cobrança de comissões associadas aos contratos de crédito](artigo-0028-a.md)
 
 ### Capítulo VII — Regime sancionatório
 
