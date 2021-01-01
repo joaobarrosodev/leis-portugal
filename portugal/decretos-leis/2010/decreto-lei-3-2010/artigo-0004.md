@@ -1,5 +1,7 @@
 ###### Artigo 4.º — Responsabilidade contra-ordenacional
 
-1 - A violação do disposto nos artigos 2.º e 3.º é punida com coima nos montantes e nos limites referidos nos n.os 1 e 2 do artigo 17.º do Decreto-Lei n.º 433/82, de 27 de Outubro, na sua redacção actual.
+1 - A violação do disposto nos artigos 2.º, 3.º e 3.º-A é punida com coima nos montantes e nos limites referidos nos n.os 1 e 2 do artigo 17.º do Decreto-Lei n.º 433/82, de 27 de outubro.
 
 2 - A tentativa e a negligência são puníveis sendo, nesses casos, reduzidos a metade os limites mínimo e máximo das coimas previstas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 53/2020 - Diário da República n.º 166/2020, Série I de 2020-08-26](https://diariodarepublica.pt/dr/detalhe/lei/53-2020-141214377), em vigor a partir de 2021-01-01
