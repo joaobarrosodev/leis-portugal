@@ -39,3 +39,5 @@
 [Artigo 14.º — Alteração ao Decreto-Lei n.º 173/2005, de 21 de Outubro](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
