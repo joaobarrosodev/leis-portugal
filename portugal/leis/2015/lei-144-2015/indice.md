@@ -16,6 +16,8 @@
 
 [Artigo 4.º-B — Protocolos de cooperação](artigo-0004-b.md)
 
+[Artigo 4.º-C — Apoio financeiro da administração local](artigo-0004-c.md)
+
 ### Capítulo II — Entidades de resolução alternativa de litígios
 
 [Artigo 5.º — Criação de centros de arbitragem de conflitos de consumo](artigo-0005.md)
