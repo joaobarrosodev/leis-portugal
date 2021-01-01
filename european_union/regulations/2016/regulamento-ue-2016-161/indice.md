@@ -146,14 +146,24 @@
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
 
+## ANEXO I
+
+[Lista de medicamentos ou categorias de medicamentos sujeitos a receita médica que não devem ser dotados dos dispositivos de segurança referidos no artigo 45.º, n.º 1](anexo-i/lista-de-medicamentos-ou-categorias-de-medicamentos-sujeitos.md)
+
+## ANEXO II
+
+[Lista de medicamentos ou categorias de medicamentos não sujeitos a receita médica que devem ser dotados dos dispositivos de segurança referidos no artigo 45.º, n.º 2](anexo-ii/lista-de-medicamentos-ou-categorias-de-medicamentos-nao-suje.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/645fa920-cef8-11e5-a4b5-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2016032PT.01000101-E0001) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/80c17061-9c66-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE (JO L 158 de 27.5.2014, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/645fa920-cef8-11e5-a4b5-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2016032PT.01000101-E0002) Diretiva 2011/62/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, que altera a Diretiva 2001/83/CE que estabelece um código comunitário relativo aos medicamentos para uso humano, para impedir a introdução na cadeia de abastecimento legal, de medicamentos falsificados ([JO L 174 de 1.7.2011, p. 74](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/80c17061-9c66-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente artigo, as referências ao Reino Unido não incluem a Irlanda do Norte.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/645fa920-cef8-11e5-a4b5-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2016032PT.01000101-E0003) Regulamento (UE) n.º 536/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos ensaios clínicos de medicamentos para uso humano e que revoga a Diretiva 2001/20/CE ([JO L 158 de 27.5.2014, p. 1](http://publications.europa.eu/resource/oj/JOL_2014_158_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/80c17061-9c66-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) n.º 520/2012 da Comissão, de 19 de junho de 2012, relativo à realização das atividades de farmacovigilância previstas no Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho e na Diretiva 2001/83/CE do Parlamento Europeu e do Conselho (JO L 159 de 20.6.2012, p. 5).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/645fa920-cef8-11e5-a4b5-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2016032PT.01000101-E0004) Regulamento de Execução (UE) n.º 520/2012 da Comissão, de 19 de junho de 2012, relativo à realização das atividades de farmacovigilância previstas no Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho e na Diretiva 2001/83/CE do Parlamento Europeu e do Conselho ([JO L 159 de 20.6.2012, p. 5](http://publications.europa.eu/resource/oj/JOL_2012_159_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/645fa920-cef8-11e5-a4b5-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2016032PT.01000101-E0005) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([JO L 136 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_136_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/80c17061-9c66-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).

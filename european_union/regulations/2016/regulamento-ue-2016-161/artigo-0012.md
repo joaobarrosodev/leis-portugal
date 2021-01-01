@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Identificadores únicos desativados
 
-Um medicamento com um identificador único que tenha sido desativado não pode continuar a ser distribuído ou fornecido ao público, exceto em qualquer uma das seguintes situações:
+Um medicamento com um identificador único que tenha sido desativado não pode continuar a ser distribuído ou fornecido ao público, exceto nas seguintes situações:
 
 a) o identificador único foi desativado em conformidade com o artigo 22.º, alínea a), e o medicamento é distribuído para efeitos de exportação para fora da União;
 

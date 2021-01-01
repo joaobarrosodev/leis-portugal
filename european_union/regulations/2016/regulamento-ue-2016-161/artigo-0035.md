@@ -1,6 +1,8 @@
 ###### Artigo 35.º — Características do sistema de repositórios
 
-1. Cada repositório do sistema de repositórios deve satisfazer as seguintes condições:
+1.
+
+Cada repositório do sistema de repositórios deve satisfazer as seguintes condições:
 
 a) deve estar situado, fisicamente, no território da União;
 
@@ -18,7 +20,7 @@ g) deve manter um registo completo («pista de auditoria») de todas as operaç�
 
 h) em conformidade com o artigo 38.º, a sua estrutura deve ser de molde a garantir a proteção dos dados pessoais e das informações comerciais de natureza confidencial e a propriedade e a confidencialidade dos dados gerados quando os fabricantes, titulares de autorizações de introdução no mercado, grossistas e pessoas autorizadas ou habilitadas a fornecer medicamentos ao público interagirem com o repositório;
 
-i) deve incluir interfaces gráficas de utilizador que permitam o acesso direto pelos seguintes utilizadores verificados em conformidade com o artigo 37.º, alínea b): i) grossistas e pessoas autorizadas ou habilitadas a fornecer medicamentos ao público, para fins de verificação da autenticidade do identificador único e da sua desativação em caso de avaria do seu próprio software, ii) autoridades nacionais competentes, para os fins referidos no artigo 39.º
+i) deve incluir interfaces gráficas de utilizador que permitam o acesso direto pelos seguintes utilizadores verificados em conformidade com o artigo 37.º, alínea b):
 
 i) grossistas e pessoas autorizadas ou habilitadas a fornecer medicamentos ao público, para fins de verificação da autenticidade do identificador único e da sua desativação em caso de avaria do seu próprio software,
 

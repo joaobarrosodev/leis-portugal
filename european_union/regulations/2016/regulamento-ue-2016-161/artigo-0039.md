@@ -4,6 +4,6 @@ Uma entidade legal responsável pela criação e gestão de um repositório util
 
 a) supervisão do funcionamento dos repositórios e investigação de eventuais casos de falsificação;
 
-b) reembolsos;
+b) comparticipações;
 
 c) farmacovigilância ou farmacoepidemiologia.
