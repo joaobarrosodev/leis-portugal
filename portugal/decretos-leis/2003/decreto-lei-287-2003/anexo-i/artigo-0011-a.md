@@ -18,6 +18,12 @@
 
 9 - Sem prejuízo do disposto no número anterior, o sujeito passivo que, a 31 de dezembro do ano a que respeita o imposto, se encontre a residir em lar de terceira idade, em instituição de saúde ou no domicílio fiscal de parentes e afins em linha reta e em linha colateral, até ao 4.º grau, pode beneficiar da isenção prevista no presente artigo, efetuando até àquela data prova, junto da Autoridade Tributária e Aduaneira, de que o prédio ou parte de prédio urbano em causa antes constituía a sua habitação própria e permanente.
 
+10 - Se o sujeito passivo for uma herança indivisa, relativamente aos prédios urbanos que estejam efetivamente afetos a habitação permanente dos herdeiros, a isenção é aplicada à quota-parte dos herdeiros que estejam identificados na matriz predial e relativamente aos quais, ou a cujos agregados familiares, se verifiquem os pressupostos da isenção.
+
+11 - Para efeitos do número anterior, na determinação do valor patrimonial tributário global pertencente ao herdeiro ou ao seu agregado familiar é incluído o valor correspondente à quota-parte do herdeiro no prédio da herança que esteja afeto à sua habitação permanente.
+
+> Alterado pelo/a Artigo 392.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 352.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

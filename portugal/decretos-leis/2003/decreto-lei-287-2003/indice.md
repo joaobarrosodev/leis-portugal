@@ -142,9 +142,9 @@
 
 [Artigo 13.º — Inscrição nas matrizes](anexo-i/artigo-0013.md)
 
-### Capítulo IV — Do objecto e tipos de avaliação na determinação do valor patrimonial tributário
-
 [Artigo 13.º-A — Informação matricial](anexo-i/artigo-0013-a.md)
+
+### Capítulo IV — Do objecto e tipos de avaliação na determinação do valor patrimonial tributário
 
 [Artigo 14.º — Objecto da avaliação](anexo-i/artigo-0014.md)
 
@@ -214,7 +214,7 @@
 
 [Artigo 38.º — Determinação do valor patrimonial tributário](anexo-i/artigo-0038.md)
 
-[Artigo 39.º — Valor base dos prédios edificados](anexo-i/artigo-0039.md)
+[Artigo 39.º — Valor base dos prédios](anexo-i/artigo-0039.md)
 
 [Artigo 40.º — Tipos de áreas dos prédios edificados](anexo-i/artigo-0040.md)
 

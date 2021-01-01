@@ -22,6 +22,12 @@ e) Do 3.º ano seguinte, inclusive, àquele em que um prédio tenha passado a fi
 
 6 - Não gozam do regime previsto nas alíneas d) e e) do n.º 1 os sujeitos passivos que tenham adquirido o prédio a entidade que dele já tenha beneficiado.
 
-7 - O disposto nas alíneas d) e e) do n.º 1 não é aplicável aos sujeitos passivos que tenham domicílio fiscal em país, território ou região sujeitos a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do Ministro das Finanças.
+7 - O disposto nas alíneas d) e e) do n.º 1 não é aplicável aos sujeitos passivos que:
+
+a) Tenham domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
+
+b) Sejam, nos termos previstos no n.º 8 do artigo 17.º do Código do IMT, uma entidade dominada ou controlada, direta ou indiretamente, por entidade que tenha domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças.
+
+> Alterado pelo/a Artigo 392.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 141.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

@@ -16,7 +16,11 @@ a) De prédios urbanos que se encontrem devolutos há mais de um ano, ou prédio
 
 b) Prédios urbanos parcialmente devolutos, incidindo o agravamento da taxa, no caso dos prédios não constituídos em propriedade horizontal, apenas sobre a parte do valor patrimonial tributário correspondente às partes devolutas.
 
-4 - Para os prédios que sejam propriedade de entidades que tenham domicílio fiscal em país, território ou região sujeito a regime fiscal claramente mais favorável, constantes de lista aprovada por portaria do Ministro das Finanças, a taxa do imposto é de 7,5 %.
+4 - A taxa do imposto é de 7,5 % para os prédios de sujeitos passivos que:
+
+a) Tenham domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças;
+
+b) Sejam, nos termos previstos no n.º 8 do artigo 17.º do Código do IMT, uma entidade dominada ou controlada, direta ou indiretamente, por entidade que tenha domicílio fiscal em país, território ou região sujeito a um regime fiscal mais favorável, constante de lista aprovada por portaria do Ministro das Finanças.
 
 5 - Os municípios, mediante deliberação da assembleia municipal, fixam a taxa a aplicar em cada ano, dentro dos intervalos previstos na alínea c) do n.º 1, podendo esta ser fixada por freguesia.
 
@@ -51,6 +55,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 17 - O disposto no n.º 4 não se aplica aos prédios que sejam propriedade de pessoas singulares.
 
 18 - Os municípios abrangidos por programa de apoio à economia local, ao abrigo da Lei n.º 43/2012, de 28 de agosto, ou programa de ajustamento municipal, ao abrigo da Lei n.º 53/2014, de 25 de agosto, alterada pela Lei n.º 69/2015, de 16 de julho, podem determinar que a taxa máxima do imposto municipal prevista na alínea c) do n.º 1, seja de 0,5 /prct., com fundamento na sua indispensabilidade para cumprir os objetivos definidos nos respetivos planos ou programas.
+
+> Alterado pelo/a Artigo 392.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 352.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
