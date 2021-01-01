@@ -1,7 +1,7 @@
 ###### Artigo 10.º
 
-1. No que diz respeito a cada exercício, os Estados-membros informarão a Comissão, o mais tardar até 30 de Abril, das soluções e alterações que tencionem adoptar para determinar a matéria colectável dos recursos IVA relativa a cada uma das categorias de operações referidas no artigo 5.o e nos n.os 1 a 4 do artigo 6.o, indicando, se for caso disso, a natureza dos dados que consideram adequados, bem como uma estimativa do valor da matéria colectável correspondente a cada uma dessas categorias de operações.
+1. Até 30 de abril de cada exercício, cada Estado-Membro informa a Comissão de quaisquer soluções e alterações relacionadas que tencione adotar com vista a determinar os montantes a que se refere o artigo 3.º, n.º 2, alíneas a) e b). A solução proposta indica, se aplicável, a natureza dos dados que o Estado-Membro considera adequados, e inclui uma estimativa do valor da base tributável do recurso próprio baseado no IVA para cada ponto.
 
-A Comissão comunicará aos outros Estados-membros, no prazo de trinta dias, as informações acima referidas que receba de cada um dos Estados-membros.
+A Comissão transmite aos outros Estados-Membros, até 31 de maio do mesmo exercício, as informações referidas no primeiro parágrafo do presente número que tenha recebido de um Estado-Membro.
 
-2. A Comissão examinará, segundo o processo previsto no artigo 13.o, as soluções e alterações previstas.
+2. A Comissão pode adotar atos de execução no que diz respeito às soluções e alterações conexas propostas pelos Estados-Membros em conformidade com o n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 13.º, n.º 2, no prazo de 60 dias após o Comité a que se refere o artigo 13.º, n.º 1, ter emitido o seu parecer.
