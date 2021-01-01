@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)
 
 ### Capítulo I — Natureza, sede e atribuições
@@ -56,19 +58,27 @@
 
 [Artigo 16.º](anexo/artigo-0016.md)
 
-#### Secção III — Exercício da supervisão
+#### Secção III — Política macroprudencial
+
+> Retificado pelo/a [Declaração de Retificação n.º 50/2020 - Diário da República n.º 246/2020, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-2020-151662902), em vigor a partir de 2021-01-01
 
 [Artigo 16.º-A](anexo/artigo-0016-a.md)
 
-#### Secção IV — Relações entre o Estado e o Banco
+#### Secção IV — Supervisão
+
+> Retificado pelo/a [Declaração de Retificação n.º 50/2020 - Diário da República n.º 246/2020, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-2020-151662902), em vigor a partir de 2021-01-01
 
 [Artigo 17.º](anexo/artigo-0017.md)
 
-#### Secção V — Relações monetárias internacionais
+#### Secção V — Resolução
+
+> Retificado pelo/a [Declaração de Retificação n.º 50/2020 - Diário da República n.º 246/2020, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-2020-151662902), em vigor a partir de 2021-01-01
 
 [Artigo 17.º-A](anexo/artigo-0017-a.md)
 
-#### Secção VI — Operações do Banco
+#### Secção VI — Relações entre o Estado e o Banco
+
+> Retificado pelo/a [Declaração de Retificação n.º 50/2020 - Diário da República n.º 246/2020, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-2020-151662902), em vigor a partir de 2021-01-01
 
 [Artigo 18.º](anexo/artigo-0018.md)
 
