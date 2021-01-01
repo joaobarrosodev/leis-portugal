@@ -4,6 +4,14 @@
 
 2 - A taxa do imposto aplicável às bebidas espirituosas é de (euro) 1386,93/hl.
 
+3 - Até 31 de dezembro de 2023, desde que fabricados exclusivamente a partir de frutos do medronheiro (Arbutus unedo), produzidos e destilados nos concelhos de Albufeira (freguesia de Paderne), Alcoutim, Alijó, Aljezur, Almodôvar, Alvaiázere, Ansião, Arganil, Castanheira de Pera, Castelo Branco, Castro Marim, Covilhã, Faro (freguesias de Santa Bárbara de Nexe e União das Freguesias de Conceição e Estoi), Ferreira do Zêzere, Figueiró dos Vinhos, Fundão, Góis, Lagos (freguesias de Odiáxere e União das Freguesias de Bensafrim e Barão de São João), Loulé (freguesias de Alte, Ameixial, Boliqueime, Salir, São Clemente e São Sebastião e União das Freguesias de Querença, Tôr e Benafim), Lousã, Mação, Mértola, Miranda do Corvo, Monchique, Odemira, Oleiros, Ourique, Pampilhosa da Serra, Pedrógão Grande, Penacova, Penamacor, Penela, Portalegre, Portimão (freguesias de Mexilhoeira Grande e Portimão), Proença-a-Nova, Sabugal, São Brás de Alportel, Sardoal, Sertã, Silves, Tavira [freguesias de Cachopo, Santa Catarina da Fonte do Bispo, União das Freguesias de Tavira (Santa Maria e Santiago) e União das Freguesias de Conceição e Cabanas de Tavira], Vila de Rei, Vila do Bispo e Vila Velha de Ródão, são fixadas em 25 % da taxa normal as taxas do imposto sobre o álcool relativas aos seguintes produtos:
+
+a) Os licores e os «crème de», definidos, respetivamente, nas categorias 32 e 33 do anexo ii do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008;
+
+b) As aguardentes destiladas com as características e qualidade definidas na categoria 9, aguardente de frutos, do anexo ii do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008.
+
+> Alterado pelo/a Artigo 385.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

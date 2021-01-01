@@ -14,7 +14,13 @@ b) Elemento ad valorem - 14 %..
 
 5 - Os cigarros ficam sujeitos a um montante mínimo de imposto sobre o tabaco que corresponde ao imposto mínimo total de referência deduzido do montante do imposto de valor acrescentado correspondente ao preço de venda ao público desses cigarros.
 
-6 - O imposto mínimo total de referência, para efeitos do número anterior, corresponde a 102 % do somatório dos montantes que resultarem da aplicação das taxas do imposto sobre o tabaco previstas no n.º 4 e da taxa do imposto sobre o valor acrescentado aos cigarros pertencentes à classe de preços mais vendida do ano a que corresponda a estampilha especial em vigor.
+6 - Para efeitos do número anterior, o imposto mínimo total de referência, a vigorar em cada ano (n) é apurado no ano anterior (n - 1) e corresponde a 102 % do somatório dos montantes que resultarem da aplicação das taxas do imposto sobre o tabaco previstas no n.º 4 e da taxa do imposto sobre o valor acrescentado ao preço médio ponderado dos cigarros introduzidos no consumo entre o dia 1 de dezembro do ano n - 2 e o dia 30 de novembro do ano n - 1.
+
+7 - O preço médio ponderado resulta do valor de todos os cigarros introduzidos no consumo, com base no respetivo preço de venda ao público, dividido pela quantidade total dos cigarros introduzidos no consumo, no período referido no número anterior.
+
+8 - O valor do preço médio ponderado, apurado nos termos do número anterior, é arredondado, por excesso ou por defeito, à segunda casa decimal e é comunicado aos operadores económicos até ao dia 5 do mês de dezembro do ano n - 1.
+
+> Alterado pelo/a Artigo 385.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
