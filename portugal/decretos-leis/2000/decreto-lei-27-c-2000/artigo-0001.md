@@ -12,7 +12,7 @@ ii) Titularidade de cartão de débito;
 
 iii) Acesso à movimentação da conta através de caixas automáticos no interior da União Europeia, homebanking e balcões da instituição de crédito;
 
-iv) Operações incluídas: depósitos, levantamentos, pagamentos de bens e serviços, débitos diretos e transferências, incluindo ordens permanentes, no interior da União Europeia.
+iv) Operações incluídas: depósitos, levantamentos, pagamentos de bens e serviços, débitos diretos e transferências, incluindo ordens permanentes, no interior da União Europeia, e transferências através de aplicações de pagamento operadas por terceiros;
 
 v)  (Revogada.)
 
@@ -35,6 +35,8 @@ i) 'Ultrapassagem de crédito' descoberto aceite tacitamente pela instituição 
 j) 'Suporte duradouro' qualquer instrumento que permita ao interessado ou ao titular de conta de serviços mínimos bancários armazenar informações que lhe sejam pessoalmente dirigidas, de modo que esta, no futuro, possa aceder facilmente à informação armazenada durante um período de tempo adequado aos fins a que esta se destina e, bem assim, reproduzir essa informação de forma integral e inalterada.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2020 - Diário da República n.º 161/2020, Série I de 2020-08-19](https://diariodarepublica.pt/dr/detalhe/lei/44-2020-140631199), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 107/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2017-108074436), em vigor a partir de 2018-01-01
 
