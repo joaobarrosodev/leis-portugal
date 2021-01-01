@@ -6,7 +6,7 @@ a) A direção e fiscalização do cumprimento das leis, regulamentos aplicávei
 
 b) A definição de objetivos de serviço público;
 
-c) A aplicação de sanções pecuniárias e contratuais por incumprimento pela concessionária das obrigações contratuais;
+c) Aprovar o plano de investimentos das concessionárias, ouvidas a autoridade nacional de resíduos e a entidade reguladora do setor;
 
 d) A resolução do contrato por impossibilidade de cumprimento pela concessionária das obrigações contratuais em casos de força maior;
 
@@ -41,3 +41,5 @@ i) Outras situações previstas no contrato de concessão.
 3 - Os poderes do concedente referidos nas presentes bases ou outros relacionados com os sistemas multimunicipais de tratamento e de recolha seletiva de resíduos urbanos que lhe forem conferidos por lei são exercidos pelo membro do Governo responsável pela área do ambiente.
 
 4 - Os atos da concessionária dependentes de autorização do concedente consideram-se autorizados na falta de decisão proferida no prazo de 120 dias a contar da data de apresentação do pedido de autorização, salvo prazo diferente estabelecido nas presentes bases.
+
+> Alterado pelo/a Artigo 429.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
