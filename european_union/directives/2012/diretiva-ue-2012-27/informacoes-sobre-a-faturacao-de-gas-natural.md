@@ -1,10 +1,10 @@
-##### Informações sobre a faturação de gás e eletricidade
+##### Informações sobre a faturação de gás natural
 
-1. Caso os consumidores finais não disponham dos contadores inteligentes a que se referem as Diretivas 2009/72/CE e 2009/73/CE, os Estados-Membros asseguram, até 31 de dezembro de 2014, que as informações sobre a faturação relativas à eletricidade e ao gás sejam fiáveis, precisas e baseadas no consumo efetivo, em conformidade com o anexo VII, ponto 1.1, caso tal seja tecnicamente viável e economicamente justificado.
+1. Caso os clientes finais não disponham dos contadores inteligentes a que se refere a Diretiva 2009/73/CE, os Estados-Membros asseguram, até 31 de dezembro de 2014, que as informações sobre a faturação de gás natural sejam fiáveis, precisas e baseadas no consumo efetivo, em conformidade com o anexo VII, ponto 1.1, sempre que tal seja tecnicamente viável e economicamente justificado.
 
 Esta obrigação pode ser cumprida através de um sistema de auto leitura regular pelos consumidores finais em que as leituras são comunicadas, a partir do contador, ao fornecedor de energia. Só no caso de o consumidor final não ter comunicado a leitura do contador relativamente a um dado intervalo de faturação é que esta se baseará no consumo estimado ou numa taxa fixa.
 
-2. Os contadores instalados em conformidade com as Diretivas 2009/72/CE e 2009/73/CE permitem obter informações exatas sobre a faturação baseadas no consumo efetivo. Os Estados-Membros asseguram que os consumidores finais possam aceder facilmente a informações complementares sobre o seu histórico de consumo que lhes permitam efetuar eles próprios verificações pormenorizadas.
+2. Os contadores instalados em conformidade com a Diretiva 2009/73/CE devem permitir obter informações exatas sobre a faturação baseadas no consumo efetivo. Os Estados-Membros devem assegurar que os clientes finais possam aceder facilmente a informações complementares sobre o seu histórico de consumo, que lhes permitam efetuar eles próprios verificações pormenorizadas.
 
 As informações complementares sobre o histórico de consumo incluem:
 

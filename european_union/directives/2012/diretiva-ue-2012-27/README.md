@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-11-14 | Diretiva 2012/27/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2012 |
 | 2020-10-26 | DIRETIVA 2013/12/UE DO CONSELHO de 13 de maio de 2013 e mais 5 atos |
+| 2021-01-01 | DECISÃO (UE) 2019/504 |

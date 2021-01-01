@@ -2,7 +2,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Energia», todas as formas de produtos energéticos, combustíveis, calor, energia renovável, eletricidade ou qualquer outra forma de energia, definidas no artigo 2.º, alínea d), do Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia ([^1^](http://publications.europa.eu/resource/cellar/6ea32936-1857-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0001));
+1) «Energia», todas as formas de produtos energéticos, combustíveis, calor, energia renovável, eletricidade ou qualquer outra forma de energia, definidas no artigo 2.º, alínea d), do Regulamento (CE) n.º 1099/2008 do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativo às estatísticas da energia ([^1^](http://publications.europa.eu/resource/cellar/146b6f09-5666-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0001));
 
 2) «Consumo de energia primária», o consumo interno bruto, excluindo as utilizações não energéticas;
 
@@ -16,7 +16,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 7) «Serviço energético», os benefícios tangíveis, a utilidade ou as vantagens resultantes de uma combinação de energia com tecnologias e/ou ações energeticamente eficientes – incluindo as operações, a manutenção e o controlo necessários para a prestação do serviço – que seja realizado com base num contrato e que, em condições normais, tenha dado provas de conduzir a uma melhoria verificável e mensurável ou estimável da eficiência energética ou da economia de energia primária;
 
-8) «Organismos públicos», as «entidades adjudicantes» definidas na Diretiva 2004/18/CE do Parlamento e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^2^](http://publications.europa.eu/resource/cellar/6ea32936-1857-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0002));
+8) «Organismos públicos», as «entidades adjudicantes» definidas na Diretiva 2004/18/CE do Parlamento e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^2^](http://publications.europa.eu/resource/cellar/146b6f09-5666-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0002));
 
 9) «Administração central», todos os organismos administrativos cuja competência abrange a totalidade do território de um Estado-Membro;
 
@@ -52,7 +52,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 25) «Auditoria energética», um procedimento sistemático que visa obter um conhecimento adequado das características de consumo energético de um edifício ou de um conjunto de edifícios, de uma atividade ou de uma instalação industrial ou comercial ou de serviços privados ou públicos; identificar e quantificar as economias de energia que podem ser realizadas de uma forma rentável e dar a conhecer os resultados;
 
-26) «Pequenas e médias empresas» ou «PME», as empresas definidas no Título I do Anexo da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^3^](http://publications.europa.eu/resource/cellar/6ea32936-1857-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0003)); a categoria das micro, pequenas e médias empresas é constituída por empresas que empregam menos de 250 pessoas e cujo volume de negócios anual não excede 50 milhões de EUR, ou cujo balanço total anual não excede 43 milhões de EUR;
+26) «Pequenas e médias empresas» ou «PME», as empresas definidas no Título I do Anexo da Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^3^](http://publications.europa.eu/resource/cellar/146b6f09-5666-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0003)); a categoria das micro, pequenas e médias empresas é constituída por empresas que empregam menos de 250 pessoas e cujo volume de negócios anual não excede 50 milhões de EUR, ou cujo balanço total anual não excede 43 milhões de EUR;
 
 27) «Contrato de desempenho energético», um acordo contratual celebrado entre o beneficiário e a parte que aplica uma medida de melhoria da eficiência energética, verificada e acompanhada durante todo o período do contrato, nos termos do qual os investimentos (obra, fornecimento ou serviço) nessa medida são pagos por contrapartida de um nível de melhoria da eficiência energética definido contratualmente ou de outro critério de desempenho energético que tenha sido acordado, nomeadamente economias financeiras;
 
