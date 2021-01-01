@@ -28,4 +28,8 @@ e) O disposto no n.º 3 do artigo 4.º
 
 9 - Os estatutos de cada entidade reguladora podem definir outras incompatibilidades e outros impedimentos aplicáveis aos trabalhadores e prestadores de serviços e aos titulares de cargos de direção ou equiparados.
 
+10 - A gestão do pessoal, incluindo a contratação de trabalhadores, não está sujeita a parecer dos membros do Governo.
+
+> Alterado pelo/a Artigo 427.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/12-2017-106955049), em vigor a partir de 2017-05-03
