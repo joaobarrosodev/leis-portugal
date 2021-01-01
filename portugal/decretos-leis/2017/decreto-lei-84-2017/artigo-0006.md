@@ -12,7 +12,7 @@ d) Quanto à Santa Casa da Misericórdia de Lisboa e às instituições particul
 
 e) Quanto ao ICNF, I. P., pelo presidente do conselho diretivo desta entidade;
 
-f) Quanto às entidades sem fins lucrativos do sistema nacional de ciência e tecnologia, pela Fundação para a Ciência e Tecnologia, que deve ser apoiada pela Agência Nacional de Inovação, S. A., relativamente a projetos de I&D da sua competência.
+f) Quanto às instituições de ensino superior e às entidades sem fins lucrativos do sistema nacional de ciência e tecnologia, pela Fundação para a Ciência e Tecnologia, que deve ser apoiada pela Agência Nacional de Inovação, S. A. (ANI, S. A.), relativamente a projetos de investigação e desenvolvimento (I&D) da sua competência.
 
 2 - A Autoridade Tributária e Aduaneira disponibiliza por interoperabilidade de dados ao Instituto da Segurança Social, I. P., objeto de protocolo, para efeitos de confirmação da elegibilidade referida na alínea d) do número anterior, a informação relativa aos pedidos de restituição submetidos no Portal das Finanças pelas instituições particulares de solidariedade social, onde se incluem os elementos relativos às faturas identificadas no pedido, constantes do sistema e-fatura, bem como a informação cadastral respeitante aos seus emitentes.
 
@@ -21,6 +21,8 @@ f) Quanto às entidades sem fins lucrativos do sistema nacional de ciência e te
 4 - A restituição fica suspensa enquanto a entidade requerente não tiver a sua situação tributária regularizada.
 
 5 - As restituições autorizadas e não suspensas são pagas exclusivamente por transferência bancária para o IBAN (número internacional de conta bancária) que conste da base de dados da Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 381.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 54/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2020-140013523), em vigor a partir de 2020-08-12
 
