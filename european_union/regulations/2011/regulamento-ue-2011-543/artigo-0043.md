@@ -2,9 +2,11 @@
 
 1. As taxas de ajuda referidas no artigo 103.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007 são reduzidas para metade, no que se refere a produções comercializadas que excedam 1 000 000 EUR.
 
-2. As ajudas referidas no artigo 103.º-A, n.º 1, alínea a), do Regulamento (CE) n.º 1234/2007 ficam sujeitas a um limite anual de 1 000 000 EUR por agrupamento de produtores.
+2. As ajudas referidas no artigo 103.º-A, n.º 1, alínea a), do Regulamento (CE) n.º 1234/2007 ficam sujeitas a um limite anual de 100 000 EUR por agrupamento de produtores.
 
-3. As ajudas referidas no artigo 103.º-A, n.º 1, do Regulamento (CE) n.º 1234/2007 são pagas:
+3.
+
+As ajudas referidas no artigo 103.º-A, n.º 1, do Regulamento (CE) n.º 1234/2007 são pagas:
 
 a) Em fracções anuais ou semestrais, no final de cada período anual ou semestral de execução do plano de reconhecimento; ou
 

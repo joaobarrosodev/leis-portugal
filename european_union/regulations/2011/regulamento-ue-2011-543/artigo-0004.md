@@ -1,8 +1,10 @@
 ###### Artigo 4.º — Excepções e dispensas de aplicação das normas de comercialização
 
-1. Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com as normas de comercialização:
+1.
 
-a) Se estiverem claramente marcados com as menções «destinados a transformação» ou «destinados à alimentação animal» ou com qualquer menção equivalente, os produtos: i) destinados a transformação industrial, ou ii) destinados à alimentação animal ou a outras utilizações não alimentares;
+Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com as normas de comercialização:
+
+a) Se estiverem claramente marcados com as menções «destinados a transformação» ou «destinados à alimentação animal» ou com qualquer menção equivalente, os produtos:
 
 i) destinados a transformação industrial, ou
 
@@ -10,13 +12,15 @@ ii) destinados à alimentação animal ou a outras utilizações não alimentare
 
 b) Os produtos cedidos pelo produtor, na sua exploração, ao consumidor, para utilização pessoal;
 
-c) Por decisão da Comissão tomada a pedido de um Estado-Membro nos termos do procedimento previsto no artigo 195º, n.º 2, do Regulamento (CE) n.º 1234/2007, os produtos de determinada região vendidos pelo comércio retalhista da região para satisfazer um consumo local tradicional notoriamente conhecido;
+c) Por decisão da Comissão tomada a pedido de um Estado-Membro nos termos do procedimento previsto no artigo 195.º, n.º 2, do Regulamento (CE) n.º 1234/2007, os produtos de determinada região vendidos pelo comércio retalhista da região ou, em casos excecionais e devidamente justificados, desse Estado-Membro, para satisfazer um consumo local tradicional notoriamente conhecido;
 
 d) Os produtos aparados ou cortados de modo a que fiquem «prontos a comer» ou «prontos a cozinhar»;
 
 e) Os produtos comercializados como rebentos comestíveis, resultantes da germinação de sementes de plantas classificadas como frutas e produtos hortícolas no artigo 1.º, n.º 1, alínea i), e no anexo I, parte IX, do Regulamento (CE) n.º 1234/2007.
 
-2. Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com as normas de comercialização no interior da zona de produção:
+2.
+
+Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com as normas de comercialização no interior da zona de produção:
 
 a) Os produtos vendidos ou entregues pelo produtor a postos de acondicionamento e embalagem ou a postos de armazenagem ou encaminhados da exploração do produtor para tais postos; e
 
@@ -28,7 +32,9 @@ b) Os produtos encaminhados dos postos de armazenagem para os postos de acondici
 
 5. Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, no que respeita às normas de comercialização específicas, as frutas e produtos hortícolas não classificados na categoria «Extra» podem apresentar, nos estádios posteriores à expedição, uma ligeira diminuição do estado de frescura e de turgescência e ligeiras alterações, devido à sua evolução e à sua tendência para se deteriorarem.
 
-6. Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com a norma de comercialização geral os seguintes produtos:
+6.
+
+Em derrogação do artigo 113.º-A, n.º 3, do Regulamento (CE) n.º 1234/2007, não estão sujeitos à obrigação de conformidade com a norma de comercialização geral os seguintes produtos:
 
 a) Cogumelos não cultivados do código NC 0709 59;
 

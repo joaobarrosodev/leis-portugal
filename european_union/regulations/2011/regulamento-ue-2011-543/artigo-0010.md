@@ -4,9 +4,11 @@
 
 Para o efeito, os Estados-Membros podem utilizar quaisquer outras bases de dados estabelecidas para outros fins.
 
-2. Para efeitos do presente regulamento, entende-se por «operador» qualquer pessoa singular ou colectiva:
+2.
 
-a) Que seja detentora de frutas e produtos hortícolas sujeitos a normas de comercialização, para fins de: i) exposição para venda ou colocação à venda, ii) venda, ou iii) qualquer outra forma de comercialização dessas frutas ou produtos; ou
+Para efeitos do presente regulamento, entende-se por «operador» qualquer pessoa singular ou colectiva:
+
+a) Que seja detentora de frutas e produtos hortícolas sujeitos a normas de comercialização, para fins de:
 
 i) exposição para venda ou colocação à venda,
 
@@ -24,7 +26,9 @@ b) As referidas actividades da pessoa singular ou colectiva por conta própria o
 
 c) As referidas actividades na União e/ou no âmbito da exportação para países terceiros e/ou da importação de países terceiros.
 
-3. Os Estados-Membros determinam as condições em que os seguintes operadores figuram ou não na base de dados:
+3.
+
+Os Estados-Membros determinam as condições em que os seguintes operadores figuram ou não na base de dados:
 
 a) Operadores cuja actividade os dispensa, em aplicação do artigo 4.º, de respeitar a obrigação de conformidade com as normas de comercialização; e
 
@@ -32,7 +36,9 @@ b) Pessoas singulares ou colectivas cuja actividade no sector das frutas e produ
 
 4. Quando a base de dados dos operadores for composta de vários elementos distintos, compete à autoridade de coordenação assegurar a homogeneidade da base e dos seus diferentes elementos, bem como das suas actualizações. As actualizações da base de dados são nomeadamente efectuadas com base nas informações recolhidas aquando dos controlos de conformidade.
 
-5. A base de dados deve conter, para cada operador:
+5.
+
+A base de dados deve conter, para cada operador:
 
 a) O número de registo, o nome e o endereço;
 

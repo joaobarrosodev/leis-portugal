@@ -7,3 +7,5 @@ a) Descrição da situação inicial no que respeita, nomeadamente, ao número d
 b) Data proposta para o início da execução do plano e duração do mesmo, que não deve exceder cinco anos; e
 
 c) Actividades e investimentos a efectuar para obter o reconhecimento.
+
+Os investimentos referidos na alínea c) do primeiro parágrafo não incluem os investimentos constantes do anexo V-A.

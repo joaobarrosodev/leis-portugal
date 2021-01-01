@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Aprovação dos controlos de conformidade realizados pelos países terceiros antes da importação para a União
 
-1. A pedido de um país terceiro, a Comissão pode aprovar, de acordo com o procedimento previsto no artigo 195.º, n.º 2, do Regulamento (CE) n.º 1234/2007, controlos de conformidade com normas de comercialização específicas efectuados por esse país terceiro antes da importação para a União.
+1. A pedido de um país terceiro, a Comissão pode aprovar, de acordo com o procedimento previsto no artigo 195.º, n.º 2, do Regulamento (CE) n.º 1234/2007, controlos de conformidade com normas de comercialização efetuados por esse país terceiro antes da importação para a União.
 
 2. A aprovação mencionada no n.º 1 pode ser concedida aos países terceiros nos quais sejam respeitadas, no que se refere aos produtos exportados para a União, as normas de comercialização da União ou normas pelo menos equivalentes.
 

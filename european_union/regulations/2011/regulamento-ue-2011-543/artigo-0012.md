@@ -4,7 +4,9 @@
 
 2. A autorização é concedida pelo período mínimo de um ano.
 
-3. Os operadores que beneficiem dessa possibilidade devem:
+3.
+
+Os operadores que beneficiem dessa possibilidade devem:
 
 a) Dispor de responsáveis pelo controlo que tenham recebido uma formação aprovada pelos Estados-Membros;
 
@@ -14,6 +16,6 @@ c) Comprometer-se a efectuar um controlo de conformidade das mercadorias que exp
 
 4. Se um operador autorizado deixar de satisfazer os requisitos da autorização, o Estado-Membro retirá-la-á.
 
-5. Não obstante o disposto no n.º 1, os operadores autorizados podem continuar a utilizar, até ao esgotamento das existências, os modelos que se encontrassem conformes com o Regulamento (CE) n.º 1580/2007 em 30 de Junho de 2009.
+5. Não obstante o disposto no n.º 1, os operadores autorizados podem continuar a utilizar, até ao esgotamento das existências, os modelos que se encontrassem conformes com o Regulamento (CE) n.º 1580/2007 em [**►M18**](http://publications.europa.eu/resource/celex/32013R0594) 21 de junho de 2011**◄**.
 
-As autorizações concedidas a operadores antes de 1 de Julho de 2009 continuam a produzir efeitos durante o período para o qual foram concedidas.
+As autorizações concedidas a operadores antes de [**►M18**](http://publications.europa.eu/resource/celex/32013R0594) 22 de junho de 2011**◄** continuam a produzir efeitos durante o período para o qual foram concedidas.
