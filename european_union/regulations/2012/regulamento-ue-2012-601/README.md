@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-07-12 | Regulamento (UE) n. ° 601/2012 da Comissão, de 21 de junho de 2012 |
+| 2021-01-01 | leis-portugal (ato por identificar) |
