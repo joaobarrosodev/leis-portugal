@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-19 | Regulamento (CE) n. o 1295/2008 da Comissão, de 18 de Dezembro de 2008 |
+| 2021-01-01 | M1 e mais 5 atos |

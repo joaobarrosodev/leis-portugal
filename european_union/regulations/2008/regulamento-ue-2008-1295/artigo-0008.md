@@ -4,7 +4,7 @@ Em caso de revenda ou fraccionamento de uma remessa, após a colocação em livr
 
 Devem figurar igualmente no documento comercial ou na factura as seguintes informações do atestado de equivalência ou do extracto:
 
-a) Para o lúpulo em cones: i) a designação do produto, ii) o peso bruto, iii) o local de produção, iv) o ano da colheita, v) a variedade, vi) a país de origem, vii) as marcas e números que figuram na casa 9 do atestado;
+a) Para o lúpulo em cones:
 
 i) a designação do produto,
 
