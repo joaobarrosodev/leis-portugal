@@ -1,8 +1,12 @@
 ###### Artigo 6.º — Produtos de origem animal de fora da Comunidade
 
-1. Os operadores das empresas do sector alimentar que importem produtos de origem animal provenientes de países terceiros devem assegurar que a importação só se realizará se:
+1.
+
+Os operadores das empresas do sector alimentar que importem produtos de origem animal provenientes de países terceiros devem assegurar que a importação só se realizará se:
 
 a) O país terceiro de expedição constar de uma lista, elaborada nos termos do artigo 11.º do Regulamento (CE) n.º 854/2004, dos países terceiros a partir dos quais é autorizada a importação dos produtos em causa;
+
+b)
 
 i) O estabelecimento de expedição, no qual esses produtos tenham sido obtidos ou preparados, constar de uma lista, elaborada nos termos do artigo 12.º do Regulamento (CE) n.º 854/2004, dos estabelecimentos a partir dos quais é autorizada a importação dos produtos em causa, se aplicável;
 
@@ -22,11 +26,13 @@ d) Forem cumpridos os requisitos do artigo14.º do Regulamento (CE) n.º 854/200
 
 2. Em derrogação do n.º 1, a importação de produtos da pesca pode igualmente efectuar-se de acordo com os procedimentos especiais estabelecidos no artigo 15.º do Regulamento (CE) n.º 854/2004.
 
-3. Os operadores das empresas do sector alimentar que importem produtos de origem animal devem assegurar que:
+3.
 
-a) Os produtos estejam disponíveis para controlo aquando da importação nos termos da Directiva 97/78/CE ([^2^](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0002));
+Os operadores das empresas do sector alimentar que importem produtos de origem animal devem assegurar que:
 
-b) A importação cumpra os requisitos da Directiva 2002/99/CE ([^3^](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0003));
+a) Os produtos estejam disponíveis para controlo aquando da importação nos termos da Directiva 97/78/CE ([^2^](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0002));
+
+b) A importação cumpra os requisitos da Directiva 2002/99/CE ([^3^](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 c) As operações sob o seu controlo, após a importação, sejam efectuadas segundo os requisitos do anexo III.
 

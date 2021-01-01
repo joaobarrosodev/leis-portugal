@@ -1,6 +1,8 @@
-### CAPÍTULO VII: ARMAZENAGEM E TRANSPORTE
+#### CAPÍTULO VII: ARMAZENAGEM E TRANSPORTE
 
 Os operadores das empresas do sector alimentar devem garantir que a armazenagem e o transporte de carne de ungulados domésticos sejam efectuados em conformidade com os requisitos seguintes.
+
+1.
 
 a) Excepto quando existem disposições específicas em contrário, a inspecção *post mortem* deve ser imediatamente seguida de uma refrigeração no matadouro que garanta uma temperatura uniforme da carne não superior a 3 °C, no caso das miudezas, e a 7 °C no caso da restante carne, segundo uma curva de refrigeração que assegure uma diminuição contínua da temperatura. No entanto, a carne poderá ser cortada e desossada durante a refrigeração, em conformidade com o ponto 4 do capítulo V.
 
@@ -36,23 +38,23 @@ vii) o operador da empresa do setor alimentar de destino deve notificar as autor
 
 viii) a carne é transportada em conformidade com os seguintes parâmetros:
 
-— Para um tempo de transporte máximo ([^8^](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0008)) de seis horas:
+— Para um tempo de transporte máximo ([^9^](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009)) de seis horas:
 
-| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0009) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0010) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0011) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0012) |
+| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0010) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0011) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0012) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0013) |
 | --- | --- | --- | --- | --- |
 | Ovinos e caprinos | 7 °C | 8 horas | 6 °C | log10 3,5 ufc/cm^2^ |
 | Bovinos | 20 horas | log10 3,5 ufc/cm^2^ |  |  |
 | Suínos | 16 horas | log10 4 ufc/cm^2^ |  |  |
-| (^1^)Temperatura máxima da superfície autorizada aquando do carregamento e posteriormente, medida na parte mais espessa das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças. (^2^)Tempo máximo permitido a partir do momento do abate até se atingir a temperatura máxima da superfície autorizada aquando do carregamento. (^3^)A temperatura máxima do ar a que a carne pode estar sujeita a partir do momento em que se inicia o carregamento e ao longo de todo o período de transporte. (^4^)Limite máximo da média logarítmica diária do número de colónias aeróbias em carcaças no matadouro determinada com base em sessões de amostragem consecutivas num período contínuo deslizante (*rolling window*) de 10 semanas, autorizado para as carcaças da espécie em causa, tal como avaliado pelo operador a contento da autoridade competente, de acordo com os procedimentos de amostragem e análise estabelecidos no anexo I, capítulo 2, pontos 2.1.1 e 2.1.2, e capítulo 3, ponto 3.2, do Regulamento (CE) n.º 2073/2005 da Comissão, de 15 de novembro de 2005, relativo a critérios microbiológicos aplicáveis aos géneros alimentícios (JO L 338 de 22.12.2005, p. 1). |  |  |  |  |
+| (^1^) Temperatura máxima da superfície autorizada aquando do carregamento e posteriormente, medida na parte mais espessa das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças. (^2^) Tempo máximo permitido a partir do momento do abate até se atingir a temperatura máxima da superfície autorizada aquando do carregamento. (^3^) A temperatura máxima do ar a que a carne pode estar sujeita a partir do momento em que se inicia o carregamento e ao longo de todo o período de transporte. (^4^) Limite máximo da média logarítmica diária do número de colónias aeróbias em carcaças no matadouro determinada com base em sessões de amostragem consecutivas num período contínuo deslizante (*rolling window*) de 10 semanas, autorizado para as carcaças da espécie em causa, tal como avaliado pelo operador a contento da autoridade competente, de acordo com os procedimentos de amostragem e análise estabelecidos no anexo I, capítulo 2, pontos 2.1.1 e 2.1.2, e capítulo 3, ponto 3.2, do Regulamento (CE) n.º 2073/2005 da Comissão, de 15 de novembro de 2005, relativo a critérios microbiológicos aplicáveis aos géneros alimentícios (JO L 338 de 22.12.2005, p. 1). |  |  |  |  |
 
-— Para um tempo de transporte máximo [(8)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0008) de 30 horas:
+— Para um tempo de transporte máximo [(9)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009) de 30 horas:
 
-| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0013) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
+| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0014) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
 | --- | --- | --- | --- | --- | --- |
 | Suínos | 7 °C | 16 horas | 15 °C | 6 °C | log10 4 ufc/cm^2^ |
-| (^1^)Temperatura central máxima da carne autorizada no momento do carregamento e posteriormente. |  |  |  |  |  |
+| (^1^) Temperatura central máxima da carne autorizada no momento do carregamento e posteriormente. |  |  |  |  |  |
 
-— Para um tempo de transporte máximo [(8)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0008) de 60 horas:
+— Para um tempo de transporte máximo [(9)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009) de 60 horas:
 
 | Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central (^6^) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
 | --- | --- | --- | --- | --- | --- |

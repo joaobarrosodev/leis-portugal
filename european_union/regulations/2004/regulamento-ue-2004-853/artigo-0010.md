@@ -1,6 +1,8 @@
 ###### Artigo 10.º — Alteração e adaptação dos anexos II e III
 
-1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os anexos II e III. As alterações têm por objetivo assegurar e facilitar a concretização dos objetivos do presente regulamento, tendo em conta os fatores de risco relevantes, e devem ser justificadas com base:
+1.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os anexos II e III. As alterações têm por objetivo assegurar e facilitar a concretização dos objetivos do presente regulamento, tendo em conta os fatores de risco relevantes, e devem ser justificadas com base:
 
 a) Na experiência adquirida pelos operadores das empresas do setor alimentar e/ou autoridades competentes, nomeadamente com a implementação de sistemas baseados no HACCP nos termos do artigo 5.º;
 
@@ -42,7 +44,9 @@ ii) as técnicas para a pesquisa de vírus e normas virológicas, e
 
 iii) os planos de amostragem e os métodos e tolerâncias analíticas a aplicar para verificação da observância das normas sanitárias.
 
-2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A a fim de completar o presente regulamento mediante a concessão de derrogações ao disposto nos anexos II e III, tendo em conta os fatores de risco relevantes, e desde que essas derrogações não afetem a concretização dos seguintes objetivos do presente regulamento:
+2.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A a fim de completar o presente regulamento mediante a concessão de derrogações ao disposto nos anexos II e III, tendo em conta os fatores de risco relevantes, e desde que essas derrogações não afetem a concretização dos seguintes objetivos do presente regulamento:
 
 a) facilitar o cumprimento, por parte das pequenas empresas, dos requisitos estabelecidos nos anexos,
 
@@ -54,6 +58,8 @@ d) facilitar o trabalho de estabelecimentos que produzem matérias-primas destin
 
 3. Desde que não comprometam a concretização dos objectivos do presente regulamento, os Estados-Membros podem adoptar medidas nacionais para adaptar os requisitos previstos no anexo III, nos termos dos n.º ^s^ 4 a 8 do presente artigo.
 
+4.
+
 a) As medidas nacionais a que se refere o n.º 3 devem ter por objecto:
 
 i) Permitir que continuem a ser utilizados métodos tradicionais em qualquer das fases da produção, transformação ou distribuição dos géneros alimentícios;
@@ -62,7 +68,9 @@ ii) Dar resposta às necessidades das empresas do sector alimentar situadas em r
 
 b) Noutras circunstâncias, serão aplicáveis apenas à construção, concepção e equipamento dos estabelecimentos.
 
-5. Qualquer Estado-Membro que pretenda adoptar medidas nacionais, tal como referido no n.º 4, deve notificar do facto a Comissão e os restantes Estados-Membros. Da notificação deve constar:
+5.
+
+Qualquer Estado-Membro que pretenda adoptar medidas nacionais, tal como referido no n.º 4, deve notificar do facto a Comissão e os restantes Estados-Membros. Da notificação deve constar:
 
 a) Uma descrição pormenorizada dos requisitos que o Estado-Membro considere que devem ser adaptados e a natureza da adaptação pretendida;
 
@@ -74,7 +82,9 @@ d) Qualquer outra informação pertinente.
 
 6. Os restantes Estados-Membros dispõem de um prazo de três meses a contar da recepção da notificação referida no n.º 5 para enviar comentários escritos à Comissão. No caso das adaptações referidas na alínea b) do n.º 4, esse prazo será aumentado para quatro meses, a pedido de qualquer Estado-Membro. A Comissão pode consultar os Estados-Membros no âmbito do comité previsto no n.º 1 do artigo 12.º, devendo fazê-lo sempre que receba comentários de um ou vários Estados-Membros. A Comissão pode decidir, segundo o procedimento referido no n.º 2 do artigo 12.º, se as medidas previstas podem ser postas em prática, se necessário após as devidas alterações. Quando adequado, a Comissão pode propor medidas gerais de acordo com os n.º ^s^ 1 ou 2 do presente artigo.
 
-7. Um Estado-Membro só pode adoptar medidas nacionais de adaptação dos requisitos do anexo III:
+7.
+
+Um Estado-Membro só pode adoptar medidas nacionais de adaptação dos requisitos do anexo III:
 
 a) Em cumprimento de uma decisão adoptada nos termos do n.º 6;
 
@@ -82,7 +92,9 @@ b) Se, um mês após o termo do prazo previsto no n.º 6, a Comissão não tiver
 
 c) Nos termos do n.º 8.
 
-8. Um Estado-Membro pode, por sua própria iniciativa e no respeito das disposições gerais do Tratado, manter ou estabelecer regras nacionais que:
+8.
+
+Um Estado-Membro pode, por sua própria iniciativa e no respeito das disposições gerais do Tratado, manter ou estabelecer regras nacionais que:
 
 a) Proíbam ou restrinjam a colocação no mercado, no seu território, de leite cru ou nata crua destinados ao consumo humano directo;
 

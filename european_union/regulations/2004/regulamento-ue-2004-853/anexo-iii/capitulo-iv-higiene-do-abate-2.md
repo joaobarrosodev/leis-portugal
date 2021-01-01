@@ -2,6 +2,8 @@
 
 Os operadores das empresas do sector alimentar responsáveis por matadouros em que sejam abatidas aves de capoeira ou lagomorfos devem garantir o cumprimento dos requisitos seguintes.
 
+1.
+
 a) Não deve ser utilizada para consumo humano a carne de animais, com excepção dos referidos na alínea b), cuja morte não tenha ocorrido por abate no matadouro.
 
 b) Só podem ser levados para as instalações de abate animais vivos destinados ao abate, com excepção:

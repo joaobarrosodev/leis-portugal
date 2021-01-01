@@ -4,7 +4,9 @@
 
 2. Salvo indicação expressa em contrário, o presente regulamento não é aplicável aos géneros alimentícios que contenham simultaneamente produtos transformados de origem animal e vegetal. Todavia, os produtos transformados de origem animal utilizados na preparação desses géneros alimentícios devem ser obtidos e manipulados de acordo com os requisitos do presente regulamento.
 
-3. O presente regulamento não é aplicável:
+3.
+
+O presente regulamento não é aplicável:
 
 a) À produção primária destinada a uso doméstico privado;
 
@@ -18,6 +20,8 @@ e) A caçadores que forneçam pequenas quantidades de caça ou de carne de caça
 
 4. Os Estados-Membros devem estabelecer, ao abrigo do direito nacional, regras que regulem as actividades e as pessoas referidas nas alíneas c), d) e e) do n.º 3. Essas regras nacionais devem assegurar o cumprimento dos objectivos do presente regulamento.
 
+5.
+
 a) Salvo indicação expressa em contrário, o presente regulamento não é aplicável ao comércio retalhista.
 
 b) Todavia, o presente regulamento é aplicável ao comércio retalhista quando as operações se destinarem ao fornecimento de géneros alimentícios de origem animal a outro estabelecimento, excepto se:
@@ -28,7 +32,9 @@ ii) o fornecimento de géneros alimentícios de origem animal a partir de um est
 
 c) Os Estados-Membros podem adoptar medidas nacionais para aplicar os requisitos do presente regulamento a estabelecimentos de comércio retalhista situados no seu território, aos quais o regulamento não seria aplicável nos termos das alíneas a) ou b).
 
-6. O presente regulamento é aplicável sem prejuízo:
+6.
+
+O presente regulamento é aplicável sem prejuízo:
 
 a) Das regras de saúde pública e animal aplicáveis, incluindo regras mais rigorosas relativas à prevenção, controlo e erradicação de certas encefalopatias espongiformes transmissíveis;
 

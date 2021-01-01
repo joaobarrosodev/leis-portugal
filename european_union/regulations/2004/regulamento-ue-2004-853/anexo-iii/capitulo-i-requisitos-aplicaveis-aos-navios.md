@@ -5,3 +5,59 @@ Os operadores das empresas do sector alimentar devem garantir que:
 1. Os navios utilizados na colheita de produtos da pesca do seu ambiente natural, ou no seu manuseamento ou transformação após a colheita, cumpram os requisitos estruturais e em matéria de equipamento estabelecidos na parte I do presente capítulo;
 
 2. As operações efectuadas a bordo de navios sejam efectuadas em conformidade com as regras estabelecidas na parte II.
+
+1. Os navios devem ser concebidos e construídos de forma a não provocar a contaminação dos produtos com águas residuais do fundo do porão, resíduos de esgotos, fumos, combustível, óleo, lubrificantes ou outras substâncias nocivas.
+
+2. As superfícies com que os produtos da pesca entram em contacto devem ser constituídas por materiais resistentes à corrosão, lisos e fáceis de limpar. Os revestimentos superficiais devem ser duradouros e não tóxicos.
+
+3. O equipamento e os materiais utilizados para trabalhar os produtos da pesca devem ser constituídos por materiais resistentes à corrosão e fáceis de limpar e desinfectar.
+
+4. Quando os navios têm uma entrada de água para a água usada com os produtos da pesca, essa entrada deve estar situada numa posição que evite a contaminação do abastecimento de água.
+
+1. Os navios designados e equipados para conservar os produtos da pesca durante mais de 24 horas devem estar equipados com porões, cisternas ou contentores para a armazenagem dos produtos da pesca no estado refrigerado ou congelado às temperaturas estabelecidas no capítulo VII.
+
+2. Os porões devem estar separados do compartimento dos motores e dos locais reservados à tripulação por meio de divisórias suficientes para evitar qualquer contaminação dos produtos da pesca armazenados. Os porões e os contentores utilizados para a armazenagem dos produtos da pesca devem permitir assegurar a sua conservação em condições de higiene satisfatórias e, sempre que necessário, assegurar que a água de fusão não fica em contacto com os produtos.
+
+3. Nos navios equipados para a refrigeração dos produtos da pesca em água do mar limpa refrigerada, as cisternas devem dispor de um sistema que assegure uma temperatura homogénea no seu interior. Tais sistemas devem assegurar uma taxa de arrefecimento que garanta que a mistura de peixes e água do mar limpa atinja 3 °C, no máximo, seis horas após o enchimento e 0 °C, no máximo, após 16 horas e permitir o controlo e, sempre que necessário, o registo das temperaturas.
+
+Os navios congeladores devem:
+
+1. Dispor de equipamento de congelação com uma potência suficiente para submeter os produtos a um abaixamento de temperatura rápido, que permita obter uma temperatura interna não superior a - 18 °C;
+
+2. Dispor de equipamento de refrigeração com uma potência suficiente para manter nos porões de armazenagem os produtos da pesca a uma temperatura não superior a - 18 °C. Os porões de armazenagem devem estar equipados com um dispositivo registador da temperatura colocado de forma a permitir uma leitura fácil. O sensor de temperatura do leitor deve estar situado na zona do porão onde a temperatura é mais elevada;
+
+3. Cumprir os requisitos para os navios concebidos e equipados para conservar os produtos da pesca frescos durante mais de 24 horas estabelecidos no ponto 2 da parte B.
+
+1. Os navios-fábrica devem possuir, pelo menos:
+
+a) Uma área de recepção destinada à colocação a bordo dos produtos da pesca, concebida para permitir a separação das sucessivas capturas. Essa área deve ser fácil de limpar e concebida de forma a proteger os produtos da acção do sol ou de outros elementos atmosféricos, bem como de quaisquer fontes de contaminação;
+
+b) Um sistema higiénico de transporte dos produtos da pesca da área de recepção para os locais de trabalho;
+
+c) Locais de trabalho com dimensões suficientes para que a preparação e a transformação dos produtos da pesca possam ser efectuadas em condições de higiene, fáceis de limpar e desinfectar e concebidos e dispostos por forma a evitar qualquer contaminação dos produtos;
+
+d) Locais de armazenagem dos produtos acabados com dimensões suficientes, concebidos de forma a poderem ser limpos com facilidade; se funcionar a bordo uma unidade de tratamento dos desperdícios, deve ser atribuído à armazenagem desses desperdícios um porão separado;
+
+e) Um local de armazenagem do material de embalagem, separado dos locais de preparação e de transformação dos produtos;
+
+f) Equipamentos especiais para remover, quer directamente para o mar quer, se as circunstâncias o exigirem, para uma cuba estanque reservada para esse efeito, os desperdícios ou produtos da pesca impróprios para consumo humano. Se estes desperdícios forem armazenados e tratados a bordo com vista ao seu saneamento, devem ser previstos para essa utilização locais separados;
+
+g) Uma entrada de água situada de tal modo que evite a contaminação do abastecimento de água;
+
+h) Equipamento de lavagem das mãos para uso do pessoal que procede ao manuseamento dos produtos da pesca expostos, com torneiras concebidas de forma a evitar a disseminação da contaminação.
+
+2. No entanto, os navios-fábrica a bordo dos quais os crustáceos e moluscos são cozinhados, refrigerados e embalados não têm de cumprir os requisitos do ponto 1 se nenhuma outra operação de manuseamento e transformação tiver lugar a bordo desses navios.
+
+3. Os navios-fábrica que congelem produtos da pesca devem dispor de equipamento que satisfaça os requisitos para os navios congeladores estabelecidos nos pontos 1 e 2 da parte C.
+
+1. Aquando da sua utilização, as partes dos navios ou os contentores reservados à armazenagem dos produtos da pesca devem ser conservados limpos e mantidos em bom estado de conservação, não podendo em especial ser contaminados pelo carburante ou pelas águas residuais do fundo do porão.
+
+2. Assim que possível após entrarem a bordo, os produtos da pesca devem ser colocados ao abrigo de qualquer contaminação e dos efeitos do sol ou de qualquer outra fonte de calor. [**►M6**](http://publications.europa.eu/resource/celex/32008R1020) —————**◄**
+
+3. Os produtos da pesca devem ser manuseados e armazenados de modo a evitar a sua contusão. Os manuseadores poderão utilizar instrumentos perfurantes para deslocar peixes de grandes dimensões ou peixes que os possam ferir, desde que a carne desses produtos não seja danificada.
+
+4. Os produtos da pesca, com exclusão dos produtos que forem mantidos vivos, devem ser refrigerados o mais rapidamente possível após a sua colocação a bordo. No entanto, quando a refrigeração não for possível, os produtos da pesca devem ser desembarcados logo que possível.
+
+6. Quando os peixes forem descabeçados e/ou eviscerados a bordo, essas operações devem ser efectuadas de modo higiénico, assim que possível após a captura, e os produtos devem ser lavados imediata e cuidadosamente. Nesse caso, as vísceras e as partes que possam representar um perigo para a saúde pública devem ser separadas assim que possível e afastadas dos produtos destinados ao consumo humano. Os fígados e as ovas destinados ao consumo humano devem ser conservados sob gelo, a uma temperatura que se aproxime da do gelo fundente, ou ser congelados.
+
+7. Sempre que o peixe inteiro para conserva seja congelado em salmoura, o produto deve atingir uma temperatura não superior a - 9 °C. A salmoura não deve constituir uma fonte de contaminação do peixe.

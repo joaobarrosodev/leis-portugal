@@ -2,6 +2,8 @@
 
 Os operadores das empresas do sector alimentar deverão assegurar que a construção, concepção e equipamento dos estabelecimentos nos quais são abatidos ungulados domésticos obedeçam às regras seguidamente enunciadas.
 
+1.
+
 a) Os matadouros devem dispor de locais adequados para estabulação em condições de higiene ou, se as condições climáticas o permitirem, de parques de espera fáceis de limpar e de desinfectar. Essas instalações devem estar equipadas de forma a permitir o abeberamento dos animais e, se necessário, a sua alimentação. A drenagem das águas residuais não deve comprometer a segurança dos géneros alimentícios.
 
 b) Devem também dispor de instalações separadas que possam ser fechadas à chave ou, se o clima o permitir, de parques para animais doentes ou suspeitos de doença, com drenagem separada e localizados de forma a evitar a contaminação dos outros animais, a não ser que a autoridade competente considere que essas instalações não são necessárias.

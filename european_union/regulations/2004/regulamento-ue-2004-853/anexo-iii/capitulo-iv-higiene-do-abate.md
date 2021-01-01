@@ -1,8 +1,10 @@
-### CAPÍTULO IV: HIGIENE DO ABATE
+#### CAPÍTULO IV: HIGIENE DO ABATE
 
 Os operadores das empresas do sector alimentar deverão assegurar que os matadouros onde são abatidos ungulados domésticos obedeçam às regras seguidamente enunciadas.
 
 1. Após a chegada ao matadouro, os animais serão abatidos sem demoras desnecessárias. No entanto, sempre que necessário por razões de bem-estar, os animais devem dispor de um período de repouso antes do abate.
+
+2.
 
 a) A carne de animais diferentes dos mencionados nas alíneas b) e c) não deve ser utilizada para consumo humano se a morte não tiver ocorrido por abate no matadouro.
 

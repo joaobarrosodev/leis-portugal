@@ -1,12 +1,16 @@
 ###### Artigo 8.º — Garantias especiais
 
-1. As regras previstas no n.º 2 em relação às salmonelas devem ser aplicadas pelos operadores das empresas do sector alimentar que pretendam colocar os seguintes géneros alimentícios de origem animal nos mercados da Suécia e da Finlândia:
+1.
+
+As regras previstas no n.º 2 em relação às salmonelas devem ser aplicadas pelos operadores das empresas do sector alimentar que pretendam colocar os seguintes géneros alimentícios de origem animal nos mercados da Suécia e da Finlândia:
 
 a) Carne de bovino e de suíno, incluindo a carne picada mas excluindo os preparados de carne e a carne separada mecanicamente;
 
 b) Carne de aves de capoeira das seguintes espécies: galinha, peru, pintada, pato e ganso, incluindo a carne picada mas excluindo os preparados de carne e a carne separada mecanicamente;
 
 c) Ovos.
+
+2.
 
 a) No caso da carne de bovino e de suíno e da carne de aves de capoeira, as amostras de remessas devem ter sido colhidas no estabelecimento de envio e sujeitas a análises microbiológicas com resultados negativos, nos termos da legislação comunitária.
 
@@ -26,7 +30,9 @@ iii) A carne provém de um estabelecimento abrangido pela alínea d).
 
 f) No caso dos ovos, as remessas devem ser acompanhadas por um certificado que declare que as análises mencionadas na alínea b) foram realizadas com resultados negativos, ou que os ovos se destinam a ser utilizados da forma referida na alínea c).
 
-[**►M21**](http://publications.europa.eu/resource/celex/32019R1243) a) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os n.^os^ 1 e 2 do presente artigo a fim de atualizar os requisitos estabelecidos nesses números, tendo em conta as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004;**◄**
+3.
+
+►M21 a) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os n.^os^ 1 e 2 do presente artigo a fim de atualizar os requisitos estabelecidos nesses números, tendo em conta as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004;**◄**
 
 b) Pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 12.º, as regras previstas no n.º 2 do presente artigo em relação a qualquer dos géneros alimentícios mencionados no n.º 1 do presente artigo podem ser total ou parcialmente estendidas a qualquer Estado-Membro ou a qualquer região de um Estado-Membro que possua um programa de controlo reconhecido como equivalente ao aprovado para a Suécia e para a Finlândia relativamente aos géneros alimentícios de origem animal em causa.
 

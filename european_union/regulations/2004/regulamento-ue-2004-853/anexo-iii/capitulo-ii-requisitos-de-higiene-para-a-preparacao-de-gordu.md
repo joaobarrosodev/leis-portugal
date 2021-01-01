@@ -1,4 +1,4 @@
-### CAPÍTULO II: REQUISITOS DE HIGIENE PARA A PREPARAÇÃO DE GORDURAS ANIMAIS FUNDIDAS E TORRESMOS
+#### CAPÍTULO II: REQUISITOS DE HIGIENE PARA A PREPARAÇÃO DE GORDURAS ANIMAIS FUNDIDAS E TORRESMOS
 
 Os operadores das empresas do sector alimentar que preparem gorduras animais fundidas e torresmos devem assegurar o cumprimento dos seguintes requisitos:
 
@@ -21,12 +21,12 @@ d) Até à extracção das gorduras, ser transportadas e armazenadas em boas con
 |  | Ruminantes | Suínos | Outras gorduras animais |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sebo comestível | Sebo para refinação | Gorduras comestíveis | Banha e outras gorduras para renação | Cestíveis | Para refinação |  |  |  |
-| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0026) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0027) | Outra |  |  |  |  |  |
+| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0027) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0028) | Outra |  |  |  |  |  |
 | Ácidos gordos livres (m/m % de ácido oleico), no máximo | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
 | Peróxido, no máximo | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 10 meq/kg |
 | Impurezas insolúveis totais | 0,15 %, no máximo | 0,5 %, no máximo |  |  |  |  |  |  |
 | Cheiro, sabor, cor | Normal |  |  |  |  |  |  |  |
-| (^1^)Gorduras animais fundidas extraídas a baixa temperatura de gorduras frescas do coração, omento, rins e mesentério de bovinos, bem como gorduras provenientes de salas de desmancha. (^2^)Gorduras animais fundidas extraídas dos tecidos adiposos dos suínos. |  |  |  |  |  |  |  |  |
+| (^1^) Gorduras animais fundidas extraídas a baixa temperatura de gorduras frescas do coração, omento, rins e mesentério de bovinos, bem como gorduras provenientes de salas de desmancha. (^2^) Gorduras animais fundidas extraídas dos tecidos adiposos dos suínos. |  |  |  |  |  |  |  |  |
 
 5. Os torresmos destinados ao consumo humano devem ser armazenados em conformidade com os seguintes requisitos de temperatura.
 

@@ -14,6 +14,8 @@ iii) não usando equipamentos e práticas susceptíveis de danificar desnecessar
 
 2. Os operadores das empresas do sector alimentar responsáveis pelas lotas e mercados grossistas ou respectivas partes em que os produtos da pesca são expostos para venda devem assegurar o respeito dos requisitos seguintes:
 
+a)
+
 i) Devem existir locais que possam ser fechados à chave destinados à armazenagem, em condições de refrigeração, dos produtos da pesca retidos e locais separados que possam ser fechados à chave para a armazenagem de produtos da pesca declarados impróprios para consumo humano.
 
 ii) Se as autoridades competentes assim o exigirem, deverá existir um local que possa ser fechado à chave, dotado de equipamento adequado, para utilização exclusiva da autoridade competente.

@@ -8,7 +8,11 @@
 
 1.4. Lagomorfos: coelhos, lebres e roedores.
 
-1.5. Caça selvagem: — ungulados e lagomorfos selvagens, bem como outros mamíferos terrestres selvagens que são caçados para consumo humano e são considerados caça selvagem ao abrigo da lei aplicável no Estado-Membro em causa, incluindo os mamíferos que vivem em território vedado em condições de liberdade semelhantes às da caça selvagem, — e — aves selvagens que são caçadas para consumo humano.
+1.5. Caça selvagem:
+
+— ungulados e lagomorfos selvagens, bem como outros mamíferos terrestres selvagens que são caçados para consumo humano e são considerados caça selvagem ao abrigo da lei aplicável no Estado-Membro em causa, incluindo os mamíferos que vivem em território vedado em condições de liberdade semelhantes às da caça selvagem,
+
+— aves selvagens que são caçadas para consumo humano.
 
 1.6. Caça de criação: ratites de criação e outros mamíferos terrestres de criação, para além dos referidos no ponto 1.2.
 
