@@ -10,7 +10,9 @@
 
 5 - Sem prejuízo das regras de afectação constantes dos artigos 54.º, 56.º e 58.º do presente decreto-lei, a receita gerada pelas taxas disciplinadas no presente capítulo constitui receita própria e exclusiva da ANR ou das ARR, consoante aquela que se revele competente na matéria.
 
-6 - A receita prevista na alínea a) do n.º 7 do artigo 58.º constitui receita própria da IGAOT.
+6 - A receita prevista na alínea a) do n.º 15 do artigo 58.º constitui receite própria da IGAMAOT.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2020 - Diário da República n.º 207/2020, Série I de 2020-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2020-146240980), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2011 - Diário da República n.º 116/2011, Série I de 2011-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034), em vigor a partir de 2011-06-18
 
