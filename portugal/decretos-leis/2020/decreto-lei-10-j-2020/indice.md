@@ -22,6 +22,8 @@
 
 [Artigo 5.º-B — Extensão de maturidade](artigo-0005-b.md)
 
+[Artigo 5.º-C — Regime aplicável às medidas de apoio para adesões posteriores a 30 de setembro de 2020](artigo-0005-c.md)
+
 [Artigo 6.º — Tutela de direitos de crédito](artigo-0006.md)
 
 [Artigo 6.º-A — Dever de prestação de informação](artigo-0006-a.md)

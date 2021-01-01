@@ -1,6 +1,8 @@
 ###### Artigo 14.º — Entrada em vigor e vigência
 
-O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação e vigora até 30 de setembro de 2021, sem prejuízo do disposto no artigo 5.º-B.
+O presente decreto-lei entra em vigor no dia seguinte ao da sua publicação e vigora até 30 de setembro de 2021, sem prejuízo do disposto nos artigos 5.º-B e 5.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2020 - Diário da República n.º 253/2020, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2020-152639802), em vigor a partir de 2021-01-01, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-09-30
 
