@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2017-03-03 | Lei n.º 10/2017 |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2021-01-01 | Lei n.º 75-B/2020 |
