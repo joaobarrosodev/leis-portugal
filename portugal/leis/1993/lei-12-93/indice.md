@@ -28,6 +28,8 @@
 
 [Artigo 9.º — Direito a assistência e indemnização](artigo-0009.md)
 
+[Artigo 9.º-A — Justificação de faltas de dador](artigo-0009-a.md)
+
 ### Capítulo III — Da colheita em cadáveres
 
 [Artigo 10.º — Potenciais dadores](artigo-0010.md)
