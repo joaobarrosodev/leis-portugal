@@ -52,7 +52,7 @@ b) Efeito de Joule nos elementos de aquecimento de um sistema de aquecimento por
 
 c) Captação de calor a partir do ar ambiente, do ar de exaustão da ventilação, ou da água ou de fonte) térmicas no solo, utilizando uma bomba de calor;
 
-15-C. «contrato de desempenho energético» um contrato de desempenho energético na aceção do artigo 2.º, ponto 27, da Diretiva 2012/27/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/23d82004-4bde-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0001));
+15-C. «contrato de desempenho energético» um contrato de desempenho energético na aceção do artigo 2.º, ponto 27, da Diretiva 2012/27/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e119b41d-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 16. «Caldeira», o conjunto formado pelo corpo da caldeira e pelo queimador, destinado a transmitir a fluidos o calor libertado por um processo de queima;
 
@@ -62,4 +62,4 @@ c) Captação de calor a partir do ar ambiente, do ar de exaustão da ventilaç�
 
 19. «Redes urbanas de aquecimento» ou «Redes urbanas de arrefecimento», a distribuição de energia térmica sob a forma de vapor, de água quente ou de líquidos refrigerados a partir de uma fonte de produção central através de um sistema de transporte e distribuição para múltiplos edifícios ou locais, para o aquecimento ou arrefecimento de espaços ou processos industriais;
 
-20. «Microrrede isolada», uma microrrede isolada na aceção do artigo 2.º, ponto 27, da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/23d82004-4bde-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0002)).
+20. «Microrrede isolada», uma microrrede isolada na aceção do artigo 2.º, ponto 27, da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e119b41d-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0002)).
