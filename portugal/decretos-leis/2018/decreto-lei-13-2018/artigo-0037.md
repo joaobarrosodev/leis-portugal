@@ -10,7 +10,7 @@
 
 5 - Os médicos internos colocados em vagas preferenciais assumem, no respetivo contrato de trabalho, a obrigação de, após o internato, exercer funções no estabelecimento ou serviço onde se verificou a necessidade que deu lugar à vaga preferencial, por um período de três anos.
 
-6 - O exercício de funções nos termos do número anterior efetiva-se mediante celebração do contrato de trabalho e confere, se aplicável, o direito a auferir os incentivos à mobilidade geográfica para zonas carenciadas atribuídos a trabalhadores médicos nos termos da lei.
+6 - O exercício de funções nos termos do número anterior efetiva-se mediante celebração do contrato de trabalho e confere o direito a auferir os incentivos à mobilidade geográfica para zonas carenciadas atribuídos a trabalhadores médicos nos termos da lei.
 
 7 - Até à celebração do contrato de trabalho previsto no número anterior, mantém-se em vigor o contrato de trabalho em funções públicas a termo resolutivo incerto celebrado para efeitos de internato médico.
 
@@ -21,5 +21,7 @@
 10 - Excetua-se do disposto no número anterior o caso em que, mediante autorização do membro do Governo responsável pela área da saúde, ou, no caso de vaga preferencial em serviços ou estabelecimentos de saúde das Regiões Autónomas, do membro do Governo Regional responsável pela área da saúde, o médico venha a celebrar contrato de trabalho com outro estabelecimento ou serviço de saúde considerado carenciado nos termos da lei.
 
 11 - Às vagas preferenciais não se aplica o regime previsto na alínea b) do n.º 2 do artigo 28.º
+
+> Alterado pelo/a Artigo 437.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/lei/34-2018-115730616), em vigor a partir de 2018-07-24
