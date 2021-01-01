@@ -1,7 +1,0 @@
-###### Artigo 20.º — Objetivos específicos
-
-Para além dos objetivos gerais previstos no artigo 4.º, os objetivos específicos do eixo EURES são os seguintes:
-
-a) Assegurar a transparência das ofertas, dos pedidos de emprego e das informações e aconselhamento correspondentes, bem como de outras informações conexas, nomeadamente as que digam respeito às condições de vida e de trabalho, para os potenciais candidatos e para os empregadores, respetivamente. Tal deve ser conseguido através do intercâmbio e da divulgação de informações ao nível transnacional, interregional e transfronteiriço, através de formulários de interoperabilidade comuns para as ofertas e os pedidos de emprego, e através de outros meios adequados, nomeadamente aconselhamento individualizado e orientação, em especial para as pessoas menos qualificadas;
-
-b) Apoiar a prestação dos serviços EURES de recrutamento e colocação de trabalhadores em empregos de qualidade e sustentáveis por meio da compensação de ofertas e pedidos de emprego; o apoio dos serviços EURES deve alargar-se às várias fases da colocação, desde a preparação do pré-recrutamento à assistência pós-colocação, com vista à integração bem-sucedida dos candidatos no mercado de trabalho; estes serviços de apoio podem incluir regimes de mobilidade específicos para preencher as ofertas de emprego num determinado setor, atividade profissional, país ou grupo de países, ou para grupos específicos de trabalhadores, por exemplo jovens, com propensão para a mobilidade, caso tenham sido detetadas necessidades económicas evidentes.
