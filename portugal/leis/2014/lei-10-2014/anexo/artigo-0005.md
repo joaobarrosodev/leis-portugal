@@ -12,13 +12,13 @@ c) Contribuir para a clarificação das regras de prestação destes serviços a
 
 3 - São atribuições da ERSAR de regulação comportamental em matéria económica:
 
-a) Fixar as tarifas para os sistemas de titularidade estatal, assim como supervisionar outros aspetos económico-financeiros das entidades gestoras dos sistemas de titularidade estatal, nomeadamente emitindo pareceres, propostas e recomendações, nos termos definidos na legislação e na regulamentação aplicáveis;
+a) Fixar as tarifas para os sistemas de titularidade estatal, geridos por entidades de capital exclusiva ou maioritariamente privados, assim como supervisionar outros aspetos económico-financeiros das referidas entidades gestoras dos sistemas de titularidade estatal, nomeadamente emitindo pareceres, propostas e recomendações, nos termos definidos na legislação e na regulamentação aplicáveis;
 
-b) Regulamentar, avaliar e auditar a fixação e aplicação de tarifas nos sistemas de titularidade municipal, qualquer que seja o modelo de gestão, nos termos definidos na legislação e na regulamentação aplicáveis;
+b) Avaliar e auditar a fixação e aplicação de tarifas nos sistemas de titularidade municipal, qualquer que seja o modelo de gestão, nos termos definidos na legislação e na regulamentação aplicáveis;
 
-c) Emitir recomendações sobre a conformidade dos tarifários dos sistemas municipais com o estabelecido no regulamento tarifário e demais legislação aplicável, bem como fiscalizar e sancionar o seu incumprimento;
+c) Emitir recomendações sobre a conformidade dos tarifários dos sistemas municipais ou sistemas de titularidade estatal, geridos por entidades de capital exclusiva ou maioritariamente públicos, com o estabelecido no regulamento tarifário e demais legislação aplicável, bem como fiscalizar e sancionar o incumprimento das normas legais aplicáveis;
 
-d) Emitir, nas situações e termos previstos na lei, instruções vinculativas quanto às tarifas a praticar pelos sistemas de titularidade municipal que não se conformem com as disposições legais e regulamentares em vigor.
+d) Emitir, nas situações e termos previstos na lei, recomendações quanto às tarifas a praticar pelos sistemas de titularidade municipal ou sistemas de titularidade estatal, geridos por entidades de capital exclusiva ou maioritariamente públicos, que não se conformem com as disposições legais e regulamentares em vigor;
 
 e) Garantir a faturação detalhada pelas entidades prestadoras dos serviços, num quadro de identificação decomposta das várias parcelas que compõe o valor final da fatura, visando a desagregação, perante o utilizador final, das diferentes componentes dos custos respeitantes às atividades de águas, saneamento, gestão de resíduos e outros.
 
@@ -45,3 +45,5 @@ a) Coordenar e realizar a recolha e a divulgação da informação relativa ao s
 b) Promover a investigação, a inovação e a realização de estudos sobre matérias das suas atribuições, contribuir para a melhoria da capacitação técnica das entidades gestoras e outros agentes do setor.
 
 6 - A ERSAR desempenha ainda as demais funções que lhe sejam atribuídas por lei.
+
+> Alterado pelo/a Artigo 428.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01

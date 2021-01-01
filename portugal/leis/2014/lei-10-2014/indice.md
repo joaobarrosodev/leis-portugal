@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DA ENTIDADE REGULADORA DOS SERVIÇOS DE ÁGUAS E RESÍDUOS
 
 ### Capítulo I — Disposições gerais
@@ -56,7 +58,7 @@
 
 [Artigo 12.º — Procedimento regulamentar](anexo/artigo-0012.md)
 
-[Artigo 13.º — Regulamentos tarifários](anexo/artigo-0013.md)
+[Artigo 13.º — Recomendações tarifárias](anexo/artigo-0013.md)
 
 [Artigo 14.º — Resolução de conflitos](anexo/artigo-0014.md)
 
