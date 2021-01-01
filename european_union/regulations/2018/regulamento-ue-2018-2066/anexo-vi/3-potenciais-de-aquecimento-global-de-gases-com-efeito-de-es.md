@@ -1,0 +1,9 @@
+#### 3. POTENCIAIS DE AQUECIMENTO GLOBAL DE GASES COM EFEITO DE ESTUFA DIVERSOS DO CO2
+
+Gás Potencial de aquecimento global
+
+N2O 265 t CO2(e)/t N2O
+
+CF4 6 630 t CO2(e)/t CF4
+
+C2F6 11 100 t CO2(e)/t C2F6

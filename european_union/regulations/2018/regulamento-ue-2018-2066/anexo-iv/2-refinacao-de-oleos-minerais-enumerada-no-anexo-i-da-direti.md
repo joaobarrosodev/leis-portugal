@@ -1,0 +1,11 @@
+#### 2. REFINAÇÃO DE ÓLEOS MINERAIS ENUMERADA NO ANEXO I DA DIRETIVA 2003/87/CE
+
+O operador deve monitorizar e comunicar a totalidade das emissões de CO2 resultantes dos processos de combustão e de produção realizados nas refinarias.
+
+O operador deve incluir, pelo menos, as seguintes fontes potenciais de emissões de CO2: caldeiras, aquecedores/depuradores industriais, motores de combustão interna/turbinas, oxidadores catalíticos e térmicos, fornos de calcinação do coque, bombas de incêndio, geradores de emergência ou auxiliares, tochas, incineradoras, forno de craqueamento, unidades de produção de hidrogénio, unidades de Claus, regeneração catalítica (por craqueamento catalítico ou outros processos catalíticos) e unidades de coquefação (flexicoquefação, coquefação retardada).
+
+A monitorização das atividades de refinação de petróleo deve ser realizada nos termos do ponto 1 do presente anexo para as emissões de combustão, incluindo a depuração dos gases de combustão. O operador pode optar por utilizar a metodologia do balanço de massas, em conformidade com o artigo 25.º, para a refinaria na sua globalidade ou para unidades de processamento individuais, como as instalações de gaseificação de óleos pesados ou de calcinação. Quando se utilizarem combinações da metodologia normalizada com o balanço de massas, o operador deve apresentar à autoridade competente provas que demonstrem a exaustividade do registo de emissões e a inexistência de casos de dupla contagem.
+
+As emissões de unidades exclusivamente dedicadas à produção de hidrogénio devem ser monitorizadas em conformidade com o ponto 19 do presente anexo.
+
+Em derrogação do disposto nos artigos 24.º e 25.º, as emissões resultantes da regeneração por craqueamento catalítico, de outros tipos de regeneração catalítica e de unidades de flexicoquefação devem ser monitorizadas por meio de um balanço de massas, tendo em conta o estado do ar entrado e dos gases de combustão. Todo o CO presente nos gases de combustão deve ser contabilizado como CO2, aplicando a seguinte relação de massa: t CO2 = t CO * 1,571. A análise do ar entrado e dos gases de combustão e a escolha dos níveis devem ser efetuadas conforme disposto nos artigos 32.º a 35.º. A metodologia de cálculo específica deve ser aprovada pela autoridade competente.
