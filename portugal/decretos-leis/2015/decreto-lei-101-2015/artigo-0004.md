@@ -8,10 +8,12 @@
 
 4 - [Revogado].
 
-5 - O direito ao incentivo é atribuído pelo período de três anos, após a colocação no posto de trabalho e cessa decorrido este prazo.
+5 - O direito ao incentivo é atribuído pelo período de seis anos, após a colocação no posto de trabalho e cessa decorrido este prazo.
 
 6 - [Revogado].
 
 7 - [Revogado].
+
+> Alterado pelo/a Artigo 430.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2017 - Diário da República n.º 20/2017, Série I de 2017-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2017-105820580), em vigor a partir de 2017-01-28
