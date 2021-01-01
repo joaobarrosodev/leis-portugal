@@ -1,0 +1,3 @@
+###### Artigo 92.º-B — Publicação de informações
+
+Os Estados-Membros devem tornar públicas, de modo adequado, incluindo a publicação na Internet, as listas atualizadas a que se refere o artigo 28.º, n.º 5, do Regulamento (CE) n.º 834/2007, das quais devem constar as provas documentais atualizadas relativas a cada operador, previstas no artigo 29.º, n.º 1, do mesmo regulamento, recorrendo, para esse efeito, ao modelo estabelecido no anexo XII do presente regulamento. Os Estados-Membros devem cumprir os requisitos de proteção dos dados pessoais estabelecidos pela Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0032)).

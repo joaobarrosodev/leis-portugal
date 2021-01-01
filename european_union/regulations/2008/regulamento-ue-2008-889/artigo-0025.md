@@ -1,6 +1,8 @@
 ###### Artigo 25.º — Regras específicas aplicáveis à prevenção das doenças e aos tratamentos veterinários em apicultura
 
-1. Para efeitos de protecção dos quadros, colmeias e favos, nomeadamente contra pragas, só são permitidos os rodenticidas (e apenas em armadilhas) e os produtos adequados enumerados no anexo II.
+1. Para efeitos de limpeza e desinfeção de quadros, colmeias e favos, pode ser utilizado hidróxido de sódio.
+
+Para efeitos de proteção de quadros, colmeias e favos, em particular contra pragas, só são permitidos os rodenticidas (e apenas em armadilhas) e os produtos adequados enumerados no anexo II.
 
 2. São permitidos os tratamentos físicos de desinfecção dos apiários, como o vapor de água e a chama directa.
 

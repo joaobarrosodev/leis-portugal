@@ -1,12 +1,14 @@
 ###### Artigo 61.º — Condições de utilização das indicações nos alimentos transformados para animais
 
-1. A indicação prevista no artigo 60.º deve:
+1.
 
-a) Ser separada das menções referidas no artigo 5.º da Directiva 79/373/CEE [([^19])](http://publications.europa.eu/resource/cellar/b86af126-fa74-4fbb-b42e-ffbfc16612ba.0018.02/DOC_1#ntr19-L_2008250PT.01000101-E0019) do Conselho e no n.º 1 do artigo 5.º da Directiva 96/25/CE do Conselho [([^20])](http://publications.europa.eu/resource/cellar/b86af126-fa74-4fbb-b42e-ffbfc16612ba.0018.02/DOC_1#ntr20-L_2008250PT.01000101-E0020);
+A indicação prevista no artigo 60.º deve:
+
+a) Ser separada das menções referidas no artigo 5.º da Directiva 79/373/CEE ([^28^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0028)) do Conselho e no n.º 1 do artigo 5.º da Directiva 96/25/CE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0029));
 
 b) Ser apresentada numa cor, num formato ou num estilo de caracteres que não a evidenciem mais que a descrição ou o nome do alimento para animais previstos, respectivamente, na alínea a) do n.º 1 do artigo 5.º da Directiva 79/373/CEE ou na alínea b) do n.º 1 do artigo 5.º da Directiva 96/25/CE;
 
-c) Ser acompanhada, no mesmo campo visual, de uma menção que indique, em peso de matéria seca: i) o teor de matéria(s) para a alimentação animal resultante(s) da produção biológica, ii) o teor de matéria(s) para a alimentação animal resultante(s) de produtos em conversão para a agricultura biológica, iii) a percentagem de matéria(s) para a alimentação não abrangidas pelas subalíneas i) e ii), iv) o teor total de alimentos de origem agrícola para animais;
+c) Ser acompanhada, no mesmo campo visual, de uma menção que indique, em peso de matéria seca:
 
 i) o teor de matéria(s) para a alimentação animal resultante(s) da produção biológica,
 

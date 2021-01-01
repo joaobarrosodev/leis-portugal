@@ -1,11 +1,9 @@
-###### Artigo 43.º — Utilização na alimentação animal de alimentos não biológicos de origem agrícola
+###### Artigo 43.º — Utilização de alimentos proteicos não biológicos de origem vegetal e animal na alimentação animal
 
-Sempre que sejam aplicáveis as condições estabelecidas na alínea b) do n.º 2 do artigo 22.º do Regulamento (CE) n.º 834/2007 é autorizada a utilização, na alimentação dos animais, de uma proporção limitada de alimentos não biológicos de origem vegetal ou animal, caso os agricultores não possam obter os alimentos exclusivamente da produção biológica. A percentagem máxima autorizada de alimentos não biológicos para espécies não herbívoras, por período de 12 meses, é a seguinte:
+Sempre que sejam aplicáveis as condições estabelecidas no artigo 22.º, n.º 2, alínea b), do Regulamento (CE) n.º 834/2007 e os agricultores não possam obter alimentos proteicos exclusivamente da produção biológica, é autorizada a utilização, para os suínos e as aves de capoeira, de uma proporção limitada de alimentos proteicos não biológicos.
 
-a) 10 % no período compreendido entre 1 de Janeiro de 2009 e 31 de Dezembro de 2009;
+A percentagem máxima de alimentos proteicos não biológicos autorizada em cada período de 12 meses para essas espécies é de 5% nos anos civis de 2018, 2019, 2020 e 2021.
 
-b) 5 % no período compreendido entre 1 de Janeiro de 2010 e 31 de Dezembro de 2011.
-
-Estes valores são calculados anualmente e expressos em percentagem de matéria seca dos alimentos de origem agrícola. A percentagem máxima de alimentos não biológicos autorizada na ração diária é de 25 %, referida à matéria seca.
+Estes valores são calculados anualmente e expressos em percentagem de matéria seca dos alimentos de origem agrícola.
 
 Os operadores conservam provas documentais da necessidade de recorrer à presente disposição.

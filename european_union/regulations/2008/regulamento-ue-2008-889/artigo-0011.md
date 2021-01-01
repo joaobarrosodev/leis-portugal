@@ -4,9 +4,9 @@
 
 2. Os edifícios dispõem de uma área de repouso/cama confortável, limpa e seca de dimensão suficiente, consistindo numa construção sólida, não engradada. As áreas de dormida dispõem de camas amplas e secas. As camas são constituídas por palha ou outros materiais naturais adaptados. As camas podem ser saneadas e enriquecidas com qualquer dos produtos minerais enumerados no anexo I.
 
-3. Não obstante o disposto no n.º 3 do artigo 3.º da Directiva 91/629/CEE do Conselho [([^10])](http://publications.europa.eu/resource/cellar/b86af126-fa74-4fbb-b42e-ffbfc16612ba.0018.02/DOC_1#ntr10-L_2008250PT.01000101-E0010), é proibido o alojamento em compartimentos individuais de vitelos com mais de uma semana.
+3. Não obstante o disposto no n.º 3 do artigo 3.º da Directiva 91/629/CEE do Conselho ([^9^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0009)), é proibido o alojamento em compartimentos individuais de vitelos com mais de uma semana.
 
-4. Não obstante o disposto no n.º 8 do artigo 3.º da Directiva 91/630/CEE do Conselho [([^11])](http://publications.europa.eu/resource/cellar/b86af126-fa74-4fbb-b42e-ffbfc16612ba.0018.02/DOC_1#ntr11-L_2008250PT.01000101-E0011), as porcas são mantidas em grupos, excepto nas últimas fases da gestação e durante o período de aleitamento.
+4. Não obstante o disposto no n.º 8 do artigo 3.º da Directiva 91/630/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0010)), as porcas são mantidas em grupos, excepto nas últimas fases da gestação e durante o período de aleitamento.
 
 5. Os leitões não são mantidos em plataformas nem em gaiolas.
 

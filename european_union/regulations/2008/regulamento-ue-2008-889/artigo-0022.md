@@ -1,9 +1,33 @@
-###### Artigo 22.º — Produtos e substâncias referidos na alínea d) iv) do n.º 1 do Artigo 14.º do Regulamento (CE) n.º 834/2007
+###### Artigo 22.º — Utilização de certos produtos e substâncias nos alimentos para animais
 
-1. As matérias não biológicas para a alimentação animal de origem vegetal e de origem animal só podem ser utilizadas na produção biológica na observância das restrições previstas no artigo 43.º e apenas se constarem do anexo V e se forem respeitadas as restrições previstas no mesmo.
+Para efeitos do artigo 14.º, n.º 1, alínea d), subalínea iv), do Regulamento (CE) n.º 834/2007, só podem ser utilizadas na transformação dos alimentos biológicos para animais e na alimentação dos animais de criação biológica as seguintes substâncias:
 
-2. As matérias biológicas para a alimentação animal de origem animal e as matérias para a alimentação animal de origem mineral só podem ser utilizadas na produção biológica se constarem do anexo V e se forem respeitadas as restrições previstas no mesmo.
+a) Matérias não biológicas para a alimentação animal de origem vegetal ou animal, ou outras matérias para alimentação animal constantes do anexo V, secção 2, desde que:
 
-3. Os produtos e os subprodutos da pesca só podem ser utilizados na produção biológica se constarem do anexo V e se forem respeitadas as restrições previstas no mesmo.
+i) sejam produzidas ou preparadas sem a utilização de solventes químicos, e
 
-4. Os aditivos para a alimentação animal, certos produtos utilizados na nutrição animal e os auxiliares tecnológicos só podem ser utilizados na produção biológica se constarem do anexo VI e se forem respeitadas as restrições previstas no mesmo.
+ii) sejam respeitadas as restrições estabelecidas nos artigos 43.º ou 47.º, alínea c);
+
+b) Especiarias, plantas aromáticas e melaços não biológicos, desde que:
+
+i) não estejam disponíveis na sua forma biológica,
+
+ii) sejam produzidos ou preparados sem a utilização de solventes químicos, e
+
+iii) o seu uso seja limitado a 1 % da ração alimentar de uma determinada espécie, calculada anualmente em percentagem de matéria seca dos alimentos de origem agrícola;
+
+c) Matérias biológicas para a alimentação animal de origem animal;
+
+d) Matérias para a alimentação animal de origem mineral constantes do anexo V, secção 1;
+
+e) Produtos de pescarias sustentáveis, desde que:
+
+i) sejam produzidos ou preparados sem a utilização de solventes químicos,
+
+ii) o seu uso seja restringido aos não herbívoros, e
+
+iii) a utilização de hidrolisado de proteínas de peixe seja exclusivamente limitada a animais jovens;
+
+f) Sal marinho, sal-gema;
+
+g) Aditivos para a alimentação animal constantes do anexo VI.

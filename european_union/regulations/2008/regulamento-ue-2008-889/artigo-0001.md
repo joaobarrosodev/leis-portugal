@@ -2,14 +2,12 @@
 
 1. O presente regulamento estabelece normas de execução referentes à produção biológica, à rotulagem e ao controlo dos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CE) n.º 834/2007.
 
-2. O presente regulamento não é aplicável aos seguintes produtos:
+2.
 
-a) Produtos da aquicultura;
+O presente regulamento não é aplicável a:
 
-b) Algas marinhas;
+a) Espécies animais não referidas no artigo 7.º; e
 
-c) Espécies animais não referidas no artigo 7.º;
+b) Animais de aquicultura não referidos no artigo 25.º-A.
 
-d) Leveduras utilizadas como géneros alimentícios ou alimentos para animais.
-
-No entanto, os títulos II, III e IV são aplicáveis *mutatis mutandis* aos produtos referidos nas alíneas a), b) e c) do primeiro parágrafo até que sejam estabelecidas normas de execução referentes à produção desses produtos com base no Regulamento (CE) n.º 834/2007.
+No entanto, os títulos II, III e IV são aplicáveis *mutatis mutandis* a esses produtos, até que sejam estabelecidas normas de execução referentes à sua produção com base no Regulamento (CE) n.º 834/2007.

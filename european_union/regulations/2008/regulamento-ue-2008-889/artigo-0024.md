@@ -2,11 +2,13 @@
 
 1. Se, apesar das medidas preventivas para assegurar a saúde dos animais em conformidade com a alínea e) i) do n.º 1 do artigo 14.º do Regulamento (CE) n.º 834/2007, um animal ficar doente ou ferido, deve ser tratado sem demora, se necessário em condições de isolamento e em instalações adequadas.
 
-2. Os produtos fitoterapêuticos e homeopáticos, os oligoelementos e os produtos enumerados na parte 3 do anexo V e na parte 1.1 do anexo VI são preferidos aos tratamentos veterinários alopáticos de síntese química ou antibióticos, desde que os seus efeitos terapêuticos sejam eficazes para a espécie animal e para o problema a que o tratamento se destina.
+2. Os produtos fitoterapêuticos e os produtos homeopáticos, os oligoelementos e os produtos enumerados no anexo V, ponto 1, e no anexo VI, ponto 3, são preferidos aos tratamentos veterinários alopáticos de síntese química e aos antibióticos, desde que os seus efeitos terapêuticos sejam eficazes para a espécie animal e para o problema a que o tratamento se destina.
 
 3. Se a utilização das medidas referidas nos n.^os^ 1 e 2 não se revelar eficaz para curar a doença ou a lesão, e se for essencial um tratamento para evitar o sofrimento ou a aflição do animal, podem ser utilizados medicamentos veterinários alopáticos de síntese química ou antibióticos, sob a responsabilidade de um veterinário.
 
-4. Com excepção das vacinações e dos antiparasitários, assim como de planos de erradicação obrigatórios, se forem administrados a um animal ou grupo de animais mais de três tratamentos com medicamentos veterinários alopáticos de síntese química ou antibióticos no prazo de doze meses, ou mais de um tratamento se o seu ciclo de vida produtivo for inferior a um ano, os animais em questão, ou os produtos deles derivados, não podem ser vendidos sob a designação de produtos biológicos, devendo os animais ser submetidos aos períodos de conversão estabelecidos no artigo 38.º.
+4.
+
+Com excepção das vacinações e dos antiparasitários, assim como de planos de erradicação obrigatórios, se forem administrados a um animal ou grupo de animais mais de três tratamentos com medicamentos veterinários alopáticos de síntese química ou antibióticos no prazo de doze meses, ou mais de um tratamento se o seu ciclo de vida produtivo for inferior a um ano, os animais em questão, ou os produtos deles derivados, não podem ser vendidos sob a designação de produtos biológicos, devendo os animais ser submetidos aos períodos de conversão estabelecidos no artigo 38.º.
 
 São conservados, para a autoridade ou organismo de controlo, registos de provas documentais da ocorrência de tais circunstâncias.
 

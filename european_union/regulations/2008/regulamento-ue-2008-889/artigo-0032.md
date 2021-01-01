@@ -4,7 +4,7 @@ Para além do disposto no artigo 31.º, aquando do transporte de alimentos para 
 
 a) Durante o transporte, os alimentos biológicos, os alimentos em conversão e os alimentos não biológicos são objecto de separação física eficaz;
 
-b) Os veículos e/ou os contentores que tenham transportado produtos não biológicos apenas são utilizados para o transporte de produtos biológicos se: i) tiver sido efectuada, antes de efectuar o transporte dos produtos biológicos, uma limpeza adequada cuja eficácia tenha sido controlada; o operador documenta estas operações, ii) forem aplicadas todas as medidas adequadas, em função dos riscos avaliados de acordo com o n.º 3 do artigo 88.º, e, sempre que necessário, o operador assegure que os produtos não biológicos não possam ser colocados no mercado com uma indicação referente à produção biológica, iii) o operador mantiver registos documentais dessas operações de transporte à disposição da autoridade ou organismo de controlo;
+b) Os veículos e/ou os contentores que tenham transportado produtos não biológicos apenas são utilizados para o transporte de produtos biológicos se:
 
 i) tiver sido efectuada, antes de efectuar o transporte dos produtos biológicos, uma limpeza adequada cuja eficácia tenha sido controlada; o operador documenta estas operações,
 
