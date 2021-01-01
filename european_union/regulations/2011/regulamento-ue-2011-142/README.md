@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-31 | REGULAMENTO (UE) N. o 749/2011 e mais 16 atos |
 | 2020-06-30 | REGULAMENTO DELEGADO (UE) 2019/2122 e mais 6 atos |
 | 2020-12-08 | REGULAMENTO (UE) 2020/1720 |
+| 2021-01-01 | REGULAMENTO (UE) 2021/899 DA COMISSÃO de 3 de junho de 2021 |
