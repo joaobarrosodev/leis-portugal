@@ -22,4 +22,6 @@ iv) portos do mar Báltico, do mar do Norte, do mar Negro e do mar Mediterrâneo
 
 v) todos os portos de Marrocos;
 
+vi) portos do Reino Unido da Grã-Bretanha e da Irlanda do Norte, com exceção dos portos situados na Irlanda do Norte, e portos das Ilhas Anglo-Normandas e da Ilha de Man;
+
 d) Para movimentos que não sejam os contemplados na alínea c), entre um território situado fora do território aduaneiro da União e os departamentos franceses ultramarinos, os Açores, a Madeira ou as ilhas Canárias, quando a duração da viagem for inferior 24 horas, o mais tardar duas horas antes da chegada ao primeiro porto de entrada no território aduaneiro da União.

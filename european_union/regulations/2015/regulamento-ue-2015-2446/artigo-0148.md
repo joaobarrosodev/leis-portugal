@@ -4,7 +4,9 @@ Anulação de uma declaração aduaneira após a autorização de saída das mer
 
 (Artigo 174.º, n.º 2, do Código)
 
-1. Quando se verificar que as mercadorias foram erradamente declaradas para um regime aduaneiro relativamente ao qual é constituída uma dívida aduaneira na importação em vez de terem sido declaradas para outro regime aduaneiro, a declaração aduaneira deve ser anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+1.
+
+Quando se verificar que as mercadorias foram erradamente declaradas para um regime aduaneiro relativamente ao qual é constituída uma dívida aduaneira na importação em vez de terem sido declaradas para outro regime aduaneiro, a declaração aduaneira deve ser anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração;
 
@@ -14,7 +16,9 @@ c) No momento da declaração errada, estavam reunidas as condições para a suj
 
 d) Ter sido apresentada uma declaração aduaneira para o regime aduaneiro ao abrigo do qual as mercadorias teriam sido declaradas caso o erro não tivesse ocorrido.
 
-2. Quando se verificar que as mercadorias foram erradamente declaradas em vez de outras de outras mercadorias para um regime aduaneiro relativamente ao qual é constituída uma dívida aduaneira na importação, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+2.
+
+Quando se verificar que as mercadorias foram erradamente declaradas em vez de outras de outras mercadorias para um regime aduaneiro relativamente ao qual é constituída uma dívida aduaneira na importação, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração;
 
@@ -24,13 +28,17 @@ c) A mesma estância aduaneira for competente no que respeita às mercadorias de
 
 d) As mercadorias devem ser declaradas para o mesmo regime aduaneiro que as erradamente declaradas.
 
-3. Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0013)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+3.
+
+Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0013)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração aduaneira;
 
 b) As mercadorias tenham sido exportadas com vista ao seu retorno para o endereço do fornecedor original ou para outro endereço indicado por esse fornecedor.
 
-4. Além dos casos referidos nos n.^os^ 1, 2 e 3, as declarações aduaneiras são anuladas após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, em qualquer dos seguintes casos:
+4.
+
+Além dos casos referidos nos n.^os^ 1, 2 e 3, as declarações aduaneiras são anuladas após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, em qualquer dos seguintes casos:
 
 a) Quando tiver sido autorizada a saída para exportação, reexportação ou aperfeiçoamento passivo das mercadorias e estas não deixarem o território aduaneiro da União;
 
@@ -42,7 +50,9 @@ d) Quando for concedida uma autorização com efeitos retroativos, em conformida
 
 e) Quando as mercadorias UE tiverem sido sujeitas ao regime de entreposto aduaneiro, em conformidade com o artigo 237.º, n.º 2, do Código e deixarem de poder estar sujeitas a esse regime em conformidade com a mesma disposição.
 
-5. No que respeita às mercadorias que estão sujeitas a direitos de exportação ou que foram objeto de um pedido de reembolso de direitos de importação, de restituições ou demais montantes à exportação ou de outra medida específica prevista para a exportação, uma declaração aduaneira só pode ser anulada nos termos do n.º 4, alínea a), se estiverem preenchidas as seguintes condições:
+5.
+
+No que respeita às mercadorias que estão sujeitas a direitos de exportação ou que foram objeto de um pedido de reembolso de direitos de importação, de restituições ou demais montantes à exportação ou de outra medida específica prevista para a exportação, uma declaração aduaneira só pode ser anulada nos termos do n.º 4, alínea a), se estiverem preenchidas as seguintes condições:
 
 a) O declarante apresente, na estância aduaneira de exportação ou, no caso do aperfeiçoamento passivo, na estância aduaneira de sujeição, a prova de que as mercadorias não deixaram o território aduaneiro da União;
 

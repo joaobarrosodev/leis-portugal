@@ -4,7 +4,9 @@ Dispensa da obrigação de apresentar uma declaração sumária de entrada
 
 (Artigo 127.º, n.º 2, alínea b), do Código)
 
-1. É dispensada a apresentação de uma declaração sumária de entrada no que respeita às seguintes mercadorias:
+1.
+
+É dispensada a apresentação de uma declaração sumária de entrada no que respeita às seguintes mercadorias:
 
 a) Energia elétrica;
 
@@ -12,7 +14,7 @@ b) Mercadorias que entrem por canalização (conduta);
 
 c) Envios de correspondência;
 
-d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^9^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0009)), desde que não seja transportado ao abrigo de um contrato de transporte;
+d) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulamento (CE) n.º 1186/2009 do Conselho, de 16 de novembro de 2009, relativo ao estabelecimento do regime comunitário das franquias aduaneiras ([^9^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009)), desde que não seja transportado ao abrigo de um contrato de transporte;
 
 e) Mercadorias para as quais é permitida uma declaração aduaneira verbal, em conformidade com o artigo 135.º e com o artigo 136.º, n.º 1, desde que não sejam transportadas ao abrigo de um contrato de transporte;
 
@@ -54,15 +56,19 @@ p) Mercadorias transportadas ao abrigo dos livretes ATA ou CPD, desde que não s
 
 q) Resíduos provenientes de navios, desde que a notificação prévia de resíduos referida no artigo 6.º da Diretiva (UE) 2019/883 tenha sido efetuada na plataforma nacional única para o setor marítimo ou através de outros canais de comunicação aceitáveis para as autoridades competentes, incluindo as autoridades aduaneiras.
 
-2. É dispensada a apresentação de uma declaração sumária de entrada no que respeita às mercadorias incluídas em remessas postais:
+2.
 
-a) Se as remessas postais forem transportadas por via aérea e tiverem um Estado-Membro como destino final, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0010)) para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
+É dispensada a apresentação de uma declaração sumária de entrada no que respeita às mercadorias incluídas em remessas postais:
+
+a) Se as remessas postais forem transportadas por via aérea e tiverem um Estado-Membro como destino final, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0010)) para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
 
 b) Se as remessas postais forem transportadas por via aérea e tiverem como destino final um país ou território terceiro, até à data estabelecida em conformidade com o anexo da Decisão de Execução (EU) 2019/2151 para a implementação da versão 2 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
 
 c) Se as remessas postais forem transportadas por via marítima, rodoviária ou ferroviária, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 3 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447.
 
-4. É dispensada a obrigação de apresentação de uma declaração sumária de entrada em relação às mercadorias incluídas em remessas cujo valor intrínseco não exceda 22 euros, desde que as autoridades aduaneiras aceitem, com o consentimento do operador económico, efetuar uma análise do risco utilizando a informação contida no, ou fornecida pelo, sistema utilizado pelo operador económico, do seguinte modo:
+4.
+
+É dispensada a obrigação de apresentação de uma declaração sumária de entrada em relação às mercadorias incluídas em remessas cujo valor intrínseco não exceda 22 euros, desde que as autoridades aduaneiras aceitem, com o consentimento do operador económico, efetuar uma análise do risco utilizando a informação contida no, ou fornecida pelo, sistema utilizado pelo operador económico, do seguinte modo:
 
 a) Se as mercadorias estiverem contidas em remessas expresso transportadas por via aérea, até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447;
 

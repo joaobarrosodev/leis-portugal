@@ -4,7 +4,9 @@
 
 *(Artigo 158.º, n.º 2, do Código)*
 
-1. No que respeita às mercadorias referidas no artigo 138.º, alíneas a) a d) e h), no artigo 139.º e no artigo 140.º, n.º 1, considera-se como declaração aduaneira qualquer dos seguintes atos:
+1.
+
+No que respeita às mercadorias referidas no artigo 138.º, alíneas a) a d) e h), no artigo 139.º e no artigo 140.º, n.º 1, considera-se como declaração aduaneira qualquer dos seguintes atos:
 
 a) Passagem pelo circuito verde ou «nada a declarar» numa estância aduaneira que disponha de um duplo circuito de controlo;
 
@@ -28,7 +30,9 @@ v) nos casos em que os meios de transporte não UE que preencham as condições 
 
 Os envios de correspondência são considerados como declarados para exportação ou reexportação pela sua saída do território aduaneiro da União.
 
-3. Até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447, as mercadorias incluídas numa remessa postal podem ser declaradas para introdução em livre prática pela sua apresentação à alfândega nos termos do artigo 139.º do Código desde que estejam preenchidas cumulativamente as seguintes condições:
+3.
+
+Até à data estabelecida em conformidade com o anexo da Decisão de Execução (UE) 2019/2151 para a implementação da versão 1 do sistema referido no artigo 182.º, n.º 1, do Regulamento de Execução (UE) 2015/2447, as mercadorias incluídas numa remessa postal podem ser declaradas para introdução em livre prática pela sua apresentação à alfândega nos termos do artigo 139.º do Código desde que estejam preenchidas cumulativamente as seguintes condições:
 
 a) As autoridades aduaneiras tenham aceitado a utilização deste ato e os dados fornecidos pelo operador postal;
 
@@ -42,7 +46,7 @@ d) A remessa seja acompanhada de uma declaração CN22 ou de uma declaração CN
 
 4A. As mercadorias incluídas numa remessa expresso cujo valor não exceda 1 000 euros e que não sejam passíveis de direitos de exportação são consideradas como declaradas para exportação pela sua apresentação na estância aduaneira de saída, desde que os dados constantes do documento de transporte e/ou da fatura sejam disponibilizados às autoridades aduaneiras e aceites pelas mesmas.
 
-5. Até à data anterior à data fixada no artigo 4.º, n.º 1, quarto parágrafo da Diretiva (UE) 2017/2455 ([^12^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0012)) do Conselho, as mercadorias cujo valor intrínseco não exceda 22 EUR, presumem-se declaradas para introdução em livre prática pela sua apresentação à alfândega nos termos do artigo 139.º do Código, desde que os dados exigidos sejam aceites pelas autoridades aduaneiras.
+5. Até à data anterior à data fixada no artigo 4.º, n.º 1, quarto parágrafo da Diretiva (UE) 2017/2455 ([^12^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0012)) do Conselho, as mercadorias cujo valor intrínseco não exceda 22 EUR, presumem-se declaradas para introdução em livre prática pela sua apresentação à alfândega nos termos do artigo 139.º do Código, desde que os dados exigidos sejam aceites pelas autoridades aduaneiras.
 
 6. As mercadorias destinadas a serem transportadas ou utilizadas no contexto de atividades militares ao abrigo de um formulário 302 da OTAN são consideradas como declaradas para introdução em livre prática, para importação temporária, para exportação ou para reexportação pela sua apresentação à alfândega nos termos do artigo 139.º ou do artigo 267.º, n.º 2, do Código, respetivamente, desde que os dados constantes do formulário 302 da OTAN sejam aceites pelas autoridades aduaneiras e disponibilizados às mesmas.
 

@@ -4,7 +4,9 @@ Casos em que as condições económicas se consideram preenchidas para efeitos d
 
 (Artigo 211.º, n.º 5, do Código)
 
-1. As condições económicas para o aperfeiçoamento ativo consideram-se preenchidas se o pedido disser respeito a qualquer das seguintes operações:
+1.
+
+As condições económicas para o aperfeiçoamento ativo consideram-se preenchidas se o pedido disser respeito a qualquer das seguintes operações:
 
 a) A transformação de mercadorias não enumeradas no anexo 71-02;
 
@@ -14,7 +16,7 @@ c) A transformação de mercadorias direta ou indiretamente colocadas à disposi
 
 d) A transformação de trigo duro em massas alimentícias;
 
-e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0014));
+e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0014));
 
 f) A transformação de mercadorias enumeradas no anexo 71-02, em qualquer das seguintes situações:
 
@@ -34,9 +36,9 @@ i) A transformação de mercadorias obtidas no âmbito de uma autorização ante
 
 j) A transformação de frações sólidas e líquidas de óleo de palma, óleo de coco, frações líquidas de óleo de coco, óleo de palmiste, frações líquidas de óleo de palmiste, óleo de babaçu ou óleo de rícino em produtos que não se destinem ao setor alimentar;
 
-k) A transformação em produtos destinados a ser incorporados ou utilizados nas aeronaves para as quais tenha sido emitido um certificado autorizado de aptidão para serviço, formulário 1 da AESA, ou um certificado equivalente a que se refere o artigo 2.º do Regulamento (UE) 2018/581 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0015));
+k) A transformação em produtos destinados a ser incorporados ou utilizados nas aeronaves para as quais tenha sido emitido um certificado autorizado de aptidão para serviço, formulário 1 da AESA, ou um certificado equivalente a que se refere o artigo 2.º do Regulamento (UE) 2018/581 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0015));
 
-l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0016));
+l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0016));
 
 m) A transformação de mercadorias em amostras;
 
@@ -52,7 +54,9 @@ r) Manipulações usuais referidas no artigo 220.º do Código;
 
 s) O valor total das mercadorias sujeitas ao regime de aperfeiçoamento ativo, por requerente e por ano civil por cada código NC de oito algarismos não seja superior 150 000 EUR, no que respeita a mercadorias abrangidas pelo anexo 71-02 e 300 000 EUR no que respeita a outras mercadorias, exceto quando as mercadorias destinadas a serem sujeitas ao regime de aperfeiçoamento ativo sejam objeto de um direito *anti-dumping* provisório ou definitivo, um direito de compensação, uma medida de salvaguarda ou qualquer outro direito decorrente de uma suspensão das concessões, se tiverem sido declaradas para introdução em livre prática.
 
-2. A indisponibilidade referida no n.º 1, alínea f), subalínea i), abrange qualquer dos seguintes casos:
+2.
+
+A indisponibilidade referida no n.º 1, alínea f), subalínea i), abrange qualquer dos seguintes casos:
 
 a) A ausência total de produção de mercadorias comparáveis no território aduaneiro da União;
 

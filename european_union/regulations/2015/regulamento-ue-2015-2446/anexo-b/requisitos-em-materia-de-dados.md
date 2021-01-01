@@ -63,7 +63,7 @@
 | F3b | Declaração sumária de entrada — Remessas expresso — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo | Artigo 5.º, n.º 9, e artigo 127.º do Código |
 | F4a | Declaração sumária de entrada — Remessas postais — Conjunto de dados completo | Artigo 5.º, n.º 9, e artigo 127.º do Código |
 | F4b | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial apresentado pelo transportador | Artigo 5.º, n.º 9, e artigo 127.º do Código |
-| F4c | Declaração sumária de entrada — Remessas postais — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo [(^1^)](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0021) e em conformidade com o artigo 113.º, n.º 2, | Artigo 5.º, n.º 9, e artigo 127.º do Código |
+| F4c | Declaração sumária de entrada — Remessas postais — Conjunto mínimo de dados a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0021) e em conformidade com o artigo 113.º, n.º 2, | Artigo 5.º, n.º 9, e artigo 127.º do Código |
 | F4d | Declaração sumária de entrada — Remessas postais — Conjunto de dados parcial a nível do recipiente a apresentar antes do carregamento, para as situações definidas no artigo 106.º, n.º 1, segundo parágrafo e em conformidade com o artigo 113.º, n.º 2, | Artigo 5.º, n.º 9, e artigo 127.º do Código |
 | F5 | Declaração sumária de entrada — Transporte rodoviário e ferroviário | Artigo 5.º, n.º 9, e artigo 127.º do Código |
 | G1 | Notificação de desvio | Artigo 133.º do Código |
@@ -82,7 +82,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |  |
 | I1 | Declaração simplificada de importação | Artigo 5.º, n.º 12, e artigo 166.º do Código |
 | I2 | Apresentação das mercadorias à alfândega em caso de inscrição nos registos do declarante ou no contexto de declarações aduaneiras fornecidas antes da apresentação das mercadorias na importação | Artigo 5.º, n.º 33, artigos 171.º e 182.º do Código |
-| (^1^)Os dados mínimos de pré-carregamento correspondem aos dados CN23. |  |  |
+| (^1^) Os dados mínimos de pré-carregamento correspondem aos dados CN23. |  |  |
 
 Grupo Título do grupo
 
@@ -224,7 +224,7 @@ Qualquer combinação dos símbolos «X» e «Y» significa que o elemento de da
 |  |  |  | A |  |  | B |  |  |  | C |  | D |  |  | E |  | F |  |  |  |  |  |  |  |  |  |  |  |  |  |  | G |  |  |  |  | H |  |  |  |  |  | I |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | E.D. N.º | E.D. Nome | N.º da casa | 1 | 2 | 3 | 1 | 2 | 3 | 4 | 1 | 2 | 1 | 2 | 3 | 1 | 2 | 1a | 1b | 1c | 1d | 2a | 2b | 2c | 2d | 3a | 3b | 4a | 4b | 4c | 4d | 5 | 1 | 2 | 3 | 4 | 5 | 1 | 2 | 3 | 4 | 5 | 6 | 1 | 2 |
-| 5/1 | Data e hora previstas de chegada ao primeiro local de chegada no território aduaneiro da União | [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) S12**◄** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A Y | A Y |  |  | A Y | A Y |  |  | A Y |  | A Y | A Y |  |  | A Y | A [24] Y | A [24] Y |  |  |  |  |  |  |  |  |  |  |  |
+| 5/1 | Data e hora previstas de chegada ao primeiro local de chegada no território aduaneiro da União | [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) —**◄** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A Y | A Y |  |  | A Y | A Y |  |  | A Y |  | A Y | A Y |  |  | A Y | A [24] Y | A [24] Y |  |  |  |  |  |  |  |  |  |  |  |
 | 5/2 | Data e hora previstas de chegada ao porto de descarga |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A XY |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5/3 | Data e hora efetivas de [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) chegada ao território aduaneiro da União**◄** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A Y |  |  |  |  |  |  |  |  |  |  |  |
 | 5/4 | Data da declaração | 50,54 |  |  |  |  |  |  |  |  |  | B [1] Y | B [1] Y |  | B [1] Y |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -373,8 +373,8 @@ Qualquer combinação dos símbolos «X» e «Y» significa que o elemento de da
 | [51] | Este elemento de dados deverá ser utilizado apenas nas declarações complementares. |
 | [▼M6](http://publications.europa.eu/resource/celex/32019R1143) |  |
 | [52] | Esta informação não é exigida para as remessas postais. |
-| [53] | Esta informação não é exigida: a) quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE; ou b) quando as mercadorias são de caráter não comercial, expedidas de um país terceiro por particulares para outros particulares num Estado-Membro e isentas de IVA nos termos do artigo 1.º da Diretiva 2006/79/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0022). |
+| [53] | Esta informação não é exigida: a) quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE; ou b) quando as mercadorias são de caráter não comercial, expedidas de um país terceiro por particulares para outros particulares num Estado-Membro e isentas de IVA nos termos do artigo 1.º da Diretiva 2006/79/CE do Conselho [(^*1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0022). |
 | [54] | Esta informação só deve ser exigida quando as mercadorias são declaradas para introdução em livre prática ao abrigo do regime especial de vendas à distância de bens importados de países terceiros e territórios previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE. |
 | [55] | Esta informação só é exigida se a declaração disser respeito a mercadorias referidas no artigo 27.º do Regulamento (CE) n.º 1186/2009. |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
-| (^*1^)Diretiva 2006/79/CE do Conselho, de 5 de outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objeto de pequenas remessas sem caráter comercial provenientes de países terceiros (JO L 286 de 17.10.2006, p. 15). [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
+| (^*1^) Diretiva 2006/79/CE do Conselho, de 5 de outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objeto de pequenas remessas sem caráter comercial provenientes de países terceiros (JO L 286 de 17.10.2006, p. 15). [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |

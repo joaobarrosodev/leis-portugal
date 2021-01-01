@@ -4,7 +4,9 @@ Operadores económicos não estabelecido no território aduaneiro da União
 
 (Artigo 22.º, n.º 2, e artigo 9.º, n.º 2, do Código)
 
-1. Um operador económico não estabelecido no território aduaneiro da União deve registar-se antes de:
+1.
+
+Um operador económico não estabelecido no território aduaneiro da União deve registar-se antes de:
 
 a) Apresentar no território aduaneiro da União uma declaração aduaneira que não seja:
 
@@ -12,7 +14,7 @@ i) uma declaração aduaneira na aceção dos artigos 135.º a 144.º;
 
 ii) uma declaração aduaneira para sujeição de mercadorias ao regime de importação temporária ou uma declaração de reexportação para apuramento desse regime;
 
-iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum ([^5^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0005)) por um operador económico estabelecido num país de trânsito comum;
+iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum ([^5^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0005)) por um operador económico estabelecido num país de trânsito comum;
 
 iv) uma declaração aduaneira efetuada ao abrigo do regime de trânsito da União por um operador económico estabelecido em Andorra ou em São Marinho;
 

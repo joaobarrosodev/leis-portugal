@@ -886,326 +886,6 @@
 
 [Notas introdutórias aos quadros dos requisitos em matéria de dados para os pedidos e as decisões](anexo-a/notas-introdutorias-aos-quadros-dos-requisitos-em-materia-de.md)
 
-[1/1. Tipo de código do pedido/decisão](anexo-a/1-1-tipo-de-codigo-do-pedido-decisao.md)
-
-[1/2. Assinatura/autenticação](anexo-a/1-2-assinatura-autenticacao.md)
-
-[1/3. Tipo de pedido](anexo-a/1-3-tipo-de-pedido.md)
-
-[1/4. Validade geográfica — União](anexo-a/1-4-validade-geografica.md)
-
-[1/5. Validade geográfica — países de trânsito comum](anexo-a/1-5-validade-geografica.md)
-
-[1/6. Número de referência da decisão](anexo-a/1-6-numero-de-referencia-da-decisao.md)
-
-[1/7. Autoridade aduaneira de decisão](anexo-a/1-7-autoridade-aduaneira-de-decisao.md)
-
-[2/1. Outros pedidos e decisões relativos às informações vinculativas](anexo-a/2-1-outros-pedidos-e-decisoes-relativos-as-informacoes-vincu.md)
-
-[2/2. Decisões relativas às informações vinculativas emitidas a outros detentores](anexo-a/2-2-decisoes-relativas-as-informacoes-vinculativas-emitidas.md)
-
-[2/3. Processos judiciais ou administrativos pendentes ou já decididos](anexo-a/2-3-processos-judiciais-ou-administrativos-pendentes-ou-ja-d.md)
-
-[2/4. Documentos juntos](anexo-a/2-4-documentos-juntos.md)
-
-[2/5. Número de identificação da instalação de armazenamento](anexo-a/2-5-numero-de-identificacao-da-instalacao-de-armazenamento.md)
-
-[3/1. Requerente/Titular da autorização ou decisão](anexo-a/3-1-requerente-titular-da-autorizacao-ou-decisao.md)
-
-[3/2. Identificação do requerente/titular da autorização ou decisão](anexo-a/3-2-identificacao-do-requerente-titular-da-autorizacao-ou-de.md)
-
-[3/3. Representante](anexo-a/3-3-representante.md)
-
-[3/4. Identificação do representante](anexo-a/3-4-identificacao-do-representante.md)
-
-[3/5. Nome e contactos da pessoa responsável pelos assuntos aduaneiros](anexo-a/3-5-nome-e-contactos-da-pessoa-responsavel-pelos-assuntos-ad.md)
-
-[3/6. Pessoa de contacto responsável pelo pedido](anexo-a/3-6-pessoa-de-contacto-responsavel-pelo-pedido.md)
-
-[3/7. Pessoa responsável pela empresa requerente ou que controle a sua gestão](anexo-a/3-7-pessoa-responsavel-pela-empresa-requerente-ou-que-contro.md)
-
-[3/8. Proprietário das mercadorias](anexo-a/3-8-proprietario-das-mercadorias.md)
-
-[4/1. Local](anexo-a/4-1-local.md)
-
-[4/2. Data](anexo-a/4-2-data.md)
-
-[4/3. Local onde a contabilidade principal para fins aduaneiros está guardada ou acessível](anexo-a/4-3-local-onde-a-contabilidade-principal-para-fins-aduaneiro.md)
-
-[4/4. Local de manutenção dos registos](anexo-a/4-4-local-de-manutencao-dos-registos.md)
-
-[4/5. Primeiro local de utilização ou de transformação](anexo-a/4-5-primeiro-local-de-utilizacao-ou-de-transformacao.md)
-
-[4/6. Data de início da decisão [Pedida]](anexo-a/4-6-data-de-inicio-da-decisao-pedida.md)
-
-[4/7. Data de termo da decisão](anexo-a/4-7-data-de-termo-da-decisao.md)
-
-[4/8. Localização das mercadorias](anexo-a/4-8-localizacao-das-mercadorias.md)
-
-[4/9. Local ou locais de transformação ou de utilização](anexo-a/4-9-local-ou-locais-de-transformacao-ou-de-utilizacao.md)
-
-[4/10. Estância(s) aduaneira(s) de colocação](anexo-a/4-10-estancia-s-aduaneira-s-de-colocacao.md)
-
-[4/11. Estância(s) aduaneira(s) de apuramento](anexo-a/4-11-estancia-s-aduaneira-s-de-apuramento.md)
-
-[4/12. Estância aduaneira de garantia](anexo-a/4-12-estancia-aduaneira-de-garantia.md)
-
-[4/13. Estância aduaneira de controlo](anexo-a/4-13-estancia-aduaneira-de-controlo.md)
-
-[4/14. Estância(s) aduaneira(s) de destino](anexo-a/4-14-estancia-s-aduaneira-s-de-destino.md)
-
-[4/15. Estância(s) aduaneira(s) de partida](anexo-a/4-15-estancia-s-aduaneira-s-de-partida.md)
-
-[4/16. Prazo](anexo-a/4-16-prazo.md)
-
-[4/17. Prazo de apuramento](anexo-a/4-17-prazo-de-apuramento.md)
-
-[4/18. Relação de apuramento](anexo-a/4-18-relacao-de-apuramento.md)
-
-[5/1. Código das mercadorias](anexo-a/5-1-codigo-das-mercadorias.md)
-
-[5/2. Descrição das mercadorias](anexo-a/5-2-descricao-das-mercadorias.md)
-
-[5/3. Quantidade de mercadorias](anexo-a/5-3-quantidade-de-mercadorias.md)
-
-[5/4. Valor das mercadorias](anexo-a/5-4-valor-das-mercadorias.md)
-
-[5/5. Taxa de rendimento](anexo-a/5-5-taxa-de-rendimento.md)
-
-[5/6. Mercadorias equivalentes](anexo-a/5-6-mercadorias-equivalentes.md)
-
-[5/7. Produtos transformados](anexo-a/5-7-produtos-transformados.md)
-
-[5/8. Identificação das mercadorias](anexo-a/5-8-identificacao-das-mercadorias.md)
-
-[5/9. Categorias ou movimentos de mercadorias excluídos](anexo-a/5-9-categorias-ou-movimentos-de-mercadorias-excluidos.md)
-
-[6/1. Proibições e restrições](anexo-a/6-1-proibicoes-e-restricoes.md)
-
-[6/2. Condições económicas](anexo-a/6-2-condicoes-economicas.md)
-
-[6/3. Observações gerais](anexo-a/6-3-observacoes-gerais.md)
-
-[7/1. Tipo de transação](anexo-a/7-1-tipo-de-transacao.md)
-
-[7/2. Tipo de procedimentos aduaneiros](anexo-a/7-2-tipo-de-procedimentos-aduaneiros.md)
-
-[7/3. Tipo de declarações](anexo-a/7-3-tipo-de-declaracoes.md)
-
-[7/4. Número de operações (remessas)](anexo-a/7-4-numero-de-operacoes-remessas.md)
-
-[7/5. Pormenores das atividades previstas](anexo-a/7-5-pormenores-das-atividades-previstas.md)
-
-[8/1. Tipo de contabilidade principal](anexo-a/8-1-tipo-de-contabilidade-principal.md)
-
-[8/2. Tipo de escritas](anexo-a/8-2-tipo-de-escritas.md)
-
-[8/3. Acesso aos dados](anexo-a/8-3-acesso-aos-dados.md)
-
-[8/4. Amostras, etc.](anexo-a/8-4-amostras-etc.md)
-
-[8/5. Informações adicionais](anexo-a/8-5-informacoes-adicionais.md)
-
-[8/6. Garantia](anexo-a/8-6-garantia.md)
-
-[8/7. Montante da garantia](anexo-a/8-7-montante-da-garantia.md)
-
-[8/8. Transferência de direitos e obrigações](anexo-a/8-8-transferencia-de-direitos-e-obrigacoes.md)
-
-[8/9. Palavras-chave](anexo-a/8-9-palavras-chave.md)
-
-[8/10. Pormenores sobre as instalações de armazenamento](anexo-a/8-10-pormenores-sobre-as-instalacoes-de-armazenamento.md)
-
-[8/11. Armazenagem de mercadorias UE](anexo-a/8-11-armazenagem-de-mercadorias-ue.md)
-
-[8/12. Autorização de publicação na lista de titulares de autorizações](anexo-a/8-12-autorizacao-de-publicacao-na-lista-de-titulares-de-auto.md)
-
-[8/13. Cálculo do montante dos direitos de importação em conformidade com o artigo 86.º, n.º 3, do Código](anexo-a/8-13-calculo-do-montante-dos-direitos-de-importacao-em-confo.md)
-
-[II/1. Reemissão de uma decisão IPV](anexo-a/ii-1-reemissao-de-uma-decisao-ipv.md)
-
-[II/2. Nomenclatura aduaneira](anexo-a/ii-2-nomenclatura-aduaneira.md)
-
-[II/3. Descrição comercial e informações adicionais](anexo-a/ii-3-descricao-comercial-e-informacoes-adicionais.md)
-
-[II/4. Justificação da classificação das mercadorias](anexo-a/ii-4-justificacao-da-classificacao-das-mercadorias.md)
-
-[II/5. Material fornecido pelo requerente com base no qual foi emitida a decisão IPV](anexo-a/ii-5-material-fornecido-pelo-requerente-com-base-no-qual-foi.md)
-
-[II/6. Imagens](anexo-a/ii-6-imagens.md)
-
-[II/7. Data do pedido](anexo-a/ii-7-data-do-pedido.md)
-
-[II/8. Data final de utilização alargada](anexo-a/ii-8-data-final-de-utilizacao-alargada.md)
-
-[II/9. Motivo da anulação](anexo-a/ii-9-motivo-da-anulacao.md)
-
-[II/10. Número de registo do pedido](anexo-a/ii-10-numero-de-registo-do-pedido.md)
-
-[III/1. Base jurídica](anexo-a/iii-1-base-juridica.md)
-
-[III/2. Composição das mercadorias](anexo-a/iii-2-composicao-das-mercadorias.md)
-
-[III/3. Informações que permitam determinar a origem](anexo-a/iii-3-informacoes-que-permitam-determinar-a-origem.md)
-
-[III/4. Indicar os dados que devem ser tratados como confidenciais](anexo-a/iii-4-indicar-os-dados-que-devem-ser-tratados-como-confidenc.md)
-
-[III/5. País de origem e quadro jurídico](anexo-a/iii-5-pais-de-origem-e-quadro-juridico.md)
-
-[III/6. Justificação da avaliação da origem](anexo-a/iii-6-justificacao-da-avaliacao-da-origem.md)
-
-[III/7. Preço à saída da fábrica](anexo-a/iii-7-preco-a-saida-da-fabrica.md)
-
-[III/8. Materiais utilizados, país de origem, código da Nomenclatura Combinada e valor](anexo-a/iii-8-materiais-utilizados-pais-de-origem-codigo-da-nomencla.md)
-
-[III/9. Descrição da transformação requerida para obter a origem](anexo-a/iii-9-descricao-da-transformacao-requerida-para-obter-a-orig.md)
-
-[III/10. Língua](anexo-a/iii-10-lingua.md)
-
-[IV/1. Estatuto jurídico do requerente](anexo-a/iv-1-estatuto-juridico-do-requerente.md)
-
-[IV/2. Data de constituição](anexo-a/iv-2-data-de-constituicao.md)
-
-[IV/3. Função(ões) do requerente na cadeia de abastecimento internacional](anexo-a/iv-3-funcao-oes-do-requerente-na-cadeia-de-abastecimento-int.md)
-
-[IV/4. Estados-Membros onde se realizam as atividades de âmbito aduaneiro](anexo-a/iv-4-estados-membros-onde-se-realizam-as-atividades-de-ambit.md)
-
-[IV/5. Informações relativas à passagem de fronteira](anexo-a/iv-5-informacoes-relativas-a-passagem-de-fronteira.md)
-
-[IV/6. Simplificações e facilitações já concedidas, certificados de segurança e proteção emitidos com base em convenções internacionais, numa norma internacional da Organização Internacional de Normalização ou numa norma europeia de um organismo de normalização europeu, ou certificados que concedam um estatuto equivalente ao de um AEO emitidos em países terceiros e reconhecidos num acordo](anexo-a/iv-6-simplificacoes-e-facilitacoes-ja-concedidas-certificado.md)
-
-[IV/7. Consentimento para a troca de informações na autorização AEO de modo a assegurar o correto funcionamento dos sistemas previstos nos acordos internacionais/acordos com países terceiros relacionados com o reconhecimento mútuo do estatuto de operador económico autorizado e das medidas relacionadas com a segurança](anexo-a/iv-7-consentimento-para-a-troca-de-informacoes-na-autorizaca.md)
-
-[IV/8. ►C2 Estabelecimento comercial permanente (ECP)](anexo-a/iv-8-c2-estabelecimento-comercial-permanente-ecp.md)
-
-[IV/9. ►C2 Escritório(s) onde a documentação aduaneira é conservada e se encontra acessível](anexo-a/iv-9-c2-escritorio-s-onde-a-documentacao-aduaneira-e-conserv.md)
-
-[IV/10. Local onde se realizam as atividades gerais de gestão logística](anexo-a/iv-10-local-onde-se-realizam-as-atividades-gerais-de-gestao.md)
-
-[IV/11. Atividades comerciais](anexo-a/iv-11-atividades-comerciais.md)
-
-[V/1. Objeto e natureza da simplificação](anexo-a/v-1-objeto-e-natureza-da-simplificacao.md)
-
-[VI/1. Montante dos direitos e outros encargos](anexo-a/vi-1-montante-dos-direitos-e-outros-encargos.md)
-
-[VI/2. Período médio entre a sujeição das mercadorias ao regime e o apuramento do regime](anexo-a/vi-2-periodo-medio-entre-a-sujeicao-das-mercadorias-ao-regim.md)
-
-[VI/3. Nível da garantia](anexo-a/vi-3-nivel-da-garantia.md)
-
-[VI/4. Forma da garantia](anexo-a/vi-4-forma-da-garantia.md)
-
-[VI/5. Montante de referência](anexo-a/vi-5-montante-de-referencia.md)
-
-[VI/6. Prazo de pagamento](anexo-a/vi-6-prazo-de-pagamento.md)
-
-[VII/1. Tipo de diferimento do pagamento](anexo-a/vii-1-tipo-de-diferimento-do-pagamento.md)
-
-[VIII/1. Título de cobrança](anexo-a/viii-1-titulo-de-cobranca.md)
-
-[VIII/2. Estância aduaneira onde a dívida aduaneira foi notificada](anexo-a/viii-2-estancia-aduaneira-onde-a-divida-aduaneira-foi-notifi.md)
-
-[VIII/3. Estância aduaneira responsável pelo local onde as mercadorias se encontram](anexo-a/viii-3-estancia-aduaneira-responsavel-pelo-local-onde-as-mer.md)
-
-[VIII/4. Observações da estância aduaneira responsável pelo local onde as mercadorias se encontram](anexo-a/viii-4-observacoes-da-estancia-aduaneira-responsavel-pelo-lo.md)
-
-[VIII/5. ►C2 Regime aduaneiro (pedido de cumprimento prévio das formalidades)◄](anexo-a/viii-5-c2-regime-aduaneiro-pedido-de-cumprimento-previo-das.md)
-
-[VIII/6. Valor aduaneiro](anexo-a/viii-6-valor-aduaneiro.md)
-
-[VIII/7. Montante dos direitos de importação ou de exportação a reembolsar ou a dispensar do pagamento](anexo-a/viii-7-montante-dos-direitos-de-importacao-ou-de-exportacao.md)
-
-[VIII/8. Tipo de direitos de importação ou de exportação](anexo-a/viii-8-tipo-de-direitos-de-importacao-ou-de-exportacao.md)
-
-[VIII/9. Base jurídica](anexo-a/viii-9-base-juridica.md)
-
-[VIII/10. Utilização ou destino das mercadorias](anexo-a/viii-10-utilizacao-ou-destino-das-mercadorias.md)
-
-[VIII/11. ►C2 Prazo de cumprimento das formalidades ◄](anexo-a/viii-11-c2-prazo-de-cumprimento-das-formalidades.md)
-
-[VIII/12. Declaração da autoridade aduaneira de decisão](anexo-a/viii-12-declaracao-da-autoridade-aduaneira-de-decisao.md)
-
-[VIII/13. Descrição das razões do reembolso ou da dispensa do pagamento](anexo-a/viii-13-descricao-das-razoes-do-reembolso-ou-da-dispensa-do.md)
-
-[VIII/14. Dados do banco e da conta bancária](anexo-a/viii-14-dados-do-banco-e-da-conta-bancaria.md)
-
-[IX/1. Circulação de mercadorias](anexo-a/ix-1-circulacao-de-mercadorias.md)
-
-[X/1. Estado(s)-Membro(s) visado(s) pela criação de ►C2 serviços de linha regular◄](anexo-a/x-1-estado-s-membro-s-visado-s-pela-criacao-de-c2-servicos-d.md)
-
-[X/2. Nome dos navios](anexo-a/x-2-nome-dos-navios.md)
-
-[X/3. Portos de escala](anexo-a/x-3-portos-de-escala.md)
-
-[X/4. Compromisso](anexo-a/x-4-compromisso.md)
-
-[XI/1. Estância(s) aduaneira(s) competente(s) para o registo da prova do estatuto aduaneiro de mercadorias UE](anexo-a/xi-1-estancia-s-aduaneira-s-competente-s-para-o-registo-da-p.md)
-
-[XII/1. Prazo para a apresentação de uma declaração complementar](anexo-a/xii-1-prazo-para-a-apresentacao-de-uma-declaracao-complement.md)
-
-[XII/2. Subcontratante](anexo-a/xii-2-subcontratante.md)
-
-[XII/3. Identificação do subcontratante](anexo-a/xii-3-identificacao-do-subcontratante.md)
-
-[XIII/1. Empresas envolvidas na autorização noutros Estados-Membros](anexo-a/xiii-1-empresas-envolvidas-na-autorizacao-noutros-estados-me.md)
-
-[XIII/2. Identificação das empresas envolvidas na autorização noutros Estados-Membros](anexo-a/xiii-2-identificacao-das-empresas-envolvidas-na-autorizacao.md)
-
-[XIII/3. Estância(s) aduaneira(s) de apresentação](anexo-a/xiii-3-estancia-s-aduaneira-s-de-apresentacao.md)
-
-[XIII/4. Identificação das autoridades competentes em matéria de IVA, de impostos especiais de consumo e de estatísticas](anexo-a/xiii-4-identificacao-das-autoridades-competentes-em-materia.md)
-
-[XIII/5. Método de pagamento do IVA](anexo-a/xiii-5-metodo-de-pagamento-do-iva.md)
-
-[XIII/6. Representante fiscal](anexo-a/xiii-6-representante-fiscal.md)
-
-[XIII/7. Identificação do representante fiscal](anexo-a/xiii-7-identificacao-do-representante-fiscal.md)
-
-[XIII/8. Código do estatuto de representante fiscal](anexo-a/xiii-8-codigo-do-estatuto-de-representante-fiscal.md)
-
-[XIII/9. Pessoa responsável pelas formalidades relativas aos impostos especiais de consumo](anexo-a/xiii-9-pessoa-responsavel-pelas-formalidades-relativas-aos-i.md)
-
-[XIII/10. Identificação da pessoa responsável pelas formalidades relativas aos impostos especiais de consumo](anexo-a/xiii-10-identificacao-da-pessoa-responsavel-pelas-formalidad.md)
-
-[XIV/1. Dispensa da obrigação de notificação da apresentação](anexo-a/xiv-1-dispensa-da-obrigacao-de-notificacao-da-apresentacao.md)
-
-[XIV/2. Dispensa da declaração prévia de saída](anexo-a/xiv-2-dispensa-da-declaracao-previa-de-saida.md)
-
-[XIV/3. Estância aduaneira responsável pelo local onde as mercadorias estão disponíveis para controlo](anexo-a/xiv-3-estancia-aduaneira-responsavel-pelo-local-onde-as-merc.md)
-
-[XIV/4. Prazo para a apresentação da declaração complementar](anexo-a/xiv-4-prazo-para-a-apresentacao-da-declaracao-complementar.md)
-
-[XV/1. Identificação das formalidades e dos controlos a delegar ao operador económico](anexo-a/xv-1-identificacao-das-formalidades-e-dos-controlos-a-delega.md)
-
-[XVI/1. Atividade económica](anexo-a/xvi-1-atividade-economica.md)
-
-[XVI/2. Equipamento de pesagem](anexo-a/xvi-2-equipamento-de-pesagem.md)
-
-[XVI/3. Garantias adicionais](anexo-a/xvi-3-garantias-adicionais.md)
-
-[XVI/4. Notificação prévia às autoridades aduaneiras](anexo-a/xvi-4-notificacao-previa-as-autoridades-aduaneiras.md)
-
-[XVII/1. Exportação prévia](anexo-a/xvii-1-exportacao-previa.md)
-
-[XVII/2. Introdução em livre prática utilizando a relação de apuramento](anexo-a/xvii-2-introducao-em-livre-pratica-utilizando-a-relacao-de-a.md)
-
-[XVIII/1. Sistema de trocas comerciais padrão](anexo-a/xviii-1-sistema-de-trocas-comerciais-padrao.md)
-
-[XVIII/2. Produtos de substituição](anexo-a/xviii-2-produtos-de-substituicao.md)
-
-[XVIII/3. Importação antecipada de produtos de substituição](anexo-a/xviii-3-importacao-antecipada-de-produtos-de-substituicao.md)
-
-[XVIII/4. Importação antecipada de produtos transformados (OP IM/EX)](anexo-a/xviii-4-importacao-antecipada-de-produtos-transformados-op-i.md)
-
-[XIX/1. Levantamento temporário](anexo-a/xix-1-levantamento-temporario.md)
-
-[XIX/2. Taxa de perdas](anexo-a/xix-2-taxa-de-perdas.md)
-
-[XX/1. Medidas de identificação](anexo-a/xx-1-medidas-de-identificacao.md)
-
-[XX/2. Garantia global](anexo-a/xx-2-garantia-global.md)
-
-[XXI/1. Tipo de selo](anexo-a/xxi-1-tipo-de-selo.md)
-
 ## ANEXO B
 
 ### REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE
@@ -1217,324 +897,6 @@
 #### TÍTULO II
 
 [Notas relativas aos requisitos em matéria de dados](anexo-b/notas-relativas-aos-requisitos-em-materia-de-dados.md)
-
-[1/1. Tipo de declaração](anexo-b/1-1-tipo-de-declaracao.md)
-
-[1/2. Tipo de declaração adicional](anexo-b/1-2-tipo-de-declaracao-adicional.md)
-
-[1/3. ►C2 Tipo de declaração de trânsito◄/Tipo de prova do estatuto aduaneiro](anexo-b/1-3-c2-tipo-de-declaracao-de-transito-tipo-de-prova-do-estat.md)
-
-[1/4. Formulários](anexo-b/1-4-formularios.md)
-
-[1/5. Listas de carga](anexo-b/1-5-listas-de-carga.md)
-
-[1/6. Número da adição](anexo-b/1-6-numero-da-adicao.md)
-
-[1/7. Indicador de circunstância específica](anexo-b/1-7-indicador-de-circunstancia-especifica.md)
-
-[1/8. Assinatura/Autenticação](anexo-b/1-8-assinatura-autenticacao.md)
-
-[1/9. Número total de adições](anexo-b/1-9-numero-total-de-adicoes.md)
-
-[1/10. Regime](anexo-b/1-10-regime.md)
-
-[1/11. Regime adicional](anexo-b/1-11-regime-adicional.md)
-
-[2/1. Declaração simplificada/Documentos precedentes](anexo-b/2-1-declaracao-simplificada-documentos-precedentes.md)
-
-[2/2. Informações adicionais](anexo-b/2-2-informacoes-adicionais.md)
-
-[2/3. Documentos apresentados, certificados e autorizações, referências suplementares](anexo-b/2-3-documentos-apresentados-certificados-e-autorizacoes-refe.md)
-
-[2/4. Número de referência/NRUR](anexo-b/2-4-numero-de-referencia-nrur.md)
-
-[2/5. NRL](anexo-b/2-5-nrl.md)
-
-[2/6. Diferimento de pagamento](anexo-b/2-6-diferimento-de-pagamento.md)
-
-[2/7. Identificação do entreposto](anexo-b/2-7-identificacao-do-entreposto.md)
-
-[3/1. Exportador](anexo-b/3-1-exportador.md)
-
-[3/2. N.º de identificação do exportador](anexo-b/3-2-n-o-de-identificacao-do-exportador.md)
-
-[3/3. Expedidor — ►C2 Contrato de transporte master◄](anexo-b/3-3-expedidor.md)
-
-[3/4. N.º de identificação do expedidor — ►C2 Contrato de transporte master◄](anexo-b/3-4-n-o-de-identificacao-do-expedidor.md)
-
-[3/5. Expedidor — ►C2 Contrato de transporte house◄](anexo-b/3-5-expedidor.md)
-
-[3/6. N.º de identificação do expedidor — ►C2 Contrato de transporte house◄](anexo-b/3-6-n-o-de-identificacao-do-expedidor.md)
-
-[3/7. Expedidor](anexo-b/3-7-expedidor.md)
-
-[3/8. N.º de identificação do expedidor](anexo-b/3-8-n-o-de-identificacao-do-expedidor.md)
-
-[3/9. Destinatário](anexo-b/3-9-destinatario.md)
-
-[3/10. N.º de identificação do destinatário](anexo-b/3-10-n-o-de-identificacao-do-destinatario.md)
-
-[3/11. Destinatário — ►C2 Contrato de transporte master◄](anexo-b/3-11-destinatario.md)
-
-[3/12. N.º de identificação do destinatário — ►C2 Contrato de transporte master◄](anexo-b/3-12-n-o-de-identificacao-do-destinatario.md)
-
-[3/13. Destinatário — ►C2 Contrato de transporte house◄](anexo-b/3-13-destinatario.md)
-
-[3/14. N.º de identificação do destinatário — ►C2 Contrato de transporte house◄](anexo-b/3-14-n-o-de-identificacao-do-destinatario.md)
-
-[3/15. Importador](anexo-b/3-15-importador.md)
-
-[3/16. N.º de identificação do importador](anexo-b/3-16-n-o-de-identificacao-do-importador.md)
-
-[3/17. Declarante](anexo-b/3-17-declarante.md)
-
-[3/18. N.º de identificação do declarante](anexo-b/3-18-n-o-de-identificacao-do-declarante.md)
-
-[3/19. Representante](anexo-b/3-19-representante.md)
-
-[3/20. Identificação do representante](anexo-b/3-20-identificacao-do-representante.md)
-
-[3/21. Código do estatuto de representante](anexo-b/3-21-codigo-do-estatuto-de-representante.md)
-
-[3/22. Titular do regime de trânsito](anexo-b/3-22-titular-do-regime-de-transito.md)
-
-[3/23. N.º de identificação do titular do regime de trânsito](anexo-b/3-23-n-o-de-identificacao-do-titular-do-regime-de-transito.md)
-
-[3/24. Vendedor](anexo-b/3-24-vendedor.md)
-
-[3/25. N.º de identificação do vendedor](anexo-b/3-25-n-o-de-identificacao-do-vendedor.md)
-
-[3/26. Comprador](anexo-b/3-26-comprador.md)
-
-[3/27. N.º de identificação do comprador](anexo-b/3-27-n-o-de-identificacao-do-comprador.md)
-
-[3/28. N.º de identificação da pessoa que notifica a chegada](anexo-b/3-28-n-o-de-identificacao-da-pessoa-que-notifica-a-chegada.md)
-
-[3/29. N.º de identificação da pessoa que notifica o desvio](anexo-b/3-29-n-o-de-identificacao-da-pessoa-que-notifica-o-desvio.md)
-
-[3/30. N.º de identificação da pessoa que apresenta as mercadorias na alfândega](anexo-b/3-30-n-o-de-identificacao-da-pessoa-que-apresenta-as-mercado.md)
-
-[3/31. Transportador](anexo-b/3-31-transportador.md)
-
-[3/32. N.º de identificação do transportador](anexo-b/3-32-n-o-de-identificacao-do-transportador.md)
-
-[3/33. Parte a notificar — ►C2 Contrato de transporte master◄](anexo-b/3-33-parte-a-notificar.md)
-
-[3/34. N.º de identificação da parte a notificar — ►C2 Contrato de transporte master◄](anexo-b/3-34-n-o-de-identificacao-da-parte-a-notificar.md)
-
-[3/35. Parte a notificar — ►C2 Contrato de transporte house◄](anexo-b/3-35-parte-a-notificar.md)
-
-[3/36. N.º de identificação da parte a notificar — ►C2 Contrato de transporte house◄](anexo-b/3-36-n-o-de-identificacao-da-parte-a-notificar.md)
-
-[3/37. N.º de identificação do(s) outro(s) interveniente(s) na cadeia de abastecimento](anexo-b/3-37-n-o-de-identificacao-do-s-outro-s-interveniente-s-na-ca.md)
-
-[3/38. N.º de identificação da pessoa que apresenta os dados suplementares da DSE](anexo-b/3-38-n-o-de-identificacao-da-pessoa-que-apresenta-os-dados-s.md)
-
-[3/39. N.º de identificação do titular da autorização](anexo-b/3-39-n-o-de-identificacao-do-titular-da-autorizacao.md)
-
-[3/40. N.º de identificação das referências orçamentais adicionais](anexo-b/3-40-n-o-de-identificacao-das-referencias-orcamentais-adicio.md)
-
-[3/41. N.º de identificação da pessoa que apresenta as mercadorias às autoridades aduaneiras em caso de inscrição nos registos do declarante ou em declarações aduaneiras previamente apresentadas](anexo-b/3-41-n-o-de-identificacao-da-pessoa-que-apresenta-as-mercado.md)
-
-[3/42. N.º de identificação da pessoa que apresenta o ►C2 manifesto aduaneiro das mercadorias◄](anexo-b/3-42-n-o-de-identificacao-da-pessoa-que-apresenta-o-c2-manif.md)
-
-[3/43. N.º de identificação da pessoa que solicita uma prova do estatuto aduaneiro de mercadorias UE](anexo-b/3-43-n-o-de-identificacao-da-pessoa-que-solicita-uma-prova-d.md)
-
-[3/44. N.º de identificação da pessoa que notifica a chegada das mercadorias na sequência da circulação em regime de depósito temporário](anexo-b/3-44-n-o-de-identificacao-da-pessoa-que-notifica-a-chegada-d.md)
-
-[3/45. N.º de identificação da pessoa que presta a garantia](anexo-b/3-45-n-o-de-identificacao-da-pessoa-que-presta-a-garantia.md)
-
-[3/46. N.º de identificação da pessoa que paga os direitos aduaneiros](anexo-b/3-46-n-o-de-identificacao-da-pessoa-que-paga-os-direitos-adu.md)
-
-[4/1. Condições de entrega](anexo-b/4-1-condicoes-de-entrega.md)
-
-[4/2. Método de pagamento das despesas de transporte](anexo-b/4-2-metodo-de-pagamento-das-despesas-de-transporte.md)
-
-[4/3. Cálculo das imposições — Tipo de imposição](anexo-b/4-3-calculo-das-imposicoes.md)
-
-[4/4. Cálculo das imposições — Base tributável](anexo-b/4-4-calculo-das-imposicoes.md)
-
-[4/5. Cálculo das imposições — ►C2 Taxa da imposição◄](anexo-b/4-5-calculo-das-imposicoes.md)
-
-[4/6. Cálculo das imposições — Montante da imposição a pagar](anexo-b/4-6-calculo-das-imposicoes.md)
-
-[4/7. Cálculo das imposições — Total](anexo-b/4-7-calculo-das-imposicoes.md)
-
-[4/8. Cálculo das imposições — Método de pagamento](anexo-b/4-8-calculo-das-imposicoes.md)
-
-[4/9. ►C2 Acréscimos e deduções◄](anexo-b/4-9-c2-acrescimos-e-deducoes.md)
-
-[4/10. Moeda de faturação](anexo-b/4-10-moeda-de-faturacao.md)
-
-[4/11. Montante total faturado](anexo-b/4-11-montante-total-faturado.md)
-
-[4/12. Unidade monetária interna](anexo-b/4-12-unidade-monetaria-interna.md)
-
-[4/13. Indicadores de ►C2 avaliação◄](anexo-b/4-13-indicadores-de-c2-avaliacao.md)
-
-[4/14. Preço/montante da adição](anexo-b/4-14-preco-montante-da-adicao.md)
-
-[4/15. Taxa de câmbio](anexo-b/4-15-taxa-de-cambio.md)
-
-[4/16. Método de ►C2 avaliação◄](anexo-b/4-16-metodo-de-c2-avaliacao.md)
-
-[4/17. Preferência](anexo-b/4-17-preferencia.md)
-
-[4/18. ►M6 Valor ◄](anexo-b/4-18-m6-valor.md)
-
-[4/19. ►M6 Custos de transporte até ao destino final ◄](anexo-b/4-19-m6-custos-de-transporte-ate-ao-destino-final.md)
-
-[5/1. Data e hora previstas de chegada ao primeiro local de chegada no território aduaneiro da União](anexo-b/5-1-data-e-hora-previstas-de-chegada-ao-primeiro-local-de-ch.md)
-
-[5/2. Data e hora previstas de chegada ao porto de descarga](anexo-b/5-2-data-e-hora-previstas-de-chegada-ao-porto-de-descarga.md)
-
-[5/3. Data e hora efetivas de ►C2 chegada ao território aduaneiro da União◄](anexo-b/5-3-data-e-hora-efetivas-de-c2-chegada-ao-territorio-aduanei.md)
-
-[5/4. Data da declaração](anexo-b/5-4-data-da-declaracao.md)
-
-[5/5. Local da declaração](anexo-b/5-5-local-da-declaracao.md)
-
-[5/6. Estância de destino (e país)](anexo-b/5-6-estancia-de-destino-e-pais.md)
-
-[5/7. Estâncias de passagem previstas (e país)](anexo-b/5-7-estancias-de-passagem-previstas-e-pais.md)
-
-[5/8. Código do país de destino](anexo-b/5-8-codigo-do-pais-de-destino.md)
-
-[5/9. Código da região de destino](anexo-b/5-9-codigo-da-regiao-de-destino.md)
-
-[5/10. Código do local de entrega — ►C2 Contrato de transporte master◄](anexo-b/5-10-codigo-do-local-de-entrega.md)
-
-[5/11. Código do local de entrega — ►C2 Contrato de transporte house◄](anexo-b/5-11-codigo-do-local-de-entrega.md)
-
-[5/12. Estância aduaneira de saída](anexo-b/5-12-estancia-aduaneira-de-saida.md)
-
-[5/13. Estância(s) aduaneira(s) de entrada subsequente(s)](anexo-b/5-13-estancia-s-aduaneira-s-de-entrada-subsequente-s.md)
-
-[5/14. Código do país de expedição/exportação](anexo-b/5-14-codigo-do-pais-de-expedicao-exportacao.md)
-
-[5/15. Código do país de origem](anexo-b/5-15-codigo-do-pais-de-origem.md)
-
-[5/16. Código do país de origem preferencial](anexo-b/5-16-codigo-do-pais-de-origem-preferencial.md)
-
-[5/17. Código da região de origem](anexo-b/5-17-codigo-da-regiao-de-origem.md)
-
-[5/18. Códigos dos países de rota](anexo-b/5-18-codigos-dos-paises-de-rota.md)
-
-[5/19. Códigos dos países de rota dos meios de transporte](anexo-b/5-19-codigos-dos-paises-de-rota-dos-meios-de-transporte.md)
-
-[5/20. Códigos dos países de rota da remessa](anexo-b/5-20-codigos-dos-paises-de-rota-da-remessa.md)
-
-[5/21. Local de carregamento](anexo-b/5-21-local-de-carregamento.md)
-
-[5/22. Local de descarga](anexo-b/5-22-local-de-descarga.md)
-
-[5/23. Localização das mercadorias](anexo-b/5-23-localizacao-das-mercadorias.md)
-
-[5/24. Código da primeira estância aduaneira de entrada](anexo-b/5-24-codigo-da-primeira-estancia-aduaneira-de-entrada.md)
-
-[5/25. Código da primeira estância aduaneira de entrada real](anexo-b/5-25-codigo-da-primeira-estancia-aduaneira-de-entrada-real.md)
-
-[5/26. Estância aduaneira de apresentação](anexo-b/5-26-estancia-aduaneira-de-apresentacao.md)
-
-[5/27. Estância aduaneira de controlo](anexo-b/5-27-estancia-aduaneira-de-controlo.md)
-
-[5/28. Período de validade exigido para a prova](anexo-b/5-28-periodo-de-validade-exigido-para-a-prova.md)
-
-[5/29. Data de apresentação das mercadorias](anexo-b/5-29-data-de-apresentacao-das-mercadorias.md)
-
-[5/30. Local de aceitação](anexo-b/5-30-local-de-aceitacao.md)
-
-[5/31. Data de aceitação](anexo-b/5-31-data-de-aceitacao.md)
-
-[6/1. Massa líquida (kg)](anexo-b/6-1-massa-liquida-kg.md)
-
-[6/2. Unidades suplementares](anexo-b/6-2-unidades-suplementares.md)
-
-[6/3. Massa bruta (kg) — ►C2 Contrato de transporte master◄](anexo-b/6-3-massa-bruta-kg.md)
-
-[6/4. Massa bruta (kg) — ►C2 Contrato de transporte house◄](anexo-b/6-4-massa-bruta-kg.md)
-
-[6/5. Massa bruta (kg)](anexo-b/6-5-massa-bruta-kg.md)
-
-[6/6. Descrição das mercadorias — ►C2 Contrato de transporte master◄](anexo-b/6-6-descricao-das-mercadorias.md)
-
-[6/7. Descrição das mercadorias — ►C2 Contrato de transporte house◄](anexo-b/6-7-descricao-das-mercadorias.md)
-
-[6/8. Descrição das mercadorias](anexo-b/6-8-descricao-das-mercadorias.md)
-
-[6/9. Tipo de volumes](anexo-b/6-9-tipo-de-volumes.md)
-
-[6/10. Número de volumes](anexo-b/6-10-numero-de-volumes.md)
-
-[6/11. Marcas de expedição](anexo-b/6-11-marcas-de-expedicao.md)
-
-[6/12. Código de Mercadoria Perigosa da ONU](anexo-b/6-12-codigo-de-mercadoria-perigosa-da-onu.md)
-
-[6/13. Código CUS](anexo-b/6-13-codigo-cus.md)
-
-[6/14. Código das mercadorias — Código da Nomenclatura Combinada](anexo-b/6-14-codigo-das-mercadorias.md)
-
-[6/15. Código das mercadorias — Código TARIC](anexo-b/6-15-codigo-das-mercadorias.md)
-
-[6/16. Código das mercadorias – Código(s) adiciona(l)(is) TARIC](anexo-b/6-16-codigo-das-mercadorias-codigo-s-adiciona-l-is-taric.md)
-
-[6/17. Código das mercadorias – Código(s) adiciona(l)(is) naciona(l)(is)](anexo-b/6-17-codigo-das-mercadorias-codigo-s-adiciona-l-is-naciona-l.md)
-
-[6/18. ►C2 Total de volumes ◄](anexo-b/6-18-c2-total-de-volumes.md)
-
-[6/19. Tipo de mercadorias](anexo-b/6-19-tipo-de-mercadorias.md)
-
-[7/1. Transbordos](anexo-b/7-1-transbordos.md)
-
-[7/2. Contentor](anexo-b/7-2-contentor.md)
-
-[7/3. Número de referência do transporte](anexo-b/7-3-numero-de-referencia-do-transporte.md)
-
-[7/4. Modo de transporte na fronteira](anexo-b/7-4-modo-de-transporte-na-fronteira.md)
-
-[7/5. Modo de transporte interior](anexo-b/7-5-modo-de-transporte-interior.md)
-
-[7/6. Identificação do meio de transporte efetivo que atravessa a fronteira](anexo-b/7-6-identificacao-do-meio-de-transporte-efetivo-que-atravess.md)
-
-[7/7. Identificação do meio de transporte à partida](anexo-b/7-7-identificacao-do-meio-de-transporte-a-partida.md)
-
-[7/8. Nacionalidade do meio de transporte à partida](anexo-b/7-8-nacionalidade-do-meio-de-transporte-a-partida.md)
-
-[7/9. Identificação do meio de transporte à chegada](anexo-b/7-9-identificacao-do-meio-de-transporte-a-chegada.md)
-
-[7/10. Número de identificação de contentor](anexo-b/7-10-numero-de-identificacao-de-contentor.md)
-
-[7/11. ►M3 Dimensões e tipo do contentor◄](anexo-b/7-11-m3-dimensoes-e-tipo-do-contentor.md)
-
-[7/12. ►C2 Estado de acondicionamento do contentor ◄](anexo-b/7-12-c2-estado-de-acondicionamento-do-contentor.md)
-
-[7/13. Código do tipo de fornecedor do contentor](anexo-b/7-13-codigo-do-tipo-de-fornecedor-do-contentor.md)
-
-[7/14. ►C2 Identificação do meio de transporte ativo que atravessa a fronteira ◄](anexo-b/7-14-c2-identificacao-do-meio-de-transporte-ativo-que-atrave.md)
-
-[7/15. Nacionalidade do meio de transporte ativo que atravessa a fronteira](anexo-b/7-15-nacionalidade-do-meio-de-transporte-ativo-que-atravessa.md)
-
-[7/16. ►C2 Identificação do meio◄ de transporte passivo que atravessa a fronteira](anexo-b/7-16-c2-identificacao-do-meio-de-transporte-passivo-que-atra.md)
-
-[7/17. Nacionalidade do meio de transporte passivo que atravessa a fronteira](anexo-b/7-17-nacionalidade-do-meio-de-transporte-passivo-que-atraves.md)
-
-[7/18. Número do selo](anexo-b/7-18-numero-do-selo.md)
-
-[7/19. Outros incidentes durante o transporte](anexo-b/7-19-outros-incidentes-durante-o-transporte.md)
-
-[7/20. Números de identificação dos recipientes](anexo-b/7-20-numeros-de-identificacao-dos-recipientes.md)
-
-[8/1. Número de ordem do contingente](anexo-b/8-1-numero-de-ordem-do-contingente.md)
-
-[8/2. Tipo de garantia](anexo-b/8-2-tipo-de-garantia.md)
-
-[8/3. Referência da garantia](anexo-b/8-3-referencia-da-garantia.md)
-
-[8/4. Garantia não válida em](anexo-b/8-4-garantia-nao-valida-em.md)
-
-[8/5. Natureza da operação](anexo-b/8-5-natureza-da-operacao.md)
-
-[8/6. Valor estatístico](anexo-b/8-6-valor-estatistico.md)
 
 ## ANEXO B-01
 
@@ -1622,47 +984,11 @@
 
 [Notas relativas aos requisitos em matéria de dados](anexo-12-01/notas-relativas-aos-requisitos-em-materia-de-dados.md)
 
-[1. Número EORI](anexo-12-01/1-numero-eori.md)
-
-[2. Nome completo da pessoa](anexo-12-01/2-nome-completo-da-pessoa.md)
-
-[3. Endereço do estabelecimento/endereço de residência](anexo-12-01/3-endereco-do-estabelecimento-endereco-de-residencia.md)
-
-[4. Estabelecimento no território aduaneiro da União](anexo-12-01/4-estabelecimento-no-territorio-aduaneiro-da-uniao.md)
-
-[5. Número(s) de identificação para efeitos do IVA](anexo-12-01/5-numero-s-de-identificacao-para-efeitos-do-iva.md)
-
-[6. Estatuto jurídico](anexo-12-01/6-estatuto-juridico.md)
-
-[7. Contactos](anexo-12-01/7-contactos.md)
-
-[8. Número de identificação único de país terceiro](anexo-12-01/8-numero-de-identificacao-unico-de-pais-terceiro.md)
-
-[9. Consentimento para a divulgação dos dados pessoais enumerados nos pontos 1, 2 e 3](anexo-12-01/9-consentimento-para-a-divulgacao-dos-dados-pessoais-enumera.md)
-
-[10. Abreviatura](anexo-12-01/10-abreviatura.md)
-
-[11. Data de constituição](anexo-12-01/11-data-de-constituicao.md)
-
-[12. Tipo de pessoa](anexo-12-01/12-tipo-de-pessoa.md)
-
-[13. Atividade económica principal](anexo-12-01/13-atividade-economica-principal.md)
-
-[14. Data de início do número EORI](anexo-12-01/14-data-de-inicio-do-numero-eori.md)
-
-[15. ►C2 Data de fim de validade◄ do número EORI](anexo-12-01/15-c2-data-de-fim-de-validade-do-numero-eori.md)
-
 ## ANEXO 22-01
 
 ### Notas introdutórias e lista de operações de complemento de fabrico ou de transformação substanciais que conferem a origem não preferencial
 
-#### NOTAS INTRODUTÓRIAS
-
-[1) Definições](anexo-22-01/1-definicoes.md)
-
-[2) Aplicação das regras no presente anexo](anexo-22-01/2-aplicacao-das-regras-no-presente-anexo.md)
-
-[3) Glossário](anexo-22-01/3-glossario.md)
+[NOTAS INTRODUTÓRIAS](anexo-22-01/notas-introdutorias.md)
 
 #### SECÇÃO I
 
@@ -1866,19 +1192,7 @@
 
 [I. ENTREPOSTO ADUANEIRO, APERFEIÇOAMENTO ATIVO E PASSIVO](anexo-71-04/i-entreposto-aduaneiro-aperfeicoamento-ativo-e-passivo.md)
 
-### II. APERFEIÇOAMENTO ATIVO
-
-[(1) Arroz](anexo-71-04/1-arroz.md)
-
-[(2) Trigo](anexo-71-04/2-trigo.md)
-
-[(3) Açúcar](anexo-71-04/3-acucar.md)
-
-[(4) Animais vivos e carnes](anexo-71-04/4-animais-vivos-e-carnes.md)
-
-[(5) Milho](anexo-71-04/5-milho.md)
-
-[(6) Azeite](anexo-71-04/6-azeite.md)
+[II. APERFEIÇOAMENTO ATIVO](anexo-71-04/ii-aperfeicoamento-ativo.md)
 
 [III. APERFEIÇOAMENTO PASSIVO](anexo-71-04/iii-aperfeicoamento-passivo.md)
 
@@ -1906,50 +1220,50 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 226 de 13.8.1987, p. 2.
+> ([^1^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 226 de 13.8.1987, p. 2.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos meios portuários de receção de resíduos provenientes de navios, que altera a Diretiva 2010/65/UE e revoga a Diretiva 2000/59/CE (JO L 151 de 7.6.2019, p. 116).
+> ([^2^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos meios portuários de receção de resíduos provenientes de navios, que altera a Diretiva 2010/65/UE e revoga a Diretiva 2000/59/CE (JO L 151 de 7.6.2019, p. 116).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece um ambiente europeu de plataforma única para o setor marítimo e que revoga a Diretiva 2010/65/UE (JO L 198 de 25.7.2019, p. 64).
+> ([^3^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece um ambiente europeu de plataforma única para o setor marítimo e que revoga a Diretiva 2010/65/UE (JO L 198 de 25.7.2019, p. 64).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2016/341 da Comissão, de 17 de dezembro de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, no que diz respeito a regras transitórias para certas disposições do Código Aduaneiro da União nos casos em que os sistemas eletrónicos pertinentes não estejam ainda operacionais e que altera o Regulamento Delegado (UE) 2015/2446 (JO L 69 de 15.3.2016, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2016/341 da Comissão, de 17 de dezembro de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, no que diz respeito a regras transitórias para certas disposições do Código Aduaneiro da União nos casos em que os sistemas eletrónicos pertinentes não estejam ainda operacionais e que altera o Regulamento Delegado (UE) 2015/2446 (JO L 69 de 15.3.2016, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 226 de 13.8.1987, p. 2.
+> ([^5^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 226 de 13.8.1987, p. 2.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
+> ([^6^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à aplicação de um sistema de preferências pautais generalizadas e que revoga o Regulamento (CE) n.º 732/2008 do Conselho (JO L 303 de 3.10.2012, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à aplicação de um sistema de preferências pautais generalizadas e que revoga o Regulamento (CE) n.º 732/2008 do Conselho (JO L 303 de 3.10.2012, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 324 de 10.12.2009, p. 23.
+> ([^9^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 324 de 10.12.2009, p. 23.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Decisão de Execução (UE) 2019/2151 da Comissão, de 13 de dezembro de 2019, que estabelece o programa de trabalho para o desenvolvimento e a implementação dos sistemas eletrónicos previstos no Código Aduaneiro da União (JO L 325 de 16.12.2019, p. 168).
+> ([^10^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Decisão de Execução (UE) 2019/2151 da Comissão, de 13 de dezembro de 2019, que estabelece o programa de trabalho para o desenvolvimento e a implementação dos sistemas eletrónicos previstos no Código Aduaneiro da União (JO L 325 de 16.12.2019, p. 168).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da política comum das pescas, altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008, e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) e n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da política comum das pescas, altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008, e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) e n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva (UE) 2017/2455 do Conselho, de 5 de dezembro de 2017, que altera a Diretiva 2006/112/CE e a Diretiva 2009/132/CE no que diz respeito a determinadas obrigações relativas ao imposto sobre o valor acrescentado para as prestações de serviços e as vendas à distância de bens (JO L 348 de 29.12.2017, p. 7).
+> ([^12^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva (UE) 2017/2455 do Conselho, de 5 de dezembro de 2017, que altera a Diretiva 2006/112/CE e a Diretiva 2009/132/CE no que diz respeito a determinadas obrigações relativas ao imposto sobre o valor acrescentado para as prestações de serviços e as vendas à distância de bens (JO L 348 de 29.12.2017, p. 7).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
+> ([^13^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho de 16 de abril de 2014, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas e que revoga os Regulamentos (CE) n.º 1216/2009 e (CE) n.º 614/2009 do Conselho (JO L 150 de 20.5.2014, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho de 16 de abril de 2014, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas e que revoga os Regulamentos (CE) n.º 1216/2009 e (CE) n.º 614/2009 do Conselho (JO L 150 de 20.5.2014, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) 2018/581 do Conselho, de 16 de abril de 2018, que suspende temporariamente os direitos autónomos da Pauta Aduaneira Comum aplicáveis a certas mercadorias destinadas a ser incorporadas ou utilizadas em aeronaves, e revoga o Regulamento (CE) n.º 1147/2002 (JO L 98 de 18.4.2018, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) 2018/581 do Conselho, de 16 de abril de 2018, que suspende temporariamente os direitos autónomos da Pauta Aduaneira Comum aplicáveis a certas mercadorias destinadas a ser incorporadas ou utilizadas em aeronaves, e revoga o Regulamento (CE) n.º 1147/2002 (JO L 98 de 18.4.2018, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 150/2003 do Conselho, de 21 de janeiro de 2003, que suspende os direitos de importação relativos a determinado armamento e equipamento militar (JO L 25 de 30.1.2003, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 150/2003 do Conselho, de 21 de janeiro de 2003, que suspende os direitos de importação relativos a determinado armamento e equipamento militar (JO L 25 de 30.1.2003, p. 1).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
+> ([^18^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
+> ([^19^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^20^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^21^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0042)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^22^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0042)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^23^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0059)) JO L 248 de 5.9.1991, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0059)) JO L 248 de 5.9.1991, p. 1.
