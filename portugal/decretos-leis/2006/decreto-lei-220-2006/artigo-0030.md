@@ -10,7 +10,11 @@ b) 80% para os beneficiários isolados.
 
 3 - Para efeitos do disposto no número anterior, a remuneração de referência diária é definida por R/180, em que R é igual à soma das remunerações registadas nos primeiros seis meses civis que precedem o 2.º mês anterior ao da data do desemprego, observando-se o disposto no n.º 4 do artigo 28.º
 
-4 - O montante mensal do subsídio social de desemprego subsequente não pode ser superior ao valor do subsídio de desemprego que o beneficiário se encontrava a receber.
+4 - O montante diário do subsídio é majorado em 1/30 de 10 % da retribuição mínima garantida por cada filho que integre o agregado familiar do titular da prestação.
+
+5 - O montante mensal do subsídio social de desemprego subsequente não pode ser superior ao valor do subsídio de desemprego que o beneficiário se encontrava a receber.
+
+> Alterado pelo/a Artigo 423.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53-A/2017 - Diário da República n.º 105/2017, 1º Suplemento, Série I de 2017-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-a-2017-107114288), em vigor a partir de 2017-06-01
 
