@@ -10,9 +10,11 @@
 
 [Artigo 4.º — Taxas de portagem](artigo-0004.md)
 
-[Artigo 5.º — Lanços e sublanços sujeitos a isenções de pagamento de taxas de portagem](artigo-0005.md)
+[Artigo 5.º — Lanços e sublanços sujeitos a isenções e descontos na cobrança de taxas de portagem](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
