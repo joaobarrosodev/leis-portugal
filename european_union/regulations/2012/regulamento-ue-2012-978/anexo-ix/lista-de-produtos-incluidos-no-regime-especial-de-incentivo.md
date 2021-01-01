@@ -47,7 +47,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 0409 00 00 | Mel natural |  |  |  |
 | 0410 00 00 | Produtos comestíveis de origem animal, não especificados nem compreendidos noutras posições |  |  |  |
 | 05 | 0511 99 39 | Esponjas naturais de origem animal, outras que não em bruto |  |  |
-| S-1b | 03 | Capítulo 3 [(^1^)](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0012) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
+| S-1b | 03 | Capítulo 3 [(^1^)](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0012) | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |
 | S-2a | 06 | Capítulo 6 | Plantas vivas e produtos de floricultura; bolbos (bulbos), raízes e semelhantes; flores, cortadas para ramos ou para ornamentação |  |
 | S-2b | 07 | 0701 | Batatas, frescas ou refrigeradas |  |
 | 0703 10 | Cebolas e chalotas, frescas ou refrigeradas |  |  |  |
@@ -191,7 +191,7 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | 1605 | Crustáceos, moluscos e outros invertebrados aquáticos, preparados ou em conservas |  |  |  |
 | S-4b | 17 | 1702 50 00 | Frutose (levulose) quimicamente pura |  |
 | 1702 90 10 | Maltose quimicamente pura |  |  |  |
-| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0013) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
+| 1704 [(^2^)](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0013) | Produtos de confeitaria sem cacau (incluindo o chocolate branco) |  |  |  |
 | 18 | Capítulo 18 | Cacau e suas preparações |  |  |
 | 19 | Capítulo 19 | Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria |  |  |
 | 20 | Capítulo 20 | Preparações de produtos hortícolas, de frutas ou de outras partes de plantas |  |  |
@@ -396,4 +396,4 @@ Por motivos de simplificação, os produtos são listados por grupos. Esses grup
 | S-20 | 94 | Capítulo 94 | Móveis; mobiliário médico-cirúrgico; colchões, almofadas e semelhantes; aparelhos de iluminação não especificados nem compreendidos noutros capítulos; anúncios, cartazes ou tabuletas e placas indicadoras, luminosos e artigos semelhantes; construções pré-fabricadas |  |
 | 95 | Capítulo 95 | Brinquedos, jogos, artigos para divertimento ou para desporto; suas partes e acessórios |  |  |
 | 96 | Capítulo 96 | Obras diversas |  |  |
-| (^1^)Para os produtos da subposição 0306 13, o direito é de 3,6 %. (^2^)Para os produtos da subposição 1704 10 90, o direito específico é limitado a 16 % do valor aduaneiro. |  |  |  |  |
+| (^1^) Para os produtos da subposição 0306 13, o direito é de 3,6 %. (^2^) Para os produtos da subposição 1704 10 90, o direito específico é limitado a 16 % do valor aduaneiro. |  |  |  |  |

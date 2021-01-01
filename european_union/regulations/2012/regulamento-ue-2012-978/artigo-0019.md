@@ -1,6 +1,8 @@
 ###### Artigo 19.º
 
-1. Os regimes preferenciais referidos no artigo 1.º, n.º 2, podem ser temporariamente suspensos relativamente a todos ou a alguns produtos, originários de um país beneficiário, por um dos seguintes motivos:
+1.
+
+Os regimes preferenciais referidos no artigo 1.º, n.º 2, podem ser temporariamente suspensos relativamente a todos ou a alguns produtos, originários de um país beneficiário, por um dos seguintes motivos:
 
 a) Violação grave e sistemática dos princípios estabelecidos nas convenções enumeradas no Anexo VIII, parte A;
 
@@ -12,11 +14,13 @@ d) Práticas comerciais desleais, graves e sistemáticas, incluindo as que afeta
 
 e) Infrações graves e sistemáticas aos objetivos das organizações regionais das pescas ou adotadas por quaisquer convénios internacionais de que a União é parte relativas à conservação e à gestão dos recursos haliêuticos.
 
-2. Os regimes preferenciais previstos no presente regulamento não são suspensos, nos termos do n.º 1, alínea d), relativamente a produtos que estejam sujeitos a medidas anti-*dumping* ou de compensação adotadas ao abrigo do Regulamento (CE) n.º 597/2009 do Conselho, de 11 de junho de 2009, relativo à defesa contra as importações que são objeto de subvenções de países não membros da Comunidade Europeia ([^3^](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0003)) ou do Regulamento (CE) n.º 1225/2009 do Conselho, de 30 de novembro de 2009, relativo à defesa contra as importações objeto de *dumping* dos países não membros da Comunidade Europeia ([^4^](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0004)), pelos motivos que levaram à adoção dessas medidas.
+2. Os regimes preferenciais previstos no presente regulamento não são suspensos, nos termos do n.º 1, alínea d), relativamente a produtos que estejam sujeitos a medidas anti-*dumping* ou de compensação adotadas ao abrigo do Regulamento (CE) n.º 597/2009 do Conselho, de 11 de junho de 2009, relativo à defesa contra as importações que são objeto de subvenções de países não membros da Comunidade Europeia ([^3^](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0003)) ou do Regulamento (CE) n.º 1225/2009 do Conselho, de 30 de novembro de 2009, relativo à defesa contra as importações objeto de *dumping* dos países não membros da Comunidade Europeia ([^4^](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0004)), pelos motivos que levaram à adoção dessas medidas.
 
 3. Caso a Comissão considere que existem elementos de prova suficientes que justifiquem uma suspensão temporária das preferências pautais concedidas ao abrigo de quaisquer regimes preferenciais referidos no artigo 1.º, n.º 2, com base nos motivos referidos no n.º 1 do presente artigo, adota, pelo procedimento consultivo a que se refere o artigo 39.º, n.º 2, um ato de execução para dar início ao procedimento de suspensão temporária. A Comissão informa o Parlamento Europeu e o Conselho do referido ato de execução.
 
-4. A Comissão publica um aviso no *Jornal Oficial da União Europeia* anunciando o início de um procedimento de suspensão temporária, e notifica o país beneficiário em causa. O aviso:
+4.
+
+A Comissão publica um aviso no *Jornal Oficial da União Europeia* anunciando o início de um procedimento de suspensão temporária, e notifica o país beneficiário em causa. O aviso:
 
 a) Fundamenta devidamente o seu ato de execução de inicio de um procedimento de suspensão temporária, referido no n.º 3; e
 
@@ -28,7 +32,9 @@ b) Declara que a Comissão irá acompanhar e avaliar a situação no país benef
 
 7. Três meses após o termo do prazo a que se refere o n.º 4, alínea b), a Comissão deve apresentar um relatório sobre as suas constatações e conclusões ao país beneficiário em causa. O país beneficiário tem o direito de apresentar as suas observações sobre o relatório. O prazo para apresentação das observações não pode exceder um mês.
 
-8. No prazo de seis meses a contar do termo do prazo referido no n.º 4, alínea b), a Comissão decide:
+8.
+
+No prazo de seis meses a contar do termo do prazo referido no n.º 4, alínea b), a Comissão decide:
 
 a) Pôr termo ao procedimento de suspensão temporária; ou
 

@@ -1,4 +1,4 @@
-### Países elegíveis ([^6^](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0006))para o sistema a que se refere o artigo 3.º
+### Países elegíveis ([^6^](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0006))para o sistema a que se refere o artigo 3.º
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -155,10 +155,10 @@
 | VN | Vietname |
 | VU | Vanuatu |
 | WS | Samoa |
-| XK | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| XK | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0007) |
 | XS | Sérvia |
 | YE | Iémen |
 | ZA | África do Sul |
 | ZM | Zâmbia |
 | ZW | Zimbabué |
-| (^1^)Esta designação não prejudica as posições relativas ao estatuto e está conforme com a Resolução 1244/99 do Conselho de Segurança das Nações Unidas e com o parecer do Tribunal Internacional de Justiça sobre a declaração de independência do Kosovo. |  |
+| (^1^) Esta designação não prejudica as posições relativas ao estatuto e está conforme com a Resolução 1244/99 do Conselho de Segurança das Nações Unidas e com o parecer do Tribunal Internacional de Justiça sobre a declaração de independência do Kosovo. |  |

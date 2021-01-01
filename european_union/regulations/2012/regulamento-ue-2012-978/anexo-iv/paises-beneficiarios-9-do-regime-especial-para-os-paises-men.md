@@ -1,4 +1,4 @@
-### Países beneficiários ([^9^](http://publications.europa.eu/resource/cellar/7e23b0ee-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0011))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
+### Países beneficiários ([^9^](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0011))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -22,7 +22,8 @@
 | ET | Etiópia |
 | GM | Gâmbia |
 | GN | Guiné |
-| GQ | Guiné Equatorial |
+| [▼M14](http://publications.europa.eu/resource/celex/32018R0148) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | GW | Guiné-Bissau |
 | HT | Haiti |
 | KH | Camboja |
