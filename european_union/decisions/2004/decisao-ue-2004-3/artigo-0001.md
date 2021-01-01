@@ -4,7 +4,7 @@ Os Estados-Membros enumerados na coluna 1 do anexo I, relativamente à comercial
 
 a) Para a produção de batata de semente, qualquer das seguintes:
 
-i) batatas de semente de base que preencham as condições da «classe da União S», previstas no anexo I, ponto 1, alínea a), subalíneas ii) a v), e ponto 1, alínea b), subalíneas i) a iv), da Diretiva de Execução 2014/20/UE da Comissão ([^8^](http://publications.europa.eu/resource/cellar/193b9e6e-3ec5-4b75-8e39-770c4d502df6.0015.02/DOC_1#E0008)), ou
+i) batatas de semente de base que preencham as condições da «classe da União S», previstas no anexo I, ponto 1, alínea a), subalíneas ii) a v), e ponto 1, alínea b), subalíneas i) a iv), da Diretiva de Execução 2014/20/UE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/6c4a0653-6558-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0001)), ou
 
 ii) batatas de semente de base que preencham as condições da «classe da União SE», previstas no anexo I, ponto 2, alínea a), subalíneas ii) a v), e ponto 2, alínea b), subalíneas i) a iv), da Diretiva de Execução 2014/20/UE;
 

@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-01-06 | eu:celex:32004D0003:por |
 | 2016-01-01 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 24 de fevereiro de 2014 |
+| 2021-01-01 | DECISÃO DE EXECUÇÃO (UE) 2020/2113 |
