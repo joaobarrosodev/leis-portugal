@@ -40,4 +40,6 @@ II a V
 
 (ver anexo no documento original)
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-02
+
 > Alterado pelo/a Anexo do/a [Portaria n.º 1036/98 - Diário da República n.º 288/1998, Série I-B de 1998-12-15](https://diariodarepublica.pt/dr/detalhe/portaria/1036-1998-219354), em vigor a partir de 1999-02-01

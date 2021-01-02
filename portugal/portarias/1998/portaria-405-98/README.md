@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-07-11 | Portaria n.º 405/98 |
 | 1999-02-01 | leis-portugal (ato por identificar) |
+| 2021-01-02 | Decreto-Lei n.º 102-A/2020 |
