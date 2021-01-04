@@ -1,23 +1,25 @@
 ###### Artigo 5.º — Notificação do início de actividade
 
-1 - O empregador deve notificar o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho e a Direcção-Geral da Saúde com, pelo menos, 30 dias de antecedência, do início de actividades em que sejam utilizados, pela primeira vez, agentes biológicos dos grupos 2, 3 ou 4.
+1 - O empregador deve notificar a Autoridade para as Condições do Trabalho (ACT) e a Direção-Geral da Saúde (DGS) com, pelo menos, 30 dias de antecedência, do início de atividades em que sejam utilizados, pela primeira vez, agentes biológicos dos grupos 2, 3 ou 4.
 
-2 - Nas actividades já existentes em que os trabalhadores estão ou podem estar expostos a agentes biológicos dos grupos 2, 3 ou 4, o empregador deve proceder à notificação prevista no número anterior nos 60 dias subsequentes à entrada em vigor do presente diploma.
+2 - (Revogado.)
 
-3 - O empregador deve proceder à notificação, nos termos do n.º 1, em cada situação em que haja utilização de novos agentes biológicos do grupo 4 e de agentes novos classificados provisoriamente no grupo 3.
+3 - Sem prejuízo do disposto no número seguinte, o empregador deve proceder à notificação da ACT e da DGS, nos termos do n.º 1, sempre que haja utilização de qualquer outro agente biológico do grupo 4, pela primeira vez, bem como de qualquer novo agente biológico classificado provisoriamente pelo próprio empregador no grupo 3.
 
-4 - Os laboratórios que prestem serviços de diagnóstico relacionados com agentes biológicos do grupo 4 ficam apenas sujeitos à notificação inicial prevista nos n.os 1 e 2.
+4 - Os laboratórios que prestem serviços de diagnóstico relacionados com agentes biológicos do grupo 4 ficam apenas sujeitos à notificação inicial prevista no n.º 1.
 
 5 - A notificação deve conter os seguintes elementos:
 
 a) O nome e o endereço da empresa ou do estabelecimento;
 
-b) O nome, a habilitação e a qualificação do responsável pelo serviço de segurança, higiene e saúde no local de trabalho e, se for pessoa diferente, do médico de trabalho;
+b) O nome e as competências dos profissionais responsáveis pelo serviço de segurança e saúde no trabalho;
 
 c) O resultado da avaliação dos riscos, a espécie e a classificação do agente biológico;
 
 d) As medidas preventivas e de protecção previstas.
 
-6 - O Instituto de Desenvolvimento de Inspecção das Condições de Trabalho pode determinar que a notificação seja feita em impresso de modelo apropriado ao tratamento informático dos seus elementos.
+6 - A notificação é feita em modelo apropriado ao tratamento informático dos dados, disponibilizado pela ACT e pela DGS.
 
 7 - Se houver modificações substanciais nos processos ou nos procedimentos com possibilidade de repercussão na segurança ou saúde dos trabalhadores, deve ser feita uma nova notificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04

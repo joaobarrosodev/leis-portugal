@@ -12,4 +12,6 @@ d) Agente biológico do grupo 4 - o agente biológico que causa doenças graves 
 
 2 - O agente biológico que não puder ser rigorosamente classificado num dos grupos definidos no número anterior deve ser classificado no grupo mais elevado em que pode ser incluído.
 
-3 - A lista dos agentes biológicos classificados nos grupos 2, 3 e 4 será aprovada por portaria dos Ministros da Saúde e para a Qualificação e o Emprego.
+3 - A lista de agentes biológicos classificados dos grupos 2, 3 e 4 consta do anexo v.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04

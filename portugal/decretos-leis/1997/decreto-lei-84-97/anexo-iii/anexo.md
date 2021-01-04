@@ -1,7 +1,13 @@
-## Anexo III — Recomendações relativas às medidas e níveis de confinamento
+## Anexo III — Recomendações relativas às medidas e aos níveis de confinamento
 
-Nota prévia
+(a que se referem o n.º 4 do artigo 14.º e o n.º 1 do artigo 15.º)
 
-As medidas referidas neste anexo devem ser aplicadas de acordo com a natureza das actividades, a avaliação do risco para os trabalhadores e a natureza do agente biológico em questão.
+Nota introdutória
+
+As medidas referidas no presente anexo devem ser aplicadas de acordo com a natureza das atividades, avaliação do risco para os trabalhadores e natureza do agente biológico em questão.
+
+No quadro, a menção 'Recomendado' significa que as medidas devem, em princípio, ser aplicadas, a não ser que os resultados da avaliação referida no artigo 6.º indiquem o contrário.
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04

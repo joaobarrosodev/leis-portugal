@@ -14,6 +14,8 @@ c) Os registos relativos à vigilância da saúde dos trabalhadores, com respeit
 
 4 - O prazo de conservação dos registos é de 40 anos nos casos de exposições de que possam resultar infecções causadas por agentes biológicos susceptíveis de produzir infecções persistentes ou latentes, ou que, de acordo com os conhecimentos actuais, só sejam diagnosticáveis muitos anos depois com o aparecimento da doença, ou que tenham períodos de incubação muito longos, ou que provoquem doenças com crises de recrudescências, apesar do tratamento, ou com graves sequelas a longo prazo.
 
-5 - Se a empresa cessar a actividade, os seus registos e arquivos devem ser entregues ao Instituto de Desenvolvimento e Inspecção das Condições de Trabalho, com a garantia de confidencialidade dos dados neles contidos.
+5 - Se a empresa cessar a atividade, os registos devem ser transferidos para o Instituto da Segurança Social, I. P., com exceção das fichas clínicas, que devem ser enviadas para o organismo competente da área governativa da saúde, sendo em qualquer caso assegurada a sua confidencialidade.
 
 6 - Ao cessar o contrato de trabalho, o empregador deve entregar ao trabalhador, a pedido deste, cópia da sua ficha médica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04

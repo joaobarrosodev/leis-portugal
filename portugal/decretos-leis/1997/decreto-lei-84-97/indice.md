@@ -50,10 +50,12 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Lista indicativa de actividades](anexo-i/anexo.md)
+[Anexo I — Lista indicativa de atividades profissionais](anexo-i/anexo.md)
 
 [Anexo II — Sinal indicativo de perigo biológico](anexo-ii/anexo.md)
 
-[Anexo III — Recomendações relativas às medidas e níveis de confinamento](anexo-iii/anexo.md)
+[Anexo III — Recomendações relativas às medidas e aos níveis de confinamento](anexo-iii/anexo.md)
 
 [Anexo IV — Confinamento para processos industriais](anexo-iv/anexo.md)
+
+[Anexo V — Lista de agentes biológicos classificados](anexo-v/anexo.md)
