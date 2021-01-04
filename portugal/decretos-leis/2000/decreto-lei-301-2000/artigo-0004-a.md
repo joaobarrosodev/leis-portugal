@@ -10,6 +10,8 @@ b) Procede a nova determinação da concentração do agente cancerígeno ou mut
 
 3 - Quando, na execução de trabalhos, seja previsível a ultrapassagem do valor-limite de exposição profissional e não seja possível a aplicação de medidas técnicas para o reduzir, o empregador adota as medidas de proteção adequadas, devendo consultar os representantes dos trabalhadores ou, na sua ausência, os próprios trabalhadores, antes de iniciar os referidos trabalhos.
 
-4 - Sempre que a determinação da concentração do agente cancerígeno ou mutagénico na atmosfera do local de trabalho revele a existência de um valor de exposição profissional inferior ao valor-limite de exposição profissional indicado no anexo ao presente decreto-lei, a frequência do controlo é trimestral, desde que não ocorra nenhuma modificação importante nos processos de trabalho ou nas condições dos locais de trabalho.
+4 - Sempre que a determinação da concentração do agente cancerígeno ou mutagénico na atmosfera do local de trabalho revele a existência de um valor de exposição profissional superior ao valor-limite de exposição profissional indicado no anexo ao presente decreto-lei, a frequência do controlo é trimestral, nos termos do n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03

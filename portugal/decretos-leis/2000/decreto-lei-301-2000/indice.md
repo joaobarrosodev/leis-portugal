@@ -52,4 +52,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Valores-limite de exposição profissional](anexo-i/anexo.md)
+[Anexo — Recomendações relativas às medidas e aos níveis de confinamento](anexo-i/anexo.md)
