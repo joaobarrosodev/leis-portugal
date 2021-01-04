@@ -13,3 +13,7 @@
 6 - O valor-limite de exposição profissional ao ácido arsénico e aos seus sais, bem como aos seus compostos inorgânicos, para o setor da fundição de ferro, é aplicável a partir de 25 de junho de 2023, conforme consta das medidas transitórias definidas no anexo i ao presente decreto-lei.
 
 7 - Até 11 de julho 2024, os valores-limite de exposição profissional ao formaldeído, para os setores dos cuidados de saúde, funerário e de embalsamamento, são os constantes das medidas transitórias definidas no anexo i ao presente decreto-lei.
+
+8 - Até 31 de dezembro de 2022, os valores-limite de exposição profissional a poeira de sílica cristalina respirável são os constantes das medidas transitórias definidas no anexo i do presente decreto-lei.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 102-A/2020 - Diário da República n.º 238/2020, 1º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-a-2020-150661864), em vigor a partir de 2021-01-04
