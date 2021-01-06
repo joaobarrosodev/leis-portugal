@@ -1,0 +1,3 @@
+###### Artigo 8.º — Apoio técnico e administrativo
+
+Cada comissão desta Assembleia Legislativa tem direito a usufruir de apoio técnico e administrativo, através da afetação de um assistente administrativo e de um técnico superior, nos termos previstos na alínea a) do artigo 20.º, na alínea a) do n.º 1 do artigo 31.º e na alínea b) do artigo 33.º do Decreto Legislativo Regional n.º 54/2006/A, de 22 de dezembro, que aprovou a Orgânica dos Serviços da Assembleia Legislativa da Região Autónoma dos Açores, alterado e republicado pelos Decretos Legislativos Regionais n.os 3/2009/A, de 6 de março, e 43/2012/A, de 9 de outubro, sob orientação direta do presidente de cada uma das comissões.
