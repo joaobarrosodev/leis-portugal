@@ -1,25 +1,25 @@
 ###### Artigo 8.º — Notificação do acidente ou incidente
 
-1 - São de notificação obrigatória todos os acidentes e incidentes verificados no território português, compreendendo:
+1 - São de notificação obrigatória ao GPIAAF todos os acidentes e incidentes verificados no território português, exceto quanto aos verificados em elétricos e funiculares em exploração em contexto rodoviário urbano, aos quais esta notificação só se aplica no caso de acidentes graves.
 
-a) Acidentes graves no âmbito ferroviário;
+2 - A obrigação de notificação compete aos operadores ferroviários, ao gestor da infraestrutura ferroviária e ao IMT, I. P.
 
-b) Acidentes em passagens de nível;
+3 - A notificação deve ser feita imediatamente após a ocorrência, não podendo exceder:
 
-c) Ocorrências que envolvam comboios que transportem matérias perigosas;
+a) Uma hora, no caso de acidentes graves, de acidentes que consistam em colisões ou descarrilamentos, de acidentes em passagens de nível, e de ocorrências que envolvam comboios que transportem matérias perigosas;
 
-d) Ocorrências que se insiram numa série de acidentes ou incidentes relevantes para o sistema ferroviário no seu todo.
+b) 48 horas, nas restantes ocorrências.
 
-2 - A obrigação da notificação do acidente ou incidente compete ao operador ferroviário, ao gestor da infra-estrutura ferroviária e ao IMTT.
+4 - A notificação deve fornecer todas as informações disponíveis e ser atualizada à medida que fiquem disponíveis quaisquer informações em falta.
 
-3 - A notificação de acidentes graves, bem como a de acidentes ou incidentes, deve ser feita ao GISAF imediatamente após a ocorrência, não podendo exceder 6 horas no caso de acidentes graves e 48 horas nas restantes ocorrências.
+5 - As autoridades policiais e militares presentes em acidentes e incidentes ocorridos sob a sua jurisdição devem remeter ao GPIAAF, no prazo máximo de 20 dias úteis, cópia das participações elaboradas ou, na impossibilidade desse envio, relatório detalhado das mesmas.
 
-4 - As autoridades policiais e militares devem notificar ao GISAF os acidentes e incidentes cuja ocorrência tenham verificado ou que tenham ocorrido sob sua jurisdição.
+6 - O pessoal de bordo ou, na sua indisponibilidade, o operador ferroviário envolvido no acidente ou incidente, deve elaborar, no prazo de 24 horas, um relatório da ocorrência, contendo os factos, condições e circunstâncias relacionadas com o acidente ou incidente.
 
-5 - O pessoal de bordo ou, na sua indisponibilidade, o operador ferroviário envolvido no acidente ou incidente, deve elaborar de imediato um relatório da ocorrência, contendo os factos, condições e circunstâncias relacionadas com o acidente ou incidente.
+7 - No caso de incapacitação física ou mental, os elementos do pessoal de bordo devem fazer o seu depoimento logo que a respectiva condição física ou mental o permita.
 
-6 - No caso de incapacitação física ou mental, os elementos do pessoal de bordo devem fazer o seu depoimento logo que a respectiva condição física ou mental o permita.
+8 - O GPIAAF deve decidir no prazo máximo de dois meses, após a receção da notificação do acidente ou incidente em questão, se abre ou não a investigação de segurança, sem prejuízo de dever desenvolver, no menor prazo possível após a notificação, a recolha de evidências relativas à infraestrutura e ao material circulante que considere necessária para instruir essa decisão, com vista a minimizar eventual impacto no serviço ferroviário.
 
-7 - O GISAF deve responder às notificações a que se referem os n.os 2 a 4, e tomar todas as medidas necessárias para iniciar o inquérito, no prazo máximo de uma semana após a receção dos elementos relativos ao acidente ou incidente em questão.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-C/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-c-2020-150570703), em vigor a partir de 2021-01-06
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12

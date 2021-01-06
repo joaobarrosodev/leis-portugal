@@ -18,11 +18,17 @@
 
 [Artigo 8.º — Notificação do acidente ou incidente](artigo-0008.md)
 
+[Artigo 8.º-A — Cooperação entre a investigação de segurança e o procedimento criminal](artigo-0008-a.md)
+
+[Artigo 8.º-B — Proteção do local do acidente e do material circulante](artigo-0008-b.md)
+
 [Artigo 9.º — Dever de sigilo](artigo-0009.md)
 
-[Artigo 10.º — Estatuto do inquérito e condução da investigação](artigo-0010.md)
+[Artigo 10.º — Estatuto da investigação de segurança e sua condução](artigo-0010.md)
 
 [Artigo 11.º — Relatórios e comunicações](artigo-0011.md)
+
+[Artigo 11.º-A — Relatório](artigo-0011-a.md)
 
 [Artigo 12.º — Recomendações de segurança](artigo-0012.md)
 

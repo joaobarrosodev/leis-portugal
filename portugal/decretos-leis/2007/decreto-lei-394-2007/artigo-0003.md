@@ -1,13 +1,17 @@
 ###### Artigo 3.º — Âmbito de aplicação
 
-1 - O presente decreto-lei aplica-se à investigação técnica de acidentes e incidentes no transporte ferroviário que ocorram em território nacional, cuja competência é, nos termos do Decreto-Lei n.º 395/2007, de 31 de Dezembro, do Gabinete de Investigação de Segurança e de Acidentes Ferroviários, doravante designado por GISAF, sem prejuízo das atribuições próprias dos órgãos e autoridades de polícia criminal, no âmbito das suas competências.
+1 - O presente decreto-lei aplica-se à investigação de segurança de acidentes e incidentes no transporte ferroviário que ocorram em território nacional, cuja competência seja, nos termos do Decreto-Lei n.º 36/2017, de 28 de março, do Gabinete de Prevenção e Investigação de Acidentes com Aeronaves e de Acidentes Ferroviários (GPIAAF), sem prejuízo das competências próprias das autoridades judiciárias e dos órgãos de polícia criminal.
 
-2 - Para efeitos do disposto no número anterior, constituem transporte ferroviário, para além do caminho de ferro pesado, outros sistemas guiados, designadamente, os metropolitanos, os metropolitanos ligeiros de superfície, os sistemas de caminho de ferro ligeiro e os eléctricos, quando utilizem infra-estruturas, predominantemente, em sítio próprio e não partilhadas por outros modos de transporte.
+2 - Para efeitos do disposto no número anterior constituem transporte ferroviário, para além do caminho de ferro pesado, outros sistemas guiados sobre carris, designadamente os metropolitanos, os metropolitanos ligeiros de superfície, os sistemas de caminho de ferro ligeiro, os elétricos e os funiculares.
 
-3 - Quando não seja possível determinar em que Estado membro ocorreu o acidente ou incidente, ou o mesmo ocorra numa instalação situada na fronteira ou junto à fronteira, cabe ao GISAF, em articulação com os organismos de inquérito envolvidos, determinar qual deles dirigirá a investigação, ou se a mesma será realizada em cooperação.
+3 - Quando não seja possível determinar em que Estado-Membro ocorreu o acidente ou incidente, ou o mesmo ocorra numa instalação situada na fronteira ou junto à fronteira, cabe ao GPIAAF, em articulação com os organismos de investigação de segurança envolvidos, determinar qual deles dirige a investigação, ou se a mesma é realizada em cooperação.
 
-4 - Nos casos previstos no número anterior, quando a direcção de investigação não seja cometida ao GISAF tem este o dever de participar na investigação e partilhar os seus resultados.
+4 - Nos casos previstos no número anterior, quando a direção da investigação não seja cometida ao GPIAAF este tem o dever de decidir se participa, ou não, na investigação.
 
-5 - Quando ocorram em território nacional acidentes ou incidentes envolvendo empresas estabelecidas ou licenciadas noutros Estados membros, deve o GISAF convidar os organismos competentes desses Estados membros a participar na investigação.
+5 - Nos casos previstos no n.º 3, se a direção da investigação ficar a cargo do GPIAAF, o outro organismo de investigação de segurança tem o direito de nela participar e de partilhar os seus resultados.
+
+6 - Quando ocorram em território nacional acidentes ou incidentes envolvendo empresas ferroviárias estabelecidas ou licenciadas noutros Estados-Membros ou um veículo registado ou mantido noutros Estados-Membros, deve o GPIAAF, se aplicável, convidar os organismos competentes desses Estados-Membros a participar na investigação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-C/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-c-2020-150570703), em vigor a partir de 2021-01-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 114/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2009-608682), em vigor a partir de 2009-05-19

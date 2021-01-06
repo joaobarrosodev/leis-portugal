@@ -2,42 +2,46 @@
 
 1 - Ao investigador responsável compete:
 
-a) Determinar as acções necessárias à investigação técnica;
+a) Determinar as ações necessárias à investigação de segurança, em articulação com o chefe de equipa referido no n.º 1 do artigo anterior;
 
-b) Comunicar à autoridade judiciária ou policial competente a ocorrência do acidente;
+b) (Revogada.)
 
-c) Assegurar que a investigação técnica é conduzida de acordo com as normas e práticas recomendadas pela Comissão Europeia e pela Agência Ferroviária Europeia, criada pelo Regulamento n.º 881/2004, de 29 de Abril, do Parlamento Europeu e do Conselho;
+c) Assegurar que a investigação de segurança é conduzida de acordo com os procedimentos estabelecidos no GPIAAF, os quais devem refletir as normas e práticas recomendadas pela Comissão Europeia e as que resultem dos métodos e princípios comuns elaborados em conjunto pelos organismos de investigação de segurança de acidentes e incidentes ferroviários da União Europeia;
 
-d) Efectuar o levantamento imediato dos indícios e a recolha controlada de destroços ou componentes para fins de exame ou análise, salvo decisão de autoridade judiciária ou policial em contrário;
+d) Efetuar o levantamento imediato dos indícios e a recolha controlada de destroços ou componentes para fins de exame ou análise, salvo decisão de autoridade judiciária ou do órgão de polícia criminal em contrário;
 
-e) Investigar todas as circunstâncias em que ocorreu o acidente ou incidente, incluindo aquelas que podem não estar directamente a ele ligadas, mas que se entenda serem de particular importância para a segurança do percurso;
+e) Investigar todas as circunstâncias em que ocorreu o acidente ou incidente, incluindo aquelas que podem não estar diretamente a ele ligadas, mas que se entenda serem de particular importância para a segurança;
 
-f) Propor ao director do GISAF a colaboração de organizações estrangeiras de investigação de acidentes ou outras organizações especializadas;
+f) Propor ao chefe de equipa, referido no n.º 1 do artigo anterior, a colaboração de organizações estrangeiras de investigação de acidentes ou outras organizações especializadas;
 
 g) [Revogada];
 
-h) Solicitar às autoridades judiciárias ou policiais a realização de testes de alcoolemia ou despistagem de estupefacientes nas pessoas envolvidas no acidente;
+h) Solicitar às autoridades judiciárias ou aos órgãos de polícia criminal a realização de testes de alcoolemia e despistagem de estupefacientes e substâncias psicotrópicas nas pessoas envolvidas no acidente;
 
-i) Solicitar às autoridades judiciárias ou policiais a identificação das testemunhas já ouvidas por aqueles;
+i) Solicitar às autoridades judiciárias ou aos órgãos de polícia criminal a identificação das testemunhas já ouvidas por aqueles;
 
 j) Solicitar às autoridades e agentes da protecção civil o acompanhamento das operações como garantia da segurança de pessoas e bens;
 
-l) Transmitir às autoridades judiciárias ou policiais os elementos que lhe forem solicitados;
+l) Partilhar com as autoridades judiciárias ou com os órgãos de polícia criminal as provas recolhidas;
 
 m) Solicitar ao organismo responsável pela meteorologia a preparação de relatório da situação meteorológica e da informação meteorológica disponível na altura do acidente ou incidente;
 
 n) Solicitar à autoridade responsável pela segurança ferroviária toda a informação de que esta disponha sobre infraestruturas, pessoal, material, operadores e procedimentos ferroviários com interesse para a investigação, incluindo os relativos a certificados e licenças, bem como qualquer informação ferroviária relevante;
 
-o) Solicitar às autoridades judiciárias ou policiais, sem prejuízo da investigação judiciária, a conservação, custódia e vigilância do local e destroços, e a autorização para efectuar o mais rapidamente possível os exames e estudos necessários relativamente às pessoas e vestígios materiais de qualquer espécie, relacionados com o acidente;
+o) Solicitar às autoridades judiciárias ou aos órgãos de polícia criminal, sem prejuízo da investigação criminal, a conservação, custódia e vigilância do local e destroços, e a autorização para efetuar o mais rapidamente possível os exames e estudos necessários relativamente às pessoas e vestígios materiais de qualquer espécie, relacionados com o acidente;
 
-p) Ouvir depoimentos de pessoas envolvidas e de testemunhas de acidentes ou incidentes;
+p) Ouvir depoimentos de pessoas envolvidas e de testemunhas de acidentes ou incidentes, podendo notificá-las por escrito para comparecerem, com a faculdade de, em caso de falta injustificada de comparecimento, requerer à autoridade judiciária a adoção das medidas previstas nos n.os 1 e 2 do artigo 116.º do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87, de 17 de fevereiro, que se aplicam com as necessárias adaptações, devendo a notificação escrita conter informação sobre a referida faculdade;
 
 q) Solicitar ao gestor da infra-estrutura e aos operadores ferroviários relatórios sobre o estado da infra-estrutura e do material circulante, respectivamente, cuja informação é considerada relevante para efeitos da investigação.
 
-2 - O investigador responsável deve cooperar com a autoridade judiciária ou policial competente no sentido da preservação das provas, tendo acesso aos relatórios das autópsias dos membros da tripulação que tenham falecido no acidente ou venham a falecer posteriormente como consequência deste, bem como aos exames e aos resultados das colheitas de amostras, efetuadas em trabalhadores ferroviários e nos corpos das vítimas.
+2 - O investigador responsável coopera com a autoridade judiciária ou com o órgão de polícia criminal no sentido da preservação das provas, tendo acesso aos relatórios das autópsias dos membros da tripulação que tenham falecido no acidente ou venham a falecer posteriormente como consequência deste, bem como aos exames e aos resultados das colheitas de amostras, efetuadas em trabalhadores ferroviários e nos corpos das vítimas, e a qualquer outra informação relevante de posse destas autoridades.
 
 3 - As entidades mencionadas nos números anteriores devem fornecer ao investigador responsável as informações referidas, salvaguardadas que estejam as necessidades impostas pelo segredo de justiça e as próprias da investigação criminal.
 
 4 - Se o investigador responsável encontrar, no decurso da investigação técnica, indícios passíveis de infracção criminal, deve proceder à sua denúncia imediata.
+
+5 - As competências atribuídas ao investigador responsável podem ser delegadas nos membros da comissão de investigação constituída nos termos do disposto no n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-C/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-c-2020-150570703), em vigor a partir de 2021-01-06
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12

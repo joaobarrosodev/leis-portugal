@@ -1,13 +1,15 @@
-###### Artigo 10.º — Estatuto do inquérito e condução da investigação
+###### Artigo 10.º — Estatuto da investigação de segurança e sua condução
 
-1 - O inquérito tem natureza de urgência sobre outras atividades, devendo ser realizado no prazo mais curto possível, o qual não deve exceder seis meses.
+1 - A investigação de segurança tem natureza de urgência sobre outras atividades, devendo ser realizada no mais curto prazo possível.
 
-2 - O investigador responsável e os investigadores designados para a realização de inquéritos, detêm os necessários poderes de autoridade no exercício das suas funções, designadamente nas previstas nas alíneas b) a e) do artigo 6.º e no n.º 1 do artigo 7.º
+2 - O investigador responsável e os investigadores designados para a realização das investigações de segurança detêm os necessários poderes de autoridade no exercício das suas funções, designadamente nas previstas nas alíneas c) a e) do n.º 1 do artigo 6.º e no n.º 1 do artigo 7.º
 
 3 - O inquérito deve ser efetuado da forma mais aberta possível, permitindo que todas as partes e intervenientes nele participem dando pareceres e opiniões, devendo o GISAF manter informadas todas as partes interessadas durante a investigação, na medida em que tal não perturbe o normal desenvolvimento da mesma.
 
 4 - Antes da elaboração do relatório a que se refere o artigo seguinte é realizada a audiência prévia das partes interessadas, a qual deve constar do relatório final.
 
-5 - Para efeitos do dever de informação a que se refere o n.º 3, devem ser considerados como partes interessadas o gestor da infraestrutura, as empresas ferroviárias em questão, a autoridade nacional de segurança ferroviária, as vítimas e os seus familiares, os proprietários de bens danificados, os fabricantes, os serviços de urgência competentes, bem como os representantes dos trabalhadores e dos utilizadores.
+5 - Para efeitos do dever de informação a que se refere n.º 3, devem ser considerados como partes interessadas o gestor da infraestrutura, as empresas ferroviárias em questão, a autoridade nacional de segurança ferroviária, a Agência Ferroviária da União Europeia, as entidades exploradoras dos sistemas guiados, quando não se trate de caminho de ferro pesado, as vítimas e os seus familiares, os proprietários de bens danificados, os fabricantes, os serviços de urgência médica competentes, bem como os representantes dos trabalhadores e dos utilizadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101-C/2020 - Diário da República n.º 237/2020, 1º Suplemento, Série I de 2020-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-c-2020-150570703), em vigor a partir de 2021-01-06
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 151/2014 - Diário da República n.º 197/2014, Série I de 2014-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537), em vigor a partir de 2014-11-12
