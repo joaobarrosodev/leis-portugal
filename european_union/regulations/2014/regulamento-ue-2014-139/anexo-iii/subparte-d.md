@@ -70,23 +70,55 @@ e) O operador do aeródromo deve nomear um número suficiente de supervisores de
 
 f) O operador do aeródromo deve assegurar que o pessoal envolvido na operação, manutenção e gestão do aeródromo possui formação adequada em conformidade com o programa de formação.
 
-a) O operador do aeródromo deve estabelecer e aplicar um programa de formação para o pessoal envolvido na operação, manutenção e gestão do aeródromo.
+a) O operador do aeródromo deve estabelecer e aplicar um programa de formação para o pessoal envolvido na operação, manutenção e gestão do aeródromo, a fim de manter o nível de competências e a sua perceção das regras e procedimentos relevantes para a operação do aeródromo e a relação das suas funções e tarefas para a operação do aeródromo na sua globalidade.
 
-b) O operador do aeródromo deve assegurar que as pessoas sem escolta que operem na área de movimento ou noutras áreas operacionais do aeródromo possuem formação adequada.
+b) A formação referida na alínea a) deve:
 
-c) O operador do aeródromo deve certificar-se de que as pessoas referidas nas alíneas a) e b) demonstraram as suas capacidades no desempenho das funções que lhe foram atribuídas, através de verificações da proficiência executadas periodicamente para manter o nível de competências.
+1) incluir a formação inicial, recorrente, de refrescamento e contínua;
 
-d) O operador do aeródromo deve:
+2) ser apropriada às funções e tarefas do pessoal;
 
-1) assegurar que são utilizados instrutores e avaliadores com a experiência e as qualificações adequadas para a aplicação do programa de formação; e
+3) incluir os procedimentos e requisitos operacionais do aeródromo aplicáveis, assim como os respeitantes às regras de trânsito.
 
-2) assegurar que estão disponíveis instalações e meios adequados para a prestação de formação.
+c) O operador de aeródromo deve certificar-se de que os demais funcionários, incluindo o pessoal de outras organizações que opera ou presta serviços no aeródromo, e a quem é permitido o acesso sem escolta à área de movimento e a outras áreas operacionais do aeródromo, é adequadamente formado e qualificado para tal acesso sem escolta.
 
-e) O operador do aeródromo deve:
+d) A formação referida na alínea c) deve:
+
+1) incluir a formação inicial, recorrente, de refrescamento e contínua;
+
+2) incluir os procedimentos e requisitos operacionais do aeródromo aplicáveis, assim como os respeitantes às regras de trânsito.
+
+e) O operador de aeródromo deve certificar-se de que o pessoal a que se referem as alíneas a) e c) completou com êxito a formação inicial necessária antes de lhe ser autorizado:
+
+1) desempenhar as suas funções sem vigilância;
+
+2) o acesso sem escolta à área de movimento e a outras áreas operacionais do aeródromo.
+
+f) A fim de que possam continuar a desempenhar os seus deveres sem vigilância e que lhes seja autorizado o acesso sem escolta à área de movimento e a outras áreas operacionais do aeródromo, e exceto se especificado em contrário na presente parte e na parte ADR.OPS, o operador de aeródromo deve assegurar que o pessoal a que se referem as alíneas a) e c) recebeu formação sobre as regras e os procedimentos relevantes para a operação do aeródromo por ter completado com êxito:
+
+1) formação recorrente, a intervalos que não excedam 24 meses desde a conclusão da sua formação inicial. Se a formação recorrente for feita nos últimos três meses civis do intervalo, o novo período de intervalo deve ser contado a partir da data de expiração do intervalo original;
+
+2) formação de refrescamento, anterior ao desempenho das suas funções sem vigilância ou à autorização do acesso sem escolta à área de movimento ou a outra área operacional do aeródromo, sempre que estejam ausentes das suas funções por um período não inferior a três e não superior a 12 meses consecutivos. Em caso de ausência superior a 12 meses consecutivos, tal pessoal deve ser submetido a uma formação inicial em conformidade com o disposto na alínea c);
+
+3) mais formação contínua devido a alterações no seu ambiente operacional ou nas tarefas atribuídas, consoante for necessário.
+
+g) O operador de aeródromo deve estabelecer e implementar um programa de verificação da proficiência do pessoal a que se refere a alínea a), e garantir, relativamente ao pessoal referido na alínea c), que estes demonstraram as suas capacidades no exercício das suas funções, em conformidade com um programa de verificação da proficiência, a fim de assegurar:
+
+1) a manutenção do seu nível de competências;
+
+2) que têm conhecimento das regras e procedimentos pertinentes para as suas funções e tarefas.
+
+h) O operador do aeródromo deve assegurar que:
+
+1) são empregados instrutores devidamente qualificados e experientes na formação e como assessores para as avaliações e as verificações da proficiência efetuadas;
+
+2) são utilizadas instalações, meios e equipamento adequados para a prestação da formação e, sempre que for aplicável, na realização das verificações da proficiência.
+
+i) O operador de aeródromo deve estabelecer e aplicar procedimentos para a execução dos programas de formação e de verificação da proficiência e deve:
 
 1) manter registos adequados da qualificação, formação e verificação da proficiência para provar o cumprimento do presente requisito;
 
-2) disponibilizar esses registos ao seu pessoal, sempre que tal for solicitado; e
+2) disponibilizar esses registos ao seu pessoal, sempre que tal for solicitado;
 
 3) se uma pessoa for contratada por outra entidade patronal, disponibilizar os registos relativos a essa pessoa à nova entidade patronal, sempre que tal for solicitado.
 
@@ -126,7 +158,7 @@ d) O operador do aeródromo deve:
 
 4) realizar investigações com base nos relatórios, se pertinente; e
 
-5) abster-se de atribuir culpas, em conformidade com os princípios de uma «cultura justa» (*just culture*).
+5) abster-se de atribuir culpas, em conformidade com os princípios de uma “cultura justa” (*just culture*).
 
 a) O operador do aeródromo deve estabelecer um sistema adequado de arquivo, que abranja o exercício de todas as suas atividades no âmbito do Regulamento (CE) n.º 216/2008 e das suas regras de execução.
 
@@ -146,6 +178,10 @@ d) Os registos devem ser conservados durante um período de, pelo menos, cinco a
 
 5) no caso dos comprovativos da formação e das qualificações e dos registos médicos do pessoal, bem como das suas verificações de proficiência, se aplicável, durante um período de, pelo menos, quatro anos após o termo do contrato de trabalho ou até à realização de uma auditoria à sua área profissional pela autoridade competente; e
 
-6) no caso do registo dos perigos, na sua versão atual.
+6) no caso do registo dos perigos, na sua versão atual;
+
+7) as licenças de condução e, se for caso disso, os certificados de proficiência linguística, pelo menos por quatro anos após o termo do contrato de trabalho, ou revogação ou cancelamento de uma licença de condução, ou até esta área de atividade ter sido auditada pela autoridade competente; e
+
+8) as autorizações dos veículos e os registos de manutenção dos veículos do operador de aeródromo, pelo menos por quatro anos após o veículo ter sido retirado de operação, ou até esta área de atividade ter sido auditada pela autoridade competente.
 
 e) Todos os registos estão sujeitos à legislação aplicável em matéria de proteção de dados.

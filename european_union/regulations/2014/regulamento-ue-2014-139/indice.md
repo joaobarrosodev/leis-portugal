@@ -62,12 +62,22 @@
 
 [SUBPARTE C — MANUTENÇÃO DO AERÓDROMO (ADR.OPS.C)](anexo-iv/subparte-c.md)
 
+## Apêndice 1
+
+### FORMATO NOTAM
+
+## Apêndice 2
+
+[FORMATO SNOWTAM](anexo-iv/formato-snowtam.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/557ab96f-2d7d-4dc1-bcf5-365e47e269a5.0015.02/DOC_1#src.E0001)) JO L 167 de 4.7.2003, p. 23.
+> ([^1^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 167 de 4.7.2003, p. 23.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/557ab96f-2d7d-4dc1-bcf5-365e47e269a5.0015.02/DOC_1#src.E0002)) JO L 295 de 12.11.2010, p. 35.
+> ([^2^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 295 de 12.11.2010, p. 35.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/557ab96f-2d7d-4dc1-bcf5-365e47e269a5.0015.02/DOC_1#src.E0003)) JO L 294 de 13.11.2007, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 294 de 13.11.2007, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/557ab96f-2d7d-4dc1-bcf5-365e47e269a5.0015.02/DOC_1#src.E0004)) JO L 295 de 14.11.2007, p. 7.
+> ([^4^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 295 de 14.11.2007, p. 7.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento de Execução (UE) n.º 923/2012 da Comissão, de 26 de setembro de 2012, que estabelece as regras do ar comuns e as disposições operacionais no respeitante aos serviços e procedimentos de navegação aérea e que altera o Regulamento de Execução (CE) n.º 1035/2011, e os Regulamentos (CE) n.º 1265/2007, (CE) n.º 1794/2006, (CE) n.º 730/2006, (CE) n.º 1033/2006 e (UE) n.º 255/2010 (JO L 281 de 13.10.2012, p. 1).
