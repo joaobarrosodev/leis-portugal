@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Exercício do direito de opção
 
-1 - O direito de opção pelo regime de preços definido na presente portaria pode ser exercido até 31 de dezembro de 2020, por força do estatuído na alínea a) do n.º 1 do artigo 171.º da Lei n.º 42/2016, de 28 de dezembro.
+1 - O direito de opção pelo regime de preços definido na presente portaria pode ser exercido até 31 de dezembro de 2025.
 
 2 - O exercício do direito de opção pelo regime de preços definido na presente portaria está disponível aos clientes finais de contratos de fornecimento, relativamente a instalações consumidoras por si detidas ou usufruídas ligadas às redes do Sistema Elétrico Nacional (SEN) em baixa tensão normal.
 
@@ -17,3 +17,5 @@
 8 - No caso de terem sido contratados serviços duais ou adicionais, a cessação dos outros serviços ou a manutenção parcial do contrato, não pode ser utilizada para penalizar o cliente final pelo exercício do direito de opção previsto no n.º 1, sem prejuízo da perda de eventuais benefícios associados às condições de prestação dos outros serviços.
 
 9 - Na celebração de novos contratos de fornecimento, por clientes finais habilitados a requerer o regime de preços definido na presente portaria, a contratação direta com o comercializador de último recurso depende da verificação de inexistência de disponibilidade de aplicação deste regime, pelos restantes comercializadores, aplicando-se o disposto nos n.os 5 e 6, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 6/2021 - Diário da República n.º 3/2021, Série I de 2021-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/6-2021-153013706), em vigor a partir de 2021-01-07, produz efeitos a partir de 2020-12-31
