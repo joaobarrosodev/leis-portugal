@@ -2,7 +2,7 @@
 
 1 - O RNC integra dados relativos à identificação do condutor e respectiva habilitação legal, assim como dados relativos a outros documentos cujo emissor seja o IMTT, I. P.
 
-2 - São dados de identificação do condutor:
+2 - Os dados de identificação do condutor são os seguintes:
 
 a) Nome;
 
@@ -24,7 +24,13 @@ i) Residência, telefone e, se disponível, o endereço electrónico;
 
 j) Naturalidade;
 
-l) Nacionalidade.
+k) Nacionalidade;
+
+l) Assinatura;
+
+m) Fotografia;
+
+n) Data de óbito.
 
 3 - São dados relativos à habilitação legal do condutor:
 
@@ -47,3 +53,9 @@ h) Caducidade do título de condução e data em que esta ocorreu;
 i) Cassação do título de condução, data da decisão de cassação e entidade que a determinou;
 
 j) Outros impedimentos à emissão do título de condução.
+
+4 - Antes de emitir qualquer título de condução, o IMT, I. P., deve aceder à informação relevante relativa ao condutor constante da base de dados do Registo Individual do Condutor, nos termos previstos no Decreto-Lei n.º 317/94, de 24 de dezembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2017 - Diário da República n.º 14/2017, Série I de 2017-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2017-105780422), em vigor a partir de 2017-01-02
