@@ -170,6 +170,8 @@
 
 [Artigo 50.º — Proibição de estacionamento](anexo/artigo-0050.md)
 
+[Artigo 50.º-A — Proibição de pernoita e aparcamento de autocaravanas](anexo/artigo-0050-a.md)
+
 [Artigo 51.º — Contagem das distâncias](anexo/artigo-0051.md)
 
 [Artigo 52.º — Paragem de veículos de transporte coletivo](anexo/artigo-0052.md)
@@ -398,7 +400,7 @@
 
 [Artigo 129.º — Novos exames](anexo/artigo-0129.md)
 
-[Artigo 130.º — Caducidade e cancelamento dos títulos de condução](anexo/artigo-0130.md)
+[Artigo 130.º — Caducidade dos títulos de condução](anexo/artigo-0130.md)
 
 ## Título VI — Da responsabilidade
 
@@ -443,6 +445,8 @@
 [Artigo 148.º — Sistema de pontos e cassação do título de condução](anexo/artigo-0148.md)
 
 [Artigo 149.º — Registo de infrações](anexo/artigo-0149.md)
+
+[Artigo 149.º-A — Interoperabilidade entre organismos públicos](anexo/artigo-0149-a.md)
 
 ### Capítulo III — Garantia da responsabilidade civil
 

@@ -2,7 +2,7 @@
 
 1 - A prática de contraordenação grave ou muito grave, prevista e punida nos termos do Código da Estrada e legislação complementar, determina a subtração de pontos ao condutor na data do caráter definitivo da decisão condenatória ou do trânsito em julgado da sentença, nos seguintes termos:
 
-a) A prática de contraordenação grave implica a subtração de três pontos, se esta se referir a condução sob influência do álcool, excesso de velocidade dentro das zonas de coexistência ou ultrapassagem efetuada imediatamente antes e nas passagens assinaladas para a travessia de peões ou velocípedes, e de dois pontos nas demais contraordenações graves;
+a) A prática de contraordenação grave implica a subtração de três pontos, se esta se referir a condução sob influência do álcool, utilização ou manuseamento continuado de equipamento ou aparelho nos termos do n.º 1 do artigo 84.º, excesso de velocidade dentro das zonas de coexistência ou ultrapassagem efetuada imediatamente antes e nas passagens assinaladas para a travessia de peões ou velocípedes, e de dois pontos nas demais contraordenações graves;
 
 b) A prática de contraordenação muito grave implica a subtração de cinco pontos, se esta se referir a condução sob influência do álcool, condução sob influência de substâncias psicotrópicas ou excesso de velocidade dentro das zonas de coexistência, e de quatro pontos nas demais contraordenações muito graves.
 
@@ -35,5 +35,7 @@ c) A cassação do título de condução do infrator, sempre que se encontrem su
 12 - A efetivação da cassação do título de condução ocorre com a notificação da cassação.
 
 13 - A decisão de cassação do título de condução é impugnável para os tribunais judiciais nos termos do regime geral das contraordenações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2015 - Diário da República n.º 168/2015, Série I de 2015-08-28](https://diariodarepublica.pt/dr/detalhe/lei/116-2015-70133808), em vigor a partir de 2016-06-01

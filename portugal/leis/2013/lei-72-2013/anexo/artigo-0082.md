@@ -1,6 +1,6 @@
 ###### Artigo 82.º — Utilização de dispositivos de segurança
 
-1 - O condutor e passageiros transportados em automóveis são obrigados a usar os cintos e demais dispositivos de segurança com que os veículos estejam equipados.
+1 - O condutor e passageiros transportados em veículos a motor são obrigados a usar cintos e demais dispositivos de segurança com que, por lei, os veículos estejam equipados.
 
 2 - Em regulamento são fixadas:
 
@@ -12,6 +12,10 @@ b) O modo de utilização e características técnicas dos mesmos dispositivos.
 
 4 - Excetuam-se do disposto no número anterior os condutores e passageiros de veículos providos de caixa rígida ou de veículos que possuam, simultaneamente, estrutura de proteção rígida e cintos de segurança.
 
-5 - Os condutores e passageiros de velocípedes com motor e os condutores de trotinetas com motor e de dispositivos de circulação com motor elétrico, autoequilibrados e automotores ou de outros meios de circulação análogos devem proteger a cabeça usando capacete devidamente ajustado e apertado.
+5 - [Revogado.]
 
-6 - Quem não utilizar ou utilizar incorretamente os dispositivos de segurança previstos no presente artigo é sancionado com coima de (euro) 120 a (euro) 600, salvo se se tratar dos referidos no n.º 5, caso em que a coima é de (euro) 60 a (euro) 300.
+6 - O condutor de trator ou máquina agrícola ou florestal deve assegurar-se de que a estrutura de proteção em caso de capotagem se encontra instalada, caso se trate de estrutura amovível, ou que a mesma se encontra erguida em posição de serviço, caso se trate de estrutura rebatível.
+
+7 - Quem não utilizar ou utilizar incorretamente os dispositivos de segurança previstos no presente artigo é sancionado com coima de (euro) 120 a (euro) 600.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08

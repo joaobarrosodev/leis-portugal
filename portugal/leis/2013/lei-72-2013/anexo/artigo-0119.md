@@ -2,7 +2,7 @@
 
 1 - A matrícula de um veículo deve ser cancelada quando:
 
-a) O veículo atinja o seu fim de vida de acordo com a alínea t) do artigo 2.º do Decreto-Lei n.º 196/2003, de 23 de agosto, alterado pelos Decretos-Leis n.os 178/2006, de 5 de setembro, 64/2008, de 8 de abril, que o republicou, 98/2010, de 11 de agosto, 73/2011, de 17 de junho, e 1/2012, de 11 de janeiro;
+a) O veículo atinja o seu fim de vida de acordo com a alínea jjj) do n.º 1 do artigo 3.º do Decreto-Lei n.º 152-D/2017, de 11 de dezembro, na sua redação atual;
 
 b) O veículo fique inutilizado;
 
@@ -18,7 +18,7 @@ g) O veículo falte à inspeção referida no n.º 2 do artigo 116.º, sem que a
 
 2 - Para efeitos do disposto no número anterior, o cancelamento da matrícula deve ser requerido pelo proprietário:
 
-a) Quando o veículo fique inutilizado ou atinja o seu fim de vida mediante apresentação da documentação legalmente exigida nos termos do disposto no Decreto-Lei n.º 196/2003, de 23 de agosto;
+a) Quando o veículo fique inutilizado ou atinja o seu fim de vida mediante apresentação da documentação legalmente exigida nos termos do disposto no Decreto-Lei n.º 152-D/2017, de 11 de dezembro, na sua redação atual;
 
 b) Quando o veículo haja desaparecido, mediante apresentação de auto de participação do seu desaparecimento às autoridades policiais;
 
@@ -47,5 +47,7 @@ d) Quando o veículo deixe de ser utilizado na via pública, mediante apresenta�
 12 - O titular do registo de propriedade pode ainda requerer o cancelamento da matrícula, quando tenha transferido a propriedade do veículo a terceiro há mais de um ano e este não tenha procedido à respetiva atualização do registo de propriedade, mediante apresentação de pedido de apreensão de veículo, apresentado há mais de seis meses.
 
 13 - Quem infringir o prazo previsto no n.º 4 é sancionado com coima de (euro) 60 a (euro) 300.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Retificado pelo/a [Declaração de Retificação n.º 46-A/2013 - Diário da República n.º 212/2013, 1º Suplemento, Série I de 2013-11-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2013-263197), produz efeitos a partir de 2014-01-01

@@ -6,7 +6,7 @@
 
 3 - O regime probatório não se aplica às cartas de condução emitidas por troca por documento equivalente que habilite o seu titular a conduzir há mais de três anos, salvo se contra ele pender procedimento nos termos do número anterior.
 
-4 - Os titulares de carta de condução das categorias AM e A1 ou quadriciclos ligeiros ficam sujeitos ao regime probatório quando obtenham habilitação para conduzir outra categoria de veículos, ainda que o título inicial tenha mais de três anos de validade.
+4 - Os titulares de carta de condução das categorias T, AM e A1 ou B1 ficam sujeitos ao regime probatório quando obtenham habilitação para conduzir outra categoria de veículos, ainda que o título inicial tenha mais de três anos de validade.
 
 5 - O regime probatório cessa uma vez findos os prazos previstos nos n.os 1 ou 2 sem que o titular seja condenado pela prática de crime, contraordenação muito grave ou por duas contraordenações graves.
 
@@ -27,3 +27,5 @@
 13 - (Revogado.)
 
 14 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
