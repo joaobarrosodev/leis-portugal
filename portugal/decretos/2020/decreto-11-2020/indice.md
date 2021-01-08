@@ -154,7 +154,9 @@
 
 [Artigo 61.º — Disposição transitória](artigo-0061.md)
 
-[Artigo 62.º — Entrada em vigor e vigência](artigo-0062.md)
+[Artigo 61.º-A — Disposições especiais aplicáveis nos dias 8 a 11 de janeiro de 2021](artigo-0061-a.md)
+
+[Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
 [Assinatura](assinatura.md)
 

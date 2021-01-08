@@ -1,5 +1,7 @@
-###### Artigo 62.º — Entrada em vigor e vigência
+###### Artigo 62.º — Entrada em vigor
 
-1 - O presente decreto, com exceção do capítulo vi, vigora entre as 00:00 h do dia 9 de dezembro e as 23:59 h do dia 23 de dezembro de 2020, sem prejuízo do disposto no número seguinte.
+1 - O presente decreto entra em vigor às 00:00 h do dia 8 de janeiro de 2021.
 
-2 - Sem prejuízo do disposto na parte final do artigo 44.º, a vigência das normas do presente decreto, incluindo as constantes do capítulo vi, entre as 00:00 h de dia 24 de dezembro de 2020 e as 23:59 h do dia 7 de janeiro de 2021, depende da renovação da declaração do estado de emergência para esse período, habilitando, pelo menos, as mesmas restrições.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 2-A/2021 - Diário da República n.º 4/2021, 2º Suplemento, Série I de 2021-01-07](https://diariodarepublica.pt/dr/detalhe/decreto/2-a-2021-153341303), em vigor a partir de 2021-01-08

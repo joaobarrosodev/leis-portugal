@@ -2,158 +2,56 @@
 
 Concelhos de risco moderado
 
-1 - Albufeira
+1 - Alcoutim
 
-2 - Alcobaça
+2 - Aljezur
 
-3 - Alcoutim
+3 - Almeida
 
-4 - Aljezur
+4 - Arronches
 
-5 - Aljustrel
+5 - Barrancos
 
-6 - Almeirim
+6 - Carrazeda de Ansiães
 
-7 - Almodôvar
+7 - Castanheira de Pêra
 
-8 - Alpiarça
+8 - Castelo de Vide
 
-9 - Alvaiázere
+9 - Coruche
 
-10 - Alvito
+10 - Ferreira do Alentejo
 
-11 - Arcos de Valdevez
+11 - Freixo de Espada à Cinta
 
-12 - Arganil
+12 - Lagoa
 
-13 - Arraiolos
+13 - Manteigas
 
-14 - Arronches
+14 - Monchique
 
-15 - Avis
+15 - Odemira
 
-16 - Barrancos
+16 - Pampilhosa da Serra
 
-17 - Beja
+17 - Proença-a-Nova
 
-18 - Benavente
+18 - Resende
 
-19 - Bombarral
+19 - Santiago do Cacém
 
-20 - Borba
+20 - Sardoal
 
-21 - Cadaval
+21 - Sernancelhe
 
-22 - Carrazeda de Ansiães
+22 - Sines
 
-23 - Castro Marim
+23 - Torre de Moncorvo
 
-24 - Castro Verde
+24 - Vila de Rei
 
-25 - Constância
+25 - Vila do Bispo
 
-26 - Coruche
-
-27 - Cuba
-
-28 - Entroncamento
-
-29 - Estremoz
-
-30 - Ferreira do Alentejo
-
-31 - Ferreira do Zêzere
-
-32 - Fornos de Algodres
-
-33 - Fronteira
-
-34 - Góis
-
-35 - Lagoa
-
-36 - Lagos
-
-37 - Mação
-
-38 - Mangualde
-
-39 - Mêda
-
-40 - Melgaço
-
-41 - Monchique
-
-42 - Mora
-
-43 - Moura
-
-44 - Nazaré
-
-45 - Oleiros
-
-46 - Olhão
-
-47 - Oliveira de Frades
-
-48 - Ourique
-
-49 - Pampilhosa da Serra
-
-50 - Paredes de Coura
-
-51 - Pedrógão Grande
-
-52 - Penalva do Castelo
-
-53 - Ponte de Sor
-
-54 - Portel
-
-55 - Proença-a-Nova
-
-56 - Redondo
-
-57 - Santiago do Cacém
-
-58 - São Brás de Alportel
-
-59 - Sardoal
-
-60 - Sertã
-
-61 - Silves
-
-62 - Sines
-
-63 - Sousel
-
-64 - Tábua
-
-65 - Tavira
-
-66 - Tomar
-
-67 - Viana do Alentejo
-
-68 - Vidigueira
-
-69 - Vila de Rei
-
-70 - Vila do Bispo
-
-71 - Vila Nova da Barquinha
-
-72 - Vila Nova de Cerveira
-
-73 - Vila Nova de Foz Côa
-
-74 - Vila Nova de Paiva
-
-75 - Vila Nova de Poiares
-
-76 - Vila Real de Santo António
-
-77 - Vila Viçosa
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 2-A/2021 - Diário da República n.º 4/2021, 2º Suplemento, Série I de 2021-01-07](https://diariodarepublica.pt/dr/detalhe/decreto/2-a-2021-153341303), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto n.º 11-A/2020 - Diário da República n.º 246/2020, 2º Suplemento, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/decreto/11-a-2020-151904698), em vigor a partir de 2020-12-24

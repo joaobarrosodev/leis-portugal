@@ -4,186 +4,134 @@ Concelhos de risco elevado
 
 1 - Abrantes
 
-2 - Alandroal
+2 - Alenquer
 
-3 - Alcácer do Sal
+3 - Aljustrel
 
-4 - Alcanena
+4 - Almeirim
 
-5 - Alcochete
+5 - Aveiro
 
-6 - Alijó
+6 - Azambuja
 
-7 - Amadora
+7 - Baião
 
-8 - Arruda dos Vinhos
+8 - Belmonte
 
-9 - Aveiro
+9 - Bombarral
 
-10 - Batalha
+10 - Cadaval
 
-11 - Belmonte
+11 - Campo Maior
 
-12 - Cabeceiras de Basto
+12 - Cartaxo
 
-13 - Caldas da Rainha
+13 - Castelo de Paiva
 
-14 - Campo Maior
+14 - Castro Marim
 
-15 - Cantanhede
+15 - Castro Verde
 
-16 - Carregal do Sal
+16 - Chamusca
 
-17 - Cartaxo
+17 - Cinfães
 
-18 - Cascais
+18 - Covilhã
 
-19 - Castanheira de Pera
+19 - Espinho
 
-20 - Castelo de Paiva
+20 - Figueira da Foz
 
-21 - Castro Daire
+21 - Golegã
 
-22 - Celorico da Beira
+22 - Gouveia
 
-23 - Celorico de Basto
+23 - Grândola
 
-24 - Coimbra
+24 - Lagos
 
-25 - Condeixa-a-Nova
+25 - Loulé
 
-26 - Covilhã
+26 - Lourinhã
 
-27 - Elvas
+27 - Lousã
 
-28 - Faro
+28 - Lousada
 
-29 - Figueira da Foz
+29 - Maia
 
-30 - Fundão
+30 - Mesão Frio
 
-31 - Golegã
+31 - Mirandela
 
-32 - Gouveia
+32 - Monção
 
-33 - Leiria
+33 - Monforte
 
-34 - Loulé
+34 - Montemor-o-Velho
 
-35 - Loures
+35 - Moura
 
-36 - Lourinhã
+36 - Nazaré
 
-37 - Lousã
+37 - Oleiros
 
-38 - Macedo de Cavaleiros
+38 - Olhão
 
-39 - Mafra
+39 - Paços de Ferreira
 
-40 - Manteigas
+40 - Paredes
 
-41 - Marinha Grande
+41 - Paredes de Coura
 
-42 - Mira
+42 - Penafiel
 
-43 - Mirandela
+43 - Penedono
 
-44 - Mogadouro
+44 - Ponte de Lima
 
-45 - Moimenta da Beira
+45 - Ponte de Sor
 
-46 - Montemor-o-Velho
+46 - Portalegre
 
-47 - Nisa
+47 - Portimão
 
-48 - Óbidos
+48 - Sabrosa
 
-49 - Odemira
+49 - Sabugal
 
-50 - Odivelas
+50 - Salvaterra de Magos
 
-51 - Oeiras
+51 - São Brás de Alportel
 
-52 - Oliveira do Bairro
+52 - São Pedro do Sul
 
-53 - Ourém
+53 - Seia
 
-54 - Palmela
+54 - Serpa
 
-55 - Penedono
+55 - Silves
 
-56 - Penela
+56 - Sintra
 
-57 - Peniche
+57 - Vagos
 
-58 - Pombal
+58 - Vale de Cambra
 
-59 - Portimão
+59 - Valença
 
-60 - Reguengos de Monsaraz
+60 - Valpaços
 
-61 - Ribeira de Pena
+61 - Vila Nova de Cerveira
 
-62 - Rio Maior
+62 - Vila Nova de Foz Côa
 
-63 - Sabrosa
+63 - Vila Velha de Ródão
 
-64 - Salvaterra de Magos
+64 - Vila Viçosa
 
-65 - Santa Comba Dão
+65 - Vinhais
 
-66 - Santarém
-
-67 - São João da Pesqueira
-
-68 - São Pedro do Sul
-
-69 - Sátão
-
-70 - Seixal
-
-71 - Sesimbra
-
-72 - Setúbal
-
-73 - Sever do Vouga
-
-74 - Sintra
-
-75 - Sobral de Monte Agraço
-
-76 - Soure
-
-77 - Tarouca
-
-78 - Tondela
-
-79 - Torres Novas
-
-80 - Torres Vedras
-
-81 - Trancoso
-
-82 - Vagos
-
-83 - Vale de Cambra
-
-84 - Valença
-
-85 - Vendas Novas
-
-86 - Viana do Castelo
-
-87 - Vila Flor
-
-88 - Vila Franca de Xira
-
-89 - Vila Velha de Ródão
-
-90 - Vinhais
-
-91 - Vizela
-
-92 - Vouzela
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 2-A/2021 - Diário da República n.º 4/2021, 2º Suplemento, Série I de 2021-01-07](https://diariodarepublica.pt/dr/detalhe/decreto/2-a-2021-153341303), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto n.º 11-A/2020 - Diário da República n.º 246/2020, 2º Suplemento, Série I de 2020-12-21](https://diariodarepublica.pt/dr/detalhe/decreto/11-a-2020-151904698), em vigor a partir de 2020-12-24
