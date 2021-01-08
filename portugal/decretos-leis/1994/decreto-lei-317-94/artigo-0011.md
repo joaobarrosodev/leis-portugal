@@ -1,8 +1,8 @@
 ###### Artigo 11.º — Direito à informação e acesso aos dados
 
-1 - A qualquer pessoa, desde que devidamente identificada, é reconhecido o direito de conhecer o conteúdo do registo ou registos que, constantes das bases de dados, lhe respeitem.
+1 - Qualquer pessoa, desde que devidamente identificada, tem o direito de conhecer o conteúdo dos registos, constantes das bases de dados, que lhe respeitem.
 
-2 - Para efeitos do disposto no número anterior pode o titular dos dados consultar online os registos das infrações e da pontuação associados aos títulos de condução, bem como ser-lhe facultada a reprodução do registo informático, podendo para o efeito ser utilizada a via eletrónica, que não substitui a certidão do RIC.
+2 - Para efeitos do disposto no número anterior, o titular dos dados pode consultar, por via eletrónica, os registos das infrações e da pontuação associados ao seu título de condução e, pela mesma via, obter a reprodução do registo informático, a qual não substitui a certidão do RIC.
 
 3 - O acesso à informação contida na base de dados é da responsabilidade da ANSR.
 
@@ -10,13 +10,17 @@
 
 5 - O acesso à base de dados pelo IMT, I. P., permite obter informação relativa a determinado condutor sobre a existência de sanções por cumprir, que estejam a ser cumpridas ou já concluídas.
 
-6 - O acesso indireto à base de dados, previsto no n.º 3 do artigo 7.º, permite obter informação sobre sanções por cumprir e sobre inibições ou proibições de condução do condutor fiscalizado no âmbito do Código da Estrada, que estejam em vigor.
+6 - (Revogado).
 
 7 - (Revogado).
 
 8 - As condições de acesso à base de dados são definidas por despacho do presidente da ANSR, que é sujeito a parecer da Comissão Nacional de Proteção de Dados (CNPD).
 
 9 - Todas as operações relacionadas com o acesso por parte das entidades autorizadas dependem de utilização de palavra chave que identifique os postos de trabalho, a pessoa que acede à informação, a hora e o tempo de acesso.
+
+10 - O disposto no n.º 2 pode suceder através da Plataforma de Interoperabilidade da Administração Pública e mediante autenticação segura com recurso ao Cartão de Cidadão ou à Chave Móvel Digital.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2016-105263933), em vigor a partir de 2016-12-28
 

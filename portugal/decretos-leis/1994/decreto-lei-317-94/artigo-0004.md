@@ -26,7 +26,7 @@ d) A residência;
 
 e) O nome.
 
-3 - Relativamente a cada infração punida com inibição ou proibição de condução em território nacional, bem como em relação à aplicação da proibição de conduzir veículos a motor em sede de suspensão provisória do processo penal, e para efeitos do disposto no n.º 7 do artigo 148.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de maio, alterado pelos Decretos-Leis n.os 44/2005, de 23 de fevereiro, 113/2008, de 1 de julho, e 113/2009, de 18 de maio e pelas Leis n.os 78/2009, de 13 de agosto, 46/2010, de 7 de setembro, 72/2013, de 3 de setembro, e 116/2015, de 28 de agosto, e pelo Decreto-Lei n.º 40/2016, de 29 de julho, são recolhidos os seguintes dados:
+3 - Relativamente a cada infração punida com inibição ou proibição de condução em território nacional, bem como em relação à aplicação da proibição de conduzir veículos a motor em sede de suspensão provisória do processo penal, e para efeitos do disposto no n.º 7 do artigo 148.º do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de maio, na sua redação atual, são recolhidos os seguintes dados:
 
 a) Número do auto;
 
@@ -111,6 +111,8 @@ b) Entidade responsável;
 c) Fundamento;
 
 d) Período durante o qual não pode ser concedido novo título de condução.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2016-105263933), em vigor a partir de 2016-12-28
 
