@@ -1,10 +1,12 @@
 ###### Artigo 41.º — Faltas, interrupção e anulação das provas de exame
 
-1 - As faltas às provas componentes do exame de condução não são justificáveis, podendo o candidato requerer nova marcação mediante o pagamento da taxa correspondente, prevista em portaria aprovada pelo membro do Governo responsável pela área dos transportes.
+1 - As faltas às provas componentes do exame de condução são justificadas quando se verifique justo impedimento, podendo o candidato, no prazo máximo de três dias úteis a contar do dia da falta, requerer marcação de nova data sem pagamento de nova taxa ou, caso pretenda desistir da realização da prova, requerer a devolução da taxa paga.
 
-2 - Quando qualquer prova do exame for interrompida por caso fortuito ou de força maior, é marcada data para a sua repetição, sem pagamento de nova taxa.
+2 - Considera-se justo impedimento, para efeitos do disposto no número anterior, o evento não imputável ao candidato que obste à realização da prova, devidamente comprovado através de atestado médico ou de outro documento adequado.
 
-3 - Sem prejuízo do procedimento criminal a que houver lugar, são considerados nulas, com perda das taxas pagas, quaisquer provas de exame prestadas por candidato que:
+3 - Quando qualquer prova do exame for interrompida por caso fortuito ou de força maior, é marcada data para a sua repetição, sem pagamento de nova taxa.
+
+4 - Sem prejuízo do procedimento criminal a que houver lugar, são considerados nulas, com perda das taxas pagas, quaisquer provas de exame prestadas por candidato que:
 
 a) Seja titular de outro título de condução válido para a mesma categoria de veículos que o habilite a conduzir em território nacional;
 
@@ -15,5 +17,7 @@ c) Tenha sido titular de título de condução cassado e ainda não tenha decorr
 d) Tenha prestado falsas declarações ou apresentado documentos falsos ou viciados;
 
 e) Se tenha feito substituir por outra pessoa ou praticado qualquer outra fraude na realização de prova de exame.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

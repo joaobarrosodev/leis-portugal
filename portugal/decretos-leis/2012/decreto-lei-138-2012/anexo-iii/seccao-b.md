@@ -6,6 +6,8 @@ Página 1
 
 Esta página contém as menções específicas numeradas da seguinte forma:
 
+1 - Identificação do Estado emissor da licença.
+
 2 - Data de validade.
 
 3 - Serviço emissor.
@@ -14,36 +16,38 @@ Esta página contém as menções específicas numeradas da seguinte forma:
 
 Página 2
 
-Verso da página 1
+(ver documento original)
+
+Esta página contém as menções específicas numeradas da seguinte forma:
+
+1 - Identificação do Estado emissor da licença.
+
+2 - Identificação dos Estados contratantes.
+
+Página 3
 
 (ver documento original)
 
-Esta página contém a seguinte menção específica:
-
-1 - Estado da residência do titular.
-
-Página 2 - Página da esquerda.
+Página 4
 
 (ver documento original)
 
-Página da direita
+Esta página contém as menções específicas numeradas da seguinte forma:
 
-(ver documento original)
+1 - Apelido.
 
-Estas páginas contêm as menções específicas numeradas da seguinte forma:
+2 - Nomes.
 
-1 - Nome e apelidos.
+3 - Local de nascimento.
 
-2 - Local de nascimento.
+4 - Data de nascimento.
 
-3 - Data de nascimento.
+5 - Residência.
 
-4 - Selo ou carimbo da entidade emissora aposto face às categorias que a licença habilita.
+6 - Selo ou carimbo do serviço emissor.
 
-5 - Restrições impostas ao condutor ou adaptações impostas ao veículo.
+7 - Nome do Estado que retirou o direito a conduzir no seu território.
 
-6 - Assinatura do titular.
+8 - Selo ou carimbo do serviço emissor que retirou o direito a conduzir no seu território.
 
-7 - Nome do Estado.
-
-8 - Selo ou carimbo da entidade que retirou o direito de conduzir no seu território.
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08

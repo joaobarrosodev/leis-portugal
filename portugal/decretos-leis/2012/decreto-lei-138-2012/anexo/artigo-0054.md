@@ -66,4 +66,14 @@ d) Arrancar em rampa com, pelo menos, 8 % de inclinação;
 
 e) Estacionar o veículo, colocando-o no descanso.
 
+7 - Durante a realização da prova prática das categorias AM, A1, A2 e A, o candidato a condutor deve usar:
+
+a) Equipamento de segurança previsto no n.º 3 do artigo 82.º do Código da Estrada;
+
+b) Calçado fechado e ajustado;
+
+c) Colete retrorrefletor.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

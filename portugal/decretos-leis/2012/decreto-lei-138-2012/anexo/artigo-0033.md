@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Admissão a exame de condução
 
-1 - Só podem ser admitidos a exame de condução os candidatos que preencham os requisitos previstos nas alíneas a), b), e), f), g), h) e i) do n.º 1 do artigo 18.º
+1 - Só podem ser admitidos a exame de condução os candidatos que preencham os requisitos previstos nas alíneas a), b) e e) a j) do n.º 1 do artigo 18.º
 
 2 - A admissão a exame de condução depende ainda de propositura por escola de condução, exceto para os veículos das categorias:
 
@@ -16,7 +16,7 @@ e) C e CE propostos por entidade reconhecida para o efeito, na qual tenham frequ
 
 f) D1, D1E, D e DE propostos por empresa de transporte público de passageiros na qual tenham frequentado com aproveitamento curso de formação adequado, ministrado de harmonia com programa aprovado pelo IMT, I. P., desde que tenham vínculo laboral com aquela empresa, ou por entidade reconhecida para o efeito, na qual tenham frequentado com aproveitamento o curso de formação a que se referem as alíneas e) e f) do n.º 1 do artigo 20.º;
 
-g) Categorias I, II e III de tratores agrícolas que tenham frequentado curso adequado em centro de formação profissional.
+g) T do tipo I, II e III, que tenham frequentado curso adequado.
 
 3 - Estão ainda dispensados da propositura a exame por escola de condução:
 
@@ -29,5 +29,7 @@ c) Os titulares de título de condução caducado por reprovação na avaliaçã
 d) Os titulares de certificado de condução emitido pelas forças militares e de segurança que não tenham requerido a sua equivalência a carta de condução, nos termos do artigo 5.º
 
 e) Os titulares de carta de condução da categoria B que pretendam habilitar-se à condução dos conjuntos de veículos referidos no n.º 3 do artigo 21.º
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

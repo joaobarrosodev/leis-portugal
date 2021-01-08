@@ -40,9 +40,9 @@
 
 [Artigo 14.º — Desmaterialização de atos e procedimentos](artigo-0014.md)
 
-[Artigo 15.º — Norma revogatória](artigo-0015.md)
+[Artigo 14.º-A — Emissão e transmissão de atestado médico e de certificado de avaliação psicológica](artigo-0014-a.md)
 
-[Artigo 14.º-A — Emissão e transmissão eletrónica do atestado médico](artigo-0014-a.md)
+[Artigo 15.º — Norma revogatória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
@@ -54,11 +54,11 @@
 
 ### Capítulo I — Cartas e licenças de condução
 
-[Artigo 1.º — Títulos de condução](anexo/artigo-0001.md)
+[Artigo 1.º — Carta de condução](anexo/artigo-0001.md)
 
 [Artigo 2.º — Competência para emissão e revogação dos títulos de condução](anexo/artigo-0002.md)
 
-[Artigo 3.º — Cartas de condução](anexo/artigo-0003.md)
+[Artigo 3.º — Carta de condução e categorias de veículos](anexo/artigo-0003.md)
 
 [Artigo 4.º — Substituição das cartas](anexo/artigo-0004.md)
 
@@ -72,7 +72,7 @@
 
 [Artigo 8.º — Licença internacional de condução](anexo/artigo-0008.md)
 
-[Artigo 9.º — Autorização temporária de condução](anexo/artigo-0009.md)
+[Artigo 9.º — Licença de aprendizagem](anexo/artigo-0009.md)
 
 [Artigo 10.º — Carta de condução da categoria AM entre os 14 e os 16 anos](anexo/artigo-0010.md)
 
@@ -222,6 +222,8 @@
 
 [Anexo I — Disposições relativas ao modelo da carta de condução da União Europeia](anexo-i/anexo.md)
 
+[Secção E — Modelo da licença de aprendizagem](anexo-i/seccao-e.md)
+
 [Secção A](anexo-i/seccao-a.md)
 
 [Secção B — Códigos harmonizados da União Europeia e códigos nacionais de restrições e adaptações](anexo-i/seccao-b.md)
@@ -271,6 +273,8 @@
 #### Secção I — Categoria AM
 
 #### Secção II — Disposições comuns a todas as categorias de veículos com exceção da categoria AM
+
+> Alterado pelo/a Anexo III do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 ## Parte II — Prova prática
 

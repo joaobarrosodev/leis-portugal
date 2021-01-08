@@ -8,9 +8,9 @@ i) 14 anos, desde que se trate de ciclomotor de duas rodas caraterizado por um m
 
 ii) 16 anos, para veículos de duas ou três rodas e quadriciclos ligeiros;
 
-b) Categoria A1 e B1: 16 anos;
+b) Categorias A1, B1 e T do tipo I: 16 anos;
 
-c) Categorias A2, B, BE, C1 e C1E: 18 anos;
+c) Categorias A2, B, BE, C1, C1E e T do tipo II e III: 18 anos;
 
 d) Categoria A:
 
@@ -24,17 +24,15 @@ f) Categorias D1 e D1E: 21 anos;
 
 g) Categorias D e DE: 24, ou 21 ou 23 anos, desde que, nestes casos, possua a carta de qualificação de motorista, obtida nos termos do Decreto-Lei n.º 126/2009, de 27 de maio.
 
-2 - Para obtenção de licença de condução são necessárias as seguintes idades mínimas, de acordo com a habilitação pretendida:
-
-a) Veículos agrícolas da categoria I: 16 anos;
-
-b) Veículos agrícolas das categorias II e III: 18 anos.
+2 - [Revogado.]
 
 3 - Sem prejuízo do disposto nos números anteriores, a aprendizagem pode iniciar-se nos seis meses que antecedem a idade mínima imposta para a categoria de veículos a que o candidato se habilita desde que cumpra os requisitos impostos em legislação própria.
 
 4 - A obtenção de título de condução por pessoa com idade inferior a 18 anos depende, ainda, de autorização escrita de quem sobre ela exerça o poder paternal.
 
 5 - Só podem conduzir veículos da categoria CE cuja massa máxima autorizada exceda 20.000 kg os condutores que não tenham completado 67 anos de idade.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
 

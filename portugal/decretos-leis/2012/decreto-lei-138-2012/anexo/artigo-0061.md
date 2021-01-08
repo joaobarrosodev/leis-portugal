@@ -16,13 +16,15 @@ b) Em regime de autopropositura, nos termos previstos no n.º 2 e na alínea e) 
 
 6 - [Anterior n.º 5].
 
-7 - A restrição imposta no número anterior não é aplicável às categorias C, CE, D ou DE, obtidas por exame realizado em veículo de caixa automática, quando o candidato seja titular de uma carta de condução, de pelo menos uma das categorias B, BE, C1, C1E C, CE, D1 ou D1E, obtidas por exame de condução realizado em veículo de caixa manual, em que tenham sido avaliadas as matérias descritas no ponto 3.12 da secção III ou no ponto 3.1.14 da secção V da parte II do anexo VII.
+7 - A restrição imposta no número anterior não é aplicável às categorias BE, C, CE, C1, C1E, D, DE, D1 ou D1E obtidas por exame realizado em veículo de caixa automática quando o candidato seja titular de carta de condução de pelo menos uma das categorias B, BE, C, CE, C1, C1E, D, De, D1 ou D1E, obtidas por exame de condução realizado em veículo de caixa manual em que tenham sido avaliadas as matérias descritas no ponto 3.12 da secção III ou no ponto 3.1.14 da secção V da parte II do anexo VII.
 
 8 - Os veículos a utilizar na prova prática de exame devem obedecer às características constantes da parte III do anexo VII, sendo contudo admissíveis:
 
 a) Menos 5 cm3, relativamente à cilindrada mínima exigida, para as categorias A1, A2 e A;
 
 b) Menos 5 kg de massa mínima exigida para a categoria A.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 

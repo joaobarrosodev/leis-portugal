@@ -18,7 +18,7 @@ c) Em sede de recurso interposto por examinando considerado Inapto em avaliaçã
 
 d) De candidatos ou condutores dos grupos 1 e 2 mandados submeter a avaliação psicológica pela autoridade de saúde;
 
-e) De candidatos ou condutores considerados «aptos» com restrições impostas em avaliação psicológica anterior feita pelo IMT, I.P.
+e) De candidatos ou condutores considerados 'inaptos' ou 'aptos' com restrições impostas em avaliação psicológica realizada nos termos do n.º 2.
 
 4 - É exclusivamente realizada por junta médica, constituída para o efeito na região de saúde da área de residência do recorrente e cuja composição, atribuições e funcionamento são aprovados por despacho do membro do Governo responsável pela área da saúde, a avaliação médica necessária à análise do recurso interposto do resultado de Inapto obtido em avaliação feita por médico no exercício da sua profissão.
 
@@ -31,6 +31,8 @@ e) De candidatos ou condutores considerados «aptos» com restrições impostas 
 8 - Compete aos candidatos e condutores prestar informações válidas sobre os seus antecedentes de saúde e comportamentais relevantes e apresentar relatórios clínicos, eventuais exames complementares e ou pareceres médicos e psicológicos que se mostrem necessários à sua avaliação, realizada por médicos ou psicólogos, respetivamente, no exercício da sua profissão ou em Serviço Clínico para a avaliação da aptidão física, mental e psicológica dos candidatos e condutores.
 
 9 - A abertura, a modificação e o funcionamento dos Serviços Clínicos para a avaliação da aptidão física, mental e psicológica dos candidatos e condutores regem-se pelo disposto no Decreto-Lei n.º 127/2014, de 22 de agosto, sendo aplicável o procedimento simplificado por mera comunicação prévia aí previsto.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 102-B/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538), em vigor a partir de 2021-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
 
