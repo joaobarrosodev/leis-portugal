@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Fiscalização do trânsito](artigo-0005.md)
 
-[Artigo 6.º — Sinais](artigo-0006.md)
+[Artigo 6.º — Segurança e sinalização das vias públicas](artigo-0006.md)
 
 [Artigo 7.º — Hierarquia entre prescrições](artigo-0007.md)
 
