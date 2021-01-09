@@ -1,5 +1,11 @@
 ###### Artigo 24.º — Cursos de formação
 
-1 - Os cursos de formação carecem de homologação prévia pelo IMTT, I. P., a qual é emitida pelo prazo de cinco anos, renovável mediante a comprovação de que se mantêm os requisitos necessários ao seu funcionamento.
+1 - Os cursos de formação previstos nos artigos 6.º a 9.º estão sujeitos a reconhecimento prévio pelo IMT, I. P., a conceder nos termos estabelecidos em portaria dos membros do Governo responsáveis pelas áreas da formação profissional e dos transportes.
 
-2 - Para efeitos do disposto no número anterior, os cursos de formação devem ser organizados e ministrados de acordo com condições a fixar por deliberação do conselho directivo do IMTT, I. P.
+2 - As entidades formadoras devem comunicar previamente ao IMT, I. P., a realização das ações de formação, nos termos estabelecidos na portaria referida no número anterior, sob pena de não reconhecimento total ou parcial da ação realizada.
+
+3 - O IMT, I. P., efetua o acompanhamento técnico-pedagógico das ações de formação, que visa, nomeadamente, apoiar e incentivar a qualidade da formação, através do controlo efetivo da sua conformidade com as boas práticas formativas e as prescrições legais e regulamentares aplicáveis.
+
+4 - A conclusão da formação é comprovada através de um certificado de qualificações emitido no âmbito do Sistema Nacional de Qualificações, sendo as UFCD capitalizáveis para uma qualificação do CNQ.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

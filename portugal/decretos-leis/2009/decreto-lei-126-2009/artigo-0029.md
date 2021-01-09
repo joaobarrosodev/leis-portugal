@@ -2,12 +2,14 @@
 
 1 - Se o infractor não pretender efectuar o pagamento voluntário, deve proceder ao depósito de quantia igual ao valor mínimo da coima prevista para a contra-ordenação praticada.
 
-2 - O pagamento voluntário ou o depósito referidos no número anterior devem ser efectuados no acto de verificação da contra-ordenação, destinando-se o depósito a garantir o pagamento da coima em que o infractor possa vir a ser condenado, bem como das despesas legais a que houver lugar.
+2 - O pagamento voluntário ou o depósito referido no número anterior são efetuados no ato da verificação da contraordenação, destinando-se o depósito a garantir o pagamento da coima em que o infrator possa vir a ser condenado.
 
-3 - Se o infractor declarar que pretende pagar a coima ou efectuar o depósito e não puder fazê-lo no acto da verificação da contra-ordenação, devem ser apreendidos a carta de condução e o livrete e título de registo de propriedade ou o certificado de matrícula do veículo até à efectivação do pagamento ou do depósito.
+3 - Se o infrator declarar que pretende pagar a coima ou efetuar o depósito, e não puder fazê-lo no ato de verificação da contraordenação, devem ser apreendidos os documentos do veículo até à efetivação do pagamento ou do depósito.
 
-4 - No caso previsto no número anterior devem ser emitidas guias de substituição dos documentos apreendidos com validade não superior a 90 dias, renovável.
+4 - No caso previsto no número anterior, deve ser emitida a guia de substituição dos documentos apreendidos, com validade até ao primeiro dia útil posterior ao da infração.
 
-5 - A falta de pagamento ou do depósito nos termos dos números anteriores implica a apreensão do veículo, que se mantém até ao pagamento ou depósito ou à decisão absolutória.
+5 - A falta de pagamento ou do depósito nos termos dos números anteriores implica a apreensão do veículo, que se mantém até ao depósito, pagamento ou até à decisão final no processo de contraordenação.
 
 6 - O veículo apreendido responde nos mesmos termos que o depósito pelo pagamento das quantias devidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

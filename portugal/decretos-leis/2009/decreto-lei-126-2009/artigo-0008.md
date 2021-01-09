@@ -1,9 +1,11 @@
 ###### Artigo 8.º — Qualificação inicial acelerada
 
-O CAM obtido na sequência da qualificação inicial acelerada habilita o seu titular a obter a carta de qualificação de motorista para a condução nas seguintes condições:
+O CAM obtido na sequência da qualificação inicial acelerada habilita o seu titular a obter a anotação do código 95 na carta de condução para exercer a condução nas seguintes condições:
 
-a) A partir da idade de 18 anos, veículos das subcategorias C1 e C1+E;
+a) A partir da idade de 18 anos, veículos das categorias C1 e C1E;
 
-b) A partir da idade de 21 anos, veículos das categorias C e C+E e subcategorias D1 e D1+E;
+b) A partir da idade de 21 anos, veículos das categorias C, CE, D1, D1E, e ainda das categorias D e DE, desde que o veículo se encontre afeto ao transporte regular de passageiros em que o percurso de linha não exceda 50 km;
 
-c) A partir da idade de 23 anos, veículos das categorias D e D+E.
+c) A partir da idade de 23 anos, veículos das categorias D e DE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

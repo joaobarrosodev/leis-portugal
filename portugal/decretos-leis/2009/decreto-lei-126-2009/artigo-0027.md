@@ -1,11 +1,19 @@
 ###### Artigo 27.º — Infracções
 
-1 - Constitui contra-ordenação punível com coima de (euro) 1000 a (euro) 3000 a infracção ao disposto no n.º 1 do artigo 4.º, salvo se o motorista apresentar o documento aí previsto no prazo de dois dias à autoridade indicada pelo agente de fiscalização, caso em que é sancionado com coima de (euro) 50 a (euro) 150.
+1 - Constituem contraordenações puníveis com coima de (euro) 500 a (euro) 1500:
+
+a) A infração ao disposto no n.º 1 do artigo 4.º, salvo se o motorista apresentar o documento aí previsto à autoridade indicada pelo agente de fiscalização, no prazo de cinco dias, caso em que é sancionado com coima de (euro) 50 a (euro) 150;
+
+b) A condução de veículo, com violação do disposto na parte final da alínea b) do artigo 8.º
 
 2 - Constituem contra-ordenações puníveis com as seguintes coimas:
 
-a) A falta do alvará a que se refere o n.º 1 do artigo 13.º, com coima de (euro) 10 000 a (euro) 30 000;
+a) A falta da certificação prevista no artigo 13.º-A, com coima de (euro) 10 000 a (euro) 30 000;
 
-b) A infracção ao n.º 2 do artigo 20.º, com coima de (euro) 500 a (euro) 1500.
+b) A violação dos deveres estabelecidos nas alíneas a) a d), f) e g) do artigo 22.º, com coima de (euro) 500 a (euro) 1500;
+
+c) A violação dos deveres referidos nas alíneas e), h) e i) do artigo 22.º, com coima de (euro) 100 a (euro) 300.
 
 3 - A negligência é punível, sendo os limites das coimas referidas nos números anteriores reduzidos para metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

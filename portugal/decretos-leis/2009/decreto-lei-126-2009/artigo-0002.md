@@ -1,3 +1,15 @@
 ###### Artigo 2.º — Âmbito
 
-O presente decreto-lei é aplicável à actividade de condução exercida por pessoas titulares de carta de condução válida para veículos das categorias C e C+E e subcategorias C1 e C1+E e das categorias D e D+E e subcategorias D1 e D1+E, nos termos do Código da Estrada, adiante designados por motoristas de veículos de mercadorias e de passageiros, respectivamente, ou genericamente por motoristas.
+1 - O presente decreto-lei é aplicável à atividade de condução exercida por:
+
+a) Nacionais de um Estado-Membro;
+
+b) Nacionais de um país terceiro empregados ou contratados por uma empresa estabelecida num Estado-Membro.
+
+2 - A condução referida no número anterior é exercida por motoristas que efetuam transporte rodoviário em estradas abertas ao público por meio de:
+
+a) Veículos para os quais seja exigida uma carta de condução das categorias C1, C1E, C ou CE;
+
+b) Veículos para os quais seja exigida uma carta de condução das categorias D1, D1E, D e DE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

@@ -2,7 +2,7 @@
 
 1 - Os conhecimentos a ter em consideração para a comprovação da formação inicial comum (FIC), da formação de qualificação inicial acelerada (FIA) e da formação contínua dos motoristas devem incidir, pelo menos, sobre as matérias a seguir descritas no n.º 2.
 
-O nível mínimo de conhecimentos não pode ser inferior ao nível 2 da estrutura dos níveis de formação previsto no anexo i da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a> do Conselho, de 16 de Julho, ou seja, ao nível atingido por uma formação adquirida durante a escolaridade obrigatória completado por uma formação profissional.
+O nível mínimo de qualificação deve ser comparável, pelo menos, ao nível 2 do Quadro Europeu de Qualificações, previsto no anexo II da Recomendação do Parlamento Europeu e do Conselho, de 23 de abril de 2008.
 
 2 - Matérias, módulos, objectivos e conteúdos programáticos e componente prática da formação inicial:
 
@@ -14,35 +14,39 @@ a) Objectivo n.º 1 - conhecer as características da cadeia cinemática para op
 
 Conteúdo - curvas de binário, curvas de potência, curvas de consumo específico de um motor, zona de utilização óptima do conta-rotações, diagramas de sobreposição das relações das caixas de velocidade;
 
-b) Objectivo n.º 2 - conhecer as características técnicas e o funcionamento dos órgãos de segurança a fim de dominar o veículo, de minimizar o seu desgaste e de prevenir os seus disfuncionamentos.
+b) Objetivo n.º 2 - conhecer as características técnicas e o funcionamento dos órgãos de segurança a fim de dominar o veículo, de minimizar o seu desgaste e de prevenir os seus disfuncionamentos.
 
-Conteúdo - identificação dos componentes fundamentais das viaturas, especificidades do circuito de travagem hidráulico-pneumático, utilização dos travões e sistemas retardadores, procura do melhor compromisso entre a velocidade e a relação de caixa, utilização da inércia do veículo, utilização dos meios de desaceleração e de travagem nas descidas, atitude a adoptar em caso de falha, detecção de pequenas avarias.
+Conteúdo - identificação dos limites da utilização dos travões e dos retardadores, utilização combinada dos travões e do retardador, procura do melhor compromisso entre a velocidade e a relação de caixa, utilização da inércia do veículo, utilização dos meios de desaceleração e de travagem nas descidas, atitude a adotar em caso de falha, utilização de dispositivos eletrónicos e mecânicos, como por exemplo o sistema de controlo ativo de guinada (ESP), os sistemas avançados de travagem de emergência (AEBS), o sistema de travagem antibloqueio (ABS), os sistemas de controlo de tração (TCS) e os sistemas de monitorização do veículo (IVMS) e outros equipamentos, de utilização homologada, para assistência ao condutor ou de automatização.
 
 2.1.2 - Condução defensiva, económica e ambiental (FIC 35 h, FIA 21 h):
 
-a) Objectivo n.º 1 - saber optimizar o consumo de combustível.
+a) Objetivo n.º 1 - ser capaz de otimizar o consumo de combustível.
 
-Conteúdo - optimização do consumo de combustível através das qualificações decorrentes dos objectivos das alíneas a) e b) do módulo 2.1.1;
+Conteúdo - otimização do consumo de combustível através da aplicação das competências correspondentes aos pontos 2.1.1, importância da antecipação do fluxo de tráfego, da distância adequada em relação a outros veículos e da utilização da inércia do veículo, velocidade controlada, estilo de condução fluida e pressão dos pneus adequada, e familiaridade com os sistemas de transporte inteligentes que melhoram a eficiência da condução e prestam assistência na planificação de trajetos;
 
-b) Objectivo n.º 2 (motoristas de veículos de passageiros) - saber assegurar a segurança e o conforto dos passageiros.
+b) Objetivo n.º 2 - ser capaz de antecipar, de avaliar e de se adaptar aos riscos do tráfego.
 
-Conteúdo - verificação diária do veículo e sua importância, calibragem dos movimentos longitudinais e laterais, repartição das vias, posicionamento sobre a calçada, suavidade de travagem, trabalho da consola, técnicas de condução defensiva, utilização de infra-estruturas específicas (espaços públicos, vias reservadas), gestão de conflitos entre uma condução em segurança e as outras funções enquanto motorista, interacção com os passageiros, especificidades do transporte de determinados grupos de passageiros (deficientes, crianças);
+Conteúdo - estar consciente e adaptar-se a diferentes condições da via, do tráfego e meteorológicas, antecipar os acontecimentos; compreender como preparar e planear uma viagem na presença de condições meteorológicas extremas; estar familiarizado com a utilização do equipamento de segurança associado e perceber em que momento é necessário adiar ou cancelar uma viagem em virtude de condições meteorológicas extremas; adaptar-se aos riscos do tráfego, nomeadamente manobras perigosas no tráfego ou distração durante a condução (causada pela utilização de dispositivos eletrónicos, por comer, por beber, etc.); reconhecer e adaptar-se a situações perigosas e ser capaz de lidar com o stress, nomeadamente relacionado com a dimensão e a massa dos veículos e com os utentes vulneráveis da estrada, tais como peões, ciclistas e condutores de veículos a motor de duas rodas; identificar possíveis situações perigosas e interpretar corretamente de que modo elas podem transformar-se em situações em que já não é possível evitar o acidente, e selecionar e implementar medidas que aumentem as margens de segurança para um nível em que um acidente ainda possa ser evitado no caso de os potenciais perigos ocorrerem; atravessamento nas passagens de nível: cuidados especiais face às características dos veículos, em especial dimensão e peso do veículo, visibilidade, tipo e espaço de manobra e tempo de atravessamento; comportamentos a adotar em situação de emergência nas passagens de nível;
 
-c) Objectivo n.º 3 (motoristas de veículos de passageiros) - ser capaz de assegurar uma carga respeitando as instruções de segurança e a boa utilização do veículo.
+c) Objetivo n.º 3 (motoristas de veículos de passageiros) - saber assegurar a segurança e o conforto dos passageiros.
 
-Conteúdo - forças aplicadas aos veículos em movimento, utilização das relações da caixa de velocidades em função da carga do veículo e do perfil da estrada, cálculo da carga útil de um veículo ou de um conjunto, repartição da carga, consequências de sobrecarga nos eixos, estabilidade do veículo e centro de gravidade;
+Conteúdo - verificação da calibragem dos movimentos longitudinais e laterais, repartição das vias, posicionamento sobre a calçada, suavidade de travagem, trabalho da consola, utilização de infraestruturas específicas (espaços públicos, vias reservadas), gestão de conflitos entre uma condução em segurança e as outras funções enquanto motorista, interação com os passageiros, especificidades do transporte de determinados grupos de passageiros (deficientes, crianças);
 
-d) Objectivo n.º 4 (motoristas de veículos de mercadorias) - ser capaz de assegurar uma carga respeitando as instruções de segurança e a boa utilização do veículo.
+d) Objetivo n.º 4 (motoristas de veículos de passageiros) - ser capaz de assegurar uma carga, respeitando as instruções de segurança e a boa utilização do veículo.
 
-Conteúdo - verificação diária do veículo e sua importância, forças aplicadas aos veículos em movimento, utilização das relações da caixa de velocidades em função da carga do veículo e do perfil da estrada, cálculo da carga útil de um veículo ou de um conjunto, técnicas de condução defensiva, cálculo do volume útil, repartição da carga, consequências de sobrecarga nos eixos, estabilidade do veículo e centro de gravidade, tipos de embalagens e suportes para a carga, principais categorias de mercadorias que necessitam de acondicionamento (técnicas de colocação de calços e acondicionamento, utilização de precintas de acondicionamento, verificação dos dispositivos de acondicionamento, utilização dos meios de manutenção, colocação e retirada dos toldos).
+Conteúdo - forças aplicadas aos veículos em movimento, utilização das relações da caixa de velocidades em função da carga do veículo e do perfil da estrada, utilização de sistemas de transmissão automática, cálculo da carga útil de um veículo ou de um conjunto, repartição da carga, consequências de sobrecarga nos eixos, estabilidade do veículo e centro de gravidade;
+
+e) Objetivo n.º 5 (motoristas de veículos de mercadorias) - ser capaz de assegurar uma carga, respeitando as instruções de segurança e a boa utilização do veículo.
+
+Conteúdo - forças aplicadas aos veículos em movimento, utilização das relações da caixa de velocidades em função da carga do veículo e do perfil da estrada, utilização de sistemas de transmissão automática, cálculo da carga útil de um veículo ou de um conjunto, cálculo do volume útil, repartição da carga, consequências de sobrecarga nos eixos, estabilidade do veículo e centro de gravidade, tipos de embalagens e suportes para a carga; principais categorias de mercadorias que necessitam de acondicionamento, técnicas de colocação de calços e acondicionamento, utilização de precintas de acondicionamento, verificação dos dispositivos de acondicionamento, utilização dos meios de manutenção, colocação e retirada dos toldos.
 
 2.2 - Regulamentações (FIC 49 h, FIA 21 h):
 
 2.2.1 - Regulamentação laboral (FIC 21 h, FIA 7 h):
 
-a) Objectivo n.º 1 - conhecer o ambiente social do transporte rodoviário e a sua regulamentação.
+a) Objetivo n.º 1 - conhecer o ambiente social do transporte rodoviário e a sua regulamentação.
 
-Conteúdo - durações máximas do trabalho específicas para os transportes, princípios (aplicação prática através do uso do tacógrafo e da regulamentação em vigor), sanções em caso de não utilização, má utilização ou falsificação do tacógrafo, conhecimento do ambiente social do transporte rodoviário (direitos e obrigações dos motoristas em matéria de qualificação inicial e de formação contínua), igualdade de oportunidades e regulamentação aplicável.
+Conteúdo - períodos máximos de trabalho específicos ao setor dos transportes; princípios, aplicação e consequências dos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014, do Parlamento Europeu e do Conselho; sanções em caso de não utilização, má utilização ou manipulação do tacógrafo; conhecimento do ambiente social do transporte rodoviário: direitos e obrigações dos motoristas em matéria de qualificação inicial e de formação contínua.
 
 2.2.2 - Regulamentação da actividade (FIC 28 h, FIA 14 h):
 
@@ -62,7 +66,9 @@ a) Objectivo n.º 1 (motoristas de veículos de passageiros) - ficar sensibiliza
 
 Conteúdo - tipologia dos acidentes de trabalho no sector dos transportes, estatísticas dos acidentes rodoviários, envolvimento dos autocarros, consequências em termos humanos, materiais e financeiros;
 
-b) Objectivo n.º 2 (motoristas de veículos de mercadorias) - ficar sensibilizado para os riscos da estrada e os acidentes de trabalho. Conteúdo - tipologia dos acidentes de trabalho no sector dos transportes, estatísticas dos acidentes rodoviários, envolvimento dos veículos pesados de mercadorias, consequências em termos humanos, materiais e financeiros.
+b) Objetivo n.º 2 (motoristas de veículos de mercadorias) - conhecer a regulamentação relativa ao transporte de mercadorias.
+
+Conteúdo - títulos para o exercício da atividade de transporte, documentos de bordo, proibições de circular em determinadas vias, taxas rodoviárias, obrigações dos contratos-modelo de transporte de mercadorias, redação dos documentos que constituem o contrato de transporte, autorizações de transporte internacional, obrigações da Convenção relativa ao contrato de transporte internacional de mercadorias por estrada (CMR), redação da declaração de expedição, passagem das fronteiras, transitários, documentos especiais de acompanhamento da mercadoria.
 
 2.3.2 - Prevenção da criminalidade no transporte (FIC 7 h, FIA 7 h):
 
@@ -94,13 +100,13 @@ Conteúdo - atitudes do motorista e imagem de marca (importância da qualidade d
 
 2.3.6 - Contexto económico e organização empresarial (FIC 21 h, FIA 14 h):
 
-a) Objectivo n.º 1 (motoristas de veículos de passageiros) - conhecer o contexto económico do transporte rodoviário de passageiros e a organização do mercado.
+a) Objetivo n.º 1 (motoristas de veículos de passageiros) - conhecer o contexto económico do transporte rodoviário de passageiros e a organização do mercado:
 
-Conteúdo - a importância do transporte para o desenvolvimento social, o transporte rodoviário de passageiros em relação aos outros modos de transporte de passageiros (comboio, veículos particulares), diferentes actividades do transporte rodoviário de passageiros, travessia das fronteiras (transporte internacional), organização dos principais tipos de empresas de transporte rodoviário de passageiros;
+Conteúdo - transporte rodoviário de passageiros em relação aos outros modos de transporte de passageiros (comboio, veículos particulares), diferentes atividades do transporte rodoviário de passageiros, sensibilização para a deficiência, travessia das fronteiras (transporte internacional), organização dos principais tipos de empresas de transporte rodoviário de passageiros;
 
-b) Objectivo n.º 2 (motoristas de veículos de mercadorias) - conhecer o contexto económico do transporte rodoviário de mercadorias e a organização do mercado.
+b) Objetivo n.º 2 (motoristas de veículos de mercadorias) - conhecer o contexto económico do transporte rodoviário de mercadorias e a organização do mercado:
 
-Conteúdo - a importância do transporte para o desenvolvimento social, o transporte rodoviário em relação aos outros modos de transporte (concorrência, carregadores), diferentes actividades do transporte rodoviário (transportes por conta de terceiros, por conta própria, actividades auxiliares do transporte), organização dos principais tipos de empresas de transporte rodoviários de mercadorias e das actividades auxiliares do transporte, diferentes especializações do transporte (camiões-cisterna, temperatura controlada, etc.), evolução dos sectores (diversificação das prestações oferecidas, transporte ferroviário/transporte rodoviário, subcontratação).
+Conteúdo - o transporte rodoviário em relação aos outros modos de transporte (concorrência, carregadores), diferentes atividades do transporte rodoviário (transportes por conta de terceiros, por conta própria, atividades auxiliares do transporte), organização dos principais tipos de empresas de transportes ou das atividades auxiliares dos transportes, diferentes especializações do transporte (camiões-cisterna, temperatura controlada, mercadorias perigosas, transporte de animais, etc.), evolução dos setores (diversificação das prestações oferecidas, transporte ferroviário - transporte rodoviário, subcontratação, etc.).
 
 2.3.7 - Tecnologias de informação e comunicação (FIC 21 h, FIA 14 h):
 
@@ -123,3 +129,9 @@ Conteúdo - condução individual em veículo pesado de passageiros (categorias 
 b) Objectivo n.º 2 (motoristas de veículos de mercadorias) - aperfeiçoamento da condução racional baseada nas regras de segurança.
 
 Conteúdo - condução individual em veículo pesado de mercadorias (categorias C e C+E e subcategorias C1 e C1+E), acompanhada de formador ou tutor do centro de formação, podendo o formando efectuar, no máximo, 8 (FIC) ou 4 horas (FIA) de condução individual num terreno especial ou num simulador de alta qualidade.
+
+2.5 - Objetivo n.º 1 (motoristas de veículos de passageiros) - Formação em sensibilização para a deficiência.
+
+Conteúdo - sensibilização para as deficiências físicas, sensoriais (auditivas e visuais), ocultas ou a nível da aprendizagem, e respostas adequadas a dar aos passageiros que delas padecem, incluindo a forma de distinguir as diferentes aptidões das pessoas cujas mobilidade, capacidade de orientação ou de comunicação sejam reduzidas; obstáculos que se deparam às pessoas com deficiência e às pessoas com mobilidade reduzida, nomeadamente no plano comportamental, ambiental/físico e organizacional; cães-guias credenciados, incluindo o papel e as necessidades desses cães; tratamento de situações inesperadas; aptidões relacionais e métodos de comunicação com pessoas surdas e pessoas com deficiências auditivas, visuais, de fala ou de aprendizagem; manuseamento correto de cadeiras de rodas e de outros equipamentos auxiliares de mobilidade de modo a evitar danos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09

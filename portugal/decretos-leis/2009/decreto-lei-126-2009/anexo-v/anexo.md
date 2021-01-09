@@ -102,11 +102,9 @@ b) Número de série;
 
 8 - Residência, domicílio ou endereço postal (menção facultativa);
 
-9 - Categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
+9) Categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
 
-e) A menção «Modelo das Comunidades Europeias» e a menção «Carta de qualificação de motorista» nas demais línguas da Comunidade, impressa, a azul a fim de constituir o trama de fundo da carta:
-
-(ver documento original)
+e) A menção «Modelo da União Europeia» na ou nas línguas do Estado-Membro que emite a carta e a menção «Carta de qualificação de motorista», nas restantes línguas oficiais da União, impressa a azul, a fim de constituir o pano de fundo da carta.
 
 f) Cores de referência:
 
@@ -116,9 +114,9 @@ ii) amarelo: pantone Yellow;
 
 A página 2 contém:
 
-a):
+9) As categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
 
-10 - As categorias de veículos para as quais o motorista satisfaz as obrigações de qualificação inicial e de formação contínua;
+10) O código harmonizado «95» da União previsto no anexo i da Diretiva 2006/126/CE, do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006;
 
 11 - O código comunitário «95 - Motorista titular de um CAM que satisfaz a obrigação de aptidão profissional prevista no artigo 3.º até (por exemplo: 95.01.01. 2012)», previsto no artigo 10.º da Diretiva n.º 2003/59/CE, do Parlamento Europeu e do Conselho, de 15 de julho;
 
@@ -143,5 +141,7 @@ Face 1
 Face 2
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102-C/2020 - Diário da República n.º 238/2020, 2º Suplemento, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-c-2020-150757539), em vigor a partir de 2021-01-09
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2014 - Diário da República n.º 87/2014, Série I de 2014-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2014-25343743), em vigor a partir de 2014-05-12
