@@ -42,6 +42,8 @@
 
 [Artigo 12.º — Inscrição e direito de opção por outro subsistema de saúde](artigo-0012.md)
 
+[Artigo 12.º-A — Inscrição mediante requerimento](artigo-0012-a.md)
+
 [Artigo 13.º — (Responsabilidade pela inscrição)](artigo-0013.md)
 
 [Artigo 14.º — (Formalidades)](artigo-0014.md)
