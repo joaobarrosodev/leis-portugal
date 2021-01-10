@@ -44,6 +44,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 21) «Dados relativos à saúde», dados pessoais relacionados com a saúde física ou mental de uma pessoa singular, incluindo a prestação de serviços de saúde, que revelem informações sobre o seu estado de saúde;
 
-22) «Autoridade de controlo», uma autoridade pública independente estabelecida por um Estado-Membro da União Europeia nos termos do artigo 51.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#E0001)) ou nos termos do artigo 41.º da Diretiva (UE) 2016/680;
+22) «Autoridade de controlo», uma autoridade pública independente estabelecida por um Estado-Membro da União Europeia nos termos do artigo 51.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0001)) ou nos termos do artigo 41.º da Diretiva (UE) 2016/680;
 
 23) «Organização internacional», uma organização e os organismos de direito internacional público por ela tutelados, ou outro organismo criado por um acordo celebrado entre dois ou mais países ou com base num acordo dessa natureza.

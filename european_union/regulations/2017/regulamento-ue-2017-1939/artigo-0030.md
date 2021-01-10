@@ -1,12 +1,14 @@
 ###### Artigo 30.º — Medidas de investigação e outras medidas
 
-1. Pelo menos nos casos em que a infração objeto de investigação seja punível com uma pena privativa de liberdade máxima não inferior a quatro anos, os Estados-Membros asseguram que os Procuradores Europeus Delegados têm o direito de ordenar ou pedir uma das seguintes medidas de investigação:
+1.
+
+Pelo menos nos casos em que a infração objeto de investigação seja punível com uma pena privativa de liberdade máxima não inferior a quatro anos, os Estados-Membros asseguram que os Procuradores Europeus Delegados têm o direito de ordenar ou pedir uma das seguintes medidas de investigação:
 
 a) Efetuar buscas em quaisquer instalações, terrenos, meios de transporte, casas particulares, vestuário e quaisquer outros bens pessoais ou sistema informático e tomar as medidas cautelares necessárias para preservar a sua integridade ou evitar a perda ou contaminação de meios de prova;
 
 b) Obter a apresentação de qualquer objeto ou documento pertinente quer no formato original, quer noutro formato especificado;
 
-c) Obter a apresentação de dados informáticos conservados, encriptados ou desencriptados, quer no formato original quer noutro formato especificado, incluindo dados de contas bancárias e dados de tráfego, com exceção dos dados especificamente retidos em conformidade com o direito nacional, nos termos do artigo 15.º, n.º 1, segundo período, da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#E0002));
+c) Obter a apresentação de dados informáticos conservados, encriptados ou desencriptados, quer no formato original quer noutro formato especificado, incluindo dados de contas bancárias e dados de tráfego, com exceção dos dados especificamente retidos em conformidade com o direito nacional, nos termos do artigo 15.º, n.º 1, segundo período, da Diretiva 2002/58/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 d) Congelar instrumentos ou produtos de crime, incluindo bens, que se preveja venham a ser objeto de declaração de perda pelo órgão jurisdicional da causa, sempre que exista razão para crer que o proprietário, o possuidor ou o controlador desses instrumentos ou produtos procure frustrar a decisão judicial de declaração de perda;
 

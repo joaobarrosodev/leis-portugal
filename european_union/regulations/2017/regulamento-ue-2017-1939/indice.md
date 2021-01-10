@@ -334,30 +334,42 @@
 
 [Artigo 120.º — Entrada em vigor](artigo-0120.md)
 
+## ANEXO
+
+### Categorias de titulares de dados e categorias de dados pessoais operacionais a que se refere o artigo 49.º, n.º 3
+
+[A. Categorias de titulares de dados cujos dados pessoais operacionais podem ser tratados no índice:](anexo/a-categorias-de-titulares-de-dados-cujos-dados-pessoais-oper.md)
+
+[B. Categorias de dados pessoais operacionais das categorias de titulares de dados referidas nas alíneas a) e b) da secção A que podem ser tratadas no índice:](anexo/b-categorias-de-dados-pessoais-operacionais-das-categorias-d.md)
+
+[C. Categorias de dados pessoais operacionais das categorias de titulares de dados referidas na secção A, alínea c), que podem ser tratadas no índice, limitadas ao que é necessário e proporcionado para que a Procuradoria Europeia desempenhe as suas funções de investigação e ação penal:](anexo/c-categorias-de-dados-pessoais-operacionais-das-categorias-d.md)
+
+[D. Categorias de dados pessoais operacionais das categorias de titulares de dados referidas na secção A, alínea d), que podem ser tratadas no índice, limitadas ao que é necessário e proporcionado para que a Procuradoria Europeia desempenhe as suas funções de investigação e ação penal:](anexo/d-categorias-de-dados-pessoais-operacionais-das-categorias-d.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0001)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0002)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (JO L 201 de 31.7.2002, p. 37).
+> ([^2^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (JO L 201 de 31.7.2002, p. 37).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0003)) Decisão-Quadro 2002/584/JAI do Conselho, de 13 de junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros (JO L 190 de 18.7.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão-Quadro 2002/584/JAI do Conselho, de 13 de junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros (JO L 190 de 18.7.2002, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0004)) Diretiva 2014/42/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014, sobre o congelamento e a perda dos instrumentos e produtos do crime na União Europeia (JO L 127 de 29.4.2014, p. 39).
+> ([^4^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2014/42/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014, sobre o congelamento e a perda dos instrumentos e produtos do crime na União Europeia (JO L 127 de 29.4.2014, p. 39).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0005)) Decisão 2008/976/JAI do Conselho, de 16 de dezembro de 2008, sobre a Rede Judiciária Europeia (JO L 348 de 24.12.2008, p. 130).
+> ([^5^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Decisão 2008/976/JAI do Conselho, de 16 de dezembro de 2008, sobre a Rede Judiciária Europeia (JO L 348 de 24.12.2008, p. 130).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0006)) Regulamento (UE, Euratom) n.º 609/2014 do Conselho, de 26 de maio de 2014, relativo aos métodos e ao procedimento para a colocação à disposição dos recursos próprios tradicionais e dos recursos próprios baseados no IVA e no RNB e às medidas destinadas a satisfazer as necessidades da tesouraria (JO L 168 de 7.6.2014, p. 39).
+> ([^6^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE, Euratom) n.º 609/2014 do Conselho, de 26 de maio de 2014, relativo aos métodos e ao procedimento para a colocação à disposição dos recursos próprios tradicionais e dos recursos próprios baseados no IVA e no RNB e às medidas destinadas a satisfazer as necessidades da tesouraria (JO L 168 de 7.6.2014, p. 39).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0007)) Regulamento Delegado (UE) n.º 1271/2013 da Comissão, de 30 de setembro de 2013, que institui o regulamento financeiro quadro dos organismos referidos no artigo 208.ºdo Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho (JO L 328 de 7.12.2013, p. 42).
+> ([^7^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento Delegado (UE) n.º 1271/2013 da Comissão, de 30 de setembro de 2013, que institui o regulamento financeiro quadro dos organismos referidos no artigo 208.ºdo Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho (JO L 328 de 7.12.2013, p. 42).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0008)) Regulamento (CEE) n.º 1/58 do Conselho que estabelece o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385).
+> ([^8^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (CEE) n.º 1/58 do Conselho que estabelece o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
+> ([^9^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0010)) Acordo interinstitucional, de 25 de maio de 1999, entre o Parlamento Europeu, o Conselho da União Europeia e a Comissão das Comunidades Europeias relativo aos inquéritos internos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) (JO L 136 de 31.5.1999, p. 15).
+> ([^10^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Acordo interinstitucional, de 25 de maio de 1999, entre o Parlamento Europeu, o Conselho da União Europeia e a Comissão das Comunidades Europeias relativo aos inquéritos internos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) (JO L 136 de 31.5.1999, p. 15).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0011)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
+> ([^11^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0012)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#src.E0013)) Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2012, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial (JO L 351 de 20.12.2012, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) n.º 1215/2012 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2012, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial (JO L 351 de 20.12.2012, p. 1).

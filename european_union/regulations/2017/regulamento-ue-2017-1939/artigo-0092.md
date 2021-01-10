@@ -14,4 +14,4 @@
 
 7. O Colégio adota o orçamento da Procuradoria Europeia, sob proposta do Procurador-Geral Europeu. O orçamento torna-se definitivo após a adoção definitiva do orçamento geral da União. Se necessário, é adaptado em conformidade com o procedimento utilizado para a adoção do orçamento inicial.
 
-8. Relativamente a qualquer projeto imobiliário suscetível de ter incidências significativas no orçamento da Procuradoria Europeia, é aplicável o artigo 88.º do Regulamento Delegado (UE) n.º 1271/2013 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#E0007)).
+8. Relativamente a qualquer projeto imobiliário suscetível de ter incidências significativas no orçamento da Procuradoria Europeia, é aplicável o artigo 88.º do Regulamento Delegado (UE) n.º 1271/2013 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0007)).

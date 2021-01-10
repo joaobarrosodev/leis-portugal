@@ -10,6 +10,6 @@
 
 5. O Tribunal de Justiça é competente para conhecer dos litígios relativos à reparação dos danos a que se refere o n.º 3.
 
-6. A determinação dos órgãos jurisdicionais dos Estados-Membros da União Europeia competentes para conhecer dos litígios que impliquem a responsabilidade contratual da Procuradoria Europeia contemplada no presente artigo tem por referência o Regulamento ((UE) n.º 1215/2012 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/f8207d83-ad48-11e9-9d01-01aa75ed71a1.0002.03/DOC_1#E0013)).
+6. A determinação dos órgãos jurisdicionais dos Estados-Membros da União Europeia competentes para conhecer dos litígios que impliquem a responsabilidade contratual da Procuradoria Europeia contemplada no presente artigo tem por referência o Regulamento ((UE) n.º 1215/2012 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/80aad8be-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0013)).
 
 7. A responsabilidade pessoal do pessoal da Procuradoria Europeia rege-se pelas disposições aplicáveis do Estatuto dos Funcionários e do Regime aplicável aos Outros Agentes.
