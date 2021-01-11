@@ -1,6 +1,8 @@
 ###### Artigo 26.º — Formato das comunicações
 
-1. As informações e documentos adiante enunciados podem ser transmitidos por envio postal:
+1.
+
+As informações e documentos adiante enunciados podem ser transmitidos por envio postal:
 
 a) Notificação de uma transferência prevista, nos termos dos artigos 4.º e 13.º;
 
@@ -26,7 +28,9 @@ k) Informação sobre alterações na transferência após a autorização, nos 
 
 l) Autorização por escrito e documentos de acompanhamento a enviar nos termos dos títulos IV, V e VI.
 
-2. Mediante acordo das autoridades competentes envolvidas e do notificador, os documentos referidos no n.º 1 podem ser apresentados por qualquer um dos seguintes meios de comunicação:
+2.
+
+Mediante acordo das autoridades competentes envolvidas e do notificador, os documentos referidos no n.º 1 podem ser apresentados por qualquer um dos seguintes meios de comunicação:
 
 a) Telefax; ou
 
@@ -38,4 +42,6 @@ d) Correio electrónico sem assinatura digital seguido de envio postal.
 
 3. Os documentos de acompanhamento de cada transporte nos termos da alínea c) do artigo 16.º e do artigo 18.º podem ser emitidos em formato electrónico com assinatura digital se puderem ser lidos em qualquer momento durante o transporte e se for aceitável pelas autoridades competentes envolvidas.
 
-4. Sob reserva de acordo das autoridades competentes envolvidas e do notificador, as informações e documentos enumerados no n.º 1 podem ser apresentados e enviados por meio de transferência electrónica de dados com assinatura electrónica ou autenticação electrónica, nos termos da Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas [([^20])](http://publications.europa.eu/resource/cellar/1784c89a-69e5-43eb-9c40-1157f6895e85.0017.03/DOC_1#ntr20-L_2006190PT.01000101-E0020), ou de um sistema de autenticação electrónica comparável que proporcione o mesmo nível de segurança. Nesse caso, poderão ser tomadas disposições organizativas relativas à transferência electrónica de dados.
+4. Sob reserva de acordo das autoridades competentes envolvidas e do notificador, as informações e documentos enumerados no n.º 1 podem ser submetidos e trocados por meio de intercâmbio eletrónico de dados com assinatura eletrónica ou autenticação eletrónica, nos termos da Diretiva 1999/93/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0009)), ou mediante um sistema de autenticação eletrónica comparável que proporcione o mesmo nível de segurança.
+
+A fim de facilitar a execução do primeiro parágrafo, a Comissão adota, sempre que exequível, atos de execução que estabeleçam as exigências técnicas e organizativas relativas à execução prática do intercâmbio eletrónico de dados para submissão de documentos e informações. A Comissão toma em consideração todas as normas internacionais pertinentes e assegura que os requisitos estão em conformidade com a Diretiva 1999/93/CE ou proporcionam, pelo menos, o mesmo grau de segurança que essa diretiva. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 59.º-A, n.º 2.

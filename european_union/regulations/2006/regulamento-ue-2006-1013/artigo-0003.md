@@ -1,20 +1,24 @@
 ###### Artigo 3.º — Quadro processual global
 
-1. As transferências dos resíduos a seguir enumerados estão sujeitas ao procedimento prévio de notificação e consentimento escrito nos termos do presente título:
+1.
 
-a) Quando destinadas a operações de eliminação: todos os resíduos;
+As transferências dos resíduos a seguir enumerados estão sujeitas ao procedimento prévio de notificação e consentimento escrito nos termos do presente título:
 
-b) Quando destinadas a operações de valorização: i) resíduos enumerados no anexo IV, que inclui resíduos constantes dos anexos II e VIII da Convenção de Basileia, ii) resíduos enumerados no anexo IV‐A, iii) resíduos não classificados em qualquer rubrica própria nos anexos III, III-B, IV ou IV-A, iv) misturas de resíduos não classificadas em qualquer rubrica própria nos anexos III, III-B, IV ou IV-A, excepto se enumeradas no anexo III-A.
+a) Quando destinadas a operações de eliminação:
+
+b) Quando destinadas a operações de valorização:
 
 i) resíduos enumerados no anexo IV, que inclui resíduos constantes dos anexos II e VIII da Convenção de Basileia,
 
-ii) resíduos enumerados no anexo IV‐A,
+ii) resíduos enumerados no anexo IV-A,
 
 iii) resíduos não classificados em qualquer rubrica própria nos anexos III, III-B, IV ou IV-A,
 
 iv) misturas de resíduos não classificadas em qualquer rubrica própria nos anexos III, III-B, IV ou IV-A, excepto se enumeradas no anexo III-A.
 
-2. As transferências dos seguintes resíduos destinados a valorização estão sujeitas aos requisitos gerais de informação estabelecidos no artigo 18.º, se a quantidade dos resíduos transferidos for superior a 20 kg:
+2.
+
+As transferências dos seguintes resíduos destinados a valorização estão sujeitas aos requisitos gerais de informação estabelecidos no artigo 18.º, se a quantidade dos resíduos transferidos for superior a 20 kg:
 
 a) Resíduos enumerados nos anexos III ou III-B;
 

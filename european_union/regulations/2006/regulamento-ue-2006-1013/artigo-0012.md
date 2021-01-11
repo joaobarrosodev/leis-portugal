@@ -1,24 +1,26 @@
 ###### Artigo 12.º — Objecções a transferências de resíduos destinados a valorização
 
-1. Ao efectuar uma notificação relativa a uma transferência prevista de resíduos destinados a valorização, as autoridades competentes de destino e de expedição podem, no prazo de 30 dias a contar da data de envio do aviso de recepção da autoridade competente de destino e nos termos do artigo 8.º, apresentar objecções fundamentadas baseadas numa ou em várias das razões a seguir indicadas e de acordo com o Tratado:
+1.
+
+Ao efectuar uma notificação relativa a uma transferência prevista de resíduos destinados a valorização, as autoridades competentes de destino e de expedição podem, no prazo de 30 dias a contar da data de envio do aviso de recepção da autoridade competente de destino e nos termos do artigo 8.º, apresentar objecções fundamentadas baseadas numa ou em várias das razões a seguir indicadas e de acordo com o Tratado:
 
 a) A transferência ou valorização prevista não ser consentânea com a Directiva 2006/12/CE, nomeadamente com os seus artigos 3.º, 4.º, 7.º e 10.º; ou
 
 b) A transferência ou valorização prevista não ser consentânea com a legislação nacional relativa à protecção do ambiente, ordem pública, segurança pública ou protecção da saúde no que se refere a acções realizadas no país que levanta a objecção; ou
 
-c) Respeitando a necessidade de assegurar o bom funcionamento do mercado interno, a transferência ou valorização prevista não seja consentânea com a legislação do país de expedição em matéria de valorização, incluindo no caso de a transferência prevista se destinar à valorização numa instalação com normas de tratamento menos rigorosas para os resíduos específicos do que as estabelecidas no país de expedição; Tal não se aplica se: i) existir legislação comunitária correspondente, nomeadamente relacionada com resíduos, e tiverem sido introduzidas no direito nacional, em transposição dessa legislação comunitária, disposições pelo menos tão rigorosas como as estabelecidas na legislação comunitária, ii) a operação de valorização no país de destino se realizar em condições sensivelmente equivalentes às estabelecidas no direito nacional do país de expedição, iii) a legislação nacional do país de expedição, que não a abrangida pela subalínea i), não tiver sido notificada nos termos da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e às regras dos serviços da sociedade da informação [([^19])](http://publications.europa.eu/resource/cellar/1784c89a-69e5-43eb-9c40-1157f6895e85.0017.03/DOC_1#ntr19-L_2006190PT.01000101-E0019), se exigido nessa directiva; ou
+c) Respeitando a necessidade de assegurar o bom funcionamento do mercado interno, a transferência ou valorização prevista não seja consentânea com a legislação do país de expedição em matéria de valorização, incluindo no caso de a transferência prevista se destinar à valorização numa instalação com normas de tratamento menos rigorosas para os resíduos específicos do que as estabelecidas no país de expedição;
 
 i) existir legislação comunitária correspondente, nomeadamente relacionada com resíduos, e tiverem sido introduzidas no direito nacional, em transposição dessa legislação comunitária, disposições pelo menos tão rigorosas como as estabelecidas na legislação comunitária,
 
 ii) a operação de valorização no país de destino se realizar em condições sensivelmente equivalentes às estabelecidas no direito nacional do país de expedição,
 
-iii) a legislação nacional do país de expedição, que não a abrangida pela subalínea i), não tiver sido notificada nos termos da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e às regras dos serviços da sociedade da informação [([^19])](http://publications.europa.eu/resource/cellar/1784c89a-69e5-43eb-9c40-1157f6895e85.0017.03/DOC_1#ntr19-L_2006190PT.01000101-E0019), se exigido nessa directiva; ou
+iii) a legislação nacional do país de expedição, que não a abrangida pela subalínea i), não tiver sido notificada nos termos da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e às regras dos serviços da sociedade da informação ([^8^](http://publications.europa.eu/resource/cellar/4f660505-5c10-11eb-b487-01aa75ed71a1.0019.02/DOC_2#E0008)), se exigido nessa directiva; ou
 
 d) O notificador ou o destinatário ter sido anteriormente condenado por transferência ilegal ou por qualquer outro acto ilegal relacionado com a protecção do ambiente. Nesse caso, as autoridades competentes de expedição e de destino podem indeferir todas as transferências que envolvam a pessoa em causa, de acordo com a legislação nacional; ou
 
 e) O notificador ou a instalação não terem reiteradamente cumprido o disposto nos artigos 15.º e 16.º em relação a anteriores transferências; ou
 
-f) A transferência ou a valorização prevista ser incompatível com obrigações decorrentes de convenções internacionais celebradas pelo ou pelos Estados‐Membros em causa ou pela Comunidade; ou
+f) A transferência ou a valorização prevista ser incompatível com obrigações decorrentes de convenções internacionais celebradas pelo ou pelos Estados-Membros em causa ou pela Comunidade; ou
 
 g) A relação entre os resíduos susceptíveis e não susceptíveis de valorização, o valor estimado dos materiais objecto de valorização final ou o custo da valorização e o custo da eliminação da fracção não valorizável dos resíduos não justificar a valorização por questões de ordem económica e/ou ambiental; ou
 
@@ -38,4 +40,4 @@ k) Os resíduos em causa não sejam tratados de acordo com os planos de gestão 
 
 5. As objecções levantadas pelas autoridades competentes nos termos da alínea c) do n.º 1 devem ser transmitidas pelos Estados-Membros à Comissão nos termos do artigo 51.º
 
-6. O Estado‐Membro de expedição informa a Comissão e os outros Estados‐Membros da legislação nacional em que se podem basear as objecções levantadas pelas autoridades competentes nos termos da alínea c) do n.º 1 e declaram os resíduos ou operações de recuperação de resíduos a que essas objecções se aplicam antes de essa legislação ser invocada para levantar objecções fundamentadas.
+6. O Estado-Membro de expedição informa a Comissão e os outros Estados-Membros da legislação nacional em que se podem basear as objecções levantadas pelas autoridades competentes nos termos da alínea c) do n.º 1 e declaram os resíduos ou operações de recuperação de resíduos a que essas objecções se aplicam antes de essa legislação ser invocada para levantar objecções fundamentadas.

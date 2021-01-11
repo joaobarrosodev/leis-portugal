@@ -1,6 +1,8 @@
 ###### Artigo 64.º — Entrada em vigor e aplicação
 
-1. O presente regulamento entra em vigor três dias após a data da sua publicação no *Jornal Oficial da União Europeia*.
+1.
+
+O presente regulamento entra em vigor três dias após a data da sua publicação no *Jornal Oficial da União Europeia*.
 
 É aplicável a partir de 12 de Julho de 2007.
 
@@ -9,19 +11,3 @@
 3. Sob reserva de acordo dos Estados-Membros interessados, o n.º 4 do artigo 26.º pode ser aplicado antes de 12 de Julho de 2007.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 14 de Junho de 2006.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**J. BORRELL FONTELLES**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**H. WINKLER**
-
----
