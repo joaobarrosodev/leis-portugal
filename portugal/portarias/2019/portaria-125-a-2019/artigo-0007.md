@@ -1,6 +1,10 @@
-###### Artigo 7.º — Utilização faseada dos métodos de seleção
+###### Artigo 7.º — Utilização dos métodos de seleção
 
-1 - Quando estejam em causa razões de celeridade, designadamente quando o recrutamento seja urgente ou tenham sido admitidos candidatos em número igual ou superior a 100, o dirigente máximo do órgão ou serviço responsável pelo recrutamento pode fasear a utilização dos métodos de seleção, da seguinte forma:
+1 - Os métodos de seleção devem ser aplicados num único momento, podendo o dirigente máximo do órgão ou serviço responsável pelo recrutamento optar pela sua utilização faseada, desde que devidamente fundamentada.
+
+2 - No caso da aplicação dos métodos de seleção num único momento à totalidade dos candidatos, pode ainda o júri fasear a avaliação dos métodos de seleção, avaliando no método seguinte apenas os candidatos com aproveitamento obtido no método anterior.
+
+3 - Caso o dirigente máximo do órgão ou serviço responsável pelo recrutamento opte por fasear a utilização dos métodos de seleção, deve fazê-lo da seguinte forma:
 
 a) Aplicação, num primeiro momento, à totalidade dos candidatos, apenas do primeiro método obrigatório;
 
@@ -12,4 +16,6 @@ d) Quando os candidatos aprovados nos termos das alíneas anteriores, constantes
 
 e) Após a aplicação dos métodos de seleção a novo conjunto de candidatos, nos termos da alínea anterior, é elaborada nova lista de ordenação final desses candidatos, sujeita a homologação.
 
-2 - A opção pela utilização faseada dos métodos de seleção, quando ocorra depois de aberto o procedimento, é publicitada pelos meios previstos nas alíneas b) e c) do n.º 1 do artigo 11.º
+4 - Quando a opção prevista no n.º 1 ocorra depois de aberto o procedimento, é publicitada pelos meios previstos nas alíneas b) e c) do n.º 1 do artigo 11.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

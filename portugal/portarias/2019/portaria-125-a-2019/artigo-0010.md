@@ -1,11 +1,7 @@
 ###### Artigo 10.º — Notificações
 
-As notificações previstas na presente portaria são efetuadas por uma das seguintes formas:
+1 - As notificações previstas na presente portaria são efetuadas preferencialmente através de correio eletrónico ou plataforma eletrónica, com recibo de entrega de notificação.
 
-a) Correio eletrónico com recibo de entrega da notificação ou por outro meio de transmissão escrita e eletrónica de dados;
+2 - Nos casos em que não seja adequada a notificação através de correio eletrónico ou plataforma eletrónica, nomeadamente atendendo ao universo de candidatos, pode recorrer-se às restantes formas de notificação previstas no n.º 1 do artigo 112.º do CPA.
 
-b) Carta registada;
-
-c) Notificação pessoal;
-
-d) Aviso publicado na 2.ª série do Diário da República informando da afixação em local visível e público das instalações do empregador público e da disponibilização no seu sítio da Internet.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

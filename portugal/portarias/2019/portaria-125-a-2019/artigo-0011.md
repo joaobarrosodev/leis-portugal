@@ -28,7 +28,7 @@ f) Indicação sobre se o procedimento concursal é ou não restrito aos trabalh
 
 g) Identificação do parecer dos membros do Governo, quando possam ser recrutados trabalhadores com vínculo de emprego público a termo resolutivo ou sem vínculo de emprego público;
 
-h) Nível habilitacional exigido e área de formação académica ou profissional, quando prevista no mapa de pessoal;
+h) Nível habilitacional exigido e área de formação académica ou profissional, por referência ao curso;
 
 i) Indicação da possibilidade de substituição do nível habilitacional por formação ou experiência profissional, sempre que tal se pretenda e não exista impedimento legal;
 
@@ -59,3 +59,5 @@ t) Forma de publicitação da lista unitária de ordenação final dos candidato
 6 - As atas do júri, onde constam os parâmetros de avaliação e respetiva ponderação de cada um dos métodos de seleção a utilizar, a grelha classificativa e o sistema de valoração final do método, são publicitadas no sítio da Internet da entidade.
 
 7 - Nos termos da legislação em vigor é atribuído um número de lugares a preencher por pessoa com deficiência.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

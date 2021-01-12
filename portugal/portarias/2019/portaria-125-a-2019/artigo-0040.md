@@ -12,7 +12,7 @@
 
 6 - A reserva de recrutamento é constituída pelos candidatos aprovados para a respetiva referência, de acordo com a sua ordenação.
 
-7 - Em situações de igualdade de classificação final, no momento da constituição da reserva, é aplicável o previsto no n.º 2 do artigo 27.º, sendo observados, ainda, os seguintes critérios, por ordem decrescente:
+7 - Em situações de igualdade de classificação final, no momento da constituição da reserva, é aplicável o previsto no artigo 27.º, sendo observados, ainda, os seguintes critérios, por ordem decrescente:
 
 a) Maior grau de habilitação;
 
@@ -21,3 +21,5 @@ b) Menor idade;
 c) Média final do nível habilitacional detido;
 
 d) Não ser detentor de vínculo de emprego público por tempo indeterminado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

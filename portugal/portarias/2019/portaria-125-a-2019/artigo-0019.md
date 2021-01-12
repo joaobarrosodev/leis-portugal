@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Forma de apresentação da candidatura
 
-1 - A apresentação da candidatura é efetuada preferencialmente em suporte eletrónico, através do preenchimento de formulário que contém, entre outros, os seguintes elementos:
+1 - Salvo indicação expressa e devidamente fundamentada aquando da publicação do início do procedimento, a apresentação da candidatura é efetuada em suporte eletrónico, através do preenchimento de formulário que contém, entre outros, os seguintes elementos:
 
 a) Identificação do procedimento concursal, com indicação da carreira, categoria e atividade caracterizadoras do posto de trabalho a ocupar;
 
@@ -26,6 +26,10 @@ f) No caso dos candidatos com deficiência, declaração do respetivo grau de in
 
 g) Menção de que o candidato declara serem verdadeiros os factos constantes da candidatura.
 
-2 - Na apresentação da candidatura por via eletrónica, a validação é feita por submissão do formulário disponibilizado para esse efeito, acompanhado do respetivo curriculum vitae e demais documentos exigidos no procedimento, devendo o candidato guardar o comprovativo.
+2 - Na apresentação da candidatura, a validação é feita por submissão do formulário disponibilizado para esse efeito, acompanhado do respetivo curriculum vitae e demais documentos exigidos no procedimento, devendo o candidato guardar o comprovativo.
 
-3 - A apresentação da candidatura em suporte de papel, quando admitida, é efetuada nos termos dos artigos 104.º e seguintes do Código do Procedimento Administrativo.
+3 - A apresentação da candidatura em suporte de papel, quando expressamente admitida, é efetuada nos termos dos artigos 104.º e seguintes do Código do Procedimento Administrativo.
+
+4 - Em caso excecional e fundamentado, a candidatura pode ser apresentada em formato papel dentro do prazo fixado para a apresentação da mesma.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

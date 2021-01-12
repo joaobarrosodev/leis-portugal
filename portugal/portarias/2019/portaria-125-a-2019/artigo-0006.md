@@ -1,6 +1,6 @@
-###### Artigo 6.º — Métodos de seleção facultativos ou complementares
+###### Artigo 6.º — Outros métodos de seleção
 
-1 - Para além dos métodos de seleção obrigatórios, a entidade responsável pela realização do procedimento pode, de acordo com o conjunto de tarefas e responsabilidades inerentes aos postos de trabalho a ocupar e o perfil de competências previamente definido, determinar a utilização de métodos de seleção facultativos ou complementares, nomeadamente os seguintes:
+1 - Para além dos métodos de seleção previstos no artigo anterior, a entidade responsável pela realização do procedimento pode, de acordo com o conjunto de tarefas e responsabilidades inerentes aos postos de trabalho a ocupar e o perfil de competências previamente definido, determinar a utilização de métodos de seleção facultativos ou complementares, nomeadamente os seguintes:
 
 a) Entrevista profissional de seleção que visa avaliar a experiência profissional e aspetos comportamentais, nomeadamente os relacionados com a capacidade de comunicação e de relacionamento interpessoal;
 
@@ -15,3 +15,5 @@ e) Curso de formação específica que visa promover o desenvolvimento de compet
 2 - A ponderação, para a valoração final, de cada método de seleção facultativo ou complementar não pode ser superior a 30 %, sem prejuízo do estabelecido no âmbito do recrutamento centralizado.
 
 3 - A aplicação dos métodos de seleção facultativos pode comportar uma ou mais fases.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

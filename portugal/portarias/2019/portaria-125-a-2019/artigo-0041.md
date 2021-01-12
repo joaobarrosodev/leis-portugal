@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Constituição da reserva de recrutamento
 
-1 - A reserva de recrutamento é constituída com a primeira homologação da lista de ordenação final da reserva, de acordo com a referência definida no aviso de abertura e tem uma validade de 24 meses, contados a partir da data da realização da prova de conhecimentos.
+1 - A reserva de recrutamento é constituída, após primeira homologação da lista de ordenação final, de acordo com a referência definida no aviso de abertura e tem uma validade de 24 meses, contados a partir da data da realização da prova de conhecimentos.
 
 2 - A lista de ordenação final da reserva pode ser recomposta em resultado da aplicação do n.º 12 do artigo 42.º, do artigo 43.º e do artigo 44.º
 
@@ -19,3 +19,5 @@ d) Recusa de celebração de contrato trabalho em funções públicas ou de acei
 e) Celebração de contrato de trabalho em funções públicas ou aceitação da nomeação, na sequência de procedimento de oferta de colocação.
 
 5 - Nas situações previstas na alínea c), a exclusão da reserva de recrutamento apenas produz efeitos após a homologação da lista de colocação da oferta.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

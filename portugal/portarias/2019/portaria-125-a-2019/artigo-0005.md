@@ -1,6 +1,6 @@
-###### Artigo 5.º — Métodos de seleção obrigatórios
+###### Artigo 5.º — Métodos de seleção
 
-1 - Os métodos de seleção obrigatórios, previstos no artigo 36.º da LTFP, são os seguintes, consoante os universos:
+1 - Os métodos de seleção são os previstos no artigo 36.º da LTFP, consoante os casos aí previstos:
 
 a) Provas de conhecimentos que visam avaliar os conhecimentos académicos e ou profissionais e a capacidade para aplicar os mesmos a situações concretas no exercício de determinada função, incluindo o adequado conhecimento da língua portuguesa;
 
@@ -10,6 +10,8 @@ c) Avaliação curricular que visa analisar a qualificação dos candidatos, pon
 
 d) Entrevista de avaliação de competências que visa obter informações sobre comportamentos profissionais diretamente relacionados com as competências consideradas essenciais para o exercício da função.
 
-2 - A ponderação, para a valoração final, das provas de conhecimentos ou da avaliação curricular não pode ser inferior a 30 % e a da avaliação psicológica ou da entrevista de avaliação de competências não pode ser inferior a 25 %.
+2 - A ponderação, para a valoração final, das provas de conhecimentos ou da avaliação curricular não pode ser inferior a 30 % e a da avaliação psicológica ou da entrevista de avaliação de competências não pode ser inferior a 25 %, quando houver lugar à aplicação de cada um destes métodos de seleção.
 
 3 - No caso de ser legalmente permitida a utilização de um único método de seleção obrigatório, a sua ponderação não pode ser inferior a 55 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

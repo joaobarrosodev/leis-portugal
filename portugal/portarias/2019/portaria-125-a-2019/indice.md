@@ -14,11 +14,11 @@
 
 [Artigo 4.º — Âmbito do recrutamento](artigo-0004.md)
 
-[Artigo 5.º — Métodos de seleção obrigatórios](artigo-0005.md)
+[Artigo 5.º — Métodos de seleção](artigo-0005.md)
 
-[Artigo 6.º — Métodos de seleção facultativos ou complementares](artigo-0006.md)
+[Artigo 6.º — Outros métodos de seleção](artigo-0006.md)
 
-[Artigo 7.º — Utilização faseada dos métodos de seleção](artigo-0007.md)
+[Artigo 7.º — Utilização dos métodos de seleção](artigo-0007.md)
 
 [Artigo 8.º — Aplicação dos métodos de seleção](artigo-0008.md)
 
@@ -125,3 +125,5 @@
 [Artigo 49.º — Norma revogatória](artigo-0049.md)
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
+
+[Assinatura](assinatura.md)

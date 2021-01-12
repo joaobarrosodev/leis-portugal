@@ -1,7 +1,9 @@
 ###### Artigo 44.º — Recomposição da lista de ordenação final da reserva
 
-1 - Não existindo candidatos na reserva válida em número suficiente para as necessidades manifestadas pelos órgãos ou serviços que se encontrem incluídas nos despachos referidos no artigo 34.º, a ECR procede à aplicação da avaliação psicológica a novo conjunto de candidatos, na proporção de três vezes aquelas necessidades.
+1 - Não existindo candidatos na reserva em número suficiente para as necessidades manifestadas pelos órgãos ou serviços, a ECR procede à abertura de novo procedimento de candidatura aplicando-se, com as devidas adaptações, o disposto nos artigos 37.º e seguintes.
 
-2 - A lista de ordenação final dos candidatos da reserva é elaborada no prazo de dois dias úteis contados da conclusão da avaliação psicológica, sendo notificada aos candidatos excluídos para efeitos de realização de audiência prévia, nos termos do Código do Procedimento Administrativo.
+2 - A lista de ordenação final dos candidatos da reserva é elaborada no dia útil seguinte ao da conclusão da avaliação psicológica, sendo notificada aos candidatos excluídos para efeitos de realização de audiência prévia, nos termos do Código do Procedimento Administrativo.
 
-3 - No prazo de dois dias úteis após a conclusão da audiência prévia, a lista de ordenação final da reserva é submetida a homologação do dirigente máximo da ECR com a nova composição.
+3 - No dia seguinte ao da conclusão da audiência prévia, a lista de ordenação final da reserva é submetida a homologação do dirigente máximo da ECR com a nova composição.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12
