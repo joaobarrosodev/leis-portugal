@@ -72,8 +72,12 @@
 
 [Artigo 31.º — Relatórios sobre o estado do ordenamento e utilização do espaço marítimo nacional](artigo-0031.md)
 
+[Artigo 31.º-A — Regiões autónomas](artigo-0031-a.md)
+
 [Artigo 32.º — Disposição transitória](artigo-0032.md)
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)

@@ -2,8 +2,10 @@
 
 1 - A presente lei estabelece as bases da política de ordenamento e de gestão do espaço marítimo nacional identificado no artigo seguinte.
 
-2 - A política de ordenamento e de gestão do espaço marítimo nacional define e integra as ações promovidas pelo Estado português, visando assegurar uma adequada organização e utilização do espaço marítimo nacional, na perspetiva da sua valorização e salvaguarda, tendo como finalidade contribuir para o desenvolvimento sustentável do País.
+2 - A política de ordenamento e de gestão do espaço marítimo nacional define e integra as ações promovidas pelo Estado Português e pelas regiões autónomas, visando assegurar uma adequada organização, gestão e utilização do espaço marítimo nacional, na perspetiva da sua valorização e salvaguarda, tendo como finalidade contribuir para o desenvolvimento sustentável do País.
 
 3 - Sem prejuízo do disposto no número seguinte, a presente lei não se aplica a atividades que, pela sua natureza e atendendo ao seu objeto, visem exclusivamente a defesa nacional ou a segurança interna do Estado português.
 
 4 - No exercício das atividades referidas no número anterior, o Governo atua em conformidade com os princípios e os objetivos do ordenamento e da gestão do espaço marítimo nacional previstos na presente lei e respetiva legislação complementar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 1/2021 - Diário da República n.º 6/2021, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/lei/1-2021-153519404), em vigor a partir de 2021-01-12
