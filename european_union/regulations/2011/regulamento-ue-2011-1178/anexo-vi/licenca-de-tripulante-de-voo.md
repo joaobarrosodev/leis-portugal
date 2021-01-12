@@ -1,6 +1,6 @@
 ### Licença de tripulante de voo
 
-As licenças de tripulante de voo emitidas por um Estado-Membro de acordo com a Parte FCL devem ser conformes com as seguintes especificações:
+As licenças de tripulante de voo emitidas por um Estado-Membro de acordo com o anexo I (Parte FCL), anexo III (Parte BFCL) do Regulamento (UE) 2018/395 da Comissão, e anexo III (Parte SFCL) do Regulamento de Execução (UE) 2018/1976 da Comissão devem ser conformes com as seguintes especificações:
 
 a) Conteúdo. O número da rubrica deve ser sempre impresso em associação com o título da rubrica. As rubricas I a XI são as rubricas «permanentes» e as rubricas XII a XIV são as rubricas «variáveis», que podem constar de uma parte separada ou de um destacável ao formulário principal. As partes separadas ou destacáveis devem ser claramente identificáveis como partes da licença.
 
@@ -10,7 +10,7 @@ I) país de emissão da licença;
 
 II) título da licença;
 
-III) número de série da licença, começando pelo código ONU do Estado de emissão da licença, seguido de «FCL» e de um código numérico, alfabético ou alfanumérico em numeração árabe e carateres latinos;
+III) número de série da licença, começando pelo código ONU do Estado de emissão da licença, seguido de «FCL», «BFCL» ou «SFCL», conforme aplicável, e de um código numérico, alfabético ou alfanumérico em numeração árabe e carateres latinos;
 
 IV) nome do titular (em carateres latinos, mesmo que os carateres da língua nacional não tenham origem latina);
 
@@ -32,7 +32,7 @@ XI) selo ou carimbo da autoridade competente.
 
 (2) Rubricas variáveis:
 
-XII) qualificações e certificados: certificados de classe, tipo, instrutor, etc., com as respetivas validades. Os privilégios radiotelefónicos (R/T) podem constar da licença ou de um certificado separado;
+XII) qualificações, certificados e, no caso de balões e planadores, privilégios: certificados de classe, tipo, instrutor, etc., com as respetivas validades, conforme aplicável. Os privilégios radiotelefónicos (R/T) podem constar da licença ou de um certificado separado;
 
 XIII) observações: ou seja, averbamentos especiais relativos a restrições e averbamentos de privilégios, incluindo o averbamento da proficiência linguística, as observações relativas à validação automática da licença, e as qualificações para as aeronaves do anexo II, quando usadas no transporte aéreo comercial; e
 

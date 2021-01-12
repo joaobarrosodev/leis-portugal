@@ -1,4 +1,4 @@
-### C. Requisitos específicos para a categoria de helicópteros
+#### C. Requisitos específicos para a categoria de helicópteros
 
 1. No caso da prova de perícia ou da verificação de proficiência para qualificações de tipo e para a ATPL, os requerentes têm de obter aprovação nas secções 1 a 4 e na secção 6 (conforme aplicável) da prova de perícia ou da verificação de proficiência. A reprovação em mais de cinco itens obriga os requerentes a repetir a totalidade da prova ou da verificação. Os requerentes que reprovem em cinco ou menos itens têm de repetir os itens em que reprovaram. A reprovação em qualquer item em caso de repetição da prova ou da verificação ou a reprovação em quaisquer outros itens em que tinha sido obtida aprovação obriga os requerentes a repetir a totalidade da prova ou da verificação. Todas as secções da prova de perícia ou da verificação de proficiência devem ser completadas num período de 6 meses.
 
@@ -67,6 +67,8 @@ H = Helicóptero
 7. Os itens com asterisco (*) devem ser voados em IMC real ou simulado apenas pelos requerentes que pretendam renovar ou revalidar uma IR(H), ou para a extensão dos privilégios da mesma qualificação a outro tipo.
 
 8. Os procedimentos de voo por instrumentos (secção 5) apenas serão executados pelos requerentes que pretendam renovar ou revalidar uma IR(H), ou estender os privilégios dessa qualificação a outro tipo. Para esse efeito pode utilizar-se um FFS ou um FTD 2/3.
+
+8-A. Para estabelecer ou manter privilégios PBN, a aproximação deve ser RNP APCH. Se a RNP APCH não for praticável, a aproximação deve efetuar-se num FSTD com o equipamento adequado. Em derrogação do parágrafo anterior, nos casos em que uma verificação de proficiência para a revalidação de privilégios PBN não inclui um exercício RNP APCH, os privilégios PBN do piloto não devem incluir RNP APCH. A restrição é levantada se o piloto tiver concluído uma verificação de proficiência que inclua um exercício RNP APCH.
 
 9. A letra «M» na coluna da prova de perícia ou da verificação de proficiência indica que se trata de um exercício obrigatório.
 

@@ -1,7 +1,7 @@
 ###### Artigo 11.º-C — Medidas transitórias
 
-No que se refere às organizações para as quais a Agência é a autoridade competente em conformidade com o artigo 21.º, n.º 1, alínea b), do Regulamento (CE) n.º 216/2008:
+Os Estados-Membros devem:
 
-a) Os Estados-Membros transferem para a Agência todos os registos relativos à supervisão efetuada por essas organizações até 8 de abril de 2013;
+a) Até 8 de abril de 2021, o mais tardar, transferir para a AESA todos os registos relacionados com a supervisão das organizações que ministram formação com vista a licenças de piloto em conformidade com o Regulamento (UE) 2018/395 e o Regulamento de Execução (UE) 2018/1976 e relativamente às quais a AESA é a autoridade competente em conformidade com o artigo 78.º do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#E0007));
 
-b) Os processos de certificação iniciados por um Estado-Membro antes de 8 de abril de 2012 devem ser concluídos por esse Estado-Membro em coordenação com a Agência. Após a emissão do certificado pelo Estado-Membro, a Agência assume todas as responsabilidades enquanto autoridade competente relativamente à referida organização.
+b) Em coordenação com a AESA, concluir os processos de certificação iniciados antes de 8 de abril de 2020 e emitir o certificado no seguimento do qual a AESA assume todas as suas responsabilidades enquanto autoridade competente por essas organizações certificadas.

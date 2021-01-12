@@ -1,4 +1,4 @@
-### E. Curso modular CPL – Aviões
+#### E. Curso modular CPL – Aviões
 
 1. O objectivo de um curso modular CPL(A) consiste em treinar titulares de uma PPL(A) para o nível de proficiência necessário para a emissão de uma CPL(A).
 
@@ -6,7 +6,7 @@
 
 3. Antes de iniciar o treino de voo, o requerente deve:
 
-a) Ter completado 150 horas de voo;
+a) Ter completado 150 horas de voo; incluindo 50 horas como PIC em aviões, das quais 10 horas devem ter sido em voo de navegação.
 
 1. 20 horas em helicópteros, caso os requerentes sejam titulares de uma PPL(H);
 

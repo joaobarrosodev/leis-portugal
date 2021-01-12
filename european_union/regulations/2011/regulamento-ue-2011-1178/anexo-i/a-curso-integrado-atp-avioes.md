@@ -1,4 +1,4 @@
-### A. Curso integrado ATP – Aviões
+#### A. Curso integrado ATP – Aviões
 
 1. O objectivo de um curso integrado ATP(A) consiste em treinar pilotos ao nível de proficiência necessário para lhes permitir operar como pilotos em aviões multipiloto e multimotor no transporte aéreo comercial e para obterem uma CPL(A)/IR.
 
@@ -30,7 +30,7 @@ d) UPRT em conformidade com o ponto FCL.745.ª, a menos que os requerentes já t
 
 a) 95 horas de instrução em duplo comando, das quais um máximo de 55 horas podem ser tempo de instrumentos em terra;
 
-b) 70 horas como PIC, entre as quais horas de voo VFR e de voo por instrumentos, voadas como SPIC. O tempo de voo por instrumentos como SPIC será apenas contabilizado como tempo de voo PIC até um máximo de 20 horas;
+b) 70 horas como PIC, das quais até 55 horas podem ser como SPIC. O tempo de voo por instrumentos como SPIC será apenas contabilizado como tempo de voo PIC até um máximo de 20 horas;
 
 c) 50 horas de voo de navegação como PIC, incluindo um voo de navegação VFR de pelo menos 540 km (300 NM), durante o qual devem ser efetuadas aterragens com paragem completa em dois aeródromos diferentes do aeródromo de partida; bem como
 

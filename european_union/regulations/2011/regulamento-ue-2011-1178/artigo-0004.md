@@ -2,13 +2,17 @@
 
 2. As licenças não conformes com os JAR, incluindo as qualificações, os certificados, as autorizações e/ou as habilitações associados, emitidas ou reconhecidas por um Estado-Membro antes da data de aplicação do presente regulamento devem ser convertidas em licenças Parte FCL pelo Estado-Membro que as emitiu.
 
-3. As licenças não conformes com os JAR devem ser convertidas em licenças e qualificações ou certificados associados Parte FCL em conformidade com:
+3.
+
+As licenças não conformes com os JAR devem ser convertidas em licenças e qualificações ou certificados associados Parte FCL em conformidade com:
 
 a) As disposições do anexo II; ou
 
 b) Os elementos constantes do relatório de conversão.
 
-4. O relatório de conversão:
+4.
+
+O relatório de conversão:
 
 a) É elaborado pelo Estado-Membro que emitiu a licença de piloto em consulta com a Agência Europeia para a Segurança da Aviação («a Agência»);
 
@@ -24,7 +28,9 @@ e) Indica as eventuais restrições que tenham de ser incluídas nas licenças P
 
 6. Sem prejuízo do disposto no n.º 3, os titulares de um certificado de instrutor de qualificação de classe ou de um certificado de examinador que possuam privilégios para aeronaves monopiloto complexas e de alta performance devem converter esses privilégios num certificado de instrutor de qualificação de tipo ou num certificado de examinador para aviões monopiloto.
 
-7. Um Estado-Membro pode autorizar um aluno piloto que frequenta um curso de formação LAPL a exercer sem supervisão privilégios limitados antes de cumprir todos os requisitos necessários para a emissão de uma LAPL, sob reserva das seguintes condições:
+7.
+
+Um Estado-Membro pode autorizar um aluno piloto que frequenta um curso de formação LAPL a exercer sem supervisão privilégios limitados antes de cumprir todos os requisitos necessários para a emissão de uma LAPL, sob reserva das seguintes condições:
 
 a) O âmbito dos privilégios baseia-se numa avaliação dos riscos para a segurança efetuada pelo Estado-Membro, tendo em conta o grau de formação necessário para alcançar o nível pretendido de competência do piloto;
 
@@ -42,7 +48,9 @@ d) O Estado-Membro apresenta relatórios periódicos e avaliações dos riscos p
 
 e) Os Estados-Membros acompanham a utilização das autorizações emitidas ao abrigo do presente número a fim de garantirem um nível aceitável de segurança da aviação e tomarem as medidas adequadas em caso de riscos acrescidos para a segurança ou de quaisquer outros problemas de segurança.
 
-8. Até [**►M10**](http://publications.europa.eu/resource/celex/32019R0430) 8 de abril de 2021**◄**, um Estado-Membro pode autorizar um piloto a exercer privilégios limitados específicos para pilotar aviões de acordo com as regras de voo por instrumentos, antes de o piloto cumprir todos os requisitos necessários para a emissão de uma qualificação de voo por instrumentos em conformidade com o presente regulamento, sob reserva das seguintes condições:
+8.
+
+Até [**►M12**](http://publications.europa.eu/resource/celex/32020R0359) 8 de setembro de 2021**◄**, um Estado-Membro pode autorizar um piloto a exercer privilégios limitados específicos para pilotar aviões de acordo com as regras de voo por instrumentos, antes de o piloto cumprir todos os requisitos necessários para a emissão de uma qualificação de voo por instrumentos em conformidade com o presente regulamento, sob reserva das seguintes condições:
 
 a) O Estado-Membro só pode emitir tais autorizações quando justificado por necessidades locais específicas que não podem ser satisfeitas pelas qualificações previstas no presente regulamento;
 
@@ -58,4 +66,4 @@ f) O Estado-Membro deve acompanhar as atividades associadas à autorização par
 
 g) O Estado-Membro deve proceder a uma análise dos aspetos de segurança inerentes à implementação da autorização e apresentar um relatório à Comissão o mais tardar até 8 de abril de 2017.
 
-9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/58577a05-3203-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0001)), até 31 de dezembro de 2022, o mais tardar.
+9. No que se refere às licenças emitidas antes de 19 de agosto de 2018, os Estados-Membros devem cumprir os requisitos definidos no segundo parágrafo da alínea a), parte ARA.FCL.200, com a redação que lhe foi dada pelo Regulamento (UE) 2018/1065 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#E0003)), até 31 de dezembro de 2022, o mais tardar.
