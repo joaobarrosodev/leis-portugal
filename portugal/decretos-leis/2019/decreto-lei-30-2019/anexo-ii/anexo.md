@@ -4,4 +4,4 @@ Imóveis a integrar no Fundo Nacional de Reabilitação do Edificado
 
 (ver documento original)
 
-> Nota: [Artigo 23.º, Decreto-Lei n.º 60/2023 - Diário da República n.º 142/2023, Série I de 2023-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2023-216055960) revoga as linhas 2 e 26 do presente anexo.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 5/2021 - Diário da República n.º 6/2021, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2021-153519406), em vigor a partir de 2021-01-12
