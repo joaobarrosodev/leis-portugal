@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-12-30 | REGULAMENTO (UE) N. o 1259/2013 |
 | 2016-09-21 | REGULAMENTO DELEGADO (UE) 2016/1443 |
 | 2018-07-07 | REGULAMENTO DELEGADO (UE) 2018/729 |
+| 2021-01-13 | REGULAMENTO DELEGADO (UE) 2020/1737 |
