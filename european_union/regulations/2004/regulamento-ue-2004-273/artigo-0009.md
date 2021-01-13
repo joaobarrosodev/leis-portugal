@@ -1,8 +1,10 @@
 ###### Artigo 9.º — Orientações
 
-1. A fim de facilitar a cooperação respectivamente entre as autoridades competentes, os operadores e a indústria química, nomeadamente no que respeita às substâncias não inventariadas, a Comissão deverá, em conformidade com o procedimento referido no n.o 2 do artigo 15.o, elaborar e actualizar orientações destinadas a apoiar a indústria química.
+1. A Comissão deve elaborar e manter atualizadas orientações destinadas a facilitar a cooperação entre as autoridades competentes, os operadores e a indústria química, em especial no que se refere a substâncias não inventariadas.
 
-2. As orientações incluirão nomeadamente:
+2.
+
+As orientações incluirão nomeadamente:
 
 a) Informações sobre como reconhecer e notificar transacções suspeitas;
 

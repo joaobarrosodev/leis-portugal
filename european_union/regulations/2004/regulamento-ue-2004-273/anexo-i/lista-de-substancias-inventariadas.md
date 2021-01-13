@@ -1,0 +1,70 @@
+### Lista de substâncias inventariadas
+
+| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0009) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0010) |
+| --- | --- | --- | --- |
+| 1-fenil-2-propanona | Fenilacetona | 2914 31 00 | 103-79-7 |
+| [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
+| *Alfa*-fenilacetoacetato de metilo (MAPA) |  | 2918 30 00 | 16648-44-5 |
+| 2-Metil-3-feniloxirano-2-carboxilato de metilo (metilglicidato de BMK) |  | 2918 99 90 | 80532-66-7 |
+| Ácido 2-metil-3-feniloxirano-2-carboxílico (ácido BMK-glicídico) |  | 2918 99 90 | 25547-51-7 |
+| [▼B](http://publications.europa.eu/resource/celex/32004R0273) |  |  |  |
+| Ácido N-acetilantranílico | Ácido 2-acetamido-benzóico | 2924 23 00 | 89-52-1 |
+| [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
+| *Alfa*-fenilacetoacetamida (APAA) |  | 2924 29 70 | 4433-77-6 |
+| [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
+| *Alfa*-fenilacetato de acetonitrila (APAAN) |  | 2926 40 00 | 4468-48-8 |
+| [▼B](http://publications.europa.eu/resource/celex/32004R0273) |  |  |  |
+| Isosafrole (*cis* + *trans*) |  | 2932 91 00 | 120-58-1 |
+| 3,4-Metilenodioxifenil-2-propanona | 1-[1,3-benzodioxol-5-ilo]propan-2-ona | 2932 92 00 | 4676-39-5 |
+| Piperonal |  | 2932 93 00 | 120-57-0 |
+| Safrole |  | 2932 94 00 | 94-59-7 |
+| [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
+| 3-(1,3-Benzodioxol-5-il)-2-metiloxirano-2-carboxilato de metilo (metilglicidato de PMK) |  | 2932 99 00 | 13605-48-6 |
+| Ácido 3-(1,3-benzodioxol-5-il)-2-metiloxirano-2-carboxílico (ácido PMK-glicídico) |  | 2932 99 00 | 2167189-50-4 |
+| [▼M4](http://publications.europa.eu/resource/celex/32018R0729) |  |  |  |
+| 4-anilino-*N*-fenetilpiperidina (ANPP) |  | 2933 39 99 | 21409-26-7 |
+| *N*-fenetil-4-piperidona (NPP) |  | 2933 39 99 | 39742-60-4 |
+| [▼B](http://publications.europa.eu/resource/celex/32004R0273) |  |  |  |
+| Efedrina |  | 2939 41 00 | 299-42-3 |
+| Pseudoefedrina |  | 2939 42 00 | 90-82-4 |
+| Norefedrina |  | [**►M2**](http://publications.europa.eu/resource/celex/32013R1258) 2939 44 00 **◄** | 14838-15-4 |
+| Ergometrina |  | 2939 61 00 | 60-79-7 |
+| Ergotamina |  | 2939 62 00 | 113-15-5 |
+| Ácido lisérgico |  | 2939 63 00 | 82-58-6 |
+| As formas estereoisoméricas das substâncias listadas nesta categoria que não sejam catina [(^3^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0011), sempre que a existência de tais formas seja possível. |  |  |  |
+| Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível e que não sejam os sais de catina. |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32016R1443) |  |  |  |
+| (1R,2S)-(-)-Cloroefedrina |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 110925-64-9 |
+| (1S,2R)-(+)-Cloroefedrina |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 1384199-95-4 |
+| (1S,2S)-(+)-Cloropseudoefedrina |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 73393-61-0 |
+| (1R,2R)-(-)-Cloropseudoefedrina |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2939 79 90 **◄** | 771434-80-1 |
+| (^1^) JO L 290 de 28.10.2002, p. 1. (^2^) O n.º de Registo CAS é o número atribuído no «Serviço de Resumos de Química», que é um número único de identificação específico de cada substância e da respectiva estrutura. O n.º CAS é específico de cada isómero gama e de cada sal de cada isómero. Deve entender-se que o n.º CAS dos sais das substâncias acima listadas será diferente dos atribuídos. (^3^) Também designada por (+) -NOR, pseudoefedrina, código NC 2939 43 00 nº CAS 492-39-7. |  |  |  |
+
+**CATEGORIA 2**
+
+| Substância | Designação NC (se diferente) | Código NC [(^12^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0012) | N.º CAS [(^13^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0013) |
+| --- | --- | --- | --- |
+| [▼M5](http://publications.europa.eu/resource/celex/32020R1737) |  |  |  |
+| Fósforo vermelho |  | 2804 70 00 | 7723-14-0 |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1258) |  |  |  |
+| Anidrido acético |  | 2915 24 00 | 108-24-7 |
+| Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível. |  |  |  |
+
+| Substância | Designação NC (se diferente) | Código NC [(^12^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0012) | N.º CAS [(^13^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0013) |
+| --- | --- | --- | --- |
+| Ácido fenilacético |  | 2916 34 00 | 103-82-2 |
+| Ácido antranílico |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) [**►C1**](http://publications.europa.eu/resource/celex/32020R1737R%2803%29) 2922 43 00 **◄** **◄** | 118-92-3 |
+| Piperidina |  | 2933 32 00 | 110-89-4 |
+| Permanganato de potássio |  | 2841 61 00 | 7722-64-7 |
+| Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível. |  |  |  |
+
+| Substância | Designação NC (se diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0014) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/bb7a9ad2-4457-11eb-b59f-01aa75ed71a1.0019.02/DOC_2#E0015) |
+| --- | --- | --- | --- |
+| Ácido clorídrico | Cloreto de hidrogénio | 2806 10 00 | 7647-01-0 |
+| Ácido sulfúrico |  | [**►M5**](http://publications.europa.eu/resource/celex/32020R1737) 2807 00 00 **◄** | 7664-93-9 |
+| Tolueno |  | 2902 30 00 | 108-88-3 |
+| Éter etílico | Éter dietílico | 2909 11 00 | 60-29-7 |
+| Acetona |  | 2914 11 00 | 67-64-1 |
+| Metiletilcetona | Butanona | 2914 12 00 | 78-93-3 |
+| Os sais das substâncias listadas nesta categoria, sempre que a existência de tais sais seja possível e que não sejam os sais de ácido clorídrico e de ácido sulfúrico. |  |  |  |
+| (^1^) JO L 290 de 28.10.2002, p. 1. (^2^) O n.º de Registo CAS é o número atribuído no «Serviço de Resumos de Química», que é um número único de identificação específico de cada substância e da respectiva estrutura. O n.º CAS é específico de cada isómero gama e de cada sal de cada isómero. Deve entender-se que o n.º CAS dos sais das substâncias acima listadas será diferente dos atribuídos. |  |  |  |

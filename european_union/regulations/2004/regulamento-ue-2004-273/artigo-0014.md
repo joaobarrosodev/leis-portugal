@@ -1,15 +1,13 @@
-###### Artigo 14.º — Implementação
+###### Artigo 14.º — Atos de execução
 
-Sempre que necessário, serão adoptadas, nos termos do procedimento descrito no n.o 2 do artigo 15.o, as medidas de implementação do presente regulamento respeitantes a:
+1.
 
-a) Determinação dos requisitos e condições de concessão de licença previstos no artigo 3.o e as particularidades da licença;
+A Comissão pode adotar atos de execução sobre:
 
-b) Determinação, sempre que necessário, das condições aplicáveis à documentação e rotulagem das misturas e dos preparados que contenham substâncias enumeradas no anexo I, conforme previsto nos artigos 5.o a 7.o;
+a) As normas relativas à obtenção da declaração de cliente referida no artigo 4.º, por via eletrónica, se for caso disso;
 
-c) Alteração do anexo I do presente regulamento, nos casos em que os quadros do anexo da Convenção das Nações Unidas forem alterados;
+b) As normas relativas à notificação das informações referidas no artigo 8.º, n.º 2, inclusive por via eletrónica para inclusão na base de dados europeia, se for caso disso;
 
-d) Alteração dos limiares previstos no anexo II;
+c) As regras processuais para a concessão de licenças, para o registo e para a inclusão de operadores e utilizadores na base de dados europeia, nos termos do artigo 3.º, n.^os^ 2, 6 e 7.
 
-e) Determinação dos requisitos e condições relativos às declarações de cliente referidas no artigo 4.o, bem como as normas de utilização do mesmo. Isto incluirá, sempre que for caso disso, as normas sobre o modo de fornecer declarações de cliente em suporte electrónico;
-
-f) Outras medidas necessárias para a eficaz implementação do presente regulamento.
+2. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 14.º-A, n.º 2.

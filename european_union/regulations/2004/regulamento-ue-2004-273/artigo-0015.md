@@ -1,9 +1,3 @@
-###### Artigo 15.º — Comité
+###### Artigo 15.º — Adaptação dos Anexos
 
-1. A Comissão será assistida pelo comité instituído pelo artigo 10.o do Regulamento (CEE) n.o 3677/90.
-
-2. Quando for feita referência ao presente número, são aplicáveis os artigos 4.o e 7.o da Decisão 1999/468/CE, tendo em conta o disposto no seu artigo 8.o
-
-O período estabelecido no n.o 3 do artigo 4.o da Decisão 1999/468/CE será de três meses.
-
-3. O comité adoptará o seu regulamento interno.
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 15.º-A, a fim de adaptar os Anexos I, II e III às novas tendências em matéria de desvio de precursores de drogas e de dar seguimento a eventuais alterações dos quadros do Anexo da Convenção das Nações Unidas.
