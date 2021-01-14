@@ -1,0 +1,5 @@
+###### Artigo 21.º — Restauração e similares
+
+1 - Os estabelecimentos de restauração e similares, independentemente da área de venda ou prestação de serviços, funcionam exclusivamente para efeitos de atividade de confeção destinada a consumo fora do estabelecimento através de entrega ao domicílio, diretamente ou através de intermediário, bem como para disponibilização de refeições ou produtos embalados à porta do estabelecimento ou ao postigo (take-away).
+
+2 - Os estabelecimentos de restauração e similares que pretendam manter a respetiva atividade, total ou parcialmente, para efeitos de confeção destinada a consumo fora do estabelecimento ou entrega no domicílio, diretamente ou através de intermediário, estão dispensados de licença para confeção destinada a consumo fora do estabelecimento ou entrega no domicílio e podem determinar aos seus trabalhadores, desde que com o seu consentimento, a participação nas respetivas atividades, ainda que as mesmas não integrem o objeto dos respetivos contratos de trabalho.
