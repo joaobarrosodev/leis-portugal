@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Contraordenações
 
-1 - O incumprimento dos deveres estabelecidos nas alíneas a) a h) e j) do artigo anterior constitui contraordenação, sancionada com coima de (euro) 100,00 a (euro) 500,00, no caso de pessoas singulares, e de (euro) 1 000,00 a (euro) 10 000,00, no caso de pessoas coletivas.
+1 - O incumprimento dos deveres estabelecidos nas alíneas a) a h), j) e k) do artigo anterior constitui contraordenação, sancionada com coima de (euro) 100 a (euro) 500, no caso de pessoas singulares, e de (euro) 1000 a (euro) 10 000, no caso de pessoas coletivas.
 
 2 - O incumprimento dos deveres estabelecidos na alínea i) do artigo anterior, pelas companhias aéreas ou pelas entidades responsáveis pela gestão dos respetivos aeroportos, consoante aplicável, constitui contraordenação, sancionada:
 
@@ -8,11 +8,15 @@ a) Com coima de (euro) 500,00 a (euro) 2 000,00, por cada passageiro que embarqu
 
 b) Com coima de (euro) 2 000,00 a (euro) 3 000,00, no caso de incumprimento da obrigação de disponibilização do teste laboratorial para despiste da doença COVID-19, da obrigação de rastreio de temperatura corporal por infravermelhos a todos os passageiros que chegam a território nacional ou da obrigação de repetição da medição da temperatura corporal quando seja detetada uma temperatura corporal relevante na sequência daquele rastreio.
 
-3 - A negligência é punível, sendo, neste caso, os montantes referidos nos números anteriores reduzidos em 50 %.
+3 - O incumprimento, por pessoa singular, do dever estabelecido na alínea i) do artigo anterior através da recusa em realizar teste molecular por RT-PCR para despiste da infeção por SARS-CoV-2 antes de entrar em território nacional constitui contraordenação, sancionada com coima de (euro) 300 a (euro) 800.
 
-4 - Se o mesmo facto constituir simultaneamente crime e contraordenação, será o infrator sempre punido a título de crime, sem prejuízo da aplicação das sanções acessórias previstas para a contraordenação.
+4 - A negligência é punível, sendo, neste caso, os montantes referidos nos números anteriores reduzidos em 50 %.
 
-5 - O disposto no presente decreto-lei não prejudica a responsabilidade civil do infrator, nos termos gerais de direito.
+5 - Se o mesmo facto constituir simultaneamente crime e contraordenação, será o infrator sempre punido a título de crime, sem prejuízo da aplicação das sanções acessórias previstas para a contraordenação.
+
+6 - O disposto no presente decreto-lei não prejudica a responsabilidade civil do infrator, nos termos gerais de direito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6-A/2021 - Diário da República n.º 9/2021, 1º Suplemento, Série I de 2021-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-a-2021-153959842), em vigor a partir de 2021-01-15
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 87-A/2020 - Diário da República n.º 201/2020, 1º Suplemento, Série I de 2020-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-a-2020-145589087), em vigor a partir de 2020-10-16
 

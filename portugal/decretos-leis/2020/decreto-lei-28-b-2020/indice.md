@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Contraordenações](artigo-0003.md)
 
+[Artigo 3.º-A — Critério especial de medida da coima](artigo-0003-a.md)
+
 [Artigo 4.º — Pagamento voluntário da coima](artigo-0004.md)
 
 [Artigo 5.º — Fiscalização](artigo-0005.md)
