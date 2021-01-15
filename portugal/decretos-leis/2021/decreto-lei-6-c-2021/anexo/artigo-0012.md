@@ -1,0 +1,27 @@
+###### Artigo 12.º — Deveres do empregador
+
+1 - Durante o período de redução do PNT o empregador deve cumprir os deveres previstos no contrato individual de trabalho, na lei e em instrumento de regulamentação coletiva de trabalho aplicável, bem como:
+
+a) Manter, comprovadamente, as situações contributiva e tributária regularizadas perante a segurança social e a AT;
+
+b) Efetuar pontualmente o pagamento da compensação retributiva, bem como o acréscimo a que haja lugar em caso de formação profissional;
+
+c) Pagar pontualmente as contribuições e quotizações para a segurança social sobre a retribuição auferida pelos trabalhadores, sem prejuízo do disposto no artigo 9.º;
+
+d) Não aumentar a retribuição ou outra prestação patrimonial atribuída a membro de corpos sociais, enquanto a segurança social comparticipar na compensação retributiva atribuída aos trabalhadores.
+
+2 - Durante o período de redução, bem como nos 60 dias seguintes, o empregador não pode:
+
+a) Fazer cessar contratos de trabalho ao abrigo das modalidades de despedimento coletivo, de despedimento por extinção do posto de trabalho, ou de despedimento por inadaptação, previstos nos artigos 359.º, 367.º e 373.º do Código do Trabalho, respetivamente, nem iniciar os respetivos procedimentos; e
+
+b) Distribuir dividendos, sob qualquer forma, nomeadamente a título de levantamento por conta.
+
+3 - O empregador não pode:
+
+a) Prestar falsas declarações no âmbito da concessão do presente apoio;
+
+b) Exigir a prestação de trabalho a trabalhador abrangido pela redução do PNT para além do número de horas declarado no requerimento a que se refere o artigo anterior.
+
+4 - A violação do disposto nos números anteriores implica a imediata cessação dos apoios previstos nos artigos 7.º a 10.º e a restituição ou pagamento, conforme o caso, ao serviço competente da segurança social, ou ao IEFP, I. P., dos montantes já recebidos ou isentados.
+
+5 - Sem prejuízo do disposto no número anterior, a prestação de falsas declarações para a obtenção dos apoios previstos no presente decreto-lei pode configurar responsabilidade civil e criminal, nos termos legalmente aplicáveis.

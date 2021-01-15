@@ -1,0 +1,3 @@
+###### Artigo 5.º — Redução ou suspensão em situação de crise empresarial previstas no Código do Trabalho
+
+Nas situações de redução ou suspensão em situação de crise empresarial, previstas no artigo 298.º do Código do Trabalho, que tenham sido motivadas pela pandemia da doença COVID-19, e que se iniciem após 1 de janeiro de 2021, o trabalhador tem direito ao pagamento integral da sua retribuição normal ilíquida até a um valor igual ao triplo da RMMG, sendo o valor da compensação retributiva pago pela segurança social, nos termos do n.º 4 do artigo 305.º do Código do Trabalho, aumentado na medida do estritamente necessário de modo a assegurar aquela retribuição.
