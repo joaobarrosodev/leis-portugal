@@ -14,7 +14,7 @@ d) A dotação financeira.
 
 3 - O aviso de abertura a que se refere o número anterior é publicado nos sítios da internet do IVV, I. P. e do IFAP, I. P.
 
-4 - Sempre que circunstâncias especiais o determinem, os prazos de submissão e decisão das candidaturas podem ser prorrogados pelo IVV, I. P., após consulta ao IFAP, I. P., não podendo, no entanto, a prorrogação do prazo de submissão de candidaturas ultrapassar a data de 15 de janeiro, sendo os mesmos publicados nos sítios da internet do IVV, I. P., e do IFAP, I. P.
+4 - Sempre que circunstâncias especiais o determinem, os prazos de submissão e decisão das candidaturas podem ser prorrogados pelo IVV, I. P., após consulta ao IFAP, I. P., sendo os mesmos publicados nos sítios da internet do IVV, I. P., e do IFAP, I. P.
 
 5 - As candidaturas, bem como todos os documentos necessários à sua formalização, são introduzidos no formulário online, na aplicação iDIGITAL do IFAP, I. P.
 
@@ -23,6 +23,8 @@ d) A dotação financeira.
 a) Superfície máxima de vinha elegível ao apoio à reestruturação e reconversão;
 
 b) Montante máximo a atribuir a título da ajuda à perda de receita.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15-A/2021 - Diário da República n.º 9/2021, 2º Suplemento, Série I de 2021-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/15-a-2021-154200876), em vigor a partir de 2021-01-15, produz efeitos a partir de 2021-01-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274-A/2020 - Diário da República n.º 234/2020, 1º Suplemento, Série I de 2020-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/274-a-2020-150109609), em vigor a partir de 2020-12-03
 
