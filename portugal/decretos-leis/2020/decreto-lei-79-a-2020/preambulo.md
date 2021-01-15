@@ -33,3 +33,5 @@ Foram ouvidos os parceiros sociais com assento na Comissão Permanente de Concer
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 6-A/2021 - Diário da República n.º 9/2021, 1º Suplemento, Série I de 2021-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-a-2021-153959842), em vigor a partir de 2021-01-15
