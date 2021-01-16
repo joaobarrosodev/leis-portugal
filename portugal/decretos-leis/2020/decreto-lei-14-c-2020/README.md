@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-07 | Decreto-Lei n.º 14-C/2020 |
 | 2020-07-17 | Decreto-Lei n.º 39-A/2020 |
 | 2020-12-31 | Lei n.º 75-B/2020 e mais 1 ato |
+| 2021-01-16 | Decreto-Lei n.º 6-B/2021 |

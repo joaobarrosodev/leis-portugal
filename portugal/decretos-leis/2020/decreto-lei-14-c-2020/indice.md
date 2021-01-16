@@ -16,6 +16,8 @@
 
 [Artigo 6.º — Supervisão e fiscalização](artigo-0006.md)
 
+[Artigo 6.º-A — Incumprimento do dever de informação](artigo-0006-a.md)
+
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
 [Assinatura](assinatura.md)
