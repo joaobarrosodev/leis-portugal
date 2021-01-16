@@ -1,4 +1,4 @@
-## Anexo A — Lista de Códigos de Atividade Elegíveis no APOIAR.PT
+## Anexo A — Lista de Códigos de Atividades Elegíveis
 
 Secção G - Comércio por grosso e a retalho; reparação de veículos automóveis e motociclos, exceto combustíveis
 
@@ -17,3 +17,5 @@ Secção G - Comércio por grosso e a retalho; reparação de veículos automóv
 47300: Comércio a retalho de combustível para veículos a motor, em estabelecimentos especializados
 
 47783: Comércio a retalho de combustíveis para uso doméstico, em estabelecimentos especializados
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16

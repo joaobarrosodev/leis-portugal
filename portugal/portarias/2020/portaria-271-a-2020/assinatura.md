@@ -1,0 +1,1 @@
+O Ministro de Estado, da Economia e da Transição Digital, Pedro Gramaxo de Carvalho Siza Vieira. - O Ministro do Planeamento, Ângelo Nelson Rosário de Souza. - O Secretário de Estado Adjunto e dos Assuntos Fiscais, António Mendonça Mendes.

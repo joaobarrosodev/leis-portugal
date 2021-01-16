@@ -10,4 +10,6 @@ c) «PME», empresa que emprega menos de 250 pessoas e cujo volume de negócios 
 
 d) «Microempresa», «Pequena empresa» e «Média empresa», PME definidas nos termos da Recomendação n.º 2003/361/CE, da Comissão Europeia, de 6 de maio;
 
-e) «Faturação», montante total de base tributável das faturas e documentos equivalentes, excluído das faturas anuladas e deduzido das notas de crédito, comunicadas à Autoridade Tributária e Aduaneira (AT).
+e) 'Faturação', montante total da base tributável das faturas e dos documentos equivalentes, excluído das faturas anuladas e deduzido das notas de crédito, comunicadas à Autoridade Tributária e Aduaneira (AT) através do sistema e-Fatura, relativamente a todas as operações e atividades económicas desenvolvidas pelo beneficiário.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16

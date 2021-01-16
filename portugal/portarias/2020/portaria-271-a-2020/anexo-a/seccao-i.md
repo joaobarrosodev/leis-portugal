@@ -1,71 +1,73 @@
 #### Secção I — - Alojamento, Restauração e Similares
 
-55*: Alojamento
+55(*): Alojamento.
 
-56*: Restauração e similares
+56(*): Restauração e similares.
 
-Outras Atividades Turísticas:
+Outras atividades turísticas:
 
-493: Outros transportes terrestres de passageiros
+493: Outros transportes terrestres de passageiros.
 
-50102: Transportes costeiros e locais de passageiros
+50102: Transportes costeiros e locais de passageiros.
 
-50300: Transportes de passageiros por vias navegáveis interiores
+50300: Transportes de passageiros por vias navegáveis interiores.
 
-771*: Aluguer de veículos automóveis
+77(*): Atividades de aluguer.
 
-772 - Aluguer de bens de uso pessoal e doméstico
+79(*): Agências de viagem, operadores turísticos, outros serviços de reservas e atividades relacionadas.
 
-773 - Aluguer de outras máquinas e equipamentos
+823(*): Organização de feiras, congressos e outros eventos similares.
 
-774 - Locação de propriedade intelectual e produtos similares, exceto direitos de autor
+86905(*): Atividades termais.
 
-79*: Agências de viagem, operadores turísticos, outros serviços de reservas e atividades relacionadas
+93210(*): Atividades dos parques de diversão e temáticos.
 
-823*: Organização de feiras, congressos e outros eventos similares
+93211(*): Atividades de parques de diversão itinerantes.
 
-93210*: Atividades dos parques de diversão e temáticos
+93292(*): Atividades dos portos de recreio (marinas).
 
-93211*: Atividades de parques de diversão itinerantes
+93293(*): Organização de atividades de animação turística.
 
-93292*: Atividades dos portos de recreio (marinas)
+93294(*): Outras atividades de diversão e recreativas, n. e.
 
-93293*: Organização de atividades de animação turística
+93295(*): Outras atividades de diversão itinerantes.
 
-93294*: Outras atividades de diversão e recreativas, n.e.
+Outras atividades culturais:
 
-93295*: Outras atividades de diversão itinerantes
+90(*): Atividades de teatro, de música, de dança e outras atividades artísticas e literárias.
 
-Outras Atividades Culturais:
+91(*): Atividades das bibliotecas, arquivos, museus e outras atividades culturais.
 
-90*: Atividades de teatro, de música, de dança e outras atividades artísticas e literárias
+581: Edição de livros, de jornais e de outras publicações.
 
-91*: Atividades das bibliotecas, arquivos, museus e outras atividades culturais
+59: Atividades cinematográficas, de vídeo, de produção de programas de televisão, de gravação de som e de edição de música.
 
-581: Edição de livros, de jornais e de outras publicações
+60: Atividades de rádio e de televisão.
 
-59: Atividades cinematográficas, de vídeo, de produção de programas de televisão, de gravação de som e de edição de música
+73: Publicidade, estudos de mercado e sondagens de opinião.
 
-60: Atividades de rádio e de televisão
+741: Atividades de design.
 
-73: Publicidade, estudos de mercado e sondagens de opinião
+742: Atividades fotográficas.
 
-741: Atividades de design
+Atividades de serviços mais afetadas pelas medidas de combate à pandemia:
 
-742: Atividades fotográficas
+855: Outras atividades educativas.
 
-Atividades de Serviços mais afetadas pelas medidas de combate à pandemia:
+856: Atividades de serviços de apoio à educação.
 
-855: Outras atividades educativas
+86230: Atividades de medicina dentária e odontologia.
 
-856: Atividades de serviços de apoio à educação
+93110(*): Gestão de instalações desportivas.
 
-86230: Atividades de medicina dentária e odontologia
+93130: Atividades de ginásio (fitness).
 
-93130: Atividades de ginásio (fitness)
+93192(*): Outras atividades desportivas, n. e.
 
-93192*: Outras atividades desportivas, n.e.
+95: Reparação de computadores e de bens de uso pessoal e doméstico.
 
-95: Reparação de computadores e de bens de uso pessoal e doméstico
+96: Outras atividades de serviços pessoais.
 
-96: Outras atividades de serviços pessoais
+(*) Atividades cujo acompanhamento da execução dos projetos é da responsabilidade do Turismo de Portugal, I. P., sendo todas as restantes da responsabilidade do IAPMEI, I. P.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16

@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO ESPECÍFICO DO APOIO À LIQUIDEZ «PROGRAMA APOIAR»
 
 ### Capítulo I — Disposições Gerais
@@ -42,7 +44,33 @@
 
 [Artigo 13.º — Pagamentos aos beneficiários no APOIAR RESTAURAÇÃO](anexo/artigo-0013.md)
 
-### Capítulo IV — Disposições comuns
+### Capítulo IV — APOIAR RENDAS
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16
+
+[Artigo 13.º-A — Beneficiários no 'APOIAR RENDAS'](anexo/artigo-0013-a.md)
+
+[Artigo 13.º-B — Critérios de elegibilidade dos beneficiários e condições de acesso ao 'APOIAR RENDAS'](anexo/artigo-0013-b.md)
+
+[Artigo 13.º-C — Taxa de financiamento e forma de apoio no 'APOIAR RENDAS'](anexo/artigo-0013-c.md)
+
+[Artigo 13.º-D — Pagamentos aos beneficiários no 'APOIAR RENDAS'](anexo/artigo-0013-d.md)
+
+### Capítulo V — APOIAR + SIMPLES
+
+> Aditado pelo/a Artigo 5.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16
+
+[Artigo 13.º-E — Beneficiários no 'APOIAR + SIMPLES'](anexo/artigo-0013-e.md)
+
+[Artigo 13.º-F — Critérios de elegibilidade dos beneficiários e condições de acesso ao 'APOIAR + SIMPLES'](anexo/artigo-0013-f.md)
+
+[Artigo 13.º-G — Taxa de financiamento e forma de apoio no 'APOIAR + SIMPLES'](anexo/artigo-0013-g.md)
+
+[Artigo 13.º-H — Pagamento aos beneficiários no 'APOIAR + SIMPLES'](anexo/artigo-0013-h.md)
+
+### Capítulo VI — Disposições comuns
+
+> Aditado pelo/a Artigo 5.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16
 
 [Artigo 14.º — Obrigações dos beneficiários](anexo/artigo-0014.md)
 
@@ -52,7 +80,7 @@
 
 [Artigo 17.º — Cumulação de auxílios](anexo/artigo-0017.md)
 
-[Anexo A — Lista de Códigos de Atividade Elegíveis no APOIAR.PT](anexo-a/anexo.md)
+[Anexo A — Lista de Códigos de Atividades Elegíveis](anexo-a/anexo.md)
 
 [Secção I — - Alojamento, Restauração e Similares](anexo-a/seccao-i.md)
 
