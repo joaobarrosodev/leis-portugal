@@ -6,7 +6,13 @@
 
 3. As instituições, órgãos, organismos ou agências em causa garantem o respeito da confidencialidade dos inquéritos efetuados pelo Organismo, dos direitos legítimos das pessoas em causa e, caso tenham sido intentados processos judiciais, de todas as regras nacionais aplicáveis a esses processos.
 
-4. O Organismo pode nomear um responsável pela proteção dos dados, nos termos do artigo 24.º do Regulamento (CE) n.º 45/2001.
+3-A. A Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/d1c76b65-763a-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0006)) é aplicável à denúncia de casos de fraude, corrupção e quaisquer outras atividades ilegais lesivas dos interesses financeiros da União e à proteção das pessoas que denunciam tais infrações.
+
+3-B. Quando o Organismo recomendar um acompanhamento judicial, sem prejuízo dos direitos de confidencialidade dos denunciantes e dos informadores e em conformidade com as regras aplicáveis em matéria de confidencialidade e de proteção de dados, a pessoa interessada pode solicitar ao Organismo o relatório elaborado nos termos do artigo 11.º, na medida em que diga respeito à pessoa interessada. O Organismo comunica esse pedido sem demora a todos os destinatários desse relatório e só concede acesso com o consentimento explícito dos destinatários. Os destinatários devem responder no prazo de 12 meses a partir da receção do pedido. Na ausência de objeções dentro desse prazo, o Organismo concede acesso.
+
+A autoridade competente pode igualmente autorizar o Organismo a conceder acesso antes do termo deste prazo.
+
+4. O Organismo nomeia um encarregado da proteção de dados, nos termos do artigo 43.º do Regulamento (UE) 2018/1725.
 
 O responsável pela proteção de dados é competente para o tratamento de dados pelo Organismo e pelo secretariado do Comité de Fiscalização.
 

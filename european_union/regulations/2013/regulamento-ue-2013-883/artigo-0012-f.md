@@ -1,0 +1,9 @@
+###### Artigo 12.º-F — Inquéritos complementares
+
+1. Quando a Procuradoria Europeia estiver a conduzir uma investigação e o diretor-geral considerar, em casos devidamente justificados, que também deve ser aberto um inquérito pelo Organismo, em conformidade com o respetivo mandato, a fim de facilitar a adoção de medidas cautelares ou de medidas financeiras, disciplinares ou administrativas, o Organismo informa a Procuradoria Europeia por escrito, especificando a natureza e a finalidade do inquérito.
+
+Após receção dessas informações e no prazo fixado em conformidade com o artigo 12.º-G, a Procuradoria Europeia pode opor-se à abertura de um inquérito ou à execução de determinados atos relacionados com o inquérito. Caso a Procuradoria Europeia se oponha à abertura de um inquérito ou à execução de determinados atos relacionados com um inquérito, comunica ao Organismo sem demora injustificada quando os motivos da objeção deixarem de se verificar.
+
+Se a Procuradoria Europeia não levantar objeções dentro do prazo a fixar nos termos do artigo 12.º, o Organismo pode abrir um inquérito e conduzi-lo consultando a Procuradoria Europeia de modo continuado. Se a Procuradoria Europeia levantar objeções posteriormente, o Organismo suspende ou põe termo ao seu inquérito, ou abstém-se de executar determinados atos com este relacionados.
+
+2. Se a Procuradoria Europeia informar o Organismo de que não está a conduzir qualquer investigação, em resposta a um pedido de informação apresentado nos termos do artigo 12.º-D, e abrir posteriormente uma investigação sobre os mesmos factos, informa sem demora o Organismo a esse respeito. Se, após a receção de tal informação, o diretor-geral considerar que o inquérito aberto pelo Organismo deve ser prosseguido, a fim de facilitar a adoção de medidas cautelares ou de medidas financeiras, disciplinares ou administrativas, é aplicável o n.º 1 do presente artigo.

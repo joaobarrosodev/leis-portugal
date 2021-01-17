@@ -2,13 +2,15 @@
 
 1. O Comité de Fiscalização controla periodicamente o exercício do poder de inquérito do Organismo, a fim de reforçar a independência do Organismo no devido exercício dos poderes que lhe são conferidos pelo presente regulamento.
 
-O Comité de Fiscalização acompanha, em especial, a evolução da aplicação das garantias processuais e a duração dos inquéritos, com base nas informações fornecidas pelo Diretor-Geral nos termos do artigo 7.º, n.º 8.
+O Comité de Fiscalização acompanha, em especial, a evolução da aplicação das garantias processuais e a duração dos inquéritos.
 
-O Comité de Fiscalização dirige ao Diretor-Geral pareceres, incluindo, se for caso disso, recomendações adequadas, nomeadamente sobre os recursos necessários para o exercício do poder de inquérito do Organismo, as prioridades de inquérito do Organismo e a duração dos inquéritos. Os pareceres podem ser formulados por iniciativa própria, a pedido do Diretor-Geral ou a pedido de uma instituição, órgão, organismo ou agência, sem contudo, interferir no desenrolar dos inquéritos em curso.
+O Comité de Fiscalização dirige ao diretor-geral pareceres, incluindo, se for caso disso, recomendações adequadas, nomeadamente sobre os recursos necessários para o exercício do poder de inquérito do Organismo, as prioridades de inquérito do Organismo e a duração dos inquéritos. Os pareceres podem ser formulados por iniciativa própria, a pedido do diretor-geral ou a pedido de uma instituição, órgão, organismo ou agência, sem contudo, interferir no desenrolar dos inquéritos em curso.
+
+O Organismo publica no seu sítio Internet as suas respostas aos pareceres emitidos pelo Comité de Fiscalização.
 
 É transmitida cópia dos pareceres emitidos nos termos do terceiro parágrafo às instituições, órgãos, organismos ou agências.
 
-Em situações devidamente justificadas, o Comité de Fiscalização pode solicitar ao Organismo informações suplementares sobre os inquéritos, incluindo relatórios e recomendações sobre inquéritos encerrados, sem contudo, interferir no desenrolar dos inquéritos em curso.
+O Comité de Fiscalização deve ser autorizado a aceder a todas as informações e documentos que considere necessários para o desempenho das suas funções, incluindo relatórios e recomendações sobre inquéritos encerrados e casos arquivados, sem, contudo, interferir no desenrolar dos inquéritos em curso e tendo devidamente em conta os requisitos em matéria de confidencialidade e proteção de dados.
 
 2. O Comité de Fiscalização é composto por cinco membros independentes com experiência de altas funções judiciais ou de inquérito, ou funções equivalentes relacionadas com os domínios de atividade do Organismo. Os membros do Comité de Fiscalização são nomeados de comum acordo pelo Parlamento Europeu, pelo Conselho e pela Comissão.
 
@@ -24,7 +26,7 @@ A decisão de nomeação dos membros do Comité de Fiscalização inclui uma lis
 
 7. No exercício das suas funções, os membros do Comité de Fiscalização não solicitam nem aceitam instruções de qualquer governo nem instituição, órgão, organismo ou agência.
 
-8. O Comité de Fiscalização designa o respetivo presidente. O Comité de Fiscalização adota o seu regulamento interno, que é transmitido para informação, antes da sua adoção, ao Parlamento Europeu, ao Conselho, à Comissão e à Autoridade Europeia para a Proteção de Dados. As reuniões do Comité de Fiscalização são convocadas por iniciativa do seu presidente ou do diretor-geral. O Comité de Fiscalização reúne pelo menos 10 vezes por ano. O Comité de Fiscalização toma as suas decisões por maioria dos membros que o compõem. O respetivo secretariado é assegurado pela Comissão, de forma independente do Organismo e em estreita cooperação com o Comité de Fiscalização. O Comité de Fiscalização é consultado antes da nomeação do pessoal do secretariado, e a sua opinião é tida em conta. O secretariado age de acordo com as instruções do Comité de Fiscalização e de forma independente da Comissão. Sem prejuízo do controlo que exerce sobre o orçamento do Comité de Fiscalização e do seu secretariado, a Comissão não interfere nas funções de supervisão do Comité de Fiscalização.
+8. O Comité de Fiscalização designa o respetivo presidente. O Comité de Fiscalização adota o seu regulamento interno, que é transmitido para informação, antes da sua adoção, ao Parlamento Europeu, ao Conselho, à Comissão e à Autoridade Europeia para a Proteção de Dados. As reuniões do Comité de Fiscalização são convocadas por iniciativa do seu presidente ou do diretor-geral. O Comité de Fiscalização reúne pelo menos 10 vezes por ano. O Comité de Fiscalização toma as suas decisões por maioria dos membros que o compõem. O respetivo secretariado é assegurado pela Comissão, em estreita cooperação com o Comité de Fiscalização. O Comité de Fiscalização é consultado antes da nomeação do pessoal do secretariado, e a sua opinião é tida em conta. O secretariado age de acordo com as instruções do Comité de Fiscalização e de forma independente da Comissão. Sem prejuízo do controlo que exerce sobre o orçamento do Comité de Fiscalização e do seu secretariado, a Comissão não interfere nas funções de supervisão do Comité de Fiscalização.
 
 Os funcionários nomeados para o Comité de Fiscalização não solicitam nem aceitam instruções de qualquer governo ou instituição, órgão, organismo ou agência, relacionadas com o exercício das funções de supervisão do Comité de Fiscalização.
 

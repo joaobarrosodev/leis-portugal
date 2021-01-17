@@ -1,3 +1,5 @@
-###### Artigo 19.º — Relatório de avaliação
+###### Artigo 19.º — Relatório de avaliação e possível revisão
 
-Até 2 de outubro de 2017, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório de avaliação sobre a aplicação do presente regulamento. Esse relatório é acompanhado de um parecer do Comité de Fiscalização e indica se é necessário alterar o presente regulamento.
+1. O mais tardar, cinco anos após a data fixada em conformidade com o artigo 120.º, n.º 2, segundo parágrafo, do Regulamento (UE) 2017/1939, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório de avaliação sobre a aplicação e o impacto do presente regulamento, em particular no que respeita à eficácia e eficiência da cooperação entre o Organismo e a Procuradoria Europeia. Esse relatório é acompanhado de um parecer do Comité de Fiscalização.
+
+2. O mais tardar, dois anos após a apresentação do relatório de avaliação em conformidade com o primeiro parágrafo, a Comissão, se for o caso, apresenta ao Parlamento Europeu e ao Conselho uma proposta legislativa para modernizar o quadro do Organismo – incluindo regras adicionais ou mais pormenorizadas relativas à criação do Organismo, às suas funções ou aos procedimentos aplicáveis às suas atividades –, tendo especialmente em conta a sua cooperação com a Procuradoria Europeia, os inquéritos transfronteiriços e as investigações nos Estados-Membros que não participam na Procuradoria Europeia.
