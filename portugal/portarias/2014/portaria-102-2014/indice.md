@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -16,4 +16,8 @@
 
 [Artigo 7.º — Número de efetivos de segurança privada](artigo-0007.md)
 
+[Artigo 7.º-A — Sistema de videovigilância](artigo-0007-a.md)
+
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)

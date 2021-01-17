@@ -1,5 +1,11 @@
-###### Artigo 1.º — Objeto e âmbito
+###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1 - A presente portaria estabelece o sistema de segurança obrigatório aplicável aos espetáculos e divertimentos em recintos autorizados, nos termos previstos no n.º 3 do artigo 9.º da Lei n.º 34/2013, de 16 de maio, de forma a promover a realização dos mesmos em segurança.
+1 - A presente portaria estabelece o sistema de segurança obrigatório aplicável aos espetáculos e aos divertimentos em recintos autorizados, nos termos previstos no n.º 3 do artigo 9.º da Lei n.º 34/2013, de 16 de maio, de forma a promover a realização dos mesmos em segurança.
 
-2 - O disposto na presente portaria é aplicável a espetáculos de representação artística de canto, dança e música em recintos não dotados de lugares permanentes e reservados aos espetadores ou em espaço delimitado licenciado para o efeito pela autoridade competente, em que o número de espetadores previstos seja igual ou superior a 3000.
+2 - O recurso a pessoal de segurança privada é obrigatório nos espetáculos e divertimentos realizados nas seguintes condições:
+
+a) Em recintos fixos de espetáculo de natureza artística, não dotados de lugares permanentes e reservados aos espetadores, autorizados para o efeito pela autoridade competente, em que o número de espetadores previsto seja igual ou superior a 3000; ou
+
+b) Em recintos improvisados, autorizados para o efeito pela autoridade competente, em que o número de espetadores previsto seja igual ou superior a 1000.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 293/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/293-2020-151557425), em vigor a partir de 2021-01-17
