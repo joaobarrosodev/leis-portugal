@@ -2,30 +2,38 @@
 
 1 - O Comando Operacional (CO), que assegura o comando de toda a actividade operacional da Guarda, estrutura-se nas seguintes unidades orgânicas nucleares:
 
-a) Direcção de Operações;
+a) (Revogada)
 
-b) Direcção de Informações;
+b) Departamento de Operações;
 
-c) Direcção de Investigação Criminal;
+c) Direcção de Informações;
 
-d) Direcção do Serviço de Protecção da Natureza e do Ambiente;
+d) Direcção de Investigação Criminal;
 
-e) Direcção de Comunicações e Sistemas de Informação.
+e) Direcção do Serviço de Protecção da Natureza e do Ambiente;
+
+f) Direcção de Comunicações e Sistemas de Informação.
 
 2 - O Comando da Administração dos Recursos Internos (CARI), que assegura o comando e a direcção de toda a actividade da Guarda nos domínios da administração dos recursos humanos, materiais e financeiros, estrutura-se nas seguintes unidades orgânicas nucleares:
 
-a) Direcção de Recursos Humanos;
+a) (Revogada.)
 
-b) Direcção de Recursos Financeiros;
+b) (Revogada.)
 
-c) Direcção de Recursos Logísticos;
+c) Departamento de Recursos Humanos;
 
-d) Direcção de Infra-Estruturas;
+d) Departamento de Recursos Financeiros;
 
-e) Direcção de Saúde e Assistência na Doença.
+e) Direcção de Recursos Logísticos;
+
+f) Direcção de Infra-Estruturas;
+
+g) Direcção de Saúde e Assistência na Doença.
 
 3 - O Comando da Doutrina e Formação (CDF), que assegura o comando e a direcção de toda a actividade da Guarda nos domínios da doutrina e da formação do efectivo, estrutura-se nas seguintes unidades orgânicas nucleares:
 
 a) Direcção de Doutrina;
 
 b) Direcção de Formação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2021 - Diário da República n.º 11/2021, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2021-154356478), em vigor a partir de 2021-01-19

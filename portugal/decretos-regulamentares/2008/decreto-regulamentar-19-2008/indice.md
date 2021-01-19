@@ -24,6 +24,8 @@
 
 [Artigo 6.º — Direcção de Operações](artigo-0006.md)
 
+[Artigo 6.º-A — Departamento de Operações](artigo-0006-a.md)
+
 [Artigo 7.º — Direcção de Informações](artigo-0007.md)
 
 [Artigo 8.º — Direcção de Investigação Criminal](artigo-0008.md)
@@ -36,7 +38,11 @@
 
 [Artigo 11.º — Direcção de Recursos Humanos](artigo-0011.md)
 
+[Artigo 11.º-A — Departamento de Recursos Humanos](artigo-0011-a.md)
+
 [Artigo 12.º — Direcção de Recursos Financeiros](artigo-0012.md)
+
+[Artigo 12.º-A — Departamento de Recursos Financeiros](artigo-0012-a.md)
 
 [Artigo 13.º — Direcção de Recursos Logísticos](artigo-0013.md)
 
@@ -57,3 +63,5 @@
 [Artigo 19.º — Chefia dos serviços](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

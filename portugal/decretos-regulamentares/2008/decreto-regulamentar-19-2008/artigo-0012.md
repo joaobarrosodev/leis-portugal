@@ -31,3 +31,5 @@ n) Elaborar a conta de gerência da Guarda;
 o) Colaborar com a inspecção da Guarda na auditoria dos procedimentos e da gestão financeira dos demais serviços e das unidades da Guarda;
 
 p) Assegurar o desenvolvimento de outras atribuições que, no âmbito das suas competências, lhe forem superiormente cometidas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 7/2021 - Diário da República n.º 11/2021, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2021-154356478), em vigor a partir de 2021-01-19

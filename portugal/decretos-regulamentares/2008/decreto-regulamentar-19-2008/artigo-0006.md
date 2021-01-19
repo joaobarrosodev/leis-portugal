@@ -37,3 +37,5 @@ f) Proceder aos estudos técnicos relevantes para a actuação policial e milita
 g) Planear, coordenar e supervisionar a execução de missões de controlos móveis e outras acções operacionais de cooperação transfronteiriça;
 
 h) Assegurar o desenvolvimento de outras atribuições que, no âmbito das suas competências, lhe forem superiormente cometidas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 7/2021 - Diário da República n.º 11/2021, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2021-154356478), em vigor a partir de 2021-01-19
