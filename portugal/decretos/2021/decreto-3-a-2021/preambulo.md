@@ -33,7 +33,3 @@ Por fim, de forma a limitar a aglomeração de pessoas com vista à prevenção 
 Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Governo decreta:
-
-> Nota: [Artigo 2.º, Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591) É prorrogada a vigência do Decreto n.º 3-A/2021, de 14 de janeiro, na sua redação atual, até às 23:59 h do dia 1 de março de 2021
-
-> Nota: [Artigo 7.º, Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591) O presente decreto entra em vigor às 00:00 h do dia 15 de fevereiro de 2021

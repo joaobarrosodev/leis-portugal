@@ -8,7 +8,7 @@ a) A aquisição de bens e serviços essenciais;
 
 b) O acesso a serviços públicos, nos termos do artigo 31.º, e a participação em atos processuais junto das entidades judiciárias ou em atos da competência de notários, advogados, solicitadores ou oficiais de registo;
 
-c) O desempenho de atividades profissionais ou equiparadas, quando não haja lugar ao teletrabalho nos termos do presente decreto, ou a procura de trabalho ou resposta a uma oferta de trabalho;
+c) O desempenho de atividades profissionais ou equiparadas, quando não haja lugar ao teletrabalho nos termos do presente decreto e conforme atestado por declaração emitida pela entidade empregadora ou equiparada, ou a procura de trabalho ou resposta a uma oferta de trabalho;
 
 d) Atender a motivos de saúde, designadamente para efeitos de obtenção de cuidados de saúde e transporte de pessoas a quem devam ser administrados tais cuidados ou dádiva de sangue;
 
@@ -55,3 +55,5 @@ x) O retorno ao domicílio no âmbito das deslocações mencionadas nas alíneas
 3 - Exceto para os efeitos previstos na alínea l) do número anterior, é admitida a circulação de veículos particulares na via pública, incluindo o reabastecimento em postos de combustível, no âmbito das situações referidas no número anterior.
 
 4 - Sem prejuízo do estabelecido nos números anteriores, em todas as deslocações efetuadas devem ser respeitadas as recomendações e ordens determinadas pelas autoridades de saúde e pelas forças e serviços de segurança, designadamente as respeitantes às distâncias a observar entre as pessoas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

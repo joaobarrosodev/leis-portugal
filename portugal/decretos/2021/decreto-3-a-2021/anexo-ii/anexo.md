@@ -10,7 +10,7 @@
 
 5 - Lotas.
 
-6 - Restauração e bebidas para efeitos de entrega ao domicílio, diretamente ou através de intermediário, bem como para disponibilização de refeições ou produtos embalados à porta do estabelecimento ou ao postigo (take-away).
+6 - Restauração, nos termos dos artigos 15.º, 21.º e 23.º
 
 7 - Atividades de comércio eletrónico, bem como as atividades de prestação de serviços que sejam prestados à distância, sem contacto com o público, ou que desenvolvam a sua atividade através de plataforma eletrónica.
 
@@ -84,7 +84,7 @@
 
 42 - Estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde e apoio social, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, bem como aos serviços de suporte integrados nestes locais.
 
-43 - Estabelecimentos educativos, de ensino e de formação profissional, creches, centros de atividades ocupacionais e espaços onde funcionem respostas no âmbito da escola a tempo inteiro, onde se incluem atividades de animação e de apoio à família, da componente de apoio à família e de enriquecimento curricular.
+43 - Estabelecimentos educativos, de ensino e de formação profissional, creches, centros de atividades ocupacionais, espaços onde funcionem respostas no âmbito da escola a tempo inteiro, onde se incluem atividades de animação e de apoio à família, componente de apoio à família, e atividades de enriquecimento curricular, bem como centros de atividades de tempos livres, centros de estudo e similares, nestes últimos casos, apenas para crianças menores de 12 anos.
 
 44 - Centros de inspeção técnica de veículos e centros de exame.
 
@@ -105,3 +105,5 @@
 52 - Atividades e estabelecimentos enunciados nos números anteriores, ainda que integrados em centros comerciais.
 
 113888807
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

@@ -16,6 +16,8 @@
 
 [Artigo 4.º — Dever geral de recolhimento domiciliário](artigo-0004.md)
 
+[Artigo 4.º-A — Limitação à circulação entre concelhos](artigo-0004-a.md)
+
 [Artigo 5.º — Teletrabalho e organização desfasada de horários](artigo-0005.md)
 
 [Artigo 6.º — Uso de máscaras ou viseiras](artigo-0006.md)
@@ -39,6 +41,8 @@
 [Artigo 14.º — Encerramento de instalações e estabelecimentos](artigo-0014.md)
 
 [Artigo 15.º — Suspensão de atividades de instalações e estabelecimentos](artigo-0015.md)
+
+[Artigo 15.º-A — Proibição de publicidade de práticas comerciais com redução de preço](artigo-0015-a.md)
 
 [Artigo 16.º — Vendedores itinerantes](artigo-0016.md)
 
@@ -80,6 +84,8 @@
 
 [Artigo 35.º — Eventos](artigo-0035.md)
 
+[Artigo 35.º-A — Proibição de acesso a espaços públicos](artigo-0035-a.md)
+
 ### Capítulo III — Disposições finais
 
 [Artigo 36.º — Execução a nível local](artigo-0036.md)
@@ -99,6 +105,8 @@
 [Artigo 43.º — Salvaguarda de medidas](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor e produção de efeitos](artigo-0044.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se referem o artigo 14.º, a alínea a) do artigo 19.º e a alínea c) do n.º 1 do artigo 41.º]](anexo-i/anexo.md)
 

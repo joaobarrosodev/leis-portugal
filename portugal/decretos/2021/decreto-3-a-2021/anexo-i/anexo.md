@@ -10,7 +10,7 @@ Parques de diversões e parques recreativos e similares para crianças;
 
 Parques aquáticos e jardins zoológicos, sem prejuízo do acesso dos trabalhadores para efeitos de cuidado dos animais;
 
-Quaisquer locais fechados destinados a práticas desportivas de lazer;
+Quaisquer locais destinados a práticas desportivas de lazer;
 
 Outros locais ou instalações semelhantes às anteriores.
 
@@ -30,9 +30,13 @@ Pavilhões de congressos, salas polivalentes, salas de conferências e pavilhõe
 
 3 - Atividades educativas e formativas:
 
-Atividades de ocupação de tempos livres;
+Atividades de tempos livres, centros de estudo ou explicações, relativamente a crianças com idade igual ou superior a 12 anos;
 
-Escolas de línguas e escolas de condução, sem prejuízo da realização de provas e exames, e centros de explicações.
+Escolas de línguas e escolas de condução, sem prejuízo da realização de provas e exames;
+
+Estabelecimentos de dança e de música, salvo as escolas do ensino artístico especializado que ministrem cursos de iniciação e cursos de níveis básico e secundário de música e dança, escolas do ensino artístico profissional de dupla certificação, bem como as escolas do ensino superior.
+
+3-A - Universidades seniores, centros de dia para idosos, centros de convívio para idosos ou estabelecimentos similares.
 
 4 - As seguintes instalações desportivas, salvo para a prática de atividade física e desportiva permitida nos termos do artigo 34.º e atividades desportivas escolares:
 
@@ -42,33 +46,35 @@ Pavilhões ou recintos fechados;
 
 Pavilhões de futsal, basquetebol, andebol, voleibol, hóquei em patins e similares;
 
-Campos de tiro fechados;
+Campos de tiro;
 
-Courts de ténis, padel e similares fechados;
+Courts de ténis, padel e similares;
 
-Pistas fechadas de patinagem, hóquei no gelo e similares;
+Pistas de patinagem, hóquei no gelo e similares;
 
 Piscinas;
 
 Ringues de boxe, artes marciais e similares;
 
-Circuitos fechados permanentes de motas, automóveis e similares;
+Circuitos permanentes de motas, automóveis e similares;
 
-Velódromos fechados;
+Velódromos;
 
-Hipódromos e pistas similares fechados;
+Hipódromos e pistas similares;
 
 Pavilhões polidesportivos;
 
 Ginásios e academias;
 
-Pistas de atletismo fechadas;
+Pistas de atletismo;
 
-Estádios.
+Estádios;
+
+Campos de golfe.
 
 5 - Atividades em espaços abertos, espaços e vias públicas, ou espaços e vias privadas equiparadas a vias públicas:
 
-Pistas de ciclismo, motociclismo, automobilismo e rotas similares fechadas, salvo as atividades referidas no artigo 34.º, em contexto de treino;
+Pistas de ciclismo, motociclismo, automobilismo e rotas similares, salvo as atividades referidas no artigo 34.º, em contexto de treino;
 
 Provas e exibições náuticas;
 
@@ -88,12 +94,18 @@ Salões de jogos e salões recreativos.
 
 7 - Atividades de restauração:
 
-Restaurantes e similares, cafetarias, casas de chá e afins, salvo para efeitos de entrega ao domicílio, diretamente ou através de intermediário, bem como para disponibilização de refeições ou produtos embalados à porta do estabelecimento ou ao postigo (take-away);
+Restaurantes e similares, cafetarias, casas de chá e afins, nos termos dos artigos 15.º, 21.º e 23.º;
 
 Bares e afins;
 
-Bares e restaurantes de hotel, salvo para entrega nos quartos dos hóspedes (room service) ou para disponibilização de refeições ou produtos embalados à porta dos hotéis (take-away);
+Bares e restaurantes de hotel, salvo para entrega nos quartos dos hóspedes (room service) ou para disponibilização de refeições ou produtos embalados à porta dos hotéis (take-away), nos termos dos artigos 15.º, 21.º e 23.º, com as necessárias adaptações;
 
-Esplanadas.
+Esplanadas;
+
+Áreas de consumo de comidas e bebidas (food-courts) dos conjuntos comerciais, sem prejuízo do disposto no n.º 4 do artigo 21.º
 
 8 - Termas e spas ou estabelecimentos afins.
+
+9 - Parques, jardins, espaços verdes, espaços de lazer, bancos de jardim e similares, salvo exclusivamente enquanto zonas de passagem, sendo vedada a permanência nos mesmos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

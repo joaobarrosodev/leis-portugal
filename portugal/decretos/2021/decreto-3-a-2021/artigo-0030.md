@@ -12,4 +12,6 @@
 
 6 - O rastreio do controlo da temperatura corporal por infravermelhos e a medição da temperatura corporal são da responsabilidade da ANA, S. A., devendo esta última ser efetuada por profissionais de saúde devidamente habilitados para o efeito, ainda que subcontratados.
 
-7 - Os passageiros a que se refere o n.º 2, bem como aqueles a quem seja detetada uma temperatura corporal igual ou superior a 38.º C e que realizem o teste molecular por RT-PCR para despiste da infeção por SARS-CoV-2, podem abandonar o aeroporto desde que disponibilizem os seus dados de contacto e permaneçam em isolamento e confinamento obrigatórios nos seus locais de destino, nos termos do artigo 3.º, até à receção do resultado do referido teste laboratorial.
+7 - Os passageiros a que se refere o n.º 2, bem como aqueles a quem seja detetada uma temperatura corporal igual ou superior a 38ºC e que realizem o teste molecular por RT-PCR para despiste da infeção por SARS-CoV-2, aguardam em local próprio no interior do aeroporto até à notificação do resultado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

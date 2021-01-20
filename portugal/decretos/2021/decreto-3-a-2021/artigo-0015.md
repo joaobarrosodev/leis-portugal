@@ -6,4 +6,32 @@
 
 a) Aos estabelecimentos de comércio por grosso;
 
-b) Aos estabelecimentos que pretendam manter a respetiva atividade exclusivamente para efeitos de entrega ao domicílio ou disponibilização dos bens à porta do estabelecimento, ao postigo ou através de serviço de recolha de produtos adquiridos previamente através de meios de comunicação à distância (click and collect), estando nestes casos interdito o acesso ao interior do estabelecimento pelo público.
+b) Aos estabelecimentos que pretendam manter a respetiva atividade exclusivamente para efeitos de entrega ao domicílio.
+
+3 - O disposto na alínea b) do número anterior e no número seguinte não prejudicam a aplicação do disposto no artigo 21.º, o qual constitui norma especial.
+
+4 - Sem prejuízo do disposto no número seguinte, as atividades de comércio a retalho e de prestação de serviços em estabelecimentos em funcionamento nos termos do disposto no n.º 1 encerram às 20:00 h durante os dias de semana e às 13:00 h aos sábados, domingos e feriados.
+
+5 - As atividades de comércio de retalho alimentar encerram às 20:00 h durante os dias de semana e às 17:00 h aos sábados, domingos e feriados.
+
+6 - O disposto no n.º 4 não é aplicável:
+
+a) Aos estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde e apoio social, desde que para atendimentos urgentes, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, bem como aos serviços de suporte integrados nestes locais;
+
+b) Às farmácias;
+
+c) Aos estabelecimentos educativos, de ensino e de formação profissional;
+
+d) Aos estabelecimentos turísticos e aos estabelecimentos de alojamento local, bem como aos estabelecimentos que garantam alojamento estudantil;
+
+e) Aos estabelecimentos que prestem atividades funerárias e conexas;
+
+f) Às atividades de prestação de serviços, designadamente áreas de serviço e postos de abastecimento de combustíveis, que integrem autoestradas;
+
+g) Aos postos de abastecimento de combustíveis não abrangidos pela alínea anterior, bem como aos postos de carregamento de veículos elétricos, exclusivamente na parte respeitante à venda ao público de combustíveis e abastecimento ou carregamento de veículos no âmbito das deslocações admitidas nos termos do presente decreto;
+
+h) Aos estabelecimentos de prestação de serviços de aluguer de veículos de mercadorias sem condutor (rent-a-cargo) e de aluguer de veículos de passageiros sem condutor (rent-a-car);
+
+i) Aos estabelecimentos situados no interior de aeroportos situados em território continental, após o controlo de segurança dos passageiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20
