@@ -16,6 +16,8 @@
 
 8 - O empregador deve comunicar junto do Instituto da Segurança Social, I. P. (ISS, I. P.), a situação referida no número anterior, no prazo de dois dias a contar da data em que dela teve conhecimento.
 
-9 - Ao trabalhador abrangido pelo regime de redução do período normal de trabalho ou suspensão do contrato de trabalho que exerça atividade remunerada fora da empresa com a qual mantém a relação jurídico laboral suspensa ou cujo período normal de trabalho se encontre reduzido, na pendência da redução ou suspensão, não se aplica, excecionalmente, o n.º 7, na parte referente à eventual redução da compensação retributiva, caso a referida a atividade se exerça nas áreas do apoio social, saúde, produção alimentar, logística e distribuição.
+9 - Se da aplicação do disposto no n.º 4.º resultar montante mensal inferior à retribuição normal ilíquida do trabalhador, o valor da compensação retributiva pago pela segurança social é aumentado na medida do estritamente necessário de modo a assegurar aquela retribuição, até ao limite máximo de uma retribuição normal ilíquida correspondente a três vezes o valor da RMMG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6-C/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310), em vigor a partir de 2021-01-20, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 14-F/2020 - Diário da República n.º 72/2020, 2º Suplemento, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-f-2020-131393157), em vigor a partir de 2020-04-14
