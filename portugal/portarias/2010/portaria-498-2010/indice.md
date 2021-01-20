@@ -8,4 +8,6 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Classificação de albufeiras de águas públicas de serviço público](anexo/anexo.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-07-14 | Portaria n.º 498/2010 |
+| 2021-01-20 | Portaria n.º 16/2021 |
