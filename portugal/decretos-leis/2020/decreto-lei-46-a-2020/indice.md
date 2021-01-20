@@ -20,7 +20,7 @@
 
 [Artigo 8.º — Apoio adicional](artigo-0008.md)
 
-[Artigo 9.º — Isenção total e dispensa parcial do pagamento de contribuições para a segurança social](artigo-0009.md)
+[Artigo 9.º — Dispensa parcial do pagamento de contribuições para a segurança social](artigo-0009.md)
 
 [Artigo 10.º — Plano de formação](artigo-0010.md)
 
@@ -31,6 +31,8 @@
 [Artigo 13.º — Deveres do trabalhador](artigo-0013.md)
 
 [Artigo 14.º — Efeitos da redução do período normal de trabalho em férias, subsídio de férias ou de Natal](artigo-0014.md)
+
+[Artigo 14.º-A — Apoio simplificado para microempresas à manutenção dos postos de trabalho](artigo-0014-a.md)
 
 [Artigo 15.º — Cumulação e sequencialidade de apoios](artigo-0015.md)
 

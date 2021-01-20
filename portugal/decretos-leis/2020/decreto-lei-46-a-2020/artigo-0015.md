@@ -1,16 +1,20 @@
 ###### Artigo 15.º — Cumulação e sequencialidade de apoios
 
-1 - O empregador não pode beneficiar simultaneamente dos apoios previstos no presente decreto-lei e no Decreto-Lei n.º 10-G/2020, de 26 de março, na sua redação atual, nem das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho.
+1 - O acesso aos apoios previstos nos artigos 4.º e 14.º-A não são cumuláveis, procedendo o IEFP, I. P., e o serviço competente da segurança social à verificação de eventual acumulação indevida de apoios, simultânea ou sequencial, através de troca oficiosa de informação
 
-2 - O acesso aos apoios previstos no presente decreto-lei e o acesso ao incentivo extraordinário à normalização da atividade empresarial previsto no Decreto-Lei n.º 27-B/2020, de 19 de junho, na sua redação atual, excluem-se mutuamente, procedendo o IEFP, I. P., e o serviço competente da segurança social à verificação de eventual acumulação indevida de apoios, simultânea ou sequencial, através de troca oficiosa de informação.
+2 - O empregador não pode beneficiar simultaneamente dos apoios previstos no presente decreto-lei e no Decreto-Lei n.º 10-G/2020, de 26 de março, na sua redação atual, nem das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho.
 
-3 - A verificação do incumprimento do disposto no número anterior determina a imediata cessação dos apoios e a restituição e pagamento, ao IEFP, I. P., e ao serviço competente da segurança social, respetivamente, da totalidade do montante já recebido e isentado no âmbito do incentivo extraordinário à normalização da atividade empresarial, previsto no Decreto-Lei n.º 27-B/2020, de 19 de junho, na sua redação atual, e do apoio à retoma progressiva, previsto no presente decreto-lei.
+3 - O acesso aos apoios previstos no presente decreto-lei e o acesso ao incentivo extraordinário à normalização da atividade empresarial previsto no Decreto-Lei n.º 27-B/2020, de 19 de junho, na sua redação atual, excluem-se mutuamente, procedendo o IEFP, I. P., e o serviço competente da segurança social à verificação de eventual acumulação indevida de apoios, simultânea ou sequencial, através de troca oficiosa de informação.
 
-4 - O empregador que recorra aos apoios previstos no presente decreto-lei pode, findos tais apoios, recorrer à aplicação das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho, não se aplicando o disposto no artigo 298.º-A do Código do Trabalho.
+4 - A verificação do incumprimento do disposto nos números anteriores determina a imediata cessação dos apoios e a restituição e pagamento, ao IEFP, I. P., e ao ISS, I. P., respetivamente, da totalidade do montante já recebido e isentado no âmbito dos respetivos apoios.
 
-5 - Ao empregador que tenha recorrido à aplicação das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho e que pretenda aceder aos apoios previstos no presente decreto-lei não se aplica o disposto no artigo 298.º-A do Código do Trabalho.
+5 - O empregador que recorra aos apoios previstos no presente decreto-lei pode, findos tais apoios, recorrer à aplicação das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho, não se aplicando o disposto no artigo 298.º-A do Código do Trabalho.
 
-6 - Sem prejuízo do disposto nos n.os 2 e 3, o empregador que, até 31 de outubro de 2020, tenha requerido o incentivo extraordinário à normalização da atividade empresarial previsto no Decreto-Lei n.º 27-B/2020, de 19 de junho, na sua redação atual, pode, excecionalmente, até 31 de dezembro de 2020, desistir desse apoio e aceder ao apoio à retoma progressiva previsto no Decreto-Lei n.º 46-A/2020, de 30 de julho, na sua redação atual, sem necessidade de devolução dos montantes já recebidos.
+6- (Revogado).
+
+7 - Ao empregador que tenha recorrido à aplicação das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho e que pretenda aceder aos apoios previstos no presente decreto-lei não se aplica o disposto no artigo 298.º-A do Código do Trabalho.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 6-C/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310), em vigor a partir de 2021-01-20, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 98/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2020-148853501), em vigor a partir de 2020-11-19
 
