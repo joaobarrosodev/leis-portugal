@@ -8,4 +8,8 @@
 
 4 - Esta comunicação deve ainda incluir um capítulo referente à análise da verificação do cumprimento dos requisitos de sustentabilidade previstos nos artigos 4.º, 6.º, 7.º e 8.º e à indicação das quantidades de biocombustíveis e de biolíquidos, em teor energético, que correspondem a cada uma das categorias de matérias-primas enumeradas no anexo III ao presente decreto-lei, bem como informação relativa às medidas tomadas para assegurar a fiabilidade e a proteção contra a fraude, de forma a prevenir que as matérias-primas sejam intencionalmente modificadas ou rejeitadas para poderem ser abrangidas pelo anexo IV ao presente decreto-lei.
 
+5 - Para cumprimento do disposto nos números anteriores, o LNEG, I. P., e a ENSE, E. P. E., disponibilizam à DGEG, até dia 10 de setembro de cada ano civil, as informações relevantes para a comunicação prevista no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01

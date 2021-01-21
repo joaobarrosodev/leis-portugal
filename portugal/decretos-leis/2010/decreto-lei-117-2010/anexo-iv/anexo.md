@@ -2,7 +2,7 @@
 
 Parte A. Matérias-primas e combustíveis elegíveis à emissão de 2 TdB por tep de biocombustível sustentável
 
-a) Algas, desde que o seu cultivo não implique o uso ou destruição de solos com aptidão agrícola;
+a) Algas, se cultivadas em terra, em lagos naturais ou fotobiorreatores;
 
 b) Fração de biomassa de resíduos urbanos mistos, mas não de resíduos domésticos separados sujeitos a objetivos de reciclagem nos termos do artigo 11.º, n.º 2, alínea a), da Diretiva 2008/98/CE;
 
@@ -14,7 +14,7 @@ e) Palha de cereais ou de outros produtos agrícolas, desde que seja assegurado 
 
 f) Estrume animal e lamas de depuração;
 
-g) Cachos de frutos de palma vazios;
+g) Efluentes da produção de óleo de palma e cachos de frutos de palma vazios;
 
 h) Breu de tall oil;
 
@@ -32,9 +32,9 @@ n) Carolos limpos dos grãos de milho;
 
 o) Fração de biomassa de resíduos provenientes da silvicultura e de indústrias conexas, tais como cascas, ramos, desbastes pré-comerciais, folhas, agulhas, copas das árvores, serradura, aparas, licor negro, licor de sulfito, lamas de fibra de papel, lenhina e tall oil;
 
-p) Outro material celulósico não alimentar, tal como definido no artigo 3.º, n.º 1, alínea i) deste decreto-lei;
+p) Outro material celulósico não alimentar, tal como definido na alínea t) do artigo 2.º do presente decreto-lei;
 
-q) Outro material lenho-celulósico, tal como definido no artigo 3.º, n.º 1, alínea j) deste decreto-lei, exceto toros para serrar e madeira para folhear;
+q) Outro material lenho-celulósico, tal como definido na alínea u) do artigo 2.º do presente decreto-lei, exceto toros para serrar e madeira para folhear;
 
 r) Combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes;
 
@@ -42,7 +42,7 @@ s) Captura e utilização de carbono para fins de transporte, se a fonte de ener
 
 t) Bactérias, se a fonte de energia for renovável nos termos do artigo 2.º, segundo parágrafo, alínea a) da Diretiva 2009/28/CE;
 
-Parte B. Matérias-primas e combustíveis elegíveis à emissão de 2 TdB por tep de biocombustível sustentável:
+Parte B. Matérias-primas e combustíveis elegíveis à emissão de 2 TdB por tep de biocombustível sustentável
 
 a) Óleos alimentares usados, mediante a apresentação de documento(s) que:
 
@@ -53,5 +53,7 @@ ii) Ateste a rastreabilidade dos OAU, desde a origem até ao seu destino final;
 b) Gorduras animais classificadas como de categorias 1 e 2 em conformidade com o Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano e que revoga o Regulamento (CE) n.º 1774/2002 (Regulamento relativo aos subprodutos animais).»
 
 110984851
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01

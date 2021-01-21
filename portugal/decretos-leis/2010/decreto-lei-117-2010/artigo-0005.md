@@ -18,10 +18,6 @@ c) Resíduos não provenientes da agricultura, da aquicultura ou das pescas.
 
 3 - Para os biocombustíveis e biolíquidos não abrangidos pelo disposto no número anterior, são utilizados valores reais para o cultivo.
 
-4 - Para cálculo do impacto dos biocombustíveis e biolíquidos nos gases com efeito de estufa, entende-se por:
+4 - Revogado.
 
-a) «Valor real» a redução de emissões de gases com efeito de estufa resultante de todas ou algumas das fases de um determinado processo de produção de biocombustível ou biolíquidos, calculada segundo o método estabelecido na parte C do anexo i ao presente decreto-lei;
-
-b) «Valor típico» uma estimativa da redução representativa de emissões de gases com efeito de estufa num determinado modo de produção de biocombustível ou biolíquidos;
-
-c) «Valor por defeito» um valor derivado de um valor típico através da aplicação de factores predeterminados e que, em circunstâncias especificadas no presente decreto-lei, pode ser utilizado em vez de um valor real.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21

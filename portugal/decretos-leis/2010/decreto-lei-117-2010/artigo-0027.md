@@ -2,7 +2,7 @@
 
 1 - O produto das compensações previstas no presente decreto-lei é distribuído da seguinte forma:
 
-a) 70 % para o Fundo Português do Carbono;
+a) 70 % para o Fundo Ambiental;
 
 b) 30 % para o Fundo de Eficiência Energética.
 
@@ -14,4 +14,6 @@ b) 20 % para a entidade instrutora;
 
 c) 20 % para a entidade que aplica a coima.
 
-3 - A afectação do produto das coimas resultante da aplicação das contra-ordenações ambientais previstas no n.º 4 do artigo 25.º é feita nos termos do artigo 72.º da Lei n.º 50/2006, de 29 de Agosto, na sua redacção actual.
+3 - A afetação do produto das coimas resultante da aplicação das contraordenações ambientais previstas no n.º 3 do artigo 25.º é feita nos termos do artigo 73.º da Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21

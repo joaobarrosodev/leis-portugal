@@ -4,13 +4,13 @@
 
 a) (Revogada);
 
-b) A não prestação de informação no prazo estabelecido ou a prestação de informações falsas ou incompletas no âmbito do disposto no n.os 2 e 3 do artigo 17.º;
+b) A não prestação de informação no prazo estabelecido ou a prestação de informações incorretas ou incompletas no âmbito do artigo 17.º;
 
-c) O não pagamento pontual das compensações previstas no artigo 24.º
+c) (Revogada.)
 
-2 - Em função da gravidade da infracção e da culpa do infractor, podem ser aplicadas sanções acessórias previstas no n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 244/95, de 14 de Setembro, e 109/2001, de 24 de Setembro.
+2 - Em função da gravidade da infração e da culpa do infrator, podem ser aplicadas sanções acessórias previstas no n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
 
-3 - Constituem contra-ordenações ambientais muito graves, nos termos da Lei n.º 50/2006, de 29 de Agosto, na sua redacção actual, a entrega de documentação ou certificados falsos, ou que tenham por base informação falsa, para efeitos do cumprimento da alínea a) do n.º 1 e do n.º 2 do artigo 16.º e do n.º 1 do artigo 19.º
+3 - Constituem contraordenações ambientais muito graves, nos termos da Lei n.º 50/2006, de 29 de agosto, na sua redação atual, a entrega de documentação ou certificados com informação incorreta, ou que tenham por base informação incorreta, para efeitos de comprovação do cumprimento dos critérios de sustentabilidade previstos nos artigos 4.º, 6.º, 7.º e 8.º
 
 4 - A condenação pela prática das contra-ordenações ambientais previstas no número anterior pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, na sua redacção actual, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstracta aplicável.
 
@@ -19,5 +19,7 @@ c) O não pagamento pontual das compensações previstas no artigo 24.º
 6 - A autoridade competente pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto, na sua redacção actual.
 
 7 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04

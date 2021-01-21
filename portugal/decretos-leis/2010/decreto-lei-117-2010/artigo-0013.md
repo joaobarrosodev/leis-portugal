@@ -2,7 +2,7 @@
 
 1 - A incorporação no mercado de biocombustíveis é comprovada por títulos de biocombustíveis (TdB), válidos por dois anos.
 
-2 - Cada TdB representa a incorporação de 1 t equivalente de petróleo (Tep) de biocombustíveis destinados a ser incorporados no consumo nacional, sem prejuízo do disposto no artigo seguinte.
+2 - (Revogado.)
 
 3 - Os TdB podem assumir as seguintes formas:
 
@@ -12,4 +12,10 @@ b) «TdB-D», correspondente a um TdB para um biocombustível substituto do gas�
 
 c) «TdB-O», correspondente a um TdB para um biocombustível que substitua outro combustível, diferente da gasolina e do gasóleo.
 
+d) 'TdB-A', correspondente a um TdB para um biocombustível avançado.
+
 4 - Os TdB são transaccionáveis por produtores de biocombustíveis e incorporadores, nos termos do artigo 17.º
+
+5 - Os TdB são numerados aquando da sua emissão, cabendo à ENSE, E. P. E., definir, em regulamento próprio, os termos da respetiva numeração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2021 - Diário da República n.º 13/2021, Série I de 2021-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167), em vigor a partir de 2021-01-21

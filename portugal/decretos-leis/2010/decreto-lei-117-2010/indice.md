@@ -60,7 +60,7 @@
 
 [Artigo 21.º — Regulamento da Entidade Coordenadora](artigo-0021.md)
 
-[Artigo 22.º — Fiscalização](artigo-0022.md)
+[Artigo 22.º — Supervisão e fiscalização](artigo-0022.md)
 
 [Artigo 23.º — Comunicação à Comissão Europeia](artigo-0023.md)
 
