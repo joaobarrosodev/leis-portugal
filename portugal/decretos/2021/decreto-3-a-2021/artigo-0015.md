@@ -16,11 +16,11 @@ b) Aos estabelecimentos que pretendam manter a respetiva atividade exclusivament
 
 6 - O disposto no n.º 4 não é aplicável:
 
-a) Aos estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde e apoio social, desde que para atendimentos urgentes, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, bem como aos serviços de suporte integrados nestes locais;
+a) Aos estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, e serviços de apoio social, bem como aos serviços de suporte integrados nestes locais;
 
 b) Às farmácias;
 
-c) Aos estabelecimentos educativos, de ensino e de formação profissional;
+c) (Revogada);
 
 d) Aos estabelecimentos turísticos e aos estabelecimentos de alojamento local, bem como aos estabelecimentos que garantam alojamento estudantil;
 
@@ -33,5 +33,7 @@ g) Aos postos de abastecimento de combustíveis não abrangidos pela alínea ant
 h) Aos estabelecimentos de prestação de serviços de aluguer de veículos de mercadorias sem condutor (rent-a-cargo) e de aluguer de veículos de passageiros sem condutor (rent-a-car);
 
 i) Aos estabelecimentos situados no interior de aeroportos situados em território continental, após o controlo de segurança dos passageiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

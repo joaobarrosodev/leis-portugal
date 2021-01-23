@@ -50,60 +50,62 @@
 
 25 - Estabelecimentos de venda de combustíveis para uso doméstico.
 
-26 - Estabelecimentos de comércio, manutenção e reparação de velocípedes, veículos automóveis e motociclos, tratores e máquinas agrícolas e industriais, navios e embarcações, bem como venda de peças e acessórios e serviços de reboque.
+26 - Estabelecimentos de comércio de tratores e máquinas agrícolas e industriais, navios e embarcações.
 
-27 - Estabelecimentos de venda e reparação de eletrodomésticos, equipamento informático e de comunicações.
+27 - Estabelecimentos de manutenção e reparação de velocípedes, veículos automóveis e motociclos, tratores e máquinas agrícolas e industriais, navios e embarcações, bem como venda de peças e acessórios e serviços de reboque.
 
-28 - Serviços bancários, financeiros e seguros.
+28 - Estabelecimentos de venda e reparação de eletrodomésticos, equipamento informático e de comunicações.
 
-29 - Atividades funerárias e conexas.
+29 - Serviços bancários, financeiros e seguros.
 
-30 - Serviços de manutenção e reparações ao domicílio.
+30 - Atividades funerárias e conexas.
 
-31 - Serviços de segurança ou de vigilância ao domicílio.
+31 - Serviços de manutenção e reparações ao domicílio.
 
-32 - Atividades de limpeza, desinfeção, desratização e similares.
+32 - Serviços de segurança ou de vigilância ao domicílio.
 
-33 - Serviços de entrega ao domicílio.
+33 - Atividades de limpeza, desinfeção, desratização e similares.
 
-34 - Máquinas de vending.
+34 - Serviços de entrega ao domicílio.
 
-35 - Atividade por vendedores itinerantes, para disponibilização de bens de primeira necessidade ou de outros bens considerados essenciais na presente conjuntura, nas localidades onde essa atividade, de acordo com decisão do município tomada ao abrigo do n.º 2 do artigo 16.º, seja necessária para garantir o acesso a bens essenciais pela população.
+35 - Máquinas de vending.
 
-36 - Atividade de aluguer de veículos de mercadorias sem condutor (rent-a-cargo).
+36 - Atividade por vendedores itinerantes, para disponibilização de bens de primeira necessidade ou de outros bens considerados essenciais na presente conjuntura, nas localidades onde essa atividade, de acordo com decisão do município tomada ao abrigo do n.º 2 do artigo 16.º, seja necessária para garantir o acesso a bens essenciais pela população.
 
-37 - Atividade de aluguer de veículos de passageiros sem condutor (rent-a-car).
+37 - Atividade de aluguer de veículos de mercadorias sem condutor (rent-a-cargo).
 
-38 - Prestação de serviços de execução ou beneficiação das Redes de Faixas de Gestão de Combustível.
+38 - Atividade de aluguer de veículos de passageiros sem condutor (rent-a-car).
 
-39 - Estabelecimentos de venda de material e equipamento de rega, assim como produtos relacionados com a vinificação, assim como material de acomodação de frutas e legumes.
+39 - Prestação de serviços de execução ou beneficiação das Redes de Faixas de Gestão de Combustível.
 
-40 - Estabelecimentos de venda de produtos fitofarmacêuticos e biocidas.
+40 - Estabelecimentos de venda de material e equipamento de rega, assim como produtos relacionados com a vinificação, assim como material de acomodação de frutas e legumes.
 
-41 - Estabelecimentos de venda de medicamentos veterinários.
+41 - Estabelecimentos de venda de produtos fitofarmacêuticos e biocidas.
 
-42 - Estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde e apoio social, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, bem como aos serviços de suporte integrados nestes locais.
+42 - Estabelecimentos de venda de medicamentos veterinários.
 
-43 - Estabelecimentos educativos, de ensino e de formação profissional, creches, centros de atividades ocupacionais, espaços onde funcionem respostas no âmbito da escola a tempo inteiro, onde se incluem atividades de animação e de apoio à família, componente de apoio à família, e atividades de enriquecimento curricular, bem como centros de atividades de tempos livres, centros de estudo e similares, nestes últimos casos, apenas para crianças menores de 12 anos.
+43 - [Revogado].
 
-44 - Centros de inspeção técnica de veículos e centros de exame.
+44 - Estabelecimentos onde se prestem serviços médicos ou outros serviços de saúde e apoio social, designadamente hospitais, consultórios e clínicas, clínicas dentárias e centros de atendimento médico-veterinário com urgência, bem como aos serviços de suporte integrados nestes locais.
 
-45 - Hotéis, estabelecimentos turísticos e estabelecimentos de alojamento local, bem como estabelecimentos que garantam alojamento estudantil.
+45 - Centros de inspeção técnica de veículos, só podendo os mesmos funcionar por marcação.
 
-46 - Atividades de prestação de serviços que integrem autoestradas, designadamente áreas de serviço e postos de abastecimento de combustíveis.
+46 - Hotéis, estabelecimentos turísticos e estabelecimentos de alojamento local, bem como estabelecimentos que garantam alojamento estudantil.
 
-47 - Postos de abastecimento de combustíveis não abrangidos pelo número anterior e postos de carregamento de veículos elétricos.
+47 - Atividades de prestação de serviços que integrem autoestradas, designadamente áreas de serviço e postos de abastecimento de combustíveis.
 
-48 - Estabelecimentos situados no interior de aeroportos situados em território continental, após o controlo de segurança dos passageiros.
+48 - Postos de abastecimento de combustíveis não abrangidos pelo número anterior e postos de carregamento de veículos elétricos;
 
-49 - Cantinas ou refeitórios que se encontrem em regular funcionamento.
+49 - Estabelecimentos situados no interior de aeroportos situados em território continental, após o controlo de segurança dos passageiros.
 
-50 - Outras unidades de restauração coletiva cujos serviços de restauração sejam praticados ao abrigo de um contrato de execução continuada.
+50 - Cantinas ou refeitórios que se encontrem em regular funcionamento.
 
-51 - Notários.
+51 - Outras unidades de restauração coletiva cujos serviços de restauração sejam praticados ao abrigo de um contrato de execução continuada.
 
-52 - Atividades e estabelecimentos enunciados nos números anteriores, ainda que integrados em centros comerciais.
+52 - Notários.
 
-113888807
+53 - Atividades e estabelecimentos enunciados nos números anteriores, ainda que integrados em centros comerciais.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

@@ -30,15 +30,15 @@ Pavilhões de congressos, salas polivalentes, salas de conferências e pavilhõe
 
 3 - Atividades educativas e formativas:
 
-Atividades de tempos livres, centros de estudo ou explicações, relativamente a crianças com idade igual ou superior a 12 anos;
+Centros de estudo ou explicações;
 
-Escolas de línguas e escolas de condução, sem prejuízo da realização de provas e exames;
+Escolas de línguas, escolas de condução e centros de exame;
 
-Estabelecimentos de dança e de música, salvo as escolas do ensino artístico especializado que ministrem cursos de iniciação e cursos de níveis básico e secundário de música e dança, escolas do ensino artístico profissional de dupla certificação, bem como as escolas do ensino superior.
+Estabelecimentos de dança e de música.
 
-3-A - Universidades seniores, centros de dia para idosos, centros de convívio para idosos ou estabelecimentos similares.
+3 - A - [Revogado].
 
-4 - As seguintes instalações desportivas, salvo para a prática de atividade física e desportiva permitida nos termos do artigo 34.º e atividades desportivas escolares:
+4 - As seguintes instalações desportivas, salvo para a prática desportiva profissional e equiparada:
 
 Campos de futebol, rugby e similares;
 
@@ -74,7 +74,7 @@ Campos de golfe.
 
 5 - Atividades em espaços abertos, espaços e vias públicas, ou espaços e vias privadas equiparadas a vias públicas:
 
-Pistas de ciclismo, motociclismo, automobilismo e rotas similares, salvo as atividades referidas no artigo 34.º, em contexto de treino;
+Pistas de ciclismo, motociclismo, automobilismo e rotas similares, salvo para a prática desportiva profissional e equiparada;
 
 Provas e exibições náuticas;
 
@@ -107,5 +107,7 @@ Esplanadas;
 8 - Termas e spas ou estabelecimentos afins.
 
 9 - Parques, jardins, espaços verdes, espaços de lazer, bancos de jardim e similares, salvo exclusivamente enquanto zonas de passagem, sendo vedada a permanência nos mesmos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

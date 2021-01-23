@@ -76,6 +76,12 @@
 
 [Artigo 31.º — Serviços públicos](artigo-0031.md)
 
+[Artigo 31.º-A — Suspensão de atividades letivas e não letivas](artigo-0031-a.md)
+
+[Artigo 31.º-B — Trabalhadores de serviços essenciais](artigo-0031-b.md)
+
+[Artigo 31.º-C — Suspensão de atividades formativas](artigo-0031-c.md)
+
 [Artigo 32.º — Medidas no âmbito das estruturas residenciais e outras estruturas e respostas de acolhimento](artigo-0032.md)
 
 [Artigo 33.º — Atividades em contexto académico](artigo-0033.md)

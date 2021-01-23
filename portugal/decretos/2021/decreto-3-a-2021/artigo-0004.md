@@ -16,11 +16,11 @@ e) O acolhimento de emergência de vítimas de violência doméstica ou tráfico
 
 f) A assistência a pessoas vulneráveis, pessoas em situação de sem-abrigo, pessoas com deficiência, filhos, progenitores, idosos ou dependentes, ou outras razões familiares imperativas, designadamente o cumprimento de partilha de responsabilidades parentais, conforme determinada por acordo entre os titulares das mesmas ou pelo tribunal competente;
 
-g) A frequência por menores de estabelecimentos escolares, creches e a deslocação dos seus acompanhantes, bem como as deslocações de estudantes para instituições de ensino superior ou outros estabelecimentos escolares;
+g) Deslocações para acompanhamento de menores para frequência dos estabelecimentos escolares, creches, creches familiares ou amas que promovam o acolhimento dos filhos ou outros dependentes a cargo dos trabalhadores dos serviços essenciais nos termos do artigo 31.º-B;
 
-h) A frequência de formação e realização de provas e exames, bem como a realização de inspeções;
+h) A realização de provas e exames, bem como a realização de inspeções;
 
-i) A frequência de estabelecimentos no âmbito de respostas sociais na área das deficiências;
+i) [Revogada];
 
 j) A atividade física e desportiva ao ar livre, nos termos do artigo 34.º;
 
@@ -32,7 +32,7 @@ m) A assistência de animais por médicos veterinários, detentores de animais p
 
 n) A participação em ações de voluntariado social;
 
-o) A visita a utentes de estruturas residenciais para idosos e para pessoas com deficiência, unidades de cuidados continuados integrados da Rede Nacional de Cuidados Integrados e outras respostas dedicadas a pessoas idosas, bem como para atividades realizadas nos centros de dia;
+o) A visita a utentes de estruturas residenciais para idosos e para pessoas com deficiência, unidades de cuidados continuados integrados da Rede Nacional de Cuidados Integrados e outras respostas dedicadas a pessoas idosas;
 
 p) As visitas, quando autorizadas, ou entrega de bens essenciais a pessoas incapacitadas ou privadas de liberdade de circulação;
 
@@ -55,5 +55,7 @@ x) O retorno ao domicílio no âmbito das deslocações mencionadas nas alíneas
 3 - Exceto para os efeitos previstos na alínea l) do número anterior, é admitida a circulação de veículos particulares na via pública, incluindo o reabastecimento em postos de combustível, no âmbito das situações referidas no número anterior.
 
 4 - Sem prejuízo do estabelecido nos números anteriores, em todas as deslocações efetuadas devem ser respeitadas as recomendações e ordens determinadas pelas autoridades de saúde e pelas forças e serviços de segurança, designadamente as respeitantes às distâncias a observar entre as pessoas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20
