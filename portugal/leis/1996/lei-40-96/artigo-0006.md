@@ -1,3 +1,9 @@
 ###### Artigo 6.º — Prazo
 
-Os pareceres devem ser emitidos no prazo de 15 ou 10 dias, consoante a emissão do parecer seja da competência respectivamente da assembleia legislativa regional ou do governo regional, sem prejuízo do disposto nos estatutos político-administrativos das Regiões Autónomas ou de prazo mais dilatado previsto no pedido de audição ou mais reduzido, em caso de urgência.
+1 - Os pareceres devem ser emitidos no prazo de 20 ou 15 dias, consoante a emissão do parecer seja da competência respetivamente da Assembleia Legislativa ou do governo regional, sem prejuízo do disposto nos estatutos político-administrativos das Regiões Autónomas.
+
+2 - O prazo previsto no número anterior pode ser dilatado, sempre que a complexidade da matéria em questão assim o justifique, ou reduzido, em caso de urgência devidamente fundamentada e declarada pelo órgão de soberania, não podendo ser inferior a cinco dias.
+
+3 - Os órgãos de governo próprio das Regiões Autónomas podem, mediante decisão devidamente fundamentada, solicitar a prorrogação do prazo para emissão do parecer.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2021 - Diário da República n.º 15/2021, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/lei/3-2021-154945778), em vigor a partir de 2021-01-23
