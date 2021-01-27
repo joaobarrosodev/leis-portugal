@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Produção de efeitos](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 8.º)](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
