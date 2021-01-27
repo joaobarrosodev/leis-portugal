@@ -20,7 +20,7 @@ v) A remessa da reclamação das decisões adotadas no âmbito do processo de ex
 
 2 - Aos atos previstos no número anterior é aplicável o disposto no presente capítulo com as seguintes adaptações:
 
-a) O acesso ao sistema informático de suporte à atividade dos tribunais administrativos e fiscais é efetuado, pelos representantes das entidades identificadas no número anterior, no endereço https://www.taf.mj.pt, de acordo com os procedimentos e instruções aí constantes, através de:
+a) O acesso ao sistema informático de suporte à atividade dos tribunais administrativos e fiscais é efetuado pelos representantes das entidades identificadas no número anterior no endereço https://pro.tribunais.org.pt, de acordo com os procedimentos e instruções aí constantes, através de:
 
 i) No caso dos administradores ou coordenadores das entidades públicas, certificado digital emitido por entidade certificadora credenciada ou por recurso ao Sistema de Certificação de Atributos Profissionais associado ao Cartão do Cidadão e à Chave Móvel Digital;
 
@@ -37,5 +37,11 @@ iii) O administrador pode ainda registar e gerir o acesso de coordenadores, que,
 iv) A anulação do registo do administrador ou qualquer outro motivo que limite o acesso do mesmo ao sistema informático tem como consequência a limitação de acesso a todos os coordenadores ou utilizadores da entidade pública;
 
 c) Os atos praticados ao abrigo do presente artigo não carecem de qualquer tipo de assinatura para serem válidos, garantindo o sistema informático de suporte à atividade dos tribunais administrativos e fiscais a integralidade e autenticidade dos mesmos.
+
+3 - Mediante protocolo a celebrar com o Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., as entidades públicas podem realizar as comunicações previstas neste artigo através de serviço de interoperabilidade entre o sistema informático de suporte à atividade dos tribunais administrativos e fiscais e o respetivo sistema de informação.
+
+> Nota: [Artigo 3.º, Portaria n.º 100/2020 - Diário da República n.º 79/2020, Série I de 2020-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/100-2020-132244586) A produção de efeitos do presente artigo é suspensa até dia 26 de janeiro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 100/2020 - Diário da República n.º 79/2020, Série I de 2020-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/100-2020-132244586), em vigor a partir de 2021-01-27
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 4/2020 - Diário da República n.º 8/2020, Série I de 2020-01-13](https://diariodarepublica.pt/dr/detalhe/portaria/4-2020-127970107), em vigor a partir de 2020-04-01
