@@ -2,7 +2,7 @@
 
 1 - Durante a vigência do presente decreto-lei, e sem prejuízo do disposto no artigo 22.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, consideram-se faltas justificadas:
 
-a) As motivadas por assistência a filho ou outro dependente a cargo menor de 12 anos ou, independentemente da idade, com deficiência ou doença crónica, bem como a neto que viva com o trabalhador em comunhão de mesa e habitação e que seja filho de adolescente com idade inferior a 16 anos, nos períodos de interrupção letiva fixados nos anexos ii e iv ao Despacho n.º 5754-A/2019, publicado no Diário da República, 2.ª série, n.º 115, de 18 de junho, ou definidos por cada escola ao abrigo da possibilidade inscrita no n.º 5 do artigo 4.º da Portaria n.º 181/2019, de 11 de junho, quando aplicável;
+a) (Revogada);
 
 b) As motivadas por assistência a cônjuge ou pessoa que viva em união de facto ou economia comum com o trabalhador, parente ou afim na linha reta ascendente que se encontre a cargo do trabalhador e que frequente equipamentos sociais cuja atividade seja suspensa por determinação da autoridade de saúde, no âmbito do exercício das suas competências, ou pelo Governo, desde que não seja possível continuidade de apoio através de resposta social alternativa;
 
@@ -25,3 +25,5 @@ c) As motivadas pela prestação de socorro ou transporte, no âmbito da pandemi
 9 - O disposto nos números anteriores não afasta a aplicação de disposição mais favorável prevista no Código do Trabalho, em legislação específica ou em instrumento de regulamentação coletiva de trabalho aplicável.
 
 10 - Os estabelecimentos a que se refere o n.º 1 do artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, asseguram o acolhimento dos beneficiários indicados na mesma disposição durante o período de interrupção letiva.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 8-B/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-b-2021-154946852), em vigor a partir de 2021-01-27, produz efeitos a partir de 2021-01-22
