@@ -1,0 +1,16 @@
+# Decreto n.º 3-D/2021
+
+Regulamenta o estado de emergência decretado pelo Presidente da República
+
+- Identificador: `pt:dre:155739190:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2021-157397648)
+- Registo no leis-portugal: `data/portugal/decretos/2021/decreto-3-d-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-01-29 | Decreto n.º 3-D/2021 |
