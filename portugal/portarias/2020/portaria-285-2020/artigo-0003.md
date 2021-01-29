@@ -10,4 +10,6 @@ c) Não se encontrem em situação de incumprimento no que respeita a apoios fin
 
 d) Tenham, pelo menos, uma candidatura aprovada entre os anos de 2017 e 2020, inclusive, para participação em feiras e certames de promoção e comercialização do artesanato, no âmbito do Programa de Promoção das Artes e Ofícios, mesmo que tenham apresentado desistência determinada por cancelamento desses eventos ou, ainda, tenham apresentado candidatura no período referido, mas esta tenha sido indeferida devido à participação em anos consecutivos.
 
-2 - Podem ainda candidatar-se ao Apoio os artesãos e as unidades produtivas artesanais que tenham estatuto reconhecido a partir de 1 de julho de 2019 e não preencham o requisito previsto na alínea d) do número anterior, desde que o processo de reconhecimento de estatuto tenha sido iniciado até à data de entrada em vigor da presente portaria.
+2 - Podem ainda candidatar-se ao apoio as unidades produtivas artesanais que não preencham o requisito previsto na alínea d) do número anterior, desde que o processo de reconhecimento de estatuto tenha sido iniciado até à data de entrada em vigor da presente portaria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 22/2021 - Diário da República n.º 19/2021, Série I de 2021-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/22-2021-155601284), em vigor a partir de 2021-01-29
