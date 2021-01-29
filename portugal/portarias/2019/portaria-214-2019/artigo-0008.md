@@ -8,9 +8,11 @@
 
 a) Documento comprovativo da situação de emigrante, de seu familiar ou do respetivo agregado familiar, conforme aplicável, emitido por autoridade diplomática ou consular portuguesa, ou outros documentos que, inequivocamente, comprovem tal ou tais situações;
 
-b) Cópia do contrato do trabalho que permita verificar o cumprimento dos requisitos previstos nos n.os 1 e 2 do artigo 4.º;
+b) Cópia do contrato do trabalho que permita verificar o cumprimento dos requisitos previstos na alínea a) do n.º 1 e no n.º 2 do artigo 4.º, para as candidaturas baseadas em trabalho por conta de outrem;
 
-c) Declaração de não dívida ou autorização de consulta online da situação contributiva perante a Autoridade Tributária e Aduaneira e a Segurança Social.
+c) Cópia de declaração de início de atividade ou certidão permanente ou outra documentação que permita verificar o cumprimento dos requisitos previstos na alínea b) do n.º 1 e nos n.os 6 a 8 do artigo 4.º, para as candidaturas baseadas em atividade laboral por conta própria;
+
+d) Declaração de não dívida ou autorização de consulta online da situação contributiva perante a Autoridade Tributária e Aduaneira e a segurança social.
 
 4 - O IEFP, I. P., decide a candidatura no prazo de 20 dias úteis a contar da data da sua apresentação.
 
@@ -25,6 +27,8 @@ c) Comprovativos das despesas já efetuadas com o transporte de bens;
 d) Comprovativos das despesas já efetuadas com o reconhecimento de qualificações.
 
 6 - A falta de envio dos documentos previstos no número anterior, bem como o seu envio fora de prazo, salvo apresentação de motivo justificativo que seja aceite, determina a caducidade da decisão de aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 23/2021 - Diário da República n.º 19/2021, Série I de 2021-01-28](https://diariodarepublica.pt/dr/detalhe/portaria/23-2021-155601285), em vigor a partir de 2021-01-29
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 36-A/2020 - Diário da República n.º 23/2020, 1º Suplemento, Série I de 2020-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-2020-128832423), em vigor a partir de 2020-02-04
 
