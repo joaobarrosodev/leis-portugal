@@ -1,0 +1,1 @@
+A Secretária de Estado da Segurança Social, Cláudia Sofia de Almeida Gaspar Joaquim, em 30 de junho de 2016. - O Secretário de Estado da Energia, Jorge Filipe Teixeira Seguro Sanches, em 1 de julho de 2016.

@@ -26,4 +26,6 @@ b) Os Operadores da Rede de Distribuição (ORD) transmitem a informação refer
 
 7 - Os clientes mencionados no número anterior integram a relação periódica de clientes enviada pelo GPMC-GN à DGEG, para aferição da sua condição de beneficiários, mediante requerimento junto do comercializador de gás natural, conforme modelo previsto no anexo da presente portaria e que se encontra disponibilizado no sítio da Internet dos comercializadores.
 
-8 - Para efeitos dos n.os 5 e 7 do presente artigo devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este na periodicidade trimestral seguinte ao GPMC-GN.
+8 - Para efeitos dos números 5 e 7 do presente artigo devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este na periodicidade mensal seguinte ao OLMC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2021 - Diário da República n.º 6/2021, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-2021-153519407), em vigor a partir de 2021-02-01
