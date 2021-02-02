@@ -38,4 +38,6 @@ e) Os prazos de prescrição e de caducidade relativos aos processos cujas dilig
 
 10 - Os tribunais e demais entidades referidas no n.º 1 devem estar dotados dos meios de proteção e de higienização desinfetantes determinados pelas recomendações da DGS.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 4-B/2021 - Diário da República n.º 21/2021, 1º Suplemento, Série I de 2021-02-01](https://diariodarepublica.pt/dr/detalhe/lei/4-b-2021-156125156), em vigor a partir de 2021-02-02
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 16/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/16-2020-134762423), em vigor a partir de 2020-05-30
