@@ -6,4 +6,6 @@
 
 3 - Os rendimentos referidos nas alíneas c) a g) do artigo anterior são comprovados por documentos emitidos pelas entidades pagadoras ou por outros documentos que evidenciem o respetivo recebimento, nomeadamente obtidos dos portais da Autoridade Tributária e Aduaneira e da Segurança Social ou ainda pela declaração sob compromisso de honra do beneficiário, quando não seja possível a obtenção daquela declaração, atenta a natureza da prestação.
 
-4 - No caso da alínea d) do artigo 2.º, o não pagamento de rendas ao senhorio em virtude do regime excecional da Lei n.º 4-C/2020, de 6 de abril, é demonstrado por este através da correspondente comunicação do arrendatário.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 26-A/2021 - Diário da República n.º 22/2021, 1º Suplemento, Série I de 2021-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/26-a-2021-156252085), em vigor a partir de 2021-02-03
