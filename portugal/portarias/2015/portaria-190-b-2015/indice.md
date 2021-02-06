@@ -6,6 +6,8 @@
 
 [Parte I — Disposições gerais do Fundo de Auxílio Europeu às Pessoas Mais Carenciadas (FEAC)](anexo/parte-i.md)
 
+### Capítulo I — Objeto, âmbito e disposições gerais
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Programa Operacional](anexo/artigo-0002.md)
@@ -40,31 +42,45 @@
 
 [Artigo 17.º — Comissão de acompanhamento](anexo/artigo-0017.md)
 
+### Capítulo II — Financiamento e pagamentos
+
 [Artigo 18.º — Financiamento](anexo/artigo-0018.md)
 
 [Artigo 19.º — Circuito financeiro do FEAC](anexo/artigo-0019.md)
 
 [Artigo 20.º — Pagamentos no POAPMC](anexo/artigo-0020.md)
 
+### Capítulo III — Sistemas de informação
+
 [Artigo 21.º — Sistema de informação](anexo/artigo-0021.md)
 
 [Artigo 22.º — Portal de acesso ao SI FEAC](anexo/artigo-0022.md)
+
+### Capítulo IV — Informação e comunicação
 
 [Artigo 23.º — Informação e comunicação do Estado Membro](anexo/artigo-0023.md)
 
 [Artigo 24.º — Obrigações dos beneficiários em matéria de informação e comunicação](anexo/artigo-0024.md)
 
+### Capítulo V — Promoção das atividades apoiadas
+
 [Artigo 25.º — Operações apoiadas](anexo/artigo-0025.md)
 
 [Artigo 26.º — Modalidade de apresentação de candidaturas](anexo/artigo-0026.md)
+
+### Capítulo VI — Entidades beneficiárias e destinatários
 
 [Artigo 27.º — Beneficiários](anexo/artigo-0027.md)
 
 [Artigo 28.º — Destinatários finais](anexo/artigo-0028.md)
 
+### Capítulo VII — Obrigações dos beneficiários
+
 [Artigo 29.º — Obrigações dos beneficiários](anexo/artigo-0029.md)
 
 [Artigo 30.º — Processo técnico e contabilístico da operação](anexo/artigo-0030.md)
+
+### Capítulo VIII — Elegibilidades e pagamentos
 
 [Artigo 31.º — Forma dos apoios aos beneficiários](anexo/artigo-0031.md)
 
@@ -74,13 +90,15 @@
 
 [Artigo 34.º — Financiamento e pagamento aos beneficiários do POAPMC](anexo/artigo-0034.md)
 
-[Artigo 35.º — Apresentação de candidaturas, análise e seleção](anexo/artigo-0035.md)
-
-[Artigo 36.º — Decisão](anexo/artigo-0036.md)
+### Capítulo IX — Procedimento de candidatura
 
 [Artigo 37.º — Suspensão de pagamentos, redução, revogação e recuperação dos apoios](anexo/artigo-0037.md)
 
 [Artigo 38.º — Suspensão de pagamentos](anexo/artigo-0038.md)
+
+[Artigo 35.º — Apresentação de candidaturas, análise e seleção](anexo/artigo-0035.md)
+
+[Artigo 36.º — Decisão](anexo/artigo-0036.md)
 
 [Artigo 39.º — Redução ou revogação do apoio](anexo/artigo-0039.md)
 
@@ -171,6 +189,8 @@
 [Artigo 73.º — Adiantamentos e pedidos de reembolso](anexo/artigo-0073.md)
 
 [Artigo 73.º-A — Redução ou revogação do apoio por causa imputável ao beneficiário da operação de aquisição, transporte e armazenagem de géneros alimentares ou bens de primeira necessidade.](anexo/artigo-0073-a.md)
+
+[Artigo 73.º-B — Regime excecional](anexo/artigo-0073-b.md)
 
 ### Capítulo III — Medida 2 - Fornecimento de refeições diárias gratuitas
 
