@@ -8,4 +8,6 @@
 
 4 - As instituições devem, igualmente, assegurar a totalidade da retribuição devida às amas, sob pena da restituição das comparticipações recebidas ao abrigo da presente portaria.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 28/2021 - Diário da República n.º 26/2021, Série I de 2021-02-08](https://diariodarepublica.pt/dr/detalhe/portaria/28-2021-156720778), em vigor a partir de 2021-02-09, produz efeitos a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 281/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/portaria/281-2020-150509335), em vigor a partir de 2020-12-10, produz efeitos a partir de 2020-10-01

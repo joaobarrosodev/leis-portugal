@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-06-26 | Portaria n.º 160/2020 |
 | 2020-12-10 | Portaria n.º 281/2020 |
+| 2021-02-09 | Portaria n.º 28/2021 |
