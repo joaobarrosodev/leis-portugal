@@ -2,13 +2,15 @@
 
 1. No prazo de 30 dias a contar da apresentação de um pedido de autorização completo nos termos do artigo 17.º, a autoridade competente da CCP constitui, gere e preside a um colégio com vista a facilitar o exercício das competências referidas nos artigos 15.º, 17.º, 30.º, 31.º, 32.º, 35.º, 49.º, 51.º e 54.º.
 
-2. O colégio é composto pelas seguintes entidades:
+2.
+
+O colégio é composto pelas seguintes entidades:
 
 a) O presidente ou qualquer um dos membros independentes do Comité de Supervisão das CCPs a que se refere o artigo 24.º-A, n.º 2, alíneas a) e b);
 
 b) A autoridade competente da CCP;
 
-c) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP estabelecidos nos três Estados-Membros com as maiores contribuições, em valor agregado ao longo do período de um ano, para o fundo de proteção da CCP referido no artigo 42.º do presente regulamento, incluindo, se relevante, o BCE, no quadro das atribuições que lhe são conferidas em matéria de supervisão prudencial das instituições de crédito no âmbito do mecanismo único de supervisão nos termos do Regulamento (UE) n.º 1024/2013 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0014));
+c) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP estabelecidos nos três Estados-Membros com as maiores contribuições, em valor agregado ao longo do período de um ano, para o fundo de proteção da CCP referido no artigo 42.º do presente regulamento, incluindo, se relevante, o BCE, no quadro das atribuições que lhe são conferidas em matéria de supervisão prudencial das instituições de crédito no âmbito do mecanismo único de supervisão nos termos do Regulamento (UE) n.º 1024/2013 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0014));
 
 c-A) As autoridades competentes responsáveis pela supervisão dos membros compensadores da CCP, que não as referidas na alínea c), sob reserva da aprovação da autoridade competente da CCP. Essas autoridades competentes solicitam o consentimento da autoridade competente da CCP para participarem no colégio, fundamentando o pedido com base na sua avaliação do impacto que as dificuldades financeiras CCP possam ter na estabilidade financeira do respetivo Estado-Membro. Se indeferir o pedido, a autoridade competente da CCP apresenta por escrito, de forma cabal e circunstanciada, os motivos para tal;
 
@@ -28,7 +30,9 @@ A autoridade competente da CCP publica no seu sítio Web e notifica a ESMA da li
 
 3. As autoridades competentes dos Estados-Membros que não sejam membros do colégio podem solicitar ao colégio quaisquer informações relevantes para o exercício das suas competências de supervisão.
 
-4. Sem prejuízo das competências atribuídas pelo presente regulamento às autoridades competentes, o colégio deve garantir:
+4.
+
+Sem prejuízo das competências atribuídas pelo presente regulamento às autoridades competentes, o colégio deve garantir:
 
 a) A elaboração do parecer referido no artigo 19.º;
 

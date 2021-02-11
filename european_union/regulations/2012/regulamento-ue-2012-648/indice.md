@@ -42,6 +42,8 @@
 
 [Artigo 13.º — Mecanismos para evitar duplicação ou conflitos de normas](artigo-0013.md)
 
+[Artigo 13.º-A — Substituição dos índices de referência das taxas de juro em transações preexistentes](artigo-0013-a.md)
+
 ## TÍTULO III
 
 ### AUTORIZAÇÃO E SUPERVISÃO DAS CCPS
@@ -344,54 +346,54 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^1^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^2^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
+> ([^4^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e às Centrais de Valores Mobiliários (CSDs) e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e às Centrais de Valores Mobiliários (CSDs) e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 35 de 11.2.2003, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 35 de 11.2.2003, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 390 de 31.12.2004, p. 38.
+> ([^7^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 372 de 31.12.1986, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 372 de 31.12.1986, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
+> ([^9^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
+> ([^10^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva 2014/65/EU do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiro e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/EU (JO L 173 de 12.6.2014, p. 349).
+> ([^11^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva 2014/65/EU do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiro e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/EU (JO L 173 de 12.6.2014, p. 349).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
+> ([^12^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012 (JO L 337 de 23.12.2015, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012 (JO L 337 de 23.12.2015, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
+> ([^14^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^15^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 228 de 11.8.1992, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 228 de 11.8.1992, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0017)) JO L 168 de 27.6.2002, p. 43.
+> ([^17^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0017)) JO L 168 de 27.6.2002, p. 43.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0018)) JO L 176 de 27.6.2013, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0018)) JO L 176 de 27.6.2013, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0019)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
+> ([^19^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0019)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0020)) Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição (JO L 142 de 30.4.2004, p. 12).
+> ([^20^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0020)) Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição (JO L 142 de 30.4.2004, p. 12).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).;
+> ([^21^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).;
 
-> ([^22^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0022)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
+> ([^22^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0022)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0023)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
+> ([^23^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0023)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0024)) Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, que altera o Regulamento (UE) n.º 648/2012 no que diz respeito à obrigação de compensação, à suspensão da obrigação de compensação, aos requisitos de comunicação de informações, às técnicas de atenuação do risco para os contratos de derivados OTC não compensados através de uma contraparte central, ao registo e supervisão dos repositórios de transações e aos requisitos aplicáveis aos repositórios de transações (JO L 141 de 28 de maio de 2019, p. 42).
+> ([^24^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0024)) Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, que altera o Regulamento (UE) n.º 648/2012 no que diz respeito à obrigação de compensação, à suspensão da obrigação de compensação, aos requisitos de comunicação de informações, às técnicas de atenuação do risco para os contratos de derivados OTC não compensados através de uma contraparte central, ao registo e supervisão dos repositórios de transações e aos requisitos aplicáveis aos repositórios de transações (JO L 141 de 28 de maio de 2019, p. 42).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0025)) Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativo aos fundos do mercado monetário (JO L 169 de 30.6.2017, p. 8)
+> ([^25^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0025)) Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativo aos fundos do mercado monetário (JO L 169 de 30.6.2017, p. 8)
 
-> ([^26^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0026)) JO L 191 de 13.7.2001, p. 45.
+> ([^26^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0026)) JO L 191 de 13.7.2001, p. 45.

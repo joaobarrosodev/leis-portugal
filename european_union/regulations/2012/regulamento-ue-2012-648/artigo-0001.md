@@ -6,7 +6,9 @@
 
 3. O título V do presente regulamento aplica-se unicamente a valores mobiliários transferíveis e instrumentos do mercado monetário na aceção do artigo 4.º, n.º 1, ponto 18, alíneas a) e b), e ponto 19, da Diretiva 2004/39/CE.
 
-4. O presente regulamento não se aplica:
+4.
+
+O presente regulamento não se aplica:
 
 a) Aos membros do SEBC, outros organismos dos Estados-Membros com atribuições similares e outros organismos públicos da União responsáveis pela gestão da dívida pública ou que participam nessa gestão;
 
@@ -28,9 +30,13 @@ vi) México;
 
 vii) Singapura;
 
-viii) Suíça.
+viii) Suíça;
 
-5. Com exceção da obrigação de comunicação de informações estabelecida no artigo 9.º, o presente regulamento não se aplica às seguintes entidades:
+ix) Reino Unido da Grã-Bretanha e da Irlanda do Norte.
+
+5.
+
+Com exceção da obrigação de comunicação de informações estabelecida no artigo 9.º, o presente regulamento não se aplica às seguintes entidades:
 
 a) Bancos multilaterais de desenvolvimento constantes da lista do anexo VI, parte I, ponto 4.2, da Diretiva 2006/48/CE;
 

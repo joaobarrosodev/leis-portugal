@@ -18,11 +18,13 @@ A autoridade competente deve informar o adquirente ou cedente potencial da data 
 
 O prazo de avaliação interrompe-se no intervalo que medeia entre a data do pedido de informações da autoridade competente e a receção da resposta do adquirente potencial. A interrupção não pode exceder 20 dias úteis. Quaisquer outros pedidos da autoridade competente destinados a completar ou esclarecer as informações prestadas ficam ao seu critério, mas não podem dar lugar à interrupção do prazo de avaliação.
 
-4. A autoridade competente pode prorrogar a interrupção a que se refere o n.º 3, segundo parágrafo, até um máximo de 30 dias úteis, se os adquirentes ou cedentes potenciais:
+4.
+
+A autoridade competente pode prorrogar a interrupção a que se refere o n.º 3, segundo parágrafo, até um máximo de 30 dias úteis, se os adquirentes ou cedentes potenciais:
 
 a) Estiverem situados ou sujeitos a regulação fora da União;
 
-b) Forem pessoas singulares ou coletivas não sujeitas a supervisão nos termos do presente regulamento ou da Diretiva 73/239/CEE, da Diretiva 92/49/CEE do Conselho, de 18 de junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro direto não vida ([^16^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0016)) ou das Diretivas 2002/83/CE, 2003/41/CE, 2004/39/CE, 2005/68/CE, 2006/48/CE, 2009/65/CE ou 2011/61/UE.
+b) Forem pessoas singulares ou coletivas não sujeitas a supervisão nos termos do presente regulamento ou da Diretiva 73/239/CEE, da Diretiva 92/49/CEE do Conselho, de 18 de junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro direto não vida ([^16^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0016)) ou das Diretivas 2002/83/CE, 2003/41/CE, 2004/39/CE, 2005/68/CE, 2006/48/CE, 2009/65/CE ou 2011/61/UE.
 
 5. Caso a autoridade competente, concluída a avaliação, decida opor-se ao projeto de aquisição, deve, no prazo de dois dias úteis e sem ultrapassar o prazo de avaliação, informar por escrito o adquirente potencial da sua decisão e dos motivos que a fundamentam. A autoridade competente notifica desse facto o colégio a que se refere o artigo 18.º. Sem prejuízo da legislação nacional, pode ser posta à disposição do público, a pedido do adquirente potencial, uma exposição adequada dos motivos que tenham fundamentado a decisão. No entanto, os Estados-Membros podem autorizar a autoridade competente a divulgar essa informação sem que o adquirente potencial o tenha solicitado.
 

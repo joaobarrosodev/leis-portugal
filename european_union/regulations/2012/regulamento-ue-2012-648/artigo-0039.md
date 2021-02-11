@@ -14,9 +14,11 @@
 
 7. As CCPs e os membros compensadores devem divulgar publicamente os níveis de proteção e os custos associados aos diferentes níveis de segregação por eles prestados, devendo oferecer esses serviços em condições comerciais razoáveis. Os dados referentes aos diferentes níveis de segregação devem incluir a descrição das principais implicações legais de cada um deles, incluindo informações sobre a legislação em matéria de insolvência aplicável nas jurisdições relevantes.
 
-8. As CCPs têm direito a utilizar as margens e contribuições para o fundo de proteção cobradas através de acordos de garantia financeira com constituição de penhor, na aceção do artigo 2.º, n.º 1, alínea c), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira ([^17^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0017)), desde que a utilização desses acordos esteja prevista nas suas regras de funcionamento. O membro compensador deve confirmar por escrito a sua aceitação das regras de funcionamento. A CCP deve divulgar publicamente esse direito de utilização, o qual deve ser exercido nos termos do artigo 47.º.
+8. As CCPs têm direito a utilizar as margens e contribuições para o fundo de proteção cobradas através de acordos de garantia financeira com constituição de penhor, na aceção do artigo 2.º, n.º 1, alínea c), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira ([^17^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0017)), desde que a utilização desses acordos esteja prevista nas suas regras de funcionamento. O membro compensador deve confirmar por escrito a sua aceitação das regras de funcionamento. A CCP deve divulgar publicamente esse direito de utilização, o qual deve ser exercido nos termos do artigo 47.º.
 
-9. O requisito relativo à distinção nas contas dos ativos e das posições junto da CCP é cumprido se:
+9.
+
+O requisito relativo à distinção nas contas dos ativos e das posições junto da CCP é cumprido se:
 
 a) Os ativos e as posições estiverem inscritos em contas separadas;
 

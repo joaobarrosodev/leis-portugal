@@ -1,6 +1,8 @@
 ###### Artigo 7.º — Acesso às CCPs
 
-1. As CCP que tenham sido autorizadas a compensar contratos de derivados OTC aceitam a compensação desses contratos de forma não discriminatória e transparente, inclusive no que se refere aos requisitos em matéria de garantias e às comissões de acesso, independentemente da plataforma de negociação. Isso garante, em especial, o direito das plataformas de negociação a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de:
+1.
+
+As CCP que tenham sido autorizadas a compensar contratos de derivados OTC aceitam a compensação desses contratos de forma não discriminatória e transparente, inclusive no que se refere aos requisitos em matéria de garantias e às comissões de acesso, independentemente da plataforma de negociação. Isso garante, em especial, o direito das plataformas de negociação a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de:
 
 a) Requisitos de garantias e compensação de contratos economicamente equivalentes, caso a inclusão de tais contratos no fecho e outros procedimentos de compensação de uma CCP, à luz do direito de insolvência aplicável, não ponha em perigo o funcionamento correto e ordenado, a validade ou a exequibilidade de tais procedimentos; e
 
@@ -18,4 +20,4 @@ As autoridades competentes da plataforma de negociação e da CCP só podem recu
 
 5. A ESMA resolve eventuais litígios decorrentes de diferendos entre autoridades competentes nos termos das competências que lhe são atribuídas pelo artigo 19.º do Regulamento (UE) n.º 1095/2010.
 
-6. As condições previstas no n.º 1 relativas a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de requisitos de garantias e compensação de contratos economicamente equivalentes e de recurso a margens cruzadas com contratos correlacionados compensados pela mesma CCP são especificadas mais pormenorizadamente pelas normas técnicas adotadas por força do artigo 35.º, n.º 6, alínea e), do Regulamento (UE) n.º 600/2014 ([^12^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0012)).
+6. As condições previstas no n.º 1 relativas a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de requisitos de garantias e compensação de contratos economicamente equivalentes e de recurso a margens cruzadas com contratos correlacionados compensados pela mesma CCP são especificadas mais pormenorizadamente pelas normas técnicas adotadas por força do artigo 35.º, n.º 6, alínea e), do Regulamento (UE) n.º 600/2014 ([^12^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0012)).

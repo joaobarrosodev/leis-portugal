@@ -1,8 +1,10 @@
 ###### Artigo 50.º-A — Cálculo do KCCP
 
-1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^18^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0018)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
+1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^18^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0018)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
 
-2. A CCP calcula o capital hipotético (KCCP) do seguinte modo:
+2.
+
+A CCP calcula o capital hipotético (KCCP) do seguinte modo:
 
 em que:
 
@@ -25,7 +27,9 @@ Todos os valores da fórmula do primeiro parágrafo deverão ser relativos à av
 
 3. A CCP efetua o cálculo exigido pelo n.º 2 pelo menos trimestralmente, ou com maior frequência, quando tal for exigido pelas autoridades competentes dos seus membros compensadores que sejam instituições.
 
-4. A EBA elabora projetos de normas técnicas de execução para especificar os seguintes elementos para efeitos do n.º 3:
+4.
+
+A EBA elabora projetos de normas técnicas de execução para especificar os seguintes elementos para efeitos do n.º 3:
 
 a) A frequência e as datas do cálculo estabelecido no n.º 2;
 

@@ -1,6 +1,8 @@
 ###### Artigo 4.º — Obrigação de compensação
 
-1. As contrapartes devem proceder à compensação de todos os contratos de derivados OTC englobados em qualquer classe de derivados OTC que tenha sido declarada sujeita à obrigação de compensação prevista no artigo 5.º, n.º 2, se esses contratos satisfizerem as duas condições seguintes:
+1.
+
+As contrapartes devem proceder à compensação de todos os contratos de derivados OTC englobados em qualquer classe de derivados OTC que tenha sido declarada sujeita à obrigação de compensação prevista no artigo 5.º, n.º 2, se esses contratos satisfizerem as duas condições seguintes:
 
 a) Terem sido celebrados de uma das seguintes formas:
 
@@ -34,7 +36,9 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-5. O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0010)), desde que:
+5.
+
+O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0010)), desde que:
 
 a) No caso das entidades com objeto específico de titularização, a entidade com objeto específico de titularização emita exclusivamente titularizações que preencham os requisitos do artigo 18.º e dos artigos 19.º a 22.º ou dos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 

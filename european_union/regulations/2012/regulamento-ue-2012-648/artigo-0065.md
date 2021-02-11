@@ -4,9 +4,11 @@
 
 Entende-se que uma infração foi cometida com dolo por um repositório de transações se a ESMA identificar fatores objetivos que demonstrem que o repositório de transações, ou a sua direção, agiu deliberadamente para cometer essa infração.
 
-2. Os montantes de base das coimas a que se refere o n.º 1 devem obedecer aos seguintes limites:
+2.
 
-a) Para as infrações a que se referem a alínea c) da Secção I do Anexo I, as alíneas c) a g) da Secção II do Anexo I e as alíneas a) e b) da Secção III do Anexo I, os montantes mínimo e máximo das coimas são, respetivamente, de 10 000 EUR e [**►M11**](http://publications.europa.eu/resource/celex/32019R0834) 200 000 EUR**◄**;
+Os montantes de base das coimas a que se refere o n.º 1 devem obedecer aos seguintes limites:
+
+a) Para as infrações a que se referem a alínea c) da Secção I do Anexo I, as alíneas c) a g) da Secção II do Anexo I e as alíneas a) e b) da Secção III do Anexo I, os montantes mínimo e máximo das coimas são, respetivamente, de 10 000 EUR e [**►M12**](http://publications.europa.eu/resource/celex/32019R0834) 200 000 EUR**◄**;
 
 b) Para as infrações a que se refere o anexo I, secção I, alíneas a), b) e d) a k, e secção II, alíneas a), b) e h), os montantes mínimo e máximo das coimas são, respetivamente, de 5 000 EUR e 100 000 EUR;
 

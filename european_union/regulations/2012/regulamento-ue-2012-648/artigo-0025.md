@@ -2,7 +2,9 @@
 
 1. As CCPs estabelecidas em países terceiros só podem prestar serviços de compensação a membros compensadores ou plataformas de negociação estabelecidos na União se forem reconhecidas pela ESMA.
 
-2. A ESMA, após consulta das autoridades a que se refere o n.º 3, pode reconhecer CCPs estabelecidas em países terceiros que tenham apresentado um pedido de reconhecimento para prestar determinados serviços ou exercer determinadas atividades de compensação caso:
+2.
+
+A ESMA, após consulta das autoridades a que se refere o n.º 3, pode reconhecer CCPs estabelecidas em países terceiros que tenham apresentado um pedido de reconhecimento para prestar determinados serviços ou exercer determinadas atividades de compensação caso:
 
 a) A Comissão tenha adotado um ato de execução ao abrigo do n.º 6;
 
@@ -10,11 +12,13 @@ b) A CCP esteja autorizada no país terceiro em causa e sujeita a uma supervisã
 
 c) Tenham sido celebrados acordos de cooperação nos termos do n.º 7;
 
-d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0015)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
+d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0015)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
 
 e) Não tenha sido determinado, nos termos do n.º 2-A, que a CCP seja sistemicamente importante ou suscetível de se tornar sistemicamente importante, sendo, por conseguinte, uma CCP de nível 1.
 
-2-A. A ESMA determina, após consulta ao ESRB e aos bancos centrais emissores a que se refere o n.º 3, alínea f), se uma CCP de um país terceiro é sistemicamente importante ou suscetível de se tornar sistemicamente importante para a estabilidade financeira da União ou de um ou mais dos seus Estados-Membros (CCP de nível 2), tendo em conta todos os seguintes critérios:
+2-A.
+
+A ESMA determina, após consulta ao ESRB e aos bancos centrais emissores a que se refere o n.º 3, alínea f), se uma CCP de um país terceiro é sistemicamente importante ou suscetível de se tornar sistemicamente importante para a estabilidade financeira da União ou de um ou mais dos seus Estados-Membros (CCP de nível 2), tendo em conta todos os seguintes critérios:
 
 a) A natureza, dimensão e complexidade da atividade da CCP dentro e fora da União, na medida em que a sua atividade possa ter um impacto sistémico na União ou num ou mais dos seus Estados-Membros, incluindo:
 
@@ -42,7 +46,9 @@ A Comissão adota um ato delegado nos termos do artigo 82.º a fim de especifica
 
 Sem prejuízo do resultado do processo de reconhecimento, a ESMA, após realizar a avaliação a que se refere o primeiro parágrafo, informa a CCP requerente se é considerada ou não uma CCP de nível 1 no prazo de 30 dias úteis a contar do momento em que se determinou que o pedido dessa CCP estava completo, nos termos do n.º 4, segundo parágrafo.
 
-2-B. Caso determine que uma CCP é sistemicamente importante ou suscetível de se tornar sistemicamente importante (CCP de nível 2) nos termos do n.º 2-A, a ESMA só reconhece essa CCP para efeitos da prestação de determinados serviços ou atividades de compensação se, para além das condições a que se refere o n.º 2, alíneas a) a d), estiverem preenchidas as seguintes condições:
+2-B.
+
+Caso determine que uma CCP é sistemicamente importante ou suscetível de se tornar sistemicamente importante (CCP de nível 2) nos termos do n.º 2-A, a ESMA só reconhece essa CCP para efeitos da prestação de determinados serviços ou atividades de compensação se, para além das condições a que se refere o n.º 2, alíneas a) a d), estiverem preenchidas as seguintes condições:
 
 a) A CCP cumpre, no momento do reconhecimento, e, posteriormente, de forma contínua, os requisitos estabelecidos no artigo 16.º e nos títulos IV e V. No que respeita ao cumprimento pela CCP dos artigos 41.º, 44.º, 46.º, 50.º e 54.º, a ESMA consulta os bancos centrais emissores a que se refere o n.º 3, alínea f), nos termos do procedimento estabelecido no artigo 24.º-B, n.º 1. A ESMA tem em conta, nos termos do artigo 25.º-A, a medida em que o cumprimento pela CCP desses requisitos é satisfeito pelo seu cumprimento dos requisitos comparáveis aplicáveis no país terceiro;
 
@@ -70,7 +76,9 @@ d) A CCP executou todas as medidas necessárias e estabeleceu todos os procedime
 
 e) A Comissão não adotou um ato de execução nos termos do n.º 2-C.
 
-2-C. Após consulta ao ESRB e em acordo com os bancos centrais emissores a que se refere o n.º 3, alínea f), nos termos do artigo 24.º-B, n.º 3, e de forma comensurável ao grau de importância sistémica da CCP, nos termos do n.º 2-A do presente artigo, a ESMA pode, com base numa avaliação devidamente fundamentada, concluir que determinada CCP ou alguns dos seus serviços de compensação são de uma importância sistémica tão substancial que essa CCP não deve ser reconhecida para prestar determinados serviços ou atividades de compensação. O acordo de um banco central emissor diz exclusivamente respeito à moeda que emite e não à recomendação no seu conjunto a que se refere o segundo parágrafo do presente número. Na sua avaliação, a ESMA deve também:
+2-C.
+
+Após consulta ao ESRB e em acordo com os bancos centrais emissores a que se refere o n.º 3, alínea f), nos termos do artigo 24.º-B, n.º 3, e de forma comensurável ao grau de importância sistémica da CCP, nos termos do n.º 2-A do presente artigo, a ESMA pode, com base numa avaliação devidamente fundamentada, concluir que determinada CCP ou alguns dos seus serviços de compensação são de uma importância sistémica tão substancial que essa CCP não deve ser reconhecida para prestar determinados serviços ou atividades de compensação. O acordo de um banco central emissor diz exclusivamente respeito à moeda que emite e não à recomendação no seu conjunto a que se refere o segundo parágrafo do presente número. Na sua avaliação, a ESMA deve também:
 
 a) Explicar de que modo o cumprimento das condições estabelecidas no n.º 2-B não seria suficiente para fazer face ao risco para a estabilidade financeira da União ou de um ou mais dos seus Estados-Membros;
 
@@ -106,7 +114,9 @@ c) As potenciais implicações em termos de custos para os membros compensadores
 
 O ato de execução é adotado pelo procedimento de exame a que se refere o artigo 86.º, n.º 2.
 
-3. Ao avaliar se estão reunidas as condições a que se refere o n.º 2, alíneas a) a d), a ESMA consulta:
+3.
+
+Ao avaliar se estão reunidas as condições a que se refere o n.º 2, alíneas a) a d), a ESMA consulta:
 
 a) As autoridades competentes dos Estados-Membros em que a CCP presta ou tenciona prestar serviços de compensação e que a CCP tenha escolhido;
 
@@ -128,7 +138,9 @@ A decisão de reconhecimento baseia-se nas condições estabelecidas no n.º 2 p
 
 A ESMA publica no seu sítio Web uma lista das CCPs reconhecidas nos termos do presente regulamento, indicando a sua classificação como CCPs de nível 1 ou CCPs de nível 2.
 
-5. Após consulta às autoridades e entidades a que se refere o n.º 3, a ESMA revê o reconhecimento de uma CCP estabelecida num país terceiro:
+5.
+
+Após consulta às autoridades e entidades a que se refere o n.º 3, a ESMA revê o reconhecimento de uma CCP estabelecida num país terceiro:
 
 a) Caso essa CCP tencione alargar ou reduzir a gama das suas atividades e serviços na União, devendo, nesse caso, informar a ESMA facultando-lhe todas as informações necessárias; e
 
@@ -138,7 +150,9 @@ Esta revisão é efetuada nos termos dos n.^os^ 2 a 4.
 
 Se, na sequência da revisão a que se refere o primeiro parágrafo, a ESMA concluir que uma CCP de um país terceiro que tenha sido classificada como CCP de nível 1 deve ser classificada como CCP de nível 2, fixa um período de adaptação adequado, não superior a 18 meses, durante o qual a CCP tem de cumprir os requisitos a que se refere o n.º 2-B. A ESMA pode prorrogar esse período de adaptação até um máximo de seis meses adicionais mediante pedido fundamentado da CCP ou da autoridade competente responsável pela supervisão dos membros compensadores, caso essa prorrogação se justifique por circunstâncias e implicações excecionais para os membros compensadores estabelecidos na União.
 
-6. A Comissão pode adotar um ato de execução ao abrigo do artigo 5.º do Regulamento (UE) n.º 182/2011, para determinar que:
+6.
+
+A Comissão pode adotar um ato de execução ao abrigo do artigo 5.º do Regulamento (UE) n.º 182/2011, para determinar que:
 
 a) O enquadramento legal e de supervisão de um país terceiro assegura que as CCPs autorizadas nesse país terceiro cumprem, de forma contínua, requisitos juridicamente vinculativos que são equivalentes aos estabelecidos no título IV do presente regulamento;
 
@@ -150,13 +164,17 @@ A Comissão pode subordinar a aplicação do ato de execução a que se refere o
 
 6-A. A Comissão pode adotar um ato delegado nos termos do artigo 82.º a fim de especificar mais pormenorizadamente os critérios a que se refere o n.º 6, alíneas a), b) e c).
 
-6-B. A ESMA acompanha a evolução em matéria de regulação e supervisão nos países terceiros relativamente aos quais tenham sido adotados atos de execução nos termos do n.º 6.
+6-B.
+
+A ESMA acompanha a evolução em matéria de regulação e supervisão nos países terceiros relativamente aos quais tenham sido adotados atos de execução nos termos do n.º 6.
 
 Caso a ESMA constate uma evolução em matéria de regulação ou de supervisão nesses países terceiros que possa ter impacto na estabilidade financeira da União ou de um ou mais dos seus Estados-Membros, informa sem demora o Parlamento Europeu, o Conselho, a Comissão e os membros do colégio de CCPs de países terceiros a que se refere o artigo 25.º-C. Todas essas informações são objeto de tratamento confidencial.
 
 A ESMA apresenta anualmente à Comissão e aos membros do colégio de CCPs de países terceiros a que se refere o artigo 25.º-C um relatório confidencial sobre a evolução em matéria de regulação e supervisão nos países terceiros a que se refere o primeiro parágrafo.
 
-7. A ESMA celebra acordos de cooperação efetivos com as autoridades competentes relevantes dos países terceiros cujos enquadramentos legais e de supervisão tenham sido considerados equivalentes ao presente regulamento nos termos do n.º 6. Esses acordos devem especificar pelo menos:
+7.
+
+A ESMA celebra acordos de cooperação efetivos com as autoridades competentes relevantes dos países terceiros cujos enquadramentos legais e de supervisão tenham sido considerados equivalentes ao presente regulamento nos termos do n.º 6. Esses acordos devem especificar pelo menos:
 
 a) O mecanismo de troca de informações entre a ESMA, os bancos centrais emissores a que se refere o n.º 3, alínea f), e as autoridades competentes dos países terceiros em causa, incluindo o acesso a todas as informações que a ESMA solicite respeitantes a CCPs autorizadas em países terceiros, tais como alterações significativas dos modelos e parâmetros de risco, extensão das atividades e serviços da CCP e mudanças na estrutura da conta do cliente e na utilização de sistemas de pagamento que afetem substancialmente a União;
 

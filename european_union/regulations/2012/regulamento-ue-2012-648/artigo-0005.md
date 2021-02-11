@@ -2,7 +2,9 @@
 
 1. Se uma autoridade competente autorizar uma CCP a compensar uma classe de derivados OTC nos termos do artigo 14.º ou do artigo 15.º, ou se uma classe de derivados OTC que uma CCP tencione passar a compensar for abrangida por uma autorização existente concedida nos termos do artigo 14.º ou do artigo 15.º, essa autoridade competente informa imediatamente a ESMA da referida autorização ou da classe de derivados OTC que a CCP tenciona passar a compensar.
 
-2. No prazo de seis meses a contar da receção da notificação nos termos do n.º 1 ou da conclusão de um processo de reconhecimento previsto no artigo 25.º, a ESMA deve, após consulta púbica e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, redigir e submeter à aprovação da Comissão projetos de normas técnicas de regulamentação destinadas a especificar:
+2.
+
+No prazo de seis meses a contar da receção da notificação nos termos do n.º 1 ou da conclusão de um processo de reconhecimento previsto no artigo 25.º, a ESMA deve, após consulta púbica e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, redigir e submeter à aprovação da Comissão projetos de normas técnicas de regulamentação destinadas a especificar:
 
 a) A classe de derivados OTC que deverá ser sujeita à obrigação de compensação prevista no artigo 4.º;
 
@@ -10,13 +12,15 @@ b) A data ou as datas a partir das quais a obrigação de compensação produz e
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^11^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0011)).
+Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^11^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0011)).
 
 3. Por sua própria iniciativa, e após consulta pública e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, a ESMA identifica, segundo os critérios estabelecidos no n.º 4, alíneas a), b) e c), e comunica à Comissão as classes de derivados que deverão ser sujeitas à obrigação de compensação prevista no artigo 4.º, mas em relação às quais nenhuma CCP tenha ainda obtido autorização.
 
 Na sequência daquela comunicação, a ESMA publica um convite à apresentação de propostas para a compensação das referidas classes de derivados.
 
-4. Com o objetivo último de reduzir o risco sistémico, os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea a), devem ter em conta os seguintes critérios:
+4.
+
+Com o objetivo último de reduzir o risco sistémico, os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea a), devem ter em conta os seguintes critérios:
 
 a) O grau de normalização dos termos contratuais e dos processos operacionais da classe de derivados OTC em causa;
 
@@ -32,7 +36,9 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-5. Os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea b), devem ter em conta os seguintes critérios:
+5.
+
+Os projetos de normas técnicas de regulamentação a que se refere o n.º 2, alínea b), devem ter em conta os seguintes critérios:
 
 a) O volume esperado da classe de derivados OTC em causa;
 

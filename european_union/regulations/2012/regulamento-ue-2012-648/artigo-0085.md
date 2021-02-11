@@ -2,9 +2,11 @@
 
 1. Até 18 de junho de 2024, a Comissão avalia a aplicação do presente regulamento e elabora um relatório geral. A Comissão apresenta esse relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
 
-1-A. Até 17 de junho de 2023 a ESMA apresenta à Comissão um relatório em que avalie o seguinte:
+1-A.
 
-a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0024)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
+Até 17 de junho de 2023 a ESMA apresenta à Comissão um relatório em que avalie o seguinte:
+
+a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0024)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
 
 b) O impacto do Regulamento (UE) 2019/834 na qualidade e acessibilidade dos dados comunicados aos repositórios de transações, bem como na qualidade das informações disponibilizadas pelos repositórios de transações;
 
@@ -34,7 +36,9 @@ As CCPs, os membros compensadores e os regimes relativos a planos de pensões de
 
 A Comissão deve criar um grupo de peritos composto por representantes de CCPs, membros compensadores, regimes relativos a planos de pensões e outras partes relevantes no que respeita a tais soluções técnicas, para que acompanhe os esforços envidados e avalie os progressos realizados no desenvolvimento de soluções técnicas viáveis que facilitem a compensação de tais contratos de derivados OTC pelos regimes relativos a planos de pensões, incluindo a transferência, por esses regimes, de garantias monetárias e não monetárias a título de margem de variação. Este grupo de peritos deve reunir-se, no mínimo, de seis em seis meses. Ao elaborar os relatórios previstos no primeiro parágrafo, a Comissão deve ter em conta os esforços desenvolvidos pelas CCP, pelos membros compensadores e pelos regimes relativos a planos de pensões.
 
-3. Até 18 de dezembro de 2020 a Comissão elabora um relatório no qual avalia:
+3.
+
+Até 18 de dezembro de 2020 a Comissão elabora um relatório no qual avalia:
 
 a) Se a obrigação de reportar transações nos termos do artigo 26.º do Regulamento (UE) n.º 600/2014 e do presente regulamento gera uma duplicação da obrigação de comunicação de transações de derivados que não sejam OTC e se a comunicação de transações que não sejam OTC poderá ser reduzida ou simplificada para todas as contrapartes sem perda indevida de informações;
 
@@ -44,7 +48,9 @@ c) Se as transações diretamente resultantes de serviços de redução dos risc
 
 A Comissão apresenta o relatório referido no primeiro parágrafo ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
 
-3-A. Até 18 de maio de 2020, a ESMA apresenta um relatório à Comissão. Esse relatório deve avaliar:
+3-A.
+
+Até 18 de maio de 2020, a ESMA apresenta um relatório à Comissão. Esse relatório deve avaliar:
 
 a) A coerência dos requisitos de reporte de derivados que não sejam OTC previstos no Regulamento (UE) n.º 600/2014 e no artigo 9.º do presente regulamento, tanto em termos dos elementos do contrato de derivados que são comunicados como do acesso aos dados pelas entidades relevantes e se esses requisitos devem ser alinhados;
 
@@ -60,7 +66,7 @@ ii) explicar os objetivos e o funcionamento de tais serviços de redução dos r
 
 iii) avaliar em que medida uma eventual isenção da obrigação de compensação para estes serviços desincentiva a compensação centralizada e pode conduzir as contrapartes a iludirem a obrigação de compensação;
 
-e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0025)).
+e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0025)).
 
 4. A Comissão elabora, em cooperação com os Estados-Membros e com a ESMA e depois de solicitar a avaliação do ESRB, um relatório anual de avaliação dos eventuais riscos sistémicos e das implicações dos acordos de interoperabilidade em termos de custos.
 
@@ -74,7 +80,9 @@ O ESRB fornece à Comissão a sua avaliação dos eventuais riscos sistémicos d
 
 No prazo de 12 meses a contar da transmissão do relatório a que se refere o primeiro parágrafo, a Comissão elabora um relatório sobre a aplicação das disposições desse ato de execução. A Comissão apresenta o seu relatório ao Parlamento Europeu e ao Conselho, eventualmente acompanhado de propostas adequadas.
 
-7. Até 2 de janeiro de 2023, a Comissão elabora um relatório no qual avalia a eficácia:
+7.
+
+Até 2 de janeiro de 2023, a Comissão elabora um relatório no qual avalia a eficácia:
 
 a) Das atribuições da ESMA, em especial do Comité de Supervisão das CCPs, no fomento da convergência e coerência da aplicação do presente regulamento entre as autoridades competentes a que se refere o artigo 22.º e os colégios a que se refere o artigo 18.º;
 
