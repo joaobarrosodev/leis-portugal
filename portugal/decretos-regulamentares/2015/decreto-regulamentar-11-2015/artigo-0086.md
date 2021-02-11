@@ -10,6 +10,10 @@ b) A Unidade Militar Laboratorial de Defesa Biológica e Química (UMLDBQ);
 
 c) A Unidade Militar de Medicina Veterinária (UMMV).
 
-d) O Laboratório Militar de Produtos Químicos e Farmacêuticos.
+d) (Revogada);
+
+e) O LaboratórioNacional do Medicamento, com as suas especificidades.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 13/2021 - Diário da República n.º 28/2021, Série I de 2021-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2021-156974201), em vigor a partir de 2021-02-11
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 102/2019 - Diário da República n.º 149/2019, Série I de 2019-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2019-123725410), em vigor a partir de 2019-08-07

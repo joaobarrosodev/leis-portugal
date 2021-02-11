@@ -240,6 +240,8 @@
 
 ### Capítulo X — Disposições transitórias e finais
 
+[Artigo 89.º-A — Laboratório Nacional do Medicamento](artigo-0089-a.md)
+
 [Artigo 90.º — Organização interna](artigo-0090.md)
 
 [Artigo 91.º — Cooperação institucional](artigo-0091.md)
