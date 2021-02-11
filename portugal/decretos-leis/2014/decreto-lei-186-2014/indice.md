@@ -80,6 +80,8 @@
 
 [Artigo 28.º — Disposições genéricas](artigo-0028.md)
 
+[Artigo 28.º-A — Laboratório Nacional do Medicamento](artigo-0028-a.md)
+
 ### Capítulo III — Disposições complementares e transitórias
 
 [Artigo 29.º — Símbolos e datas festivas](artigo-0029.md)
