@@ -8,13 +8,15 @@ b) Curso de empresário agrícola homologado pelo Ministério da Agricultura, Fl
 
 c) Formação agrícola de outras tipologias financiadas no âmbito do desenvolvimento rural;
 
-d) Formação com base nas unidades de formação de curta duração do referencial de formação 621312, 'Técnico/a de Produção Agropecuária', de nível 4 do Catálogo Nacional de Qualificações, constituída pelo código 7580, de 50 horas, acrescida de, alternativamente:
+d) Formação com base nas unidades de formação de curta duração do referencial de formação 621312, 'Técnico/a de Produção Agropecuária', de nível 4 do Catálogo Nacional de Qualificações, constituída pelo código 7580, de 50 horas, ou do referencial de formação 623166, 'Técnico/a de Recursos Florestais e Ambientais', de nível 4 do Catálogo Nacional de Qualificações, constituída pelo código 4436, de 50 horas, acrescidas de, alternativamente:
 
-i) 150 horas de outras unidades de formação do mesmo referencial, com exceção das que constam do anexo v da presente portaria, da qual faz parte integrante;
+i) 150 horas de outras unidades de formação dos mesmos referenciais, com exceção das que constam do anexo v da presente portaria, da qual faz parte integrante;
 
 ii) Serviço de aconselhamento agrícola obtido nos termos do n.º 7 do artigo 14.º da Portaria n.º 151/2016, de 26 de maio.
 
 2 - No caso de pessoa coletiva constituída por mais de um jovem agricultor, as exigências em termos de competências e formação tem de ser verificada em pelo menos num dos jovens agricultores que participa no capital e gestão da pessoa coletiva, em aplicação da alínea c) do n.º 1 do artigo 49.º do Regulamento Delegado (UE) n.º 639/2014, da Comissão, de 11 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 33/2021 - Diário da República n.º 29/2021, Série I de 2021-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/33-2021-157116188), em vigor a partir de 2021-02-12, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2019 - Diário da República n.º 9/2019, Série I de 2019-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/12-2019-117754021), em vigor a partir de 2019-01-15, produz efeitos a partir de 2019-01-01
 

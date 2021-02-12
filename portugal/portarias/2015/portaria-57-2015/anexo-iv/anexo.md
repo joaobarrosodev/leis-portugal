@@ -14,4 +14,6 @@ e) Ação 3.2.1 - «Investimento na exploração agrícola», no âmbito do PDR 
 
 f) Ação 3.2.2 - «Pequenos Investimentos na Exploração Agrícola», no âmbito do PDR 2020.
 
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 33/2021 - Diário da República n.º 29/2021, Série I de 2021-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/33-2021-157116188), em vigor a partir de 2021-02-12, produz efeitos a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 24-B/2016 - Diário da República n.º 29/2016, 1º Suplemento, Série I de 2016-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/24-b-2016-73576686), em vigor a partir de 2016-02-12, produz efeitos a partir de 2016-01-01

@@ -6,10 +6,6 @@
 
 [Artigo 2.º — Anexos](artigo-0002.md)
 
-[Artigo 3.º — Norma revogatória](anexo-vi/artigo-0003.md)
-
-[Artigo 4.º — Entrada em vigor](anexo-vi/artigo-0004.md)
-
 [Assinatura](assinatura.md)
 
 ## Anexo — Regulamento de aplicação do regime de pagamento base, pagamento por práticas agrícolas benéficas para o clima e para o ambiente, pagamento para os jovens agricultores, pagamento específico para o algodão e regime da pequena agricultura
@@ -20,13 +16,19 @@
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
-### Capítulo II — Requisitos mínimos, agricultor ativo e redução de pagamentos
+[Artigo 2.º-A — Flexibilidade entre pilares](anexo/artigo-0002-a.md)
+
+### Capítulo II — Requisitos mínimos, agricultor ativo, redução de pagamentos e convergência
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 33/2021 - Diário da República n.º 29/2021, Série I de 2021-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/33-2021-157116188), em vigor a partir de 2021-02-12, produz efeitos a partir de 2021-01-01
 
 [Artigo 3.º — Requisitos mínimos para a concessão de pagamento diretos](anexo/artigo-0003.md)
 
 [Artigo 4.º — Agricultor ativo](anexo/artigo-0004.md)
 
 [Artigo 5.º — Redução de pagamentos](anexo/artigo-0005.md)
+
+[Artigo 5.º-A — Valor dos direitos ao pagamento base e convergência](anexo/artigo-0005-a.md)
 
 ### Capítulo III — Regime de pagamento base
 
@@ -118,10 +120,14 @@
 
 [Anexo II — (a que se refere o n.º 2 do artigo 15.º)](anexo-ii/anexo.md)
 
-[Anexo III — Tabela de conversão em cabeças normais (CN)](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o n.º 11 do artigo 13.º)](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o n.º 6 do artigo 26.º)](anexo-iv/anexo.md)
 
 [Anexo V — Referenciais de formação excluída](anexo-v/anexo.md)
 
 [Anexo VI — Lista das espécies de plantas melíferas](anexo-vi/anexo.md)
+
+[Artigo 3.º — Norma revogatória](anexo-vi/artigo-0003.md)
+
+[Artigo 4.º — Entrada em vigor](anexo-vi/artigo-0004.md)
