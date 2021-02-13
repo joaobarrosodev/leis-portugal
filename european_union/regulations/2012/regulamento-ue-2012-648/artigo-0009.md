@@ -82,7 +82,7 @@ c) A periodicidade das comunicações;
 
 d) A data até à qual os contratos de derivados devem ser comunicados.
 
-Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^13^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0013)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
+Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^13^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0013)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
 
 A ESMA apresenta esses projetos de normas técnicas de execução à Comissão até 18 de junho de 2020.
 

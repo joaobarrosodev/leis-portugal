@@ -12,7 +12,7 @@ b) A CCP esteja autorizada no país terceiro em causa e sujeita a uma supervisã
 
 c) Tenham sido celebrados acordos de cooperação nos termos do n.º 7;
 
-d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0015)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
+d) A CCP esteja estabelecida ou autorizada num país terceiro cujo regime nacional anti-branqueamento de capitais e de combate ao financiamento do terrorismo não seja considerado pela Comissão, nos termos da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0015)), como tendo deficiências estratégicas que constituam uma séria ameaça para o sistema financeiro da União Europeia;
 
 e) Não tenha sido determinado, nos termos do n.º 2-A, que a CCP seja sistemicamente importante ou suscetível de se tornar sistemicamente importante, sendo, por conseguinte, uma CCP de nível 1.
 

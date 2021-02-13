@@ -6,7 +6,7 @@
 
 Até 17 de junho de 2023 a ESMA apresenta à Comissão um relatório em que avalie o seguinte:
 
-a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0024)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
+a) O impacto do Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0024)) no nível de compensação pelas contrapartes financeiras e não financeiras e na distribuição da compensação no interior de cada categoria de contrapartes financeiras, em especial no que diz respeito às contrapartes financeiras com um volume de atividade limitado em derivados OTC e no que diz respeito à adequação dos limiares de compensação a que se refere o artigo 10.º, n.º 4;
 
 b) O impacto do Regulamento (UE) 2019/834 na qualidade e acessibilidade dos dados comunicados aos repositórios de transações, bem como na qualidade das informações disponibilizadas pelos repositórios de transações;
 
@@ -66,7 +66,7 @@ ii) explicar os objetivos e o funcionamento de tais serviços de redução dos r
 
 iii) avaliar em que medida uma eventual isenção da obrigação de compensação para estes serviços desincentiva a compensação centralizada e pode conduzir as contrapartes a iludirem a obrigação de compensação;
 
-e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0025)).
+e) Se a lista de instrumentos financeiros que são considerados de elevada liquidez, com riscos de crédito e de mercado mínimos, nos termos do artigo 47.º, poderá ser alargada e se esta lista poderá incluir um ou mais fundos do mercado monetário autorizados nos termos do Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho ([^25^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0025)).
 
 4. A Comissão elabora, em cooperação com os Estados-Membros e com a ESMA e depois de solicitar a avaliação do ESRB, um relatório anual de avaliação dos eventuais riscos sistémicos e das implicações dos acordos de interoperabilidade em termos de custos.
 

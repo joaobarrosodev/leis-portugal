@@ -1,6 +1,6 @@
 ###### Artigo 86.º — Comité
 
-1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão ([^26^](http://publications.europa.eu/resource/cellar/c3aca514-7cf7-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0026)). Esse comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
+1. A Comissão é assistida pelo Comité Europeu dos Valores Mobiliários criado pela Decisão 2001/528/CE da Comissão ([^26^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0026)). Esse comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011.
 
 2. Sempre que se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 

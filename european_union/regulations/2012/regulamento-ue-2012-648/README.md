@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-07-27 | Regulamento (UE) n. ° 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012 |
 | 2020-06-18 | REGULAMENTO (UE) N. o 575/2013 e mais 11 atos |
 | 2021-02-11 | REGULAMENTO DELEGADO (UE) 2019/460 e mais 1 ato |
+| 2021-02-13 | REGULAMENTO (UE) 2021/168 |
