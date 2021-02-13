@@ -2,7 +2,9 @@
 
 1. O presente regulamento aplica-se à elaboração de índices de referência, ao fornecimento de dados de cálculo para os índices de referência e à utilização de índices de referência na União.
 
-2. O presente regulamento não se aplica:
+2.
+
+O presente regulamento não se aplica:
 
 a) Aos bancos centrais;
 
@@ -22,4 +24,6 @@ i) são referenciados por instrumentos financeiros cuja admissão à negociaçã
 
 ii) o valor nocional total dos instrumentos financeiros que os referenciam não excede 100 milhões de EUR;
 
-h) Aos elaboradores de índices que elaboram um índice mas não tenham conhecimento, ou não é razoável que pudessem ter tido conhecimento, de que esse índice é utilizado para os fins referidos no artigo 3.º, n.º 1, ponto 3.
+h) Aos elaboradores de índices que elaboram um índice mas não tenham conhecimento, ou não é razoável que pudessem ter tido conhecimento, de que esse índice é utilizado para os fins referidos no artigo 3.º, n.º 1, ponto 3;
+
+i) Um índice de referência de taxas de câmbio à vista que tenha sido designado pela Comissão nos termos do artigo 18.º-A, n.º 1.

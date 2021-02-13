@@ -1,6 +1,8 @@
 ###### Artigo 54.º — Revisão
 
-1. Até 1 de janeiro de 2020, a Comissão examina e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre o presente regulamento e, em particular, sobre:
+1.
+
+Até 1 de janeiro de 2020, a Comissão examina e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre o presente regulamento e, em particular, sobre:
 
 a) O funcionamento e a eficácia dos índices de referência críticos e do regime de administração obrigatória e de contribuição obrigatória nos termos dos artigos 20.º, 21.º e 23.º, e sobre a definição de índices de referência críticos na aceção do artigo 3.º, n.º 1, ponto 25;
 
@@ -16,4 +18,6 @@ c) O funcionamento e a eficácia do artigo 19.º, n.º 2, e, em especial, o âmb
 
 5. Antes de 31 de dezembro de 2022, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre o impacto do presente regulamento e a viabilidade dos «índices de referência ESG», tendo em conta o caráter evolutivo dos indicadores de sustentabilidade e os métodos utilizados para os medir. O relatório deve ser acompanhado, se for caso disso, de uma proposta legislativa.
 
-6. Até 1 de abril de 2020, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho sobre o impacto do presente regulamento no funcionamento na União dos índices de referência de países terceiros, incluindo sobre o recurso dos administradores de índices de referência de países terceiros à validação, reconhecimento ou equivalência, e sobre potenciais deficiências do quadro atual. O referido relatório analisa as consequências da aplicação do artigo 51.º, n.^os^ 4-A, 4-B e 4-C, aos administradores de índices de referência da União e de países terceiros, nomeadamente em termos de condições de concorrência equitativas. Esse relatório avalia, em particular, a necessidade de alterar o presente regulamento e, se necessário, é acompanhado de uma proposta legislativa.
+6. Até 15 de junho de 2023, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre o âmbito de aplicação do presente regulamento, em especial no que diz respeito à continuação da utilização, por parte das entidades supervisionadas, dos índices de referência de países terceiros e às potenciais deficiências do regime atual. Esse relatório deve avaliar, em especial, se é necessário alterar o presente regulamento a fim de limitar o seu âmbito de aplicação à elaboração de determinados tipos de índices de referência ou à elaboração de índices de referência amplamente utilizados na União e deve ser acompanhado, se for caso disso, de uma proposta legislativa.
+
+7. A Comissão fica habilitada a adotar um ato delegado nos termos do artigo 49.º, até 15 de junho de 2023, a fim de prorrogar o período de transição a que se refere o artigo 51.º, n.º 5, até 31 de dezembro de 2025, o mais tardar, se o relatório a que se refere o n.º 6 do presente artigo demonstrar que, caso contrário, a utilização na União de determinados índices de referência de países terceiros por entidades supervisionadas ficaria significativamente comprometida ou constituiria uma ameaça para a estabilidade financeira.
