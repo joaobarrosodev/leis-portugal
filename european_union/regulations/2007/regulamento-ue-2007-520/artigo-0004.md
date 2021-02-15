@@ -4,6 +4,4 @@ Para efeitos do presente regulamento, são aplicáveis as seguintes definições
 
 2) Zona 2
 
-3) Zona 3
-
 4) Zona 4

@@ -70,24 +70,6 @@
 
 [Artigo 20.º — Tartarugas marinhas](artigo-0020.md)
 
-## TÍTULO IV
-
-### MEDIDAS TÉCNICAS APLICÁVEIS NA ZONA 3
-
-[Artigo 21.º — Transbordo](artigo-0021.md)
-
-[Artigo 22.º — Limitação do número de navios](artigo-0022.md)
-
-[Artigo 23.º — Protecção dos golfinhos](artigo-0023.md)
-
-[Artigo 24.º — Pedidos de LMG](artigo-0024.md)
-
-[Artigo 25.º — Repartição dos LMG](artigo-0025.md)
-
-[Artigo 26.º — Protecção de outras espécies não alvo](artigo-0026.md)
-
-[Artigo 27.º — Tartarugas marinhas](artigo-0027.md)
-
 ## TÍTULO V
 
 ### MEDIDAS TÉCNICAS APLICÁVEIS NA ZONA 4
@@ -116,6 +98,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d747fb9a-cb2c-4d5c-8599-bc26c7355386.0015.02/DOC_1#src.E0001)) JO L 348 de 30.12.2005, p. 28.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/d747fb9a-cb2c-4d5c-8599-bc26c7355386.0015.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
+> ([^1^](http://publications.europa.eu/resource/cellar/92c63573-7080-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
