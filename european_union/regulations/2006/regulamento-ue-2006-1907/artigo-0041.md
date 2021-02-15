@@ -1,6 +1,8 @@
 ###### Artigo 41.º — Verificação da conformidade dos registos
 
-1. A Agência pode examinar qualquer registo com o objectivo de verificar qualquer dos seguintes pontos:
+1.
+
+A Agência pode examinar qualquer registo com o objectivo de verificar qualquer dos seguintes pontos:
 
 a) As informações constantes do ou dos dossiês técnicos apresentados nos termos do artigo 10.º satisfazem os requisitos dos artigos 10.º, 12.º e 13.º e dos Anexos III e VI e X;
 
@@ -16,7 +18,9 @@ d) A objectividade da ou das explicações apresentadas em conformidade com o n.
 
 4. O registante deve apresentar à Agência as informações exigidas no prazo estabelecido.
 
-5. [**►M56**](http://publications.europa.eu/resource/celex/32020R0507) Para verificar a conformidade dos dossiês de registo com o presente regulamento, a Agência seleciona, até 31 de dezembro de 2023, uma percentagem desses dossiês não inferior a 20 % da totalidade dos dossiês recebidos para registos em gamas de tonelagem de 100 toneladas ou mais por ano.
+5.
+
+[**►M57**](http://publications.europa.eu/resource/celex/32020R0507) Para verificar a conformidade dos dossiês de registo com o presente regulamento, a Agência seleciona, até 31 de dezembro de 2023, uma percentagem desses dossiês não inferior a 20 % da totalidade dos dossiês recebidos para registos em gamas de tonelagem de 100 toneladas ou mais por ano.
 
 Até 31 de dezembro de 2027, a Agência seleciona também uma percentagem não inferior a 20 % da totalidade dos dossiês recebidos para registos em gamas de tonelagem inferiores a 100 toneladas por ano.
 

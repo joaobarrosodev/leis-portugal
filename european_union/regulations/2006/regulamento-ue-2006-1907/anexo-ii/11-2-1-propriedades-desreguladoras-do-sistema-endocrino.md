@@ -1,3 +1,0 @@
-### 11.2.1. Propriedades desreguladoras do sistema endócrino
-
-Devem ser fornecidas informações sobre os efeitos adversos para a saúde causados pelas propriedades desreguladoras do sistema endócrino, caso estejam disponíveis, relativas às substâncias identificadas como apresentando propriedades desreguladoras do sistema endócrino na subsecção 2.3. Estas informações consistem em resumos sucintos das informações decorrentes da aplicação dos critérios de avaliação estabelecidos nos regulamentos correspondentes [(CE) n.º 1907/2006, (UE) 2017/2100 e (UE) 2018/605], que são importantes para avaliar as propriedades desreguladoras do sistema endócrino para a saúde humana.
