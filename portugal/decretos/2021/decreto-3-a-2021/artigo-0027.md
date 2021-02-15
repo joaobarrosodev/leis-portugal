@@ -73,3 +73,5 @@ a) É dispensada a participação das forças policiais nas intervenções neces
 b) Os trabalhadores ou agentes que desempenhem funções no domínio da gestão e da operação da segurança e integridade das redes e serviços de comunicações eletrónicas ficam autorizados, para assegurar intervenções necessárias à continuidade dos serviços críticos e às necessidades dos clientes prioritários, a circular livremente por todo o território nacional, incluindo nas zonas que venham a ser decretadas como de acesso restrito.
 
 15 - Nos casos previstos na alínea b) do número anterior, as empresas que oferecem redes de comunicações públicas ou serviços de comunicações eletrónicas acessíveis ao público devem, no prazo de 15 dias a contar da cessação de vigência do presente decreto, comunicar às entidades competentes a realização de obras para a construção de infraestruturas aptas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591), em vigor a partir de 2021-02-15
