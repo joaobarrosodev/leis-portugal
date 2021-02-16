@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Alteração à Portaria n.º 2/2020, de 10 de janeiro](artigo-0002.md)
 
-[Artigo 3.º — Dispensa transitória de declaração médica quanto a consentimento da pessoa cuidada](artigo-0003.md)
+[Artigo 3.º — Dispensa transitória de documentos](artigo-0003.md)
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
+
+[Assinatura](assinatura.md)

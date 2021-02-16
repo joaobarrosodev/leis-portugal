@@ -1,7 +1,9 @@
-###### Artigo 3.º — Dispensa transitória de declaração médica quanto a consentimento da pessoa cuidada
+###### Artigo 3.º — Dispensa transitória de documentos
 
-1 - Até 31 de dezembro de 2020, para efeitos da alínea b) do n.º 2 do artigo 7.º da Portaria n.º 2/2020, os pedidos podem ser apresentados e deferidos apenas com a apresentação da declaração de consentimento informado assinada pela pessoa cuidada.
+1 - Até 30 de junho de 2021, para efeitos da alínea b) do n.º 2 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, os requerimentos do reconhecimento do Estatuto do Cuidador Informal podem ser apresentados e decididos apenas com a apresentação da declaração de consentimento informado assinada pela pessoa cuidada.
 
-2 - Para efeito do número anterior, é concedido um prazo de 90 dias, a contar da data de deferimento, para apresentação da declaração médica prevista na alínea b) do n.º 2 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, sob pena da caducidade.
+2 - Até 30 de junho de 2021, para efeitos do n.º 4 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, os requerimentos do reconhecimento do Estatuto do Cuidador Informal podem ser apresentados e decididos sem os documentos comprovativos da propositura da ação de acompanhamento.
 
-> Nota: [Artigo 3.º, Portaria n.º 202/2021 - Diário da República n.º 188/2021, Série I de 2021-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/202-2021-171942717) A presente portaria aplica-se aos processos que se encontram a aguardar a entrega dos documentos a que faz referência o artigo 3.º da Portaria n.º 256/2020, de 28 de outubro.
+3 - Para efeito dos números anteriores, é concedido um prazo de 180 dias, a contar da data de deferimento, para apresentação dos documentos previstos na alínea b) do n.º 2 e no n.º 4 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, sob pena de caducidade.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 37/2021 - Diário da República n.º 31/2021, Série I de 2021-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/37-2021-157362797), em vigor a partir de 2021-02-16, produz efeitos a partir de 2021-01-01
