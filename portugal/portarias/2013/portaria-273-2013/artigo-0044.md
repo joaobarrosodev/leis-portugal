@@ -1,7 +1,9 @@
 ###### Artigo 44.º — Pedido de licenciamento
 
-1 - O pedido ou renovação de licenciamento para as profissões reguladas de diretor de segurança e segurança privado é feito através da apresentação de requerimento de modelo próprio junto da Direção Nacional da PSP, dirigido ao diretor nacional, devidamente instruído com os elementos e documentos comprovativos dos requisitos aplicáveis previstos no artigo 22.º da Lei n.º 34/2013, de 16 de maio, sem prejuízo do seu envio por via eletrónica pelo SIGESP.
+1 - O pedido ou renovação de licenciamento para as profissões reguladas de pessoal de segurança privada é feito através da apresentação de requerimento de modelo próprio junto da Direção Nacional da PSP, dirigido ao diretor nacional, devidamente instruído com os elementos e documentos comprovativos dos requisitos aplicáveis previstos no artigo 22.º da Lei n.º 34/2013, de 16 de maio, sem prejuízo do seu envio por via eletrónica pelo SIGESP.
 
 2 - Com a apresentação do pedido é devido o pagamento da taxa correspondente.
 
-3 - O tratamento de dados pessoais processa-se em cumprimento das condições previstas na legislação especial prevista no n.º 3 do artigo 56.º da Lei n.º 34/2013, de 16 de maio, e às regras previstas na Lei de Proteção de Dados Pessoais.
+3 - O tratamento de dados pessoais processa-se em cumprimento das condições previstas na legislação especial prevista no n.º 4 do artigo 56.º da Lei n.º 34/2013, de 16 de maio, e não prejudica a aplicação do regime jurídico em matéria de proteção de dados pessoais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

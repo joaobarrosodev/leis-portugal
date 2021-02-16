@@ -4,7 +4,7 @@
 
 a) Ter o formato de colete ou anorak, a usar de acordo com as condições climatéricas, devendo para a chuva ter o nível de proteção adequado de acordo com a EN 343;
 
-b) Possuir nas costas e frente a palavra «ASSISTENTE», em letras maiúsculas, e numeração sequencial com visibilidade a longa distância;
+b) Possuir nas costas e frente a inscrição «ASSISTENTE», em letras maiúsculas, e um número único que permita identificar cada utilizador, com visibilidade a longa distância;
 
 c) Não ter qualquer publicidade, exceto a designação da entidade e respetivos símbolos, marcas ou logótipos aprovados;
 
@@ -12,4 +12,6 @@ d) Ser em material de alta visibilidade, cumprindo os requisitos mínimos corres
 
 e) Ser em cor amarelo ou laranja.
 
-2 - A sobreveste a utilizar pelo coordenador de segurança deve ter as características referidas nas alíneas a), c) a e) do número anterior e possuir nas costas e frente a inscrição «COORDENADOR DE SEGURANÇA».
+2 - A sobreveste a utilizar pelo coordenador de segurança deve ter as características referidas nas alíneas a), c) e e) do número anterior e possuir, nas costas e frente, a inscrição «COORDENADOR», em letras maiúsculas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

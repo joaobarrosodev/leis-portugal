@@ -7,3 +7,5 @@
 3 - O disposto no número anterior apenas se aplica ao cartão profissional correspondente à especificidade de funções previstas no contrato de trabalho.
 
 4 - O registo do contrato de trabalho a que se refere o número anterior pode ocorrer simultaneamente com o processo de emissão ou renovação do cartão profissional.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

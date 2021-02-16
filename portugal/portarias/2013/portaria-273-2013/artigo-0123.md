@@ -5,3 +5,5 @@
 2 - Os cartões profissionais referidos no número anterior podem, a requerimento do seu titular, e desde que dentro da sua validade, ser substituídos pela Direção Nacional da PSP mediante pagamento das taxas correspondentes à sua emissão.
 
 3 - O pessoal de vigilância titular de cartão profissional válido, sem vínculo laboral a qualquer entidade de segurança privada para a respetiva especialidade deve, no prazo de 6 meses a contar da data de entrada em vigor da Lei n.º 34/2013, de 16 de maio, proceder à sua entrega na Direção Nacional da PSP.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Divulgação e publicidade
 
-1 - A Direção Nacional da PSP assegura na sua página oficial a divulgação das entidades de segurança privada e entidades formadoras autorizadas, por tipo de serviços.
+1 - A Direção Nacional da PSP assegura na sua página oficial a divulgação das empresas de segurança privada, entidades com serviços internos de autoproteção, entidades consultoras e entidades formadoras autorizadas, por tipo de serviços.
 
 2 - Para efeitos do n.º 5 do artigo 51.º da Lei n.º 34/2013, de 16 de maio, a publicitação de alvarás, licenças, autorizações e respetivos averbamentos, compreende a seguinte informação:
 
@@ -14,4 +14,6 @@ d) Serviços autorizados;
 
 e) Número, tipo e validade do alvará, licença ou autorização;
 
-3 - Após a emissão de uma autorização de entidade formadora, a Direção Nacional da PSP deve disponibilizar à entidade autorizada o logótipo de entidade certificada, bem como as regras de utilização que esta deve adotar na sua publicidade.
+3 - Após a emissão do título habilitante, a Direção Nacional da PSP deve disponibilizar à entidade o logótipo de certificação, bem como as regras de utilização que esta deve adotar na sua publicidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

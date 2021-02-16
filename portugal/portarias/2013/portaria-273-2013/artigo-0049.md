@@ -7,3 +7,5 @@
 3 - O disposto no número anterior apenas se aplica ao cartão profissional correspondente à especificidade de funções previstas no contrato de trabalho apresentado ou registado.
 
 4 - A entrega na Direção Nacional da PSP do cartão profissional nos termos previstos no n.º 7 do artigo 27.º da Lei n.º 34/2013, de 16 de maio, é efetuada por correio registado ou presencialmente, sendo emitido comprovativo.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

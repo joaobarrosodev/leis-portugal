@@ -1,6 +1,6 @@
 ###### Artigo 85.º — Comunicação e registo
 
-1 - A autorização a que se refere o n.º 2 do artigo 32.º da Lei n.º 34/2013, de 16 de maio, é comunicada à Direção Nacional por via eletrónica e compreende os seguintes elementos:
+1 - A autorização da entidade patronal a que se refere o n.º 2 do artigo 32.º da Lei n.º 34/2013, de 16 de maio, é comunicada à Direção Nacional por via eletrónica e compreende os seguintes elementos:
 
 a) Nome do segurança privado autorizado;
 
@@ -22,4 +22,12 @@ h) Prazo de validade da autorização.
 
 3 - A caducidade, suspensão ou cancelamento do cartão profissional determina a caducidade imediata da autorização.
 
-4 - O disposto nos números anteriores não prejudica a aplicação do regime geral em matéria de proteção de dados previsto na Lei n.º 67/98, de 26 de outubro.
+4 - A autorização da entidade contratante do serviço, a que se refere o n.º 2 do artigo 32.º da Lei n.º 34/2013, de 16 de maio, é comunicada à Direção Nacional por via eletrónica e compreende os seguintes elementos:
+
+a) Nome e NIF ou NIPC da entidade contratante;
+
+b) Duração da prestação de serviços;
+
+c) Autorização expressa para utilização de porte de arma.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

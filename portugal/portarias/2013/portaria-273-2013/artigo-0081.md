@@ -8,4 +8,6 @@
 
 4 - Os canídeos devem ser sempre conduzidos à trela que não pode exceder 2,5 m e utilizar açaime funcional.
 
-5 - As entidades de segurança privada que utilizem canídeos devem garantir que os mesmos são recolhidos em instalações adequadas.
+5 - As empresas de segurança privada e as entidades que organizam serviços internos de autoproteção que utilizem canídeos devem garantir que os mesmos são recolhidos em instalações adequadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

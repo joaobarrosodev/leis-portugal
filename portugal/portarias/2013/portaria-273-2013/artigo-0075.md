@@ -1,6 +1,6 @@
 ###### Artigo 75.º — Regulamento interno
 
-1 - A entidade formadora deve elaborar e disponibilizar o regulamento interno a que se refere a alínea d) do n.º 1 do artigo 46.º da Lei n.º 34/2013, de 16 de maio, que contemple as regras de funcionamento aplicáveis à sua atividade formativa, que refiram com clareza os seguintes elementos:
+1 - A entidade formadora deve elaborar e disponibilizar o regulamento interno a que se refere a alínea e) do n.º 1 do artigo 46.º da Lei n.º 34/2013, de 16 de maio, que contemple as regras de funcionamento aplicáveis à sua atividade formativa, que refiram com clareza os seguintes elementos:
 
 a) Requisitos de acesso e formas de inscrição;
 
@@ -18,4 +18,6 @@ g) Procedimento de tratamento de reclamações.
 
 2 - No caso de formação a distância, o regulamento deve ainda regular os serviços pedagógicos e as atividades desempenhadas pelos tutores, bem como o trabalho individual e em equipa dos formandos, caso se aplique.
 
-3 - A entidade formadora deve assegurar a divulgação do regulamento, nomeadamente, a sua acessibilidade no local de atendimento.
+3 - A entidade formadora deve assegurar a divulgação do regulamento, nomeadamente, através da sua disponibilização no local de atendimento, nas salas de formação averbadas e, quando exista, no sítio da Internet da entidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16

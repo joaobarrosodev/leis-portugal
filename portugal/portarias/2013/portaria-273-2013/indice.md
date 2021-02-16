@@ -6,15 +6,17 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Definições](artigo-0002.md)
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
-[Artigo 3.º — Âmbito de aplicação](artigo-0003.md)
+[Artigo 3.º — Definições](artigo-0003.md)
 
 [Artigo 4.º — Sistema Integrado de Gestão de Segurança Privada (SIGESP)](artigo-0004.md)
 
 [Artigo 5.º — Informação de apoio](artigo-0005.md)
 
-### Capítulo II — Requisitos mínimos das entidades de segurança privada
+### Capítulo II — Requisitos mínimos de segurança
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 292/2020 - Diário da República n.º 245/2020, Série I de 2020-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424), em vigor a partir de 2021-02-16
 
 #### Secção I — Empresas de segurança privada
 
@@ -238,7 +240,7 @@
 
 [Artigo 92.º — Centros comerciais e grandes superfícies comerciais](artigo-0092.md)
 
-[Artigo 93.º — Diretor ou responsável de segurança](artigo-0093.md)
+[Artigo 93.º — Responsável pela segurança](artigo-0093.md)
 
 [Artigo 94.º — Central de controlo](artigo-0094.md)
 
@@ -294,7 +296,9 @@
 
 [Artigo 112.º — Aprovação de material e equipamento de segurança](artigo-0112.md)
 
-[Artigo 113.º — Certificado de instalação](artigo-0113.md)
+[Artigo 113.º — Declaração de instalação](artigo-0113.md)
+
+[Artigo 113.º-A — Controlo de lotação](artigo-0113-a.md)
 
 ### Capítulo XI — Disposições finais e transitórias
 
