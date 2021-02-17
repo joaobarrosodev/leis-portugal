@@ -24,13 +24,19 @@
 
 [Artigo 8.º — Beneficiários](artigo-0008.md)
 
+[Artigo 9.º — Financiamento](artigo-0009.md)
+
 #### Secção II — Financiamento
 
-[Artigo 9.º — Financiamento](artigo-0009.md)
+##### Subsecção I — Taxas e receitas dos organismos nacionais competentes
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
 
 [Artigo 10.º — Taxas](artigo-0010.md)
 
 [Artigo 10.º-A — Auditorias e revisão da liquidação](artigo-0010-a.md)
+
+[Artigo 10.º-B — Liquidação oficiosa](artigo-0010-b.md)
 
 [Artigo 11.º — Liquidação](artigo-0011.md)
 
@@ -44,13 +50,25 @@
 
 [Artigo 14.º — Investimento dos operadores de televisão no fomento e desenvolvimento da arte cinematográfica e do setor audiovisual](artigo-0014.md)
 
-[Artigo 15.º — Investimento do setor da distribuição na produção cinematográfica e audiovisual](artigo-0015.md)
+##### Subsecção II — Investimento enquadrado
+
+> Aditado pelo/a Artigo 8.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
+
+[Artigo 14.º-A — Obrigações de investimento](artigo-0014-a.md)
+
+[Artigo 14.º-B — Investimento dos operadores de televisão](artigo-0014-b.md)
+
+[Artigo 15.º — Investimento dos distribuidores cinematográficos e dos editores de videogramas](artigo-0015.md)
 
 [Artigo 16.º — Investimento dos operadores de serviços audiovisuais a pedido](artigo-0016.md)
+
+[Artigo 16.º-A — Proveitos relevantes](artigo-0016-a.md)
 
 [Artigo 17.º — Investimento dos exibidores](artigo-0017.md)
 
 #### Secção III — Da distribuição, exibição e difusão cinematográfica e audiovisual
+
+[Artigo 17.º-A — Fiscalização, liquidação, pagamento e cobrança coerciva](artigo-0017-a.md)
 
 [Artigo 18.º — Acesso aos mercados da distribuição, exibição e difusão](artigo-0018.md)
 
@@ -89,3 +107,5 @@
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

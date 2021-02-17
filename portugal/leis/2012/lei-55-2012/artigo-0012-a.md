@@ -6,4 +6,6 @@
 
 3 - A transferência a que se referem os números anteriores é precedida de portaria dos membros do Governo responsáveis pelas áreas das finanças e das comunicações, a qual fixa o montante exato a transferir em cada ano.
 
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298)
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 28/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708), em vigor a partir de 2014-05-20, produz efeitos a partir de 2014-01-01

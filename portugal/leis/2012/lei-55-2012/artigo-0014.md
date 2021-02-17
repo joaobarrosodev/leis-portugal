@@ -18,4 +18,6 @@
 
 9 - Ficam excluídos das obrigações de investimento previstas no presente artigo os operadores de televisão cujos serviços de programas incluam exclusivamente obras de natureza pornográfica.
 
+> Revogado pelo/a Artigo 10.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708), em vigor a partir de 2014-05-20, produz efeitos a partir de 2014-01-01

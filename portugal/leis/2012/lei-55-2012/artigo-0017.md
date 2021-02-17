@@ -16,4 +16,6 @@ b) 2,5 %, que constituem receita gerida pelo exibidor com expressão contabilís
 
 6 - Os montantes referidos na alínea b) do n.º 2 que não sejam afetos às finalidades previstas, no ano civil da retenção ou ano seguinte, são entregues, por cada exibidor, ao ICA, I. P., em janeiro do ano seguinte, constituindo receita própria deste organismo.
 
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298)
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2014 - Diário da República n.º 95/2014, Série I de 2014-05-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708), em vigor a partir de 2014-05-20, produz efeitos a partir de 2014-01-01
