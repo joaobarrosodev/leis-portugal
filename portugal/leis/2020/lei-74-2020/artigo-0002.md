@@ -290,7 +290,7 @@ a) Incitar à violência ou ao ódio contra grupos de pessoas ou membros desses 
 
 b) Incitar publicamente à prática de infrações terroristas previstas e punidas na Lei n.º 52/2003, de 22 de agosto.
 
-3 - Não é permitida a emissão televisiva de programas suscetíveis de prejudicar manifesta, séria e gravemente a livre formação da personalidade de crianças e jovens ou a sua imagem e reserva da intimidade da vida privada e familiar, designadamente os que contenham pornografia ou violência gratuita, nos serviços de programas de acesso.
+3 - Não é permitida a emissão televisiva de programas suscetíveis de prejudicar manifesta, séria e gravemente a livre formação da personalidade de crianças e jovens ou a sua imagem e reserva da intimidade da vida privada e familiar, designadamente os que contenham pornografia ou violência gratuita, nos serviços de programas de acesso não condicionado.
 
 4 - ...
 
@@ -362,7 +362,7 @@ b) Difundir informações com particular interesse para o âmbito geográfico da
 
 c) Promover os valores característicos das culturas regionais ou locais.
 
-4 - Constituem obrigações dos serviços de programas temáticos, atendendo à sua natureza, as alíneas a), b) e g) e, independentemente da sua natureza, as alíneas c), d), g) e i) do n.º 2.
+4 - Constituem obrigações dos serviços de programas temáticos, atendendo à sua natureza, as alíneas a), b) e h) e, independentemente da sua natureza, as alíneas c), d), g) e i) do n.º 2.
 
 5 - (Revogado.)
 
@@ -629,3 +629,5 @@ Artigo 93.º
 2 - Compete à ERC a instrução dos processos de contraordenação e ao Conselho Regulador a aplicação das coimas correspondentes.
 
 3 - ...»
+
+> Retificado pelo/a [Declaração de Retificação n.º 2-A/2021 - Diário da República n.º 11/2021, 1º Suplemento, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243), em vigor a partir de 2021-02-17

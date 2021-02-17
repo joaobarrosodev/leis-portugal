@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-11-19 | Lei n.º 74/2020 |
+| 2021-02-17 | Declaração de Retificação n.º 2-A/2021 |

@@ -98,7 +98,7 @@ Artigo 16.º-A
 
 Proveitos relevantes
 
-1 - Caso não seja possível apurar o valor dos proveitos relevantes dos operadores de serviços audiovisuais a pedido por subscrição, para efeitos de aplicação da taxa prevista no n.º 4 do artigo 10.º, presume-se que o valor anual da taxa é de 1 000 000 (euro).
+1 - Caso não seja possível apurar o valor dos proveitos relevantes dos operadores de serviços audiovisuais a pedido por subscrição, para efeitos de aplicação da taxa prevista no n.º 5 do artigo 10.º, presume-se que o valor anual da taxa é de 1 000 000 (euro).
 
 2 - Caso não seja possível apurar o valor dos proveitos relevantes dos operadores, para efeitos de obrigações de investimento prevista nos artigos 14.º-A a 16.º, o valor anual de investimento é fixado em 4 000 000 (euro).
 
@@ -114,7 +114,7 @@ Artigo 17.º-A
 
 Fiscalização, liquidação, pagamento e cobrança coerciva
 
-1 - Sem prejuízo do disposto na presente lei ou em diploma complementar, à liquidação dos montantes previstos no n.º 7 do artigo 14.º-B, no n.º 6 do artigo 15.º, no n.º 4 do artigo 16.º e no n.º 6 do artigo 17.º, é subsidiariamente aplicável o disposto na lei geral tributária e no Código de Procedimento e de Processo Tributário.
+1 - Sem prejuízo do disposto na presente lei ou em diploma complementar, à liquidação dos montantes previstos no n.º 8 do artigo 14.º-B, no n.º 6 do artigo 15.º, no n.º 6 do artigo 16.º e no n.º 6 do artigo 17.º, é subsidiariamente aplicável o disposto na lei geral tributária e no Código de Procedimento e de Processo Tributário.
 
 2 - A liquidação dos montantes a que se refere o número anterior deve ser feita pelas entidades responsáveis pela sua entrega nos termos da presente lei, sendo o pagamento efetuado por transferência bancária e mediante a entrega da guia de receita disponibilizada no sítio da Internet do ICA, I. P.
 
@@ -127,3 +127,5 @@ Fiscalização, liquidação, pagamento e cobrança coerciva
 6 - Em caso de liquidação oficiosa prevista no número anterior, é aplicável o disposto nos n.os 7, 8 e 9 do artigo 10.º-A, com as necessárias adaptações.
 
 7 - À cobrança coerciva dos montantes previstos no n.º 7 do artigo 14.º-B, no n.º 6 do artigo 15.º, no n.º 4 do artigo 16.º e no n.º 6 do artigo 17.º é aplicável o disposto no artigo 11.º-A, com as necessárias adaptações.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 2-A/2021 - Diário da República n.º 11/2021, 1º Suplemento, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243), em vigor a partir de 2021-02-17

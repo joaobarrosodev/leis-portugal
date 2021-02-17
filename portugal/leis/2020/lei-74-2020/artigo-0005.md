@@ -170,7 +170,7 @@ Artigo 12.º
 
 4 - ...
 
-a) A não entrega, no prazo referido no artigo 42.º do Decreto-Lei n.º 25/2018, de 24 de abril, dos montantes apurados na cobrança das taxas previstas no artigo 10.º, bem como, até ao final de janeiro do ano seguinte àquele a que dizem respeito, dos montantes previstos no n.º 7 do artigo 14.º-B, no n.º 4 do artigo 15.º, no n.º 3 do artigo 16.º e no n.º 6 do artigo 17.º, é punida nos termos dos n.os 1 e 2 do artigo 114.º do Regime Geral das Infrações Tributárias, sendo a liquidação inferior à devida dos montantes anteriormente previstos punida nos mesmos termos como falta de entrega;
+A não entrega, no prazo referido no artigo 42.º do Decreto-Lei n.º 25/2018, de 24 de abril, dos montantes apurados na cobrança das taxas previstas no artigo 10.º, bem como, até ao final de janeiro do ano seguinte àquele a que dizem respeito, dos montantes previstos no n.º 8 do artigo 14.º-B, no n.º 6 do artigo 15.º, no n.º 6 do artigo 16.º e no n.º 6 do artigo 17.º, é punida nos termos dos n.os 1 e 2 do artigo 114.º do Regime Geral das Infrações Tributárias, sendo a liquidação inferior à devida dos montantes anteriormente previstos punida nos mesmos termos como falta de entrega;
 
 b) (Revogada.)
 
@@ -192,7 +192,7 @@ Artigo 13.º
 
 2 - ...
 
-3 - O produto da cobrança da taxa prevista no n.º 4 do artigo 10.º constitui receita própria do ICA, I. P.
+3 - O produto da cobrança da taxa prevista no n.º 5 do artigo 10.º constitui receita própria do ICA, I. P.
 
 4 - Os montantes transferidos pela ANACOM nos termos do artigo 12.º-A constituem receita própria do ICA, I. P.
 
@@ -269,3 +269,5 @@ f) Produção própria ou de empresas associadas, aquisição de obras por encom
 5 - A participação dos operadores de serviços audiovisuais a pedido pode ainda ser assegurada através da criação, nos respetivos catálogos, de uma área dedicada à promoção de obras europeias e em língua portuguesa, em termos a especificar no decreto-lei que regulamenta a presente lei.
 
 6 - Os montantes de investimento devidos que, no termo de cada ciclo de dois exercícios consecutivos, não forem afetos ao investimento direto nos termos do n.º 1 são entregues, por cada operador de televisão, ao ICA, I. P., em janeiro do ano seguinte, constituindo receita própria deste organismo.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 2-A/2021 - Diário da República n.º 11/2021, 1º Suplemento, Série I de 2021-01-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243), em vigor a partir de 2021-02-17
