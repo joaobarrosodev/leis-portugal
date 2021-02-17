@@ -1,17 +1,15 @@
 ###### Artigo 86.º-B — Limitações à oferta de serviços audiovisuais a pedido
 
-1 - A Entidade Reguladora para a Comunicação Social pode, de modo proporcional aos objectivos a tutelar, impedir a oferta de programas incluídos em catálogos de serviços audiovisuais a pedido que violem o disposto nos n.os 2 e 10 do artigo 27.º
+1 - A ERC pode, de modo proporcional aos objetivos a tutelar, impedir a oferta de programas incluídos em catálogos de serviços audiovisuais a pedido que violem o disposto nos n.os 1, 2 e 5 do artigo 27.º
 
-2 - Tratando-se de serviços audiovisuais a pedido provenientes de outros Estados membros da União Europeia, a providência referida no número anterior deve ser precedida:
+2 - (Revogado.)
 
-a) Da solicitação ao Estado membro de origem do prestador do serviço que ponha cobro à situação; ou
+3 - (Revogado.)
 
-b) Caso este o não tenha feito ou as providências que tome se revelem inadequadas, da notificação à Comissão Europeia e ao Estado membro de origem da intenção de tomar providências restritivas.
+4 - (Revogado.)
 
-3 - Em caso de urgência, a Entidade Reguladora para a Comunicação Social pode tomar providências restritivas não precedidas das notificações à Comissão e aos outros Estados membros de origem previstas no número anterior.
+5 - (Revogado.)
 
-4 - No caso previsto no número anterior, a Entidade Reguladora para a Comunicação Social deve notificar as providências restritivas no mais curto prazo à Comissão e ao Estado membro a cuja jurisdição o operador de serviços audiovisuais a pedido está sujeito, indicando as razões pelas quais considera que existe uma situação de urgência.
-
-5 - A Entidade Reguladora para a Comunicação Social informa o membro do Governo responsável pela área da comunicação social dos pedidos e comunicações que efectue nos termos do n.º 2, bem como dos que lhe sejam dirigidos nas situações mencionadas no número anterior.»
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

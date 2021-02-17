@@ -1,10 +1,10 @@
 ###### Artigo 41.º-A — Colocação de produto e ajuda à produção
 
-1 - A colocação de produto só é permitida em obras cinematográficas, filmes e séries concebidos para serviços de programas televisivos ou serviços audiovisuais a pedido, programas sobre desporto e programas de entretenimento ligeiro.
+1 - A colocação de produto apenas é proibida em noticiários e em programas de atualidade informativa, em programas relativos a assuntos dos consumidores, em programas religiosos e em programas infantis.
 
-2 - É proibida a colocação de produto em programas infantis.
+2 - (Revogado.)
 
-3 - O conteúdo dos programas em que exista colocação de produto e, no caso dos serviços de programas televisivos, a sua programação não podem, em caso algum, ser influenciados de modo a afectar a respectiva responsabilidade e independência editorial.
+3 - A colocação de produto não pode influenciar os conteúdos e a sua organização na grelha de programas, no caso dos serviços de programas televisivos, ou no catálogo, no caso dos serviços audiovisuais a pedido, de modo que afete a responsabilidade e a independência editorial do operador de televisão ou do operador de serviços a pedido.
 
 4 - Os programas que sejam objecto de colocação de produto não podem encorajar directamente à compra ou locação de produtos ou serviços, nomeadamente através de referências promocionais específicas a esses produtos ou serviços.
 
@@ -14,7 +14,7 @@
 
 7 - É permitida a concessão de ajudas à produção a qualquer programa quando os bens ou serviços utilizados não tenham valor comercial significativo, aplicando-se o disposto nos n.os 3 a 6.
 
-8 - Não é admitida a apresentação durante a exibição de programas infantis de qualquer tipo de mensagens comerciais susceptíveis de prejudicar o desenvolvimento físico e mental dos menores, designadamente as relativas a alimentos e bebidas que contenham nutrientes e substâncias com um efeito nutricional ou fisiológico cuja presença em quantidades excessivas no regime alimentar não é recomendada.
+8 - Não é admitida a apresentação, durante a exibição de programas infantis, de qualquer tipo de mensagens comerciais suscetíveis de prejudicar o desenvolvimento integral, físico, mental ou emocional das crianças e jovens, designadamente as relativas aos alimentos e às bebidas previstos no artigo 20.º-A do Código da Publicidade.
 
 9 - Nas ajudas à produção em que os bens ou serviços utilizados tenham valor comercial significativo aplicam-se as regras previstas para a colocação de produto, incluindo as de natureza contra-ordenacional.
 
@@ -23,5 +23,7 @@
 11 - Na ausência ou na falta de subscrição do acordo referido no número anterior, o valor comercial significativo é definido pela Entidade Reguladora para a Comunicação Social, ouvidos os operadores do sector, devendo em qualquer caso ter como referência o valor comercial dos bens ou serviços envolvidos e o valor publicitário correspondente ao tempo de emissão em que o bem ou serviço seja comercialmente identificável, designadamente através da exibição da respectiva marca, acrescido do tempo de identificação imediatamente anterior ou posterior ao programa, de acordo com o tarifário publicitário de televisão mais elevado em vigor à data da primeira emissão do programa ou da sua primeira disponibilização a pedido.
 
 > Nota: [Artigo 7.º, Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860) O disposto no artigo 41.º-A da Lei n.º 27/2007, de 30 de Julho, na redacção que lhe é dada pela presente lei, só se aplica a programas produzidos após 19 de Dezembro de 2009.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11

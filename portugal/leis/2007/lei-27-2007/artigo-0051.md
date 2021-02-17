@@ -14,7 +14,7 @@ d) Garantir a produção e transmissão de programas educativos e de entretenime
 
 e) Garantir a transmissão de programas de carácter cultural, educativo e informativo para públicos específicos, incluindo os que compõem as diversas comunidades imigrantes em Portugal;
 
-f) Participar em actividades de educação para os meios de comunicação social, garantindo, nomeadamente, a transmissão de programas orientados para esse objectivo;
+f) Conceber e implementar um plano de ação para promoção da literacia mediática, em formatos acessíveis e adaptados a pessoas com necessidades especiais, incluindo em língua gestual portuguesa e legendagem, em parceria com outros atores relevantes neste domínio, incluindo a produção e difusão de conteúdos sobre a matéria;
 
 g) Promover a emissão de programas em língua portuguesa, de géneros diversificados, e reservar à produção europeia parte considerável do seu tempo de emissão, devendo dedicar-lhes percentagens superiores às exigidas na presente lei a todos os operadores de televisão, atenta a missão de cada um dos seus serviços de programas;
 
@@ -31,5 +31,7 @@ m) Emitir as mensagens cuja difusão seja solicitada pelo Presidente da Repúbli
 n) Ceder tempo de emissão à Administração Pública, com vista à divulgação de informações de interesse geral, nomeadamente em matéria de saúde e segurança públicas;
 
 o) Promover a emissão de programas que aconselhem e estimulem os cidadãos para a prática adequada de exercício físico e de uma boa nutrição, no caso de dever coletivo de permanência em residência, por período alargado, devido a declaração de estado de exceção ou por necessidade de isolamento social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 7/2020 - Diário da República n.º 71-A/2020, Série I de 2020-04-10](https://diariodarepublica.pt/dr/detalhe/lei/7-2020-131338917), em vigor a partir de 2020-04-11

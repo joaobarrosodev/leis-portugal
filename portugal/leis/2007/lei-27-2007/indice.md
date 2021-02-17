@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Normas técnicas](artigo-0010.md)
 
+[Artigo 10.º-A — Integridade dos programas e serviços de comunicação social audiovisual](artigo-0010-a.md)
+
 ### Capítulo II — Acesso à actividade de televisão
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 8/2011 - Diário da República n.º 71/2011, Série I de 2011-04-11](https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860), em vigor a partir de 2011-05-11
@@ -74,7 +76,7 @@
 
 [Artigo 27.º — Limites à liberdade de programação](artigo-0027.md)
 
-[Artigo 28.º — Limites à liberdade de retransmissão](artigo-0028.md)
+[Artigo 28.º — Limites às liberdades de receção e de retransmissão](artigo-0028.md)
 
 [Artigo 29.º — Anúncio da programação](artigo-0029.md)
 
@@ -89,6 +91,8 @@
 #### Secção II — Obrigações dos operadores
 
 [Artigo 34.º — Obrigações gerais dos operadores](artigo-0034.md)
+
+[Artigo 34.º-A — Acessibilidade](artigo-0034-a.md)
 
 [Artigo 35.º — Responsabilidade e autonomia editorial](artigo-0035.md)
 
@@ -129,8 +133,6 @@
 [Artigo 41.º-C — Tempo de emissão](artigo-0041-c.md)
 
 [Artigo 41.º-D — Interactividade](artigo-0041-d.md)
-
-[Artigo 41.º-E — Colocação de produto e ajuda à produção](artigo-0041-e.md)
 
 #### Secção IV — Identificação dos programas e gravação das emissões
 
@@ -206,6 +208,22 @@
 
 [Artigo 69.º — Transmissão da resposta ou da rectificação](artigo-0069.md)
 
+### Capítulo VI-A — Plataformas de partilha de vídeo
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 74/2020 - Diário da República n.º 226/2020, Série I de 2020-11-19](https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298), em vigor a partir de 2021-02-17
+
+[Artigo 69.º-A — Direitos humanos e proteção de crianças e jovens](artigo-0069-a.md)
+
+[Artigo 69.º-B — Proteção dos consumidores](artigo-0069-b.md)
+
+[Artigo 69.º-C — Funcionalidades obrigatórias](artigo-0069-c.md)
+
+[Artigo 69.º-D — Adequação das medidas](artigo-0069-d.md)
+
+[Artigo 69.º-E — Corregulação e autorregulação](artigo-0069-e.md)
+
+[Artigo 69.º-F — Resolução de litígios](artigo-0069-f.md)
+
 ### Capítulo VII — Responsabilidade
 
 #### Secção I — Responsabilidade civil
@@ -246,11 +264,13 @@
 
 [Artigo 85.º — Suspensão cautelar da transmissão](artigo-0085.md)
 
-[Artigo 86.º — Limitações à retransmissão de serviços de programas televisivos](artigo-0086.md)
+[Artigo 86.º — Receção e retransmissão de serviços de comunicação social audiovisual](artigo-0086.md)
 
 [Artigo 86.º-A — Deslocalização de emissões](artigo-0086-a.md)
 
 [Artigo 86.º-B — Limitações à oferta de serviços audiovisuais a pedido](artigo-0086-b.md)
+
+[Artigo 86.º-C — Cooperação com entidades reguladoras de outros Estados-Membros e com a Comissão Europeia](artigo-0086-c.md)
 
 #### Secção III — Disposições especiais de processo
 
@@ -271,6 +291,10 @@
 ### Capítulo IX — Disposições finais e transitórias
 
 [Artigo 93.º — Competências de regulação](artigo-0093.md)
+
+[Artigo 93.º-A — Literacia mediática](artigo-0093-a.md)
+
+[Artigo 93.º-B — Proteção de dados relativos a crianças e jovens](artigo-0093-b.md)
 
 [Artigo 94.º — Reserva de capacidade](artigo-0094.md)
 
