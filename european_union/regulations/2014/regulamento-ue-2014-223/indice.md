@@ -22,6 +22,8 @@
 
 [Artigo 6.º — Recursos globais](artigo-0006.md)
 
+[Artigo 6.º-A — Recursos adicionais em resposta à crise associada ao surto de COVID-19](artigo-0006-a.md)
+
 [Artigo 7.º — Programas operacionais](artigo-0007.md)
 
 [Artigo 8.º — Adoção dos programas operacionais](artigo-0008.md)
@@ -178,6 +180,8 @@
 
 [Artigo 63.º — Procedimento de comité](artigo-0063.md)
 
+[Artigo 63.º-A — Aplicabilidade](artigo-0063-a.md)
+
 [Artigo 64.º — Entrada em vigor](artigo-0064.md)
 
 ## ANEXO I
@@ -200,22 +204,18 @@
 
 [2. Gestão dos riscos](anexo-iv/2-gestao-dos-riscos.md)
 
-### 3. Atividades de gestão e controlo
+[3. Atividades de gestão e controlo](anexo-iv/3-atividades-de-gestao-e-controlo.md)
 
-[A. Autoridade de gestão](anexo-iv/a-autoridade-de-gestao.md)
-
-[B. Autoridade de certificação](anexo-iv/b-autoridade-de-certificacao.md)
-
-### 4. Acompanhamento
-
-[A. Autoridade de gestão](anexo-iv/a-autoridade-de-gestao-2.md)
-
-[B. Autoridade de certificação](anexo-iv/b-autoridade-de-certificacao-2.md)
+[4. Acompanhamento](anexo-iv/4-acompanhamento.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
+> ([^1^](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) 2020/2094 do Conselho, de 14 de dezembro de 2020, que cria um Instrumento de Recuperação da União Europeia para apoiar a recuperação na sequência da crise da COVID-19 (JO L 433I de 22.12.2020, p. 23).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).

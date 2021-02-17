@@ -1,4 +1,4 @@
-### 2. Modelo de programa operacional PO II
+#### 2. Modelo de programa operacional PO II
 
 | Capítulo Secção Subsecção | DescriçãO/Observações | Dimensão (carateres) |  |
 | --- | --- | --- | --- |
@@ -31,8 +31,8 @@ Formato a utilizar para a apresentação dos dados financeiros (Secção 5):
 | Fundo (a) |  |  |  |  |  |
 | Cofinanciamento nacional (b) |  |  |  |  |  |
 | Despesa pública (c) = (a) + (b) |  |  |  |  |  |
-| Taxa de cofinanciamento [(^*1^)](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0004) (d) = (a) / (c) |  |  |  |  |  |
-| (^*1^)Esta taxa pode ser arredondada para o número inteiro mais próximo no quadro. A taxa exata usada para reembolsar despesas é a taxa (d). |  |  |  |  |  |
+| Taxa de cofinanciamento [(^*1^)](http://publications.europa.eu/resource/cellar/22126ff3-7b6c-11eb-9ac9-01aa75ed71a1.0020.03/DOC_1#E0006) (d) = (a) / (c) |  |  |  |  |  |
+| (^*1^) Esta taxa pode ser arredondada para o número inteiro mais próximo no quadro. A taxa exata usada para reembolsar despesas é a taxa (d). |  |  |  |  |  |
 
 5.2. Plano de financiamento que especifique a dotação financeira total do apoio do programa operacional para cada tipo de ação (em euros)
 
