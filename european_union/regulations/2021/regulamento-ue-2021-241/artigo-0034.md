@@ -1,0 +1,7 @@
+###### Artigo 34.º — Informação, comunicação e publicidade
+
+1. A Comissão pode desenvolver atividades de comunicação para assegurar a notoriedade do financiamento da União no que respeita ao apoio financeiro previsto no plano de recuperação e resiliência pertinente, nomeadamente através de atividades de comunicação conjuntas com as autoridades nacionais em causa. A Comissão pode, se for caso disso, assegurar que o apoio ao abrigo do mecanismo seja comunicado e reconhecido através de uma declaração de financiamento.
+
+2. Os destinatários do financiamento da União devem dar reconhecimento à origem do financiamento e assegurar a respetiva notoriedade, incluindo, se for caso disso, mediante a aposição do emblema da União e de uma declaração de financiamento adequada com a formulação «financiado pela União Europeia – NextGenerationEU», em especial ao promoverem as ações ou os respetivos resultados, mediante a prestação de informação coerente, eficaz e proporcionada, dirigida a diversos públicos, incluindo meios de comunicação social e público em geral.
+
+3. A Comissão realiza ações de informação e comunicação sobre o mecanismo, sobre as ações levadas a cabo ao seu abrigo e sobre os resultados obtidos. A Comissão deve, se for caso disso, informar os gabinetes de representação do Parlamento Europeu sobre as suas ações e associá-los a essa tarefa. Os recursos financeiros afetados ao mecanismo contribuem igualmente para a comunicação institucional das prioridades políticas da União, na medida em que estejam relacionadas com os objetivos referidos no artigo 4.º.

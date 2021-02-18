@@ -1,0 +1,17 @@
+###### Artigo 29.º — Acompanhamento da execução
+
+1. A Comissão acompanha a execução do mecanismo e mede a realização dos objetivos fixados no artigo 4.º. O acompanhamento da execução deve ser orientado e proporcional às atividades realizadas ao abrigo do mecanismo.
+
+2. O sistema de declaração de desempenho da Comissão assegura que os dados para efeitos de acompanhamento da execução das atividades e dos resultados sejam recolhidos de forma eficiente, eficaz e atempada. Para o efeito, devem impor-se aos destinatários dos fundos da União requisitos proporcionados em matéria de apresentação de informações.
+
+3. A Comissão deve prestar contas, ex post, sobre as despesas financiadas pelo mecanismo no âmbito de cada um dos pilares a que se refere o artigo 3.º. Essas informações basear-se-ão na repartição das despesas estimadas apresentadas nos planos de recuperação e resiliência aprovados.
+
+4.
+
+A Comissão fica habilitada a adotar, até ao final de dezembro de 2021, atos delegados de acordo com o artigo 33.º que completem o presente regulamento, a fim de:
+
+a) Estabelecer os indicadores comuns a utilizar para dar nota sobre os progressos realizados e para fins de acompanhamento e avaliação do mecanismo, tendo em vista a realização dos objetivos gerais e específicos; e
+
+b) Definir uma metodologia para dar nota sobre despesas sociais, incluindo relativas a crianças e jovens, no âmbito do mecanismo.
+
+5. Os Estados-Membros devem dar nota à Comissão sobre os indicadores comuns.

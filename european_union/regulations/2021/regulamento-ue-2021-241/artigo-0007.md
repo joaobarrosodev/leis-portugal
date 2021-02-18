@@ -1,0 +1,5 @@
+###### Artigo 7.º — Recursos dos programas de gestão partilhada e utilização dos recursos
+
+1. Os recursos afetados aos Estados-Membros em regime de gestão partilhada podem, a pedido do Estado-Membro em causa, ser transferidos para o mecanismo nas condições estabelecidas no artigo 21.º do Regulamento relativo às disposições comuns. A Comissão executa esses recursos diretamente, nos termos do artigo 62.º, n.º 1, alínea a), do Regulamento Financeiro. Esses recursos devem ser utilizados exclusivamente em benefício do Estado-Membro em causa.
+
+2. Os Estados-Membros podem propor incluir nos seus planos de recuperação e resiliência, como custos estimados, o pagamento relativo a assistência técnica adicional, nos termos do artigo 7.º do Regulamento (UE) 2021/240, e o montante da contribuição em numerário para efeitos da componente dos Estados-Membros, nos termos das disposições pertinentes do Regulamento do InvestEU. Esses custos não podem exceder 4 % da dotação financeira total do plano de recuperação e resiliência e as medidas pertinentes, conforme previstas no plano de recuperação e resiliência, devem respeitar os requisitos do presente regulamento.

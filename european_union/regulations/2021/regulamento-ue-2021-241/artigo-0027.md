@@ -1,0 +1,3 @@
+###### Artigo 27.º — Relato pelo Estado-Membro no âmbito do Semestre Europeu
+
+O Estado-Membro em causa deve dar nota, duas vezes por ano, no contexto do Semestre Europeu, dos progressos realizados na concretização do seu plano de recuperação e resiliência, incluindo as disposições operacionais a que se refere o artigo 20.º, n.º 6, e sobre os indicadores comuns referidos no artigo 29.º, n.º 4. Para esse efeito, os relatórios dos Estados-Membros devem ser adequadamente refletidos nos programas nacionais de reformas, que devem ser utilizados como instrumento de comunicação dos progressos realizados no sentido da conclusão dos planos de recuperação e resiliência.

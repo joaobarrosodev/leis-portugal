@@ -1,0 +1,7 @@
+###### Artigo 13.º — Pré-financiamento
+
+1. Sob condição da adoção pelo Conselho, até 31 de dezembro de 2021, da decisão de execução a que se refere o artigo 20.º, n.º 1, e a pedido de um Estado-Membro juntamente com a apresentação do seu plano de recuperação e resiliência, a Comissão efetua um pagamento de pré-financiamento de um montante até 13 % da contribuição financeira e, se for o caso, até 13 % do empréstimo, conforme previsto no artigo 20.º, n.ºs 2 e 3. Em derrogação do artigo 116.º, n.º 1, do Regulamento Financeiro, a Comissão efetua o pagamento correspondente no prazo de, na medida do possível, dois meses após a adoção, pela Comissão, do compromisso jurídico a que se refere o artigo 23.º.
+
+2. Em casos de pré-financiamento ao abrigo do n.º 1 do presente artigo, as contribuições financeiras e, se for o caso, o empréstimo a pagar como referido no artigo 20.º, n.º 5, respetivamente alínea a) ou alínea h), são ajustados proporcionalmente.
+
+3. Se o montante de pré-financiamento da contribuição financeira ao abrigo do nº 1 do presente artigo exceder 13 % da contribuição financeira máxima calculada de acordo com o artigo 11.º, n.º 2, até 30 de junho de 2022, o pagamento seguinte, autorizado nos termos do artigo 24.º, n.º 5, e, caso necessário, os pagamentos subsequentes são reduzidos até à compensação do montante em excesso. Caso os pagamentos remanescentes sejam insuficientes, o montante em excesso é restituído.
