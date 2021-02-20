@@ -28,8 +28,8 @@ c) A transferência de faixas horárias não é abrangida pelo âmbito de aplica
 
 3.
 
-a) As faixas horárias atribuídas a um novo operador, na acepção da alínea b) do artigo 2.º do presente artigo, não podem ser transferidas, como previsto na alínea b) do n.º 1, durante dois períodos de programação horária equivalentes, excepto no caso de uma aquisição legalmente autorizada das actividades de uma empresa falida.
+a) as faixas horárias atribuídas a um novo operador, na aceção do artigo 2.º, alíneas b) ou b-A), do presente artigo, não podem ser transferidas, como previsto no n.º 1, alínea b), durante dois períodos de programação de horários equivalentes, exceto no caso de uma aquisição legalmente autorizada das atividades de uma empresa falida.
 
-b) As faixas horárias atribuídas a um novo operador, na acepção das subalíneas ii) e iii) da alínea b) do artigo 2.º do presente artigo, não podem ser transferidas para outra ligação, como previsto na alínea a) do n.º 1, durante dois períodos de programação horária equivalentes, a menos que o novo operador tenha sido tratado com a mesma prioridade na nova ligação que na ligação inicial.
+b) as faixas horárias atribuídas a um novo operador, na aceção do artigo 2.º, alínea b), subalíneas ii) e iii), ou do artigo 2.º, alínea b-A), subalínea ii), não podem ser transferidas para outra rota, como previsto no n.º 1, alínea a), do presente artigo, durante dois períodos de programação de horários equivalentes, a menos que o novo operador tenha sido tratado com a mesma prioridade na nova ligação que na ligação inicial.
 
-c) As faixas horárias atribuídas a um novo operador, na acepção da alínea b) do artigo 2.º do presente artigo, não podem ser transferidas, como previsto na alínea c) do n.º 1, durante dois períodos de programação horária equivalentes, excepto para melhorar os horários das faixas destes serviços em relação aos horários inicialmente requeridos.
+c) as faixas horárias atribuídas a um novo operador, na aceção do artigo 2.º, alíneas b) ou b-A), não podem ser transferidas, como previsto no n.º 1, alínea c), do presente artigo, durante dois períodos de programação de horários equivalentes, exceto para melhorar os horários das faixas horárias desses serviços em relação aos horários inicialmente solicitados.

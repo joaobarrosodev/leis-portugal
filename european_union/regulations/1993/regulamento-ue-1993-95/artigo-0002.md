@@ -12,11 +12,17 @@ ii) uma transportadora aérea que solicite uma série de faixas horárias para u
 
 iii) uma transportadora aérea que solicite uma série de faixas horárias num aeroporto para um serviço regular de passageiros sem escalas entre esse aeroporto e um aeroporto regional, caso nenhuma outra transportadora explore um serviço regular directo de passageiros entre esses aeroportos ou sistemas de aeroportos nesse mesmo dia, e que, caso o seu pedido seja aceite, disponha de menos de cinco faixas horárias nesse mesmo aeroporto e nesse mesmo dia, para esse serviço sem escalas.
 
+b-A) durante o período referido no artigo 10.º-A, n.º 3, entende-se por «novo operador»:
+
+i) uma transportadora aérea que solicite, como parte de uma série de faixas horárias, que lhe seja atribuída uma faixa horária num aeroporto para um determinado dia e que, caso o seu pedido seja aceite, disporia no total de menos de sete faixas horárias nesse mesmo aeroporto e nesse mesmo dia; ou
+
+ii) uma transportadora aérea que solicite uma série de faixas horárias para um serviço regular de transporte de passageiros sem escala entre dois aeroportos da União, quando duas outras transportadoras aéreas, no máximo, exploram o mesmo serviço regular sem escala entre esses aeroportos nesse mesmo dia, e que, caso o seu pedido seja aceite, disporia de menos de nove faixas horárias nesse mesmo aeroporto e nesse mesmo dia, para esse serviço sem escala.
+
 c) «Serviço aéreo directo», um serviço entre dois aeroportos, incluindo escalas com a mesma aeronave e o mesmo número de voo;
 
 d) «Período de programação de horários», tanto a estação de Verão como a de Inverno, tal como constam dos horários das transportadoras aéreas;
 
-e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/b019ec01-1dca-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0001));
+e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/1c145c3e-829b-11eb-9ac9-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 f)
 
@@ -36,4 +42,6 @@ k) «Série de faixas horárias»: pelo menos cinco faixas horárias que tenham 
 
 l) «Voos privados das empresas»: o sector da aviação geral que diz respeito à exploração ou à utilização de aeronaves pelas empresas para o transporte de passageiros ou de mercadorias no exercício das suas actividades, realizando-se os voos para fins geralmente considerados não acessíveis ao público, sendo pilotados por indivíduos que possuem, no mínimo, uma licença de piloto comercial de aviões, válida com qualificação de voo por instrumentos;
 
-m) «Parâmetros de coordenação»: a expressão, em termos operacionais, de toda a capacidade disponível de atribuição de faixas horárias num aeroporto durante cada período de coordenação, que tem em conta todos os factores técnicos, operacionais e ambientais que afectam o desempenho da infra-estrutura aeroportuária e os seus vários subsistemas.
+m) «Parâmetros de coordenação»: a expressão, em termos operacionais, de toda a capacidade disponível de atribuição de faixas horárias num aeroporto durante cada período de coordenação, que tem em conta todos os factores técnicos, operacionais e ambientais que afectam o desempenho da infra-estrutura aeroportuária e os seus vários subsistemas;
+
+n) «Parâmetros de coordenação de COVID-19»: parâmetros de coordenação revistos que resultam numa redução da capacidade aeroportuária disponível num aeroporto coordenado em resultado de medidas sanitárias específicas impostas pelos Estados-Membros em resposta à crise de COVID-19.

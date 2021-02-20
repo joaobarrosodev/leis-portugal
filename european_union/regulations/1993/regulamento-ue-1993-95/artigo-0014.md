@@ -8,10 +8,12 @@
 
 4. As transportadoras aéreas que repetida e intencionalmente explorem serviços aéreos em horários significativamente diferentes das faixas atribuídas como parte de uma série de faixas horárias ou utilizem faixas horárias de um modo significativamente diferente do indicado no momento da atribuição, daí resultando prejuízos para as operações aeroportuárias ou de tráfego aéreo, perdem o estatuto referido no n.º 2 do artigo 8.º Após ter ouvido a transportadora aérea em causa e lhe ter enviado um único aviso, o coordenador pode decidir retirar, até ao termo do período de programação, as séries de faixas horárias em questão desta transportadora e colocá-las na reserva.
 
-5. Os Estados-Membros devem garantir a existência de sanções efectivas, proporcionadas e dissuasivas ou de medidas equivalentes para os casos de exploração repetida e intencional de serviços aéreos em horários significativamente diferentes das faixas horárias atribuídas ou de utilização de faixas aéreas de um modo significativamente diferente do indicado no momento da atribuição em que tais causas prejudiquem as operações aeroportuárias ou de tráfego aéreo.
+5. Os Estados-Membros estabelecem e aplicam sanções efetivas, proporcionadas e dissuasivas ou medidas equivalentes às transportadoras aéreas que, repetida e intencionalmente, não respeitem o presente regulamento.
 
 6.
 
 a) Sem prejuízo do n.º 4 do artigo 10.º, se uma transportadora aérea não conseguir atingir a taxa de utilização de 80 % definida no n.º 2 do artigo 8.º, o coordenador pode, após ouvir a transportadora aérea em causa, decidir retirar a série de faixas desta transportadora aérea até ao final da época de programação e colocá-las na reserva.
 
 b) Sem prejuízo do n.º 4 do artigo 10.º, se após um certo tempo correspondente a 20 % do período da validade da série não tiverem sido utilizadas quaisquer faixas horárias desta série, o coordenador, após ouvir a transportadora aérea em questão, colocará a série de faixas em questão na reserva para o resto do período de programação.
+
+c) Durante o período referido no artigo 10.º-A, n.º 3, se um coordenador determinar, com base nas informações de que dispõe, que uma transportadora aérea cessou as suas atividades num aeroporto e já não está em condições de explorar as faixas horárias que lhe foram atribuídas, deve retirar a essa transportadora aérea a série de faixas horárias em causa correspondente ao restante período de programação de horários e incluí-las na reserva, após ter ouvido a transportadora aérea em causa.

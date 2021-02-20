@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-30 | REGULAMENTO (CE) N. o 545/2009 |
 | 2020-04-01 | REGULAMENTO (UE) 2020/459 |
 | 2020-10-16 | REGULAMENTO DELEGADO (UE) 2020/1477 |
+| 2021-02-20 | REGULAMENTO (UE) 2021/250 |

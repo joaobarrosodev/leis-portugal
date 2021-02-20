@@ -2,7 +2,7 @@
 
 1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. O poder de adotar atos delegados referido no artigo 10.º-A é conferido à Comissão até 2 de abril de 2021.
+2. O poder de adotar atos delegados referido no artigo 10.º-A é conferido à Comissão até 21 de fevereiro de 2022.
 
 3. A delegação de poderes referida no artigo 10.º-A pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 
