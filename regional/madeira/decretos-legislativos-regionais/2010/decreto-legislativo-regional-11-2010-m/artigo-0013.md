@@ -6,8 +6,10 @@ a) Laboratório Regional de Engenharia Civil;
 
 b) Associação de Municípios da Região Autónoma da Madeira;
 
-c) Delegação Regional da Ordem dos Arquitectos;
+c) Secção Regional da Madeira da Ordem dos Arquitetos;
 
-d) Secção Regional da Ordem dos Engenheiros;
+d) Secção Regional da Madeira da Ordem dos Engenheiros;
 
-e) Secção Regional da Madeira da Associação Nacional dos Engenheiros Técnicos.
+e) Secção Regional da Madeira da Ordem dos Engenheiros Técnicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2021/M - Diário da República n.º 35/2021, Série I de 2021-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2021-157996087), em vigor a partir de 2021-02-20

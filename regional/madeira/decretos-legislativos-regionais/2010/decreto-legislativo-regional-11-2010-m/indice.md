@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Fiscalização](artigo-0004.md)
 
-[Artigo 5.º — Edifícios existentes sujeitos a operações urbanísticas](artigo-0005.md)
+[Artigo 5.º — Edifícios e recintos existentes](artigo-0005.md)
 
 [Artigo 6.º — Perigosidade atípica](artigo-0006.md)
 
@@ -33,3 +33,5 @@
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
