@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-10-27 | Resolução do Conselho de Ministros n.º 90/2020 |
+| 2021-02-22 | Resolução do Conselho de Ministros n.º 10-A/2021 |
