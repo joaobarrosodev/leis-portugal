@@ -29,3 +29,9 @@ iii) Ateste ter sido informado de que pode retirar a autorização prevista na s
 3 - Cada certificado de registo de candidatura é válido por sete dias corridos a contar da data da sua emissão, sem prejuízo da possibilidade de renovação do mesmo enquanto o registo de candidatura se mantiver eficaz.
 
 4 - O modelo de certificado de registo de candidatura é definido pelo IHRU, I. P.
+
+5 - O registo de candidatura pode ser retificado, ainda que decorrido o prazo de validade previsto no n.º 3 do presente artigo, para correção de erros materiais, lapsos gramaticais, ortográficos, de mero cálculo ou de natureza análoga, desde que validada pelo IHRU, I. P., considerando-se o registo efetuado nos termos dos certificados emitidos, sem prejuízo de os efeitos da referida retificação se reportarem à data de emissão do certificado inicial.
+
+6 - A validação das retificações previstas no número anterior é notificada ao candidato e ao prestador.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/40-2021-158052100), em vigor a partir de 2021-02-23

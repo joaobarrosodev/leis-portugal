@@ -8,9 +8,9 @@ i) Finalidade de arrendamento pretendida, nos termos do n.º 1 do artigo 6.º do
 
 ii) Modalidade de alojamento pretendida, nos termos do artigo 9.º do Decreto-Lei n.º 68/2019, de 22 de maio;
 
-b) Informações:
+b) Identificação completa dos elementos do agregado habitacional e dos seus rendimentos, designadamente, pela apresentação das seguintes informações:
 
-i) Identificação de todos os elementos do agregado habitacional, contendo para cada um deles o nome completo, a data de nascimento, o número e validade do bilhete de identidade ou cartão de cidadão, o número de identificação fiscal (NIF) e o endereço de correio eletrónico adotado para efeito de comunicação no âmbito do Programa de Arrendamento Acessível;
+i) Identificação de todos os elementos do agregado habitacional, contendo para cada um deles o nome completo, a data de nascimento, o número e validade do bilhete de identidade, do cartão de cidadão ou da autorização de residência ou de permanência, o número de identificação fiscal (NIF) e o endereço de correio eletrónico adotado para efeito de comunicação no âmbito do Programa de Arrendamento Acessível;
 
 ii) Indicação dos membros do agregado habitacional que possuem a condição de candidatos, distinguindo entre estes os que adquirem essa condição nos termos do artigo 13.º do Decreto-Lei n.º 68/2019, de 22 de maio;
 
@@ -41,3 +41,5 @@ No caso previsto na alínea a) do n.º 2 do artigo 14.º do Decreto-Lei n.º 68/
 No caso previsto na alínea b) do n.º 2 do artigo 14.º do Decreto-Lei n.º 68/2019, de 22 de maio, declaração justificativa da modificação relevante na fonte de rendimento regular ali prevista, acompanhada dos documentos comprovativos dos rendimentos efetivamente auferidos desde a data de ocorrência dessa modificação.
 
 2 - O modelo de formulário de inscrição é definido pelo Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 40/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/40-2021-158052100), em vigor a partir de 2021-02-23

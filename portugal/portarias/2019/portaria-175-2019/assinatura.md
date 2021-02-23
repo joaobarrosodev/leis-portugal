@@ -1,0 +1,1 @@
+O Secretário de Estado dos Assuntos Fiscais, António Manuel Veiga dos Santos Mendonça Mendes, em 31 de maio de 2019. - A Secretária de Estado da Habitação, Ana Cláudia da Costa Pinho, em 28 de maio de 2019.
