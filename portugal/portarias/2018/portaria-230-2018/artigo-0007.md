@@ -1,25 +1,9 @@
 ###### Artigo 7.º — Instrução de candidaturas por entidades públicas
 
-1 - As candidaturas à promoção pelo próprio município de soluções habitacionais ao abrigo do programa 1.º Direito são submetidas ao IHRU, I. P., instruídas com os elementos necessários para efeito de verificação do preenchimento das regras e princípios do programa e das modalidades de soluções habitacionais propostas, contendo, em especial:
+1 - As candidaturas à contratação dos financiamentos por parte das entidades referidas nas alíneas a) e b) do artigo 26.º do Decreto-Lei n.º 37/2018, de 4 junho, na sua redação atual, são instruídas com a identificação das pessoas e agregados habitacionais abrangidos, de acordo com o disposto no n.º 1 do artigo 15.º da presente portaria, e com os demais elementos considerados necessários pelo IHRU, I. P., em função das soluções habitacionais objeto do financiamento, sem prejuízo do disposto nos números seguintes.
 
-a) A estratégia local de habitação, se ainda não tiver sido disponibilizada;
+2 - Na instrução do pedido de financiamento, a entidade beneficiária que ainda não disponha dos elementos de identificação das pessoas e agregados aos quais se destinam as habitações, deve indicar a modalidade que vai adotar para atribuição dessas habitações, bem como o período que considera necessário para o respetivo procedimento, sendo a atribuição das habitações registada na plataforma eletrónica do programa 1.º Direito.
 
-b) A informação relevante para efeito da contratação do respetivo acordo de colaboração, a que se refere o n.º 2 do artigo 65.º do Decreto-Lei n.º 37/2018, nomeadamente:
+3 - Nos casos de acordos cuja execução seja faseada, o disposto nos números anteriores é aplicável em relação a cada uma das fases.
 
-i) Identificação do universo de pessoas e agregados habitacionais a abranger pelo acordo e respetivos códigos de identificação, de acordo com o disposto no n.º 1 do artigo 15.º da presente portaria;
-
-ii) Soluções habitacionais a promover ao abrigo do acordo;
-
-iii) Identificação da entidade que promove, em representação do município ou em sua substituição, a totalidade ou parte das soluções habitacionais, quando for o caso;
-
-iv) Programação da execução das soluções habitacionais;
-
-v) Estimativa dos montantes globais de investimento necessários;
-
-vi) Informação sobre a intenção de recorrer, ou não, à contratação de empréstimos para a parte não comparticipada dos financiamentos; e
-
-vii) Cópia de regulamentos municipais que tenham sido emitidos de acordo com o referido no artigo 7.º, n.º 3, e no artigo 13.º, n.º 5, do Decreto-Lei n.º 37/2018.
-
-2 - O disposto no número anterior é aplicável aos casos de candidaturas das Regiões Autónomas, com referência ao acordo de financiamento previsto no n.º 1 do artigo 65.º do Decreto-Lei n.º 37/2018 e as adaptações decorrentes do disposto no n.º 5 do artigo 2.º da presente portaria.
-
-3 - As demais entidades a que se referem as alíneas a) e b) do artigo 26.º do Decreto-Lei n.º 37/2018 entregam as suas candidaturas à concessão de apoio para promoção de soluções habitacionais ao abrigo do programa 1.º Direito junto do IHRU, I. P., instruídas com os elementos previstos nas subalíneas i) a vi) da alínea b) do n.º 1 do presente artigo.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23

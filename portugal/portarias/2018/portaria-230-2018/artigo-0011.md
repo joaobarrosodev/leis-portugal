@@ -20,7 +20,7 @@ h) No caso de obras, cópia de três orçamentos, com indicação do orçamento 
 
 i) Parecer do município sobre a solução habitacional proposta, designadamente quanto:
 
-i) À sua adequação ao caso concreto;
+i) À adequação ao caso concreto da solução proposta e, no caso de obras, do respetivo orçamento;
 
 ii) À participação do município na promoção da solução habitacional, se for o caso, com indicação da forma adotada para o efeito nos termos do artigo 61.º do Decreto-Lei n.º 37/2018;
 
@@ -30,6 +30,14 @@ iv) Às medidas complementares de avaliação da taxa de esforço e de acompanha
 
 2 - Quando a solução habitacional proposta for de aquisição ou aquisição e reabilitação de uma habitação, o IHRU, I. P., pode optar por atribuir uma habitação adequada à pessoa ou ao agregado em substituição da solução habitacional solicitada, nos termos do artigo 33.º do Decreto-Lei n.º 37/2018.
 
-3 - No caso da alínea g) do n.º 1 do presente artigo, cabe ao IHRU, I. P., por iniciativa própria ou do município competente, assegurar que não é excedida a taxa de esforço estabelecida na parte final do n.º 1 do artigo 38.º do Decreto-Lei n.º 37/2018, podendo para tal propor a reformulação da candidatura, designadamente através do aumento do prazo do empréstimo, do montante da comparticipação ou de outra solução habitacional.
+3 - No caso da alínea g) do n.º 1 do presente artigo, cabe ao IHRU, I. P., por iniciativa própria ou do município competente, assegurar que não é excedida a taxa de esforço e o limite mínimo de rendimento a que se referem a parte final do n.º 1 e o n.º 3 do artigo 34.º do Decreto-Lei n.º 37/2018, de 4 de junho, na sua redação atual.
 
 4 - No caso de pessoas e agregados habitacionais que preencham os requisitos de elegibilidade do programa 1.º Direito e tenham a sua residência própria e permanente em frações integradas em prédios nos quais qualquer das entidades previstas nas alíneas a) e b) do artigo 26.º do Decreto-Lei n.º 37/2018 seja igualmente proprietária de outras frações, esta entidade, se necessário com a participação do município competente, pode apoiar ou agir em representação daquelas pessoas e agregados na apresentação de pedidos de apoio financeiro para a reabilitação das respetivas frações e ou da quota-parte das partes comuns do prédio em que aquelas se integram, bem como ao nível da promoção da reabilitação.
+
+5 - Quando, nomeadamente por razões de interioridade ou de conjuntura económica, o município declare existir dificuldade na obtenção de vários orçamentos por parte dos beneficiários, conforme previsto na alínea h) do n.º 1 do presente artigo, o IHRU, I. P., pode aceitar a apresentação de um único orçamento.
+
+6 - Nas situações a que se refere o n.º 2 do artigo 4.º da presente portaria, as candidaturas são instruídas com a comunicação do município prevista no n.º 4 do referido artigo 59.º e com os elementos indicados pelo IHRU, I. P., em função da adequação a esses casos do disposto no n.º 1 do presente artigo.
+
+7 - As candidaturas referidas no número anterior são avaliadas pelo IHRU, I. P., nos termos do artigo 63.º do Decreto-Lei n.º 37/2018, de 4 de junho, na sua redação atual, com as necessárias adaptações, caso em que lhe cabe ainda, nomeadamente, verificar a adequação da solução habitacional ao caso concreto, bem como a viabilidade da mesma se não estiver assegurada a participação do município na promoção da solução habitacional, sem prejuízo do disposto no n.º 2 do artigo 16.º da presente portaria.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23

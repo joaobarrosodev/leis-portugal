@@ -4,4 +4,12 @@
 
 2 - Sem prejuízo das ações do município ou do IHRU, I. P., que se revelem necessárias para efeito de confirmação da informação prestada, nomeadamente no caso indicado no artigo 8.º do Decreto-Lei n.º 37/2018, a informação associada aos códigos de identificação deve ser apenas a bastante para assegurar a transparência e o conhecimento dessa informação por parte de terceiros com interesse nos processos, estando o acesso à informação integral dos processos por parte de outras pessoas ou de entidades externas sujeito às regras de proteção de dados pessoais.
 
-3 - A identificação de pessoas e agregados no âmbito e para efeito da celebração de um acordo de financiamento ou de um contrato pelas entidades beneficiárias ao abrigo do 1.º Direito não prejudica a possibilidade dos mesmos serem substituídos por outros agregados igualmente incluídos na estratégia local de habitação do município competente, desde que as soluções habitacionais sejam adequadas aos mesmos e o parecer do município for favorável, se não for ele a proceder à substituição, cabendo-lhe, em qualquer dos casos, dar conhecimento da alteração ao IHRU, I. P.
+3 - Os elementos de identificação das pessoas e agregados que integrem uma candidatura a uma solução habitacional devem ser acompanhados de declaração da Câmara Municipal competente de que verificou a elegibilidade dos mesmos.
+
+4 - No caso previsto no n.º 2 do artigo 7.º, se a entidade beneficiária não entregar a informação relativa aos agregados no período estabelecido, o IHRU, I. P., notifica-a fixando-lhe um prazo, no máximo de 90 dias, para o fazer.
+
+5 - A não entrega da informação relativa aos agregados nos termos do número anterior constitui fundamento para suspensão da concessão do financiamento pelo IHRU, I. P., até à regularização da situação, sem prejuízo dos demais termos legais e contratuais aplicáveis no caso concreto.
+
+6 - A identificação pelas entidades beneficiárias de pessoas e agregados aos quais se destinam as soluções habitacionais não prejudica a possibilidade de os mesmos serem substituídos por outros agregados igualmente incluídos na estratégia local de habitação do município competente, desde que as soluções habitacionais sejam adequadas aos mesmos, cabendo-lhes, em qualquer caso, dar conhecimento dessas alterações ao IHRU, I. P.»
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23

@@ -2,7 +2,7 @@
 
 1 - A apresentação de candidaturas a apoio ao abrigo do programa 1.º Direito depende da prévia aprovação pelos competentes órgãos do município da estratégia local de habitação a que se refere o artigo 30.º do Decreto-Lei n.º 37/2018.
 
-2 - A estratégia local de habitação é elaborada de acordo com os princípios do 1.º Direito contendo, em especial:
+2 - A estratégia local de habitação é elaborada de acordo com os princípios do 1.º Direito aplicáveis em função das especificidades socioeconómicas e urbanísticas próprias do território, contendo, em especial:
 
 a) O diagnóstico global atualizado das carências habitacionais existentes no seu território, contendo as características e o número de situações de pessoas e agregados que nele vivem em condições habitacionais indignas, tal como definidas no Decreto-Lei n.º 37/2018;
 
@@ -12,9 +12,9 @@ c) A programação das soluções habitacionais por forma a cumprir o objetivo d
 
 d) A ordem de prioridade das soluções habitacionais a promover por forma a dar resposta habitacional a todas as pessoas e agregados que vivem no seu território em condições habitacionais indignas;
 
-e) A demonstração do enquadramento da estratégia local de habitação nos princípios do programa 1.º Direito, consagrados no artigo 3.º do Decreto-Lei n.º 37/2018.
+e) A demonstração do enquadramento da estratégia local de habitação nos princípios do programa 1.º Direito, consagrados no artigo 3.º do Decreto-Lei n.º 37/2018, de 4 de junho, na sua redação atual, sem prejuízo de o município poder fundamentar a não aplicação de alguns dos princípios em resultado das especificidades socioeconómicas e territoriais próprias do seu território.
 
-3 - A estratégia local de habitação é disponibilizada ao IHRU, I. P., antes ou em simultâneo com o envio das candidaturas ao programa 1.º Direito da sua área territorial, através de cópia, preferencialmente digitalizada, do correspondente documento.
+3 - A estratégia local de habitação é disponibilizada ao IHRU, I. P., antes ou em simultâneo com o pedido do município de celebração do acordo de colaboração ou, se não houver lugar a acordo de colaboração, com a submissão das candidaturas na plataforma eletrónica do programa 1.º Direito.
 
 4 - O disposto no n.º 1 do presente artigo não é aplicável às entidades da administração regional, bastando, para efeito de apresentação de candidaturas a apoios por parte das Regiões Autónomas, que estas candidaturas se enquadrem nas estratégias locais de habitação dos municípios competentes.
 
@@ -26,4 +26,6 @@ e) A demonstração do enquadramento da estratégia local de habitação nos pri
 
 8 - Cabe ao IHRU, I. P., verificar a concordância das estratégias locais de habitação, bem como das respetivas alterações, com as regras e os princípios do 1.º Direito, devendo solicitar ao município ou, se for o caso, à Região Autónoma, os esclarecimentos ou as alterações que se revelem necessários para o efeito.
 
-9 - A verificação da concordância das estratégias locais de habitação com as regras e os princípios do 1.º Direito a que se refere o número anterior é condição prévia à aprovação, por parte do IHRU, I. P., de quaisquer candidaturas a financiamento.
+9 - Salvo no caso previsto no n.º 5 do artigo 62.º do Decreto-Lei n.º 37/2018, de 4 de junho, na sua redação atual, a verificação da concordância das estratégias locais de habitação com as regras e os princípios do 1.º Direito, nos termos previstos no presente artigo, é condição prévia da celebração dos acordos de colaboração ou de financiamento ou, se não houver lugar a acordo, da aprovação, por parte do IHRU, I. P., de quaisquer candidaturas a financiamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2021 - Diário da República n.º 36/2021, Série I de 2021-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/41-2021-158052101), em vigor a partir de 2021-02-23
