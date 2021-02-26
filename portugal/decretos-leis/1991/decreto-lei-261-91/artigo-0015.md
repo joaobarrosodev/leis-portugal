@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Regiões Autónomas
 
-O presente diploma aplica-se nas Regiões Autónomas dos Açores e da Madeira, sem prejuízo das adaptações decorrentes das competências próprias dos seus órgãos e serviços que vierem a ser introduzidas por decreto legislativo regional.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 110/2009](https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249), publicado em 2009-09-16.
