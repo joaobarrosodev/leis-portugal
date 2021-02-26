@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-07-25 | Decreto-Lei n.º 261/91 |
+| 2021-02-26 | Lei n.º 118/99 e mais 3 atos |

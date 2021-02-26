@@ -1,15 +1,7 @@
 ###### Artigo 4.º — Acordo de pré-reforma
 
-1 - A situação de pré-reforma depende de acordo entre a entidade empregadora e o trabalhador.
+(Revogado.)
 
-2 - O acordo a que se refere o número anterior está sujeito a forma escrita, devendo ser assinado por ambas as partes e conter as seguintes indicações:
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 118/99](https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061), publicado em 1999-08-11.
 
-a) Data de início da situação de pré-reforma;
-
-b) O montante da prestação de pré-reforma;
-
-c) Forma de organização do tempo de trabalho no caso de redução da prestação de trabalho.
-
-3 - A entidade empregadora deve remeter o acordo de pré-reforma ao respectivo centro regional de segurança social, conjuntamente com a folha de remunerações relativa ao mês da sua entrada em vigor.
-
-4 - Para efeitos da dedução prevista no n.º 2 do artigo 12.º, o trabalhador deve, no prazo máximo de 15 dias, comunicar à entidade empregadora ou ao centro de emprego que o abranja, respectivamente, o início de qualquer actividade profissional remunerada.
+> Revogado pelo/a [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), publicado em 2003-08-27.
