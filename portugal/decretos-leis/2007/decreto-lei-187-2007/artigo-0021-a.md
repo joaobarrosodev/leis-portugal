@@ -8,9 +8,11 @@ b) Idade igual ou superior a 60 anos e, pelo menos, 46 anos civis com registo de
 
 2 - Para efeitos do disposto no número anterior, não releva o tempo de carreira contributiva que corresponda a tempo bonificado contado ao abrigo do disposto no artigo 49.º
 
-3 - A pensão é deferida se, no prazo de 30 dias após a comunicação, por parte da entidade gestora das pensões, do montante da pensão a atribuir, o beneficiário não manifestar de forma expressa a desistência do requerimento de acesso à pensão antecipada.
+3 - (Revogado).
 
-4 - Em caso de concordância por parte do beneficiário, expressamente manifestada no requerimento, fica dispensado o período de espera previsto no número anterior.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 16-A/2021 - Diário da República n.º 39/2021, 1º Suplemento, Série I de 2021-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-a-2021-158316443), em vigor a partir de 2021-02-26
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
 

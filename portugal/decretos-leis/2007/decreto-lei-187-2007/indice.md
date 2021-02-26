@@ -138,6 +138,8 @@
 
 [Artigo 49.º — Contagens especiais de períodos de actividade](artigo-0049.md)
 
+[Artigo 49.º-A — Alteração da carreira contributiva após o reconhecimento do direito à pensão](artigo-0049-a.md)
+
 ### Capítulo IV — Início e duração das pensões
 
 [Artigo 50.º — Início da pensão de invalidez](artigo-0050.md)
