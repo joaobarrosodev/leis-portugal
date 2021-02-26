@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-12-17 | Regulamento (UE) n. °1321/2014 da Comissão, de 26 de novembro de 2014 |
+| 2021-02-26 | REGULAMENTO (UE) 2015/1088 DA COMISSÃO de 3 de julho de 2015 e mais 8 atos |

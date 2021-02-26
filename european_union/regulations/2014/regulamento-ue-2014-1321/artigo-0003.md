@@ -1,7 +1,33 @@
 ###### Artigo 3.º — Requisitos de aeronavegabilidade permanente
 
-1. A aeronavegabilidade permanente das aeronaves e dos componentes deve ser assegurada em conformidade com o disposto no anexo I (parte M).
+1. A aeronavegabilidade permanente das aeronaves referidas no artigo 1.º, alínea a), e dos componentes nelas instalados deve ser assegurada de acordo com o disposto no anexo I (parte M), exceto para as aeronaves enumeradas no primeiro parágrafo do n.º 2, às quais se aplica o disposto no anexo V-B (parte ML).
 
-2. As entidades e o pessoal envolvidos na aeronavegabilidade permanente das aeronaves e dos componentes, incluindo a manutenção, devem respeitar as disposições constantes do anexo I (parte M) e, sempre que necessário, dos artigos 4.º e 5.º.
+2.
 
-3. Em derrogação ao disposto no n.º 1, a aeronavegabilidade permanente das aeronaves detentoras de uma licença de voo emitida em conformidade com o disposto no anexo I (parte 21) do Regulamento (UE) n.º 748/2012 [([^7])](http://publications.europa.eu/resource/cellar/b3c20c11-85b9-11e4-b8a5-01aa75ed71a1.0018.03/DOC_1#ntr7-L_2014362PT.01000101-E0007) da Comissão deve ser assegurada com base nas disposições específicas de aeronavegabilidade permanente definidas na licença.
+Os requisitos do anexo V-B (parte ML) são aplicáveis às aeronaves seguintes, que não são aeronaves a motor complexas:
+
+a) Aviões com uma massa máxima à descolagem de 2 730 kg ou inferior;
+
+b) Autogiros com uma massa máxima à descolagem de 1 200 kg ou inferior, certificados para um máximo de 4 ocupantes;
+
+c) Outras aeronaves ELA2.
+
+Caso as aeronaves referidas nas alíneas a), b) e c) do primeiro parágrafo figurarem no certificado de operador aéreo de uma transportadora aérea titular de uma licença emitida nos termos do Regulamento (CE) n.º 1008/2008, aplicar-se-ão os requisitos do anexo I (parte M).
+
+3.
+
+Para figurarem no certificado de operador aéreo de uma transportadora aérea titular de uma licença de voo emitida nos termos do Regulamento (CE) n.º 1008/2008, as aeronaves referidas no n.º 2, primeiro parágrafo, alíneas a), b) e c), devem cumprir integralmente os seguintes requisitos:
+
+a) O respetivo programa de manutenção de aeronaves foi aprovado pela autoridade competente em conformidade com o ponto M.A.302 do anexo I (parte M);
+
+b) A manutenção exigida pelo programa de manutenção a que se refere a alínea a) foi concluída e certificada em conformidade com os pontos 145.A.48 e 145.A.50 do anexo II (parte 145);
+
+c) Procedeu-se a uma avaliação da aeronavegabilidade, tendo sido emitido um novo certificado de avaliação da aeronavegabilidade em conformidade com o ponto M.A.901 do anexo I (parte M).
+
+4. Em derrogação do disposto no n.º 1 do presente artigo, a aeronavegabilidade permanente das aeronaves referidas no artigo 1.º, alínea a), detentoras de uma licença de voo emitida em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/b5dbe1f0-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0004)), deve ser assegurada com base nas disposições específicas de aeronavegabilidade permanente que constam da licença.
+
+5. Considera-se que os programas de manutenção das aeronaves a que se refere o artigo 1.º, alínea a), que cumpram os requisitos especificados no ponto M.A.302 do anexo I (parte M), aplicável até 24 de setembro de 2019 cumprem os requisitos especificados no ponto M.A.302 do anexo I (parte M) ou no ponto ML.A.302 do anexo V-B (parte ML), conforme aplicável, em conformidade com os n.^os^ 1 e 2.
+
+6. Os operadores asseguram a aeronavegabilidade permanente das aeronaves referidas no artigo 1.º, alínea b), e dos componentes nelas instalados em conformidade com os requisitos do anexo V-A (parte T).
+
+7. A aeronavegabilidade permanente dos aviões multimotor turbopropulsores com massa máxima à descolagem igual ou inferior a 5 700 kg deve ser assegurada em conformidade com os requisitos aplicáveis às aeronaves a motor que não as aeronaves a motor complexas, como indicado nos pontos M.A.201, M.A.301, M.A.302, M.A.601 e M.A.803 do anexo I (parte M), no ponto 145.A.30 do anexo II (parte 145), nos pontos 66.A.5, 66.A.30, 66.A.70, nos apêndices V e VI do anexo III (parte 66), no ponto CAMO.A.315 do anexo V-C (parte CAMO), no ponto CAO.A.010 e no apêndice I do anexo V-D (parte CAO), na medida em que se apliquem a outras aeronaves que não as aeronaves a motor complexas.

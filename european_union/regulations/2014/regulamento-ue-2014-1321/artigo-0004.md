@@ -1,9 +1,25 @@
-###### Artigo 4.º — Certificação das entidades de manutenção
+###### Artigo 4.º — Certificação das entidades envolvidas na aeronavegabilidade permanente [das aeronaves]
 
-1. As entidades envolvidas na manutenção de aeronaves de grande porte ou de aeronaves utilizadas no transporte aéreo comercial, bem como dos componentes destinados a instalação nas mesmas, devem ser certificadas em conformidade com as disposições constantes do anexo II (parte 145).
+1. As entidades que participam na aeronavegabilidade permanente das aeronaves e dos componentes nelas instalados, incluindo a respetiva manutenção, devem ser certificadas, a seu pedido, pela autoridade competente, em conformidade com os requisitos do anexo II (parte 145), do anexo V-C (parte CAMO) ou do anexo V-D (parte CAO), conforme aplicáveis.
 
-2. Os certificados de manutenção emitidos ou reconhecidos por um Estado-Membro em conformidade com os requisitos e procedimentos das JAA e válidos em data anterior à da entrada em vigor do Regulamento (CE) n.º 2042/2003 são considerados como tendo sido emitidos em conformidade com o presente regulamento.
+2. Em derrogação ao n.º 1, até 24 de setembro de 2020, as autoridades competentes podem emitir certificados às entidades, a pedido destas, em conformidade com as subpartes F e G do anexo I (parte M). Todas as certificações emitidas em conformidade com as subpartes F e G do anexo I (parte M) são válidas até 24 de setembro de 2021.
 
-3. O pessoal qualificado para realizar e/ou controlar os ensaios de aeronavegabilidade permanente e de não-destrutibilidade das estruturas e/ou dos componentes de aeronaves, em conformidade com qualquer norma reconhecida por um Estado-Membro em data anterior à da entrada em vigor do Regulamento (CE) n.º 2042/2003 e que confere uma qualificação de nível equivalente pode continuar a realizar e/ou controlar esses ensaios.
+3. Considera-se que os títulos de certificação emitidos ou homologados por um Estado-Membro às entidades de manutenção de acordo com a especificação de certificação JAR-145, referida no anexo II do Regulamento (CEE) n.º 3922/91 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b5dbe1f0-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0005)), válidos até 29 de novembro de 2003, foram emitidos em conformidade com os requisitos do anexo II (parte 145) do presente regulamento.
 
-4. Os certificados de aptidão para serviço e os certificados autorizados de aptidão para serviço emitidos até à data de entrada em vigor do Regulamento (CE) n.º 1056/2008 por uma entidade de manutenção com a adequada certificação em conformidade com os requisitos do Estado-Membro são considerados equivalentes aos exigidos nos termos dos pontos M.A.801 e M.A.802 do anexo I (parte M), respetivamente.
+4. A autoridade competente deve emitir um formulário 3-CAO, tal como indicado no apêndice 1 do anexo V-D (parte CAO), às entidades titulares de uma certificação válida emitida em conformidade com a subparte F ou a subparte G do anexo I (parte M) ou com o anexo II (parte 145), a pedido destas, que deverá ser subsequentemente supervisionado pela autoridade competente em conformidade com o anexo V-D (parte CAO).
+
+As prerrogativas de uma tal entidade no âmbito da certificação emitida em conformidade com o anexo V-D (parte CAO) devem ser idênticas às prerrogativas ao abrigo da certificação emitida em conformidade com a subparte F ou G do anexo I (parte M) ou com o anexo II (parte 145). Não devem, contudo, exceder as de uma entidade referida na secção A do anexo V-D (parte CAO).
+
+Em derrogação ao ponto CAO.B.060 do anexo V-D (parte CAO), até 24 de setembro de 2021, a entidade pode retificar quaisquer constatações de incumprimento relacionadas com os requisitos introduzidos pelo anexo V-D (parte CAO) que não estejam incluídas na subparte F ou na subparte G do anexo I (parte M) ou no anexo II (parte 145).
+
+Se, após 24 de setembro de 2021, não tiver dado seguimento a essas constatações, o título de certificação deverá ser revogado, limitado ou total ou parcialmente suspenso.
+
+5. A autoridade competente deve emitir um título de certificação (formulário 14 da AESA) em conformidade com o anexo V-C (parte CAMO) às entidades titulares de um título de certificação de entidade de gestão da aeronavegabilidade permanente válido, emitido a pedido destas, em conformidade com a subparte G do anexo I (parte M), que deverá ser subsequentemente supervisionado pela autoridade competente em conformidade com o anexo V-C (parte CAMO).
+
+Em derrogação ao ponto CAMO.B.350 do anexo V-C (parte CAMO), até 24 de setembro de 2021, a entidade poderá retificar quaisquer constatações de incumprimento relacionadas com os requisitos introduzidos pelo anexo V-C (parte CAMO) e não incluídos na subparte G do anexo I (parte M).
+
+Se, após 24 de setembro de 2021, a entidade não tiver dado seguimento a essas constatações, o título de certificação deverá ser revogado, limitado ou total ou parcialmente suspenso.
+
+6.
+
+Os títulos de certificação e as aprovações dos programas de manutenção aeronáutica emitidos nos termos do Regulamento (UE) n.º 1321/2014, aplicáveis até 24 de março de 2020, serão considerados como tendo sido emitidos em conformidade com o presente regulamento.
