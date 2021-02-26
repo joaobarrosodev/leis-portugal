@@ -2,14 +2,6 @@
 
 1 - A DRS dispõe das receitas provenientes de dotações que lhe forem atribuídas no Orçamento da Região Autónoma da Madeira.
 
-2 - A DRS dispõe ainda das seguintes receitas próprias:
+2 - Revogado.
 
-a) As quantias cobradas pela prestação de serviços no âmbito das suas atribuições, bem como as taxas sanitárias previstas na lei;
-
-b) O produto da venda de publicações editadas;
-
-c) Os subsídios, subvenções e comparticipações de entidades públicas e privadas;
-
-d) O produto de coimas resultantes do exercício das suas atribuições, na promoção prevista nos termos da lei;
-
-e) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou por outro título.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2021/M - Diário da República n.º 39/2021, Série I de 2021-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2021-158240148), em vigor a partir de 2021-02-26, produz efeitos a partir de 2020-11-17
