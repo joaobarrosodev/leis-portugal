@@ -1,5 +1,5 @@
 ###### Artigo 2.º — Âmbito
 
-1 - O presente diploma aplica-se aos trabalhadores por conta de outrem abrangidos pelo regime geral de segurança social.
+(Revogado.)
 
-2 - Ficam excluídos da aplicação do presente diploma os trabalhadores abrangidos pelo regime geral de segurança social cujo âmbito material não compreenda a protecção nas eventualidades de invalidez, velhice e morte.
+> Revogado pelo/a [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), publicado em 2003-08-27.

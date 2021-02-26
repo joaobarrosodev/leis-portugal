@@ -1,3 +1,5 @@
 ###### Artigo 13.º — Salvaguarda de situações já constituídas
 
-O regime estabelecido no presente diploma não prejudica as situações globalmente mais favoráveis já constituídas ao abrigo de disposições convencionais.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 99/2003](https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906), publicado em 2003-08-27.
