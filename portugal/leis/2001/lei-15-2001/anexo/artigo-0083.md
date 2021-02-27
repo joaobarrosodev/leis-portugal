@@ -4,6 +4,8 @@
 
 2 - Se o fundamento exclusivo do recurso for matéria de direito, é directamente interposto para a Secção de Contencioso Tributário do Supremo Tribunal Administrativo.
 
-3 - O recurso é interposto no prazo de 20 dias a contar da notificação do despacho, da audiência do julgamento ou, caso o arguido não tenha comparecido, da notificação da sentença.
+3 - O recurso é interposto no prazo de 30 dias a contar da notificação do despacho, da audiência do julgamento ou, caso o arguido não tenha comparecido, da notificação da sentença.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 224.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

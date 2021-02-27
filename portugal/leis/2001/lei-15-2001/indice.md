@@ -104,13 +104,17 @@
 
 [Artigo 28.º — Sanções acessórias](anexo/artigo-0028.md)
 
-[Artigo 29.º — Direito à redução das coimas](anexo/artigo-0029.md)
+[Artigo 28.º-A — Notificação para regularização](anexo/artigo-0028-a.md)
 
-[Artigo 30.º — Requisitos do direito à redução da coima](anexo/artigo-0030.md)
+[Artigo 29.º — Dispensa das coimas](anexo/artigo-0029.md)
+
+[Artigo 30.º — Direito à redução das coimas](anexo/artigo-0030.md)
 
 [Artigo 31.º — Coima dependente de prestação tributária em falta ou a liquidar e correcção das coimas pagas](anexo/artigo-0031.md)
 
-[Artigo 32.º — Dispensa e atenuação especial das coimas](anexo/artigo-0032.md)
+[Artigo 32.º — Atenuação especial das coimas](anexo/artigo-0032.md)
+
+[Artigo 32.º-A — Regularização da situação tributária](anexo/artigo-0032-a.md)
 
 [Artigo 33.º — Prescrição do procedimento](anexo/artigo-0033.md)
 
@@ -216,7 +220,7 @@
 
 [Artigo 78.º — Pagamento voluntário](anexo/artigo-0078.md)
 
-[Artigo 79.º — Requisitos da decisão que aplica a coima](anexo/artigo-0079.md)
+[Artigo 79.º — Requisitos da decisão que aplica a coima e respetiva notificação](anexo/artigo-0079.md)
 
 ##### Subsecção II — Da fase judicial
 
@@ -309,6 +313,8 @@
 [Artigo 111.º-A — Omissões e inexactidões nas declarações ou em outros documentos tributariamente relevantes](anexo/artigo-0111-a.md)
 
 [Artigo 112.º — Aquisição de mercadorias objecto de infracção aduaneira](anexo/artigo-0112.md)
+
+[Artigo 112.º-A — Incumprimento das obrigações referentes ao dever de diligência na cadeia de aprovisionamento de minerais de conflito](anexo/artigo-0112-a.md)
 
 ### Capítulo II — Contra-ordenações fiscais
 

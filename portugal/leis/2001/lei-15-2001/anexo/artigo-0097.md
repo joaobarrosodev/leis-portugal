@@ -14,7 +14,9 @@ e) O autor ou cúmplice do crime for funcionário da administração tributária
 
 f) Quando em águas territoriais tiver havido transbordo de mercadorias contrabandeadas;
 
-g) Quando a mercadoria objecto da infracção estiver tipificada no anexo à I Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção.
+g) Quando a mercadoria objeto da infração pertencer à Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção e o seu comércio internacional estiver temporária ou definitivamente proibido.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

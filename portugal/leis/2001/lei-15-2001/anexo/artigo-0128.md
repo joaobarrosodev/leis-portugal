@@ -2,9 +2,11 @@
 
 1 - Quem criar, ceder ou transaccionar programas informáticos, concebidos com o objectivo de impedir ou alterar o apuramento da situação tributária do contribuinte, quando não deva ser punido como crime, é punido com coima variável entre (euro) 3750 e (euro) 37 500.
 
-2 - A falta de utilização de programas ou equipamentos informáticos de faturação certificados, nos termos do n.º 9 do artigo 123.º do Código do IRC, é punida com coima variável entre (euro) 1 500 e (euro) 18 750.
+2 - A falta de utilização de programas ou equipamentos informáticos de faturação certificados, nos termos legalmente previstos, é punida com coima variável entre 1500 (euro) e 18 750 (euro).
 
-3 - A transação ou a utilização de programas ou equipamentos informáticos de faturação que não observem os requisitos legalmente exigidos é punida com coima variável entre (euro) 1 500 e (euro) 18 750.
+3 - A transação ou a utilização de programas ou equipamentos informáticos de faturação ou de contabilidade que não observem os requisitos legalmente exigidos é punida com coima variável entre 1500 (euro) e 18 750 (euro).
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
