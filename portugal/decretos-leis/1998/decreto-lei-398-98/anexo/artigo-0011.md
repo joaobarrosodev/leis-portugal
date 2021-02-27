@@ -1,4 +1,4 @@
-###### Artigo 11.º — Interpretação
+###### Artigo 11.º — Interpretação e integração de lacunas
 
 1 - Na determinação do sentido das normas fiscais e na qualificação dos factos a que as mesmas se aplicam são observadas as regras e princípios gerais de interpretação e aplicação das leis.
 
@@ -7,3 +7,5 @@
 3 - Persistindo a dúvida sobre o sentido das normas de incidência a aplicar, deve atender-se à substância económica dos factos tributários.
 
 4 - As lacunas resultantes de normas tributárias abrangidas na reserva de lei da Assembleia da República não são susceptíveis de integração analógica.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27

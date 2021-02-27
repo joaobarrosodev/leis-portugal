@@ -44,7 +44,7 @@
 
 ### Capítulo II — Normas tributárias
 
-[Artigo 11.º — Interpretação](anexo/artigo-0011.md)
+[Artigo 11.º — Interpretação e integração de lacunas](anexo/artigo-0011.md)
 
 [Artigo 12.º — Aplicação da lei tributária no tempo](anexo/artigo-0012.md)
 
@@ -163,6 +163,8 @@
 [Artigo 57.º — Prazos](anexo/artigo-0057.md)
 
 [Artigo 58.º — Princípio do inquisitório](anexo/artigo-0058.md)
+
+[Artigo 57.º-A — Diferimento e suspensão extraordinários de prazos](anexo/artigo-0057-a.md)
 
 [Artigo 59.º — Princípio da colaboração](anexo/artigo-0059.md)
 

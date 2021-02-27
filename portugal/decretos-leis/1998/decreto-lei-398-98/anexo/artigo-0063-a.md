@@ -6,7 +6,7 @@
 
 3 - A Autoridade Tributária e Aduaneira fica obrigada a publicar anualmente, no seu sítio na Internet, o valor total anual das transferências e envio de fundos, bem como o motivo da transferência, por categoria de operação e de acordo com a respetiva tipologia, quando tenham como destinatários países, territórios e regiões com regime de tributação privilegiada mais favorável.
 
-4 - As instituições de crédito, sociedades financeiras e as demais entidades que prestem serviços de pagamento têm a obrigação de comunicar à Autoridade Tributária e Aduaneira, até ao final do mês de julho de cada ano, através de declaração de modelo oficial, aprovada por portaria do membro do Governo responsável pela área das finanças e ouvido o Banco de Portugal, o valor dos fluxos de pagamentos com cartões de crédito e de débito ou por outros meios de pagamento eletrónico, efetuados por seu intermédio, a sujeitos passivos que aufiram rendimentos da categoria B de IRS e de IRC, sem por qualquer forma identificar os mandantes das ordens de pagamento.
+4 - As instituições de crédito, sociedades financeiras e as demais entidades que prestem serviços de pagamento têm a obrigação de comunicar à Autoridade Tributária e Aduaneira, até ao final do mês de julho de cada ano, através de declaração de modelo oficial, aprovada por portaria do membro do Governo responsável pela área das finanças e ouvido o Banco de Portugal, o valor dos fluxos de pagamentos com cartões de crédito e de débito ou por outros meios de pagamento eletrónico, efetuados por seu intermédio, sem por qualquer forma identificar os mandantes das ordens de pagamento.
 
 5 - Sem prejuízo do disposto no número anterior, as instituições de crédito e sociedades financeiras e as demais entidades que prestem serviços de pagamento têm ainda a obrigação de fornecer, a qualquer momento, a pedido do diretor-geral da Autoridade Tributária e Aduaneira ou do seu substituto legal, ou do conselho diretivo do Instituto de Gestão Financeira da Segurança Social, I. P., as informações respeitantes aos fluxos de pagamentos com cartões de crédito e de débito ou por outros meios de pagamento eletrónico, efetuados por seu intermédio aos sujeitos passivos referidos no número anterior que sejam identificados no referido pedido de informação, sem por qualquer forma identificar os mandantes das ordens de pagamento.
 
@@ -21,6 +21,8 @@
 10 - A obrigação de entrega da declaração prevista no n.º 2 subsiste mesmo que não tenham ocorrido transferências ou envio de fundos abrangidos pela obrigação se comunicação.
 
 11 - O Banco de Portugal deve disponibilizar à Autoridade Tributária e Aduaneira, dentro do prazo previsto no n.º 2, informação por entidade declarante, em número e valor, agregada por destino e motivo, relativa às transferências e envio de fundos que tenham como destinatário entidade localizada em país, território ou região com regime de tributação privilegiada mais favorável, que tenham sido reportadas ao Banco de Portugal pelas entidades referidas no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 295.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
