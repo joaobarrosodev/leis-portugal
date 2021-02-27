@@ -6,9 +6,15 @@
 
 3 - Sem prejuízo do disposto no número anterior, nas questões que exijam um conhecimento especializado de outras áreas, pode ser designado como árbitro não presidente um licenciado em Economia ou Gestão, observando-se, com as necessárias adaptações, o disposto nos n.os 1 e 2.
 
-4 - A lista dos árbitros que compõem o Centro de Arbitragem Administrativa é elaborada nos termos do presente decreto-lei e dos Estatutos e Regulamento do Centro de Arbitragem Administrativa.
+4 - Quando o tribunal arbitral funcione com intervenção do coletivo, o árbitro-presidente é designado de entre juristas que tenham exercido funções públicas de magistratura ou possuam doutoramento na área das ciências jurídico-económicas, e desde que, nos últimos dois anos, não tenha prestado serviços profissionais, de qualquer natureza, a qualquer parte no âmbito de um processo arbitral tributário.
 
-5 - Os magistrados jubilados podem exercer funções de árbitro em matéria tributária, devendo, para o efeito, fazer uma declaração de renúncia à condição de jubilados, aplicando-se em tal caso o regime geral da aposentação pública.
+5 - As listas de árbitros, presidentes e adjuntos, que compõem o Centro de Arbitragem Administrativa, são elaboradas nos termos do presente decreto-lei, dos Estatutos e do Regulamento do Centro de Arbitragem Administrativa.
+
+6 - Os árbitros que integrem a lista de árbitros presidente não podem ser designados pelas partes.
+
+7 - Os magistrados jubilados podem exercer funções de árbitro em matéria tributária, devendo, para o efeito, fazer uma declaração de renúncia à condição de jubilados, aplicando-se em tal caso o regime geral da aposentação pública.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2019 - Diário da República n.º 51/2019, Série I de 2019-03-13](https://diariodarepublica.pt/dr/detalhe/lei/24-2019-120837265), em vigor a partir de 2019-03-14
 
