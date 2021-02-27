@@ -172,6 +172,8 @@
 
 [Artigo 58.º — Cumprimento de obrigações tributárias](anexo/artigo-0058.md)
 
+[Artigo 58.º-A — Reunião de regularização](anexo/artigo-0058-a.md)
+
 [Artigo 59.º — Oposição](anexo/artigo-0059.md)
 
 ## Título III — Conclusão e efeitos do procedimento de inspecção

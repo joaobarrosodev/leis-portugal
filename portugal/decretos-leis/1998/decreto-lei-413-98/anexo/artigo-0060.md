@@ -6,7 +6,9 @@
 
 3 - A entidade inspeccionada pode pronunciar-se por escrito ou oralmente, sendo neste caso as suas declarações reduzidas a termo.
 
-4 - No prazo de 10 dias após a prestação das declarações referidas no número anterior, será elaborado o relatório definitivo.
+4 - Revogado.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 272.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

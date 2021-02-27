@@ -20,4 +20,8 @@ g) À adopção, nos termos do presente diploma, das medidas cautelares adequada
 
 h) À requisição às autoridades policiais e administrativas da colaboração necessária ao exercício das suas funções, no caso de ilegítima oposição do contribuinte à realização da inspecção.
 
+3 - Sem prejuízo do disposto nos artigos 58.º e 58.º-A, para garantia da eficácia da ação inspetiva, o sujeito passivo ou obrigado tributário estão inibidos da apresentação de declarações tributárias relativas a factos compreendidos no âmbito e extensão de procedimento de inspeção credenciado por ordem de serviço, desde o início do procedimento inspetivo até à sua conclusão.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)
