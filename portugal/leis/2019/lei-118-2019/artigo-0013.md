@@ -6,10 +6,16 @@ a) As alterações às normas reguladoras do processo de impugnação, com a exc
 
 b) As alterações às normas relativas ao processo de execução fiscal, com a exceção das alterações introduzidas no artigo 203.º, não se aplicam aos processos de oposição pendentes à data de entrada em vigor da presente lei;
 
-c) Aos recursos interpostos de decisões proferidas a partir da entrada em vigor da presente lei em ações instauradas antes de 1 de janeiro de 2012, aplicam-se as alterações às normas relativas aos recursos dos atos jurisdicionais.
+c) Aos recursos interpostos em ações instauradas antes de 1 de janeiro de 2012, aplica-se o regime legal:
+
+i) Na redação conferida pela presente lei às normas relativas aos recursos dos atos jurisdicionais, se a decisão for proferida a partir da entrada em vigor da presente lei;
+
+ii) Na redação anterior à presente lei, quanto às normas relativas aos recursos dos atos jurisdicionais, se a decisão for proferida antes da data de entrada em vigor da presente lei, mesmo que, neste caso, o recurso seja interposto posteriormente à sua entrada em vigor.
 
 2 - Sem prejuízo do disposto no n.º 2 do artigo 15.º do Decreto-Lei n.º 214-G/2015, de 2 de outubro, e no número seguinte, as alterações efetuadas pela presente lei ao Código de Processo nos Tribunais Administrativos são imediatamente aplicáveis aos processos administrativos pendentes.
 
 3 - As alterações efetuadas pela presente lei ao artigo 180.º do Código de Processo nos Tribunais Administrativos, aprovado pela Lei n.º 15/2002, de 22 de fevereiro, só se aplicam aos processos arbitrais que se iniciem após a data da entrada em vigor da presente lei.
 
 4 - As alterações efetuadas pela presente lei ao artigo 98.º do Regime Jurídico da Urbanização e da Edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, aplicam-se aos processos que deram entrada a partir de 1 de setembro de 2016 em que não tenha havido penhora.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
