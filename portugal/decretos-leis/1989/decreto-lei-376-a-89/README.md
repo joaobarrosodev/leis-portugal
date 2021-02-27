@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-08-12 | Decreto-Lei n.º 255/90 |
 | 1994-06-01 | Decreto-Lei n.º 98/94 |
 | 2001-07-05 | Lei n.º 15/2001 |
+| 2021-02-27 | Lei n.º 7/2021 |
