@@ -8,7 +8,7 @@ b) Assinatura da entidade emissora ou promotora da execução, por chancela nos 
 
 c) Data em que foi emitido;
 
-d) Nome e domicílio do ou dos devedores;
+d) Nome e número de contribuinte do ou dos devedores;
 
 e) Natureza e proveniência da dívida e indicação do seu montante.
 
@@ -17,6 +17,8 @@ e) Natureza e proveniência da dívida e indicação do seu montante.
 3 - Os títulos executivos são emitidos por via electrónica e, quando provenientes de entidades externas, devem, preferencialmente, ser entregues à administração tributária por transmissão electrónica de dados, valendo nesse caso como assinatura a certificação de acesso.
 
 4 - A aposição da assinatura electrónica avançada deve ser realizada de acordo com os requisitos legais e regulamentares exigíveis pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

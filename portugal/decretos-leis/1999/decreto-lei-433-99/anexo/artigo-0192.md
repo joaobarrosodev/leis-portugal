@@ -1,6 +1,6 @@
 ###### Artigo 192.º — Citações pessoal e edital
 
-1 - As citações pessoais são efectuadas nos termos do Código de Processo Civil, sem prejuízo, no que respeita à citação por transmissão electrónica de dados, do disposto nos n.os 4 e 5 do artigo anterior.
+1 - As citações pessoais são efetivadas nos termos do Código de Processo Civil, em tudo o que não for especialmente regulado no presente Código.
 
 2 - No caso de a citação pessoal ser efectuada mediante carta registada com aviso de recepção e este vier devolvido ou não vier assinado o respectivo aviso por o destinatário ter recusado a sua assinatura ou não ter procedido, no prazo legal, ao levantamento da carta no estabelecimento postal e não se comprovar que o contribuinte comunicou a alteração do seu domicílio ou sede fiscal, nos termos do artigo 43.º, é repetida a citação, enviando-se nova carta registada com aviso de recepção ao citando, advertindo-o da cominação prevista no número seguinte.
 
@@ -17,6 +17,8 @@
 8 - O edital é afixado na porta da casa da última residência ou sede que o citando teve no País.
 
 9 - Sendo as citações feitas nos termos e locais dos números anteriores, constam dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designado para a venda.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 
 > Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

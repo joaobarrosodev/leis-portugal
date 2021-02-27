@@ -130,6 +130,8 @@
 
 [Artigo 40.º — Notificações aos mandatários](anexo/artigo-0040.md)
 
+[Artigo 40.º-A — Notificações e citações aos administradores judiciais](anexo/artigo-0040-a.md)
+
 [Artigo 41.º — Notificação ou citação das pessoas colectivas ou sociedades](anexo/artigo-0041.md)
 
 [Artigo 42.º — Notificação ou citação do Estado, das autarquias locais e dos serviços públicos](anexo/artigo-0042.md)
@@ -486,7 +488,7 @@
 
 [Artigo 155.º — Partilha entre sucessores](anexo/artigo-0155.md)
 
-[Artigo 156.º — Falência do executado](anexo/artigo-0156.md)
+[Artigo 156.º — Insolvência do executado](anexo/artigo-0156.md)
 
 [Artigo 157.º — Reversão contra terceiros adquirentes de bens](anexo/artigo-0157.md)
 
@@ -552,15 +554,15 @@
 
 [Artigo 179.º — Apensação de execuções](anexo/artigo-0179.md)
 
-[Artigo 180.º — Efeito do processo de recuperação da empresa e de falência na execução fiscal](anexo/artigo-0180.md)
+[Artigo 180.º — Efeito do processo de recuperação da empresa e de insolvência na execução fiscal](anexo/artigo-0180.md)
 
 [Artigo 181.º — Deveres tributários do administrador judicial da insolvência](anexo/artigo-0181.md)
 
-[Artigo 182.º — Impossibilidade da declaração de falência](anexo/artigo-0182.md)
+[Artigo 182.º — Impossibilidade da declaração de insolvência](anexo/artigo-0182.md)
 
 [Artigo 183.º — Garantia. Local da prestação. Levantamento](anexo/artigo-0183.md)
 
-[Artigo 183.º-A — Caducidade da garantia em caso de reclamação graciosa](anexo/artigo-0183-a.md)
+[Artigo 183.º-A — Caducidade de garantia](anexo/artigo-0183-a.md)
 
 [Artigo 183.º-B — Caducidade da garantia por decisão em 1.ª instância](anexo/artigo-0183-b.md)
 

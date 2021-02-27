@@ -26,6 +26,12 @@ f) Falta de fundamentação da decisão relativa à apensação.
 
 7 - Considera-se haver má fé, para efeitos de tributação em sanção pecuniária por esse motivo, a apresentação do pedido referido no n.º 3 do presente artigo sem qualquer fundamento razoável.
 
+8 - Com a remessa para o tribunal tributário de 1.ª instância, a execução fica suspensa até à decisão do pleito, desde que a reclamação tenha por objeto matéria que afete a totalidade da tramitação da execução.
+
+9 - Quando a reclamação incida apenas sobre parte do processo de execução fiscal, o processo suspende-se apenas quanto a esta parte.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

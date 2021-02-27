@@ -22,4 +22,8 @@ d) Pela entidade competente para a decisão sobre o pedido de revisão do acto t
 
 7 - O interessado pode ainda, no prazo de 30 dias contados do termo do prazo de execução espontânea da decisão, reclamar, junto do competente órgão periférico regional da administração tributária, do não pagamento de juros indemnizatórios no caso da execução de uma decisão judicial de que resulte esse direito.
 
+8 - O pagamento de juros indemnizatórios não está sujeito a impulso processual da iniciativa do contribuinte.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130)
+
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
