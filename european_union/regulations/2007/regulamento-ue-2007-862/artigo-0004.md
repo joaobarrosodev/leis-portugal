@@ -1,30 +1,46 @@
 ###### Artigo 4.º — Estatísticas sobre protecção internacional
 
-1. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
+1.
+
+Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
 
 a) Indivíduos que tenham apresentado um pedido de protecção internacional ou que estejam incluídas num pedido desta natureza como membros da família durante o período de referência;
 
 b) Indivíduos cujo pedido de protecção internacional se encontre em apreciação pelas autoridades nacionais competentes no final do período de referência;
 
-c) Pedidos de protecção internacional retirados durante o período de referência.
+c) Pedidos de proteção internacional que tenham sido retirados durante o período de referência, desagregados por retirada expressa e tácita referida nos artigos 27.º e 28.º da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0006));
 
-Estas estatísticas devem ser desagregadas por idade, por sexo e nacionalidade dos indivíduos em causa. Dizem respeito a períodos de referência de um mês e devem ser transmitidas à Comissão (Eurostat) no prazo de dois meses a contar do final do mês de referência. O primeiro mês de referência é Janeiro de 2008.
+d) Indivíduos que tenham apresentado um pedido de proteção internacional ou que tenham sido incluídos nesse pedido na qualidade de membros da família durante o período de referência e que apresentem o pedido de proteção internacional pela primeira vez;
 
-2. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
+e) Indivíduos que tenham apresentado um pedido de proteção internacional ou que tenham sido incluídos nesse pedido na qualidade de membros da família durante o período de referência e cujos pedidos tenham sido tratados no âmbito do procedimento acelerado previsto no artigo 31.º, n.º 8, da Diretiva 2013/32/UE;
+
+f) Indivíduos que tenham apresentado um pedido subsequente de proteção internacional, a que se refere o artigo 40.º da Diretiva 2013/32/UE, ou que tenham sido incluídos nesse pedido na qualidade de membros da família durante o período de referência;
+
+g) Indivíduos que tenham apresentado um pedido de proteção internacional ou que tenham sido incluídos nesse pedido na qualidade de membros da família e que tenham beneficiado de condições materiais de acolhimento que asseguraram um nível de vida adequado aos requerentes, nos termos do artigo 17.º da Diretiva 2013/33/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0007)), no final do período de referência.
+
+As estatísticas referidas nas alíneas a) a f) são desagregadas por idade e sexo, por nacionalidade das pessoas em causa, e por menores não acompanhados. Tais estatísticas dizem respeito a períodos de referência de um mês de calendário e são transmitidas à Comissão (Eurostat) no prazo de dois meses a contar do final do mês de referência. O primeiro mês de referência é janeiro de 2021.
+
+As estatísticas a que se refere a alínea g) dizem respeito a períodos de referência de um ano civil e devem ser transmitidas à Comissão (Eurostat) no prazo de seis meses a contar do final do ano de referência. O primeiro ano de referência é 2021.
+
+2.
+
+Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
 
 a) Indivíduos abrangidos por decisões de primeira instância de indeferimento de pedidos de protecção internacional proferidas por entidades administrativas ou judiciais durante o período de referência, designadamente decisões que declarem a inadmissibilidade ou a improcedência dos pedidos e decisões proferidas no quadro de processos urgentes ou acelerados;
 
-b) Indivíduos abrangidos por decisões de primeira instância de concessão ou de revogação do estatuto de refugiado, proferidas por entidades administrativas ou judiciais durante o período de referência;
+b) Indivíduos abrangidos por decisões de primeira instância proferidas por entidades administrativas ou judiciais durante o período de referência, que concedem, revogam, põem termo ou recusam a renovação do estatuto de refugiado;
 
-c) Indivíduos abrangidos por decisões de primeira instância de concessão ou de revogação do estatuto de protecção subsidiária, proferidas por entidades administrativas ou judiciais durante o período de referência;
+c) Indivíduos abrangidos por decisões de primeira instância proferidas por entidades administrativas ou judiciais durante o período de referência, que concedem, revogam, põem termo ou recusam a renovação do estatuto de proteção subsidiária;
 
 d) Indivíduos abrangidos por decisões de primeira instância de concessão ou de revogação de protecção temporária, proferidas por entidades administrativas ou judiciais durante o período de referência;
 
 e) Indivíduos abrangidos por outras decisões de primeira instância de concessão ou de revogação de uma autorização de residência por razões humanitárias, ao abrigo da lei nacional em matéria de protecção internacional, proferidas por entidades administrativas ou judiciais durante o período de referência.
 
-Estas estatísticas devem ser desagregadas por idade, por sexo e por nacionalidade dos indivíduos em questão. Dizem respeito a períodos de referência de três meses e devem ser transmitidas à Comissão (Eurostat) no prazo de dois meses a contar do final do período de referência. O primeiro período de referência é de Janeiro a Março de 2008.
+Estas estatísticas são desagregadas por idade e sexo, por nacionalidade das pessoas em causa, e por menores não acompanhados. Tais estatísticas dizem respeito a períodos de referência de três meses de calendário e são transmitidas à Comissão (Eurostat) no prazo de dois meses a contar do final do período de referência. O primeiro período de referência é de janeiro a março de 2021.
 
-3. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
+3.
+
+Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
 
 a) Requerentes de protecção internacional que as autoridades nacionais competentes considerem como menores não acompanhados durante o período de referência;
 
@@ -42,7 +58,9 @@ g) Indivíduos a quem tenha sido concedida autorização de residência num Esta
 
 Estas estatísticas devem ser desagregadas por idade, por sexo e por nacionalidade dos indivíduos em causa. Dizem respeito a períodos de referência de um ano civil e devem ser transmitidas à Comissão (Eurostat) no prazo de três meses a contar do final do ano de referência. O primeiro ano de referência é 2008.
 
-4. Os Estados-Membros devem transmitir à Comissão (Eurostat) as seguintes estatísticas relativas à aplicação do Regulamento (CE) n.º 343/2003 e do Regulamento (CE) n.º 1560/2003 da Comissão, de 2 de Setembro de 2003, relativo às modalidades de aplicação do Regulamento (CE) n.º 343/2003 ([^6^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#E0006)):
+4.
+
+Os Estados-Membros devem transmitir à Comissão (Eurostat) as seguintes estatísticas relativas à aplicação do Regulamento (CE) n.º 343/2003 e do Regulamento (CE) n.º 1560/2003 da Comissão, de 2 de Setembro de 2003, relativo às modalidades de aplicação do Regulamento (CE) n.º 343/2003 ([^8^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0008)):
 
 a) O número de pedidos de tomada ou de retoma a cargo de requerentes de asilo;
 
