@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-23 | Regulamento (CE) n. o 642/2009 da Comissão, de 22 de Julho de 2009 |
 | 2013-09-12 | REGULAMENTO (UE) N. o 801/2013 |
 | 2017-01-09 | REGULAMENTO (UE) 2016/2282 |
+| 2021-03-01 | leis-portugal (ato por identificar) |
