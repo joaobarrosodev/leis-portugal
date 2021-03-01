@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-11-11 | Regulamento (UE) n. ° 1016/2010 da Comissão, de 10 de Novembro de 2010 |
+| 2021-03-01 | leis-portugal (ato por identificar) |
