@@ -14,7 +14,9 @@
 
 [Artigo 6.º — Sucessão de entidades gestoras de sistemas multimunicipais](artigo-0006.md)
 
-[Artigo 7.º — Gestão de sistemas multimunicipais](artigo-0007.md)
+[Artigo 7.º — Entidades gestoras](artigo-0007.md)
+
+[Artigo 7.º-A — Regime tarifário](artigo-0007-a.md)
 
 [Artigo 8.º — Concessão](artigo-0008.md)
 
