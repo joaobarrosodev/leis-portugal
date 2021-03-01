@@ -60,12 +60,6 @@ b) O equipamento em rede que não seja equipamento HiNA deve cumprir o disposto 
 
 c) Consumo de energia num estado que permite a vigília em rede:
 
-O consumo de energia do equipamento HiNA ou do equipamento com a funcionalidade HiNA, num estado que permite a vigília em rede para o qual o equipamento é comutado por meio da função de gestão da energia (ou similar), não pode ser superior a 8,00 W.
-
-O consumo de energia de outro equipamento em rede, num estado que permite a vigília em rede para o qual o equipamento é comutado por meio da função de gestão da energia (ou similar), não pode ser superior a 3,00 W.
-
-Os limites estabelecidos na alínea c) para o consumo de energia não se aplicam a:
-
 i. equipamento de impressão em formato grande;
 
 ii. terminais-clientes magros de secretária;

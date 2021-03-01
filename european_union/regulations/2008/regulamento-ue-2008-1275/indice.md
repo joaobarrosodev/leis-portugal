@@ -40,6 +40,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/628360af-96f7-4e59-a32d-3f350f25cfb3.0015.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 24.
+> ([^1^](http://publications.europa.eu/resource/cellar/daf7353c-8121-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 24.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/628360af-96f7-4e59-a32d-3f350f25cfb3.0015.02/DOC_1#src.E0002)) JO L 175 de 27.6.2013, p. 13.
+> ([^2^](http://publications.europa.eu/resource/cellar/daf7353c-8121-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2019/2021 da Comissão, de 1 de outubro de 2019, que estabelece os requisitos de conceção ecológica aplicáveis aos ecrãs eletrónicos nos termos da Diretiva 2009/125/CE do Parlamento Europeu e do Conselho, que altera o Regulamento (CE) n.º 1275/2008 da Comissão e que revoga o Regulamento (CE) n.º 642/2009 da Comissão (JO L 315 de 5.12.2019, p. 241).
