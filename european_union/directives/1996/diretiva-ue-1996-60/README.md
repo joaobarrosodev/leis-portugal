@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-10-18 | Directiva 96/60/CE da Comissão de 19 de Setembro de 1996 |
+| 2021-03-01 | leis-portugal (ato por identificar) |
