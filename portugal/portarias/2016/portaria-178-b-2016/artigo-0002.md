@@ -26,4 +26,6 @@ b) Os Operadores da Rede de Distribuição em baixa tensão (ORD) transmitem a i
 
 7 - Os clientes mencionados no número anterior integram a relação periódica de clientes enviada pelo GPMC-EE à DGEG, para aferição da sua condição de beneficiários, mediante requerimento junto do comercializador de energia elétrica, conforme modelo previsto no anexo da presente portaria e que se encontra disponibilizado no sítio da internet dos comercializadores.
 
-8 - Para efeitos dos números 5 e 7 do presente artigo devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este na periodicidade trimestral seguinte ao GPMC-EE.
+8 - Para efeitos dos n.os 5 e 7 do presente artigo devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este na periodicidade mensal seguinte ao OLMC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 45-B/2021 - Diário da República n.º 41/2021, 1º Suplemento, Série I de 2021-03-01](https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440), em vigor a partir de 2021-03-01

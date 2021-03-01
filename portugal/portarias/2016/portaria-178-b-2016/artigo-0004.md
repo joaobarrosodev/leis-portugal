@@ -12,8 +12,10 @@
 
 6 - Exceciona-se do disposto no número anterior as faturações que tenham outra periodicidade que não a mensal ou bimestral, devendo a informação ser remetida no decorrer do mês seguinte à comunicação prevista no n.º 1.
 
-7 - Os clientes finais elegíveis que se oponham à atribuição da tarifa social nos termos do n.º 4 são assinalados na lista trimestral enviada pelo GPMC-EE à DGEG, devendo ser retirado o desconto que entretanto tiver sido aplicado nas faturas.
+7 - Os clientes finais elegíveis que se oponham à atribuição da tarifa social nos termos do n.º 4 são assinalados na lista mensal enviada pelo OLMC à DGEG, devendo ser retirado o desconto que entretanto tiver sido aplicado nas faturas.
 
-8 - Os clientes mencionados no n.º 7 que pretendam anular a respetiva recusa devem comunicar ao comercializador, nos termos do artigo seguinte. O comercializador, por sua vez comunica ao ORD via GPMC, que por sua vez integra esta informação na lista trimestral seguinte enviada à DGEG, para aferição da sua condição de elegibilidade como beneficiários.
+8 - Os clientes mencionados no n.º 7 que pretendam anular a respetiva recusa devem comunicar ao comercializador, nos termos do artigo seguinte, e o comercializador comunica ao ORD via OLMC, que por sua vez integra esta informação na lista mensal seguinte enviada à DGEG para aferição da sua condição de elegibilidade como beneficiários.
 
-9 - Para efeitos do número anterior devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este, no trimestre seguinte, ao GPMC-EE.
+9 - Para efeitos do número anterior devem os comercializadores enviar no prazo máximo de cinco dias úteis esta informação ao ORD e este, no mês seguinte, ao OLMC.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 45-B/2021 - Diário da República n.º 41/2021, 1º Suplemento, Série I de 2021-03-01](https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440), em vigor a partir de 2021-03-01

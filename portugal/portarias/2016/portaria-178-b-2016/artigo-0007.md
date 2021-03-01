@@ -4,16 +4,20 @@
 
 2 - Para efeitos do número anterior, o GPMC-EE deve, até 5 de setembro de cada ano, enviar a informação prevista no n.º 2 do artigo 2.º da presente portaria.
 
-3 - Sem prejuízo do disposto no número anterior, a DGEG procede trimestralmente à atualização e manutenção da condição de cliente final economicamente vulnerável sempre que:
+3 - Sem prejuízo do disposto no número anterior, a DGEG procede mensalmente à atualização e manutenção da condição de cliente final economicamente vulnerável, enviando:
 
-a) O beneficiário comunique aos comercializadores, no prazo de 30 dias, que deixou de reunir os pressupostos para atribuição da tarifa social, e estes tenham remetido essa informação à DGEG;
+a) Ao II a totalidade da informação mencionada no n.º 1 do artigo 3.º da presente portaria;
 
-b) Os clientes que obtiveram junto das instituições de segurança social competentes ou da AT, comprovativo da sua condição de beneficiário da tarifa social, tenham apresentado tal declaração aos comercializadores e a DGEG tenha recebido tal informação nos termos do n.º 3 do artigo 5.º;
+b) À AT a informação mencionada no n.º 1 do artigo 3.º da presente portaria, sempre que:
 
-c) Haja uma mudança das condições de elegibilidade previstas no n.º 1 do artigo 5.º do Decreto-Lei n.º 138-A/2010, de 28 de dezembro, alterado pelo Decreto-Lei n.º 172/2014, de 14 de novembro;
+i) O beneficiário comunique aos comercializadores, que deixou de reunir os pressupostos para atribuição da tarifa social, e estes tenham remetido essa informação à DGEG;
 
-d) Haja um novo contrato de fornecimento de energia elétrica que inclua um novo NIF e/ou um novo CPE.
+ii) Haja uma mudança das condições de elegibilidade previstas no n.º 1 do artigo 5.º do Decreto-Lei n.º 138-A/2010, de 28 de dezembro, na sua atual redação;
 
-4 - Para efeitos da verificação das condições previstas no número anterior, aplicam-se com as devidas adaptações o previsto nos artigos 2.º a 4.º da presente portaria.
+iii) Haja um novo contrato de fornecimento de energia elétrica que inclua um novo NIF e ou um novo CPE.
 
-5 - Não obstante o disposto nos números anteriores, sendo uma das condições de elegibilidade o escalão de potência contratada, sempre que se proceda à atualização do mesmo para um valor superior ao estabelecido na alínea c) do n.º 1 do artigo 5.º do Decreto-Lei n.º 138-A/2010, de 28 de dezembro, alterado pelo Decreto-Lei n.º 172/2014, de 14 de novembro, o ORD deve informar o GPMC-EE que, por sua vez, comunica ao comercializador a cessação imediata de aplicação da tarifa social, dando igualmente conhecimento deste evento à DGEG na lista enviada trimestralmente.
+4 - [...].
+
+5 - Não obstante o disposto nos números anteriores, sempre que o beneficiário da tarifa social de fornecimento de energia elétrica altere a sua potência contratada para um valor superior ao estabelecido na alínea c) do n.º 1 do artigo 5.º do Decreto-Lei n.º 138-A/2010, de 28 de dezembro, na sua atual redação, o ORD deve informar o OLMC que, por sua vez, comunica ao comercializador a cessação imediata de aplicação da tarifa social, dando igualmente conhecimento deste evento à DGEG na lista enviada mensalmente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 45-B/2021 - Diário da República n.º 41/2021, 1º Suplemento, Série I de 2021-03-01](https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440), em vigor a partir de 2021-03-01

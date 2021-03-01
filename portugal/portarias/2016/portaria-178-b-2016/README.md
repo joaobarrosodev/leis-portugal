@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-07-01 | Portaria n.º 178-B/2016 |
+| 2021-03-01 | Portaria n.º 45-B/2021 |
