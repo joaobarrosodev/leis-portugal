@@ -23,3 +23,5 @@ h) Suspensão de todas as deslocações ao arquipélago de entidades externas, s
 i) Suspensão da realização de eventos públicos promovidos pela administração regional, incluindo institutos públicos e empresas do setor empresarial regional, estendendo-se essa recomendação a todas as entidades públicas, nomeadamente autarquias locais, bem como às entidades do setor privado, exortando-se a não realização de eventos abertos ao público;
 
 j) Limitação da presença de público em eventos culturais e competições desportivas a um terço da respetiva lotação, garantindo as regras de distanciamento social.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

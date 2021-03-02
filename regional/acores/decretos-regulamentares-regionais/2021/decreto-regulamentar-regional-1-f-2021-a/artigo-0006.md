@@ -35,3 +35,5 @@ g) Tripulações de companhias aéreas que não circulem do lado «ar» para o l
 h) Passageiros que saem e regressam à Região Autónoma dos Açores no período de até 72 horas, ficando obrigados a submeter-se a rastreio para SARS-CoV-2, pela metodologia de RT-PCR, à chegada à Região Autónoma dos Açores, bem como ao isolamento profilático, até lhes ser comunicado o resultado negativo, comunicação esta que deve ocorrer no prazo máximo de 24 horas, após a realização do rastreio.
 
 5 - As declarações de exceção previstas no número anterior apenas podem ser apresentadas em suporte de papel ou em suporte digital, excluindo-se o formato SMS.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

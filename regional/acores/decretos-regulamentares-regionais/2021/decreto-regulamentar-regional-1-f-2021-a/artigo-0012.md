@@ -15,3 +15,5 @@ d) Proibição da venda de bebidas alcoólicas após as 20:00 horas;
 e) Proibição de visitas aos idosos e utentes residentes nas estruturas residenciais para idosos, nas unidades de cuidados continuados e nas casas de saúde, bem como aos utentes das estruturas residenciais para pessoas com deficiência;
 
 f) Suspensão da abertura ao público em eventos e competições desportivas.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

@@ -18,4 +18,8 @@ c) O cancelamento de todos os eventos de natureza cultural ou de convívio socia
 
 6 - Para efeitos da exceção prevista no n.º 1 e do disposto neste número, a circulação no interior da cerca sanitária é feita, nos dois sentidos, na Rua do Rosário e pela entrada na Rua da Nossa Senhora de Fátima, mediante a Rotunda do Romeiro.
 
-7 - Sem prejuízo do disposto no número anterior, são aplicáveis na cerca sanitária da freguesia da vila de Rabo de Peixe as exceções previstas no n.º 4 do artigo 12.º do presente diploma.
+7 - Sem prejuízo do disposto no número anterior, são aplicáveis na cerca sanitária da freguesia da vila de Rabo de Peixe as exceções previstas no n.º 4 do artigo 14.º do presente diploma.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021/A - Diário da República n.º 38/2021, Série I de 2021-02-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-158238388), em vigor a partir de 2021-02-15

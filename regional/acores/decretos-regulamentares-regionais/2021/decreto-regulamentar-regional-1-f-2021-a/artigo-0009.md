@@ -7,3 +7,5 @@
 3 - Nas ilhas em que se verifique transmissão comunitária e em que um terço dos concelhos seja considerado como de alto risco, os restantes concelhos são considerados como de médio ou médio-alto risco, salvo o disposto no número seguinte.
 
 4 - Nas ilhas em que exista mais do que um concelho e se verifique transmissão comunitária, caso a situação de alto risco abranja 50 % ou mais dos concelhos nelas presentes, as restrições para situações de alto risco são aplicadas a toda a ilha.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

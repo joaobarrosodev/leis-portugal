@@ -15,3 +15,5 @@ d) Os postos de abastecimento de combustíveis podem manter o respetivo funciona
 e) Encerramento dos centros de convívio de idosos e respostas similares e a recomendação de permanência dos utentes das estruturas residenciais para idosos e unidades de cuidados continuados nas respetivas instituições, e, nos casos em que se verifique a saída de algum utente, o respetivo regresso à instituição em causa fica sujeito às regras impostas pela Autoridade de Saúde Regional;
 
 f) Limitação da presença de público em eventos culturais e competições desportivas a um quarto da respetiva lotação, garantindo as regras de distanciamento social.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

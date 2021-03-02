@@ -13,3 +13,5 @@ d) Todos quantos pretendam entrar ou deslocar-se no território da Região Autó
 2 - Nos casos em que o resultado dos testes efetuados ao abrigo dos números anteriores impossibilite o acesso de um trabalhador ao respetivo local de trabalho, considera-se a sua falta como justificada.
 
 3 - Nas situações descritas na alínea b) do n.º 1 do presente artigo, os elementos da comunidade educativa dos concelhos classificados como de alto e médio risco, onde exista transmissão comunitária, só devem apresentar-se nos estabelecimentos de ensino desde que munidos de certificado, em suporte digital ou de papel, de documento emitido por laboratório acreditado, que confirme a realização de teste negativo ao 6.º dia relativamente a teste anterior, realizado por determinação das autoridades de saúde ou no âmbito do previsto no presente diploma.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 2-A/2021/A - Diário da República n.º 40/2021, 2º Suplemento, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-a-2021-158480688), em vigor a partir de 2021-03-02

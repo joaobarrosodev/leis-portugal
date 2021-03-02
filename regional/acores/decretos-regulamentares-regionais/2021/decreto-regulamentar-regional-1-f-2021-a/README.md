@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-02-12 | Decreto Regulamentar Regional n.º 1-F/2021/A |
+| 2021-03-02 | Decreto Regulamentar Regional n.º 2-A/2021/A |
