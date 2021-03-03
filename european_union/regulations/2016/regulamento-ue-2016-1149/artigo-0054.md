@@ -2,9 +2,15 @@
 
 1. Não obstante o disposto no artigo 49.º, o apoio só é pago depois de se confirmar que uma operação global ou todas as ações individuais que fazem parte da operação global abrangida pelo pedido de apoio, consoante a opção feita pelo Estado-Membro para a gestão da medida de apoio em causa, foram integralmente executadas e sujeitas a controlos administrativos e, se for caso disso, no local, em conformidade com o capítulo IV, secção 1, do Regulamento de Execução (UE) 2016/1150.
 
-2. Embora o apoio deva normalmente ser pago depois da execução total da operação, pode pagar-se o apoio referente às ações individuais executadas se os controlos revelarem que as ações restantes não puderam ser realizadas por motivos de força maior ou circunstâncias excecionais, na aceção do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1306/2013.
+2. Embora o apoio deva normalmente ser pago depois da execução total da operação, pode pagar-se o apoio referente às ações individuais executadas se os controlos revelarem que as ações restantes não puderam ser realizadas por motivos de força maior ou circunstâncias excecionais, na aceção do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1306/2013, ou que, não obstante a não realização das ações restantes, o objetivo global da operação não deixou de ser alcançado.
 
-3. Se os controlos revelarem que, por razões que não sejam casos de força maior ou circunstâncias excecionais, na aceção do artigo 2.º, n.º 2, do Regulamento (UE) n.º 1306/2013, uma operação global abrangida por um pedido de apoio não foi completamente executada, tendo sido pago apoio após a realização de ações individuais integrantes dessa operação global abrangida pelo pedido de apoio, os Estados-Membros devem recuperar o apoio pago.
+2-A. Se os controlos revelarem que uma operação global abrangida pelo pedido de apoio não foi integralmente executada, mas que o objetivo global da operação não deixou de ser alcançado, os Estados-Membros devem pagar o apoio relativo às ações individuais executadas em conformidade com o n.º 2 e aplicar uma sanção correspondente a 100% do montante inicialmente atribuído às ações do pedido de apoio que não foram integralmente executadas.
+
+Se o montante do apoio pago após a execução das ações individuais for superior ao montante devido determinado após a realização dos controlos, os Estados-Membros devem recuperar o apoio pago indevidamente.
+
+Nesses casos, se tiver sido pago um adiantamento, os Estados-Membros podem decidir aplicar uma sanção.
+
+3. Se os controlos revelarem que uma operação global abrangida por um pedido de apoio não foi completamente executada, em casos que não os previstos no n.º 2, tendo sido pago apoio após a realização de ações individuais integrantes da operação global abrangida pelo pedido de apoio em causa, os Estados-Membros devem recuperar o apoio pago.
 
 Nesses casos, se já tiver sido pago um adiantamento, os Estados-Membros podem decidir aplicar uma sanção.
 
