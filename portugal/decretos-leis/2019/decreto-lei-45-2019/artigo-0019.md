@@ -20,7 +20,9 @@ f) O presidente da Associação Nacional de Municípios Portugueses;
 
 g) O presidente da Associação Nacional de Freguesias;
 
-h) O presidente da Associação Nacional dos Bombeiros Profissionais.
+h) O presidente da Associação Nacional dos Bombeiros Profissionais;
+
+i) O presidente da Associação Portuguesa dos Bombeiros Voluntários.
 
 4 - O presidente da ANEPC e o diretor nacional de bombeiros integram o Conselho.
 
@@ -47,3 +49,5 @@ h) Outros assuntos, relacionados com a atividade dos bombeiros, quando solicitad
 7 - O Conselho elabora o seu regulamento de funcionamento, que é sujeito à homologação do membro do Governo responsável pela área da administração interna, com faculdade de delegação.
 
 8 - O Conselho pode criar, através do seu regulamento, conselhos regionais de bombeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2021 - Diário da República n.º 42/2021, Série I de 2021-03-02](https://diariodarepublica.pt/dr/detalhe/lei/9-2021-158545433), em vigor a partir de 2021-03-03
