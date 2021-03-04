@@ -40,6 +40,8 @@
 
 [Artigo 15.º — Disposição transitória](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 11.º)](anexo-ii/anexo.md)

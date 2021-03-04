@@ -24,10 +24,26 @@ b) Ações de promoção cultural e turística do Caminho de Santiago no plano n
 
 c) Ações de salvaguarda e valorização do enquadramento paisagístico e ambiental dos itinerários de Caminho de Santiago, incluindo a alteração, revisão ou elaboração de instrumentos de gestão do território.
 
-4 - A Comissão de Certificação é composta por quatro membros, com competências técnicas na área da cultura ou do turismo, designados por um período de três anos, renovável, de entre os trabalhadores que integram o mapa de pessoal da DGPC, das direções regionais de cultura e do Turismo de Portugal, I. P.
+4 - Compete à Comissão de Certificação representar Portugal para as matérias relacionadas com o Caminho de Santiago junto das entidades internacionais relevantes, incluindo organismos gestores do Caminho de Santiago, com vista a:
 
-5 - Para efeitos do número anterior, dois membros são designados por despacho do membro do Governo responsável pela área do turismo e dois membros são designados por despacho do membro do Governo responsável pela área da cultura.
+a) Manter informados os organismos nacionais responsáveis pela cultura e pelo turismo de todos os assuntos relevantes sobre o Caminho de Santiago com expressão internacional;
 
-6 - Um dos membros da Comissão de Certificação é o seu coordenador, sendo eleito pelos membros que a compõem.
+b) Propor e promover formas de articulação e cooperação para a salvaguarda e valorização do Caminho de Santiago.
 
-7 - Os membros da Comissão de Certificação não auferem qualquer acréscimo remuneratório ou abono pelo exercício das suas funções.
+5 - Compete à Comissão de Certificação:
+
+a) Contribuir para a definição de estratégias de âmbito nacional e regional para a salvaguarda e valorização dos itinerários do Caminho de Santiago;
+
+b) Emitir parecer, no prazo de 20 dias úteis, sem prejuízo de outro prazo inferior fixado em lei especial, sobre candidaturas a financiamento da União Europeia de projetos que envolvam itinerários do Caminho de Santiago certificados ou que pretendam vir a ser certificados, avaliando, nomeadamente, a conformidade com os planos de gestão e as estratégias em vigor para a salvaguarda, valorização e promoção dos itinerários.
+
+6 - O disposto na alínea b) do número anterior não prejudica as competências específicas dos municípios e das autoridades de gestão neste domínio.
+
+7 - A Comissão de Certificação é composta por quatro membros, com competências técnicas na área da cultura ou do turismo, designados por um período de três anos, renovável, de entre os trabalhadores que integram o mapa de pessoal da DGPC, das direções regionais de cultura e do Turismo de Portugal, I. P.
+
+8- Para efeitos do número anterior, dois membros são designados por despacho do membro do Governo responsável pela área do turismo e dois membros são designados por despacho do membro do Governo responsável pela área da cultura.
+
+9 - Um dos membros da Comissão de Certificação é o seu coordenador, sendo eleito pelos membros que a compõem.
+
+10 - Os membros da Comissão de Certificação não auferem qualquer acréscimo remuneratório ou abono pelo exercício das suas funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2021 - Diário da República n.º 43/2021, Série I de 2021-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2021-158698040), em vigor a partir de 2021-03-04
