@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Prazo de vigência
 
-O PROMÉDIA 2020 vigora no quadriénio 2017-2020.
+O PROMÉDIA 2020 produz efeitos até à entrada em vigor de novo regime.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2021/A - Diário da República n.º 43/2021, Série I de 2021-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-158698042), em vigor a partir de 2021-03-04
