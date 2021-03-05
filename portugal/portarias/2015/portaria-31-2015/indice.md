@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Critérios de elegibilidade dos beneficiários](artigo-0005.md)
 
+[Artigo 5.º-A — Atividade agrícola anterior](artigo-0005-a.md)
+
 [Artigo 6.º — Critérios de seleção das candidaturas](artigo-0006.md)
 
 [Artigo 7.º — Forma e montantes do apoio](artigo-0007.md)
