@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Critérios de elegibilidade dos beneficiários](artigo-0005.md)
 
+[Artigo 5.º-A — Atividade agrícola anterior](artigo-0005-a.md)
+
 [Artigo 6.º — Critérios de elegibilidade das operações](artigo-0006.md)
 
 [Artigo 7.º — Critérios de elegibilidade das operações de investimento em regadio](artigo-0007.md)
