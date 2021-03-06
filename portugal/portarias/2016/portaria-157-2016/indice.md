@@ -54,6 +54,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Reduções e exclusões](anexo-ii/anexo.md)

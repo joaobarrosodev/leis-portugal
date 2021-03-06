@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Obrigações dos beneficiários
 
-Os beneficiários do apoio previsto na presente portaria, sem prejuízo das obrigações previstas no artigo 24.º do Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelo Decreto-Lei n.º 215/2015, de 6 de outubro, são obrigados a:
+1 - Os beneficiários do apoio previsto na presente portaria, sem prejuízo das obrigações previstas no artigo 24.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação em vigor, são obrigados a:
 
 a) Executar as operações nos termos e prazos fixados no termo de aceitação;
 
@@ -22,4 +22,10 @@ i) Promover a divulgação dos resultados das operações relativas às áreas d
 
 j) Elaborar um relatório intercalar, no fim do primeiro ano, no caso de operações desenvolvidas ao abrigo da área de intervenção identificada na alínea a) do n.º 1 do artigo 3.º, que incluam planos de divulgação com duração superior a 18 meses;
 
-k) Apresentar à autoridade de gestão relatório final de execução da operação com o último pedido de pagamento, nos termos definidos em OTE.
+k) Apresentar à autoridade de gestão relatório final de execução da operação com o último pedido de pagamento, nos termos definidos em OTE;
+
+l) Comprovar o início da execução da operação no prazo definido para o efeito, através da apresentação no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento.
+
+2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea l) do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2021 - Diário da República n.º 45/2021, Série I de 2021-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/51-2021-158903601), em vigor a partir de 2021-03-06
