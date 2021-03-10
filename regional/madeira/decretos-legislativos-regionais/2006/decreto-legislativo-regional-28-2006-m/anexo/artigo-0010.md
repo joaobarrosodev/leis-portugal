@@ -21,3 +21,5 @@ c) Na sequência de procedimento disciplinar de que resulte pena superior a repr
 4 - Em caso de cessação da comissão de serviço pelos motivos indicados no n.º 2 do presente artigo, o funcionário não poderá candidatar-se a cargos de chefia tributária antes de decorridos três anos após a cessação.
 
 5 - Em tudo o que não esteja especialmente regulado neste artigo, aplica-se o disposto no estatuto do pessoal dirigente.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

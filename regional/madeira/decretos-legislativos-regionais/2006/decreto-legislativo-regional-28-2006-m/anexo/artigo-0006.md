@@ -14,4 +14,6 @@ c) Para o cargo de adjunto de chefe de finanças de nível II, funcionários per
 
 4 - Não podem ser opositores ao procedimento concursal os funcionários a quem, nos três anos anteriores ao da data limite para apresentação das candidaturas, tenham sido aplicadas penas disciplinares superiores a repreensão escrita.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10
+
 > Alterado pelo/a Artigo 45.º do/a [Decreto Legislativo Regional n.º 2/2011/M - Diário da República n.º 6/2011, Série I de 2011-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2011-485631), em vigor a partir de 2011-01-11, produz efeitos a partir de 2011-01-01

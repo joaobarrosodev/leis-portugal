@@ -12,4 +12,6 @@ b) Exigência de cumprimento dos requisitos referentes às habilitações exigid
 
 4 - Os trabalhadores referidos nos números anteriores, ficam dispensados do estágio referido nos artigos 20.º e seguintes do presente diploma.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10
+
 > Alterado pelo/a Artigo 53.º do/a [Decreto Legislativo Regional n.º 31-A/2013/M - Diário da República n.º 253/2013, 2º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-a-2013-164412), em vigor a partir de 2014-01-01

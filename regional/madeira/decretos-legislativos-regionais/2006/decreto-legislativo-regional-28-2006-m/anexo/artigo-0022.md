@@ -9,3 +9,5 @@
 4 - Os estagiários que, pela aplicação da média aritmética simples, obtiverem classificação inferior a 9,5 valores nos testes de conhecimentos referidos na alínea c) do n.º 2 do artigo anterior consideram-se eliminados.
 
 5 - Considerar-se-ão também eliminados os estagiários que obtiverem classificação inferior a 9,5 valores na prova final a que se refere a alínea d) do n.º 2 do artigo anterior.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

@@ -17,3 +17,5 @@ c) Não estejam inibidos do exercício de cargos de chefia pelo motivo mencionad
 5 - Os métodos de selecção a utilizar para a admissão ao curso, a sua duração e conteúdo, bem como a avaliação dos formandos, são definidos por despacho do secretário regional com a tutela das finanças.
 
 6 - Os funcionários abrangidos pelo n.º 9 do artigo 58.º do Decreto-Lei n.º 557/99, de 17 de Dezembro, consideram-se como possuindo o curso de chefia tributária.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

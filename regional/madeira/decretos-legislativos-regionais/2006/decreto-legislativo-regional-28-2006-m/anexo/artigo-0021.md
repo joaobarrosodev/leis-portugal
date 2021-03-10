@@ -19,3 +19,5 @@ d) Por prova final, que incidirá sobre matérias ministradas no curso a que se 
 5 - Os funcionários com a categoria de técnico de administração tributária-adjunto que sejam admitidos a estágio na categoria do grau 4 serão dispensados da actividade prática prevista na alínea a) do n.º 2 do presente artigo desde que comprovem já ter desempenhado, por igual período, funções idênticas ao conteúdo funcional da carreira para a qual pretendam ingressar.
 
 6 - Aos funcionários referidos no número anterior que sejam dispensados da actividade prática não será aplicado o disposto no n.º 3, o qual será substituído pela última classificação de serviço.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

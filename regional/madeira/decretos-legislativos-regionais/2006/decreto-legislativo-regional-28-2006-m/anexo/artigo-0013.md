@@ -13,3 +13,5 @@
 6 - Sempre que se verifique a mudança de escalão ou de categoria de funcionário nomeado em cargo de chefia tributária, poderá haver lugar a reposicionamento no índice, nos termos do disposto no presente artigo.
 
 7 - O disposto nos números anteriores não afasta o direito de opção pelo vencimento do cargo de origem, estabelecido no artigo 7.º do Decreto-Lei n.º 353-A/89, de 16 de Outubro, o qual pode ser exercido a todo o tempo.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

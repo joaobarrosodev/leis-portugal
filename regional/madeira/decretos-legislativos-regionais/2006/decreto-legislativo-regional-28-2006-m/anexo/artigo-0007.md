@@ -19,3 +19,5 @@ a) O candidato mais antigo na categoria, na carreira e na função pública;
 b) O candidato do serviço ou do organismo interessado.
 
 4 - O director regional da DRAF poderá pronunciar-se desfavoravelmente sobre a nomeação de funcionários para cargos de chefia tributária, de forma objectiva e fundamentada, nomeadamente quando os mesmos não ofereçam garantias de adequado desempenho do cargo ou ponham em causa o prestígio da função, cabendo a decisão final ao secretário regional com a tutela das finanças.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

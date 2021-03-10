@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-01-01 | Decreto Legislativo Regional n.º 18/2014/M |
 | 2015-08-14 | Decreto Legislativo Regional n.º 6/2015/M |
 | 2020-02-01 | Decreto Legislativo Regional n.º 1-A/2020/M |
+| 2021-03-10 | Decreto Legislativo Regional n.º 4/2021/M |

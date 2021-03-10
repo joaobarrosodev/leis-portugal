@@ -5,3 +5,5 @@
 2 - O provimento é feito por despacho do secretário regional com a tutela das finanças e produz efeitos à data da sua assinatura, salvo se outra data for expressamente fixada.
 
 3 - O despacho de nomeação é publicado no JORAM, juntamente com uma nota do currículo académico e profissional do nomeado.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10

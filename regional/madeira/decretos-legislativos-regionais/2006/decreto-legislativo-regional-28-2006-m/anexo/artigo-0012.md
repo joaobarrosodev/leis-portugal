@@ -12,4 +12,6 @@ b) Os adjuntos de chefes de finanças, pelo funcionário de categoria mais eleva
 
 4 - No caso de ocorrerem circunstâncias que não permitam a substituição nos termos dos números anteriores ou quando se reconheça ser conveniente adotar procedimento diferente, o substituto será designado pelo secretário regional, sob proposta do diretor regional.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10
+
 > Alterado pelo/a Artigo 53.º do/a [Decreto Legislativo Regional n.º 42/2012/M - Diário da República n.º 252/2012, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-2012-189511), em vigor a partir de 2013-01-01

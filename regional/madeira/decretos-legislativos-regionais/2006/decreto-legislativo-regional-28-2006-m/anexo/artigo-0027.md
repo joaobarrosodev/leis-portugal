@@ -13,3 +13,5 @@ b) Para o escalão a que na estrutura remuneratória do grau a que pertence a ca
 4 - Aplica-se à mudança de nível o disposto nos n.os 1 e 2 do presente artigo.
 
 5 - Nas categorias em que haja níveis, o índice sobre o qual incide o suplemento previsto no artigo 36.º deste diploma é o do 1.º escalão do respectivo nível.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Legislativo Regional n.º 4/2021/M - Diário da República n.º 47/2021, Série I de 2021-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823), em vigor a partir de 2021-03-10
