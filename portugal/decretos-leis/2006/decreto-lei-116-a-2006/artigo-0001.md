@@ -14,4 +14,6 @@ c) Assinaturas electrónicas de transacções ou informações e documentos elec
 
 4 - As entidades certificadoras públicas e privadas referidas no número anterior não integram o SCEE.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-09-14

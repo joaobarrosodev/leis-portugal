@@ -11,3 +11,5 @@ Credenciação de entidades certificadoras públicas
 2 - Compete à autoridade credenciadora estabelecer os critérios de adequação da aplicação do disposto no número anterior, para efeitos da emissão de certificados de credenciação a entidades certificadoras públicas a quem tal atribuição esteja legalmente cometida.
 
 3 - Os certificados de credenciação podem ser emitidos, a título provisório, por períodos anuais renováveis até um máximo de três anos, sempre que a autoridade credenciadora considere necessário determinar procedimentos de melhor cumprimento dos requisitos técnicos aplicáveis.»
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11

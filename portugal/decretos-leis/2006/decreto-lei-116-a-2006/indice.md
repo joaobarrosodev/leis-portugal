@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Estrutura e funcionamento do SCEE](artigo-0002.md)
 
 ### Capítulo II — Conselho Gestor do SCEE
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
 
 [Artigo 3.º — Composição e funcionamento](artigo-0003.md)
 
@@ -16,15 +20,21 @@
 
 ### Capítulo III — Entidade de Certificação Electrónica do Estado
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
+
 [Artigo 5.º — Definição e competências](artigo-0005.md)
 
 [Artigo 6.º — Direcção e pessoal](artigo-0006.md)
 
 ### Capítulo IV — Entidades certificadoras do Estado
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
+
 [Artigo 7.º — Requisitos](artigo-0007.md)
 
 ### Capítulo V — Autoridade credenciadora nacional
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
 
 [Artigo 8.º — Autoridade credenciadora](artigo-0008.md)
 
@@ -39,6 +49,8 @@
 [Artigo 13.º — Colaboração com outras entidades](artigo-0013.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
 
 [Artigo 14.º — Instalação e equipamento da Entidade de Certificação Electrónica do Estado](artigo-0014.md)
 

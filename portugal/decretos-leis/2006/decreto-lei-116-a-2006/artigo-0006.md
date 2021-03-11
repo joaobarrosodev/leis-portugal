@@ -20,4 +20,6 @@ f) Um auditor de sistemas, autorizado a monitorizar os arquivos de actividade do
 
 4 - Para os efeitos do disposto no n.º 2, o quadro de pessoal do CEGER pode ser alterado por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da Administração Pública e pelo CEGER.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 12/2021 - Diário da República n.º 27/2021, Série I de 2021-02-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2021-156848060), em vigor a partir de 2021-03-11
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 161/2012 - Diário da República n.º 147/2012, Série I de 2012-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2012-179293), em vigor a partir de 2012-08-01
