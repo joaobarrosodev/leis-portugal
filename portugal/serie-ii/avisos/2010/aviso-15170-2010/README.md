@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-07-30 | Aviso n.º 15170/2010 |
+| 2021-03-11 | Aviso n.º 4498/2021 |
