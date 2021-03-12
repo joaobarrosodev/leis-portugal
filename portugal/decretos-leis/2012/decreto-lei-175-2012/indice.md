@@ -42,6 +42,8 @@
 
 [Artigo 20.º — Prerrogativas](artigo-0020.md)
 
+[Artigo 20.º-A — Prerrogativas de fiscalização](artigo-0020-a.md)
+
 [Artigo 21.º — Cobrança de dívidas](artigo-0021.md)
 
 [Artigo 22.º — Regularização de créditos do Estado](artigo-0022.md)
