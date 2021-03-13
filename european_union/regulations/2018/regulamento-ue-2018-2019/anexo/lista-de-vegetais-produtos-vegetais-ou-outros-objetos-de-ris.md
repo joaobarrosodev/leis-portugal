@@ -42,7 +42,7 @@ ex 06 02 *Fraxinus* L.
 
 ex 06 02 *Hamamelis* L.
 
-ex 06 02 *Jasminum* L.
+ex 06 02 [**►M4**](http://publications.europa.eu/resource/celex/32021R0419) *Jasminum* L., exceto estacas não enraizadas de vegetais para plantação de *Jasminum polyanthum* Franchet originárias de Israel;**◄**
 
 ex 06 02 *Juglans* L.
 
@@ -78,7 +78,7 @@ ex 06 02 *Ulmus* L.
 
 Código NC Descrição
 
-ex 0601 10 90 ex 0601 20 90 ex 0714 90 20 *Ullucus tuberosus* Loz.
+ex 0601 10 90 ex 0601 20 90 ex 0604 20 90 ex 0714 90 20 ex 1209 91 80 ex 1404 90 00 *Ullucus tuberosus* Loz.
 
 3. Frutos de *Momordica* L. originários de países terceiros ou zonas de países terceiros em que é conhecida a ocorrência de *Thrips palmi* Karny e que não dispõem de medidas de atenuação eficazes para essa praga.
 
