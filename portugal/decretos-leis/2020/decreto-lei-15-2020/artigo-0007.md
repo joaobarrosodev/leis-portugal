@@ -25,3 +25,5 @@ a) 25 pontos base no 1.º ano;
 b) 50 pontos base nos 2.º e 3.º anos;
 
 c) 100 pontos base nos 4.º, 5.º e 6.º anos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 18/2021 - Diário da República n.º 50/2021, Série I de 2021-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2021-159304335), em vigor a partir de 2021-03-13

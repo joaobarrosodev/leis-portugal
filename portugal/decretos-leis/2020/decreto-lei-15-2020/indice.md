@@ -6,13 +6,13 @@
 
 [Artigo 2.º — Condições de acesso](artigo-0002.md)
 
-[Artigo 3.º — Montante global de crédito e limite global do auxílio](artigo-0003.md)
+[Artigo 3.º — Montante global de crédito e limite individual de auxílio](artigo-0003.md)
 
 [Artigo 4.º — Montante individual de crédito e do auxílio](artigo-0004.md)
 
 [Artigo 5.º — Forma](artigo-0005.md)
 
-[Artigo 6.º — Formalização](artigo-0006.md)
+[Artigo 6.º — Formalização e condições financeiras dos empréstimos](artigo-0006.md)
 
 [Artigo 7.º — Condições financeiras dos empréstimos](artigo-0007.md)
 
@@ -31,3 +31,5 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

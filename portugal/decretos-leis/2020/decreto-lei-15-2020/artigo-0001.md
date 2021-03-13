@@ -4,4 +4,6 @@
 
 2 - A linha de crédito destina-se a disponibilizar meios financeiros para aquisição de fatores de produção, para fundo de maneio ou tesouraria, designadamente para a liquidação de impostos, pagamento de salários e renegociação de dívidas junto de fornecedores, de instituições de crédito ou demais entidades habilitadas por lei à concessão de crédito.
 
-3 - A medida referida no presente artigo é criada nos termos do quadro temporário relativo a medidas de auxílio estatal em apoio da economia no atual contexto do surto de COVID-19, estabelecido na Comunicação da Comissão C (2020) 91, de 20 de março de 2020, alterada pela Comunicação da Comissão C (2020) 112, de 4 de abril de 2020.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 18/2021 - Diário da República n.º 50/2021, Série I de 2021-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2021-159304335), em vigor a partir de 2021-03-13

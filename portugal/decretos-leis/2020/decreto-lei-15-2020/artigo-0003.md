@@ -1,7 +1,9 @@
-###### Artigo 3.º — Montante global de crédito e limite global do auxílio
+###### Artigo 3.º — Montante global de crédito e limite individual de auxílio
 
-1 - O montante global de crédito a conceder não pode exceder (euro) 20 000 000.
+1 - O montante global de crédito e o limite total do auxílio a conceder por beneficiário são definidos por portaria dos membros do Governo responsáveis pelas áreas das finanças e do mar.
 
-2 - O auxílio a conceder no âmbito do presente decreto-lei é cumulável com quaisquer outros auxílios de minimis enquadrados no Regulamento (UE) n.º 717/2014, da Comissão, de 27 de junho de 2014, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios de minimis no setor das pescas e da aquicultura.
+2 - (Revogado.)
 
-3 - A atribuição dos montantes de crédito a conceder a cada beneficiário é feito por ordem de submissão das candidaturas até ser alcançado o montante global fixado no n.º 1.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2021 - Diário da República n.º 50/2021, Série I de 2021-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2021-159304335), em vigor a partir de 2021-03-13
