@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-02-27 | Regulamento de Execução (UE) n. ° 184/2014 da Comissão, de 25 fevereiro 2014 , que estabelece, nos termos do Regulamento |
+| 2021-03-13 | REGULAMENTO DE EXECUÇÃO (UE) 2021/438 |
