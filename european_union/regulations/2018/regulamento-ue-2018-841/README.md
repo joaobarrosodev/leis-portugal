@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-06-19 | Regulamento (UE) 2018/841 do Parlamento Europeu e do Conselho, de 30 de maio de 2018 |
+| 2021-03-14 | REGULAMENTO DELEGADO (UE) 2021/268 |
