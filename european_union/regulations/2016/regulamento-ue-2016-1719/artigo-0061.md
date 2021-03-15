@@ -1,0 +1,7 @@
+###### Artigo 61.º — Custos da garantia da firmeza e da remuneração dos direitos de transporte a longo prazo
+
+1. O custo da garantia da firmeza inclui os custos decorrentes dos mecanismos de compensação associados à garantia da firmeza das capacidades interzonais, assim como os custos de redespacho, trocas compensatórias e desequilíbrio associados à compensação dos participantes no mercado e, tanto quanto possível, deve ser suportado pelos ORT, em conformidade com o artigo 16.º, n.º 6, alínea a), do Regulamento (CE) n.º 714/2009.
+
+2. Ao fixarem ou aprovarem tarifas de transporte ou outro mecanismo adequado em conformidade com o artigo 37.º, n.º 1, alínea a), da Diretiva 2009/72/CE, e tendo em conta o artigo 14.º, n.º 1, do Regulamento (CE) n.º 714/2009, as entidades reguladoras devem considerar os pagamentos de compensação como custos elegíveis, desde que sejam razoáveis, eficientes e proporcionados.
+
+3. No prazo máximo de seis meses após a aprovação da metodologia de partilha das receitas associadas a congestionamentos referida no artigo 57.º, os ORT elaboram, em conjunto, uma metodologia de partilha dos custos suportados para garantir a firmeza e a remuneração dos direitos de transporte a longo prazo. Esta metodologia deve ser coerente com a metodologia de partilha das receitas associadas a congestionamentos resultantes da atribuição de capacidade a prazo, referida no artigo 57.º.

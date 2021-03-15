@@ -1,0 +1,3 @@
+###### Artigo 5.º — Envolvimento das partes interessadas
+
+A Agência, em estreita cooperação com a REORT para a Eletricidade, deve organizar o envolvimento das partes interessadas na atribuição de capacidade a prazo e noutros aspetos da aplicação do presente regulamento. Esse envolvimento deve incluir reuniões regulares com as partes interessadas para identificar problemas e propor melhoramentos, nomeadamente relacionados com o funcionamento e desenvolvimento da atribuição de capacidade a prazo, incluindo a harmonização das regras dos leilões. Este procedimento não substitui as consultas às partes interessadas previstas no artigo 6.º.

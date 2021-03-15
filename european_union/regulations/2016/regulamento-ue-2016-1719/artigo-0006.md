@@ -1,0 +1,7 @@
+###### Artigo 6.º — Consultas
+
+1. Os ORT responsáveis pela apresentação de propostas de termos e condições ou de metodologias, ou de alteração dos mesmos, em conformidade com o presente regulamento devem consultar as partes interessadas, incluindo as entidades competentes de cada Estado-Membro, sobre os projetos de propostas de termos e condições ou de metodologias nos casos explicitamente previstos no presente regulamento. A consulta deve decorrer durante um período não inferior a um mês.
+
+2. As propostas de termos e condições ou de metodologias apresentadas pelos ORT a nível da União são publicadas e submetidas a consulta a nível da União. As propostas apresentadas pelos ORT a nível regional devem ser submetidas a consulta, pelo menos, a nível regional. As partes que apresentem propostas a nível bilateral ou multilateral devem consultar, pelo menos, os Estados-Membros em causa.
+
+3. Antes da apresentação da proposta para aprovação regulamentar, se tal for exigido no artigo 4.º, ou, nos restantes casos, antes da publicação da mesma, as entidades responsáveis pela proposta de termos e condições ou de metodologias devem ter em devida conta os pontos de vista das partes interessadas resultantes das consultas realizadas em conformidade com o n.º 1. Deve ser sempre elaborada e oportunamente publicada, antes ou ao mesmo tempo que a publicação da proposta de termos e condições ou de metodologias, uma justificação clara e sólida dos motivos da incorporação ou não, no documento apresentado, dos pontos de vista resultantes da consulta.

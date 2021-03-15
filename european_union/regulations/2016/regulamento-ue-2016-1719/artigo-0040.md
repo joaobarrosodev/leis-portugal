@@ -1,0 +1,3 @@
+###### Artigo 40.º — Fixação de preços dos direitos de transporte a longo prazo
+
+O preço dos direitos de transporte a longo prazo para cada fronteira de zona de ofertas, sentido de utilização e unidade de tempo do mercado é determinado com base no princípio da fixação de preços marginais e é expresso em euros por megawatt. Caso a procura de capacidade interzonal a longo prazo relativamente a uma fronteira de zona de ofertas, um sentido de utilização e uma unidade de tempo do mercado determinados seja inferior ou igual à oferta de capacidade interzonal a longo prazo, o preço deve ser igual a zero.

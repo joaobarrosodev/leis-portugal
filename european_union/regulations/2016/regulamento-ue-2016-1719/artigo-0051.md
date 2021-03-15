@@ -1,0 +1,5 @@
+###### Artigo 51.º — Introdução de regras de atribuição harmonizadas
+
+1. No prazo máximo de seis meses após a entrada em vigor do presente regulamento, os ORT devem elaborar, em conjunto, uma proposta de regras de atribuição harmonizadas de direitos de transporte a longo prazo nos termos do artigo 52.º, n.º 2. A proposta é objeto da consulta referida no artigo 6.º. Se os ORT da região de cálculo da capacidade os tiverem estabelecido nos termos do artigo 52.º, n.º 3, a proposta deve incluir os requisitos regionais e os requisitos específicos de fronteiras de zona de ofertas.
+
+2. Logo que entrem em vigor, os requisitos regionais prevalecerão sobre os requisitos gerais definidos nas normas de atribuição harmonizadas. No caso de os requisitos gerais das regras de atribuição harmonizadas serem alterados e submetidos à aprovação das entidades reguladoras, os requisitos regionais devem ser igualmente submetidos à aprovação das entidades reguladoras da região de cálculo de capacidade em causa.
