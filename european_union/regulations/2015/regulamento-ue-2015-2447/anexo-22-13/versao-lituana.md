@@ -1,3 +1,3 @@
 #### Versão lituana
 
-Šiame dokumente išvardintų prekių eksportuotojas (muitinės liudijimo Nr … [(50)](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0060) ) deklaruoja, kad, jeigu kitaip nenurodyta, tai yra … [(51)](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0061) preferencinės kilmės prekės.
+Šiame dokumente išvardintų prekių eksportuotojas (muitinės liudijimo Nr … [(45)](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0074) ) deklaruoja, kad, jeigu kitaip nenurodyta, tai yra … [(46)](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0075) preferencinės kilmės prekės.

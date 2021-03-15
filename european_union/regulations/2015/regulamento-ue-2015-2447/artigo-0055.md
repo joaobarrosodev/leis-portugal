@@ -6,7 +6,7 @@ Regras gerais em matéria de vigilância da introdução em livre prática ou da
 
 1. Sempre que a Comissão estabelecer o requisito de que determinadas mercadorias devem ser sujeitas a vigilância quando da introdução em livre prática ou da exportação, informa as autoridades aduaneiras dos códigos NC dessas mercadorias e dos dados necessários para efeitos da vigilância, em tempo útil antes de o requisito de vigilância se tornar aplicável.
 
-A lista dos dados que podem ser exigidos pela Comissão para efeitos de vigilância consta do anexo 21-01.
+A partir da data fixada no artigo 4.º, n.º 1, quarto parágrafo, da Diretiva (UE) 2017/2455, a lista dos dados que podem ser exigidos pela Comissão consta do anexo 21-03 do presente regulamento.
 
 2. Sempre que as mercadorias tenham sido objeto de vigilância quando da introdução em livre prática ou da exportação, as autoridades aduaneiras disponibilizam à Comissão os dados sobre as declarações aduaneiras para o regime em causa, pelo menos uma vez por semana.
 
@@ -24,6 +24,12 @@ Sempre que tenha sido concedida a autorização de saída das mercadorias nos te
 
 As autoridades aduaneiras introduzem imediatamente essas informações no sistema eletrónico referido no artigo 56.º do presente regulamento.
 
-6. Em derrogação do n.º 1, até à data da aplicação da atualização dos sistemas nacionais de importação referidos no anexo da Decisão de Execução (UE) 2016/578, a lista dos dados que podem ser exigidos pela Comissão para efeitos da vigilância aquando da introdução em livre prática consta do anexo 21-02.
+6.
 
-Em derrogação do n.º 1, até à data da aplicação da atualização dos sistemas nacionais de exportação referidos no anexo da Decisão de Execução (UE) 2016/578, a lista dos dados que podem ser exigidos pela Comissão para efeitos da vigilância aquando da exportação consta do anexo 21-02.
+Em derrogação do n.º 1, a Comissão pode exigir as seguintes listas de dados para efeitos de vigilância aquando da introdução em livre prática:
+
+a) A lista dos dados estabelecida no anexo 21-02 do presente regulamento, até à data de implementação da atualização dos sistemas nacionais de importação referidos no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0010));,
+
+b) A lista dos dados estabelecida no anexo 21-01 do presente regulamento, até à última data da janela de implementação da fase 1 do Desalfandegamento Centralizado na Importação no âmbito do CAU, a que se refere o anexo da Decisão de Execução (UE) 2019/2151.
+
+Em derrogação do n.º 1, a Comissão pode exigir a lista dos dados estabelecida no anexo 21-01 ou no anexo 21-02 do presente regulamento para efeitos de vigilância na exportação, até à última data da janela de implementação do Sistema Automatizado de Exportação a que se refere o anexo da Decisão de Execução (UE) 2019/2151.

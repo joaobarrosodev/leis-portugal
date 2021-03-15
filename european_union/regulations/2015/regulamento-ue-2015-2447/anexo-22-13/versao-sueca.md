@@ -1,11 +1,11 @@
 #### Versão sueca
 
-Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd nr … ([^50^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0060))) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung ([^51^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0061)).
+Exportören av de varor som omfattas av detta dokument (tullmyndighetens tillstånd nr … ([^45^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0074))) försäkrar att dessa varor, om inte annat tydligt markerats, har förmånsberättigande … ursprung ([^46^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0075)).
 
-… ([^52^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0062))
+… ([^47^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0076))
 
 (Local e data)
 
-… ([^53^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0063))
+… ([^48^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0077))
 
 (Assinatura do exportador, seguida do nome do signatário, escrito de forma clara)

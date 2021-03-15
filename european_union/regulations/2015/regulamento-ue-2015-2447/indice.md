@@ -1160,19 +1160,37 @@
 
 ## ANEXO B
 
-### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE [►C2](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) MERCADORIAS UE◄
+### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE (ARTIGO 2.º, N.º 2)
 
 [NOTAS INTRODUTÓRIAS](anexo-b/notas-introdutorias.md)
 
-[TÍTULO I](anexo-b/titulo-i.md)
+#### TÍTULO I
+
+[Formatos e cardinalidade dos requisitos comuns em matéria de dados para declarações e notificações](anexo-b/formatos-e-cardinalidade-dos-requisitos-comuns-em-materia-de.md)
 
 #### TÍTULO II
 
-[Códigos relativos aos requisitos comuns em matéria de dadospara declarações e notificações](anexo-b/codigos-relativos-aos-requisitos-comuns-em-materia-de-dadosp.md)
+[Códigos relativos aos requisitos comuns em matéria de dados para declarações e notificações](anexo-b/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
+
+[TÍTULO III](anexo-b/titulo-iii.md)
+
+## ANEXO C
+
+### FORMATOS E CÓDIGOS DOS REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE (ARTIGO 2.º, N.º 4-A)
+
+[NOTAS INTRODUTÓRIAS](anexo-c/notas-introdutorias.md)
+
+#### TÍTULO I
+
+[Formatos e cardinalidade dos requisitos comuns em matéria de dados para declarações e notificações](anexo-c/formatos-e-cardinalidade-dos-requisitos-comuns-em-materia-de.md)
+
+#### TÍTULO II
+
+[Códigos relativos aos requisitos comuns em matéria de dados para declarações e notificações](anexo-c/codigos-relativos-aos-requisitos-comuns-em-materia-de-dados.md)
 
 #### TÍTULO III
 
-[Referências linguísticas e respetivos códigos](anexo-b/referencias-linguisticas-e-respetivos-codigos.md)
+[Referências linguísticas e respetivos códigos](anexo-c/referencias-linguisticas-e-respetivos-codigos.md)
 
 ## ANEXO 12-01
 
@@ -1208,6 +1226,8 @@
 
 [Lista de elementos de dados de vigilância referida no Artigo 55.º, n.º 6 e Correlação com a casa declaração e/ou formato](anexo-21-02/lista-de-elementos-de-dados-de-vigilancia-referida-no-artigo.md)
 
+[ANEXO 21-03](anexo-21-03/anexo.md)
+
 ## ANEXO 22-02
 
 [Certificado de informação e pedido de certificado de informação INF 4](anexo-22-02/certificado-de-informacao-e-pedido-de-certificado-de-informa.md)
@@ -1216,7 +1236,7 @@
 
 ### PEDIDO DE OBTENÇÃO DO ESTATUTO DE EXPORTADOR REGISTADO
 
-[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^35^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
+[para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia (^30^)](anexo-22-06/para-efeitos-dos-regimes-de-preferencias-generalizadas-da-un.md)
 
 #### Aviso
 

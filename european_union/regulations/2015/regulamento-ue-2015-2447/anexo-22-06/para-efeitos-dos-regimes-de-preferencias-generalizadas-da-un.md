@@ -1,4 +1,4 @@
-### para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia ([^35^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0045))
+### para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia ([^30^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0059))
 
 **1.** **Nome do exportador, endereço completo e país, elementos de contacto, NIF.**
 

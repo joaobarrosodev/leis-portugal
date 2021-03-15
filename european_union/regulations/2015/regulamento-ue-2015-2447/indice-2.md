@@ -4,7 +4,10 @@
 | --- | --- |
 | **DISPOSIÇÕES GERAIS** |  |
 | ANEXO A: | Formatos e códigos dos requisitos comuns em matéria de dados para pedidos e decisões |
-| ANEXO B: | Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de [**►C2**](http://publications.europa.eu/resource/celex/32015R2447R%2802%29) mercadorias UE**◄** |
+| ANEXO B: | [**►M7**](http://publications.europa.eu/resource/celex/32021R0235) Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 2)**◄** |
+| [▼M7](http://publications.europa.eu/resource/celex/32021R0235) |  |
+| ANEXO C: | Formatos e códigos dos requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 4-A) |
+| [▼B](http://publications.europa.eu/resource/celex/32015R2447) |  |
 | ANEXO 12-01: | Formatos e códigos dos requisitos comuns em matéria de dados para o registo dos operadores económicos e outras pessoas |
 | ANEXO 12-02: | Decisões relativas às informações vinculativas em matéria de origem |
 | ANEXO 12-03: | Etiqueta a apor na bagagem de porão registada num aeroporto da união (artigo 44.º) |
@@ -12,6 +15,7 @@
 | **ELEMENTOS COM BASE NOS QUAIS SÃO APLICADOS OS DIREITOS DE IMPORTAÇÃO OU DE EXPORTAÇÃO, BEM COMO OUTRAS MEDIDAS PREVISTAS NO ÂMBITO DO COMÉRCIO DE MERCADORIAS** |  |
 | ANEXO 21-01: | Lista de elementos de dados de vigilância referida no Artigo 55.º, n.º 1 |
 | ANEXO 21-02: | Lista de elementos de dados de vigilância referida no Artigo 55.º, n.º 6 e Correlação com a casa declaração e/ou formato |
+| ANEXO 21-03: | Lista de elementos de dados de vigilância referida no Artigo 55.º, n.º 1 |
 | ANEXO 22-02: | Certificado de informação e pedido de certificado de informação INF 4 |
 | ANEXO 22-06: | Pedido de obtenção do estatuto de exportador registado para efeitos dos regimes de preferências generalizadas da União Europeia, Noruega, Suíça e Turquia |
 | ANEXO 22-06A: | Pedido de obtenção do estatuto de exportador registado para efeitos do registo de exportadores dos estados-membros |

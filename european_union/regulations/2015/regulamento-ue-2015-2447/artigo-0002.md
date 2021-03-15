@@ -4,17 +4,13 @@ Formatos e códigos dos requisitos comuns em matéria de dados
 
 (Artigo 6.º, n.º 2, do Código)
 
-1. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 6.º, n.º 2, do Código e o artigo 2.º do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para pedidos e decisões constam do anexo A do presente regulamento.
+1. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 1, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para pedidos e decisões constam do anexo A do presente regulamento.
 
-2. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 6.º, n.º 2, do Código e o artigo 2.º do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo B do presente regulamento.
+2. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 2, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo B do presente regulamento.
 
-3. Em derrogação do n.º 1 do presente artigo, até à data de implementação da primeira fase da atualização do sistema de Informações Pautais Vinculativas (IPV) e do sistema de Vigilância 2 a que se refere o anexo da Decisão de Execução (UE) 2016/578 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0002)), os formatos e os códigos previstos no anexo A do presente regulamento relativos aos pedidos e decisões de IPV não são aplicáveis, sendo aplicáveis os formatos e os códigos estabelecidos nos anexos 2 a 5 do Regulamento Delegado (UE) 2016/341 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0003)).
+4. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 4, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo 9 do Regulamento Delegado (UE) 2016/341 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
-Em derrogação do n.º 1 do presente artigo, até à data da atualização do sistema dos Operadores Económicos Autorizados (AEO) a que se refere o anexo da Decisão de Execução (UE) 2016/578, os formatos e os códigos previstos no anexo A do presente regulamento relativos aos pedidos e autorizações AEO não são aplicáveis, sendo aplicáveis os formatos e códigos estabelecidos nos anexos 6 e 7 do Regulamento Delegado (UE) 2016/341.
-
-4. Em derrogação do n.º 2 do presente artigo, para os sistemas informáticos enumerados no anexo 1 do Regulamento Delegado (UE) 2016/341, até às respetivas datas de implementação ou de atualização dos sistemas informáticos pertinentes a que se refere o anexo da Decisão de Execução (UE) 2016/578, os formatos e os códigos dos requisitos comuns em matéria de dados estabelecidos no anexo B do presente regulamento não são aplicáveis.
-
-Para os sistemas informáticos enumerados no anexo 1 do Regulamento Delegado (UE) 2016/341, até às respetivas datas de implementação ou de atualização dos sistemas informáticos pertinentes a que se refere o anexo da Decisão de Execução (UE) 2016/578, o intercâmbio e o armazenamento das informações exigidas para as declarações, as notificações e a prova do estatuto aduaneiro devem ser sujeitos aos formatos e aos códigos estabelecidos no anexo 9 do Regulamento Delegado (UE) 2016/341.
+4-A. Os formatos e os códigos dos requisitos comuns em matéria de dados a que se refere o artigo 2.º, n.º 4-A, do Regulamento Delegado (UE) 2015/2446 para o intercâmbio e o armazenamento das informações exigidas para declarações, notificações e prova do estatuto aduaneiro constam do anexo C do presente regulamento.
 
 5.
 

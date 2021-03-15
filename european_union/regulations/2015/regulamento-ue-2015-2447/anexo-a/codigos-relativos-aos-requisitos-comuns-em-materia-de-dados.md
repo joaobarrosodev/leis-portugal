@@ -104,7 +104,7 @@ Código 3 aperfeiçoamento de mercadorias direta ou indiretamente colocadas à d
 
 Código 4 a transformação de trigo duro em massas alimentícias,
 
-Código 5 a colocação de mercadorias sob o regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base no equilíbrio em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0028)),
+Código 5 a colocação de mercadorias sob o regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base no equilíbrio em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0028)),
 
 Código 6 o aperfeiçoamento de mercadorias que figuram no anexo 71-02 do Regulamento Delegado (UE) n.º 2015/2446, em caso de indisponibilidade de mercadorias produzidas na União que partilhem o mesmo código de 8 dígitos da Nomenclatura Combinada, a mesma qualidade comercial e as mesmas características técnicas das mercadorias que se pretendem importar para as operações de aperfeiçoamento previstas,
 
@@ -124,7 +124,7 @@ Código 13 a transformação de frações sólidas e líquidas de óleo de palma
 
 Código 14 [**►M3**](http://publications.europa.eu/resource/celex/32019R1394) a transformação em produtos que podem ser incorporados ou utilizados nas aeronaves civis para as quais é emitido um certificado autorizado de aptidão para serviço (Formulário 1 da AESA ou certificado equivalente),**◄**
 
-Código 15 a transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^27^](http://publications.europa.eu/resource/cellar/606f436b-5a50-11eb-b59f-01aa75ed71a1.0019.03/DOC_2#E0029)),
+Código 15 a transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/a4ad784f-96b9-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0029)),
 
 Código 16 a transformação de mercadorias em amostras,
 
