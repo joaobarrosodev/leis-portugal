@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-01-29 | Decreto n.º 3-D/2021 |
 | 2021-02-15 | Decreto n.º 3-E/2021 |
+| 2021-03-15 | Decreto n.º 4/2021 |

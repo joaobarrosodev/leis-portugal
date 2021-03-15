@@ -10,4 +10,6 @@
 
 5 - Excetua-se do disposto no n.º 2 a realização de provas ou exames de curricula internacionais.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591), em vigor a partir de 2021-02-15

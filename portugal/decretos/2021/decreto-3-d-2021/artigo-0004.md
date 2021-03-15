@@ -25,3 +25,5 @@ i) Deslocações de titulares de cargos em órgãos de soberania no exercício d
 j) As deslocações com destino às Regiões Autónomas dos Açores e da Madeira.
 
 3 - O disposto no n.º 1 não afeta as viagens que tenham sido iniciadas em momento anterior à entrada em vigor do presente decreto nem as viagens com destino a outro país e com escala em território continental desde que a mesma não obrigue a deixar as instalações aeroportuárias.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

@@ -13,3 +13,5 @@ b) Deter mais que cinco anos de experiência profissional na área clínica.
 4 - Aos estudantes inscritos em ciclos de estudo da área da enfermagem à data de entrada em vigor do presente decreto que sejam já titulares de grau académico estrangeiro pode ser creditada a totalidade da formação e da experiência profissional devidamente comprovada, sem necessidade de observação dos limites definidos no artigo 45.º do Decreto-Lei n.º 74/2006, de 24 de março, na sua redação atual.
 
 5 - As contratações efetuadas ao abrigo do presente artigo observam os demais termos legalmente aplicáveis em matéria de contratação de profissionais de saúde.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
