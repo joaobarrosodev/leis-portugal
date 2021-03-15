@@ -132,15 +132,17 @@ Artigo 17.º
 
 [...]
 
-1 - [...]
+1 - [...]:
 
-a) [...]
+a) [...];
 
-b) [...]
+b) [...];
 
 c) No caso de obras de reabilitação ou de reconstrução e construção, o preço máximo por metro quadrado aplicável às habitações reabilitadas ou construídas ao abrigo do regime de habitação de custos controlados;
 
-d) (Revogada.)
+d) [Revogada.]
+
+e) [...].
 
 2 - [...]
 
@@ -213,3 +215,5 @@ Artigo 23.º
 10 - (Anterior n.º 8.)
 
 11 - (Anterior n.º 9.)»
+
+> Retificado pelo/a [Declaração de Retificação n.º 48-A/2020 - Diário da República n.º 233/2020, 1º Suplemento, Série I de 2020-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/48-a-2020-150109596), em vigor a partir de 2020-11-02

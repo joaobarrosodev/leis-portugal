@@ -306,9 +306,15 @@ Artigo 56.º
 
 Artigo 58.º
 
-[...]
+Publicitação anual
 
-O IHRU, I. P., disponibiliza, no sítio na Internet do Portal da Habitação, a informação relativa ao 1.º Direito, sobre a forma de apresentação dos pedidos e a legislação aplicável.
+Até ao dia 31 de janeiro de cada ano o IHRU, I. P., publicita no sítio na Internet do Portal da Habitação a informação relativa ao 1.º Direito, que deve incluir:
+
+a) O montante da dotação orçamental existente para a atribuição de novos pedidos de apoio financeiro;
+
+b) As percentagens da dotação orçamental a afetar a cada tipo de solução habitacional e ou de beneficiários;
+
+c) A informação sobre a forma de apresentação dos pedidos e de obtenção de esclarecimentos.
 
 Artigo 59.º
 
@@ -332,8 +338,6 @@ Artigo 59.º
 
 9 - A pessoa ou o agregado que, na sequência da comunicação referida no n.º 4, não apresentar candidatura no prazo de 18 meses perde direito a aceder a uma solução habitacional no âmbito das candidaturas apresentadas pelo município ao abrigo da sua ELH, sem prejuízo de este as poder sinalizar novamente em período subsequente.
 
-Artigo 62.º
-
 [...]
 
 1 - [...]
@@ -344,9 +348,9 @@ Artigo 62.º
 
 4 - [...]
 
-5 - As entidades referidas nas alíneas a), b) e c) do artigo 26.º, que pretendam candidatar-se a apoio para promoção de soluções habitacionais no âmbito da Bolsa Nacional de Alojamento Urgente e Temporário, destinadas a pessoas e agregados elegíveis ao abrigo do artigo 10.º, entregam os seus pedidos diretamente ao IHRU, I. P., não estando estas candidaturas sujeitas ao disposto no artigo 30.º
+5 - As entidades referidas nas alíneas a), b) e c) do artigo 26.º, que pretendam candidatar-se a apoio para promoção de soluções habitacionais no âmbito da Bolsa Nacional de Alojamento Urgente e Temporário, destinadas a pessoas e agregados elegíveis ao abrigo do artigo 10.º, independentemente da sua consideração numa Estratégia Local de Habitação ou na falta desta, entregam os seus pedidos diretamente ao IHRU, I. P., não estando estas candidaturas sujeitas ao disposto no artigo 30.º
 
-6 - (Anterior n.º 5.)
+6 - [...]
 
 Artigo 63.º
 
@@ -366,9 +370,9 @@ Artigo 64.º
 
 [...]
 
-1 - Sempre que a relação do valor da dotação orçamental com o número previsível de novas candidaturas e o encargo com comparticipações já contratadas assim o justifiquem, o IHRU, I. P., deve promover um procedimento concursal para efeito de atribuição dos apoios financeiros ao abrigo do 1.º Direito, cujo regulamento é elaborado pelo IHRU, I. P., e homologado pelo membro do Governo responsável pela área da habitação.
+1 - Sempre que a relação do valor da dotação orçamental com o número previsível de novas candidaturas e o encargo com comparticipações já contratadas assim o justifiquem, o IHRU, I. P., deve promover um procedimento concursal para efeito de atribuição dos apoios financeiros ao abrigo do 1.º Direito, cujo regulamento é elaborado pelo IHRU, I. P., e homologado, após parecer do Conselho Nacional de Habitação, pelo membro do Governo responsável pela área da habitação.
 
-2 - No caso previsto no número anterior, para efeito de hierarquização final das candidaturas, são, em especial, critérios de prioridade a apresentação de declaração de carência habitacional, quando aprovada nos termos dos n.os 5 a 7 do artigo 22.º da LBH, bem como as soluções habitacionais cuja execução é mais célere e que têm por objeto situações cuja resolução é mais urgente, designadamente por estar em causa a segurança de pessoas ou beneficiários nas situações da proteção especial prevista no n.º 3 do artigo 8.º da LBH.
+2 - [...]
 
 Artigo 67.º
 
@@ -384,9 +388,9 @@ Artigo 72.º
 
 [...]
 
-1 - As habitações cuja aquisição, reabilitação ou construção foi financiada com comparticipações concedidas às entidades referidas nas alíneas a) a c) do artigo 26.º só podem ser desafetadas por estas do fim para que foram financiadas decorrido um período de 15 anos a contar da data do primeiro contrato de arrendamento ou de constituição do regime de propriedade resolúvel ou após o reembolso total do correspondente empréstimo, se este tiver prazo superior àquele período.
+1 - As habitações cuja aquisição, reabilitação ou construção tenha sido financiada com comparticipações concedidas às entidades referidas nas alíneas a) a c) do artigo 26.º, só podem ser desafetadas por estas do fim para que foram financiadas decorrido um período de 20 anos a contar da data do primeiro contrato de arrendamento ou de constituição do regime de propriedade resolúvel ou após o reembolso total do correspondente empréstimo, se este tiver prazo superior àquele período.
 
-2 - [...]
+2 - [...]'
 
 Artigo 73.º
 
@@ -475,3 +479,5 @@ Artigo 84.º
 1 - (Anterior corpo do artigo.)
 
 2 - O modelo da publicitação referida no n.º 4 do artigo 18.º é objeto de publicação, através de aviso do IHRU, I. P., na 2.ª série do Diário da República.»
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2021 - Diário da República n.º 48/2021, Série I de 2021-03-10](https://diariodarepublica.pt/dr/detalhe/lei/12-2021-159174076), em vigor a partir de 2021-03-15

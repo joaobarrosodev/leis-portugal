@@ -24,11 +24,15 @@ Artigo 10.º
 
 1 - O preço de renda mensal de um alojamento a disponibilizar no âmbito do Programa de Arrendamento Acessível deve observar os seguintes limites, sem prejuízo do coeficiente de atualização previsto na lei:
 
-a) [...]
+a) [...];
 
-b) [...]
+b) [...].
 
-2 - [...]
+2 - [...].
+
+3 - [...].
+
+4 - [...].
 
 Artigo 12.º
 
@@ -70,7 +74,7 @@ Artigo 19.º
 
 5 - [...]
 
-6 - O enquadramento do contrato abrange as suas renovações, mantendo-se em caso de transmissão do imóvel em se se situa o alojamento, sem prejuízo do disposto no número seguinte.
+6 - O enquadramento do contrato abrange as suas renovações, mantendo-se em caso de transmissão do imóvel em que se situa o alojamento, sem prejuízo do disposto no número seguinte.
 
 7 - O enquadramento do contrato de arrendamento no Programa de Arrendamento Acessível cessa:
 
@@ -95,3 +99,5 @@ c) [...]
 d) Comprovativo da celebração dos contratos de seguro obrigatórios, nos termos previstos no artigo 7.º
 
 2 - [...]»
+
+> Retificado pelo/a [Declaração de Retificação n.º 48-A/2020 - Diário da República n.º 233/2020, 1º Suplemento, Série I de 2020-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/48-a-2020-150109596), em vigor a partir de 2020-11-02

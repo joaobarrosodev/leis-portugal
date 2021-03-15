@@ -164,6 +164,8 @@ Artigo 20.º
 
 2 - [...]
 
-3 - A gestão e a administração do património imobiliário do IHRU, I. P., incluindo a aquisição de direitos sobre imóveis para o integrar, bem como a gestão e administração de imóveis que aquele assegure em representação de outras entidades, não estão sujeitas às regras aplicáveis aos bens imóveis do domínio privado do Estado e da sua administração indireta, designadamente ao regime do Decreto-Lei n.º 280/2007, de 8 de agosto, na sua redação atual.
+3 - [...]
 
-4 - O IHRU, I. P., com o fim de obter os dados em matéria de habitação, arrendamento habitacional e reabilitação urbana necessários ao desempenho das suas competências, pode promover inquéritos, em articulação com o Instituto Nacional de Estatística, I. P., solicitar informação estatística a este instituto, bem como informação a outras entidades e serviços da administração direta e indireta do Estado, em especial da Autoridade Tributária e Aduaneira, do Instituto dos Registos e do Notariado, I. P., e das administrações local e regional, incluindo as entidades dos respetivos setores empresariais.»
+4 - O IHRU, I. P., com o fim de obter os dados em matéria de habitação, arrendamento habitacional e reabilitação urbana necessários ao desempenho das suas competências, pode promover inquéritos, em articulação com o Instituto Nacional de Estatística, I. P., solicitar informação estatística a este instituto, bem como informação a outras entidades e serviços da administração direta e indireta do Estado, em especial da Autoridade Tributária e Aduaneira, do Instituto dos Registos e do Notariado, I. P., do Instituto da Segurança Social, I. P., e das administrações local e regional, incluindo as entidades dos respetivos setores empresariais.»
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 12/2021 - Diário da República n.º 48/2021, Série I de 2021-03-10](https://diariodarepublica.pt/dr/detalhe/lei/12-2021-159174076)
