@@ -6,17 +6,29 @@ Requisitos comuns em matéria de dados
 
 1. O intercâmbio e o armazenamento de informações exigidos para os pedidos e decisões ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo A.
 
-2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B.
+2. O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos comuns em matéria de dados estabelecidos no anexo B, a partir das datas de implementação ou de atualização dos sistemas eletrónicos enumerados no anexo C, tal como estabelecido no anexo da Decisão de Execução (UE) 2019/2151 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
-3. Em derrogação do n.º 1 do presente artigo, até à data da implementação da primeira fase da [**►C3**](http://publications.europa.eu/resource/celex/32016R0341R%2802%29) atualização**◄** do sistema de Informação pautal vinculativa («IPV») e do sistema de Vigilância 2 a que se refere o anexo da Decisão de Execução 2014/255/UE, a coluna 1a do anexo A do presente regulamento não é aplicável, aplicando-se os respetivos requisitos em matéria de dados estabelecidos nos anexos 2 a 5 do Regulamento Delegado (UE) 2016/341 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0004)).
+4.
 
-Em derrogação do n.º 1 do presente artigo, até à data da [**►C3**](http://publications.europa.eu/resource/celex/32016R0341R%2802%29) atualização**◄** do sistema AEO a que se refere o anexo da Decisão de Execução 2014/255/UE, a coluna 2 do anexo A do presente regulamento não é aplicável, aplicando-se os respetivos requisitos em matéria de dados estabelecidos nos anexos 6 e 7 do Regulamento Delegado (UE) 2016/341.
+O intercâmbio e o armazenamento de informações exigidos para as declarações, notificações e prova do estatuto aduaneiro ficam sujeitos aos requisitos em matéria de dados estabelecidos no anexo 9 do Regulamento Delegado (UE) 2016/341, do seguinte modo:
 
-4. Em derrogação do n.º 2 do presente artigo, para os sistemas informáticos enumerados no anexo 1 do Regulamento Delegado (UE) 2016/341, até as respetivas datas de implementação ou [**►C3**](http://publications.europa.eu/resource/celex/32016R0341R%2802%29) atualização**◄** dos sistemas informáticos pertinentes a que se refere o anexo da Decisão de Execução 2014/255/UE, os requisitos comuns em matéria de dados estabelecidos no anexo B do presente regulamento não são aplicáveis.
+a) até à data de implementação do Sistema Automatizado de Exportação no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pelas colunas A1, A2, B1 e C1 do anexo B do presente regulamento;
 
-Para os sistemas informáticos enumerados no anexo 1 do Regulamento Delegado (UE) 2016/341, até as respetivas datas de implementação ou [**►C3**](http://publications.europa.eu/resource/celex/32016R0341R%2802%29) atualização**◄** dos sistemas informáticos pertinentes a que se refere o anexo da Decisão de Execução 2014/255/UE, o intercâmbio e o armazenamento das informações exigidas para as declarações, as notificações e a prova do estatuto aduaneiro devem ser sujeitos aos requisitos em matéria de dados estabelecidos no anexo 9 do Regulamento Delegado (UE) 2016/341.
+b) até à data de implementação da componente 1 do sistema eletrónico de Regimes Especiais no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pelas colunas B2 e B3 do anexo B do presente regulamento;
 
-Sempre que os requisitos em matéria de dados aplicáveis ao intercâmbio e armazenamento das informações impostas para as declarações, as notificações e a prova do estatuto aduaneiro não forem enunciadas no anexo 9 do Regulamento Delegado (UE) 2016/341, os Estados-Membros devem garantir que os correspondentes requisitos em matéria de dados sejam de molde a justificar que as disposições que regem as declarações, as notificações e a prova do estatuto aduaneiro possam ser aplicadas.
+c) até à data de implementação da fase 5 do Novo Sistema de Trânsito Informatizado no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pela coluna D1 do anexo B do presente regulamento;
+
+d) até à data de implementação da fase 1 da Prova do Estatuto da União no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pela coluna E1 do anexo B do presente regulamento;
+
+e) até à data de implementação da versão 2 do Sistema de Controlo das Importações no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pelas colunas F20 e F30 do anexo B do presente regulamento e para a notificação de desvio de aeronaves;
+
+f) até à data de implementação da versão 3 do Sistema de Controlo das Importações no âmbito do CAU, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pelas colunas F10, F50 e F51 do anexo B do presente regulamento e para a notificação de desvio de embarcações marítimas;
+
+g) até à atualização dos Sistemas Nacionais de Importação, estabelecida no anexo da Decisão de Execução (UE) 2019/2151, para os casos abrangidos pelas colunas H1 a H4 e I1 do anexo B do presente regulamento.
+
+Sempre que os requisitos em matéria de dados aplicáveis ao intercâmbio e armazenamento das informações impostas para as declarações, as notificações e a prova do estatuto aduaneiro não forem enumerados no anexo 9 do Regulamento Delegado (UE) 2016/341, os Estados-Membros devem garantir que os correspondentes requisitos em matéria de dados sejam de molde a justificar que as disposições que regem as declarações, as notificações e a prova do estatuto aduaneiro possam ser aplicadas.
+
+4-A. Em derrogação dos n.^os^ 2 e 4, as autoridades aduaneiras podem decidir aplicar os requisitos comuns em matéria de dados estabelecidos nas colunas H1 a H6, I1 e I2 do anexo D do presente regulamento até à data em que essas autoridades aduaneiras implementem a fase 1 do Desalfandegamento Centralizado na Importação no âmbito do CAU, referida no anexo da Decisão de Execução (UE) 2019/2151.
 
 5.
 

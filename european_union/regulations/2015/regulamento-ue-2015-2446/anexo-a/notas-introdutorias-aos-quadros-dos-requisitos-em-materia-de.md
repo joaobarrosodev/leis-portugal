@@ -4,7 +4,7 @@
 
 2. Os quadros dos requisitos de dados do título I ao título XXI contêm todos os elementos necessários para os pedidos e decisões previstos no presente anexo.
 
-3. Os formatos, códigos e, se for caso disso, a estrutura dos requisitos em matéria de dados descritos no presente anexo estão especificados no Regulamento de Execução (UE) 2015/2447 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0019)), adotado nos termos do artigo 8.º, n.º 1, alínea a), do Código.
+3. Os formatos, códigos e, se for caso disso, a estrutura dos requisitos em matéria de dados descritos no presente anexo estão especificados no Regulamento de Execução (UE) 2015/2447 da Comissão ([^19^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0020)), adotado nos termos do artigo 8.º, n.º 1, alínea a), do Código.
 
 4. Os requisitos definidos no presente anexo são aplicáveis aos pedidos apresentados e às decisões tomadas utilizando meios eletrónicos de processamento de dados e aos que utilizarem suporte papel.
 
@@ -49,16 +49,16 @@
 | **Procedimentos especiais** |  |  |  |
 | 8a | Pedido e autorização de utilização do regime de aperfeiçoamento ativo | Artigo 211.º, n.º 1, alínea a), do Código | Título XVII |
 | 8b | Pedido e autorização de utilização do regime de aperfeiçoamento passivo | Artigo 211.º, n.º 1, alínea a), do Código | Título XVIII |
-| 8c | Pedido e autorização de utilização do regime de destino especial | Artigo 211.º, n.º 1, alínea a), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
-| 8d | Pedido e autorização de utilização do regime de importação temporária | Artigo 211.º, n.º 1, alínea a), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
+| 8c | Pedido e autorização de utilização do regime de destino especial | Artigo 211.º, n.º 1, alínea a), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
+| 8d | Pedido e autorização de utilização do regime de importação temporária | Artigo 211.º, n.º 1, alínea a), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | 8e | Pedido e autorização de exploração de instalações de armazenamento para o entreposto aduaneiro de mercadorias | Artigo 211.º, n.º 1, alínea b), do Código | Título XIX |
-| 8f | Pedido e autorização de utilização do regime de importação temporária, de destino especial, de aperfeiçoamento ativo ou de aperfeiçoamento passivo em situações em que se aplica o artigo 163.º | Artigo 211.º, n.º 1, alínea a), do Código e artigo 163.º | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
+| 8f | Pedido e autorização de utilização do regime de importação temporária, de destino especial, de aperfeiçoamento ativo ou de aperfeiçoamento passivo em situações em que se aplica o artigo 163.º | Artigo 211.º, n.º 1, alínea a), do Código e artigo 163.º | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | **Trânsito** |  |  |  |
-| 9a | Pedido e autorização do estatuto de destinatário autorizado para operações TIR | Artigo 230.º do Código | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
+| 9a | Pedido e autorização do estatuto de destinatário autorizado para operações TIR | Artigo 230.º do Código | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | 9b | Pedido e autorização do estatuto de expedidor autorizado para trânsito na União | Artigo 233.º, n.º 4, alínea a), do Código | Título XX |
-| 9c | Pedido e autorização do estatuto de destinatário autorizado para trânsito na União | Artigo 233.º, n.º 4, alínea b), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
+| 9c | Pedido e autorização do estatuto de destinatário autorizado para trânsito na União | Artigo 233.º, n.º 4, alínea b), do Código | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | 9d | Pedido e autorização de utilização de selos de um modelo especial | Artigo 233.º, n.º 4, alínea c), do Código | Título XXI |
-| 9e | Pedido e autorização de utilização da declaração de trânsito com um conjunto de dados reduzido | Artigo 233.º, n.º 4, alínea d), do Código, | [(^1^)](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0020) |
+| 9e | Pedido e autorização de utilização da declaração de trânsito com um conjunto de dados reduzido | Artigo 233.º, n.º 4, alínea d), do Código, | [(^1^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0021) |
 | 9f | Pedido e autorização de utilização de um documento de transporte eletrónico como declaração aduaneira | Artigo 233.º, n.º 4, alínea e), do Código, | — |
 | (^1^) Não são necessários dados específicos. |  |  |  |
 

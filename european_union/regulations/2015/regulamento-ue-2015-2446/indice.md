@@ -888,7 +888,7 @@
 
 ## ANEXO B
 
-### REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE
+### REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE (ARTIGO 2.º, N.º 2)
 
 #### TÍTULO I
 
@@ -971,6 +971,20 @@
 #### TÍTULO II
 
 [Notas e dados da Lista de Adições Trânsito/Segurança](anexo-b-05/notas-e-dados-da-lista-de-adicoes-transito-seguranca.md)
+
+[ANEXO C](anexo-c/anexo.md)
+
+## ANEXO D
+
+### REQUISITOS COMUNS EM MATÉRIA DE DADOS PARA DECLARAÇÕES, NOTIFICAÇÕES E PROVA DO ESTATUTO ADUANEIRO DE MERCADORIAS UE (ARTIGO 2.º, N.º 4-A)
+
+#### TÍTULO I
+
+[Requisitos em matéria de dados](anexo-d/requisitos-em-materia-de-dados.md)
+
+#### TÍTULO II
+
+[Notas relativas aos requisitos em matéria de dados](anexo-d/notas-relativas-aos-requisitos-em-materia-de-dados.md)
 
 ## ANEXO 12-01
 
@@ -1220,50 +1234,50 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 226 de 13.8.1987, p. 2.
+> ([^1^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 226 de 13.8.1987, p. 2.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos meios portuários de receção de resíduos provenientes de navios, que altera a Diretiva 2010/65/UE e revoga a Diretiva 2000/59/CE (JO L 151 de 7.6.2019, p. 116).
+> ([^2^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva (UE) 2019/883 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos meios portuários de receção de resíduos provenientes de navios, que altera a Diretiva 2010/65/UE e revoga a Diretiva 2000/59/CE (JO L 151 de 7.6.2019, p. 116).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece um ambiente europeu de plataforma única para o setor marítimo e que revoga a Diretiva 2010/65/UE (JO L 198 de 25.7.2019, p. 64).
+> ([^3^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2019/1239 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece um ambiente europeu de plataforma única para o setor marítimo e que revoga a Diretiva 2010/65/UE (JO L 198 de 25.7.2019, p. 64).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) 2016/341 da Comissão, de 17 de dezembro de 2015, que completa o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, no que diz respeito a regras transitórias para certas disposições do Código Aduaneiro da União nos casos em que os sistemas eletrónicos pertinentes não estejam ainda operacionais e que altera o Regulamento Delegado (UE) 2015/2446 (JO L 69 de 15.3.2016, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Decisão de Execução (UE) 2019/2151 da Comissão, de 13 de dezembro de 2019, que estabelece o programa de trabalho para o desenvolvimento e a implementação dos sistemas eletrónicos previstos no Código Aduaneiro da União (JO L 325 de 16.12.2019, p. 168).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 226 de 13.8.1987, p. 2.
+> ([^5^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 226 de 13.8.1987, p. 2.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
+> ([^6^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à aplicação de um sistema de preferências pautais generalizadas e que revoga o Regulamento (CE) n.º 732/2008 do Conselho (JO L 303 de 3.10.2012, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 978/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à aplicação de um sistema de preferências pautais generalizadas e que revoga o Regulamento (CE) n.º 732/2008 do Conselho (JO L 303 de 3.10.2012, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 324 de 10.12.2009, p. 23.
+> ([^9^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 324 de 10.12.2009, p. 23.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Decisão de Execução (UE) 2019/2151 da Comissão, de 13 de dezembro de 2019, que estabelece o programa de trabalho para o desenvolvimento e a implementação dos sistemas eletrónicos previstos no Código Aduaneiro da União (JO L 325 de 16.12.2019, p. 168).
+> ([^10^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Decisão de Execução (UE) 2019/2151 da Comissão, de 13 de dezembro de 2019, que estabelece o programa de trabalho para o desenvolvimento e a implementação dos sistemas eletrónicos previstos no Código Aduaneiro da União (JO L 325 de 16.12.2019, p. 168).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da política comum das pescas, altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008, e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) e n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (CE) n.º 1224/2009 do Conselho, de 20 de novembro de 2009, que institui um regime comunitário de controlo a fim de assegurar o cumprimento das regras da política comum das pescas, altera os Regulamentos (CE) n.º 847/96, (CE) n.º 2371/2002, (CE) n.º 811/2004, (CE) n.º 768/2005, (CE) n.º 2115/2005, (CE) n.º 2166/2005, (CE) n.º 388/2006, (CE) n.º 509/2007, (CE) n.º 676/2007, (CE) n.º 1098/2007, (CE) n.º 1300/2008, (CE) n.º 1342/2008, e que revoga os Regulamentos (CEE) n.º 2847/93, (CE) n.º 1627/94 e (CE) e n.º 1966/2006 (JO L 343 de 22.12.2009, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva (UE) 2017/2455 do Conselho, de 5 de dezembro de 2017, que altera a Diretiva 2006/112/CE e a Diretiva 2009/132/CE no que diz respeito a determinadas obrigações relativas ao imposto sobre o valor acrescentado para as prestações de serviços e as vendas à distância de bens (JO L 348 de 29.12.2017, p. 7).
+> ([^12^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva (UE) 2017/2455 do Conselho, de 5 de dezembro de 2017, que altera a Diretiva 2006/112/CE e a Diretiva 2009/132/CE no que diz respeito a determinadas obrigações relativas ao imposto sobre o valor acrescentado para as prestações de serviços e as vendas à distância de bens (JO L 348 de 29.12.2017, p. 7).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
+> ([^13^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Diretiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativa aos direitos dos consumidores, que altera a Diretiva 93/13/CEE do Conselho e a Diretiva 1999/44/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 85/577/CEE do Conselho e a Diretiva 97/7/CE do Parlamento Europeu e do Conselho (JO L 304 de 22.11.2011, p. 64).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho de 16 de abril de 2014, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas e que revoga os Regulamentos (CE) n.º 1216/2009 e (CE) n.º 614/2009 do Conselho (JO L 150 de 20.5.2014, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho de 16 de abril de 2014, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas e que revoga os Regulamentos (CE) n.º 1216/2009 e (CE) n.º 614/2009 do Conselho (JO L 150 de 20.5.2014, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Regulamento (UE) 2018/581 do Conselho, de 16 de abril de 2018, que suspende temporariamente os direitos autónomos da Pauta Aduaneira Comum aplicáveis a certas mercadorias destinadas a ser incorporadas ou utilizadas em aeronaves, e revoga o Regulamento (CE) n.º 1147/2002 (JO L 98 de 18.4.2018, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (UE) 2018/581 do Conselho, de 16 de abril de 2018, que suspende temporariamente os direitos autónomos da Pauta Aduaneira Comum aplicáveis a certas mercadorias destinadas a ser incorporadas ou utilizadas em aeronaves, e revoga o Regulamento (CE) n.º 1147/2002 (JO L 98 de 18.4.2018, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (CE) n.º 150/2003 do Conselho, de 21 de janeiro de 2003, que suspende os direitos de importação relativos a determinado armamento e equipamento militar (JO L 25 de 30.1.2003, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Regulamento (CE) n.º 150/2003 do Conselho, de 21 de janeiro de 2003, que suspende os direitos de importação relativos a determinado armamento e equipamento militar (JO L 25 de 30.1.2003, p. 1).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento (CE) n.º 612/2009 da Comissão, de 7 de julho de 2009, que estabelece regras comuns de execução do regime das restituições à exportação para os produtos agrícolas (JO L 186 de 17.7.2009, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
+> ([^18^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
+> ([^19^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (ver página 558 do presente Jornal Oficial).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^20^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0026)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^21^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0027)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0042)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^22^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
+> ([^23^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0044)) Ver nota explicativa complementar 5 b) do capítulo 27 da Nomenclatura Combinada.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/29518bab-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#src.E0059)) JO L 248 de 5.9.1991, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0060)) JO L 248 de 5.9.1991, p. 1.

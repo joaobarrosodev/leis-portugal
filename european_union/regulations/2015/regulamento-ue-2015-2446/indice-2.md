@@ -4,12 +4,18 @@
 | --- | --- |
 | **DISPOSIÇÕES GERAIS** |  |
 | ANEXO A | Requisitos comuns em matéria de dados para os pedidos e as decisões |
-| ANEXO B | Requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R0234) |  |
+| ANEXO B | Requisitos comuns em matéria de dados para declarações, notificações e prova do estatuto aduaneiro de mercadorias UE (artigo 2.º, n.º 2) |
+| [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | ANEXO B-01 | Declarações normais em suporte papel — notas e formulários a utilizar |
 | ANEXO B-02 | Documento de acompanhamento de trânsito |
 | ANEXO B-03 | Lista de adições |
 | ANEXO B-04 | Documento de Acompanhamento de Trânsito/Segurança («DATS») |
 | ANEXO B-05 | Lista de Adições — Trânsito/Segurança («LATS») |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R0234) |  |
+| ANEXO C | Declarações, notificações e prova do estatuto aduaneiro de mercadorias UE e projetos conexos do programa de trabalho no âmbito do CAU constante da Decisão de Execução (UE) 2019/2151 |
+| ANEXO D | Requisitos comuns em matéria de dados para as declarações, notificações e estatuto aduaneiro das mercadorias UE (artigo 2.º, n.º 4-A) |
+| [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | ANEXO 12-01 | Requisitos comuns em matéria de dados para o registo dos operadores económicos e de outras pessoas |
 | *TÍTULO II* |  |
 | **ELEMENTOS COM BASE NOS QUAIS SÃO APLICADOS OS DIREITOS DE IMPORTAÇÃO OU DE EXPORTAÇÃO, BEM COMO OUTRAS MEDIDAS PREVISTAS NO ÂMBITO DO COMÉRCIO DE MERCADORIAS** |  |
