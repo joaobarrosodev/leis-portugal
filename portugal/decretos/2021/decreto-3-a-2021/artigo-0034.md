@@ -5,3 +5,5 @@
 2 - Para efeitos do presente decreto, são equiparadas a atividades profissionais as atividades de atletas de alto rendimento, de seleções nacionais das modalidades olímpicas e paralímpicas, da 1.ª divisão nacional ou de competição de nível competitivo correspondente de todas as modalidades dos escalões de seniores masculino e feminino, os que participem em campeonatos internacionais a atividade de acompanhantes destes atletas em desporto adaptado, bem como as respetivas equipas técnicas e de arbitragem.
 
 3 - As instalações desportivas em funcionamento regem-se pelo disposto no n.º 4 do artigo 20.º, com as necessárias adaptações.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

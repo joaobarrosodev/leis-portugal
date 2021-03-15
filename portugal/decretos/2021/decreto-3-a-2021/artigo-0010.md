@@ -15,3 +15,5 @@ a) Circuitos do medicamento e dos dispositivos médicos, bem como de outros prod
 b) Acesso a medicamentos, designadamente os experimentais, utilizados no âmbito da pandemia e da continuidade dos ensaios clínicos.
 
 3 - As determinações referidas nos números anteriores são estabelecidas preferencialmente por acordo ou, na falta deste, unilateralmente mediante justa compensação, nos termos do Decreto-Lei n.º 637/74, de 20 de novembro, na sua redação atual.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

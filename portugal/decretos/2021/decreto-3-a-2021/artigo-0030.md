@@ -14,4 +14,6 @@
 
 7 - Os passageiros a que se refere o n.º 2, bem como aqueles a quem seja detetada uma temperatura corporal igual ou superior a 38ºC e que realizem o teste molecular por RT-PCR para despiste da infeção por SARS-CoV-2, aguardam em local próprio no interior do aeroporto até à notificação do resultado.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

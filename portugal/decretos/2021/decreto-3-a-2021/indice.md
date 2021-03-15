@@ -4,13 +4,19 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 #### Secção I — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -37,6 +43,8 @@
 [Artigo 13.º — Tratamento de dados pessoais](artigo-0013.md)
 
 #### Secção II — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
 
 [Artigo 14.º — Encerramento de instalações e estabelecimentos](artigo-0014.md)
 
@@ -93,6 +101,8 @@
 [Artigo 35.º-A — Proibição de acesso a espaços públicos](artigo-0035-a.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
 
 [Artigo 36.º — Execução a nível local](artigo-0036.md)
 

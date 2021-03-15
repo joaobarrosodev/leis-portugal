@@ -19,3 +19,5 @@ f) O aconselhamento da não concentração de pessoas na via pública e a disper
 3 - As juntas de freguesia colaboram no cumprimento do disposto no presente decreto, designadamente no aconselhamento da não concentração de pessoas na via pública, na recomendação a todos os cidadãos do cumprimento da interdição das deslocações que não sejam justificadas, na sensibilização para o dever geral de recolhimento domiciliário e na sinalização, junto das forças e serviços de segurança, bem como da polícia municipal, de estabelecimentos a encerrar.
 
 4 - As forças e serviços de segurança reportam permanentemente ao membro do Governo responsável pela área da administração interna o grau de cumprimento pela população do disposto no presente decreto, com vista a que o Governo possa avaliar a todo o tempo a situação.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

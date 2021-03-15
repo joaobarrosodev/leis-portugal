@@ -53,3 +53,5 @@ c) GPL propano, na tipologia T5: 1,950 (euro)/kg.
 12 - O cumprimento das disposições estabelecidas no presente artigo está sujeito à fiscalização da Entidade Nacional para o Setor Energético, E. P. E., das forças e serviços de segurança e da polícia municipal, da Autoridade da Segurança Alimentar e Económica (ASAE) e das demais entidades com competências nesta matéria.
 
 13 - O preço regulado para o mês de janeiro de 2021 é aplicável no terceiro dia após a entrada em vigor do presente decreto.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

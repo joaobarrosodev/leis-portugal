@@ -34,6 +34,8 @@ h) Aos estabelecimentos de prestação de serviços de aluguer de veículos de m
 
 i) Aos estabelecimentos situados no interior de aeroportos situados em território continental, após o controlo de segurança dos passageiros.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto n.º 3-B/2021 - Diário da República n.º 12/2021, 1º Suplemento, Série I de 2021-01-19](https://diariodarepublica.pt/dr/detalhe/decreto/3-b-2021-154483156), em vigor a partir de 2021-01-20

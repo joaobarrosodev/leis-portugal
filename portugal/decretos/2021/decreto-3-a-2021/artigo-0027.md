@@ -74,4 +74,6 @@ b) Os trabalhadores ou agentes que desempenhem funções no domínio da gestão 
 
 15 - Nos casos previstos na alínea b) do número anterior, as empresas que oferecem redes de comunicações públicas ou serviços de comunicações eletrónicas acessíveis ao público devem, no prazo de 15 dias a contar da cessação de vigência do presente decreto, comunicar às entidades competentes a realização de obras para a construção de infraestruturas aptas.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591), em vigor a partir de 2021-02-15

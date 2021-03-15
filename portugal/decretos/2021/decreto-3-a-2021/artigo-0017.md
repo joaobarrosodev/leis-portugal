@@ -31,3 +31,5 @@ f) Plano de limpeza e de higienização dos recintos das feiras e dos mercados;
 g) Protocolo para recolha e tratamento dos resíduos.
 
 6 - Sem prejuízo das competências das demais autoridades, as autoridades de fiscalização municipal, a polícia municipal e as entidades responsáveis pela gestão dos recintos das feiras e dos mercados, consoante os casos, podem contribuir para a monitorização do cumprimento dos procedimentos contidos nos planos de contingência.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

@@ -13,3 +13,5 @@
 6 - O disposto no número anterior, na parte em que se refere ao local de trabalho, não se aplica aos trabalhadores que se encontrem em isolamento profilático.
 
 7 - Os trabalhadores que sejam mobilizados ao abrigo do disposto no presente artigo mantêm todos os direitos inerentes ao lugar de origem e não podem ser prejudicados no desenvolvimento da sua carreira.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

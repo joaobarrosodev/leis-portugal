@@ -20,6 +20,8 @@ c) As atividades letivas e não letivas presenciais das instituições de ensino
 
 7 - Ficam excecionadas do disposto no n.º 1 as respostas de lar residencial e residência autónoma.
 
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto n.º 3-E/2021 - Diário da República n.º 30/2021, 2º Suplemento, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto/3-e-2021-157397591), em vigor a partir de 2021-02-15
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto n.º 3-C/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto/3-c-2021-154946853), em vigor a partir de 2021-01-23, produz efeitos a partir de 2021-01-22

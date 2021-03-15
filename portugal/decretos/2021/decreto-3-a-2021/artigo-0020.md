@@ -49,3 +49,5 @@ f) Outras regras definidas em códigos de conduta aprovados para determinados se
 7 - Os estabelecimentos de comércio a retalho ou de prestação de serviços devem informar os clientes, de forma clara e visível, relativamente às regras de ocupação máxima, funcionamento, acesso, prioridade, atendimento, higiene, segurança e outras relevantes aplicáveis a cada estabelecimento.
 
 8 - Os estabelecimentos de comércio a retalho ou de prestação de serviços podem encerrar em determinados períodos do dia para assegurar operações de limpeza e desinfeção dos funcionários, dos produtos ou do espaço.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15

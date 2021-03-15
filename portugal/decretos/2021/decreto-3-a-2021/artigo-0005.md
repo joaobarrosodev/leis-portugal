@@ -21,3 +21,5 @@ b) Dos trabalhadores diretamente envolvidos na Presidência Portuguesa do Consel
 c) Dos trabalhadores relativamente ao quais assim seja determinado pelos membros do Governo responsáveis pelos respetivos serviços, ao abrigo do respetivo poder de direção.
 
 8 - Sempre que não seja possível a adoção do regime de teletrabalho, independentemente do número de trabalhadores, o empregador deve organizar de forma desfasada as horas de entrada e saída dos locais de trabalho, bem como adotar as medidas técnicas e organizacionais que garantam o distanciamento físico e a proteção dos trabalhadores, aplicando-se, com as necessárias adaptações, o disposto nos artigos 3.º e 4.º do Decreto-Lei n.º 79-A/2020, de 1 outubro, na sua redação atual.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto n.º 4/2021 - Diário da República n.º 50-A/2021, Série I de 2021-03-13](https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418), em vigor a partir de 2021-03-15
