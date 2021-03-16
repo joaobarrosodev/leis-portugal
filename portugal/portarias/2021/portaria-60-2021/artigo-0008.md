@@ -1,0 +1,3 @@
+###### Artigo 8.º — Laboratórios colaborativos
+
+Os planos anuais e plurianuais de atividades do EMHA devem prever a promoção do desenvolvimento de «laboratórios colaborativos» que estimulem o envolvimento sistemático de estudantes, investigadores, profissionais de gestão em saúde, médicos, enfermeiros e profissionais da área das tecnologias da saúde em atividades de investigação, desenvolvimento e inovação, promovendo novas práticas no ensino e estimulando o emprego qualificado e científico para a prática da investigação clínica e de translação, assim como para ensaios clínicos e outras atividades de inovação biomédica.
