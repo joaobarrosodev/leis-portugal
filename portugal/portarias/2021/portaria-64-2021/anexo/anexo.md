@@ -1,0 +1,3 @@
+## Anexo — REGULAMENTO DO «PROGRAMA DE CONTRATOS LOCAIS DE DESENVOLVIMENTO SOCIAL»
+
+(a que se refere o artigo 2.º)
