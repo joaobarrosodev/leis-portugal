@@ -42,7 +42,7 @@ o) «Resseguro»: Mecanismo através do qual as empresas de seguros partilham pa
 
 p) «Segurado»: Pessoa ou entidade que é titular dos bens que constituem o objeto do seguro, ou que tem interesse em segurá-los, e que se encontra identificada nas condições particulares da apólice uniforme do seguro;
 
-q) «Seguro de colheitas»: Mecanismo que visa assegurar uma indemnização ao agricultor cujos rendimentos sejam afetados por fenómenos climáticos adversos, que destruam mais de 30 % da produção anual média do agricultor nos três anos anteriores ou da sua produção média em três dos cinco anos anteriores excluindo o valor mais alto e o valor mais baixo;
+q) 'Seguro de colheitas': mecanismo que visa assegurar uma indemnização ao agricultor cujos rendimentos sejam afetados por fenómenos climáticos adversos, que destruam mais de 20 % da produção anual média do agricultor nos três anos anteriores ou da sua produção média em três dos cinco anos anteriores, excluindo o valor mais alto e o valor mais baixo;
 
 r) «Seguro de colheitas horizontal»: Vertente do seguro de colheitas que visa abranger todas as culturas constantes do artigo 17.º em todo o território do continente;
 
@@ -59,6 +59,8 @@ w) «Unidade de produção»: O conjunto de parcelas agrícolas, agroflorestais 
 x) 'Viveiro': o local onde é exercida, em conformidade com as disposições legais aplicáveis, a atividade de viveirista, e onde se produzem, para replantação, plantas vitícolas, frutícolas, florestais e plantas ornamentais, em regime de ar livre, sem venda ao público e cujas plantas não são produzidas no âmbito de ensaios ou estudos de natureza científica;
 
 y) 'Título de reconhecimento do Estatuto de Agricultura Familiar': título atribuído ao responsável da exploração agrícola familiar pela Direção-Geral de Agricultura e Desenvolvimento Rural (DGADR).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59/2021 - Diário da República n.º 52/2021, Série I de 2021-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/59-2021-159539838), em vigor a partir de 2021-03-17, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 61/2020 - Diário da República n.º 46/2020, Série I de 2020-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/61-2020-129892690), em vigor a partir de 2020-03-06, produz efeitos a partir de 2020-01-01
 

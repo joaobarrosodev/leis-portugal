@@ -6,7 +6,7 @@ a) Culturas em regime de forçagem conduzidas no interior de estufas ou abrigos 
 
 b) Citrinos, aveleira, alfarrobeira, abacateiro, tamarilho;
 
-c) Milho, arroz, sorgo, oleaginosas arvenses;
+c) Milho (cereal), milho para silagem, arroz, sorgo, oleaginosas arvenses;
 
 d) Couves (galega, tronchuda, penca, portuguesa, repolho, roxa, coração-de-boi, lombardo e de bruxelas), nabo, rutabaga, rábano e rabanete.
 
@@ -53,5 +53,7 @@ xviii) Sabugueiro (baga): ponta verde;
 xix) Medronheiro: plena floração, quando em pelo menos 50 % das árvores a flor está completamente aberta, deixando visíveis os seus órgãos reprodutores;
 
 b) Com referência a datas de calendário: nas culturas de tabaco, batata, lúpulo, cebola, cenoura, feijão-verde, melão, meloa, melancia, alho, beterraba hortícola, abóbora, alface, pimento, tomate, alho-francês, aipo, batata-doce, beringela, chicória de folhas, courgette, couve-brócolo, couve-chinesa, couve-flor, espargo, espinafre, agrião, ervilha, fava, pepino, quiabo, morango, leguminosas para grão, figo, linho, algodão, diospireiro, nespereira e romanzeira, os riscos de geada e de queda de neve são cobertos a partir das datas e nas regiões constantes da tabela a publicar no portal do IFAP, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 59/2021 - Diário da República n.º 52/2021, Série I de 2021-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/59-2021-159539838), em vigor a partir de 2021-03-17, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 109/2018 - Diário da República n.º 79/2018, Série I de 2018-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/109-2018-115160090), em vigor a partir de 2018-04-24, produz efeitos a partir de 2018-01-01
