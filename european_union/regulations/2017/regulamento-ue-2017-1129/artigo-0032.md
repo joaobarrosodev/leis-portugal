@@ -2,7 +2,9 @@
 
 Poderes das autoridades competentes
 
-1. Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, pelo menos, nos termos do direito nacional, dos seguintes poderes de supervisão e investigação:
+1.
+
+Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, pelo menos, nos termos do direito nacional, dos seguintes poderes de supervisão e investigação:
 
 a) Exigir que os emitentes, os oferentes ou as pessoas que solicitam a admissão à negociação num mercado regulamentado incluam informações complementares no prospeto, se necessário para a proteção dos investidores;
 
@@ -22,7 +24,7 @@ h) Proibir a negociação num mercado regulamentado, num MTF ou num OTF caso se 
 
 i) Tornar público o facto de o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado não cumprir as suas obrigações;
 
-j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0014)), até que tenha cessado a proibição ou restrição;
+j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0015)), até que tenha cessado a proibição ou restrição;
 
 k) Indeferir o pedido de aprovação de prospetos elaborados por determinado emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado por um máximo de cinco anos, caso esse emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado tenha infringido de forma grave e reiterada o presente regulamento;
 
@@ -38,7 +40,9 @@ Caso um pedido de aprovação de um prospeto seja indeferido por força do prime
 
 Nos termos do artigo 21.º do Regulamento (UE) n.º 1095/2010, a ESMA pode participar nas inspeções no local a que se refere o primeiro parágrafo, alínea n), caso essas inspeções sejam efetuadas em conjunto por duas ou mais autoridades competentes.
 
-2. As autoridades competentes exercem as suas funções e poderes, a que se refere o n.º 1, da seguinte forma:
+2.
+
+As autoridades competentes exercem as suas funções e poderes, a que se refere o n.º 1, da seguinte forma:
 
 a) Diretamente;
 

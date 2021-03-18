@@ -42,6 +42,8 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[Artigo 14.º-A — Prospeto UE Recuperação](artigo-0014-a.md)
+
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
@@ -136,6 +138,8 @@
 
 [Artigo 47.º](artigo-0047.md)
 
+[Artigo 47.º-A — Limitação temporal do prospeto UE Recuperação](artigo-0047-a.md)
+
 [Artigo 48.º](artigo-0048.md)
 
 [Artigo 49.º](artigo-0049.md)
@@ -160,6 +164,46 @@
 
 [NOTA SOBRE OS VALORES MOBILIÁRIOS PARA O PROSPETO UE CRESCIMENTO](anexo-v/nota-sobre-os-valores-mobiliarios-para-o-prospeto-ue-crescim.md)
 
+## ANEXO V-A
+
+### INFORMAÇÃO MÍNIMA A INCLUIR NO PROSPETO UE RECUPERAÇÃO
+
+[I. Sumário](anexo-v-a/i-sumario.md)
+
+[II. Nome do emitente, país de registo, ligação para o sítio Web do emitente](anexo-v-a/ii-nome-do-emitente-pais-de-registo-ligacao-para-o-sitio-web.md)
+
+### III. Declaração de responsabilidade e declaração relativa à autoridade competente
+
+[1. Declaração de responsabilidade](anexo-v-a/1-declaracao-de-responsabilidade.md)
+
+[2. Declaração relativa à autoridade competente](anexo-v-a/2-declaracao-relativa-a-autoridade-competente.md)
+
+[IV. Fatores de risco](anexo-v-a/iv-fatores-de-risco.md)
+
+[V. Demonstrações financeiras](anexo-v-a/v-demonstracoes-financeiras.md)
+
+[VI. Política de dividendos](anexo-v-a/vi-politica-de-dividendos.md)
+
+[VII. Informação sobre tendências](anexo-v-a/vii-informacao-sobre-tendencias.md)
+
+[VIII. Condições da oferta, tomadas firmes e intenções de subscrição e elementos principais dos acordos de tomada firme e de colocação](anexo-v-a/viii-condicoes-da-oferta-tomadas-firmes-e-intencoes-de-subsc.md)
+
+[IX. Informações essenciais sobre as ações e a sua subscrição](anexo-v-a/ix-informacoes-essenciais-sobre-as-acoes-e-a-sua-subscricao.md)
+
+[X. Motivos da oferta e afetação das receitas](anexo-v-a/x-motivos-da-oferta-e-afetacao-das-receitas.md)
+
+[XI. Recebimento de auxílios estatais](anexo-v-a/xi-recebimento-de-auxilios-estatais.md)
+
+[XII. Declaração relativa ao fundo de maneio](anexo-v-a/xii-declaracao-relativa-ao-fundo-de-maneio.md)
+
+[XIII. Capitalização e endividamento](anexo-v-a/xiii-capitalizacao-e-endividamento.md)
+
+[XIV. Conflitos de interesses](anexo-v-a/xiv-conflitos-de-interesses.md)
+
+[XV. Diluição e estrutura acionista após a emissão](anexo-v-a/xv-diluicao-e-estrutura-acionista-apos-a-emissao.md)
+
+[XVI. Documentos disponíveis](anexo-v-a/xvi-documentos-disponiveis.md)
+
 [ANEXO VI](anexo-vi/anexo.md)
 
 ## Notas
@@ -172,24 +216,30 @@
 
 > () Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^1^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de novembro de 2008, que adota certas normas internacionais de contabilidade nos termos do Regulamento n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p.1).
+> ([^1^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de novembro de 2008, que adota certas normas internacionais de contabilidade nos termos do Regulamento n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p.1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição (JO L 142 de 30.4.2004, p. 12).
+> ([^2^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição (JO L 142 de 30.4.2004, p. 12).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (CE) n.º 809/2004 da Comissão, de 29 de abril de 2004, que estabelece as normas de aplicação da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho no que diz respeito à informação contida nos prospetos, bem como os respetivos modelos, à inserção por remissão, à publicação dos referidos prospetos e divulgação de anúncios publicitários (JO L 149 de 30.4.2004, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 809/2004 da Comissão, de 29 de abril de 2004, que estabelece as normas de aplicação da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho no que diz respeito à informação contida nos prospetos, bem como os respetivos modelos, à inserção por remissão, à publicação dos referidos prospetos e divulgação de anúncios publicitários (JO L 149 de 30.4.2004, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, demonstrações financeiras consolidadas e relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, demonstrações financeiras consolidadas e relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).**◄**
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento Delegado (UE) 2017/565 da Comissão, de 25 de abril de 2016, que completa a Diretiva 2014/65/UE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da atividade das empresas de investimento e aos conceitos definidos para efeitos da referida diretiva (JO L 87 de 31.3.2017, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva 2007/36/CE do Parlamento Europeu e do Conselho, de 11 de julho de 2007, relativa ao exercício de certos direitos dos acionistas de sociedades cotadas (JO L 184 de 14.7.2007, p. 17).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Diretiva 2007/36/CE do Parlamento Europeu e do Conselho, de 11 de julho de 2007, relativa ao exercício de certos direitos dos acionistas de sociedades cotadas (JO L 184 de 14.7.2007, p. 17).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Regulamento (UE) n.º 537/2014 do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos requisitos específicos para a revisão legal de contas das entidades de interesse público e que revoga a Decisão 2005/909/CE da Comissão (JO L 158 de 27.5.2014, p. 77).

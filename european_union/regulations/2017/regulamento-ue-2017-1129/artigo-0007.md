@@ -2,7 +2,9 @@
 
 O sumário do prospeto
 
-1. O prospeto deve incluir um sumário que fornece a informação fundamental de que os investidores necessitam para compreender a natureza e os riscos do emitente, do garante e dos valores mobiliários que estão a ser oferecidos ou admitidos à negociação num mercado regulamentado e que deve ser lido em conjunto com as outras partes do prospeto para ajudar os investidores a decidirem se devem investir nesses valores mobiliários.
+1.
+
+O prospeto deve incluir um sumário que fornece a informação fundamental de que os investidores necessitam para compreender a natureza e os riscos do emitente, do garante e dos valores mobiliários que estão a ser oferecidos ou admitidos à negociação num mercado regulamentado e que deve ser lido em conjunto com as outras partes do prospeto para ajudar os investidores a decidirem se devem investir nesses valores mobiliários.
 
 Não obstante o disposto no primeiro parágrafo, o sumário não é obrigatório caso o prospeto diga respeito à admissão à negociação num mercado regulamentado de valores mobiliários não representativos de capital e que:
 
@@ -12,13 +14,17 @@ b) Esses valores mobiliários tenham um valor nominal unitário de pelo menos 10
 
 2. O conteúdo do sumário deve ser exato, apropriado e claro e não deve induzir em erro. O sumário deve ser lido como uma introdução ao prospeto e deve ser coerente com as outras partes do prospeto.
 
-3. O sumário deve ser elaborado sob a forma de um documento curto, escrito de forma concisa e com um número máximo de sete páginas de formato A4, quando impresso. O sumário deve:
+3.
+
+O sumário deve ser elaborado sob a forma de um documento curto, escrito de forma concisa e com um número máximo de sete páginas de formato A4, quando impresso. O sumário deve:
 
 a) Ter uma apresentação e disposição que facilitem a leitura, com carateres de tamanho legível;
 
 b) Ser redigido em linguagem e estilo que facilitem a compreensão da informação, nomeadamente em linguagem clara, não técnica, concisa e compreensível para os investidores.
 
-4. O sumário deve ser constituído pelas seguintes quatro secções:
+4.
+
+O sumário deve ser constituído pelas seguintes quatro secções:
 
 a) Uma introdução que contenha as advertências;
 
@@ -28,7 +34,9 @@ c) Informação fundamental sobre os valores mobiliários;
 
 d) Informação fundamental sobre a oferta de valores mobiliários ao público e/ou a admissão à negociação num mercado regulamentado.
 
-5. Da secção a que se refere o n.º 4, alínea a), devem constar:
+5.
+
+Da secção a que se refere o n.º 4, alínea a), devem constar:
 
 a) O nome e o número de identificação internacional de títulos (ISIN) dos valores mobiliários;
 
@@ -54,7 +62,9 @@ e) Só pode ser assacada responsabilidade civil às pessoas que tenham elaborado
 
 f) Se aplicável, a advertência relativa à compreensão exigida nos termos do artigo 8.º, n.º 3, alínea b), do Regulamento (UE) n.º 1286/2014.
 
-6. Da secção a que se refere o n.º 4, alínea b), devem constar as seguintes informações:
+6.
+
+Da secção a que se refere o n.º 4, alínea b), devem constar as seguintes informações:
 
 a) Numa subsecção intitulada «Quem é o emitente dos valores mobiliários?», uma breve descrição do emitente dos valores mobiliários, incluindo pelo menos:
 
@@ -76,7 +86,9 @@ ii) uma curta descrição das eventuais reservas expressas no relatório de audi
 
 c) Numa subsecção intitulada «Quais são os principais riscos específicos do emitente?», uma breve descrição dos fatores de risco mais relevantes específicos do emitente contidos no prospeto, sem todavia exceder o número total de fatores de risco estabelecido no n.º 10.
 
-7. Da secção a que se refere o n.º 4, alínea c), devem constar as seguintes informações:
+7.
+
+Da secção a que se refere o n.º 4, alínea c), devem constar as seguintes informações:
 
 a) Numa subsecção intitulada «Quais são as principais características dos valores mobiliários?», uma breve descrição dos valores mobiliários que estão a ser oferecidos ao público e/ou admitidos à negociação num mercado regulamentado, incluindo pelo menos:
 
@@ -114,7 +126,9 @@ Caso, de acordo com o artigo 8.º, n.º 9, terceiro parágrafo, um único sumár
 
 Caso o sumário contenha as informações a que se refere o primeiro parágrafo, alínea c), o número máximo de páginas estabelecido no n.º 3 é aumentado em mais uma página de formato A4.
 
-8. Da secção a que se refere o n.º 4, alínea d), devem constar as seguintes informações:
+8.
+
+Da secção a que se refere o n.º 4, alínea d), devem constar as seguintes informações:
 
 a) Numa subsecção intitulada «Em que condições e calendário posso investir neste valor mobiliário?», se aplicável, os termos gerais, as condições e o calendário previsto da oferta, os dados relativos à admissão à negociação num mercado regulamentado, o plano de distribuição, o montante e a percentagem da diluição imediata resultante da oferta e uma estimativa dos custos totais da emissão e/ou oferta, incluindo os custos estimados que poderão ser cobrados ao investidor pelo emitente ou pelo oferente;
 
@@ -136,7 +150,29 @@ iii) a indicação dos conflitos de interesses mais relevantes relacionados com 
 
 12. Caso deva ser elaborado um documento de informação fundamental para a oferta de valores mobiliários ao público nos termos do Regulamento (UE) n.º 1286/2014 e o Estado-Membro de origem exija que o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado substitua o conteúdo do documento de informação fundamental nos termos do n.º 7, segundo parágrafo, segundo período, do presente artigo, considera-se que as pessoas que prestam consultoria sobre os valores mobiliários ou que os vendem em nome do emitente, do oferente ou da pessoa que solicita a admissão à negociação num mercado regulamentado cumpriram, durante o prazo da oferta, a obrigação de fornecer o documento de informação fundamental nos termos do artigo 13.º do Regulamento (UE) n.º 1286/2014, desde que forneçam aos investidores em causa, em vez desse documento, o sumário do prospeto dentro do prazo e das condições fixadas nos artigos 13.º e 14.º do referido regulamento e nas condições neles previstas.
 
-13. A ESMA elabora projetos de normas técnicas de regulamentação para especificar o conteúdo e o formato de apresentação da informação financeira fundamental a que se refere o n.º 6, alínea b), e da informação financeira fundamental relevante a que se refere o n.º 7, alínea c), subalínea iii), tendo em conta os diferentes tipos de valores mobiliários e de emitentes e assegurando que a informação apresentada é concisa e compreensível.
+12-A. Em derrogação dos n.^os^ 3 a 12 do presente artigo, um prospeto UE Recuperação elaborado em conformidade com o artigo 14.º-A deve incluir um sumário preparado nos termos do presente número.
+
+O sumário de um prospeto UE Recuperação deve ser elaborado sob a forma de um documento curto, escrito de forma concisa e com um número máximo de duas páginas de formato A4, quando impresso.
+
+Do sumário de um prospeto UE Recuperação não podem constar referências cruzadas para outras partes do prospeto nem informações por remissão, devendo o mesmo:
+
+a) Ter uma apresentação e disposição que facilitem a sua leitura, com carateres de tamanho legível;
+
+b) Ser redigido em linguagem e estilo que facilitem a compreensão da informação, nomeadamente em linguagem clara, não técnica, concisa e compreensível para os investidores;
+
+c) Ser constituído pelas seguintes quatro secções:
+
+i) introdução com todas as informações a que se refere o n.º 5 do presente artigo, incluindo as advertências e a data de aprovação do prospeto UE Recuperação,
+
+ii) informação fundamental sobre o emitente, incluindo, se aplicável, uma referência específica de, pelo menos, 200 palavras ao impacto empresarial e financeiro da pandemia de COVID-19 sobre o emitente,
+
+iii) informação fundamental sobre as ações, incluindo os direitos inerentes a tais ações e eventuais restrições a esses direitos,
+
+iv) informação fundamental sobre a oferta de ações ao público e/ou a admissão à negociação num mercado regulamentado.
+
+13.
+
+A ESMA elabora projetos de normas técnicas de regulamentação para especificar o conteúdo e o formato de apresentação da informação financeira fundamental a que se refere o n.º 6, alínea b), e da informação financeira fundamental relevante a que se refere o n.º 7, alínea c), subalínea iii), tendo em conta os diferentes tipos de valores mobiliários e de emitentes e assegurando que a informação apresentada é concisa e compreensível.
 
 A ESMA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 21 de julho de 2018.
 

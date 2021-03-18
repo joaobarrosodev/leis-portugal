@@ -4,7 +4,9 @@ Documento de registo universal
 
 1. Os emitentes cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado ou num MTF podem elaborar em cada exercício um documento de registo sob a forma de documento de registo universal descrevendo a organização da empresa e a sua atividade, situação financeira, resultados e perspetivas, governação e estrutura acionista.
 
-2. Os emitentes que tenham optado por elaborar um documento de registo universal em cada exercício devem submetê-lo à aprovação da autoridade competente do Estado-Membro de origem de acordo com o procedimento previsto no artigo 20.º, n.^os^ 2 e 4.
+2.
+
+Os emitentes que tenham optado por elaborar um documento de registo universal em cada exercício devem submetê-lo à aprovação da autoridade competente do Estado-Membro de origem de acordo com o procedimento previsto no artigo 20.º, n.^os^ 2 e 4.
 
 Os emitentes que tenham obtido a aprovação da autoridade competente para um documento de registo universal durante dois exercícios consecutivos podem notificar à autoridade competente documentos de registo universal subsequentes sem aprovação prévia.
 
@@ -14,7 +16,7 @@ O emitente indica no seu pedido à autoridade competente se o documento de regis
 
 Caso o emitente a que se refere o segundo parágrafo do presente número solicite a notificação do seu documento de registo universal por força do artigo 26.º, deve submeter o seu documento de registo universal para aprovação, incluindo eventuais alterações ao mesmo que tenham sido anteriormente notificadas.
 
-3. Os emitentes que, antes de 21 de julho de 2019, tenham feito aprovar um documento de registo, elaborado nos termos do anexo I do Regulamento (CE) n.º 809/2004 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0007)), pela autoridade competente durante pelo menos dois exercícios financeiros consecutivos e tenham posteriormente notificado, de acordo com o artigo 12.º, n.º 3, da Diretiva 2003/71/CE, ou obtido a aprovação desse documento de registo todos os anos, podem apresentar um documento de registo universal sem aprovação prévia nos termos do n.º 2, segundo parágrafo, do presente artigo a partir de 21 de julho de 2019.
+3. Os emitentes que, antes de 21 de julho de 2019, tenham feito aprovar um documento de registo, elaborado nos termos do anexo I do Regulamento (CE) n.º 809/2004 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0007)), pela autoridade competente durante pelo menos dois exercícios financeiros consecutivos e tenham posteriormente notificado, de acordo com o artigo 12.º, n.º 3, da Diretiva 2003/71/CE, ou obtido a aprovação desse documento de registo todos os anos, podem apresentar um documento de registo universal sem aprovação prévia nos termos do n.º 2, segundo parágrafo, do presente artigo a partir de 21 de julho de 2019.
 
 4. Uma vez aprovado ou notificado sem aprovação prévia, o documento de registo universal, bem como as eventuais alterações ao mesmo a que se referem os n.^os^ 7 e 9 do presente artigo, são disponibilizados ao público sem demora injustificada de acordo com o artigo 21.º.
 
@@ -24,11 +26,15 @@ Caso o emitente a que se refere o segundo parágrafo do presente número solicit
 
 7. Após a notificação ou aprovação de um documento de registo universal, o emitente pode, em qualquer momento, atualizar as informações nele contidas mediante a notificação à autoridade competente de uma alteração ao mesmo. Sem prejuízo do artigo 10.º, n.º 3, primeiro e segundo parágrafos, a notificação da alteração à autoridade competente não requer aprovação.
 
-8. A autoridade competente pode, em qualquer momento, analisar o conteúdo de qualquer documento de registo universal que tenha sido notificado sem aprovação prévia, bem como o conteúdo das eventuais alterações ao mesmo.
+8.
+
+A autoridade competente pode, em qualquer momento, analisar o conteúdo de qualquer documento de registo universal que tenha sido notificado sem aprovação prévia, bem como o conteúdo das eventuais alterações ao mesmo.
 
 A análise pela autoridade competente consiste na verificação da completude, coerência e compreensibilidade da informação dada no documento de registo universal e nas eventuais alterações ao mesmo.
 
-9. Caso a autoridade competente, no decurso da análise, considere que o documento de registo universal não satisfaz as normas de completude, compreensibilidade e coerência ou que são necessárias alterações ou informações complementares, notifica o emitente desse facto.
+9.
+
+Caso a autoridade competente, no decurso da análise, considere que o documento de registo universal não satisfaz as normas de completude, compreensibilidade e coerência ou que são necessárias alterações ou informações complementares, notifica o emitente desse facto.
 
 O emitente só precisa de ter em conta um pedido de alteração ou de informações complementares que a autoridade competente lhe tenha dirigido quando apresentar o documento de registo universal subsequente para o exercício seguinte, salvo se o emitente pretender utilizar o documento de registo universal como parte integrante de um prospeto submetido para aprovação. Nesse caso, o emitente notifica uma alteração ao documento de registo universal o mais tardar no momento da submissão do pedido a que se refere o artigo 20.º, n.º 6.
 
@@ -38,7 +44,9 @@ A autoridade competente pode solicitar que o emitente elabore uma versão consol
 
 10. Os n.^os^ 7 e 9 só são aplicáveis caso o documento de registo universal não esteja a ser utilizado como parte integrante de um prospeto. Sempre que um documento de registo universal esteja a ser utilizado como parte integrante de um prospeto, só é aplicável o artigo 23.º relativo à adenda ao prospeto entre o momento em que o prospeto é aprovado e o encerramento definitivo da oferta de valores mobiliários ao público ou, consoante o caso, o momento em que é iniciada a negociação num mercado regulamentado, consoante o que ocorrer em último lugar.
 
-11. Os emitentes que preencham as condições previstas no n.º 2, primeiro ou segundo parágrafo, ou no n.º 3 do presente artigo adquirem o estatuto de emitente frequente e beneficiam do processo de aprovação mais rápido nos termos do artigo 20.º, n.º 6, desde que:
+11.
+
+Os emitentes que preencham as condições previstas no n.º 2, primeiro ou segundo parágrafo, ou no n.º 3 do presente artigo adquirem o estatuto de emitente frequente e beneficiam do processo de aprovação mais rápido nos termos do artigo 20.º, n.º 6, desde que:
 
 a) No momento da notificação ou da submissão para aprovação de cada documento de registo universal, o emitente forneça à autoridade competente confirmação escrita de que, tanto quanto é do seu conhecimento, toda a informação regulamentar que estava obrigado a divulgar nos termos da Diretiva 2004/109/CE, se aplicável, e nos termos do Regulamento (UE) n.º 596/2014 foi notificada e publicada nos termos desses atos ao longo dos últimos 18 meses ou ao longo do período decorrido desde o início da obrigação de divulgar informação regulamentar, consoante o que for mais curto; e
 
@@ -46,7 +54,9 @@ b) Caso a autoridade competente tenha procedido à análise a que se refere o n.
 
 Caso o emitente não preencha nenhuma das condições acima referidas, perde o estatuto de emitente frequente.
 
-12. Caso o documento de registo universal notificado à autoridade competente ou por esta aprovado seja tornado público no prazo máximo de quatro meses após o final do exercício e contenha as informações cuja divulgação é exigida no relatório financeiro anual a que se refere o artigo 4.º da Diretiva 2004/109/CE, considera-se que o emitente cumpriu a obrigação de publicar o relatório financeiro anual exigido nesse artigo.
+12.
+
+Caso o documento de registo universal notificado à autoridade competente ou por esta aprovado seja tornado público no prazo máximo de quatro meses após o final do exercício e contenha as informações cuja divulgação é exigida no relatório financeiro anual a que se refere o artigo 4.º da Diretiva 2004/109/CE, considera-se que o emitente cumpriu a obrigação de publicar o relatório financeiro anual exigido nesse artigo.
 
 Caso o documento de registo universal, ou uma alteração ao mesmo, seja notificado à autoridade competente ou por esta aprovado e tornado público no prazo máximo de três meses após o final do primeiro semestre do exercício e contenha as informações cuja divulgação é exigida no relatório financeiro semestral a que se refere o artigo 5.º da Diretiva 2004/109/CE, considera-se que o emitente cumpriu a obrigação de publicar o relatório financeiro semestral exigido nesse artigo.
 

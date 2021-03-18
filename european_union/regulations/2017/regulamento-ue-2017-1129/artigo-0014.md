@@ -2,7 +2,9 @@
 
 Regime simplificado de divulgação de informações das emissões secundárias
 
-1. As pessoas a seguir indicadas podem optar por elaborar um prospeto simplificado ao abrigo do regime simplificado de divulgação de informações das emissões secundárias, no caso de uma oferta de valores mobiliários ao público ou de uma admissão de valores mobiliários à negociação num mercado regulamentado:
+1.
+
+As pessoas a seguir indicadas podem optar por elaborar um prospeto simplificado ao abrigo do regime simplificado de divulgação de informações das emissões secundárias, no caso de uma oferta de valores mobiliários ao público ou de uma admissão de valores mobiliários à negociação num mercado regulamentado:
 
 a) Emitentes cujos valores mobiliários tenham sido admitidos à negociação num mercado regulamentado ou num mercado de PME em crescimento de forma contínua pelo menos durante os últimos 18 meses e que emitam valores mobiliários fungíveis com valores mobiliários existentes que tenham sido anteriormente emitidos;
 
@@ -14,7 +16,9 @@ d) Emitentes cujos valores mobiliários tenham sido oferecidos ao público e adm
 
 O prospeto simplificado é composto por um sumário nos termos do artigo 7.º, um documento de registo específico que pode ser utilizado pelas pessoas a que se referem as alíneas a), b) e c), do primeiro parágrafo do presente número e uma nota específica sobre valores mobiliários que pode ser utilizada pelas pessoas a que se referem as alíneas a) e c) desse parágrafo.
 
-2. Em derrogação do disposto no artigo 6.º, n.º 1, e sem prejuízo do artigo 18.º, n.º 1, o prospeto simplificado contém as informações reduzidas relevantes que sejam necessárias para que os investidores possam compreender:
+2.
+
+Em derrogação do disposto no artigo 6.º, n.º 1, e sem prejuízo do artigo 18.º, n.º 1, o prospeto simplificado contém as informações reduzidas relevantes que sejam necessárias para que os investidores possam compreender:
 
 a) As perspetivas do emitente e as eventuais alterações significativas na atividade e na situação financeira do emitente e do garante que tenham ocorrido desde o final do último exercício, caso aplicável;
 
@@ -22,13 +26,15 @@ b) Os direitos inerentes aos valores mobiliários;
 
 c) As razões da emissão e o seu impacto no emitente, inclusive na sua estrutura de capital global, e a utilização das receitas.
 
-A informação constante no prospeto simplificado é apresentada por escrito de forma concisa e compreensível, que facilite a sua análise e deve permitir aos investidores tomar decisões de investimento informadas. A referida informação deve igualmente ter em conta a informação regulamentar que já tenha sido divulgada ao público por força da Diretiva 2004/109/CE, se aplicável, e do Regulamento (UE) n.º 596/2014. [**►M1**](http://publications.europa.eu/resource/celex/32019R2115) Os emitentes a que se refere o n.º 1, primeiro parágrafo, alínea d), do presente artigo que solicitam admissão à negociação num mercado regulamentado de valores mobiliários fungíveis com valores mobiliários existentes previamente emitidos, e que sejam obrigados a elaborar contas consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0008)) após tal admissão à negociação num mercado regulamentado, devem compilar as informações financeiras mais recentes nos termos do n.º 3, segundo parágrafo, alínea a), do presente artigo, que contenham a informação comparativa relativa ao ano anterior constante do prospeto simplificado, nos termos das Normas Internacionais de Relato Financeiro, a que se refere o Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0009)).**◄**
+A informação constante no prospeto simplificado é apresentada por escrito de forma concisa e compreensível, que facilite a sua análise e deve permitir aos investidores tomar decisões de investimento informadas. A referida informação deve igualmente ter em conta a informação regulamentar que já tenha sido divulgada ao público por força da Diretiva 2004/109/CE, se aplicável, e do Regulamento (UE) n.º 596/2014. [**►M1**](http://publications.europa.eu/resource/celex/32019R2115) Os emitentes a que se refere o n.º 1, primeiro parágrafo, alínea d), do presente artigo que solicitam admissão à negociação num mercado regulamentado de valores mobiliários fungíveis com valores mobiliários existentes previamente emitidos, e que sejam obrigados a elaborar contas consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0008)) após tal admissão à negociação num mercado regulamentado, devem compilar as informações financeiras mais recentes nos termos do n.º 3, segundo parágrafo, alínea a), do presente artigo, que contenham a informação comparativa relativa ao ano anterior constante do prospeto simplificado, nos termos das Normas Internacionais de Relato Financeiro, a que se refere o Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0009)).**◄**
 
 Os emitentes a que se refere o n.º 1, primeiro parágrafo, alínea d), do presente artigo que não sejam obrigados a elaborar contas consolidadas em conformidade com a Diretiva 2013/34/UE após a admissão dos seus valores mobiliários à negociação num mercado regulamentado devem compilar as informações financeiras mais recentes nos termos do n.º 3, segundo parágrafo, alínea a), do presente artigo, que contenham a informação comparativa relativa ao ano anterior constante do prospeto simplificado, nos termos do direito nacional do Estado-Membro em que o emitente estiver constituído.
 
 Os emitentes de países terceiros cujos valores mobiliários tenham sido admitidos à negociação num mercado de PME em crescimento devem compilar as informações financeiras mais recentes nos termos do n.º 3, segundo parágrafo, alínea a), do presente artigo, que contenham a informação comparativa relativa ao ano anterior constante do prospeto simplificado, nos termos das suas normas nacionais de contabilidade, desde que essas normas sejam equivalentes ao Regulamento (CE) n.º 1606/2002. Se as referidas normas nacionais de contabilidade não forem equivalentes às Normas Internacionais de Relato Financeiro, as informações financeiras são reexpressas nos termos do Regulamento (CE) n.º 1606/2002.
 
-3. A Comissão adota, até 21 de janeiro de 2019, atos delegados nos termos do artigo 44.º que completem o presente regulamento mediante o estabelecimento dos modelos que especifiquem as informações reduzidas a incluir ao abrigo do regime simplificado de divulgação de informações a que se refere o n.º 1.
+3.
+
+A Comissão adota, até 21 de janeiro de 2019, atos delegados nos termos do artigo 44.º que completem o presente regulamento mediante o estabelecimento dos modelos que especifiquem as informações reduzidas a incluir ao abrigo do regime simplificado de divulgação de informações a que se refere o n.º 1.
 
 Os modelos devem incluir designadamente:
 

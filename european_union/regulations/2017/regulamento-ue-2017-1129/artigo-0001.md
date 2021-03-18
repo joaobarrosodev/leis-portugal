@@ -4,7 +4,9 @@ Objeto, âmbito de aplicação e isenções
 
 1. O presente regulamento estabelece os requisitos de elaboração, aprovação e difusão do prospeto a publicar em caso de oferta de valores mobiliários ao público ou da sua admissão à negociação num mercado regulamentado situado ou a funcionar num Estado-Membro.
 
-2. O presente regulamento não se aplica aos seguintes tipos de valores mobiliários:
+2.
+
+O presente regulamento não se aplica aos seguintes tipos de valores mobiliários:
 
 a) Unidades de participação emitidas por organismos de investimento coletivo que não sejam de tipo fechado;
 
@@ -18,11 +20,15 @@ e) Valores mobiliários emitidos por associações com estatuto legal ou por ent
 
 f) Participações de capital não fungíveis cujo objetivo principal seja o de proporcionar ao detentor o direito de ocupar um apartamento ou outro tipo de bem imóvel ou parte do mesmo, caso essas participações não possam ser vendidas sem renúncia a esse direito.
 
-3. Sem prejuízo do disposto no segundo parágrafo do presente número e no artigo 4.º, o presente regulamento não se aplica a uma oferta de valores mobiliários ao público com um valor total na União inferior a 1 000 000 EUR, calculado ao longo de um período de 12 meses.
+3.
+
+Sem prejuízo do disposto no segundo parágrafo do presente número e no artigo 4.º, o presente regulamento não se aplica a uma oferta de valores mobiliários ao público com um valor total na União inferior a 1 000 000 EUR, calculado ao longo de um período de 12 meses.
 
 Os Estados-Membros não podem estender a obrigação de elaboração de um prospeto nos termos do presente regulamento às ofertas de valores mobiliários ao público a que se refere o primeiro parágrafo do presente número. Contudo, nesses casos, os Estados-Membros podem exigir outros requisitos de divulgação a nível nacional, na medida em que tais requisitos não constituam um encargo desproporcionado ou desnecessário.
 
-4. A obrigação de publicar o prospeto, prevista no artigo 3.º, n.º 1, não se aplica a nenhum dos seguintes tipos de ofertas de valores mobiliários ao público:
+4.
+
+A obrigação de publicar o prospeto, prevista no artigo 3.º, n.º 1, não se aplica a nenhum dos seguintes tipos de ofertas de valores mobiliários ao público:
 
 a) Uma oferta de valores mobiliários dirigida unicamente a investidores qualificados;
 
@@ -46,9 +52,17 @@ j) Valores mobiliários não representativos de capital emitidos de forma contí
 
 i) não sejam subordinados, convertíveis ou passíveis de troca; e
 
+ii) não confiram o direito de subscrição ou de aquisição de outros tipos de valores mobiliários e não estejam associados a um instrumento derivado;
+
+l) Desde 18 de março de 2021 até 31 de dezembro de 2022, os valores mobiliários não representativos de capital emitidos de forma contínua ou repetida por uma instituição de crédito, caso o valor agregado total dos valores mobiliários oferecidos na União seja inferior a 150 000 000 de euros por instituição de crédito, calculado ao longo de um período de 12 meses, desde que esses valores mobiliários:
+
+i) não sejam subordinados, convertíveis ou passíveis de troca, e
+
 ii) não confiram o direito de subscrição ou de aquisição de outros tipos de valores mobiliários e não estejam associados a um instrumento derivado.
 
-5. A obrigação de publicar um prospeto, prevista no artigo 3.º, n.º 3, não se aplica à admissão à negociação num mercado regulamentado nos seguintes casos:
+5.
+
+A obrigação de publicar um prospeto, prevista no artigo 3.º, n.º 3, não se aplica à admissão à negociação num mercado regulamentado nos seguintes casos:
 
 a) Valores mobiliários fungíveis com valores mobiliários já admitidos à negociação no mesmo mercado regulamentado, desde que estes representem, ao longo de um período de 12 meses, menos de 20 % do número de valores mobiliários já admitidos à negociação no mesmo mercado regulamentado;
 
@@ -78,13 +92,19 @@ i) esses valores mobiliários, ou valores da mesma categoria, terem sido admitid
 
 ii) para os valores mobiliários admitidos pela primeira vez à negociação num mercado regulamentado após 1 de julho de 2005, a admissão à negociação nesse outro mercado regulamentado ter sido sujeita a um prospeto aprovado e publicado nos termos da Diretiva 2003/71/CE,
 
-iii) exceto no caso de ser aplicável a subalínea ii), para os valores mobiliários admitidos pela primeira vez à cotação após 30 de junho de 1983, a informação relativa a essa admissão ter sido aprovada de acordo com os requisitos previstos na Diretiva 80/390/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0001)) ou na Diretiva 2001/34/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0002)),
+iii) exceto no caso de ser aplicável a subalínea ii), para os valores mobiliários admitidos pela primeira vez à cotação após 30 de junho de 1983, a informação relativa a essa admissão ter sido aprovada de acordo com os requisitos previstos na Diretiva 80/390/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0001)) ou na Diretiva 2001/34/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0002)),
 
 iv) terem sido preenchidos os requisitos a observar para negociação nesse outro mercado regulamentado,
 
 v) a pessoa que solicite a admissão de um valor mobiliário à negociação num mercado regulamentado nos termos da isenção estabelecida na presente alínea j), disponibilizar para consulta pública, no Estado-Membro do mercado regulamentado onde a admissão à negociação é solicitada e nos termos do artigo 21.º, n.º 2, um documento cujo conteúdo esteja em conformidade com o artigo 7.º, com a ressalva de que o número máximo de páginas fixado no artigo 7.º, n.º 3, é aumentado em mais duas páginas de formato A4, elaborado numa língua aceite pela autoridade competente do Estado-Membro do mercado regulamentado onde é solicitada a admissão, e
 
-vi) esse documento a que se refere a subalínea v), deve ainda referir onde pode ser obtido o prospeto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as obrigações de divulgação.
+vi) esse documento a que se refere a subalínea v), deve ainda referir onde pode ser obtido o prospeto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as obrigações de divulgação,
+
+k) Desde 18 de março de 2021 até 31 de dezembro de 2022, os valores mobiliários não representativos de capital emitidos de forma contínua ou repetida por uma instituição de crédito, caso o valor agregado total dos valores mobiliários oferecidos na União seja inferior a 150 000 000 de euros por instituição de crédito, calculado ao longo de um período de 12 meses, desde que esses valores mobiliários:
+
+i) não sejam subordinados, convertíveis ou passíveis de troca, e
+
+ii) não confiram o direito de subscrição ou de aquisição de outros tipos de valores mobiliários e não estejam associados a um instrumento derivado.
 
 O requisito de que as ações resultantes representem, ao longo de um período de 12 meses, menos de 20 % do número de ações da mesma categoria já admitidas à negociação no mesmo mercado regulamentado, a que se refere o primeiro parágrafo, alínea b), não se aplica em nenhum dos seguintes casos:
 
@@ -92,19 +112,23 @@ a) Caso um prospeto tenha sido elaborado nos termos do presente regulamento ou d
 
 b) Caso os valores mobiliários que dão acesso às ações tenham sido emitidos antes de 20 de julho de 2017;
 
-c) Caso as ações sejam consideradas elementos de fundos próprios principais de nível 1 como estabelecido no artigo 26.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0003)) de uma instituição na aceção do artigo 4.º, n.º 1, ponto 3, do mesmo regulamento, e resultem da conversão de instrumentos de fundos próprios adicionais de nível 1 emitidos por essa instituição devido à ocorrência de um evento de desencadeamento como estabelecido no artigo 54.º, n.º 1, alínea a), do mesmo regulamento;
+c) Caso as ações sejam consideradas elementos de fundos próprios principais de nível 1 como estabelecido no artigo 26.º do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0003)) de uma instituição na aceção do artigo 4.º, n.º 1, ponto 3, do mesmo regulamento, e resultem da conversão de instrumentos de fundos próprios adicionais de nível 1 emitidos por essa instituição devido à ocorrência de um evento de desencadeamento como estabelecido no artigo 54.º, n.º 1, alínea a), do mesmo regulamento;
 
-d) Caso as ações sejam consideradas fundos próprios elegíveis ou fundos próprios de base elegíveis na aceção do título I, capítulo VI, secção 3, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0004)), e resultem da conversão de outros valores mobiliários desencadeada visando cumprir o requisito de capital de solvência ou o requisito de capital mínimo estabelecido no título I, capítulo VI, secções 4 e 5, da Diretiva 2009/138/CE, ou o requisito de solvência do grupo como estabelecido no título III da Diretiva 2009/138/CE.
+d) Caso as ações sejam consideradas fundos próprios elegíveis ou fundos próprios de base elegíveis na aceção do título I, capítulo VI, secção 3, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0004)), e resultem da conversão de outros valores mobiliários desencadeada visando cumprir o requisito de capital de solvência ou o requisito de capital mínimo estabelecido no título I, capítulo VI, secções 4 e 5, da Diretiva 2009/138/CE, ou o requisito de solvência do grupo como estabelecido no título III da Diretiva 2009/138/CE.
 
 6. As isenções da obrigação de publicar um prospeto previstas nos n.^os^ 4 e 5 podem ser combinadas entre si. Contudo, as isenções previstas no n.º 5, primeiro parágrafo, alíneas a) e b), não podem ser combinadas entre si se tal combinação puder conduzir à admissão à negociação imediata ou diferida num mercado regulamentado ao longo de um período de 12 meses de mais de 20 % do número de ações da mesma categoria já admitidas à negociação no mesmo mercado regulamentado, sem que um prospeto tenha sido publicado.
 
-6-A. As isenções previstas no n.º 4, alínea f), e no n.º 5, alínea e), só se aplicam aos valores mobiliários representativos de capital e apenas nos seguintes casos:
+6-A.
 
-a) os valores mobiliários representativos de capital oferecidos são fungíveis com valores mobiliários já admitidos à negociação num mercado regulamentado antes da aquisição e da operação com esta relacionada e a aquisição não é considerada uma operação de aquisição inversa na aceção do ponto B19 da norma internacional de relato financeiro (IFRS) 3, Concentrações de Atividades Empresariais, adotada pelo Regulamento (CE) n.º 1126/2008 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0005)); ou
+As isenções previstas no n.º 4, alínea f), e no n.º 5, alínea e), só se aplicam aos valores mobiliários representativos de capital e apenas nos seguintes casos:
 
-b) a autoridade de supervisão competente, se aplicável, para analisar o documento relativo à oferta nos termos da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0006)) emitiu uma aprovação prévia do documento a que se refere o n.º 4, alínea f), ou o n.º 5, alínea e), do presente artigo.
+a) os valores mobiliários representativos de capital oferecidos são fungíveis com valores mobiliários já admitidos à negociação num mercado regulamentado antes da aquisição e da operação com esta relacionada e a aquisição não é considerada uma operação de aquisição inversa na aceção do ponto B19 da norma internacional de relato financeiro (IFRS) 3, Concentrações de Atividades Empresariais, adotada pelo Regulamento (CE) n.º 1126/2008 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0005)); ou
 
-6-B. As isenções previstas no n.º 4, alínea g), e no n.º 5, alínea f), só se aplicam aos valores mobiliários representativos de capital relativamente aos quais a operação não for considerada uma operação de aquisição inversa na aceção do ponto B19 da IFRS 3, Concentrações de Atividades Empresariais e apenas nos seguintes casos:
+b) a autoridade de supervisão competente, se aplicável, para analisar o documento relativo à oferta nos termos da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/2f7c10b2-8c0f-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0006)) emitiu uma aprovação prévia do documento a que se refere o n.º 4, alínea f), ou o n.º 5, alínea e), do presente artigo.
+
+6-B.
+
+As isenções previstas no n.º 4, alínea g), e no n.º 5, alínea f), só se aplicam aos valores mobiliários representativos de capital relativamente aos quais a operação não for considerada uma operação de aquisição inversa na aceção do ponto B19 da IFRS 3, Concentrações de Atividades Empresariais e apenas nos seguintes casos:
 
 a) os valores mobiliários representativos de capital da entidade adquirente já foram admitidos à negociação num mercado regulamentado antes da operação; ou
 
