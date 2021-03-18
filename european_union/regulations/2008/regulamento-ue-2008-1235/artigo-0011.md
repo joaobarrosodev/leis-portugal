@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Procedimento a seguir para solicitar a inclusão na lista dos organismos e autoridades de controlo reconhecidos para efeitos de equivalência
 
-1. A Comissão pondera a inclusão de um organismo ou autoridade de controlo na lista referida no artigo 10.º após receção de um pedido de inclusão na mesma apresentado pelo representante do organismo ou autoridade de controlo em causa e conforme ao modelo de pedido disponibilizado pela Comissão em aplicação do artigo 17.º, n.º 2. Na atualização da lista só serão tidos em conta os pedidos completos apresentados até 30 de junho de 2020.
+1. A Comissão pondera a inclusão de um organismo ou autoridade de controlo na lista referida no artigo 10.º após receção de um pedido de inclusão na mesma apresentado pelo representante do organismo ou autoridade de controlo em causa e conforme ao modelo de pedido disponibilizado pela Comissão em aplicação do artigo 17.º, n.º 2. Na atualização da lista só serão tidos em conta os pedidos completos apresentados até [**►M38**](http://publications.europa.eu/resource/celex/32021R0461) 30 de junho de 2021**◄**.
 
 2. O pedido pode ser apresentado por organismos e autoridades de controlo estabelecidos na Comunidade ou num país terceiro.
 

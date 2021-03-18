@@ -31,7 +31,7 @@
 | Número de código | País terceiro | Categoria de produtos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | B | C | D | E | F |  |  |
-| GB-BIO-189 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0038) | x | x | — | x | x | x |
+| GB-BIO-189 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0038) | x | x | — | x | x | x |
 | (^*1^) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Reino Unido não dizem respeito à Irlanda do Norte. |  |  |  |  |  |  |  |
 
 4. Exceções: produtos em conversão, apicultura.
@@ -49,7 +49,7 @@
 | Número de código | País terceiro | Categoria de produtos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | B | C | D | E | F |  |  |
-| GB-BIO-190 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0039) | x | x | — | x | x | x |
+| GB-BIO-190 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0039) | x | x | — | x | x | x |
 | (^*1^) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Reino Unido não dizem respeito à Irlanda do Norte. |  |  |  |  |  |  |  |
 
 4. Exceções: produtos em conversão, apicultura.
@@ -84,7 +84,7 @@
 | Número de código | País terceiro | Categoria de produtos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | B | C | D | E | F |  |  |
-| GB-BIO-192 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0040) | x | x | — | x | x | x |
+| GB-BIO-192 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0040) | x | x | — | x | x | x |
 | (^*1^) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Reino Unido não dizem respeito à Irlanda do Norte. |  |  |  |  |  |  |  |
 
 4. Exceções: produtos em conversão.

@@ -1,11 +1,11 @@
 #### NOVA ZELÂNDIA
 
-| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A Animais vivos ou produtos animais não transformados B [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0027) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Material de propagação vegetativa e sementes destinados à produção F [**►M16**](http://publications.europa.eu/resource/celex/32014R0829) (^1^) Leveduras não incluídas. **◄** |  |
+| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A Animais vivos ou produtos animais não transformados B [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0027) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Material de propagação vegetativa e sementes destinados à produção F [**►M16**](http://publications.europa.eu/resource/celex/32014R0829) (^1^) Leveduras não incluídas. **◄** |  |
 | --- | --- | --- |
 | Categoria de produtos | Designação da categoria, tal como consta do anexo IV | Limitações |
 | Produtos vegetais não transformados | A |  |
 | Animais vivos ou produtos animais não transformados | B | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
-| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0027) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
+| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0027) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
 | Material de propagação vegetativa e sementes destinados à produção | F |  |
 | [**►M16**](http://publications.europa.eu/resource/celex/32014R0829) (^1^) Leveduras não incluídas. **◄** |  |  |
 

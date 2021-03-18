@@ -1,11 +1,11 @@
 #### ESTADOS UNIDOS
 
-| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Animais vivos ou produtos animais não transformados B Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0025) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Produtos agrícolas transformados destinados a serem utilizados como alimentos para animais E Material de propagação vegetativa e sementes destinados à produção F (^1^) Vinho incluído a partir de 1 de agosto de 2012. |  |
+| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Animais vivos ou produtos animais não transformados B Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0025) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** Produtos agrícolas transformados destinados a serem utilizados como alimentos para animais E Material de propagação vegetativa e sementes destinados à produção F (^1^) Vinho incluído a partir de 1 de agosto de 2012. |  |
 | --- | --- | --- |
 | Categoria de produtos | Designação da categoria, tal como consta do anexo IV | Limitações |
 | Produtos vegetais não transformados | A | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
 | Animais vivos ou produtos animais não transformados | B |  |
-| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0025) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
+| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0025) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) —**◄** |
 | Produtos agrícolas transformados destinados a serem utilizados como alimentos para animais | E |  |
 | Material de propagação vegetativa e sementes destinados à produção | F |  |
 | (^1^) Vinho incluído a partir de 1 de agosto de 2012. |  |  |

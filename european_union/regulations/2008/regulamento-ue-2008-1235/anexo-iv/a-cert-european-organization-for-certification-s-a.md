@@ -66,7 +66,7 @@
 | [▼M34](http://publications.europa.eu/resource/celex/32020R0025) |  |  |  |  |  |  |  |
 | UZ-BIO-171 | Usbequistão | x | — | — | x | — | — |
 | VN-BIO-171 | Vietname | x | — | — | x | — | — |
-| XK-BIO-171 | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0030) | x | — | — | x | — | — |
+| XK-BIO-171 | Kosovo [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0030) | x | — | — | x | — | — |
 | [▼M26](http://publications.europa.eu/resource/celex/32016R2259) |  |  |  |  |  |  |  |
 | ZA-BIO-171 | África do Sul | x | — | — | x | — | — |
 | (^1^) Esta designação não prejudica as posições relativas ao estatuto e está conforme com a Resolução 1244/1999 do CSNU e com o parecer do TIJ sobre a declaração de independência do Kosovo. |  |  |  |  |  |  |  |

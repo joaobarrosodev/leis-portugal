@@ -86,7 +86,7 @@
 | HN-BIO-149 | Honduras | x | x | x | x | x | x |
 | HT-BIO-149 | Haiti | x | — | — | x | — | x |
 | ID-BIO-149 | Indonésia | x | x | x | x | x | x |
-| IL-BIO-149 | Israel [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0035) | — | x | x | — | x | — |
+| IL-BIO-149 | Israel [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0035) | — | x | x | — | x | — |
 | IN-BIO-149 | Índia | — | x | x | x | x | — |
 | IQ-BIO-149 | Iraque | x | x | x | x | — | x |
 | IR-BIO-149 | Irão | x | x | x | x | x | x |
@@ -201,7 +201,7 @@
 | [▼M24](http://publications.europa.eu/resource/celex/32016R1330) |  |  |  |  |  |  |  |
 | VN-BIO-149 | Vietname | x | x | x | x | x | x |
 | [▼M26](http://publications.europa.eu/resource/celex/32016R2259) |  |  |  |  |  |  |  |
-| XK-BIO-149 | Kosovo [(^2^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0036) | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | x | x | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** |
+| XK-BIO-149 | Kosovo [(^2^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0036) | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | x | x | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** | [**►M27**](http://publications.europa.eu/resource/celex/32017R0872) x**◄** |
 | [▼M24](http://publications.europa.eu/resource/celex/32016R1330) |  |  |  |  |  |  |  |
 | ZA-BIO-149 | África do Sul | x | x | x | x | x | x |
 | ZM-BIO-149 | Zâmbia | x | x | x | x | x | x |

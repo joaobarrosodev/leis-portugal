@@ -18,7 +18,7 @@
 | DZ-BIO-142 | Argélia | x | — | — | x | — | — |
 | [▼M31](http://publications.europa.eu/resource/celex/32018R0949) ————— |  |  |  |  |  |  |  |
 | [▼M37](http://publications.europa.eu/resource/celex/32020R2196) |  |  |  |  |  |  |  |
-| GB-BIO-142 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0044) | x | x | x | x | x | x |
+| GB-BIO-142 | Reino Unido [(^*1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0044) | x | x | x | x | x | x |
 | [▼M24](http://publications.europa.eu/resource/celex/32016R1330) |  |  |  |  |  |  |  |
 | GH-BIO-142 | Gana | x | — | — | x | — | — |
 | HK-BIO-142 | Hong Kong | x | — | — | x | — | — |
@@ -52,7 +52,7 @@
 | Número de código | País terceiro | Categoria de produtos |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | B | C | D | E | F |  |  |
-| AU-BIO-194 | Austrália [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0045) | — | x | — | x | x | — |
+| AU-BIO-194 | Austrália [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0045) | — | x | — | x | x | — |
 | FJ-BIO-194 | Fiji | x | x | — | x | x | — |
 | MY-BIO-194 | Malásia | x | x | — | x | x | — |
 | SG-BIO-194 | Singapura | x | x | — | x | x | — |

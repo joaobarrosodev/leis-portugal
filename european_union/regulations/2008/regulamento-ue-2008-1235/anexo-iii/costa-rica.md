@@ -1,10 +1,10 @@
 #### COSTA RICA
 
-| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0015) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) Unicamente produtos vegetais transformados**◄** Material de propagação vegetativa e sementes destinados à produção F (^1^) Vinho e leveduras não incluídos. |  |
+| 1. | Categorias de produtos: Categoria de produtos Designação da categoria, tal como consta do anexo IV Limitações Produtos vegetais não transformados A Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0015) D [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) Unicamente produtos vegetais transformados**◄** Material de propagação vegetativa e sementes destinados à produção F (^1^) Vinho e leveduras não incluídos. |  |
 | --- | --- | --- |
 | Categoria de produtos | Designação da categoria, tal como consta do anexo IV | Limitações |
 | Produtos vegetais não transformados | A |  |
-| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7940a278-8139-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0015) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) Unicamente produtos vegetais transformados**◄** |
+| Produtos agrícolas transformados destinados a serem utilizados como géneros alimentícios [(^1^)](http://publications.europa.eu/resource/cellar/7e60dac2-96d1-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0015) | D | [**►M25**](http://publications.europa.eu/resource/celex/32016R1842) Unicamente produtos vegetais transformados**◄** |
 | Material de propagação vegetativa e sementes destinados à produção | F |  |
 | (^1^) Vinho e leveduras não incluídos. |  |  |
 
