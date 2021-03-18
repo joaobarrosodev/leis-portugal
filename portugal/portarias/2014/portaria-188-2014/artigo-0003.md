@@ -2,7 +2,7 @@
 
 Constituem objetivos do SAAS:
 
-a) Informar, aconselhar e encaminhar para respostas, serviços ou prestações sociais adequados a cada situação;
+a) Informar, aconselhar e encaminhar para respostas, serviços ou prestações sociais adequadas a cada situação, em articulação com os competentes serviços e organismos da administração pública;
 
 b) Apoiar em situações de vulnerabilidade social;
 
@@ -13,3 +13,5 @@ d) Contribuir para a aquisição e ou fortalecimento das competências das pesso
 e) Assegurar o acompanhamento social do percurso de inserção social;
 
 f) Mobilizar os recursos da comunidade adequados à progressiva autonomia pessoal, social e profissional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 63/2021 - Diário da República n.º 53/2021, Série I de 2021-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/63-2021-159614840), em vigor a partir de 2021-03-18

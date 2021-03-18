@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Entidades promotoras](artigo-0005.md)
 
+[Artigo 5.º-A — Contratualização](artigo-0005-a.md)
+
 ### Capítulo II — Intervenção
 
 [Artigo 6.º — Intervenção Social](artigo-0006.md)
@@ -36,9 +38,13 @@
 
 [Artigo 13.º — Instalações](artigo-0013.md)
 
-### Capítulo V — Rede Local
+### Capítulo V — Sistema de informação
 
-[Artigo 14.º — Rede Local](artigo-0014.md)
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 63/2021 - Diário da República n.º 53/2021, Série I de 2021-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/63-2021-159614840), em vigor a partir de 2021-03-18
+
+[Artigo 14.º — Sistema de informação específico](artigo-0014.md)
+
+[Artigo 14.º-A — Utilizadores do sistema de informação específico](artigo-0014-a.md)
 
 ### Capítulo VI — Avaliação, acompanhamento, e fiscalização
 
