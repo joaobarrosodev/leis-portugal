@@ -6,7 +6,9 @@ Os direitos de voto devem ser calculados com base na totalidade das acções às
 
 2. O Estado-Membro de origem deve assegurar que os accionistas notifiquem o emitente da percentagem de direitos de voto, caso essa percentagem atinja, exceda ou se torne inferior a um dos limiares previstos no n.º 1, na sequência de acontecimentos que alterem a repartição dos direitos de voto e tendo por base as informações fornecidas por força do artigo 15.º Caso o emitente esteja estabelecido num país terceiro, a notificação deve ser efectuada para acontecimentos equivalentes.
 
-3. O Estado-Membro de origem não é obrigado a aplicar:
+3.
+
+O Estado-Membro de origem não é obrigado a aplicar:
 
 a) O limiar de 30 %, caso aplique um limiar de um terço;
 
@@ -14,19 +16,23 @@ b) O limiar de 75 %, caso aplique um limiar de dois terços.
 
 4. O presente artigo não é aplicável às acções adquiridas exclusivamente para efeitos de operações de compensação e de liquidação no âmbito do ciclo curto e habitual de liquidação, nem às entidades de custódia que detêm acções nessa qualidade, desde que essas entidades apenas possam exercer os direitos de voto associados a essas acções sob instruções dadas por escrito ou por meios electrónicos.
 
-5. O presente artigo não é aplicável à aquisição ou alienação de participações qualificadas que atinjam ou excedam o limiar de 5 % por um criador de mercado que actue nessa qualidade, desde que:
+5.
+
+O presente artigo não é aplicável à aquisição ou alienação de participações qualificadas que atinjam ou excedam o limiar de 5 % por um criador de mercado que actue nessa qualidade, desde que:
 
 a) Seja autorizado pelo seu Estado-Membro de origem nos termos da Directiva 2004/39/CE; e
 
 b) Não intervenha na gestão do emitente em causa nem exerça qualquer influência no sentido de induzir o emitente a adquirir essas acções ou a apoiar o seu preço.
 
-6. O presente artigo não se aplica aos direitos de voto detidos na carteira de negociação, na aceção do artigo 11.º da Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^20^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0020)), de instituições de crédito ou empresas de investimento, desde que:
+6.
+
+O presente artigo não se aplica aos direitos de voto detidos na carteira de negociação, na aceção do artigo 11.º da Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^11^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0011)), de instituições de crédito ou empresas de investimento, desde que:
 
 a) Os direitos de voto detidos na carteira de negociação não excedam 5 %; e
 
 b) Os direitos de voto associados às ações detidas na carteira de negociação não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
 
-6-A. O presente artigo não se aplica aos direitos de voto associados a ações adquiridas para efeitos de estabilização ao abrigo do Regulamento (CE) n.º 2273/2003 da Comissão, de 22 de dezembro de 2003, que estabelece as medidas de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às derrogações para os programas de recompra e para as operações de estabilização de instrumentos financeiros ([^21^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0021)), desde que os direitos de voto associados a essas ações não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
+6-A. O presente artigo não se aplica aos direitos de voto associados a ações adquiridas para efeitos de estabilização ao abrigo do Regulamento (CE) n.º 2273/2003 da Comissão, de 22 de dezembro de 2003, que estabelece as medidas de aplicação da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às derrogações para os programas de recompra e para as operações de estabilização de instrumentos financeiros ([^12^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0012)), desde que os direitos de voto associados a essas ações não sejam exercidos nem de outro modo utilizados para intervir na gestão do emitente.
 
 6-B. A ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar o método de cálculo do limiar de 5 % a que se referem os n.^os^ 5 e 6, inclusive no caso de grupos de empresas, tendo em conta o artigo 12.º, n.^os^ 4 e 5.
 

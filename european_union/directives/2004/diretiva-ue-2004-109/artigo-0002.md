@@ -1,8 +1,10 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos da presente directiva, entende-se por:
+1.
 
-a) «Valores mobiliários»: valores mobiliários tal como definidos no ponto 18) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^10^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0010)), com excepção dos instrumentos do mercado monetário, tal como definidos no ponto 19) do n.º 1 do artigo 4.º dessa directiva, com um prazo de vencimento inferior a 12 meses, relativamente aos quais pode ser aplicável a legislação nacional;
+Para efeitos da presente directiva, entende-se por:
+
+a) «Valores mobiliários»: valores mobiliários tal como definidos no ponto 18) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^1^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0001)), com excepção dos instrumentos do mercado monetário, tal como definidos no ponto 19) do n.º 1 do artigo 4.º dessa directiva, com um prazo de vencimento inferior a 12 meses, relativamente aos quais pode ser aplicável a legislação nacional;
 
 b) «Títulos de dívida»: obrigações ou outras formas de dívida titulada negociável, com excepção dos valores mobiliários que são equiparados a acções de sociedades ou que, quando convertidos ou quando exercidos os direitos por eles conferidos, dão origem a um direito de adquirir acções ou valores mobiliários equiparados a acções;
 
@@ -50,15 +52,15 @@ iii) Para um emitente cujos valores mobiliários deixem de estar admitidos à ne
 
 j) «Estado-Membro de acolhimento»: o Estado-Membro em que estão admitidos valores mobiliários à negociação num mercado regulamentado, se este for diferente do Estado-Membro de origem;
 
-k) «Informação regulamentar»: toda a informação que o emitente, ou qualquer outra pessoa que tenha solicitado a admissão de valores mobiliários à negociação num mercado regulamento sem o consentimento do emitente, é obrigado a divulgar nos termos da presente directiva, nos termos do artigo 6.º da Directiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^11^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0011)), ou nos termos das disposições legislativas, regulamentares ou administrativas em vigor num Estado-Membro adoptadas nos termos do n.º 1 do artigo 3.º da presente directiva;
+k) «Informação regulamentar»: toda a informação que o emitente, ou qualquer outra pessoa que tenha solicitado a admissão de valores mobiliários à negociação num mercado regulamento sem o consentimento do emitente, é obrigado a divulgar nos termos da presente directiva, nos termos do artigo 6.º da Directiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^2^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0002)), ou nos termos das disposições legislativas, regulamentares ou administrativas em vigor num Estado-Membro adoptadas nos termos do n.º 1 do artigo 3.º da presente directiva;
 
 l) «Meios electrónicos»: equipamento electrónico para o processamento (incluindo a compressão digital), armazenamento e transmissão de dados, que utilize fios, rádio, tecnologias ópticas ou quaisquer outros meios electromagnéticos;
 
-m) «Sociedade gestora»: uma sociedade tal como definida no n.º 2 do artigo 1.º-A da Directiva 85/611/CEE, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^12^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0012));
+m) «Sociedade gestora»: uma sociedade tal como definida no n.º 2 do artigo 1.º-A da Directiva 85/611/CEE, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^3^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 n) «Criador de mercado»: uma pessoa que se apresenta em permanência nos mercados financeiros como estando disposta a negociar por conta própria através da compra e venda de instrumentos financeiros com base no seu próprio capital, a preços por si estipulados;
 
-o) «Instituição de crédito»: uma empresa tal como definida na alínea a) do n.º 1 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^13^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0013));
+o) «Instituição de crédito»: uma empresa tal como definida na alínea a) do n.º 1 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^4^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 p) «Valores mobiliários emitidos de forma contínua ou repetida»: emissões múltiplas de títulos de dívida pelo mesmo emitente ou, pelo menos, duas emissões distintas de valores mobiliários de um tipo e/ou categoria semelhante;
 
@@ -76,6 +78,6 @@ a) Estabelecer, para efeitos da subalínea ii) da alínea i) do n.º 1, as dispo
 
 b) Ajustar, se necessário para efeitos da escolha do Estado-Membro de origem a que se refere a subalínea ii) da alínea i) do n.º 1, o período de três anos relativo ao historial do emitente, tendo em conta qualquer novo requisito do direito comunitário respeitante à admissão à negociação num mercado regulamentado;
 
-c) Estabelecer, para efeitos da alínea l) do n.º 1 e nos termos do n.º 2 do artigo 27.º, uma lista indicativa de meios que não devem ser considerados meios electrónicos, tendo assim em consideração o anexo V da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade de informação ([^14^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0014)).
+c) Estabelecer, para efeitos da alínea l) do n.º 1 e nos termos do n.º 2 do artigo 27.º, uma lista indicativa de meios que não devem ser considerados meios electrónicos, tendo assim em consideração o anexo V da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade de informação ([^5^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 As medidas referidas nas alíneas a) e b) do segundo parágrafo são estabelecidas através de actos delegados, nos termos dos n.^os^ 2-A, 2-B e 2-C do artigo 27.º e nas condições previstas nos artigos 27.º-A e 27.º-B.

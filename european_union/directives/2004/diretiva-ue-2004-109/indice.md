@@ -132,52 +132,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0001)) JO C 80 de 30.3.2004, p. 128.
+> ([^1^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0002)) JO C 242 de 9.10.2003, p. 6.
+> ([^2^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 96 de 12.4.2004, p. 16.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 30 de Março de 2004 (ainda não publicado em Jornal Oficial) e decisão do Conselho de 2 de Dezembro de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2004/39/CE.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0004)) JO L 345 de 31.12.2003, p. 64.
+> ([^4^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/69/CE da Comissão (JO L 125 de 28.4.2004, p. 44).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE do Conselho (JO L 363 de 20.12.2006, p. 81).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0006)) JO L 191 de 13.7.2001, p. 45. Decisão com a redacção que lhe foi dada pela Decisão 2004/8/CE (JO L 3 de 7.1.2004, p. 33).
+> ([^6^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 142 de 30.4.2004, p. 12.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0007)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/71/CE (JO L 345 de 31.12.2003, p. 64).
+> ([^7^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0008)) JO L 281 de 23.11.1995, p. 31. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 222 de 14.8.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^9^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0010)) JO L 145 de 30.4.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 182 de 29.6.2013, p. 19.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0011)) JO L 96 de 12.4.2004, p. 16.
+> ([^11^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 177 de 30.6.2006, p. 201.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0012)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2004/39/CE.
+> ([^12^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 336 de 23.12.2003, p. 33.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0013)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/69/CE da Comissão (JO L 125 de 28.4.2004, p. 44).
+> ([^13^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0014)) JO L 204 de 21.7.1998, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2006/96/CE do Conselho (JO L 363 de 20.12.2006, p. 81).
+> ([^14^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 156 de 16.6.2012, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0015)) JO L 142 de 30.4.2004, p. 12.
+> ([^15^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 1.**◄**
 
-> ([^16^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0016)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0017)) JO L 222 de 14.8.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0018)) JO L 331 de 15.12.2010, p. 84.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0019)) JO L 182 de 29.6.2013, p. 19.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0020)) JO L 177 de 30.6.2006, p. 201.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0021)) JO L 336 de 23.12.2003, p. 33.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0022)) JO L 331 de 15.12.2010, p. 84.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0023)) JO L 156 de 16.6.2012, p. 1.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0024)) JO L 331 de 15.12.2010, p. 1.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#src.E0025)) JO L 294 de 6.11.2013, p. 13.
+> ([^16^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 294 de 6.11.2013, p. 13.

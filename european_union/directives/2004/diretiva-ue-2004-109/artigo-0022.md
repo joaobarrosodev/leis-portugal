@@ -1,6 +1,8 @@
 ###### Artigo 22.º — Acesso a informações regulamentares a nível da União
 
-1. A ESMA redige projetos de normas técnicas de regulamentação destinadas a estabelecer os requisitos técnicos relativos ao acesso a informações regulamentares a nível da União, a fim de especificar o seguinte:
+1.
+
+A ESMA redige projetos de normas técnicas de regulamentação destinadas a estabelecer os requisitos técnicos relativos ao acesso a informações regulamentares a nível da União, a fim de especificar o seguinte:
 
 a) Os requisitos técnicos relativos às tecnologias de comunicação utilizadas pelos mecanismos a que se refere o artigo 21.º, n.º 2;
 
@@ -12,7 +14,7 @@ d) O formato comum para a comunicação de informações regulamentares pelos me
 
 e) A classificação comum das informações regulamentares pelos mecanismos a que se refere o artigo 21.º, n.º 2 e a lista comum de tipos de informações regulamentares.
 
-2. Na elaboração dos projetos de normas técnicas de regulamentação, a ESMA deve ter em conta os requisitos técnicos relativos ao sistema de interconexão dos registos de empresas estabelecido pela Diretiva 2012/17/UE do Parlamento Europeu e do Conselho, de 13 de junho de 2012 ([^23^](http://publications.europa.eu/resource/cellar/6e93848f-b40e-11e3-86f9-01aa75ed71a1.0018.02/DOC_1#E0023)).
+2. Na elaboração dos projetos de normas técnicas de regulamentação, a ESMA deve ter em conta os requisitos técnicos relativos ao sistema de interconexão dos registos de empresas estabelecido pela Diretiva 2012/17/UE do Parlamento Europeu e do Conselho, de 13 de junho de 2012 ([^14^](http://publications.europa.eu/resource/cellar/29cfa887-8bf7-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0014)).
 
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 27 de novembro de 2015.
 
