@@ -1,5 +1,5 @@
-###### Artigo 8.º — Remessa para elaboração do contrato de inserção
+###### Artigo 8.º — Despacho decisório
 
-1 - Na situação prevista no artigo 6.º deve ser imediatamente solicitado ao núcleo local de inserção (NLI) competente a elaboração do contrato de inserção, sendo-lhe remetida informação relevante referente ao valor da prestação, bem como todos os elementos pertinentes de que a entidade gestora competente disponha.
+Os serviços competentes da segurança social proferem despacho decisório com base na informação constante do processo.
 
-2 - Recebida a informação referida no número anterior, o NLI designa o técnico gestor do processo.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2021 - Diário da República n.º 53/2021, Série I de 2021-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/65-2021-159614842), em vigor a partir de 2021-03-18, produz efeitos a partir de 2020-08-13
