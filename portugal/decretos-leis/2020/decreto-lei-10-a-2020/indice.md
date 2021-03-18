@@ -160,7 +160,7 @@
 
 [Artigo 35.º-B — Gestão de resíduos](artigo-0035-b.md)
 
-[Artigo 35.º-C — Suspensão e prorrogação de prazos para os trabalhos de gestão de combustível](artigo-0035-c.md)
+[Artigo 35.º-C — Prorrogação de prazos para os trabalhos de gestão de combustível](artigo-0035-c.md)
 
 [Artigo 35.º-D — Suspensão dos prazos para os planos municipais](artigo-0035-d.md)
 
