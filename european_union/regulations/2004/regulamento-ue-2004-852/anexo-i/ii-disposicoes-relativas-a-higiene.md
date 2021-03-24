@@ -1,4 +1,4 @@
-### II. Disposições relativas à higiene
+#### II. Disposições relativas à higiene
 
 2. Os operadores das empresas do sector alimentar devem assegurar, tanto quanto possível, que os produtos da produção primária sejam protegidos de contaminações, atendendo a qualquer transformação que esses produtos sofram posteriormente.
 
@@ -47,5 +47,7 @@ f) Manusear os resíduos e as substâncias perigosas de modo a prevenir qualquer
 g) Ter em conta os resultados de quaisquer análises pertinentes efectuadas em amostras colhidas das plantas ou outras amostras que se possam revestir de importância para a saúde humana;
 
 h) Utilizar correctamente os produtos fitossanitários e biocidas, tal como exigido pela legislação pertinente.
+
+5-A. Os equipamentos, os veículos e/ou os contentores utilizados para a recolha, o transporte ou a armazenagem de uma das substâncias ou produtos que provocam alergias ou intolerâncias, referidos no anexo II do Regulamento (UE) n.º 1169/2011, não devem ser utilizados para a colheita, o transporte ou a armazenagem de alimentos que não contenham essa substância ou produto, a menos que o equipamento, o veículo e/ou os contentores tenham sido limpos e controlados, pelo menos em relação à ausência de quaisquer detritos visíveis dessa substância ou produto.
 
 6. Os operadores das empresas do sector alimentar devem tomar medidas de reparação adequadas quando sejam informados dos problemas identificados durante os controlos oficiais.

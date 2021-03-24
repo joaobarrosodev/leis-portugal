@@ -98,6 +98,10 @@
 
 [Requisitos aplicáveis ao equipamento](anexo-ii/requisitos-aplicaveis-ao-equipamento.md)
 
+### CAPÍTULO V-A
+
+[Redistribuição de alimentos](anexo-ii/redistribuicao-de-alimentos.md)
+
 ### CAPÍTULO VI
 
 [Resíduos alimentares](anexo-ii/residuos-alimentares.md)
@@ -122,16 +126,26 @@
 
 [Tratamento térmico](anexo-ii/tratamento-termico.md)
 
+### CAPÍTULO XI-A
+
+[Cultura de segurança dos alimentos](anexo-ii/cultura-de-seguranca-dos-alimentos.md)
+
 ### CAPÍTULO XII
 
 [Formação](anexo-ii/formacao.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0001)) JO L 330 de 5.12.1998, p. 32. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003.
+> ([^1^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 330 de 5.12.1998, p. 32. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0002)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^2^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0003)) Ver página 83 do presente Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Ver página 83 do presente Jornal Oficial.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0004)) JO L 157 de 30.4.2004, p. 33.
+> ([^4^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 157 de 30.4.2004, p. 33.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento de Execução (UE) n.º 931/2011 da Comissão, de 19 de setembro de 2011, relativo aos requisitos de rastreabilidade estabelecidos pelo Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho para os géneros alimentícios de origem animal (JO L 242 de 20.9.2011, p. 2).

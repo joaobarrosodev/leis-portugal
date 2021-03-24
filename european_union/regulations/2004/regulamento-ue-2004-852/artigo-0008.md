@@ -12,7 +12,7 @@ c) Sempre que digam respeito à produção primária e às operações conexas e
 
 2.
 
-Os códigos nacionais podem ser elaborados sob a égide de um dos organismos nacionais de normalização referidos no anexo II da Directiva 98/34/CE ([^2^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#E0002)).
+Os códigos nacionais podem ser elaborados sob a égide de um dos organismos nacionais de normalização referidos no anexo II da Directiva 98/34/CE ([^2^](http://publications.europa.eu/resource/cellar/4d28fc3c-ce02-11eb-ac72-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 3.
 

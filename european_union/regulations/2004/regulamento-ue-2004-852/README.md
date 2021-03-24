@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-10-28 | leis-portugal (ato por identificar) |
 | 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
+| 2021-03-24 | REGULAMENTO (UE) 2021/382 DA COMISSÃO de 3 de março de 2021 |
