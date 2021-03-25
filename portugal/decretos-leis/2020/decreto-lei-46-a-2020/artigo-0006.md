@@ -2,7 +2,7 @@
 
 1 - Durante a redução do PNT, o trabalhador tem direito à retribuição correspondente às horas de trabalho prestadas, calculada nos termos do artigo 271.º do Código do Trabalho.
 
-2 - Durante aquele período, o trabalhador tem ainda direito a uma compensação retributiva mensal correspondente às horas não trabalhadas, paga pelo empregador, no valor de quatro quintos da sua retribuição normal ilíquida correspondente às horas não trabalhadas.
+2 - Durante aquele período, o trabalhador tem ainda direito a uma compensação retributiva mensal correspondente às horas não trabalhadas, paga pelo empregador, no valor de quatro quintos da sua retribuição normal ilíquida, até ao triplo da retribuição mínima mensal garantida (RMMG).
 
 3 - Se da aplicação conjunta do disposto nos números anteriores resultar montante mensal inferior à retribuição normal ilíquida do trabalhador, o valor da compensação retributiva pago pela segurança social é aumentado na medida do estritamente necessário de modo a assegurar aquela retribuição, até ao limite máximo de uma retribuição normal ilíquida correspondente a três vezes o valor da RMMG, sem prejuízo do disposto no n.º 6.
 
@@ -31,6 +31,8 @@ e) Trabalho noturno.
 10 - O disposto no n.º 6 é objeto de fiscalização através de verificação oficiosa por parte dos serviços competentes da segurança social.
 
 11 - Durante o período de redução do PNT, aplica-se, para efeitos do registo de equivalências, o disposto na alínea i) do n.º 1 do artigo 72.º e no artigo 73.º do Decreto Regulamentar n.º 1-A/2011, de 3 de janeiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 6-C/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310), em vigor a partir de 2021-01-20, produz efeitos a partir de 2021-01-01
 

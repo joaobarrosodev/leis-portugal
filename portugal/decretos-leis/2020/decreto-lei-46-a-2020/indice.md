@@ -20,9 +20,11 @@
 
 [Artigo 8.º — Apoio adicional](artigo-0008.md)
 
-[Artigo 9.º — Dispensa parcial do pagamento de contribuições para a segurança social](artigo-0009.md)
+[Artigo 9.º — Dispensa parcial e isenção do pagamento de contribuições para a segurança social](artigo-0009.md)
 
 [Artigo 10.º — Plano de formação](artigo-0010.md)
+
+[Artigo 10.º-A — Adiamento excecional do início de planos de formação](artigo-0010-a.md)
 
 [Artigo 11.º — Regime de acesso](artigo-0011.md)
 
