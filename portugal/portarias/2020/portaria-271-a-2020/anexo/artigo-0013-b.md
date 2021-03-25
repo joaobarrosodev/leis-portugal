@@ -28,4 +28,14 @@ k) No caso das empresas a que se refere a alínea b) do artigo 13.º-A, apresent
 
 3 - Para efeitos de comprovação das condições previstas nas alíneas b), c), h) e j) do n.º 1, o candidato, no momento de submissão da candidatura, deve autorizar a AD&C, I. P., a proceder à verificação da quebra de faturação comunicada à AT no sistema e-Fatura, bem como à consulta da informação relativa aos contratos de arrendamento, incluindo documento comprovativo de renda, à situação tributária e à informação cadastral relativa à atividade, sendo para o efeito celebrado um protocolo de troca de informação entre estas entidades.
 
+4 - Em alternativa ou em complemento à alínea c) do n.º 1 pode constituir condição de acesso relativa aos beneficiários ser parte num qualquer contrato de exploração ou cedência de imóvel para fins comerciais, com início em data anterior a 13 de março de 2020, exceto quando esteja em causa um estabelecimento inserido em conjunto comercial.
+
+5 - Para efeitos do disposto no número anterior, a comprovação da condição aí referida faz-se mediante junção de:
+
+a) Declaração do beneficiário, sob compromisso de honra, de que não existe ou é ineficaz qualquer causa de cessação do contrato;
+
+b) Declaração, sob compromisso de honra, do contabilista certificado da empresa, na qual este atesta que o beneficiário é parte no contrato e qual o valor do contrato que corresponde ao uso do imóvel, no caso de o mesmo abranger outras variáveis para além do imóvel e esse valor não estar discriminado no contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 69-A/2021 - Diário da República n.º 58/2021, 2º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/69-a-2021-160195066), em vigor a partir de 2021-03-25
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16

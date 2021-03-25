@@ -1,6 +1,6 @@
 ###### Artigo 13.º-F — Critérios de elegibilidade dos beneficiários e condições de acesso ao 'APOIAR + SIMPLES'
 
-1 - No âmbito da medida 'APOIAR + SIMPLES' são exigíveis os seguintes critérios e condições de acesso relativos aos beneficiários:
+1 - No âmbito da medida "APOIAR + SIMPLES" são exigíveis os seguintes critérios e condições de acesso relativos aos beneficiários:
 
 a) Ter declarado início ou reinício de atividade junto da AT até 1 de janeiro de 2020;
 
@@ -16,10 +16,12 @@ f) Ter a situação regularizada em matéria de reposições, no âmbito dos fin
 
 g) Ter a situação tributária e contributiva regularizada perante, respetivamente, a administração fiscal e a segurança social, a verificar até ao momento da confirmação do termo de aceitação;
 
-h) Ter trabalhadores por conta de outrem à data da candidatura.
+h) (Revogada.)
 
-2 - Na apresentação da candidatura, a comprovação das condições previstas nas alíneas e) e h) do número anterior faz-se mediante apresentação de declaração de cumprimento, subscrita pelo beneficiário sob compromisso de honra, sendo as restantes condições confirmadas através dos procedimentos automáticos do Balcão 2020.
+2 - Na apresentação da candidatura, a comprovação da condição prevista na alínea e) do número anterior faz-se mediante apresentação de declaração de cumprimento, subscrita pelo beneficiário sob compromisso de honra, sendo as restantes condições confirmadas através dos procedimentos automáticos do Balcão 2020.
 
 3 - Para efeitos de comprovação das condições previstas nas alíneas b), d) e g) do n.º 1, o candidato, no momento de submissão da candidatura, deve autorizar a AD&C, I. P. a proceder à verificação da quebra de faturação comunicada à AT no sistema e-Fatura, bem como à consulta da informação relativa à situação tributária e à informação cadastral relativa à atividade, sendo para o efeito celebrado um protocolo de troca de informação entre estas entidades.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 69-A/2021 - Diário da República n.º 58/2021, 2º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/69-a-2021-160195066), em vigor a partir de 2021-03-25
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 15-B/2021 - Diário da República n.º 10/2021, 2º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/portaria/15-b-2021-154361181), em vigor a partir de 2021-01-16
