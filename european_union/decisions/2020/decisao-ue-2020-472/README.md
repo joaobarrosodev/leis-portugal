@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-04-01 | leis-portugal (ato por identificar) |
+| 2021-03-26 | DECISÃO (PESC) 2021/542 DO CONSELHO de 26 de março de 2021 |

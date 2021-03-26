@@ -1,8 +1,10 @@
 ###### Artigo 14.º — Comunicação de informações
 
-1. O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e na plena observância dos princípios da reciprocidade e da inclusão, documentos não classificados da UE relacionados com as deliberações do Conselho relativas à operação e abrangidos pela obrigação de sigilo profissional nos termos do artigo 6.º, n.º 1, do Regulamento Interno do Conselho ([^2^](http://publications.europa.eu/resource/cellar/13cd00e6-aa71-11ea-bb7a-01aa75ed71a1.0001.02/DOC_1#E0002)). Se estiverem preenchidas estas condições, o CPS designa caso a caso os Estados terceiros em causa.
+1. O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e na plena observância dos princípios da reciprocidade e da inclusão, documentos não classificados da UE relacionados com as deliberações do Conselho relativas à operação e abrangidos pela obrigação de sigilo profissional nos termos do artigo 6.º, n.º 1, do Regulamento Interno do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a1f21cf0-ad06-11eb-9767-01aa75ed71a1.0020.02/DOC_1#E0004)). Se estiverem preenchidas estas condições, o CPS designa caso a caso os Estados terceiros em causa.
 
-2. O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e no pleno respeito dos princípios da reciprocidade e da inclusão, informações classificadas da UE geradas para efeitos da operação, nos termos da Decisão 2013/488/UE, do seguinte modo:
+2.
+
+O AR fica autorizado a comunicar a Estados terceiros designados e ao Tribunal Penal Internacional, se adequado e em função das necessidades operacionais da operação EUNAVFOR MED IRINI, e no pleno respeito dos princípios da reciprocidade e da inclusão, informações classificadas da UE geradas para efeitos da operação, nos termos da Decisão 2013/488/UE, do seguinte modo:
 
 a) até ao nível previsto nos acordos de segurança das informações aplicáveis celebrados entre a União e o Estado terceiro em causa; ou
 
