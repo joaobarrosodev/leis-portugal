@@ -1,3 +1,3 @@
-###### Artigo 10.º — Acesso ao processo resumo
+###### Artigo 10.º — Acesso do público aos processos
 
-A Autoridade coloca sem demora à disposição do público o processo resumo referido no n.º 1 do artigo 8.º, com excepção das informações que tenham sido objecto de um pedido de tratamento confidencial, justificado nos termos do artigo 63.º, salvo se a sua divulgação for exigida por razões de superior interesse público.
+A Autoridade coloca sem demora à disposição do público os processos referidos no artigo 8.º, incluindo qualquer informação suplementar fornecida pelo requerente, com exceção das informações às quais o Estado-Membro relator tenha concedido tratamento confidencial nos termos do artigo 63.º.

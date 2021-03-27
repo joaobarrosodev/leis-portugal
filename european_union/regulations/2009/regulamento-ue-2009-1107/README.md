@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-11-10 | REGULAMENTO (UE) 2018/605 DA COMISSÃO de 19 de abril de 2018 |
 | 2019-07-15 | REGULAMENTO (UE) 2019/1009 |
 | 2019-12-14 | REGULAMENTO (UE) 2017/625 |
+| 2021-03-27 | REGULAMENTO (UE) 2019/1381 e mais 1 ato |

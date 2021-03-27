@@ -40,7 +40,7 @@
 
 [Artigo 9.º — Admissibilidade do pedido](artigo-0009.md)
 
-[Artigo 10.º — Acesso ao processo resumo](artigo-0010.md)
+[Artigo 10.º — Acesso do público aos processos](artigo-0010.md)
 
 [Artigo 11.º — Projecto de relatório de avaliação](artigo-0011.md)
 
@@ -56,7 +56,7 @@
 
 [Artigo 15.º — Pedido de renovação](artigo-0015.md)
 
-[Artigo 16.º — Acesso às informações para renovação](artigo-0016.md)
+[Artigo 16.º — Acesso do público às informações para renovação](artigo-0016.md)
 
 [Artigo 17.º — Prorrogação do prazo de aprovação até ao termo do procedimento](artigo-0017.md)
 
@@ -288,39 +288,13 @@
 
 [2. Critérios gerais de tomada de decisões](anexo-ii/2-criterios-gerais-de-tomada-de-decisoes.md)
 
-### 3. Critérios para a aprovação de uma substância activa
-
-[3.1. Processo](anexo-ii/3-1-processo.md)
-
-[3.2. Eficácia](anexo-ii/3-2-eficacia.md)
-
-[3.3. Metabolitos relevantes](anexo-ii/3-3-metabolitos-relevantes.md)
-
-[3.4. Composição da substância activa, do protector de fitotoxicidade ou do agente sinérgico](anexo-ii/3-4-composicao-da-substancia-activa-do-protector-de-fitotoxi.md)
-
-[3.5. Métodos de análise](anexo-ii/3-5-metodos-de-analise.md)
-
-[3.6. Impacto na saúde humana](anexo-ii/3-6-impacto-na-saude-humana.md)
-
-[3.7. Destino e comportamento no ambiente](anexo-ii/3-7-destino-e-comportamento-no-ambiente.md)
-
-[3.8. Ecotoxicologia](anexo-ii/3-8-ecotoxicologia.md)
-
-[3.9. Definição dos resíduos](anexo-ii/3-9-definicao-dos-residuos.md)
-
-[3.10. Destino e comportamento no que se refere às águas subterrâneas](anexo-ii/3-10-destino-e-comportamento-no-que-se-refere-as-aguas-subte.md)
+[3. Critérios para a aprovação de uma substância activa](anexo-ii/3-criterios-para-a-aprovacao-de-uma-substancia-activa.md)
 
 [4. Candidato para substituição](anexo-ii/4-candidato-para-substituicao.md)
 
-### 5. Substâncias ativas de baixo risco
+[5. Substâncias ativas de baixo risco](anexo-ii/5-substancias-ativas-de-baixo-risco.md)
 
-[5.1. Substâncias ativas que não sejam microrganismos](anexo-ii/5-1-substancias-ativas-que-nao-sejam-microrganismos.md)
-
-[5.2. Microrganismos](anexo-ii/5-2-microrganismos.md)
-
-## ANEXO III
-
-### Lista de coformulantes não aceites para inclusão em produtos fitofarmacêuticos previstos no artigo 27.º
+[ANEXO III](anexo-iii/anexo.md)
 
 ## ANEXO IV
 
@@ -338,14 +312,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0001)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 106 de 17.4.2001, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0002)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 50 de 20.2.2004, p. 44.
+> ([^3^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0003)) JO L 50 de 20.2.2004, p. 44.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 41 de 14.2.2003, p. 26.
+> ([^4^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 169 de 29.6.2007, p. 10.
+> ([^5^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão (JO L 145 de 31.5.2001, p. 43).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/46f8d7d5-74e4-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 15 de 18.1.2008, p. 5.
+> ([^6^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Regulamento (CE) n.º 1367/2006 do Parlamento Europeu e do Conselho, de 6 de setembro de 2006, relativo à aplicação das disposições da Convenção de Aarhus sobre o acesso à informação, a participação do público no processo de tomada de decisão e o acesso à justiça em matéria de ambiente aos interesses comunitários instituições e órgãos sociais (JO L 264 de 25.9.2006, p. 13).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0007)) JO L 169 de 29.6.2007, p. 10.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/de111e62-8688-11eb-ac4c-01aa75ed71a1.0020.02/DOC_2#src.E0008)) JO L 15 de 18.1.2008, p. 5.
