@@ -4,13 +4,17 @@
 
 2. A autoridade pode, se necessário, exigir que o requerente complemente os dados que acompanham o pedido dentro de um prazo especificado pela autoridade após consulta ao requerente.
 
-3. Para efeitos de elaboração do parecer, a autoridade:
+3.
+
+Para efeitos de elaboração do parecer, a autoridade:
 
 a) Deve verificar se os dados e os documentos apresentados pelo requerente se encontram em conformidade com o artigo 7.º e realizar uma avaliação para determinar se o aditivo para a alimentação animal cumpre as condições estabelecidas no artigo 5.º;
 
 b) Deve verificar o relatório do Laboratório Comunitário de Referência.
 
-4. No caso de um parecer favorável à autorização do aditivo, o parecer deve também incluir os seguintes elementos:
+4.
+
+No caso de um parecer favorável à autorização do aditivo, o parecer deve também incluir os seguintes elementos:
 
 a) O nome e o endereço do requerente;
 
@@ -20,7 +24,7 @@ c) Dependendo dos resultados da avaliação, as condições específicas ou as r
 
 d) Os requisitos adicionais específicos para a rotulagem do aditivo que se tornem necessários em virtude das condições e restrições impostas ao abrigo da alínea c);
 
-e) Uma proposta para a fixação de limites máximos de resíduos (LMR) nos géneros alimentícios de origem animal que sejam relevantes, a menos que o parecer da autoridade tenha concluído que isso não é necessário para a protecção dos consumidores ou que já se encontrem fixados LMR no anexo I ou III do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal ([^6^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0006)).
+e) Uma proposta para a fixação de limites máximos de resíduos (LMR) nos géneros alimentícios de origem animal que sejam relevantes, a menos que o parecer da autoridade tenha concluído que isso não é necessário para a protecção dos consumidores ou que já se encontrem fixados LMR no anexo I ou III do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal ([^6^](http://publications.europa.eu/resource/cellar/850d1546-8698-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 5. A autoridade deve enviar sem demora o seu parecer à Comissão, aos Estados-Membros e ao requerente, incluindo um relatório que descreva a sua avaliação do aditivo e justificando as suas conclusões.
 

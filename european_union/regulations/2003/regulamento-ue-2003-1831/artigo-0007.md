@@ -1,16 +1,20 @@
 ###### Artigo 7.º — Pedido de autorização
 
-1. O pedido de autorização prevista no artigo 4.º deve ser enviado à Comissão. Esta deve informar sem demora os Estados-Membros e enviar o pedido à Autoridade Europeia para a Segurança dos Alimentos, a seguir denominada «autoridade».
+1. O pedido de autorização prevista no artigo 4.º deve ser enviado à Comissão em conformidade com os formatos de dados normalizados, caso existam, nos termos do artigo 39.º-F do Regulamento (CE) n.º 178/2002 que se aplica com as devidas adaptações. A Comissão deve informar sem demora os Estados-Membros e enviar o pedido à Autoridade Europeia para a Segurança dos Alimentos (a seguir denominada «Autoridade»).
 
-2. A autoridade deve:
+2.
+
+A autoridade deve:
 
 a) Confirmar ao requerente, por escrito, a recepção do pedido, incluindo os dados e documentos referidos no n.º 3, no prazo de 15 dias. A confirmação deve indicar a data de recepção do pedido;
 
 b) Disponibilizar qualquer informação fornecida pelo requerente aos Estados-Membros e à Comissão;
 
-c) Tornar público o resumo do processo referido na alínea h) do n.º 3, sem prejuízo dos requisitos em matéria de confidencialidade estabelecidos no n.º 2 do artigo 18.º
+c) Tornar públicos o pedido e qualquer informação fornecida pelo requerente, nos termos do artigo 18.º.
 
-3. No momento da apresentação do pedido, o requerente deve enviar os seguintes dados e documentos directamente à autoridade:
+3.
+
+No momento da apresentação do pedido, o requerente deve enviar os seguintes dados e documentos directamente à autoridade:
 
 a) O seu nome e o endereço;
 

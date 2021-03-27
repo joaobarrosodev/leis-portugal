@@ -1,25 +1,15 @@
-###### Artigo 18.º — Confidencialidade
+###### Artigo 18.º — Transparência e confidencialidade
 
-1. O requerente pode indicar quais as informações apresentadas ao abrigo do presente regulamento que deseja ver tratadas como confidenciais por a sua divulgação poder prejudicar significativamente a sua posição competitiva. Em tais casos, deve ser dada uma justificação comprovável.
+1. A Autoridade deve tornar públicos o pedido de autorização, as informações de apoio pertinentes e qualquer informação suplementar fornecida pelo requerente, bem como os seus pareceres científicos, nos termos do artigo 38.º a 39.º-E do Regulamento (CE) n.º 178/2002 que se aplicam com as devidas adaptações.
 
-2. A Comissão deve determinar, após consulta ao requerente, quais as informações, para além das referidas no n.º 3, que deverão ser mantidas confidenciais e deve informá-lo da sua decisão.
+2. Em conformidade com as condições e os procedimentos estabelecidos nos artigos 39.º a 39.º-E do Regulamento (CE) n.º 178/2002 e no presente artigo, o requerente pode apresentar um pedido para que determinadas partes das informações apresentadas ao abrigo do presente regulamento sejam tratadas como confidenciais, acompanhado de uma justificação verificável. A Autoridade deve avaliar o pedido de confidencialidade apresentado pelo requerente.
 
-3. Não são consideradas confidenciais as informações sobre:
+3.
 
-a) A designação e composição do aditivo para a alimentação animal e, quando adequado, a indicação da estirpe de produção;
+Para além dos elementos de informação a que se refere o artigo 39.º, n.º 2, do Regulamento (CE) n.º 178/2002, e nos termos do artigo 39.º, n.º 3, desse regulamento a Autoridade pode também conceder tratamento confidencial no que diz respeito às seguintes informações, se o requerente demonstrar que a divulgação de tais informações é passível de prejudicar de forma importante os seus interesses:
 
-b) As propriedades físico-químicas e biológicas do aditivo;
+a) O plano de estudo para os estudos que demonstram a eficácia de um aditivo para alimentação animal em termos dos objetivos da sua utilização prevista, tal como definido no artigo 6.º, n.º 1, e no anexo I do presente regulamento; e
 
-c) As conclusões dos resultados do estudo dos efeitos do aditivo sobre a saúde humana e animal e sobre o ambiente;
+b) As especificações das impurezas da substância ativa e os métodos de análise relevantes desenvolvidos internamente pelo requerente, com exceção das impurezas que possam ter efeitos adversos sobre a saúde animal, a saúde humana ou o ambiente.
 
-d) As conclusões dos resultados do estudo dos efeitos do aditivo sobre as características dos produtos de origem animal, bem como sobre as suas propriedades nutricionais;
-
-e) Os métodos de detecção e identificação do aditivo e, sempre que adequado, os requisitos em matéria de monitorização e um resumo dos resultados dessa monitorização.
-
-4. Não obstante o disposto no n.º 2, a autoridade deve fornecer à Comissão e aos Estados-Membros, a seu pedido, toda a informação de que disponha, incluindo quaisquer informações consideradas confidenciais nos termos do n.º 2.
-
-5. A autoridade deve aplicar os princípios previstos no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^11^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0011)), ao tratar os pedidos de acesso a documentos que se encontrem na sua posse.
-
-6. Os Estados-Membros, a Comissão e a autoridade devem manter confidenciais todas as informações classificadas como tal ao abrigo do n.º 2, excepto quando for conveniente que essas informações sejam tornadas públicas, para proteger a saúde humana ou animal ou o ambiente. Os Estados-Membros devem tratar os pedidos de acesso a documentos recebidos no âmbito do presente regulamento em conformidade com o artigo 5.º do Regulamento (CE) n.º 1049/2001.
-
-7. Caso um requerente retire ou tenha retirado um pedido, os Estados-Membros, a Comissão e a autoridade devem respeitar a confidencialidade da informação comercial e industrial, incluindo a informação relativa à investigação e desenvolvimento, bem como a informação sobre a qual não exista acordo entre a Comissão e o requerente quanto à respectiva confidencialidade.
+4. O presente artigo não prejudica o disposto no artigo 41.º do Regulamento (CE) n.º 178/2002.
