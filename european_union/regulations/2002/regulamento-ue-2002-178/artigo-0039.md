@@ -1,9 +1,25 @@
 ###### Artigo 39.º — Confidencialidade
 
-1. Em derrogação do artigo 38.o, a Autoridade não divulgará a terceiros informações confidenciais que receba e relativamente às quais tenha sido pedido, e justificado, um tratamento confidencial, excepto no caso de informações que devam ser tornadas públicas, se as circunstâncias assim o exigirem, a fim de proteger a saúde pública.
+1. Em derrogação do artigo 38.º, a Autoridade não torna públicas informações relativamente às quais tenha sido solicitado um tratamento confidencial em conformidade com as condições estabelecidas no presente artigo.
 
-2. Os membros do Conselho de Administração, o Director Executivo, os membros do Comité Científico e dos painéis científicos, bem como os peritos externos que participem nos seus grupos de trabalho, os membros do Fórum Consultivo e os membros do pessoal da Autoridade estão sujeitos à obrigação de confidencialidade prevista no artigo 287.o do Tratado, mesmo após a cessação das suas funções.
+2.
 
-3. As conclusões dos pareceres científicos emitidos pela Autoridade em relação a efeitos previsíveis sobre a saúde nunca podem ser confidenciais.
+Mediante pedido de um requerente, a Autoridade pode conceder tratamento confidencial apenas no que diz respeito aos elementos de informação a seguir enumerados, em relação aos quais este demonstrar que a divulgação prejudica potencialmente e de forma importante os seus interesses:
 
-4. A Autoridade estabelecerá no seu regulamento interno as disposições práticas para a aplicação das regras de confidencialidade previstas nos n.os 1 e 2.
+a) O processo de fabrico ou de produção, nomeadamente o método e os aspetos inovadores, bem como outras especificações técnicas e industriais inerentes a esse processo ou método, exceto as informações pertinentes para a avaliação da segurança;
+
+b) As ligações comerciais entre um produtor ou importador e o requerente ou o titular da autorização, se aplicável;
+
+c) As informações comerciais que revelem as fontes de aprovisionamento, as quotas de mercado ou a estratégia comercial do requerente; e
+
+d) A composição quantitativa do objeto do pedido, exceto as informações relevantes para a avaliação da segurança.
+
+3. A lista das informações referidas no n.º 2 não prejudica a aplicação de qualquer legislação setorial da União.
+
+4.
+
+Não obstante o disposto nos n.^os^ 2 e 3:
+
+a) Nos casos em que seja necessária uma ação urgente para proteger a saúde humana, a saúde animal ou o ambiente, tais como situações de emergência, a Autoridade pode divulgar as informações referidas nos números 2 e 3.
+
+b) As informações que façam parte das conclusões das contribuições científicas, incluindo os pareceres científicos, emitidas pela Autoridade e que digam respeito a efeitos previsíveis sobre a saúde humana, a saúde animal ou o ambiente devem, contudo, ser tornadas públicas.

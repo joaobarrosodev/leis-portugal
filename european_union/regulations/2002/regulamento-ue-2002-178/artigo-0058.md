@@ -1,6 +1,6 @@
 ###### Artigo 58.º — Comité
 
-1. A Comissão é assistida pelo Comité Permanente dos Vegetais, Animais e Alimentos para Consumo Humano e Animal, a seguir designado por «Comité». Esse Comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/8d28edd7-e435-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0010)). O Comité está organizado em secções, a fim de abordar todas as matérias em questão.
+1. A Comissão é assistida pelo Comité Permanente dos Vegetais, Animais e Alimentos para Consumo Humano e Animal, a seguir designado por «Comité». Esse Comité deve ser entendido como comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/c5317ca3-8c02-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0013)). O Comité está organizado em secções, a fim de abordar todas as matérias em questão.
 
 Todas as remissões na legislação da União para o Comité Permanente da Cadeia Alimentar e da Saúde Animal devem ser lidas como remissões para o Comité referido no primeiro parágrafo.
 

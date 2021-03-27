@@ -6,6 +6,6 @@
 
 3. A Autoridade actuará em estreita colaboração com a Comissão e os Estados-Membros por forma a promover a necessária coerência no processo de comunicação dos riscos.
 
-Nos termos do artigo 38.o, a Autoridade publicará todos os pareceres por si emitidos.
+A Autoridade torna publicas todas as contribuições científicas, incluindo os pareceres científicos por si emitidos, e os dados científicos e outras informações de apoio nos termos dos artigos 38.º a 39.º-E.
 
 4. A Autoridade assegurará uma cooperação adequada com os organismos competentes dos Estados-Membros e outras partes interessadas no tocante a campanhas de informação da população.

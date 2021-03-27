@@ -1,0 +1,7 @@
+###### Artigo 61.º-A — Missões de averiguação
+
+Os peritos da Comissão realizam missões de averiguação nos Estados-Membros a fim de avaliar a aplicação, pelos laboratórios e outras instalações de ensaio, das normas pertinentes para a realização dos ensaios e estudos apresentados à Autoridade no âmbito de um pedido de autorização, bem como o cumprimento da obrigação de notificação estabelecida no artigo 32.º-B, n.º 3, até 28 de março de 2025. Na mesma data, os peritos da Comissão também realizam missões de averiguação para avaliar a aplicação dessas normas pelos laboratórios e outras instalações de ensaio situados em países terceiros, na medida do disposto em acordos e disposições pertinentes com esses países terceiros, nomeadamente as estabelecidas no artigo 49.º.
+
+As situações de incumprimento identificadas durante essas missões de averiguação são dadas a conhecer à Comissão, aos Estados-Membros e à Autoridade bem como aos laboratórios avaliados e outras instalações de ensaio. A Comissão, os Estados-Membros e a Autoridade asseguram o acompanhamento adequado dessas situações de incumprimento identificadas.
+
+O resultado dessas missões de averiguação é apresentado num relatório de síntese. Com base nesse relatório, a Comissão apresenta uma proposta legislativa, se for caso disso, no que diz respeito, em especial, a qualquer procedimento de controlo necessário, incluindo auditorias.

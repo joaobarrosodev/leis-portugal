@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Atribuições da Autoridade
 
-1. É instituída uma Autoridade Europeia para a Segurança dos Alimentos, a seguir designada por "Autoridade".
+1. É instituída uma Autoridade Europeia para a Segurança dos Alimentos, a seguir designada por «Autoridade».
 
 2. A Autoridade deverá fornecer pareceres científicos e apoio técnico e científico à legislação e políticas comunitárias em todos os domínios que tenham impacto directo ou indirecto na segurança dos géneros alimentícios ou dos alimentos para animais. Deverá fornecer informações independentes sobre todas as questões desses domínios e proceder à comunicação dos riscos.
 
@@ -8,7 +8,9 @@
 
 4. A Autoridade deverá recolher e analisar dados que permitam a caracterização e o controlo dos riscos que tenham impacto directo ou indirecto na segurança dos géneros alimentícios ou dos alimentos para animais.
 
-5. As atribuições da Autoridade incluem ainda o fornecimento de:
+5.
+
+As atribuições da Autoridade incluem ainda o fornecimento de:
 
 a) pareceres científicos e apoio técnico e científico em matéria de nutrição humana, em relação com a legislação comunitária, e, a pedido da Comissão, assistência no domínio da comunicação sobre questões nutricionais, no âmbito do programa comunitário de saúde;
 
@@ -20,7 +22,7 @@ c) pareceres científicos sobre produtos que não sejam géneros alimentícios n
 
 7. A Autoridade executará as suas tarefas em condições que lhe permitam servir de ponto de referência, em virtude da sua independência, da qualidade científica e técnica dos pareceres que emitir e das informações que divulgar, da transparência dos seus procedimentos e métodos de funcionamento e da diligência na realização das tarefas que lhe forem confiadas.
 
-A Autoridade actuará em estreita cooperação com os organismos competentes dos Estados-Membros com atribuições idênticas às suas.
+A Autoridade agirá em estreita cooperação com os organismos competentes dos Estados-Membros com atribuições idênticas às suas e, se for caso disso, com as agências da União competentes.
 
 8. A Autoridade, a Comissão e os Estados-Membros deverão cooperar no sentido de promover uma coerência efectiva entre as funções de avaliação, gestão e comunicação dos riscos.
 

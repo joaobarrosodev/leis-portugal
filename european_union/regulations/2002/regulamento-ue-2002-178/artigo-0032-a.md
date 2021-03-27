@@ -1,0 +1,5 @@
+###### Artigo 32.º-A — Aconselhamento prévio à apresentação do pedido
+
+1. Caso a legislação da União preveja que a Autoridade forneça um contributo científico, nomeadamente um parecer científico, o pessoal da Autoridade, a pedido de um potencial requerente ou notificante, presta aconselhamento sobre as disposições pertinentes e o conteúdo exigido do pedido ou da notificação, antes da sua apresentação. Esse aconselhamento prestado pelo pessoal da Autoridade não prejudica qualquer subsequente avaliação de pedidos ou das notificações pelos painéis científicos e não a vincula. O pessoal da Autoridade que presta o referido aconselhamento não pode estar envolvido em qualquer trabalho científico ou técnico preparatório que seja direta ou indiretamente relevante para o pedido ou notificação objeto do aconselhamento.
+
+2. A Autoridade publica orientações gerais no seu sítio Internet sobre as regras aplicáveis e o conteúdo dos pedidos e notificações exigido, nomeadamente orientações gerais sobre a conceção dos estudos necessários.
