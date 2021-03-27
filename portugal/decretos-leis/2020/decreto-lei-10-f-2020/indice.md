@@ -30,6 +30,8 @@
 
 [Artigo 9.º-B — Regime complementar de diferimento de obrigações fiscais relativas ao primeiro semestre de 2021](artigo-0009-b.md)
 
+[Artigo 9.º-C — Regime especial de diferimento de obrigações fiscais em sede de Imposto sobre o Rendimento das Pessoas Coletivas](artigo-0009-c.md)
+
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
