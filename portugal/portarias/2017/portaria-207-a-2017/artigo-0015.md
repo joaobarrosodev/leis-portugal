@@ -1,7 +1,11 @@
 ###### Artigo 15.º — Pagamento da ajuda
 
-1 - A ajuda devida é paga no prazo de três meses após a receção do pedido de ajuda completo e o mais tardar até 15 de outubro.
+1 - Os pedidos de ajuda para fins de uso hospitalar ou indústria farmacêutica são pagos por ordem de entrada até ao esgotamento da dotação financeira prevista no aviso e no prazo de três meses após a receção do pedido de ajuda.
 
-2 - Nos casos em que persistam dúvidas fundamentadas quanto ao direito à ajuda, o IFAP, I. P., efetua as diligências necessárias e procede ao seu pagamento o mais tardar até 15 de julho da campanha vitivinícola seguinte àquela em que foi apresentado o pedido de ajuda completo.
+2 - Os pedidos de ajuda que não sejam para fins de uso hospitalar ou indústria farmacêutica são pagos até ao fim do exercício financeiro, sendo que, caso não exista dotação orçamental disponível suficiente para todos, aplica-se, a estes pedidos, uma distribuição por rateio.
 
-3 - Os montantes indevidamente recebidos são reembolsados pelo beneficiário nos termos do artigo 40.º do Regulamento de Execução (UE) 2016/1150, da Comissão, de 15 de abril de 2016.
+3 - Quando forem efetuados pedidos de alteração, será contabilizada a data da última alteração, para efeito de hierarquização e contagem do prazo de pagamento.
+
+4 - No caso de pedidos de apoio para fins hospitalares ou farmacêuticos, selecionados na amostra de controlo in loco, a contagem do prazo de três meses para pagamento inicia-se com a conclusão do relatório de controlo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71/2021 - Diário da República n.º 60/2021, Série I de 2021-03-26](https://diariodarepublica.pt/dr/detalhe/portaria/71-2021-160316761), em vigor a partir de 2021-03-27, produz efeitos a partir de 2021-03-27

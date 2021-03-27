@@ -11,3 +11,5 @@
 5 - O formulário a que se refere o número anterior deve ser apresentado o mais tardar até 15 de julho da campanha vitivinícola seguinte à da apresentação do pedido de adiantamento da ajuda.
 
 6 - O álcool a que corresponde o pedido de regularização do adiantamento só pode ser objeto de operações de desnaturação decorrido um prazo mínimo de 5 dias úteis após a formalização do respetivo pedido.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 71/2021 - Diário da República n.º 60/2021, Série I de 2021-03-26](https://diariodarepublica.pt/dr/detalhe/portaria/71-2021-160316761), em vigor a partir de 2021-03-27, produz efeitos a partir de 2021-03-27

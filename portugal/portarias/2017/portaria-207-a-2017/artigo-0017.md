@@ -12,4 +12,6 @@ b) Os controlos no local são efetuados ao álcool obtido candidato à ajuda e d
 
 4 - Os controlos no local previstos na alínea b) do número anterior podem ser articulados com outras ações de controlo previstas nas normas comunitárias.
 
-5 - Para efeitos do disposto na alínea b) do n.º 3, o álcool objeto de ajuda só deve ser desnaturado decorrido o período mínimo de 5 dias úteis, a contar da data do pedido de ajuda ou do pedido de regularização do adiantamento.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 71/2021 - Diário da República n.º 60/2021, Série I de 2021-03-26](https://diariodarepublica.pt/dr/detalhe/portaria/71-2021-160316761), em vigor a partir de 2021-03-27, produz efeitos a partir de 2021-03-27
