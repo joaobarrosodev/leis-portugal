@@ -37,3 +37,5 @@ d) Efectuar o pagamento do prémio ao viticultor;
 e) Promover a cobrança das importâncias que forem devidas pelo viticultor, nos termos do artigo 12.º deste diploma;
 
 f) Centralizar, como interlocutor do Fundo Europeu de Orientação e Garantia Agrícola (FEOGA), Secção Orientação, os processos relativos à atribuição do prémio, por abandono definitivo, organizados pelo IVV, instruindo-os com todos os elementos necessários, por forma a obter o reembolso das despesas efectuadas ao abrigo do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1986&id=386R2239" title="Link para Regulamento da Comunidade Europeia">2239/86</a>.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
