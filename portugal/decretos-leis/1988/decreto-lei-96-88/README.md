@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-03-21 | Decreto-Lei n.º 96/88 |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 |
