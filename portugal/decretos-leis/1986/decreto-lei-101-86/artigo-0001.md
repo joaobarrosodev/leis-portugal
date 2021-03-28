@@ -15,3 +15,5 @@ a) Para efeitos relativos ao funcionamento dos cursos, a extinção reportar-se-
 b) Para os demais efeitos, a extinção reportar-se-á a 31 de Dezembro.
 
 3 - Enquanto decorrer o processo gradativo de extinção das escolas normais de educadores de infância ou das escolas do magistério primário nos termos dos n.os 1 e 2 deste artigo, o Ministro da Educação e Cultura tomará por despacho as medidas necessárias à adequação dessas escolas à nova situação, podendo inclusivamente determinar a alteração dos seus órgãos institucionais e proceder à constituição de comissões liquidatárias.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
