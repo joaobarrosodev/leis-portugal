@@ -1,6 +1,4 @@
-###### Artigo 10.º
-
-1 - A assembleia geral é formada pelos accionistas com direito a voto.
+###### Artigo 10.º — - 1 - A assembleia geral é formada pelos accionistas com direito a voto.
 
 2 - A cada 1000 acções corresponde um voto na assembleia geral.
 
@@ -15,3 +13,5 @@
 7 - Nenhum accionista poderá fazer-se representar por mais de uma pessoa na mesma sessão da assembleia geral.
 
 8 - Os membros do conselho de administração e do conselho fiscal poderão estar presentes nas reuniões da assembleia geral e participar nos seus trabalhos, mas não terão, nessa qualidade, direito a voto.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

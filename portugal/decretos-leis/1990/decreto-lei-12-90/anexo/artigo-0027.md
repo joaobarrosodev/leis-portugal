@@ -19,3 +19,5 @@ f) Emitir parecer acerca do orçamento, do balanço, do inventário e das contas
 g) Fiscalizar a administração, verificando as casas-fortes e os cofres da sociedade, sempre que o julgar conveniente, com sujeição às inerentes regras de segurança;
 
 h) Chamar a atenção do conselho de administração para qualquer assunto que deva ser ponderado e pronunciar-se sobre qualquer matéria que lhe seja submetida por aquele órgão.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

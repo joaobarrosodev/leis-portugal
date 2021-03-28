@@ -1,6 +1,4 @@
-###### Artigo 18.º
-
-Ao conselho de administração compete:
+###### Artigo 18.º — Ao conselho de administração compete:
 
 a) Aprovar os objectivos e as políticas de gestão da empresa;
 
@@ -19,3 +17,5 @@ g) Estabelecer a organização técnico-administrativa da sociedade e as normas 
 h) Constituir mandatários com os poderes que julgue convenientes, incluindo os de substabelecer;
 
 i) Exercer as demais competências que lhe sejam atribuídas por lei ou pela assembleia geral.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

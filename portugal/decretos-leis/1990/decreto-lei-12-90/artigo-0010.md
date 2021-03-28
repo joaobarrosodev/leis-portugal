@@ -22,4 +22,6 @@ e) Contratos de trabalho a transmitir.
 
 6 - As sociedades resultantes das cisões não respondem por dívidas da RNIP, para além daquelas que no acto da cisão lhes sejam atribuídas.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a [Decreto-Lei n.º 47/91 - Diário da República n.º 20/1991, Série I-A de 1991-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-1991-507813), em vigor a partir de 1991-01-29

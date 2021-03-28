@@ -7,3 +7,5 @@
 3 - Os direitos do Estado, como accionista da RNIP, serão exercidos por um representante, nomeado por despacho conjunto dos Ministros das Finanças e das Obras Públicas, Transportes e Comunicações, salvo quando a gestão das acções tenha sido cometida a outra entidade, nos termos do número anterior.
 
 4 - Enquanto a totalidade das acções da RNIP pertencer ao Estado, sempre que a lei ou os estatutos exijam deliberação da assembleia geral ou seja conveniente reunir esta, bastará que o representante do Estado exare a deliberação no livro de actas da sociedade.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
