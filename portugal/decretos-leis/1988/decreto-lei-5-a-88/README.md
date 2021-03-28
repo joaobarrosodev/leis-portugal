@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1988-01-14 | Decreto-Lei n.º 5-A/88 |
 | 1990-12-02 | Decreto-Lei n.º 370/90 |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 |

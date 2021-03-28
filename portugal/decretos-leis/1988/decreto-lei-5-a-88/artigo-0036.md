@@ -51,3 +51,5 @@ b) Pronunciar-se sobre as medidas de correcção da estrutura do programa ou da 
 a) Planificar os estudos ou acções correspondentes às diferentes fases do projecto e, bem assim, a orientação, coordenação e dinamização das actividades dos cientistas e técnicos que integram a equipa de projecto;
 
 b) Garantir a consistência e eficácia dos estudos ou acções constantes do respectivo projecto e a sua conclusão nos prazos e condições fixados previamente.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

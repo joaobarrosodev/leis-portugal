@@ -22,4 +22,6 @@ g) Representar o INIA em juízo, tendo, para o efeito, a devida assessoria.
 
 4 - O presidente do INIA é equiparado, para todos os efeitos, ao cargo correspondente da Junta Nacional de Investigação Científica e Tecnológica (JNICT), sendo os vice-presidentes equiparados ao cargo de subdirector-geral.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 370/90 - Diário da República n.º 274/1990, Série I de 1990-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/370-1990-564805), em vigor a partir de 1990-12-02

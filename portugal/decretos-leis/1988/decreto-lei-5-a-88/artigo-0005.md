@@ -45,3 +45,5 @@ d) Pronunciar-se sobre quaisquer outros assuntos que, no âmbito das suas compet
 9 - Os assuntos submetidos a apreciação do CCIA serão aprovados por maioria simples de votos dos membros presentes, dispondo o presidente de voto de qualidade.
 
 10 - As normas de funcionamento do CCIA constarão de regulamento interno a aprovar pelo próprio conselho.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

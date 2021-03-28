@@ -13,3 +13,5 @@
 6 - Os membros dos departamentos que forem investigadores ou doutorados constituirão o grupo responsável pelas acções de formação e especialização do pessoal do seu departamento.
 
 7 - Os actuais departamentos das ENIDEs e dos SNIDEs dispõem de um prazo de cinco anos para satisfazer as condições referidas no n.º 4.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

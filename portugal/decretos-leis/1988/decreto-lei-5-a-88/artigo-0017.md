@@ -41,3 +41,5 @@ a) Apreciar a gestão científica da ENIDE ou do SNIDE, procurando adequá-la à
 b) Propor um dos seus membros para o conselho administrativo;
 
 c) Propor ao director, e ou cometer a membros do conselho, a realização de tarefas específicas necessárias ao preenchimento das funções que lhe são próprias.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

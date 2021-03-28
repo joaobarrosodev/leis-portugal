@@ -19,3 +19,5 @@ g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou a ou
 2 - Os serviços prestados, bem como as patentes de invenção e produtos vendidos, serão cobrados de acordo com preços fixados caso a caso ou com tabelas que vierem a ser aprovadas por portaria do ministro da tutela.
 
 3 - Na movimentação e utilização das receitas próprias observar-se-á o regime definido no Decreto-Lei n.º 459/82, de 26 de Novembro.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

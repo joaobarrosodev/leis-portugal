@@ -41,3 +41,5 @@ h) Dar parecer sobre as portarias a que se refere o artigo 44.º
 7 - Os assuntos submetidos à apreciação do conselho científico serão resolvidos por maioria simples de votos dos membros presentes.
 
 8 - As normas de funcionamento do conselho científico e das comissões especializadas serão objecto de regulamento interno, a aprovar pelo próprio conselho, sendo desde já criadas a Comissão Coordenadora de Programas Integrados e a Comissão Coordenadora para a Formação Profissional.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

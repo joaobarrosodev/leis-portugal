@@ -23,3 +23,5 @@ h) Promover a preparação, execução e coordenação de acordos internacionais
 3 - As ENIDEs e os SNIDEs gozam de autonomia científica e técnica, sem prejuízo das orientações e coordenação que vierem a ser estabelecidas pelos órgãos e veiculadas pelos serviços centrais do INIA.
 
 4 - Os órgãos e serviços centrais, bem como as ENIDEs e os SNIDEs, actuarão integradamente com vista à prossecução dos objectivos que lhes são comuns.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

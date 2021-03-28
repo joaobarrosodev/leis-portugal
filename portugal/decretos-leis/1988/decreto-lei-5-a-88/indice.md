@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 1.º — Natureza e objectivos](artigo-0001.md)
 
 [Artigo 2.º — Atribuições e competências](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Capítulo II — Órgãos e serviços e suas competências](capitulo-ii.md)
 
 #### Secção I — Órgãos
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 4.º — Presidente](artigo-0004.md)
 
@@ -22,6 +26,8 @@
 
 #### Secção II — Serviços centrais
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 8.º — Gabinete de Estudos e Planeamento](artigo-0008.md)
 
 [Artigo 9.º — Direcção de Serviços de Administração](artigo-0009.md)
@@ -29,6 +35,8 @@
 [Artigo 10.º — Direcção de Serviços de Informação Científica e Técnica e de Divulgação](artigo-0010.md)
 
 #### Secção III — Das ENIDEs e dos SNIDEs
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 11.º — Definição e objectivos das ENIDEs](artigo-0011.md)
 
@@ -60,9 +68,13 @@
 
 #### Secção IV — Dos departamentos e das unidades experimentais
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 25.º — Definição, objectivos e competências dos departamentos e das unidades experimentais](artigo-0025.md)
 
 ### Capítulo III — Gestão financeira e patrimonial
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 26.º — Princípios e instrumentos de gestão](artigo-0026.md)
 
@@ -80,11 +92,15 @@
 
 ### Capítulo IV — Pessoal
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 33.º — Quadro e regime de pessoal](artigo-0033.md)
 
 [Artigo 34.º — Provimento do pessoal dirigente](artigo-0034.md)
 
 ### Capítulo V — Disposições gerais
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 35.º — Funcionamento](artigo-0035.md)
 
@@ -101,6 +117,8 @@
 [Artigo 41.º — Contratos de seguro de pessoal](artigo-0041.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 42.º — Diplomas orgânicos](artigo-0042.md)
 

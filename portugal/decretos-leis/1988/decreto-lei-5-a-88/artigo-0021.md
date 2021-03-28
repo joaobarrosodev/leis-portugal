@@ -43,3 +43,5 @@ i) Assegurar a gestão do património e manter organizado o respectivo cadastro;
 j) Assegurar a gestão do parque de viaturas.
 
 5 - Adstrita à Repartição Administrativa funciona uma tesouraria, sob a responsabilidade de um tesoureiro, à qual compete arrecadar receitas, efectuar os levantamentos de fundos, efectuar o pagamento de despesas devidamente autorizadas e manter escriturados os livros de tesouraria.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

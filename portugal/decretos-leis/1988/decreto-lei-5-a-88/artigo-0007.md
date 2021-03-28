@@ -57,3 +57,5 @@ i) Apreciar as contas de gerência e submetê-las, nos termos legais, a julgamen
 14 - O conselho administrativo obriga-se mediante a assinatura de dois dos seus membros, sendo um deles o presidente ou o seu substituto legal.
 
 15 - O conselho administrativo elaborará o seu regulamento interno de funcionamento.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
