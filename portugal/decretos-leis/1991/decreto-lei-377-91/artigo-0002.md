@@ -22,4 +22,6 @@ b) Nos restantes casos, o funcionário progride mais um ou dois escalões, conso
 
 7 - O direito à remuneração pelos novos escalões verifica-se no dia 1 do mês seguinte ao do preenchimento dos requisitos referidos nos n.os 2 e 4.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a [Decreto-Lei n.º 76/92 - Diário da República n.º 102/1992, Série I-A de 1992-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-1992-497427), em vigor a partir de 1992-05-09
