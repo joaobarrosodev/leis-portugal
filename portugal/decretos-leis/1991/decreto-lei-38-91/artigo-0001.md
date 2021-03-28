@@ -25,3 +25,5 @@ Salvaguarda de tempo de serviço
 2 - Durante o período de condicionamento das progressões e para efeitos de progressão na categoria para a qual o enfermeiro transitou será contado o conjunto de tempo de serviço previsto no número anterior e do tempo durante o qual foi remunerado pela letra de vencimento atribuída ao escalão onde se encontrava posicionado na categoria anterior, bem como ao escalão que o antecedia na mesma categoria.
 
 3 - Para efeitos do disposto no número anterior, a revalorização de letra operada pelo Decreto-Lei n.º 134/87, de 17 de Março, ou por diploma dele decorrente, não prejudica a agregação do tempo de serviço prestado nos escalões.»
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
