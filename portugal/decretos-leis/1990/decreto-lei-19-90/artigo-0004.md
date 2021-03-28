@@ -9,3 +9,5 @@
 4 - A aplicação da sanção acessória prevista no número anterior fará cancelar a responsabilidade pela obra, sendo o cancelamento notificado por ofício registado ao titular da licença com a advertência expressa de que deverá proceder à substituição do técnico responsável pela obra no prazo de 15 dias, ou suspender a obra, expirado esse prazo.
 
 5 - O disposto no número anterior aplica-se, com as devidas adaptações, ao caso de renúncia do técnico à responsabilidade pelas obras ou trabalhos.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
