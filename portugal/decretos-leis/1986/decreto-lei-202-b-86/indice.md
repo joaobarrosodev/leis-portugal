@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 1.º — (Natureza)](artigo-0001.md)
 
 [Artigo 2.º — (Atribuições)](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Órgãos e suas competências
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 #### Secção I — Conselho directivo
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 7.º — (Composição)](artigo-0007.md)
 
@@ -34,6 +40,8 @@
 
 #### Secção II — Conselho consultivo
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 13.º — (Composição)](artigo-0013.md)
 
 [Artigo 14.º — Competências](artigo-0014.md)
@@ -42,11 +50,15 @@
 
 ### Capítulo III — Fiscalização
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 16.º — Composição e funcionamento](artigo-0016.md)
 
 [Artigo 17.º — Competências da comissão de fiscalização](artigo-0017.md)
 
 ### Capítulo IV — Gestão
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 18.º — Capital](artigo-0018.md)
 
@@ -58,11 +70,15 @@
 
 ### Capítulo V — Pessoal
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 21.º — Quadros de pessoal](artigo-0021.md)
 
 [Artigo 22.º — Estatuto do pessoal](artigo-0022.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 23.º — (Representantes da comissão liquidatária do Fundo de Fomento da Habitação)](artigo-0023.md)
 

@@ -10,4 +10,6 @@
 
 5 - Os trabalhadores dos quadros do INH poderão ser chamados a desempenhar funções no Estado, em institutos públicos ou em autarquias locais, bem como em empresas públicas, em regime de requisição ou de comissão de serviço, com garantia do seu lugar de origem e dos direitos nele adquiridos.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 243/2002 - Diário da República n.º 255/2002, Série I-A de 2002-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2002-424731), em vigor a partir de 2003-02-03
