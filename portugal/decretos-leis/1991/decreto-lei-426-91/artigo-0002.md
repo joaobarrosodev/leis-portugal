@@ -10,4 +10,6 @@ b) As secretarias judiciais ou as secretarias das câmaras municipais nas autarq
 
 c) As representações diplomáticas e consulares portuguesas, para os pedidos referidos nas alíneas anteriores, quando os interessados residam no estrangeiro.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 148/93 - Diário da República n.º 102/1993, Série I-A de 1993-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1993-300011), em vigor a partir de 1993-06-01
