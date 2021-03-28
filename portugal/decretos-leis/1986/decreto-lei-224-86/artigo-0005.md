@@ -10,4 +10,6 @@
 
 5 - Ao pessoal da CRCB será garantida a manutenção dos direitos que cabem ao seu pessoal reformado ou a reformar, cabendo ao Estado, através da Direcção-Geral do Tesouro, habilitar o administrador liquidatário com a verba que se revelar necessária para que este assegure junto da Caixa Geral de Aposentações a constituição das necessárias reservas matemáticas.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 28/99 - Diário da República n.º 24/1999, Série I-A de 1999-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-1999-182835), em vigor a partir de 1999-01-30
