@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1987-03-17 | Decreto-Lei n.º 134/87 |
 | 1990-01-29 | Decreto-Lei n.º 34/90 |
 | 1992-01-01 | Decreto-Lei n.º 437/91 |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 |
