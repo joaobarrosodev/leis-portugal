@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-12-31 | Decreto-Lei n.º 455/91 |
 | 1992-02-29 | leis-portugal (ato por identificar) |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 |
