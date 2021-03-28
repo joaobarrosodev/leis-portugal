@@ -11,3 +11,5 @@
 5 - Sempre que da aplicação do disposto na alínea c) do n.º 1 do artigo 4.º resultar para um trabalhador valor inferior a um acréscimo de 6% sobre a remuneração mínima que em 1986 lhe era legalmente devida, prevalecerá o valor resultante daquele acréscimo.
 
 6 - O regime estabelecido no presente diploma prevalece sobre quaisquer disposições que em 1 de Janeiro de 1987 regulamentem as mesmas matérias.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

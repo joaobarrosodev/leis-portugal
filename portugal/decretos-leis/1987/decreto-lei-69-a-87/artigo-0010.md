@@ -14,4 +14,6 @@
 
 7 - O produto das coimas reverterá para o centro regional de segurança social respectivo, que assegurará o pagamento aos trabalhadores prejudicados das remunerações cobradas nos termos do n.º 3.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 118/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061), em vigor a partir de 1999-12-01

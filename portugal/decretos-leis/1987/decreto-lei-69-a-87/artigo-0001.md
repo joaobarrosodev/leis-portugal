@@ -41,3 +41,5 @@ e) 50% para o total das prestações em espécie fornecidas pela entidade patron
 > Nota: [Artigo 1.º, Decreto-Lei n.º 20/95 - Diário da República n.º 24/1995, Série I-A de 1995-01-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-1995-141070) Os valores da remuneração mínima mensal a que se refere o n.º 1 do presente artigo, passa a ser de 52000$00.
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 79/94 - Diário da República n.º 57/1994, Série I-A de 1994-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-1994-275400) Os valores da remuneração mínima mensal consagrados no n.º 1 do presente artigo do Decreto-Lei n.º 69-A/87, de 9 de Fevereiro, passam a ser de 49300$00.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

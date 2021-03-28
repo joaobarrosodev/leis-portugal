@@ -16,4 +16,6 @@ c) Trabalhador com capacidade de trabalho reduzida - redução correspondente ao
 
 5 - As reduções previstas neste artigo não prevalecem sobre o princípio de 'a trabalho igual dever corresponder salário igual', cabendo à entidade empregadora provar que o trabalho prestado pelos trabalhadores colocados na situação prevista na alínea a) do n.º 1 e abrangidos pelos n.os 2 e 3 do presente artigo não é igual ao prestado pelos trabalhadores que auferem salário completo.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Alterado pelo/a [Lei n.º 45/98 - Diário da República n.º 180/1998, Série I-A de 1998-08-06](https://diariodarepublica.pt/dr/detalhe/lei/45-1998-435424), em vigor a partir de 1998-08-11
