@@ -17,3 +17,5 @@ d) Propor medidas que visem melhorar a coordenação dos diversos serviços na e
 4 - As normas de funcionamento serão objecto de regulamento interno, a elaborar pelo próprio conselho.
 
 5 - O conselho técnico regional tem o apoio técnico do Gabinete de Planeamento Agrário Regional e do Núcleo de Organização e Informática e apoio logístico da Direcção de Serviços de Administração.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

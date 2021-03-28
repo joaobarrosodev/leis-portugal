@@ -27,3 +27,5 @@ Os serviços operativos de âmbito regional poderão constituir-se em divisões 
 4) Serviços operativos de âmbito local:
 
 Os serviços operativos de âmbito local, de composição variável face às características de cada zona agrária, constituir-se-ão em equipas de extensão e produção agrária e núcleos de apoio à protecção e controle da produção agro-pecuária, agrupando-se em divisões.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

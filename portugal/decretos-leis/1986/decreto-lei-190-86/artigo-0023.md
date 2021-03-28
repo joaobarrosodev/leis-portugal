@@ -9,3 +9,5 @@
 4 - As DRA poderão estabelecer protocolos e convénios de cooperação e assistência técnica quando se mostrem de interesse para a consecução dos seus objectivos.
 
 5 - As DRA deverão estabelecer articulações funcionais com as comissões de coordenação regional, designadamente nos programas integrados de desenvolvimento regional.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

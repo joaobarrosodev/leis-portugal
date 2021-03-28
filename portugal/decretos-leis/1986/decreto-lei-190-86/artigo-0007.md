@@ -21,3 +21,5 @@ e) Propor a adopção de quaisquer medidas que repute convenientes no âmbito do
 5 - Da acta de cada uma das reuniões do conselho regional agrário serão enviadas cópias ao Ministro da Agricultura, Pescas e Alimentação, bem como às entidades nele representadas, no prazo de 30 dias.
 
 6 - As normas de funcionamento do conselho regional agrário constarão de regulamento interno, a elaborar pelo próprio conselho.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

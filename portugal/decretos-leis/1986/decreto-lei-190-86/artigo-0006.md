@@ -29,3 +29,5 @@ h) Representantes de outras entidades de reconhecido interesse para o desenvolvi
 6 - Sempre que se mostre conveniente serão convocados ou convidados elementos do MAPA, ou a ele estranhos, especialmente qualificados para o esclarecimento das matérias em apreciação.
 
 7 - As entidades estranhas ao MAPA convidadas nos termos do número anterior terão direito a uma senha de presença por cada sessão a que assistam, bem como ao abono de despesas de transporte, nos termos legais.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

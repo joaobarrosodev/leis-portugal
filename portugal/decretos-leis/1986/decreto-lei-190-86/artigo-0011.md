@@ -49,3 +49,5 @@ n) Pronunciar-se sobre qualquer outro assunto que no âmbito das suas atribuiç�
 11 - As entidades referidas no número anterior prestarão mensalmente contas, podendo ser constituídos, sob a sua responsabilidade, fundos de maneio para ocorrer ao pagamento das despesas que devam ser satisfeitas a dinheiro.
 
 12 - O conselho administrativo obriga-se mediante a assinatura de dois dos seus membros, sendo um deles o presidente.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

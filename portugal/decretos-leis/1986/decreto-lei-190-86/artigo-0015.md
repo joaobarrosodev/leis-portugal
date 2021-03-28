@@ -81,3 +81,5 @@ g) Assegurar o apoio e dinamização das actividades de transformação e comerc
 h) Assegurar o desenvolvimento das actividades de âmbito laboratorial, sob orientação técnica e científica dos correspondentes serviços centrais;
 
 i) Promover a realização dos exames e análises laboratoriais necessários ao desenvolvimento das actividades da DRA e assegurar a gestão das instalações e equipamentos laboratoriais.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

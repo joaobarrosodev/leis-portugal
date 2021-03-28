@@ -19,3 +19,5 @@ b) Núcleos de apoio à protecção e controle da produção agrícola, coordena
 c) Núcleos de apoio à protecção e controle da produção animal, coordenados por um funcionário da carreira técnica superior de grau 1, competindo-lhes a execução das tarefas no âmbito específico da sanidade e higiene pública veterinária, referidas na alínea b) do n.º 1.
 
 3 - A coordenação referida no número anterior entende-se sem prejuízo de, em actividades específicas e casos devidamente justificados, nomeadamente no que se refere à sanidade animal e vegetal, se poderem estabelecer ligações directas de dependência técnico-funcional em relação a outros serviços especializados de âmbito regional ou nacional.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

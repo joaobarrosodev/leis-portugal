@@ -19,3 +19,5 @@ f) Quaisquer outras receitas não compreendidas nas alíneas anteriores que, por
 3 - Os preços dos serviços a que se refere a alínea d) do n.º 1 serão aprovados por portaria do Ministro da Agricultura, Pescas e Alimentação.
 
 4 - Na movimentação e utilização das receitas próprias e atribuídas, a que se refere o presente artigo, observar-se-á o regime estabelecido no Decreto-Lei n.º 459/82, de 26 de Novembro.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

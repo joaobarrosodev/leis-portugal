@@ -13,3 +13,5 @@ c) Data a partir da qual são devidos juros de mora;
 d) Data da certidão e assinatura da entidade emitente devidamente autenticada com o selo branco ou carimbo do serviço respectivo.
 
 3 - Os juros de mora do devedor a que alude a alínea c) do número anterior conta-se a partir do último dia do prazo fixado para o pagamento.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

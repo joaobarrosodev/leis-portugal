@@ -11,3 +11,5 @@ c) Indicadores periódicos de gestão que permitam o acompanhamento e avaliaçã
 d) Relatório anual de actividades, a elaborar até final do 1.º trimestre do ano seguinte;
 
 e) Conta de gerência e relatório financeiro a elaborar nos prazos legais.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

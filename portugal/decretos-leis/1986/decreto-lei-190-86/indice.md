@@ -4,11 +4,15 @@
 
 ### Capítulo I
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 1.º — (Natureza)](artigo-0001.md)
 
 [Artigo 2.º — (Atribuições)](artigo-0002.md)
 
 ### Capítulo II — Órgãos e serviços e suas competências
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 3.º — (Órgãos e serviços)](artigo-0003.md)
 
@@ -44,6 +48,8 @@
 
 ### Capítulo III — Pessoal
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 [Artigo 19.º — (Quadro de pessoal)](artigo-0019.md)
 
 [Artigo 20.º — (Incentivos de fixação na periferia)](artigo-0020.md)
@@ -51,6 +57,8 @@
 [Artigo 21.º — (Gratificações)](artigo-0021.md)
 
 ### Capítulo IV — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
 
 [Artigo 22.º — (Diplomas orgânicos e regime dos serviços)](artigo-0022.md)
 

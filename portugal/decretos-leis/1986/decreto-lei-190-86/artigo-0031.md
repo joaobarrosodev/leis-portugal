@@ -5,3 +5,5 @@
 2 - São mantidos os lugares de chefe de divisão criados pelos Decretos-Leis n.os 90/85 e 91/85, de 1 de Abril, que, nos termos dos citados diplomas, passarão a fazer parte do quadro de pessoal próprio das respectivas DRA.
 
 3 - Os lugares de pessoal dirigente criados nos termos do n.º 1 serão providos de acordo com o previsto no Decreto-Lei n.º 191-F/79, de 26 de Junho.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

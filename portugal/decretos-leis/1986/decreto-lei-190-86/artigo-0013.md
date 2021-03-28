@@ -33,3 +33,5 @@ h) Proceder à elaboração e actualização do inventário patrimonial da DRA;
 i) Proceder à aquisição e arrendamento de bens, equipamento e material necessário ao funcionamento da DRA, bem como promover a realização de obras;
 
 j) Assegurar a gestão, conservação e segurança dos bens, equipamentos, instalações e meios de comunicação da DRA.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
