@@ -7,3 +7,5 @@
 3 - O disposto nos números anteriores não é aplicável aos membros da câmara municipal ou do conselho de administração dos serviços municipalizados que tenham votado contra ou não tenham participado nas deliberações ali aludidas.
 
 4 - O pessoal dirigente ou de chefia dos serviços de apoio instrumental informa obrigatoriamente os processos de regularização, sendo pessoal e solidariamente responsável por eventual reposição de quantias indevidamente pagas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

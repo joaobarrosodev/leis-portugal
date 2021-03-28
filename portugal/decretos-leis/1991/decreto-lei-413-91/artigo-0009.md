@@ -2,4 +2,6 @@
 
 Para efeitos da aplicação do presente diploma às freguesias, dever-se-ão considerar também referidas aos competentes órgãos da freguesia as menções nele reportadas aos órgãos municipais.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 5/92 - Diário da República n.º 93/1992, Série I-A de 1992-04-21](https://diariodarepublica.pt/dr/detalhe/lei/5-1992-217925), em vigor a partir de 2021-03-28
