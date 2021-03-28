@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-04-26 | Lei n.º 5/92 |
 | 1998-03-31 | Decreto-Lei n.º 70/98 |
 | 1999-11-22 | Decreto-Lei n.º 489/99 |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 e mais 1 ato |
