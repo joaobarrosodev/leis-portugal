@@ -17,3 +17,5 @@ c) Os funcionários providos nas diferentes categorias das carreiras de desenhad
 d) Os funcionários providos na categoria de pagador de 1.ª classe transitam para a categoria de tesoureiro de 2.ª classe, desde que estejam habilitados com o curso geral do ensino secundário ou equivalente.
 
 3 - Os funcionários do GAS que se encontram a exercer funções de direcção e chefia, em comissão de serviço, transitam para o novo quadro de acordo com as regras previstas neste artigo em função da categoria que lhes corresponder nos termos do artigo 12.º do Decreto-Lei n.º 191-F/79, de 26 de Junho.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

@@ -7,3 +7,5 @@
 3 - Em caso algum poderão as nomeações efectuar-se em categoria mais elevada do que a de técnico superior principal.
 
 4 - As nomeações a que se refere o presente artigo far-se-ão em lugares vagos do quadro de pessoal do GAS, os quais serão extintos quando vagarem.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 23/2021 - Diário da República n.º 57/2021, Série I de 2021-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2021-159993990), em vigor a partir de 2021-03-28

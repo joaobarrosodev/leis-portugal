@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-04-14 | Decreto-Lei n.º 120/89 |
 | 1989-10-04 | Portaria n.º 852/89 |
 | 1990-11-22 | Portaria n.º 1139/90 |
+| 2021-03-28 | Decreto-Lei n.º 23/2021 |
