@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Condições de concessão da autorização
 
-1. Os produtos biocidas que não sejam elegíveis para o processo de autorização simplificado, nos termos do artigo 25.º, só podem ser autorizados se estiverem preenchidas as seguintes condições:
+1.
+
+Os produtos biocidas que não sejam elegíveis para o processo de autorização simplificado, nos termos do artigo 25.º, só podem ser autorizados se estiverem preenchidas as seguintes condições:
 
 a) As substâncias ativas estão incluídas no anexo I ou foram aprovadas para o tipo de produto em causa e estão preenchidas todas as condições especificadas para estas substâncias ativas;
 
@@ -26,11 +28,13 @@ c) É possível determinar, de acordo com os requisitos aplicáveis dos Anexos I
 
 d) As propriedades físicas e químicas do produto biocida foram determinadas e consideradas aceitáveis para uma utilização e transporte adequados do produto;
 
-e) se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas num produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0029)), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0030)), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0031)), ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0032)), ou foram estabelecidos limites de migração específicos ou limites para o conteúdo residual de materiais destinados a entrar em contacto com os alimentos para essas substâncias ativas nos termos do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0033));
+e) se for caso disso, foram estabelecidos limites máximos de resíduos para o géneros alimentícios e os alimentos para animais no que respeita às substâncias ativas contidas num produto biocida, nos termos do Regulamento (CEE) n.º 315/93 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0029)), do Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0030)), do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0031)), ou da Diretiva 2002/32/CE do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0032)), ou foram estabelecidos limites de migração específicos ou limites para o conteúdo residual de materiais destinados a entrar em contacto com os alimentos para essas substâncias ativas nos termos do Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0033));
 
 f) Quando forem utilizados nano materiais nesse produto, os riscos para a saúde humana, para a saúde animal e para o ambiente tenham sido avaliados separadamente.
 
-2. A avaliação se o produto biocida preenche os critérios estabelecidos n.º 1, alínea b), toma em consideração os seguintes fatores:
+2.
+
+A avaliação se o produto biocida preenche os critérios estabelecidos n.º 1, alínea b), toma em consideração os seguintes fatores:
 
 a) As condições realistas mais desfavoráveis em que o produto biocida pode ser utilizado;
 
@@ -44,7 +48,9 @@ e) Os efeitos sinérgicos.
 
 3. O produto biocida só é autorizado para utilizações relativamente às quais tenham sido apresentadas as informações previstas do artigo 20.º.
 
-4. Não pode ser autorizada a disponibilização no mercado do produto biocida, para utilização pelo público, se o produto:
+4.
+
+Não pode ser autorizada a disponibilização no mercado do produto biocida, para utilização pelo público, se o produto:
 
 a) Preencher os seguintes critérios de classificação da Diretiva 1999/45/CE:
 

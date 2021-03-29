@@ -310,17 +310,7 @@
 
 [REGRAS GERAIS PARA A ADAPTAÇÃO DOS REQUISITOS EM MATÉRIA DE DADOS](anexo-iv/regras-gerais-para-a-adaptacao-dos-requisitos-em-materia-de.md)
 
-### 1. ENSAIOS QUE SE AFIGURAM DESNECESSÁRIOS DO PONTO DE VISTA CIENTÍFICO
-
-[1.1. Utilização de dados já existentes](anexo-iv/1-1-utilizacao-de-dados-ja-existentes.md)
-
-[1.2. Suficiência de prova](anexo-iv/1-2-suficiencia-de-prova.md)
-
-[1.3. Relação qualitativa ou quantitativa estrutura-atividade — (Q)SAR](anexo-iv/1-3-relacao-qualitativa-ou-quantitativa-estrutura-atividade.md)
-
-[1.4. Métodos in vitro](anexo-iv/1-4-metodos-in-vitro.md)
-
-[1.5. Agrupamento de substâncias e métodos comparativos por interpolação](anexo-iv/1-5-agrupamento-de-substancias-e-metodos-comparativos-por-in.md)
+[1. ENSAIOS QUE SE AFIGURAM DESNECESSÁRIOS DO PONTO DE VISTA CIENTÍFICO](anexo-iv/1-ensaios-que-se-afiguram-desnecessarios-do-ponto-de-vista-c.md)
 
 [2. IMPOSSIBILIDADE TÉCNICA DE REALIZAR OS ENSAIOS](anexo-iv/2-impossibilidade-tecnica-de-realizar-os-ensaios.md)
 
@@ -332,71 +322,17 @@
 
 [GRUPO 1: Desinfetantes](anexo-v/grupo-1-desinfetantes.md)
 
-[Tipo de produtos 1: Higiene humana](anexo-v/tipo-de-produtos-1-higiene-humana.md)
-
-[Tipo de produtos 2: Desinfetantes e algicidas não destinados a aplicação direta em seres humanos ou animais](anexo-v/tipo-de-produtos-2-desinfetantes-e-algicidas-nao-destinados.md)
-
-[Tipo de produtos 3: Higiene veterinária](anexo-v/tipo-de-produtos-3-higiene-veterinaria.md)
-
-[Tipo de produtos 4: Superfícies em contacto com os géneros alimentícios e alimentos para animais](anexo-v/tipo-de-produtos-4-superficies-em-contacto-com-os-generos-al.md)
-
-[Tipo de produtos 5: Água potável](anexo-v/tipo-de-produtos-5-agua-potavel.md)
-
 [GRUPO 2: Conservantes](anexo-v/grupo-2-conservantes.md)
 
-[Tipo de produtos 6: Conservantes para produtos durante o armazenamento](anexo-v/tipo-de-produtos-6-conservantes-para-produtos-durante-o-arma.md)
+[GRUPO 3: Produtos de controlo de animais prejudiciais](anexo-v/grupo-3-produtos-de-controlo-de-animais-prejudiciais.md)
 
-[Tipo de produtos 7: Produtos de proteção de películas](anexo-v/tipo-de-produtos-7-produtos-de-protecao-de-peliculas.md)
-
-[Tipo de produtos 8: Produtos de proteção da madeira](anexo-v/tipo-de-produtos-8-produtos-de-protecao-da-madeira.md)
-
-[Tipo de produtos 9: Produtos de proteção de fibras, couro, borracha e materiais polimerizados](anexo-v/tipo-de-produtos-9-produtos-de-protecao-de-fibras-couro-borr.md)
-
-[Tipo de produtos 10: Produtos de proteção de materiais de construção](anexo-v/tipo-de-produtos-10-produtos-de-protecao-de-materiais-de-con.md)
-
-[Tipo de produtos 11: Produtos de proteção de líquidos utilizados nos sistemas de arrefecimento e processamento](anexo-v/tipo-de-produtos-11-produtos-de-protecao-de-liquidos-utiliza.md)
-
-[Tipo de produtos 12: Produtos de proteção contra secreções viscosas](anexo-v/tipo-de-produtos-12-produtos-de-protecao-contra-secrecoes-vi.md)
-
-[Tipo de produtos 13: Produtos de proteção para os fluidos utilizados no processamento ou corte](anexo-v/tipo-de-produtos-13-produtos-de-protecao-para-os-fluidos-uti.md)
-
-### GRUPO 3: Produtos de controlo de animais prejudiciais
-
-[Tipo de produtos 14: Rodenticidas](anexo-v/tipo-de-produtos-14-rodenticidas.md)
-
-[Tipo de produtos 15: Avicidas](anexo-v/tipo-de-produtos-15-avicidas.md)
-
-[Tipo de produtos 16: Moluscicidas, vermicidas e produtos destinados a controlar outros invertebrados](anexo-v/tipo-de-produtos-16-moluscicidas-vermicidas-e-produtos-desti.md)
-
-[Tipo de produtos 17: Piscicidas](anexo-v/tipo-de-produtos-17-piscicidas.md)
-
-[Tipo de produtos 18: Inseticidas, acaricidas e produtos destinados a controlar outros artrópodes](anexo-v/tipo-de-produtos-18-inseticidas-acaricidas-e-produtos-destin.md)
-
-[Tipo de produtos 19: Repelentes e atrativos](anexo-v/tipo-de-produtos-19-repelentes-e-atrativos.md)
-
-[Tipo de produtos 20: Controlo de outros vertebrados](anexo-v/tipo-de-produtos-20-controlo-de-outros-vertebrados.md)
-
-### GRUPO 4: Outros produtos biocidas
-
-[Tipo de produtos 21: Produtos anti-incrustantes](anexo-v/tipo-de-produtos-21-produtos-anti-incrustantes.md)
-
-[Tipo de produtos 22: Fluidos de embalsamamento e taxidermia](anexo-v/tipo-de-produtos-22-fluidos-de-embalsamamento-e-taxidermia.md)
+[GRUPO 4: Outros produtos biocidas](anexo-v/grupo-4-outros-produtos-biocidas.md)
 
 ## ANEXO VI
 
 [PRINCÍPIOS COMUNS DE AVALIAÇÃO DOS DOSSIERS RELATIVOS AOS PRODUTOS BIOCIDAS](anexo-vi/principios-comuns-de-avaliacao-dos-dossiers-relativos-aos-pr.md)
 
 [TERMOS E DEFINIÇÕES](anexo-vi/termos-e-definicoes.md)
-
-[a) Identificação dos perigos](anexo-vi/a-identificacao-dos-perigos.md)
-
-[b) Avaliação da relação dose (concentração) – reação (efeito)](anexo-vi/b-avaliacao-da-relacao-dose-concentracao-reacao-efeito.md)
-
-[c) Avaliação da exposição](anexo-vi/c-avaliacao-da-exposicao.md)
-
-[d) Caracterização dos riscos](anexo-vi/d-caracterizacao-dos-riscos.md)
-
-[e) Ambiente](anexo-vi/e-ambiente.md)
 
 [INTRODUÇÃO](anexo-vi/introducao.md)
 
@@ -410,88 +346,88 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 92 de 7.4.1990, p. 42.
+> ([^1^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 92 de 7.4.1990, p. 42.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 311 de 28.11.2001, p. 67.
+> ([^3^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 311 de 28.11.2001, p. 67.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 136 de 30.4.2004, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 136 de 30.4.2004, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 139 de 30.4.2004, p. 55.
+> ([^6^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 139 de 30.4.2004, p. 55.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 354 de 31.12.2008, p. 34.
+> ([^7^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 229 de 1.9.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 229 de 1.9.2009, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 309 de 24.11.2009, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 309 de 24.11.2009, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 170 de 30.6.2009, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0010)) JO L 170 de 30.6.2009, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 196 de 16.8.1967, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 196 de 16.8.1967, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 183 de 29.6.1989, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 183 de 29.6.1989, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 131 de 5.5.1998, p. 11.
+> ([^13^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0013)) JO L 131 de 5.5.1998, p. 11.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 330 de 5.12.1998, p. 32.
+> ([^14^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0014)) JO L 330 de 5.12.1998, p. 32.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 200 de 30.7.1999, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0015)) JO L 200 de 30.7.1999, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0016)) JO L 262 de 17.10.2000, p. 21.
+> ([^16^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0016)) JO L 262 de 17.10.2000, p. 21.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0017)) JO L 327 de 22.12.2000, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0017)) JO L 327 de 22.12.2000, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0018)) JO L 158 de 30.4.2004, p. 50.
+> ([^18^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0018)) JO L 158 de 30.4.2004, p. 50.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0019)) JO L 158 de 30.4.2004, p. 7.
+> ([^19^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0019)) JO L 158 de 30.4.2004, p. 7.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0020)) JO L 376 de 27.12.2006, p. 21.
+> ([^20^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0020)) JO L 376 de 27.12.2006, p. 21.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0021)) JO L 204 de 31.7.2008, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0021)) JO L 204 de 31.7.2008, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0022)) JO L 353 de 31.12.2008, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0022)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0023)) JO L 309 de 24.11.2009, p. 71.
+> ([^23^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0023)) JO L 309 de 24.11.2009, p. 71.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0024)) JO L 286 de 31.10.2009, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0024)) JO L 286 de 31.10.2009, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0025)) JO L 276 de 20.10.2010, p. 33.
+> ([^25^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0025)) JO L 276 de 20.10.2010, p. 33.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0026)) JO L 334 de 17.12.2010, p. 17.
+> ([^26^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0026)) JO L 334 de 17.12.2010, p. 17.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0027)) JO L 124 de 20.5.2003, p. 36.
+> ([^27^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0027)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0028)) JO L 275 de 20.10.2011, p. 38.
+> ([^28^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0028)) JO L 275 de 20.10.2011, p. 38.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0029)) Regulamento (CEE) n.º 315/93 do Conselho, de 8 de fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios (JO L 37 de 13.2.1993, p. 1).
+> ([^29^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0029)) Regulamento (CEE) n.º 315/93 do Conselho, de 8 de fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios (JO L 37 de 13.2.1993, p. 1).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0030)) Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, de 23 de fevereiro de 2005, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, e que altera a Diretiva 91/414/CEE do Conselho (JO L 70 de 16.3.2005, p. 1).
+> ([^30^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0030)) Regulamento (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, de 23 de fevereiro de 2005, relativo aos limites máximos de resíduos de pesticidas no interior e à superfície dos géneros alimentícios e dos alimentos para animais, de origem vegetal ou animal, e que altera a Diretiva 91/414/CEE do Conselho (JO L 70 de 16.3.2005, p. 1).
 
-> ([^31^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0031)) Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente ativas nos alimentos de origem animal, que revoga o Regulamento (CEE) n.º 2377/90 do Conselho e que altera a Diretiva 2001/82/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho (JO L 152 de 16.6.2009, p. 11).
+> ([^31^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0031)) Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente ativas nos alimentos de origem animal, que revoga o Regulamento (CEE) n.º 2377/90 do Conselho e que altera a Diretiva 2001/82/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho (JO L 152 de 16.6.2009, p. 11).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0032)) Diretiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais (JO L 140 de 30.5.2002, p. 10).
+> ([^32^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0032)) Diretiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais (JO L 140 de 30.5.2002, p. 10).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0033)) Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos e que revoga as Diretivas 80/590/CEE e 89/109/CEE (JO L 338 de 13.11.2004, p. 4).
+> ([^33^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0033)) Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de outubro de 2004, relativo aos materiais e objetos destinados a entrar em contacto com os alimentos e que revoga as Diretivas 80/590/CEE e 89/109/CEE (JO L 338 de 13.11.2004, p. 4).
 
-> ([^34^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0034)) JO L 66 de 4.3.2004, p. 45.
+> ([^34^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0034)) JO L 66 de 4.3.2004, p. 45.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0035)) Orientações sobre partilha de informações estabelecida nos termos do Regulamento (CE) n.º 1907/2006.
+> ([^35^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0035)) Orientações sobre partilha de informações estabelecida nos termos do Regulamento (CE) n.º 1907/2006.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0036)) JO L 218 de 13.8.2008, p. 30.
+> ([^36^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0036)) JO L 218 de 13.8.2008, p. 30.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0037)) JO L 145 de 31.5.2001, p. 43.
+> ([^37^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0037)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0038)) Regulamento (CE) n.º 1451/2007 da Comissão, de 4 de dezembro de 2007, relativo à segunda fase do programa de trabalho de 10 anos mencionado no n.º 2 do artigo 16.º da Diretiva 98/8/CE do Parlamento Europeu e do Conselho relativa à colocação de produtos biocidas no mercado (JO L 325 de 11.12.2007, p. 3).
+> ([^38^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0038)) Regulamento (CE) n.º 1451/2007 da Comissão, de 4 de dezembro de 2007, relativo à segunda fase do programa de trabalho de 10 anos mencionado no n.º 2 do artigo 16.º da Diretiva 98/8/CE do Parlamento Europeu e do Conselho relativa à colocação de produtos biocidas no mercado (JO L 325 de 11.12.2007, p. 3).
 
-> ([^39^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0047)) JO L 142 de 31.5.2008, p. 1.
+> ([^39^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0048)) JO L 142 de 31.5.2008, p. 1.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0048)) JO L 276 de 20.10.2010, p. 33.
+> ([^40^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0049)) JO L 276 de 20.10.2010, p. 33.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0049)) JO L 50 de 20.2.2004, p. 44.
+> ([^41^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0050)) JO L 50 de 20.2.2004, p. 44.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0056)) Ver definição de grupos vulneráveis no artigo 3.º.
+> ([^42^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0057)) Ver definição de grupos vulneráveis no artigo 3.º.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0057)) JO L 164 de 25.6.2008, p. 19.
+> ([^43^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#src.E0058)) JO L 164 de 25.6.2008, p. 19.

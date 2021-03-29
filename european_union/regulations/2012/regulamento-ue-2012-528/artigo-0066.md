@@ -1,6 +1,6 @@
 ###### Artigo 66.º — Confidencialidade
 
-1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^37^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0037)) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
+1. O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^37^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0037)) e as regras do Conselho de Administração da Agência, adotadas nos termos do artigo 118.º, n.º 3, do Regulamento (CE) n.º 1907/2006, são aplicáveis, para fins do presente regulamento, aos documentos que se encontrem na posse da Agência.
 
 2. A Agência e as autoridades competentes recusam o acesso às informações se a sua divulgação prejudicar a proteção dos interesses comerciais, da privacidade ou da segurança das pessoas em causa.
 
@@ -16,7 +16,9 @@ d) Nomes e endereços das pessoas que participam nos ensaios em vertebrados.
 
 Contudo, nos casos em que seja essencial uma intervenção urgente para proteger a saúde humana, a saúde animal, a segurança ou o ambiente, ou por outras razões de superior interesse público, a Agência ou as autoridades competentes devem divulgar as informações referidas no presente número.
 
-3. Não obstante o disposto no n.º 2, após ter sido concedida a autorização, não pode, em caso algum, ser recusado o acesso às seguintes informações:
+3.
+
+Não obstante o disposto no n.º 2, após ter sido concedida a autorização, não pode, em caso algum, ser recusado o acesso às seguintes informações:
 
 a) Nome e endereço do titular da autorização;
 

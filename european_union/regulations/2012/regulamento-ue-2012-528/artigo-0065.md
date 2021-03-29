@@ -1,6 +1,6 @@
 ###### Artigo 65.º — Cumprimento dos requisitos
 
-1. Os Estados-Membros tomam as disposições necessárias à monitorização dos produtos biocidas e artigos tratados que tiverem sido colocados no mercado, a fim de determinar se cumprem os requisitos do presente regulamento. O Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^36^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0036)) é aplicável em conformidade.
+1. Os Estados-Membros tomam as disposições necessárias à monitorização dos produtos biocidas e artigos tratados que tiverem sido colocados no mercado, a fim de determinar se cumprem os requisitos do presente regulamento. O Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([^36^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0036)) é aplicável em conformidade.
 
 2. Os Estados-Membros tomam as disposições necessárias à realização de controlos oficiais a fim de verificar o cumprimento do presente regulamento.
 
@@ -18,7 +18,9 @@ Sempre que necessário para assegurar a aplicação uniforme do presente número
 
 As medidas tomadas ao abrigo do presente número devem evitar causar encargos administrativos desproporcionados para os operadores económicos e os Estados-Membros.
 
-3. De cinco em cinco anos, a partir de 1 de setembro de 2015, os Estados-Membros apresentam à Comissão um relatório sobre a aplicação do presente regulamento nos respetivos territórios. Esse relatório deve indicar, nomeadamente:
+3.
+
+De cinco em cinco anos, a partir de 1 de setembro de 2015, os Estados-Membros apresentam à Comissão um relatório sobre a aplicação do presente regulamento nos respetivos territórios. Esse relatório deve indicar, nomeadamente:
 
 a) Informações sobre os resultados dos controlos oficiais efetuados nos termos do n.º 2;
 

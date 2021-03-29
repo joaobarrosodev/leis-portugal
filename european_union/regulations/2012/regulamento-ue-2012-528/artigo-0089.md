@@ -6,11 +6,13 @@ Em função dos progressos verificados na execução do programa de trabalho, a 
 
 Para favorecer uma transição harmoniosa da Diretiva 98/8/CE para o presente regulamento, durante a execução do programa de trabalho a Comissão adota regulamentos de execução que determinam que a substância ativa é aprovada, e em que condições, ou – nos casos em que as condições do artigo 4.º, n.º 1, ou, quando aplicável, do artigo 5.º, n.º 2, não sejam cumpridas ou em que as informações e dados necessários não tenham sido apresentados no prazo fixado – decisões de execução pelas quais a substância ativa não é aprovada. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 82.º, n.º 3. Os regulamentos de aprovação de substâncias ativas devem especificar a data de aprovação. É aplicável o artigo 9.º, n.º 2.
 
-2. Não obstante o disposto nos artigos 17.º, n.º 1, 19.º, n.º 1, e 20.º, n.º 1, do presente regulamento, e sem prejuízo do disposto nos n.^os^ 1 e 3 do presente artigo, um Estado-Membro pode continuar a aplicar o seu sistema ou prática de disponibilização no mercado ou de utilização de determinado produto biocida atualmente em vigor durante três anos, no máximo, a contar da data de aprovação da última substância ativa a aprovar nesse produto biocida. O Estado-Membro em causa só pode autorizar a disponibilização no mercado ou a utilização no seu território, de acordo com as suas regras nacionais, de produtos biocidas que contenham apenas:
+2.
+
+Não obstante o disposto nos artigos 17.º, n.º 1, 19.º, n.º 1, e 20.º, n.º 1, do presente regulamento, e sem prejuízo do disposto nos n.^os^ 1 e 3 do presente artigo, um Estado-Membro pode continuar a aplicar o seu sistema ou prática de disponibilização no mercado ou de utilização de determinado produto biocida atualmente em vigor durante três anos, no máximo, a contar da data de aprovação da última substância ativa a aprovar nesse produto biocida. O Estado-Membro em causa só pode autorizar a disponibilização no mercado ou a utilização no seu território, de acordo com as suas regras nacionais, de produtos biocidas que contenham apenas:
 
 a) substâncias ativas existentes que:
 
-i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
+i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
 
 ii) estão a ser avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007, mas que ainda não foram aprovadas para o tipo de produto em causa;
 
@@ -26,7 +28,9 @@ a) o produto biocida deixa de poder ser disponibilizado no mercado decorridos 18
 
 b) a utilização das existências do produto biocida pode prosseguir durante 365 dias, no máximo, a contar da data de aprovação da(s) substância(s) ativa(s).
 
-4. Caso a autoridade competente de um Estado-Membro ou, se for caso disso, a Comissão, decida indeferir um pedido de autorização, apresentado de acordo com o n.º 3, de um produto biocida já disponibilizado no mercado, ou decida não conceder a autorização, ou impor condições para a autorização que tornariam necessário alterar o produto em causa, é aplicável o seguinte:
+4.
+
+Caso a autoridade competente de um Estado-Membro ou, se for caso disso, a Comissão, decida indeferir um pedido de autorização, apresentado de acordo com o n.º 3, de um produto biocida já disponibilizado no mercado, ou decida não conceder a autorização, ou impor condições para a autorização que tornariam necessário alterar o produto em causa, é aplicável o seguinte:
 
 a) um produto biocida que não tenha sido autorizado, ou, se for caso disso, que não cumpra as condições da autorização, deixa de poder ser disponibilizado no mercado decorridos 180 dias a contar da data da decisão da autoridade; e
 
