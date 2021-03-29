@@ -4,7 +4,9 @@ Outros instrumentos financeiros derivados
 
 (Artigo 4.º, n.º 1, ponto 2, da Diretiva 2014/65/UE)
 
-1. Para efeitos do anexo I, secção C, ponto 7, da Diretiva 2014/65/UE, um contrato que não seja um contrato à vista em conformidade com o n.º 2 e que não tenha fins comerciais, tal como previsto no n.º 4, é considerado como tendo as características de outros instrumentos financeiros derivados se satisfizer as seguintes condições:
+1.
+
+Para efeitos do anexo I, secção C, ponto 7, da Diretiva 2014/65/UE, um contrato que não seja um contrato à vista em conformidade com o n.º 2 e que não tenha fins comerciais, tal como previsto no n.º 4, é considerado como tendo as características de outros instrumentos financeiros derivados se satisfizer as seguintes condições:
 
 a) O contrato respeita um dos seguintes critérios:
 
@@ -16,7 +18,9 @@ iii) é equivalente a um contrato negociado num mercado regulamentado, num MTF, 
 
 b) Trata-se de um contrato normalizado em que o preço, o lote, a data de entrega e outras condições são determinados principalmente por referência a preços publicados regularmente, a lotes harmonizados ou a datas de entrega normalizadas.
 
-2. Por contrato à vista, para efeitos do n.º 1, entende-se um contrato relativo à venda de uma mercadoria, ativo ou direito, de acordo com o qual a entrega é prevista para o mais longo dos seguintes períodos:
+2.
+
+Por contrato à vista, para efeitos do n.º 1, entende-se um contrato relativo à venda de uma mercadoria, ativo ou direito, de acordo com o qual a entrega é prevista para o mais longo dos seguintes períodos:
 
 a) Dois dias de negociação;
 
@@ -24,7 +28,9 @@ b) O período geralmente aceite no mercado para essa mercadoria, ativo ou direit
 
 Um contrato não deve ser considerado um contrato à vista se, independentemente das suas condições expressas, se verificar um entendimento entre as partes no sentido de a entrega do instrumento subjacente dever ser adiada e não ser realizada no período mencionado no n.º 2.
 
-3. Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
+3.
+
+Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e7d8142e-ad0d-11eb-9767-01aa75ed71a1.0019.02/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
 
 a) O contrato é liquidado em numerário ou pode ser liquidado em numerário por opção de uma ou mais das partes, por uma razão diferente da insolvência ou de outro acontecimento que determina a rescisão;
 
@@ -32,7 +38,9 @@ b) O contrato é negociado num mercado regulamentado, num MTF, num OTF ou numa p
 
 c) As condições previstas no n.º 1 estão satisfeitas relativamente a esse contrato.
 
-4. Deve ser considerado que um contrato tem um objetivo comercial, para efeitos do anexo I, secção C, ponto 7, da Diretiva 2014/65/UE, e não tem as características de outros instrumentos financeiros derivados, para efeitos da secção C, pontos 7 e 10, do referido anexo, se estiverem preenchidas ambas as seguintes condições:
+4.
+
+Deve ser considerado que um contrato tem um objetivo comercial, para efeitos do anexo I, secção C, ponto 7, da Diretiva 2014/65/UE, e não tem as características de outros instrumentos financeiros derivados, para efeitos da secção C, pontos 7 e 10, do referido anexo, se estiverem preenchidas ambas as seguintes condições:
 
 a) O contrato é concluído com ou por um operador ou administrador de uma rede de transporte de energia, um mecanismo de ajustamento dos fluxos de energia ou uma rede de oleodutos;
 
