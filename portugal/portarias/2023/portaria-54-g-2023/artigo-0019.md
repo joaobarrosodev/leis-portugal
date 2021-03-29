@@ -1,0 +1,3 @@
+###### Artigo 19.º — Objetivos
+
+A intervenção prevista na presente secção visa contribuir para a execução do Plano de Ação para a Vigilância e Controlo da Vespa velutina em Portugal, através de ações de combate nos concelhos e freguesias de disseminação ou ocupação por este inseto predador de abelha, de acordo com informação obtida através da plataforma digital STOPvespa, em http://stopvespa.icnf.pt/, ou outra que a venha a substituir, bem como da Rede Nacional de Vigilância Ativa integrada na plataforma VigiaVespa, em www.iniav.pt através de ações de vigilância ativa a nível nacional, não sendo objetivo deste apoio a definição das ações em causa.

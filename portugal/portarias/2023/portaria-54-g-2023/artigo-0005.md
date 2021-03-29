@@ -1,0 +1,21 @@
+###### Artigo 5.º — Beneficiários
+
+1 - Podem ser beneficiários dos apoios previstos na presente portaria, de acordo com as condições específicas de cada intervenção:
+
+a) As organizações de produtores (OP) reconhecidas para o setor do mel, nos termos da Portaria n.º 298/2019, de 9 de setembro;
+
+b) As associações e cooperativas de apicultores, dotadas de personalidade jurídica, com atividade apícola prevista nos respetivos estatutos, desde que os apicultores abrangidos pela candidatura obedeçam ao regime jurídico estabelecido pelo Decreto-Lei n.º 203/2005;
+
+c) As uniões, federações ou confederações das entidades referidas na alínea anterior, com atividade apícola prevista nos respetivos estatutos ou nos estatutos de alguma das suas associadas.
+
+2 - O disposto no número anterior aplica-se nas Regiões Autónomas (RA) com as necessárias adaptações.
+
+3 - Apenas podem ser abrangidos na candidatura, os apicultores que identifiquem, na declaração de existências, para cada apiário que detêm, qual a respetiva entidade beneficiária a que estão associados para efeitos de candidatura às intervenções previstas na presente portaria.
+
+4 - Caso o apiário esteja localizado em zona controlada por uma EGZC, o apicultor pode indicar essa entidade, mesmo não sendo seu associado.
+
+5 - Para efeitos dos n.os 3 e 4, apenas se consideram as colmeias afetas a apiários inscritos que constem da declaração de existências do Sistema Nacional de Identificação, Registo e Movimentação Animal (SNIRA), no período anual de declaração de existências que precede o período de apresentação das candidaturas.
+
+> Nota: [Artigo 3.º, Portaria n.º 139/2025/1 - Diário da República n.º 62/2025, Série I de 2025-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/139-2025-912820668) A alteração ao presente artigo, produz efeitos a partir do ano apícola de 2025, inclusive.
+
+> Nota: [Artigo 4.º, Portaria n.º 36-A/2025/1 - Diário da República n.º 31/2025, Suplemento, Série I de 2025-02-13](https://diariodarepublica.pt/dr/detalhe/portaria/36-a-2025-907406886) A alteração introduzida ao n.º 5 do presente artigo produz efeitos a partir do ano apícola 2026, inclusive.
