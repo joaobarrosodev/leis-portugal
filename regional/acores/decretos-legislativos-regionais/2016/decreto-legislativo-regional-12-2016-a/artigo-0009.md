@@ -6,4 +6,8 @@
 
 3 - Cumprida a esterilização e o período de recobro para o animal, será o mesmo encaminhado para adoção, com a notificação por escrito das associações de proteção animal da Região Autónoma dos Açores legalmente reconhecidas.
 
-4 - Se, no prazo de 120 dias a contar da notificação referida no número anterior, o animal em causa não for adotado poderá ser devolvido à liberdade no seu local de origem ou de captura.
+4 - [Revogado.]
+
+5 - É obrigatório o preenchimento de um questionário que promova a avaliação da aptidão e condição para adoção responsável do animal de companhia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 6/2021/A - Diário da República n.º 61/2021, Série I de 2021-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2021-160422286), em vigor a partir de 2021-03-30
