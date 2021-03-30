@@ -1,4 +1,4 @@
-### 1. Vitaminas
+#### 1. Vitaminas
 
 Vitamina A (μg RE)
 
@@ -18,7 +18,7 @@ Niacina (mg NE)
 
 Vitamina B6 (mg)
 
-Ácido fólico (μg) ([^3^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0003))
+Ácido fólico (μg) ([^3^](http://publications.europa.eu/resource/cellar/6e66a779-cc6f-11ec-a95f-01aa75ed71a1.0019.03/DOC_1#E0003))
 
 Vitamina B12 (μg)
 

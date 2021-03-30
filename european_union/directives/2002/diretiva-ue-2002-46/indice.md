@@ -48,70 +48,8 @@
 
 ### Preparados vitamínicos e substâncias minerais que podem ser utilizados no fabrico de suplementos alimentares
 
-### A. Vitaminas
-
-[1. VITAMINA A](anexo-ii/1-vitamina-a.md)
-
-[2. VITAMINA D](anexo-ii/2-vitamina-d.md)
-
-[3. VITAMINA E](anexo-ii/3-vitamina-e.md)
-
-[4. VITAMINA K](anexo-ii/4-vitamina-k.md)
-
-[5. VITAMINA B1](anexo-ii/5-vitamina-b1.md)
-
-[6. VITAMINA B2](anexo-ii/6-vitamina-b2.md)
-
-[7. NIACINA](anexo-ii/7-niacina.md)
-
-[8. ÁCIDO PANTOTÉNICO](anexo-ii/8-acido-pantotenico.md)
-
-[9. VITAMINA B6](anexo-ii/9-vitamina-b6.md)
-
-[10. FOLATO](anexo-ii/10-folato.md)
-
-[11. VITAMINA B12](anexo-ii/11-vitamina-b12.md)
-
-[12. BIOTINA](anexo-ii/12-biotina.md)
-
-[13. VITAMINA C](anexo-ii/13-vitamina-c.md)
+[A. Vitaminas](anexo-ii/a-vitaminas.md)
 
 [B. Minerais](anexo-ii/b-minerais.md)
 
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0001)) JO L 311 de 28.11.2001, p. 67.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0002)) JO L 31 de 1.2.2002, p. 1.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0003)) Ácido fólico é o termo constante do anexo I da Directiva 2008/100/CE da Comissão, de 28 de Outubro de 2008, que altera a Directiva 90/496/CEE do Conselho relativa à rotulagem nutricional dos géneros alimentícios, no que diz respeito às doses diárias recomendadas, aos factores de conversão de energia e às definições, e é usado para efeitos de rotulagem nutricional, abrangendo todas as formas de folatos.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0004)) Alfa-tocoferol < 20 %, beta-tocoferol < 10 %, gama-tocoferol 50–70 % e delta-tocoferol 10–30 %.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0005)) Níveis típicos dos tocoferóis e tocotrienóis individuais:
-
-> — alfa-tocoferol: 115 mg/g (no mínimo, 101 mg/g)
-
-> — beta-tocoferol: 5 mg/g (no mínimo, < 1 mg/g)
-
-> — gama-tocoferol: 45 mg/g (no mínimo, 25 mg/g)
-
-> — delta-tocoferol: 12 mg/g (no mínimo, 3 mg/g)
-
-> — alfa-tocotrienol: 67 mg/g (no mínimo, 30 mg/g)
-
-> — beta-tocotrienol: < 1 mg/g (no mínimo, < 1 mg/g)
-
-> — gama-tocotrienol: 82 mg/g (no mínimo, 45 mg/g)
-
-> — delta-tocotrienol: 5 mg/g (no mínimo, < 1 mg/g).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0006)) Menaquinona essencialmente sob a forma de menaquinona-7 e, em menor grau, menaquinona-6.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0007)) Pode conter até 2 % de treonato.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0008)) Leveduras enriquecidas em selénio produzidas por fermentação na presença de selenito de sódio como fonte de selénio e contendo, na forma seca tal como é comercializada, 2,5 mg Se/g, no máximo. A espécie orgânica com selénio predominantemente presente na levedura é a selenometionina (entre 60 e 85 % do selénio total extraído do produto). O teor de outros compostos orgânicos com selénio, incluindo a selenocisteína, não deve exceder 10 % do selénio total extraído. Os níveis de selénio inorgânico não devem normalmente exceder 1 % do selénio total extraído.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0009)) Levedura enriquecida em crómio produzida por cultura de *Saccharomyces cerevisiae* na presença de cloreto de crómio (III) como fonte de crómio e contendo, na forma seca tal como é comercializada, 230-300 mg de crómio/kg. O teor de crómio (VI) não deve exceder 0,2 % do crómio total.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#src.E0010)) Sob a forma de gel.
+[Notas](anexo-ii/notas.md)

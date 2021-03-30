@@ -1,4 +1,4 @@
-### B. Minerais
+#### B. Minerais
 
 acetato de cálcio
 
@@ -51,6 +51,8 @@ bisglicinato de magnésio
 carbonato de magnésio
 
 cloreto de magnésio
+
+citrato malato de magnésio
 
 sais de magnésio do ácido cítrico
 
@@ -238,7 +240,7 @@ sais de potássio do ácido ortofosfórico
 
 L-selenometionina
 
-levedura enriquecida em selénio ([^8^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0008))
+levedura enriquecida em selénio ([^8^](http://publications.europa.eu/resource/cellar/6e66a779-cc6f-11ec-a95f-01aa75ed71a1.0019.03/DOC_1#E0008))
 
 ácido selenioso
 
@@ -250,7 +252,7 @@ selenito de sódio
 
 cloreto de crómio (III)
 
-levedura enriquecida em crómio ([^9^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0009))
+levedura enriquecida em crómio ([^9^](http://publications.europa.eu/resource/cellar/6e66a779-cc6f-11ec-a95f-01aa75ed71a1.0019.03/DOC_1#E0009))
 
 lactato de crómio (III) tri-hidratado
 
@@ -282,7 +284,7 @@ borato de sódio
 
 dióxido de silício
 
-ácido silícico ([^10^](http://publications.europa.eu/resource/cellar/77506068-11f6-4472-bb41-a86bf03e1b3a.0015.02/DOC_1#E0010))
+ácido silícico ([^10^](http://publications.europa.eu/resource/cellar/6e66a779-cc6f-11ec-a95f-01aa75ed71a1.0019.03/DOC_1#E0010))
 
 silício orgânico (monometilsilanotriol)
 
