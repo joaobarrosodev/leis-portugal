@@ -18,9 +18,13 @@ a) Candidatura apresentada por agrupamento ou organização de produtores reconh
 
 b) Criação de novos postos de trabalho.
 
-3 - A hierarquização dos critérios constantes dos números anteriores, bem como os respetivos fatores, fórmulas e ponderação e critérios de desempate, são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+3 - Os anúncios dos períodos de apresentação das candidaturas podem indicar critérios de seleção diversos dos referidos nos números anteriores.
 
-4 - Os critérios de seleção são avaliados com base em informação disponível à data de submissão da candidatura, podendo o aviso de abertura definir momento distinto.
+4 - A hierarquização dos critérios constantes dos números anteriores, bem como os respetivos fatores, fórmulas e ponderação e critérios de desempate, são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+
+5 - Os critérios de seleção são avaliados com base em informação disponível à data de submissão da candidatura, podendo o aviso de abertura definir momento distinto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 73/2021 - Diário da República n.º 62/2021, Série I de 2021-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/73-2021-160510574), em vigor a partir de 2021-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34/2018 - Diário da República n.º 17/2018, Série I de 2018-01-24](https://diariodarepublica.pt/dr/detalhe/portaria/34-2018-114561724), em vigor a partir de 2018-01-25
 

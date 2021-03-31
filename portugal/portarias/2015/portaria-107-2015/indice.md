@@ -38,11 +38,11 @@
 
 [Artigo 15.º — Análise e decisão das candidaturas](artigo-0015.md)
 
-[Artigo 16.º — Transição de candidaturas](artigo-0016.md)
+[Artigo 16.º — Termo de aceitação](artigo-0016.md)
 
-[Artigo 17.º — Termo de aceitação](artigo-0017.md)
+[Artigo 17.º — Execução das operações](artigo-0017.md)
 
-[Artigo 18.º — Execução das operações](artigo-0018.md)
+[Artigo 18.º — Pedidos de alteração](artigo-0018.md)
 
 [Artigo 19.º — Apresentação dos pedidos de pagamento](artigo-0019.md)
 

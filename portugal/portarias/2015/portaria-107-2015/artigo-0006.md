@@ -42,6 +42,10 @@ b) Obrigarem-se a que o montante dos suprimentos ou empréstimos de sócios ou a
 
 8 - As condições previstas na alínea f) do n.º 1 e na alínea a) do n.º 2 podem ser demonstradas até à data de aceitação da concessão do apoio, quando o candidato não tenha desenvolvido qualquer atividade.
 
+9 - A condição referida na alínea b) do n.º 2 não é aplicável às candidaturas com investimentos em explorações agrícolas abrangidas por medidas extraordinárias adotadas no âmbito de catástrofes naturais, nem aos apoios 'Next Generation'.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 73/2021 - Diário da República n.º 62/2021, Série I de 2021-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/73-2021-160510574), em vigor a partir de 2021-03-31
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 34/2018 - Diário da República n.º 17/2018, Série I de 2018-01-24](https://diariodarepublica.pt/dr/detalhe/portaria/34-2018-114561724), em vigor a partir de 2018-01-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 213-A/2017 - Diário da República n.º 138/2017, 1º Suplemento, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-a-2017-107709527), em vigor a partir de 2017-07-20
