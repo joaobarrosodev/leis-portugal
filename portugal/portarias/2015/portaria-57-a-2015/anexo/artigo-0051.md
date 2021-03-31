@@ -66,9 +66,9 @@ c) A avaliação dos resultados nas PME participantes, com base nos indicadores 
 
 d) Ações de divulgação e disseminação de resultados;
 
-e) Custos com pessoal da entidade promotora afetos às atividades descritas nas alíneas anteriores, até ao limite de 5% dos outros custos elegíveis do projeto conjunto.
+e) Custos com pessoal da entidade promotora afetos às atividades descritas nas alíneas anteriores, até ao limite fixado em cada aviso para apresentação de candidaturas, o qual não poderá ser superior ao limite máximo de 7 % dos outros custos elegíveis do projeto conjunto.
 
-3- As despesas referidas no n.º 2 não podem representar mais de 15% dos custos elegíveis totais da modalidade candidatura projeto conjunto.
+3 - As despesas referidas no n.º 2 não podem representar mais de 20 % dos custos elegíveis totais da modalidade candidatura projeto conjunto, sem prejuízo de poder ser fixado, em sede de aviso para apresentação de candidaturas e sempre que se justifique, um limite máximo inferior.
 
 4- As despesas referidas no n.º 1 apenas são elegíveis se preencherem as seguintes condições:
 
@@ -107,6 +107,8 @@ b) Resultarem de aquisições em condições de mercado a terceiros não relacio
 c) Resultarem de aquisições a entidades acreditadas para a prestação do serviço em causa.
 
 9- Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para as despesas que integram as alíneas b) e e) do n.º 1 do presente artigo, às quais pode ser aplicada a modalidade de custos simplificados, a definir em orientação técnica pelas autoridades de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 72/2021 - Diário da República n.º 62/2021, Série I de 2021-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/72-2021-160510573), em vigor a partir de 2021-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
