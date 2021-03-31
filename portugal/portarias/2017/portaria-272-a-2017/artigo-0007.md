@@ -2,9 +2,9 @@
 
 1 - Na educação pré-escolar o ratio de assistentes operacionais é de um por cada grupo de crianças regularmente constituído em sala, em conformidade com o limite definido em despacho normativo de constituição de turmas.
 
-2 - No 1.º ciclo do ensino básico o ratio de assistentes operacionais é de um por cada conjunto de 18 a 36 alunos, acrescendo:
+2 - No 1.º ciclo do ensino básico o ratio de assistentes operacionais é de um por cada conjunto de 15 a 30 alunos, acrescendo:
 
-a) Mais um assistente operacional por cada conjunto adicional de 1 a 48 alunos;
+a) Mais um assistente operacional por cada conjunto adicional de 1 a 44;
 
 b) Mais dois assistentes operacionais no caso de estabelecimentos de ensino com uma sala de unidade de ensino estruturado;
 
@@ -60,7 +60,7 @@ d) Dependendo do regime de funcionamento (RF) do estabelecimento de ensino acres
 
 i) 25 % de assistentes operacionais, se pelo menos 25 % das turmas funcionarem com mancha horária predominantemente à tarde e com aulas pontualmente de manhã, sempre que, comprovadamente, não existam condições para que cada uma das turmas funcione em regime normal, por questões de espaço ou carga horária; e ou
 
-ii) 25 % de assistentes operacionais, se o estabelecimento de ensino funcionar também em regime noturno;
+ii) 17,5 % de assistentes operacionais, se o estabelecimento de ensino funcionar também em regime noturno.
 
 e) Um acréscimo de 25 % de assistentes operacionais se a tipologia do edifício (T) do estabelecimento escolar for em blocos/misto;
 
@@ -80,8 +80,20 @@ b) Nos estabelecimentos de ensino de cuja aplicação das subalíneas ii) e iii)
 
 c) Nos estabelecimentos de ensino profissional agrícola, os assistentes operacionais afetos à produção vegetal e ou produção animal não serão contabilizados para efeitos de cálculo da dotação;
 
-d) Nos estabelecimentos de ensino artístico especializado da música e da dança, o número de alunos do ensino articulado e supletivo é contabilizado a 50 %, para efeitos da fórmula de cálculo, a acrescer à totalidade dos alunos do ensino integrado e os estabelecimentos de ensino que se encontrem a funcionar ao sábado terão o acréscimo de um assistente operacional.
+d) Nos estabelecimentos de ensino artístico especializado da música e da dança, o número de alunos do ensino articulado e supletivo é contabilizado a 50 %, para efeitos da fórmula de cálculo, a acrescer à totalidade dos alunos do ensino integrado e os estabelecimentos de ensino que se encontrem a funcionar ao sábado terão o acréscimo de um assistente operacional;
 
-6 - A coordenação dos assistentes operacionais pode ser efetuada por um encarregado operacional em cada agrupamento de escolas ou escola não agrupada, caso exista a necessidade de coordenar pelo menos 10 assistentes operacionais do respetivo setor de atividade.
+e) As escolas de referência no domínio da visão e as escolas de referência para a educação bilingue têm um acréscimo de um assistente operacional por cada uma destas respostas educativas;
+
+f) Nos estabelecimentos de ensino dos 2.º e 3.º ciclos do ensino básico com utilização de pavilhão gimnodesportivo e ou instalações desportivas, para a prática da disciplina de Educação Física, fora daqueles estabelecimentos, acresce um assistente operacional.
+
+6 - A coordenação dos assistentes operacionais pode ser efetuada por um encarregado operacional em cada agrupamento de escolas ou escola não agrupada, caso exista a necessidade de coordenar pelo menos 10 assistentes operacionais do respetivo setor de atividade;
+
+7 - Os alunos não considerados nos termos do corpo do n.º 2, por serem em número inferior a 15, são contabilizados para efeitos de cálculo do ratio dos assistentes operacionais da escola sede.
+
+8 - Nos agrupamentos de escolas ou escolas não agrupadas que integram territórios educativos de intervenção prioritária acrescem dois assistentes operacionais na escola sede.
+
+9 - Nas residências escolares o ratio de assistentes operacionais é de cinco assistentes operacionais por cada residência, a que acresce um assistente operacional por cada trinta alunos residentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 73-A/2021 - Diário da República n.º 62/2021, 1º Suplemento, Série I de 2021-03-30](https://diariodarepublica.pt/dr/detalhe/portaria/73-a-2021-160534625), em vigor a partir de 2021-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 245-A/2020 - Diário da República n.º 202/2020, 1º Suplemento, Série I de 2020-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/245-a-2020-145714385), em vigor a partir de 2020-10-17
