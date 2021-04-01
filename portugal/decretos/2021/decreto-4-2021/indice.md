@@ -120,6 +120,8 @@
 
 [Artigo 54.º — Entrada em vigor](artigo-0054.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se referem o artigo 16.º, a alínea a) do artigo 22.º e a alínea c) do n.º 1 do artigo 50.º]](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 17.º)](anexo-ii/anexo.md)
