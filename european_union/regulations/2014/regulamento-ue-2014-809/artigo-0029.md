@@ -1,8 +1,10 @@
 ###### Artigo 29.º — Controlos cruzados
 
-1. Se for caso disso, os controlos administrativos devem incluir controlos cruzados dos seguintes aspetos:
+1.
 
-a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/5ba22db1-d0e3-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0007)), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
+Se for caso disso, os controlos administrativos devem incluir controlos cruzados dos seguintes aspetos:
+
+a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/88dfe3f2-a25b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0007)), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
 
 b) Direitos ao pagamento, para verificar a sua existência e a elegibilidade para a ajuda;
 

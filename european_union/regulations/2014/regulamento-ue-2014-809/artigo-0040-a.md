@@ -1,6 +1,8 @@
 ###### Artigo 40.º-A — Controlos por monitorização
 
-1. As autoridades competentes podem proceder a controlos por monitorização. Sempre que optem pela realização desses controlos, devem:
+1.
+
+As autoridades competentes podem proceder a controlos por monitorização. Sempre que optem pela realização desses controlos, devem:
 
 a) Instituir um procedimento de observação, de seguimento e de avaliação regular e sistemática do cumprimento de todos os critérios de elegibilidade, compromissos e outras obrigações que possam ser objeto de monitorização através dos dados dos satélites Sentinels do Programa Copernicus ou outros com valor pelo menos equivalente, ao longo de um período de tempo que permita concluir sobre a elegibilidade da ajuda ou do apoio solicitado;
 
@@ -14,7 +16,9 @@ Para efeitos do primeiro parágrafo, alíneas b) e c), se os elementos de prova 
 
 Para efeitos do primeiro parágrafo, alínea c), os controlos de critérios de elegibilidade, compromissos e outras obrigações que não possam ser objeto de monitorização através dos dados dos satélites Sentinels do Programa Copérnico ou outros com valor, pelo menos, equivalente podem ser limitados a uma amostra de, pelo menos, 50% das parcelas agrícolas declaradas por um beneficiário. A autoridade competente pode selecionar esta amostra aleatoriamente ou com base noutros critérios. Se a amostra de parcelas agrícolas for selecionada aleatoriamente e os controlos revelarem casos de incumprimento, a autoridade competente deve extrapolar as conclusões a partir da amostra ou verificar todas as parcelas agrícolas. Se a amostra for selecionada com base noutros critérios e os controlos revelarem casos de incumprimento, a autoridade competente deve verificar todas as parcelas agrícolas.
 
-2. Se a autoridade competente realizar os controlos por monitorização em conformidade com o n.º 1, puder demonstrar que adotou procedimentos operacionais eficazes que satisfazem os requisitos estabelecidos nos artigos 7.º, 17.º e 29.º do presente regulamento, e tiver comprovado a qualidade do sistema de identificação das parcelas agrícolas avaliadas em conformidade com o artigo 6.º do Regulamento (UE) n.º 640/2014:
+2.
+
+Se a autoridade competente realizar os controlos por monitorização em conformidade com o n.º 1, puder demonstrar que adotou procedimentos operacionais eficazes que satisfazem os requisitos estabelecidos nos artigos 7.º, 17.º e 29.º do presente regulamento, e tiver comprovado a qualidade do sistema de identificação das parcelas agrícolas avaliadas em conformidade com o artigo 6.º do Regulamento (UE) n.º 640/2014:
 
 a) Os artigos 25.º, 26.º, 30.º, 31.º, 32.º, 34.º, 35.º, 36.º e 37.º, n.^os^ 2, 3 e 4, e os artigos 38.º e 40.º do presente regulamento não são aplicáveis;
 
@@ -22,7 +26,7 @@ b) A verificação do teor de tetra-hidrocanabinol do cânhamo, em conformidade 
 
 3. A autoridade competente pode decidir realizar controlos por monitorização ao nível do regime de ajuda «superfícies», da medida de apoio ou do tipo de operação específica ou de grupos definidos de beneficiários objeto de controlos no local no que respeita ao pagamento por ecologização, conforme previsto no artigo 31.º, n.º 1, alíneas a) a h).
 
-Nos dois primeiros anos de aplicação, a autoridade competente pode decidir realizar controlos por monitorização dos beneficiários de um regime de ajuda ou medida de apoio relativamente a superfícies selecionadas com base em critérios objetivos e não discriminatórios. Nesse caso, a superfície objeto de controlos por monitorização no segundo ano de aplicação deve ser de dimensão superior à do primeiro ano de aplicação.
+A autoridade competente pode decidir realizar controlos por monitorização dos beneficiários de um regime de ajuda ou medida de apoio, relativamente a superfícies selecionadas com base em critérios objetivos e não discriminatórios. A autoridade competente deve alargar substancialmente essas superfícies em cada ano consecutivo.
 
 Se a autoridade competente decidir realizar controlos em conformidade com o primeiro ou segundo parágrafo, os n.^os^ 1 e 2 aplicam-se apenas aos beneficiários objeto de controlos por monitorização.
 

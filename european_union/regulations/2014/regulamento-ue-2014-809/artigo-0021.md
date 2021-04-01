@@ -1,6 +1,8 @@
 ###### Artigo 21.º — Requisitos relativos aos pedidos de ajuda «animais» e aos pedidos de pagamento ao abrigo de medidas de apoio «animais»
 
-1. Os pedidos de ajuda «animais», definidos no artigo 2.º, n.º 1, segundo parágrafo, ponto 15, do Regulamento Delegado (UE) n.º 640/2014, e os pedidos de pagamento ao abrigo de medidas de apoio «animais», em conformidade com o artigo 2.º, n.º 1, segundo parágrafo, ponto 14, do referido regulamento, devem conter todas as informações necessárias para determinar a elegibilidade para a ajuda e/ou o apoio, nomeadamente:
+1.
+
+Os pedidos de ajuda «animais», definidos no artigo 2.º, n.º 1, segundo parágrafo, ponto 15, do Regulamento Delegado (UE) n.º 640/2014, e os pedidos de pagamento ao abrigo de medidas de apoio «animais», em conformidade com o artigo 2.º, n.º 1, segundo parágrafo, ponto 14, do referido regulamento, devem conter todas as informações necessárias para determinar a elegibilidade para a ajuda e/ou o apoio, nomeadamente:
 
 a) Identidade do beneficiário;
 
@@ -26,7 +28,7 @@ Nesse caso, os Estados-Membros devem tomar as medidas necessárias para garantir
 
 a) A data ou o período a que se refere o segundo parágrafo são claramente identificados e são do conhecimento do beneficiário, em conformidade com as disposições aplicáveis ao regime de ajudas e/ou à medida de apoio em causa;
 
-b) O beneficiário tem conhecimento de que os animais potencialmente elegíveis em relação aos quais se verifique que não estão corretamente identificados ou registados no sistema de identificação e registo de animais serão contabilizados como animais em relação aos quais foram detetados casos de incumprimento, nos termos do artigo 31.º do Regulamento Delegado n.º 640/2014.
+b) O beneficiário tem conhecimento de que os animais potencialmente elegíveis em relação aos quais se verifique que não estão corretamente identificados ou registados no sistema de identificação e registo de animais serão contabilizados como animais não determinados, em conformidade com o artigo 31.º do Regulamento Delegado (UE) n.º 640/2014, a menos que sejam abrangidos pelas regras específicas estabelecidas no artigo 30.º, n.º 4, do mesmo regulamento.
 
 4-A. No caso de espécies do ciclo de produção curto apoiadas ao abrigo do artigo 33.º do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho, os Estados-Membros podem, na ausência de uma base de dados informatizada, instituir procedimentos que permitam a utilização de dados constantes dos certificados de abate ou de outros documentos comprovativos para efeitos de pagamentos ao abrigo de medidas de apoio «animais». Esses dados devem proporcionar o nível de segurança e de execução necessário à gestão correta da medida de apoio em causa ao nível de cada animal.
 
