@@ -21,3 +21,5 @@ Finalmente, extingue-se o conselho técnico consultivo do DIGESTO, porque este �
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Decreto-Lei n.º 251-A/2015 - Diário da República n.º 246/2015, 1º Suplemento, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-a-2015-72909765) Determinado que a direção da Secretaria Geral da Presidência do Conselho de Ministros seja exercida pela Ministra da Presidência e da Modernização Administrativa.
