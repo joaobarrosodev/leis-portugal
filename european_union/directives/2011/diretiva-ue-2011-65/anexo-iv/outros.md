@@ -82,9 +82,9 @@ c) Utilização em microscópios eletrónicos e acessórios destes: 21 de julho 
 
 37. Chumbo em elétrodos de platina platinada utilizados para medições de condutividade, pelo menos, numa das seguintes condições:
 
-a) Medições numa gama vasta de condutividades, que abranja mais de uma ordem de grandeza (por exemplo, de 0,1 mS/m a 5 mS/m), em aplicações laboratoriais com concentrações desconhecidas;
+a) Medições numa gama vasta de condutividades, que abranja mais de uma ordem de grandeza (por exemplo de 0,1 mS/m a 5 mS/m), em aplicações laboratoriais com concentrações desconhecidas;
 
-b) [**►C7**](http://publications.europa.eu/resource/celex/32014L0073R%2801%29) Medições de soluções, se for necessária uma precisão de ± 1 % da gama de amostragem e uma elevada resistência do elétrodo à corrosão, em qualquer dos seguintes meios:**◄**
+b) Medições de soluções, se for necessária uma precisão de ± 1 % da gama de amostragem e elevada resistência do elétrodo à corrosão, em qualquer dos seguintes meios:
 
 i) soluções com acidez < pH 1;
 
@@ -122,7 +122,7 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 
 40. Chumbo em materiais cerâmicos dielétricos de condensadores com tensão nominal inferior a 125 V CA ou 250 V CC para instrumentos industriais de monitorização e controlo.
 
-41. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos, que são usados em dispositivos médicos para diagnóstico *in vitro* para a análise de amostras de sangue e de outros fluidos e gases corporais.
+41. Chumbo como estabilizador térmico no poli(cloreto de vinilo) (PVC) utilizado como material de base em sensores eletroquímicos amperométricos, potenciométricos e condutimétricos usados em dispositivos médicos de diagnóstico *in vitro* para análise de amostras de sangue e de outros fluidos e gases corporais.
 
 42. Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (> 50 MHz).
 
