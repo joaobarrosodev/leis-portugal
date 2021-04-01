@@ -55,3 +55,5 @@
 [Artigo 21.º — Alteração ao Decreto-Lei n.º 4/2012](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
