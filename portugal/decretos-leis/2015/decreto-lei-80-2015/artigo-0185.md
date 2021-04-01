@@ -40,7 +40,11 @@ j) Um representante da Direção-Geral da Saúde;
 
 k) Um representante da Direção-Geral da Educação;
 
-l) Um representante da área metropolitana ou das comunidades intermunicipais, face aos interesses sub-regionais e municipais envolvidos.
+l) Um representante da Direção-Geral do Património Cultural;
+
+m) Um representante do IAPMEI. - Agência para a Competitividade e Inovação, I. P.;
+
+n) Um representante da área metropolitana ou das comunidades intermunicipais, face aos interesses sub-regionais e municipais envolvidos.
 
 3 - A representação das entidades referidas nos números anteriores é assegurada pelos seus responsáveis máximos, com possibilidade de delegação em titulares de cargos de direção superior de 2.º grau, ou em cargos equivalentes no âmbito de outras entidades.
 
@@ -51,3 +55,5 @@ l) Um representante da área metropolitana ou das comunidades intermunicipais, f
 6 - Sempre que a matéria em discussão na Comissão Nacional do Território tenha incidência em atribuições de ministérios nela não representados, deve ser solicitada a participação de representantes desses ministérios na reunião.
 
 7 - Os representantes que integram a Comissão Nacional do Território e as entidades consultadas, não têm, pelo exercício destas funções, direito a receber qualquer remuneração ou abono.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 25/2021 - Diário da República n.º 61/2021, Série I de 2021-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2021-160422285), em vigor a partir de 2021-03-28
