@@ -8,7 +8,7 @@ a) Prestar consultoria, assessoria e aconselhamento jurídicos ao Primeiro-Minis
 
 b) Prestar informação jurídica a todos os membros do Governo, em matéria de contratação pública, procedimentos contraordenacionais e procedimentos disciplinares, bem como harmonizar fórmulas e técnicas de formalização jurídica nessas mesmas áreas, elaborando e disponibilizando minutas, com vista a garantir uma aplicação uniforme da lei e a sistematização de procedimentos e de boas práticas nos serviços e nas secretarias-gerais que prestam apoio a cada uma das áreas governativas, em articulação com os serviços da Administração Pública que, no âmbito das suas atribuições, tenham intervenção nas matérias e áreas identificadas;
 
-c) Desempenhar funções de consulta e de apoio técnico ao Governo na elaboração e na avaliação da repercussão dos atos legislativos e outros atos normativos e no controlo interno da qualidade, da validade e da simplificação de todos os atos submetidos à aprovação do Conselho de Ministros;
+c) Desempenhar funções de consulta e de apoio técnico ao Governo na elaboração dos atos legislativos e outros atos normativos e no controlo interno da qualidade, da validade e da simplificação de todos os atos submetidos à aprovação do Conselho de Ministros;
 
 d) Assegurar o patrocínio judiciário dos membros do Governo, quando demandados em virtude do exercício das suas funções, nos termos previstos pelo Decreto-Lei n.º 148/2000, de 19 de julho;
 
@@ -33,5 +33,7 @@ m) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regula
 n) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, assegurando o tratamento da informação legislativa e jurídica de base e a PCMLEX.
 
 3 - Para efeitos do disposto na parte final da alínea a) do número anterior, os pedidos de intervenção do JurisAPP, apresentados por membros do Governo, pelos respetivos gabinetes ou por serviços e organismos integrados nas diversas áreas governativas, devem ser dirigidos ao membro do Governo responsável pela direção do JurisAPP.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 21/2021 - Diário da República n.º 51/2021, Série I de 2021-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2021-159432384), em vigor a partir de 2021-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2019-122960394), em vigor a partir de 2019-07-06
