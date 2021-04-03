@@ -1,0 +1,16 @@
+# Decreto n.º 6/2021
+
+Regulamenta o estado de emergência decretado pelo Presidente da República
+
+- Identificador: `pt:dre:160801889:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto/2021-160835209)
+- Registo no leis-portugal: `data/portugal/decretos/2021/decreto-6-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-04-03 | Decreto n.º 6/2021 |
