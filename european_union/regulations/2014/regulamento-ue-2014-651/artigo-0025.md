@@ -1,8 +1,10 @@
 ###### Artigo 25.º — Auxílios a projetos de investigação e desenvolvimento
 
-1. Os auxílios a projetos de investigação e desenvolvimento devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
+1. Os auxílios a projetos de investigação e desenvolvimento, incluindo projetos que receberam um rótulo de qualidade Selo de Excelência ao abrigo do instrumento a favor das PME do programa Horizonte 2020, devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
-2. A vertente do projeto de investigação e desenvolvimento que beneficia de auxílio deve inserir-se inteiramente numa ou em várias das categorias seguintes:
+2.
+
+A vertente do projeto de investigação e desenvolvimento que beneficia de auxílio deve inserir-se inteiramente numa ou em várias das categorias seguintes:
 
 a) Investigação fundamental;
 
@@ -12,7 +14,9 @@ c) Desenvolvimento experimental;
 
 d) Estudos de viabilidade.
 
-3. Os custos elegíveis de projetos de investigação e desenvolvimento devem ser imputados a uma categoria específica de investigação e desenvolvimento e devem ser os seguintes:
+3.
+
+Os custos elegíveis de projetos de investigação e desenvolvimento devem ser imputados a uma categoria específica de investigação e desenvolvimento e devem ser os seguintes:
 
 a) Custos do pessoal: investigadores, técnicos e outro pessoal de apoio, na medida em que trabalhem no projeto;
 
@@ -26,7 +30,9 @@ e) Custos gerais e outras despesas operacionais adicionais, nomeadamente custos 
 
 4. Os custos elegíveis para estudos de viabilidade devem ser os custos do estudo.
 
-5. A intensidade de auxílio para cada beneficiário não deve exceder:
+5.
+
+A intensidade de auxílio para cada beneficiário não deve exceder:
 
 a) 100 % dos custos elegíveis para a investigação fundamental;
 
@@ -36,13 +42,15 @@ c) 25 % dos custos elegíveis para o desenvolvimento experimental;
 
 d) 50 % dos custos elegíveis para estudos de viabilidade.
 
-6. As intensidades de auxílio para a investigação industrial e o desenvolvimento experimental podem ser aumentadas até uma intensidade máxima de auxílio de 80 % dos custos elegíveis do seguinte modo:
+6.
+
+As intensidades de auxílio para a investigação industrial e o desenvolvimento experimental podem ser aumentadas até uma intensidade máxima de auxílio de 80 % dos custos elegíveis do seguinte modo:
 
 a) Em 10 pontos percentuais para médias empresas e em 20 pontos percentuais para pequenas empresas;
 
-b) Em 15 pontos percentuais, se for preenchida uma das seguintes condições: i) o projeto implica uma colaboração efetiva: — entre empresas das quais pelo menos uma é uma PME, ou é realizado em pelo menos dois Estados-Membros, ou num Estado-Membro e numa parte contratante do Acordo EEE, e nenhuma empresa única suporta mais de 70 % dos custos elegíveis, ou — entre uma empresa e uma ou mais organizações de investigação e divulgação de conhecimentos, quando estas últimas suportarem pelo menos 10 % dos custos elegíveis e tiverem o direito de publicar os seus próprios resultados de investigação; ii) os resultados do projeto são amplamente divulgados através de conferências, publicação, repositórios de acesso livre ou programas informáticos gratuitos ou públicos.
+b) Em 15 pontos percentuais, se for preenchida uma das seguintes condições:
 
-i) o projeto implica uma colaboração efetiva: — entre empresas das quais pelo menos uma é uma PME, ou é realizado em pelo menos dois Estados-Membros, ou num Estado-Membro e numa parte contratante do Acordo EEE, e nenhuma empresa única suporta mais de 70 % dos custos elegíveis, ou — entre uma empresa e uma ou mais organizações de investigação e divulgação de conhecimentos, quando estas últimas suportarem pelo menos 10 % dos custos elegíveis e tiverem o direito de publicar os seus próprios resultados de investigação;
+i) o projeto implica uma colaboração efetiva:
 
 — entre empresas das quais pelo menos uma é uma PME, ou é realizado em pelo menos dois Estados-Membros, ou num Estado-Membro e numa parte contratante do Acordo EEE, e nenhuma empresa única suporta mais de 70 % dos custos elegíveis, ou
 

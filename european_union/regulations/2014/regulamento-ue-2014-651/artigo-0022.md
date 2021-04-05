@@ -2,9 +2,23 @@
 
 1. Os regimes de auxílio a empresas em fase de arranque devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
-2. As empresas elegíveis devem ser empresas não cotadas até cinco anos após o seu registo, que ainda não tenham distribuído lucros e que não tenham sido formadas através de uma concentração. Para as empresas elegíveis que não estão sujeitas a registo, o período de elegibilidade de cinco anos pode ser considerado a partir do momento em que a empresa inicia a sua atividade económica ou é sujeita ao imposto pela sua atividade económica.
+2.
 
-3. Os auxílios a empresas em fase de arranque podem assumir a forma de:
+As empresas elegíveis são qualquer pequena empresa não cotada até cinco anos após o seu registo e que preencha as seguintes condições:
+
+a) Não retomou a atividade de outra empresa;
+
+b) Ainda não distribuiu lucros;
+
+c) Não foi formada através de uma concentração.
+
+Para as empresas elegíveis que não estão sujeitas a registo, o período de elegibilidade de cinco anos pode ser considerado a partir do momento em que a empresa inicia a sua atividade económica ou é sujeita ao imposto pela sua atividade económica.
+
+Em derrogação à alínea c) do primeiro parágrafo, as empresas criadas através de uma concentração de empresas elegíveis para auxílio nos termos do presente artigo devem igualmente ser consideradas como empresas elegíveis durante um período máximo de cinco anos a contar da data do registo da mais antiga empresa participante na concentração.
+
+3.
+
+Os auxílios a empresas em fase de arranque podem assumir a forma de:
 
 a) Empréstimos a taxas de juro não conformes às condições de mercado, com uma duração de 10 anos e até um montante nominal máximo de 1 milhão de EUR, ou 1,5 milhões de EUR para empresas estabelecidas em zonas assistidas que preencham as condições estabelecidas no artigo 107.º, n.º 3, alínea c), do Tratado, ou 2 milhões de EUR para empresas estabelecidas em zonas assistidas que preencham as condições estabelecidas no artigo 107.º, n.º 3, alínea a), do Tratado. Para empréstimos com uma duração compreendida entre cinco e 10 anos, os montantes máximos podem ser ajustados através da multiplicação dos montantes supramencionados pelo rácio entre 10 anos e a duração efetiva do empréstimo. Para empréstimos com uma duração inferior a cinco anos, o montante máximo deve ser o mesmo que para os empréstimos com uma duração de cinco anos;
 

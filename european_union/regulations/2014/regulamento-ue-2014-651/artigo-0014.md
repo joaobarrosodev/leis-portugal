@@ -6,7 +6,9 @@
 
 3. Em zonas assistidas que preencham as condições do artigo 107.º, n.º 3, alínea a), do Tratado, o auxílio pode ser concedido para um investimento inicial, independentemente da dimensão do beneficiário. Em zonas assistidas que preencham as condições do artigo 107.º, n.º 3, alínea c), do Tratado, o auxílio pode ser concedido a PME, independentemente da forma do investimento inicial. Os auxílios às grandes empresas só podem ser concedidos para um investimento inicial a favor de uma nova atividade económica na região em causa.
 
-4. Os custos elegíveis devem ser os seguintes:
+4.
+
+Os custos elegíveis devem ser os seguintes:
 
 a) Custos de investimento em ativos corpóreos e incorpóreos;
 
@@ -16,17 +18,21 @@ c) Uma combinação das alíneas a) e b), que não exceda o montante de a) ou b)
 
 5. O investimento deve ser mantido na zona beneficiária durante pelo menos cinco anos, ou pelo menos três anos no caso de PME, após a conclusão do investimento. Este facto não impede a substituição de uma unidade de produção ou de equipamento obsoleto ou avariado no decurso deste período, desde que essa atividade económica seja mantida na zona em causa durante o período mínimo pertinente.
 
-6. Os ativos adquiridos devem ser novos, exceto no que se refere às PME e à aquisição de um estabelecimento. Os custos relacionados com a locação de ativos corpóreos podem ser tidos em conta nas seguintes condições:
+6.
+
+Os ativos adquiridos devem ser novos, exceto no que se refere às PME e à aquisição de um estabelecimento. Os custos relacionados com a locação de ativos corpóreos podem ser tidos em conta nas seguintes condições:
 
 a) No caso de terrenos e edifícios, a locação deve manter-se pelo menos cinco anos após a data prevista de conclusão do projeto de investimento, no que se refere às grandes empresas, ou três anos, no que se refere às PME;
 
 b) No caso de instalações ou máquinas, a locação deve assumir a forma de uma locação financeira e prever a obrigação de o beneficiário do auxílio adquirir o ativo no termo do contrato de locação.
 
-No caso da aquisição dos ativos de um estabelecimento, na aceção do artigo 2.º, ponto 49, apenas devem ser tomados em consideração os custos da compra dos ativos a terceiros não relacionados com o comprador. A operação deve ser realizada em condições de mercado. Se o auxílio destinado à aquisição de ativos tiver sido concedido antes dessa aquisição, os custos desses ativos devem ser deduzidos dos custos elegíveis relacionados com a aquisição de um estabelecimento. Se um membro da família do proprietário inicial, ou um empregado, adquirir uma pequena empresa, não deve ser exigida a condição de que os ativos sejam adquiridos a terceiros não relacionados com o adquirente. A aquisição de ações não constitui um investimento inicial.
+[**►M1**](http://publications.europa.eu/resource/celex/32017R1084) No caso da aquisição dos ativos de um estabelecimento, na aceção do artigo 2.º, ponto 49 ou ponto 51, apenas devem ser tomados em consideração os custos da compra dos ativos a terceiros não relacionados com o comprador.**◄** A operação deve ser realizada em condições de mercado. Se o auxílio destinado à aquisição de ativos tiver sido concedido antes dessa aquisição, os custos desses ativos devem ser deduzidos dos custos elegíveis relacionados com a aquisição de um estabelecimento. Se um membro da família do proprietário inicial, ou um empregado, adquirir uma pequena empresa, não deve ser exigida a condição de que os ativos sejam adquiridos a terceiros não relacionados com o adquirente. A aquisição de ações não constitui um investimento inicial.
 
-7. No caso dos auxílios concedidos a favor de uma alteração fundamental no processo de produção, os custos elegíveis devem exceder a amortização dos ativos associados à atividade a modernizar no decurso dos três exercícios fiscais precedentes. Em relação aos auxílios destinados à diversificação de um estabelecimento já existente, os custos elegíveis devem exceder em, pelo menos, 200 % o valor contabilístico dos ativos que são reutilizados, tal como registado no exercício fiscal que precede o início dos trabalhos.
+7. [**►M1**](http://publications.europa.eu/resource/celex/32017R1084) No caso dos auxílios concedidos a grandes empresas a favor de uma alteração fundamental no processo de produção, os custos elegíveis devem exceder a amortização dos ativos associados à atividade a modernizar no decurso dos três exercícios fiscais precedentes.**◄** Em relação aos auxílios destinados à diversificação de um estabelecimento já existente, os custos elegíveis devem exceder em, pelo menos, 200 % o valor contabilístico dos ativos que são reutilizados, tal como registado no exercício fiscal que precede o início dos trabalhos.
 
-8. Os ativos incorpóreos são elegíveis para o cálculo dos custos de investimento, se preencherem as seguintes condições:
+8.
+
+Os ativos incorpóreos são elegíveis para o cálculo dos custos de investimento, se preencherem as seguintes condições:
 
 a) São exclusivamente utilizados no estabelecimento beneficiário do auxílio;
 
@@ -38,7 +44,9 @@ d) São incluídos nos ativos da empresa beneficiária do auxílio e permanecem 
 
 No tocante às grandes empresas, os custos dos ativos incorpóreos só são elegíveis até 50 % da totalidade dos custos de investimento elegíveis para o investimento inicial.
 
-9. Quando os custos elegíveis são calculados por referência aos custos salariais estimados, descritos no n.º 4, alínea b), devem ser preenchidas as seguintes condições:
+9.
+
+Quando os custos elegíveis são calculados por referência aos custos salariais estimados, descritos no n.º 4, alínea b), devem ser preenchidas as seguintes condições:
 
 a) O projeto de investimento deve conduzir a um aumento líquido do número de trabalhadores do estabelecimento em causa, em comparação com a média dos 12 meses anteriores, ou seja, qualquer perda de postos de trabalho deve ser deduzida do número aparente de postos de trabalho criados nesse período;
 
@@ -46,7 +54,9 @@ b) Cada posto de trabalho deve ser preenchido no prazo de três anos após a con
 
 c) Cada posto de trabalho criado através do investimento deve ser mantido na zona em causa durante um período mínimo de cinco anos a contar da data em que a vaga foi preenchida, ou três anos no caso de PME.
 
-10. Os auxílios regionais ao desenvolvimento de redes de banda larga devem preencher as seguintes condições:
+10.
+
+Os auxílios regionais ao desenvolvimento de redes de banda larga devem preencher as seguintes condições:
 
 a) Os auxílios devem ser concedidos apenas em regiões onde não exista uma rede da mesma categoria (de banda larga básica ou NGA), nem seja provável que este tipo de rede venha a ser desenvolvido em condições comerciais no prazo de três anos a contar da data da decisão de conceder o auxílio; e
 
@@ -63,3 +73,7 @@ c) Os auxílios devem ser concedidos com base num processo de seleção competit
 14. O beneficiário do auxílio deve efetuar uma contribuição financeira correspondente a pelo menos 25 % dos custos elegíveis, a partir dos seus recursos próprios ou mediante financiamento externo, que assuma uma forma isenta de qualquer apoio público. Nas regiões ultraperiféricas, um investimento efetuado por uma PME pode receber um auxílio com uma intensidade máxima de auxílio superior a 75 %; em tais situações, o remanescente deve ser fornecido através de uma contribuição financeira do beneficiário do auxílio.
 
 15. Para um investimento inicial ligado a projetos de cooperação territorial europeia abrangidos pelo Regulamento (UE) n.º 1299/2013, a intensidade de auxílio da zona em que o investimento inicial estiver localizado deve aplicar-se a todos os beneficiários que participam no projeto. Se o investimento inicial estiver localizado em duas ou mais zonas assistidas, a intensidade máxima de auxílio deve ser a aplicável na zona assistida em que ocorrer a maior parte dos custos elegíveis forem incorridos. Nas zonas assistidas elegíveis para auxílios nos termos do artigo 107.º, n.º 3, alínea c), do Tratado, a presente disposição apenas deve ser aplicável às grandes empresas se o investimento inicial disser respeito a uma nova atividade económica.
+
+16. O beneficiário deve confirmar que não efetuou uma relocalização para o estabelecimento em que se realizará o investimento inicial para o qual se solicita o auxílio, nos dois anos anteriores ao pedido de auxílio e deve comprometer-se a não fazê-lo por um período de dois anos após a conclusão do investimento inicial para o qual se solicita o auxílio. [**►M2**](http://publications.europa.eu/resource/celex/32020R0972) No que se refere aos compromissos assumidos antes de 31 de dezembro de 2019, qualquer perda de postos de trabalho, na mesma atividade ou numa atividade semelhante num dos estabelecimentos iniciais do beneficiário no EEE, que tenha ocorrido entre 1 de janeiro de 2020 e 30 de junho de 2021, não é considerada transferência na aceção do artigo 2.º, n.º 61-A, do presente regulamento.**◄**
+
+17. No setor das pescas e da aquicultura, não devem ser concedidos auxílios a empresas que tenham cometido alguma das infrações referidas no artigo 10.º, n.º 1, alíneas a) a d), e no artigo 10.º, n.º 3, do Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0026)), nem para as operações referidas no artigo 11.º do mesmo regulamento.

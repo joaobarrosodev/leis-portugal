@@ -1,6 +1,8 @@
 ###### Artigo 1.º — Âmbito de aplicação
 
-1. O presente regulamento deve ser aplicável às seguintes categorias de auxílio:
+1.
+
+O presente regulamento deve ser aplicável às seguintes categorias de auxílio:
 
 a) Auxílios com finalidade regional;
 
@@ -22,13 +24,19 @@ i) Auxílios a infraestruturas de banda larga;
 
 j) Auxílios à cultura e conservação do património;
 
-k) Auxílios a infraestruturas desportivas e recreativas multifuncionais; e
+k) Auxílios a infraestruturas desportivas e recreativas multifuncionais;
 
-l) Auxílios a infraestruturas locais.
+l) Auxílios a infraestruturas locais;
 
-2. O presente regulamento não é aplicável aos seguintes auxílios:
+m) Auxílios a aeroportos regionais; e
 
-a) Regimes ao abrigo das secções 1 (com exceção do artigo 15.º), 2, 3, 4, 7 (com exceção do artigo 44.º) e 10 do capítulo III do presente regulamento, se o orçamento médio anual dos auxílios estatais exceder 150 milhões de EUR, no prazo de seis meses após a sua entrada em vigor. A Comissão pode decidir que o presente regulamento continuará a ser aplicável durante um período mais longo a qualquer destes regimes de auxílio, após ter apreciado o plano de avaliação pertinente notificado pelo Estado-Membro à Comissão, no prazo de 20 dias úteis a contar da entrada em vigor do regime;
+n) Auxílios a portos.
+
+2.
+
+O presente regulamento não é aplicável aos seguintes auxílios:
+
+a) Regimes ao abrigo das secções 1 (com exceção do artigo 15.º), 2, 3, 4, 7 (com exceção do artigo 44.º) e 10 do capítulo III do presente regulamento, se o orçamento médio anual dos auxílios estatais exceder 150 milhões de EUR, no prazo de seis meses após a sua entrada em vigor. A Comissão pode decidir que o presente regulamento continuará a ser aplicável durante um período mais longo a qualquer desses regimes de auxílio, após ter apreciado o plano de avaliação pertinente notificado pelo Estado-Membro à Comissão, no prazo de 20 dias úteis a contar da entrada em vigor do regime. Caso a Comissão já tenha prorrogado a aplicação do presente regulamento para além dos seis meses iniciais no que diz respeito a esses regimes, os Estados-Membros podem decidir prorrogar esses regimes até ao fim do período de aplicação do presente regulamento, desde que o Estado-Membro em causa tenha apresentado um relatório de avaliação em conformidade com o plano de avaliação aprovado pela Comissão. No entanto, os auxílios com finalidade regional concedidos ao abrigo do presente regulamento podem ser prorrogados, por derrogação, até ao final do período de validade dos mapas dos auxílios com finalidade regional pertinentes;
 
 b) Quaisquer alterações aos regimes referidos no artigo 1.º, n.º 2, alínea a), que não sejam alterações que não podem afetar a compatibilidade do regime de auxílio ao abrigo do presente regulamento ou que não podem afetar significativamente o conteúdo do plano de avaliação aprovado;
 
@@ -36,33 +44,39 @@ c) Auxílios às atividades relacionadas com a exportação para países terceir
 
 d) Auxílios subordinados à utilização de produtos nacionais em detrimento de produtos importados.
 
-3. O presente regulamento não é aplicável aos seguintes auxílios:
+3.
 
-a) Auxílios concedidos no setor da pesca e da aquicultura, nos termos do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, que estabelece a organização comum de mercado no setor dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho [([^35])](http://publications.europa.eu/resource/cellar/1291bb4c-fcfe-11e3-831f-01aa75ed71a1.0018.03/DOC_1#ntr35-L_2014187PT.01000101-E0035), com exceção dos auxílios à formação, dos auxílios ao acesso das PME ao financiamento, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME e dos auxílios a trabalhadores desfavorecidos e trabalhadores com deficiência;
+[**►M1**](http://publications.europa.eu/resource/celex/32017R1084) O presente regulamento não é aplicável aos seguintes auxílios:
 
-b) Auxílios concedidos no setor da produção agrícola primária, com exceção da compensação de custos adicionais que não custos de transporte nas regiões ultraperiféricas, tal como previsto no artigo 15.º, n.º 2, alínea b), dos auxílios em matéria de consultoria a favor das PME, dos auxílios ao financiamento de risco, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios à proteção do ambiente, dos auxílios a trabalhadores desfavorecidos e a trabalhadores com deficiência;
+a) Auxílios concedidos no setor da pesca e da aquicultura, nos termos do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0001)), com exceção dos auxílios à formação, dos auxílios ao acesso das PME ao financiamento, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios a trabalhadores desfavorecidos e trabalhadores com deficiência, dos auxílios regionais ao investimento nas regiões ultraperiféricas e dos regimes de auxílio regional ao funcionamento;
 
-c) Auxílios concedidos no setor da transformação e comercialização de produtos agrícolas, nos seguintes casos: i) sempre que o montante do auxílio for fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa; ou ii) sempre que o auxílio for subordinado à condição de ser total ou parcialmente repercutido nos produtores primários;
+b) Auxílios concedidos no setor da produção agrícola primária, com exceção dos auxílios regionais ao investimento nas regiões ultraperiféricas, dos regimes de auxílio regional ao funcionamento, dos auxílios em matéria de consultoria a favor das PME, dos auxílios ao financiamento de risco, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios à proteção do ambiente, dos auxílios à formação e dos auxílios a trabalhadores desfavorecidos e a trabalhadores com deficiência;
 
-i) sempre que o montante do auxílio for fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa; ou
+c) Auxílios concedidos no setor da transformação e comercialização de produtos agrícolas, nos seguintes casos:
+
+i) sempre que o montante do auxílio for fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa;
 
 ii) sempre que o auxílio for subordinado à condição de ser total ou parcialmente repercutido nos produtores primários;
 
-d) Auxílios destinados a facilitar o encerramento de minas de carvão não competitivas, nos termos da Decisão n.º 2010/787 do Conselho;
+d) Auxílios destinados a facilitar o encerramento de minas de carvão não competitivas, nos termos da Decisão 2010/787/UE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0002));
 
-e) Categorias de auxílio com finalidade regional excluídas no artigo 13.º.
+e) As categorias de auxílio com finalidade regional referidas no artigo 13.º.**◄**
 
 Sempre que uma empresa exercer atividades nos setores excluídos, referidos nas alíneas a), b) ou c) do primeiro parágrafo, bem como em setores abrangidos pelo âmbito de aplicação do presente regulamento, este apenas se aplica aos auxílios concedidos a esses últimos setores ou atividades, desde que os Estados-Membros assegurem, através de meios adequados como a separação das atividades ou a distinção dos custos, que as atividades nos setores excluídos não beneficiam dos auxílios concedidos em conformidade com o presente regulamento.
 
-4. O presente regulamento não é aplicável aos seguintes auxílios:
+4.
 
-a) Regimes de auxílio que não excluem expressamente o pagamento de auxílios individuais a favor de empresas sujeitas a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão que declara um auxílio ilegal e incompatível com o mercado interno, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais;
+O presente regulamento não é aplicável aos seguintes auxílios:
+
+a) Regimes de auxílio que não excluem expressamente o pagamento de auxílios individuais a favor de empresas sujeitas a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão que declara um auxílio concedido pelo mesmo Estado-Membro ilegal e incompatível com o mercado interno, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais;
 
 b) Auxílios *ad hoc* a favor de uma empresa, tal como referido na alínea a);
 
-c) Auxílios às empresas em dificuldade, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais.
+c) Auxílios às empresas em dificuldade, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais, dos regimes de auxílio a empresas em fase de arranque e dos regimes de auxílio regional ao funcionamento, desde que esses regimes não tratem as empresas em dificuldade mais favoravelmente do que outras empresas. Contudo, o presente regulamento é aplicável por derrogação a empresas que não se encontravam em dificuldade a 31 de dezembro de 2019, mas que passaram a ser empresas em dificuldade no período compreendido entre 1 de janeiro de 2020 e 30 de junho de 2021.
 
-5. O presente regulamento não é aplicável às medidas de auxílio estatal que, por si próprias, através das modalidades da sua atribuição ou pelo seu método de financiamento, impliquem de uma forma indissociável uma violação do direito da União, nomeadamente:
+5.
+
+O presente regulamento não é aplicável às medidas de auxílio estatal que, por si próprias, através das modalidades da sua atribuição ou pelo seu método de financiamento, impliquem de uma forma indissociável uma violação do direito da União, nomeadamente:
 
 a) Medidas de auxílio em que a concessão do auxílio esteja sujeita à obrigação de o beneficiário ter a sua sede no Estado-Membro pertinente ou estar predominantemente estabelecido nesse Estado-Membro. No entanto, é permitido o requisito de dispor, no momento do pagamento do auxílio, de um estabelecimento ou de uma sucursal no Estado-Membro que concede o auxílio;
 

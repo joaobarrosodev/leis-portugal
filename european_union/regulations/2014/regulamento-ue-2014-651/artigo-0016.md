@@ -2,7 +2,9 @@
 
 1. Os auxílios regionais ao desenvolvimento urbano devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
-2. Os projetos de desenvolvimento urbano devem satisfazer os seguintes critérios:
+2.
+
+Os projetos de desenvolvimento urbano devem satisfazer os seguintes critérios:
 
 a) São implementados mediante fundos de desenvolvimento urbano em zonas assistidas;
 
@@ -12,7 +14,7 @@ c) Apoiam a implementação de uma «estratégia integrada de desenvolvimento ur
 
 3. O investimento total num projeto de desenvolvimento urbano, no âmbito de qualquer medida de auxílio ao desenvolvimento urbano, não deve exceder 20 milhões de EUR.
 
-4. Os custos elegíveis devem ser os custos globais do projeto de desenvolvimento urbano na medida em que sejam conformes com os artigos 65.º e 37.º do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho [([^55])](http://publications.europa.eu/resource/cellar/1291bb4c-fcfe-11e3-831f-01aa75ed71a1.0018.03/DOC_1#ntr55-L_2014187PT.01000101-E0055).
+4. Os custos elegíveis devem ser os custos globais do projeto de desenvolvimento urbano na medida em que sejam conformes com os artigos 65.º e 37.º do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0027)).
 
 5. Os auxílios concedidos por um fundo de desenvolvimento urbano a projetos de desenvolvimento urbano elegíveis podem assumir a forma de instrumentos de capital próprio, quase-capital, empréstimos, garantias, ou uma combinação dos mesmos.
 
@@ -20,7 +22,9 @@ c) Apoiam a implementação de uma «estratégia integrada de desenvolvimento ur
 
 7. Os investidores públicos e privados podem fornecer contribuições pecuniárias ou em espécie ou uma combinação de ambas para a execução de um projeto de desenvolvimento urbano. Uma contribuição em espécie deve ser tida em conta pelo seu valor de mercado, tal como certificado por um perito qualificado independente ou por um organismo oficial autorizado.
 
-8. As medidas de desenvolvimento urbano devem satisfazer as seguintes condições:
+8.
+
+As medidas de desenvolvimento urbano devem satisfazer as seguintes condições:
 
 a) Os gestores de fundos de desenvolvimento urbano devem ser selecionados através de um concurso aberto, transparente e não discriminatório, em conformidade com a legislação da União e nacional aplicável. Em especial, não deve ser exercida qualquer discriminação entre os gestores de fundos de desenvolvimento urbano em razão do seu local de estabelecimento ou da incorporação num determinado Estado-Membro. Os gestores de fundos de desenvolvimento urbano podem ser obrigados a satisfazer critérios predefinidos, objetivamente justificados pela natureza dos investimentos;
 
@@ -34,7 +38,9 @@ e) Os investidores devem ter a possibilidade de ser representados nos órgãos d
 
 f) O fundo de desenvolvimento urbano deve ser estabelecido em conformidade com a legislação aplicável. O Estado-Membro deve prever um processo de devida diligência para assegurar uma estratégia de investimento sólida do ponto de vista comercial, a fim de implementar a medida de auxílio ao desenvolvimento urbano.
 
-9. O fundo de desenvolvimento urbano deve ser gerido numa base comercial e deve assegurar decisões de financiamento orientadas pelo lucro. Considera-se que tal é o caso quando os gestores de fundos de desenvolvimento urbano satisfazem as seguintes condições:
+9.
+
+O fundo de desenvolvimento urbano deve ser gerido numa base comercial e deve assegurar decisões de financiamento orientadas pelo lucro. Considera-se que tal é o caso quando os gestores de fundos de desenvolvimento urbano satisfazem as seguintes condições:
 
 a) Os gestores de fundos de desenvolvimento urbano devem ser obrigados, por lei ou via contratual, a agir com a diligência de um gestor profissional de boa fé e a evitar conflitos de interesses; devem aplicar-se as melhores práticas e uma supervisão regulamentar;
 
@@ -46,7 +52,9 @@ d) Os gestores de fundos de desenvolvimento urbano devem definir uma estratégia
 
 e) Para cada investimento em capital próprio e quase-capital, deve haver uma estratégia de saída clara e realista.
 
-10. Se um fundo de desenvolvimento urbano conceder empréstimos ou garantias para projetos de desenvolvimento urbano, devem ser preenchidas as seguintes condições:
+10.
+
+Se um fundo de desenvolvimento urbano conceder empréstimos ou garantias para projetos de desenvolvimento urbano, devem ser preenchidas as seguintes condições:
 
 a) No caso dos empréstimos, o montante nominal do empréstimo é tido em conta no cálculo do montante máximo de investimento para efeitos do n.º 3 do presente artigo;
 

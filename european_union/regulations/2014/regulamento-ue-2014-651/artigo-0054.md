@@ -4,7 +4,9 @@
 
 2. Os auxílios devem destinar-se a um produto cultural. Para evitar erros manifestos na qualificação de um produto como cultural, cada Estado-Membro deve estabelecer processos efetivos, tais como a seleção das propostas por uma ou mais pessoas encarregues da seleção ou da verificação em função de uma lista predeterminada de critérios culturais.
 
-3. Os auxílios podem assumir as seguintes formas:
+3.
+
+Os auxílios podem assumir as seguintes formas:
 
 a) Auxílios à produção de obras audiovisuais;
 
@@ -12,15 +14,21 @@ b) Auxílios à pré-produção; e
 
 c) Auxílios à distribuição.
 
-4. Se os Estados-Membros sujeitarem a concessão do auxílio a obrigações de territorialização das despesas, os regimes de auxílio à produção de obras audiovisuais podem:
+4.
+
+Se os Estados-Membros sujeitarem a concessão do auxílio a obrigações de territorialização das despesas, os regimes de auxílio à produção de obras audiovisuais podem:
 
 a) Exigir que até 160 % do auxílio concedido à produção de uma determinada obra audiovisual sejam gastos no território do Estado-Membro que concede o auxílio; ou
 
 b) Calcular o auxílio concedido à produção de uma determinada obra audiovisual como uma percentagem das despesas com atividades de produção no Estado-Membro que concede o auxílio, geralmente em caso de regimes de auxílio sob a forma de incentivos fiscais.
 
-Em ambos os casos, se um Estado-Membro exigir um nível mínimo de atividade de produção no território em causa para que os projetos possam beneficiar de um auxílio, esse nível não deve exceder 50 % do orçamento global da produção. Além disso, o máximo de despesas sujeito a requisitos de territorialização das despesas não deve, em qualquer caso, exceder 80 % do orçamento global da produção.
+Em ambos os casos, o máximo de despesas sujeito a obrigações de territorialização das despesas não deve, em qualquer caso, exceder 80 % do orçamento global da produção.
 
-5. Os custos elegíveis devem ser os seguintes:
+Para que os projetos possam beneficiar de um auxílio, um Estado-Membro pode também exigir um nível mínimo de atividade de produção no território em causa, mas esse nível não deve exceder 50 % do orçamento global da produção.
+
+5.
+
+Os custos elegíveis devem ser os seguintes:
 
 a) Para os auxílios à produção: os custos globais de produção de obras audiovisuais, incluindo os custos de melhoramento da acessibilidade para pessoas com deficiência;
 
@@ -30,7 +38,9 @@ c) Para os auxílios à distribuição: os custos de distribuição e promoção
 
 6. A intensidade de auxílio para a produção de obras audiovisuais não deve exceder 50 % dos custos elegíveis.
 
-7. A intensidade de auxílio pode ser aumentada da seguinte forma:
+7.
+
+A intensidade de auxílio pode ser aumentada da seguinte forma:
 
 a) Para 60 % dos custos elegíveis, no caso de produções transfronteiras financiadas por mais de um Estado-Membro e que envolvam produtores de mais de um Estado-Membro;
 

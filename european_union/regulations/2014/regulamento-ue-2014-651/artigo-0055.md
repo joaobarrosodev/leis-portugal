@@ -12,7 +12,9 @@
 
 6. Qualquer concessão ou outro tipo de atribuição a terceiros para construir, modernizar e/ou explorar infraestruturas desportivas ou recreativas multifuncionais deve ser efetuada de modo aberto, transparente e não discriminatório, tendo devidamente em conta as normas aplicáveis aos contratos públicos.
 
-7. Os auxílios podem assumir as seguintes formas:
+7.
+
+Os auxílios podem assumir as seguintes formas:
 
 a) Auxílios ao investimento, nomeadamente os auxílios a favor da construção ou modernização de infraestruturas desportivas e recreativas multifuncionais;
 
@@ -26,4 +28,4 @@ b) Auxílios ao funcionamento a favor de infraestruturas desportivas.
 
 11. No que respeita aos auxílios ao funcionamento a favor de infraestruturas desportivas, o montante de auxílio não deve exceder as perdas operacionais no período relevante. Tal deve ser assegurado *ex ante*, com base em projeções razoáveis, ou através de um mecanismo de recuperação (*claw-back*).
 
-12. No que respeita aos auxílios não superiores a 1 milhão de EUR, o montante máximo do auxílio pode ser fixado, em alternativa ao método referido nos n.^os^ 10 e 11, em 80 % dos custos elegíveis.
+12. No que respeita aos auxílios não superiores a 2 milhões de EUR, o montante máximo do auxílio pode ser fixado em 80 % dos custos elegíveis, em alternativa à aplicação do método referido nos n.^os^ 10 e 11.

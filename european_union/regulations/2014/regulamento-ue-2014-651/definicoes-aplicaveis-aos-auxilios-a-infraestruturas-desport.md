@@ -1,0 +1,3 @@
+### Definições aplicáveis aos auxílios a infraestruturas desportivas e recreativas multifuncionais
+
+143) «Desporto profissional», a prática de desporto como atividade profissional lucrativa ou serviço remunerado, independentemente de ter sido estabelecido um contrato formal de trabalho entre o desportista profissional e a correspondente organização desportiva, se a compensação exceder o custo de participação e constituir uma parte significativa do rendimento do desportista. As despesas de viagem e alojamento para participar no evento desportivo não devem ser consideradas uma compensação para efeitos do presente regulamento.
