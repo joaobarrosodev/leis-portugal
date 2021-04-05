@@ -23,3 +23,5 @@ h) Manutenção do acompanhamento pelas equipas multidisciplinares.
 3 - Em caso de deteção de casos positivos, a entidade responsável pela análise dos resultados comunica a identificação dos visados diretamente ao responsável da direção técnica da estrutura residencial, o mais brevemente possível, de forma a prevenir contágios.
 
 4 - Para efeitos dos n.os 2 e 3, pode haver lugar ao tratamento de dados pessoais na medida do estritamente indispensável.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

@@ -4,13 +4,19 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
+
 #### Secção I — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -39,6 +45,8 @@
 [Artigo 15.º — Tratamento de dados pessoais](artigo-0015.md)
 
 #### Secção II — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
 
 [Artigo 16.º — Encerramento de instalações e estabelecimentos](artigo-0016.md)
 
@@ -99,6 +107,8 @@
 [Artigo 44.º — Cuidados pessoais e estética](artigo-0044.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
 
 [Artigo 45.º — Execução a nível local](artigo-0045.md)
 

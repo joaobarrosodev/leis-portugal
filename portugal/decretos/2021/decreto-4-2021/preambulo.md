@@ -32,4 +32,6 @@ Assim:
 
 Nos termos da alínea g) do artigo 199.º da Constituição, o Governo decreta o seguinte:
 
+> Nota: [Artigo 54.º, Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889) O presente Decreto é revogado, sem prejuízo do disposto na segunda parte do artigo 5.º.
+
 > Nota: [Artigo 2.º, Decreto n.º 5/2021 - Diário da República n.º 60-A/2021, Série I de 2021-03-28](https://diariodarepublica.pt/dr/detalhe/decreto/5-2021-160422311) A vigência do Decreto n.º 4/2021, de 13 de março, na redação dada pelo presente decreto, é prorrogada até às 23:59 h do dia 5 de abril de 2021.

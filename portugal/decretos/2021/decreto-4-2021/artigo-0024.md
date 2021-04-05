@@ -8,4 +8,4 @@
 
 4 - Os estabelecimentos de restauração e similares que pretendam manter a respetiva atividade, total ou parcialmente, para efeitos de confeção destinada a consumo fora do estabelecimento ou entrega no domicílio, diretamente ou através de intermediário, estão dispensados de licença para confeção destinada a consumo fora do estabelecimento ou entrega no domicílio e podem determinar aos seus trabalhadores, desde que com o seu consentimento, a participação nas respetivas atividades, ainda que as mesmas não integrem o objeto dos respetivos contratos de trabalho.
 
-> Nota: [Artigo 45.º, Decreto n.º 7/2021 - Diário da República n.º 74-A/2021, Série I de 2021-04-17](https://diariodarepublica.pt/dr/detalhe/decreto/7-2021-161663896) O presente artigo repristinado pelo artigo 45º do decreto n.º 7/2021, de 16 de abril aplica-se apenas aos seguintes municípios: a) Moura; b) Odemira; c) Portimão; d) Rio Maior.
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

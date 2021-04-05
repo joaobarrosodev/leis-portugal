@@ -13,3 +13,5 @@ d) Trabalhadores de serviços de gestão e manutenção de infraestruturas essen
 2 - As instituições da área da deficiência, com resposta de centro de atividades ocupacionais, sem prejuízo da suspensão das atividades dos mesmos, devem garantir apoio aos responsáveis pelos seus utentes que sejam trabalhadores de serviços considerados essenciais, nos termos identificados no número anterior.
 
 3 - São serviços essenciais, para efeitos do disposto no n.º 1, os definidos na Portaria n.º 25-A/2021, de 29 de janeiro.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

@@ -18,4 +18,6 @@ b) Acesso a medicamentos, designadamente os experimentais, utilizados no âmbito
 
 3 - As determinações referidas nos números anteriores são estabelecidas preferencialmente por acordo ou, na falta deste, unilateralmente mediante justa compensação, nos termos do Decreto-Lei n.º 637/74, de 20 de novembro, na sua redação atual.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto n.º 5/2021 - Diário da República n.º 60-A/2021, Série I de 2021-03-28](https://diariodarepublica.pt/dr/detalhe/decreto/5-2021-160422311), em vigor a partir de 2021-04-01

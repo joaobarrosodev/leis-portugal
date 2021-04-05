@@ -20,4 +20,4 @@ f) O aconselhamento da não concentração de pessoas na via pública e a disper
 
 4 - As forças e serviços de segurança reportam permanentemente ao membro do Governo responsável pela área da administração interna o grau de cumprimento pela população do disposto no presente decreto, com vista a que o Governo possa avaliar a todo o tempo a situação.
 
-> Nota: [Artigo 45.º, Decreto n.º 7/2021 - Diário da República n.º 74-A/2021, Série I de 2021-04-17](https://diariodarepublica.pt/dr/detalhe/decreto/7-2021-161663896) O presente artigo repristinado pelo artigo 45º do decreto n.º 7/2021, de 16 de abril aplica-se apenas aos seguintes municípios: a) Moura; b) Odemira; c) Portimão; d) Rio Maior.
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

@@ -9,3 +9,5 @@ b) Coordena uma estrutura de monitorização do estado de emergência, composta 
 c) Estabelece, conjuntamente com o membro do Governo responsável pela área da saúde, cercas sanitárias, mediante proposta das autoridades de saúde;
 
 d) Estabelece medidas específicas de controlo e fiscalização do disposto no presente decreto, em articulação com outras áreas governativas, quando aplicável em razão da matéria.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

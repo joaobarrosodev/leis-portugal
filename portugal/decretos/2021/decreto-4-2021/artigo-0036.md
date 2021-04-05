@@ -25,3 +25,5 @@ c) As equipas locais de intervenção precoce retomam as respetivas atividades p
 d) Os centros de apoio à vida independente devem manter-se a funcionar, garantindo a prestação presencial dos apoios aos beneficiários por parte dos assistentes pessoais, podendo as equipas técnicas, excecionalmente, realizar, com recurso a meios telemáticos, as atividades compatíveis com os mesmos.
 
 4 - Ficam excecionadas do disposto no n.º 2 as respostas de lar residencial e residência autónoma.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

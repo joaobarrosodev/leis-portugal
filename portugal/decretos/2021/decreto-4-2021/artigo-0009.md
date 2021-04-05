@@ -27,3 +27,5 @@ f) Quem pretenda aceder a locais determinados para este efeito pela DGS.
 2 - A realização de testes de diagnóstico de SARS-CoV-2 referidos no número anterior é determinada pelo responsável máximo do respetivo estabelecimento ou serviço, salvo no caso da alínea d), em que o é por despacho do diretor-geral de Reinserção e Serviços Prisionais, nos termos determinados por orientação da DGS.
 
 3 - Nos casos em que o resultado dos testes efetuados ao abrigo dos números anteriores impossibilite o acesso de um trabalhador ao respetivo local de trabalho, considera-se a falta justificada.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

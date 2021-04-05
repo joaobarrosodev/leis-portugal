@@ -7,3 +7,5 @@
 3 - Os bens destinados à venda a retalho devem exibir o respetivo preço de venda ao público, assegurando-se a sua disponibilização para aquisição sob forma unitária.
 
 4 - Os titulares da exploração de estabelecimentos de comércio por grosso de distribuição alimentar nos quais se realizem vendas a retalho devem adotar, se necessário, medidas para acautelar que as quantidades disponibilizadas a cada consumidor são adequadas e dissuasoras de situações de açambarcamento.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

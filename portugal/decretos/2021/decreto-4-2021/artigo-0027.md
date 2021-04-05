@@ -11,3 +11,5 @@ b) Cobrar, aos consumidores, taxas de entrega superiores às cobradas antes da d
 c) Pagar aos prestadores de serviços que com as mesmas colaboram valores de retribuição do serviço prestado inferiores aos praticados antes da data de aprovação do presente decreto;
 
 d) Conceder aos prestadores de serviços que com as mesmas colaboram menos direitos do que aqueles que lhes eram concedidos antes da data de aprovação do presente decreto.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

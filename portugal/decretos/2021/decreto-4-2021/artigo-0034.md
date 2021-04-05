@@ -17,3 +17,5 @@ a) O direito de entrada dos cidadãos nacionais e dos titulares de autorização
 b) O direito de saída dos cidadãos residentes noutro país.
 
 7 - Para efeitos do presente artigo, os pontos de passagem autorizados na fronteira terrestre são determinados mediante despacho do membro do Governo responsável pela área da administração interna.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

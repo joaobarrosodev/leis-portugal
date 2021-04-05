@@ -17,3 +17,5 @@ a) Recuse a medição de temperatura corporal;
 b) Apresente um resultado superior à normal temperatura corporal, considerando-se como tal uma temperatura corporal igual ou superior a 38 ºC, tal como definida pela Direção-Geral da Saúde (DGS).
 
 7 - Nos casos em que o disposto na alínea b) do número anterior determine a impossibilidade de acesso de um trabalhador ao respetivo local de trabalho, considera-se a falta justificada.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05

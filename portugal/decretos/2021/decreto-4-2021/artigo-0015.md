@@ -15,3 +15,5 @@ d) Quaisquer elementos das Forças Armadas que tenham sido mobilizados para o re
 3 - As pessoas referidas nos números anteriores que acedam ou tratem dados pessoais no âmbito do presente artigo ficam sujeitas a um dever de sigilo ou confidencialidade.
 
 4 - As entidades responsáveis pelos sistemas ou serviços no âmbito dos quais sejam acedidos, geridos ou tratados dados pessoais ao abrigo do presente artigo devem assegurar a implementação de medidas adequadas que salvaguardem o cumprimento dos deveres de sigilo ou de confidencialidade a que se refere o número anterior, devendo igualmente implementar medidas técnicas de segurança em matéria de permissões de acesso aos dados pessoais, autenticação prévia de quem acede aos mesmos e registo eletrónico dos acessos e dos dados acedidos.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto n.º 6/2021 - Diário da República n.º 64-A/2021, Série I de 2021-04-03](https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889), em vigor a partir de 2021-04-05
