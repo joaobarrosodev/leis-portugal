@@ -44,6 +44,8 @@
 
 [Artigo 15.º — Regime transitório](artigo-0015.md)
 
+[Artigo 15.º-A — Norma transitória](artigo-0015-a.md)
+
 [Artigo 16.º — Manutenção de direitos](artigo-0016.md)
 
 [Artigo 17.º — Regulamentação](artigo-0017.md)
