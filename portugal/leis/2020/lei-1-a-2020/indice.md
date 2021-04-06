@@ -28,6 +28,8 @@
 
 [Artigo 6.º-D — Eleição do Presidente da República](artigo-0006-d.md)
 
+[Artigo 6.º-E — Regime processual excecional e transitório](artigo-0006-e.md)
+
 [Artigo 7.º — Prazos e diligências](artigo-0007.md)
 
 [Artigo 7.º-A — Contratação pública](artigo-0007-a.md)

@@ -30,4 +30,6 @@ d) Procedimento do Leilão para a Atribuição de Direitos de Utilização de Fr
 
 > Nota: [Artigo 4.º, Lei n.º 4-B/2021 - Diário da República n.º 21/2021, 1º Suplemento, Série I de 2021-02-01](https://diariodarepublica.pt/dr/detalhe/lei/4-b-2021-156125156) Produz efeitos a 22 de janeiro de 2021, sem prejuízo das diligências judiciais e atos processuais entretanto realizados e praticados.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 13-B/2021 - Diário da República n.º 65/2021, 2º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/lei/13-b-2021-160893638), em vigor a partir de 2021-04-06
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 4-B/2021 - Diário da República n.º 21/2021, 1º Suplemento, Série I de 2021-02-01](https://diariodarepublica.pt/dr/detalhe/lei/4-b-2021-156125156), em vigor a partir de 2021-02-02
