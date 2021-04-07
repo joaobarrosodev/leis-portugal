@@ -22,7 +22,11 @@
 
 [Artigo 10.º — Natureza e montante dos apoios públicos](artigo-0010.md)
 
+[Artigo 10.º-A — Natureza e montante do apoio público em operações referentes ao período de 18 de março a 31 de dezembro de 2020](artigo-0010-a.md)
+
 [Artigo 11.º — Apresentação das candidaturas](artigo-0011.md)
+
+[Artigo 11.º-A — Apresentação das candidaturas referentes ao período de 18 de março a 31 de dezembro de 2020](artigo-0011-a.md)
 
 [Artigo 12.º — Seleção das candidaturas](artigo-0012.md)
 
