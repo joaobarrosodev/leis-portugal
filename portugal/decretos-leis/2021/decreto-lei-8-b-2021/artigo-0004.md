@@ -5,3 +5,7 @@
 2 - Para efeitos do disposto no número anterior, a escola deve providenciar os meios e as condições de segurança que lhes permitam a frequência de atividades letivas em regime presencial, consoante o ano de escolaridade frequentado.
 
 3 - O disposto nos números anteriores aplica-se em todos os ciclos de ensino (pré-escolar, 1.º, 2.º e 3.º ciclos), bem como nas respostas sociais de 1.ª infância (creche, creche familiar e amas), com as devidas adaptações.
+
+4 - Sem prejuízo do apoio previsto no n.º 4 do artigo 9.º do Decreto-Lei n.º 10-A/2020, de 13 de março, os agrupamentos de escolas e escolas não agrupadas da rede pública de ensino tomam as medidas necessárias para a prestação de apoios alimentares a todos os alunos beneficiários do escalão C da ação social escolar e aos alunos que, não sendo beneficiários dos apoios alimentares no âmbito da ação social escolar, necessitem desse apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2021 - Diário da República n.º 67/2021, Série I de 2021-04-07](https://diariodarepublica.pt/dr/detalhe/lei/16-2021-160994172), em vigor a partir de 2021-04-08

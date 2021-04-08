@@ -8,7 +8,15 @@
 
 [Artigo 3.º — Apoio excecional à família](artigo-0003.md)
 
+[Artigo 3.º-A — Acolhimento de filhos ou dependentes a cargo de pessoal docente](artigo-0003-a.md)
+
 [Artigo 4.º — Acompanhamento específico às crianças e jovens em situação de risco ou perigo](artigo-0004.md)
+
+[Artigo 4.º-A — Proibição de anulação de matrícula ou cobrança de juros ou penalidades por falta ou atraso no pagamento das mensalidades](artigo-0004-a.md)
+
+[Artigo 4.º-B — Plano de pagamento](artigo-0004-b.md)
+
+[Artigo 4.º-C — Alteração ao Decreto-Lei n.º 10-A/2020, de 13 de março](artigo-0004-c.md)
 
 [Artigo 5.º — Alteração ao Decreto-Lei n.º 46-A/2020, de 30 de julho](artigo-0005.md)
 
