@@ -39,3 +39,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-20 | Decreto-Lei n.º 6-D/2021 |
 | 2021-02-03 | Decreto-Lei n.º 10-A/2021 |
 | 2021-03-18 | Decreto-Lei n.º 22-A/2021 |
+| 2021-04-08 | Lei n.º 16/2021 |
