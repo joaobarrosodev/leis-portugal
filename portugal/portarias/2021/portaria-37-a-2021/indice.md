@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Produção de efeitos](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
