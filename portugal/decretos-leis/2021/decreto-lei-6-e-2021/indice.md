@@ -12,6 +12,8 @@
 
 [Artigo 3.º — Extensão de medidas extraordinárias de apoio](artigo-0003.md)
 
+[Artigo 3.º-A — Alargamento do âmbito da medida APOIAR + SIMPLES](artigo-0003-a.md)
+
 [Artigo 4.º — Inacumulabilidade de apoios](artigo-0004.md)
 
 ### Capítulo III — Abertura excecional de equipamentos sociais
