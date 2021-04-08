@@ -1,4 +1,4 @@
-### 1. Preparados vitamínicos
+#### 1. Preparados vitamínicos
 
 retinol
 
@@ -24,7 +24,7 @@ succinato ácido de D-alfa-tocoferilo
 
 filoquinona (fitomenadiona)
 
-menaquinona ([^*1^](http://publications.europa.eu/resource/cellar/7a2de785-e605-42f6-90da-cdcc55f84754.0015.02/DOC_1#E0004))
+menaquinona ([^*1^](http://publications.europa.eu/resource/cellar/4beba1c5-9c67-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0004))
 
 cloridrato de tiamina
 

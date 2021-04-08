@@ -1,4 +1,4 @@
-### 2. Substâncias minerais
+#### 2. Substâncias minerais
 
 carbonato de cálcio
 
@@ -140,7 +140,7 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
-levedura enriquecida em selénio ([^*2^](http://publications.europa.eu/resource/cellar/7a2de785-e605-42f6-90da-cdcc55f84754.0015.02/DOC_1#E0005))
+levedura enriquecida em selénio ([^*2^](http://publications.europa.eu/resource/cellar/4beba1c5-9c67-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0005))
 
 selenato de sódio
 
