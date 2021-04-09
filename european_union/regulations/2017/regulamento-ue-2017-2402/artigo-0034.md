@@ -1,0 +1,5 @@
+###### Artigo 34.º — Sanções penais
+
+1. Os Estados-Membros podem decidir não estabelecer um regime de sanções administrativas ou medidas corretivas para infrações que estejam sujeitas a sanções penais nos termos do seu direito nacional.
+
+2. Caso os Estados-Membros tenham decidido, nos termos do n.º 1 do presente artigo, estabelecer sanções penais pelas infrações a que se refere ao artigo 32.º, n.º 1, asseguram a existência de medidas adequadas para que as autoridades competentes disponham de todos os poderes necessários para assegurar a ligação com as autoridades judiciais, as autoridades competentes para o exercício da ação penal ou as autoridades de justiça penal na sua jurisdição, a fim de receberem informações específicas relacionadas com as investigações ou processos penais instaurados pelas infrações a que se refere o artigo 32.º, n.º 1, e fornecerem essas mesmas informações a outras autoridades competentes bem como à ESMA, à EBA e à EIOPA em cumprimento da sua obrigação de cooperação para efeitos do presente regulamento.
