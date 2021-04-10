@@ -18,9 +18,11 @@ c) As entidades promotoras tivessem comunicado por escrito ao agente cultural a 
 
 6 - Nos casos referidos no número anterior, as entidades adjudicantes referidas no n.º 1 devem iniciar ou concluir os procedimentos de aprovação da despesa e de formação de contratos públicos necessários à celebração efetiva do contrato e à realização dos pagamentos a que haja lugar, quer nos casos de cancelamento quer nos casos de reagendamento, podendo, quer no caso de procedimentos a iniciar quer no caso de procedimentos já iniciados, adotar as normas previstas nos artigos 2.º e 4.º do Decreto-Lei n.º 10-A/2020, de 13 de março, com as necessárias adaptações.
 
-7 - Caso a data inicial do espetáculo ocorra até ao termo do prazo previsto no n.º 1 do artigo 2.º, deve a entidade promotora informar o agente cultural, com pelo menos 30 dias de antecedência, se pretende manter a data inicial.
+7 - A entidade promotora deve informar o agente cultural, com pelo menos 30 dias de antecedência, se pretende manter a data inicial.
 
 8 - O disposto no presente artigo aplica-se, igualmente, com as necessárias adaptações, a eventos que se repetem anualmente, relativamente aos quais não tenha sido possível, seja porque razão for, iniciar o procedimento de formação do respetivo contrato.8 - O disposto no presente artigo aplica-se, igualmente, com as necessárias adaptações, a eventos que se repetem anualmente, relativamente aos quais não tenha sido possível, seja porque razão for, iniciar o procedimento de formação do respetivo contrato.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26-A/2021 - Diário da República n.º 65/2021, 3º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2021-160923378), em vigor a partir de 2021-04-10, produz efeitos a partir de 2021-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/19-2020-134762426), em vigor a partir de 2020-05-30
 

@@ -1,4 +1,4 @@
-###### Artigo 5.º-A — Festivais e espetáculos de natureza análoga
+###### Artigo 5.º-A — Festivais e espetáculos de natureza análoga no ano de 2020
 
 1 - É proibida, até 30 de setembro de 2020, a realização ao vivo em recintos cobertos ou ao ar livre de festivais e espetáculos de natureza análoga declarados como tais no ato de comunicação feito nos termos do Decreto-Lei n.º 90/2019, de 5 de junho.
 
@@ -39,5 +39,9 @@ e) O local, físico ou eletrónico, o modo e o prazo de reembolso do vale não u
 10 - Quando, nos termos da alínea c) do n.º 5, o valor do bilhete de ingresso para outro evento realizado pelo mesmo promotor seja superior ao valor do vale, este poderá ser utilizado como princípio de pagamento de bilhetes de ingresso de valor superior, para outros eventos realizados pelo mesmo promotor.
 
 11 - Quando, nos termos da alínea c) do n.º 5, o valor do bilhete de ingresso para outro evento realizado pelo mesmo promotor seja inferior ao valor do vale, o remanescente pode ser utilizado para aquisição de bilhetes de ingresso para outros eventos do mesmo promotor.
+
+> Nota: [Artigo 10.º, Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968) A proibição consagrada no n.º 1 do presente artigo é prorrogada até 31 de dezembro de 2020.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26-A/2021 - Diário da República n.º 65/2021, 3º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2021-160923378), em vigor a partir de 2021-04-10, produz efeitos a partir de 2021-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 19/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/19-2020-134762426), em vigor a partir de 2020-05-30

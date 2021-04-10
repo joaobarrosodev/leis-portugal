@@ -16,7 +16,11 @@
 
 [Artigo 5.º — Cancelamento de espetáculos](artigo-0005.md)
 
-[Artigo 5.º-A — Festivais e espetáculos de natureza análoga](artigo-0005-a.md)
+[Artigo 5.º-A — Festivais e espetáculos de natureza análoga no ano de 2020](artigo-0005-a.md)
+
+[Artigo 5.º-B — Festivais e espetáculos de natureza análoga no ano de 2021](artigo-0005-b.md)
+
+[Artigo 5.º-C — Casos especiais de reagendamento de espetáculos, festivais e espetáculos de natureza análoga](artigo-0005-c.md)
 
 [Artigo 6.º — Substituição bilhetes de ingresso](artigo-0006.md)
 
@@ -36,6 +40,6 @@
 
 [Artigo 13.º — Direito transitório formal](artigo-0013.md)
 
-[Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
+[Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
 [Assinatura](assinatura.md)

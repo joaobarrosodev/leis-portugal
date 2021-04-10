@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-11 | Declaração de Retificação n.º 18/2020 e mais 1 ato |
 | 2020-05-30 | Lei n.º 19/2020 |
 | 2021-01-16 | Decreto-Lei n.º 6-E/2021 |
+| 2021-04-10 | Decreto-Lei n.º 26-A/2021 |
