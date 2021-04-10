@@ -1,4 +1,4 @@
-### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/bc7443b4-8ecc-11ea-812f-01aa75ed71a1.0015.03/DOC_1#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
+### Países beneficiários ([^8^](http://publications.europa.eu/resource/cellar/d5dbca66-a752-11eb-9585-01aa75ed71a1.0019.02/DOC_1#E0010))do regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b)
 
 | Coluna A | : | Código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -29,4 +29,6 @@
 | PK | Paquistão |
 | [▼M14](http://publications.europa.eu/resource/celex/32018R0148) ————— |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32021R0576) |  |
+| UZ | República do Usbequistão |
 | [▼M3](http://publications.europa.eu/resource/celex/32014R0001) |  |
