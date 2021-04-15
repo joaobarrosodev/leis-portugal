@@ -32,7 +32,7 @@ b) Ao aluno, quando maior.
 
 8 - Em situações excecionais previstas na lei, o membro do Governo responsável pela área da educação pode autorizar, a requerimento do encarregado da educação, a antecipação ou o adiamento da matrícula no 1.º ano do 1.º ciclo do ensino básico.
 
-9 - O requerimento referido no número anterior é apresentado, consoante o caso, no estabelecimento de educação e de ensino frequentado pela criança ou no estabelecimento de educação e de ensino que pretende frequentar, preferencialmente por correio eletrónico, até 15 de maio do ano escolar imediatamente anterior ao pretendido para a antecipação ou adiamento da matrícula, dirigido ao respetivo diretor, acompanhado por proposta da equipa multidisciplinar de apoio à educação inclusiva.
+9 - O requerimento referido no número anterior é apresentado, consoante o caso, no estabelecimento de educação ou de ensino frequentado pela criança ou no estabelecimento de educação ou de ensino que pretende frequentar, preferencialmente por correio eletrónico, até ao último dia para requerer a matrícula do ano escolar imediatamente anterior ao pretendido para a antecipação ou adiamento da matrícula, dirigido ao respetivo diretor, acompanhado por proposta da equipa multidisciplinar de apoio à educação inclusiva.
 
 10 - O aluno maior de 16 anos considera-se matriculado se estiver inscrito e a frequentar com assiduidade um curso, em regime parcial, por sistema modular ou por disciplina, e tenha autorização comprovada do encarregado de educação para o efeito.
 
@@ -45,5 +45,7 @@ b) Ao ensino presencial para a itinerância.
 12 - À matrícula no ensino recorrente, de nível secundário, aplica-se o disposto no artigo 9.º da Portaria n.º 242/2012, de 10 de agosto.
 
 13 - A matrícula noutras ofertas educativas ou formativas obedece ao disposto no presente despacho normativo, sem prejuízo do previsto em disposições legais que lhes sejam especificamente aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 10-B/2021 - Diário da República n.º 72/2021, 2º Suplemento, Série II de 2021-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-b-2021-161433525), em vigor a partir de 2021-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.

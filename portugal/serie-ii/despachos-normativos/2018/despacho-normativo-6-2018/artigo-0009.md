@@ -1,6 +1,6 @@
-###### Artigo 9.º — Renovação de matrícula com transferência de estabelecimento ou transição de ciclo
+###### Artigo 9.º — Renovação de matrícula com transição de ciclo, alteração de estabelecimento, de encarregado de educação, de curso ou de percurso formativo ou dependente de escolha de disciplinas
 
-1 - A renovação de matrícula para cada início de ciclo e a renovação de matrícula que implique transferência de estabelecimento de educação e de ensino devem ser efetuadas nos termos dos n.ºs 1 a 5 do artigo 7.º e no prazo previsto no n.º 3 do artigo 8.º, sem prejuízo do disposto no número seguinte.
+1 - A renovação de matrícula para cada início de ciclo e a renovação de matrícula que implique transferência de estabelecimento de educação ou de ensino, alteração de encarregado de educação, de curso ou de percurso formativo ou que dependa de escolha de disciplinas devem ser efetuadas nos termos dos n.ºs 1 a 5 do artigo 7.º e dentro dos prazos fixados no despacho que define o calendário de matrículas e renovações mencionado no artigo 6.º
 
 2 - Quando a renovação de matrícula implicar a transferência de estabelecimento de educação e de ensino, o estabelecimento de educação e de ensino frequentado no ano anterior procede à validação do pedido de transferência, no prazo de dois dias úteis, na aplicação informática referida no n.º 1 do artigo 7.º, a fim de ser tramitado pelo estabelecimento de educação e de ensino pretendido, de acordo com a indicação das preferências.
 
@@ -29,5 +29,7 @@ c) A identificação da entidade e o número relativo ao subsistema de saúde, s
 d) O NISS das crianças e alunos beneficiários da prestação social de abono de família que seja pago pela segurança social;
 
 e) Os dados relativos à composição do agregado familiar por último validados pela Autoridade Tributária, nos casos em que a matrícula se processa ao abrigo do previsto na subalínea iv) da alínea a) do n.º 1 do artigo 2.º ou que se pretendam mobilizar como critérios de seriação as prioridades 3.ª do n.º 2 do artigo 10.º, 3.ª do n.º 1 do artigo 11.º e a 2.ª do n.º 1 do artigo 12.º
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 10-B/2021 - Diário da República n.º 72/2021, 2º Suplemento, Série II de 2021-04-14](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/10-b-2021-161433525), em vigor a partir de 2021-04-15.
 
 > Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.

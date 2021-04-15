@@ -22,7 +22,7 @@
 
 [Artigo 8.º — Renovação de matrícula](artigo-0008.md)
 
-[Artigo 9.º — Renovação de matrícula com transferência de estabelecimento ou transição de ciclo](artigo-0009.md)
+[Artigo 9.º — Renovação de matrícula com transição de ciclo, alteração de estabelecimento, de encarregado de educação, de curso ou de percurso formativo ou dependente de escolha de disciplinas](artigo-0009.md)
 
 ## III - Prioridades na matrícula ou renovação de matrícula
 
