@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria define os requisitos para a instrução dos pedidos e procedimentos relativos à concessão de autorizações para o exercício das atividades relacionadas com o cultivo, fabrico, comércio por grosso, transporte, circulação, importação e exportação de medicamentos, preparações e substâncias à base da planta da canábis para fins medicinais, médico-veterinários e de investigação científica, bem como de autorizações para o exercício da atividade de cultivo da planta da canábis para outros fins, designadamente industriais, bem como as medidas de segurança a adotar.
