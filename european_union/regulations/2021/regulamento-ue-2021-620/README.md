@@ -1,0 +1,16 @@
+# Regulamento de Execução (UE) 2021/620 da Comissão de 15 de abril de 2021
+
+Regulamento de Execução (UE) 2021/620 da Comissão de 15 de abril de 2021 que estabelece regras de execução do Regulamento
+
+- Identificador: `eu:celex:32021R0620:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02021R0620-20261101)
+- Registo no leis-portugal: `data/european_union/regulations/2021/regulamento-ue-2021-620.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-04-16 | Regulamento de Execução (UE) 2021/620 da Comissão de 15 de abril de 2021 |
