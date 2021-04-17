@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-09-06 | Decreto-Lei n.º 115/2013 |
 | 2016-09-14 | Decreto-Lei n.º 63/2016 |
 | 2018-08-17 | Decreto-Lei n.º 65/2018 |
+| 2021-04-17 | Decreto-Lei n.º 27/2021 |

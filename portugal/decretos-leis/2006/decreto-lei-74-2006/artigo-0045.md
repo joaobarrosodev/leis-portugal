@@ -20,7 +20,7 @@ h) Podem creditar experiência profissional devidamente comprovada, até ao limi
 
 2 - O conjunto dos créditos atribuídos ao abrigo das alíneas d) a h) do número anterior não pode exceder dois terços do total dos créditos do ciclo de estudos.
 
-3 - Nos ciclos de estudos conducentes aos graus de mestre e de doutor, os limites à creditação fixados pelos números anteriores referem-se, respetivamente, ao curso de mestrado mencionado na alínea a) do n.º 1 do artigo 20.º e ao curso de doutoramento mencionado no n.º 3 do artigo 31.º
+3 -(Revogado).
 
 4 - São nulas as creditações:
 
@@ -29,6 +29,8 @@ a) Realizadas ao abrigo das alíneas a) e d) do n.º 1 quando as instituições 
 b) Que excedam os limites fixados nos n.os 1 e 2.
 
 5 - A atribuição de créditos ao abrigo das alíneas g) e h) do n.º 1 pode ser total ou parcialmente condicionada à realização de procedimentos de avaliação de conhecimentos específicos.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 27/2021 - Diário da República n.º 74/2021, Série I de 2021-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), em vigor a partir de 2021-04-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), em vigor a partir de 2018-08-17
 
