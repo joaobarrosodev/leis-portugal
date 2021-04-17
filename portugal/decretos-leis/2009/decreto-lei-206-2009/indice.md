@@ -53,3 +53,5 @@
 [Artigo 19.º — Depósito legal](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

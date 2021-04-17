@@ -15,3 +15,7 @@ b) Em caso de empate.
 5 - Das reuniões do júri são lavradas actas, devendo ser claramente exposta a fundamentação dos votos emitidos por cada um dos seus membros.
 
 6 - As reuniões do júri anteriores às provas podem ser realizadas por teleconferência e, sempre que entenda necessário, o júri pode solicitar ao candidato a apresentação de outros trabalhos mencionados no currículo.
+
+7 - Nas provas públicas a que se refere o artigo 14.º, o presidente do júri pode autorizar a participação de vogais por teleconferência em qualquer número, bem como do candidato, desde que haja condições técnicas para a sua plena participação nos trabalhos.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 27/2021 - Diário da República n.º 74/2021, Série I de 2021-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2021-161518656), em vigor a partir de 2021-04-17
