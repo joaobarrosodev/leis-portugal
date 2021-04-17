@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-11-05 | Decreto-Lei n.º 71/2016 |
 | 2018-01-01 | Decreto-Lei n.º 152-D/2017 |
 | 2021-01-01 | Lei n.º 75-B/2020 e mais 1 ato |
+| 2021-04-17 | Declaração de Retificação n.º 14/2021 e mais 1 ato |
