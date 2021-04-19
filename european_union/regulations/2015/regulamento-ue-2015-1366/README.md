@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-08-08 | Regulamento Delegado (UE) 2015/1366 da Comissão, de 11 de maio de 2015 |
+| 2021-04-19 | REGULAMENTO DELEGADO (UE) 2021/580 |
