@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-04-18 | REGULAMENTO (UE) 2019/518 |
 | 2019-12-15 | leis-portugal (ato por identificar) |
 | 2020-04-19 | leis-portugal (ato por identificar) |
+| 2021-04-19 | leis-portugal (ato por identificar) |
