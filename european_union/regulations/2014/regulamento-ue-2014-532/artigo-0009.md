@@ -1,10 +1,16 @@
-###### Artigo 9.º — Critérios para a aplicação de correções financeiras de taxa fixa ou extrapoladas e critérios para determinar o nível de correção financeira
+###### Artigo 9.º
+
+Critérios para a aplicação de correções financeiras de taxa fixa ou extrapoladas e critérios para determinar o nível de correção financeira
+
+[Artigo 55.º, n.º 4, do Regulamento (UE) n.º 223/2014]
 
 1. Serão aplicadas correções financeiras à totalidade ou parte de um programa operacional nos casos em que a Comissão identifique uma ou várias falhas graves no bom funcionamento dos sistemas de gestão e controlo.
 
 Em derrogação do primeiro parágrafo, serão aplicadas correções financeiras extrapoladas para a totalidade ou parte de um programa operacional sempre que a Comissão detete irregularidades sistémicas numa amostra representativa de operações que permitam uma quantificação mais exata do risco para o orçamento da União. Nesse caso, os resultados da análise da amostra representativa devem ser extrapolados para o resto da população a partir da qual a amostra foi recolhida para efeitos da determinação da correção financeira.
 
-2. A taxa fixa de correção financeira será determinada tendo em conta os seguintes elementos:
+2.
+
+A taxa fixa de correção financeira será determinada tendo em conta os seguintes elementos:
 
 a) A importância relativa da falha grave ou das falhas graves no conjunto do sistema de gestão e controlo;
 
@@ -12,7 +18,9 @@ b) A frequência e importância da falha grave ou das falhas graves;
 
 c) O grau de risco de perda para o orçamento da União.
 
-3. Tendo em conta estes elementos, o nível de correção financeira é fixado do seguinte modo:
+3.
+
+Tendo em conta estes elementos, o nível de correção financeira é fixado do seguinte modo:
 
 a) Se a falha grave ou as falhas graves no sistema de gestão e controlo forem tão importantes, frequentes ou generalizadas que representem uma falha completa do sistema, que coloque em risco a legalidade e regularidade de todas as despesas abrangidas, é aplicada uma taxa fixa de 100 %;
 

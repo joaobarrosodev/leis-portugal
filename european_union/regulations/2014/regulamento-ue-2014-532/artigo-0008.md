@@ -1,4 +1,8 @@
-###### Artigo 8.º — Critérios para determinar falhas graves no bom funcionamento dos sistemas de gestão e controlo
+###### Artigo 8.º
+
+Critérios para determinar falhas graves no bom funcionamento dos sistemas de gestão e controlo
+
+[Artigo 55.º, n.º 4, do Regulamento (UE) n.º 223/2014]
 
 1. A Comissão deve basear a sua avaliação do bom funcionamento dos sistemas de gestão e controlo nos resultados de todas as auditorias aos sistemas disponíveis, incluindo os testes de controlos, e das auditorias às operações.
 

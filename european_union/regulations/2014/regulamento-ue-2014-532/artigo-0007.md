@@ -1,4 +1,8 @@
-###### Artigo 7.º — Auditorias às contas
+###### Artigo 7.º
+
+Auditorias às contas
+
+[Artigo 34.º, n.º 7, do Regulamento (UE) n.º 223/2014]
 
 1. As auditorias às contas referidas no artigo 49.º, n.º 1, do Regulamento (UE) n.º 223/2014, serão efetuadas pela autoridade de auditoria para cada exercício contabilístico.
 
@@ -8,7 +12,9 @@
 
 4. A auditoria ao sistema incluirá a verificação da fiabilidade do sistema contabilístico da autoridade de certificação e, com base numa amostragem, da exatidão da despesa dos montantes retirados e dos montantes recuperados, registados no sistema contabilístico da autoridade de certificação.
 
-5. Para efeitos do parecer de auditoria, e para concluir que as contas são verdadeiras e fiéis, a autoridade de auditoria deve verificar que todos os elementos exigidos pelo artigo 49.º do Regulamento (UE) n.º 223/2014 estão corretamente incluídos nas contas e correspondem aos registos contabilísticos de apoio conservados por todas os organismos ou autoridades competentes e beneficiários durante os trabalhos de auditoria realizados pela autoridade de auditoria. A autoridade de auditoria deve, em especial, com base nas contas a ser fornecidas pela autoridade de certificação, verificar se:
+5.
+
+Para efeitos do parecer de auditoria, e para concluir que as contas são verdadeiras e fiéis, a autoridade de auditoria deve verificar que todos os elementos exigidos pelo artigo 49.º do Regulamento (UE) n.º 223/2014 estão corretamente incluídos nas contas e correspondem aos registos contabilísticos de apoio conservados por todas os organismos ou autoridades competentes e beneficiários durante os trabalhos de auditoria realizados pela autoridade de auditoria. A autoridade de auditoria deve, em especial, com base nas contas a ser fornecidas pela autoridade de certificação, verificar se:
 
 a) O montante total das despesas públicas elegíveis declaradas em conformidade com o artigo 49.º, n.º 1, alínea a), do Regulamento (UE) n.º 223/2014, concorda com a despesa e a contribuição pública correspondente incluídas nos pedidos de pagamento apresentados à Comissão para o exercício relevante e, caso haja diferenças, se foram fornecidas explicações adequadas nas contas para os montantes reconciliados;
 

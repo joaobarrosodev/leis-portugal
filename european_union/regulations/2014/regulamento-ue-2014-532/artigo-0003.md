@@ -1,6 +1,12 @@
-###### Artigo 3.º — Requisitos mínimos detalhados para o registo da auditoria
+###### Artigo 3.º
 
-1. Os requisitos mínimos detalhados para o registo da auditoria relativamente aos registos contabilísticos e aos documentos comprovativos a conservar são os seguintes:
+Requisitos mínimos detalhados para o registo da auditoria
+
+[Artigo 32.º, n.º 9, do Regulamento (UE) n.º 223/2014]
+
+1.
+
+Os requisitos mínimos detalhados para o registo da auditoria relativamente aos registos contabilísticos e aos documentos comprovativos a conservar são os seguintes:
 
 a) O registo da auditoria deve permitir a verificação da aplicação dos critérios de seleção definidos no programa operacional para a distribuição de alimentos e/ou assistência material (PO I) ou pelo comité de acompanhamento para o PO II;
 

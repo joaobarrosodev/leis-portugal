@@ -1,8 +1,14 @@
-###### Artigo 5.º — Auditoria às operações
+###### Artigo 5.º
+
+Auditoria às operações
+
+[Artigo 34.º, n.º 7, do Regulamento (UE) n.º 223/2014]
 
 1. As auditorias às operações devem ser efetuadas para cada exercício contabilístico com base numa amostra de operações selecionadas por um método estabelecido ou aprovado pela autoridade de auditoria, em conformidade com o artigo 6.º do presente regulamento.
 
-2. As auditorias às operações devem ser efetuadas com base nos documentos comprovativos que constituem o registo da auditoria e devem verificar a legalidade e a regularidade das despesas declaradas à Comissão, incluindo os seguintes aspetos:
+2.
+
+As auditorias às operações devem ser efetuadas com base nos documentos comprovativos que constituem o registo da auditoria e devem verificar a legalidade e a regularidade das despesas declaradas à Comissão, incluindo os seguintes aspetos:
 
 a) A operação foi selecionada em conformidade com os critérios de seleção definidos para o programa operacional, não estava materialmente concluída nem totalmente executada antes de o beneficiário ter apresentado o pedido de financiamento ao abrigo do programa operacional, foi realizada em conformidade com a decisão de aprovação e satisfazia todas as condições aplicáveis no momento da auditoria relativamente à sua funcionalidade, utilização e objetivos a atingir;
 

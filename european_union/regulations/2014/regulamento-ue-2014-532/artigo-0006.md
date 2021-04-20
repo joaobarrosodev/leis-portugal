@@ -1,4 +1,8 @@
-###### Artigo 6.º — Metodologia aplicável à seleção da amostra de operações
+###### Artigo 6.º
+
+Metodologia aplicável à seleção da amostra de operações
+
+[Artigo 34.º, n.º 7, do Regulamento (UE) n.º 223/2014]
 
 1. A autoridade de auditoria deve estabelecer o método para a seleção da amostra («método de amostragem») em conformidade com os requisitos estabelecidos no presente artigo, tendo em conta as normas de auditoria internacionalmente aceites INTOSAI, IFAC ou IIA.
 
@@ -6,7 +10,9 @@
 
 3. As amostras devem ser representativas da população a partir da qual são selecionadas, para permitir à autoridade de auditoria formular um parecer de auditoria válido em conformidade com o artigo 34.º, n.º 5, alínea a), do Regulamento (UE) n.º 223/2014. Essa população deve compreender as despesas de um programa operacional incluídas nos pedidos de pagamento apresentados à Comissão, em conformidade com o disposto no artigo 41.º do Regulamento (UE) n.º 223/2014, para um determinado exercício contabilístico. A amostra pode ser selecionada durante ou depois do exercício contabilístico.
 
-4. Para efeitos de aplicação do artigo 34.º, n.º 1, do Regulamento (UE) n.º 223/2014, um método de amostragem é estatístico quando assegura:
+4.
+
+Para efeitos de aplicação do artigo 34.º, n.º 1, do Regulamento (UE) n.º 223/2014, um método de amostragem é estatístico quando assegura:
 
 i) Uma seleção aleatória dos itens da amostra;
 
