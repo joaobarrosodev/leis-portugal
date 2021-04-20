@@ -8,19 +8,27 @@
 
 4 - Para os docentes candidatos ao concurso interno de provimento são critérios de prioridade, não cumulativos, por ordem decrescente:
 
-a) Ser titular de quadro de escola com vínculo definitivo;
+a) Ser titular de quadro de escola com vínculo definitivo e pretender mudar para outro quadro de escola;
 
-b) Ser titular de quadro de escola com vínculo provisório;
+b) Ser titular de quadro de escola com vínculo provisório e pretender mudar para outro quadro de escola;
 
-c) Ser titular de quadro de zona pedagógica de Portugal Continental ou da Região Autónoma da Madeira com vínculo definitivo;
+c) Ser titular de quadro de escola com vínculo definitivo e pretender mudar para quadro de ilha;
 
-d) Ser titular de quadro de zona pedagógica de Portugal Continental ou da Região Autónoma da Madeira com vínculo provisório;
+d) Ser titular de quadro de escola com vínculo provisório e pretender mudar para quadro de ilha;
 
 e) [Revogada.]
 
-f) Ser titular de quadro de escola com vínculo definitivo que pretende mudar de grupo de recrutamento para o qual também possui habilitação profissional.
+f) Ser titular de quadro de escola com vínculo definitivo que pretende mudar de grupo de recrutamento para o qual também possui habilitação profissional;
 
-5 - Para os docentes candidatos ao procedimento concursal externo de provimento são critérios de prioridade, não cumulativos, por ordem decrescente:
+g) Ser titular de quadro de ilha ou de quadro de zona pedagógica de Portugal continental ou da Região Autónoma da Madeira, com vínculo definitivo que pretende mudar para o quadro de escola;
+
+h) Ser titular de quadro de ilha ou de quadro de zona pedagógica de Portugal continental ou da Região Autónoma da Madeira, com vínculo provisório que pretende mudar para quadro de escola;
+
+i) Ser titular de quadro de ilha que pretende mudar para outro quadro de ilha no mesmo grupo de recrutamento;
+
+j) Ser titular de quadro de ilha que pretende mudar para outro quadro de ilha noutro grupo de recrutamento para o qual também possui habilitação profissional.
+
+5 - Para os docentes candidatos ao procedimento concursal externo de provimento em quadro de escola são critérios de prioridade, não cumulativos, por ordem decrescente:
 
 a) Candidatos com habilitação profissional;
 
@@ -28,19 +36,27 @@ b) [Revogada.]
 
 c) Candidatos com habilitação própria.
 
-6 - Na ordenação dos candidatos a que se refere a alínea a) do número anterior, tem-se ainda em conta a seguinte ordem de prioridades:
+6 - Na ordenação dos candidatos a que se refere a alínea a) do número anterior, tem-se ainda em consideração a ordem de prioridades seguinte:
 
-a) Ter sido bolseiro da Região Autónoma dos Açores durante pelo menos um dos anos letivos do curso que lhe confere habilitação profissional para a docência, ou ter prestado pelo menos três anos de serviço docente como docente profissionalizado no respetivo grupo e ou nível de docência em escola da rede pública ou particular, cooperativa ou solidária da Região Autónoma dos Açores, ou ter realizado estágio profissionalizante, mesmo quando este não seja remunerado, em escola da rede pública, particular, cooperativa e solidária da Região Autónoma dos Açores;
+a) Ter sido bolseiro da Região Autónoma dos Açores durante, pelo menos, um dos anos letivos do curso que lhe confere habilitação profissional para a docência, ou ter prestado, pelo menos, três anos de serviço docente como docente profissionalizado em escola da rede pública ou particular, cooperativa ou solidária da Região Autónoma dos Açores, ou ter realizado estágio profissionalizante, mesmo quando este não seja remunerado, em escola da rede pública, particular, cooperativa e solidária da Região Autónoma dos Açores;
 
 b) Ser detentor de habilitação profissional não incluído na alínea anterior.
 
-7 - Para os candidatos ao procedimento concursal para contratação a termo resolutivo são critérios de prioridade, não cumulativos, por ordem decrescente:
+7 - Para os docentes candidatos ao procedimento concursal externo de provimento em quadro de ilha são critérios de prioridade, não cumulativos, por ordem decrescente:
+
+a) Ter prestado, pelo menos, 1095 dias de serviço nos quatro anos escolares imediatamente anteriores em estabelecimentos de educação ou ensino da rede pública da administração educativa regional, com qualificação profissional;
+
+b) Ter prestado, pelo menos, 1460 dias de serviço em estabelecimentos de educação ou ensino da rede pública da administração educativa regional, com qualificação profissional;
+
+c) Ser detentor de habilitação profissional não incluído nas alíneas anteriores.
+
+8 - Para os candidatos ao procedimento concursal para contratação a termo resolutivo são critérios de prioridade, não cumulativos, por ordem decrescente:
 
 a) [Revogada.]
 
 b) [Revogada.]
 
-c) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea a) do número anterior;
+c) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea a) do n.º 6;
 
 d) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea b) do número anterior;
 
@@ -48,7 +64,9 @@ e) Candidatos com habilitação profissional;
 
 f) Candidatos com habilitação própria.
 
-8 - [Revogado.]
+9 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2021/A - Diário da República n.º 75/2021, Série I de 2021-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2021-161587773), em vigor a partir de 2021-04-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12
 

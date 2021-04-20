@@ -24,6 +24,10 @@
 
 [Artigo 4.º — Quadros de escola](anexo/artigo-0004.md)
 
+[Artigo 4.º-A — Quadros de ilha](anexo/artigo-0004-a.md)
+
+[Artigo 4.º-B — Contratos a termo resolutivo](anexo/artigo-0004-b.md)
+
 ### Capítulo II — Procedimento concursal
 
 #### Secção I — Parte geral

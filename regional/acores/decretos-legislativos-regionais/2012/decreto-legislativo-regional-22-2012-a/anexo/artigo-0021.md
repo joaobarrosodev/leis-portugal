@@ -2,7 +2,11 @@
 
 1 - Os docentes dos quadros de escola que pretendam beneficiar de deslocação por um ano têm de fazer a necessária candidatura ao procedimento interno de afetação.
 
-2 - Na ordenação dos candidatos ter-se-á em conta a seguinte ordem de prioridades, sem prejuízo do disposto no artigo 10.º do presente Regulamento no que se refere à graduação profissional:
+2 - Os docentes dos quadros de ilha devem apresentar candidatura anual ao procedimento interno de afetação para todas as escolas de uma ilha, indicando a respetiva ordem de prioridades de colocação, sob pena de ficarem sujeitos à alocação em qualquer unidade orgânica desse quadro de ilha onde remanesça vaga.
+
+3 - (Revogado.)
+
+4 - Na ordenação dos candidatos ter-se-á em conta a seguinte ordem de prioridades, sem prejuízo do disposto no artigo 10.º do presente Regulamento no que se refere à graduação profissional:
 
 a) Sejam portadores de doença incapacitante, nos termos de despacho a aprovar pelo membro do Governo Regional com competência em matéria de saúde;
 
@@ -16,11 +20,13 @@ e) Tenham filhos a seu cargo com idade até aos doze meses;
 
 f) Pertençam já aos quadros de escola com vínculo definitivo;
 
-g) Sejam profissionalizados e tenham obtido colocação nos quadros de escola nos procedimentos concursais interno ou externo de provimento, com vínculo definitivo, a partir de 1 de setembro seguinte.
+g) Sejam profissionalizados e tenham obtido colocação nos quadros de escola no procedimento concursal interno de provimento a partir de 1 de setembro seguinte, com vínculo definitivo, ou se encontrem providos no quadro de ilha a que se opõem;
 
-3 - O projeto de lista ordenada de graduação é disponibilizado na página oficial da direção regional competente em matéria de educação, constituindo esta publicitação a única forma de dar conhecimento aos interessados da respetiva ordenação.
+h) Sejam profissionalizados e tenham obtido, pelo procedimento concursal externo de provimento, colocação nos quadros de escola ou se encontrem providos nos quadros de ilha e pretendam obter colocação em escola de outra ilha;
 
-4 - Sem prejuízo do disposto nas alíneas a), b) e c) do n.º 2, pode ser autorizada, ao longo de cada ano letivo, a requisição de docentes por motivo de doença, em condições a fixar por portaria do membro do Governo Regional competente em matéria de educação.
+i) Tenham obtido, pelo procedimento concursal externo de provimento, colocação nos quadros de ilha, a partir de 1 de setembro seguinte;
+
+j) Sejam profissionalizados e pretendam obter colocação em grupo de recrutamento diferente daquele em que se encontram providos e para o qual possuam habilitação profissional.
 
 5 - (Revogado.)
 
@@ -29,5 +35,11 @@ g) Sejam profissionalizados e tenham obtido colocação nos quadros de escola no
 7 - (Revogado.)
 
 8 - (Revogado.)
+
+9 - Sem prejuízo do disposto nas alíneas a), b) e c) do n.º 4, pode ser autorizada, ao longo de cada ano letivo, a requisição de docentes por motivo de doença, em condições a fixar por portaria do membro do Governo Regional competente em matéria de educação.
+
+10 - Os docentes dos quadros de ilha que não obtiverem colocação em procedimento concursal interno de afetação são colocados por um ano escolar na última escola em que desempenharam funções docentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2021/A - Diário da República n.º 75/2021, Série I de 2021-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2021-161587773), em vigor a partir de 2021-04-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12

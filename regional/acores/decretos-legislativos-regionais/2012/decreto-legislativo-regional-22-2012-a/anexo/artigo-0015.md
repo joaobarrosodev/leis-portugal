@@ -10,6 +10,8 @@
 
 5 - A falta de comunicação feita nos termos referidos no número anterior é considerada, para todos os efeitos legais, como não aceitação.
 
-6 - A não aceitação de colocação determina o impedimento do docente de prestar serviço em qualquer estabelecimento de educação ou de ensino da rede pública dos Açores, nesse ano escolar e nos dois anos escolares subsequentes, assim como a impossibilidade de se candidatar aos procedimentos concursais que, para esses anos escolares, forem abertos, determinando, ainda, a cessação do vínculo contratual com o sistema educativo regional no caso dos docentes titulares de lugar de quadro.
+6 - A não aceitação de colocação determina o impedimento do docente prestar serviço em qualquer estabelecimento de educação ou de ensino da rede pública dos Açores, nesse ano escolar e no ano escolar subsequente, assim como a impossibilidade de se candidatar aos procedimentos concursais que, para esses anos escolares, forem abertos, determinando, ainda, a cessação do vínculo contratual com o sistema educativo regional no caso dos docentes titulares de lugar de quadro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2021/A - Diário da República n.º 75/2021, Série I de 2021-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2021-161587773), em vigor a partir de 2021-04-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2017/A - Diário da República n.º 72/2017, Série I de 2017-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2017-106861729), em vigor a partir de 2017-04-12
