@@ -6,6 +6,6 @@
 
 A presente parte é aplicável sem prejuízo:
 
-a) Do Regulamento (CE) n.º 338/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#E0003));
+a) Do Regulamento (CE) n.º 338/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b7f35840-9c5a-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#E0003));
 
 b) De quaisquer medidas nacionais que os Estados-Membros adotem, publiquem e coloquem à disposição do público para restringir a circulação de determinadas espécies ou raças de animais de companhia com base em considerações diferentes das relacionadas com a saúde animal.

@@ -1,6 +1,8 @@
 ###### Artigo 105.º — Obrigações de conservação de arquivos pelos operadores que efetuam operações de agrupamento
 
-1. Os operadores que efetuam operações de agrupamento sujeitos à obrigação de registo nos termos do artigo 88.º devem conservar e manter arquivos que contenham, pelo menos, as seguintes informações:
+1.
+
+Os operadores que efetuam operações de agrupamento sujeitos à obrigação de registo nos termos do artigo 93.º devem conservar e manter arquivos que contenham, pelo menos, as seguintes informações:
 
 a) As espécies, as categorias, o número e a identificação dos animais terrestres detidos sob a sua responsabilidade;
 
@@ -20,7 +22,9 @@ Os arquivos são conservados e mantidos em papel ou em formato eletrónico.
 
 2. O Estado-Membro em causa pode isentar da obrigação de conservar arquivos com todas ou algumas das informações referidas no n.º 1 os operadores cujas atividades apresentem um baixo risco de propagação de doenças listadas ou emergentes.
 
-3. Os operadores devem:
+3.
+
+Os operadores devem:
 
 a) Colocar os arquivos referidos no n.º 1 à disposição da autoridade competente, a pedido desta;
 

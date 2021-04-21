@@ -116,7 +116,7 @@ b) Produtos de origem animal;
 
 c) Subprodutos animais e produtos derivados;
 
-33) «Controlo oficial», qualquer forma de controlo efetuado nos termos do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#E0001));
+33) «Controlo oficial», qualquer forma de controlo efetuado nos termos do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b7f35840-9c5a-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#E0001));
 
 34) «Estatuto sanitário», o estatuto sanitário no que se refere às doenças listadas relevantes para uma determinada espécie listada no que diz respeito a:
 
