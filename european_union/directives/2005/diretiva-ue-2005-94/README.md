@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-09-29 | Directiva 2005/94/CE do Conselho, de 20 de Dezembro de 2005 |
 | 2008-09-03 | DIRECTIVA 2008/73/CE |
+| 2021-04-21 | leis-portugal (ato por identificar) |
