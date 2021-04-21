@@ -1,10 +1,10 @@
 ### Exame de outros animais que não os suínos
 
-A carne de equídeos, de caça selvagem e outra carne que possa conter triquinas deve ser examinada em conformidade com um dos métodos de digestão especificados nos capítulos I ou II do anexo I com as seguintes alterações:
+A carne de solípedes, de caça selvagem e outra carne que possa conter triquinas deve ser examinada em conformidade com um dos métodos de digestão especificados nos capítulos I ou II do anexo I com as seguintes alterações:
 
-a) Colher amostras de, pelo menos, 10 g do músculo da língua ou dos músculos mastigadores dos equídeos e do antebraço, da língua ou do diafragma dos javalis selvagens;
+a) Colher amostras de, pelo menos, 10 g do músculo da língua ou dos músculos mastigadores dos solípedes e do antebraço, da língua ou do diafragma dos javalis selvagens;
 
-b) Na ausência destes músculos dos equídeos, deve ser colhida uma amostra maior de um pilar do diafragma, na zona de transição entre a parte muscular e a parte tendinosa. O músculo deve estar isento de tecido conjuntivo e de gordura;
+b) Na ausência destes músculos nos solípedes, deve ser colhida uma amostra maior de um pilar do diafragma, na zona de transição entre a parte muscular e a parte tendinosa. O músculo deve estar isento de tecido conjuntivo e de gordura;
 
 c) Pelo menos 5 g de amostra devem ser digeridos de acordo com o método de deteção de referência descrito no capítulo I ou com um método equivalente descrito no capítulo II. Para cada digestão, o peso total de músculo examinado não deve exceder 100 g, no caso do método descrito no capítulo I e dos métodos A e B descritos no capítulo II, e 35 g, no caso do método C descrito do capítulo II;
 

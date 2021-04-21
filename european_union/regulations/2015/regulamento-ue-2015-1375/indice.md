@@ -40,8 +40,6 @@
 
 [Artigo 13.º — Requisitos sanitários para a importação](artigo-0013.md)
 
-[Artigo 14.º — Documentação](artigo-0014.md)
-
 ## CAPÍTULO IV
 
 ### REVOGAÇÃO E DISPOSIÇÕES FINAIS
@@ -92,6 +90,10 @@
 
 [ANEXO VI](anexo-vi/anexo.md)
 
+## ANEXO VII
+
+[Países terceiros ou regiões de países terceiros que aplicam as derrogações referidas no artigo 13.º, n.º 2](anexo-vii/paises-terceiros-ou-regioes-de-paises-terceiros-que-aplicam.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3860385b-1de8-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/734c1fec-9c74-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).

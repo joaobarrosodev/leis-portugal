@@ -14,8 +14,8 @@ a) o método de deteção de referência definido no capítulo I do anexo I; ou
 
 b) um método de deteção equivalente definido no capítulo II do anexo I.
 
-2. As carcaças de equídeos, javalis selvagens e outras espécies animais domésticas e selvagens suscetíveis à infestação por triquinas serão sistematicamente submetidas a amostragem em matadouros ou em estabelecimentos de tratamento de caça, como parte do exame *post mortem*.
+2. [**►M2**](http://publications.europa.eu/resource/celex/32021R0519) As carcaças de solípedes, javalis selvagens e outras espécies animais domésticas e selvagens suscetíveis à infestação por triquinas serão sistematicamente submetidas a amostragem em matadouros ou em estabelecimentos de tratamento de caça, como parte do exame *post mortem*.**◄**
 
 Deve ser colhida uma amostra de cada carcaça e esta deve ser examinada em conformidade com os anexos I e III num laboratório designado pela autoridade competente.
 
-3. Na pendência dos resultados do exame para deteção de triquinas e desde que o operador da empresa do setor alimentar assegure uma rastreabilidade total, as carcaças de suínos domésticos e equídeos podem ser cortadas num máximo de seis partes num matadouro ou numa unidade de desmancha situada nas mesmas instalações que o matadouro.
+3. Na pendência dos resultados do exame para deteção de triquinas e desde que o operador da empresa do setor alimentar assegure uma rastreabilidade total, as carcaças de suínos domésticos e solípedes podem ser cortadas num máximo de seis partes num matadouro ou numa unidade de desmancha situada nas mesmas instalações que o matadouro.
