@@ -24,7 +24,7 @@ j) Os mútuos constituídos no âmbito do regime legal do crédito à habitaçã
 
 l) Os juros cobrados por empréstimos para aquisição, construção, reconstrução ou melhoramento de habitação própria;
 
-m) O reporte de valores mobiliários ou direitos equiparados realizado em bolsa de valores;
+m) O reporte de valores mobiliários ou direitos equiparados realizado em mercado regulamentado ou em sistema de negociação multilateral ou organizado, bem como o reporte e a garantia financeira realizados pelas instituições financeiras, designadamente por instituições de crédito e sociedades financeiras, com interposição de contrapartes centrais;
 
 n) O crédito concedido por meio de conta poupança-ordenado, na parte em que não exceda, em cada mês, o montante do salário mensalmente creditado na conta;
 
@@ -55,6 +55,8 @@ u) A constituição de garantias a favor do Estado ou das instituições de segu
 7 - O disposto na alínea e) do n.º 1 apenas se aplica às garantias e operações financeiras diretamente destinadas à concessão de crédito, no âmbito da atividade exercida pelas instituições e entidades referidas naquela alínea.
 
 8 - Sem prejuízo do estabelecido nos n.os 2 e 3, para efeitos do disposto na alínea h) do n.º 1, existe relação de domínio ou grupo, quando uma sociedade, dita dominante, detém, há mais de um ano, direta ou indiretamente, pelo menos, 75 % do capital de outra ou outras sociedades ditas dominadas, desde que tal participação lhe confira mais de 50 % dos direitos de voto.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 343.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
