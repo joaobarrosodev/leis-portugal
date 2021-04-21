@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-08-18 | Directiva 90/429/CEE do Conselho, de 26 de Junho de 1990 |
+| 2021-04-21 | leis-portugal (ato por identificar) |
