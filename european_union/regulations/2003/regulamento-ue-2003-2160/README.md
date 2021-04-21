@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-05-29 | REGULAMENTO (UE) N. o 517/2011 |
 | 2011-12-01 | REGULAMENTO (UE) N. o 1086/2011 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2021-04-21 | REGULAMENTO (UE) 2016/429 |

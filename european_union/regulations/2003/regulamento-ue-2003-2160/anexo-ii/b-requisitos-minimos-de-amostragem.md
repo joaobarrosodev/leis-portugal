@@ -13,12 +13,12 @@
 | — efectivos de reprodução | — pintos do dia |  |
 | — frangas duas semanas antes da passagem à fase ou unidade de postura |  |  |
 | — bandos de poedeiras | — de 15 em 15 semanas durante a fase de postura |  |
-| Todos os serotipos de salmonela significativos em matéria de saúde pública | Frangos | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/e1a2f322-8ae1-4fde-8e59-4efa88773d43.0018.03/DOC_2#E0022) |
-| Todos os serotipos de salmonela significativos em matéria de saúde pública | Perus | — Aves que partem para abate [(^1^)](http://publications.europa.eu/resource/cellar/e1a2f322-8ae1-4fde-8e59-4efa88773d43.0018.03/DOC_2#E0022) |
+| Todos os serotipos de salmonela significativos em matéria de saúde pública | Frangos | — Aves que partem para abate [(^*1^)](http://publications.europa.eu/resource/cellar/3281be39-b2f4-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0004) |
+| Todos os serotipos de salmonela significativos em matéria de saúde pública | Perus | — Aves que partem para abate [(^*1^)](http://publications.europa.eu/resource/cellar/3281be39-b2f4-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0004) |
 | Todos os serotipos de salmonela significativos em matéria de saúde pública | Efectivos de suínos |  |
 | — de reprodução | — animais que partem para abate ou carcaças nos matadouros |  |
 | — para abate | — animais que partem para abate ou carcaças nos matadouros |  |
-| (^1^)Os resultados das análises das amostras devem ser conhecidos antes de os animais partirem para o matadouro. |  |  |
+| (^*1^) Os resultados das análises das amostras devem ser conhecidos antes de os animais partirem para o matadouro. |  |  |
 
 2. Os requisitos estabelecidos no ponto 1 não prejudicam os requisitos da legislação comunitária relativa à inspecção *ante mortem*.
 
