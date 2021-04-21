@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-11-28 | DECISÃO DE EXECUÇÃO (UE) 2019/1970 |
 | 2021-01-01 | DECISÃO DE EXECUÇÃO (UE) 2020/2109 |
 | 2021-03-04 | DECISÃO DE EXECUÇÃO (UE) 2021/385 |
+| 2021-04-21 | leis-portugal (ato por identificar) |
