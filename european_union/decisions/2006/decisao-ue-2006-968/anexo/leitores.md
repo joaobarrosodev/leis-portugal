@@ -1,3 +1,0 @@
-#### Leitores
-
-Se necessário para garantir a leitura correcta dos identificadores sob condições geográficas, climatéricas e/ou de gestão locais específicas, a autoridade competente pode impor critérios específicos de desempenho aos leitores utilizados numa exploração específica ou num tipo específico de exploração. As condições de gestão que justificam tais critérios específicos de desempenho existirão potencialmente em explorações com uma passagem elevada de animais marcados com identificadores que utilizam a tecnologia HDX e FDX-B e/ou em explorações nas quais é exigida a sincronização de leitores, em conformidade com o ponto 7.7.3 da norma ISO 24631-2.
