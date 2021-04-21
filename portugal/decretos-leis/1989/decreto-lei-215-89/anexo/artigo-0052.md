@@ -1,6 +1,8 @@
-###### Artigo 52.º — Comissões vitivinícolas regionais
+###### Artigo 52.º — Entidades gestoras de denominações de origem e indicações geográficas
 
-Ficam isentas de IRC, excepto quanto aos rendimentos de capitais tal como definidos para efeitos de IRS, as comissões vitivinícolas regionais, reguladas nos termos do Decreto-Lei n.º 212/2004, de 23 de Agosto, e legislação complementar.
+Ficam isentas de IRC, exceto quanto aos rendimentos de capitais tal como definidos para efeitos de IRS, as entidades gestoras de denominações de origem e indicações geográficas dos vinhos, vinagres, bebidas espirituosas de origem vínica e produtos vitivinícolas aromatizados reconhecidas nos termos da legislação aplicável.»
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

@@ -226,7 +226,7 @@
 
 [Artigo 51.º — Empresas armadoras da marinha mercante nacional](anexo/artigo-0051.md)
 
-[Artigo 52.º — Comissões vitivinícolas regionais](anexo/artigo-0052.md)
+[Artigo 52.º — Entidades gestoras de denominações de origem e indicações geográficas](anexo/artigo-0052.md)
 
 [Artigo 53.º — Entidades gestoras de sistemas integrados de gestão de fluxos específicos de resíduos](anexo/artigo-0053.md)
 
