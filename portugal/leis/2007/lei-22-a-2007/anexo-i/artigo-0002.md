@@ -20,9 +20,11 @@ a) Veículos não motorizados, bem como os veí-culos exclusivamente eléctricos
 
 b) Ambulâncias, considerando-se como tais os automóveis destinados ao transporte de pessoas doentes ou feridas dotados de equipamentos especiais para tal fim, bem como os veículos dedicados ao transporte de doentes, nos termos regulamentados.
 
-c) Automóveis ligeiros de mercadorias, de caixa aberta, sem caixa ou de caixa fechada que não apresentem cabina integrada na carroçaria, com peso bruto de 3500 kg, sem tração às quatro rodas;
+c) (Revogada);
 
 d) (Revogada.)
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 159.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

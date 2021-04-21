@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-10-01 | Lei n.º 119/2019 |
 | 2020-04-01 | Lei n.º 2/2020 |
 | 2021-01-01 | Lei n.º 75-B/2020 |
+| 2021-04-21 | Lei n.º 21/2021 |

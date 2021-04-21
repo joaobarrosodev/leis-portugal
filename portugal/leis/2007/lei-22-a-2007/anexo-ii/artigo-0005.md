@@ -44,13 +44,15 @@ b) Através da Internet, se a informação relativa à incapacidade estiver conf
 
 8 - Estão isentos de 50% do imposto os seguintes veículos:
 
-a) Os veículos da categoria D, quando autorizados ou licenciados para o transporte de grandes objectos;
+a) (Revogada);
 
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma;
 
 c) Os veículos de categoria C, com peso bruto superior a 3500 kg, em relação aos quais os sujeitos passivos do imposto exerçam a título principal a atividade de diversão itinerante ou das artes do espetáculo, e desde que os veículos se encontrem exclusivamente afetos a essa atividade.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 395.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
