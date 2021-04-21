@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-10-19 | Directiva 89/556/CEE do Conselho, de 25 de Setembro de 1989 |
+| 2021-04-21 | leis-portugal (ato por identificar) |
