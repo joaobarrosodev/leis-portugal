@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N. o 1792/2006 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
 | 2017-06-23 | REGULAMENTO DE EXECUÇÃO (UE) 2017/949 |
+| 2021-04-21 | leis-portugal (ato por identificar) |
