@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | DIRETIVA 2013/20/UE DO CONSELHO de 13 de maio de 2013 |
 | 2015-08-06 | DECISÃO DE EXECUÇÃO (UE) 2015/1358 |
 | 2018-08-03 | DECISÃO DE EXECUÇÃO (UE) 2018/1099 |
+| 2021-04-21 | leis-portugal (ato por identificar) |
