@@ -4,7 +4,7 @@ Sempre que se confirme a infeção pelo VRAI, a autoridade competente deve tomar
 
 a) Efetuar um inquérito epidemiológico, que inclua a identificação da estirpe do VRAI em causa, a fim de identificar a fonte provável da infeção e as ligações epidemiológicas;
 
-b) A menos que considere serem necessárias investigações mais aprofundadas, excluir a existência de infeção pelo VRAI em animais com uma ligação epidemiológica quando: i) tiver decorrido um período mínimo de 3 meses desde a ocorrência da relação epidemiológica com o caso confirmado, e ii) não tiverem sido detetados sinais clínicos nesses animais;
+b) A menos que considere serem necessárias investigações mais aprofundadas, excluir a existência de infeção pelo VRAI em animais com uma ligação epidemiológica quando:
 
 i) tiver decorrido um período mínimo de 3 meses desde a ocorrência da relação epidemiológica com o caso confirmado, e
 

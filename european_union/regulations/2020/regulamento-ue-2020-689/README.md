@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-06-03 | Regulamento Delegado (UE) 2020/689 da Comissão, de 17 de dezembro de 2019 |
+| 2021-04-21 | REGULAMENTO DELEGADO (UE) 2021/881 |

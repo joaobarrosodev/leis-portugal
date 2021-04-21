@@ -1,8 +1,10 @@
 ###### Artigo 34.º — Obrigações da autoridade competente no contexto dos programas de erradicação para a infeção pelo VRAI
 
-1. A autoridade competente deve:
+1.
 
-a) Exercer a vigilância da infeção pelo VRAI para efeitos de: i) deteção precoce da infeção, e ii) acompanhamento da evolução do número de animais infetados, que deve incluir, de acordo com uma abordagem baseada no risco, a recolha e realização de testes a raposas selvagens e outros carnívoros selvagens encontrados mortos;
+A autoridade competente deve:
+
+a) Exercer a vigilância da infeção pelo VRAI para efeitos de:
 
 i) deteção precoce da infeção, e
 
@@ -12,7 +14,9 @@ b) Aplicar medidas de controlo de doenças em caso de suspeita ou de confirmaç�
 
 c) Aplicar, se necessário, medidas de mitigação dos riscos para impedir a propagação do VRAI através da circulação de cães, gatos e furões.
 
-2. A autoridade competente deve, sempre que o considerar necessário, impor:
+2.
+
+A autoridade competente deve, sempre que o considerar necessário, impor:
 
 a) A vacinação, e a monitorização da eficácia da vacinação, em conformidade com o anexo V, parte I, capítulo 1, secção 2, das raposas selvagens e, se for caso disso, de outros animais referidos no artigo 33.º, n.º 3;
 

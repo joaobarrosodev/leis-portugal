@@ -242,7 +242,7 @@
 
 ### Derrogações da aprovação pela Comissão
 
-[Artigo 83.º — Derrogações da aprovação pela Comissão para determinados estatutos de indemnidade de doença relativos a doenças dos animais aquáticos](artigo-0083.md)
+[Artigo 83.º — Derrogações da aprovação pela Comissão para determinados estatutos de indemnidade de doença e determinados programas de erradicação relativos a doenças dos animais aquáticos](artigo-0083.md)
 
 ## PARTE III
 
@@ -256,56 +256,136 @@
 
 [Artigo 87.º — Entrada em vigor e aplicação](artigo-0087.md)
 
+## ANEXO I
+
+### DEFINIÇÕES ESPECÍFICAS DE CASOS DE DOENÇAS DE ANIMAIS TERRESTRES
+
+#### Secção 1
+
+[Gripe aviária de alta patogenicidade (GAAP)](anexo-i/gripe-aviaria-de-alta-patogenicidade-gaap.md)
+
+#### Secção 2
+
+[Infeção pelos vírus da gripe aviária de baixa patogenicidade (VGABP)](anexo-i/infecao-pelos-virus-da-gripe-aviaria-de-baixa-patogenicidade.md)
+
+#### Secção 3
+
+[Infeção pelo vírus da doença de Newcastle (VDN)](anexo-i/infecao-pelo-virus-da-doenca-de-newcastle-vdn.md)
+
+## ANEXO II
+
+### PROGRAMA DE VIGILÂNCIA NA UNIÃO
+
+#### PARTE I
+
+[VIGILÂNCIA DA GRIPE AVIÁRIA EM AVES DE CAPOEIRA E AVES SELVAGENS](anexo-ii/vigilancia-da-gripe-aviaria-em-aves-de-capoeira-e-aves-selva.md)
+
+## ANEXO III
+
+### MÉTODOS DE DIAGNÓSTICO PARA A CONCESSÃO E MANUTENÇÃO DO ESTATUTO DE INDEMNIDADE DE DOENÇA PARA DETERMINADAS DOENÇAS DE ANIMAIS TERRESTRES
+
+#### Secção 1
+
+[Infeção por Brucella abortus, B. melitensis E B. suis](anexo-iii/infecao-por-brucella-abortus-b-melitensis-e-b-suis.md)
+
+#### Secção 2
+
+[Infeção pelo complexo Mycobacterium tuberculosis](anexo-iii/infecao-pelo-complexo-mycobacterium-tuberculosis.md)
+
+#### Secção 3
+
+[Leucose enzoótica bovina](anexo-iii/leucose-enzootica-bovina.md)
+
+#### Secção 4
+
+[Rinotraqueíte infeciosa bovina/vulvovaginite pustulosa infeciosa](anexo-iii/rinotraqueite-infeciosa-bovina-vulvovaginite-pustulosa-infec.md)
+
+#### Secção 5
+
+[Infeção pelo vírus da doença de aujeszky](anexo-iii/infecao-pelo-virus-da-doenca-de-aujeszky.md)
+
+#### Secção 6
+
+[Diarreia viral bovina (DVB)](anexo-iii/diarreia-viral-bovina-dvb.md)
+
+## ANEXO IV
+
+### REQUISITOS ESPECÍFICOS POR DOENÇA PARA A CONCESSÃO, MANUTENÇÃO, SUSPENSÃO E RETIRADA DO ESTATUTO DE INDEMNIDADE DE DOENÇA AO NÍVEL DOS ESTABELECIMENTOS E REQUISITOS ESPECÍFICOS POR DOENÇA PARA A CONCESSÃO E MANUTENÇÃO DO ESTATUTO DE INDEMNIDADE DE DOENÇA A NÍVEL DOS ESTADOS-MEMBROS OU ZONAS
+
+#### PARTE I
+
+[INFEÇÃO POR BRUCELLA ABORTUS, B. MELITENSIS E B. SUIS](anexo-iv/infecao-por-brucella-abortus-b-melitensis-e-b-suis.md)
+
+#### PARTE II
+
+[INFEÇÃO PELO COMPLEXO MYCOBACTERIUM TUBERCULOSIS](anexo-iv/infecao-pelo-complexo-mycobacterium-tuberculosis.md)
+
+#### PARTE III
+
+[LEUCOSE ENZOÓTICA BOVINA](anexo-iv/leucose-enzootica-bovina.md)
+
+#### PARTE IV
+
+[RINOTRAQUEÍTE INFECIOSA BOVINA/VULVOVAGINITE PUSTULOSA INFECIOSA](anexo-iv/rinotraqueite-infeciosa-bovina-vulvovaginite-pustulosa-infec.md)
+
+#### PARTE V
+
+[INFEÇÃO PELO VÍRUS DA DOENÇA DE AUJESZKY](anexo-iv/infecao-pelo-virus-da-doenca-de-aujeszky.md)
+
+#### PARTE VI
+
+[DIARREIA VIRAL BOVINA](anexo-iv/diarreia-viral-bovina.md)
+
+## ANEXO V
+
+### REQUISITOS ESPECÍFICOS POR DOENÇA PARA A CONCESSÃO E MANUTENÇÃO DO ESTATUTO DE INDEMNIDADE DE DOENÇA A NÍVEL DOS ESTADOS-MEMBROS OU ZONAS
+
+#### PARTE I
+
+[INFEÇÃO PELO VÍRUS DA RAIVA](anexo-v/infecao-pelo-virus-da-raiva.md)
+
+#### PARTE II
+
+[INFEÇÃO PELO VÍRUS DA FEBRE CATARRAL OVINA (SERÓTIPOS 1-24)](anexo-v/infecao-pelo-virus-da-febre-catarral-ovina-serotipos-1-24.md)
+
+#### PARTE III
+
+[INFESTAÇÃO POR VARROA SPP.](anexo-v/infestacao-por-varroa-spp.md)
+
+#### PARTE IV
+
+[ESTATUTO DE INDEMNE DE INFEÇÃO PELO VÍRUS DA DOENÇA DE NEWCASTLE — SEM VACINAÇÃO](anexo-v/estatuto-de-indemne-de-infecao-pelo-virus-da-doenca-de-newca.md)
+
+## ANEXO VI
+
+### REQUISITOS ESPECÍFICOS RESPEITANTES ÀS DOENÇAS DOS ANIMAIS AQUÁTICOS
+
+#### PARTE I
+
+[VIGILÂNCIA COM BASE NOS RISCOS](anexo-vi/vigilancia-com-base-nos-riscos.md)
+
+#### PARTE II
+
+[REQUISITOS ESPECÍFICOS POR DOENÇA NO QUE RESPEITA AO ESTATUTO DE INDEMNIDADE DE DOENÇA DOS ANIMAIS AQUÁTICOS](anexo-vi/requisitos-especificos-por-doenca-no-que-respeita-ao-estatut.md)
+
+#### PARTE III
+
+[REQUISITOS PARA DEMONSTRAR A APLICAÇÃO DE PROGRAMAS DE VIGILÂNCIA DE DOENÇAS DE CATEGORIA C E PARA REINICIAR ESSES PROGRAMAS APÓS UM FOCO DE DOENÇA](anexo-vi/requisitos-para-demonstrar-a-aplicacao-de-programas-de-vigil.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2020174PT.01021101-E0001) [JO L 84 de 31.3.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_084_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) http://www.oie.int/en/standard-setting/terrestrial-manual/access-online/
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2020174PT.01021101-E0002) Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ([JO L 95 de 7.4.2017, p. 1](http://publications.europa.eu/resource/oj/JOL_2017_095_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) http://www.oie.int/en/standard-setting/aquatic-manual/access-online/
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2020174PT.01021101-E0003) Decisão 2010/367/UE da Comissão, de 25 de junho de 2010, relativa à implementação pelos Estados-Membros de programas de vigilância da gripe aviária em aves de capoeira e aves selvagens ([JO L 166 de 1.7.2010, p. 22](http://publications.europa.eu/resource/oj/JOL_2010_166_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos, que altera a Decisão 90/424/CEE do Conselho e revoga a Diretiva 92/117/CEE do Conselho (JO L 325 de 12.12.2003, p. 31).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2020174PT.01021101-E0004) Regulamento de Execução (UE) 2018/1882 da Comissão, de 3 de dezembro de 2018, relativo à aplicação de determinadas regras de prevenção e controlo de doenças a categorias de doenças listadas e que estabelece uma lista de espécies e grupos de espécies que apresentam um risco considerável de propagação dessas doenças listadas ([JO L 308 de 4.12.2018, p. 21](http://publications.europa.eu/resource/oj/JOL_2018_308_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE (JO L 268 de 14.9.1992, p. 54).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2020174PT.01021101-E0005) Diretiva 64/432/CEE do Conselho, de 26 de junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína ([JO 121 de 29.7.1964, p. 1977/64](http://publications.europa.eu/resource/oj/JOL_1964_121_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2020174PT.01021101-E0006) Diretiva 91/68/CEE do Conselho, de 28 de janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos ([JO L 46 de 19.2.1991, p. 19](http://publications.europa.eu/resource/oj/JOL_1991_046_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (CE) n.º 616/2009 da Comissão, de 13 de julho de 2009, relativo à aplicação da Diretiva 2005/94/CE do Conselho no que se refere à aprovação de setores de criação de aves de capoeira e de setores de criação de outras aves em cativeiro no que diz respeito à gripe aviária e a medidas de biossegurança preventiva adicionais nesses setores (JO L 181 de 14.7.2009, p. 16).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2020174PT.01021101-E0007) Regulamento Delegado (UE) 2018/1629 da Comissão, de 25 de julho de 2018, que altera a lista de doenças estabelecida no anexo II do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho relativo às doenças animais transmissíveis e que altera e revoga determinados atos no domínio da saúde animal («Lei da Saúde Animal») ([JO L 272 de 31.10.2018, p. 11](http://publications.europa.eu/resource/oj/JOL_2018_272_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho, de 12 de junho de 2013, relativo à circulação sem caráter comercial de animais de companhia e que revoga o Regulamento (CE) n.º 998/2003 (JO L 178 de 28.6.2013, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2020174PT.01021101-E0008) Código Sanitário para os Animais Terrestres, Organização Mundial da Saúde Animal, 2018.
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2020174PT.01021101-E0009) Decisão 2004/558/CE da Comissão, de 15 de julho de 2004, que dá execução à Diretiva 64/432/CEE no que se refere a garantias suplementares para o comércio intracomunitário de bovinos relativamente à rinotraqueíte infeciosa dos bovinos e à aprovação dos programas de erradicação apresentados por determinados Estados-Membros ([JO L 249 de 23.7.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_249_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2020174PT.01021101-E0010) *EFSA Journal* (2006) 311, parecer sobre a «Definição de animal indemne de BoHV-1 e de exploração indemne de BoHV-1 e procedimentos para a verificação e a manutenção desse estatuto».
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2020174PT.01021101-E0011) Diretiva 2000/75/CE do Conselho, de 20 de novembro de 2000, que aprova disposições específicas relativas às medidas de luta e de erradicação da febre catarral ovina ou língua azul ([JO L 327 de 22.12.2000, p. 74](http://publications.europa.eu/resource/oj/JOL_2000_327_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2020174PT.01021101-E0012) EFSA AHAW Panel (Painel da saúde e bem-estar animal da EFSA), 2017. *Scientific opinion on bluetongue: control, surveillance and safe movement of animals* (Parecer científico sobre a febre catarral ovina: controlo, vigilância e circulação segura dos animais). *EFSA Journal* (2017); 15(3):4698, 126
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2020174PT.01021101-E0013) Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano e que revoga o Regulamento (CE) n.º 1774/2002 (regulamento relativo aos subprodutos animais) ([JO L 300 de 14.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_300_R_TOC)).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2020174PT.01021101-E0014) Decisão 2000/428/CE da Comissão, de 4 de julho de 2000, que estabelece procedimentos diagnósticos, métodos de amostragem e critérios de avaliação dos resultados dos testes laboratoriais para a confirmação e o diagnóstico diferencial da doença vesiculosa do suíno ([JO L 167 de 7.7.2000, p. 22](http://publications.europa.eu/resource/oj/JOL_2000_167_R_TOC)).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2020174PT.01021101-E0015) Decisão 2002/106/CE da Comissão, de 1 de fevereiro de 2002, que aprova um Manual Diagnóstico que estabelece procedimentos diagnósticos, métodos de amostragem e critérios de avaliação dos testes laboratoriais de confirmação da peste suína clássica ([JO L 39 de 9.2.2002, p. 71](http://publications.europa.eu/resource/oj/JOL_2002_039_R_TOC)).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2020174PT.01021101-E0016) Decisão 2003/422/CE da Comissão, de 26 de maio de 2003, que aprova um manual de diagnóstico da peste suína africana ([JO L 143 de 11.6.2003, p. 35](http://publications.europa.eu/resource/oj/JOL_2003_143_R_TOC)).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc17-L_2020174PT.01021101-E0017) Decisão 2006/437/CE da Comissão, de 4 de agosto de 2006, que aprova um manual de diagnóstico da gripe aviária, conforme previsto na Diretiva 2005/94/CE do Conselho ([JO L 237 de 31.8.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_237_R_TOC)).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc18-L_2020174PT.01021101-E0018) Regulamento (CE) n.º 1266/2007 da Comissão, de 26 de outubro de 2007, que estabelece normas de execução da Diretiva 2000/75/CE do Conselho no que se refere ao controlo, acompanhamento, vigilância e restrições às deslocações de determinados animais de espécies sensíveis, relativamente à febre catarral ovina ([JO L 238 de 27.10.2007, p. 37](http://publications.europa.eu/resource/oj/JOL_2007_238_R_TOC)).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc19-L_2020174PT.01021101-E0019) Decisão 2008/896/CE da Comissão, de 20 de novembro de 2008, relativa às orientações para efeitos dos regimes de vigilância zoossanitária definidos em função dos riscos previstos na Diretiva 2006/88/CE do Conselho ([JO L 322 de 2.12.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_322_R_TOC)).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc20-L_2020174PT.01021101-E0020) Decisão de Execução (UE) 2015/1554 da Comissão, de 11 de setembro de 2015, que estabelece normas de execução da Diretiva 2006/88/CE no que se refere aos requisitos de vigilância e aos métodos de diagnóstico ([JO L 247 de 23.9.2015, p. 1](http://publications.europa.eu/resource/oj/JOL_2015_247_R_TOC)).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc21-L_2020174PT.01021101-E0021) http://www.oie.int/en/standard-setting/terrestrial-manual/access-online/
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc22-L_2020174PT.01021101-E0022) http://www.oie.int/en/standard-setting/aquatic-manual/access-online/
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc23-L_2020174PT.01021101-E0023) Diretiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de novembro de 2003, relativa à vigilância das zoonoses e dos agentes zoonóticos, que altera a Decisão 90/424/CEE do Conselho e revoga a Diretiva 92/117/CEE do Conselho ([JO L 325 de 12.12.2003, p. 31](http://publications.europa.eu/resource/oj/JOL_2003_325_R_TOC)).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc24-L_2020174PT.01021101-E0024) Diretiva 92/65/CEE do Conselho, de 13 de julho de 1992, que define as condições de polícia sanitária que regem o comércio e as importações na Comunidade de animais, sémenes, óvulos e embriões não sujeitos, no que se refere às condições de polícia sanitária, às regulamentações comunitárias específicas referidas na secção I do anexo A da Diretiva 90/425/CEE ([JO L 268 de 14.9.1992, p. 54](http://publications.europa.eu/resource/oj/JOL_1992_268_R_TOC)).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc25-L_2020174PT.01021101-E0025) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos ([JO L 328 de 24.11.2006, p. 14](http://publications.europa.eu/resource/oj/JOL_2006_328_R_TOC)).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntc26-L_2020174PT.01021101-E0026) Regulamento (CE) n.º 616/2009 da Comissão, de 13 de julho de 2009, relativo à aplicação da Diretiva 2005/94/CE do Conselho no que se refere à aprovação de setores de criação de aves de capoeira e de setores de criação de outras aves em cativeiro no que diz respeito à gripe aviária e a medidas de biossegurança preventiva adicionais nesses setores ([JO L 181 de 14.7.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_181_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento Delegado (UE) 2020/686 da Comissão, de 17 de dezembro de 2019, que complementa o Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho no que se refere à aprovação de estabelecimentos de produtos germinais e aos requisitos de rastreabilidade e de saúde animal aplicáveis à circulação na União de produtos germinais de determinados animais terrestres detidos (ver página 1 do presente Jornal Oficial).

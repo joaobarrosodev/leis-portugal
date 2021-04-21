@@ -1,14 +1,18 @@
 ###### Artigo 6.º — Métodos de diagnóstico
 
-1. A autoridade competente deve assegurar que a recolha de amostras, as técnicas, a validação e a interpretação dos métodos de diagnóstico para efeitos de vigilância estejam em conformidade:
+1.
+
+A autoridade competente deve assegurar que a recolha de amostras, as técnicas, a validação e a interpretação dos métodos de diagnóstico para efeitos de vigilância estejam em conformidade:
 
 a) Com a legislação específica adotada em conformidade com o Regulamento (UE) 2016/429 e as informações e orientações pertinentes disponibilizadas nos sítios Web dos laboratórios de referência da União Europeia (LRUE) e da Comissão;
 
-b) Quando não sejam abrangidas pela legislação, pelas informações e pelas orientações referidas na alínea a), com as orientações em matéria de recolha de amostras, técnicas, validação e interpretação dos métodos de diagnóstico estabelecidas no Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal (OIE) («Manual para os Animais Terrestres») [([^21])](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntr21-L_2020174PT.01021101-E0021), conforme alterado, ou no Manual de Testes de Diagnóstico para Animais Aquáticos da OIE («Manual para os Animais Aquáticos») [([^22])](http://publications.europa.eu/resource/cellar/4938ea7d-a568-11ea-bb7a-01aa75ed71a1.0018.03/DOC_1#ntr22-L_2020174PT.01021101-E0022), conforme alterado;
+b) Quando não sejam abrangidas pela legislação, pelas informações e pelas orientações referidas na alínea a), com as orientações em matéria de recolha de amostras, técnicas, validação e interpretação dos métodos de diagnóstico estabelecidas no Manual de Testes de Diagnóstico e Vacinas para Animais Terrestres da Organização Mundial da Saúde Animal (OIE) («Manual para os Animais Terrestres») ([^1^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0001)), conforme alterado, ou no Manual de Testes de Diagnóstico para Animais Aquáticos da OIE («Manual para os Animais Aquáticos») ([^2^](http://publications.europa.eu/resource/cellar/bdc39087-db7c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)), conforme alterado;
 
 c) Quando não sejam abrangidas pelas alíneas a) e b) do presente número, com os métodos estabelecidos no artigo 34.º, n.º 2, alínea b), e n.º 3, do Regulamento (UE) 2017/625.
 
-2. Os métodos de diagnóstico para a concessão e manutenção do estatuto de indemnidade de doença são estabelecidos:
+2.
+
+Os métodos de diagnóstico para a concessão e manutenção do estatuto de indemnidade de doença são estabelecidos:
 
 a) No anexo III, secção 1, no que diz respeito à infeção por *Brucella abortus, B. melitensis* e *B. suis*;
 
