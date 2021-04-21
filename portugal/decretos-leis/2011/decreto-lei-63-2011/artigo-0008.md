@@ -33,3 +33,5 @@ g) Incluir uma ficha em todas as brochuras relativas ao produto ou, caso não fo
 5 - Um produto é colocado no mercado quando é disponibilizado pela primeira vez no mercado da União Europeia com vista à sua distribuição ou utilização, independentemente da técnica de venda e do seu carácter gratuito ou oneroso.
 
 6 - Considera-se que um produto é colocado em serviço quando é utilizado pela primeira vez para a finalidade prevista na União Europeia.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21

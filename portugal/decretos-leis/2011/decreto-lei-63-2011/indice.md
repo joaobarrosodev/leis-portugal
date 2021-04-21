@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Fiscalização e instrução dos processos de contra-ordenação](artigo-0016.md)
 
-[Artigo 17.º — Contra-ordenações e sanções acessórias](artigo-0017.md)
+[Artigo 17.º — Contraordenações](artigo-0017.md)
 
 [Artigo 18.º — Garantia dos interessados](artigo-0018.md)
 

@@ -1,11 +1,7 @@
 ###### Artigo 20.º — Distribuição do produto das coimas
 
-A receita resultante da aplicação das coimas previstas no artigo 14.º reverte em:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 60 % para o Estado;
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
 
-b) 20 % para a entidade instrutora do processo de contra-ordenação;
-
-c) 10 % para a DGEG;
-
-d) 10 % para a CACMEP.
+> Alterado pelo/a Artigo 119.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

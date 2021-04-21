@@ -19,3 +19,5 @@ c) Em locação com opção de compra ou em exposição.
 6 - A informação referida no número anterior deve constar dos textos técnicos e promocionais disponibilizados de forma impressa ou por via electrónica.
 
 7 - Para os efeitos do n.º 1 são consideradas informações suplementares quaisquer informações relativas ao rendimento e às características de um produto que estejam relacionadas ou que possam ser úteis para avaliar o seu consumo de energia ou de outros recursos essenciais, com base em dados mensuráveis.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21

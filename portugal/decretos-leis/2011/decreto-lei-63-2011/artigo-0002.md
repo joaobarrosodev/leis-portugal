@@ -11,3 +11,5 @@ a) A produtos em segunda mão;
 b) A qualquer meio de transporte de pessoas ou de mercadorias;
 
 c) Às chapas de características ou o seu equivalente, afixadas nos produtos por razões de segurança.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 28/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2021-161766416), em vigor a partir de 2021-04-21
