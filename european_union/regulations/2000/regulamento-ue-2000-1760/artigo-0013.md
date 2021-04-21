@@ -4,13 +4,19 @@
 
 O regime de rotulagem obrigatória deve assegurar uma relação entre, por um lado, a identificação da carcaça, do quarto ou das peças de carne de bovino e, por outro lado, o animal específico, ou, se tal bastar para verificar a exactidão da informação constante do rótulo, o grupo de animais em causa.
 
-2. O rótulo deve conter as seguintes indicações:
+2.
+
+O rótulo deve conter as seguintes indicações:
 
 a) Um número ou código de referência que assegure a relação entre a carne de bovino e o animal ou os animais. Este número pode ser o número de identificação do animal específico de que a carne provém ou o número de identificação relativo a um grupo de animais;
 
 b) O número de aprovação do matadouro em que o animal ou grupo de animais foi abatido e o Estado-Membro ou país terceiro em que se encontra estabelecido o matadouro. A indicação deve ser feita nos seguintes termos: «Abatido em: (nome do Estado-Membro ou do país terceiro) (número da aprovação)»;
 
 c) O número de aprovação do estabelecimento de desmancha em que a carcaça ou grupo de carcaças foi desmanchado e o Estado-Membro ou país terceiro em que se encontra estabelecido. A indicação deve ser feita nos seguintes termos: «Desmancha em: (nome do Estado-Membro ou do país terceiro) (número da aprovação)».
+
+5.
+
+[**►M3**](http://publications.europa.eu/resource/celex/32014R0653)
 
 a) Os operadores e organizações devem incluir igualmente nos rótulos as seguintes indicações:
 

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-07-17 | REGULAMENTO (UE) N. o 653/2014 |
 | 2014-12-13 | leis-portugal (ato por identificar) |
+| 2021-04-21 | REGULAMENTO (UE) 2016/429 e mais 1 ato |

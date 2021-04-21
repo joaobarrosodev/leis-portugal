@@ -2,7 +2,7 @@
 
 As informações sobre os géneros alimentícios, que não as especificadas nos artigos 13.º, 14.º e 15.º, acrescentadas nos rótulos a título facultativo pelos operadores ou pelas organizações que comercializam carne de bovino devem ser objetivas, verificáveis pelas autoridades competentes e compreensíveis para os consumidores.
 
-Essas informações devem estar em conformidade com a legislação horizontal em matéria de rotulagem e, em particular, com o Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/8f484329-012b-4d2d-9081-131f11cd6136.0014.02/DOC_1#E0017)).
+Essas informações devem estar em conformidade com a legislação horizontal em matéria de rotulagem e, em particular, com o Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a3e61ebf-b7d0-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 Se os operadores ou as organizações que comercializam carne de bovino não cumprirem as obrigações a que se referem o primeiro e segundo parágrafos, a autoridade competente deve aplicar sanções adequadas tal como estabelecido no artigo 22.º.
 
