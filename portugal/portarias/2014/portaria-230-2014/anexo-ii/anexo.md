@@ -1,22 +1,26 @@
 ## Anexo II — Despesas elegíveis e não elegíveis
 
+Despesas elegíveis e não elegíveis
+
 (a que se refere o artigo 8.º)
 
-Despesas elegíveis ação n.º 3.2 - Investimento na exploração agrícola
+Despesas elegíveis operação 3.2.1 - Investimento na exploração agrícola
 
 (ver documento original)
 
-Despesas não elegíveis ação 3.2 - Investimento na exploração agrícola
+Despesas não elegíveis operação 3.2.1 - Investimento na exploração agrícola
 
 (ver documento original)
 
-Despesas elegíveis ação n.º 3.3 - Investimento na transformação e comercialização de produtos agrícolas
+Despesas elegíveis operação 3.3.1 - Investimento na transformação e comercialização de produtos agrícolas
 
 (ver documento original)
 
-Despesas não elegíveis ação n.º 3.3 - Investimento na transformação e comercialização de produtos agrícolas
+Despesas não elegíveis operação 3.3.1 - Investimento na transformação e comercialização de produtos agrícolas
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 91/2021 - Diário da República n.º 79/2021, Série I de 2021-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/91-2021-162025489), em vigor a partir de 2021-04-23
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/206-2018-115678438), em vigor a partir de 2018-07-12, produz efeitos a partir de 2018-05-01
 

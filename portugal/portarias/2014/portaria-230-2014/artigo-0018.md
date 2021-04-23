@@ -1,5 +1,7 @@
-###### Artigo 18.º — Execução das operações
+###### Artigo 18.º — Pedidos de alteração
 
-1 - Os prazos máximos para os beneficiários iniciarem e concluírem a execução física e financeira das operações são, respetivamente, de 6 e 24 meses contados a partir da data da submissão autenticada do termo de aceitação.
+1 - Após a data da submissão autenticada do termo de aceitação, caso se verifique qualquer ocorrência excecional e impossível de prever aquando da apresentação da candidatura, que justifique a necessidade de proceder a alterações ao projeto aprovado, nomeadamente no que diz respeito à sua titularidade, localização, componentes de investimento e prazos de execução, os beneficiários podem apresentar pedido de alteração, nos termos previstos em Orientação Técnica Geral (OTG) divulgada no portal do PDR 2020, em www.pdr-2020.pt.
 
-2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação dos prazos estabelecidos no número anterior.
+2 - A alteração proposta não pode alterar substancialmente a natureza do projeto aprovado, os seus objetivos ou as condições de realização, de forma a comprometer os seus objetivos originais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 91/2021 - Diário da República n.º 79/2021, Série I de 2021-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/91-2021-162025489), em vigor a partir de 2021-04-23

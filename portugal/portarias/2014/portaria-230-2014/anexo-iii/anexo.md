@@ -1,18 +1,16 @@
 ## Anexo III — Níveis de apoio
 
-(a que se refere o n.º 2 do artigo 12.º)
+(a que se refere o n.º 5 do artigo 12.º)
 
-Ação n.º 3.2 - Investimento na exploração agrícola
-
-(ver documento original)
-
-Sempre que o investimento elegível ultrapasse 500.000 euros, será aplicada a todo o investimento elegível a taxa média ponderada resultante.
-
-Ação n.º 3.3 - Investimento transformação e comercialização de produtos agrícolas
+Operação 3.2.1 - Investimento na exploração agrícola
 
 (ver documento original)
 
-Sempre que o investimento elegível ultrapasse 1.000.000 euros, será aplicada a todo o investimento elegível a taxa média ponderada resultante.
+Operação 3.3.1 - Investimento transformação e comercialização de produtos agrícolas
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 91/2021 - Diário da República n.º 79/2021, Série I de 2021-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/91-2021-162025489), em vigor a partir de 2021-04-23
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/206-2018-115678438), em vigor a partir de 2018-07-12, produz efeitos a partir de 2018-05-01
 
