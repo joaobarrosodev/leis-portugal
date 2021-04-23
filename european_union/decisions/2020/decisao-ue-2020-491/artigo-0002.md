@@ -1,6 +1,6 @@
 ###### Artigo 2.º
 
-Os Estados-Membros devem comunicar à Comissão, até 31 de agosto de 2021, as seguintes informações:
+Os Estados-Membros devem comunicar à Comissão até 30 de abril de 2022 as seguintes informações:
 
 a) Uma lista das organizações aprovadas pelas autoridades competentes dos Estados-Membros, conforme disposto no artigo 1.º, n.º 1, alínea c);
 
