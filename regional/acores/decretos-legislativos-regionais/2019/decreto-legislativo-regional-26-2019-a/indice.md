@@ -52,6 +52,8 @@
 
 [Artigo 19.º — Declaração de calamidade pública nacional](artigo-0019.md)
 
+[Artigo 19.º-A — Assembleia Legislativa da Região Autónoma dos Açores](artigo-0019-a.md)
+
 ### Capítulo III — Enquadramento, coordenação, direção e execução da política de proteção civil
 
 #### Secção I — Direção política
@@ -113,3 +115,5 @@
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)
