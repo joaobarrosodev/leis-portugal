@@ -62,8 +62,6 @@
 
 [SUÉCIA](anexo/suecia.md)
 
-[REINO UNIDO](anexo/reino-unido.md)
-
 [ISLÂNDIA](anexo/islandia.md)
 
 [NORUEGA](anexo/noruega.md)

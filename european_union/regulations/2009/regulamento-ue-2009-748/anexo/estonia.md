@@ -3,7 +3,6 @@
 | N.º de identificação CRCO | Nome do operador | Estado do operador |
 | --- | --- | --- |
 | 34613 | ABELIA TRADING LTD | CHIPRE |
-| 22213 | ENIMEX | ESTÓNIA |
 | 38113 | FL TECHNICS AB | LITUÂNIA |
 | 22574 | MIL JAPAN | JAPÃO |
 | 10937 | MIL RUSSIA | FEDERAÇÃO DA RÚSSIA |
