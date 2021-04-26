@@ -1,3 +1,0 @@
-###### Artigo 17.º
-
-Até 14 de setembro de 2020 e, em seguida, de cinco em cinco anos, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho sobre a aplicação da presente diretiva, incluindo uma avaliação da adequação das suas disposições, acompanhado, se se justificar, de propostas legislativas que digam respeito, em especial, às categorias de armas de fogo no anexo I e às questões relacionadas com a aplicação do sistema do cartão europeu de arma de fogo, com a marcação e com o impacto de novas tecnologias, como a impressão 3D, a utilização de códigos QR e a utilização da identificação por radiofrequência (RFID).
