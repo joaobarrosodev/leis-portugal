@@ -11,3 +11,5 @@ c) «Triciclos motorizados ou quadriciclos», os triciclos de três rodas da cat
 d) «Velocípedes com motor», as bicicletas com assistência elétrica, destinadas ao uso citadino, não incluindo bicicletas destinadas a uso desportivo, nomeadamente para circuitos de cross, montanha ou possuidoras de suspensão integral;
 
 e) «Pontos de carregamento de veículos elétricos», as infraestruturas ou equipamentos dedicados exclusivamente ao carregamento de baterias de veículos elétricos, os quais podem estar associados a outros serviços relativos à mobilidade elétrica, com exceção das tomadas elétricas convencionais.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 4/2021/A - Diário da República n.º 80/2021, Série I de 2021-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2021-162067645), em vigor a partir de 2021-04-27

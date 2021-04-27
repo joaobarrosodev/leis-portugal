@@ -19,3 +19,5 @@ g) Comprovativo que demonstre a subscrição de uma tarifa de eletricidade difer
 h) Comprovativo de abate de uma viatura a combustão interna, quando aplicável, emitida pelos centros de abate em funcionamento na Região Autónoma dos Açores, para efeitos da majoração prevista na alínea c) do n.º 3 do artigo 3.º, quando aplicável;
 
 i) Indicação do IBAN da conta bancária para a qual deve ser efetuada a transferência do incentivo, através de documento emitido por entidade bancária, em caso de elegibilidade do mesmo.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 4/2021/A - Diário da República n.º 80/2021, Série I de 2021-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2021-162067645), em vigor a partir de 2021-04-27

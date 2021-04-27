@@ -11,3 +11,5 @@
 5 - O beneficiário deve manter devidamente organizados, durante cinco anos, todos os originais dos documentos submetidos em sede de candidatura, nos termos do artigo 5.º
 
 6 - No caso de não verificação de qualquer uma das obrigações constantes dos números anteriores, o organismo gestor pode solicitar a devolução da totalidade do valor do incentivo atribuído.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 4/2021/A - Diário da República n.º 80/2021, Série I de 2021-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2021-162067645), em vigor a partir de 2021-04-27

@@ -15,3 +15,5 @@ c) No caso de veículos automóveis ligeiros, beneficiários que apresentem comp
 d) Beneficiários que apresentem soluções tecnológicas de auxílio à gestão inteligente de redes elétricas, permitindo uma maior integração de fontes de energia renováveis e endógenas e segurança de abastecimento.
 
 4 - O valor orçamental afeto à atribuição dos presentes incentivos financeiros, bem como o período de submissão das candidaturas, é fixado pela resolução referida no n.º 1.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 4/2021/A - Diário da República n.º 80/2021, Série I de 2021-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2021-162067645), em vigor a partir de 2021-04-27
