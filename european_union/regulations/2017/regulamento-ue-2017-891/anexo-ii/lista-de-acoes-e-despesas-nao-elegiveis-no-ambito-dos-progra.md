@@ -36,7 +36,7 @@
 
 18. Custos suportados por partes que não sejam a organização de produtores ou os membros desta e associações de organizações de produtores ou os seus membros produtores ou filiais na situação referida no artigo 22.º, n.º 8.
 
-19. Investimentos ou ações de tipo semelhante que não sejam efetuados nas explorações e/ou instalações da organização de produtores, da associação de organizações de produtores ou dos seus membros produtores ou de filial na situação referida no artigo 22.º, n.º 8.
+19. Investimentos ou ações de tipo semelhante que não sejam efetuados nas explorações e/ou instalações da organização de produtores, da associação de organização de produtores ou dos seus membros produtores ou de filial ou entidade dentro de uma cadeia de filiais na situação referida no artigo 22.º, n.º 8.
 
 20. Medidas externalizadas para fora da União pela organização de produtores ou pelas associações das organizações, salvo se for realizada fora da União uma ação de promoção nos termos do artigo 14.º do Regulamento de Execução (UE) 2017/892.
 

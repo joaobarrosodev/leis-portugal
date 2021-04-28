@@ -2,7 +2,9 @@
 
 1. As organizações de produtores e as associações de organizações de produtores devem estabelecer um sistema de recolha, registo e conservação das informações para a compilação dos indicadores para o acompanhamento e a avaliação dos programas operacionais.
 
-2. O exercício de acompanhamento deve ser efetuado de modo a que os seus resultados:
+2.
+
+O exercício de acompanhamento deve ser efetuado de modo a que os seus resultados:
 
 a) Verifiquem a qualidade da execução do programa;
 
@@ -10,7 +12,7 @@ b) Detetem a necessidade eventual de adaptação ou revisão do programa operaci
 
 c) Prestar informações sobre requisitos de comunicação.
 
-3. A avaliação é apresentada sob forma de relatório no penúltimo ano de execução do programa operacional, como referido no artigo 21.º, n.º 4, do Regulamento de Execução (UE) 2017/892.
+3. [**►M3**](http://publications.europa.eu/resource/celex/32021R0652) A avaliação é apresentada sob forma de relatório no penúltimo ano de execução do programa operacional.**◄**
 
 O exercício de avaliação deve analisar os progressos realizados relativamente aos objetivos globais do programa, com base nos indicadores enunciados no anexo II, secção 4, do Regulamento de Execução (UE) 2017/892.
 

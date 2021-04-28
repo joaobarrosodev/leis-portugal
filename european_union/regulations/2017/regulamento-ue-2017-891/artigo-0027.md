@@ -17,3 +17,5 @@ Deve prever também os instrumentos e ações necessários para alcançar esses 
 A estratégia nacional pode ser alterada antes da apresentação anual dos projetos de programas operacionais.
 
 5. Os Estados-Membros determinam na estratégia nacional as percentagens máximas do fundo operacional que podem ser destinadas ao financiamento de uma medida ou tipo de ação, a fim de garantir um equilíbrio adequado entre as diversas medidas.
+
+6. Os Estados-Membros podem decidir prorrogar a sua estratégia nacional até 31 de dezembro de 2025. Os Estados-Membros devem notificar a Comissão de uma decisão de prorrogação.
