@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Conselho diretivo
 
-1 - O conselho diretivo é integrado pelo comandante e pelos comandantes das unidades orgânicas autónomas, bem como pelo representante da GNR.
+1 - O conselho diretivo é composto pelo comandante do IUM e pelos comandantes e diretor das unidades orgânicas autónomas, bem como pelo representante da GNR.
 
 2 - O conselho diretivo é o órgão superior de apoio à governação do IUM, competindo-lhe, em especial:
 
@@ -41,3 +41,7 @@ q) Solicitar pareceres, estudos e informações, no âmbito das suas competênci
 r) Aprovar os regulamentos internos dos órgãos do IUM.
 
 3 - O regime de funcionamento do conselho diretivo é definido no regulamento interno do IUM.
+
+4 - O conselho diretivo do IUM pode reunir em sessão alargada, integrando, além dos membros previstos no n.º 1, o chefe do Departamento de Estudos Pós-Graduados e o chefe do Centro de Investigação e Desenvolvimento do IUM, não tendo estes direito a voto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

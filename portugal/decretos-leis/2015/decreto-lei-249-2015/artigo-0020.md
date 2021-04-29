@@ -8,7 +8,7 @@ b) A Academia Militar (AM), que depende hierarquicamente do CEME;
 
 c) A Academia da Força Aérea (AFA), que depende hierarquicamente do CEMFA.
 
-2 - O IUM integra ainda a Unidade Politécnica Militar (UPM), dependente hierarquicamente do diretor do IUM, como unidade orgânica autónoma politécnica constituída pelos:
+2 - O IUM integra ainda a Unidade Politécnica Militar (UPM), como unidade orgânica autónoma, dependente hierarquicamente do comandante do IUM, que é constituída pelos:
 
 a) Departamento Politécnico de Marinha;
 
@@ -19,3 +19,5 @@ c) Departamento Politécnico da Força Aérea;
 d) Departamento Politécnico da GNR.
 
 3 - Integram ainda o IUM, o Departamento de Estudos Pós-Graduados e o Centro de Investigação e Desenvolvimento do IUM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

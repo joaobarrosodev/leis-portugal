@@ -4,7 +4,7 @@
 
 a) Pelo comandante, que preside;
 
-b) Pelos diretores de ensino das unidades orgânicas universitárias;
+b) Pelos diretores de ensino das unidades orgânicas autónomas universitárias e pelo chefe do Departamento de Estudos Pós-Graduados do IUM;
 
 c) Pelos comandantes do Corpo de Alunos das unidades orgânicas autónomas universitárias;
 
@@ -14,10 +14,14 @@ e) Por quatro representantes designados de entre os docentes e investigadores de
 
 f) Por quatro representantes designados de entre os restantes docentes e investigadores do IUM em regime de tempo integral, com contrato de duração não inferior a um ano, que sejam titulares do grau académico de doutor, qualquer que seja a natureza do seu vínculo;
 
-g) Por 12 representantes designados de entre os alunos.
+g) Por 12 representantes designados de entre o corpo discente.
 
-2 - A EN, a AM, a AFA e o Departamento de Estudos Pós-Graduados são dotados por comissões pedagógicas constituídas, cada uma, por cinco elementos do conselho pedagógico designados para esse efeito.
+2 - Os membros do conselho pedagógico referidos nas alíneas d) e g) do número anterior são designados pelo comandante do IUM, equitativamente, de entre as diferentes áreas científicas e unidades orgânicas universitárias.
 
-3 - O oficial mais antigo de entre os oficiais das unidades orgânicas autónomas substitui o presidente do conselho pedagógico nas suas ausências ou impedimentos.
+3 - A EN, a AM, a AFA e o Departamento de Estudos Pós-Graduados dispõem de comissões pedagógicas, presididas pelos respetivos comandantes ou chefe, sendo cada uma constituída por nove elementos.
 
-4 - O conselho pedagógico é integrado por um número máximo de 40 membros.
+4 - Os comandantes da EN, da AM, da AFA e o chefe do Departamento de Estudos Pós-Graduados nomeiam para as respetivas comissões pedagógicas sete elementos de entre os membros do conselho pedagógico.
+
+5 - O conselho pedagógico é integrado por um número máximo de 40 membros.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

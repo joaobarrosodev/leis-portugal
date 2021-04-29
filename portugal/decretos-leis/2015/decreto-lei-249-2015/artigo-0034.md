@@ -21,3 +21,7 @@ g) Condições de acesso e ingresso dos alunos;
 h) Condições de frequência e de avaliação dos alunos e auditores;
 
 i) Direitos e deveres do pessoal docente.
+
+j) A indemnização a pagar pelos alunos dos ciclos de estudos que constituam habilitação de ingresso no quadro permanente das Forças Armadas ou no quadro da GNR, que desistem ou são eliminados da frequência nos termos regulamentares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

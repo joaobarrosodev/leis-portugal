@@ -6,10 +6,12 @@
 
 a) Promover e coordenar a articulação entre os centros de ID&I das unidades orgânicas autónomas, tendo em vista o desenvolvimento das linhas de investigação nas áreas de interesse fundamentais da segurança e defesa nacional, potenciando as especificidades próprias na prossecução das áreas de interesse do IUM, das Forças Armadas e da GNR;
 
-b) Coordenar com os centros de ID&I das unidades orgânicas autónomas o desenvolvimento das linhas de investigação nas áreas de interesse fundamentais da segurança e da defesa nacional, potenciando as especificidades próprias de cada centro;
+b) Coordenar o desenvolvimento das linhas de investigação nas áreas de interesse fundamentais da segurança e defesa nacional, potenciando as especificidades próprias de cada centro;
 
 c) Coordenar as relações de cooperação com outras instituições de ensino superior ou de investigação, designadamente com o órgão central de apoio no âmbito da segurança e defesa nacional responsável pelas áreas de armamento e infraestruturas;
 
 d) Participar na elaboração do plano estratégico de médio e longo prazo, no âmbito da ID&I.
 
 3 - O exercício das funções previstas no n.º 1 do presente artigo não dá direito a receber qualquer remuneração ou abono.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

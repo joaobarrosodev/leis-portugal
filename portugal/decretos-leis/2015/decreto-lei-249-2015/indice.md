@@ -86,6 +86,8 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Anexo — (a que se refere o n.º 1 do artigo 22.º)](anexo/anexo.md)
+
 ### Capítulo I — Objeto, natureza e missão
 
 [Artigo 1.º — Objeto e natureza](anexo/artigo-0001.md)

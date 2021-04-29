@@ -67,3 +67,7 @@ i) Autorizar a realização das despesas no quadro das suas competências própr
 j) Aprovar a concessão de títulos ou distinções honoríficas;
 
 k) Exercer as demais competências conferidas por lei ou as que lhe sejam delegadas.
+
+4 - O comandante do IUM pode delegar nos comandantes e diretor das unidades orgânicas autónomas e nos titulares de órgãos que lhe estão diretamente subordinados a competência para a prática de atos relativos às áreas que lhes são funcionalmente atribuídas, bem como autorizar a subdelegação da mesma.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

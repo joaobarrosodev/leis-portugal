@@ -4,7 +4,7 @@
 
 a) Pelo comandante, que preside;
 
-b) Pelos diretores de ensino das unidades orgânicas universitárias;
+b) Pelos diretores de ensino das unidades orgânicas autónomas universitárias e pelo chefe do Departamento de Estudos Pós-Graduados do IUM;
 
 c) Por oito coordenadores dos ciclos de estudos universitários;
 
@@ -22,6 +22,10 @@ b) Concursos ou provas em relação aos quais reúnam condições para serem opo
 
 3 - O conselho científico é integrado por uma maioria de membros não inferior a dois terços de detentores do grau académico de doutor, não podendo ultrapassar o número total de 25 membros.
 
-4 - O diretor de ensino mais antigo substitui o presidente do conselho científico nas suas ausências ou impedimentos.
+4 - A EN, a AM, a AFA e o Departamento de Estudos Pós-Graduados dispõem de comissões científicas, presididas pelos respetivos comandantes ou chefe, sendo cada uma constituída por sete elementos.
 
-5 - A EN, a AM, a AFA e o Departamento de Estudos Pós-Graduados, são dotados de comissões científicas constituídas, cada uma, por cinco elementos do conselho científico designados para esse efeito, podendo participar nas reuniões destas comissões científicas outros docentes que o respetivo comandante decida convidar em razão da matéria.
+5 - Os comandantes da EN, da AM, da AFA e o chefe do Departamento de Estudos Pós-Graduados nomeiam para as respetivas comissões científicas cinco elementos de entre os membros do conselho científico.
+
+6 - Nas reuniões das comissões científicas podem, em razão da matéria, participar outros docentes, sem direito de voto, a convite do respetivo presidente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29

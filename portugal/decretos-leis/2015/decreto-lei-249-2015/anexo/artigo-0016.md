@@ -22,4 +22,8 @@ h) Propor ou pronunciar-se sobre as normas de aproveitamento escolar e a vida in
 
 i) Propor ou pronunciar-se sobre a instituição de prémios escolares;
 
-j) Acompanhar o funcionamento dos serviços do IUM, com incidência na atividade pedagógica e pronunciar-se sobre a regulamentação, os planos e os relatórios de atividade desses serviços.
+j) Acompanhar o funcionamento dos serviços do IUM, com incidência na atividade pedagógica e pronunciar-se sobre a regulamentação, os planos e os relatórios de atividade desses serviços;
+
+k) Elaborar o seu regulamento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 29/2021 - Diário da República n.º 82/2021, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837), em vigor a partir de 2021-04-29
