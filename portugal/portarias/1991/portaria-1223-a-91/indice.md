@@ -52,8 +52,8 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo TABELA I — Significado do décimo carácter do NUIPC Subsistemas](tabela-i/anexo.md)
+[TABELA I — Significado do décimo carácter do NUIPC Subsistemas](tabela-i/anexo.md)
 
 [TABELA II — Codificação de comarcas](tabela-ii/anexo.md)
 
-[Anexo TABELA III — Código Identificador do serviço notador](tabela-iii/anexo.md)
+[TABELA III — Código Identificador do serviço notador](tabela-iii/anexo.md)
