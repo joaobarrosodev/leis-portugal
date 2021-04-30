@@ -8,6 +8,10 @@
 
 4 - Aos estabelecimentos de educação pré-escolar das instituições do setor social e solidário que integram a rede nacional da educação pré-escolar regulada pelo Decreto-Lei n.º 147/97, de 11 de junho, e às ofertas educativas e formativas, letivas e não letivas, dos ensinos básico e secundário, ministradas em estabelecimentos de ensino particular e cooperativo de nível não superior, incluindo escolas profissionais privadas, para efeitos de minimização de riscos de transmissão da infeção por SARS-CoV-2 e da pandemia da doença COVID-19 nos locais de trabalho, é aplicável a Resolução do Conselho de Ministros n.º 53-D/2020, de 20 de julho.
 
+5 - O disposto no artigo 5.º-C é aplicável às empresas que empreguem 10 ou mais trabalhadores em explorações agrícolas e estaleiros temporários ou móveis da construção civil, em todo o território nacional continental.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 29-A/2021 - Diário da República n.º 83/2021, 1º Suplemento, Série I de 2021-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2021-162450400), em vigor a partir de 2021-04-30
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821), em vigor a partir de 2020-12-31
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 99/2020 - Diário da República n.º 227-B/2020, Série I de 2020-11-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108), em vigor a partir de 2020-11-24

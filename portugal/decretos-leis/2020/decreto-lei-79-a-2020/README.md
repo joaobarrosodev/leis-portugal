@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-11-24 | Decreto-Lei n.º 99/2020 |
 | 2020-12-31 | Decreto-Lei n.º 106-A/2020 |
 | 2021-01-15 | Decreto-Lei n.º 6-A/2021 |
+| 2021-04-30 | Decreto-Lei n.º 29-A/2021 |

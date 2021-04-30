@@ -16,6 +16,8 @@
 
 [Artigo 5.º-B — Teletrabalho em situações específicas](artigo-0005-b.md)
 
+[Artigo 5.º-C — Registo diário de trabalhadores em explorações agrícolas e estaleiros temporários ou móveis da construção civil](artigo-0005-c.md)
+
 [Artigo 6.º — Competência de fiscalização](artigo-0006.md)
 
 [Artigo 7.º — Regime contraordenacional](artigo-0007.md)
