@@ -99,3 +99,5 @@
 [Artigo 39.º — Disposições finais](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)
