@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-22 | Regulamento (CE) n. o 1222/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009 |
+| 2021-05-01 | leis-portugal (ato por identificar) |
