@@ -98,9 +98,13 @@
 
 ### Capítulo I — Objecto e âmbito de aplicação
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
+
 [Artigo 1.º — Âmbito e objecto de aplicação](anexo-iii/artigo-0001.md)
 
 ### Capítulo II — Natureza, atribuições e competências
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
 
 [Artigo 2.º — Natureza](anexo-iii/artigo-0002.md)
 
@@ -109,6 +113,8 @@
 [Artigo 4.º — Competências](anexo-iii/artigo-0004.md)
 
 ### Capítulo III — Da carreira de vigilante da natureza
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
 
 [Artigo 5.º — Ingresso e acesso](anexo-iii/artigo-0005.md)
 
@@ -138,7 +144,11 @@
 
 ### Capítulo IV — Regime disciplinar e recompensas
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
+
 #### Secção I — Regime disciplinar
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
 
 [Artigo 18.º — Regime disciplinar e deveres funcionais especiais](anexo-iii/artigo-0018.md)
 
@@ -154,6 +164,8 @@
 
 #### Secção II — Recompensas
 
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
+
 [Artigo 24.º — Elogios e louvores](anexo-iii/artigo-0024.md)
 
 [Artigo 25.º — Elogio](anexo-iii/artigo-0025.md)
@@ -163,6 +175,8 @@
 [Artigo 27.º — Efeitos das recompensas](anexo-iii/artigo-0027.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
 
 [Artigo 28.º — Admissão a estágio](anexo-iii/artigo-0028.md)
 

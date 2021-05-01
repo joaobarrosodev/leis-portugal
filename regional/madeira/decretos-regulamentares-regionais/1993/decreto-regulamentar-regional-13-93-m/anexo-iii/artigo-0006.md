@@ -9,3 +9,5 @@
 4 - O estágio inclui um curso de formação específico para a carreira, a ministrar pelo Serviço do Parque Natural da Madeira, nos termos de regulamento a aprovar por portaria do Secretário Regional de Agricultura, Florestas e Pescas, sob proposta do director do PNM.
 
 5 - Os estagiários que não obtiverem aproveitamento regressarão ao lugar de origem ou ser-lhes-ão imediatamente rescindidos os contratos sem direito a qualquer indemnização, consoante se trate de indivíduos vinculados ou não à função pública.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01

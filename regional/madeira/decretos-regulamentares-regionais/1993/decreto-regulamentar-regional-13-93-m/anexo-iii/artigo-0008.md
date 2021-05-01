@@ -13,3 +13,5 @@ b) Faltas por acidente em serviço ou doença profissional;
 c) Faltas para exercício de actividade sindical;
 
 d) Faltas por isolamento profiláctico.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01

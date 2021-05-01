@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-12-01 | Decreto Regulamentar Regional n.º 19/99/M |
 | 2003-05-03 | Decreto Regulamentar Regional n.º 13/2003/M |
 | 2016-05-14 | Decreto Legislativo Regional n.º 21/2016/M |
+| 2021-05-01 | Decreto Legislativo Regional n.º 5/2021/M |
