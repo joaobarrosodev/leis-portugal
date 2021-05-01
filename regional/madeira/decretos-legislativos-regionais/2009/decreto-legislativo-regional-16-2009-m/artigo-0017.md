@@ -12,9 +12,11 @@ d) A Autoridade Marítima;
 
 e) Os serviços de saúde e o Serviço de Emergência Médica Regional;
 
-f) O Corpo da Polícia Florestal.
+f) O Corpo da Polícia Florestal;
 
-g) Os sapadores florestais.
+g) Os sapadores florestais;
+
+h) O Corpo de Vigilantes da Natureza.
 
 2 - A Cruz Vermelha Portuguesa - Delegação da Madeira exerce, em cooperação com os agentes mencionados no n.º 1 e de harmonia com o seu estatuto próprio, funções de protecção civil nos domínios da intervenção, apoio, socorro e assistência sanitária e social.
 
@@ -37,5 +39,7 @@ f) Organismos responsáveis pela conservação da natureza, indústria e energia
 g) Serviços de segurança e socorro privativos das empresas públicas e privadas, dos portos e aeroportos.
 
 5 - Os agentes e as instituições referidos no presente artigo, sem prejuízo das suas estruturas de direcção, comando e chefia, articulam-se operacionalmente nos termos do capítulo seguinte.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto Legislativo Regional n.º 5/2021/M - Diário da República n.º 49/2021, Série I de 2021-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2021-159219302), em vigor a partir de 2021-05-01
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto Legislativo Regional n.º 17/2018/M - Diário da República n.º 159/2018, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2018-116108111), em vigor a partir de 2018-08-21
