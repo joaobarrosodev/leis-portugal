@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-07-28 | Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho, de 4 de julho de 2017 |
+| 2021-05-01 | REGULAMENTO (UE) 2020/740 |
