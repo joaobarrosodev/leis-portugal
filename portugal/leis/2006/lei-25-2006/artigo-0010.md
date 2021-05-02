@@ -18,6 +18,10 @@ c) Número de identificação fiscal, salvo se se tratar de cidadão estrangeiro
 
 6 - O direito de ilidir a presunção de responsabilidade prevista no n.º 3, considera-se definitivamente precludido caso não seja exercido no prazo referido no n.º 1.
 
+> Nota: [Acórdão do Tribunal Constitucional n.º 172/2021 - Diário da República n.º 81/2021, Série I de 2021-04-27](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/172-2021-162159139) Declara a inconstitucionalidade, com força obrigatória geral, da norma contida no n.º 6 do artigo 10.º da Lei n.º 25/2006, de 30 de junho, quando interpretada no sentido de estabelecer uma presunção inilidível em relação ao autor da contraordenação, independentemente da prova que sobre a autoria for feita em processo judicial.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 172/2021 - Diário da República n.º 81/2021, Série I de 2021-04-27](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/172-2021-162159139), em vigor a partir de 2021-05-02
+
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 51/2015 - Diário da República n.º 110/2015, Série I de 2015-06-08](https://diariodarepublica.pt/dr/detalhe/lei/51-2015-67409561), em vigor a partir de 2015-08-01
 
 > Alterado pelo/a Artigo 259.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
