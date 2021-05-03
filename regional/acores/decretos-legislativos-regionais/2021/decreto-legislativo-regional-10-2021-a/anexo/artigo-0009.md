@@ -58,10 +58,12 @@ b) (Revogada.)
 
 c) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea a) do n.º 6;
 
-d) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea b) do número anterior;
+d) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea b) do n.º 6;
 
 e) Candidatos com habilitação profissional;
 
 f) Candidatos com habilitação própria.
 
 9 - (Anterior n.º 8.) (Revogado.)
+
+> Alterado pelo/a [Declaração de Retificação n.º 5/2021/A](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2021-162562467), publicado em 2021-05-03.

@@ -138,7 +138,7 @@ b) [...]
 
 c) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea a) do n.º 6;
 
-d) [...]
+d) Candidatos detentores de habilitação profissional que, na qualidade de opositores ao concurso externo de provimento precedente, tenham sido integrados no critério de ordenação a que se refere a alínea b) do n.º 6;
 
 e) [...]
 
@@ -375,3 +375,5 @@ Artigo 26.º
 1 - Para que um docente provido pela primeira vez em quadro do sistema educativo regional possa beneficiar de mobilidade na forma de requisição, tem de cumprir, obrigatoriamente, no quadro onde obteve colocação com vínculo definitivo, esse ano escolar e o subsequente, sem prejuízo de poderem candidatar-se, por concurso interno de provimento, a escolas do Ministério da Educação ou da Região Autónoma da Madeira.
 
 2 - [...]»
+
+> Alterado pelo/a [Declaração de Retificação n.º 5/2021/A](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2021-162562467), publicado em 2021-05-03.
