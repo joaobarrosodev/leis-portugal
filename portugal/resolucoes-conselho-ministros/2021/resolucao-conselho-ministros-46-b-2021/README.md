@@ -1,0 +1,16 @@
+# Resolução do Conselho de Ministros n.º 46-B/2021
+
+Cria a Estrutura de Missão «Recuperar Portugal»
+
+- Identificador: `pt:dre:162756796:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/resolucao-conselho-ministros/2021-175865900)
+- Registo no leis-portugal: `data/portugal/resolucoes-conselho-ministros/2021/resolucao-conselho-ministros-46-b-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-05-04 | Resolução do Conselho de Ministros n.º 46-B/2021 |
