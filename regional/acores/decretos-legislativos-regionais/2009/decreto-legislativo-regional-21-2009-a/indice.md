@@ -216,6 +216,8 @@
 
 [Artigo 88.º — Princípio da continuidade territorial](artigo-0088.md)
 
+[Artigo 88.º-A — Apoios excecionais ao desporto no âmbito da COVID-19](artigo-0088-a.md)
+
 [Artigo 89.º — Regulamentação](artigo-0089.md)
 
 [Artigo 90.º — Regime transitório](artigo-0090.md)
