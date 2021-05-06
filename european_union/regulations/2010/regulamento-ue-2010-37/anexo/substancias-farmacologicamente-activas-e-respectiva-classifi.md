@@ -570,6 +570,9 @@
 | Hormona luteinizante (LH de origem natural, proveniente de qualquer espécie, e respectivos análogos de síntese) | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Hyperici oleum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | *Hypericum perforatum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
+| [▼M85](http://publications.europa.eu/resource/celex/32021R0621) |  |  |  |  |  |  |
+| Imidaclopride | Imidaclopride | Peixes de barbatana | 600 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Imidocarbe | Imidocarbe | Bovinos | 300 μg/kg 50 μg/kg 2 000 μg/kg 1 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os protozoários |
 | Ovinos | 300 μg/kg 50 μg/kg 2 000 μg/kg 1 500 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano |  |  |  |
 | Inosina e seus 5’-monofosfato, 5’-difosfato e 5’-trifosfato | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
@@ -723,7 +726,7 @@
 | Orotato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M79](http://publications.europa.eu/resource/celex/32019R0238) |  |  |  |  |  |  |
 | Ovotransferrina | NÃO SE APLICA | Galinhas | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação | Agentes anti-infecciosos |
-| Todas as aves de capoeira à exceção de galinhas | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação Não utilizar em animais produtores de ovos |  |  |  |
+| Todas as aves de capoeira à exceção de galinhas | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação [**►C2**](http://publications.europa.eu/resource/celex/32019R0238R%2801%29) Não utilizar em animais produtores de ovos para consumo humano **◄** |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Oxacilina | Oxacilina | Todas as espécies destinadas à produção de alimentos | 300 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
 | Oxfendazole | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | Para suínos, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
