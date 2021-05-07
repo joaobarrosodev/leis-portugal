@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-04-30 | Resolução do Conselho de Ministros n.º 45-C/2021 |
+| 2021-05-07 | Resolução do Conselho de Ministros n.º 46-C/2021 |
