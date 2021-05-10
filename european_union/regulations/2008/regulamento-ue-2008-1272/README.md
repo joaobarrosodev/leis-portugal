@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-10-17 | REGULAMENTO (UE) 2017/542 DA COMISSÃO de 22 de março de 2017 e mais 3 atos |
 | 2020-10-28 | M23 |
 | 2020-11-14 | REGULAMENTO DELEGADO (UE) 2020/1676 e mais 1 ato |
+| 2021-05-10 | REGULAMENTO DELEGADO (UE) 2021/643 |

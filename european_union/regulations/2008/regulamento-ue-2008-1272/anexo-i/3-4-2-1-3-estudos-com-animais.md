@@ -1,3 +1,0 @@
-### 3.4.2.1.3. Estudos com animais
-
-3.4.2.1.3.1. Os dados obtidos em ensaios adequados efetuados com animais ([^13^](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0035)) suscetíveis de indicar o potencial de uma substância para provocar uma sensibilização por inalação nos seres humanos ([^14^](http://publications.europa.eu/resource/cellar/79a8a3a9-33ee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0036)) podem incluir: a) Medições da imunoglobulina E (IgE) e outros parâmetros imunológicos específicos, por exemplo em ratinhos; b) Reações pulmonares específicas nas cobaias.
