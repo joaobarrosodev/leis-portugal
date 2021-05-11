@@ -12,7 +12,7 @@ d) Com mais de 20 e até 30 Deputados, inclusive: 1 chefe de gabinete e pelo men
 
 e) Com mais de 30 Deputados: 1 chefe de gabinete e pelo menos 3 adjuntos, 3 secretários, 3 secretários auxiliares e ainda, por cada conjunto de 25 Deputados ou resto superior a 10, pelo menos mais 1 adjunto, 1 secretário, 1 secretário auxiliar e ainda outros funcionários nos termos do disposto nos n.os 2 e 4.
 
-2 - No início de cada legislatura os grupos parlamentares indicarão aos serviços da Assembleia da República o quadro de pessoal de apoio, com a indicação das categorias e vencimentos, o qual poderá ser corrigido no início de cada sessão legislativa.
+2 - No início de cada legislatura, os grupos parlamentares e os Deputados únicos representantes de um partido comunicam aos serviços da Assembleia da República o mapa de pessoal de apoio, com a indicação das categorias e vencimentos.
 
 3 - No início de cada mês os gabinetes dos grupos parlamentares comunicarão aos serviços da Assembleia da República as horas extraordinárias a processar aos funcionários dos grupos parlamentares.
 
@@ -32,13 +32,13 @@ c) Grupo parlamentar com mais de 15 Deputados - 60 x 14 SMN mais:
 
 1,8 x 14 SMN por Deputado, acima de 80 Deputados.
 
-5 - Os grupos parlamentares podem alterar a composição do quadro de pessoal, desde que não resulte agravamento da respectiva despesa global.
+5 - Os grupos parlamentares, os Deputados únicos representantes de um partido e os Deputados não inscritos podem alterar a composição do mapa de pessoal de apoio previsto no n.º 2, desde que daí não resulte agravamento da respetiva despesa global, bem como definir o respetivo modo e local de trabalho, nomeadamente o exercício de funções em regime de trabalho à distância.
 
 6 - A nomeação e exoneração do pessoal referido nos números anteriores é da responsabilidade da direcção do respectivo grupo parlamentar, sendo-lhe aplicável o regime em vigor para os gabinetes ministeriais.
 
 7 - O pessoal dos grupos parlamentares que não esteja vinculado à função pública é obrigatoriamente inscrito no regime geral de segurança social.
 
-8 - A Assembleia da República, enquanto entidade patronal, é responsável pelos encargos sociais que eventualmente existam.
+8 - Os encargos sociais do pessoal dos gabinetes parlamentares são suportados pela Assembleia da República, designadamente as contribuições para a Caixa Geral de Aposentações, para a segurança social, ou as inerentes ao regime de proteção social da entidade de origem, o subsídio de refeição e o seguro de acidentes de trabalho, bem como os apoios sociais e subsídios de estudo que, por determinação do Presidente da Assembleia da República, forem concedidos pela Assembleia da República a todos os que nela exercem funções a tempo inteiro.
 
 9 - Ao Deputado único representante de um partido e aos Deputados independentes que não integrem nenhum grupo parlamentar aplica-se, com as devidas alterações, o disposto neste artigo de forma a não ultrapassar, anualmente, as seguintes verbas:
 
@@ -47,3 +47,5 @@ a) Deputado único representante de um partido - 14 x 14 SMN;
 b) Deputado independente - 5 x 14 SMN.
 
 10 - Ao pessoal em serviço nos grupos parlamentares à data da entrada em vigor da presente lei poderá ser pago um suplemento no montante igual à diferença entre a remuneração global auferida naquela data e a remuneração fixada nos termos do n.º 2, se esta for inferior, o qual faz parte integrante do vencimento, contando para todos os efeitos, designadamente os de aposentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2021 - Diário da República n.º 90/2021, Série I de 2021-05-10](https://diariodarepublica.pt/dr/detalhe/lei/24-2021-163012626), em vigor a partir de 2021-05-11
