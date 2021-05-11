@@ -1,0 +1,13 @@
+## Anexo — (a que se refere o n.º 12)
+
+Historiador de arte, curador de arte moderna e contemporânea, docente, crítico de arte e autor de diversos estudos sobre arte, David Manuel Gargalo dos Santos é licenciado em História, variante de História de Arte pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (1995), mestre em História Política e Social pela Universidade Lusófona (2004), e doutorado em Arte Contemporânea pelo Colégio das Artes da Universidade de Coimbra (2014). Foi ainda Vice-Presidente do Conselho Intergovernamental do Programa Ibermuseus - Cooperação Internacional Ibero-americana (2018-2020).
+
+Foi Diretor do Museu do Neo-Realismo (2007-2013), Diretor do Museu Nacional de Arte Contemporânea - Museu do Chiado (2013-2015) e Subdiretor da Direção-Geral Património Cultural (2016-2020).
+
+Enquanto curador de arte contemporânea, destaca-se a curadoria geral da BF16 (Bienal de Fotografia de Vila Franca de Xira, em 2016), assim como a curadoria do ciclo «The Return of the Real» (MNR), entre 2007 e 2012, onde apresentou exposições individuais de artistas como João Tabarra, Ângela Ferreira, Paulo Mendes, Carla Filipe, João Louro, Miguel Palma, Ana Pérez-Quiroga, Alice Geirinhas, António Olaio, Pedro Amaral, Manuel Santos Maia, José Maçãs de Carvalho ou Fernando José Pereira, entre outros. Foi ainda curador das exposições individuais «Sinfonia do Desconhecido» de Nuno Cera, «Exercício de Estilo» da dupla Sara & André, e «Toda a Memória do Mundo, parte um» de Daniel Blaufuks, realizadas em 2014, no Museu Nacional de Arte Contemporânea - Museu do Chiado. Em 2015 foi curador da residência artística online «Pensamento - Estômago» da Musa Paradisíaca, MNAC-MC/Raum.pt. Entre 2015 e 2017 foi curador do Ciclo «E+E (Exposições Editoriais)», apresentado no Fábrica das Palavras/CMVFX.
+
+É autor de diversos estudos sobre arte publicados em catálogos e volumes coletivos, tendo publicado Marcel Duchamp e o readymade - Une Sorte de Rendez-vous (Assírio & Alvim, 2007), A Reinvenção do Real - Curadoria e Arte Contemporânea no Museu do Neo-Realismo (Documenta, 2014), distinguido em 2015 com o Prémio (ex-aequo) de Crítica e Ensaística de Arte e Arquitetura - AICA/Fundação Carmona e Costa e com o Prémio APOM de Investigação, e A Palavra Imperfeita - Escritos sobre artistas contemporâneos (Documenta, 2018).
+
+Foi docente convidado do ensino superior na Escola das Artes da Universidade Católica Portuguesa (2001-2004), na Faculdade de Letras da Universidade de Lisboa (2015-2019), e professor assistente na Escola Superior de Design do IADE, entre 1998 e 2009.
+
+114222622
