@@ -1,10 +1,16 @@
 ## TABELA V
 
+3,4-metilenodioxifenil-2-propanona.
+
+(alfa)-fenilacetoacetamida (APAA).
+
+(alfa)-fenilacetoacetato de metilo (MAPA).
+
+(alfa)-fenilacetoacetonitrilo.
+
 Ácido lisérgico.
 
-Ácido PMK glicídico - ácido 3,4-MDP-2-P-metilglicídico alfa-fenilacetoacetonitrilo.
-
-APAA - alfa-fenilacetoacetamida
+Ácido PMK glicídico (ácido 3,4-MDP-2-P-metilglicídico).
 
 Efedrina.
 
@@ -16,21 +22,21 @@ Fenil-1 propanona-2.
 
 Isosafrole.
 
-3,4 - Metilenodioxifenil - 2 - propanona.
-
-N-ácido acetilantranílico.
+N-ácido-acetilantranílico.
 
 Norefedrina.
 
 Piperonal.
 
-PMK-glicidato - 3,4-MDP-2-P-metilglicidato.
+PMK-glicidato (3,4-MDP-2-P-metilglicidato).
 
 Pseudo-efedrina.
 
 Safrole.
 
 Os sais, os esterioisómeros e os isómeros óticos das substâncias inscritas na presente tabela em todos os casos em que a existência desses sais seja possível.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 25/2021 - Diário da República n.º 91/2021, Série I de 2021-05-11](https://diariodarepublica.pt/dr/detalhe/lei/25-2021-163092604), em vigor a partir de 2021-05-12
 
 > Alterado pelo/a Anexo do/a [Lei n.º 15/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/15-2020-134762422), em vigor a partir de 2020-05-30
 

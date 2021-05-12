@@ -154,7 +154,7 @@
 
 [Artigo 65.º — Regra geral](artigo-0065.md)
 
-[Artigo 66.º — Montante das coimas](artigo-0066.md)
+[Artigo 66.º — Contraordenações](artigo-0066.md)
 
 [Artigo 67.º — Apreensão e sanções acessórias](artigo-0067.md)
 
