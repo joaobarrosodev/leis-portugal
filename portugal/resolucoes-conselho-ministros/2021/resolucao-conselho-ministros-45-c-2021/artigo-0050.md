@@ -36,4 +36,6 @@ iv) Assistência e cuidado a idosos, menores, dependentes e pessoas especialment
 
 v) Outras razões a definir por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da saúde.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 52-A/2021 - Diário da República n.º 91/2021, 2º Suplemento, Série I de 2021-05-11](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-a-2021-163191184), em vigor a partir de 2021-05-12
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 46-C/2021 - Diário da República n.º 88/2021, 1º Suplemento, Série I de 2021-05-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-c-2021-162939983), em vigor a partir de 2021-05-07

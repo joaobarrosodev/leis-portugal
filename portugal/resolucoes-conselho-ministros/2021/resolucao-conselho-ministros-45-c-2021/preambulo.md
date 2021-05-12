@@ -1,3 +1,7 @@
+Resolução do Conselho de Ministros n.º 45-C/2021
+
+Sumário: Declara a situação de calamidade, no âmbito da pandemia da doença COVID-19.
+
 O esforço dos portugueses, aliado a uma política de testagem massiva e de progressão da vacinação, permitiu a redução sustentada no número de novos casos diários de infetados com a doença COVID-19, verificando-se, de igual modo, uma redução do número de internados em hospitais e da taxa de ocupação das unidades de cuidados intensivos, tendo sido cumpridos os critérios identificados pelos peritos como fundamentais para o controlo da pandemia.
 
 Sucede, porém, que a necessidade de prevenção da doença, contenção da pandemia e garantia da segurança dos portugueses, aliada ao levantamento gradual das suspensões e interdições decretadas durante o período em que vigorou o estado de emergência, implica a necessidade de manutenção de medidas, ainda que menos restritivas.
@@ -58,7 +62,7 @@ e) A fixação de regras aplicáveis ao tráfego aéreo e aos aeroportos;
 
 f) O reconhecimento da necessidade de requisitar temporariamente bens ou serviços, nos termos a determinar por despacho dos membros do Governo responsáveis pelas áreas das finanças e da administração interna;
 
-g) A fixação de uma cerca sanitária nas freguesias de São Teotónio e Longueira/Almograve, município de Odemira.
+g) Revogada;
 
 3 - Reforçar, sem prejuízo dos números anteriores, que compete às forças e serviços de segurança, às polícias municipais e à Autoridade de Segurança Alimentar e Económica (ASAE) fiscalizar o cumprimento do disposto na presente resolução, mediante:
 
@@ -107,3 +111,5 @@ ANEXO
 Regime da situação de calamidade
 
 [a que se referem o n.º 2, a alínea b) do n.º 3 e os n.os 7 e 13 da presente resolução]
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 52-A/2021 - Diário da República n.º 91/2021, 2º Suplemento, Série I de 2021-05-11](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-a-2021-163191184), em vigor a partir de 2021-05-12
