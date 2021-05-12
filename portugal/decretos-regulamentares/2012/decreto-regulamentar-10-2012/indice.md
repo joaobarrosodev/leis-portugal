@@ -34,6 +34,12 @@
 
 [Artigo 15.º — Director do Instituto Diplomático](artigo-0015.md)
 
+[Artigo 15.º-A — Centro de Competências de Apoio à Política Externa](artigo-0015-a.md)
+
+[Artigo 15.º-B — Direção do Centro de Competências de Apoio à Política Externa](artigo-0015-b.md)
+
+[Artigo 15.º-C — Dotação e estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0015-c.md)
+
 [Artigo 16.º — Tipo de organização interna](artigo-0016.md)
 
 [Artigo 17.º — Receitas](artigo-0017.md)
