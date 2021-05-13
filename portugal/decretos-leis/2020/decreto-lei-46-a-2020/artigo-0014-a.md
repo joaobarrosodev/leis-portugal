@@ -10,7 +10,7 @@
 
 a) Manter, comprovadamente, as situações contributiva e tributária regularizadas perante a segurança social e a AT;
 
-b) Não fazer cessar, durante o período de concessão do apoio, bem como nos 60 dias seguintes, contratos de trabalho por despedimento coletivo, despedimento por extinção do posto de trabalho e despedimento por inadaptação, previstos nos artigos 359.º, 367.º e 373.º do Código do Trabalho, nem iniciar os respetivos procedimentos;
+b) Não fazer cessar, durante o período de concessão do apoio, bem como nos 90 dias seguintes, contratos de trabalho por despedimento coletivo, despedimento por extinção do posto de trabalho e despedimento por inadaptação, previstos nos artigos 359.º, 367.º e 373.º do Código do Trabalho, nem iniciar os respetivos procedimentos;
 
 c) Manter, durante o período de concessão do apoio, bem como nos 90 dias seguintes, o nível de emprego observado no mês anterior ao da candidatura.
 
@@ -33,6 +33,8 @@ c) Na sequência de despedimento com justa causa promovido pelo empregador.
 10 - Só pode beneficiar do apoio previsto no presente artigo o empregador que, no primeiro trimestre de 2021, não tenha beneficiado do apoio extraordinário à manutenção de contrato de trabalho, nos termos do artigo 2.º do Decreto-Lei n.º 6-E/2021, de 15 de janeiro, na sua redação atual, ou do apoio extraordinário à retoma progressiva de atividade previsto no artigo 4.º do presente decreto-lei.
 
 11 - O apoio financeiro previsto no presente artigo é regulamentado por portaria do membro do Governo responsável pela área do trabalho, designadamente no que respeita aos procedimentos, condições e termos de acesso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2021 - Diário da República n.º 92/2021, Série I de 2021-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2021-163158834), em vigor a partir de 2021-05-13, produz efeitos a partir de 2021-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25
 

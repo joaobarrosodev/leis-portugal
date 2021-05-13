@@ -10,15 +10,23 @@ c) No caso de empregador com quebra de faturação igual ou superior a 60 %, a r
 
 d) No caso de empregador com quebra de faturação igual ou superior a 75 %, a redução do PNT, por trabalhador, pode ser no máximo:
 
-i) Até 100 % nos meses de janeiro, fevereiro, março e abril de 2021; e
+i) Até 100 % nos meses de janeiro, fevereiro, março, abril e maio de 2021; e
 
-ii) De 75 % nos meses de maio e junho de 2021.
+ii) Até 100 % no mês de junho de 2021, até ao limite de 75 % dos trabalhadores ao seu serviço, sem prejuízo do disposto no n.º 4;
+
+iii) Até 100 % no mês de junho de 2021, para o empregador dos setores de bares, discotecas, parques recreativos e fornecimento ou montagem de eventos, com as empresas abrangidas definidas por portaria dos membros do Governo responsáveis pelas áreas da economia, das finanças e da segurança social, designadamente através da respetiva Classificação Portuguesa das Atividades Económicas.
 
 2 - Para efeitos de fiscalização, a redução do PNT é aferida em termos médios, por trabalhador, no final de cada mês, com respeito pelos limites máximos do PNT diário e semanal previstos no artigo 203.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, na sua redação atual, ou os previstos em instrumento de regulamentação coletiva de trabalho aplicável.
 
-3 - Para efeitos da subalínea ii) da alínea d) do n.º 1, o Governo avalia, no mês de abril de 2021, a evolução da situação pandémica e da atividade económica relativa ao primeiro trimestre, procedendo ao ajustamento dos limites de redução temporária do PNT em função das respetivas conclusões.
+3 - Para efeitos da subalínea ii) da alínea d) do n.º 1, o Governo avalia, no mês de junho de 2021, a evolução da situação pandémica e da atividade económica relativa ao segundo trimestre, procedendo ao ajustamento dos limites de redução temporária do PNT em função das respetivas conclusões.
+
+4 - Durante o mês de junho de 2021, o empregador pode, em alternativa ao disposto na subalínea ii) da alínea d) do n.º 1, reduzir até 75 % o PNT, até à totalidade dos trabalhadores ao seu serviço.
+
+5 - Para efeitos de fiscalização, a percentagem de trabalhadores referida na subalínea ii) da alínea d) do n.º 1 é aferida pela declaração de remunerações do mês de junho.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 90/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2020-145714398) O n.º 2 do artigo 5.º do Decreto-Lei n.º 46-A/2020, de 30 de julho, na redação dada pelo presente decreto-lei, produz efeitos desde 1 de agosto de 2020.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2021 - Diário da República n.º 92/2021, Série I de 2021-05-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2021-163158834), em vigor a partir de 2021-05-13, produz efeitos a partir de 2021-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 6-C/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310), em vigor a partir de 2021-01-20, produz efeitos a partir de 2021-01-01
 
