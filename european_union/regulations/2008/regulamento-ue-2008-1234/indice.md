@@ -76,7 +76,7 @@
 
 [Artigo 20.º — Procedimento de partilha de trabalho](artigo-0020.md)
 
-[Artigo 21.º — Situação de pandemia relacionada com a gripe humana](artigo-0021.md)
+[Artigo 21.º — Situação de pandemia relacionada com a gripe humana e com o coronavírus humano](artigo-0021.md)
 
 [Artigo 22.º — Restrições urgentes de segurança](artigo-0022.md)
 
@@ -132,20 +132,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0001)) JO L 311 de 28.11.2001, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 15 de 17.1.1987, p. 38.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 67.
+> ([^2^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Decisão n.º 1082/2013/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2013, relativa às ameaças sanitárias transfronteiriças graves e que revoga a Decisão n.º 2119/98/CE (JO L 293 de 5.11.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0003)) JO L 136 de 30.4.2004, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0003)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, endovenosa, intramuscular, subcutânea e outras. No que respeita à administração a aves de capoeira, as vias respiratória, oral e ocular (nebulização) utilizadas na vacinação são consideradas vias de administração equivalentes.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0004)) JO L 159 de 27.6.2003, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0005)) JO L 159 de 27.6.2003, p. 24.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0006)) JO L 15 de 17.1.1987, p. 38.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0007)) JO L 268 de 3.10.1998, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0008)) No que respeita à administração parentérica, importa distinguir entre as vias intra-arterial, endovenosa, intramuscular, subcutânea e outras. No que respeita à administração a aves de capoeira, as vias respiratória, oral e ocular (nebulização) utilizadas na vacinação são consideradas vias de administração equivalentes.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/fdee20e5-926e-4df9-9142-8a05efa0e0fd.0018.03/DOC_1#src.E0009)) JO L 35 de 15.2.1995, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/66d8cd3e-ce03-11eb-ac72-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 35 de 15.2.1995, p. 1.

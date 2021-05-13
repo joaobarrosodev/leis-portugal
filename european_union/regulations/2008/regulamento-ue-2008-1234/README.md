@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-12 | Regulamento (CE) n. o 1234/2008 da Comissão, de 24 de Novembro de 2008 |
 | 2012-11-02 | REGULAMENTO (UE) N. o 712/2012 |
 | 2013-08-04 | leis-portugal (ato por identificar) |
+| 2021-05-13 | REGULAMENTO DELEGADO (UE) 2021/756 |
