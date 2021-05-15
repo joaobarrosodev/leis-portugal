@@ -15,3 +15,5 @@
 [Artigo 6.º — Aquisição de bens e serviços](artigo-0006.md)
 
 [Artigo 7.º — Entrada em vigor e produção de efeitos](artigo-0007.md)
+
+[Assinatura](assinatura.md)
