@@ -16,4 +16,8 @@ b) 2.ª prioridade - docentes de carreira de escola do Continente e das escolas 
 
 6 - A colocação dos docentes referidos no n.º 1 mantém-se até ao limite de quatro anos, se na escola em que o docente foi colocado subsistir componente letiva com a duração mínima de seis horas e, no caso dos docentes da alínea a) do n.º 1, desde que se mantenha a inexistência de horário com a duração mínima de seis horas na escola de origem.
 
+7 - Os docentes em mobilidade ao abrigo da alínea b) do n.º 1 podem requerer o regresso à escola de origem ou ser opositores a novo concurso de mobilidade interna, sem que tenha esgotado o prazo de quatro anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2021/M - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2021-163332294), em vigor a partir de 2021-05-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30

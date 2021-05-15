@@ -7,3 +7,7 @@
 3 - As listas definitivas de ordenação, de exclusão, de colocação e de candidatos não colocados são homologadas pelo diretor regional responsável pela área da administração e gestão das organizações escolares, sendo publicitadas na respetiva página eletrónica.
 
 4 - Das listas definitivas de colocação, de ordenação e de exclusão pode ser interposto recurso hierárquico, elaborado em formulário eletrónico, sem efeito suspensivo, a apresentar no prazo de cinco dias úteis.
+
+5 - Em casos excecionais e devidamente fundamentados, podem ser admitidas desistências totais do concurso até à publicação das listas de colocação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2021/M - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2021-163332294), em vigor a partir de 2021-05-15

@@ -18,6 +18,8 @@ a) Contratos de duração anual;
 
 b) Contratos de duração anual e contratos de duração temporária.
 
-5 - Para efeitos do disposto no presente diploma considera-se horário anual, aquele que corresponde ao intervalo entre o último dia estabelecido pelo calendário escolar para o início das aulas e 31 de agosto do mesmo ano escolar.
+5 - Para efeitos do disposto no presente diploma, considera-se horário anual, aquele que corresponde ao intervalo entre o último dia estabelecido pelo calendário escolar para o início das aulas, independentemente do nível de ensino, e 31 de agosto do mesmo ano escolar.
 
 6 - O tempo de serviço dos docentes colocados nos termos do disposto no número anterior, produz efeitos a 1 de setembro desse mesmo ano escolar, salvo quanto à remuneração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2021/M - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2021-163332294), em vigor a partir de 2021-05-15
