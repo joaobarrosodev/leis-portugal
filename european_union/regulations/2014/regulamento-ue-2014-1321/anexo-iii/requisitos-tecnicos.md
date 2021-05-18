@@ -150,7 +150,7 @@ ii) a emitir certificados de aptidão para serviço na sequência de pequenas op
 
 b) Os titulares de licenças de manutenção aeronáutica só podem exercer as suas prerrogativas caso:
 
-1. Cumpram os requisitos aplicáveis do anexo I (parte M) e do anexo II (parte 145); e
+1. Em conformidade com os requisitos aplicáveis do anexo I (parte M), do anexo II (parte 145), do anexo V-B (parte ML) e do anexo V-D (parte CAO); e
 
 2. Nos dois anos precedentes, tenham tido uma experiência de seis meses em manutenção, em conformidade com as prerrogativas conferidas pela licença de manutenção aeronáutica, ou preenchessem as condições necessárias para a atribuição das prerrogativas aplicáveis; e
 
@@ -158,7 +158,7 @@ b) Os titulares de licenças de manutenção aeronáutica só podem exercer as s
 
 4. Possuam um nível de competências linguísticas satisfatório, que lhes permita ler, escrever e comunicar na(s) língua(s) em que estão redigidos a documentação técnica e os procedimentos necessários para efeitos da emissão dos certificados de aptidão para serviço.
 
-a) No caso de licenças que não as de categoria B2L e L, os requerentes de licenças de manutenção aeronáutica, ou de averbamentos de categorias ou subcategorias suplementares nas licenças, devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice I do anexo III (parte 66). O exame deve obedecer às normas estabelecidas no apêndice II do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147) ou pela autoridade competente.
+a) [**►M11**](http://publications.europa.eu/resource/celex/32021R0700) No caso de licenças que não as de categoria L, os requerentes de licenças de manutenção aeronáutica, ou de averbamentos de categorias ou subcategorias suplementares nas licenças, devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice I do anexo III (parte 66).**◄** O exame deve obedecer às normas estabelecidas no apêndice II do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147) ou pela autoridade competente.
 
 b) Os requerentes de licenças de manutenção aeronáutica de categoria L, de uma determinada subcategoria, ou de averbamentos de subcategorias diferentes, devem demonstrar, através de exame, um conhecimento das matérias dos módulos apropriados, constantes do apêndice VII do anexo III (parte 66). O exame deve obedecer às normas estabelecidas no apêndice VIII do anexo III (parte 66) e ser conduzido por uma entidade de formação devidamente certificada nos termos do anexo IV (parte 147), pela autoridade competente ou conforme acordado pela autoridade competente.
 

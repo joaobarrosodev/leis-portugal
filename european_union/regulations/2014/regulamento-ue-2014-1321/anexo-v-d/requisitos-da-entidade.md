@@ -144,7 +144,7 @@ a) Para que possa ser certificada para a realização de avaliações de aeronav
 
 (1) ter adquirido experiência no domínio da aeronavegabilidade permanente de, pelo menos, 1 ano no caso dos planadores e dos balões, e de, pelo menos, 3 anos no caso de todas as outras aeronaves;
 
-(2) ser titular de uma licença adequada, emitida em conformidade com o artigo 5.º do presente regulamento, de um grau aeronáutico ou equivalente, ou de experiência no domínio da aeronavegabilidade permanente, para além da referida no ponto (1), de pelo menos 2 anos no caso dos planadores e dos balões, e de pelo menos 4 anos no caso de todas as outras aeronaves;
+(2) ser titular de uma licença adequada emitida em conformidade com o artigo 5.º do presente regulamento de um grau aeronáutico ou equivalente, ou ter adquirido experiência no domínio da aeronavegabilidade permanente para além da referida no ponto 1 de pelo menos dois anos no caso dos planadores e dos balões e de pelo menos quatro anos no caso de todas as outras aeronaves;
 
 (3) ter recebido formação adequada no domínio da manutenção aeronáutica.
 
@@ -320,7 +320,7 @@ e) A CAO deve ser considerada como uma pequena CAO quando se verificar uma das s
 
 f) No caso de uma pequena CAO, o sistema de qualidade pode ser substituído por análises organizacionais periódicas, sob reserva de aprovação pela autoridade competente. Nesse caso, a CAO não pode confiar a outras partes tarefas de gestão da aeronavegabilidade permanente.
 
-a) A entidade deve notificar a autoridade competente de qualquer proposta de alteração aos elementos seguidamente indicados, antes de as alterações serem introduzidas, de modo que a autoridade competente possa confirmar o contínuo cumprimento dos requisitos da presente parte:
+a) Para que a autoridade competente possa determinar o cumprimento sistemático do presente anexo, a CAO deve notificar a autoridade competente de qualquer proposta de alteração aos elementos seguidamente indicados, antes de as alterações ser introduzidas:
 
 (1) alterações que afetem as informações contidas no título de certificação estabelecido no apêndice I e nos termos de aprovação do presente anexo;
 

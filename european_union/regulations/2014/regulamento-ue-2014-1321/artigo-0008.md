@@ -14,7 +14,7 @@ a) Em relação à manutenção de aviões não pressurizados, com massa máxima
 
 c) No caso das aeronaves matriculadas num país terceiro e contratadas em regime de locação sem tripulação por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 até 25 de agosto de 2017, os requisitos do anexo V-A.
 
-2-A. Em derrogação do disposto no n.º 1, os requisitos aplicáveis às aeronaves utilizadas para operações comerciais especializadas e operações CAT diferentes das das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, previstos no Regulamento (UE) n.º 965/2012, com a redação que lhe foi dada pelo Regulamento (UE) n.º 379/2014 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/b5dbe1f0-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0006)), aplicam-se a partir de 21 de abril de 2017.
+2-A. Em derrogação do disposto no n.º 1, os requisitos aplicáveis às aeronaves utilizadas para operações comerciais especializadas e operações CAT diferentes das das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, previstos no Regulamento (UE) n.º 965/2012, com a redação que lhe foi dada pelo Regulamento (UE) n.º 379/2014 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/eedc81eb-c2e5-11eb-a925-01aa75ed71a1.0018.02/DOC_1#E0006)), aplicam-se a partir de 21 de abril de 2017.
 
 Até essa data:
 
@@ -41,7 +41,5 @@ Em derrogação do disposto no n.º 1:
 a) as autoridades competentes ou, se for caso disso, as entidades podem continuar a emitir certificados, na sua versão anterior, conforme o disposto no apêndice III do anexo I (parte M) ou nos apêndices II e III do anexo IV (parte 147) do Regulamento (UE) n.º 1321/2014, em vigor antes de 27 de julho de 2015, até 31 de dezembro de 2015.
 
 b) os certificados emitidos antes de 1 de janeiro de 2016 permanecem válidos até serem alterados, suspensos ou revogados.
-
-7. Em derrogação ao disposto no n.º 1, no caso dos aviões multimotor turbopropulsores com uma MTOM igual ou inferior a 5 700 kg não envolvidos em operações comerciais, o ponto M.A.201, alínea g), 2) e 3), do anexo I (parte M) aplica-se a partir de 1 de janeiro de 2025.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros

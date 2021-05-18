@@ -1,10 +1,10 @@
-### Certificado da entidade de manutenção referido no anexo I (parte M), subparte F — Formulário 3-MF da AESA
+### Certificado da entidade de manutenção referido no anexo I (parte M), subparte F – Formulário 3-MF da AESA
 
 Página 1 de 2
 
 [ESTADO-MEMBRO (*)]
 
-um Estado-Membro da União Europeia (**)
+Estado-Membro da União Europeia (**)
 
 **CERTIFICADO DA ENTIDADE DE MANUTENÇÃO**
 
@@ -24,23 +24,23 @@ CONDIÇÕES:
 
 3. O presente certificado é válido enquanto a entidade de manutenção certificada cumprir o disposto no anexo I (parte M) e no anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014.
 
-4. Sem prejuízo das condições atrás apresentadas, o presente certificado permanece válido até 24 de setembro de 2021, exceto se tiver sido previamente renunciado, substituído, suspenso ou revogado antes dessa data.
+4. Sem prejuízo das condições atrás apresentadas, o presente certificado permanece válido até 24 de março de 2022, exceto se tiver sido previamente renunciado, substituído, suspenso ou revogado antes dessa data.
 
-Data da primeira emissão: …
+Data da primeira emissão:…
 
-Data da presente revisão: …
+Data da presente revisão:…
 
-Revisão n.º: …
+Revisão n.º:…
 
-Assinatura: …
+Assinatura:…
 
 Pela autoridade competente: [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO (*)]
 
-Formulário 3-MF da AESA — Versão 5
+Formulário 3-MF da AESA — Versão 6
 
-(*) ou «AESA», se for ela a autoridade competente.
+(*) Ou «AESA», se esta for a autoridade competente.
 
-(**) suprimir no caso dos Estados não membros da UE ou da AESA.
+(**) Suprimir no caso dos Estados não membros da UE ou da AESA.
 
 Página 2 de 2
 
@@ -48,41 +48,41 @@ Página 2 de 2
 
 Referência: [CÓDIGO DO ESTADO-MEMBRO (*)].MF.XXXX
 
-Entidade: [NOME E ENDEREÇO DA EMPRESA]
+Organização: [NOME E ENDEREÇO DA EMPRESA]
 
 | **CLASSE** | **CATEGORIA** | **LIMITAÇÃO** |
 | --- | --- | --- |
-| **AERONAVE** (**) | (***) | (****) |
-| (***) | (****) |  |
-| **MOTORES** (**) | (***) | (***) |
+| AERONAVE (**) | (***) | (***) |
 | (***) | (***) |  |
-| **COMPONENTES QUE NÃO MOTORES COMPLETOS OU APU** (**) | (***) | (***) |
+| MOTORES (**) | (***) | (***) |
 | (***) | (***) |  |
-| (***) | (***) |  |
+| COMPONENTES QUE NÃO MOTORES COMPLETOS OU APU (**) | (***) | (***) |
 | (***) | (***) |  |
 | (***) | (***) |  |
 | (***) | (***) |  |
-| **SERVIÇOS ESPECIALIZADOS** (**) | (***) | (***) |
+| (***) | (***) |  |
+| (***) | (***) |  |
+| SERVIÇOS ESPECIALIZADOS (**) | (***) | (***) |
 | (***) | (***) |  |
 
 As condições de certificação limitam-se aos produtos, peças, equipamentos e atividades especificados na secção «âmbito dos trabalhos» do manual da entidade de manutenção certificada.
 
-Referência do manual da entidade de manutenção: …
+Referência do manual da entidade de manutenção:…
 
-Data da versão original: …
+Data da primeira emissão:…
 
-Data da última revisão aprovada: … Revisão n.º: …
+Data da última revisão aprovada:… Revisão n.º:…
 
-Assinatura: …
+Assinatura:…
 
 Pela autoridade competente: [AUTORIDADE COMPETENTE DO ESTADO-MEMBRO (*)]
 
-Formulário 3-MF da AESA — Versão 5
+Formulário 3-MF da AESA — Versão 6
 
-(*) ou AESA, se for ela a autoridade competente.
+(*) Ou «AESA», se esta for a autoridade competente.
 
 (**) Riscar, se a entidade não for certificada.
 
 (***) Preencher, indicando a correspondente categoria e limitação.
 
-(****) Completar com a limitação adequada e indicar se a emissão de certificados de avaliação da aeronavegabilidade é ou não autorizada (apenas possível no respeitante a aeronaves ELA1 não envolvidas em operações comerciais, quando a entidade efetua a avaliação da aeronavegabilidade em conjugação com a inspeção anual prevista no PMA).
+(****) Completar com a limitação adequada e indicar se a emissão de recomendações e de certificados de avaliação da aeronavegabilidade é ou não autorizada (apenas possível no respeitante a aeronaves ELA1 não envolvidas em operações comerciais, quando a entidade efetua a avaliação da aeronavegabilidade em conjugação com a inspeção anual prevista no PMA);

@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Pessoal de certificação
 
-1. O pessoal de certificação deve possuir qualificações conformes com o disposto no anexo III (parte 66), salvo nos casos previstos no anexo I (parte M), pontos M.A.606, alínea h), M.A.607, alínea b), M.A.801, alínea d) e M.A.803, no anexo V-B (parte ML), nos pontos ML.A.801, alínea c) e ML.A.803, no Anexo V-D (parte CAO), nos pontos CAO.A.035, alínea d), e CAO.A.040, alínea b), bem como no ponto 145.A.30, alínea j) e no apêndice IV do anexo II (parte 145).
+1. O pessoal de certificação deve possuir qualificações conformes com o disposto no anexo III (parte 66), salvo nos casos previstos nos pontos M.A.606, alínea h), M.A.607, alínea b), M.A.801, alínea c) e M.A.803, do anexo I (parte M), nos pontos ML.A.801, alínea c), e ML.A.803, do anexo V-B (parte ML), no ponto CAO.A.040, alíneas b) e c), do anexo V-D (parte CAO), e no ponto 145.A.30, alínea j), e no apêndice IV, do anexo II (parte 145).
 
 2. Qualquer licença de manutenção de aeronaves e, caso existam, as limitações técnicas que lhe são inerentes, emitida ou reconhecida por um Estado-Membro em conformidade com os requisitos e os procedimentos das JAA e válida à data de entrada em vigor do Regulamento (CE) n.º 2042/2003 é considerada como tendo sido emitida em conformidade com o presente regulamento.
 

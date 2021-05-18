@@ -98,7 +98,7 @@ b) Caso existam discrepâncias entre os registos da autoridade competente e a li
 
 1. A autoridade competente deve investigar os motivos de tais discrepâncias e pode optar por não renovar a licença de manutenção aeronáutica;
 
-2. A autoridade competente deve informar desse facto o titular da licença e todas as entidades de manutenção certificadas em conformidade com o anexo I (parte M), subparte F, ou o anexo II (parte 145), que possam ser diretamente afetadas.
+2. A autoridade competente deve informar desse facto o titular da licença e todas as entidades de manutenção certificadas em conformidade com o anexo I (parte M), subparte F, o anexo II (parte 145), ou o anexo V-D (parte CAO) que possam ser diretamente afetadas;
 
 3. Se necessário, a autoridade competente deve tomar medidas em conformidade com o ponto 66.B.500 com vista à revogação, suspensão ou alteração da licença.
 
@@ -206,7 +206,7 @@ b) O relatório de conversão deve indicar, para cada tipo de autorização a qu
 
 3. As condições de levantamento das limitações, especificando os módulos/matérias em que são necessários exames para efeitos do levantamento das limitações e da obtenção de uma licença de manutenção aeronáutica sem limitações ou do averbamento de uma (sub)categoria adicional. Incluem-se os módulos constantes do apêndice III do presente anexo (parte 66) não abrangidos pela qualificação nacional.
 
-A presente subparte define os procedimentos para a atribuição de créditos de exame prevista no ponto 66.A.25, alínea c).
+A presente subparte define os procedimentos para a atribuição de créditos de exame prevista no ponto 66.A.25, alínea e).
 
 a) A autoridade competente só pode atribuir créditos de exame com base num relatório de créditos de exame elaborado conforme previsto no ponto 66.B.405;
 
@@ -254,4 +254,4 @@ A autoridade competente deve revogar, suspender ou impor limitações a uma lice
 
 7. Realização de operações de manutenção ou emissão de um certificado de aptidão para serviço sob o efeito do álcool ou de estupefacientes;
 
-8. Emissão de um certificado de aptidão para serviço sem estarem satisfeitos os requisitos do anexo I (parte M), anexo II (parte 145) ou anexo III (parte 66).
+8. Emissão de um certificado de aptidão para serviço não conforme com os requisitos da presente parte.

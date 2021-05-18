@@ -22,7 +22,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção são res
 
 d) O piloto-comandante — ou, no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o operador — é responsável pela devida execução da inspeção antes do voo. Esta inspeção tem de ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/b5dbe1f0-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
+e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/eedc81eb-c2e5-11eb-a925-01aa75ed71a1.0018.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
 
 1) Assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -30,7 +30,7 @@ e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em co
 
 3) Ser certificado em conformidade com o anexo II (parte 145) ou celebrar um contrato escrito, em conformidade com o ponto CAMO.A.315, alínea c), do anexo V-C (parte CAMO) ou com o ponto M.A.708, alínea c), do presente anexo (parte M), com uma entidade que tenha sido certificada nos termos do anexo II (parte 145).
 
-f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/b5dbe1f0-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador deve assegurar que:
+f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/eedc81eb-c2e5-11eb-a925-01aa75ed71a1.0018.02/DOC_1#E0008)), o operador deve assegurar que:
 
 1) Não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -52,7 +52,7 @@ h) No caso de aeronaves diferentes das aeronaves a motor complexas, utilizadas p
 
 2) Os trabalhos relacionados com a aeronavegabilidade permanente são executados por uma CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do presente anexo (parte M), ou com uma entidade de aeronavegabilidade combinada («CAO») certificada em conformidade com o anexo V-D (parte CAO); Caso o operador não seja uma CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do presente anexo (parte M), ou uma CAO certificada em conformidade com o anexo V-D (parte A), deverá celebrar um contrato escrito em conformidade com o apêndice I do presente anexo com uma CAMO certificada em conformidade com o anexo V-C (parte CAMO) ou com a subparte G do presente anexo (parte M), ou com uma CAO certificada em conformidade com o anexo V-D (parte CAO);
 
-3) A CAMO ou a CAO referida no ponto 2) foi certificada em conformidade com o anexo II (parte 145) ou com a subparte F do presente anexo (parte M), ou como uma CAO com prerrogativas de manutenção, ou essa CAMO celebrou um contrato escrito em conformidade com o ponto CAMO.A.315, alínea c), do anexo V-C (parte CAMO) ou com o ponto M.A.708, alínea c), do presente anexo (parte M) com as entidades certificadas em conformidade com o anexo II (parte 145) ou com a subparte F do presente anexo (parte M) ou do anexo V-D (parte CAO) com prerrogativas de manutenção.
+3) A CAMO ou a CAO referida no ponto 2 foi certificada, em conformidade com o anexo II (parte 145) ou com a subparte F, do presente anexo (parte M), ou como uma CAO com prerrogativas de manutenção, ou celebrou um contrato escrito com as entidades certificadas em conformidade com o anexo II (parte 145) ou com a subparte F da parte M do presente anexo (parte M) ou do anexo V-D (parte CAO) com prerrogativas de manutenção.
 
 i) No caso de aeronaves diferentes das aeronaves a motor complexas não incluídas nas alíneas e) e h), ou utilizadas para «operações limitadas», o proprietário é responsável por assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a). Para o efeito, o proprietário deve:
 
@@ -456,7 +456,7 @@ A entidade deve notificar a autoridade competente de qualquer proposta de altera
 
 No caso das propostas de alteração ao nível do pessoal que não tenham sido previamente comunicadas à direção, as alterações em questão devem ser notificadas tão cedo quanto possível.
 
-a) A aprovação permanece válida até 24 de setembro de 2021, sob reserva do seguinte:
+a) A aprovação permanece válida até 24 de março de 2022, sob reserva do seguinte:
 
 1. a entidade continue a satisfazer as disposições da presente parte, segundo as disposições relativas ao tratamento das constatações de não conformidade, tal como especificado no ponto M.A.619;
 
@@ -674,9 +674,9 @@ g) Quando a gestão da aeronavegabilidade permanente de uma aeronave for transfe
 
 h) Quando uma entidade de gestão da aeronavegabilidade permanente cessar a sua atividade, todos os registos por si conservados devem ser transmitidos ao proprietário da aeronave.
 
-a) [▼M8](http://publications.europa.eu/resource/celex/32020R0270)
+a) [▼M11](http://publications.europa.eu/resource/celex/32021R0700)
 
-A aprovação permanece válida até 24 de setembro de 2021, sob reserva do seguinte:
+A aprovação permanece válida até 24 de março de 2022, sob reserva do seguinte:
 
 1. a entidade continue a satisfazer as disposições da presente parte, em conformidade com as disposições relativas ao tratamento de constatações de não-conformidade, tal como especificado no ponto M.B.705;
 
@@ -708,7 +708,7 @@ c) Em derrogação do disposto na alínea b), em caso de situações imprevistas
 
 3. notificar a entidade responsável pela gestão da aeronavegabilidade permanente da aeronave, quando contratada, ou a autoridade competente na ausência de um contrato dessa natureza, no prazo de 7 dias a contar da data de emissão da autorização.
 
-d) Quando uma aeronave for certificada como apta para serviço em conformidade com a alínea b), ponto 2, o pessoal de certificação pode ser assistido na execução dos trabalhos de manutenção por uma ou várias pessoas que atuem sob o seu controlo direto e permanente.
+d) Quando uma aeronave for certificada como apta para serviço em conformidade com a alínea b), ponto 1, o pessoal de certificação pode ser assistido na execução dos trabalhos de manutenção por uma ou várias pessoas que atuem sob o seu controlo direto e permanente.
 
 e) O CRS deve conter, pelo menos:
 
@@ -770,7 +770,7 @@ d) O certificado de avaliação da aeronavegabilidade deve ser emitido pela auto
 
 2. cuja aeronavegabilidade permanente seja gerida por uma entidade não detentora da prerrogativa de efetuar avaliações da aeronavegabilidade.
 
-e) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) No caso das aeronaves não utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, e em relação às aeronaves com MTOM igual ou inferior a 2 730 kg, uma CAMO ou uma CAO da escolha do proprietário ou operador pode, em conformidade com o ponto CAMO.A.125, alínea e), do anexo V-C, com o ponto M.A.711, alínea b), do presente anexo, ou com o ponto CAO.A.095, alínea c), do anexo V-D, conforme aplicável, e sob reserva do disposto na alínea j):**◄**
+e) No caso das aeronaves com MTOM igual ou inferior a 2 730 kg não utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, uma CAMO ou uma CAO da escolha do proprietário ou operador pode, em conformidade com o ponto CAMO.A.125, alínea e), do anexo V-C, com o ponto M.A.711, alínea b), do presente anexo, ou com o ponto CAO.A.095, alínea c), do anexo V-D, conforme aplicável, e sob reserva do disposto na alínea j):
 
 1. emitir o certificado de avaliação da aeronavegabilidade, em conformidade com o ponto M.A.901;
 
