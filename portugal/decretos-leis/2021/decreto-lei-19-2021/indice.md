@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza e atribuições

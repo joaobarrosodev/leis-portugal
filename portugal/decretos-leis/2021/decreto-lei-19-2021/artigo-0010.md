@@ -4,6 +4,8 @@
 
 2 - No âmbito da redação dada pelo presente decreto-lei ao artigo 15.º do Decreto-Lei n.º 117/2011, de 15 de dezembro:
 
-a) As referências feitas à DGQTFP para efeitos do disposto na alínea a) do artigo 15.º do Decreto-Lei n.º 117/2011, de 15 de dezembro, bem como à revogação da alínea g) do n.º 2 do mesmo artigo, consideram-se feitas ao INA, I. P.;
+a) As referências feitas à DGQTFP para efeitos do disposto na alínea a) do n.º 2 do artigo 15.º do Decreto-Lei n.º 117/2011, de 15 de dezembro, bem como à revogação da alínea g) do n.º 2 do mesmo artigo, consideram-se feitas ao INA, I. P;
 
 b) Todas as restantes referências feitas à DGQTFP consideram-se feitas à DGAEP.
+
+> Retificado pelo/a [Declaração de Retificação n.º 16/2021 - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2021-163332293), em vigor a partir de 2021-05-19

@@ -14,7 +14,7 @@ c) Seis peritos de instituições de ensino superior e do sistema científico e 
 
 d) Três dirigentes máximos dos departamentos responsáveis pelo apoio à formulação das políticas de pessoal e de emprego da Administração Pública e da modernização administrativa, a definir por despacho do membro do Governo responsável pela área da Administração Pública;
 
-e) Dois membros indicados pelas organizações sindicais mais representativas dos trabalhadores da Administração Pública;
+e) Três membros indicados pelas organizações sindicais mais representativas dos trabalhadores da Administração Pública;
 
 f) Dois membros cooptados pelos membros referidos nas alíneas anteriores, por maioria absoluta, com base em propostas fundamentadas subscritas por pelo menos um terço desses membros e de entre personalidades ligadas a setores científicos, culturais, profissionais, económicos e administrativo de reconhecido mérito.
 
@@ -25,3 +25,5 @@ f) Dois membros cooptados pelos membros referidos nas alíneas anteriores, por m
 6 - Os membros referidos na alínea c) do n.º 3 são nomeados por despacho dos membros do Governo referidos no número anterior, ouvidas as instituições com as quais o INA, I. P., tenha constituído consórcio.
 
 7 - O conselho estratégico delibera por maioria absoluta dos votos dos membros presentes à reunião.
+
+> Retificado pelo/a [Declaração de Retificação n.º 16/2021 - Diário da República n.º 94/2021, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2021-163332293), em vigor a partir de 2021-05-19
