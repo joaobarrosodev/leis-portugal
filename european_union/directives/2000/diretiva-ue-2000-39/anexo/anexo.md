@@ -1,9 +1,9 @@
 ## ANEXO
 
-| EINECS [(^1^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0001) | CAS [(^2^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0002) | Nome do agente | Valores limite | Notação [(^3^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0003) |  |  |  |
+| EINECS [(^1^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0001) | CAS [(^2^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0002) | Nome do agente | Valores limite | Notação [(^3^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0003) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8 horas [(^4^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0004) | Curta duração [(^5^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0005) |  |  |  |  |  |  |
-| mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0007) | mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0007) |  |  |  |  |
+| 8 horas [(^4^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0004) | Curta duração [(^5^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0005) |  |  |  |  |  |  |
+| mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0007) | mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/9206db78-c2ee-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0007) |  |  |  |  |
 | 200-467-2 | 60-29-7 | Éter dietílico | 308 | 100 | 616 | 200 | — |
 | 200-662-2 | 67-64-1 | Acetona | 1 210 | 500 | — | — | — |
 | 200-663-8 | 67-66-3 | Clorofórmio | 10 | 2 | — | — | Cutânea |
@@ -17,7 +17,8 @@
 | 202-422-2 | 95-47-6 | o-Xileno | 221 | 50 | 442 | 100 | Cutânea |
 | 202-425-9 | 95-50-1 | 1,2-Diclorobenzeno | 122 | 20 | 306 | 50 | Cutânea |
 | 202-436-9 | 95-63-6 | 1,2,4-Trimetilbenzeno | 100 | 20 | — | — | — |
-| 202-704-5 | 98-82-8 | Cumeno | 100 | 20 | 250 | 50 | Cutânea |
+| [▼M4](http://publications.europa.eu/resource/celex/32019L1831) ————— |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32000L0039) |  |  |  |  |  |  |  |
 | 202-705-0 | 98-83-9 | 2-Fenilpropeno | 246 | 50 | 492 | 100 | — |
 | 202-849-4 | 100-41-4 | Etilbenzeno | 442 | 100 | 884 | 200 | Cutânea |
 | 203-313-2 | 105-60-2 | e-Caprolactama (pó e vapor) | 10 | — | 40 | — | — |
@@ -70,4 +71,4 @@
 | 247-852-1 | 26628-22-8 | Azida de sódio | 0,1 | — | 0,3 | — | Cutânea |
 | 252-104-2 | 34590-94-8 | (Metil-2-metoxietoxi)-propanol | 308 | 50 | — | — | Cutânea |
 | Fluoretos inorgânicos | 2,5 | — | — | — | — |  |  |
-| (^1^)EINECS: Inventário europeu das substâncias químicas existentes no mercado (European Inventory of Existing Chemical Substances). (^2^)CAS: *Chemical Abstract Service Registry Number*. (^3^)Uma notação cutânea atribuída ao valor limite de exposição assinala a possibilidade de absorção significativa através da pele. (^4^)Medido ou calculado em relação a um período de referência de 8 horas em média ponderada. (^5^)Valor limite acima do qual não devem ocorrer exposições e referente a um período de 15 minutos, excepto quando houver especificação em contrário. (^6^)mg/m^3^: miligramas por metro cúbico de ar a 20 °C e 101,3 kPa. (^7^)ppm: partes por milhão em volume no ar (ml/m^3^). |  |  |  |  |  |  |  |
+| (^1^) EINECS: Inventário europeu das substâncias químicas existentes no mercado (European Inventory of Existing Chemical Substances). (^2^) CAS: *Chemical Abstract Service Registry Number*. (^3^) Uma notação cutânea atribuída ao valor limite de exposição assinala a possibilidade de absorção significativa através da pele. (^4^) Medido ou calculado em relação a um período de referência de 8 horas em média ponderada. (^5^) Valor limite acima do qual não devem ocorrer exposições e referente a um período de 15 minutos, excepto quando houver especificação em contrário. (^6^) mg/m^3^: miligramas por metro cúbico de ar a 20 °C e 101,3 kPa. (^7^) ppm: partes por milhão em volume no ar (ml/m^3^). |  |  |  |  |  |  |  |
