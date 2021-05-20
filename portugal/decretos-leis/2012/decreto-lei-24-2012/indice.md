@@ -68,6 +68,6 @@
 
 [Anexo II — Valor limite biológico obrigatório](anexo-ii/anexo.md)
 
-[Anexo III — Valores limite de exposição profissional com carácter indicativo](anexo-iii/anexo.md)
+[Anexo III — Valores-limite de exposição profissional com caráter indicativo](anexo-iii/anexo.md)
 
 [Anexo IV — Proibições](anexo-iv/anexo.md)
