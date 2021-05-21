@@ -152,38 +152,78 @@
 
 [Artigo 57.º — Destinatários](artigo-0057.md)
 
+## ANEXO I
+
+### Lista de produtos que, explicitamente, não são considerados brinquedos na acepção da presente directiva
+
+[(a que se refere o n.º 1 do artigo 2.º)](anexo-i/a-que-se-refere-o-n-o-1-do-artigo-2-o.md)
+
+## ANEXO II
+
+### REQUISITOS ESPECÍFICOS DE SEGURANÇA
+
+[I. Propriedades físicas e mecânicas](anexo-ii/i-propriedades-fisicas-e-mecanicas.md)
+
+[II. Inflamabilidade](anexo-ii/ii-inflamabilidade.md)
+
+[III. Propriedades químicas](anexo-ii/iii-propriedades-quimicas.md)
+
+[IV. Propriedades eléctricas](anexo-ii/iv-propriedades-electricas.md)
+
+[V. Higiene](anexo-ii/v-higiene.md)
+
+[VI. Radioactividade](anexo-ii/vi-radioactividade.md)
+
+[Apêndice A](anexo-ii/apendice-a.md)
+
+## Apêndice B
+
+[CLASSIFICAÇÃO DE SUBSTÂNCIAS E MISTURAS](anexo-ii/classificacao-de-substancias-e-misturas.md)
+
+[1. Critérios de classificação de substâncias e misturas para efeitos do ponto 2 da Parte II](anexo-ii/1-criterios-de-classificacao-de-substancias-e-misturas-para.md)
+
+[2. Actos comunitários que regem a utilização de determinadas substâncias para efeitos da alínea a) do ponto 4 e da alínea a) do ponto 5 da Parte III](anexo-ii/2-actos-comunitarios-que-regem-a-utilizacao-de-determinadas.md)
+
+[3. Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR) para efeitos do ponto 4 da Parte III](anexo-ii/3-categorias-de-substancias-e-misturas-classificadas-como-ca.md)
+
+[4. Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR) para efeitos do ponto 5 da Parte III](anexo-ii/4-categorias-de-substancias-e-misturas-classificadas-como-ca.md)
+
+[5. Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR) para efeitos do n.º 3 do artigo 46.º](anexo-ii/5-categorias-de-substancias-e-misturas-classificadas-como-ca.md)
+
+## Apêndice C
+
+[Valores-limite específicos para produtos químicos utilizados em brinquedos destinados a serem utilizados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem colocados na boca, adotados em conformidade com o artigo 46.º, n.º 2.](anexo-ii/valores-limite-especificos-para-produtos-quimicos-utilizados.md)
+
+## ANEXO III
+
+[DECLARAÇÃO CE DE CONFORMIDADE](anexo-iii/declaracao-ce-de-conformidade.md)
+
+## ANEXO IV
+
+[DOCUMENTAÇÃO TÉCNICA](anexo-iv/documentacao-tecnica.md)
+
+## ANEXO V
+
+### AVISOS
+
+### (a que se refere o artigo 11.º)
+
+#### PARTE A
+
+[AVISOS DE CARÁCTER GERAL](anexo-v/avisos-de-caracter-geral.md)
+
+#### PARTE B
+
+[AVISOS E INDICAÇÕES ESPECÍFICOS DE PRECAUÇÃO DE UTILIZAÇÃO DE DETERMINADAS CATEGORIAS DE BRINQUEDOS](anexo-v/avisos-e-indicacoes-especificos-de-precaucao-de-utilizacao-d.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc1-L_2009170PT.01000101-E0001) [JO C 77 de 31.3.2009, p. 8](http://publications.europa.eu/resource/oj/JOC_2009_077_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO 196 de 16.8.1967, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc2-L_2009170PT.01000101-E0002) Parecer do Parlamento Europeu de 18 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 11 de Maio de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 200 de 30.7.1999, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc3-L_2009170PT.01000101-E0003) [JO L 187 de 16.7.1988, p. 1](http://publications.europa.eu/resource/oj/JOL_1988_187_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 353 de 31.12.2008, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc4-L_2009170PT.01000101-E0004) [JO C 136 de 4.6.1985, p. 1](http://publications.europa.eu/resource/oj/JOC_1985_136_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 262 de 27.9.1976, p. 169.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc5-L_2009170PT.01000101-E0005) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc6-L_2009170PT.01000101-E0006) [JO L 11 de 15.1.2002, p. 4](http://publications.europa.eu/resource/oj/JOL_2002_011_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc7-L_2009170PT.01000101-E0007) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc8-L_2009170PT.01000101-E0008) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc9-L_2009170PT.01000101-E0009) [JO L 396 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_396_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc10-L_2009170PT.01000101-E0010) [JO L 338 de 13.11.2004, p. 4](http://publications.europa.eu/resource/oj/JOL_2004_338_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc11-L_2009170PT.01000101-E0011) [JO L 37 de 13.2.2003, p. 19](http://publications.europa.eu/resource/oj/JOL_2003_037_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc12-L_2009170PT.01000101-E0012) [JO L 37 de 13.2.2003, p. 24](http://publications.europa.eu/resource/oj/JOL_2003_037_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc13-L_2009170PT.01000101-E0013) [JO L 114 de 27.4.2006, p. 9](http://publications.europa.eu/resource/oj/JOL_2006_114_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc14-L_2009170PT.01000101-E0014) [JO L 365 de 31.12.1994, p. 10](http://publications.europa.eu/resource/oj/JOL_1994_365_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc15-L_2009170PT.01000101-E0015) [JO L 266 de 26.9.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_266_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc16-L_2009170PT.01000101-E0016) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/ab7917e6-0d8a-42e4-b4df-0bbd7d927cc1.0018.02/DOC_1#ntc17-L_2009170PT.01000101-E0017) [JO L 210 de 7.8.1985, p. 29](http://publications.europa.eu/resource/oj/JOL_1985_210_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Idade a estabelecer pelo fabricante.
