@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Regras aplicáveis ao tráfego aéreo em matéria de confinamento obrigatório
 
-1 - Os passageiros dos voos com origem em países que integrem a lista a definir nos termos do n.º 4, devem cumprir, após a entrada em Portugal continental, um período de isolamento profilático de 14 dias, no domicílio ou em local indicado pelas autoridades de saúde.
+1 - Os passageiros dos voos com origem em países que integrem a lista a definir nos termos do n.º 4 devem cumprir, após a entrada em Portugal continental, um período de isolamento profilático de 14 dias, no domicílio ou em local indicado pelas autoridades de saúde, não se considerando origem, para efeitos da presente norma, uma escala aeroportuária em qualquer desses países.
 
 2 - O disposto no número anterior é ainda aplicável aos passageiros de voos com origem inicial na África do Sul, no Brasil e na Índia, que tenham feito escala ou transitado noutros aeroportos, e aos passageiros de voos, independentemente da origem, que apresentem passaporte com registo de saída da África do Sul, do Brasil ou da Índia nos 14 dias anteriores à sua chegada a Portugal.
 
@@ -16,4 +16,6 @@ c) Se desloquem exclusivamente para a prática de atividades desportivas integra
 
 5 - As companhias aéreas remetem, no mais curto espaço de tempo, sem exceder 24 horas após a chegada a Portugal continental, às autoridades de saúde a listagem dos passageiros provenientes de voos, diretos ou com escala, com origem nos países que integram a lista prevista no número anterior, com vista a dar cumprimento ao disposto no n.º 1 e na alínea b) do n.º 1 do artigo 3.º
 
-6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao Serviço de Estrangeiros e Fronteiras (SEF) verificar o país de origem dos passageiros ou onde estes realizaram o teste molecular por RT-PCR, comunicando-o informaticamente às autoridades de saúde.
+6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao SEF, com base numa análise de risco, verificar o país de origem dos passageiros ou onde estes realizaram o teste molecular por RT-PCR, disponibilizando-o informaticamente às autoridades de saúde.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15

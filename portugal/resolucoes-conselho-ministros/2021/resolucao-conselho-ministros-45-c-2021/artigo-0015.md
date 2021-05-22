@@ -8,8 +8,10 @@
 
 4 - Fora dos períodos a que se refere o número anterior é possível a venda para fora do estabelecimento através de entrega ao domicílio, diretamente ou através de intermediário, bem como, salvo no caso de restaurantes e similares que se encontrem em conjuntos comerciais e não disponham de uma entrada autónoma e independente pelo exterior, a disponibilização de refeições ou produtos embalados à porta do estabelecimento ou ao postigo (take-away).
 
-5 - Os equipamentos culturais cujo funcionamento seja admitido nos termos do presente regime encerram às 22:30 h.
+5 - Os equipamentos culturais, bem como as instalações desportivas onde ocorra prestação de serviços, cujo funcionamento seja admitido nos termos do presente regime encerram às 22:30 h.
 
 6 - No caso de estabelecimentos autorizados a funcionar durante 24 horas por dia ficam os mesmos autorizados a reabrir a partir das 08:00 h.
 
 7 - Os horários de funcionamento dos estabelecimentos de comércio a retalho ou de prestação de serviços podem ser limitados ou modificados por despacho do membro do Governo responsável pela área da economia.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15

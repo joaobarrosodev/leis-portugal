@@ -4,22 +4,24 @@
 
 2 - O disposto na secção i do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 19/2021, de 13 de março, se encontram no nível 2 da estratégia gradual de levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19:
 
-a) Cabeceiras de Basto;
+a) Arganil;
 
-b) Paredes;
-
-c) (Revogada.)
-
-3 - O disposto na secção ii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 19/2021, de 13 de março, se encontram no nível 3 da estratégia gradual de levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19:
-
-a) Carregal do Sal;
-
-b) Resende;
+b) Lamego;
 
 c) (Revogada.)
 
-4 - O disposto na secção iii do capítulo iii é especialmente aplicável às freguesias de São Teotónio e Longueira/Almograve do município de Odemira, as quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 19/2021, de 13 de março, se encontram no nível 4 da estratégia gradual de levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19.
+d) Montalegre;
+
+e) Odemira.
+
+3 - (Revogado.)
+
+4 -(Revogado.)
 
 5 - (Revogado.)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 46-C/2021 - Diário da República n.º 88/2021, 1º Suplemento, Série I de 2021-05-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/46-c-2021-162939983), em vigor a partir de 2021-05-07

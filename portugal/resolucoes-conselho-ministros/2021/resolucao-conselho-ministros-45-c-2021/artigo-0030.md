@@ -6,7 +6,7 @@ a) Sejam observadas, com as devidas adaptações, as regras definidas nos n.os 1
 
 b) Nas salas de espetáculo ou salas de exibição de filmes cinematográficos seja reduzida a lotação, sempre que necessário, observando as seguintes orientações:
 
-i) Os lugares ocupados devem ter um lugar de intervalo entre espetadores pertencentes ao mesmo agregado familiar que coabite, sendo que na fila seguinte os lugares ocupados devem ficar desencontrados;
+i) Os lugares ocupados devem ter um lugar de intervalo entre espectadores que não pertençam ao mesmo agregado familiar que coabite, sendo que na fila seguinte os lugares ocupados devem ficar desencontrados;
 
 ii) No caso de existência de palco, seja garantida uma distância mínima de, pelo menos, dois metros entre a boca da cena e a primeira fila de espetadores;
 
@@ -27,3 +27,5 @@ g) Se adaptem as cenas e os espetáculos ao vivo, sempre que possível, de forma
 h) Sejam observadas outras regras definidas pela DGS.
 
 2 - Nas áreas de consumo de cafetaria, restauração e bebidas destes equipamentos culturais devem respeitar-se as disposições do presente regime, bem como as orientações definidas pela DGS para o setor da restauração.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517)

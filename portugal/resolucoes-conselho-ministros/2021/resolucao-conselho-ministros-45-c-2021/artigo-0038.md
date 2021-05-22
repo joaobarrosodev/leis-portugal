@@ -31,3 +31,11 @@ h) Estabelecimentos de jogos de fortuna ou azar, como bingos ou similares;
 i) Restaurantes e similares, cafetarias, casas de chá e afins, podendo, no entanto, funcionar nos termos dos artigos 17.º e 40.º;
 
 j) Termas e spas ou estabelecimentos afins.
+
+k) Parques de diversões, parques recreativos e similares, sem prejuízo do disposto na alínea a) do artigo 36.º;
+
+l) Parques aquáticos, sem prejuízo do acesso dos trabalhadores para efeitos de cuidado dos animais;
+
+m) Equipamentos de diversão e similares.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15

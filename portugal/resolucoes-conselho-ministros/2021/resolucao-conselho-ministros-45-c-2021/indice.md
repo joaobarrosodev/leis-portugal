@@ -64,7 +64,7 @@
 
 [Artigo 26.º — Exceção às medidas aplicáveis em matéria de tráfego aéreo e aeroportos](artigo-0026.md)
 
-[Artigo 27.º — Medidas aplicáveis em matéria de fronteiras terrestres e fluviais](artigo-0027.md)
+[Artigo 27.º — Medidas aplicáveis em matéria de fronteiras terrestres, marítimas e fluviais](artigo-0027.md)
 
 [Secção IV](seccao-iv.md)
 
@@ -79,6 +79,8 @@
 [Artigo 32.º — Medidas no âmbito das estruturas residenciais](artigo-0032.md)
 
 [Artigo 33.º — Estabelecimentos de jogos de fortuna ou azar, casinos, bingos ou similares](artigo-0033.md)
+
+[Artigo 33.º-A — Equipamentos de diversão e similares](artigo-0033-a.md)
 
 [Artigo 34.º — Cuidados pessoais e estética](artigo-0034.md)
 
@@ -101,6 +103,8 @@
 [Artigo 42.º — Atividade física e desportiva em municípios de nível 2](artigo-0042.md)
 
 #### Secção II — Medidas aplicáveis a municípios de nível 3
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22
 
 [Artigo 43.º — Encerramento e suspensão de atividades e estabelecimentos em municípios de nível 3](artigo-0043.md)
 

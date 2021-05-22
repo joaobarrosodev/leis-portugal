@@ -13,3 +13,5 @@
 6 - Os equipamentos culturais, designadamente museus, monumentos, palácios, sítios arqueológicos e similares, cujo funcionamento seja admitido nos termos do presente capítulo, encerram às 22:30 h durante os dias de semana e às 13:00 h aos sábados, domingos e feriados.
 
 7 - No caso de estabelecimentos autorizados a funcionar durante 24 horas por dia ficam os mesmos autorizados a reabrir a partir das 08:00 h.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22

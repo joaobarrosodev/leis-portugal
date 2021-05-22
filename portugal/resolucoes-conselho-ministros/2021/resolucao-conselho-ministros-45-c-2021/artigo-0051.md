@@ -87,3 +87,5 @@ b) Aos estabelecimentos que pretendam manter a respetiva atividade exclusivament
 6 - Sem prejuízo do disposto no número seguinte, as atividades de comércio a retalho não alimentar e de prestação de serviços em estabelecimentos em funcionamento nos termos do disposto no n.º 1 encerram às 21:00 h durante os dias úteis e às 13:00 h aos sábados, domingos e feriados.
 
 7 - As atividades de comércio de retalho alimentar encerram às 21:00 h durante os dias úteis e às 19:00 h aos sábados, domingos e feriados.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15

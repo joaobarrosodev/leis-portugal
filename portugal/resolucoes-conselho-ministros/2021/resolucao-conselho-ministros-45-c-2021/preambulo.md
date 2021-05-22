@@ -46,7 +46,7 @@ Assim:
 
 Nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, por força do disposto no artigo 2.º da Lei n.º 1-A/2020, de 19 de março, na sua redação atual, do artigo 17.º da Lei n.º 81/2009, de 21 de agosto, do n.º 6 do artigo 8.º e do artigo 19.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 16 de maio de 2021, a situação de calamidade em todo o território nacional continental.
+1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 30 de maio de 2021, a situação de calamidade em todo o território nacional continental.
 
 2 - Determinar, sem prejuízo das competências dos membros do Governo responsáveis pelas áreas da economia, da administração interna, da Administração Pública, da saúde, do ambiente e das infraestruturas, as quais podem ser exercidas conjuntamente com os membros do Governo responsáveis pelas respetivas áreas setoriais, quando aplicável, a adoção, em todo o território nacional continental, das seguintes medidas de caráter excecional, necessárias ao combate à doença COVID-19, bem como as previstas no regime anexo à presente resolução e da qual faz parte integrante:
 
@@ -66,9 +66,9 @@ g) Revogada;
 
 3 - Reforçar, sem prejuízo dos números anteriores, que compete às forças e serviços de segurança, às polícias municipais e à Autoridade de Segurança Alimentar e Económica (ASAE) fiscalizar o cumprimento do disposto na presente resolução, mediante:
 
-a) O encerramento dos estabelecimentos e a cessação das atividades previstas no anexo i ao regime anexo à presente resolução e da qual faz parte integrante, bem como nos artigos 38.º, 43.º e 51.º;
+a) O encerramento dos estabelecimentos e a cessação das atividades previstas no anexo i ao regime anexo à presente resolução e da qual faz parte integrante, bem como no artigo 38.º;
 
-b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto no artigo 10.º do regime anexo à presente resolução, bem como nos artigos 38.º, 43.º, 49.º, 50.º e 51.º e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime;
+b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto no artigo 10.º do regime anexo à presente resolução, bem como no artigo 38.º e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime;
 
 c) O aconselhamento da não concentração de pessoas na via pública e a dispersão das concentrações superiores a 10 pessoas, salvo se todos forem pertencentes ao mesmo agregado familiar que coabite.
 
@@ -84,7 +84,7 @@ b) A manutenção do funcionamento da Subcomissão COVID-19, no âmbito da Comis
 
 c) A utilização, quando necessário, do sistema de avisos à população pela ANEPC.
 
-7 - Recomendar às juntas de freguesia, no quadro da garantia de cumprimento do disposto no regime anexo à presente resolução, a sinalização, junto das forças e dos serviços de segurança, da polícia municipal e da ASAE, dos estabelecimentos a encerrar, para garantir a cessação das atividades previstas no anexo I ao regime anexo à presente resolução, bem como nos artigos 38.º, 43.º e 51.º
+7 - Recomendar às juntas de freguesia, no quadro da garantia de cumprimento do disposto no regime anexo à presente resolução, a sinalização, junto das forças e dos serviços de segurança, da polícia municipal e da ASAE, dos estabelecimentos a encerrar, para garantir a cessação das atividades previstas no anexo i ao regime anexo à presente resolução, bem como no artigo 38.º
 
 8 - Determinar que, para efeitos do disposto na alínea b) do n.º 3, as autoridades de saúde comunicam às forças e aos serviços de segurança do local de residência a aplicação das medidas de confinamento obrigatório a doentes com COVID-19, a infetados com SARS-CoV-2 e aos contactos próximos em vigilância ativa.
 
@@ -102,7 +102,7 @@ c) A utilização, quando necessário, do sistema de avisos à população pela 
 
 15 - Determinar que a publicação da presente resolução constitui para todos os efeitos legais cominação suficiente, designadamente para o preenchimento do tipo de crime de desobediência.
 
-16 - Determinar que a presente resolução produz efeitos às 00:00 h do dia 1 de maio de 2021.
+16 - 16 - Determinar que a presente resolução produz efeitos às 00:00 h do dia 15 de maio de 2021.
 
 Presidência do Conselho de Ministros, 29 de abril de 2021. - O Primeiro-Ministro, António Luís Santos da Costa.
 
@@ -113,3 +113,7 @@ Regime da situação de calamidade
 [a que se referem o n.º 2, a alínea b) do n.º 3 e os n.os 7 e 13 da presente resolução]
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 52-A/2021 - Diário da República n.º 91/2021, 2º Suplemento, Série I de 2021-05-11](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/52-a-2021-163191184), em vigor a partir de 2021-05-12
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22

@@ -17,3 +17,5 @@ d) A centralização e coordenação da informação quanto ao funcionamento e c
 e) A difusão de informação, instrumentos de apoio e práticas inovadoras de gestão e organização do trabalho, para proporcionar suporte a atividade dos serviços e dos trabalhadores em novos ambientes do trabalho.
 
 4 - O membro do Governo responsável pela área dos negócios estrangeiros adapta o disposto no presente artigo aos serviços periféricos externos do Ministério dos Negócios Estrangeiros.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22

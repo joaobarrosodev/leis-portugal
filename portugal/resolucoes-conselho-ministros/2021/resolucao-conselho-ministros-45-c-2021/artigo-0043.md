@@ -46,6 +46,12 @@ n) Áreas de consumo de comidas e bebidas (food-courts) dos conjuntos comerciais
 
 o) Termas e spas ou estabelecimentos afins.
 
+p) Parques de diversões, parques recreativos e similares, sem prejuízo do disposto na alínea a) do artigo 36.º;
+
+q) Parques aquáticos, sem prejuízo do acesso dos trabalhadores para efeitos de cuidado dos animais;
+
+r) Equipamentos de diversão e similares.
+
 2 - São suspensas as atividades em estabelecimentos de comércio a retalho e de prestação de serviços, bem como os que se encontrem em conjuntos comerciais, salvo se dispuserem de área de venda ou prestação de serviços igual ou inferior a 200 metros quadrados e uma entrada autónoma e independente pelo exterior.
 
 3 - Excecionam-se do disposto no número anterior as atividades que disponibilizem bens de primeira necessidade ou outros bens considerados essenciais ou que prestem serviços de primeira necessidade ou outros serviços considerados essenciais na presente conjuntura, as quais estão elencadas no anexo ii ao Decreto n.º 6/2021, de 3 de abril, na sua redação atual, sem prejuízo do disposto no artigo 12.º
@@ -57,3 +63,7 @@ a) Aos estabelecimentos de comércio por grosso;
 b) Aos estabelecimentos que pretendam manter a respetiva atividade exclusivamente para efeitos de entrega ao domicílio ou disponibilização dos bens à porta do estabelecimento, ao postigo ou através de serviço de recolha de produtos adquiridos previamente através de meios de comunicação à distância (click and collect), desde que disponham de uma entrada autónoma e independente pelo exterior.
 
 5 - Nos casos previstos na alínea b) do número anterior, é interdito o acesso ao interior do estabelecimento pelo público.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15
