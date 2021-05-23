@@ -10,6 +10,8 @@ c) Isenção dos emolumentos e de outros encargos legais que se mostrem devidos 
 
 2 - O regime previsto no presente diploma é aplicável aos actos de concentração ou aos acordos de cooperação que envolvam empresas com sede, direcção efectiva ou domicílio em território português, noutro Estado da União Europeia ou, ainda, no Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, com excepção das entidades domiciliadas em território sujeito a um regime fiscal privilegiado definido por portaria do Ministro das Finanças e da Administração Pública.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Alterado pelo/a Artigo 39.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, Suplemento n.º 2, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
