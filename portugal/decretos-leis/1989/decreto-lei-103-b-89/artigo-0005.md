@@ -15,3 +15,5 @@ c) Um representante da EDP.
 4 - No prazo de quinze dias após a apresentação do relatório referido no número anterior, por decisão conjunta dos Ministros do Planeamento e da Administração do Território e da Indústria e Energia, pode ser expressamente aceite, para efeitos de fixação do quantitativo referido no artigo 3.º, o montante proposto pela comissão.
 
 5 - Da decisão ministerial proferida nos termos do número anterior será dado conhecimento ao Ministério das Finanças, ao município e à EDP, para efeitos de aplicação do regime de retenção e transferência de verbas previstas no presente diploma.
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
