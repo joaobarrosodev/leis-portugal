@@ -160,7 +160,7 @@ Artigo 30.º
 
 Profissões de desgaste rápido: deduções
 
-1 - As importâncias despendidas pelos sujeitos passivos que desenvolvam profissões de desgaste rápido na constituição de seguros de doença, de acidentes pessoais de seguros que garantam pensões de reforma, de invalidez ou de sobrevivência e de seguros de vida são integralmente dedutíveis ao respectivo rendimento, desde que não garantam o pagamento, e este não se verifique, nomeadamente, por resgate ou adiantamento, de qualquer capital em vida durante os primeiros cinco anos.
+1 - As importâncias despendidas pelos sujeitos passivos que desenvolvam profissões de desgaste rápido na constituição de seguros de doença, de acidentes pessoais, de seguros que garantam pensões de reforma, de invalidez ou de sobrevivência e de seguros de vida são integralmente dedutíveis ao respectivo rendimento, desde que não garantam o pagamento, e este não se verifique, nomeadamente, por resgate ou adiantamento, de qualquer capital em vida durante os primeiros cinco anos.
 
 2 - ...
 
@@ -330,7 +330,7 @@ Pagamento do imposto
 
 1 - O IRS deve ser pago até ao dia 31 de Maio do ano seguinte àquele a que respeitam os rendimentos, excepto nos seguintes casos:
 
-a) Quando a liquidação seja efectuada no prazo previsto na primeira parte da alínea b) do artigo 79.º, caso em que imposto devido deve ser pago até 30 de Junho;
+a) Quando a liquidação seja efectuada no prazo previsto na primeira parte da alínea b) do artigo 79.º, caso em que o imposto devido deve ser pago até 30 de Junho;
 
 b) Quando a liquidação seja efectuada nos termos da alínea b) do n.º 1 do artigo 78.º, caso em que o imposto liquidado deve ser pago até 31 de Agosto.
 
@@ -373,3 +373,7 @@ c) Entregar à Direcção-Geral das Contribuições e Impostos uma declaração 
 4 - ...
 
 5 - O registo, documento e declaração a que se referem as alíneas a) a c) do n.º 1 devem individualizar os rendimentos devidos que, nos termos da lei, não foram objecto de retenção na fonte.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
+> Retificado pelo/a [Declaração de Rectificação n.º 203/91 - Diário da República n.º 225/1991, 1º Suplemento, Série I-A de 1991-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/203-1991-410317), produz efeitos a partir de 1991-08-06
