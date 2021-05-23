@@ -7,3 +7,5 @@
 3 - Após a recepção do pedido de esclarecimento, os interessados disporão do prazo de quinze dias para as prestar, sem o que o processo será arquivado.
 
 4 - A decisão proferida sobre os processos para atribuição dos subsídios de renda, geral ou especial para deficientes, será comunicada aos interessados até ao dia 28 de Fevereiro do ano a que o subsídio respeite.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23

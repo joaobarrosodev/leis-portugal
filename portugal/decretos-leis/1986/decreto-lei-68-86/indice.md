@@ -4,6 +4,8 @@
 
 ### Capítulo I — Do subsídio de renda
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 [Artigo 1.º — (Direito ao subsídio de renda)](artigo-0001.md)
 
 [Artigo 2.º — (Subsídio de renda - regime geral)](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 4.º — (Subsídio especial de carência)](artigo-0004.md)
 
 ### Capítulo II — Conceitos e normas para o cálculo das tabelas do subsídio geral
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
 
 [Artigo 5.º — (Conceitos)](artigo-0005.md)
 
@@ -34,6 +38,8 @@
 
 ### Capítulo III — Processo de candidatura
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 [Artigo 12.º — (Requerimento do subsídio)](artigo-0012.md)
 
 [Artigo 13.º — (Gestão do subsídio)](artigo-0013.md)
@@ -44,11 +50,15 @@
 
 ### Capítulo IV — Da gestão financeira
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 [Artigo 16.º — (Provisões orçamentais)](artigo-0016.md)
 
 [Artigo 17.º — (Despesas de administração)](artigo-0017.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
 
 [Artigo 18.º — (Registo dos titulares do subsídio)](artigo-0018.md)
 

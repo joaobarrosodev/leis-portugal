@@ -6,4 +6,6 @@
 
 3-O pedido de concessão do subsídio especial para arrendatários deficientes deverá ser acompanhado de documento comprovativo do grau de deficiência passado pelos serviços de saúde competentes.
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 329-B/2000 - Diário da República n.º 294/2000, 1º Suplemento, Série I-A de 2000-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-b-2000-516973), em vigor a partir de 2001-01-22

@@ -32,4 +32,6 @@ Rendimentos resultantes do exercício da actividade comercial ou industrial;
 
 Quaisquer outros subsídios, exceptuando as prestações familiares.
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 21/86 - Diário da República n.º 174/1986, Série I de 1986-07-31](https://diariodarepublica.pt/dr/detalhe/lei/21-1986-218677), em vigor a partir de 1986-08-05

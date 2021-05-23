@@ -9,3 +9,5 @@
 4 - Se a pensão mínima indicada no número anterior não tiver sido actualizada no ano civil a que se referem os rendimentos declarados, o valor a aplicar no cálculo do subsídio, nos termos desse número, será igual ao produto daquela pensão pelo factor de actualização do salário mínimo nacional, correspondente ao número inteiro de anos passados desde a última fixação daquela pensão mínima.
 
 5 - A não atribuição de subsídio em determinado ano ou anos, em consequência do estabelecido no n.º 2, não prejudica o direito ao subsídio em anos posteriores, desde que se continuem a verificar os pressupostos referidos no artigo 1.º
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23

@@ -16,4 +16,6 @@
 
 8 - Sem prejuízo do disposto no n.º 6, o subsídio especial de carência não poderá transitar de um ano civil para o seguinte, mesmo que continuem a verificar-se as condições que justificam a sua anterior atribuição, devendo, neste caso, os arrendatários candidatar-se ao subsídio geral ou especial para deficientes, conforme os casos.
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/86 - Diário da República n.º 174/1986, Série I de 1986-07-31](https://diariodarepublica.pt/dr/detalhe/lei/21-1986-218677), em vigor a partir de 1986-08-05

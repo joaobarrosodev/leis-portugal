@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1986-03-27 | Decreto-Lei n.º 68/86 |
 | 1986-08-05 | Lei n.º 21/86 |
 | 2001-01-22 | Decreto-Lei n.º 329-B/2000 |
+| 2021-05-23 | Lei n.º 28/2021 |
