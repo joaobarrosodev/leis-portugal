@@ -13,3 +13,5 @@ d) Os saldos que eventualmente se apurem em liquidação deverão ser transferid
 2 - A alienação de quaisquer bens ou direitos que a comissão liquidatária entenda não se adequarem aos destinos previstos nas alíneas do número anterior deste artigo deverá ser expressamente autorizada por despacho conjunto dos Ministros ali referidos.
 
 3 - Os despachos conjuntos mencionados nos números anteriores constituem título bastante para a efectivação das transmissões, inclusive para efeitos de registo.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23.

@@ -13,3 +13,5 @@ b) A constituição em excedentes, nos termos e para os efeitos do Decreto-Lei n
 4 - Os encargos com o pessoal dos organismos agora extintos serão suportados pela comissão liquidatária até que se concretizem as soluções previstas no número precedente.
 
 5 - Sem prejuízo do disposto no n.º 3 do artigo 10.º, manter-se-ão as situações de comissão de serviço, destacamento ou requisição de pessoal dos quadros da Comissão Reguladora dos Produtos Químicos e Farmacêuticos, do Instituto dos Produtos Florestais e do Instituto dos Têxteis que se encontre eventualmente a prestar serviço noutros serviços ou organismos da Administração Pública.
+
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23.
