@@ -88,4 +88,6 @@ c) No período superior a dois anos, mas inferior ou igual a três anos - 25%.
 
 5 - As sedes das alfândegas restituirão o montante do imposto no prazo de 60 dias contados da apresentação da documentação referida no número anterior.
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Retificado pelo/a [Declaração de Rectificação n.º 231/91 - Diário da República n.º 251/1991, 4º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/231-1991-198328), em vigor a partir de 1991-10-31
