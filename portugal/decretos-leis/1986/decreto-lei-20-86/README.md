@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1986-02-13 | Decreto-Lei n.º 20/86 |
 | 1996-03-28 | Lei n.º 10-B/96 |
 | 2019-01-01 | Lei n.º 71/2018 |
+| 2021-05-23 | Lei n.º 28/2021 |
