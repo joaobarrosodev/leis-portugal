@@ -76,6 +76,8 @@ Contra-ordenações
 
 Constitui contra-ordenação grave a violação do artigo 9.º, quando a falta de pagamento do subsídio de Natal se prolongue por mais de 30 dias, das alíneas a), c) e d) do n.º 1 e do n.º 2 do artigo 10.º, bem como a redução dos períodos normais de trabalho ou a suspensão dos contratos de trabalho com violação de regras de procedimento referidas nos artigos 14.º e 15.º.
 
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 137/99 - Diário da República n.º 201/1999, Série I-A de 1999-08-28](https://diariodarepublica.pt/dr/detalhe/lei/137-1999-532448), em vigor a partir de 1999-09-02
 
 > Alterado pelo/a Artigo 20.º do/a [Lei n.º 118/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061), em vigor a partir de 2000-01-01
