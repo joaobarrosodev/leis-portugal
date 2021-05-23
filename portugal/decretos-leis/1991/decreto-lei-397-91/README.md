@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-10-16 | Decreto-Lei n.º 397/91 |
+| 2021-05-23 | Lei n.º 28/2021 |

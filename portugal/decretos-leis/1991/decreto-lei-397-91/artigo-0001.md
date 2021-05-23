@@ -54,6 +54,8 @@ Artigo 8.º
 
 6 - As férias podem ser marcadas para serem gozadas interpoladamente, mediante acordo entre o trabalhador e a entidade empregadora e desde que salvaguardado, no mínimo, um período de 10 dias úteis consecutivos.
 
+7 - O mapa de férias, com indicação do início e termo dos períodos de férias de cada trabalhador, deve ser elaborado até 15 de Abril de cada ano e afixado nos locais de trabalho entre esta data e 31 de Outubro.
+
 Artigo 9.º
 
 [...]
@@ -102,13 +104,11 @@ Artigo 15.º
 
 [...]
 
-1 - Sem prejuízo do disposto nos artigos 25.º e 26.º do Decreto-Lei n.º 491/85, de 26 de Novembro, no caso de inobservância de qualquer das normas do capítulo II, a entidade empregadora fica sujeita à multa de 5000$00 a 50000$00 por cada trabalhador em relação ao qual se verifique a infracção.
+1 - Constitui contra-ordenação grave a violação dos n.os 1 e 4 do artigo 2.º, do n.º 3 do artigo 3.º, dos n.os 1 e 4 do artigo 4.º, do n.º 1 do artigo 5.º, do n.º 2 do artigo 6.º, dos n.os 3 e 4 do artigo 9.º, dos n.os 1 e 2 do artigo 10.º, dos n.os 1 e 2 do artigo 11.º, do n.º 1 do artigo 12.º e do artigo 13.º
 
-2 - O produto das multas reverte para o Instituto de Gestão Financeira da Segurança Social.
+2 - Em caso de violação dos n.os 1 e 4 do artigo 2.º, do n.º 3 do artigo 3.º, dos n.os 1 e 4 do artigo 4.º, do n.º 1 do artigo 5.º, dos n.os 3 e 4 do artigo 9.º, do n.º 2 do artigo 11.º e do n.º 1 do artigo 12.º, se o arguido tiver cumprido o disposto no artigo 13.º e proceder ao pagamento voluntário da coima, esta será liquidada pelo valor correspondente à contra-ordenação leve.
 
-3 - Sem prejuízo do disposto nos artigos 181.º e seguintes do Código de Processo do Trabalho, as multas pela violação do disposto no presente diploma serão aplicadas na sentença proferida nas acções cíveis em que se provem tais violações, tendo a propositura da acção o efeito interruptivo previsto no n.º 2 do artigo 184.º do mesmo Código.
-
-Artigo 16.º
+3 - Constitui contra-ordenação leve a violação dos n.os 1 e 3 do artigo 7.º, do artigo 8.º, dos n.os 1 e 2 do artigo 9.º, do n.º 3 do artigo 11.º, do n.º 2 do artigo 12.º e dos n.os 2 e 3 do artigo 16.ºº
 
 [...]
 
@@ -141,3 +141,7 @@ Artigo 28.º
 1 - ...
 
 2 - Nos casos em que as faltas determinem perda de retribuição, esta poderá ser substituída, se o trabalhador expressamente assim o preferir, por perda de dias de férias na proporção de um dia de férias por cada dia de falta, desde que seja salvaguardado o gozo efectivo de 15 dias úteis de férias ou de 5 dias úteis, se se tratar de férias no ano de admissão.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 118/99 - Diário da República n.º 186/1999, Série I-A de 1999-08-11](https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061), em vigor a partir de 1992-01-01
