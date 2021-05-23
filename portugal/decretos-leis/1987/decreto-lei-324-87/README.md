@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1987-08-31 | Decreto-Lei n.º 324/87 |
 | 1987-11-30 | Decreto-Lei n.º 360/87 |
+| 2021-05-23 | Lei n.º 28/2021 |
