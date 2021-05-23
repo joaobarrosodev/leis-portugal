@@ -7,3 +7,5 @@
 3 - No caso de alienação das unidades de participação, se não tiver decorrido o período mínimo referido no número anterior, será exigido o imposto deixado de liquidar, acrescido de juros compensatórios, calculados desde o termo do prazo da cobrança à boca do cofre até à data em que haja conhecimento de factos que determinem a liquidação adicional do imposto.
 
 4 - As entidades responsáveis pela gestão de fundos de investimento mobiliário ficam obrigadas a comunicar à Direcção-Geral das Contribuições e Impostos as situações de alienação de títulos adquiridos entre 1 de Janeiro e 15 de Outubro de 1989, antes de decorrido o prazo de 24 meses referido no n.º 2 do presente artigo.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 28/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/lei/28-2021-163561196), em vigor a partir de 2021-05-23

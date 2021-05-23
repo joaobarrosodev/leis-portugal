@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-03-02 | Decreto-Lei n.º 66/89 |
 | 1989-08-19 | leis-portugal (ato por identificar) |
+| 2021-05-23 | Lei n.º 28/2021 |
