@@ -1,0 +1,3 @@
+###### Artigo 1.º — Criação, natureza e objetivos
+
+Pelo presente diploma, é criada a Comissão Regional para os Assuntos Europeus e Cooperação Externa, doravante designada por CRAECE, como órgão de coordenação da Presidência do Governo Regional, tendo por objetivo assegurar a articulação entre os diversos departamentos governamentais, para acompanhamento dos assuntos da sua competência, estabelecimento de orientações concertadas e contribuição para a definição das posições da Região Autónoma dos Açores junto das instituições nacionais e europeias, bem como de organismos de cooperação inter-regional.
