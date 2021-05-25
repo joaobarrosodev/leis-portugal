@@ -53,3 +53,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-09-04 | REGULAMENTO (UE) 2020/192 |
 | 2020-12-16 | REGULAMENTO (UE) 2020/703 DA COMISSÃO de 26 de maio de 2020 e mais 2 atos |
 | 2021-01-06 | REGULAMENTO (UE) 2020/770 DA COMISSÃO de 8 de junho de 2020 e mais 1 ato |
+| 2021-05-25 | REGULAMENTO (UE) 2020/1566 e mais 2 atos |
