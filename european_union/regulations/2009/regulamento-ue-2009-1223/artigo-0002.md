@@ -22,7 +22,7 @@ h) «Colocação no mercado», a primeira disponibilização de um produto cosm�
 
 i) «Importador», uma pessoa singular ou colectiva estabelecida na Comunidade que coloque um produto cosmético proveniente de um país terceiro no mercado comunitário;
 
-j) «Norma harmonizada», uma norma aprovada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0001)), com base em pedido apresentado pela Comissão nos termos do artigo 6.º da mesma directiva;
+j) «Norma harmonizada», uma norma aprovada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/e7188c75-b7c8-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0001)), com base em pedido apresentado pela Comissão nos termos do artigo 6.º da mesma directiva;
 
 k) «Nanomaterial», um material insolúvel ou biopersistente, fabricado intencionalmente e dotado de uma ou mais dimensões externas ou de uma estrutura interna, numa escala de 1 a 100 nm;
 
@@ -45,3 +45,5 @@ s) «Formulação-quadro», uma formulação que indica a categoria ou a funçã
 2. Para efeitos da alínea a) do n.º 1, não se consideram produtos cosméticos as substâncias ou misturas que se destinem a ser ingeridas, inaladas, injectadas ou implantadas no corpo humano.
 
 3. Tendo em conta as diversas definições de nanomateriais publicadas por diferentes organismos e o progresso técnico e científico constante no domínio das nanotecnologias, a Comissão deve ajustar e adaptar a alínea k) do n.º 1 ao progresso técnico e científico e às definições ulteriormente acordadas a nível internacional. Essa medida, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 32.º.
+
+4. A Comissão pode adotar, a pedido de um Estado-Membro ou por sua própria iniciativa, as medidas necessárias para determinar se um determinado produto ou grupo de produtos está ou não abrangido pela definição de «produto cosmético». As referidas medidas são adotadas pelo procedimento de regulamentação a que se refere o artigo 32.º, n.º 2.

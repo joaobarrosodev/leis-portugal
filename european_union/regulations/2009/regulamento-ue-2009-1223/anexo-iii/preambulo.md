@@ -151,9 +151,9 @@ Sem prejuízo das demais disposições do presente regulamento, um corante inclu
 | 140 | Difosfato de amónio e manganês(3+) | 77742 |  |  | Violeta |  |  |  |  |
 | 141 | Bis(ortofosfato) de trimanganês | 77745 |  |  | Vermelha |  |  |  |  |
 | 142 | Prata | 77820 |  | 231-131-3 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 174) |  |
-| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0048) | 77891 |  | 236-675-5 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 171) |  |
-| [▼M22](http://publications.europa.eu/resource/celex/32017R1413) |  |  |  |  |  |  |  |  |  |
-| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/1988348b-566e-11eb-b59f-01aa75ed71a1.0020.03/DOC_1#E0049) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
+| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/e7188c75-b7c8-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0048) | 77891 |  | 236-675-5 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 171) |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32017R1413) |  |  |  |  |  |  |  |  |  |
+| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/e7188c75-b7c8-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0049) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |  |  |  |  |  |  |
 | 145 | Lactoflavina (riboflavina) | Lactoflavin |  | 201-507-1/204-988-6 | Amarela |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 101) |  |
 | 146 | Caramelo | Caramel |  | 232-435-9 | Castanha |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 150) |  |
@@ -164,4 +164,4 @@ Sem prejuízo das demais disposições do presente regulamento, um corante inclu
 | 151 | Azul de bromotimol [*S,S*-dióxido de 4,4'-(3*H*-2,1-benzoxatiol-3-ilideno)bis[2-bromo-3-metil-6-(1-metiletil)-fenol] | Bromothymol blue | 76-59-5 | 200-971-2 | Azul | Produtos enxaguados |  |  |  |
 | 152 | Verde de bromocresol [*S,S*-dióxido de 4,4'-(3*H*-2,1-benzoxatiol-3-ilideno)bis[2,6-dibromo-3-metilfenol] | Bromocresol green | 76-60-8 | 200-972-8 | Verde | Produtos enxaguados |  |  |  |
 | 153 | 4-[(4,5-Di-hidro-3-metil-5-oxo-1-fenil-1*H*-pirazol-4-il)azo]-3-hidroxinaftaleno-1-sulfonato de sódio | Acid red 195 | 12220-24-5 | — | Vermelha | Não usar nos produtos aplicados nas mucosas |  |  |  |
-| (^1^) Para utilização como filtro para radiações ultravioletas: ver n.º de ordem 27 do anexo VI. [**►M22**](http://publications.europa.eu/resource/celex/32017R1413) (^2^) Para utilização como filtro para radiações ultravioleta: ver n.^os^ de ordem 30 e 30-A do anexo VI. **◄** |  |  |  |  |  |  |  |  |  |
+| (^1^) Para utilização como filtro para radiações ultravioletas: ver n.º de ordem 27 do anexo VI. [**►M24**](http://publications.europa.eu/resource/celex/32017R1413) (^2^) Para utilização como filtro para radiações ultravioleta: ver n.^os^ de ordem 30 e 30-A do anexo VI. **◄** |  |  |  |  |  |  |  |  |  |
