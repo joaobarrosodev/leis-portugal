@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
 | 2019-07-26 | REGULAMENTO (UE) 2017/228 e mais 1 ato |
 | 2021-03-27 | REGULAMENTO (UE) 2019/1381 |
+| 2021-05-26 | REGULAMENTO (UE) 2017/745 |
