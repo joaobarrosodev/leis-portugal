@@ -9,3 +9,5 @@ a) Em material rígido com alfinete, de fundo preto e letras a branco, sendo uti
 b) Em tecido, outro material flexível ou com aplicação em velcro, de cor azul-ferrete ou preto e letras a branco, sendo utilizada nos restantes uniformes, exceto no uniforme de gala, no grande uniforme e na peliça.
 
 3 - Os indicativos de identificação individual não podem conter símbolos, pontuações, grupos sanguíneos e abreviaturas.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26

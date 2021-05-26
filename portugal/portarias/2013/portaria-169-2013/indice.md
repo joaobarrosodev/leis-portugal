@@ -10,9 +10,15 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 ### Capítulo I — Disposições preliminares e gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 #### Secção I — Disposições preliminares
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
@@ -21,6 +27,8 @@
 [Artigo 3.º — Definições legais](anexo/artigo-0003.md)
 
 #### Secção II — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 4.º — Condições do uso dos uniformes](anexo/artigo-0004.md)
 
@@ -38,11 +46,15 @@
 
 ### Capítulo II — Plano de uniformes
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 [Artigo 11.º — Tipos de uniforme](anexo/artigo-0011.md)
 
 [Artigo 12.º — Uniformes especiais](anexo/artigo-0012.md)
 
 ### Capítulo III — Descrição das peças de fardamento
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 13.º — Especificações técnicas](anexo/artigo-0013.md)
 
@@ -51,6 +63,8 @@
 [Artigo 15.º — Artigos complementares](anexo/artigo-0015.md)
 
 ### Capítulo IV — Símbolos identificativos da GNR
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 16.º — Símbolos identificativos da GNR](anexo/artigo-0016.md)
 
@@ -64,7 +78,11 @@
 
 ### Capítulo V — Descrição e aplicação dos distintivos e insígnias
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 #### Secção I — Generalidades
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 21.º — Exclusividade de uso](anexo/artigo-0021.md)
 
@@ -72,15 +90,21 @@
 
 ##### Subsecção I — Emblemas dos corpos, armas ou serviços
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 [Artigo 23.º — Emblemas dos corpos, das armas e serviços](anexo/artigo-0023.md)
 
 [Artigo 24.º — Utilização dos emblemas](anexo/artigo-0024.md)
 
 ##### Subsecção II — Distintivos de categoria hierárquica
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 [Artigo 25.º — De categoria hierárquica](anexo/artigo-0025.md)
 
 ##### Subsecção III — Distintivos de postos
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 26.º — Tipos de distintivos de postos](anexo/artigo-0026.md)
 
@@ -102,9 +126,13 @@
 
 ##### Subsecção IV — Distintivos de cursos, especialidades e funções especiais
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 [Artigo 35.º — Distintivos heráldicos de cursos, especialidades e funções especiais](anexo/artigo-0035.md)
 
 ##### Subsecção V — Armas de peito
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 36.º — Definições gerais](anexo/artigo-0036.md)
 
@@ -118,11 +146,15 @@
 
 ##### Subsecção VI — Indicativos de identificação individual e de nacionalidade
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
+
 [Artigo 41.º — Indicativos de identificação individual](anexo/artigo-0041.md)
 
 [Artigo 42.º — Indicativos de nacionalidade](anexo/artigo-0042.md)
 
 ##### Subsecção VII — Distintivos de outras condições
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 43.º — Distintivos de serviço de campanha e de feridos em combate](anexo/artigo-0043.md)
 
@@ -131,6 +163,8 @@
 [Artigo 45.º — Indicativos de serviço](anexo/artigo-0045.md)
 
 #### Secção III — Insígnias
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 46.º — Medalhas e condecorações](anexo/artigo-0046.md)
 
@@ -141,6 +175,8 @@
 [Artigo 49.º — Uso de insígnias nas cerimónias fúnebres](anexo/artigo-0049.md)
 
 ### Capítulo VI — Validade dos artigos e dotações de fardamento
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 50.º — Validade](anexo/artigo-0050.md)
 
@@ -155,6 +191,8 @@
 [Artigo 55.º — Artigos de fardamento das unidades e órgãos](anexo/artigo-0055.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
 
 [Artigo 56.º — De uniformidade e fabrico](anexo/artigo-0056.md)
 

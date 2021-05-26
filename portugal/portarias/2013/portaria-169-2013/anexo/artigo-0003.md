@@ -17,3 +17,5 @@ f) Distintivos - destinam-se a identificar os militares da GNR, os seus quadros,
 g) Insígnias - destinam-se a galardoar a GNR e os militares que, em vida ou a título póstumo, se tenham distinguido pelos serviços prestados, virtudes militares, mérito pessoal e feitos cívicos;
 
 h) Tempo de vida útil do uniforme ou da peça de fardamento - período de tempo ou prazo que, em condições de utilização normal, o artigo deverá durar, mantendo as características de funcionalidade e apresentação para que foi criado.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26

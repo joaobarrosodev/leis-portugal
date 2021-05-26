@@ -23,3 +23,5 @@ h) Noutros casos expressamente referidos no Estatuto dos Militares da GNR.
 3 - No caso das militares do sexo feminino, o uso de brincos poderá ser de um por orelha, devendo ser simples, discretos e de dimensões reduzidas.
 
 4 - É proibido o uso de peças de fardamento exclusivas da GNR aos indivíduos que a ela não pertençam.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 105/2021 - Diário da República n.º 101/2021, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/105-2021-163994095), em vigor a partir de 2021-05-26
