@@ -1,4 +1,4 @@
-### 2.1. Medicamentos radiofarmacêuticos
+#### 2. MEDICAMENTOS E PRECURSORES RADIOFARMACÊUTICOS
 
 Para efeitos do presente capítulo, os pedidos fundamentados no n.º 2 do artigo 6.º e no artigo 9.º requerem um dossier completo no qual os seguintes pormenores serão incluídos:
 
@@ -23,3 +23,19 @@ i) Devem ser prestadas informações sobre a estabilidade dos geradores de radio
 Reconhece-se poder existir toxicidade em relação à dose de radiação. No domínio do diagnóstico, trata-se de uma consequência da utilização de medicamentos radiofarmacêuticos; no âmbito da terapêutica, trata-se da indicação pretendida. A avaliação da segurança e eficácia dos medicamentos radiofarmacêuticos deve, por conseguinte, atender a requisitos relativos aos medicamentos e a questões de dosimetria de radiações. Deve documentar-se a exposição dos órgãos/tecidos às radiações. As estimativas da dose de radiação absorvida devem ser calculadas em conformidade com um sistema definido e internacionalmente reconhecido para um determinado modo de administração.
 
 Os resultados dos ensaios clínicos devem ser fornecidos, quando aplicável, excepto se a omissão for justificada nas sínteses clínicas.
+
+No caso de um precursor radiofarmacêutico destinado só para efeitos de marcação, o objectivo principal será apresentar informações que abordem as possíveis consequências de uma eficácia deficiente em termos da marcação ou da dissociação in vivo da substância conjugada marcada, ou seja, questões relacionadas com os efeitos produzidos no paciente pelo radionuclído em liberdade. É igualmente necessário apresentar informações relevantes relacionadas com os riscos profissionais, ou seja, a exposição do pessoal hospitalar e a exposição do ambiente às radiações.
+
+Em particular, devem ser fornecidas as seguintes informações quando aplicável:
+
+As disposições do módulo 3 serão aplicáveis ao registo dos precursores radiofarmacêuticos, como dito atrás [alíneas a) a i)], onde aplicável.
+
+No que respeita à toxicidade por dose única e por dose repetida, serão apresentados os resultados de estudos efectuados em conformidade com as disposições em matéria de boas práticas de laboratório estabelecidas nas Directivas 87/18/CEE e 88/320/CEE, excepto se justificada a omissão desses mesmos resultados.
+
+Os estudos de mutagenicidade sobre o radionuclídeo não são considerados úteis neste caso específico.
+
+Devem ser apresentadas informações relacionadas com a toxicidade e a disposição química do nuclídeo a «frio».
+
+As informações clínicas obtidas a partir de estudos clínicos utilizando o próprio precursor não são consideradas pertinentes no caso específico de um percursor radiofarmacêutico destinado apenas para efeitos de radiomarcação.
+
+No entanto, devem ser apresentadas informações demonstrando a utilidade clínica do precursor radiofarmacêutico quando ligado às moléculas de transporte pertinentes.

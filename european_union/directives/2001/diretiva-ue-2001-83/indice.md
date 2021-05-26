@@ -520,85 +520,15 @@
 
 ### REQUISITOS NORMALIZADOS PARA OS DOSSIERS DE AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO
 
-### 1. MÓDULO 1: INFORMAÇÕES ADMINISTRATIVAS
-
-[1.1. Índice](anexo-i/1-1-indice.md)
-
-[1.2. Formulário do pedido](anexo-i/1-2-formulario-do-pedido.md)
-
-### 1.3. Resumo das características do medicamento, rotulagem e folheto informativo
-
-[1.3.1. Resumo das características do medicamento](anexo-i/1-3-1-resumo-das-caracteristicas-do-medicamento.md)
-
-[1.3.2. Rotulagem e folheto informativo](anexo-i/1-3-2-rotulagem-e-folheto-informativo.md)
-
-[1.3.3. Projectos de embalgem e amostras](anexo-i/1-3-3-projectos-de-embalgem-e-amostras.md)
-
-[1.3.4. Resumos das características do medicamento já aprovados nos Estados-Membros](anexo-i/1-3-4-resumos-das-caracteristicas-do-medicamento-ja-aprovado.md)
-
-[1.4. Informações sobre os peritos](anexo-i/1-4-informacoes-sobre-os-peritos.md)
-
-[1.5. Requisitos específicos para diferentes tipos de pedidos](anexo-i/1-5-requisitos-especificos-para-diferentes-tipos-de-pedidos.md)
-
-[1.6. Avaliação do risco ambiental](anexo-i/1-6-avaliacao-do-risco-ambiental.md)
+[1. MÓDULO 1: INFORMAÇÕES ADMINISTRATIVAS](anexo-i/1-modulo-1-informacoes-administrativas.md)
 
 [2. MÓDULO 2: RESUMOS](anexo-i/2-modulo-2-resumos.md)
 
-[2.1. Índice geral](anexo-i/2-1-indice-geral.md)
+[3. MÓDULO 3: INFORMAÇÕES QUÍMICA, FARMACÊUTICA E BIOLÓGICA RELATIVAS AOS MEDICAMENTOS QUE CONTÊM SUBSTÂNCIAS ACTIVAS QUÍMICAS E/OU BIOLÓGICAS](anexo-i/3-modulo-3-informacoes-quimica-farmaceutica-e-biologica-rela.md)
 
-[2.2. Introdução](anexo-i/2-2-introducao.md)
+[4. MÓDULO 4: RELATÓRIOS NÃO CLÍNICOS](anexo-i/4-modulo-4-relatorios-nao-clinicos.md)
 
-[2.3. Resumo geral da qualidade](anexo-i/2-3-resumo-geral-da-qualidade.md)
-
-[2.4. Síntese não clínica](anexo-i/2-4-sintese-nao-clinica.md)
-
-[2.5. Síntese clínica](anexo-i/2-5-sintese-clinica.md)
-
-[2.6. Resumo não clínico](anexo-i/2-6-resumo-nao-clinico.md)
-
-[2.7. Resumo clínico](anexo-i/2-7-resumo-clinico.md)
-
-### 3. MÓDULO 3: INFORMAÇÕES QUÍMICA, FARMACÊUTICA E BIOLÓGICA RELATIVAS AOS MEDICAMENTOS QUE CONTÊM SUBSTÂNCIAS ACTIVAS QUÍMICAS E/OU BIOLÓGICAS
-
-[3.1. Formato e apresentação](anexo-i/3-1-formato-e-apresentacao.md)
-
-[3.2. Conteúdo: princípios e requisitos básicos](anexo-i/3-2-conteudo-principios-e-requisitos-basicos.md)
-
-### 4. MÓDULO 4: RELATÓRIOS NÃO CLÍNICOS
-
-[4.1. Formato e apresentação](anexo-i/4-1-formato-e-apresentacao.md)
-
-[4.2. Conteúdo: princípios e requisitos básicos](anexo-i/4-2-conteudo-principios-e-requisitos-basicos.md)
-
-[4.2.1. Farmacologia](anexo-i/4-2-1-farmacologia.md)
-
-[4.2.2. Farmacocinética](anexo-i/4-2-2-farmacocinetica.md)
-
-[4.2.3. Toxicologia](anexo-i/4-2-3-toxicologia.md)
-
-### 5. MÓDULO 5: RELATÓRIOS DE ESTUDOS CLÍNICOS
-
-[5.1. Formato e apresentação](anexo-i/5-1-formato-e-apresentacao.md)
-
-[5.2. Conteúdo: princípios e requisitos básicos](anexo-i/5-2-conteudo-principios-e-requisitos-basicos.md)
-
-[5.2.1. Relatórios de estudos biológicos e farmacêuticos](anexo-i/5-2-1-relatorios-de-estudos-biologicos-e-farmaceuticos.md)
-
-[5.2.2. Relatórios de estudos relevantes para a farmacocinética utilizando substâncias biológicas de origem humana](anexo-i/5-2-2-relatorios-de-estudos-relevantes-para-a-farmacocinetic.md)
-
-[5.2.3. Relatórios de estudos farmacocinéticos no ser humano](anexo-i/5-2-3-relatorios-de-estudos-farmacocineticos-no-ser-humano.md)
-
-[5.2.4. Relatórios de estudos farmacodinâmicos no ser humano](anexo-i/5-2-4-relatorios-de-estudos-farmacodinamicos-no-ser-humano.md)
-
-### 5.2.5. Relatórios de estudos de eficácia e segurança
-
-[5.2.5.1. Relatórios de estudos clínicos controlados relevantes para a indicação requerida](anexo-i/5-2-5-1-relatorios-de-estudos-clinicos-controlados-relevante.md)
-
-[5.2.5.2. Relatórios de estudos clínicos não controlados, relatórios de análises de dados provenientes de mais de um estudo e outros relatórios de estudos clínicos](anexo-i/5-2-5-2-relatorios-de-estudos-clinicos-nao-controlados-relat.md)
-
-[5.2.6. Relatórios de experiência pós-comercialização](anexo-i/5-2-6-relatorios-de-experiencia-pos-comercializacao.md)
-
-[5.2.7. Formulários de notificação de casos e registos individuais dos doentes](anexo-i/5-2-7-formularios-de-notificacao-de-casos-e-registos-individ.md)
+[5. MÓDULO 5: RELATÓRIOS DE ESTUDOS CLÍNICOS](anexo-i/5-modulo-5-relatorios-de-estudos-clinicos.md)
 
 ### PARTE II
 
@@ -622,37 +552,13 @@
 
 [MEDICAMENTOS ESPECIAIS](anexo-i/medicamentos-especiais.md)
 
-### 1. MEDICAMENTOS BIOLÓGICOS
+[1. MEDICAMENTOS BIOLÓGICOS](anexo-i/1-medicamentos-biologicos.md)
 
-[1.1. Medicamentos derivados do plasma](anexo-i/1-1-medicamentos-derivados-do-plasma.md)
-
-[a) Princípios](anexo-i/a-principios.md)
-
-[b) Conteúdo](anexo-i/b-conteudo.md)
-
-[c) Avaliação e certificação](anexo-i/c-avaliacao-e-certificacao.md)
-
-[1.2. Vacinas](anexo-i/1-2-vacinas.md)
-
-[a) Princípios](anexo-i/a-principios-2.md)
-
-[b) Conteúdo](anexo-i/b-conteudo-2.md)
-
-[c) Avaliação e certificação](anexo-i/c-avaliacao-e-certificacao-2.md)
-
-### 2. MEDICAMENTOS E PRECURSORES RADIOFARMACÊUTICOS
-
-[2.1. Medicamentos radiofarmacêuticos](anexo-i/2-1-medicamentos-radiofarmaceuticos.md)
-
-[2.2. Precursores radiofarmacêuticos para efeitos de marcação](anexo-i/2-2-precursores-radiofarmaceuticos-para-efeitos-de-marcacao.md)
+[2. MEDICAMENTOS E PRECURSORES RADIOFARMACÊUTICOS](anexo-i/2-medicamentos-e-precursores-radiofarmaceuticos.md)
 
 [3. MEDICAMENTOS HOMEOPÁTICOS](anexo-i/3-medicamentos-homeopaticos.md)
 
 [4. MEDICAMENTOS À BASE DE PLANTAS](anexo-i/4-medicamentos-a-base-de-plantas.md)
-
-[(1) Substâncias e preparações à base de plantas](anexo-i/1-substancias-e-preparacoes-a-base-de-plantas.md)
-
-[(2) Medicamentos à base de plantas](anexo-i/2-medicamentos-a-base-de-plantas.md)
 
 [5. MEDICAMENTOS ÓRFÃOS](anexo-i/5-medicamentos-orfaos.md)
 
@@ -664,95 +570,11 @@
 
 [2. DEFINIÇÕES](anexo-i/2-definicoes.md)
 
-[2.1. Medicamento de terapia genética](anexo-i/2-1-medicamento-de-terapia-genetica.md)
+[3. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 3](anexo-i/3-requisitos-especificos-no-que-respeita-ao-modulo-3.md)
 
-[2.2. Medicamentos de terapia com células somáticas](anexo-i/2-2-medicamentos-de-terapia-com-celulas-somaticas.md)
+[4. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 4](anexo-i/4-requisitos-especificos-no-que-respeita-ao-modulo-4.md)
 
-### 3. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 3
-
-[3.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/3-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
-
-### 3.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética
-
-### 3.2.1. Introdução: produto acabado, substância activa e materiais de base
-
-[3.2.1.1. Medicamento de terapia genética que contém uma sequência ou sequências do ácido nucleico recombinante ou organismo(s) ou vírus geneticamente modificado(s)](anexo-i/3-2-1-1-medicamento-de-terapia-genetica-que-contem-uma-seque.md)
-
-[3.2.1.2. Medicamento de terapia genética que contém células geneticamente modificadas](anexo-i/3-2-1-2-medicamento-de-terapia-genetica-que-contem-celulas-g.md)
-
-[3.2.2. Requisitos específicos](anexo-i/3-2-2-requisitos-especificos.md)
-
-### 3.3. Requisitos específicos aplicáveis a medicamentos de terapia com células somáticas e produtos da engenharia de tecidos
-
-[3.3.1. Introdução: produto acabado, substância activa e materiais de base](anexo-i/3-3-1-introducao-produto-acabado-substancia-activa-e-materia.md)
-
-[3.3.2. Requisitos específicos](anexo-i/3-3-2-requisitos-especificos.md)
-
-[3.3.2.1. Materiais de base:](anexo-i/3-3-2-1-materiais-de-base.md)
-
-[3.3.2.2. Processo de fabrico](anexo-i/3-3-2-2-processo-de-fabrico.md)
-
-[3.3.2.3. Caracterização e estratégia de controlo](anexo-i/3-3-2-3-caracterizacao-e-estrategia-de-controlo.md)
-
-[3.3.2.4. Excipientes](anexo-i/3-3-2-4-excipientes.md)
-
-[3.3.2.5. Estudos sobre o desenvolvimento](anexo-i/3-3-2-5-estudos-sobre-o-desenvolvimento.md)
-
-[3.3.2.6. Materiais de referência](anexo-i/3-3-2-6-materiais-de-referencia.md)
-
-### 3.4. Requisitos específicos aplicáveis aos medicamentos de terapia avançada que contenham dispositivos
-
-[3.4.1. Medicamento de terapia avançada que contém dispositivos, em conformidade com o artigo 7.º do Regulamento (CE) n.º 1394/2007](anexo-i/3-4-1-medicamento-de-terapia-avancada-que-contem-dispositivo.md)
-
-[3.4.2. Medicamentos combinados de terapia avançada, na acepção da alínea d) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007](anexo-i/3-4-2-medicamentos-combinados-de-terapia-avancada-na-acepcao.md)
-
-### 4. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 4
-
-[4.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/4-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
-
-[4.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética](anexo-i/4-2-requisitos-especificos-aplicaveis-aos-medicamentos-de-te.md)
-
-[4.2.1. Farmacologia](anexo-i/4-2-1-farmacologia-2.md)
-
-[4.2.2. Farmacocinética](anexo-i/4-2-2-farmacocinetica-2.md)
-
-[4.2.3. Toxicologia](anexo-i/4-2-3-toxicologia-2.md)
-
-### 4.3. Requisitos específicos aplicáveis a medicamentos de terapia com células somáticas e produtos da engenharia de tecidos
-
-[4.3.1. Farmacologia](anexo-i/4-3-1-farmacologia.md)
-
-[4.3.2. Farmacocinética](anexo-i/4-3-2-farmacocinetica.md)
-
-[4.3.3. Toxicologia](anexo-i/4-3-3-toxicologia.md)
-
-### 5. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 5
-
-[5.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/5-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
-
-### 5.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética
-
-[5.2.1. Estudos farmacocinéticos no ser humano:](anexo-i/5-2-1-estudos-farmacocineticos-no-ser-humano.md)
-
-[5.2.2. Estudos farmacodinâmicos no ser humano](anexo-i/5-2-2-estudos-farmacodinamicos-no-ser-humano.md)
-
-[5.2.3. Estudos de segurança](anexo-i/5-2-3-estudos-de-seguranca.md)
-
-### 5.3. Requisitos específicos aplicáveis aos medicamentos de terapia com células somáticas
-
-[5.3.1. Medicamentos de terapia com células somáticas em que o modo de acção se baseie na produção de uma ou mais biomoléculas activas definidas](anexo-i/5-3-1-medicamentos-de-terapia-com-celulas-somaticas-em-que-o.md)
-
-[5.3.2. Biodistribuição, persistência e enxerto a longo prazo dos componentes do medicamento de terapia com células somáticas](anexo-i/5-3-2-biodistribuicao-persistencia-e-enxerto-a-longo-prazo-d.md)
-
-[5.3.3. Estudos de segurança](anexo-i/5-3-3-estudos-de-seguranca.md)
-
-### 5.4. Requisitos específicos aplicáveis aos produtos da engenharia de tecidos
-
-[5.4.1. Estudos farmacocinéticos](anexo-i/5-4-1-estudos-farmacocineticos.md)
-
-[5.4.2. Estudos farmacodinâmicos](anexo-i/5-4-2-estudos-farmacodinamicos.md)
-
-[5.4.3. Estudos de segurança](anexo-i/5-4-3-estudos-de-seguranca.md)
+[5. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 5](anexo-i/5-requisitos-especificos-no-que-respeita-ao-modulo-5.md)
 
 ## ANEXO II
 
@@ -770,66 +592,68 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 324 de 10.12.2007, p. 121.
+> ([^1^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0001)) JO L 324 de 10.12.2007, p. 121.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 136 de 30.4.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0002)) JO L 136 de 30.4.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 121 de 1.5.2001, p. 34.
+> ([^3^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0003)) JO L 121 de 1.5.2001, p. 34.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0004)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 207 de 30.7.1986, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0005)) JO L 207 de 30.7.1986, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
+> ([^6^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0006)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 378 de 27.12.2006, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0007)) JO L 378 de 27.12.2006, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 18 de 22.1.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0008)) JO L 18 de 22.1.2000, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 262 de 14.10.2003, p. 22.
+> ([^9^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0009)) JO L 262 de 14.10.2003, p. 22.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (CE) n.º 1234/2008 da Comissão, de 24 de novembro de 2008, relativo à análise das alterações dos termos das autorizações de introdução no mercado de medicamentos para uso humano e medicamentos veterinários (JO L 334 de 12.12.2008, p. 7).
+> ([^10^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1234/2008 da Comissão, de 24 de novembro de 2008, relativo à análise das alterações dos termos das autorizações de introdução no mercado de medicamentos para uso humano e medicamentos veterinários (JO L 334 de 12.12.2008, p. 7).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 147 de 9.6.1975, p. 23.
+> ([^11^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0011)) JO L 147 de 9.6.1975, p. 23.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 204 de 21.7.1998, p. 37.
+> ([^12^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0012)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 178 de 17.7.2000, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0013)) JO L 178 de 17.7.2000, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 33 de 8.2.2003, p. 30.
+> ([^14^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0014)) JO L 33 de 8.2.2003, p. 30.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 123 de 12.5.2016, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0015)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0016)) International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use.
+> ([^16^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0016)) International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0017)) JO L 193 de 17.7.1991, p. 30.
+> ([^17^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0017)) JO L 193 de 17.7.1991, p. 30.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0018)) JO L 121 de 1.5.2001, p. 34.
+> ([^18^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0018)) JO L 121 de 1.5.2001, p. 34.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0019)) JO L 15 de 17.1.1987, p. 29.
+> ([^19^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0019)) JO L 15 de 17.1.1987, p. 29.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0020)) JO L 145 de 11.6.1988, p. 35.
+> ([^20^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0020)) JO L 145 de 11.6.1988, p. 35.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0021)) Ver página 1 do presente Jornal Oficial.
+> ([^21^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0021)) Ver página 1 do presente Jornal Oficial.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0022)) Ver página 24 do presente Jornal Oficial.
+> ([^22^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0022)) Ver página 24 do presente Jornal Oficial.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0023)) JO L 106 de 17.4.2001, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0023)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0024)) JO L 11 de 14.1.1978, p. 18.
+> ([^24^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0024)) Regulamento (UE) 2017/745 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos, que altera a Diretiva 2001/83/CE, o Regulamento (CE) n.º 178/2002 e o Regulamento (CE) n.º 1223/2009 e que revoga as Diretivas 90/385/CEE e 93/42/CEE do Conselho (JO L 117 de 5.5.2017, p. 1).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0025)) JO L 237 de 10.9.1994, p. 13.
+> ([^25^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0025)) JO L 11 de 14.1.1978, p. 18.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0026)) JO L 313 de 13.12.2000, p. 22.
+> ([^26^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0026)) JO L 237 de 10.9.1994, p. 13.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0027)) JO L 33 de 8.2.2003, p. 30.
+> ([^27^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0027)) JO L 313 de 13.12.2000, p. 22.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0028)) JO L 214 de 24.8.1993, p. 1.
+> ([^28^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0028)) JO L 33 de 8.2.2003, p. 30.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0029)) JO L 102 de 7.4.2004, p. 48.
+> ([^29^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0029)) JO L 214 de 24.8.1993, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0030)) JO L 169 de 12.7.1993, p. 1.
+> ([^30^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0030)) JO L 102 de 7.4.2004, p. 48.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0031)) JO L 189 de 20.7.1990, p. 17.
+> ([^31^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0031)) JO L 169 de 12.7.1993, p. 1.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0032)) JO L 105 de 26.4.2003, p. 18.
+> ([^32^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0032)) JO L 189 de 20.7.1990, p. 17.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#src.E0033)) JO L 105 de 26.4.2003, p. 18.

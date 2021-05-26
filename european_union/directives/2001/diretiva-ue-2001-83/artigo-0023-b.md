@@ -4,7 +4,9 @@
 
 2. Os procedimentos de análise dos pedidos de alteração devem ser proporcionados ao risco e às repercussões em causa. Estes procedimentos vão desde procedimentos que só permitem uma aplicação após aprovação com base numa avaliação científica completa até procedimentos que permitem uma aplicação imediata e uma notificação subsequente pelo titular da autorização de introdução no mercado à autoridade competente.
 
-2-A. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 121.º-A, a fim de completar a presente diretiva:
+2-A.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 121.º-A, a fim de completar a presente diretiva:
 
 a) Especificando as categorias em que as alterações são classificadas; e
 
@@ -12,6 +14,6 @@ b) Estabelecendo os procedimentos de análise dos pedidos de alteração dos ter
 
 3. Ao adotar os atos delegados a que se refere o presente artigo, a Comissão envida esforços para tornar possível a submissão de um pedido único para uma ou mais alterações idênticas aos termos de distintas autorizações de introdução no mercado.
 
-4. Um Estado-Membro pode continuar a aplicar as disposições nacionais relativas a alterações aplicáveis à data da entrada em vigor do Regulamento de Execução (CE) n.º 1234/2008 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0010)) às autorizações de introdução no mercado concedidas antes de 1 de janeiro de 1998 aos medicamentos autorizados apenas nesse Estado-Membro. Se um medicamento subordinado às disposições nacionais de acordo com o presente artigo obtiver posteriormente uma autorização de introdução no mercado noutro Estado-Membro, o Regulamento (CE) n.º 1234/2008 aplica-se a esse medicamento a partir dessa data.
+4. Um Estado-Membro pode continuar a aplicar as disposições nacionais relativas a alterações aplicáveis à data da entrada em vigor do Regulamento de Execução (CE) n.º 1234/2008 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#E0010)) às autorizações de introdução no mercado concedidas antes de 1 de janeiro de 1998 aos medicamentos autorizados apenas nesse Estado-Membro. Se um medicamento subordinado às disposições nacionais de acordo com o presente artigo obtiver posteriormente uma autorização de introdução no mercado noutro Estado-Membro, o Regulamento (CE) n.º 1234/2008 aplica-se a esse medicamento a partir dessa data.
 
-5. Caso um Estado-Membro decida continuar a aplicar as disposições nacionais nos termos do n.º 4, deve comunicar o facto à Comissão. Se a Comissão não for informada até 20 de Janeiro de 2011, é aplicável o [**►M13**](http://publications.europa.eu/resource/celex/32019R0005) Regulamento (CE) n.º 1234/2008 da Comissão**◄**.
+5. Caso um Estado-Membro decida continuar a aplicar as disposições nacionais nos termos do n.º 4, deve comunicar o facto à Comissão. Se a Comissão não for informada até 20 de Janeiro de 2011, é aplicável o [**►M14**](http://publications.europa.eu/resource/celex/32019R0005) Regulamento (CE) n.º 1234/2008 da Comissão**◄**.
