@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-05-07 | Resolução do Conselho de Ministros n.º 46-C/2021 |
 | 2021-05-12 | Resolução do Conselho de Ministros n.º 52-A/2021 |
 | 2021-05-22 | Resolução do Conselho de Ministros n.º 62-A/2021 |
+| 2021-05-31 | Resolução do Conselho de Ministros n.º 64-A/2021 |

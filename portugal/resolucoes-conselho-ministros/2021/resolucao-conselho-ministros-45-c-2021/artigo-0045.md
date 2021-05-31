@@ -34,4 +34,6 @@ b) Podem funcionar nos termos do n.º 2 caso disponham de uma entrada autónoma 
 
 8 - Os estabelecimentos de restauração e similares que pretendam manter a respetiva atividade, total ou parcialmente, para efeitos de confeção destinada a consumo fora do estabelecimento ou entrega no domicílio, diretamente ou através de intermediário, estão dispensados de licença para confeção destinada a consumo fora do estabelecimento ou entrega no domicílio e podem determinar aos seus trabalhadores, desde que com o seu consentimento, a participação nas respetivas atividades, ainda que as mesmas não integrem o objeto dos respetivos contratos de trabalho.
 
+> Reposto em Vigor pelo/a [Resolução do Conselho de Ministros n.º 64-A/2021 - Diário da República n.º 104/2021, 1º Suplemento, Série I de 2021-05-28](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-a-2021-164321573), em vigor a partir de 2021-05-31
+
 > Revogado pelo/a [Resolução do Conselho de Ministros n.º 62-A/2021 - Diário da República n.º 99/2021, 1º Suplemento, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/62-a-2021-163863274), em vigor a partir de 2021-05-22
