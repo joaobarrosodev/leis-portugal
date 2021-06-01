@@ -20,11 +20,13 @@ e) Outras informações e dados que sejam considerados necessários, para estes 
 
 5 - As entidades públicas que procedam à atribuição das compensações abrangidas pelo presente decreto-lei, e nos termos nele previstos, bem como de outras compensações ou apoios, no âmbito das respetivas competências, por via de instrumento legal, regulamentar, contratual ou administrativo, devem proceder à sua comunicação à AMT, para os efeitos referidos no n.º 3.
 
-6 - Da avaliação prevista nos n.os 3 e 5, em caso de se constatar a sobrecompensação ou sobreposição de apoios e compensações ou a desproporcionalidade face à oferta de serviços de transportes disponibilizados, é determinada, até ao final de junho de 2021, a devolução de montantes ou o acerto de contas em pagamentos subsequentes relativamente ao ano de 2020 e até ao final de junho de 2022, a devolução de montantes ou o acerto de contas em pagamentos subsequentes relativamente ao ano de 2021.
+6 - Da avaliação prevista nos n.os 3 e 5, em caso de se constatar a sobrecompensação ou sobreposição de apoios e compensações ou a desproporcionalidade face à oferta de serviços de transportes disponibilizados, é determinada, até ao final de novembro de 2021, a devolução de montantes ou o acerto de contas em pagamentos subsequentes relativamente ao ano de 2020 e, até ao final de novembro de 2022, a devolução de montantes ou o acerto de contas em pagamentos subsequentes relativamente ao ano de 2021, após os procedimentos referidos no número seguinte.
 
-7 - Para efeitos do disposto no número anterior, compete à AMT validar os montantes objeto de devolução ou acerto, com base na informação remetida pelos operadores e entidades públicas competentes até 15 de maio de 2021 e até 15 de maio de 2022, relativamente aos anos de 2020 e 2021, respetivamente, sem prejuízo das ações de supervisão que se entenda necessárias.
+7 - Para efeitos do disposto no número anterior, compete à AMT validar os montantes objeto de devolução ou acerto, com base na informação remetida pelos operadores e entidades públicas competentes até 15 de julho de 2021 e até 15 de julho de 2022, relativamente aos anos de 2020 e 2021, respetivamente, sem prejuízo das ações de supervisão e verificação que se entenda necessárias.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 6-B/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-b-2021-154202309) É prorrogada até 31 de dezembro de 2021 a vigência do Decreto-Lei n.º 14-C/2020, de 7 de abril, na redação introduzida pelo presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2021 - Diário da República n.º 105/2021, Série I de 2021-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2021-164258743), em vigor a partir de 2021-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6-B/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-b-2021-154202309), em vigor a partir de 2021-01-16, produz efeitos a partir de 2021-01-01
 
