@@ -4,9 +4,9 @@
 
 2 - A autoridade competente e os centros de assistência prestam ao requerente as informações e o auxílio necessários ao cumprimento do dever previsto no número anterior.
 
-3 - No prazo de cinco dias a contar do requerimento previsto no n.º 1, a autoridade competente deve informar o requerente sobre a receção do requerimento e, em caso de falta, incompletude, incorreção, insuficiência, obscuridade ou imprecisão do requerimento ou dos documentos necessários, deve notificá-lo para corrigir as falhas identificadas no prazo de cinco dias.
+3 - No prazo de uma semana a contar da receção do requerimento previsto no n.º 1, a autoridade competente deve informar o requerente sobre a receção do requerimento e, em caso de falta, incompletude, incorreção, insuficiência, obscuridade ou imprecisão do requerimento ou dos documentos necessários, deve notificá-lo para corrigir as falhas identificadas no prazo de uma semana.
 
-4 - Em caso de justo impedimento, devidamente comprovado e tempestivamente comunicado pelo requerente, a autoridade competente pode conceder um prazo adicional de cinco dias.
+4 - Em caso de justo impedimento, devidamente comprovado e tempestivamente comunicado pelo requerente, a autoridade competente pode conceder um prazo adicional de uma semana.
 
 5 - A requerimento do interessado ou da autoridade competente do Estado membro de acolhimento, a autoridade competente deve emitir qualquer certificado comprovativo exigido nos termos da Diretiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005.
 
@@ -15,5 +15,7 @@
 7 - Em caso de dúvida fundada, a autoridade competente deve consultar o organismo nacional emissor do documento, com vista a confirmar a sua validade, e, caso este tenha sido emitido por outro Estado membro, pode solicitar ao requerente cópias autenticadas do documento necessário.
 
 8 - Em caso de novo requerimento, as autoridades competentes não devem solicitar a apresentação de documentos constantes do IMI que se mantenham válidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

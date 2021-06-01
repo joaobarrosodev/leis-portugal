@@ -16,11 +16,11 @@ f) Se o exercício da profissão depender da verificação da capacidade finance
 
 g) No caso do reconhecimento com base na coordenação das condições mínimas de formação, a autoridade competente pode solicitar ao requerente que, além do título de formação, apresente certificado da autoridade competente do Estado membro de origem confirmativo de que o título corresponde ao disposto na secção iii do presente capítulo.
 
-2 - Os documentos referidos nas alíneas d) a f) do número anterior devem, no momento da sua apresentação, ter sido emitidos há não mais de 90 dias.
+2 - Os documentos referidos nas alíneas d) a f) do número anterior devem, no momento da sua apresentação, ter sido emitidos, no máximo, há três meses.
 
-3 - A autoridade competente comunica ao requerente a recepção do requerimento e, sendo caso disso, solicita documentos em falta, no prazo de 30 dias.
+3 - A autoridade competente comunica ao requerente a receção do requerimento e, sendo caso disso, solicita documentos em falta, no prazo de um mês.
 
-4 - O pedido de autorização para o exercício de uma profissão regulamentada deve ser decidido no prazo de 90 dias, prorrogável por mais 30 dias nos casos abrangidos pelas secções i e ii do presente capítulo.
+4 - O pedido de autorização para o exercício de uma profissão regulamentada deve ser decidido no prazo de três meses, prorrogável por mais um mês nos casos abrangidos pelas secções i e ii do presente capítulo.
 
 5 - A decisão ou falta de decisão no prazo previsto é susceptível de recurso judicial de direito interno.
 
@@ -31,6 +31,8 @@ g) No caso do reconhecimento com base na coordenação das condições mínimas 
 a) Solicitar à autoridade competente do Estado membro em causa a confirmação da autenticidade de certificado ou título de formação emitido nesse Estado e a confirmação de que o requerente satisfaz, no que respeita a qualquer das profissões contempladas na secção iii do presente capítulo, as condições mínimas de formação estabelecidas, respetivamente, nos artigos 21.º, 22.º, 25.º, 28.º, 31.º, 32.º, 35.º, 37.º, 41.º e 43.º;
 
 b) Solicitar às autoridades competentes de outro Estado membro a confirmação de que o requerente não tem o exercício da profissão proibido, suspenso ou restringido devido a violação grave de deveres profissionais ou condenação por ilícito penal no exercício de qualquer uma das suas atividades profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
 

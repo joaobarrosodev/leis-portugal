@@ -205,3 +205,5 @@
 [Anexo II — Reconhecimento automático com base na coordenação das condições mínimas de formação](anexo-ii/anexo.md)
 
 [Anexo III — Direitos adquiridos aplicáveis às profissões objeto de reconhecimento com base na coordenação das condições mínimas de formação](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se referem os n.os 2 e 3 do artigo 2.º)](anexo-iv/anexo.md)

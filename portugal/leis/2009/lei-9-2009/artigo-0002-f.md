@@ -20,6 +20,8 @@ c) A atividade profissional poder ser objetivamente separada das outras atividad
 
 7 - Os profissionais que beneficiem de um acesso parcial devem fazer-lhe menção, no âmbito das suas atividades profissionais, em todos os contratos, correspondência, publicações, publicidade e, de um modo geral, em toda a atividade externa em território nacional, bem como informar os beneficiários do serviço e prestar-lhes, em tempo útil, todas as informações que sejam solicitadas.
 
-8 - O presente artigo não se aplica aos profissionais que beneficiem do reconhecimento automático das suas qualificações profissionais, nos termos das secções ii, iii e iii-A do capítulo iii.
+8 - O presente artigo não se aplica aos profissionais que beneficiem do reconhecimento automático das suas qualificações profissionais, nos termos das secções ii, iii e iv do capítulo iii.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

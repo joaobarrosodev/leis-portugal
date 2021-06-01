@@ -1,6 +1,6 @@
 ###### Artigo 52.º-A — Mecanismo de alerta
 
-1 - Quando o exercício, em território nacional, da atividade ou conjunto de atividades que integram a profissão regulamentada tenha sido proibido ou restringido, definitiva ou temporariamente, ou suspenso por decisão jurisdicional ou administrativa, a autoridade nacional competente deve comunicar, no prazo de três dias a contar do respetivo conhecimento, às autoridades competentes dos outros Estados, através do IMI, as seguintes informações:
+1 - Quando o exercício, em território nacional, da atividade ou conjunto de atividades que integram a profissão regulamentada tenha sido proibido ou restringido, definitiva ou temporariamente, ou suspenso por decisão jurisdicional ou administrativa, a autoridade nacional competente deve comunicar às autoridades competentes dos outros Estados, através do IMI e no prazo de três dias a contar da data de adoção da decisão que limita ou proíbe o profissional em causa do exercício de determinada atividade profissional, as seguintes informações:
 
 a) Identificação do profissional;
 
@@ -42,6 +42,8 @@ l) Profissionais que exerçam atividades relacionadas com a educação de menore
 
 5 - Em caso de reclamação ou recurso apresentado pelo profissional, a autoridade competente deve incluir essa menção no mecanismo de alerta.
 
-6 - A autoridade competente deve manter a informação disponibilizada no mecanismo de alerta devidamente atualizada e, em caso de revogação ou caducidade da proibição, suspensão ou restrição, deve eliminar o alerta, no prazo de três dias a contar do seu conhecimento.
+6 - A autoridade competente deve manter a informação disponibilizada no mecanismo de alerta devidamente atualizada e, em caso de revogação ou caducidade da proibição, suspensão ou restrição, deve eliminar o alerta, no prazo de três dias a contar da data de aprovação da decisão de revogação ou caducidade da proibição, suspensão ou restrição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

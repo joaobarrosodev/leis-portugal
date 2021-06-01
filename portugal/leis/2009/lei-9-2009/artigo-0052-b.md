@@ -22,8 +22,10 @@ g) Meios eletrónicos de pagamento disponíveis através da Plataforma de Pagame
 
 4 - As informações referidas no n.º 1 devem ser prestadas de forma clara e exaustiva aos utilizadores, ser de fácil acesso de modo remoto e por via eletrónica, e manter-se atualizadas.
 
-5 - As autoridades competentes devem responder, no prazo de 10 dias, aos pedidos de informações solicitados pelos utilizadores do balcão único eletrónico.
+5 - As autoridades competentes devem responder, no prazo de duas semanas, aos pedidos de informação solicitados pelos utilizadores do balcão único eletrónico.
 
-6 - Para efeitos do disposto no n.º 1 é utilizado o «Portal do Cidadão».
+6 - Para efeitos do disposto no n.º 1, é utilizado o 'Portal ePortugal'.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

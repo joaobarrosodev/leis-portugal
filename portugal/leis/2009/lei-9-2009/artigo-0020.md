@@ -12,8 +12,10 @@ d) No que respeita aos enfermeiros responsáveis por cuidados gerais e aos enfer
 
 e) No que respeita aos enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais, no caso de o requerente pretender o reconhecimento noutro Estado membro em que as actividades profissionais em causa sejam exercidas por enfermeiros responsáveis por cuidados gerais, enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais ou enfermeiros especializados que possuam um título de formação especializada e se tenham submetido a formação conducente à obtenção de um dos títulos referidos no ponto 2.2 do anexo ii.
 
-2 - O disposto no n.º 5 do artigo 11.º é aplicável nos casos a que se referem as alíneas a) e b) do número anterior, bem como nos casos seguintes:
+2 - O disposto no n.º 6 do artigo 11.º é aplicável nos casos a que se referem as alíneas a) e b) do número anterior, bem como nos casos seguintes:
 
 a) Os casos a que se refere a alínea c) do mesmo número, no que respeita aos médicos e dentistas;
 
 b) Os casos a que se refere a alínea e), quando o requerente vise o reconhecimento num Estado membro em que as actividades profissionais em causa são exercidas por enfermeiros responsáveis por cuidados gerais ou por enfermeiros especializados que possuam um título de formação especializada e se tenham submetido a formação conducente à obtenção dos títulos referidos no ponto 2.2 do anexo ii.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01

@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Níveis de qualificações profissionais e títulos comprovativos
 
-1 - Para efeitos de reconhecimento nos termos da presente secção, em especial do disposto no artigo 10.º e no n.º 5 do artigo 11.º, as qualificações profissionais e os títulos que as comprovam são agrupados segundo os seguintes níveis:
+1 - Para efeitos de reconhecimento nos termos da presente secção, em especial do disposto no artigo 10.º e no n.º 6 do artigo 11.º, as qualificações profissionais e os títulos que as comprovam são agrupados segundo os seguintes níveis:
 
 a) Declaração de competência ou certificado emitido pela autoridade do Estado membro de origem para tal competente, tendo em consideração, em alternativa:
 
@@ -25,5 +25,7 @@ d) Diploma comprovativo de uma formação a nível do ensino pós-secundário co
 e) Diploma comprovativo de um ciclo de estudos pós-secundários de duração mínima de quatro anos, ou um período equivalente a tempo parcial que pode, complementarmente, ser expresso com um número equivalente de créditos ECTS, em estabelecimento de ensino superior ou outro estabelecimento que confira o mesmo nível de formação e, se for o caso, da conclusão da formação profissional exigida em complemento do ciclo de estudos pós-secundários.
 
 2 - Considera-se equiparado a título comprovativo de uma das qualificações referidas no número anterior incluindo, quanto ao nível em questão, qualquer título de formação ou conjunto de títulos de formação emitidos por autoridade competente de um Estado membro para atestar uma formação adquirida na União Europeia, a tempo inteiro ou parcial, dentro ou fora de programas formais, que seja reconhecida por esse Estado membro como de nível equivalente e que confira os mesmos direitos ou idêntica preparação no que respeita ao exercício de uma determinada profissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01

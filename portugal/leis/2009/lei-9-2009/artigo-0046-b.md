@@ -26,6 +26,8 @@ a) As qualificações nacionais e, se for caso disso, os títulos profissionais 
 
 b) As situações abrangidas pelo n.º 2, devidamente justificadas.
 
-5 - Caso a Comissão Europeia solicite esclarecimentos às informações previstas no número anterior, a autoridade competente deve responder num prazo de 90 dias a contar da data da receção desse pedido.
+5 - Caso a Comissão Europeia solicite esclarecimentos às informações previstas no número anterior, a autoridade competente deve responder num prazo de três meses a contar da data da receção desse pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2021 - Diário da República n.º 100/2021, Série I de 2021-05-24](https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213), em vigor a partir de 2021-06-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 26/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721), em vigor a partir de 2017-06-01
