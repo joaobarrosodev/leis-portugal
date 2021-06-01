@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, regime, sede e capital
@@ -41,6 +43,10 @@
 [Artigo 11.º — Participação em outras entidades](anexo/artigo-0011.md)
 
 ### Capítulo III — Estrutura orgânica da SDEA, EPER
+
+[Artigo 12.º — Órgãos](anexo/artigo-0012.md)
+
+[Artigo 13.º — Vinculação da SDEA, EPER](anexo/artigo-0013.md)
 
 #### Secção I — Conselho Estratégico
 
