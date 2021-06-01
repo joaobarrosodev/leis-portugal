@@ -7,3 +7,5 @@ a) Prova da sua qualidade de investigador;
 b) Justificação da necessidade de utilização do método ou métodos.
 
 2 - Os organismos competentes deverão informar o SNPRCN, juntando os documentos comprovativos pertinentes, quando, por motivos de saúde pública e segurança das populações, se torne necessária a utilização dos meios, métodos e equipamentos referidos no artigo 7.º deste diploma ou a destruição de espécies constantes dos anexos I II e III da Convenção.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 38/2021 - Diário da República n.º 105/2021, Série I de 2021-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2021-164258742), em vigor a partir de 2021-06-01

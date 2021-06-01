@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-09-22 | Decreto-Lei n.º 316/89 |
 | 1990-06-23 | Decreto-Lei n.º 196/90 |
+| 2021-06-01 | Decreto-Lei n.º 38/2021 |

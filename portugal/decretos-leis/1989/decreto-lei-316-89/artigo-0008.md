@@ -31,3 +31,5 @@ f) Outras indicações ou limites que julgue necessários.
 5 - São nulas as licenças obtidas mediante falsas declarações.
 
 6 - Compete especialmente aos funcionários e agentes do SNPRCN, à Direcção-Geral das Florestas, à Guarda Nacional Republicana e demais autoridades policiais fiscalizar as actividades realizadas ao abrigo das licenças concedidas nos termos do presente artigo.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 38/2021 - Diário da República n.º 105/2021, Série I de 2021-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2021-164258742), em vigor a partir de 2021-06-01

@@ -19,3 +19,5 @@ g) Comité permanente - comissão criada nos termos do capítulo VI da Convenç�
 h) Comissões de peritos - grupos de especialistas dos países membros do Conselho da Europa, ou das Partes Contratantes, por este convocados para a discussão e tratamento de diferentes assuntos;
 
 i) Comissão nacional - comissão que integra representantes designados pelo Serviço Nacional de Parques, Reservas e Conservação da Natureza, pela Direcção-Geral de Ordenamento do Território, pela Direcção-Geral das Florestas e ainda pelas Regiões Autónomas dos Açores e da Madeira, constituída nos termos e para os efeitos do artigo 6.º do presente diploma.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 38/2021 - Diário da República n.º 105/2021, Série I de 2021-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2021-164258742), em vigor a partir de 2021-06-01
