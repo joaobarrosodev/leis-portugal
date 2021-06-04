@@ -1,0 +1,9 @@
+## Anexo — Nota curricular
+
+(a que se refere o n.º 11)
+
+Pedro Adão e Silva Cardoso Pereira (Lisboa, 1974) é licenciado em sociologia (ISCTE-IUL), 1997, doutorado em ciências sociais e políticas (Instituto Universitário Europeu, Florença), 2009, professor auxiliar na Escola de Sociologia e Políticas Públicas do ISCTE-IUL, onde é, também, diretor do programa de doutoramento em políticas públicas. É vice-presidente do IPPS-IUL e membro da direção do laboratório colaborativo, CoLABOR, onde coordena, também, a linha de investigação dedicada à «proteção social». Ainda no CoLABOR faz parte da equipa responsável pelo desenvolvimento da plataforma «DataLabor».
+
+Tem coordenado a edição de vários volumes de análise das políticas públicas em Portugal e publicado vários artigos sobre o tema, em particular nas áreas sociais, em revistas nacionais e internacionais; é ainda autor do livro, E Agora? - a crise do Euro, as falsas reformas, o futuro de Portugal (2013), coautor, com Maria de Lurdes Rodrigues, dos volumes «Políticas Públicas em Portugal» (2012); «Políticas Públicas para a Reforma do Estado» (2013) e «Governar com a Troika: políticas públicas em tempo de austeridade» (2015); com Mariana Trigo Pereira, de «Cuidar do Futuro - os mitos do Estado social português» (2015) e com João Tomaz de «Deixem-nos Sonhar: o caso Saltillo, Portugal e o México 86» (2017). Em conjunto com Ricardo Paes Mamede coordenou o relatório «Estado da Nação e as Políticas Públicas - menos reformas, melhores políticas» (2019) e «Estado da Nação e as Políticas Publicas - valorizar as políticas públicas» (2020). É responsável desde 2012 pela organização do Fórum das Políticas Públicas do ISCTE-IUL. É membro do Conselho Geral da APREN - associação de energias renováveis e do Conselho Nacional de Ciência, Tecnologia e Inovação (CNCTI). É, também, comentador e colunista em vários órgãos de comunicação social.
+
+114284961
