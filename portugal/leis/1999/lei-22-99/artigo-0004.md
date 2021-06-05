@@ -1,11 +1,9 @@
-###### Artigo 4.º — Recrutamento pelas câmaras municipais
+###### Artigo 4.º — Recrutamento pelas autarquias
 
-1 - As câmaras municipais, com a colaboração das juntas de freguesia, promovem a constituição das bolsas através do recrutamento dos agentes eleitorais, cujo anúncio será publicitado por edital, afixado à porta da câmara municipal e das juntas de freguesia, e por outros meios considerados adequados.
+1 - As câmaras municipais e as juntas de freguesia, com a colaboração da Administração Eleitoral da Secretaria-Geral do Ministério da Administração Interna, que disponibiliza plataforma eletrónica para o efeito, promovem a constituição de bolsas através do recrutamento de agentes eleitorais, por anúncio a publicitar por edital, afixado à porta da câmara municipal e das juntas de freguesia, ou através da referida plataforma eletrónica e por outros meios considerados adequados.
 
-2 - O número de agentes eleitorais a recrutar por freguesia dependerá, cumulativamente:
+2 - O número de agentes eleitorais a recrutar por concelho deve corresponder ao triplo do número de mesas a funcionar em cada uma das freguesias, multiplicado pelo número de membros necessários para cada mesa.
 
-a) Do número de mesas a funcionar em cada uma das freguesias que integram o respectivo município;
+3 - Os candidatos à bolsa devem inscrever-se, mediante o preenchimento do boletim de inscrição anexo à presente lei, junto da câmara municipal ou da junta de freguesia da sua circunscrição até ao 15.º dia posterior à publicitação do edital referido no n.º 1 ou, em qualquer momento, na plataforma eletrónica disponibilizada pela Administração Eleitoral da Secretaria-Geral do Ministério da Administração Interna.
 
-b) Do número de membros necessários para cada mesa, acrescido do dobro.
-
-3 - Os candidatos à bolsa devem inscrever-se, mediante o preenchimento do boletim de inscrição anexo à presente lei, junto da câmara municipal ou da junta de freguesia da sua circunscrição até ao 15.º dia posterior à publicitação do edital referido no n.º 1 do presente artigo.
+> Alterado pelo/a Artigo 8.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05

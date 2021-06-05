@@ -4,6 +4,8 @@
 
 2 - Se, apesar de constituída a mesa, se verificar a falta de um dos seus membros, o presidente substitui-o por qualquer eleitor pertencente à bolsa de agentes eleitorais.
 
-3 - Se não for possível designar agentes eleitorais, o presidente da junta de freguesia nomeará o substituto do membro ou membros ausentes de entre quaisquer eleitores dessa freguesia, mediante acordo da maioria dos restantes membros da mesa e dos representantes dos partidos, das candidaturas e, no caso do referendo, dos partidos e dos grupos de cidadãos que estiverem presentes.
+3 - Se não for possível designar agentes eleitorais, o presidente da junta de freguesia nomeia o substituto do membro ou membros ausentes de entre quaisquer eleitores dessa freguesia ou do concelho, mediante acordo da maioria dos restantes membros da mesa e dos representantes dos partidos, das candidaturas e, no caso do referendo, dos partidos e dos grupos de cidadãos que estiverem presentes.
 
 4 - Substituídos os faltosos, ficam sem efeito as anteriores nomeações, e os seus nomes são comunicados pelo presidente da mesa ao presidente da câmara municipal.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05

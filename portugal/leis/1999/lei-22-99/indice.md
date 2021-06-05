@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Agentes eleitorais](artigo-0003.md)
 
-[Artigo 4.º — Recrutamento pelas câmaras municipais](artigo-0004.md)
+[Artigo 4.º — Recrutamento pelas autarquias](artigo-0004.md)
 
 [Artigo 5.º — Processo de selecção](artigo-0005.md)
 
