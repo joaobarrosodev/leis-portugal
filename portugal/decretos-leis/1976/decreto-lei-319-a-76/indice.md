@@ -56,6 +56,8 @@
 
 [Artigo 15.º — (Requisitos formais da apresentação)](artigo-0015.md)
 
+[Artigo 15.º-A — Subscrição eletrónica de candidaturas](artigo-0015-a.md)
+
 [Artigo 16.º — Mandatários e representantes das candidaturas](artigo-0016.md)
 
 [Artigo 17.º — (Recepção de candidaturas)](artigo-0017.md)
