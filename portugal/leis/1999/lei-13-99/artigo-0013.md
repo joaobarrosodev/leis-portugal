@@ -12,6 +12,8 @@ c) Inscreve o eleitor no posto correspondente à sede da circunscrição de rece
 
 d) Possibilita a emissão, pela administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, dos cadernos eleitorais em formato eletrónico e a sua impressão ao nível local pelas comissões recenseadoras e, supletivamente, pelas câmaras municipais.
 
+e) Possibilita a emissão pela Administração Eleitoral da Secretaria-Geral do Ministério da Administração Interna de certidão de eleitor eletrónica.
+
 3 - Através do módulo SIGREweb, o SIGRE assegura às comissões recenseadoras:
 
 a) Acesso online à BDRE, para a manutenção com actualidade da informação relevante para a definição da área geográfica dos postos de recenseamento, necessária para o registo automático referido no n.º 2;
@@ -33,6 +35,8 @@ a) São aplicáveis as normas relativas à segurança da informação previstas 
 b) A interconexão entre o SIGRE e os sistemas de informação com os quais deve ser assegurada interoperabilidade é exclusivamente feita através de linhas dedicadas e devidamente securizadas;
 
 c) É assegurado o cumprimento, no tocante à interação com o SIGRE, das regras, mecanismos e procedimentos que, nos termos da Lei n.º 7/2007, de 5 de fevereiro, na sua redação atual, garantem a segurança dos serviços do cartão de cidadão.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 

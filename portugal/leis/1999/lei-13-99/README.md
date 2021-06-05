@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-10-26 | Lei n.º 47/2008 |
 | 2018-08-14 | Lei n.º 47/2018 |
 | 2020-11-12 | Lei Orgânica n.º 4/2020 |
+| 2021-06-05 | Lei Orgânica n.º 1/2021 |
