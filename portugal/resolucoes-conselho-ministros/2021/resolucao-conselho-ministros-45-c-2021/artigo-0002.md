@@ -10,15 +10,17 @@ b) (Revogada.)
 
 c) (Revogada.)
 
-d) Montalegre;
+d) (Revogada.)
 
 e) Odemira.
 
-3 - O disposto na secção ii do capítulo iii é especialmente aplicável ao município de Arganil, o qual, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 19/2021, de 13 de março, se encontra no nível 3 da estratégia gradual de levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19.
+3 - (Revogado.)
 
 4 -(Revogado.)
 
 5 - (Revogado.)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 70-A/2021 - Diário da República n.º 108/2021, 1º Suplemento, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/70-a-2021-164712103), em vigor a partir de 2021-06-05
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 64-A/2021 - Diário da República n.º 104/2021, 1º Suplemento, Série I de 2021-05-28](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-a-2021-164321573), em vigor a partir de 2021-05-31
 
