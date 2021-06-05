@@ -24,7 +24,9 @@ a) A órgãos representativos de autarquias locais territorialmente integradas e
 
 b) A mais de uma assembleia de freguesia integradas no mesmo município;
 
-c) À câmara municipal e à assembleia municipal do mesmo município.
+c) (Revogada).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-A/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2020-140950555), em vigor a partir de 2020-08-22
 

@@ -16,15 +16,15 @@ a) A denominação não pode conter mais de seis palavras, nem integrar as denom
 
 b) A denominação dos grupos de cidadãos eleitores não pode basear-se exclusivamente em nome de pessoa singular;
 
-c) A denominação dos grupos de cidadãos eleitores apenas pode integrar um nome de pessoa singular se este for o do primeiro candidato ao respetivo órgão, salvo no caso dos grupos de cidadãos eleitores simultaneamente candidatos aos órgãos câmara municipal e assembleia municipal, conforme previsto no n.º 5 do artigo 19.º;
+c) A denominação dos grupos de cidadãos eleitores apenas pode integrar um nome de pessoa singular se este for o do primeiro candidato ao respetivo órgão, salvo no caso dos grupos de cidadãos eleitores simultaneamente candidatos à câmara municipal e à assembleia municipal, referidos no n.º 4 do artigo 19.º, em que a denominação pode ser comum àqueles dois órgãos;
 
 d) O símbolo não pode confundir-se ou ter relação gráfica ou fonética com símbolos institucionais, heráldica ou emblemas nacionais ou locais, com símbolos de partidos políticos ou coligações com existência legal ou de outros grupos de cidadãos eleitores, nem com imagens ou símbolos religiosos;
 
-e) Os símbolos e as siglas de diferentes grupos de cidadãos eleitores candidatos na área geográfica do mesmo concelho devem ser distintos;
-
-f) É vedada a utilização das palavras «partido» e «coligação» na denominação dos grupos de cidadãos eleitores.e) Os símbolos e as siglas de diferentes grupos de cidadãos eleitores candidatos na área geográfica do mesmo concelho devem ser distintos;
+e) Os símbolos e as siglas de diferentes grupos de cidadãos eleitores candidatos na área geográfica do mesmo concelho devem ser distintos, salvo nos casos do n.º 5 do artigo 19.º;
 
 f) É vedada a utilização das palavras «partido» e «coligação» na denominação dos grupos de cidadãos eleitores.
+
+g) É admissível que os grupos de cidadãos eleitores possam ter denominações semelhantes que não respeitem a nome de pessoa singular, desde que não constem do boletim de voto do mesmo órgão a eleger.
 
 5 - Cada lista é instruída com os seguintes documentos:
 
@@ -38,7 +38,7 @@ c) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos
 
 7 - A prova da capacidade eleitoral activa pode ser feita globalmente, para cada lista de candidatos e de proponentes, na sequência de solicitação dirigida aos presidentes das comissões recenseadoras.
 
-8 - Na declaração de propositura por grupos de cidadãos eleitores, nos casos em que a presente lei o admitir, os proponentes são ordenados, à exceção do primeiro e sempre que possível, por ordem alfabética.
+8 -(Revogado).
 
 9 - As listas, para além dos candidatos efectivos, devem indicar os candidatos suplentes em número não inferior a um terço, arredondado por excesso.
 
@@ -49,6 +49,8 @@ c) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos
 12 - As candidaturas apresentadas por grupos de cidadãos eleitores que não apresentem símbolo, ou cujo símbolo seja julgado definitivamente inadmissível, utilizam em alternativa o numeral romano que lhes for atribuído no sorteio referido no n.º 1 do artigo 30.º
 
 13 - O juiz competente decide sobre a admissibilidade da denominação, sigla e símbolo dos grupos de cidadãos eleitores, aplicando-se o disposto no artigo 26.º
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2021 - Diário da República n.º 108/2021, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039), em vigor a partir de 2021-06-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-A/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2020-140950555), em vigor a partir de 2020-08-22
 

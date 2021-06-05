@@ -74,6 +74,8 @@
 
 [Artigo 19.º — Candidaturas de grupos de cidadãos](anexo/artigo-0019.md)
 
+[Artigo 19.º-A — Subscrição eletrónica de candidaturas por cidadãos eleitores](anexo/artigo-0019-a.md)
+
 [Artigo 20.º — Local e prazo de apresentação](anexo/artigo-0020.md)
 
 [Artigo 21.º — Representantes dos proponentes](anexo/artigo-0021.md)
@@ -298,9 +300,9 @@
 
 #### Secção II — Modo geral de votação
 
-[Artigo 112.º — Votação dos elementos da mesa e dos delegados](anexo/artigo-0112.md)
+[Artigo 112.º — Votos antecipados](anexo/artigo-0112.md)
 
-[Artigo 113.º — Votos antecipados](anexo/artigo-0113.md)
+[Artigo 113.º — Votação dos elementos da mesa e dos delegados](anexo/artigo-0113.md)
 
 [Artigo 114.º — Ordem de votação dos restantes eleitores](anexo/artigo-0114.md)
 
