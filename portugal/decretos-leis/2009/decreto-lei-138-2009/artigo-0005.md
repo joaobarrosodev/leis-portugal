@@ -20,8 +20,14 @@ h) Os rendimentos provenientes da aplicação financeira dos seus capitais;
 
 i) O produto das heranças, legados, doações ou donativos, em dinheiro ou em espécie, ou outras contribuições mecenáticas;
 
-j) Quaisquer outros meios financeiros que lhe venham a ser atribuídos ou consignados por lei ou por negócio jurídico.
+j) As provenientes dos resultados líquidos de exploração de um jogo social do Estado específico, organizado e explorado, em regime de exclusivo para todo o território nacional, pela Santa Casa da Misericórdia de Lisboa, que lhe sejam atribuídas por lei;
+
+k) As provenientes de fundos europeus, na medida em que a despesa seja elegível, designadamente no âmbito dos instrumentos financeiros do 'Next Generation EU', incluindo o Mecanismo de Recuperação e Resiliência ou outros instrumentos de financiamento da União Europeia;
+
+l) Quaisquer outros meios financeiros que lhe venham a ser atribuídos ou consignados por lei ou por negócio jurídico.
 
 2 - A afectação dos impostos constante da alínea b) do número anterior está sujeita aos limites constantes dos n.os 2 e 3 do artigo 7.º da Lei n.º 91/2001, de 30 de Agosto.
 
 3 - Os saldos que vierem a ser apurados no fim de cada ano económico transitam para o ano seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2021 - Diário da República n.º 109/2021, Série I de 2021-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2021-164712109), em vigor a partir de 2021-06-08
