@@ -12,7 +12,7 @@ i) O saldo transitado referido no n.º 4 do artigo 5.º, até ao máximo anual d
 
 ii) O saldo transitado do montante previsto na alínea b) do n.º 2 do artigo 4.º, até ao máximo anual de 10 milhões de euros, para aplicação na despesa prevista na alínea b) do n.º 1 do artigo 3.º;
 
-c) Autorizar as despesas a assumir pelo Fundo na celebração de contratos, desde que enquadradas nas dotações previstas até 2022, equiparando o Fundo ao mesmo regime de que beneficia o Turismo de Portugal, I. P.;
+c) Autorizar as despesas a assumir pelo Fundo na celebração de contratos, desde que enquadradas nas dotações previstas até 2023, equiparando o Fundo ao mesmo regime de que beneficia o Turismo de Portugal, I.
 
 d) Aprovar a distribuição de recursos a diferentes instrumentos de financiamento;
 
@@ -27,3 +27,5 @@ h) Estabelecer um sistema de controlo interno para a prevenção, deteção e co
 3 - Para efeitos do disposto na subalínea ii) da alínea b) do número anterior, fica autorizada a aplicação em despesa dos saldos até que a execução acumulada de despesa na referida subalínea entre 2018 e anos seguintes atinja 10 milhões de euros.
 
 4 - O conselho diretivo do Turismo de Portugal, I. P., pode delegar poderes de gestão do Fundo em dirigentes de unidades orgânicas daquele instituto, não implicando tal delegação um aumento de despesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2021 - Diário da República n.º 109/2021, Série I de 2021-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2021-164712111), em vigor a partir de 2021-06-08

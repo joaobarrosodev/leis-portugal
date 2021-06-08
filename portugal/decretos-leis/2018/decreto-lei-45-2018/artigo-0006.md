@@ -2,8 +2,10 @@
 
 As receitas do Fundo são asseguradas por:
 
-a) Receitas de saldos de gerência do Turismo de Portugal, I. P., até ao limite de 50 milhões de euros, conforme previsto no n.º 1 do artigo 4.º;
+a) Receitas de saldos de gerência do Turismo de Portugal, I. P., conforme previsto no n.º 1 do artigo 4.º;
 
 b) Receitas decorrentes da aplicação dos recursos do Fundo;
 
 c) Quaisquer outros meios financeiros que lhe venham a ser atribuídos pelo Estado, entidades públicas e privadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2021 - Diário da República n.º 109/2021, Série I de 2021-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2021-164712111), em vigor a partir de 2021-06-08
