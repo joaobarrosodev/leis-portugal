@@ -1,0 +1,16 @@
+# Portaria n.º 121/2021
+
+Regulamenta o arquivo eletrónico de documentos lavrados por notário e de outros documentos arquivados nos cartórios,
+
+- Identificador: `pt:dre:164870237:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2021-175862905)
+- Registo no leis-portugal: `data/portugal/portarias/2021/portaria-121-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-06-09 | Portaria n.º 121/2021 |
