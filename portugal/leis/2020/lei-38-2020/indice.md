@@ -8,10 +8,12 @@
 
 [Artigo 3.º — Direito ao gozo de férias](artigo-0003.md)
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Prorrogação do prazo para entrega de teses no âmbito do regime de transitório no ensino superior politécnico](artigo-0004.md)
 
 [Artigo 5.º — Acesso a avaliações e regime de prescrições](artigo-0005.md)
 
 [Artigo 6.º — Candidaturas a ciclos de estudos](artigo-0006.md)
 
 [Artigo 7.º — Vigência](artigo-0007.md)
+
+[Assinatura](assinatura.md)
