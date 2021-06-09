@@ -1,0 +1,5 @@
+###### Artigo 48.º — Transportes em municípios de risco elevado
+
+1 - As entidades públicas ou privadas responsáveis por transporte coletivo de passageiros devem assegurar a lotação máxima de 2/3 da sua capacidade para o transporte terrestre, fluvial e marítimo que se realize de ou para municípios de risco elevado ou no interior destes.
+
+2 - No transporte em táxi e no transporte individual e remunerado de passageiros em veículos descaracterizados a partir de plataforma eletrónica, os bancos dianteiros não podem ser utilizados pelos passageiros.
