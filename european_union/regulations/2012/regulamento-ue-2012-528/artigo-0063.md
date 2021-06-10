@@ -10,6 +10,6 @@ No prazo de 60 dias depois de ter sido informada, a Agência concede ao potencia
 
 O proprietário dos dados deve aceitar qualquer pagamento proposto nos termos do segundo parágrafo. A aceitação não prejudica, contudo, o seu direito a que a parte proporcional dos custos seja determinada por um tribunal nacional, nos termos do segundo parágrafo.
 
-4. A compensação pela partilha de dados é determinada de modo justo, transparente e não discriminatório, tendo em conta as orientações estabelecidas pela Agência ([^35^](http://publications.europa.eu/resource/cellar/45499887-96b5-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0035)). Ao potencial requerente apenas é exigido que partilhe os custos referentes às informações que tem de apresentar para efeitos do presente regulamento.
+4. A compensação pela partilha de dados é determinada de modo justo, transparente e não discriminatório, tendo em conta as orientações estabelecidas pela Agência ([^35^](http://publications.europa.eu/resource/cellar/52b2a77a-c854-11eb-a925-01aa75ed71a1.0020.02/DOC_1#E0035)). Ao potencial requerente apenas é exigido que partilhe os custos referentes às informações que tem de apresentar para efeitos do presente regulamento.
 
 5. As decisões tomadas pela Agência ao abrigo do n.º 3 do presente artigo podem ser objeto de recurso interposto ao abrigo do artigo 77.º.
