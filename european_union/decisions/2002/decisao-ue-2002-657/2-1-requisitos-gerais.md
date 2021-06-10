@@ -1,0 +1,7 @@
+#### 2.1. REQUISITOS GERAIS
+
+As amostras devem ser obtidas, manipuladas e tratadas de modo a que a probabilidade de detecção da substância a analisar seja máxima. Os procedimentos para a manipulação das amostras devem evitar a possibilidade de uma contaminação acidental ou da perda das substâncias a analisar.
+
+Durante a análise das amostras, deve determinar-se a recuperação para cada lote de amostras, caso se utilize um factor de correcção da recuperação fixo. Se a recuperação se situar num intervalo limitado, pode então utilizar-se o factor de correcção fixo. Caso contrário, deve usar-se o factor de recuperação obtido para cada lote específico, a menos que se aplique o factor de recuperação específico da substância a analisar na amostra, caso em que deve usar-se o método da adição de padrão (ver ponto 3.5) ou um padrão interno para a determinação quantitativa da substância na amostra.
+
+O método deve permitir fazer a distinção entre a substância a analisar e outras substâncias, nas condições experimentais. Deve estimar-se em que medida isto é possível. Devem usar-se estratégias para ultrapassar qualquer interferência previsível de outras substâncias quando se utilizar a técnica de medição descrita, nomeadamente substâncias homólogas, análogas e metabolitos do resíduo em causa. A investigação das interferências susceptíveis de resultar de componentes da matriz é de importância primordial.
