@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-03-05 | eu:celex:31998D0179:por |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1792/2006 e mais 1 ato |
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
+| 2021-06-10 | leis-portugal (ato por identificar) |

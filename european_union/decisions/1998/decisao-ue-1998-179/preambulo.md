@@ -1,23 +1,9 @@
-de 23 de Fevereiro de 1998
+> 01998D0179 — PT — 10.06.2021 — 004.001
 
-que estabelece regras para a colheita das amostras oficiais a utilizar na pesquisa de determinadas substâncias e seus resíduos nos animais vivos e respectivos produtos
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/31998D0179) [DECISÃO DA COMISSÃO](http://publications.europa.eu/resource/celex/31998D0179) [de 23 de Fevereiro de 1998](http://publications.europa.eu/resource/celex/31998D0179) [que estabelece regras para a colheita das amostras oficiais a utilizar na pesquisa de determinadas substâncias e seus resíduos nos animais vivos e respectivos produtos](http://publications.europa.eu/resource/celex/31998D0179) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/31998D0179) [(98/179/CE)](http://publications.europa.eu/resource/celex/31998D0179) (JO L 065, 5.3.1998, p.31)
 
-(98/179/CE)
+**Revogada por:**
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
-
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE ([^1^](http://publications.europa.eu/resource/cellar/f09bf4d4-aa4a-412f-9653-102c5d64bbd5.0018.03/DOC_1#E0001)), e, nomeadamente, o n.º 1, segundo parágrafo, do seu artigo 15.º,
-
-Considerando que os procedimentos definidos pelas autoridades competentes dos Estados-membros responsáveis pela colheita das amostras e pelo tratamento das mesmas até à sua chegada ao laboratório responsável pelas análises têm uma influência directa e imediata nas substâncias ilegais eventualmente presentes nas amostras e na possibilidade de detecção dos resíduos de determinadas substâncias; que esses procedimentos constituem, portanto, um elementos importante do plano de vigilância dos resíduos;
-
-Considerando que, para melhorar a eficácia dos planos de vigilância postos em prática anualmente pelos Estados-membros com vista à pesquisa de determinadas substâncias e resíduos dessas substâncias nos animais vivos e respectivos produtos e a fim de garantir a comparabilidade dos resultados obtidos, é necessário estabelecer regras harmonizadas para a colheita das amostras;
-
-Considerando que as amostras devem ser colhidas de acordo com os anexos III e IV da directiva acima referida; que, para o efeito, é igualmente necessário especificar os critérios de selecção;
-
-Considerando que as medidas previstas na presente decisão estão em conformidade com o parecer do Comité Veterinário Permanente,
-
-ADOPTOU A PRESENTE DECISÃO:
+- [Regulamento de Execução (UE) 2021/808 da Comissão de 22 de março de 2021](http://publications.europa.eu/resource/celex/32021R0808) — L 180 — 84 — 21.5.2021
