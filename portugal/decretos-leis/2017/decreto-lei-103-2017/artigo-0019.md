@@ -1,17 +1,15 @@
-###### Artigo 19.º — Comissões de apreciação e de avaliação dos apoios financeiros do Estado às artes
+###### Artigo 19.º — Remuneração dos membros das comissões de apreciação e de acompanhamento
 
-1 - É devida aos membros das comissões de apreciação e aos membros das comissões de avaliação:
+1 - É devida aos membros das comissões de apreciação e aos membros das comissões de acompanhamento:
 
-a) Caso não detenham vínculo de emprego público nem sejam trabalhadores de pessoas coletivas de direito público ou de empresas do setor público empresarial, uma remuneração fixada nos termos do Despacho n.º 9853/2017, publicado no Diário da República, 2.ª série, n.º 219, de 14 de novembro;
+a) Caso não detenham vínculo de emprego público, nem sejam trabalhadores de pessoas coletivas de direito público ou de empresas do setor público empresarial, uma remuneração fixada por despacho dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e da cultura;
 
-b) Caso, nos termos do artigo 21.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, detenham vínculo de emprego público ou sejam trabalhadores de pessoas coletivas de direito público ou de empresas do setor público empresarial, e as funções de apreciação ou avaliação sejam exercidas fora do período normal de trabalho, uma compensação equivalente à estabelecida no despacho referido na alínea anterior.
+b) Caso, nos termos do artigo 21.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, detenham vínculo de emprego público ou sejam trabalhadores de pessoas coletivas de direito público ou de empresas do setor público empresarial, e as funções de apreciação ou acompanhamento sejam exercidas fora do período normal de trabalho, uma compensação equivalente à estabelecida no despacho referido na alínea anterior.
 
 2 - Excetuam-se do disposto na alínea b) do número anterior os trabalhadores que exerçam funções públicas em serviços ou organismos da área governativa da cultura, designadamente os referidos no n.º 1 do artigo 15.º e no n.º 2 do artigo 18.º
 
-3 - O disposto no presente artigo aplica-se aos concursos de apoio às artes, nos seguintes termos:
+3 - (Revogado.)
 
-a) Aos membros das comissões de apreciação dos concursos iniciados no ano de 2019 e seguintes;
-
-b) Aos membros das comissões de avaliação dos contratos de apoio financeiro em execução no ano de 2019 e seguintes.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2021-164955305), em vigor a partir de 2021-06-12
 
 > Alterado pelo/a Artigo 182.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

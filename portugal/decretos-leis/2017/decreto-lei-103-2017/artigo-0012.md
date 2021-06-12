@@ -1,11 +1,19 @@
-###### Artigo 12.º — Programa em parceria
+###### Artigo 12.º — Programa de apoio em parceria
 
-1 - O programa em parceria decorre de acordos previamente estabelecidos entre a área da cultura, através da DGARTES, e outras pessoas coletivas públicas ou privadas, nacionais ou estrangeiras, para apoiar as entidades elegíveis no desenvolvimento de atividades que se enquadrem nos objetivos e linhas estratégicas previstas no presente decreto-lei.
+1 - O programa de apoio em parceria visa apoiar, de modo particular, o desenvolvimento de atividades que se enquadrem nos objetivos e linhas estratégicas previstas no presente decreto-lei, através da DGARTES, e outras pessoas coletivas, públicas ou privadas, nacionais ou estrangeiras, e reveste as seguintes modalidades:
 
-2 - O financiamento de programas em parceria em articulação com outras áreas setoriais depende de despacho dos membros do Governo responsáveis pela área da cultura e em razão da matéria, no qual são fixadas as demais condições do programa de apoio, nos termos do presente decreto-lei.
+a) Apoio em parceria em articulação com outras áreas de política setorial;
 
-3 - Os programas em parceria com a administração local assentam em objetivos estratégicos comuns, dando prioridade ao desenvolvimento de atividades nos territórios com oferta cultural reduzida ou inexistente.
+b) Apoio em parceria com entidades que assegurem regularmente e de forma sustentada atividades artísticas ou domínios de atividade com reconhecido mérito cultural e projeção nacional e internacional;
 
-4 - Nos acordos previstos no n.º 1, que antecedem o programa em parceria, são estabelecidas as condições do programa que, nos termos do presente decreto-lei, devem constar do aviso de abertura.
+c) Apoio em parceria com a administração local.
 
-5 - No programa em parceria podem ser considerados os encargos das entidades elegíveis com os recursos materiais e humanos necessários à sua atividade regular.
+2 - A abertura das modalidades de programa de apoio previstas no número anterior depende de despacho do membro do Governo responsável pela área da cultura, no qual são fixadas as condições do programa de apoio, nos termos do presente decreto-lei, sob proposta fundamentada da DGARTES.
+
+3 - A modalidade prevista na alínea c) do n.º 1 assenta em objetivos estratégicos comuns, fixados em acordo de parceria, para o desenvolvimento de projetos artísticos por parte de entidades que melhor reduzam as assimetrias territoriais existentes e a qualidade da oferta cultural, promovendo o acesso à fruição pública das artes de forma mais equilibrada em todo o território nacional.
+
+4 - No programa de apoio em parceria podem ser considerados os encargos das entidades candidatas com os recursos materiais e humanos necessários à sua atividade regular.
+
+5 - Nas modalidades previstas nas alíneas a) e c) do n.º 1 a DGARTES celebra com as respetivas pessoas coletivas o acordo de parceria que, antecedendo o programa de apoio em parceria, estabelece as condições do programa que, nos termos do presente decreto-lei, devem constar do aviso de abertura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2021-164955305), em vigor a partir de 2021-06-12

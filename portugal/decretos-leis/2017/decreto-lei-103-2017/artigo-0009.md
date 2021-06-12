@@ -2,7 +2,7 @@
 
 1 - Os programas de apoio são abertos após a fixação do montante financeiro disponível, por despacho do membro do Governo responsável pela área da cultura, sob proposta fundamentada da DGARTES.
 
-2 - O aviso de abertura dos programas é publicado pela DGARTES na 2.ª série do Diário da República, devendo remeter para um anúncio completo a publicar no Balcão Artes, o qual inclui:
+2 - O aviso de abertura dos programas é publicado pela DGARTES na 2.ª série do Diário da República, devendo remeter para um anúncio completo a publicar no sítio na Internet da DGARTES, o qual inclui:
 
 a) A indicação do programa de apoio;
 
@@ -10,7 +10,7 @@ b) Os objetivos que visa prosseguir;
 
 c) O montante global disponível;
 
-d) As entidades elegíveis;
+d) As entidades candidatas;
 
 e) As áreas artísticas;
 
@@ -22,12 +22,10 @@ h) A forma de atribuição;
 
 i) Os critérios de apreciação.
 
-3 - O anúncio pode, ainda, incluir:
+j) A composição das comissões de apreciação.
 
-a) Patamares de financiamento e número máximo de entidades a apoiar por patamar;
+3 - (Revogado.)
 
-b) O montante máximo e ou mínimo a atribuir a cada área artística e ou domínio de atividade;
+4 - A informação sobre a abertura dos programas de apoio deve ser também disponibilizada no portal ePortugal, com uma hiperligação para o sítio na Internet da DGARTES.
 
-c) Os requisitos de admissibilidade;
-
-d) A composição das comissões de apreciação.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2021-164955305), em vigor a partir de 2021-06-12

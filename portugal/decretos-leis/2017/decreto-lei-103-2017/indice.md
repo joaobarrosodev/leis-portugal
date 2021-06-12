@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Entidades elegíveis](artigo-0002.md)
+[Artigo 2.º — Entidades candidatas](artigo-0002.md)
 
 [Artigo 3.º — Fins e objetivos](artigo-0003.md)
 
@@ -22,13 +22,15 @@
 
 [Artigo 9.º — Abertura dos programas de apoio](artigo-0009.md)
 
+[Artigo 9.º-A — Princípio da preferência pela contratação de profissionais em regime de contrato de trabalho](artigo-0009-a.md)
+
 ### Capítulo II — Programas de apoio
 
 [Artigo 10.º — Programa de apoio sustentado](artigo-0010.md)
 
 [Artigo 11.º — Programa de apoio a projetos](artigo-0011.md)
 
-[Artigo 12.º — Programa em parceria](artigo-0012.md)
+[Artigo 12.º — Programa de apoio em parceria](artigo-0012.md)
 
 ### Capítulo III — Atribuição dos apoios
 
@@ -44,9 +46,9 @@
 
 [Artigo 17.º — Acompanhamento e avaliação](artigo-0017.md)
 
-[Artigo 18.º — Comissões de avaliação](artigo-0018.md)
+[Artigo 18.º — Comissões de acompanhamento](artigo-0018.md)
 
-[Artigo 19.º — Comissões de apreciação e de avaliação dos apoios financeiros do Estado às artes](artigo-0019.md)
+[Artigo 19.º — Remuneração dos membros das comissões de apreciação e de acompanhamento](artigo-0019.md)
 
 [Artigo 20.º — Relatório de avaliação global](artigo-0020.md)
 
