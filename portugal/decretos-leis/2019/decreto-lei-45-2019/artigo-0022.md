@@ -24,7 +24,7 @@ e) Comando Regional do Algarve.
 
 7 - O cargo de comandante regional de emergência e proteção civil é um cargo de direção superior de 2.º grau e o 2.º comandante regional é um cargo de direção intermédia de 1.º grau.
 
-8 - O 2.º comandante regional é recrutado, por procedimento concursal, de entre licenciados, vinculados ou não à Administração Pública, dotados de competência técnica, aptidão e formação adequadas para o exercício de funções de direção, coordenação e controlo, e ainda que reúnam 8 anos de experiência no exercício de funções de comando em corpo de bombeiros.
+8 - O 2.º comandante regional é recrutado, por procedimento concursal, de entre licenciados, vinculados ou não à Administração Pública, dotados de competência técnica, aptidão e formação adequadas para o exercício de funções de direção, coordenação e controlo, e ainda que reúnam oito anos de experiência no exercício de funções de comando, na ANEPC ou em corpo de bombeiros.
 
 9 - A Liga dos Bombeiros Portugueses é ouvida na definição do perfil dos candidatos ao procedimento de recrutamento referido no número anterior.
 
@@ -33,3 +33,5 @@ e) Comando Regional do Algarve.
 11 - Os cargos de comandante regional e de 2.º comandante regional podem ser exercidos na sua área de jurisdição, em acumulação, com os cargos de comandante sub-regional e de 2.º comandante sub-regional, respetivamente.
 
 12 - O disposto no número anterior não confere o direito à cumulação de remunerações.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12
