@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — REGULAMENTO DO PROGRAMA DE ACESSIBILIDADES AOS SERVIÇOS PÚBLICOS E NA VIA PÚBLICA](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 7.º)](anexo-ii/anexo.md)

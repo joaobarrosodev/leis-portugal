@@ -106,7 +106,9 @@ c) A suspensão acima referida só poderá ocorrer uma vez.
 
 d) A não apresentação pelo candidato, no prazo de 10 dias seguidos, dos esclarecimentos, informações ou documentos solicitados, determina a análise da candidatura apenas com os elementos disponíveis.
 
-e) Sem prejuízo da aplicação das alíneas anteriores às candidaturas em 2.ª fase, em caso de não haver saldo no PASPVP para cobertura financeira de todas as candidaturas apresentadas, serão priorizadas as que privilegiem obras que viabilizem acesso ao interior do edifício, designadamente, rampas, plataformas e portas e átrios de entrada.
+e) As candidaturas cuja não aprovação decorreu, nos termos da alínea anterior, por ausência de respostas às solicitações requeridas, por circunstâncias não imputáveis aos candidatos, podem ser reapreciadas mediante a prestação dos esclarecimentos, informações ou documentos, no prazo de 10 dias seguidos, a contar da notificação pela EMPA de um novo pedido para esse efeito.
+
+f) Sem prejuízo da aplicação das alíneas anteriores às candidaturas em 2.ª fase, em caso de não haver saldo no PASPVP para cobertura financeira de todas as candidaturas apresentadas, serão priorizadas as que privilegiem obras que viabilizem acesso ao interior do edifício, designadamente, rampas, plataformas e portas e átrios de entrada.
 
 12 - Aceitação da decisão:
 
@@ -120,9 +122,11 @@ i) Permitindo salvaguardar a falta de liquidez das entidades para a execução d
 
 ii) No caso de a entidade beneficiária recorrer a formação de um contrato de empreitadas de obras públicas, por ajuste direto simplificado, cujo preço contratual não seja superior a (euro) 10 000 (dez mil euros), nos termos do artigo 128.º do Código dos Contratos Públicos, a transferência será efetivada com entrega da fatura.
 
+iii) De forma a permitir a atualização da informação plasmada na candidatura, bem como disponibilizar data para início da contagem do prazo previsto no n.º 14, requer-se a entrega de cronograma físico e financeiro atualizado da obra, com aposição da data prevista de início e término da obra execução da obra.
+
 14 - Vistoria e Fiscalização da obra:
 
-i) No prazo de 30 dias seguidos, após a execução da obra financiada, a entidade beneficiária remete para a EMPA, para o endereço eletrónico, EMPA-promocaoacessibilidade-sp@empa.pt, fotografias do local ou locais intervencionados;
+i) No prazo de 30 dias seguidos, após a execução da obra financiada, a entidade beneficiária remete para a EMPA, para o endereço eletrónico, EMPA-ProgramaAcessibilidades-sp@empa.mtsss.pt, fotografias do local ou locais intervencionados;
 
 ii) A equipa técnica da Estrutura de Missão para a Promoção das Acessibilidades, após a execução da obra, poderá efetuar vistoria presencial aos locais intervencionados para confirmação da sua efetiva realização.
 
@@ -133,3 +137,5 @@ As situações declaradas nos termos do presente regulamento, sujeitas a fiscali
 16 - Tratamento de Dados Pessoais
 
 Os candidatos devem assegurar o cumprimento das regras do Regulamento Geral de Proteção de Dados, aprovado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativamente a dados pessoais que disponibilizem para efeitos de candidatura e de projeto.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 122/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/portaria/122-2021-164955308), em vigor a partir de 2021-06-12
