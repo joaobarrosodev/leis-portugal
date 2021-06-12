@@ -9,3 +9,7 @@
 4 - O cargo de comandante da FSBF é um cargo de direção intermédia de 1.º grau.
 
 5 - O segundo comandante da FSBF é um cargo de direção intermédia de 2.º grau.
+
+6 - A FSBF pode estabelecer protocolos de cooperação técnica e territorial com outras forças especializadas na proteção das florestas e conservação da natureza.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12

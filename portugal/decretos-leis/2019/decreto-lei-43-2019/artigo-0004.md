@@ -8,13 +8,13 @@ b) Apoiar a formulação e executar a política de conservação da natureza e d
 
 c) Promover a elaboração e a execução de planos, programas e ações, designadamente nos domínios da inventariação, da gestão, da monitorização, da vigilância e fiscalização e dos sistemas de informação e proceder à sua avaliação;
 
-d) Fomentar a promoção da silvopastorícia, enquanto instrumento de prevenção estrutural sustentável, potenciando uma adequada gestão de combustível nos territórios rurais;
+d) Fomentar e dinamizar a silvopastorícia, enquanto instrumento de gestão de fogo rural, potenciando uma adequada gestão de combustível e criação de mosaicos agroflorestais nos territórios rurais;
 
 e) Apoiar e executar as decisões de integração da política florestal e de conservação da natureza e da biodiversidade nas políticas de combate à desertificação, de mitigação das alterações climáticas e dos seus efeitos, bem como na redução da dependência energética do país;
 
 f) Articular as políticas de conservação da natureza, biodiversidade e florestas com os diversos instrumentos de ordenamento do território, quando adequado, e cooperar com outros serviços e organismos na concretização de quaisquer políticas ou programas nestes domínios;
 
-g) Agir de acordo com as competências consignadas no Sistema de Gestão Integrada de Fogos Rurais e no Sistema Nacional de Defesa da Floresta contra Incêndios e de acordo com o Plano Nacional de Gestão Integrada de Fogos Rurais, nomeadamente coordenando as ações de prevenção estrutural, nas vertentes de sensibilização, planeamento, organização do território florestal, silvicultura, infraestruturação e a gestão de fogos rurais, e ainda assegurar a coordenação e gestão do programa de sapadores florestais;
+g) Agir de acordo com as competências previstas no Sistema de Gestão Integrada de Fogos Rurais, designadamente na especialização em gestão de fogos rurais, na prevenção estrutural e apoio ao combate aos incêndios rurais, recuperação das áreas ardidas, gestão do regime florestal e do programa de sapadores florestais;
 
 h) Contribuir para a definição dos instrumentos de financiamento do investimento nos domínios da conservação da natureza e da floresta, e acompanhar a sua concretização;
 
@@ -28,7 +28,7 @@ l) Promover a criação, atualização e manutenção do Cadastro Nacional dos V
 
 m) Promover a avaliação, a valorização e a remuneração dos serviços prestados pelos ecossistemas;
 
-n) Promover a extensão de uma gestão florestal qualificada ao conjunto dos espaços florestais do país, nas áreas públicas e comunitárias, gerindo o seu património florestal, direta ou indiretamente, no domínio privado, apoiando o associativismo e a constituição e desenvolvimento de diferentes modelos de gestão conjunta das áreas florestais;
+n) Promover a extensão de uma gestão florestal qualificada e recuperação das áreas ardidas ao conjunto dos espaços florestais do país, nas áreas públicas e comunitárias, gerindo o seu património florestal, direta ou indiretamente, no domínio privado, apoiando o associativismo e a constituição e desenvolvimento de diferentes modelos de gestão conjunta das áreas florestais, bem como através da celebração de contratos-programa com as organizações de produtores florestais, os órgãos de administração de baldios ou outras entidades privadas presentes no território;
 
 o) Promover a gestão ativa das áreas públicas abrangidas pelas áreas protegidas, valorizando os serviços prestados pelas matas e outros habitats agrossilvopastoris de elevado valor para a conservação da natureza e biodiversidade;
 
@@ -58,14 +58,30 @@ aa) Zelar pelo cumprimento da regulamentação relativa ao acesso aos recursos g
 
 bb) Promover e desenvolver a informação e sensibilização das populações, dos agentes e das organizações na área da conservação da natureza e da biodiversidade e florestas, incrementando a consciencialização coletiva da importância dos valores naturais;
 
-cc) Acompanhar e apoiar a política internacional do Estado Português na área da conservação da natureza, da biodiversidade e das florestas, assegurando a negociação de convenções, acordos e tratados internacionais, bem como participar em comissões, reuniões, conferências ou organizações similares;
+cc) Acompanhar e apoiar a política internacional do Estado Português na área da conservação da natureza, da biodiversidade, das florestas e do bem-estar dos animais de companhia, assegurando a negociação de convenções, acordos e tratados internacionais, bem como participar em comissões, reuniões, conferências ou organizações similares, sem prejuízo das competências da Direção-Geral de Alimentação e Veterinária no que respeita à representação internacional em matéria de saúde animal;
 
 dd) Promover programas de formação nas áreas da conservação da natureza e das florestas;
 
 ee) Garantir a gestão adequada e a valorização dos bens imóveis sob a sua administração;
 
-ff) Assegurar as funções de Autoridade Administrativa da Convenção sobre o Comércio Internacional das Espécies da Fauna e Flora Selvagens Ameaçadas de Extinção e a coordenação das funções da autoridade científica;
+ff) Assegurar as funções de Autoridade Administrativa da Convenção sobre o Comércio Internacional das Espécies da Fauna e Flora Selvagens Ameaçadas de Extinção (CITES) e a coordenação das funções da autoridade científica e do Grupo de Aplicação da CITES;
 
-gg) Assegurar a gestão do Centro Nacional de Reprodução do Lince Ibérico, do Centro de Estudo da Migração e Proteção das Aves, do Centro Nacional de Educação Ambiental para a Conservação da Natureza, do Centro Nacional de Sementes Florestais, do Centro de Operações e Técnicas Florestais, bem como das outras unidades enquadradas na Rede Florestal, existentes ou a criar, e promover, em articulação com outros entes, a Rede Nacional de Centros de Recuperação para a Fauna;
+gg) Assegurar e protocolar a gestão do Centro Nacional de Reprodução do Lince Ibérico, do Centro de Estudo da Migração e Proteção das Aves, do Centro Nacional de Educação Ambiental para a Conservação da Natureza, do Centro Nacional de Sementes Florestais, do Centro de Operações e Técnicas Florestais, bem como das outras unidades enquadradas na Rede Florestal, existentes ou a criar;
+
+hh) Coordenar a Rede Nacional de Centros de Recuperação para a Fauna e assegurar a sua promoção;
+
+ii) Definir e aplicar as políticas de bem-estar, detenção, criação, comércio e controlo das populações de animais de companhia;
+
+jj) Definir estratégias adequadas à proteção dos animais de companhia em situações de acidentes graves e catástrofes;
+
+kk) Garantir o cumprimento em território nacional da Convenção Europeia para a Proteção dos Animais de Companhia e demais legislação aplicável em matéria de bem-estar dos animais de companhia;
+
+ll) Assegurar o cumprimento das regras aplicáveis à detenção, criação, comércio e exposição de animais de companhia;
+
+mm) Criar, organizar e manter atualizado o registo nacional das associações zoófilas;
+
+nn) Garantir o cumprimento da Diretiva n.º 1999/22/CE, do Conselho, de 29 de março de 1999, relativa à detenção de fauna selvagem em jardins zoológicos.
 
 2 - O Fundo Florestal Permanente e o Conselho Florestal Nacional funcionam junto do ICNF, I. P., regendo-se por legislação própria.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12

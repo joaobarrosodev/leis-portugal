@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Jurisdição territorial](artigo-0002.md)
 
+[Artigo 2.º-A — Bem-estar animal](artigo-0002-a.md)
+
 [Artigo 3.º — Missão](artigo-0003.md)
 
 [Artigo 4.º — Atribuições](artigo-0004.md)
@@ -32,8 +34,14 @@
 
 [Artigo 15.º — Força de Sapadores Bombeiros Florestais](artigo-0015.md)
 
+[Artigo 15.º-A — Área de gestão de fogos rurais](artigo-0015-a.md)
+
+[Artigo 15.º-B — Isenção de portagens](artigo-0015-b.md)
+
 [Artigo 16.º — Norma transitória](artigo-0016.md)
 
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)

@@ -38,7 +38,9 @@ p) Um representante das associações representativas do setor agrícola, a indi
 
 q) Dois representantes de organizações não-governamentais de ambiente de âmbito nacional, a indicar pela Confederação Portuguesa das Associações de Defesa de Ambiente;
 
-r) Um representante das associações representativas das indústrias das fileiras florestais, a indicar por estas entidades.
+r) Um representante de uma associação zoófila com estatuto de organização não-governamental de ambiente, de âmbito nacional, a indicar pela Confederação Portuguesa das Associações de Defesa de Ambiente;
+
+s) Um representante das associações representativas das indústrias das fileiras florestais, a indicar por estas entidades.
 
 3 - Podem, também, fazer parte do conselho consultivo até quatro personalidades de reconhecido mérito, na área das atribuições do ICNF, I. P.
 
@@ -59,3 +61,5 @@ c) Apreciar os relatórios anuais e plurianuais de atividades;
 d) Apreciar os relatórios e pareceres científicos e culturais em matérias da responsabilidade do ICNF, I. P.
 
 8 - Os membros do conselho consultivo não têm, pelo exercício destas funções, direito a receber qualquer remuneração ou abono.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 46/2021 - Diário da República n.º 112/2021, Série I de 2021-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2021-164955304), em vigor a partir de 2021-06-12
