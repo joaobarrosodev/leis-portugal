@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-12-11 | Resolução do Conselho de Ministros n.º 169/2018 |
+| 2021-06-14 | Resolução do Conselho de Ministros n.º 73/2021 |
