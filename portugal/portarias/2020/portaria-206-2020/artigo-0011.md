@@ -6,7 +6,7 @@ a) Bolsa mensal de estágio;
 
 b) Refeição ou subsídio de refeição;
 
-c) Transporte ou subsídio de transporte no caso dos destinatários previstos nas alíneas d) a j), l) e m) do n.º 1 do artigo 3.º;
+c) Transporte ou subsídio de transporte no caso dos destinatários previstos nas alíneas d) a j), l) e m) do n.º 1 do artigo 3.º, bem como no caso dos estagiários integrados em projetos de estágio em território do interior;
 
 d) Seguro de acidentes de trabalho.
 
@@ -18,4 +18,4 @@ d) Seguro de acidentes de trabalho.
 
 5 - Os apoios referidos nas alíneas a) a c) do n.º 1 não são devidos na situação de dispensa prevista no n.º 2, nem na situação de suspensão prevista no n.º 3 do artigo 6.º
 
-6 - O pagamento dos apoios previstos no presente artigo é da exclusiva responsabilidade da entidade promotora, não sendo permitido, em caso algum, a existência de dívidas a estagiários.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2021-06-15

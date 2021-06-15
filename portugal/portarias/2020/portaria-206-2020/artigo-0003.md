@@ -30,7 +30,7 @@ m) Pessoas a quem tenha sido reconhecido o Estatuto do Cuidador Informal e que t
 
 n) Pertençam a outro público específico a definir em regulamentação própria ou por despacho do membro do Governo responsável pela área do emprego, em função das prioridades da política pública.
 
-2 - Os níveis de qualificação do QNQ referidos no número anterior constam do anexo à presente portaria.
+2 - Os níveis de qualificação do QNQ referidos no número anterior constam em anexo ao regulamento previsto no n.º 1 do artigo 23.º
 
 3 - Para efeitos da presente medida, é equiparada a desempregado a pessoa inscrita no IEFP, I. P., na qualidade de trabalhador com contrato de trabalho suspenso com fundamento no não pagamento pontual da retribuição.
 
@@ -51,3 +51,5 @@ b) Qualificação em área diferente, na qual o novo estágio se enquadra.
 9 - As condições de elegibilidade dos destinatários são aferidas à data da seleção realizada pelo IEFP, I. P.
 
 10 - Durante o desenvolvimento do estágio, os estagiários não podem exercer qualquer tipo de atividade profissional, por conta própria ou de outrem, salvo no caso de trabalho independente decorrente de regime de estágio para acesso a profissão regulada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2021-06-15
