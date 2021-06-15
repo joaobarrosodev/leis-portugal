@@ -1,0 +1,3 @@
+###### Artigo 2.º
+
+Se a Irlanda tiver notificado o Conselho e a Comissão de que aceita os certificados a que se refere o artigo 3.º, n.º 1, do Regulamento (UE) 2021/953 emitidos pelos Estados-Membros às pessoas abrangidas pelo presente regulamento, os Estados-Membros aceitam, nas condições previstas no Regulamento (UE) 2021/953, os certificados de COVID-19 emitidos pela Irlanda no formato conforme aos requisitos do Certificado Digital COVID da UE estabelecidos pelo Regulamento (UE) 2021/953 aos nacionais de países terceiros que tenham direito a viajar livremente no território dos Estados-Membros.
