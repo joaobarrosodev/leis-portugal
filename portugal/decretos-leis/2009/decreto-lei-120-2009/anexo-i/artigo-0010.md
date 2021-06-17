@@ -22,10 +22,12 @@ h) Uma personalidade designada pela Universidade de Aveiro;
 
 i) Uma personalidade designada pela Universidade de Coimbra.
 
-3 - O presidente é substituído, nas suas faltas e impedimentos, pelo vogal do conselho diretivo.
+3 - O presidente é substituído, nas suas faltas e impedimentos, por um vogal do conselho diretivo, por si designado.
 
-4 - O vogal do conselho diretivo da FMB, F.P., tem assento no conselho consultivo, sem direito a voto.
+4 - O vogal a que se refere o número anterior tem assento no conselho consultivo, sem direito a voto.
 
 5 - O exercício de funções de membro do conselho consultivo não é remunerado, nem confere direito ao pagamento de despesas com as deslocações.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2021 - Diário da República n.º 96/2021, Série I de 2021-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2021-163561200), em vigor a partir de 2021-06-17
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 58/2014 - Diário da República n.º 74/2014, Série I de 2014-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2014-25344019), em vigor a partir de 2014-04-20
