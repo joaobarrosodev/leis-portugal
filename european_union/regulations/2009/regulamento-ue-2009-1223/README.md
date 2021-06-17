@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-12-22 | Regulamento (CE) n. o 1223/2009 do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009 |
 | 2020-12-03 | REGULAMENTO (UE) N. o 344/2013 e mais 36 atos |
 | 2021-05-26 | REGULAMENTO (UE) 2017/745 e mais 1 ato |
+| 2021-06-17 | REGULAMENTO (UE) 2021/850 DA COMISSÃO de 26 de maio de 2021 |
