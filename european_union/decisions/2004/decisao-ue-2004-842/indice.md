@@ -96,4 +96,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a5294fbe-9f59-491b-b3db-153522afb166.0015.02/DOC_1#src.E0001)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 (JO L 268 de 18.10.2003, p. 24).
+> ([^1^](http://publications.europa.eu/resource/cellar/418b477f-de87-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 (JO L 268 de 18.10.2003, p. 24).
