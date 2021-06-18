@@ -1,6 +1,6 @@
 ## Anexo I
 
-[a que se referem a alínea a) do n.º 3 e o n.º 7 da presente resolução e os artigos 9.º, o artigo 11.º e no artigo 42.º do regime anexo à presente resolução]
+[a que se referem a alínea a) do n.º 3 e o n.º 7 da presente resolução e os artigos 9.º, 11.º, 42.º e 49.º do regime anexo à presente resolução]
 
 1 - Atividades recreativas, de lazer e diversão:
 
@@ -23,3 +23,5 @@ Salões de jogos e salões recreativos.
 Bares e afins.
 
 114311999
+
+> Alterado pelo/a Anexo do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18

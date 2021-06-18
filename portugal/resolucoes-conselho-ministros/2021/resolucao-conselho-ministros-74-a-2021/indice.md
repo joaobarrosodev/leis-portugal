@@ -14,6 +14,8 @@
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
+[Artigo 3.º-A — Limitação à deslocação ou circulação de e para a Área Metropolitana de Lisboa](artigo-0003-a.md)
+
 [Artigo 4.º — Uso de máscaras ou viseiras](artigo-0004.md)
 
 [Artigo 5.º — Controlo de temperatura corporal](artigo-0005.md)
@@ -113,5 +115,23 @@
 [Artigo 47.º — Serviços públicos em municípios de risco elevado](artigo-0047.md)
 
 [Artigo 48.º — Transportes em municípios de risco elevado](artigo-0048.md)
+
+#### Secção III — Medidas aplicáveis a municípios de risco muito elevado
+
+> Aditado pelo/a Artigo 6.º do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
+
+[Artigo 49.º — Encerramento de instalações e estabelecimentos em municípios de risco muito elevado](artigo-0049.md)
+
+[Artigo 50.º — Horários em municípios de risco muito elevado](artigo-0050.md)
+
+[Artigo 51.º — Restauração e similares em municípios de risco muito elevado](artigo-0051.md)
+
+[Artigo 52.º — Eventos em municípios de risco muito elevado](artigo-0052.md)
+
+[Artigo 53.º — Atividade física e desportiva em municípios de risco muito elevado](artigo-0053.md)
+
+[Artigo 54.º — Serviços públicos em municípios de risco muito elevado](artigo-0054.md)
+
+[Artigo 55.º — Transportes em municípios de risco muito elevado](artigo-0055.md)
 
 [Anexo I](anexo-i/anexo.md)

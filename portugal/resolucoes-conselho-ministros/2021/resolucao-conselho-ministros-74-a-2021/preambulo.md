@@ -1,7 +1,3 @@
-Resolução do Conselho de Ministros n.º 74-A/2021
-
-Sumário: Altera as medidas aplicáveis em situação de calamidade, no âmbito da pandemia da doença COVID-19.
-
 Por via da Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, na sua redação atual, o Governo estabeleceu os critérios com vista à continuação da estratégia de levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19. Nos termos da referida Resolução, ficaram definidas duas novas fases de desconfinamento, as fases 1 e 2.
 
 Em simultâneo, foram estabelecidos os traços gerais das medidas sanitárias que seriam aplicadas aos municípios considerados de risco elevado e de risco muito elevado em função da situação epidemiológica, a qual seria avaliada sobretudo com base no critério da incidência cumulativa a 14 dias.
@@ -30,7 +26,7 @@ Assim:
 
 Nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, por força do disposto no artigo 2.º da Lei n.º 1-A/2020, de 19 de março, na sua redação atual, do artigo 17.º da Lei n.º 81/2009, de 21 de agosto, do artigo 19.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 8 de agosto de 2021, a situação de calamidade em todo o território nacional continental.
+1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 27 de junho de 2021, a situação de calamidade em todo o território nacional continental.
 
 2 - Determinar, sem prejuízo das competências dos membros do Governo responsáveis pelas áreas da economia, da administração interna, da Administração Pública, da saúde, do ambiente e das infraestruturas, as quais podem ser exercidas conjuntamente com os membros do Governo responsáveis pelas respetivas áreas setoriais, quando aplicável, a adoção, em todo o território nacional continental, das seguintes medidas de caráter excecional, necessárias ao combate à doença COVID-19, bem como as previstas no regime anexo à presente resolução e da qual faz parte integrante:
 
@@ -50,7 +46,7 @@ f) O reconhecimento da necessidade de requisitar temporariamente bens ou serviç
 
 a) O encerramento dos estabelecimentos e a cessação das atividades previstas no anexo i ao regime anexo à presente resolução e da qual faz parte integrante, bem como nos artigos 39.º e 49.º;
 
-b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto nos artigos 9.º, 9.º-A, 41.º-A a 44.º e 48.º-A a 51.º do regime anexo à presente resolução e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime.
+b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto nos artigos 3.º-A, 9.º, 39.º e 49.º do regime anexo à presente resolução e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime;
 
 c) O aconselhamento da não concentração de pessoas na via pública e a dispersão das concentrações superiores a 10 pessoas, salvo se todos forem pertencentes ao mesmo agregado familiar que coabite.
 
@@ -95,3 +91,7 @@ Presidência do Conselho de Ministros, 9 de junho de 2021. - A Ministra de Estad
 ANEXO
 
 [Regime da situação de calamidade a que se referem o n.º 2, a alínea b) do n.º 3 e os n.os 7 e 13 da presente resolução]
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
+
+> Retificado pelo/a [Declaração de Retificação n.º 18-A/2021 - Diário da República n.º 113/2021, 3º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-a-2021-165129405), em vigor a partir de 2021-06-10

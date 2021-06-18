@@ -38,6 +38,8 @@ b) Não seja apresentado comprovativo de resultado negativo de teste laboratoria
 
 c) Se verifique um resultado positivo no teste realizado.
 
+d) Não seja apresentado o Certificado Digital COVID da UE.
+
 5 - A realização de testes de diagnóstico de SARS-CoV-2 referidos no n.º 1 é determinada pelo responsável máximo do respetivo estabelecimento ou serviço, salvo:
 
 a) No caso das alíneas d) e e), em que o é, respetivamente, por despacho do diretor-geral de Reinserção e Serviços Prisionais ou, quando for o caso, por iniciativa da entidade gestora de cada Loja de Cidadão nos termos determinados por orientação da DGS;
@@ -49,3 +51,7 @@ b) Nos casos das alíneas f) e g), em que o é por determinação da autoridade 
 7 - A realização de testes a que se refere o presente artigo é determinada de acordo com as orientações específicas da DGS.
 
 8 - O disposto no presente artigo não prejudica o direito à proteção individual de dados, sendo expressamente proibido o registo do resultado do teste associado à identidade da pessoa, salvo com expressa autorização da mesma.
+
+9 - A apresentação do Certificado Digital COVID da UE dispensa a apresentação de comprovativo de realização de teste para despiste da infeção por SARS-CoV-2 prevista nos n.os 3 e 4.
+
+> Alterado pelo/a Artigo 6.º do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
