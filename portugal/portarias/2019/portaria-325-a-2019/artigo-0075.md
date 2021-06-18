@@ -16,6 +16,10 @@ e) Número total de análises de qualidade do mel ou outros produtos da colmeia,
 
 f) Produção de mel por colmeia (kg);
 
-g) Número de colmeias por apicultor;
+g) Produção de pólen (kg);
 
-h) Quantidade de mel produzido certificado no âmbito de regimes de qualidade relativos a modo de produção biológico, denominação de origem protegida, indicação geográfica protegida e quantidade produzida de mel monofloral.
+h) Número de colmeias por apicultor;
+
+i) Quantidade de mel produzido certificado no âmbito de regimes de qualidade relativos a modo de produção biológico, denominação de origem protegida, indicação geográfica protegida e quantidade produzida de mel monofloral.
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18

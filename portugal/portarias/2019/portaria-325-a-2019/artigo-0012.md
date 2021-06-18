@@ -16,7 +16,7 @@ f) Acompanhar os estabelecimentos de extração e de processamento de mel dos ap
 
 g) Apresentar ao IFAP, I. P., no modelo divulgado no respetivo sítio da Internet, um relatório anual de atividades, contendo a descrição e quantificação das atividades desenvolvidas previstas nas candidaturas, juntamente com o último pedido de pagamento.
 
-2 - Os beneficiários da ação prevista no presente capítulo que sejam uniões ou federações de apicultores, sem prejuízo das obrigações previstas no artigo 5.º, são obrigados a:
+2 - Os beneficiários da ação prevista na presente secção que sejam uniões ou federações de apicultores, sem prejuízo das obrigações previstas no artigo 5.º, são obrigados a:~
 
 a) Coordenar e identificar as necessidades de formação dos técnicos das organizações de apicultores associadas e propostas de atuação, traduzidas em relatório;
 
@@ -27,3 +27,5 @@ c) Recolher informação e análise do mercado para divulgação junto dos seus 
 d) Apresentar ao IFAP, I. P., no modelo divulgado no respetivo sítio da Internet, um relatório anual de atividades, por entidade, que inclua todas as medidas previstas na candidatura, juntamente com o último pedido de pagamento.
 
 3 - Caso sejam também beneficiários da ação 2.1, «Luta contra a varroose», ou da ação 2.2, «Combate à Vespa velutina (vespa asiática)», devem ainda assegurar que o técnico contratado, no desempenho da sua atividade, garante o cumprimento, respetivamente, do «Plano de Luta contra a Varroose» - Programa Sanitário Apícola ou do «Plano de Ação para a Vigilância e Controlo da Vespa velutina em Portugal» e das «Bases para a Vigilância Ativa», ou dos planos definidos neste âmbito pelas entidades competentes das regiões autónomas.
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18

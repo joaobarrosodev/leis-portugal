@@ -20,7 +20,11 @@
 
 [Artigo 7.º — Dotação orçamental global do PAN](artigo-0007.md)
 
-[Capítulo III](capitulo-iii.md)
+[Capítulo III — Medida 1, 'Serviços de assistência técnica aos apicultores e organizações de apicultores'](capitulo-iii.md)
+
+#### Secção I — Ação 1.1, 'Assistência técnica aos apicultores e organizações de apicultores' [...]
+
+> Aditado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
 
 [Artigo 8.º — Objetivos](artigo-0008.md)
 
@@ -33,6 +37,22 @@
 [Artigo 12.º — Obrigações específicas dos beneficiários](artigo-0012.md)
 
 [Artigo 13.º — Forma, nível e limites de apoio](artigo-0013.md)
+
+#### Secção II — Ação 1.2, 'Aquisição de equipamento para melhoria de assistência técnica'
+
+> Aditado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
+
+[Artigo 13.º-A — Objetivos](artigo-0013-a.md)
+
+[Artigo 13.º-B — Beneficiários](artigo-0013-b.md)
+
+[Artigo 13.º-C — Condições de acesso](artigo-0013-c.md)
+
+[Artigo 13.º-D — Despesas elegíveis](artigo-0013-d.md)
+
+[Artigo 13.º-E — Obrigações específicas dos beneficiários](artigo-0013-e.md)
+
+[Artigo 13.º-F — Forma, nível e limites de apoio](artigo-0013-f.md)
 
 ### Capítulo IV — Medida 2, «Luta contra os agressores e as doenças das colmeias, em particular a varroose»
 
@@ -66,7 +86,29 @@
 
 [Artigo 26.º — Forma, nível, montantes e limites de apoio](artigo-0026.md)
 
-### Capítulo V — Ação 3.1, «Apoio à Transumância» da Medida 3, «Racionalização da Transumância»
+#### Secção III — Ação 2.3, 'Aquisição de equipamentos de diagnóstico de campo de doenças das abelhas'
+
+> Aditado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
+
+[Artigo 26.º-A — Objetivos](artigo-0026-a.md)
+
+[Artigo 26.º-B — Beneficiários](artigo-0026-b.md)
+
+[Artigo 26.º-C — Condições de acesso](artigo-0026-c.md)
+
+[Artigo 26.º-D — Despesas elegíveis](artigo-0026-d.md)
+
+[Artigo 26.º-E — Obrigações específicas dos beneficiários](artigo-0026-e.md)
+
+[Artigo 26.º-F — Forma, nível e limites do apoio](artigo-0026-f.md)
+
+### Capítulo V — Medida 3, 'Racionalização da transumância'
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
+
+#### Secção I — Ação 3.1, 'Apoio à transumância'
+
+> Aditado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
 
 [Artigo 27.º — Objetivos](artigo-0027.md)
 
@@ -79,6 +121,22 @@
 [Artigo 31.º — Obrigações específicas dos beneficiários](artigo-0031.md)
 
 [Artigo 32.º — Forma, nível e limite do apoio](artigo-0032.md)
+
+#### Secção II — Ação 3.2, 'Aquisição de viaturas para apoio a visitas ao campo'
+
+> Aditado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
+
+[Artigo 32.º-A — Objetivos](artigo-0032-a.md)
+
+[Artigo 32.º-B — Beneficiários](artigo-0032-b.md)
+
+[Artigo 32.º-C — Condições de acesso](artigo-0032-c.md)
+
+[Artigo 32.º-D — Despesas elegíveis](artigo-0032-d.md)
+
+[Artigo 32.º-E — Obrigações específicas dos beneficiários](artigo-0032-e.md)
+
+[Artigo 32.º-F — Forma, nível e limite do apoio](artigo-0032-f.md)
 
 ### Capítulo VI — Ação 4.1, «Apoio à aquisição de rainhas autóctones selecionadas» da Medida 4, «Repovoamento do efetivo apícola»
 
@@ -124,7 +182,9 @@
 
 ### Capítulo IX — Medida 7, «Melhoria da qualidade dos produtos com vista a valorizá-los no mercado»
 
-#### Secção I — Ação 7.1. «Melhoria das condições de processamento do mel»
+#### Secção I — Ação 7.1, 'Melhoria das condições de processamento do mel e pólen'
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
 
 [Artigo 51.º — Objetivos](artigo-0051.md)
 

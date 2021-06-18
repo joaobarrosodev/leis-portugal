@@ -1,9 +1,11 @@
 ###### Artigo 28.º — Beneficiários
 
-1 - Podem beneficiar da ação prevista no presente capítulo:
+1 - Podem beneficiar do apoio previsto na presente secção:
 
 a) OP reconhecidas para o setor do mel referidas na alínea a) do n.º 1 do artigo 4.º;
 
 b) Associações e cooperativas referidas na alínea b) do n.º 1 do artigo 4.º
 
 2 - São excluídas as entidades que efetuem, elas próprias, a prestação de serviços relativos às operações de transporte de colmeias na transumância.
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18

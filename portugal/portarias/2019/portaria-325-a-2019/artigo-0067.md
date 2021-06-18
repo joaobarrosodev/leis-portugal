@@ -14,14 +14,22 @@ a) Ação 4.1., «Apoio à aquisição de rainhas autóctones selecionadas»;
 
 b) Ação 2.2., «Combate à Vespa velutina (vespa asiática)»;
 
-c) Ação 7.1., «Melhoria das condições de processamento do mel»;
+c) Ação 1.2, 'Aquisição de equipamento para melhoria de assistência técnica';
 
-d) Ação 7.2., «Análises de qualidade do mel ou outros produtos da colmeia»;
+d) Ação 2.3, 'Aquisição de equipamentos de diagnóstico de campo de doenças das abelhas';
 
-e) Ação 3.1., «Apoio à transumância»;
+e) Ação 3.2, 'Aquisição de viaturas para apoio a visitas ao campo';
 
-f) Ação 5.1., «Apoio a projetos de investigação aplicada»;
+f) Ação 7.1, 'Melhoria das condições de processamento do mel e pólen';
 
-g) Ação 6.1., «Melhoria da comercialização e divulgação».
+g) Ação 7.2., «Análises de qualidade do mel ou outros produtos da colmeia»;
+
+h) Ação 3.1., «Apoio à transumância»;
+
+i) Ação 5.1., «Apoio a projetos de investigação aplicada»;
+
+j) Ação 6.1., «Melhoria da comercialização e divulgação».
 
 6 - Se em resultado da aplicação das disposições previstas nos números anteriores se verificarem ações cujo montante total de apoio elegível das candidaturas seja superior ao respetivo orçamento disponível, é efetuada uma redução proporcional do montante de apoio a atribuir no âmbito de cada candidatura para ajustamento ao orçamento disponível.
+
+> Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
