@@ -1,11 +1,19 @@
 ###### Artigo 290.º-A — Gestor do contrato
 
-1 - O contraente público deve designar um gestor do contrato, com a função de acompanhar permanentemente a execução deste.
+1 - O contraente público deve designar um ou mais gestores do contrato, com a função de acompanhar permanentemente a execução deste.
 
-2 - Quando se trate de contratos com especiais características de complexidade técnica ou financeira ou de duração superior a três anos, e sem prejuízo das funções que sejam definidas por cada contraente público, o gestor deve elaborar indicadores de execução quantitativos e qualitativos adequados a cada tipo de contrato, que permitam, entre outros aspetos, medir os níveis de desempenho do cocontratante, a execução financeira, técnica e material do contrato.
+2 - Caso o contraente público designe mais do que um gestor do contrato, deve definir de forma clara as funções e responsabilidades de cada um.
 
-3 - Caso o gestor detete desvios, defeitos ou outras anomalias na execução do contrato, deve comunicá-los de imediato ao órgão competente, propondo em relatório fundamentado as medidas corretivas que, em cada caso, se revelem adequadas.
+3 - Quando se trate de contratos com especiais características de complexidade técnica ou financeira ou de duração superior a três anos, e sem prejuízo das funções que sejam definidas por cada contraente público, o gestor ou os gestores devem elaborar indicadores de execução quantitativos e qualitativos adequados a cada tipo de contrato, que permitam, entre outros aspetos, medir os níveis de desempenho do cocontratante, a execução financeira, técnica e material do contrato.
 
-4 - Ao gestor do contrato podem ser delegados poderes para a adoção das medidas a que se refere o número anterior, exceto em matéria de modificação e cessação do contrato.
+4 - Caso o gestor ou os gestores detetem desvios, defeitos ou outras anomalias na execução do contrato, devem comunicá-los de imediato ao órgão competente, propondo, em relatório fundamentado, as medidas corretivas que, em cada caso, se revelem adequadas.
+
+5 - Ao gestor do contrato podem ser delegados poderes para a adoção das medidas a que se refere o número anterior, exceto em matéria de modificação e cessação do contrato.
+
+6 - Em casos excecionais, devidamente fundamentados, o contraente público pode contratualizar a gestão do contrato com um terceiro.
+
+7 - Antes do início de funções o gestor de contrato subscreve a declaração de inexistência de conflitos de interesse, conforme modelo previsto no anexo xiii ao presente Código.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

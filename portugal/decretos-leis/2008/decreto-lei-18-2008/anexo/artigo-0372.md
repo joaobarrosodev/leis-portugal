@@ -1,6 +1,6 @@
 ###### Artigo 372.º — Recusa da execução de trabalhos complementares
 
-1 - Para efeitos do disposto no n.º 2 do artigo anterior, bem como quando entenda não estarem verificados os pressupostos constantes dos n.ºs 2 e 4 do artigo 370.º, o empreiteiro pode, no prazo de 10 dias a contar da receção da ordem do dono da obra de execução dos trabalhos complementares dela reclamar, fundamentadamente.
+1 - Para efeitos do disposto no n.º 2 do artigo anterior, bem como quando entenda não estarem verificados os pressupostos constantes do n.º 2 do artigo 370.º, o empreiteiro pode, no prazo de 10 dias a contar da receção da ordem do dono da obra de execução dos trabalhos complementares, reclamar da mesma fundamentadamente.
 
 2 - Recebida a reclamação do empreiteiro, o dono da obra deve apreciar a mesma no prazo de 10 dias a contar da sua recepção.
 
@@ -15,5 +15,7 @@ b) Optar pela execução dos trabalhos complementares, directamente ou por inter
 a) Aplicar ao empreiteiro uma sanção pecuniária compulsória, por cada dia de atraso, em valor correspondente a 1 (por mil) do preço contratual, sem prejuízo de o contrato poder prever valor mais elevado; ou
 
 b) Optar pela execução dos trabalhos complementares, directamente ou por intermédio de terceiro.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.

@@ -30,7 +30,7 @@ i) Quais os aspectos da execução do contrato a celebrar que a entidade adjudic
 
 ii) Se a negociação decorrerá, parcial ou totalmente, por via electrónica e os respectivos termos;
 
-b) O critério de adjudicação e os eventuais factores e subfactores que o densificam, não sendo, porém, necessário um modelo de avaliação das propostas.
+b) A modalidade do critério de adjudicação e os eventuais fatores e subfatores que o densificam, não sendo, porém, necessário um modelo ou uma grelha de avaliação das propostas.
 
 3 - (Revogado.)
 
@@ -41,6 +41,8 @@ b) O critério de adjudicação e os eventuais factores e subfactores que o dens
 a) O critério de adjudicação pode ter em conta a ordenação das propostas efectuada no âmbito do concurso de concepção;
 
 b) O caderno de encargos deve ser substancialmente idêntico ao que acompanhou os termos de referência do concurso de concepção.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

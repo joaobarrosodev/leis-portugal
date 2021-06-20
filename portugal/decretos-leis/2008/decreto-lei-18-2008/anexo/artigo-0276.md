@@ -4,7 +4,7 @@
 
 2 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio da intenção referida no n.º 1, conforme modelo constante do anexo II do Regulamento de Execução (UE) n.º 2015/1986, da Comissão, de 11 de novembro de 2015.
 
-3 - Aos anúncios previstos nos números anteriores é aplicável, com as necessárias adaptações, o disposto nos n.os 4 e 7 do artigo 131.º
+3 - Aos anúncios referidos nos números anteriores é aplicável, com as necessárias adaptações, o disposto nos n.os 5 a 7 do artigo 131.º
 
 4 - Os anúncios previstos nos n.os 1 e 2 não têm de ser publicados quando:
 
@@ -19,6 +19,8 @@ c) O adjudicatário seja membro do agrupamento que apresentou a proposta adjudic
 6 - Aos prazos mínimos previstos no número anterior são aplicáveis as reduções previstas no n.º 3 do artigo 136.º e no n.º 3 do artigo 174.º, consoante o caso.
 
 7 - Quando, por qualquer motivo, as peças do procedimento não sejam disponibilizadas no prazo máximo de três dias a contar da data da sua solicitação, o prazo fixado para a apresentação das candidaturas ou das propostas deve ser prorrogado, a pedido dos interessados, por período, no mínimo, equivalente ao do atraso verificado.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01
 

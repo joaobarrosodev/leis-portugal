@@ -12,14 +12,18 @@ d) Se o empreiteiro não der início à execução dos trabalhos complementares 
 
 e) Se houver suspensão da execução dos trabalhos pelo dono da obra por facto imputável ao empreiteiro ou se este suspender a execução dos trabalhos sem fundamento e fora dos casos previstos no n.º 1 do artigo 366.º, desde que da suspensão advenham graves prejuízos para o interesse público;
 
-f) Se ocorrerem desvios ao plano de trabalhos nos termos do disposto no n.º 3 do artigo 404.º;
+f) Se ocorrerem desvios ao plano de trabalhos e o empreiteiro não apresentar um plano de trabalhos modificado nos termos do disposto no n.º 2 do artigo 404.º;
 
-g) Se não foram corrigidos os defeitos detetados no período de garantia da obra ou se não for repetida a execução da obra com defeito ou substituídos os equipamentos defeituosos, nos termos do disposto no artigo 397.º
+g) Se ocorrerem desvios ao plano de trabalhos nos termos do disposto no n.º 3 do artigo 404.º, sem prejuízo do disposto na alínea anterior;
+
+h) Se não foram corrigidos os defeitos detetados no período de garantia da obra ou se não for repetida a execução da obra com defeito ou substituídos os equipamentos defeituosos, nos termos do disposto no artigo 397.º
 
 2 - Em caso de resolução, o dono da obra deve informar o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., e, no caso previsto na alínea a) do número anterior, a Autoridade para as Condições de Trabalho.
 
 3 - O Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., sendo o caso, dá conhecimento da resolução do contrato à entidade que comprova a inscrição na lista oficial de empreiteiros aprovados do país de que seja nacional ou no qual se situe o estabelecimento principal do empreiteiro.
 
 4 - O disposto nos números anteriores não prejudica a aplicação das sanções que se mostrem devidas nos termos da legislação que regula o exercício da atividade de construção.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20.
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.

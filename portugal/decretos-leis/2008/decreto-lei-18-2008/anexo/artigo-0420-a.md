@@ -1,11 +1,9 @@
 ###### Artigo 420.º-A — Modificações ao contrato
 
-1 - O concedente apenas pode ampliar a quantidade de obras ou serviços abrangidos pelo contrato, com fundamento em circunstâncias não previstas, se:
+1 - É aplicável aos contratos de concessão, com as necessárias adaptações, o disposto nos artigos 370.º a 381.º
 
-a) As mesmas não puderem ser técnica ou economicamente separáveis do objeto do contrato sem inconvenientes graves ou que impliquem um aumento considerável de custos para concedente;
+2 - (Revogado.)
 
-b) O valor dessas obras ou serviços não exceder 10 % do valor do contrato.
-
-2 - Quando a modificação do contrato se fundar em circunstâncias imprevisíveis, o valor da modificação não pode ultrapassar 50 % do valor do contrato.
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

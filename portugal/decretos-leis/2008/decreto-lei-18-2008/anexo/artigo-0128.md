@@ -4,9 +4,11 @@
 
 2 - À decisão de adjudicação prevista no número anterior está subjacente a decisão de contratar e a decisão de escolha do ajuste direto nos termos do disposto na alínea d) do artigo 19.º e na alínea d) do n.º 1 do artigo 20.º
 
-3 - O procedimento de ajuste direto regulado na presente secção está dispensado de quaisquer outras formalidades previstas no presente Código, incluindo as relativas à celebração do contrato e à publicitação prevista no artigo 465.º
+3 - O procedimento de ajuste direto regulado na presente secção está dispensado de quaisquer outras formalidades previstas no presente Código, incluindo as relativas à celebração do contrato, à publicitação prevista no artigo 465.º e à designação do gestor do contrato previsto no artigo 290.º-A, assim como do regime de faturação eletrónica.
 
 4 - O regime previsto no presente artigo é aplicável, nos limites previstos no n.º 1, às aquisições de bens e serviços realizadas através de plataformas de intermediação online.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01
 

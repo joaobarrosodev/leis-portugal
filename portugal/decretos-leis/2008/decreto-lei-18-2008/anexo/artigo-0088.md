@@ -4,7 +4,7 @@
 
 2 - Pode não ser exigida prestação de caução:
 
-a) Quando o preço contratual for inferior a (euro) 200 000;
+a) Quando o preço contratual for inferior a (euro) 500 000;
 
 b) Quando se trate de contratos em que o adjudicatário seja uma entidade prevista nos artigos 2.º ou 7.º; ou
 
@@ -13,5 +13,7 @@ c) Quando se trate dos contratos previstos na alínea c) do n.º 1 do artigo 95.
 3 - Quando, no caso previsto no número anterior, não tenha sido exigida a prestação de caução, pode a entidade adjudicante, se o considerar conveniente, proceder à retenção de até 10 % do valor dos pagamentos a efectuar, desde que tal faculdade seja prevista no caderno de encargos.
 
 4 - Pode não ser exigida a prestação de caução, nos termos previstos no programa do procedimento ou no convite, quando o adjudicatário apresente seguro da execução do contrato a celebrar, emitido por entidade seguradora, que cubra o respectivo preço contratual, ou declaração de assunção de responsabilidade solidária com o adjudicatário, pelo mesmo montante, emitida por entidade bancária, desde que essa entidade apresente documento comprovativo de que possui sede ou sucursal em Estado membro da União Europeia, emitido pela entidade que nesse Estado exerça a supervisão seguradora ou bancária, respectivamente.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

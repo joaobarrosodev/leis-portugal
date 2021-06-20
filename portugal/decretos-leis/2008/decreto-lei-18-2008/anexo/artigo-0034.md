@@ -20,4 +20,8 @@ b) No caso de contratos de empreitada ou concessão de obras públicas ou conces
 
 8 - O cálculo dos preços contratuais estimados referidos nos n.os 1 a 3 deve ser efetuado de acordo com as regras previstas no artigo 5.º da Diretiva n.º 2014/24/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014.
 
+9 - O anúncio de pré-informação não pode ser publicado num perfil de adquirente antes do envio ao Serviço das Publicações da União Europeia do anúncio da sua publicação sob essa forma, devendo constar expressamente do primeiro anúncio a data de envio do segundo.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

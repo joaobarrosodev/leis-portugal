@@ -16,9 +16,25 @@ a) A aplicação de medidas de promoção da igualdade de género e da igualdade
 
 b) O aumento da participação das mulheres no mercado de trabalho;
 
-c) A conciliação da vida profissional com a vida familiar e pessoal dos trabalhadores afetos à execução do contrato;
+c) A conciliação da vida profissional com a vida familiar e pessoal de todos os trabalhadores afetos à execução do contrato;
 
-d) A inclusão de pessoas com deficiência no mercado de trabalho.
+d) A inclusão de pessoas com deficiência no mercado de trabalho;
+
+e) A valorização da economia local e regional;
+
+f) A promoção da economia circular e dos circuitos curtos de distribuição;
+
+g) A promoção da sustentabilidade ambiental;
+
+h) A valorização de processos, produtos ou materiais inovadores;
+
+i) A contribuição para a promoção da inovação ou de emprego científico ou qualificado;
+
+j) A promoção de atividades culturais e a dinamização de património cultural;
+
+k) A valorização da contratação coletiva;
+
+l) O combate ao trabalho precário.
 
 7 - (Revogado.)
 
@@ -28,7 +44,11 @@ d) A inclusão de pessoas com deficiência no mercado de trabalho.
 
 10 - (Revogado.)
 
-11 - Para efeitos do disposto nos n.os 3 e 5, consideram-se aspetos submetidos à concorrência todos aqueles que são objeto de avaliação de acordo com o critério de adjudicação, e aspetos não submetidos à concorrência todos aqueles que, sendo apreciados, não são objeto de avaliação e classificação.
+11 - Para efeito do disposto nos n.os 3 e 5, consideram-se aspetos submetidos à concorrência aqueles que correspondam a fatores ou subfatores que densificam o critério de adjudicação, e aspetos não submetidos à concorrência todos os demais.
+
+12 - A inclusão no caderno de encargos das condições elencadas no n.º 6 pode contemplar, nomeadamente, a fixação de quantidades mínimas de fornecimento de bens ou de prestação de serviços destinadas à promoção desses objetivos.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

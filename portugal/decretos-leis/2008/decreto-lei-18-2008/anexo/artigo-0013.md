@@ -18,11 +18,13 @@ f) A celebrar entre uma entidade adjudicante abrangida pela alínea c) do n.º 1
 
 3 - O disposto nas alíneas c) a f) do n.º 1 só é aplicável desde que, pelo menos, 80 % da média do volume de negócios da empresa associada nos últimos três anos, em matéria de obras, de bens móveis ou de serviços, consoante o caso, provenha da realização dessas obras, do fornecimento desses bens ou da prestação desses serviços à entidade adjudicante ou a outras empresas com as quais se encontre associada ou, caso a empresa associada esteja constituída há menos de três anos, desde que esta demonstre, nomeadamente por recurso a projeções da sua atividade, que o respetivo volume de negócios é credível.
 
-4 - Para efeitos do apuramento da percentagem prevista no número anterior, deve ser tido em conta o volume médio de negócios ou os custos suportados pela pessoa coletiva em causa no que diz respeito a serviços, fornecimentos ou obras, nos três anos anteriores.
+4 - Para efeitos do apuramento da percentagem prevista no número anterior, deve ser tido em conta o volume médio total de negócios, ou uma medida alternativa adequada baseada na atividade, tais como os custos suportados pela pessoa coletiva em causa no que diz respeito a serviços, fornecimentos ou obras, nos três anos anteriores.
 
-5 - Se, devido à reorganização das suas atividades, o volume de negócios não estiver disponível para os três anos anteriores, basta demonstrar que as atividades projetadas para os anos seguintes cumprem o disposto no n.º 3.
+5 - Se, devido à reorganização das suas atividades, o volume de negócios ou a medida alternativa baseada na atividade referida no número anterior não estiverem disponíveis para os três anos anteriores, ou já não forem relevantes, basta demonstrar que as atividades projetadas para os próximos anos cumprem o disposto no n.º 3.
 
 6 - Quando as obras, os bens móveis ou os serviços sejam, respetivamente, realizadas, fornecidos ou prestados à entidade adjudicante por mais do que uma empresa associada, a percentagem referida no n.º 3 é calculada tendo em conta o volume total de negócios, em matéria de obras, de bens móveis ou de serviços, de todas as empresas associadas.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

@@ -26,8 +26,10 @@ a) O contrato estabelece uma cooperação entre as entidades adjudicantes, no â
 
 b) A cooperação é regida exclusivamente por considerações de interesse público; e
 
-c) As entidades adjudicantes não exercem no mercado livre mais de 20 % das atividades abrangidas pelo contrato de cooperação.
+c) As entidades adjudicantes não exercem no mercado livre 20 % ou mais das atividades abrangidas pelo contrato de cooperação.
 
 6 - Para efeitos do apuramento das percentagens previstas na alínea b) do n.º 1 e na alínea c) do número anterior, deve ser tido em conta o volume médio total de negócios, ou uma medida alternativa adequada, baseada na atividade, tais como os custos suportados pela pessoa coletiva em causa no que diz respeito a serviços, fornecimentos ou obras, nos três anos anteriores ou, quando não tenha três anos de atividade concluídos, a projeção de atividades a desenvolver.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

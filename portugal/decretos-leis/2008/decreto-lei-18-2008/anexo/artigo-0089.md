@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto no n.º 5, o valor da caução é, no máximo, de 5 % do preço contratual, devendo ser fixado em função da complexidade e expressão financeira do respetivo contrato.
 
-2 - Quando o preço total resultante da proposta adjudicada seja considerado anormalmente baixo, o valor da caução a prestar pelo adjudicatário é, no máximo, de 10 % do preço contratual.
+2 - Sem prejuízo do disposto no n.º 5, quando o preço total resultante da proposta adjudicada seja considerado anormalmente baixo por aplicação do disposto no n.º 1 do artigo 71.º, o valor da caução a prestar pelo adjudicatário é, no máximo, de 10 % do preço contratual.
 
 3 - Quando, em contratos que não impliquem o pagamento de um preço pela entidade adjudicante, for exigida a prestação de caução, o valor desta não pode ser superior a 2 % do montante correspondente à utilidade económica imediata do contrato para a entidade adjudicante.
 
@@ -11,5 +11,7 @@
 5 - No caso de contratos de execução duradoura superior a cinco anos, o valor de referência para a aplicação das percentagens referidas nos n.os 1 e 2 limita-se ao primeiro terço da duração do contrato.
 
 6 - Na falta de fixação, o valor da caução previsto nos n.os 1 e 2 é de 5 % ou de 10 % do preço contratual, respetivamente.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

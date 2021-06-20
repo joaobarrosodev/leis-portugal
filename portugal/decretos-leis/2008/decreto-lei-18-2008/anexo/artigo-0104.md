@@ -26,6 +26,10 @@ a) No caso de assinatura presencial do contrato, a data, a hora e o local em que
 
 b) No caso de assinatura por meios eletrónicos, o prazo para a outorga e remessa do contrato, não podendo em caso algum esse prazo ser inferior a três dias.
 
+4 - Sem prejuízo do disposto nos números anteriores, nos procedimentos pré-contratuais que tenham sido adotados segundo critério de urgência, ou em qualquer outro tipo de procedimento, desde que por motivos de urgência imperiosa resultante de acontecimentos imprevisíveis pela entidade adjudicante, ainda que posteriores à decisão de contratar, caso seja necessário dar imediata execução ao contrato, a redução a escrito pode ocorrer em momento posterior ao do início das prestações contratuais, devendo o contrato ser outorgado no prazo máximo de 30 dias após essa data.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2010 - Diário da República n.º 240/2010, Série I de 2010-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201), em vigor a partir de 2011-01-13

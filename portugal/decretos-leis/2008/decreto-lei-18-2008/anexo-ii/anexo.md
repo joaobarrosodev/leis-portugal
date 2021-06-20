@@ -20,6 +20,8 @@
 
 (5) Nos termos do disposto nos n.os 4 e 5 do artigo 57.º
 
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
+
 > Retificado pelo/a [Declaração de Retificação n.º 36-A/2017 - Diário da República n.º 209/2017, 2º Suplemento, Série I de 2017-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971), em vigor a partir de 2008-07-30
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

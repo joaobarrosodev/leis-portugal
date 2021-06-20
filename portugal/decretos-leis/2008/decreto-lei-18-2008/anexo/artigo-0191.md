@@ -4,7 +4,7 @@
 
 2 - Quando tenha sido publicado o anúncio de pré-informação previsto no artigo 34.º e o mesmo contemple as prestações objeto do contrato a celebrar, o prazo mínimo referido no número anterior é de 10 dias, desde que:
 
-a) O anúncio de pré-informação tenha sido enviado para publicação com uma antecedência mínima de 52 dias e máxima de 12 meses em relação à data do envio do anúncio previsto no número anterior; e
+a) O anúncio de pré-informação tenha sido enviado para publicação com uma antecedência mínima de 35 dias e máxima de 12 meses em relação à data do envio do anúncio previsto no número anterior; e
 
 b) O anúncio de pré-informação tenha incluído todas as informações, disponíveis à data da sua publicação, exigidas nos termos do anexo v, parte B, secção i da Diretiva n.º 2014/24/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro.
 
@@ -13,5 +13,7 @@ b) O anúncio de pré-informação tenha incluído todas as informações, dispo
 4 - Aos prazos mínimos para a apresentação das propostas previstos nos n.os 1 a 3 não é aplicável a redução prevista no n.º 3 do artigo 136.º
 
 5 - O prazo mínimo previsto no n.º 1 pode ser reduzido para 10 dias nos casos em que uma situação de urgência devidamente fundamentada pela entidade adjudicante inviabilize o cumprimento do prazo mínimo de 25 dias.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

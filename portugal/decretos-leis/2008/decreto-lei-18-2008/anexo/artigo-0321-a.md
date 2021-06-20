@@ -4,12 +4,18 @@
 
 2 - O contraente público notifica o cocontratante para proceder à liquidação ou apresentar motivo justificativo para o não pagamento, devendo neste caso indicar o prazo, não superior a 30 dias, no qual se propõe liquidar a dívida ao subcontratado.
 
-3 - O contraente público efetua diretamente os pagamentos ao subcontratado caso o cocontratante não se oponha nos termos do número anterior, ou não liquide os valores devidos no prazo por si indicado.
+3 - O contraente público efetua diretamente os pagamentos ao subcontratado caso, na situação concreta:
+
+a) O quadro normativo especificamente aplicável à execução do contrato não proíba a realização de pagamentos a terceiros; e
+
+b) O cocontratante não se oponha justificadamente nos termos do número anterior, ou não liquide os valores devidos no prazo por si indicado.
 
 4 - O contraente público deve exercer o direito à compensação entre os valores pagos aos subcontratados e os valores por si devidos ao cocontratante.
 
 5 - O pagamento direto aos subcontratados pelo contraente público está limitado ao valor dos débitos vencidos e não pagos ao cocontratante ou, se futuros, por aquele reconhecidos.
 
 6 - A presente disposição não se aplica aos contratos de concessão de obra ou serviço público ou contratos que configurem uma parceria público-privada.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

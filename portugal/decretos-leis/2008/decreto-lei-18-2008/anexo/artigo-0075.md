@@ -1,6 +1,6 @@
 ###### Artigo 75.º — Factores e subfactores
 
-1 - Os fatores e os eventuais subfatores que densificam o critério de adjudicação da proposta economicamente mais vantajosa devem estar ligados ao objeto do contrato a celebrar, abrangendo todos, e apenas, os aspetos da execução do contrato a celebrar submetidos à concorrência pelo caderno de encargos.
+1 - Os fatores e eventuais subfatores que densificam o critério de adjudicação e o critério de desempate devem estar ligados ao objeto do contrato a celebrar.
 
 2 - Os fatores e os eventuais subfatores podem ser, em função dos objetivos e das necessidades da entidade adjudicante, designadamente os seguintes:
 
@@ -10,7 +10,17 @@ b) Organização, qualificações e experiência do pessoal encarregado da execu
 
 c) Serviço e assistência técnica pós-venda e condições de entrega, designadamente a data de entrega, o processo de entrega, o prazo de entrega ou de execução e o tempo de prestação de assistência;
 
-d) Sustentabilidade ambiental ou social do modo de execução do contrato, designadamente no que respeita ao tempo de transporte e de disponibilização do produto ou serviço, em especial no caso de produtos perecíveis, e a denominação de origem ou indicação geográfica, no caso de produtos certificados.
+d) Sustentabilidade ambiental ou social do modo de execução do contrato, designadamente no que respeita ao tempo de transporte e de disponibilização do produto ou serviço, em especial no caso de produtos perecíveis, à denominação de origem ou indicação geográfica, no caso de produtos certificados, à eficiência energética, em especial no fornecimento de energia, e à utilização de produtos de origem local ou regional, de produção biológica, bem como de produtos provenientes de detentores do Estatuto de Agricultura Familiar;
+
+e) Circularidade, designadamente a utilização de produtos e serviços circulares, a opção por circuitos curtos de distribuição, a eficiência no uso de materiais e a redução de impactos ambientais;
+
+f) Grau de inovação de processos, produtos ou materiais utilizados na execução do contrato;
+
+g) Promoção da inovação ou de emprego científico ou qualificado na execução do contrato;
+
+h) Promoção de atividades culturais e dinamização de património cultural;
+
+i) Promoção do cumprimento do disposto no Código do Trabalho e convenções coletivas de trabalho, quando aplicáveis.
 
 3 - Sem prejuízo do disposto na alínea b) do número anterior, os fatores e subfatores não podem dizer respeito, direta ou indiretamente, a situações, qualidades, características ou outros elementos de facto relativos aos concorrentes.
 
@@ -37,5 +47,7 @@ e) Custos imputados a externalidades ambientais ligadas ao bem, serviço ou obra
 9 - A metodologia referida no número anterior, quando for aplicada para o cálculo dos custos referidos na alínea e) do n.º 7, deve basear-se também em regras objetivamente verificáveis e não discriminatórias, permitindo que os dados a fornecer pelos concorrentes sejam por estes obtidos mediante esforço razoável.
 
 10 - Caso seja obrigatória, por força do Direito da União Europeia, a utilização de uma metodologia comum para o cálculo dos custos do ciclo de vida, a mesma deve ser aplicada.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

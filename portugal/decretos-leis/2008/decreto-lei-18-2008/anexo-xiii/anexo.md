@@ -1,11 +1,21 @@
-## Anexo XIII — Modelo de declaração de inexistência de conflito de interesses
+## Anexo XIII — Modelos de declaração de inexistência de conflito de interesses
 
-(a que se refere o n.º 5 do artigo 67.º)
+1 - Modelo previsto no n.º 5 do artigo 67.º:
 
 ... (nome, número de documento de identificação e morada), na qualidade de ... (dirigente, trabalhador, ou prestador de serviço atuando em nome da entidade adjudicante) da ... (entidade adjudicante), participando (se for o caso, como membro do júri) no procedimento de formação do contrato n.º ... relativo a ... (objeto do contrato), declara não estar abrangido, na presente data, por quaisquer conflitos de interesses relacionados com o objeto ou com os participantes no procedimento em causa.
 
-Mais declara que se durante o procedimento de formação do contrato tiver conhecimento da participação nele de operadores económicos relativamente aos quais possa existir um conflito de interesses, disso dará imediato conhecimento ao órgão competente da entidade adjudicante, para efeitos de impedimento ou escusa de participação no procedimento, nos termos do disposto nos artigos 45.º a 50.º do Código do Procedimento Administrativo.
+Mais declara que se durante o procedimento de formação do contrato tiver conhecimento da participação nele de operadores económicos relativamente aos quais possa existir um conflito de interesses, disso dará imediato conhecimento ao órgão competente da entidade adjudicante, para efeitos de impedimento ou escusa de participação no procedimento, nos termos do disposto nos artigos 69.º a 76.º do Código do Procedimento Administrativo.
 
-... (local),... (data),... (assinatura).
+... (local), ... (data), ... (assinatura).
+
+2 - Modelo previsto no n.º 7 do artigo 290.º-A:
+
+... (nome, número de documento de identificação e morada), na qualidade de ... (dirigente, trabalhador, ou prestador de serviço atuando em nome do contraente público) da ... (contraente público), tendo sido designado gestor do contrato relativo a ... (objeto do contrato), declara não estar abrangido, na presente data, por quaisquer conflitos de interesses relacionados com o objeto do contrato ou com o cocontratante.
+
+Mais declara que se durante a execução do contrato tiver conhecimento da participação nele de outros operadores económicos, designadamente cessionários ou subcontratados, relativamente aos quais possa existir um conflito de interesses, disso dará imediato conhecimento ao contraente público, para efeitos de impedimento ou escusa, nos termos do disposto nos artigos 69.º a 76.º do Código do Procedimento Administrativo.
+
+... (local), ... (data), ... (assinatura).
+
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

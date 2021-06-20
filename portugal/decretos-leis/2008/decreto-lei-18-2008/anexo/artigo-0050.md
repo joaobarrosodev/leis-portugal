@@ -1,4 +1,4 @@
-###### Artigo 50.º — Esclarecimentos, retificação e alteração das peças procedimentais
+###### Artigo 50.º — Esclarecimentos, retificação e alteração das peças do procedimento
 
 1 - No primeiro terço do prazo fixado para a apresentação das propostas, os interessados podem solicitar os esclarecimentos necessários à boa compreensão e interpretação das peças do procedimento e, no mesmo prazo, devem apresentar uma lista na qual identifiquem, expressa e inequivocamente, os erros e as omissões das peças do procedimento por si detetados.
 
@@ -12,9 +12,9 @@ c) Condições técnicas de execução do objeto do contrato a celebrar que o in
 
 d) Erros e omissões do projeto de execução que não se incluam nas alíneas anteriores.
 
-3 - A lista a apresentar ao órgão competente para a decisão de contratar deve identificar, expressa e inequivocamente, os erros ou omissões do caderno de encargos detetados, com exceção dos referidos na alínea d) do número anterior e daqueles que por eles apenas pudessem ser detetados na fase de execução do contrato, atuando com a diligência objetivamente exigível em face das circunstâncias concretas.
+3 - A lista a apresentar ao órgão competente para a decisão de contratar deve identificar, expressa e inequivocamente, os erros ou omissões detetados, com exceção dos referidos na alínea d) do número anterior e daqueles que por eles apenas pudessem ser detetados na fase de execução do contrato, atuando com a diligência objetivamente exigível em face das circunstâncias concretas.
 
-4 - O incumprimento do dever a que se referem os números anteriores tem as consequências previstas nos n.os 3 e 4 do artigo 378.º
+4 - O incumprimento do dever de identificar erros e omissões a que se referem os números anteriores tem a consequência prevista no n.º 3 do artigo 378.º
 
 5 - Até ao termo do segundo terço do prazo fixado para a apresentação das propostas, ou até ao prazo fixado no convite ou no programa de concurso:
 
@@ -29,6 +29,8 @@ b) O órgão competente para a decisão de contratar pronuncia-se sobre os erros
 8 - Os esclarecimentos, as retificações e as listas com a identificação dos erros e omissões detetados pelos interessados devem ser disponibilizados na plataforma eletrónica utilizada pela entidade adjudicante e juntos às peças do procedimento que se encontrem patentes para consulta, devendo todos os interessados que as tenham obtido ser imediatamente notificados desse facto.
 
 9 - Os esclarecimentos e as retificações fazem parte integrante das peças do procedimento a que dizem respeito e prevalecem sobre estas em caso de divergência.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
