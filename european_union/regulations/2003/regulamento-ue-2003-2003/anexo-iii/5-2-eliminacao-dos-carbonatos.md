@@ -1,7 +1,0 @@
-### 5.2. Eliminação dos carbonatos
-
-Colocar a amostra para análise no balão de reacção B. Adicionar 100 ml de H2SO4 (3.2). Os grânulos ou esférulas dissolvem-se em cerca de 10 minutos à temperatura ambiente. Montar o aparelho em conformidade com o esquema: ligar o tubo de absorção (A) de um lado à fonte de azoto (4.2) por intermédio de uma protecção hidráulica contendo uma pressão equivalente a 667 a 800 Pa e do outro lado ao tubo de alimentação que mergulha no balão de reacção. Montar a coluna de fraccionamento de Vigreux (C′) e o condensador (C) alimentado com água de arrefecimento. Depois de regular o caudal de azoto de modo a fazer passar uma corrente moderada através da solução, levar esta à ebulição e aquecer durante 2 minutos. Passado este tempo, já não deve haver efervescência. Se se verificar efervescência, continuar a aquecer durante 30 minutos. Deixar arrefecer durante 20 minutos, pelo menos, com o azoto a passar pela solução.
-
-Completar a montagem do aparelho em conformidade com o esquema, ligando o tubo do condensador à garrafa de Drechsel (D) e esta aos frascos de absorção (F1 e F2). A corrente de azoto deve continuar a atravessar a solução durante a montagem. Introduzir rapidamente 50 ml de solução de hidróxido de bário (3.4) em cada um dos frascos de absorção (F1 e F2).
-
-Fazer borbulhar uma corrente de azoto durante cerca de 10 minutos. A solução deve permanecer límpida nos frascos de absorção. Se tal não acontecer, repetir o processo de eliminação dos carbonatos.

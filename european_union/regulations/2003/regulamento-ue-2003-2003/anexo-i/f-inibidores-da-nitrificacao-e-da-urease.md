@@ -38,5 +38,5 @@ F.2. Inibidores da urease
 | [▼M9](http://publications.europa.eu/resource/celex/32012R0223) |  |  |  |  |
 | 2 | Triamida N-(2-nitrofenil)fosfórica (2-NPT) EC# EINECS n.º 477-690-9 | Mínimo 0,04 Máximo 0,15 |  |  |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R1618) |  |  |  |  |
-| 3 | Mistura de N-butil-triamida tiofosfórica (NBPT) e N-propil-triamida tiofosfórica (NPPT) (razão 3:1 [(^1^)](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#E0008)) Mistura de reação: N.º CE 700-457-2 Mistura de NBPT/NPPT: NBPT: N.º ELINCS 435-740-7 NPPT: N.º CAS 916809-14-8 | Mínimo: 0,02 Máximo: 0,3 |  |  |
-| (^1^) Tolerância relativamente à porção de NPPT: 20 %. |  |  |  |  |
+| 3 | Mistura de N-butil-triamida tiofosfórica (NBPT) e N-propil-triamida tiofosfórica (NPPT) (razão 3:1 [(^1^)](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0008)) Mistura de reação: N.º CE 700-457-2 Mistura de NBPT/NPPT: NBPT: N.º ELINCS 435-740-7 NPPT: N.º CAS 916809-14-8 | Mínimo: 0,02 Máximo: 0,3 |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R1618) (^1^) Tolerância relativamente à porção de NPPT: 20 %. |  |  |  |  |

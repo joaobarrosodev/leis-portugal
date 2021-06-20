@@ -164,37 +164,11 @@
 
 [E. Adubos inorgânicos de micronutrientes](anexo-i/e-adubos-inorganicos-de-micronutrientes.md)
 
-### E.1. Adubos que contêm apenas um micronutriente
+[E.1. Adubos que contêm apenas um micronutriente](anexo-i/e-1-adubos-que-contem-apenas-um-micronutriente.md)
 
-[E.1.1. Boro](anexo-i/e-1-1-boro.md)
-
-[E.1.2. Cobalto](anexo-i/e-1-2-cobalto.md)
-
-[E.1.3. Cobre](anexo-i/e-1-3-cobre.md)
-
-[E.1.4. Ferro](anexo-i/e-1-4-ferro.md)
-
-[E.1.5. Manganês](anexo-i/e-1-5-manganes.md)
-
-[E.1.6. Molibdénio](anexo-i/e-1-6-molibdenio.md)
-
-[E.1.7. Zinco](anexo-i/e-1-7-zinco.md)
-
-### E.2. Teor mínimo de micronutrientes em percentagem em massa dos adubos; tipos de adubos constituidos por mistura de micronutrientes
-
-[E.2.1. Teor mínimo de micronutrientes em misturas sólidas ou fluidas de adubos de micronutrientes, em percentagem em massa dos adubos](anexo-i/e-2-1-teor-minimo-de-micronutrientes-em-misturas-solidas-ou.md)
-
-[E.2.2. Teor mínimo de micronutrientes em adubos CE que contêm nutrientes primários e/ou secundários com micronutrientes para aplicação no solo, em percentagem em massa dos adubos](anexo-i/e-2-2-teor-minimo-de-micronutrientes-em-adubos-ce-que-contem.md)
-
-[E.2.3. Teor mínimo de micronutrientes em adubos CE que contêm nutrientes primários e/ou secundários com micronutrientes para pulverização foliar, em percentagem em massa dos adubos](anexo-i/e-2-3-teor-minimo-de-micronutrientes-em-adubos-ce-que-contem.md)
-
-[E.2.4. Misturas sólidas ou fluidas de adubos de micronutrientes](anexo-i/e-2-4-misturas-solidas-ou-fluidas-de-adubos-de-micronutrient.md)
+[E.2. Teor mínimo de micronutrientes em percentagem em massa dos adubos; tipos de adubos constituidos por mistura de micronutrientes](anexo-i/e-2-teor-minimo-de-micronutrientes-em-percentagem-em-massa-d.md)
 
 [E.3. Lista de agentes orgânicos quelatantes e complexantes autorizados para micronutrientes](anexo-i/e-3-lista-de-agentes-organicos-quelatantes-e-complexantes-au.md)
-
-[E.3.1. Agentes quelatantes (^2^)](anexo-i/e-3-1-agentes-quelatantes-2.md)
-
-[E.3.2. Agentes complexantes (^3^)](anexo-i/e-3-2-agentes-complexantes-3.md)
 
 [F. Inibidores da nitrificação e da urease](anexo-i/f-inibidores-da-nitrificacao-e-da-urease.md)
 
@@ -260,171 +234,31 @@
 
 #### Método 1
 
-#### Métodos para a aplicação dos ciclos térmicos
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao.md)
-
-### 2. Ciclos térmicos referidos no Anexo III-1
-
-[2.1. Âmbito de aplicação](anexo-iii/2-1-ambito-de-aplicacao.md)
-
-[2.2. Resumo do processo](anexo-iii/2-2-resumo-do-processo.md)
-
-[2.3. Aparelhos e utensílios](anexo-iii/2-3-aparelhos-e-utensilios.md)
-
-[2.4. Técnica](anexo-iii/2-4-tecnica.md)
-
-### 3. Ciclos térmicos a utilizar para o Anexo III-2
-
-[3.1. Âmbito de aplicação](anexo-iii/3-1-ambito-de-aplicacao.md)
-
-[3.2. Resumo do processo](anexo-iii/3-2-resumo-do-processo.md)
-
-[3.3. Aparelhos e utensílios](anexo-iii/3-3-aparelhos-e-utensilios.md)
-
-[3.4. Técnica](anexo-iii/3-4-tecnica.md)
+[Métodos para a aplicação dos ciclos térmicos](anexo-iii/metodos-para-a-aplicacao-dos-ciclos-termicos.md)
 
 #### Método 2
 
-#### Determinação da retenção de óleo
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-2.md)
-
-[2. Definição](anexo-iii/2-definicao.md)
-
-[3. Resumo do processo](anexo-iii/3-resumo-do-processo.md)
-
-[4. Reagentes](anexo-iii/4-reagentes.md)
-
-[5. Aparelhos e utensílios](anexo-iii/5-aparelhos-e-utensilios.md)
-
-[6. Técnica](anexo-iii/6-tecnica.md)
-
-[6.5. Repetição do processo de rolamento e nova pesagem](anexo-iii/6-5-repeticao-do-processo-de-rolamento-e-nova-pesagem.md)
-
-### 7. Expressão dos resultados
-
-[7.1. Método de cálculo e fórmula](anexo-iii/7-1-metodo-de-calculo-e-formula.md)
+[Determinação da retenção de óleo](anexo-iii/determinacao-da-retencao-de-oleo.md)
 
 #### Método 3
 
-#### Determinação dos componentes combustíveis
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-3.md)
-
-[2. Resumo do processo](anexo-iii/2-resumo-do-processo.md)
-
-[3. Reagentes](anexo-iii/3-reagentes.md)
-
-[3.4. Hidróxido de bário](anexo-iii/3-4-hidroxido-de-bario.md)
-
-[4. Aparelhos e utensílios](anexo-iii/4-aparelhos-e-utensilios.md)
-
-### 5. Técnica
-
-[5.1. Amostra para análise](anexo-iii/5-1-amostra-para-analise.md)
-
-[5.2. Eliminação dos carbonatos](anexo-iii/5-2-eliminacao-dos-carbonatos.md)
-
-[5.3. Oxidação e absorção](anexo-iii/5-3-oxidacao-e-absorcao.md)
-
-[5.4. Determinação dos carbonatos provenientes de matérias orgânicas](anexo-iii/5-4-determinacao-dos-carbonatos-provenientes-de-materias-org.md)
-
-[6. Ensaio em branco](anexo-iii/6-ensaio-em-branco.md)
-
-[7. Expressão dos resultados](anexo-iii/7-expressao-dos-resultados.md)
+[Determinação dos componentes combustíveis](anexo-iii/determinacao-dos-componentes-combustiveis.md)
 
 #### Método 4
 
-#### Determinação do valor do pH
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-4.md)
-
-[2. Resumo do processo](anexo-iii/2-resumo-do-processo-2.md)
-
-[3. Reagentes](anexo-iii/3-reagentes-2.md)
-
-[3.1. Solução-tampão, pH 6,88 a 20 °C](anexo-iii/3-1-solucao-tampao-ph-6-88-a-20-c.md)
-
-[3.2. Solução-tampão, pH 4,00 a 20 °C](anexo-iii/3-2-solucao-tampao-ph-4-00-a-20-c.md)
-
-[4. Aparelhos e utensílios](anexo-iii/4-aparelhos-e-utensilios-2.md)
-
-### 5. Técnica
-
-[5.1. Calibração do aparelho medidor de pH](anexo-iii/5-1-calibracao-do-aparelho-medidor-de-ph.md)
-
-[5.2. Determinação](anexo-iii/5-2-determinacao.md)
-
-[6. Expressão dos resultados](anexo-iii/6-expressao-dos-resultados.md)
+[Determinação do valor do pH](anexo-iii/determinacao-do-valor-do-ph.md)
 
 #### Método 5
 
-#### Determinação da granulometria
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-5.md)
-
-[2. Resumo do processo](anexo-iii/2-resumo-do-processo-3.md)
-
-[3. Aparelhos e utensílios](anexo-iii/3-aparelhos-e-utensilios.md)
-
-[4. Técnica](anexo-iii/4-tecnica.md)
-
-[5. Avaliação dos resultados](anexo-iii/5-avaliacao-dos-resultados.md)
-
-[6. Expressão dos resultados](anexo-iii/6-expressao-dos-resultados-2.md)
+[Determinação da granulometria](anexo-iii/determinacao-da-granulometria.md)
 
 #### Método 6
 
-#### Determinação do teor de cloro (como ião cloreto)
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-6.md)
-
-[2. Resumo do processo](anexo-iii/2-resumo-do-processo-4.md)
-
-[3. Reagentes](anexo-iii/3-reagentes-3.md)
-
-[4. Aparelhos e utensílios](anexo-iii/4-aparelhos-e-utensilios-3.md)
-
-### 5. Técnica
-
-[5.1. Padronização da solução de nitrato de prata](anexo-iii/5-1-padronizacao-da-solucao-de-nitrato-de-prata.md)
-
-[5.2. Ensaio em branco](anexo-iii/5-2-ensaio-em-branco.md)
-
-[5.3. Ensaio de controlo](anexo-iii/5-3-ensaio-de-controlo.md)
-
-[5.4. Determinação](anexo-iii/5-4-determinacao.md)
-
-[6. Expressão dos resultados](anexo-iii/6-expressao-dos-resultados-3.md)
+[Determinação do teor de cloro (como ião cloreto)](anexo-iii/determinacao-do-teor-de-cloro-como-iao-cloreto.md)
 
 #### Método 7
 
-#### Determinação do cobre
-
-[1. Objectivo e âmbito de aplicação](anexo-iii/1-objectivo-e-ambito-de-aplicacao-7.md)
-
-[2. Resumo do processo](anexo-iii/2-resumo-do-processo-5.md)
-
-[3. Reagentes](anexo-iii/3-reagentes-4.md)
-
-[4. Aparelhos e utensílios](anexo-iii/4-aparelhos-e-utensilios-4.md)
-
-### 5. Técnica
-
-[5.1. Preparação da solução para análise](anexo-iii/5-1-preparacao-da-solucao-para-analise.md)
-
-[5.2. Solução em branco](anexo-iii/5-2-solucao-em-branco.md)
-
-### 5.3. Determinação
-
-[5.3.1. Preparação da solução de ensaio da amostra e da solução de ensaio em branco.](anexo-iii/5-3-1-preparacao-da-solucao-de-ensaio-da-amostra-e-da-soluca.md)
-
-[5.3.2. Preparação das soluções de calibração](anexo-iii/5-3-2-preparacao-das-solucoes-de-calibracao.md)
-
-[5.4. Medições](anexo-iii/5-4-medicoes.md)
-
-[6. Expressão dos resultados](anexo-iii/6-expressao-dos-resultados-4.md)
+[Determinação do cobre](anexo-iii/determinacao-do-cobre.md)
 
 ### 4. Determinação da resistência à detonação
 
@@ -432,49 +266,11 @@
 
 [4.2. Resumo do processo](anexo-iii/4-2-resumo-do-processo.md)
 
-### 4.3. Materiais
+[4.3. Materiais](anexo-iii/4-3-materiais.md)
 
-[4.3.1. Explosivo plástico com um teor de 83 a 86 % de pentrite](anexo-iii/4-3-1-explosivo-plastico-com-um-teor-de-83-a-86-de-pentrite.md)
-
-[4.3.2. 7 pedaços de fio detonador flexível com revestimento não metálico](anexo-iii/4-3-2-7-pedacos-de-fio-detonador-flexivel-com-revestimento-n.md)
-
-[4.3.3. Comprimido de explosivo secundário, com cavidade para receber o detonador](anexo-iii/4-3-3-comprimido-de-explosivo-secundario-com-cavidade-para-r.md)
-
-[4.3.4. Tubo de aço sem costura, de acordo com a norma ISO 65 — 1981 — Série Grandes Secções, com dimensões nominais DN 100 (4'')](anexo-iii/4-3-4-tubo-de-aco-sem-costura-de-acordo-com-a-norma-iso-65.md)
-
-[4.3.5. Placa de fundo](anexo-iii/4-3-5-placa-de-fundo.md)
-
-[4.3.6. 6 cilindros de chumbo](anexo-iii/4-3-6-6-cilindros-de-chumbo.md)
-
-[4.3.7. Lingote de aço](anexo-iii/4-3-7-lingote-de-aco.md)
-
-[4.3.8. Cilindro de plástico ou cartão para a carga detonadora](anexo-iii/4-3-8-cilindro-de-plastico-ou-cartao-para-a-carga-detonadora.md)
-
-[4.3.10. Disco de madeira](anexo-iii/4-3-10-disco-de-madeira.md)
-
-### 4.4. Técnica
-
-[4.4.1. Preparação da carga detonadora a colocar no tubo de aço](anexo-iii/4-4-1-preparacao-da-carga-detonadora-a-colocar-no-tubo-de-ac.md)
-
-[4.4.1.1. Iniciação simultânea em sete pontos](anexo-iii/4-4-1-1-iniciacao-simultanea-em-sete-pontos.md)
-
-[4.4.1.2. Iniciação central por comprimido explosivo](anexo-iii/4-4-1-2-iniciacao-central-por-comprimido-explosivo.md)
-
-[4.4.1.2.1. Preparação do comprimido](anexo-iii/4-4-1-2-1-preparacao-do-comprimido.md)
-
-[4.4.1.2.2. Preparação da carga detonadora](anexo-iii/4-4-1-2-2-preparacao-da-carga-detonadora.md)
-
-[4.4.2. Preparação dos tubos de aço para os ensaios de detonação](anexo-iii/4-4-2-preparacao-dos-tubos-de-aco-para-os-ensaios-de-detonac.md)
-
-[4.4.3. Enchimento e carregamento do tubo de aço](anexo-iii/4-4-3-enchimento-e-carregamento-do-tubo-de-aco.md)
-
-[4.4.4. Posicionamento do tubo de aço e dos cilindros de chumbo (ver figura 3)](anexo-iii/4-4-4-posicionamento-do-tubo-de-aco-e-dos-cilindros-de-chumb.md)
-
-[4.4.5. Preparação do tiro](anexo-iii/4-4-5-preparacao-do-tiro.md)
+[4.4. Técnica](anexo-iii/4-4-tecnica.md)
 
 [4.5. Relatório de ensaio](anexo-iii/4-5-relatorio-de-ensaio.md)
-
-[4.5.1. Avaliação dos resultados do ensaio](anexo-iii/4-5-1-avaliacao-dos-resultados-do-ensaio.md)
 
 ## ANEXO IV
 
@@ -492,49 +288,9 @@
 
 [4. Aparelhos e utensílios](anexo-iv/4-aparelhos-e-utensilios.md)
 
-### 4.2. Aparelhos recomendados para a amostragem de adubos sólidos
+[5. Requisitos quantitativos](anexo-iv/5-requisitos-quantitativos.md)
 
-[4.2.1. Amostragem manual](anexo-iv/4-2-1-amostragem-manual.md)
-
-[4.2.2. Amostragem mecânica](anexo-iv/4-2-2-amostragem-mecanica.md)
-
-[4.2.3. Divisor](anexo-iv/4-2-3-divisor.md)
-
-### 4.3. Aparelhos recomendados para a amostragem de adubos fluidos
-
-[4.3.1. Amostragem manual](anexo-iv/4-3-1-amostragem-manual.md)
-
-[4.3.2. Amostragem mecânica](anexo-iv/4-3-2-amostragem-mecanica.md)
-
-### 5. Requisitos quantitativos
-
-[5.1. Lote](anexo-iv/5-1-lote.md)
-
-### 5.2. Amostras elementares
-
-[5.2.1. Adubos sólidos a granel ou adubos fluidos em recipientes de mais de 100 kg](anexo-iv/5-2-1-adubos-solidos-a-granel-ou-adubos-fluidos-em-recipient.md)
-
-[5.2.2. Adubos sólidos ou fluidos embalados em recipientes (= embalagens não excedendo 100 kg cada)](anexo-iv/5-2-2-adubos-solidos-ou-fluidos-embalados-em-recipientes-emb.md)
-
-[5.3. Amostra global](anexo-iv/5-3-amostra-global.md)
-
-[5.4. Amostras finais](anexo-iv/5-4-amostras-finais.md)
-
-[5.4.2. Amostras de adubo à base de nitrato de amónio para realização de ensaios](anexo-iv/5-4-2-amostras-de-adubo-a-base-de-nitrato-de-amonio-para-rea.md)
-
-### 6. Instruções relativas à colheita, preparação e acondicionamento das amostras
-
-[6.1. Generalidades](anexo-iv/6-1-generalidades.md)
-
-[6.2. Amostras elementares](anexo-iv/6-2-amostras-elementares.md)
-
-[6.2.1. Adubos sólidos a granel ou adubos fluidos em recipientes de mais de 100 kg](anexo-iv/6-2-1-adubos-solidos-a-granel-ou-adubos-fluidos-em-recipient.md)
-
-[6.2.2. Adubos sólidos ou fluidos embalados em recipientes (= embalagens não excedendo 100 kg cada)](anexo-iv/6-2-2-adubos-solidos-ou-fluidos-embalados-em-recipientes-emb.md)
-
-[6.3. Preparação da amostra global](anexo-iv/6-3-preparacao-da-amostra-global.md)
-
-[6.4. Preparação da amostra final](anexo-iv/6-4-preparacao-da-amostra-final.md)
+[6. Instruções relativas à colheita, preparação e acondicionamento das amostras](anexo-iv/6-instrucoes-relativas-a-colheita-preparacao-e-acondicioname.md)
 
 [7. Acondicionamento das amostras finais](anexo-iv/7-acondicionamento-das-amostras-finais.md)
 
@@ -546,13 +302,7 @@
 
 [Observações gerais](anexo-iv/observacoes-gerais.md)
 
-#### Disposições gerais relativas aos métodos de análise dos adubos
-
-[1. Reagentes](anexo-iv/1-reagentes.md)
-
-[2. Água](anexo-iv/2-agua.md)
-
-[3. Equipamento de laboratório](anexo-iv/3-equipamento-de-laboratorio.md)
+[Disposições gerais relativas aos métodos de análise dos adubos](anexo-iv/disposicoes-gerais-relativas-aos-metodos-de-analise-dos-adub.md)
 
 #### Métodos 1
 
@@ -618,24 +368,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO 196 de 16.8.1967, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO 196 de 16.8.1967, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Os agentes quelatantes devem ser identificados e quantificados com base nas normas europeias que os abranjam.
+> ([^2^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Os agentes quelatantes devem ser identificados e quantificados com base nas normas europeias que os abranjam.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Os agentes complexantes devem ser identificados com base nas normas europeias que os abranjam.
+> ([^3^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Os agentes complexantes devem ser identificados com base nas normas europeias que os abranjam.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0009)) É suficiente uma reacção de 1h30 no caso da maioria das substâncias orgânicas em presença do catalisador de nitrato de prata.
+> ([^4^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) É suficiente uma reacção de 1h30 no caso da maioria das substâncias orgânicas em presença do catalisador de nitrato de prata.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Pode utilizar uma solução-padrão de cobre disponível no comércio.
+> ([^5^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Pode utilizar uma solução-padrão de cobre disponível no comércio.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Whatman 541 ou equivalente.
+> ([^6^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Whatman 541 ou equivalente.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0012)) O diâmetro do disco deve sempre corresponder ao diâmetro interno do cilindro.
+> ([^7^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0012)) O diâmetro do disco deve sempre corresponder ao diâmetro interno do cilindro.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0013)) *NB:* Quando os seis fios periféricos ficarem esticados depois da montagem, o fio central deve ficar ligeiramente frouxo.
+> ([^8^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0013)) *NB:* Quando os seis fios periféricos ficarem esticados depois da montagem, o fio central deve ficar ligeiramente frouxo.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Sempre que o número obtido for fraccionário, deve ser arredondado para o inteiro imediatamente superior.
+> ([^9^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Sempre que o número obtido for fraccionário, deve ser arredondado para o inteiro imediatamente superior.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Para as embalagens cujo conteúdo não exceda 1 kg, o conteúdo de uma embalagem de origem constitui uma amostra elementar.
+> ([^10^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0015)) Para as embalagens cujo conteúdo não exceda 1 kg, o conteúdo de uma embalagem de origem constitui uma amostra elementar.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ad59853a-2e3d-11eb-b27b-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Se necessário, esmagar os aglomerados (separando-os eventualmente da massa e reconstituindo em seguida o todo).
+> ([^11^](http://publications.europa.eu/resource/cellar/ee7bf00d-de7d-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Se necessário, esmagar os aglomerados (separando-os eventualmente da massa e reconstituindo em seguida o todo).

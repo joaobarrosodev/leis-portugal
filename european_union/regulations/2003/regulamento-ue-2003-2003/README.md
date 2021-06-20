@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-11-21 | Regulamento (CE) n.° 2003/2003 do Parlamento Europeu e do Conselho de 13 de Outubro de 2003 |
 | 2020-12-01 | REGULAMENTO (CE) N. o 885/2004 e mais 13 atos |
+| 2021-06-20 | REGULAMENTO (UE) 2021/862 DA COMISSÃO de 28 de maio de 2021 |

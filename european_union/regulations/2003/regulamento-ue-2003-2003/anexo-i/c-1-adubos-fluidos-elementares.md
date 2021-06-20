@@ -1,4 +1,4 @@
-### C.1. Adubos fluidos elementares
+#### C.1. Adubos fluidos elementares
 
 | N.º | Designação do tipo | Indicações relativas ao método de produção e aos ingredientes essenciais | Teor mínimo de nutrientes (percentagem em massa) Indicações relativas ao modo de expressão dos nutrientes Outros requisitos | Outras indicações ou designação de tipo | Nutrientes cujo teor deve ser declarado Formas e solubilidade dos nutrientes Outros critérios |
 | --- | --- | --- | --- | --- | --- |
@@ -12,3 +12,6 @@
 | 14 % CaO Cálcio expresso em CaO solúvel em água |  |  |  |  |  |
 | 6 | Solução de adubo azotado com ureia-formaldeído | Produto obtido por via química ou por dissolução em água de ureia-formaldeído e um adubo azotado da lista A-1 do presente regulamento, com excepção dos produtos 3 (a), 3 (b) e 5 | 18 % N expresso em azoto total No mínimo, um terço do teor declarado de azoto total deve ser proveniente da ureia-formaldeído. Teor máximo de biureto: (N ureico + N de ureia-formaldeído) × 0,026 |  | Azoto total Cada uma das formas que represente, no mínimo, 1 %: — azoto nítrico — azoto amoniacal — azoto ureico Azoto de ureia-formaldeído |
 | 7 | Suspensão de adubo azotado com ureia-formaldeído | Produto obtido por via química ou por suspensão em água de ureia-formaldeído e um adubo azotado da lista A-1 do presente regulamento, com excepção dos produtos 3 (a), 3 (b) e 5 | 18 % N expresso em azoto total No mínimo, 1/3 do teor declarado de azoto total deve ser proveniente da ureia-formaldeído, dos quais no mínimo 3/5 devem ser solúveis em água quente Teor máximo de biureto: (N ureico + N de ureia-formaldeído) × 0,026 |  | Azoto total Cada uma das formas que represente, no mínimo, 1 %: — azoto nítrico; — azoto amoniacal; — azoto ureico Azoto de ureia-formaldeído Azoto de ureia-formaldeído solúvel em água fria Azoto de ureia-formaldeído solúvel unicamente em água quente |
+| [▼M15](http://publications.europa.eu/resource/celex/32021R0862) |  |  |  |  |  |
+| 8 | Solução aquosa de formato de potássio | Produto obtido pela reação de hidróxido de potássio, formaldeído, butiraldeído e ácido fórmico, seguida de separação e evaporação | 50% de formato de potássio 28% K2O Potássio expresso em K2O solúvel em água 27% de formato |  | Óxido de potássio solúvel em água |
+| [▼B](http://publications.europa.eu/resource/celex/32003R2003) |  |  |  |  |  |
