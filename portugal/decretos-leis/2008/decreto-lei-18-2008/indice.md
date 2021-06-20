@@ -196,7 +196,7 @@
 
 [Artigo 49.º-A — Rótulos e relatórios de ensaio, certificação e outros meios de prova](anexo/artigo-0049-a.md)
 
-[Artigo 50.º — Esclarecimentos, retificação e alteração das peças procedimentais](anexo/artigo-0050.md)
+[Artigo 50.º — Esclarecimentos, retificação e alteração das peças do procedimento](anexo/artigo-0050.md)
 
 [Artigo 51.º — Prevalência](anexo/artigo-0051.md)
 
@@ -517,6 +517,8 @@
 [Artigo 175.º — Prorrogação do prazo fixado para a apresentação das candidaturas](anexo/artigo-0175.md)
 
 [Artigo 176.º — Retirada da candidatura](anexo/artigo-0176.md)
+
+[Artigo 176.º-A — Classificação de documentos da candidatura](anexo/artigo-0176-a.md)
 
 [Artigo 177.º — Lista dos candidatos e consulta das candidaturas apresentadas](anexo/artigo-0177.md)
 
@@ -854,7 +856,7 @@
 
 [Artigo 283.º — Invalidade consequente de actos procedimentais inválidos](anexo/artigo-0283.md)
 
-[Artigo 283.º-A — Anulação de contratos com fundamento em vícios procedimentais](anexo/artigo-0283-a.md)
+[Artigo 283.º-A — Anulabilidade de contratos com fundamento em vícios procedimentais](anexo/artigo-0283-a.md)
 
 [Artigo 284.º — Invalidade própria do contrato](anexo/artigo-0284.md)
 
@@ -924,7 +926,7 @@
 
 ### Capítulo V — Modificações objectivas do contrato
 
-[Artigo 311.º — Modificação objectiva do contrato](anexo/artigo-0311.md)
+[Artigo 311.º — Fonte](anexo/artigo-0311.md)
 
 [Artigo 312.º — Fundamentos](anexo/artigo-0312.md)
 
@@ -1057,6 +1059,8 @@
 #### Secção IV — Execução dos trabalhos
 
 [Artigo 361.º — Plano de trabalhos](anexo/artigo-0361.md)
+
+[Artigo 361.º-A — Plano de pagamentos](anexo/artigo-0361-a.md)
 
 [Artigo 362.º — Prazo de execução da obra e das prestações de concepção](anexo/artigo-0362.md)
 
@@ -1266,6 +1270,8 @@
 
 [Artigo 447.º — Direitos de propriedade intelectual](anexo/artigo-0447.md)
 
+[Artigo 447.º-A — Modificações ao contrato](anexo/artigo-0447-a.md)
+
 [Artigo 448.º — Resolução pelo contraente público](anexo/artigo-0448.md)
 
 [Artigo 449.º — Resolução pelo fornecedor](anexo/artigo-0449.md)
@@ -1280,7 +1286,7 @@
 
 [Artigo 453.º — Obrigações de serviço público](anexo/artigo-0453.md)
 
-[Artigo 454.º — Serviços complementares](anexo/artigo-0454.md)
+[Artigo 454.º — Modificações ao contrato](anexo/artigo-0454.md)
 
 ## Parte IV — Governação e regime sancionatório
 
@@ -1364,7 +1370,7 @@
 
 [Anexo VIII — Lista de serviços de investigação e de desenvolvimento](anexo-viii/anexo.md)
 
-[Anexo IX — Lista de serviços de saúde, serviços sociais, serviços de ensino e outros serviços específicos](anexo-ix/anexo.md)
+[Anexo IX — Lista de serviços de saúde, serviços sociais, serviços de ensino, serviços artístico-culturais e outros serviços específicos](anexo-ix/anexo.md)
 
 [Anexo X — Lista de serviços de saúde, serviços sociais e serviços culturais que podem participar em procedimentos reservados](anexo-x/anexo.md)
 
@@ -1372,6 +1378,6 @@
 
 [Anexo XII — Modelos para a aceitação da jurisdição de centro de arbitragem institucionalizado](anexo-xii/anexo.md)
 
-[Anexo XIII — Modelo de declaração de inexistência de conflito de interesses](anexo-xiii/anexo.md)
+[Anexo XIII — Modelos de declaração de inexistência de conflito de interesses](anexo-xiii/anexo.md)
 
 [Anexo XIV — Recurso a catálogos eletrónicos no sistema de aquisição dinâmico e nos acordos-quadro](anexo-xiv/anexo.md)
