@@ -99,3 +99,7 @@
 ## ANEXO VIII
 
 [Taxas por interposição de recurso nos termos do artigo 92.º do Regulamento (CE) n.º 1907/2006](anexo-viii/taxas-por-interposicao-de-recurso-nos-termos-do-artigo-92-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/ec735c9e-0518-11ec-b5d3-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (EU) 2021/876 da Comissão, de 31 de maio de 2021, que estabelece as regras de aplicação do Regulamento (CE) n.º 1907/2006 no que se refere aos pedidos de autorização e aos relatórios de revisão para as utilizações de substâncias na produção de peças sobresselentes antigas e na reparação de artigos e produtos complexos que deixaram de ser produzidos e que altera o Regulamento (CE) n.º 340/2008 (JO L … de …, p. 192

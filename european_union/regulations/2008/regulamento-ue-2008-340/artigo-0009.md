@@ -10,6 +10,8 @@ Se as entidades que apresentam um relatório de revisão conjunto tiverem dimens
 
 Se for apresentado um relatório de revisão conjunto, os titulares da autorização devem envidar todos os esforços para partilhar a taxa de uma forma justa, transparente e não discriminatória, em especial no que respeita às PME.
 
+A Agência cobra uma taxa reduzida, tal como estabelecido no anexo VII, ponto 2, do presente regulamento, pelos pedidos de autorização para utilizações de substâncias na produção de peças sobresselentes antigas destinadas à reparação de artigos ou produtos complexos que deixaram de ser produzidos, tal como descrito no artigo 1.º, alínea a), do Regulamento de Execução (EU) 2021/876 e na reparação de artigos ou produtos complexos que deixaram de ser produzidos, tal como descrito no artigo 1.º, alínea b), do mesmo regulamento, apresentados em conformidade com esse regulamento de execução.
+
 A Agência emite uma fatura que abranja os emolumentos de base e quaisquer emolumentos adicionais aplicáveis.
 
 3. Se o pedido for apresentado por uma média empresa ou por duas ou mais PME apenas, das quais a maior é uma média empresa, a Agência cobra emolumentos de base reduzidos e emolumentos adicionais reduzidos, tal como estabelecido no quadro 2 do anexo VII.
