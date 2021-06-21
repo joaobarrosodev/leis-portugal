@@ -120,7 +120,9 @@ Outras - 0,1 UC.
 
 6 - Outros exames periciais. - O conselho directivo do Instituto Nacional de Medicina Legal poderá estabelecer os montantes a cobrar por outras perícias não previstas nos números anteriores.
 
-7 - Os peritos do Instituto Nacional de Medicina Legal que integrem a escala destinada à realização de actos periciais urgentes, nos termos do disposto nos n.os 1 a 3 do artigo 13.º da Lei n.º 45/2004, de 19 de Agosto, têm direito a um suplemento remuneratório mensal de 20% sobre o vencimento de base da categoria de assistente de medicina legal (ver nota 6).
+7 - (Revogado.)
+
+6).
 
 (nota 1) Incluindo observação clínica, elaboração de relatório e resposta a quesitos.
 
@@ -133,3 +135,5 @@ Outras - 0,1 UC.
 (nota 5) Aos médicos contratados para o exercício de funções periciais apenas é possibilitada a elaboração de pareceres de pequena complexidade, devendo ser os restantes elaborados pelos especialistas do quadro.
 
 (nota 6) O pagamento deste suplemento depende da efectiva integração na escala em cada mês, não sendo cumulável com a remuneração por trabalho extraordinário ou em dia de descanso semanal, descanso complementar e feriados.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21
