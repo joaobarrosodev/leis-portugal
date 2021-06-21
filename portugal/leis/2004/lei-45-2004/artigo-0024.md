@@ -5,3 +5,7 @@
 2 - Sempre que a delegação não disponha de especialistas nestas áreas em número suficiente para assegurar a resposta às solicitações, pode deferir os exames e perícias a serviços especializados do Serviço Nacional de Saúde.
 
 3 - A distribuição dos exames e perícias nos termos do número anterior deverá ter em conta as possibilidades de resposta desses serviços e, sempre que possível, a sua área assistencial e o local de residência habitual dos examinandos.
+
+4 - Em tudo o que não estiver especialmente previsto no presente artigo aplica-se o disposto no artigo 159.º do Código de Processo Penal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21

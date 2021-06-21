@@ -1,19 +1,25 @@
-###### Artigo 29.º — Regime dos contratos
+###### Artigo 29.º — Regime do exercício de funções periciais
 
-1 - Os contratos para o exercício de funções periciais têm a natureza de contratos de prestação de serviços nos termos da lei geral, podendo prever o pagamento por acto pericial e vigoram por um período de três anos.
+1 - (Revogado.)
 
-2 - Para os efeitos do número anterior, os médicos das diversas carreiras médicas que se encontrem em regime de dedicação exclusiva ou de disponibilidade permanente, incluindo os da carreira médica de medicina legal, podem exercer funções periciais, sem quebra do compromisso de renúncia e sendo as remunerações daí decorrentes estabelecidas em norma constante de diploma específico.
+2 - Para efeitos do disposto no artigo anterior, os médicos da carreira especial médica que se encontrem em regime de dedicação exclusiva ou de disponibilidade permanente podem, se para tal autorizados pelo respetivo órgão máximo de gestão, exercer funções periciais sem quebra do compromisso de renúncia, sendo as remunerações daí decorrentes as previstas na Portaria n.º 685/2005, de 18 de agosto.
 
-3 - Os candidatos podem ser contratados para mais de um gabinete ou comarca, nos termos a definir no aviso de abertura do concurso.
+3 - Os candidatos podem ser contratados para mais de um gabinete médico-legal e forense ou comarca, nos termos a definir na respetiva peça do procedimento para a formação do contrato de prestação de serviços.
 
-4 - Os contratos são celebrados entre os médicos e o Instituto, podendo este contratar médicos directamente sempre que se verifique a impossibilidade de celebrar contrato com os médicos constantes das listas referidas no n.º 2 do artigo 28.º ou venham a ficar vagos lugares previamente ocupados.
+4 - Sem prejuízo do disposto nos números anteriores, pode ser determinada, sempre que se mostre necessária, a contratação de médicos ou outros técnicos para, designadamente, a prática de atos médicos isolados, preenchimento de lugares não ocupados ou para substituição em caso de cessação de contratos.
 
-5 - O Instituto envia a cada tribunal das comarcas não compreendidas na área de actuação das delegações e dos gabinetes médico-legais em funcionamento a lista nominativa dos médicos contratados para exercerem funções na respectiva área, assim como as alterações que lhe sejam introduzidas.
+5 - O INMLCF, I. P., envia a cada tribunal das comarcas não compreendidas na área de atuação das delegações e dos gabinetes médico-legais e forenses, a lista nominativa dos médicos contratados para exercerem funções na respetiva área, assim como as alterações que lhe sejam introduzidas.
 
 6 - Os contratos podem ser rescindidos a todo o tempo pelo Instituto.
 
-7 - Os médicos podem denunciar os seus contratos, desde que o façam com a antecedência mínima de 90 dias, sob pena de incorrerem em responsabilidade civil pelos danos causados.
+7 - O incumprimento das obrigações contratuais legitima a resolução contratual e a consequente indemnização nos termos gerais da responsabilidade civil.
 
-8 - Aos médicos contratados pelo Instituto para o exercício de funções periciais são vedadas, no âmbito da actividade pericial do tribunal ou tribunais da comarca da área de actuação do serviço médico-legal relativo ao contrato, nesses tribunais, outras intervenções periciais, nomeadamente como peritos representantes de seguradoras ou de sinistrados.
+8 - Aos médicos contratados pelo INMLCF, I. P., são vedadas, no âmbito da atividade pericial do tribunal ou tribunais da comarca da área de atuação do serviço médico-legal e forense relativo ao contrato, nesses tribunais, outras intervenções periciais, nomeadamente como peritos representantes de seguradoras ou de sinistrados.
 
-9 - Excepcionalmente, pode o conselho directivo do Instituto autorizar o afastamento do impedimento referido no número anterior, em casos devidamente fundamentados.
+9 - (Revogado.)
+
+10 - O disposto nos números anteriores aplica-se, com as devidas adaptações, à contratação de médicos dentistas para a realização de perícias de medicina dentária forense.
+
+11 - Os médicos da carreira médica de medicina legal pertencentes ao mapa de pessoal do INMLCF, I. P., mesmo que se encontrem em regime de dedicação exclusiva, e os médicos internos de formação especializada em medicina legal podem, além da sua produção normal, exercer funções periciais adicionais no INMLCF, I. P., em regime de contratualização interna, regulado por portaria dos membros do Governo responsáveis pelas áreas das finanças, da justiça e da Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21

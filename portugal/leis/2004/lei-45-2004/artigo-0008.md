@@ -1,15 +1,17 @@
 ###### Artigo 8.º — Custo dos exames e perícias
 
-1 - Pela realização dos exames e perícias requisitados aos serviços do Instituto ou por este deferidas às entidades indicadas nos n.os 2 e 5 do artigo 2.º são pagas ao Instituto as quantias estabelecidas em tabela aprovada por portaria do Ministro da Justiça.
+1 - Pela realização dos exames e perícias requisitados aos serviços do INMLCF, I. P., ou por este deferidas às entidades indicadas nos n.os 2 e 5 do artigo 2.º são pagas ao INMLCF, I. P., as quantias previstas na Portaria n.º 175/2011, de 28 de abril.
 
-2 - As quantias devidas pelos exames e perícias médico-legais realizados por médicos contratados para o exercício de funções periciais nas comarcas não compreendidas na área de actuação das delegações ou dos gabinetes médico-legais em funcionamento são-lhes pagas directamente pelo tribunal que os requisitou, de acordo com a tabela aprovada por portaria do Ministro da Justiça.
+2 - As quantias devidas pelos exames e perícias realizados por médicos contratados para o exercício de funções periciais, nas comarcas não compreendidas na área de atuação das delegações ou dos gabinetes médico-legais e forenses em funcionamento, são-lhes pagas diretamente pelo tribunal que os requisitou, de acordo com o previsto na Portaria n.º 685/2005, de 18 de agosto.
 
-3 - Os exames e perícias realizados nos estabelecimentos previstos no n.º 4 do artigo 2.º são pagos directamente a estes pelos tribunais de acordo com os valores fixados por portaria do Ministro da Justiça ou com as tabelas em vigor no Serviço Nacional de Saúde, consoante se trate de exames periciais clínicos, de exames laboratoriais, imagiológicos ou outros complementares de diagnóstico.
+3 - Os exames e perícias realizados nos estabelecimentos referidos no n.º 4 do artigo 2.º são pagos diretamente a estes pelos tribunais de acordo com os valores fixados na Portaria n.º 175/2011, de 28 de abril, ou com as tabelas em vigor no Serviço Nacional de Saúde, consoante se trate de exames periciais clínicos, de exames laboratoriais, imagiológicos ou outros exames complementares de diagnóstico.
 
-4 - Nos casos previstos no número anterior, poderá uma parte da quantia paga pelos tribunais ao serviço de saúde reverter, até um máximo de 50%, para os médicos ou técnicos que os tenham efectuado.
+4 - Nos casos previstos no número anterior, a quantia paga pelos tribunais ao serviço de saúde reverte, até um máximo de 50 %, para os médicos ou outros técnicos que tenham efetuado os exames ou perícias.
 
 5 - As quantias a que se referem os números anteriores são consideradas custas do processo.
 
-6 - O pagamento ao Instituto é liquidado, independentemente da cobrança das custas, pelo preparo para despesas que tiver sido efectuado pelo requerente dos exames periciais ou pelo Cofre Geral dos Tribunais, conforme for o caso.
+6 - O pagamento ao INMLCF, I. P., é liquidado, independentemente da cobrança das custas, pelo preparo para despesas que tiver sido efetuado pelo requerente dos exames periciais ou pelo IGFEJ, I. P., conforme o caso.
 
 7 - O disposto no presente artigo aplica-se ainda que haja lugar ao arquivamento do processo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21

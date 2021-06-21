@@ -30,8 +30,10 @@ b) Por determinação da autoridade judiciária competente.
 
 10 - Nas situações previstas nos números anteriores em que existam dados identificativos, compete, ainda, às autoridades policiais promover a comunicação do óbito às famílias.
 
-11 - As despesas inerentes às situações previstas nos números anteriores são satisfeitas pelo Cofre Geral dos Tribunais, através da sua delegação junto do tribunal territorialmente competente, e são consideradas custas do processo.
+11 - As despesas inerentes às situações previstas nos números anteriores são satisfeitas pelo IGFEJ, I. P., através da sua delegação junto do tribunal territorialmente competente, e são consideradas custas do processo.
 
-12 - As disposições previstas nos números anteriores aplicam-se, com as devidas adaptações, em todas as situações de morte de pessoas detidas em estabelecimentos prisionais, esquadras ou postos de autoridades policiais ou outras forças de segurança.
+12 - As disposições previstas nos números anteriores aplicam-se, com as devidas adaptações, em todas as situações de morte de pessoas detidas em estabelecimentos prisionais, esquadras ou postos de autoridades policiais ou outras forças de segurança, e ainda em centros educativos ou em outros estabelecimentos protocolados.
 
 13 - Os cadáveres que derem entrada nos serviços médico-legais devem ser sujeitos a um exame pericial do hábito externo, cujo resultado será comunicado por escrito no mais curto prazo à autoridade judiciária competente, tendo em vista o estipulado no n.º 1 do artigo 18.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-08-19 | Lei n.º 45/2004 |
+| 2021-06-21 | Decreto-Lei n.º 53/2021 |

@@ -4,6 +4,8 @@
 
 2 - Qualquer pessoa devidamente notificada ou convocada pelo director de delegação do Instituto ou pelo coordenador de gabinete médico-legal para a realização de uma perícia deve comparecer no dia, hora e local designados, sendo a falta comunicada, para os devidos efeitos, à autoridade judiciária competente.
 
-3 - O examinado pode, nos termos do disposto no artigo 155.º do Código de Processo Penal, com as necessárias adaptações, fazer-se acompanhar por pessoa da sua confiança para a realização do exame pericial.
+3 - (Revogado.)
 
 4 - A autoridade judiciária competente pode assistir à realização dos exames periciais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53/2021 - Diário da República n.º 115/2021, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2021-165228577), em vigor a partir de 2021-06-21

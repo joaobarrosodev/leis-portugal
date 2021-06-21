@@ -32,7 +32,9 @@
 
 #### Secção I — Perícias médico-legais urgentes
 
-[Artigo 13.º — Realização de perícias urgentes](artigo-0013.md)
+[Artigo 13.º — Realização de perícias urgentes e autópsias em dias não úteis](artigo-0013.md)
+
+[Artigo 13.º-A — Equipa médico-legal de intervenção em catástrofes](artigo-0013-a.md)
 
 #### Secção II — Exames e perícias no âmbito da tanatologia forense
 
@@ -76,7 +78,7 @@
 
 [Artigo 28.º — Médicos a contratar para o exercício de funções periciais](artigo-0028.md)
 
-[Artigo 29.º — Regime dos contratos](artigo-0029.md)
+[Artigo 29.º — Regime do exercício de funções periciais](artigo-0029.md)
 
 #### Secção VIII — Disposições finais e transitórias
 
@@ -89,3 +91,5 @@
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
