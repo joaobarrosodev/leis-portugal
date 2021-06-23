@@ -35,3 +35,5 @@ p) Assegurar a comunicação da informação ao CID;
 q) Executar as demais tarefas que lhe sejam superiormente determinadas.
 
 2 - O SPCF é dirigido por um director, equiparado, para todos os efeitos legais, a director de serviços, cargo de direcção intermédia do 1.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23

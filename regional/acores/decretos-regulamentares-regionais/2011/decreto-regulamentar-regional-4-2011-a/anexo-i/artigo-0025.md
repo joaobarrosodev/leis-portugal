@@ -47,3 +47,5 @@ v) Articular com a DRCTC o estudo e a implementação de sistemas informáticos 
 x) Executar as demais tarefas que lhe sejam atribuídas por lei ou superiormente determinadas.
 
 2 - O CID é dirigido por um coordenador, designado nos termos do artigo 7.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de Maio, republicado pelo Decreto Legislativo Regional n.º 17/2009/A, de 14 de Outubro.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23

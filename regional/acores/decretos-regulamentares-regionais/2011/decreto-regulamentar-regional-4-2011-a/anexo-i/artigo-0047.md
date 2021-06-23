@@ -29,3 +29,5 @@ m) Executar as demais tarefas que lhe sejam superiormente determinadas.
 2 - A DAF é dirigida por um chefe de divisão, cargo de direcção intermédia do 2.º grau.
 
 3 - A DAF compreende a Secção Administrativa e Financeira (SAF).
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23

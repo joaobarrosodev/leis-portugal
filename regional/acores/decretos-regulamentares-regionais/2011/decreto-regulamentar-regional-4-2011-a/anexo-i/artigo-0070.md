@@ -13,3 +13,5 @@
 6 - As Secções Administrativas e Financeiras, para além de assegurarem o atendimento e expediente geral das delegações de ilha, exercem localmente as competências previstas nas alíneas a), b), c), d) e e) do n.º 1 do artigo 22.º e b), c), d), e) e f) do n.º 1 do artigo 29.º, sendo cada qual dirigida por um coordenador técnico.
 
 7 - As Secções Administrativas e Financeiras das Delegações das Ilhas Terceira e do Faial exercem, ainda, as competências previstas nas alíneas d), e), f), g), h), i), j), l) e m) do n.º 1 do artigo 14.º, sem prejuízo de as mesmas poderem ser avocadas, a todo o tempo, pelo director do SAJNP.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23

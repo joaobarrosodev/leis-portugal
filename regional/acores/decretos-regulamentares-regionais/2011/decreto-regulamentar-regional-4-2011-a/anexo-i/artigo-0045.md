@@ -37,3 +37,5 @@ q) Coordenar a aquisição, aluguer, utilização e manutenção das máquinas, 
 2 - A DRETT é dirigida por um director regional, cargo de direcção superior do 1.º grau.
 
 3 - O director regional dos Equipamentos e Transportes Terrestres tem competência delegada para outorgar, em nome da Região Autónoma dos Açores, em todos os contratos que respeitem ao serviço em causa, podendo ser substituído no exercício dessa competência delegada, nas suas ausências e impedimentos, pelo seu substituto legal ou por qualquer outro director regional da SRCTE para o efeito designado por despacho do Secretário Regional.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23

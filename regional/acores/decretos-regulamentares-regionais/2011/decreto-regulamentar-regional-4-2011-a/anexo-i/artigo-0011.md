@@ -43,3 +43,5 @@ o) Um representante da Associação de Municípios da Região Autónoma dos Aço
 7 - Os membros do CROP referidos no número anterior têm ainda direito a uma senha de presença, por cada dia de trabalho, de valor correspondente à ajuda de custo diária fixada para os trabalhadores que exercem funções públicas com remunerações base superiores ao valor do nível remuneratório 18 da tabela remuneratória única.
 
 8 - As despesas referidas nos n.os 6 e 7 são suportadas pela DRETT.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 10/2021/A - Diário da República n.º 119/2021, Série I de 2021-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-165605188), em vigor a partir de 2021-06-23
