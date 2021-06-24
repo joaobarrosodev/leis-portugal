@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-23 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1825 |
 | 2021-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2020/2210 e mais 1 ato |
 | 2021-05-13 | REGULAMENTO DE EXECUÇÃO (UE) 2021/759 |
+| 2021-06-24 | M7 |
