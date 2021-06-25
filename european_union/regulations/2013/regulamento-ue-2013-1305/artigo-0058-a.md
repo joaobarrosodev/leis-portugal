@@ -1,8 +1,8 @@
 ###### Artigo 58.º-A — Recursos para a recuperação do setor agrícola e das zonas rurais da União
 
-1. O artigo 1.º, n.º 2, alínea g), do Regulamento (UE) 2020/2094 do Conselho [Regulamento IRUE] ([^15^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0015)) é executado em conformidade com o presente artigo através de medidas elegíveis ao abrigo do FEADER e destinadas as fazer face ao impacto da crise de COVID-19, com um montante de 8 070 486 840 EUR, a preços correntes, do montante referido no artigo 2.º, n.º 2, alínea a), subalínea vi), do referido regulamento, sob reserva do seu artigo 3.º, n.^os^ 3, 4 e 8.
+1. O artigo 1.º, n.º 2, alínea g), do Regulamento (UE) 2020/2094 do Conselho [Regulamento IRUE] ([^15^](http://publications.europa.eu/resource/cellar/ede527c5-de75-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0015)) é executado em conformidade com o presente artigo através de medidas elegíveis ao abrigo do FEADER e destinadas as fazer face ao impacto da crise de COVID-19, com um montante de 8 070 486 840 EUR, a preços correntes, do montante referido no artigo 2.º, n.º 2, alínea a), subalínea vi), do referido regulamento, sob reserva do seu artigo 3.º, n.^os^ 3, 4 e 8.
 
-Esse montante de 8 070 486 840 EUR, a preços correntes, constitui uma receita afetada externa nos termos do artigo 21.º, n.º 5, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/8c98241f-6572-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0016)).
+Esse montante de 8 070 486 840 EUR, a preços correntes, constitui uma receita afetada externa nos termos do artigo 21.º, n.º 5, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/ede527c5-de75-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0016)).
 
 O montante é disponibilizado a título de recursos adicionais para autorizações orçamentais ao abrigo do FEADER para os anos de 2021 e 2022, para além dos recursos totais previstos no artigo 58.º do presente regulamento, do seguinte modo:
 
