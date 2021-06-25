@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-06-09 | Resolução do Conselho de Ministros n.º 74-A/2021 |
 | 2021-06-18 | Resolução do Conselho de Ministros n.º 76-A/2021 |
+| 2021-06-25 | Resolução do Conselho de Ministros n.º 77-A/2021 |

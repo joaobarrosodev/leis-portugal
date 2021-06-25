@@ -6,25 +6,65 @@
 
 3 - O disposto na secção II do capítulo III é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como «Municípios de risco elevado»:
 
+a) Alcochete;
+
+b) Almada;
+
+c) Amadora;
+
+d) Arruda dos Vinhos;
+
+e) Barreiro;
+
+f) Braga;
+
+g) Cascais;
+
+h) Grândola;
+
+i) Lagos;
+
+j) Loulé;
+
+k) Loures;
+
+l) Mafra;
+
+m) Moita;
+
+n) Montijo;
+
+o) Odemira;
+
+p) Odivelas;
+
+q) Oeiras;
+
+r) Palmela;
+
+s) Sardoal;
+
+t) Seixal;
+
+u) Setúbal;
+
+v) Sines;
+
+w) Sintra;
+
+x) Sobral de Monte Agraço;
+
+y) Vila Franca de Xira.
+
+4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
+
 a) Albufeira;
 
-b) Arruda dos Vinhos;
+b) Lisboa;
 
-c) Braga;
+c) Sesimbra.
 
-d) Cascais;
-
-e) Lisboa;
-
-f) Loulé;
-
-g) Odemira;
-
-h) Sertã;
-
-i) Sintra.
-
-4 - O disposto na secção iii do capítulo iii é especialmente aplicável ao município de Sesimbra, o qual, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, é qualificado, para efeitos do presente regime, como «Municípios de risco muito elevado».
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 77-A/2021 - Diário da República n.º 121/2021, 1º Suplemento, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-a-2021-165797150), em vigor a partir de 2021-06-25
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
 
