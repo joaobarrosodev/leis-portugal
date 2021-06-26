@@ -32,6 +32,10 @@ n) Apoiar projetos de divulgação, de forma apelativa e criativa, do conhecimen
 
 o) Aumentar a taxa de cobertura da educação pré-escolar;
 
-p) Desenvolver ações de inovação social para experimentação e teste de novas respostas para os principais desafios do sistema, nomeadamente o abandono escolar precoce e o insucesso escolar.
+p) Desenvolver ações de inovação social para experimentação e teste de novas respostas para os principais desafios do sistema, nomeadamente o abandono escolar precoce e o insucesso escolar;
+
+q) Promover a transição digital das escolas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128), em vigor a partir de 2021-06-30, produz efeitos a partir de 2021-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2019 - Diário da República n.º 99/2019, Série I de 2019-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531), em vigor a partir de 2019-05-24

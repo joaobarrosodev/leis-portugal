@@ -22,4 +22,8 @@ g) Percentagem de alunos que estão empregados ou que prosseguiram estudos nos 6
 
 4 - O grau de cumprimento e de incumprimento dos resultados contratados, decorrentes do disposto nos números anteriores, para além de ponderado no âmbito do processo de seleção das operações é tido em consideração para efeitos de redução ou revogação do financiamento, bem como no processo de avaliação de candidaturas subsequentes do mesmo beneficiário.
 
+5 - Sempre que exista mais do que uma meta contratualizada, o grau de cumprimento dessas metas por operação é apurado através da média simples dos níveis de cumprimento verificados nos indicadores em causa face às metas contratualizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128), em vigor a partir de 2021-06-30, produz efeitos a partir de 2015-03-02
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2019 - Diário da República n.º 99/2019, Série I de 2019-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531), em vigor a partir de 2019-05-24

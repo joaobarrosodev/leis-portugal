@@ -24,7 +24,7 @@ g) Despesas com aquisição de bens e serviços técnicos especializados;
 
 h) Encargos com publicação, divulgação e disseminação de resultados e boas práticas;
 
-i) Aquisição de equipamentos na área das Tecnologias de Informação e Comunicação, desde que enquadrado em objetivos pedagógicos e educacionais, referentes a novos cursos ou a novas metodologias;
+i) Aquisição de equipamentos na área das Tecnologias de Informação e Comunicação, desde que enquadrado em objetivos pedagógicos e educacionais, referentes a novos cursos ou a novas metodologia e complementares aos apoiados ao abrigo da alínea m) do n.º 1 do artigo 30.º do presente regulamento;
 
 j) Encargos com a contratação de animadores culturais.
 
@@ -93,6 +93,10 @@ d) Encargos com aquisição de produtos e tecnologias de apoio à aprendizagem p
 11 - (Revogado.)
 
 12 - No âmbito das ações previstas na alínea i) do n.º 1 do artigo 30.º são elegíveis, com as necessárias adaptações, em função da natureza transnacional dos projetos, as despesas previstas no n.º 8 do presente artigo.
+
+13 - No âmbito das ações previstas na alínea m) do n.º 1 do artigo 30.º são elegíveis os encargos com a aquisição e disponibilização às escolas de equipamentos de suporte à digitalização da educação, nomeadamente computadores, com a respetiva conectividade e o software necessário à utilização em contexto educativo, seja em casa, seja na escola.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128), em vigor a partir de 2021-06-30, produz efeitos a partir de 2021-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2019 - Diário da República n.º 99/2019, Série I de 2019-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531), em vigor a partir de 2019-05-24, produz efeitos a partir de 2015-03-03
 

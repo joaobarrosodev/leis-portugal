@@ -12,6 +12,8 @@ d) (Revogada.)
 
 e) As linhas de crédito para estudantes do ensino superior, em frequência de Cursos Técnicos Superiores Profissionais, licenciatura, mestrado e de doutoramento.
 
+f) Skills 4 pós-COVID - Competências para o futuro no Ensino Superior.
+
 2 - São elegíveis no âmbito dos programas operacionais regionais do continente das regiões menos desenvolvidas as seguintes ações, cuja legislação de referência se encontra acessível no Portal do Portugal 2020:
 
 a) As bolsas de mobilidade instituídas pelo Programa +Superior;
@@ -25,6 +27,8 @@ c) Os apoios a Programas de Doutoramento, através do financiamento de Bolsas de
 4 - Os programas doutorais representam pelo menos metade da formação avançada financiada.
 
 5 - Adicionalmente, do montante de formação avançada doutoral e pós-doutoral, pelo menos dois terços são alinhados com as estratégias nacional e regionais RIS3 ou com outras prioridades políticas nacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128), em vigor a partir de 2021-06-30, produz efeitos a partir de 2021-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2019 - Diário da República n.º 99/2019, Série I de 2019-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531), em vigor a partir de 2019-05-24, produz efeitos a partir de 2015-03-03
 
