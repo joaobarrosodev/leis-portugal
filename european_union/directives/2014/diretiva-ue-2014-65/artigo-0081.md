@@ -6,9 +6,11 @@ As autoridades competentes que, ao abrigo da presente diretiva ou do Regulamento
 
 2. As autoridades competentes que tenham sido designadas como pontos de contacto nos termos do artigo 79.º, n.º 1, podem transmitir as informações recebidas nos termos do n.º 1 do presente artigo e dos artigos 77.º e 88.º às autoridades a que se refere o artigo 67.º, n.º 1. Não devem transmitir essas informações a outros organismos ou pessoas singulares ou coletivas sem o acordo expresso das autoridades competentes que divulgaram essas informações e exclusivamente para os fins para os quais essas autoridades tiverem dado o seu acordo, exceto em circunstâncias devidamente justificadas. Neste último caso, o ponto de contacto informa imediatamente o ponto de contacto que enviou as informações.
 
-3. As autoridades a que se refere o artigo 71.º, bem como os outros organismos ou pessoas singulares ou coletivas que recebam informações confidenciais nos termos do n.º 1 do presente artigo ou dos artigos 77.º e 88.º, apenas podem utilizá-las no exercício das suas atribuições, designadamente:
+3.
 
-a) Para verificar se as condições que regem o acesso à atividade das empresas de investimento se encontram preenchidas e para facilitar o controlo, numa base individual ou consolidada, das condições de exercício dessa atividade, em especial no que diz respeito aos requisitos de adequação de fundos próprios impostos pela Diretiva 2013/36/UE, aos procedimentos administrativos e contabilísticos e aos mecanismos de controlo interno;
+As autoridades a que se refere o artigo 71.º, bem como os outros organismos ou pessoas singulares ou coletivas que recebam informações confidenciais nos termos do n.º 1 do presente artigo ou dos artigos 77.º e 88.º, apenas podem utilizá-las no exercício das suas atribuições, designadamente:
+
+a) Para verificar se as condições que regem o acesso à atividade das empresas de investimento se encontram preenchidas e para facilitar o controlo das condições de exercício dessa atividade, dos procedimentos administrativos e contabilísticos e dos mecanismos de controlo interno;
 
 b) Para controlar o funcionamento adequado das plataformas de negociação;
 

@@ -1,0 +1,3 @@
+###### Artigo 95.º‐A — Disposição transitória sobre a autorização das instituições de crédito a que se refere o artigo 4.º, n.º 1, ponto 1, alínea b), do Regulamento (UE) n.º 575/2013
+
+As autoridades competentes informam a autoridade competente a que se refere o artigo 8.º da Diretiva 2013/36/UE se os ativos totais previstos de uma empresa que tenha solicitado autorização nos termos do título II da presente diretiva antes de 25 de dezembro de 2019, a fim de exercer as atividades a que se refere o anexo I, secção A, pontos 3 e 6), forem iguais ou superiores a 30 mil milhões de EUR e notificam o requerente desse facto.

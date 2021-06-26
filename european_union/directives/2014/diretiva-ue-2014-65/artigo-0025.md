@@ -12,7 +12,9 @@ Sempre que, com base nas informações recebidas ao abrigo do primeiro parágraf
 
 No caso de os clientes ou clientes potenciais não fornecerem as informações a que se refere o primeiro parágrafo, ou não fornecerem informações suficientes, sobre os seus conhecimentos e experiência, a empresa de investimento deve avisá-los de que não pode determinar se o produto ou serviço de investimento considerado lhes é adequado. Esse aviso pode ser feito em formato normalizado.
 
-4. Os Estados-Membros autorizam as empresas de investimento, quando prestam serviços de investimento que consistam exclusivamente na execução de ordens do cliente ou na sua receção e transmissão, com ou sem serviços auxiliares, com exceção da concessão de crédito ou de empréstimos tal como especificado no Anexo I, secção B, ponto 1, que não abranjam os atuais limites de crédito dos empréstimos, contas à ordem e descobertos dos clientes, a prestar esses serviços de investimento aos seus clientes sem necessidade de obter as informações ou efetuar a determinação a que se refere o n.º 3, sempre que estejam preenchidas as seguintes condições:
+4.
+
+Os Estados-Membros autorizam as empresas de investimento, quando prestam serviços de investimento que consistam exclusivamente na execução de ordens do cliente ou na sua receção e transmissão, com ou sem serviços auxiliares, com exceção da concessão de crédito ou de empréstimos tal como especificado no Anexo I, secção B, ponto 1, que não abranjam os atuais limites de crédito dos empréstimos, contas à ordem e descobertos dos clientes, a prestar esses serviços de investimento aos seus clientes sem necessidade de obter as informações ou efetuar a determinação a que se refere o n.º 3, sempre que estejam preenchidas as seguintes condições:
 
 a) Os serviços referem-se a qualquer dos seguintes instrumentos financeiros:
 
@@ -56,9 +58,11 @@ b) A empresa de investimento ter dado ao cliente a possibilidade de atrasar a tr
 
 Caso uma empresa de investimento preste serviços de gestão de carteiras ou tenha informado o cliente de que realizará uma avaliação periódica da adequação, o relatório periódico deve conter uma declaração atualizada sobre o modo como o investimento corresponde às preferências, aos objetivos e a outras características do cliente não profissional.
 
-7. Se um contrato de crédito para imóveis de habitação, que está sujeito às disposições relativas à avaliação de solvabilidade dos consumidores prevista na Diretiva 2014/17/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/2537791e-62b0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0008)), tiver como condição prévia o fornecimento ao consumidor em causa de um serviço de investimento relacionado com uma obrigação hipotecária emitida especificamente para garantir o financiamento do contrato de crédito para imóveis de habitação e com os mesmos prazos que este, por forma a que o empréstimo possa ser pago, refinanciado ou resgatado, esse serviço não está sujeito às obrigações estabelecidas no presente artigo.
+7. Se um contrato de crédito para imóveis de habitação, que está sujeito às disposições relativas à avaliação de solvabilidade dos consumidores prevista na Diretiva 2014/17/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0767b5eb-f46a-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0010)), tiver como condição prévia o fornecimento ao consumidor em causa de um serviço de investimento relacionado com uma obrigação hipotecária emitida especificamente para garantir o financiamento do contrato de crédito para imóveis de habitação e com os mesmos prazos que este, por forma a que o empréstimo possa ser pago, refinanciado ou resgatado, esse serviço não está sujeito às obrigações estabelecidas no presente artigo.
 
-8. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, para garantir que as empresas de investimento respeitam os princípios enunciados nos n.^os^ 2 a 6 do presente artigo ao prestarem serviços de investimento ou auxiliares aos seus clientes, incluindo as informações a obter quando avaliarem a adequação dos serviços ou dos instrumentos financeiros para os clientes, os critérios para avaliação dos instrumentos financeiros não complexos para efeitos do n.º 4, alínea a), subalínea vi), do presente artigo o teor e o formato dos registos e acordos de prestação de serviços aos clientes e de fornecimento de relatórios periódicos aos clientes sobre os serviços prestados. Esses atos delegados devem ter em conta:
+8.
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, para garantir que as empresas de investimento respeitam os princípios enunciados nos n.^os^ 2 a 6 do presente artigo ao prestarem serviços de investimento ou auxiliares aos seus clientes, incluindo as informações a obter quando avaliarem a adequação dos serviços ou dos instrumentos financeiros para os clientes, os critérios para avaliação dos instrumentos financeiros não complexos para efeitos do n.º 4, alínea a), subalínea vi), do presente artigo o teor e o formato dos registos e acordos de prestação de serviços aos clientes e de fornecimento de relatórios periódicos aos clientes sobre os serviços prestados. Esses atos delegados devem ter em conta:
 
 a) A natureza do serviço ou serviços oferecidos ou prestados ao cliente ou cliente potencial, tendo em conta o tipo, objeto, volume e frequência das transações;
 
@@ -68,7 +72,9 @@ c) A natureza profissional ou não profissional do cliente ou cliente potencial 
 
 9. A ESMA adota até 3 de janeiro de 2016 orientações em que sejam especificados os critérios para a avaliação de conhecimentos e competências exigidos ao abrigo do n.º 1.
 
-10. A ESMA elabora até 3 de janeiro de 2016, e atualiza periodicamente, orientações para a avaliação de:
+10.
+
+A ESMA elabora até 3 de janeiro de 2016, e atualiza periodicamente, orientações para a avaliação de:
 
 a) Instrumentos financeiros que incluam uma estrutura que torna difícil para o cliente compreender os riscos envolvidos nos termos do n.º 4, alínea a), subalíneas ii) e iii);
 

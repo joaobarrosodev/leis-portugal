@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Isenções
 
-1. A presente diretiva não se aplica:
+1.
+
+A presente diretiva não se aplica:
 
 a) Às empresas de seguros nem às empresas que exercem as atividades de resseguro e de retrocessão referidas na Diretiva 2009/138/CE quando exerçam as atividades referidas na mesma diretiva;
 
@@ -48,7 +50,7 @@ m) Aos *agenti di cambio* cujas atividades e funções são reguladas pelo artig
 
 n) Aos operadores de redes de transporte definidos no artigo 2.º, ponto 4, da Diretiva 2009/72/CE ou no artigo 2.º, ponto 4, da Diretiva 2009/73/CE, quando realizam as suas tarefas ao abrigo dessas diretivas, ao abrigo do Regulamento (CE) n.º 714/2009, ao abrigo do Regulamento (CE) n.º 715/2009 ou ao abrigo de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, a pessoas que atuem como prestadores de serviços em seu nome para desempenharem as suas funções ao abrigo desses atos legislativos ou de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, e a qualquer operador ou administrador de um mecanismo de ajustamento dos fluxos de energia ou uma rede ou sistema de oleodutos para manter o equilíbrio entre a oferta e a procura de energia no desempenho dessas tarefas.
 
-o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2537791e-62b0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0001)).
+o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0767b5eb-f46a-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0001)).
 
 2. Os direitos conferidos pela presente diretiva não se aplicam à prestação de serviços, na qualidade de contraparte, no âmbito de transações efetuadas por organismos públicos que negoceiam dívida pública ou por membros do SEBC no exercício das suas funções, tal como previstas pelo TFUE e pelo Protocolo n.º 4 sobre os Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, ou que exercem funções equivalentes ao abrigo de disposições nacionais.
 

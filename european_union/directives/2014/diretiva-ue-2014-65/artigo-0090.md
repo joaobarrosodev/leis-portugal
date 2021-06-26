@@ -1,6 +1,8 @@
 ###### Artigo 90.º — Relatórios e revisão
 
-1. Antes de [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de março de 2020**◄**, e após consulta à ESMA, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre:
+1.
+
+Antes de [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de março de 2020**◄**, e após consulta à ESMA, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre:
 
 a) O funcionamento dos OTF, incluindo especificamente a realização de transações simultâneas por conta própria, tendo em conta a experiência em matéria de supervisão adquirida pelas autoridades competentes, o número de OTF autorizados na União e a sua quota de mercado, nomeadamente, a análise da necessidade de eventuais ajustamentos à definição de OTF e da continuidade da adequação da gama de instrumentos financeiros abrangidos pela categoria do OTF;
 
@@ -26,9 +28,11 @@ a) Disponibilidade e atualidade das informações pós-negociação, num formato
 
 b) Disponibilidade e atualidade das informações pós-negociação, totais ou parciais, que sejam de alta qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e em condições comerciais razoáveis.
 
-Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o processo após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/2537791e-62b0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0012)).
+Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o processo após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/0767b5eb-f46a-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0014)).
 
-3. Caso seja iniciado o procedimento referido no n.º 2, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, que alterem os artigos 59.º a 65.º e o Anexo I, secção D, da presente diretiva e o artigo 2.º, n.º 1, ponto 19, do Regulamento (UE) n.º 600/2014, especificando medidas destinadas a:
+3.
+
+Caso seja iniciado o procedimento referido no n.º 2, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, que alterem os artigos 59.º a 65.º e o Anexo I, secção D, da presente diretiva e o artigo 2.º, n.º 1, ponto 19, do Regulamento (UE) n.º 600/2014, especificando medidas destinadas a:
 
 a) Prever a duração do contrato relativo à entidade comercial que explore um sistema de prestação de informações consolidadas e o processo e as condições para a renovação do contrato e o lançamento do novo contrato público;
 
