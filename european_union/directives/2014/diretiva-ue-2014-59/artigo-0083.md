@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros asseguram que, logo que seja razoavelmente possível após a adoção de medidas de resolução, as autoridades de resolução cumpram os requisitos previstos nos n.^os^ 2, 3 e 4.
 
-2. As autoridades de resolução notificam a instituição objeto de resolução e as seguintes autoridades, caso sejam diferentes:
+2.
+
+As autoridades de resolução notificam a instituição objeto de resolução e as seguintes autoridades, caso sejam diferentes:
 
 a) A autoridade competente para a instituição objeto de resolução;
 
@@ -28,7 +30,9 @@ k) Caso a instituição objeto de resolução seja uma instituição na aceção
 
 3. As notificações ao abrigo do n.º 2 incluem uma cópia das decisões ou instrumentos pelos quais são exercidos os poderes relevantes e indicam a data a partir da qual a medida ou as medidas de resolução produzem efeitos.
 
-4. As autoridades de resolução publicam ou garantem a publicação de uma cópia da decisão ou do instrumento pelo qual são tomadas as medidas de resolução ou de um aviso que resuma os efeitos das medidas de resolução e, em particular, os efeitos para os clientes de retalho e, se for caso disso, os termos e o período da suspensão ou restrição previstos nos artigos 69.º, 70.º e 71.º, pelos seguintes meios:
+4.
+
+As autoridades de resolução publicam ou garantem a publicação de uma cópia da decisão ou do instrumento pelo qual são tomadas as medidas de resolução ou de um aviso que resuma os efeitos das medidas de resolução e, em particular, os efeitos para os clientes de retalho e, se for caso disso, os termos e o período da suspensão ou restrição previstos nos artigos 69.º, 70.º e 71.º, pelos seguintes meios:
 
 a) No seu sítio Web oficial;
 
@@ -36,6 +40,6 @@ b) No sítio Web da autoridade competente, se for diferente da autoridade de res
 
 c) No sítio Web da instituição objeto de resolução;
 
-d) Caso as ações, outros instrumentos de propriedade ou instrumentos de dívida da instituição objeto de resolução se encontrem admitidos à negociação num mercado regulamentado, os meios utilizados para a divulgação das informações regulamentares relativas à instituição objeto de resolução nos termos do artigo 21.º, n.º 1, da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0012)).
+d) Caso as ações, outros instrumentos de propriedade ou instrumentos de dívida da instituição objeto de resolução se encontrem admitidos à negociação num mercado regulamentado, os meios utilizados para a divulgação das informações regulamentares relativas à instituição objeto de resolução nos termos do artigo 21.º, n.º 1, da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/327cd219-d374-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0014)).
 
 5. Se as ações, os instrumentos de propriedade ou os instrumentos de dívida não se encontrarem admitidos à negociação num mercado regulamentado, a autoridade de resolução deve assegurar que os documentos comprovativos dos instrumentos referidos no n.º 4 sejam enviados aos acionistas e aos credores da instituição objeto de resolução, conhecidos através dos registos ou das bases de dados da instituição objeto de resolução que estejam à disposição da autoridade de resolução.

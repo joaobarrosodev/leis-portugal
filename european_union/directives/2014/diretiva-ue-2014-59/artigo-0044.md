@@ -2,13 +2,15 @@
 
 1. Os Estados-Membros asseguram que o instrumento de recapitalização interna possa ser aplicado a todos os passivos de uma instituição ou de uma entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), que não estejam excluídos do âmbito de aplicação desse instrumento nos termos dos n.^os^ 2 ou 3 do presente artigo.
 
-2. As autoridades de resolução não exercem os seus poderes de redução ou de conversão em relação aos seguintes passivos, quer sejam regidos pelo direito de um Estado-Membro ou de um país terceiro:
+2.
+
+As autoridades de resolução não exercem os seus poderes de redução ou de conversão em relação aos seguintes passivos, quer sejam regidos pelo direito de um Estado-Membro ou de um país terceiro:
 
 a) Depósitos cobertos;
 
 b) Passivos garantidos, incluindo as obrigações cobertas e os passivos sob a forma de instrumentos financeiros utilizados para efeitos de cobertura de risco que fazem parte integrante da garantia global (*cover pool*) e que, segundo a legislação nacional, estão garantidos de uma forma similar às obrigações cobertas;
 
-c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0008)), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
+c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/327cd219-d374-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0010)), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
 
 d) Passivos decorrentes de uma relação fiduciária entre a instituição ou a entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), (na qualidade de agente fiduciário), e outra pessoa (na qualidade de beneficiário), desde que esse beneficiário esteja protegido ao abrigo do regime de insolvência aplicável ou do direito civil aplicável;
 
@@ -36,7 +38,9 @@ O primeiro parágrafo, alínea a), não impede que as autoridades de resolução
 
 Sem prejuízo das regras relativas aos grandes riscos previstas no Regulamento (UE) n.º 575/2013 e na Diretiva 2013/36/UE, os Estados-Membros asseguram que, a fim de garantir a resolubilidade das instituições e dos grupos, as autoridades de resolução limitem, nos termos do artigo 17.º, n.º 5, alínea b), da presente diretiva, a medida na qual as outras instituições detêm [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, com exceção dos passivos detidos por entidades que pertençam ao mesmo grupo.
 
-3. Em circunstâncias excecionais, caso seja aplicado o instrumento de recapitalização interna, a autoridade de resolução pode excluir total ou parcialmente determinados passivos da aplicação dos poderes de redução ou de conversão, se:
+3.
+
+Em circunstâncias excecionais, caso seja aplicado o instrumento de recapitalização interna, a autoridade de resolução pode excluir total ou parcialmente determinados passivos da aplicação dos poderes de redução ou de conversão, se:
 
 a) Não for possível aplicar o instrumento de recapitalização interna a esse passivo num prazo razoável, não obstante os esforços de boa-fé feitos pela autoridade de resolução;
 
@@ -50,19 +54,25 @@ As autoridades de resolução avaliam cuidadosamente se os passivos perante as i
 
 Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo ou uma classe de passivos incluídos no âmbito da recapitalização interna ao abrigo do presente número, o nível de redução ou de conversão aplicado a outros passivos incluídos no âmbito da recapitalização interna pode ser aumentado para ter em conta essas exclusões, desde que o nível de redução ou de conversão aplicado a outros passivos incluídos no âmbito da recapitalização interna cumpra o princípio estabelecido no artigo 34.º, n.º 1, alínea g).
 
-4. Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo ou uma classe de passivos incluídos no âmbito da recapitalização interna, ao abrigo do presente artigo, e as perdas que teriam sido suportadas por esses passivos não tenham sido completamente transferidas para outros credores, o mecanismo de financiamento da resolução pode fazer uma contribuição para a instituição objeto de resolução, com um ou ambos os seguintes objetivos:
+4.
+
+Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo ou uma classe de passivos incluídos no âmbito da recapitalização interna, ao abrigo do presente artigo, e as perdas que teriam sido suportadas por esses passivos não tenham sido completamente transferidas para outros credores, o mecanismo de financiamento da resolução pode fazer uma contribuição para a instituição objeto de resolução, com um ou ambos os seguintes objetivos:
 
 a) Cobrir as perdas que não tenham sido absorvidas pelos passivos incluídos no âmbito da recapitalização interna e restabelecer o valor patrimonial líquido da instituição objeto de resolução para zero, nos termos do artigo 46.º, n.º 1, alínea a);
 
 b) Adquirir ações ou outros instrumentos de propriedade ou de capital na instituição objeto de resolução, a fim de recapitalizar a instituição nos termos do artigo 46.º, n.º 1, alínea b).
 
-5. O mecanismo de financiamento da resolução só pode dar uma contribuição nos termos do n.º 4 se:
+5.
+
+O mecanismo de financiamento da resolução só pode dar uma contribuição nos termos do n.º 4 se:
 
 a) Os acionistas e os titulares de outros instrumentos de propriedade, bem como os titulares de instrumentos de capital relevantes e de outros [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, tiverem dado, mediante redução, conversão ou por qualquer outro meio, uma contribuição para a absorção das perdas e para a recapitalização de montante não inferior a 8 % do total dos passivos, incluindo os fundos próprios, da instituição objeto de resolução, determinado aquando da tomada de medidas de resolução nos termos da avaliação prevista no artigo 36.º; e
 
 b) A contribuição do mecanismo de financiamento da resolução não exceder 5 % do total dos passivos, incluindo os fundos próprios, da instituição objeto de resolução, determinado aquando da tomada de medidas de resolução nos termos da avaliação prevista no artigo 36.º.
 
-6. A contribuição do mecanismo de financiamento da resolução referida no n.º 4 pode ser financiada através:
+6.
+
+A contribuição do mecanismo de financiamento da resolução referida no n.º 4 pode ser financiada através:
 
 a) Do montante ao dispor desse mecanismo recebido através de contribuições prestadas por instituições e sucursais da União nos termos do artigo 100.º, n.º 6, e do artigo 103.º;
 
@@ -70,7 +80,9 @@ b) Do montante que pode ser cobrado através de contribuições *ex post* nos te
 
 c) Caso os montantes referidos nas alíneas a) e b) do presente número sejam insuficientes, dos montantes mobilizados através de fontes de financiamento alternativas, nos termos do artigo 105.º.
 
-7. Em circunstâncias extraordinárias, a autoridade de resolução pode procurar novos fundos provenientes de fontes de financiamento alternativas, depois de:
+7.
+
+Em circunstâncias extraordinárias, a autoridade de resolução pode procurar novos fundos provenientes de fontes de financiamento alternativas, depois de:
 
 a) O limite de 5 % especificado no n.º 5, alínea b), ter sido atingido; e
 
@@ -78,7 +90,9 @@ b) Todos os passivos não garantidos e não privilegiados, com exceção dos dep
 
 Em alternativa ou a título complementar, caso as condições previstas no primeiro parágrafo estejam preenchidas, o mecanismo de financiamento da resolução pode fazer uma contribuição proveniente dos recursos cobrados através de contribuições *ex ante* nos termos do artigo 100.º, n.º 6, e do artigo 103.º, que ainda não tenham sido utilizados.
 
-8. Em derrogação do n.º 5, alínea a), o mecanismo de financiamento da resolução pode também fazer uma contribuição, tal como referido no n.º 4, desde que:
+8.
+
+Em derrogação do n.º 5, alínea a), o mecanismo de financiamento da resolução pode também fazer uma contribuição, tal como referido no n.º 4, desde que:
 
 a) O montante da contribuição para a absorção de perdas e para a recapitalização a que se refere o n.º 5, alínea a), não seja inferior a 20 % dos ativos ponderados pelo risco da instituição em causa;
 
@@ -86,7 +100,9 @@ b) O mecanismo de financiamento da resolução do Estado-Membro em causa disponh
 
 c) O montante dos ativos da instituição em causa seja inferior a 900 mil milhões de EUR em base consolidada.
 
-9. Ao exercerem a faculdade de escolha prevista no n.º 3, as autoridades de resolução têm devidamente em conta:
+9.
+
+Ao exercerem a faculdade de escolha prevista no n.º 3, as autoridades de resolução têm devidamente em conta:
 
 a) O princípio de que as perdas devem ser suportadas em primeiro lugar pelos acionistas e em seguida, de um modo geral, pelos credores da instituição objeto de resolução, por ordem de preferência;
 

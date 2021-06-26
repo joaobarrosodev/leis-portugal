@@ -1,6 +1,8 @@
 ###### Artigo 45.º-B — Passivos elegíveis para as entidades de resolução
 
-1. Os passivos só são incluídos no montante de fundos próprios e passivos elegíveis das entidades de resolução se preencherem as condições referidas nos seguintes artigos do Regulamento (UE) n.º 575/2013:
+1.
+
+Os passivos só são incluídos no montante de fundos próprios e passivos elegíveis das entidades de resolução se preencherem as condições referidas nos seguintes artigos do Regulamento (UE) n.º 575/2013:
 
 a) Artigo 72.º-A;
 
@@ -10,7 +12,9 @@ c) Artigo 72.º-C.
 
 Em derrogação do primeiro parágrafo do presente número, nos casos em que a presente diretiva se refere aos requisitos do artigo 92.º-A ou do artigo 92.º-B do Regulamento (UE) n.º 575/2013, para efeitos desses artigos, os passivos elegíveis são constituídos pelos passivos elegíveis na aceção do artigo 72.º-K desse regulamento e determinados nos termos da parte II, título I, capítulo 5-A, desse regulamento.
 
-2. Os passivos decorrentes de instrumentos de dívida com derivados embutidos, tais como títulos estruturados, que preencham as condições estabelecidas no n.º 1, primeiro parágrafo, exceto no que respeita ao artigo 72.º-A, n.º 2, alínea l), do Regulamento (UE) n.º 575/2013, só são incluídos no montante de fundos próprios e passivos elegíveis se estiver preenchida uma das condições seguintes:
+2.
+
+Os passivos decorrentes de instrumentos de dívida com derivados embutidos, tais como títulos estruturados, que preencham as condições estabelecidas no n.º 1, primeiro parágrafo, exceto no que respeita ao artigo 72.º-A, n.º 2, alínea l), do Regulamento (UE) n.º 575/2013, só são incluídos no montante de fundos próprios e passivos elegíveis se estiver preenchida uma das condições seguintes:
 
 a) O montante de capital do passivo decorrente do instrumento de dívida é conhecido no momento da emissão, é fixo ou crescente e não é afetado pela característica de derivado embutido, e o montante total do passivo decorrente do instrumento de dívida, incluindo o derivado embutido, pode ser avaliado diariamente por referência a um mercado ativo de elevada liquidez para um instrumento equivalente sem risco de crédito, em conformidade com os artigos 104.º e 105.º do Regulamento (UE) n.º 575/2013; ou
 
@@ -20,7 +24,9 @@ Os instrumentos de dívida referidos no primeiro parágrafo, incluindo os respet
 
 Os passivos referidos no primeiro parágrafo só são incluídos no montante de fundos próprios e passivos elegíveis em relação à parte do passivo que corresponde ao montante de capital referido na alínea a) desse parágrafo, ou ao montante fixo ou crescente referido na alínea b) desse parágrafo.
 
-3. Caso existam passivos emitidos por uma filial estabelecida na União a favor de um acionista existente que não faça parte do mesmo grupo de resolução, e essa filial faça parte do mesmo grupo de resolução que a entidade de resolução, esses passivos são incluídos no montante de fundos próprios e passivos elegíveis dessa entidade de resolução, desde que estejam reunidas todas as seguintes condições:
+3.
+
+Caso existam passivos emitidos por uma filial estabelecida na União a favor de um acionista existente que não faça parte do mesmo grupo de resolução, e essa filial faça parte do mesmo grupo de resolução que a entidade de resolução, esses passivos são incluídos no montante de fundos próprios e passivos elegíveis dessa entidade de resolução, desde que estejam reunidas todas as seguintes condições:
 
 a) São emitidos em conformidade com o artigo 45.º-F, n.º 2, alínea a);
 
@@ -32,7 +38,11 @@ i) a soma dos passivos emitidos à entidade de resolução e por ela comprados d
 
 ii) do montante exigido em conformidade com o artigo 45.º-F, n.º 1.
 
-4. Sem prejuízo do requisito mínimo referido no artigo 45.º-C, n.º 5, ou no artigo 45.º-D, n.º 1, alínea a), as autoridades de resolução asseguram que uma parte do requisito referido no artigo 45.º-E correspondente a 8 % do total dos passivos, incluindo os fundos próprios, seja cumprida pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo. A autoridade de resolução pode permitir que um nível inferior a 8 % do total dos passivos, incluindo os fundos próprios, mas superior ao montante resultante da aplicação da fórmula (1 – X1/X2) x 8 % do total dos passivos, incluindo os fundos próprios, seja cumprido pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, desde que estejam reunidas todas as condições do artigo 72.º-B, n.º 3, do Regulamento (UE) n.º 575/2013, sendo que, à luz da redução possível nos termos do artigo 72.º-B, n.º 3, desse regulamento:
+4.
+
+Sem prejuízo do requisito mínimo referido no artigo 45.º-C, n.º 5, ou no artigo 45.º-D, n.º 1, alínea a), as autoridades de resolução asseguram que uma parte do requisito referido no artigo 45.º-E correspondente a 8 % do total dos passivos, incluindo os fundos próprios, seja cumprida pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo. A autoridade de resolução pode permitir que um nível inferior a 8 % do total dos passivos, incluindo os fundos próprios, mas superior ao montante resultante da aplicação da fórmula (1 – X1/X2) x 8 % do total dos passivos, incluindo os fundos próprios, seja cumprido pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, desde que estejam reunidas todas as condições do artigo 72.º-B, n.º 3, do Regulamento (UE) n.º 575/2013, sendo que, à luz da redução possível nos termos do artigo 72.º-B, n.º 3, desse regulamento:
+
+X1 = 3,5 % do montante total das posições em risco, calculado nos termos do artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013; e X2 = soma de 18 % do montante total das posições em risco, calculado nos termos do artigo 92.º, n.º 3, do Regulamento (UE) n.º 575/2013 e do montante do requisito combinado de reservas de fundos próprios.
 
 Para as entidades de resolução sujeitas ao artigo 45.º-C, n.º 5, caso a aplicação do primeiro parágrafo do presente número resulte num requisito superior a 27 % do montante total das posições em risco, para a entidade de resolução em causa, a autoridade de resolução limita a parte do requisito referido no artigo 45.º-E que deva ser cumprida com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, a um montante equivalente a 27 % do montante total das posições em risco, se a autoridade de resolução tiver avaliado que:
 
@@ -44,7 +54,9 @@ Ao proceder à avaliação referida no segundo parágrafo, a autoridade de resol
 
 O segundo parágrafo do presente número não se aplica às entidades de resolução sujeitas ao artigo 45.º-C, n.º 6.
 
-5. Para as entidades de resolução que não sejam G-SII nem estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, da presente diretiva, a autoridade de resolução pode decidir que uma parte do requisito a que se refere o artigo 45.º-E da presente diretiva, até ao valor mais elevado de entre o montante correspondente a 8 % do total dos passivos, incluindo os fundos próprios, da entidade e o montante resultante da aplicação da fórmula referida no n.º 7, deve ser cumprida com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, desde que sejam cumpridas as seguintes condições:
+5.
+
+Para as entidades de resolução que não sejam G-SII nem estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, da presente diretiva, a autoridade de resolução pode decidir que uma parte do requisito a que se refere o artigo 45.º-E da presente diretiva, até ao valor mais elevado de entre o montante correspondente a 8 % do total dos passivos, incluindo os fundos próprios, da entidade e o montante resultante da aplicação da fórmula referida no n.º 7, deve ser cumprida com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, desde que sejam cumpridas as seguintes condições:
 
 a) Os passivos não subordinados referidos nos n.^os^ 1 e 2 do presente artigo têm a mesma posição de prioridade, na hierarquia nacional de insolvência, que certos passivos excluídos da aplicação dos poderes de redução e de conversão nos termos do artigo 44.º, n.º 2 ou n.º 3;
 
@@ -58,7 +70,9 @@ Caso determine que, dentro de uma classe de passivos que inclua passivos elegív
 
 Os fundos próprios de uma entidade de resolução utilizados para cumprir o requisito combinado de reservas de fundos próprios são elegíveis para cumprir os requisitos referidos nos n.^os^ 4, 5 e 7.
 
-7. Em derrogação do n.º 4 do presente artigo, a autoridade de resolução pode decidir que o requisito referido no artigo 45.º-E da presente diretiva seja cumprido pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, da presente diretiva, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, na medida em que, devido à obrigação de a entidade de resolução cumprir o requisito combinado de reservas de fundos próprios e os requisitos a que se refere o artigo 92.º-A do Regulamento (UE) n.º 575/2013, o artigo 45.º-C, n.º 5, e o artigo 45.º-E da presente diretiva, a soma desses fundos próprios, instrumentos e passivos não exceda o valor mais elevado de entre os seguintes:
+7.
+
+Em derrogação do n.º 4 do presente artigo, a autoridade de resolução pode decidir que o requisito referido no artigo 45.º-E da presente diretiva seja cumprido pelas entidades de resolução que sejam G-SII ou pelas entidades de resolução que estejam sujeitas ao artigo 45.º-C, n.º 5 ou n.º 6, da presente diretiva, com recurso a fundos próprios, instrumentos elegíveis subordinados ou passivos referidos no n.º 3 do presente artigo, na medida em que, devido à obrigação de a entidade de resolução cumprir o requisito combinado de reservas de fundos próprios e os requisitos a que se refere o artigo 92.º-A do Regulamento (UE) n.º 575/2013, o artigo 45.º-C, n.º 5, e o artigo 45.º-E da presente diretiva, a soma desses fundos próprios, instrumentos e passivos não exceda o valor mais elevado de entre os seguintes:
 
 a) 8 % do total dos passivos, incluindo os fundos próprios, da entidade; ou
 
