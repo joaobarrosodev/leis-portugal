@@ -18,7 +18,9 @@ b) No âmbito do POR Norte:
 
 i) PI 8i, "Acesso ao emprego pelos candidatos a emprego e os inativos, incluindo desempregados de longa duração e pessoas afastadas do mercado de trabalho, igualmente através de iniciativas locais de emprego e de apoio à mobilidade dos trabalhadores", do eixo prioritário 6 "Emprego e mobilidade dos trabalhadores";
 
-ii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 7 "Inclusão social e pobreza".
+ii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 7 "Inclusão social e pobreza";
+
+iii) PI 8v, 'Adaptação dos trabalhadores, das empresas e dos empresários à mudança', do eixo prioritário 6 'Emprego e mobilidade dos trabalhadores';
 
 c) No âmbito do POR Centro:
 
@@ -32,13 +34,15 @@ i) PI 8i, "Acesso ao emprego pelos candidatos a emprego e os inativos, incluindo
 
 ii) PI 8iv, "Igualdade entre homens e mulheres em todos os domínios, incluindo no acesso ao emprego, na progressão na carreira, na conciliação da vida profissional e privada e na promoção da igualdade de remuneração para trabalho igual", do eixo prioritário 5, "Promover a sustentabilidade e a qualidade do emprego e apoiar a mobilidade dos trabalhadores";
 
-iii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 6 "Promover a inclusão social e combater a pobreza e a discriminação".
+iii) PI 8v, 'Adaptação dos trabalhadores, das empresas e dos empresários à mudança', do eixo prioritário 'Promover e dinamizar a empregabilidade' (EMPREGAR E CONVERGIR);
 
 e) No âmbito do POR Alentejo:
 
 i) PI 8i, "Acesso ao emprego pelos candidatos a emprego e os inativos, incluindo desempregados de longa duração e pessoas afastadas do mercado de trabalho, igualmente através de iniciativas locais de emprego e de apoio à mobilidade dos trabalhadores", do eixo prioritário 5 "Emprego e valorização económica de recursos endógenos";
 
-ii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 6 "Coesão social e inclusão".
+ii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 6 "Coesão social e inclusão";
+
+iii) PI 8v, 'Adaptação dos trabalhadores, das empresas e dos empresários à mudança', do eixo prioritário 5 'Promover a sustentabilidade e a qualidade do emprego e apoiar a mobilidade dos trabalhadores';
 
 f) No âmbito do POR Algarve:
 
@@ -47,5 +51,7 @@ i) PI 8i, "Acesso ao emprego pelos candidatos a emprego e os inativos, incluindo
 ii) PI 8iv, "Igualdade entre homens e mulheres em todos os domínios, incluindo no acesso ao emprego, na progressão na carreira, na conciliação da vida profissional e privada e na promoção da igualdade de remuneração para trabalho igual", do eixo prioritário 5, "Investir no emprego";
 
 iii) PI 9i, "Inclusão ativa, inclusivamente com vista a promover oportunidades iguais e a participação ativa e melhorar a empregabilidade", do eixo prioritário 6 "Afirmar a coesão social e territorial".
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 131/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129), em vigor a partir de 2021-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

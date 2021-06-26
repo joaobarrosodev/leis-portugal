@@ -16,13 +16,19 @@ v) (Revogada.)
 
 vi) Melhorar a capacitação institucional dos parceiros sociais com assento na CPCS.
 
-b) No âmbito do POR Norte, inserção de inativos e de desempregados no mercado de trabalho;
+b) No âmbito do POR Norte:
+
+i) Promover a inserção de inativos e de desempregados no mercado de trabalho;
+
+ii) Reforçar o apoio ao mercado de trabalho e à manutenção do nível de emprego, com vista a apoiar a retoma da atividade das empresas e o regresso dos trabalhadores ao horário normal de trabalho;
 
 c) No âmbito do POR Centro:
 
 i) Integrar de forma sustentada desempregados no mercado de trabalho;
 
-ii) Promover o desenvolvimento de competências pessoais, sociais e profissionais em especial de desempregados e desempregados com desvantagens necessitando de apoio particular para acesso ao mercado de trabalho e desenvolver iniciativas para a inovação e a experimentação social que facilitem a dinamização de estratégias de inclusão social.
+ii) Promover o desenvolvimento de competências pessoais, sociais e profissionais em especial de desempregados e desempregados com desvantagens necessitando de apoio particular para acesso ao mercado de trabalho e desenvolver iniciativas para a inovação e a experimentação social que facilitem a dinamização de estratégias de inclusão social.;
+
+iii) Reforçar o apoio ao mercado de trabalho e à manutenção do nível de emprego, com vista a apoiar a retoma da atividade das empresas e o regresso dos trabalhadores ao horário normal de trabalho;
 
 d) No âmbito do POR Lisboa:
 
@@ -38,7 +44,9 @@ e) No âmbito do POR Alentejo:
 
 i) Integrar de forma sustentada desempregados no mercado de trabalho;
 
-ii) Promover o desenvolvimento de competências pessoais, sociais e profissionais em especial de desempregados e desempregados com desvantagens necessitando de apoio particular para acesso ao mercado de trabalho e desenvolver iniciativas para a inovação e a experimentação social que facilitem a dinamização de estratégias de inclusão social.
+ii) Promover o desenvolvimento de competências pessoais, sociais e profissionais em especial de desempregados e desempregados com desvantagens necessitando de apoio particular para acesso ao mercado de trabalho e desenvolver iniciativas para a inovação e a experimentação social que facilitem a dinamização de estratégias de inclusão social;
+
+iii) Reforçar o apoio ao mercado de trabalho e à manutenção do nível de emprego, com vista a apoiar a retoma da atividade das empresas e o regresso dos trabalhadores ao horário normal de trabalho;
 
 f) No âmbito do POR Algarve:
 
@@ -47,5 +55,7 @@ i) Integrar, de forma sustentada, desempregados e inativos no mercado de trabalh
 ii) Melhorar as condições de conciliação da vida familiar e profissional promovendo novas formas de integração no mercado de trabalho, bem como integrando a dimensão igualdade de género nas organizações;
 
 iii) Aumentar o reconhecimento de competências pessoais, sociais e profissionais de grupos vulneráveis e aumentar a ativação de desempregados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 131/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129), em vigor a partir de 2021-06-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

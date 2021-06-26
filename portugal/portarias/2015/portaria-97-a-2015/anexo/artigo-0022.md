@@ -46,4 +46,8 @@ l) Participantes que trabalham por conta própria, 6 meses depois de terminada a
 
 3 - Os resultados a contratualizar com os beneficiários no âmbito das tipologias de operações previstas nos POR devem ainda considerar o contributo das operações candidatas para o indicador de resultado "Participantes empregados, 6 meses depois de terminada a participação em ações de trabalho socialmente necessário".
 
+4 - Os resultados a contratualizar com os beneficiários no âmbito da tipologia de operações 'Incentivo extraordinário à normalização da atividade empresarial' devem considerar o contributo das operações candidatas para o indicador de resultado 'CVR X - Empresas que mantêm o nível de emprego no final do apoio (n.º)'.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 131/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129), em vigor a partir de 2021-06-26
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

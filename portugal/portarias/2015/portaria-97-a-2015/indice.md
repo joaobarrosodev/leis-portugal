@@ -78,6 +78,20 @@
 
 [Artigo 30.º — Despesas elegíveis](anexo/artigo-0030.md)
 
+#### Secção III -A — Incentivo extraordinário à normalização da atividade empresarial
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 131/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129), em vigor a partir de 2021-06-26
+
+[Artigo 30.º-A — Objetivos](anexo/artigo-0030-a.md)
+
+[Artigo 30.º-B — Ações elegíveis](anexo/artigo-0030-b.md)
+
+[Artigo 30.º-C — Área geográfica de aplicação](anexo/artigo-0030-c.md)
+
+[Artigo 30.º-D — Beneficiário](anexo/artigo-0030-d.md)
+
+[Artigo 30.º-E — Despesas elegíveis](anexo/artigo-0030-e.md)
+
 #### Secção IV — Programa de incentivo à empregabilidade parcial de pais
 
 > Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

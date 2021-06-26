@@ -24,4 +24,8 @@ j) (Revogada.)
 
 k) Reforço da capacitação institucional dos parceiros sociais com assento na Comissão Permanente de Concertação Social (CPCS), prevista na PI 8vii do eixo prioritário 1 do PO ISE.
 
+l) Incentivo extraordinário à normalização da atividade empresarial.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 131/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129), em vigor a partir de 2021-06-26
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
