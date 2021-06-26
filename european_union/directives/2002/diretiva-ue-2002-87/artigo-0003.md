@@ -20,7 +20,9 @@ As decisões tomadas de acordo com o presente número são notificadas às demai
 
 As decisões tomadas de acordo com o presente número são notificadas às demais autoridades competentes e, salvo em circunstâncias excepcionais, divulgadas publicamente pelas autoridades competentes.
 
-4. Para efeitos da aplicação dos n.^os^ 1, 2 e 3, as autoridades competentes relevantes podem, de comum acordo:
+4.
+
+Para efeitos da aplicação dos n.^os^ 1, 2 e 3, as autoridades competentes relevantes podem, de comum acordo:
 
 a) Excluir uma entidade do cálculo dos rácios nos casos referidos no artigo 6.º, n.º 5, a menos que a entidade se tenha deslocado de um Estado-Membro para um país terceiro e haja provas de que tal mudança se destinou a evitar a regulação;
 
@@ -42,6 +44,6 @@ Durante o período referido no presente número, o coordenador pode, com o acord
 
 Os requisitos de solvência referidos nos n.^os^ 2 e 3 são calculados de acordo com o disposto nas regras sectoriais relevantes.
 
-8. A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0011)) (EBA), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0012)) (EIOPA), e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0013)) (ESMA) (a seguir colectivamente designadas «ESAs») definem, através do Comité Conjunto das ESAs (Comité Conjunto), orientações comuns destinadas a fazer convergir as práticas de supervisão no que respeita à aplicação dos n.^os^ 2, 3, 3-A, 4 e 5 do presente artigo.
+8. A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#E0016)) (EBA), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#E0017)) (EIOPA), e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#E0018)) (ESMA) (a seguir colectivamente designadas «ESAs») definem, através do Comité Conjunto das ESAs (Comité Conjunto), orientações comuns destinadas a fazer convergir as práticas de supervisão no que respeita à aplicação dos n.^os^ 2, 3, 3-A, 4 e 5 do presente artigo.
 
 9. As autoridades competentes reavaliam anualmente as dispensas à aplicação da supervisão complementar e revêem os indicadores quantitativos estabelecidos no presente artigo e as avaliações baseadas no risco aplicadas aos grupos financeiros.

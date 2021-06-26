@@ -126,19 +126,9 @@
 
 [ADEQUAÇÃO DOS FUNDOS PRÓPRIOS](anexo-i/adequacao-dos-fundos-proprios.md)
 
-### I. Princípios técnicos
+[I. Princípios técnicos](anexo-i/i-principios-tecnicos.md)
 
-[1. Âmbito e forma de cálculo dos requisitos de adequação complementar dos fundos próprios](anexo-i/1-ambito-e-forma-de-calculo-dos-requisitos-de-adequacao-comp.md)
-
-[2. Outros princípios técnicos](anexo-i/2-outros-principios-tecnicos.md)
-
-### II. Métodos de cálculo
-
-[Método 1: Método da «consolidação contabilística»](anexo-i/metodo-1-metodo-da-consolidacao-contabilistica.md)
-
-[Método 2: Método de «dedução e agregação»](anexo-i/metodo-2-metodo-de-deducao-e-agregacao.md)
-
-[Método 3: «Método combinado»](anexo-i/metodo-3-metodo-combinado.md)
+[II. Métodos de cálculo](anexo-i/ii-metodos-de-calculo.md)
 
 ## ANEXO II
 
@@ -146,46 +136,56 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida (JO L 345 de 19.12.2002, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0001)) Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida (JO L 345 de 19.12.2002, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros (JO L 145 de 30.4.2004, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0002)) Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros (JO L 145 de 30.4.2004, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro (JO L 323 de 9.12.2005, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0003)) Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro (JO L 323 de 9.12.2005, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (JO L 177 de 30.6.2006, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0004)) Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (JO L 177 de 30.6.2006, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Directiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^5^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0005)) Directiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Directiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, relativa ao acesso à actividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0006)) Directiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009, relativa ao acesso à actividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Directiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0007)) Directiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011, relativa aos gestores de fundos de investimento alternativos (JO L 174 de 1.7.2011, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 177 de 30.6.2006, p. 201.
+> ([^8^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0008)) JO L 177 de 30.6.2006, p. 201.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 193 de 18.7.1983, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0009)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 222 de 14.8.1978, p. 11.
+> ([^10^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0010)) Regulamento (UE) n.º 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 2019/2033 de 5.12.2019, p. 2019/2033).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 331 de 15.12.2010, p. 12.
+> ([^11^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0011)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87 / CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 331 de 15.12.2010, p. 48.
+> ([^12^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0012)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92 / CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349)).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 84.
+> ([^13^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0013)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/87/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE, 2014/59/UE e 2014/65/UE (JO L 314 de 5.12.2019, p. 64).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 331 de 15.12.2010, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0014)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0015)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0022)) JO L 228 de 16.8.1973, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2002/13/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 17).
+> ([^16^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0016)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0023)) JO L 330 de5.12.1998, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0017)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0024)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
+> ([^18^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0018)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0025)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+> ([^19^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0019)) JO L 331 de 15.12.2010, p. 1.
 
-> ([^*5^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0026)) JO L 141 de 11.6.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/33/CE do Parlamento Europeu e do Conselho (JO L 204 de 21.7.1998, p. 29).
+> ([^20^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0020)) JO L 331 de 15.12.2010, p. 1.
 
-> ([^*6^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0027)) JO L 35 de 11.2.2003.».
+> ([^*1^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0027)) JO L 228 de 16.8.1973, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2002/13/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 17).
 
-> ([^*7^](http://publications.europa.eu/resource/cellar/e9c0f89d-aef1-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0028)) JO L 35 de 11.2.2003.».
+> ([^*2^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0028)) JO L 330 de5.12.1998, p. 1.
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0029)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
+
+> ([^*4^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0030)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+
+> ([^*5^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0031)) JO L 141 de 11.6.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/33/CE do Parlamento Europeu e do Conselho (JO L 204 de 21.7.1998, p. 29).
+
+> ([^*6^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0032)) JO L 35 de 11.2.2003.».
+
+> ([^*7^](http://publications.europa.eu/resource/cellar/6d60f494-6558-11eb-aeb5-01aa75ed71a1.0018.03/DOC_1#src.E0033)) JO L 35 de 11.2.2003.».
