@@ -4,7 +4,9 @@
 
 Caso o FIA deva publicar um relatório financeiro anual nos termos da Directiva 2004/109/CE, só terão de ser prestadas aos investidores que o solicitem as informações adicionais referidas no n.º 2, quer separadamente, quer como anexo ao relatório financeiro anual. Neste último caso, o relatório financeiro anual deve ser publicado no máximo quatro meses após o final do exercício.
 
-2. O relatório anual deve incluir, no mínimo, os seguintes elementos:
+2.
+
+O relatório anual deve incluir, no mínimo, os seguintes elementos:
 
 a) Um balanço ou um mapa dos activos e passivos;
 
@@ -20,7 +22,7 @@ f) O montante agregado da remuneração repartido pela direcção e pelos membro
 
 3. A informação contabilística apresentada no relatório anual deve ser organizada de acordo com as normas contabilísticas do Estado-Membro de origem do FIA ou com as normas contabilísticas do país terceiro onde o FIA esteja estabelecido e com as regras contabilísticas previstas no regulamento ou nos instrumentos constitutivos do FIA.
 
-A informação contabilística apresentada no relatório anual deve ser objecto de auditoria por pessoas com poderes legais para proceder à revisão de contas nos termos da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão legal das contas anuais e consolidadas ([^27^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0027)). O relatório do revisor de contas e, se for caso disso, as suas observações, devem ser reproduzidos integralmente no relatório anual.
+A informação contabilística apresentada no relatório anual deve ser objecto de auditoria por pessoas com poderes legais para proceder à revisão de contas nos termos da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão legal das contas anuais e consolidadas ([^8^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0008)). O relatório do revisor de contas e, se for caso disso, as suas observações, devem ser reproduzidos integralmente no relatório anual.
 
 Não obstante o disposto no segundo parágrafo, os Estados-Membros podem permitir que os GFIAs que comercializem FIAs extra-UE submetam os relatórios anuais desses FIAs a uma auditoria conforme às normas internacionais de auditoria em vigor no país em que o FIA tem a sua sede social.
 

@@ -1,6 +1,8 @@
 ###### Artigo 12.º — Princípios gerais
 
-1. Os Estados-Membros devem assegurar que os GFIA cumpram a todo o tempo as seguintes regras:
+1.
+
+Os Estados-Membros devem assegurar que os GFIA cumpram a todo o tempo as seguintes regras:
 
 a) Agir com honestidade, com a devida competência e com zelo, diligência e correcção na condução das suas actividades;
 
@@ -16,10 +18,12 @@ f) Tratar todos os investidores de FIAs de forma justa.
 
 Nenhum investidor num FIA pode beneficiar de tratamento preferencial, excepto caso esse facto seja divulgado no regulamento ou nos instrumentos constitutivos do FIA em causa.
 
-2. Os GFIAs cuja autorização abranja igualmente o serviço de gestão discricionária de carteiras referido na alínea a) do n.º 4 do artigo 6.º:
+2.
+
+Os GFIAs cuja autorização abranja igualmente o serviço de gestão discricionária de carteiras referido na alínea a) do n.º 4 do artigo 6.º:
 
 a) Não podem investir a totalidade ou parte da carteira de um cliente em unidades de participação ou acções de FIAs por si geridos, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^25^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0025)).
+b) Ficam sujeitos, no que se refere aos serviços previstos no n.º 4 do artigo 6.º, ao disposto na Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0005)).
 
 3. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar os critérios a utilizar pelas autoridades competentes para avaliar se os GFIAs cumprem as obrigações decorrentes do n.º 1.

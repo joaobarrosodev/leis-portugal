@@ -6,9 +6,11 @@ A ESMA deve igualmente dispor da competência necessária, incluindo a enumerada
 
 2. Todas as pessoas que trabalhem ou tenham trabalhado por conta da ESMA, das autoridades competentes ou de qualquer pessoa na qual a ESMA tenha delegado competência, incluindo auditores ou peritos contratados pela ESMA, ficam sujeitas à obrigação de sigilo profissional. As informações abrangidas pelo sigilo profissional não podem ser divulgadas a qualquer outra pessoa ou autoridade, salvo se tal divulgação for necessária para fins de processo judicial.
 
-3. Todas as informações trocadas nos termos da presente directiva entre a ESMA, as autoridades competentes, a EBA, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0030)) e o ESRB devem ser consideradas confidenciais, salvo se a ESMA ou a autoridade competente ou outra autoridade ou organismo interessados declararem, no momento da comunicação, que essas informações podem ser divulgadas, ou se essa divulgação for necessária para fins de processo judicial.
+3. Todas as informações trocadas nos termos da presente directiva entre a ESMA, as autoridades competentes, a EBA, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0011)) e o ESRB devem ser consideradas confidenciais, salvo se a ESMA ou a autoridade competente ou outra autoridade ou organismo interessados declararem, no momento da comunicação, que essas informações podem ser divulgadas, ou se essa divulgação for necessária para fins de processo judicial.
 
-4. Nos termos do artigo 9.º do Regulamento (UE) n.º 1095/2010, a ESMA pode, caso estejam satisfeitas todas as condições previstas no n.º 5, requerer à autoridade ou autoridades competentes que tomem uma das seguintes medidas, conforme o caso:
+4.
+
+Nos termos do artigo 9.º do Regulamento (UE) n.º 1095/2010, a ESMA pode, caso estejam satisfeitas todas as condições previstas no n.º 5, requerer à autoridade ou autoridades competentes que tomem uma das seguintes medidas, conforme o caso:
 
 a) Proibir a comercialização na União de unidades de participação ou acções de FIAs geridos por GFIAs extra-UE ou de FIAs extra-UE geridos por GFIAs da UE sem a autorização requerida pelo artigo 37.º, sem a notificação requerida pelos artigos 35.º, 39.º e 40.º ou se não dispuserem de autorização para o efeito concedida pelos Estados-Membros interessados nos termos do artigo 42.º;
 
@@ -16,13 +18,17 @@ b) Impor aos GFIAs extra-UE restrições relativas à gestão de FIAs, caso se v
 
 c) Impor aos GFIAs extra-UE restrições relativas à gestão de FIAs, caso a sua actividade constitua, potencialmente, uma importante fonte de riscos de contraparte para uma instituição de crédito ou outras instituições sistemicamente relevantes.
 
-5. A ESMA pode tomar uma decisão ao abrigo do n.º 4 e sujeita aos requisitos previstos no n.º 6, se estiverem satisfeitas ambas as seguintes condições:
+5.
+
+A ESMA pode tomar uma decisão ao abrigo do n.º 4 e sujeita aos requisitos previstos no n.º 6, se estiverem satisfeitas ambas as seguintes condições:
 
 a) Existir uma ameaça substancial, provocada ou agravada pelas actividades de GFIAs, ao bom funcionamento e à integridade do mercado financeiro ou à estabilidade da totalidade ou de parte do sistema financeiro da União e existirem implicações transfronteiriças; e
 
 b) A autoridade ou autoridades competentes não tomaram medidas para enfrentar a ameaça ou se as medidas tomadas não se revelarem suficientes para enfrentar a ameaça.
 
-6. As medidas tomadas pela autoridade ou autoridades competentes nos termos do n.º 4:
+6.
+
+As medidas tomadas pela autoridade ou autoridades competentes nos termos do n.º 4:
 
 a) Devem dar uma resposta eficaz à ameaça ao bom funcionamento e à integridade do mercado financeiro ou à estabilidade da totalidade ou de parte do sistema financeiro da União ou melhorar significativamente a capacidade das autoridades competentes para controlar a ameaça;
 
@@ -32,7 +38,9 @@ c) Não podem ter um efeito negativo na eficiência dos mercados financeiros, no
 
 7. Antes de requerer à autoridade competente que tome ou renove qualquer das medidas previstas no n.º 4, a ESMA deve consultar, se for caso disso, o ESRB e outras autoridades interessadas.
 
-8. A ESMA deve notificar as autoridades competentes do Estado-Membro de referência e dos Estados-Membros de acolhimento do GFIA extra-UE em causa da decisão de requerer à autoridade ou autoridades competentes que imponham ou renovem qualquer das medidas previstas no n.º 4. A notificação deve especificar, pelo menos, os seguintes aspectos:
+8.
+
+A ESMA deve notificar as autoridades competentes do Estado-Membro de referência e dos Estados-Membros de acolhimento do GFIA extra-UE em causa da decisão de requerer à autoridade ou autoridades competentes que imponham ou renovem qualquer das medidas previstas no n.º 4. A notificação deve especificar, pelo menos, os seguintes aspectos:
 
 a) O GFIA e as actividades a que se aplicam as medidas, bem como a respectiva duração;
 

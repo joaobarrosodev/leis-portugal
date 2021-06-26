@@ -1,14 +1,18 @@
 ###### Artigo 26.º — Âmbito de aplicação
 
-1. A presente secção aplica-se:
+1.
+
+A presente secção aplica-se:
 
 a) Aos GFIAs que gerem um ou mais FIAs que, individualmente ou em conjunto, com base num acordo com o objectivo de adquirir uma posição de controlo, adquiram uma posição de controlo numa empresa não cotada, nos termos do n.º 5;
 
 b) Aos GFIAs que colaboram com um ou mais GFIAs com base num acordo por força do qual os FIAs geridos em conjunto por esses GFIAs adquiram uma posição de controlo numa empresa não cotada, nos termos do n.º 5.
 
-2. A presente secção não se aplica caso as empresas não cotadas em questão sejam:
+2.
 
-a) Pequenas e médias empresas na acepção do n.º 1 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^28^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0028));
+A presente secção não se aplica caso as empresas não cotadas em questão sejam:
+
+a) Pequenas e médias empresas na acepção do n.º 1 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^9^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0009));
 
 b) Entidades com fins específicos que tenham por objectivo comprar, deter ou administrar bens imobiliários.
 

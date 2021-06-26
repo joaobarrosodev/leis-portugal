@@ -1,6 +1,8 @@
 ###### Artigo 4.º — Definições
 
-1. Para os efeitos da presente directiva, entende-se por:
+1.
+
+Para os efeitos da presente directiva, entende-se por:
 
 a) «FIA», um organismo de investimento colectivo, incluindo os respectivos compartimentos de investimento, que:
 
@@ -18,7 +20,7 @@ e) «Relações estreitas», uma situação em que duas ou mais pessoas singular
 
 i) uma participação, nomeadamente o facto de uma delas deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa,
 
-ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^22^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0022)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
+ii) uma relação de controlo, ou seja, a relação entre uma empresa-mãe e uma filial, nos casos referidos no artigo 1.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0001)), ou uma relação da mesma natureza entre uma pessoa singular ou colectiva e uma empresa; para efeitos da presente alínea, uma filial de uma empresa filial deve também ser considerada filial da empresa-mãe a que pertençam ambas as filiais;
 
 f) «Autoridades competentes», as autoridades nacionais dos Estados-Membros que exercem, por força de lei ou regulamento, a supervisão dos GFIAs;
 
@@ -140,13 +142,15 @@ a-L) «Autoridades de supervisão», em relação a FIAs extra-UE, as autoridade
 
 a-M) «Autoridades de supervisão», em relação a GFIAs extra-UE, as autoridades nacionais de um país terceiro habilitadas por lei ou regulamento a supervisionar GFIAs;
 
-a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^23^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0023)) e outras actividades destinadas à consecução do mesmo objectivo;
+a-N) «Entidade com fins específicos de titularização», uma entidade cujo único objectivo consiste em realizar uma ou mais titularizações, na acepção do n.º 2 do artigo 1.º do Regulamento (CE) n.º 24/2009 do Banco Central Europeu, de 19 de Dezembro de 2008, relativo às estatísticas dos activos e passivos das sociedades de titularização envolvidas em operações de titularização ([^2^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)) e outras actividades destinadas à consecução do mesmo objectivo;
 
 a-O) «OICVM», um organismo de investimento colectivo em valores mobiliários autorizado ao abrigo do artigo 5.º da Directiva 2009/65/CE.
 
-2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^24^](http://publications.europa.eu/resource/cellar/b6d0e77c-8a6c-47bd-a8a5-f1d528481ecd.0014.02/DOC_1#E0024)).
+2. Para efeitos do disposto na alínea a-D) do n.º 1 do presente artigo, são aplicáveis, com as necessárias adaptações, os artigos 13.º a 16.º da Directiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa à adequação dos fundos próprios das sociedades de investimento e das instituições de crédito ([^3^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
-3. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar:
+3.
+
+A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas destinadas a especificar:
 
 a) Os métodos de alavancagem, na acepção da alínea v) do n.º 1, incluindo quaisquer estruturas financeiras ou jurídicas que envolvam terceiros controlados pelo FIA em causa; e
 

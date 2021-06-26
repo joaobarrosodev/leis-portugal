@@ -8,11 +8,13 @@
 
 4. Para os efeitos do n.º 3, os FIAs geridos pelo GFIA, incluindo os FIAs em relação aos quais o GFIA tenha delegado funções ao abrigo do artigo 20.º, à excepção das carteiras de FIA geridas pelo GFIA por delegação, são consideradas carteiras do GFIA;
 
-5. Não obstante o disposto no n.º 3, os fundos próprios do GFIA nunca devem ser inferiores ao montante previsto no artigo 21.º da Directiva 2006/49/CE.
+5. Não obstante o disposto no n.º 3, os fundos próprios do GFIA nunca podem ser inferiores ao montante exigido no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/19b98310-de75-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 6. Os Estados-Membros podem autorizar os GFIAs a não constituírem até 50 % do montante suplementar de fundos próprios a que se refere o n.º 3 se beneficiarem de uma garantia do mesmo montante prestada por uma instituição de crédito ou uma empresa de seguros com sede estatutária num Estado-Membro ou num país terceiro onde esteja sujeita a normas prudenciais que as autoridades competentes considerem equivalentes às previstas na legislação da União.
 
-7. A fim de cobrir eventuais riscos de responsabilidade profissional decorrentes de actividades que o GFIA pode exercer nos termos da presente directiva, tanto os FIAs geridos internamente como os GFIAs externos devem:
+7.
+
+A fim de cobrir eventuais riscos de responsabilidade profissional decorrentes de actividades que o GFIA pode exercer nos termos da presente directiva, tanto os FIAs geridos internamente como os GFIAs externos devem:
 
 a) Deter fundos próprios suplementares suficientes para cobrir eventuais riscos resultantes de negligência profissional; ou
 
@@ -20,7 +22,9 @@ b) Subscrever um seguro de responsabilidade civil profissional suficiente que cu
 
 8. Os fundos próprios, incluindo eventuais fundos próprios suplementares referidos na alínea a) do n.º 7, devem ser investidos em activos líquidos ou activos prontamente convertíveis em numerário a curto prazo e não devem incluir posições especulativas.
 
-9. A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas relativas ao n.º 7 do presente artigo para especificar:
+9.
+
+A Comissão adopta, por meio de actos delegados nos termos do artigo 56.º e nas condições previstas nos artigos 57.º e 58.º, medidas relativas ao n.º 7 do presente artigo para especificar:
 
 a) Os riscos que os fundos próprios suplementares ou o seguro de responsabilidade civil profissional devem cobrir;
 
