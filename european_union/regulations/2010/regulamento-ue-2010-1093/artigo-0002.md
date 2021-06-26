@@ -2,15 +2,17 @@
 
 1. A Autoridade faz parte integrante de um Sistema Europeu de Supervisão Financeira (SESF). O principal objetivo do SESF é assegurar que as regras aplicáveis ao setor financeiro são aplicadas adequadamente para preservar a estabilidade financeira e garantir a confiança no sistema financeiro no seu conjunto e uma proteção eficaz e suficiente aos clientes e consumidores de serviços financeiros.
 
-2. O SESF compreende:
+2.
+
+O SESF compreende:
 
 a) O Comité Europeu do Risco Sistémico (ESRB), para a execução das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho e no presente regulamento;
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#E0012));
+c) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/d3539b8f-cdf7-11eb-ac72-01aa75ed71a1.0020.02/DOC_1#E0012));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#E0013));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d3539b8f-cdf7-11eb-ac72-01aa75ed71a1.0020.02/DOC_1#E0013));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), para a execução das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010;
 

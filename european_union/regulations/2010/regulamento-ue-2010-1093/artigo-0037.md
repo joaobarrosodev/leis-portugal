@@ -4,7 +4,9 @@
 
 O Grupo das Partes Interessadas do Setor Bancário reúne por sua própria iniciativa quando necessário, mas pelo menos quatro vezes por ano.
 
-2. O Grupo das Partes Interessadas do Setor Bancário é composto por 30 membros. Esses membros são compostos por:
+2.
+
+O Grupo das Partes Interessadas do Setor Bancário é composto por 30 membros. Esses membros são compostos por:
 
 a) 13 membros que representam, de forma equilibrada, as instituições financeiras que operam na União, três dos quais representam bancos cooperativos e caixas económicas;
 
@@ -18,7 +20,9 @@ c) quatro dos seus membros que são personalidades académicas independentes de 
 
 O Parlamento Europeu pode convidar o presidente do Grupo das Partes Interessadas do Setor Bancário a proferir uma declaração perante o Parlamento Europeu e a responder às perguntas dos seus deputados, sempre que solicitado.
 
-4. A Autoridade presta todas as informações necessárias, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e assegura um apoio de secretariado adequado ao Grupo das Partes Interessadas do Setor Bancário. Deve prever-se uma compensação adequada para os membros do Grupo das Partes Interessadas do Setor Bancário que representem organizações sem fins lucrativos, excetuando os representantes da indústria. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^23^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#E0023)) do Conselho (o «Estatuto»). O Grupo das Partes Interessadas do Setor Bancário pode criar grupos de trabalho para questões técnicas. Os membros do Grupo das Partes Interessadas do Setor Bancário têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
+4.
+
+A Autoridade presta todas as informações necessárias, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e assegura um apoio de secretariado adequado ao Grupo das Partes Interessadas do Setor Bancário. Deve prever-se uma compensação adequada para os membros do Grupo das Partes Interessadas do Setor Bancário que representem organizações sem fins lucrativos, excetuando os representantes da indústria. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^25^](http://publications.europa.eu/resource/cellar/d3539b8f-cdf7-11eb-ac72-01aa75ed71a1.0020.02/DOC_1#E0025)) do Conselho (o «Estatuto»). O Grupo das Partes Interessadas do Setor Bancário pode criar grupos de trabalho para questões técnicas. Os membros do Grupo das Partes Interessadas do Setor Bancário têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
 
 Os membros do Grupo das Partes Interessadas do Sector Bancário podem ser nomeados para dois mandatos consecutivos.
 

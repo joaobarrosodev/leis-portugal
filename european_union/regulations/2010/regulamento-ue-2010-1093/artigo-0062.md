@@ -1,6 +1,8 @@
 ###### Artigo 62.º — Orçamento da Autoridade
 
-1. As receitas da Autoridade, organismo europeu nos termos do artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#E0024)) (o «Regulamento Financeiro»), provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
+1.
+
+As receitas da Autoridade, organismo europeu nos termos do artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/d3539b8f-cdf7-11eb-ac72-01aa75ed71a1.0020.02/DOC_1#E0026)) (o «Regulamento Financeiro»), provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
 
 a) Contribuições obrigatórias das autoridades públicas nacionais competentes para a supervisão das instituições financeiras, prestadas de acordo com uma fórmula baseada na ponderação de votos prevista no n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias. Para efeitos do presente artigo, o n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias continua aplicável depois da data-limite de 31 de Outubro de 2014 nele estabelecida;
 
