@@ -1,6 +1,8 @@
 ###### Artigo 5.º
 
-1. Os OICVM devem, para exercer a sua actividade, ser autorizados ao abrigo da presente directiva.
+1.
+
+Os OICVM devem, para exercer a sua actividade, ser autorizados ao abrigo da presente directiva.
 
 Esta autorização é válida para todos os Estados-Membros.
 
@@ -8,7 +10,9 @@ Esta autorização é válida para todos os Estados-Membros.
 
 3. Sem prejuízo do n.º 2, se um OICVM não estiver estabelecido no Estado-Membro de origem da sociedade gestora, cabe às autoridades competentes do Estado-Membro de origem do OICVM decidir sobre o pedido da sociedade gestora para gerir o OICVM nos termos do artigo 20.º. Não deve ser exigido como condição de autorização que o OICVM seja gerido por uma sociedade gestora com sede estatutária no Estado-Membro de origem do OICVM ou que a sociedade gestora exerça ou delegue quaisquer actividades no Estado-Membro de origem do OICVM.
 
-4. As autoridades competentes do Estado-Membro de origem de um OICVM não devem autorizá-lo caso:
+4.
+
+As autoridades competentes do Estado-Membro de origem de um OICVM não devem autorizá-lo caso:
 
 a) Verifiquem que a sociedade de investimento não cumpre os requisitos estabelecidos no capítulo V; ou
 
@@ -26,6 +30,8 @@ Entende-se por «dirigente» qualquer pessoa que, por força da lei ou dos docum
 
 7. Os Estados-Membros asseguram uma disponibilização fácil, à distância ou por via electrónica, de informações completas sobre as disposições legais, regulamentares e administrativas relativas à aplicação da presente directiva que digam respeito à constituição e ao funcionamento dos OICVM. Os Estados-Membros asseguram que as referidas informações se encontrem disponíveis, pelo menos, numa língua de utilização corrente na esfera financeira internacional, de forma clara, não ambígua e actualizada.
 
-8. A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA») criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0004)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
+8.
+
+A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada «ESMA») criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0004)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

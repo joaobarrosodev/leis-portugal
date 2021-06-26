@@ -2,13 +2,15 @@
 
 1. Os Estados-Membros estabelecem mecanismos eficazes e fiáveis para incentivar a comunicação às autoridades competentes das infrações potenciais ou reais às disposições nacionais de transposição da presente diretiva, incluindo canais de comunicação seguros.
 
-2. Os mecanismos a que se refere o n.º 1 incluem, pelo menos:
+2.
+
+Os mecanismos a que se refere o n.º 1 incluem, pelo menos:
 
 a) Procedimentos específicos para a receção dos relatórios sobre as infrações e para o seu acompanhamento;
 
 b) Proteção adequada dos trabalhadores das sociedades de investimento, das sociedades gestoras e dos depositários, que comuniquem infrações cometidas nessas entidades, pelo menos em relação a retaliações, discriminação e outros tipos de tratamento injusto;
 
-c) Proteção dos dados pessoais relativos às pessoas que comuniquem infrações e às pessoas singulares alegadamente responsáveis por uma infração, nos termos da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0020));
+c) Proteção dos dados pessoais relativos às pessoas que comuniquem infrações e às pessoas singulares alegadamente responsáveis por uma infração, nos termos da Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0021));
 
 d) Regras claras que garantam a confidencialidade em todos os casos relativamente às pessoas que comuniquem uma infração, a menos que a divulgação seja exigida pelo direito nacional no contexto de novas investigações ou de processos judiciais subsequentes.
 

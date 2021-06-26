@@ -14,7 +14,9 @@ As autoridades competentes podem também cooperar com as autoridades competentes
 
 3. No quadro da sua análise global do funcionamento da presente diretiva, a Comissão analisa, até 18 de setembro de 2017, a aplicação das sanções administrativas e penais, e, designadamente, a necessidade de prosseguir a harmonização das sanções administrativas previstas relativamente a infrações aos requisitos estabelecidos na presente diretiva.
 
-4. As autoridades competentes só podem recusar-se a agir na sequência de um pedido de informações ou de um pedido de cooperação com uma investigação nas seguintes circunstâncias excecionais, a saber:
+4.
+
+As autoridades competentes só podem recusar-se a agir na sequência de um pedido de informações ou de um pedido de cooperação com uma investigação nas seguintes circunstâncias excecionais, a saber:
 
 a) Se a comunicação das informações relevantes for suscetível de prejudicar a segurança do Estado-Membro requerido, em especial a luta contra o terrorismo e outros crimes graves;
 
@@ -26,7 +28,9 @@ d) Se já tiver sido proferida uma decisão transitada em julgado, no Estado-Mem
 
 5. Os Estados-Membros asseguram que, se as obrigações forem aplicáveis a OICVM, a sociedades gestoras, a sociedades de investimento ou a depositários em caso de infração das disposições nacionais de transposição da presente diretiva, possam ser aplicadas sanções ou outras medidas administrativas, nos termos do direito nacional, aos membros do órgão de administração e a outras pessoas singulares que sejam responsáveis, nos termos do direito nacional, pela infração.
 
-6. De acordo com o direito nacional, os Estados-Membros asseguram que, em todos os casos a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que possam ser aplicadas incluam, no mínimo, o seguinte:
+6.
+
+De acordo com o direito nacional, os Estados-Membros asseguram que, em todos os casos a que se refere o n.º 1, as sanções administrativas e outras medidas administrativas que possam ser aplicadas incluam, no mínimo, o seguinte:
 
 a) Uma declaração pública que identifique a pessoa responsável e a natureza da infração;
 
@@ -36,7 +40,7 @@ c) No caso de um OICVM ou de uma sociedade gestora, a suspensão ou a revogaçã
 
 d) A proibição temporária ou, em caso de infrações graves e repetidas, a proibição permanente do exercício de funções de gestão na sociedade gestora, na sociedade de investimento ou noutras sociedades do mesmo tipo, por qualquer membro do órgão de administração dessas sociedades ou por qualquer outra pessoa singular aos quais sejam imputadas responsabilidades;
 
-e) No caso de pessoas coletivas, coimas máximas de 5 000 000 EUR, no mínimo, ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 17 de setembro de 2014, ou de 10 % do volume de negócios anual total da pessoa coletiva, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração; se a pessoa coletiva for uma empresa-mãe ou uma filial da empresa-mãe obrigada a elaborar contas financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0019)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos da legislação aplicável da União em matéria de contabilidade, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe de que essa empresa depende em última instância;
+e) No caso de pessoas coletivas, coimas máximas de 5 000 000 EUR, no mínimo, ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 17 de setembro de 2014, ou de 10 % do volume de negócios anual total da pessoa coletiva, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração; se a pessoa coletiva for uma empresa-mãe ou uma filial da empresa-mãe obrigada a elaborar contas financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0020)), o volume de negócios anual total aplicável é o volume de negócios anual total ou o tipo de rendimento correspondente, nos termos da legislação aplicável da União em matéria de contabilidade, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe de que essa empresa depende em última instância;
 
 f) No caso de pessoas singulares, coimas máximas de 5 000 000 EUR, no mínimo, ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 17 de setembro de 2014;
 

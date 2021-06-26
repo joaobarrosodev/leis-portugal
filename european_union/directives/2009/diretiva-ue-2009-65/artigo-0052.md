@@ -1,6 +1,8 @@
 ###### Artigo 52.º
 
-1. Os OICVM não podem investir mais de:
+1.
+
+Os OICVM não podem investir mais de:
 
 a) 5 % dos seus activos em valores mobiliários ou instrumentos do mercado monetário emitidos por uma mesma entidade;
 
@@ -12,7 +14,9 @@ a) 10 % dos seus activos quando a contraparte for uma instituição de crédito 
 
 b) 5 % dos seus activos, nos outros casos.
 
-2. Os Estados-Membros podem elevar o limite de 5 % a que se refere o primeiro parágrafo do n.º 1 até um máximo de 10 %. No entanto, nesse caso, o valor total dos valores mobiliários e dos instrumentos do mercado monetário detidos pelo OICVM em entidades emitentes em que invista mais de 5 % dos seus activos não poderá ultrapassar 40 % do valor dos activos do OICVM. Este limite não é aplicável a depósitos ou a transacções de instrumentos derivados do mercado de balcão com instituições financeiras sujeitas a supervisão prudencial.
+2.
+
+Os Estados-Membros podem elevar o limite de 5 % a que se refere o primeiro parágrafo do n.º 1 até um máximo de 10 %. No entanto, nesse caso, o valor total dos valores mobiliários e dos instrumentos do mercado monetário detidos pelo OICVM em entidades emitentes em que invista mais de 5 % dos seus activos não poderá ultrapassar 40 % do valor dos activos do OICVM. Este limite não é aplicável a depósitos ou a transacções de instrumentos derivados do mercado de balcão com instituições financeiras sujeitas a supervisão prudencial.
 
 Não obstante os limites fixados no n.º 1, os OICVM não podem acumular, caso daí resulte um investimento superior a 20 % dos seus activos numa única entidade, nenhum dos seguintes elementos:
 
@@ -24,11 +28,15 @@ c) Exposições resultantes de transacções de instrumentos derivados do mercad
 
 3. Os Estados-Membros podem elevar o limite de 5 % a que se refere o primeiro parágrafo do n.º 1 até um máximo de 35 % se os valores mobiliários ou instrumentos do mercado monetário forem emitidos e garantidos por um Estado-Membro, pelas suas autoridades locais, por um país terceiro ou por uma entidade pública internacional a que pertençam um ou mais Estados-Membros.
 
-4. Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0018)).
+4.
+
+Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0019)).
 
 Caso um OICVM invista mais de 5 % dos seus activos em obrigações a que se refere o primeiro parágrafo emitidas por um único emitente, o valor total destes investimentos não pode ser superior a 80 % do valor dos activos do OICVM.
 
-5. Os valores mobiliários e instrumentos do mercado monetário a que se referem os n.^os^ 3 e 4 não são tidos em conta para a aplicação do limite de 40 % fixado no n.º 2.
+5.
+
+Os valores mobiliários e instrumentos do mercado monetário a que se referem os n.^os^ 3 e 4 não são tidos em conta para a aplicação do limite de 40 % fixado no n.º 2.
 
 Os limites previstos nos n.^os^ 1 a 4 não podem ser acumulados e, por conseguinte, os investimentos em valores mobiliários ou instrumentos do mercado monetário emitidos pela mesma entidade, ou em depósitos ou instrumentos derivados constituídos junto desta mesma entidade nos termos dos n.^os^ 1 a 4, não podem exceder, na sua totalidade, 35 % dos activos do OICVM.
 

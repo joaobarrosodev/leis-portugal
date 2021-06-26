@@ -1,6 +1,8 @@
 ###### Artigo 7.º
 
-1. Sem prejuízo de outras condições gerais estabelecidas na lei nacional, as autoridades competentes só autorizam uma sociedade gestora se:
+1.
+
+Sem prejuízo de outras condições gerais estabelecidas na lei nacional, as autoridades competentes só autorizam uma sociedade gestora se:
 
 a) Essa sociedade gestora dispuser de um capital inicial mínimo de 125 000 EUR, tendo em conta o seguinte:
 
@@ -14,7 +16,7 @@ ii) para efeitos do presente número, são consideradas carteiras da sociedade g
 
 — outros organismos de investimento colectivo geridos pela sociedade gestora, incluindo as carteiras em relação às quais tenha delegado as funções de gestão, mas excluindo as carteiras que gerir por delegação,
 
-iii) independentemente do montante destes requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 21.º da Directiva 2006/49/CE;
+iii) independentemente do montante desses requisitos, os fundos próprios da sociedade gestora nunca podem ser inferiores ao montante prescrito no artigo 13.º do Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) A direcção efectiva da sociedade gestora for assegurada por pessoas com idoneidade e experiência comprovadas, nomeadamente tendo em conta o tipo de OICVM gerido pela sociedade gestora; para o efeito, as autoridades competentes devem ser imediatamente informadas da identidade destas pessoas e de todas as que lhes vierem a suceder nas suas funções; a orientação da actividade da sociedade gestora deve ser definida por pelo menos duas pessoas que reúnam as condições acima referidas;
 
@@ -24,7 +26,9 @@ d) A sociedade gestora tiver a sua administração central e a sua sede estatut�
 
 Para os efeitos da alínea a) do primeiro parágrafo, os Estados-Membros podem autorizar as sociedades gestoras a não constituírem até 50 % do montante suplementar de fundos próprios a que se refere a subalínea i) da alínea a) se beneficiarem de uma garantia do mesmo montante prestada por uma instituição de crédito ou uma empresa de seguros com sede estatutária num Estado-Membro, ou num país terceiro desde que esteja sujeita a normas prudenciais que as autoridades competentes considerem equivalentes às previstas na legislação comunitária.
 
-2. Caso existam relações estreitas entre a sociedade gestora e outras pessoas singulares ou colectivas, as autoridades competentes só concedem a autorização se essas relações estreitas não comprometerem o efectivo exercício das suas funções de supervisão.
+2.
+
+Caso existam relações estreitas entre a sociedade gestora e outras pessoas singulares ou colectivas, as autoridades competentes só concedem a autorização se essas relações estreitas não comprometerem o efectivo exercício das suas funções de supervisão.
 
 As autoridades competentes indeferem também o pedido de autorização caso as disposições legais, regulamentares ou administrativas de um país terceiro por que se rejam uma ou mais pessoas singulares ou colectivas com as quais a sociedade gestora mantém relações estreitas, ou as dificuldades subjacentes à sua aplicação, comprometam o efectivo exercício das suas funções de supervisão.
 
@@ -34,7 +38,9 @@ As autoridades competentes exigem às sociedades gestoras que lhes comuniquem as
 
 4. A sociedade gestora pode iniciar a sua actividade assim que tiver sido concedida a autorização.
 
-5. As autoridades competentes só podem revogar a autorização concedida a uma sociedade gestora sujeita ao disposto na presente directiva se essa sociedade:
+5.
+
+As autoridades competentes só podem revogar a autorização concedida a uma sociedade gestora sujeita ao disposto na presente directiva se essa sociedade:
 
 a) Não utilizar a autorização no prazo de 12 meses, a ela renunciar expressamente ou tiver cessado, há pelo menos seis meses, as actividades reguladas pela presente directiva, a menos que a legislação do Estado-Membro em causa preveja a caducidade da autorização nestas circunstâncias;
 
@@ -48,7 +54,9 @@ e) Tiver infringido séria ou sistematicamente as disposições legais aprovadas
 
 f) Incorrer num dos casos previstos na legislação nacional para a revogação da aprovação.
 
-6. A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar:
+6.
+
+A fim de assegurar uma harmonização coerente do presente artigo, a ESMA pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar:
 
 a) As informações a prestar às autoridades competentes no pedido de autorização da sociedade gestora, incluindo o programa de actividades;
 

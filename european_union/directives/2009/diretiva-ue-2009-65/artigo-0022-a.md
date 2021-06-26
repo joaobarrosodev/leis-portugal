@@ -2,7 +2,9 @@
 
 1. O depositário não pode delegar em terceiros as funções a que se refere o artigo 22.º, n.^os^ 3 e 4.
 
-2. O depositário só pode delegar em terceiros as funções a que se refere o artigo 22.º, n.º 5, se:
+2.
+
+O depositário só pode delegar em terceiros as funções a que se refere o artigo 22.º, n.º 5, se:
 
 a) Essas funções não forem delegadas no intuito de evitar os requisitos da presente diretiva;
 
@@ -10,7 +12,9 @@ b) O depositário puder demonstrar que existem razões objetivas para a delegaç
 
 c) O depositário tiver atuado com toda a competência, zelo e diligência na seleção e nomeação dos terceiros nos quais pretende delegar parte das suas funções e continuar a atuar com toda a competência, zelo e diligência na avaliação periódica e no controlo contínuo dos terceiros nos quais tenha delegado parte das suas funções e das disposições por estes tomadas em relação às funções delegadas.
 
-3. As funções a que se refere o artigo 22.º, n.º 5, só podem ser delegadas pelo depositário num terceiro se esse terceiro, em qualquer momento durante o desempenho das tarefas nele delegadas:
+3.
+
+As funções a que se refere o artigo 22.º, n.º 5, só podem ser delegadas pelo depositário num terceiro se esse terceiro, em qualquer momento durante o desempenho das tarefas nele delegadas:
 
 a) Dispuser de estruturas e de conhecimentos suficientes e proporcionados em relação à natureza e à complexidade dos ativos do OICVM ou da sociedade gestora que atua por conta do OICVM que lhe tenham sido confiados;
 
@@ -34,4 +38,4 @@ b) A sociedade de investimento, ou a sociedade gestora que atua por conta do OIC
 
 O terceiro pode, por sua vez, subdelegar essas funções, respeitando os mesmos requisitos. Nesse caso aplica-se às partes relevantes, com as necessárias adaptações, o artigo 24.º, n.º 2.
 
-4. Para efeitos do presente artigo, a prestação de serviços especificada na Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0011)) pelos sistemas de liquidação de valores mobiliários designados para efeitos da mesma diretiva, ou a prestação de serviços similares pelos sistemas de liquidação de valores mobiliários de países terceiros, não é considerada uma delegação das suas funções de custódia.
+4. Para efeitos do presente artigo, a prestação de serviços especificada na Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0012)) pelos sistemas de liquidação de valores mobiliários designados para efeitos da mesma diretiva, ou a prestação de serviços similares pelos sistemas de liquidação de valores mobiliários de países terceiros, não é considerada uma delegação das suas funções de custódia.

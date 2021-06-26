@@ -1,6 +1,8 @@
 ###### Artigo 12.º
 
-1. O Estado-Membro de origem estabelece as normas prudenciais que as sociedades gestoras autorizadas nesse Estado-Membro devem cumprir a todo o momento no que diz respeito à actividade de gestão de OICVM autorizados nos termos da presente directiva.
+1.
+
+O Estado-Membro de origem estabelece as normas prudenciais que as sociedades gestoras autorizadas nesse Estado-Membro devem cumprir a todo o momento no que diz respeito à actividade de gestão de OICVM autorizados nos termos da presente directiva.
 
 Em especial, e tendo em conta a natureza dos OICVM geridos pela sociedade gestora, as autoridades competentes do Estado-Membro de origem desta última exigem que a mesma:
 
@@ -8,14 +10,20 @@ a) Possua uma boa organização administrativa e contabilística e disponha de m
 
 b) Esteja estruturada e organizada por forma a minimizar os riscos de os interesses do OICVM ou dos clientes virem a ser prejudicados por conflitos de interesses entre a sociedade e os seus clientes, entre os seus clientes, entre um dos seus clientes e um OICVM ou entre dois OICVM.
 
-2. As sociedades gestoras cuja autorização abranja igualmente o serviço de gestão discricionária de carteiras referido na alínea a) do n.º 3 do artigo 6.º:
+2.
+
+As sociedades gestoras cuja autorização abranja igualmente o serviço de gestão discricionária de carteiras referido na alínea a) do n.º 3 do artigo 6.º:
 
 a) Não podem investir a totalidade ou parte da carteira de um investidor em unidades de participação de um organismo de investimento colectivo sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0005)).
+b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^6^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
-3. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a especificar os procedimentos e as regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
+3.
 
-4. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita aos procedimentos, regras, estruturas e requisitos organizativos referidos no n.º 3.
+Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a especificar os procedimentos e as regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
+
+4.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar as condições de aplicação dos actos delegados adoptados pela Comissão no que respeita aos procedimentos, regras, estruturas e requisitos organizativos referidos no n.º 3.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.

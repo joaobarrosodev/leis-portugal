@@ -6,7 +6,9 @@
 
 O contrato regula, nomeadamente, o fluxo de informações considerado necessário para que o depositário possa desempenhar as suas funções para o OICVM para o qual foi nomeado depositário, nos termos da presente diretiva e de outras disposições legislativas, regulamentares e administrativas aplicáveis.
 
-3. O depositário:
+3.
+
+O depositário:
 
 a) Assegura que a venda, a emissão, a recompra, o resgate e a anulação de unidades de participação no OICVM sejam efetuados nos termos do direito nacional aplicável e do regulamento de gestão ou dos documentos constitutivos;
 
@@ -18,17 +20,21 @@ d) Assegura que, nas transações que envolvam os ativos do OICVM, a contraprest
 
 e) Assegura que os rendimentos do OICVM sejam aplicados nos termos do direito nacional aplicável e do regulamento de gestão ou dos documentos constitutivos.
 
-4. O depositário assegura o devido controlo dos fluxos de caixa do OICVM e, nomeadamente, que todos os pagamentos efetuados pelos investidores ou por conta destes aquando da subscrição de unidades de participação no OICVM tenham sido recebidos, e que todo o numerário do OICVM tenha sido registado em contas de tesouraria:
+4.
+
+O depositário assegura o devido controlo dos fluxos de caixa do OICVM e, nomeadamente, que todos os pagamentos efetuados pelos investidores ou por conta destes aquando da subscrição de unidades de participação no OICVM tenham sido recebidos, e que todo o numerário do OICVM tenha sido registado em contas de tesouraria:
 
 a) Abertas em nome do OICVM da sociedade gestora que atua por conta do OICVM ou do depositário que atua por conta do OICVM;
 
-b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0010)); e
+b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0011)); e
 
 c) Mantidas de acordo com os princípios estabelecidos no artigo 16.º da Diretiva 2006/73/CE.
 
 Se as contas de tesouraria forem abertas em nome do depositário que atua por conta do OICVM, não pode ser registado nessas contas numerário da entidade a que se refere o primeiro parágrafo, alínea b), nem do próprio depositário.
 
-5. Os ativos do OICVM são confiados à guarda do depositário do seguinte modo:
+5.
+
+Os ativos do OICVM são confiados à guarda do depositário do seguinte modo:
 
 a) Relativamente aos instrumentos financeiros que podem ser detidos em custódia, o depositário:
 
