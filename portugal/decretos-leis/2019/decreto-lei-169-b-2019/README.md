@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-12-03 | Decreto-Lei n.º 169-B/2019 |
 | 2020-05-01 | Declaração de Retificação n.º 18-B/2020 e mais 1 ato |
+| 2021-06-26 | Decreto-Lei n.º 54/2021 |

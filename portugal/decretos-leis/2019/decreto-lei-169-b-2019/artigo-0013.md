@@ -34,8 +34,14 @@ g) O Alto Comissariado para as Migrações, I. P.;
 
 h) A Agência para a Gestão Integrada de Fogos Rurais, I. P.
 
+i) Centro de Competências de Planeamento, de Políticas e de Prospetiva da Administração Pública (PlanAPP).
+
 4 - Os serviços, organismos, entidades e estruturas integrados na Presidência do Conselho de Ministros dependem do Primeiro-Ministro, salvo disposição legal em contrário e sem prejuízo do disposto nos números seguintes, podendo a respetiva competência ser delegada na Ministra de Estado e da Presidência ou nos demais membros do Governo integrados na Presidência do Conselho de Ministros, que as podem subdelegar.
 
-5 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Primeiro-Ministro, nos termos do respetivo diploma orgânico.
+5 - A competência prevista no número anterior, no que se refere ao PlanAPP, pode ainda ser delegada no Ministro do Planeamento, que a pode subdelegar.
 
-6 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes da Ministra da Modernização do Estado e da Administração Pública, do Ministro do Planeamento, da Ministra da Cultura, do Ministro das Infraestruturas e da Habitação e da Ministra da Coesão Territorial.
+6 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Primeiro-Ministro, nos termos do respetivo diploma orgânico.
+
+7 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes da Ministra da Modernização do Estado e da Administração Pública, do Ministro do Planeamento, da Ministra da Cultura, do Ministro das Infraestruturas e da Habitação e da Ministra da Coesão Territorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2021-165797123), em vigor a partir de 2021-06-26

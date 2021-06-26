@@ -30,4 +30,8 @@ b) As direções regionais de agricultura e pescas.
 
 8 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro de Estado e das Finanças, a Ministra da Agricultura exerce a superintendência sobre a EDIA - Empresa de Desenvolvimento e Infraestruturas do Alqueva, S. A., sendo a competência relativa à definição das orientações, nos domínios do ambiente, dos recursos hídricos, do ordenamento do território e do desenvolvimento regional, bem como ao acompanhamento da sua execução, exercida em coordenação com o Ministro do Ambiente e da Ação Climática.
 
-9 - A Ministra da Agricultura exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 28.º e pelo n.º 8 do artigo 32.º
+9 - A Ministra da Agricultura, conjuntamente como Ministro do Ambiente e da Ação Climática, exerce a direção, nas matérias da sua competência, sobre o Provedor do Animal.
+
+10- A Ministra da Agricultura exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 28.º e pelo n.º 8 do artigo 32.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2021-165797123), em vigor a partir de 2021-06-26

@@ -8,7 +8,7 @@ a) A Direção-Geral da Administração e do Emprego Público;
 
 b) Os Serviços Sociais da Administração Pública;
 
-c) A Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas;
+c) (Revogada.)
 
 d) A Direção-Geral das Autarquias Locais.
 
@@ -17,6 +17,8 @@ d) A Direção-Geral das Autarquias Locais.
 a) A Agência para a Modernização Administrativa, I. P.;
 
 b) O Fundo de Apoio Municipal.
+
+c) O Instituto Nacional de Administração, I. P.
 
 4 - A Ministra da Modernização do Estado e da Administração Pública exerce os poderes, previstos nos respetivos estatutos, sobre a Comissão de Recrutamento e Seleção para a Administração Pública.
 
@@ -27,3 +29,5 @@ b) O Fundo de Apoio Municipal.
 7 - A Ministra da Modernização do Estado e da Administração Pública, conjuntamente com o Ministro do Ambiente e da Ação Climática, com a Ministra da Agricultura e com o Ministro do Mar, exerce a direção, nas matérias da sua competência, sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território.
 
 8 - A Ministra da Modernização do Estado e da Administração Pública exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 17.º e pelo n.º 3 do artigo 30.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2021-165797123), em vigor a partir de 2021-06-26

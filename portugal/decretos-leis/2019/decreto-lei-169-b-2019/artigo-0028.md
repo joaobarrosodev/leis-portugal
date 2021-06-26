@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Ambiente e Ação Climática
 
-1 - O Ministro do Ambiente e da Ação Climática tem por missão formular, conduzir, executar e avaliar as políticas de ambiente, ordenamento do território, cidades, transportes urbanos, suburbanos e rodoviários de passageiros, mobilidade, clima, silvicultura, conservação da natureza, energia, geologia e florestas, numa perspetiva de desenvolvimento sustentável e de coesão social e territorial.
+1 - O Ministro do Ambiente e da Ação Climática tem por missão formular, conduzir, executar e avaliar as políticas de ambiente, ordenamento do território, cidades, transportes urbanos, suburbanos e rodoviários de passageiros, mobilidade, clima, silvicultura, conservação da natureza, bem-estar dos animais de companhia, energia, geologia e florestas, numa perspetiva de desenvolvimento sustentável e de coesão social e territorial.
 
 2 - O Ministro do Ambiente e da Ação Climática tem por missão acompanhar as medidas de caráter interministerial de execução do Programa do Governo relativas à ação climática, nos termos do n.º 3 do artigo 12.º
 
@@ -30,4 +30,8 @@ c) O Instituto da Conservação da Natureza e das Florestas, I. P.
 
 8 - O Ministro do Ambiente e da Ação Climática exerce as competências que lhe são atribuídas pela lei sobre a ADENE - Agência para a Energia.
 
-9 - O Ministro do Ambiente e da Ação Climática exerce ainda os poderes que lhe são conferidos pelo n.º 5 do artigo 15.º, pela alínea c) do n.º 3 do artigo 29.º, pelo n.º 3 do artigo 30.º, pelo n.º 8 do artigo 31.º e pelos n.os 10 e 15 do artigo 32.º
+9 - O Ministro do Ambiente e da Ação Climática, conjuntamente com a Ministra da Agricultura, exerce a direção, nas matérias da sua competência, sobre o Provedor do Animal.
+
+10 - O Ministro do Ambiente e da Ação Climática exerce ainda os poderes que lhe são conferidos pelo n.º 5 do artigo 15.º, pela alínea c) do n.º 3 do artigo 29.º, pelo n.º 3 do artigo 30.º, pelo n.º 8 do artigo 31.º e pelos n.os 10 e 15 do artigo 32.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2021-165797123), em vigor a partir de 2021-06-26
