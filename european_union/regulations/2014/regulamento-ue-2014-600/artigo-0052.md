@@ -2,7 +2,9 @@
 
 1. Até [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de março de 2020**◄**, a Comissão, depois de consultar a ESMA, apresenta ao Parlamento Europeu e ao Conselho um relatório sobre o impacto, na prática, das obrigações de transparência estabelecidas por força dos artigos 3.º a 13.º, em especial sobre o impacto do mecanismo de limitação com base no volume descrito no artigo 5.º, incluindo sobre o custo da negociação para as contrapartes elegíveis e os clientes profissionais e sobre a negociação de ações de sociedades de pequena e média capitalização, e sobre a sua eficácia para garantir que a utilização das dispensas relevantes não prejudica a formação de preços, e sobre a forma como pode funcionar um mecanismo sancionatório adequado em caso de violação da limitação com base no volume, bem como sobre a aplicação e a conveniência de manter as dispensas relativamente às obrigações de transparência pré-negociação estabelecidas por força do artigo 4.º, n.^os^ 2 a 3, e do artigo 9.º, n.^os^ 2 a 5.
 
-2. O relatório a que se refere o n.º 1 inclui o impacto nos mercados europeus de ações da utilização da dispensa ao abrigo do artigo 4.º, n.º 1, alínea a), alínea b), subalínea i), e do mecanismo de limitação com base no volume previsto no artigo 5.º, com particular destaque para:
+2.
+
+O relatório a que se refere o n.º 1 inclui o impacto nos mercados europeus de ações da utilização da dispensa ao abrigo do artigo 4.º, n.º 1, alínea a), alínea b), subalínea i), e do mecanismo de limitação com base no volume previsto no artigo 5.º, com particular destaque para:
 
 a) O nível e a tendência de negociação de carteiras de ordens não visíveis na União desde a introdução do presente regulamento;
 
@@ -41,3 +43,5 @@ Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato del
 12. Até 3 de julho de 2016, a Comissão, com base na avaliação de risco efetuada pela ESMA em consulta com o ESRB, apresenta ao Parlamento Europeu e ao Conselho um relatório em que avalie a necessidade de excluir temporariamente os derivados negociados em mercado regulamentado do âmbito de aplicação dos artigos 35.º e 36.º. Esse relatório tem em conta os eventuais riscos resultantes das disposições em matéria de livre acesso no que diz respeito aos derivados negociados em mercado regulamentado para a estabilidade global e o funcionamento ordenado dos mercados financeiros em toda a União.
 
 Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato delegado nos termos do artigo 50.º a fim de excluir os derivados negociados em mercado regulamentado do âmbito de aplicação dos artigos 35.º e 36.º durante um período máximo de trinta meses a partir de [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de janeiro de 2018**◄**.
+
+13. Até 31 de dezembro de 2020, a ESMA avalia as suas necessidades em termos de pessoal e de recursos decorrentes da assunção das atribuições e competências que lhe são conferidas nos termos do artigo 64.º do Regulamento (UE) 2019/2033 e apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão.
