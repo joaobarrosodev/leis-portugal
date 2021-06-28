@@ -20,9 +20,7 @@ g) Os resultados dos testes de esforço realizados pelas instituições que util
 
 h) A localização geográfica das posições em risco das instituições;
 
-i) O modelo de negócio da instituição;
-
-j) A avaliação do risco sistémico, de acordo com os critérios estabelecidos no artigo 97.º.
+i) O modelo de negócio da instituição.
 
 2. Para efeitos do n.º 1, alínea e), as autoridades competentes efetuam regularmente uma avaliação abrangente da gestão global dos riscos de liquidez das instituições e promovem o desenvolvimento de metodologias internas sólidas. Ao realizar estas revisões, as autoridades competentes têm em conta o papel desempenhado pelas instituições nos mercados financeiros. As autoridades competentes de cada Estado-Membro devem ter devidamente em conta o impacto potencial das suas decisões na estabilidade do sistema financeiro de todos os outros Estados-Membros interessados.
 
@@ -30,7 +28,45 @@ j) A avaliação do risco sistémico, de acordo com os critérios estabelecidos 
 
 4. Para efeitos da determinação ao abrigo do artigo 97.º, n.º 3, as autoridades competentes devem considerar se os ajustamentos de avaliação efetuados relativamente às posições ou carteiras incluídas na carteira de negociação nos termos do artigo 105.º do Regulamento (UE) n.º 575/2013 permitem à instituição vender ou assegurar a cobertura das suas posições num período curto sem incorrer em perdas significativas em condições normais de mercado.
 
-5. A revisão e avaliação efetuadas pelas autoridades competentes devem abranger a exposição das instituições ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação. Devem ser tomadas medidas pelo menos no caso de instituições cujo valor económico sofra uma redução correspondente a mais de 20 % dos respetivos fundos próprios em resultado de uma alteração súbita e inesperada das taxas de juro de 200 pontos de base ou da amplitude fixada nas orientações da EBA.
+5. A revisão e a avaliação efetuadas pelas autoridades competentes abrangem a exposição das instituições ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação.
+
+Os poderes de supervisão são exercidos pelo menos nos seguintes casos:
+
+a) Caso os capitais próprios de uma instituição, a que se refere o artigo 84.º, n.º 1, sofram uma redução de valor económico superior a 15 % dos seus fundos próprios de nível 1 em resultado de uma alteração súbita e inesperada das taxas de juro tal como previsto em qualquer um dos seis cenários de choque para efeitos de supervisão aplicados às taxas de juro;
+
+b) Caso os resultados líquidos de juros de uma instituição, a que se refere o artigo 84.º, n.º 1, sofram uma grande redução em resultado de uma alteração súbita e inesperada das taxas de juro tal como previsto em qualquer dos dois cenários de choque para efeitos de supervisão aplicados às taxas de juro.
+
+Não obstante o disposto no segundo parágrafo, as autoridades competentes não são obrigadas a exercer os poderes de supervisão se considerarem, com base na revisão e na avaliação a que se refere o presente número, que a gestão, pela instituição, do risco de taxa de juro resultante de atividades não incluídas na carteira de negociação é adequada e que a instituição não está excessivamente exposta ao risco de taxa de juro resultante de atividades não incluídas na carteira de negociação.
+
+Para efeitos do presente número, por «poderes de supervisão» entende-se os poderes a que se refere o artigo 104.º, n.º 1 ou o poder de especificar pressupostos de modelização e paramétricos diferentes dos identificados pela EBA nos termos do n.º 5-A, alínea b), do presente artigo, que as instituições devem refletir no seu cálculo do valor económico do capital próprio nos termos do artigo 84.º, n.º 1.
+
+5-A.
+
+A EBA elabora normas técnicas de regulamentação que especifiquem, para efeitos do n.º 5:
+
+a) Os seis cenários de choque para efeitos de supervisão, a que se refere o n.º 5, segundo parágrafo, alínea a), e os dois cenários de choque para efeitos de supervisão a que se refere o n.º 5, segundo parágrafo, alínea b), a aplicar às taxas de juro para cada moeda;
+
+b) À luz das normas prudenciais acordadas internacionalmente, os pressupostos comuns de modelização e paramétricos, excluindo os pressupostos comportamentais, que as instituições devem refletir nos seus cálculos do valor económico dos capitais próprios a que se refere o n.º 5, segundo parágrafo, alínea a), que devem limitar-se:
+
+i) ao tratamento do capital próprio da instituição,
+
+ii) à inclusão, à composição e ao desconto dos fluxos de caixa sensíveis às taxas de juro decorrentes dos ativos, passivos e elementos extrapatrimoniais da instituição, incluindo o tratamento das margens comerciais e de outros componentes do *spread*,
+
+iii) ao uso de modelos de balanço dinâmicos ou estáticos e ao tratamento resultante de posições amortizadas e perto do vencimento.
+
+c) À luz das normas acordadas internacionalmente, os pressupostos comuns de modelização e paramétricos, excluindo os pressupostos comportamentais, que as instituições devem refletir no seu cálculo dos resultados líquidos de juros a que se refere o n.º 5, segundo parágrafo, alínea b), que devem limitar-se:
+
+i) à inclusão e composição dos fluxos de caixa sensíveis às taxas de juro decorrentes dos ativos, passivos e elementos extrapatrimoniais da instituição, incluindo o tratamento das margens comerciais e de outros componentes do *spread*,
+
+ii) ao uso de modelos de balanço dinâmicos ou estáticos e ao tratamento resultante de posições amortizadas e perto do vencimento,
+
+iii) ao período durante o qual devem ser medidos os resultados líquidos de juros futuros;
+
+d) Aquilo que constitui uma grande redução, tal como referido no n.º 5, segundo parágrafo, alínea b).
+
+A EBA apresenta os referidos projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2020.
+
+É delegado na Comissão o poder de completar a presente diretiva mediante a adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
 6. A revisão e avaliação efetuadas pelas autoridades competentes devem abranger a exposição das instituições ao risco de alavancagem excessiva refletido pelos indicadores de alavancagem excessiva, incluindo o rácio de alavancagem determinado nos termos do artigo 429.º do Regulamento (UE) n.º 575/2013. Ao determinar a adequação do rácio de alavancagem das instituições e das disposições, estratégias, processos e mecanismos aplicados pelas instituições para gerir o risco de alavancagem excessiva, as autoridades competentes devem ter em conta o modelo de negócio dessas instituições.
 

@@ -18,11 +18,15 @@ Em derrogação do disposto no primeiro parágrafo do presente número, caso nen
 
 5.
 
-Para efeitos do presente artigo, o valor total dos ativos na União do grupo de um país terceiro corresponde à soma do seguinte:
+Para efeitos do presente artigo:
 
-a) O valor total dos ativos de cada instituição na União do grupo de um país terceiro, tal como consta do respetivo balanço consolidado ou do respetivo balanço individual, quando o balanço de uma instituição não esteja consolidado; e
+a) O valor total de ativos na União do grupo de um país terceiro corresponde à soma do seguinte:
 
-b) O valor total dos ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, da Diretiva 2014/65/UE ou do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0005)).
+i) o valor total de ativos de cada instituição na União do grupo de um país terceiro, tal como consta do respetivo balanço consolidado ou dos respetivos balanços individuais, caso o balanço de uma instituição não esteja consolidado; e
+
+ii) o valor total de ativos de cada sucursal do grupo de um país terceiro autorizada na União nos termos da presente diretiva, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3fd97001-c2f6-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0005)) ou da Diretiva 2014/65/UE;
+
+b) O termo «instituição» inclui igualmente as empresas de investimento.
 
 6.
 

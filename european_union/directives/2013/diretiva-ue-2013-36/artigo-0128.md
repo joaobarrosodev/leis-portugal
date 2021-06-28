@@ -33,5 +33,3 @@ As instituições não podem utilizar os fundos próprios principais de nível 1
 As instituições não podem utilizar os fundos próprios principais de nível 1 mantidos para cumprir um dos elementos do seu requisito combinado de reservas de fundos próprios para cumprir os outros elementos aplicáveis do seu requisito combinado de reservas de fundos próprios.
 
 As instituições não podem utilizar os fundos próprios principais de nível 1 mantidos para cumprir o requisito combinado de reservas de fundos próprios a que se refere o primeiro parágrafo, ponto 6, do presente artigo para cumprir os componentes baseados no risco dos requisitos estabelecidos nos artigos 92.º-A e 92.º-B do Regulamento (UE) n.º 575/2013 e nos artigos 45.º-C e 45.º-D da Diretiva 2014/59/UE.
-
-O presente capítulo não se aplica às empresas de investimento que não são autorizadas a prestar os serviços de investimento enumerados no Anexo I, Secção A, pontos 3 e 6, da Diretiva 2004/39/CE.

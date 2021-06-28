@@ -16,7 +16,7 @@ As autoridades competentes podem autorizar uma instituição que não seja consi
 
 O órgão de administração na sua função de fiscalização e, quando tenha sido constituído, o comité de risco, determinam a natureza, a quantidade, o formato e a frequência das informações relativas a riscos que devem receber. A fim de contribuir para o estabelecimento de políticas e práticas de remuneração sãs, e sem prejuízo das funções do comité de remuneração, o comité de risco deve examinar se os incentivos fornecidos pelo sistema de remuneração têm em consideração o risco, o capital, a liquidez e a probabilidade e o calendário das receitas.
 
-5. Os Estados-Membros asseguram, de acordo com o requisito de proporcionalidade estabelecido no artigo 7, n.º 2, da Diretiva 2006/73/CE da Comissão ([^16^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0016)), que a unidade de gestão de riscos das instituições seja independente das funções operacionais e tenha suficiente autoridade, credibilidade, recursos e acesso ao órgão de administração.
+5. Os Estados-Membros asseguram, de acordo com o requisito de proporcionalidade estabelecido no artigo 7, n.º 2, da Diretiva 2006/73/CE da Comissão ([^16^](http://publications.europa.eu/resource/cellar/3fd97001-c2f6-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0018)), que a unidade de gestão de riscos das instituições seja independente das funções operacionais e tenha suficiente autoridade, credibilidade, recursos e acesso ao órgão de administração.
 
 Os Estados-Membros asseguram que a unidade de gestão de riscos garanta a identificação, avaliação e reporte de todos os riscos significativos. Os Estados-Membros asseguram que a unidade de gestão de riscos esteja ativamente implicada na definição da estratégia de risco da instituição e em todas as decisões relativas à gestão de riscos significativos e que possa apresentar uma visão completa de toda a gama de riscos da instituição.
 
@@ -25,5 +25,3 @@ Se necessário, os Estados-Membros asseguram que a unidade de gestão de riscos 
 O responsável pela unidade de gestão de riscos deve ser um diretor independente de topo com responsabilidade separada pela gestão de riscos. Se a natureza, nível e complexidade das atividades da instituição não justificarem a designação de uma pessoa especificamente para o efeito, essa função pode ser desempenhada por outro quadro superior da instituição, desde que não haja conflito de interesses.
 
 O responsável pela unidade de gestão de riscos não pode ser destituído sem aprovação prévia do órgão de administração na sua função de fiscalização e pode ter acesso direto ao órgão de administração na sua função de fiscalização, quando necessário.
-
-A aplicação da presente diretiva não prejudica a aplicação da Diretiva 2006/73/CE às empresas de investimento.

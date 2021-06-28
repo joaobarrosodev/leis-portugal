@@ -2,17 +2,11 @@
 
 1. A presente diretiva aplica-se às instituições.
 
-2. O artigo 30.º aplica-se às empresas locais.
-
-3. O artigo 31.º aplica-se às empresas a que se refere o artigo 4.º, n.º 1, ponto 2, alínea c) do Regulamento (UE) n.º 575/2013.
-
 4. O artigo 34.º e o Título VII, Capítulo 3, aplicam-se às companhias financeiras, às companhias financeiras mistas e às companhias mistas com sede na União.
 
 5.
 
 A presente diretiva não se aplica:
-
-1) Ao acesso à atividade das empresas de investimento, na medida em que seja regulado pela Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3e91c9ee-6576-11eb-aeb5-01aa75ed71a1.0020.02/DOC_2#E0001)),
 
 2) Aos bancos centrais,
 
@@ -60,4 +54,4 @@ A presente diretiva não se aplica:
 
 24) No Reino Unido, ao «National Savings and Investments (NS&I)», ao «CDC Group plc», à «Agricultural Mortgage Corporation Ltd», aos «Crown Agents for Overseas Governments and Administrations», às «Credit Unions», e aos «Municipal Banks».
 
-6. As entidades a que se refere o n.º 5, ponto 1 e pontos 3 a 24, do presente artigo são consideradas instituições financeiras para efeitos do disposto no artigo 34.º e no título VII, capítulo 3.
+6. As entidades a que se refere o n.º 5, pontos 3 a 24, do presente artigo são consideradas instituições financeiras para efeitos do disposto no artigo 34.º e no título VII, capítulo 3.

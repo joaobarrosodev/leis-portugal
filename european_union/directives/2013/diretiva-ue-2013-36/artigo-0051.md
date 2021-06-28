@@ -1,6 +1,6 @@
 ###### Artigo 51.º — Sucursais significativas
 
-1. As autoridades competentes do Estado-Membro de acolhimento podem solicitar à autoridade responsável pela supervisão em base consolidada, caso se aplique o artigo 112.º, n.º 1, ou às autoridades competentes do Estado-Membro de origem que uma sucursal de uma instituição que não seja uma empresa de investimento sujeita ao artigo 95.º do Regulamento (UE) n.º 575/2013 seja considerada significativa.
+1. As autoridades competentes do Estado‐Membro de acolhimento podem solicitar à autoridade responsável pela supervisão em base consolidada, caso se aplique o artigo 112.º, n.º 1, ou às autoridades competentes do Estado‐Membro de origem, que uma sucursal de uma instituição de crédito seja considerada significativa.
 
 O pedido deve conter as razões para considerar a sucursal significativa, designadamente:
 

@@ -4,6 +4,8 @@ As autoridades competentes só podem revogar a autorização concedida a uma ins
 
 a) Não faça uso da autorização no prazo de 12 meses, renuncie expressamente à autorização ou cesse o exercício da sua atividade por um período superior a seis meses, salvo se o Estado-Membro em causa previr que, em tais situações, a caducidade da autorização;
 
+a‐A) Utilize a sua autorização exclusivamente para exercer as atividades referidas no artigo 4.º, n.º 1, ponto 1, alínea b), do Regulamento (UE) n.º 575/2013 e tenha, durante um período de cinco anos consecutivos, uma média de ativos totais inferior aos limiares fixados nesse artigo;
+
 b) Tenha obtido a autorização por meio de falsas declarações ou por qualquer outro meio irregular;
 
 c) Deixe de reunir as condições de concessão da autorização;

@@ -6,6 +6,8 @@ Os Estados-Membros asseguram que as suas disposições legais, regulamentares e 
 
 a) Ao exercício da atividade de aceitação de depósitos ou de outros fundos reembolsáveis provenientes do público, por entidades que não sejam instituições de crédito, em infração ao artigo 3.º;
 
+a‐A) Ao exercício de pelo menos uma das atividades a que se refere o artigo 4.º, n.º 1, ponto 1, alínea b), do Regulamento (UE) n.º 575/2013, cumprindo o limiar indicado nesse artigo, por entidades não autorizadas como instituições de crédito;
+
 b) Ao início da atividade como instituição de crédito sem obtenção da autorização, em infração ao artigo 9.º;
 
 c) À aquisição direta ou indireta de uma participação qualificada numa instituição de crédito ou ao aumento direto ou indireto dessa participação qualificada numa instituição de crédito, em resultado da qual a percentagem de direitos de voto ou de participação no capital passe a ser igual ou superior aos limiares a que se refere o artigo 22.º, n.º 1, ou de modo a que a instituição de crédito se torne sua filial, sem notificação desse facto, por escrito, às autoridades competentes da instituição de crédito em que se pretende adquirir ou aumentar a participação qualificada, durante o prazo de apreciação, ou apesar da oposição das autoridades competentes, em infração ao artigo 22.º, n.º 1;
