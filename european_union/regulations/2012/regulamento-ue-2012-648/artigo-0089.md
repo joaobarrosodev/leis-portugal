@@ -28,13 +28,13 @@ Se, na sequência da revisão a que se refere o primeiro parágrafo do presente 
 
 Sempre que uma autoridade competente reconheça uma CCP de um país terceiro para prestar serviços de compensação nos termos da legislação nacional desse Estado-Membro antes de a Comissão proceder à adoção de todas as normas técnicas de regulamentação previstas nos artigos 16.º, 26.º, 29.º, 34.º, 41.º, 42.º, 45.º, 47.º e 49.º, a autoridade competente desse Estado-Membro notifica a ESMA desse reconhecimento, nos termos do artigo 5.º, n.º 1, no prazo de um mês a contar da data de entrada em vigor das referidas normas técnicas de regulamentação.
 
-5-A. No prazo máximo de 15 meses após a data de entrada em vigor das últimas normas técnicas de regulamentação a que se referem os artigos 16.º, 25.º, 26.º, 29.º, 34.º, 41.º, 42.º, 44.º, 45.º, 47.º e 49.º, ou até que seja tomada uma decisão por força do artigo 14.º sobre a autorização da CCP, consoante o que ocorrer primeiro, essa CCP aplica o tratamento especificado no terceiro parágrafo do presente número.
+5-A.
 
-No prazo máximo de 15 meses após a data de entrada em vigor das últimas normas técnicas de regulamentação a que se referem os artigos 16.º, 26.º, 29.º, 34.º, 41.º, 42.º, 44.º, 45.º, 47.º e 49.º, ou até que seja tomada uma decisão por força do artigo 25.º sobre o reconhecimento da CCP, consoante o que ocorrer primeiro, essa CCP aplica o tratamento especificado no terceiro parágrafo do presente número.
+Durante o período de transição fixado no artigo 497.º do Regulamento (UE) n.º 575/2013, as CCP a que se refere esse artigo incluem, nas informações que reportam nos termos do artigo 50.º-C, n.º 1, do presente regulamento, o montante total da margem inicial, na aceção do artigo 4.º, n.º 1, ponto 140), do Regulamento (UE) n.º 575/2013, que tenham recebido dos seus membros compensadores se estiverem reunidas ambas as seguintes condições:
 
-Nos prazos fixados nos dois primeiros parágrafos do presente número e sob reserva do quarto parágrafo do presente número, caso uma CCP não tenha um fundo de proteção nem disponha de um acordo vinculativo com os seus membros compensadores que lhe permita utilizar a totalidade ou parte da margem inicial recebida desses membros como se se tratasse de contribuições pré-financiadas, a informação que deve reportar nos termos do artigo 50.º –C, n.º 1, inclui o montante total da margem inicial que tiver recebido dos seus membros compensadores.
+a) A CCP não possui um fundo de proteção;
 
-Os prazos fixados nos primeiro e segundo parágrafos do presente número podem ser prorrogados por seis meses nos termos do ato de execução da Comissão adotado nos termos do artigo 497.º, n.º 3, do Regulamento (UE) n.º 575/2013.
+b) A CCP não dispõe de um acordo vinculativo com os seus membros compensadores que lhe permita utilizar a totalidade ou parte da margem inicial recebida desses membros compensadores como se fossem contribuições pré-financiadas.
 
 6. Os repositórios de transações que tenham sido autorizados ou registados nos seus Estados-Membros de estabelecimento para recolher e manter os registos de derivados nos termos da legislação nacional desse Estado-Membro antes de a Comissão proceder à adoção de todas as normas técnicas de regulamentação previstas nos artigos 9.º, 56.º e 81.º devem solicitar o registo nos termos do artigo 55.º no prazo de seis meses a contar da data de entrada em vigor dessas normas técnicas de regulamentação.
 

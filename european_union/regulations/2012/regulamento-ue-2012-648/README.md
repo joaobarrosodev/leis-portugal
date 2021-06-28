@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-06-18 | REGULAMENTO (UE) N. o 575/2013 e mais 11 atos |
 | 2021-02-11 | REGULAMENTO DELEGADO (UE) 2019/460 e mais 1 ato |
 | 2021-02-13 | REGULAMENTO (UE) 2021/168 |
+| 2021-06-28 | REGULAMENTO (UE) 2019/876 |

@@ -32,11 +32,11 @@ b) O regime jurídico de comunicação a que está sujeita essa entidade de um p
 
 c) A contraparte financeira do país terceiro tenha comunicado tais informações nos termos do regime jurídico de comunicação de informações desse país terceiro a um repositório de transações que esteja sujeito a uma obrigação juridicamente vinculativa e executória no sentido de facultar o acesso direto e imediato aos dados por parte das entidades a que se refere o artigo 81.º, n.º 3.
 
-1-B) A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte um OICVM, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade, inclusive em termos jurídicos, da sociedade gestora desse OICVM;
+1-B. A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte um OICVM, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade, inclusive em termos jurídicos, da sociedade gestora desse OICVM;
 
-1-C) A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte um FIA relevante, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade, inclusive em termos jurídicos, da sociedade gestora desse FIA;
+1-C. A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte um FIA relevante, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade, inclusive em termos jurídicos, da sociedade gestora desse FIA;
 
-1-D) A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte uma IRPPP que, nos termos do direito nacional, não tenha personalidade jurídica, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade da entidade autorizada responsável pela gestão e atuação em nome dessa IRPPP;
+1-D. A comunicação dos elementos dos contratos de derivados OTC nos quais seja contraparte uma IRPPP que, nos termos do direito nacional, não tenha personalidade jurídica, bem como a garantia da exatidão dos elementos comunicados são da responsabilidade da entidade autorizada responsável pela gestão e atuação em nome dessa IRPPP;
 
 1-E. As contrapartes e as CCPs obrigadas a comunicar os elementos dos contratos de derivados devem assegurar que esses elementos são comunicados sem duplicações.
 
@@ -82,7 +82,7 @@ c) A periodicidade das comunicações;
 
 d) A data até à qual os contratos de derivados devem ser comunicados.
 
-Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^13^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0013)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
+Ao elaborar esses projetos de normas técnicas de execução, a ESMA deve tomar em consideração a evolução verificada a nível internacional e as normas acordadas a nível ou mundial ou da União, bem como a sua coerência com os requisitos de notificação/reporte estabelecidos no artigo 4.º do Regulamento (UE) 2015/2365 ([^13^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0013)) e no artigo 26.º do Regulamento (UE) n.º 600/2014.
 
 A ESMA apresenta esses projetos de normas técnicas de execução à Comissão até 18 de junho de 2020.
 

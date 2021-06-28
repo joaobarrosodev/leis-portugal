@@ -30,6 +30,20 @@ b) A contratos de derivados OTC entre duas contrapartes pertencentes ao mesmo gr
 
 Para o efeito, as contrapartes assumem o estatuto de membro compensador ou de cliente ou estabelecem mecanismos de compensação indireta com um membro compensador, na condição de esses mecanismos não aumentarem o risco de contraparte e assegurarem que os ativos e as posições da contraparte beneficiem de proteção com efeito equivalente à referida nos artigos 39.º e 48.º.
 
+3-A. Sem estarem obrigados a celebrar um contrato, os membros compensadores e os clientes que prestam serviços de compensação, direta ou indiretamente, devem prestar esses serviços em condições comerciais justas, razoáveis, não discriminatórias e transparentes. Os referidos membros compensadores e clientes devem tomar todas as medidas razoáveis para identificar, prevenir, gerir e acompanhar os conflitos de interesses, nomeadamente entre a unidade de negociação e a unidade de compensação, que sejam suscetíveis de afetar negativamente a prestação de serviços de compensação em condições justas, razoáveis, não discriminatórias e transparentes. Tais medidas devem ser igualmente tomadas caso os serviços de negociação e de compensação sejam prestados por diferentes entidades jurídicas que pertençam ao mesmo grupo.
+
+Os membros compensadores e os clientes devem ser autorizados a controlar os riscos associados aos serviços de compensação oferecidos.
+
+A Comissão fica habilitada a adotar um ato delegado nos termos do artigo 82.º a fim de completar o presente regulamento especificando as circunstâncias nas quais as condições comerciais a que se refere o primeiro parágrafo do presente número são consideradas justas, razoáveis, não discriminatórias e transparentes, com base no seguinte:
+
+a) Requisitos de equidade e transparência no que diz respeito a comissões, preços, políticas de desconto e outros termos e condições contratuais referentes à tabela de preços, sem prejuízo da confidencialidade de acordos contratuais com contrapartes individuais;
+
+b) Fatores que constituem condições comerciais razoáveis para assegurar acordos contratuais imparciais e racionais;
+
+c) Requisitos que facilitam serviços de compensação com base justa e não discriminatória, tendo em conta os custos e os riscos associados, de forma a que as eventuais diferenças de preços sejam proporcionadas em relação aos custos, aos riscos e aos benefícios; e
+
+d) Critérios de controlo dos riscos para o membro compensador ou o cliente associados aos serviços de compensação oferecidos.
+
 4. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar os contratos que se considera terem um efeito direto, substancial e previsível na União e os casos em que é necessário ou adequado evitar a evasão à aplicação do presente regulamento, nos termos do n.º 1, alínea a), subalínea v), bem como os tipos de mecanismos contratuais indiretos que satisfazem as condições a que se refere o n.º 3, segundo parágrafo.
 
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
@@ -38,7 +52,7 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 5.
 
-O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0010)), desde que:
+O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0010)), desde que:
 
 a) No caso das entidades com objeto específico de titularização, a entidade com objeto específico de titularização emita exclusivamente titularizações que preencham os requisitos do artigo 18.º e dos artigos 19.º a 22.º ou dos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 

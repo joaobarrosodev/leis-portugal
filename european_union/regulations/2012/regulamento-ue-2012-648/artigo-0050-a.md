@@ -1,29 +1,27 @@
 ###### Artigo 50.º-A — Cálculo do KCCP
 
-1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^18^](http://publications.europa.eu/resource/cellar/d17408d1-9147-11eb-b85c-01aa75ed71a1.0020.02/DOC_1#E0018)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
+1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^18^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0018)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
 
 2.
 
-A CCP calcula o capital hipotético (KCCP) do seguinte modo:
+A CCP calcula o capital hipotético do seguinte modo:
 
 em que:
 
-| EBRMi | = | valor da posição em risco antes da redução do risco que é igual ao valor da posição em risco da CCP sobre o membro compensador i decorrente de todos os contratos e transações com esse membro compensador, calculado sem ter em conta as cauções entregues por esse membro compensador; |
+| KCCP | = | capital hipotético |
 | --- | --- | --- |
 
-| IMi | = | margem inicial dada à CCP pelo membro compensador i; |
+| i | = | índice que designa o membro compensador; |
 | --- | --- | --- |
 
-| DFi | = | contribuição pré-financiada do membro compensador i; |
+| EADi | = | montante da posição em risco da CCP sobre o membro compensador i, incluindo as próprias transações do membro compensador com a CCP, as transações de clientes garantidas pelo membro compensador e todos os valores das garantias detidas pela CCP, incluindo a contribuição pré-financiada do membro compensador para o fundo de proteção, em contrapartida dessas transações, relativamente à avaliação no final da data de reporte regulamentar anterior à troca correspondente ao último ajustamento de margem desse dia; |
 | --- | --- | --- |
 
-| RW | = | ponderador de risco de 20 %; |
+| RW | = | ponderador de risco de 20 %; e |
 | --- | --- | --- |
 
 | rácio de capital | = | 8 %. |
 | --- | --- | --- |
-
-Todos os valores da fórmula do primeiro parágrafo deverão ser relativos à avaliação no final do dia anterior à troca correspondente ao último ajustamento das margens do dia.
 
 3. A CCP efetua o cálculo exigido pelo n.º 2 pelo menos trimestralmente, ou com maior frequência, quando tal for exigido pelas autoridades competentes dos seus membros compensadores que sejam instituições.
 

@@ -1,37 +1,44 @@
 ###### Artigo 50.º-B — Regras gerais para o cálculo do KCCP
 
-Para efeitos do cálculo estabelecido no artigo 50.º-A, n.º 2, é aplicável o seguinte:
+Para efeitos de cálculo do KCCP a que se refere o artigo 50.º-A, n.º 2, são aplicáveis as seguintes disposições:
 
-a) A CCP calcula o valor das posições em risco sobre os seus membros compensadores do seguinte modo:
+a) As CCP calculam o valor das posições em risco sobre os seus membros compensadores do seguinte modo:
 
-i) para as posições em risco decorrentes dos contratos e operações enumerados no artigo 301.º, n.º 1, alíneas a) e d) do Regulamento (UE) n.º 575/2013, o cálculo é efetuado de acordo com o método de avaliação ao preço de mercado estabelecido no artigo 274.º do referido regulamento;
+i) para as posições em risco decorrentes dos contratos e operações enumerados no artigo 301.º, n.º 1, alíneas a) e c), do Regulamento (UE) n.º 575/2013, as CCP calculam o valor de acordo com o método definido na parte III, título II, capítulo 6, secção 3, desse regulamento, utilizando um período de risco relativo à margem de 10 dias úteis;
 
-ii) para as posições em risco decorrentes dos contratos e operações enumerados no artigo 301.º, n.º 1, alíneas b), c) e e), do Regulamento (UE) n.º 575/2013, o cálculo é efetuado de acordo com o Método Integral sobre Cauções Financeiras especificado no artigo 233.º desse regulamento com os ajustamentos de volatilidade regulamentares, especificados nos artigos 233.º e 224.º do referido regulamento. Não é aplicável a exceção prevista no artigo 285.º, n.º 3, alínea a), do referido regulamento;
+ii) para as posições em risco decorrentes dos contratos e operações enumerados no artigo 301.º, n.º 1, alínea b), do Regulamento (UE) n.º 575/2013, as CCP calculam o valor (EADi), de acordo com a seguinte fórmula:
 
-iii) para as posições em risco decorrentes das operações não enumeradas no artigo 301.º, n.º 1, do Regulamento (UE) n.º /2013 e que só representem risco de liquidação, o cálculo é efetuado de acordo com a Parte III, Título V, desse regulamento.
+| EADi | = | valor da posição; |
+| --- | --- | --- |
 
-b) Em relação às instituições abrangidas pelo Regulamento (UE) n.º 575/2013, os conjuntos de compensação são os mesmos que estão definidos na Parte III, Título II, desse regulamento;
+| i | = | índice que designa o membro compensador; |
+| --- | --- | --- |
 
-c) No cálculo dos valores a que se refere a alínea a), a CCP subtrai às suas posições em risco as cauções dadas pelos seus membros compensadores, devidamente deduzidas dos ajustamentos de volatilidade regulamentares, de acordo com o Método Integral sobre Cauções Financeiras especificado no artigo 224.º do Regulamento (UE) n.º 575/2013;
+| EBRMi | = | valor da posição em risco antes da redução do risco que é igual ao valor da posição em risco da CCP sobre o membro compensador i decorrente de todos os contratos e transações com esse membro compensador, calculado sem ter em conta as cauções dadas por esse membro compensador; |
+| --- | --- | --- |
 
-e) Se uma CCP tiver posições em risco sobre uma ou mais CCP, trata essas posições em risco como se fossem posições em risco sobre membros compensadores e inclui no cálculo do KCCP a eventual margem ou as eventuais contribuições pré-financiadas recebidas dessas CCP;
+| IMi | = | margem inicial dada à CCP pelo membro compensador i; |
+| --- | --- | --- |
 
-f) Se uma CCP tiver um acordo contratual vinculativo com os seus membros compensadores que lhe permita utilizar a totalidade ou parte da margem inicial recebida dos seus membros compensadores como se fossem contribuições pré-financiadas, considera essa margem inicial como contribuições pré-financiadas para efeitos do cálculo previsto no n.º 1 e não como margem inicial;
+| DFi | = | contribuição pré-financiada para o fundo de proteção do membro compensador i. |
+| --- | --- | --- |
 
-h) Quando aplicar o Método de Avaliação ao Preço de Mercado indicado no artigo 274.º do Regulamento (UE) n.º 575/2013, a CCP substitui a fórmula constante do artigo 298.º, n.º 1, alínea c), subalínea ii), do Regulamento (UE) n.º 575/2013:
+iii) para as situações a que se refere o artigo 301.º, n.º 1, segundo parágrafo, terceiro período, do Regulamento (UE) n.º 575/2013, as CCP calculam o valor das operações a que se refere o primeiro período desse parágrafo de acordo com a fórmula definida na alínea a), subalínea ii), do presente artigo, e determinam a EBRMi nos termos da parte III, título V, daquele regulamento;
 
-i) Se a CCP não puder calcular o valor do NGR previsto no artigo 298.º, n.º 1, alínea c), subalínea ii), do Regulamento (UE) n.º 575/2013, procede do seguinte modo:
+b) Relativamente às instituições abrangidas pelo Regulamento (UE) n.º 575/2013, os conjuntos de compensação são os mesmos que estão definidos no artigo 272.º, ponto 4), desse regulamento;
 
-i) informa os seus membros compensadores que sejam instituições e respetivas autoridades competentes da sua impossibilidade de calcular o NGR e das razões pelas quais não está em condições de efetuar esse cálculo,
+c) As CCP com posições em risco sobre uma ou mais CCP tratam essas posições em risco como se fossem posições em risco sobre membros compensadores e incluem no cálculo do KCCP a eventual margem ou as eventuais contribuições pré-financiadas recebidas dessas CCP;
 
-ii) durante um período de 3 meses, pode utilizar um valor de NGR de 0,3 para efetuar o cálculo de PCE red especificado na alínea h) do presente artigo;
+d) As CCP que tenham um acordo contratual vinculativo com os seus membros compensadores que lhes permita utilizar a totalidade ou parte da margem inicial recebida dos seus membros compensadores como se fossem contribuições pré-financiadas consideram essa margem inicial como contribuições pré-financiadas para efeitos do cálculo previsto no n.º 1 e não como margem inicial;
 
-j) Se, no final do período especificado na alínea i), subalínea ii), a CCP ainda não estiver em condições de calcular o valor do NGR, procede do seguinte modo:
+e) Caso a garantia seja detida em contrapartida de uma conta que contenha mais do que um dos tipos de contratos e operações a que se refere o artigo 301.º, n.º 1, do Regulamento (UE) n.º 575/2013, as CCP atribuem a margem inicial fornecida pelos seus membros compensadores ou clientes, consoante aplicável, na proporção das EAD dos respetivos tipos de contratos e operações calculadas nos termos da alínea a) do presente número, sem ter em conta a margem inicial no cálculo;
 
-i) deixa de calcular o KCCP,
+f) As CCP que tenham mais do que um fundo de proteção efetuam o cálculo para cada fundo de proteção separadamente;
 
-ii) informa os seus membros compensadores que sejam instituições e respetivas autoridades competentes que deixou de calcular o KCCP;
+g) Caso um membro compensador forneça serviços de compensação ao cliente, e as transações e garantias dos clientes do membro compensador sejam detidas em subcontas separadas das da atividade por conta própria do membro compensador, as CCP efetuam o cálculo da EADi para cada subconta separadamente e calculam a EADi total do membro compensador como a soma das EAD das subcontas dos clientes e da EAD da subconta da atividade por conta própria do membro compensador;
 
-k) Para efeitos do cálculo do risco de crédito potencial futuro para opções e opções sobre swaps (swaptions) de acordo com o Método de Avaliação ao Preço de Mercado especificado no artigo 274.º do Regulamento (UE) n.º 575/2013, a CCP multiplica o montante nocional do contrato pelo valor absoluto do delta da opção, previsto no artigo 280.º, n.º 1, alínea a, doreferido regulamento;
+h) Para efeitos da alínea f), caso o DFi não seja dividido entre as subcontas dos clientes e as subcontas da atividade por conta própria do membro compensador, as CCP atribuem o DFi por subconta de acordo com a respetiva fração que a margem inicial dessa subconta tenha em relação à margem inicial total dada pelo membro compensador ou por conta do membro compensador;
 
-l) Se a CCP tiver mais do que um fundo de proteção, efetua o cálculo previsto no artigo 50.º-A, n.º 2, para cada fundo separadamente.
+i) As CCP não efetuam o cálculo nos termos do artigo 50.º-A, n.º 2, se o fundo de proteção cobrir exclusivamente transações em numerário.
+
+Para efeitos da alínea a), subalínea ii), do presente artigo, a CCP utiliza o método especificado no artigo 223.º do Regulamento (UE) n.º 575/2013 com os ajustamentos de volatilidade regulamentares definidos no artigo 224.º desse regulamento para calcular o valor da posição em risco.
