@@ -88,7 +88,9 @@
 
 [Artigo 27.º — Amostras para o banco de dados analítico](artigo-0027.md)
 
-[Artigo 28.º — Comunicação de informações constantes do banco de dados analítico](artigo-0028.md)
+[Artigo 28.º](artigo-0028.md)
+
+[Comunicação de informações constantes do banco de dados analítico em caso de suspeita de incumprimento das regras da União no setor vitivinícola](comunicacao-de-informacoes-constantes-do-banco-de-dados-anal.md)
 
 [Artigo 29.º — Bancos de dados nacionais de dados isotópicos](artigo-0029.md)
 
@@ -101,6 +103,8 @@
 [Artigo 31.º — Verificação das informações no cadastro vitícola](artigo-0031.md)
 
 [Artigo 32.º — Controlos das declarações](artigo-0032.md)
+
+[Artigo 32.º-A — Controlos dos produtos vitivinícolas não acondicionados](artigo-0032-a.md)
 
 ## CAPITULO VII
 
@@ -134,11 +138,7 @@
 
 [PARTE I](anexo-ii/parte-i.md)
 
-#### PARTE II
-
-[A. Rótulo descritivo da amostra, em conformidade com a parte I, ponto 3](anexo-ii/a-rotulo-descritivo-da-amostra-em-conformidade-com-a-parte-i.md)
-
-[B. Modelo do rótulo vermelho referido na parte I, ponto 6](anexo-ii/b-modelo-do-rotulo-vermelho-referido-na-parte-i-ponto-6.md)
+[PARTE II](anexo-ii/parte-ii.md)
 
 ## ANEXO III
 
@@ -146,11 +146,7 @@
 
 #### PARTE I
 
-#### Instruções para a colheita de uvas frescas e sua transformação em vinho para análise pelos métodos isotópicos referidos no artigo 27.º
-
-[A. Colheita das uvas](anexo-iii/a-colheita-das-uvas.md)
-
-[B. Vinificação](anexo-iii/b-vinificacao.md)
+[Instruções para a colheita de uvas frescas e sua transformação em vinho para análise pelos métodos isotópicos referidos no artigo 27.º](anexo-iii/instrucoes-para-a-colheita-de-uvas-frescas-e-sua-transformac.md)
 
 #### PARTE II
 
@@ -160,29 +156,9 @@
 
 [Questionário relativo à colheita e à vinificação das amostras de uvas para efeitos de análise pelos métodos isotópicos a que se refere o artigo 27.º, n.º 5](anexo-iii/questionario-relativo-a-colheita-e-a-vinificacao-das-amostra.md)
 
-[1. Informações gerais](anexo-iii/1-informacoes-gerais.md)
-
-[2. Descrição geral da amostra](anexo-iii/2-descricao-geral-da-amostra.md)
-
-[3. Descrição da vinha](anexo-iii/3-descricao-da-vinha.md)
-
-[4. Características da vindima e do mosto](anexo-iii/4-caracteristicas-da-vindima-e-do-mosto.md)
-
-[5. Condições meteorológicas anteriores à vindima](anexo-iii/5-condicoes-meteorologicas-anteriores-a-vindima.md)
-
-[6. Vinhas de regadio](anexo-iii/6-vinhas-de-regadio.md)
-
-[1. Microvinificação](anexo-iii/1-microvinificacao.md)
-
-[2. Quadro cronológico da vinificação da amostra](anexo-iii/2-quadro-cronologico-da-vinificacao-da-amostra.md)
-
 #### PARTE IV
 
-#### Modelo de boletim de análise de amostras de vinho e de produtos vitivinícolas analisadas pelo método recomendado e publicado pela OIV, a que se refere o artigo 27.º, n.º 5
-
-[A. INFORMAÇÕES GERAIS](anexo-iii/a-informacoes-gerais.md)
-
-[B. MÉTODOS E RESULTADOS](anexo-iii/b-metodos-e-resultados.md)
+[Modelo de boletim de análise de amostras de vinho e de produtos vitivinícolas analisadas pelo método recomendado e publicado pela OIV, a que se refere o artigo 27.º, n.º 5](anexo-iii/modelo-de-boletim-de-analise-de-amostras-de-vinho-e-de-produ.md)
 
 ## ANEXO IV
 
@@ -214,4 +190,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ca22e8bf-2360-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho (JO L 347 de 30.12.2011, p. 7).
+> ([^1^](http://publications.europa.eu/resource/cellar/d0deeed7-e3c7-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1337/2011 do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativo às estatísticas europeias sobre culturas permanentes e que revoga o Regulamento (CEE) n.º 357/79 do Conselho e a Diretiva 2001/109/CE do Parlamento Europeu e do Conselho (JO L 347 de 30.12.2011, p. 7).

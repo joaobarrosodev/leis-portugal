@@ -1,4 +1,4 @@
-### A. Rótulo descritivo da amostra, em conformidade com a parte I, ponto 3
+#### PARTE II
 
 1. Informações exigidas:
 
@@ -21,3 +21,5 @@ h) a seguinte menção: «A amostra de controlo reservada só pode ser analisada
 2. Observações:
 
 3. Dimensões mínimas: 100 mm × 100 mm.
+
+Produtos destinados a exame analítico e organolético em conformidade com o Regulamento de Execução (UE) 2018/274

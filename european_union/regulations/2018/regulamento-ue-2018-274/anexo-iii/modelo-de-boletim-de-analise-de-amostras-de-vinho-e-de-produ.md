@@ -1,4 +1,20 @@
-### B. MÉTODOS E RESULTADOS
+#### Modelo de boletim de análise de amostras de vinho e de produtos vitivinícolas analisadas pelo método recomendado e publicado pela OIV, a que se refere o artigo 27.º, n.º 5
+
+1. País:
+
+2. Número da amostra:
+
+3. Ano:
+
+4. Casta:
+
+5. Categoria de vinho:
+
+6. Região/distrito:
+
+7. Nome, endereço, números de telefone e de telecopiador e endereço de correio eletrónico do laboratório responsável pelos resultados:
+
+8. Amostra para uma segunda análise de verificação pelo ERC-CWS: sim/não
 
 1. Vinho (dados provenientes da parte III do anexo III) 1.1. Título alcoométrico volúmico: % volume 1.2. Extrato seco total: g/ml 1.3. Açúcares redutores: g/ml 1.4. Acidez total, expressa em ácido tartárico: g/ml 1.5. Dióxido de enxofre total: mg/l
 

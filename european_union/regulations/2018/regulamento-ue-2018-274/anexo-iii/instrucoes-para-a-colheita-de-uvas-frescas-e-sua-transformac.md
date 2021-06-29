@@ -1,5 +1,9 @@
-### A. Colheita das uvas
+#### Instruções para a colheita de uvas frescas e sua transformação em vinho para análise pelos métodos isotópicos referidos no artigo 27.º
 
 1. Cada amostra deve ser constituída por, pelo menos, 10 kg de uvas maduras da mesma casta. As uvas devem ser colhidas no estado em que se encontrem. A colheita deve ser efetuada durante o período da vindima da parcela em questão. As uvas colhidas devem ser representativas do conjunto da parcela. A amostra de uvas frescas assim colhida, ou o mosto obtido por prensagem, pode ser conservada por congelação até à sua posterior utilização. Apenas no caso de estar prevista a medição do oxigénio-18 da água do mosto, pode ser colhida separadamente e conservada uma alíquota de mosto, depois de prensada toda a amostra de uvas.
 
 2. Aquando da colheita de amostras, deve ser elaborada uma ficha sinalética. Esta ficha compreende uma primeira parte, relativa à colheita das uvas, e uma segunda parte, relativa à vinificação. Deve ser conservada com a amostra e acompanhá-la durante todo o transporte. Deve ser atualizada através da menção de cada tratamento praticado na amostra. A ficha sinalética relativa à colheita da amostra deve ser estabelecida em conformidade com o ponto A do questionário da parte III.
+
+1. A vinificação deve ser efetuada pela instância competente ou por um serviço habilitado pela mesma para o efeito, na medida do possível em condições comparáveis com as condições habituais da zona de produção de que a amostra é representativa. A vinificação deve levar à transformação total do açúcar em álcool, ou seja, a menos de dois gramas de açúcares residuais por litro. Porém, em certos casos – por exemplo, para garantir uma melhor representatividade –, podem ser aceites quantidades mais elevadas de açúcares residuais. A partir da altura em que o vinho esteja clarificado e estabilizado com SO2, deve ser colocado em garrafas de 75 cl e rotulado.
+
+2. A ficha sinalética relativa à vinificação deve ser elaborada em conformidade com o ponto B do questionário da parte III.

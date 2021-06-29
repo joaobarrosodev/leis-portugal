@@ -1,0 +1,5 @@
+###### Artigo 32.º-A — Controlos dos produtos vitivinícolas não acondicionados
+
+No caso de importações de produtos vitivinícolas não acondicionados que não estejam cobertos por um sistema informatizado ou um sistema de informação a que se refere o artigo 14.º, n.º 1, do Regulamento Delegado (UE) 2018/273, a fim de permitir os controlos, a autoridade competente do Estado-Membro em que se situa o local de descarga pode solicitar aos destinatários dos lotes de produtos vitivinícolas não acondicionados que mantenham esses lotes no local de descarga nas suas instalações por um período máximo de 10 dias úteis. Os destinatários não podem expedir, transferir ou manipular um lote que tenha sido objeto de amostragem pela autoridade competente durante esse período até serem informados do resultado dos controlos.
+
+A pedido dos destinatários, a autoridade competente deve, nos casos em que decida não efetuar controlos do lote em questão, autorizar a expedição do lote antes do final do período referido no primeiro parágrafo.
