@@ -1,21 +1,23 @@
 ###### Artigo 301.º — Âmbito de aplicação material
 
-1. A presente secção aplica-se aos seguintes contratos e operações com uma CCP enquanto estiverem em curso:
+1.
 
-a) Contratos constantes do Anexo II e derivados de crédito;
+A presente secção aplica-se aos seguintes contratos e operações com uma CCP enquanto estiverem em curso:
 
-b) Operações de recompra;
+a) Contratos de derivados enumerados no anexo II e derivados de crédito;
 
-c) Operações de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias;
+b) Operações de financiamento através de valores mobiliários e operações totalmente garantidas de contração ou concessão de empréstimos relativos a depósitos; e
 
-d) Operações de liquidação longa;
+c) Operações de liquidação longa.
 
-e) Operações de empréstimo com imposição de margem;
+A presente secção não se aplica a posições em risco decorrentes da liquidação de operações em numerário. As instituições aplicam o tratamento estabelecido no título V aos riscos comerciais decorrentes de tais operações e um ponderador de risco de 0 % às contribuições para o fundo de proteção que abranjam exclusivamente essas operações. As instituições aplicam o tratamento definido no artigo 307.º às contribuições para o fundo de proteção que abranjam qualquer um dos contratos enumerados no primeiro parágrafo do presente número para além das operações em numerário.
 
-2. As instituições podem decidir se pretendem aplicar aos contratos e operações em curso com uma QCCP enumerados no n.º 1 um dos dois tratamentos seguintes:
+2.
 
-a) O tratamento relativamente aos riscos comerciais e às posições em risco decorrentes das contribuições para o fundo de proteção previsto no artigo 306.º, com exceção do tratamento previsto no n.º 1, alínea b), desse artigo e no artigo 307.º, respetivamente;
+Para efeitos da presente secção, aplicam-se os seguintes requisitos:
 
-b) O tratamento previsto no artigo 310.º.
+a) A margem inicial não pode incluir as contribuições para uma CCP para acordos de partilha de perdas mutualizados;
 
-3. As instituições aplicam o tratamento previsto no artigo 306.º, com exceção do tratamento previsto no n.º 1, alínea a), desse artigo, e no artigo 309.º, consoante aplicável, aos contratos e às operações em curso com uma CCP não qualificada enumerados no n.º 1 do presente artigo.
+b) A margem inicial inclui o excedente da caução depositada por uma instituição que atua como membro compensador ou por um cliente em relação ao montante mínimo exigido pela CCP ou pela instituição que atua como membro compensador, respetivamente, desde que a CCP ou a instituição que atua como membro compensador possa, nos casos adequados, evitar que a instituição que atua como membro compensador ou o cliente retire tal excedente de caução;
+
+c) Caso a CCP utilize a margem inicial para mutualizar as perdas entre os seus membros compensadores, as instituições que atuem como membros compensadores tratam essa margem inicial como uma contribuição para o fundo de proteção.

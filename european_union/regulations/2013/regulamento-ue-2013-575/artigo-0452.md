@@ -1,55 +1,45 @@
-###### Artigo 452.º — Utilização do Método IRB relativamente ao risco de crédito
+###### Artigo 452.º — Divulgação da utilização do Método IRB relativamente ao risco de crédito
 
-As instituições que calculem os montantes das posições ponderadas pelo risco de acordo com o Método IRB divulgam as seguintes informações:
+As instituições que calculem os montantes das posições ponderadas pelo risco de acordo com o Método IRB para risco de crédito divulgam as seguintes informações:
 
 a) A autorização da autoridade competente relativamente ao método ou à transição aprovados;
 
-b) Uma explicação e análise do seguinte:
+b) Para cada classe de risco referida no artigo 147.º, a percentagem do valor total das posições em risco de cada classe de risco sujeita ao Método Padrão estabelecido na parte III, título II, capítulo 2 ou ao método IRB estabelecido na parte III, título III, capítulo 3, assim como a parte de cada classe de risco sujeita a um plano de implementação; caso as instituições tenham recebido autorização para utilizar estimativas próprias de LGD e fatores de conversão para o cálculo dos montantes das posições ponderadas pelo risco, divulgam separadamente a percentagem do valor total das posições em risco de cada classe de risco que é objeto dessa autorização;
 
-i) a estrutura dos sistemas de notação interna e a relação entre as notações internas e externas,
+c) Os mecanismos de controlo dos sistemas de notação nas diferentes fases do desenvolvimento do modelo, os controlos e alterações, que incluam informações sobre:
 
-ii) a utilização de estimativas internas que não para efeitos de cálculo dos montantes das posições ponderadas pelo risco, nos termos da Parte III, Título II, Capítulo 3;
+i) a relação entre a função de gestão do risco e a função de auditoria interna;
 
-iii) o processo de gestão e de reconhecimento da redução do risco de crédito;
+ii) a análise do sistema de notação;
 
-iv) os mecanismos de controlo dos sistemas de notação, nomeadamente uma descrição da independência, responsabilidade e análise desses sistemas;
+iii) o procedimento destinado a assegurar que a função incumbida da análise dos modelos é independente das funções responsáveis pelo desenvolvimento dos mesmos;
 
-c) Uma descrição do processo de notação interna, separadamente para as seguintes classes de risco:
+iv) o procedimento destinado a assegurar a responsabilização das funções incumbidas do desenvolvimento e análise dos modelos;
 
-i) administrações centrais e bancos centrais,
+d) O papel das funções envolvidas no desenvolvimento, aprovação e alterações subsequentes dos modelos de risco de crédito;
 
-ii) instituições,
+e) O âmbito e o conteúdo essencial das informações relativas aos modelos de risco de crédito;
 
-iii) empresas, incluindo PME, empréstimos especializados e montantes a receber adquiridos sobre empresas,
+f) Uma descrição do processo de notação interna por classe de risco, incluindo o número dos principais modelos utilizados em relação a cada carteira e uma breve análise das principais diferenças entre os modelos existentes na mesma carteira, que abranja:
 
-iv) carteira de retalho relativamente a cada uma das categorias de riscos a que correspondem as diferentes correlações constantes do artigo 154.º, n.^os^ 1 a 4,
+i) as definições, os métodos e os dados utilizados para estimar e validar a PD que incluam informações sobre a forma como são calculadas as PD das carteiras com baixo nível de incumprimento, a eventual existência de limites mínimos regulamentares e os fatores que conduziram às diferenças observadas entre as PD e as taxas de incumprimento efetivas pelo menos durante os últimos três períodos;
 
-v) ações;
+ii) se aplicável, as definições, os métodos e os dados utilizados para estimar e validar a LGD, como por exemplo os métodos de cálculo de LGD em período de contração, a forma como as LGD são estimadas relativamente a carteiras com baixo nível de incumprimento, e o tempo que decorre entre o incumprimento e o encerramento da posição em risco;
 
-d) Os valores das posições em risco para cada uma das classes de risco especificadas no artigo 147.º. As posições em risco sobre administrações centrais, bancos centrais, instituições e empresas relativamente às quais as instituições utilizem estimativas próprias de LGD ou de fatores de conversão para o cálculo dos montantes das posições ponderadas pelo risco são divulgadas separadamente das posições em risco relativamente às quais as instituições não utilizem essas estimativas;
+iii) se aplicável, as definições, os métodos e os dados utilizados para estimar e validar os fatores de conversão, incluindo os pressupostos utilizados na derivação dessas variáveis;
 
-e) Relativamente a cada uma das classes de risco – administrações centrais, bancos centrais, instituições, empresas e ações – e relativamente a um número suficiente de graus de qualidade dos devedores (incluindo o incumprimento), a fim de permitir uma diferenciação significativa do risco de crédito, as instituições divulgam o seguinte:
+g) Consoante aplicável, as seguintes informações relativamente a cada classe de risco referida no artigo 147.º:
 
-i) o total das posições em risco, incluindo, no que se refere às classes de risco 'administrações centrais e bancos centrais', 'instituições' e 'empresas', a soma do montante em dívida dos empréstimos e dos valores das posições em risco das autorizações não utilizadas e, no que se refere a ações, o montante em dívida,
+i) as respetivas posições em risco patrimoniais brutas;
 
-ii) o ponderador de risco médio, ponderado em função da posição em risco,
+ii) os valores das respetivas posições em risco extrapatrimoniais antes do fator de conversão aplicável;
 
-iii) relativamente às instituições que utilizam estimativas próprias de fatores de conversão para o cálculo dos montantes das posições ponderadas pelo risco, o montante de autorizações não utilizadas e os valores médios ponderados das posições em risco relativamente a cada uma das classes de risco;
+iii) a respetiva posição em risco após aplicação do fator de conversão relevante e redução do risco de crédito;
 
-f) Relativamente à classe de risco sobre a carteira de retalho, e para cada uma das categorias previstas na alínea c), subalínea iv), as obrigações de divulgação previstas na alínea e) (se for caso disso, com base em grupos), ou uma análise das posições em risco (empréstimos em dívida e montantes de autorizações não utilizadas) relativamente a um número de graus de EL que permita uma diferenciação relevante do risco de crédito (se caso disso, com base em conjuntos);
+iv) qualquer parâmetro ou dado utilizado pelo modelo que seja relevante para a compreensão da ponderação do risco e os montantes das posições em risco resultantes dessa ponderação divulgados relativamente a um número suficiente de graus de devedores (incluindo o incumprimento), a fim de permitir uma diferenciação significativa do risco de crédito;
 
-g) Os ajustamentos para riscos específicos de crédito registados no período anterior para cada classe de risco (no caso da carteira de retalho, para cada uma das categorias previstas na alínea c), subalínea iv), e a de que modo diferem da experiência passada;
+v) separadamente para as classes de risco em relação às quais as instituições tenham recebido autorização para utilizar estimativas próprias de LGD e fatores de conversão para o cálculo dos montantes das posições ponderadas pelo risco, e para as posições em risco relativamente às quais as instituições não utilizem essas estimativas, os valores a que se referem as subalíneas i) a iv) que são objeto dessa autorização;
 
-h) Uma descrição dos fatores que influenciaram as perdas verificadas no período precedente (por exemplo, a instituição poderá ter experimentado taxas de incumprimento superiores à média, ou LGD e fatores de conversão superiores à média);
+h) Estimativas de PD das instituições face à taxa de incumprimento efetiva para cada classe de risco durante um período mais longo, com uma divulgação separada do intervalo de PD, o equivalente da notação externa, a PD média ponderada e média aritmética, o número de devedores no fim do ano anterior e do ano em análise, o número de devedores em situação de incumprimento, incluindo os novos devedores em situação de incumprimento, e a taxa de incumprimento histórica média anual.
 
-i) As estimativas da instituição face aos resultados registados ao longo de um período mais longo. Estas incluem pelo menos informações sobre estimativas de perdas face às perdas efetivas em cada classe de risco (no caso da carteira de retalho, para cada uma das categorias previstas na alínea c), subalínea iv), durante um período suficiente para permitir uma avaliação pertinente do desempenho dos processos de notação interna para cada classe de risco (no caso da carteira a retalho, para cada uma das categorias previstas na alínea c), subalínea iv)). Quando for caso disso, as instituições apresentam igualmente uma repartição que permita uma análise da PD e, relativamente às instituições que utilizem estimativas próprias de LGD e/ou de fatores de conversão, da LGD e dos resultados relativos aos fatores de conversão face às estimativas contidas nas divulgações da análise quantitativa de riscos previstas no presente artigo.
-
-j) Relativamente a todas as classes de risco a que se refere o artigo 147.º e para cada categoria de exposição à qual cada uma das diversas correlações a que se refere o artigo 154.º, n.^os^ 1 a 4, corresponde:
-
-i) relativamente às instituições que utilizam as suas próprias estimativas de LGD para o cálculo dos montantes das posições ponderadas pelo risco, a LGD média ponderada pela posição em risco e a PD média ponderada pela posição em risco, em percentagem, para cada localização geográfica das posições em risco de crédito,
-
-ii) relativamente às instituições que não utilizam estimativas próprias de LGD, a PD média ponderada pela exposição, em percentagem, para cada localização geográfica das posições em risco de crédito.
-
-Para efeitos da alínea c), a descrição inclui os tipos de posições em risco incluídos na classe de risco, as definições, os métodos e os dados utilizados para estimar e validar a PD e, se for caso disso, da LGD e dos fatores de conversão, incluindo os pressupostos utilizados na derivação destas variáveis, e as descrições das diferenças relevantes relativamente à definição de incumprimento estabelecida no artigo 178.º, incluindo os principais segmentos afetados por tais diferenças.
-
-Para efeitos da alínea j), a localização geográfica relevante das posições em risco de crédito corresponde às posições em risco nos Estados-Membros nos quais a instituição tenha sido autorizada a operar e os Estados-Membros ou países terceiros nos quais as instituições operam através de uma sucursal ou uma filial.
+Para efeitos da alínea b) do presente artigo, as instituições utilizam o valor das posições em risco na aceção do artigo 166.º

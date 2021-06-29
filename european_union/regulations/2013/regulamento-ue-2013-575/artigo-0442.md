@@ -1,39 +1,17 @@
-###### Artigo 442.º — Ajustamentos para risco de crédito
+###### Artigo 442.º — Divulgação das posições em risco de crédito e em risco de redução dos montantes a receber
 
-As instituições divulgam as seguintes informações relativas às suas posições em risco de crédito e em risco de redução dos montantes a receber:
+As instituições divulgam as seguintes informações no que respeita às suas posições em risco de crédito e em risco de redução dos montantes a receber:
 
-a) As definições, para efeitos contabilísticos, de crédito vencido e de crédito objeto de imparidade;
+a) O âmbito de aplicação e as definições que utilizam, para efeitos contabilísticos, de «crédito vencido» e de «crédito objeto de imparidade», e as diferenças, caso existam, entre as definições de «crédito vencido» e «incumprimento» para efeitos contabilísticos e regulamentares;
 
-b) Uma descrição das abordagens e dos métodos adotados para determinação dos ajustamentos para risco específico e geral de crédito;
+b) Uma descrição das metodologias e dos métodos adotados para determinação dos ajustamentos para risco específico e geral de crédito;
 
-c) O montante total das posições em risco, após compensação contabilística e sem ter em conta os efeitos decorrentes da redução do risco de crédito, bem como o montante médio das posições em risco ao longo do período, repartidos pelos diferentes tipos de classes de risco;
+c) Informações sobre o montante e a qualidade das exposições de bom desempenho, não produtivas, e reestruturadas, no que respeita a empréstimos, títulos de dívida e posições em risco extrapatrimoniais, incluindo a respetiva imparidade acumulada, provisões e variações negativas do justo valor devido a risco de crédito e montantes de cauções e garantias financeiras recebidos;
 
-d) A distribuição geográfica das posições em risco, repartida em domínios significativos por classes relevantes de riscos, sendo, se for caso disso, objeto de maior pormenorização;
+d) Uma análise da antiguidade de posições em risco vencidas;
 
-e) A distribuição das posições em risco por setor e por tipo de contraparte, repartida por classes de risco, incluindo a especificação da posição em risco sobre PME sendo, se for caso disso, objeto de maior pormenorização;
+e) Os montantes escriturados brutos das posições em risco tanto em situação de incumprimento como em situação de cumprimento, os ajustamentos acumulados para risco específico e geral de crédito e as amortizações acumuladas em relação a essas posições em risco e os montantes escriturados líquidos e sua distribuição por área geográfica e tipo de setor de atividade e no que respeita a empréstimos, títulos de dívida e posições em risco extrapatrimoniais;
 
-f) A repartição do prazo de vencimento residual de todas as posições em risco, repartidas por classes de risco, sendo, se for caso disso, objeto de maior pormenorização;
+f) Quaisquer alterações do montante bruto das posições em risco patrimoniais e extrapatrimoniais em situação de incumprimento, incluindo, no mínimo, informações sobre os balanços de abertura e de encerramento dessas posições em risco, o montante bruto dessas posições em risco revertidas para um estado de cumprimento ou sujeitas a amortização;
 
-g) Por setor ou tipo de contraparte relevante, o montante de:
-
-i) posições objeto de imparidade e posições em risco vencidas, apresentadas separadamente,
-
-ii) ajustamentos para risco específico e geral de crédito,
-
-iii) requisitos dos ajustamentos para risco específico e geral de crédito durante o período de reporte;
-
-h) O montante das posições em risco objeto de imparidade e posições em risco vencidas, apresentados separadamente, repartido pelas zonas geográficas significativas, incluindo, se for possível, os montantes dos ajustamentos para risco específico e geral de crédito relacionados com cada zona geográfica;
-
-i) A reconciliação das alterações nos ajustamentos para risco específico e geral de crédito relativas a posições em risco com imparidade, apresentada separadamente. As informações incluem o seguinte:
-
-i) uma descrição do tipo de ajustamentos para risco específico e geral de crédito,
-
-ii) os saldos iniciais,
-
-iii) os montantes constituídos para fazer face aos ajustamentos para risco de crédito durante o período de reporte;
-
-iv) Os montantes constituídos ou utilizados relativamente a perdas prováveis e estimadas em relação às posições em risco durante o período de reporte, quaisquer outros ajustamentos, nomeadamente os determinados com base em diferenças cambiais, concentração de atividades, aquisições e alienações de filiais e transferências entre ajustamentos para risco de crédito;
-
-v) Os saldos finais.
-
-Os ajustamentos para risco específico de crédito e os montantes recuperados registados diretamente na demonstração de resultados são apresentados separadamente.
+g) A discriminação dos empréstimos e títulos de dívida por prazo de vencimento residual.

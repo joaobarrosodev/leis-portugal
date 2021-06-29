@@ -4,11 +4,15 @@ Os fundos próprios adicionais de nível 1, os fundos próprios de nível 1 e os
 
 a) A filial é uma das seguintes entidades:
 
-i) uma instituição,
+i) uma instituição;
 
-ii) uma empresa que está sujeita, por força do direito nacional aplicável, aos requisitos do presente regulamento e da Diretiva 2013/36/UE,
+ii) uma empresa que está sujeita, por força do direito nacional aplicável, aos requisitos do presente regulamento e da Diretiva 2013/36/UE;
 
-iii) uma companhia financeira intermediária num país terceiro que está sujeita a requisitos prudenciais tão rigorosos como os aplicados às instituições de crédito desse país terceiro e caso a Comissão tenha decidido, nos termos do artigo 107.º, n.º 4, que esses requisitos prudenciais são pelo menos equivalentes aos do presente regulamento;
+iii) uma companhia financeira intermédia ou uma companhia financeira intermédia mista sujeita à aplicação dos requisitos previstos no presente regulamento em base consolidada, ou uma companhia financeira de investimento intermédia sujeita à aplicação dos requisitos previstos no Regulamento (UE) 2019/2033 em base consolidada;
+
+iv) uma empresa de investimento;
+
+v) uma companhia financeira intermediária num país terceiro, desde que essa companhia financeira intermediária esteja sujeita a requisitos prudenciais tão rigorosos como os aplicados às instituições de crédito desse país terceiro, caso a Comissão tenha adotado uma decisão, nos termos do artigo 107.º, n.º 4, que determine que esses requisitos prudenciais são pelo menos equivalentes aos do presente regulamento;
 
 b) A filial está integralmente incluída no perímetro de consolidação por força da parte I, título II, capítulo 2;
 

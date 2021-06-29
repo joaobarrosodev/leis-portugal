@@ -6,7 +6,7 @@
 
 A proteção pessoal de crédito elegível e os prestadores de proteção pessoal de crédito elegíveis estão limitados aos que sejam elegíveis nos termos do capítulo 4, e o reconhecimento da redução do risco de crédito está sujeito ao cumprimento dos requisitos relevantes previstos no capítulo 4.
 
-3. Em derrogação do n.º 2, os prestadores de proteção pessoal de crédito elegíveis enumerados no artigo 201.º, n.º 1, alíneas a) a h), devem ser objeto de uma avaliação de crédito efetuada por uma ECAI reconhecida que seja de grau de qualidade de crédito 2 ou superior no momento em que a proteção do risco de crédito foi reconhecida pela primeira vez e de grau de qualidade de crédito 3 ou superior após essa data. O requisito estabelecido no presente número não se aplica às contrapartes centrais qualificadas.
+3. Em derrogação do n.º 2 do presente artigo, os prestadores de proteção pessoal de crédito elegíveis enumerados no artigo 201.º, n.º 1, alínea g), devem ser objeto de uma avaliação de crédito efetuada por uma ECAI reconhecida que seja de grau de qualidade de crédito 2 ou superior no momento em que a proteção do risco de crédito foi reconhecida pela primeira vez e que seja atualmente de grau de qualidade de crédito 3 ou superior.;
 
 As instituições que estejam autorizadas a aplicar o Método IRB a uma posição em risco direta sobre o prestador da proteção podem avaliar a elegibilidade nos termos do primeiro parágrafo com base na equivalência entre a PD do prestador da proteção e a PD associada aos graus de qualidade de crédito a que se refere o artigo 136.º.
 

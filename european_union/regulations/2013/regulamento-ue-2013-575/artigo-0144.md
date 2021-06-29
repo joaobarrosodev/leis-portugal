@@ -1,6 +1,8 @@
 ###### Artigo 144.º — Avaliação, pelas autoridades competentes, de um pedido de autorização para utilização do Método IRB
 
-1. A autoridade competente só concede autorização, ao abrigo do artigo 143.º, a uma instituição para utilização do Método IRB, nomeadamente para utilizar estimativas próprias de LGD e de fatores de conversão, se considerar que estão satisfeitos os requisitos estabelecidos no presente capítulo, em especial os previstos na Secção 6, e que os sistemas da instituição em matéria de gestão e notação das posições em risco de crédito são sólidos e aplicados com integridade e, em especial, que a instituição demonstrou, a contento da autoridade competente, que estão cumpridos os seguintes requisitos:
+1.
+
+A autoridade competente só concede autorização, ao abrigo do artigo 143.º, a uma instituição para utilização do Método IRB, nomeadamente para utilizar estimativas próprias de LGD e de fatores de conversão, se considerar que estão satisfeitos os requisitos estabelecidos no presente capítulo, em especial os previstos na Secção 6, e que os sistemas da instituição em matéria de gestão e notação das posições em risco de crédito são sólidos e aplicados com integridade e, em especial, que a instituição demonstrou, a contento da autoridade competente, que estão cumpridos os seguintes requisitos:
 
 a) Os sistemas de notação da instituição preveem uma avaliação adequada das características do devedor e da transação, uma diferenciação adequada do risco e estimativas de risco consistentes, precisas e quantitativas;
 
@@ -14,7 +16,7 @@ e) A instituição documenta os seus sistemas de notação e os fundamentos subj
 
 f) A instituição validou cada sistema de notação e cada método dos modelos internos para posições em risco sobre ações durante um período de tempo adequado antes de ter obtido autorização para utilizar esse sistema de notação ou método dos modelos internos para posições em risco sobre ações, avaliou, durante esse período de tempo, se esse sistema de notação ou esse método dos modelos internos para posições em risco sobre ações é adequado ao âmbito de aplicação do sistema de notação ou do método dos modelos internos para posições em risco sobre ações, e efetuou as alterações necessárias aos referidos sistemas de notação ou métodos de modelos internos para posições em risco sobre ações na sequência da sua avaliação;
 
-g) A instituição calculou, de acordo com o Método IRB, os requisitos de fundos próprios resultantes das suas estimativas de parâmetros de risco e está em condições de comunicar as informações exigidas pelo artigo 99.º;
+g) A instituição calculou, de acordo com o Método IRB, os requisitos de fundos próprios resultantes das suas estimativas de parâmetros de risco e está em condições de comunicar as informações exigidas pelo artigo 430.º;
 
 h) A instituição afetou e continua a afetar cada posição em risco, no âmbito de aplicação de um sistema de notação, a um grau ou categoria de notação desse sistema de notação; a instituição afetou e continua a afetar cada posição em risco, no âmbito de aplicação de um método para posições em risco sobre ações, ao mesmo método dos modelos internos.
 

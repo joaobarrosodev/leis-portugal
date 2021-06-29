@@ -1,6 +1,8 @@
 ###### Artigo 283.º — Autorização para utilizar o Método do Modelo Interno
 
-1. Desde que tenha sido demonstrado, a contento das autoridades competentes, que a instituição cumpriu os requisitos definidos no n.º 2, as autoridades competentes autorizam essa instituição a utilizar o Método do Modelo Interno (MMI) para calcular o montante das posições em risco relativamente às seguintes operações:
+1.
+
+Desde que tenha sido demonstrado, a contento das autoridades competentes, que a instituição cumpriu os requisitos definidos no n.º 2, as autoridades competentes autorizam essa instituição a utilizar o Método do Modelo Interno (MMI) para calcular o montante das posições em risco relativamente às seguintes operações:
 
 a) Operações abrangidas pelo artigo 273.º, n.º 2, alínea a);
 
@@ -16,13 +18,13 @@ Não obstante o artigo 273.º, n.º 1, terceiro parágrafo, uma instituição po
 
 3. As autoridades competentes podem autorizar as instituições, por um período limitado, a aplicarem sequencialmente o MMI em vários tipos de operações. Durante esse período de aplicação sequencial, as instituições podem utilizar os métodos previstos na Secção 3 ou na Secção 5 para os tipos de operações às quais não aplicam o MMI.
 
-4. Em relação a todas as operações sobre derivados OTC e de liquidação longa relativamente às quais a instituição não recebeu autorização, nos termos do n.º 1, para utilizar o MMI, a instituição deve utilizar os métodos estabelecidos na Secção 3 ou na Secção 5.
-
-Esses métodos podem ser utilizados em combinação, com caráter permanente, no âmbito de um grupo. No interior de uma instituição, esses métodos só podem ser utilizados em combinação se um dos métodos for utilizado para os casos previstos no artigo 282.º, n.º 6.
+4. Em relação a todas as operações sobre derivados OTC, e às operações de liquidação longa relativamente às quais a instituição não recebeu autorização, nos termos do n.º 1, para utilizar o MMI, a instituição utiliza os métodos definidos na secção 3. Esses métodos podem ser utilizados em combinação, com caráter permanente, no âmbito de um grupo.
 
 5. Uma instituição autorizada nos termos do n.º 1 a utilizar o MMI não deve voltar a utilizar os métodos estabelecidos na Secção 3 ou na Secção 5, a menos que seja autorizada a tal pela autoridade competente. As autoridades competentes concedem essa autorização se a instituição a fundamentar devidamente.
 
-6. Se uma instituição deixar de cumprir os requisitos definidos na presente secção, deve notificar desse facto a autoridade competente e proceder de uma das seguintes formas:
+6.
+
+Se uma instituição deixar de cumprir os requisitos definidos na presente secção, deve notificar desse facto a autoridade competente e proceder de uma das seguintes formas:
 
 a) Apresentar à autoridade competente um plano relativo ao restabelecimento atempado da observância dos referidos requisitos;
 

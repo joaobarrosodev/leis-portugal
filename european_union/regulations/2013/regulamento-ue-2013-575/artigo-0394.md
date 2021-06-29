@@ -2,33 +2,33 @@
 
 1.
 
-Cada instituição reporta às autoridades competentes as seguintes informações relativamente a todos os grandes riscos, incluindo os que estejam isentos da aplicação do artigo 395.º, n.º 1:
+As instituições reportam as seguintes informações às respetivas autoridades competentes relativamente a todos os grandes riscos que detenham, incluindo os grandes riscos isentos da aplicação do artigo 395.º, n.º 1:
 
-a) A identificação do cliente ou do grupo de clientes ligados entre si sobre os quais a instituição tem um grande risco;
+a) A identidade do cliente ou grupo de clientes ligados entre si sobre os quais a instituição tenha um grande risco;
 
-b) O valor do risco antes de ter em conta o efeito da redução do risco de crédito, se for caso disso;
+b) O valor do risco antes de ter em conta o efeito da redução do risco de crédito, se aplicável;
 
-c) Se for caso disso, o tipo de proteção de crédito (real ou pessoal);
+c) Se existir, o tipo de proteção de crédito real ou pessoal;
 
-d) O valor do risco depois de ter em conta o efeito da redução do risco de crédito calculado para efeitos do artigo 395.º, n.º 1.
+d) O valor do risco depois de ter em conta o efeito da redução do risco de crédito calculado para efeitos do artigo 395.º, n.º 1, se aplicável.
 
-Caso a instituição esteja sujeita à Parte III, Título II, Capítulo 3, disponibiliza às autoridades competentes os seus 20 maiores riscos em base consolidada, excluindo os que estejam isentos da aplicação do artigo 395.º, n.º 1.
+As instituições que estão sujeitas à parte III, título II, capítulo 3, reportam os seus 20 maiores riscos às respetivas autoridades competentes em base consolidada, excluindo os riscos isentos da aplicação do artigo 395.º, n.º 1.
+
+As instituições reportam ainda os riscos de valor igual ou superior a 300 milhões de euros mas inferior a 10 % dos seus fundos próprios de nível 1 às respetivas autoridades competentes em base consolidada.
 
 2.
 
-Cada instituição reporta às autoridades competentes as informações a seguir indicadas, para além das informações a que se refere o n.º 1, em relação aos seus 10 maiores riscos numa base consolidada sobre instituições, [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) assim como os seus 10 maiores riscos numa base consolidada sobre entidades do setor financeiro não reguladas, incluindo**◄** grandes riscos isentos da aplicação do artigo 395.º, n.º 1.
+Além das informações a que se refere o n.º 1 do presente artigo, as instituições reportam as seguintes informações às respetivas autoridades competentes em relação aos seus 10 maiores riscos sobre instituições em base consolidada, bem como aos seus 10 maiores riscos sobre entidades do sistema bancário paralelo que exerçam atividades bancárias fora do quadro regulamentado em base consolidada, incluindo os grandes riscos isentos da aplicação do artigo 395.º, n.º 1:
 
-a) A identificação do cliente ou do grupo de clientes ligados entre si sobre os quais a instituição tem um grande risco;
+a) A identidade do cliente ou grupo de clientes ligados entre si sobre os quais a instituição tenha um grande risco;
 
-b) O valor do risco antes de ter em conta o efeito da redução do risco de crédito, se for caso disso;
+b) O valor do risco antes de ter em conta o efeito da redução do risco de crédito, se aplicável;
 
-c) Se for caso disso, o tipo de proteção de crédito (real ou pessoal);
+c) Se existir, o tipo de proteção de crédito real ou pessoal;
 
-d) O valor do risco depois de ter em conta o efeito da redução do risco de crédito calculado para efeitos do artigo 395.º, n.º 1.
+d) O valor do risco depois de ter em conta o efeito da redução do risco de crédito calculado para efeitos do artigo 395.º, n.º 1, se aplicável.
 
-e) A redução esperada do risco expressa como o montante a vencer dentro de escalões de prazos mensais até um ano, escalões de prazos trimestrais até três anos, e anualmente a partir daí.
-
-3. O reporte é efetuado pelo menos duas vezes por ano.
+3. As instituições comunicam as informações a que se referem os n.^os^ 1 e 2 às respetivas autoridades competentes pelo menos semestralmente.
 
 4. A EBA elabora projetos de normas técnicas de regulamentação para especificar os critérios de identificação das entidades do sistema bancário paralelo a que se refere o n.º 2.
 

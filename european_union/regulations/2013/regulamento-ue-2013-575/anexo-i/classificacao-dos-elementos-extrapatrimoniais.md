@@ -8,7 +8,7 @@ b) Derivados de crédito;
 
 c) Aceites;
 
-d) Endossos de efeitos em que não conste a assinatura de outra instituição;
+d) Endossos de efeitos em que não conste a assinatura de outra instituição ou empresa de investimento;
 
 e) Transações com recurso (por ex.: factoring, crédito para desconto de faturas);
 

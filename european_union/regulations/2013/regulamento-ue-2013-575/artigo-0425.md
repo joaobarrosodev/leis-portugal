@@ -10,7 +10,7 @@ a) Os montantes devidos por clientes que não sejam clientes financeiros para ef
 
 b) Os montantes devidos em resultado das operações de financiamento a que se refere o artigo 162.º, n.º 3, segundo parágrafo, alínea b), com um prazo de vencimento residual até 30 dias são tidos em conta na totalidade como entradas.
 
-c) Os ativos sem data de termo contratual definida são tidos em conta com 20 % de entradas, desde que o contrato permita ao banco retirar-se e exigir o pagamento no prazo de 30 dias;
+c) Os empréstimos sem data de termo contratual definida são tidos em conta com 20 % de entradas, desde que o contrato permita à instituição retirar-se e exigir o pagamento no prazo de 30 dias;
 
 d) Os montantes devidos em resultado de operações de empréstimo caucionadas e de operações associadas ao mercado de capitais, tal como definidas no artigo 192.º, ponto 3, caso sejam garantidos por ativos líquidos, tal como definidos no artigo 416.º, n.º 1, não são tidos em conta até ao valor dos ativos líquidos, deduzido dos fatores de desconto, e são tidos integralmente em conta relativamente aos montantes remanescentes devidos;
 

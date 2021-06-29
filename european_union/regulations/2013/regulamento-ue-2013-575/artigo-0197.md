@@ -8,7 +8,7 @@ a) Depósitos em numerário junto da instituição mutuante ou instrumentos equi
 
 b) Títulos de dívida emitidos por administrações centrais ou bancos centrais, cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI ou agência de crédito à exportação reconhecidas como elegíveis para efeitos do Capítulo 2 que a EBA determinou estarem associadas ao grau 4 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre administrações centrais e bancos centrais nos termos do Capítulo 2;
 
-c) Títulos de dívida emitidos por instituições cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre instituições nos termos do Capítulo 2;
+c) Títulos de dívida emitidos por instituições e empresas de investimento cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre instituições nos termos do capítulo 2;
 
 d) Títulos de dívida emitidos por outras entidades cujos valores mobiliários sejam objeto de uma avaliação de crédito por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições em risco sobre empresas nos termos do Capítulo 2;
 
@@ -44,7 +44,7 @@ c) Títulos de dívida emitidos por bancos multilaterais de desenvolvimento dist
 
 4.
 
-As instituições podem utilizar como caução elegível títulos de dívida emitidos por outras instituições e que não sejam objeto de uma avaliação de crédito por parte de uma ECAI, desde que esses títulos de dívida satisfaçam cumulativamente os seguintes critérios:
+As instituições podem utilizar como caução elegível títulos de dívida emitidos por outras instituições ou empresas de investimento e que não sejam objeto de uma avaliação de crédito por parte de uma ECAI, desde que esses títulos de dívida satisfaçam cumulativamente os seguintes critérios:
 
 a) Estão cotados numa bolsa reconhecida;
 

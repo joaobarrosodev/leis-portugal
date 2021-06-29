@@ -1,24 +1,26 @@
 ###### Artigo 415.º — Obrigação de reporte e formato do reporte
 
-1. As instituições reportam às autoridades competentes, numa única moeda, independentemente da sua denominação efetiva, os elementos a que se referem os Títulos II e III e as respetivas componentes, incluindo a composição dos seus ativos líquidos, nos termos do artigo 416.º. Até que o requisito de cobertura de liquidez previsto na Parte VI seja plenamente especificado e aplicado como norma mínima, nos termos do artigo 460.º, as instituições reportam os elementos enumerados no Título II e no Anexo III. As instituições reportam os elementos enumerados no Título III. A periodicidade de reporte é pelo menos mensal no que respeita aos elementos a que se referem o Título II e o Anexo III, e pelo menos trimestral no que respeita aos elementos a que se refere o Título III.
+1. As instituições reportam os elementos indicados nas normas técnicas de execução a que se refere o n.º 3 ou o n.º 3-A do presente artigo, o título IV e o ato delegado a que se refere o artigo 460.º, n.º 1, às autoridades competentes na moeda de reporte, independentemente da denominação efetiva desses elementos. Até ao momento em que a obrigação de reporte e o formato de reporte do rácio de financiamento estável líquido previsto no título IV sejam especificados e introduzidos no direito da União, as instituições reportam às autoridades competentes os elementos a que se refere o título III na moeda de reporte, independentemente da denominação efetiva de tais elementos.
 
-Os formatos do reporte incluem todas as informações necessárias e permitem à EBA avaliar se as operações de empréstimo garantidas e as operações de swap com caução, em que os ativos líquidos a que se refere o artigo 416.º, n.º 1, alíneas a), b) e c) foram obtidos mediante uma caução não elegível nos termos dessas mesmas alíneas, decorreram de forma adequada.
+A periodicidade do reporte é pelo menos mensal no que respeita aos elementos a que se refere o ato delegado a que se refere o artigo 460.º, n.º 1, e pelo menos trimestral no que respeita aos elementos a que se referem os títulos III e IV.
 
 2.
 
-As instituições reportam separadamente às autoridades competentes do Estado-Membro de origem os elementos a que se refere o n.º 1 na moeda seguinte quando:
+As instituições reportam separadamente às autoridades competentes os elementos indicados nas normas técnicas de execução a que se refere o n.º 3 ou o n.º 3-A do presente artigo, o título III até ao momento em que a obrigação de reporte e o formato de reporte do rácio de financiamento estável líquido definido no título IV sejam especificados e introduzidos no direito da União, o título IV e o ato delegado a que se refere o artigo 460.º, n.º 1, consoante adequado, nos seguintes termos:
 
-a) O passivo agregado numa moeda diferente da utilizada no reporte, nos termos do n.º 1, perfizer ou exceder 5 % do passivo total da instituição ou do subgrupo de liquidez único, ou
+a) Caso os elementos sejam denominados numa moeda distinta da moeda de reporte e a instituição tenha passivos agregados denominados nessa moeda cujo montante perfaça ou exceda 5 % do passivo total da instituição ou do subgrupo de liquidez único, excluindo fundos próprios e elementos extrapatrimoniais, o reporte é efetuado na moeda de denominação;
 
-b) Uma sucursal importante, nos termos do artigo 51.º da Diretiva 2013/36/UE, num Estado-Membro de acolhimento tem uma moeda diferente da utilizada no reporte, nos termos do no n.º 1 do presente artigo.
+b) Caso os elementos sejam denominados na moeda de um Estado-Membro de acolhimento em que a instituição tenha uma sucursal significativa a que se refere o artigo 51.º da Diretiva 2013/36/UE e esse Estado-Membro de acolhimento utilize uma moeda distinta da moeda de reporte, o reporte é efetuado na moeda do Estado-Membro em que está situada a sucursal significativa;
+
+c) Caso os elementos sejam denominados na moeda de reporte e o montante agregado dos passivos em moedas distintas da moeda de reporte perfaça ou exceda 5 % do passivo total da instituição ou do subgrupo de liquidez único, excluindo fundos próprios e elementos extrapatrimoniais, o reporte é efetuado na moeda de reporte.
 
 3.
 
 A EBA elabora projetos de normas técnicas de execução para especificar:
 
-a) O formato uniforme e as soluções TI com as correspondentes instruções relativas à periodicidade e às datas de referência e de envio. O formato e a periodicidade do reporte são proporcionais à natureza, escala e complexidade das diferentes atividades das instituições e incluem o reporte previsto nos n.^os^ 1 e 2;
+a) O formato uniforme e as soluções TI com as correspondentes instruções relativas à periodicidade e às datas de referência e de envio; o formato e a periodicidade do reporte são proporcionais à natureza, escala e complexidade das diferentes atividades das instituições e incluem o reporte previsto nos n.^os^ 1 e 2;
 
-b) As medidas adicionais de monitorização da liquidez requeridas, de modo a que as autoridades competentes possam ter uma visão abrangente do perfil de risco de liquidez, proporcionais à natureza, escala e complexidade das atividades da instituição;
+b) As medidas adicionais de monitorização da liquidez requeridas, de modo a que as autoridades competentes possam ter uma visão abrangente do perfil de risco de liquidez da instituição, proporcionais à natureza, escala e complexidade das atividades da instituição;
 
 A EBA apresenta à Comissão os projetos de normas técnicas de execução até 28 de julho de 2013 para os elementos especificados na alínea a) e até 1 de janeiro de 2014 para os especificados na alínea b).
 

@@ -14,6 +14,4 @@ As informações são consideradas confidenciais se as instituições estiverem 
 
 A EBA emite orientações, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, sobre o modo como as instituições têm de aplicar a noção de reserva e confidencialidade relativamente aos requisitos de divulgação dos títulos II e III.
 
-3. Nos casos excecionais a que se refere o n.º 2, a instituição em causa menciona, na sua divulgação de informações, o facto de não serem divulgados determinados elementos de informação e a razão da não divulgação, e publica informações de caráter mais geral sobre a matéria objeto do requisito de divulgação, a menos que esses elementos devam ser classificados como reservados ou confidenciais.
-
-4. Os n.^os^ 1, 2 e 3, não prejudicam o âmbito da responsabilidade por não divulgação de informações relevantes.
+3. Nos casos excecionais a que se refere o n.º 2, a instituição em causa menciona nas suas divulgações o facto de não estarem a ser divulgados determinados elementos de informação e a razão da sua não divulgação, e publica informações de caráter mais geral sobre a matéria objeto do requisito de divulgação, a menos que essa matéria deva, em si mesma, ser classificada como reservada ou confidencial.

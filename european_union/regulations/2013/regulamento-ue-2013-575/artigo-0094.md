@@ -1,15 +1,49 @@
 ###### Artigo 94.º — Derrogação aplicável a empresas com pequenas carteiras de negociação
 
-1. As instituições podem substituir o requisito de fundos próprios a que se refere o artigo 92.º, n.º 3, alínea b), por um requisito de fundos próprios calculado nos termos da alínea a) desse número relativamente à atividade da sua carteira de negociação, desde que o volume das suas atividades patrimoniais e extrapatrimoniais da carteira de negociação preencher as duas condições seguintes:
+1.
 
-a) É normalmente inferior a 5 % do total dos ativos e a 15 milhões de euros;
+Em derrogação do artigo 92.º, n.º 3, alínea b), as instituições podem calcular o requisito de fundos próprios para as atividades da sua carteira de negociação nos termos do n.º 2 do presente artigo, desde que o volume das atividades patrimoniais e extrapatrimoniais da sua carteira de negociação seja igual ou inferior a ambos os seguintes limiares, com base numa avaliação mensal que utilize os dados do último dia do mês:
 
-b) Não excede em momento algum 6 % do total de ativos e 20 milhões de euros.
+a) 5 % do total dos ativos da instituição;
 
-2. No cálculo do volume das atividades patrimoniais e extrapatrimoniais da carteira de negociação, as instituições aplicam o seguinte:
+b) 50 milhões de euros.
 
-a) Os instrumentos de dívida são avaliados pelo seu preço de mercado ou pelo seu valor nominal, os títulos de capital pelo seu preço de mercado e os instrumentos derivados pelo valor nominal ou de mercado dos instrumentos subjacentes,
+2.
 
-b) o valor absoluto das posições longas é somado ao valor absoluto das posições curtas.
+Caso estejam reunidas ambas as condições definidas no n.º 1, alíneas a) e b), as instituições podem calcular o requisito de fundos próprios para as atividades da sua carteira de negociação do seguinte modo:
 
-3. As instituições que não cumpram as condições estabelecidas no n.º 1, alínea b) notificam imediatamente a autoridade competente. Se, após avaliação pela autoridade competente, esta concluir que o requisito estabelecido no n.º 1, alínea a), não está preenchido e disso notificar a instituição, a instituição deixa de fazer uso do n.º 1 a partir da data de notificação seguinte.
+a) Para os contratos enumerados no anexo II, ponto 1, os contratos relativos a títulos de capital a que se refere o ponto 3 desse anexo, e os derivados de crédito, as instituições podem isentar tais posições do requisito de fundos próprios referido no artigo 92.º, n.º 3, alínea b);
+
+b) Para as posições da carteira de negociação que não as referidas na alínea a) do presente número, as instituições podem substituir o requisito de fundos próprios a que se refere o artigo 92.º, n.º 3, alínea b), pelo requisito calculado nos termos do artigo 92.º, n.º 3, alínea a).
+
+3.
+
+Para efeitos do n.º 1, as instituições calculam o volume das atividades patrimoniais e extrapatrimoniais da sua carteira de negociação com base nos dados do último dia de cada mês de acordo com os seguintes requisitos:
+
+a) Todas as posições atribuídas à carteira de negociação nos termos do artigo 104.º são incluídas no cálculo, com exceção das seguintes:
+
+i) posições respeitantes a divisas e mercadorias,
+
+ii) posições em derivados de crédito que sejam reconhecidos como coberturas internas de posições em risco de crédito ou posições em risco de contraparte extra carteira de negociação e as operações de derivados de crédito que compensem perfeitamente o risco de mercado dessas coberturas internas a que se refere o artigo 106.º, n.º 3;
+
+b) Todas as posições incluídas no cálculo nos termos da alínea a) são avaliadas pelo seu valor de mercado na data determinada; caso o valor de mercado de uma posição não esteja disponível numa determinada data, as instituições utilizam o justo valor da posição nessa data; caso o valor de mercado e o justo valor de uma posição não estejam disponíveis numa determinada data, as instituições utilizam o valor de mercado ou o justo valor mais recente daquela posição;
+
+c) O valor absoluto das posições longas é somado ao valor absoluto das posições curtas.
+
+4. Caso estejam reunidas ambas as condições definidas no n.º 1, alíneas a) e b), do presente artigo, independentemente das obrigações definidas nos artigos 74.º e 83.º da Diretiva 2013/36/UE, não se aplica o artigo 102.º, n.^os^ 3 e 4, e os artigos 103.º e 104.º-B do presente regulamento.
+
+5. As instituições notificam as autoridades competentes quando calcularem, ou deixarem de calcular, os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do n.º 2.
+
+6. As instituições que deixem de preencher uma ou mais das condições estabelecidas no n.º 1 notificam imediatamente as autoridades competentes desse facto.
+
+7.
+
+As instituições deixam de calcular os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do n.º 2, no prazo de três meses a contar da verificação de uma das seguintes ocorrências:
+
+a) A instituição não reúne as condições definidas no n.º 1, alínea a) ou alínea b), durante três meses consecutivos;
+
+b) A instituição não reúne as condições definidas no n.º 1, alínea a) ou alínea b), durante mais de seis dos 12 meses anteriores.
+
+8. Caso a instituição tenha deixado de calcular os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do presente artigo, só fica autorizada a calcular os requisitos de fundos próprios para as atividades da sua carteira de negociação nos termos do presente artigo se demonstrar à autoridade competente que foram cumpridas ininterruptamente durante o período de um ano todas as condições definidas no n.º 1.
+
+9. As instituições não podem tomar, comprar ou vender uma posição da carteira de negociação com o único propósito de cumprir qualquer uma das condições definidas no n.º 1 durante a avaliação mensal.

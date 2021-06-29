@@ -1,59 +1,116 @@
-###### Artigo 429.º-A — Valor da posição em risco dos derivados
+###### Artigo 429.º-A — Posições em risco excluídas da medida da exposição total
 
-1. As instituições determinam o valor da posição em risco dos contratos enumerados no anexo II e dos derivados de crédito, incluindo os extrapatrimoniais, em conformidade com o método estabelecido no artigo 274.º. As instituições aplicam o artigo 299.º, n.º 2, alínea a), para determinar a potencial exposição futura decorrente dos derivados de crédito.
+1.
 
-Ao determinarem o risco de crédito potencial futuro dos derivados de crédito, as instituições aplicam os princípios estabelecidos no artigo 299.º, n.º 2, alínea a), a todos os seus derivados de crédito e não apenas aos incluídos na carteira de negociação.
+Em derrogação do artigo 429.º, n.º 4, a instituição pode excluir da medida da exposição total qualquer uma das seguintes posições em risco:
 
-Ao determinarem o valor da posição em risco, as instituições podem ter em conta os efeitos dos contratos de novação e de outros acordos de compensação, em conformidade com o artigo 295.º. A compensação multiproduto não é aplicável. No entanto, as instituições podem compensar a categoria de produtos a que se refere o artigo 272.º, ponto 25, alínea c), e os derivados de crédito, se forem objeto de um acordo de compensação contratual entre produtos referido no artigo 295.º, alínea c).
+a) Os montantes deduzidos dos elementos de fundos próprios principais de nível 1 nos termos do artigo 36.º, n.º 1, alínea d);
 
-2. Quando a provisão de garantias associadas a contratos de derivados reduzir o montante dos ativos ao abrigo do quadro contabilístico aplicável, as instituições devem anular essa redução.
+b) Os ativos deduzidos no cálculo da medida de fundos próprios a que se refere o artigo 429.º, n.º 3;
 
-3.
+c) As posições em risco às quais seja atribuído um ponderador de risco de 0 % nos termos do artigo 113.º, n.º 6 ou n.º 7;
 
-Para efeitos do n.º 1, as instituições podem deduzir a margem de variação recebida em numerário da contraparte da fração do custo de substituição atual do valor da posição em risco, desde que ao abrigo do quadro contabilístico aplicável a margem de variação não tenha já sido reconhecida como uma redução do valor da posição em risco e estejam preenchidas todas as condições a seguir referidas:
+d) Caso a instituição seja uma instituição de crédito pública de desenvolvimento, as posições em risco decorrentes de ativos que constituam créditos sobre administrações centrais, administrações regionais, autoridades locais ou entidades do setor público em relação a investimentos do setor público e empréstimos de fomento;
 
-a) Para as operações não compensadas através de uma contraparte central qualificada, o montante em numerário recebido pela contraparte beneficiária não é detido separadamente;
+e) Caso a instituição não seja uma instituição de crédito pública de desenvolvimento, as partes das posições em risco resultantes de empréstimos de fomento sub-rogados a outras instituições de crédito;
 
-b) A margem de variação é calculada e trocada diariamente com base numa avaliação ao preço de mercado das posições sobre derivados;
+f) As partes garantidas das posições em risco decorrentes de créditos à exportação que reúnam ambas as seguintes condições:
 
-c) A margem de variação em numerário é recebida na mesma moeda que a utilizada para a liquidação do contrato de derivados;
+i) a garantia é fornecida por um prestador de proteção pessoal de crédito elegível nos termos dos artigos 201.º e 202.º, inclusive por agências de crédito à exportação ou por administrações centrais;
 
-d) A margem de variação trocada corresponde ao montante total que seria necessário para anular plenamente a posição em risco avaliada pelo valor de mercado do derivado, sob reserva do limiar e dos montantes de transferência mínimos aplicáveis à contraparte;
+ii) é aplicável um ponderador de risco de 0 % à parte garantida da posição em risco nos termos do artigo 114.º, n.º 2 ou n.º 4, ou do artigo 116.º, n.º 4;
 
-e) O contrato de derivados e a margem de variação entre a instituição e a contraparte nesse contrato são cobertos por um único acordo de compensação que as instituições podem tratar como tendo um efeito de redução do risco em conformidade com o artigo 295.º.
+g) Caso a instituição seja um membro compensador de uma QCCP, as posições em risco comercial da instituição, desde que sejam compensados pela QCCP e reúnam as condições definidas no artigo 306.º, n.º 1, alínea c);
 
-Para efeitos da alínea c), primeiro parágrafo, quando o contrato de derivados é objeto de um acordo-quadro de compensação elegível, por moeda de liquidação deve entender-se qualquer moeda de liquidação especificada no contrato de derivados, no acordo-quadro de compensação aplicável ou no anexo de apoio ao crédito do acordo-quadro de compensação elegível.
+h) Caso a instituição seja um cliente de nível superior no interior de uma estrutura de clientes multinível, as posições em risco comercial sobre o membro compensador ou uma entidade que atue como cliente de nível superior para essa instituição, desde que estejam reunidas as condições definidas no artigo 305.º, n.º 2, e que a instituição não seja obrigada a reembolsar o cliente por quaisquer perdas sofridas em caso de incumprimento do membro compensador ou da QCCP;
 
-Quando uma instituição reconhece, ao abrigo do quadro contabilístico aplicável, a margem de variação em numerário paga à contraparte como um ativo a receber, pode excluir esse ativo da medida da exposição desde que estejam reunidas as condições enunciadas nas alíneas a) a e).
+i) Os ativos fiduciários que reúnam cumulativamente as seguintes condições:
 
-4.
+i) são reconhecidos no balanço da instituição de acordo com os princípios contabilísticos nacionais geralmente aceites, nos termos do artigo 10.º da Diretiva 86/635/CEE;
 
-Para efeitos do n.º 3, é aplicável o seguinte:
+ii) satisfazem os critérios em matéria de não reconhecimento definidos na Norma Internacional de Relato Financeiro (IFRS) 9, aplicada nos termos do Regulamento (CE) n.º 1606/2002;
 
-a) A dedução da margem de variação recebida é limitada à fração positiva do custo de substituição atual do valor da posição em risco;
+iii) satisfazem os critérios de não consolidação definidos na IFRS 10, aplicada nos termos do Regulamento (CE) n.º 1606/2002, se aplicável;
 
-b) Uma instituição não utiliza a margem de variação recebida em numerário para reduzir o risco de crédito potencial futuro, nomeadamente para efeitos do disposto no artigo 298.º, n.º 1, alínea c), subalínea ii).
+j) As posições em risco que reúnam cumulativamente as seguintes condições:
+
+i) são posições em risco sobre uma entidade do setor público;
+
+ii) são tratadas nos termos do artigo 116.º, n.º 4;
+
+iii) resultam de depósitos que a instituição está obrigada por lei a transferir para a entidade do setor público a que se refere a subalínea i), a fim de financiar investimentos de interesse geral;
+
+k) O excedente de caução depositado em agentes tripartidos que não foi objeto de empréstimo;
+
+l) Caso uma instituição reconheça, ao abrigo do quadro contabilístico aplicável, a margem de variação em numerário paga à sua contraparte como um ativo a receber, o ativo a receber, desde que estejam reunidas as condições previstas no artigo 429.º-C, n.º 3, alíneas a) a e);
+
+m) As posições em risco titularizadas decorrentes de titularizações tradicionais que satisfaçam as condições para a transferência significativa de risco previstas no artigo 244.º, n.º 2;
+
+n) [▼M10](http://publications.europa.eu/resource/celex/32020R0873)
+
+As seguintes posições em risco sobre o banco central da instituição, sob reserva das condições definidas nos n.^os^ 5 e 6:
+
+i) moedas e notas que constituam a moeda legal na jurisdição do banco central;
+
+ii) ativos representativos de créditos sobre o banco central, incluindo reservas detidas no banco central;
+
+o) Caso a instituição esteja autorizada nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014, as posições em risco da instituição devidas a serviços bancários auxiliares enumerados na secção C, alínea a), do anexo desse regulamento que estejam diretamente relacionados com os outros serviços principais ou auxiliares mencionados nas secções A e B desse anexo;
+
+p) Caso a instituição seja designada nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, as posições em risco da instituição devidas a serviços bancários auxiliares enumerados na secção C, alínea a), do anexo desse regulamento que estejam diretamente relacionados com os outros serviços principais ou auxiliares de uma central de valores mobiliários, autorizada nos termos do artigo 16.º daquele regulamento, mencionados nas secções A e B desse anexo.
+
+Para efeitos do primeiro parágrafo, alínea m), as instituições incluem na medida da exposição total qualquer posição em risco retida.
+
+2.
+
+Para efeitos do n.º 1, alíneas d) e e), entende-se por «instituição de crédito pública de desenvolvimento» uma instituição de crédito que reúna cumulativamente as seguintes condições:
+
+a) É uma instituição estabelecida pela administração central, pela administração regional ou por uma autoridade local de um Estado-Membro;
+
+b) A sua atividade limita-se à promoção de objetivos específicos das políticas públicas de natureza financeira, social ou económica em conformidade com as leis e disposições que regem a instituição, incluindo os seus estatutos, numa base não concorrencial;
+
+c) O seu objetivo não é maximizar o lucro ou a quota de mercado;
+
+d) Sob reserva das regras da União em matéria de auxílios estatais, a administração central, a administração regional ou a autoridade local têm a obrigação de proteger a viabilidade da instituição de crédito ou garantem, direta ou indiretamente, pelo menos 90 % dos seus requisitos de fundos próprios, requisitos de financiamento ou empréstimos de fomento concedidos;
+
+e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0023)).
+
+Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas públicas podem incluir a concessão de financiamento para fins de fomento ou de desenvolvimento a setores económicos ou áreas geográficas específicas do Estado-Membro em questão.
+
+Para efeitos do primeiro parágrafo, alíneas d) e e), e sem prejuízo das regras da União para os auxílios estatais e das obrigações dos Estados-Membros dele decorrentes, as autoridades competentes podem, a pedido de uma instituição, tratar uma unidade que seja independente e autónoma dessa instituição em termos organizacionais, estruturais e financeiros como instituição de crédito pública de desenvolvimento, desde que essa unidade satisfaça todas as condições enunciadas no primeiro parágrafo e que esse tratamento não afete a eficácia da supervisão daquela instituição. As autoridades competentes notificam sem demora a Comissão e a EBA de qualquer decisão no sentido de tratar, para efeitos do presente parágrafo, uma unidade de uma instituição como instituição de crédito pública de desenvolvimento. A autoridade competente reexamina anualmente tal decisão.
+
+3. Para efeitos do n.º 1, alíneas d) e e), e do n.º 2, alínea d), entende-se por «empréstimo de fomento» um empréstimo concedido por uma instituição de crédito pública de desenvolvimento ou uma entidade criada pela administração central, pela administração regional ou pela autoridade local de um Estado-Membro, diretamente ou através de uma instituição de crédito intermediária numa base não concorrencial e sem fins lucrativos, a fim de promover os objetivos de política pública da administração central, da administração regional ou da autoridade local de um Estado-Membro.
+
+4. As instituições não podem excluir os riscos comerciais a que se refere o n.º 1, alíneas g) e h), do presente artigo, se não estiver satisfeita a condição definida no artigo 429.º, n.º 5, terceiro parágrafo.
 
 5.
 
-Para além do tratamento previsto no n.º 1, em relação aos derivados de crédito vendidos, as instituições incluem no valor da exposição os montantes nocionais efetivos referenciados pelos derivados de crédito vendidos, deduzindo as eventuais variações negativas do justo valor que tenham sido integradas nos fundos próprios de nível 1 no que diz respeito aos derivados de crédito vendidos. O valor da posição em risco daí resultante pode ainda ser reduzido em maior grau pelo montante nocional efetivo de um derivado de crédito adquirido com a mesma referência desde que estejam preenchidas todas as condições a seguir enumeradas:
+[**►M10**](http://publications.europa.eu/resource/celex/32020R0873) As instituições podem excluir as posições em risco enumeradas no n.º 1, alínea n), se estiverem cumpridas todas as seguintes condições:**◄**
 
-a) Para os derivados de crédito com uma única parte, os derivados de crédito adquiridos devem dispor de uma parte de referência com um grau de prioridade idêntico ou inferior ao da obrigação de referência subjacente do derivado de crédito vendido, por forma a que um acontecimento de crédito sobre o principal ativo de referência resulte num acontecimento de crédito sobre o ativo subordinado;
+a) A autoridade competente da instituição determinou, após consulta do banco central relevante, que existem circunstâncias excecionais que justificavam a exclusão a fim de facilitar a aplicação das políticas monetárias, e tornou pública a existência de tais circunstâncias excecionais;
 
-b) Se uma instituição adquirir proteção relativamente a uma carteira de partes de referência, a proteção adquirida só pode compensar a proteção vendida relativamente a uma carteira de partes de referência se a carteira das entidades de referência e o nível de subordinação em ambas as operações forem idênticos;
+b) A isenção é concedida durante um período limitado não superior a um ano;
 
-c) O prazo de vencimento residual do derivado de crédito adquirido é igual ou superior ao prazo de vencimento residual do derivado de crédito vendido;
+c) A autoridade competente da instituição determinou, após consulta do banco central relevante, a data em que se considera terem tido início as circunstâncias excecionais e tornou pública essa data; essa data é fixada de modo a corresponder ao final de um trimestre.
 
-d) Na determinação do valor da posição em risco adicional dos derivados de crédito vendidos, o montante nocional dos derivados de crédito adquiridos é reduzido pelas eventuais variações positivas do justo valor que tenham sido integradas nos fundos próprios de nível 1 no que respeita aos derivados de crédito adquiridos;
+6.
 
-e) Em relação aos produtos divididos em *tranches*, o derivado de crédito adquirido a título de proteção incide sobre uma obrigação de referência com um grau de prioridade equivalente à obrigação de referência subjacente do derivado de crédito vendido.
+As posições em risco a excluir nos termos do n.º 1, alínea n), reúnem ambas as seguintes condições:
 
-Quando o montante nocional de um derivado de crédito vendido não for reduzido pelo montante nocional de um derivado de crédito adquirido, as instituições podem deduzir o risco de crédito potencial futuro individual desse derivado de crédito vendido da exposição potencial futura total, determinada em conformidade com o n.º 1 do presente artigo, em articulação com o disposto no artigo 274.º, n.º 2, ou no artigo 299.º, n.º 2, alínea a), consoante o caso. No caso de o risco de crédito potencial futuro ser determinado em articulação com o artigo 298.º, n.º 1, alínea c), subalínea ii), a posição em risco potencial futura individual dos derivados de crédito vendidos pode ser deduzida da soma dos valores de risco de crédito potencial futuro (PCEbruto), sem qualquer ajustamento do rácio valor líquido/bruto (NGR).
+a) Estão denominadas na mesma moeda que os depósitos recebido pela instituição;
 
-6. As instituições não reduzem o montante nocional efetivo dos derivados de crédito vendidos quando adquirem proteção de crédito sob a forma de um *swap* de retorno total e contabilizam os pagamentos líquidos recebidos a este título como rendimentos líquidos, sem contabilizar contudo a deterioração correspondente do valor do derivado de crédito vendido nos fundos próprios de nível 1.
+b) O seu prazo de vencimento médio não excede de forma significativa o prazo de vencimento médio dos depósitos recebidos pela instituição.
 
-7. No caso de derivados de crédito adquiridos sobre uma carteira de entidades de referência, as instituições só podem reconhecer uma redução em conformidade com o n.º 5 sobre os derivados de crédito vendidos sobre partes de referência individuais se a proteção adquirida for economicamente equivalente à aquisição de uma proteção distinta para cada uma das partes que compõem a carteira. Se uma instituição adquirir um derivado de crédito sobre uma carteira de partes de referência, só pode reconhecer uma redução sobre a carteira de derivados de crédito vendidos se a carteira das entidades de referência e o nível de subordinação em ambas as operações forem idênticos.
+7.
 
-8. Em derrogação do n.º 1 do presente artigo, as instituições só podem utilizar o método estabelecido no artigo 275.º para determinar o valor da posição em risco dos contratos enumerados no anexo II, pontos 1 e 2, se utilizarem igualmente esse método para determinar o valor da posição em risco desses contratos para efeitos do cumprimento dos requisitos de fundos próprios estabelecidos no artigo 92.º.
+Em derrogação do artigo 92.º, n.º 1, alínea d), caso uma instituição exclua as posições em risco a que se refere o n.º 1, alínea n), do presente artigo, deve satisfazer de forma permanente o seguinte requisito para rácio de alavancagem ajustado durante a vigência da exclusão:
 
-Quando as instituições aplicam o método enunciado no artigo 275.º, não devem reduzir a medida da exposição pelo montante da margem de variação recebida em numerário.
+em que:
+
+| aLR | = | rácio de alavancagem ajustado; |
+| --- | --- | --- |
+
+| EMLR | = | medida da exposição total da instituição, calculada de acordo com o artigo 429.º, n.º 4, incluindo as posições em risco excluídas nos termos do n.º 1, alínea n) do presente artigo, na data a que se refere o n.º 5, alínea c) do presente artigo; e |
+| --- | --- | --- |
+
+| CB | = | valor médio diário do total das posições em risco da instituição sobre o seu banco central, calculado sobre o período de manutenção de reserva total do banco central imediatamente anterior à data a que se refere o n.º 5, alínea c), elegíveis para serem excluídas nos termos do n.º 1, alínea n). |
+| --- | --- | --- |

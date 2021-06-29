@@ -1,6 +1,6 @@
 ###### Artigo 105.º — Requisitos de avaliação prudente
 
-1. Todas as posições da carteira de negociação são objeto das normas de avaliação prudente especificadas no presente artigo. As instituições asseguram, nomeadamente, que a avaliação prudente das posições da carteira de negociação é realizada com um grau adequado de certeza, tendo em conta a natureza dinâmica das posições da carteira de negociação, as exigências da solidez prudencial e o modo de funcionamento e objetivo dos requisitos de fundos próprios em relação às posições da carteira de negociação.
+1. Todas as posições da carteira de negociação e extra carteira de negociação avaliadas ao justo valor são objeto das normas de avaliação prudente especificadas no presente artigo. As instituições asseguram, nomeadamente, que a avaliação prudente das suas posições da carteira de negociação é realizada com um grau adequado de certeza, tendo em conta a natureza dinâmica das posições da carteira de negociação e extra carteira de negociação avaliadas ao justo valor, as exigências da solidez prudencial e o modo de funcionamento e objetivo dos requisitos de fundos próprios em relação às posições da carteira de negociação e extra carteira de negociação avaliadas ao justo valor.
 
 2.
 
@@ -10,13 +10,13 @@ a) Políticas e procedimentos documentados sobre o processo de avaliação, incl
 
 b) Circuitos de transmissão de informações para a unidade responsável pelo processo de avaliação, que devem ser claros e independentes em relação aos operadores da sala de negociação (front office) e que devem ter como destinatário final o órgão de administração.
 
-3. As instituições reavaliam as posições da carteira de negociação, pelo menos, diariamente.
+3. As instituições reavaliam as posições da carteira de negociação ao justo valor pelo menos diariamente. As alterações no valor dessas posições são reportadas na demonstração de resultados da instituição.
 
-4. As instituições avaliam, sempre que possível, as suas posições ao preço de mercado, incluindo para efeitos da determinação dos requisitos de fundos próprios da carteira de negociação.
+4. As instituições avaliam sempre que possível ao preço de mercado as suas posições da carteira de negociação e extra carteira de negociação avaliadas ao justo valor, inclusive ao aplicarem a essas posições o tratamento de capital relevante.
 
 5. Para efeitos da avaliação ao preço de mercado, as instituições utilizam a cotação de compra/venda mais prudente, a não ser que a instituição possa proceder ao encerramento da posição ao preço médio de mercado. Quando as instituições recorrerem a esta derrogação, informam semestralmente as autoridades competentes relativamente às posições em causa e demonstram que conseguem proceder ao encerramento da posição ao preço médio de mercado.
 
-6. Caso a avaliação ao preço do mercado não seja possível, as instituições avaliam de forma prudente as suas posições e carteiras por modelo, incluindo ao calcularem os requisitos de fundos próprios para as posições na carteira de negociação.
+6. Caso a avaliação ao preço de mercado não seja possível, as instituições avaliam de forma prudente as suas posições e carteiras por modelo, inclusive ao calcularem os requisitos de fundos próprios para as posições na carteira de negociação e as posições extra carteira de negociação avaliadas ao justo valor.
 
 7.
 
@@ -36,7 +36,7 @@ f) A unidade de gestão dos riscos tem conhecimento das insuficiências do model
 
 g) Os modelos das instituições são objeto de revisões periódicas para determinar a precisão dos resultados, revisões essas que incluem a avaliação da adequação permanente dos pressupostos, a análise dos lucros e das perdas em relação aos fatores de risco, bem como uma comparação dos valores efetivos de encerramento com os resultados do modelo.
 
-Para efeitos da alínea d), o modelo é desenvolvido ou aprovado de forma independente da sala de negociação, devendo ainda a sua validação, nomeadamente em termos de cálculos matemáticos, pressupostos e programação informática, ser efetuada de forma independente.
+Para efeitos do primeiro parágrafo, alínea d), o modelo é desenvolvido ou aprovado de forma independente das mesas de negociação, sendo ainda a sua validação, nomeadamente em termos de cálculos matemáticos, pressupostos e programação informática, efetuada de forma independente.
 
 8. Para além da avaliação diária ao preço de mercado ou por recurso a um modelo, as instituições efetuam uma verificação independente dos preços. A verificação dos preços de mercado e dos dados utilizados pelos modelos é efetuada por uma pessoa ou unidade independente das pessoas ou unidades que beneficiam da carteira de negociação, pelo menos uma vez por mês, ou com maior frequência, em função da natureza das atividades de mercado e/ou de negociação. Caso não estejam disponíveis fontes independentes de preços ou estas não sejam suficientemente objetivas, podem ser tomadas medidas prudentes, tais como ajustamentos das avaliações.
 
@@ -48,7 +48,7 @@ Para efeitos da alínea d), o modelo é desenvolvido ou aprovado de forma indepe
 
 As instituições estabelecem e mantêm procedimentos destinados a calcular o ajustamento à avaliação atual das posições menos líquidas, que possam, em especial, resultar de eventos de mercado ou de situações específicas da instituição, tais como posições concentradas e/ou posições cujo período de detenção inicialmente previsto tenha sido excedido. Quando necessário, as instituições adicionam esses ajustamentos a quaisquer variações do valor da posição exigidas para efeitos de reporte de informação financeira e concebem esses ajustamentos de forma a refletir a falta de liquidez da posição. No âmbito desses procedimentos, e a fim de determinar se é necessário efetuar um ajustamento da avaliação das posições menos líquidas, as instituições têm em conta diversos fatores, nomeadamente:
 
-a) O período adequado para cobrir as posições ou os seus riscos;
+a) O período de tempo adicional necessário para cobrir a posição ou os riscos no âmbito da posição para além dos horizontes de liquidez atribuídos aos fatores de risco da posição nos termos do artigo 325.º-BD;
 
 b) A volatilidade e a média dos spreads de compra/venda;
 

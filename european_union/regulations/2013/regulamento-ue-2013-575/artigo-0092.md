@@ -8,7 +8,9 @@ a) Rácio de fundos próprios principais de nível 1 de 4,5 %;
 
 b) Rácio de fundos próprios de nível 1 de 6 %;
 
-c) Rácio de fundos próprios totais de 8 %.
+c) Rácio de fundos próprios totais de 8 %;
+
+d) Um rácio de alavancagem de 3 %.
 
 2.
 
@@ -26,19 +28,15 @@ O montante total das posições em risco corresponde à soma das alíneas a) a f
 
 a) Os montantes das posições ponderadas pelo risco referente ao risco de crédito e ao risco de redução dos montantes a receber, calculados nos termos do Título II, e do artigo 379.º, relativamente a todas as atividades de uma instituição, excluindo os montantes das posições ponderadas pelo risco das atividades da carteira de negociação da instituição;
 
-b) Os requisitos de fundos próprios, determinados nos termos da presente parte, Título IV, ou da Parte IV, consoante aplicável, relativamente às atividades da carteira de negociação de uma instituição, no que se refere ao seguinte:
+b) Os requisitos de fundos próprios para as atividades da carteira de negociação de uma instituição, no que se refere ao seguinte:
 
-i) risco de posição,
+i) risco de mercado determinado nos termos da presente parte, título IV, excluindo as abordagens previstas no capítulo 1-A e no capítulo 1-B desse título;
 
-ii) grandes riscos que excedam os limites especificados nos artigos 395.º a 401.º, na medida em que uma instituição esteja autorizada a exceder esses limites;
+ii) grandes riscos que excedam os limites especificados nos artigos 395.º a 401.º, na medida em que a instituição esteja autorizada a exceder esses limites, determinados nos termos da parte IV;
 
-c) Os requisitos de fundos próprios determinados nos termos do Título IV, ou Título V, com exceção do artigo 379.º, consoante aplicável, no que se refere ao seguinte:
+c) Os requisitos de fundos próprios para risco de mercado determinados no título IV da presente parte, excluindo as abordagens previstas no capítulo 1-A e no capítulo 1-B desse título, para todas as atividades que se encontram sujeitas a riscos cambiais ou de mercadorias;
 
-i) risco cambial,
-
-ii) risco de liquidação,
-
-iii) risco sobre mercadorias.
+c-A) Os requisitos de fundos próprios calculados nos termos do título V da presente parte, com exceção do artigo 379.º para risco de liquidação;
 
 d) Os requisitos de fundos próprios calculados nos termos do Título VI no que se refere ao risco de ajustamento da avaliação de crédito dos instrumentos derivados OTC que não sejam derivados de crédito reconhecidos para efeitos de redução dos montantes das posições ponderadas pelo risco de crédito;
 

@@ -8,6 +8,8 @@ b) Os efeitos na estabilidade financeira da União e dos Estados-Membros, com es
 
 c) Medidas que se justificariam para reduzir e combater os efeitos negativos das titularizações na estabilidade financeira, preservando ao mesmo tempo os seus efeitos positivos no financiamento, incluindo a eventual introdução de um limite máximo para as posições em risco sobre titularizações; e
 
-d) Os efeitos na capacidade das instituições financeiras para oferecerem um canal de financiamento sustentável e estável para a economia real, com especial destaque para as PME.
+d) Os efeitos na capacidade das instituições financeiras para oferecerem um canal de financiamento sustentável e estável para a economia real, com especial destaque para as PME; e
+
+e) a forma como os critérios de sustentabilidade ambiental podem ser integrados no regime para a titularização, incluindo para as posições em risco sobre titularizações de NPE.
 
 O relatório deve ainda ter em conta a evolução da regulamentação nas instâncias internacionais, especialmente a relativa às normas internacionais em matéria de titularização.

@@ -1,9 +1,9 @@
-###### Artigo 433.º — Frequência da divulgação
+###### Artigo 433.º — Frequência e âmbito das divulgações
 
-As instituições publicam as informações exigidas pela presente parte pelo menos uma vez por ano.
+As instituições publicam as informações exigidas nos títulos II e III da forma estabelecida nos artigos 433.º-A, 433.º-B e 433.º-C.
 
-As informações divulgadas anualmente são publicadas na data de publicação das demonstrações financeiras.
+As informações divulgadas anualmente são publicadas na mesma data em que as instituições publicam as suas demonstrações financeiras ou o mais rapidamente possível numa data posterior.
 
-As instituições avaliam a necessidade de publicar uma parte ou a totalidade das informações divulgadas com uma periodicidade superior à anual, à luz das características relevantes das suas atividades, como a escala das operações, a gama de atividades, a presença em diferentes países, o envolvimento em diferentes setores financeiros e a participação em mercados financeiros e sistemas de pagamento, liquidação e compensação internacionais. Essa análise deve dar especial atenção à possível necessidade de uma divulgação mais frequente dos elementos de informação estabelecidos no artigo 437.º e nas alíneas c) a f) do artigo 438.º e das informações sobre as posições em risco e outros elementos propensos a alterações rápidas.
+As informações divulgadas semestral e trimestralmente são publicadas na mesma data em que as instituições publicam os seus relatórios financeiros para o período correspondente, quando aplicável, ou o mais rapidamente possível numa data posterior.
 
-Até 31 de dezembro de 2014, a EBA, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, emite orientações sobre as instituições que avaliam as divulgações mais frequentes previstas nos Títulos II e III.
+Qualquer atraso entre a data de publicação das informações cuja divulgação é exigida na presente parte e as demonstrações financeiras relevantes deve ser razoável e, em todo o caso, não pode exceder o prazo fixado pelas autoridades competentes nos termos do artigo 106.º da Diretiva 2013/36/UE.

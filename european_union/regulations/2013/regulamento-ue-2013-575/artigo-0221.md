@@ -81,7 +81,3 @@ A EBA elabora projetos de normas técnicas de regulamentação para especificar 
 a) Em que consiste uma carteira não significativa para efeitos do n.º 3;
 
 b) Os critérios para determinar se um modelo interno é sólido e aplicado com integridade para efeitos dos n.^os^ 4 e 5 e dos acordos-quadro de compensação.
-
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2015.
-
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

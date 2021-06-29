@@ -52,7 +52,7 @@ c) Operações de recompra e operações de contração ou concessão de emprés
 
 Além disso, para posições em risco de curto prazo elegíveis que não façam parte das operações de financiamento corrente do devedor pela instituição, o M não pode ser inferior a 1 dia. As posições em risco de curto prazo elegíveis incluem:
 
-a) Posições em risco sobre instituições resultantes da liquidação de obrigações cambiais;
+a) Posições em risco sobre instituições ou empresas de investimento resultantes da liquidação de obrigações cambiais;
 
 b) Operações de financiamento comercial de curto prazo de liquidação automática, ligadas à transação de bens ou serviços, com um prazo residual não superior a um ano conforme referido no artigo 4.º, n.º 1, ponto 80;
 

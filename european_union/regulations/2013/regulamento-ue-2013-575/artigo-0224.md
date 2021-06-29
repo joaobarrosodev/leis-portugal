@@ -58,4 +58,4 @@ Para efeitos da determinação do grau da qualidade de crédito ao qual está as
 
 Se a instituição não tiver conhecimento dos ativos nos quais o fundo investiu, o ajustamento da volatilidade é o ajustamento de volatilidade mais elevado que se aplicaria a qualquer dos ativos em que o fundo está autorizado a investir.
 
-6. Para títulos de dívida não objeto de notação emitidos por instituições e que satisfaçam os critérios de elegibilidade estabelecidos no artigo 197.º, n.º 4, os ajustamentos de volatilidade são os mesmos que os aplicáveis aos valores mobiliários emitidos por instituições ou empresas com uma avaliação externa de crédito associada aos graus 2 ou 3 da qualidade de crédito.
+6. Para títulos de dívida não objeto de notação emitidos por instituições ou empresas de investimento e que satisfaçam os critérios de elegibilidade estabelecidos no artigo 197.º, n.º 4, os ajustamentos de volatilidade são os mesmos que os aplicáveis aos valores mobiliários emitidos por instituições ou empresas com uma avaliação externa de crédito associada aos graus 2 ou 3 da qualidade de crédito.

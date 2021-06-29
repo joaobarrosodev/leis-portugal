@@ -6,7 +6,7 @@ As instituições deduzem o seguinte aos elementos de fundos próprios principai
 
 a) Perdas relativas ao exercício em curso;
 
-b) Ativos intangíveis;
+b) Ativos intangíveis com exceção dos ativos de programas informáticos (software) avaliados de forma prudente cujo valor não seja negativamente afetado pela resolução, insolvência ou liquidação de uma instituição;
 
 c) Ativos por impostos diferidos que dependam de rendibilidade futura;
 
@@ -38,7 +38,9 @@ v) posições em risco sobre ações de acordo com o método dos modelos interno
 
 l) Qualquer imposto relativo a elementos de fundos próprios principais de nível 1 previsível no momento em que é calculado, exceto no caso de a instituição ajustar adequadamente o montante dos elementos de fundos próprios principais de nível 1 na medida em que esse imposto reduza o montante até ao qual esses elementos possam ser utilizados para a cobertura de riscos ou perdas;
 
-m) O montante aplicável de cobertura insuficiente para as exposições não produtivas.
+m) O montante aplicável de cobertura insuficiente para as exposições não produtivas;
+
+n) Relativamente a um compromisso de valor mínimo a que se refere o artigo 132.º-C, n.º 2, qualquer diferença negativa entre o valor corrente de mercado das ações ou unidades de participação em OIC subjacentes ao compromisso de valor mínimo e o valor atual do compromisso de valor mínimo e em relação à qual a instituição não tenha já reconhecido uma redução dos elementos de fundos próprios principais de nível 1.
 
 2. A EBA elabora projetos de normas técnicas de regulamentação para especificar a aplicação das deduções a que se refere o n.º 1, alíneas a), c), e), f), h), i) e l), do presente artigo, e as deduções conexas a que se refere o artigo 56.º, alíneas a), c), d) e f), e do artigo 66.º, alíneas a), c) e d);
 
@@ -48,7 +50,7 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 
 3.
 
-A EBA elabora projetos de normas técnicas de regulamentação para especificar os tipos de instrumentos de fundos próprios das instituições financeiras e, em consulta com a Autoridade de Supervisão Europeia (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010 ([^13^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0013)), das empresas de seguros e resseguros de países terceiros, bem como das empresas excluídas do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva, que são deduzidos aos seguintes elementos dos fundos próprios:
+A EBA elabora projetos de normas técnicas de regulamentação para especificar os tipos de instrumentos de fundos próprios das instituições financeiras e, em consulta com a Autoridade de Supervisão Europeia (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma (EIOPA), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010 ([^16^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0016)), das empresas de seguros e resseguros de países terceiros, bem como das empresas excluídas do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva, que são deduzidos aos seguintes elementos dos fundos próprios:
 
 a) Elementos de fundos próprios principais de nível 1;
 

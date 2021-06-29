@@ -12,9 +12,11 @@ Para efeitos do presente capítulo e do Título VI da presente Parte, entende-se
 
 5) "Posição de risco": valor atribuído a uma operação de acordo com o Método Padrão previsto na Secção 5, com base num algoritmo predeterminado;
 
-6) "Conjunto de cobertura": um grupo de posições de risco decorrentes das operações incluídas num único conjunto de compensação, em que se utiliza apenas o saldo das posições de risco para determinar o valor da posição em risco, de acordo com o Método Padrão previsto na Secção 5;
+6) "Conjunto de cobertura": um grupo de operações incluídas num único conjunto de compensação para as quais é permitida a compensação total ou parcial para determinar a exposição potencial futura de acordo com os métodos definidos no presente capítulo, secção 3 ou secção 4;
 
 7) "Acordo de margem": um acordo ou disposições de um acordo ao abrigo do qual uma contraparte deve fornecer uma caução à outra contraparte quando a posição em risco desta sobre a primeira exceder um nível especificado;
+
+7-A) "Acordo de margem unilateral": um acordo de margem ao abrigo do qual se exige que uma instituição conceda margens de variação a uma contraparte mas sem ter o direito de receber qualquer margem de variação dessa contraparte, ou vice-versa;
 
 8) "Limiar relativo à margem": o montante máximo de uma posição em risco por liquidar a partir do qual uma parte tem o direito de executar a caução;
 
@@ -24,7 +26,9 @@ Para efeitos do presente capítulo e do Título VI da presente Parte, entende-se
 
 11) "Compensação multiproduto": a inclusão de operações sobre diferentes categorias de produtos no mesmo conjunto de compensação, de acordo com as regras de compensação multiproduto previstas no presente capítulo;
 
-12) "Valor corrente de mercado" (a seguir designado por 'CMV'): para efeitos da Secção 5, o valor líquido de mercado da carteira de operações enquadradas num conjunto de compensação, em que tanto os valores de mercado positivos como os negativos são utilizados para o cálculo do CMV;
+12) "Valor corrente de mercado" ou "CMV": o valor líquido de mercado de todas as operações incluídas num conjunto de compensação sem ter em consideração as cauções detidas ou dadas, sendo os valores de mercado quer positivos quer negativos compensados no cálculo do CMV;
+
+12-A) "Montante de caução independente líquido" ou "NICA": a soma dos valores ajustados pela volatilidade das cauções líquidas recebidas ou dadas, consoante aplicável, ao conjunto de compensação que não a margem de variação;
 
 13) "Distribuição dos valores de mercado": a previsão da distribuição de probabilidade dos valores líquidos de mercado das operações incluídas num conjunto de compensação, relativamente a uma determinada data futura (o horizonte de previsão), tendo em conta o valor de mercado registado para essas operações à data da previsão;
 

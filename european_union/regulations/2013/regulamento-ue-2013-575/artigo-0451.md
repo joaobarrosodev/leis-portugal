@@ -1,19 +1,19 @@
-###### Artigo 451.º — Alavancagem
+###### Artigo 451.º — Divulgação do rácio de alavancagem
 
-1. As instituições divulgam as seguintes informações relativamente ao seu rácio de alavancagem calculado nos termos do artigo 429.º, e à sua gestão do risco de alavancagem excessiva:
+1.
 
-a) O rácio de alavancagem e a forma como a instituição aplica o artigo 499.º, n.^os^ 2 e 3;
+As instituições sujeitas à parte VII divulgam as seguintes informações no que respeita ao seu rácio de alavancagem, calculado nos termos do artigo 429.º, e à sua gestão do risco de alavancagem excessiva:
 
-b) A decomposição da medida da exposição total bem como a reconciliação dessa medida com as informações relevantes divulgadas em demonstrações financeiras publicadas;
+a) O rácio de alavancagem e a forma como as instituições aplicam o artigo 499.º, n.º 2;
 
-c) Se aplicável, o montante dos elementos fiduciários desreconhecidos de acordo com o artigo 429.º, n.º 11;
+b) A decomposição da medida da exposição total a que se refere o artigo 429.º, n.º 4, bem como a reconciliação dessa medida com as informações relevantes divulgadas nas demonstrações financeiras publicadas;
+
+c) Se aplicável, o montante das posições em risco calculado nos termos do artigo 429.º, n.º 8, do artigo 429.º-A, n.º 1 e o rácio de alavancagem ajustado calculado nos termos do artigo 429.º-A, n.º 7;
 
 d) Uma descrição dos processos utilizados para gerir o risco de alavancagem excessiva;
 
 e) Uma descrição dos fatores que afetaram o rácio de alavancagem durante o período a que se refere o rácio de alavancagem divulgado.
 
-2. A EBA elabora projetos de normas técnicas de execução para determinar o modelo uniforme de divulgação para efeitos do previsto no primeiro parágrafo, incluindo as respetivas instruções de utilização.
+2. As instituições de crédito públicas de desenvolvimento, na aceção do artigo 429.º-A, n.º 2, divulgam o rácio de alavancagem sem o ajustamento da medida da exposição total determinado nos termos do artigo 429.º-A, n.º 1, primeiro parágrafo, alínea d).
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 30 de junho de 2014.
-
-São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+3. As instituições de grande dimensão divulgam ainda, além das informações a que se refere o n.º 1, alíneas a) e b), do presente artigo, o rácio de alavancagem e a decomposição da medida da exposição total a que se refere o artigo 429.º, n.º 4, com base nas médias calculadas nos termos do ato de execução a que se refere o artigo 430.º, n.º 7.

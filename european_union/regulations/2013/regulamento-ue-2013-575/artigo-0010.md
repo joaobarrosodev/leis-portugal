@@ -2,7 +2,7 @@
 
 1.
 
-As autoridades competentes podem, nos termos do direito nacional, dispensar total ou parcialmente da aplicação dos requisitos estabelecidos nas Partes II a VIII uma ou mais instituições de crédito situadas no mesmo Estado-Membro e associadas de modo permanente a um organismo central que as supervisiona e que está estabelecido no mesmo Estado-Membro se estiverem reunidas as seguintes condições:
+As autoridades competentes podem, nos termos do direito nacional, dispensar total ou parcialmente da aplicação dos requisitos estabelecidos nas partes II a VIII do presente regulamento e do capítulo 2 do Regulamento (EU) 2017/2402 uma ou mais instituições de crédito situadas no mesmo Estado-Membro e associadas de modo permanente a um organismo central que as supervisiona e que está estabelecido no mesmo Estado-Membro, se estiverem reunidas as seguintes condições:
 
 a) Os compromissos do organismo central e das instituições a ele associadas constituem responsabilidades solidárias ou os compromissos das instituições a ele associadas são totalmente garantidos pelo organismo central;
 

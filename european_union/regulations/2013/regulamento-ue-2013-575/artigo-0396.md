@@ -2,7 +2,9 @@
 
 1. Se, num caso excecional, os riscos assumidos excederem o limite estabelecido no artigo 395.º, n.º 1, a instituição reporta imediatamente o valor do risco às autoridades competentes, que podem, caso as circunstâncias o justifiquem, conceder um prazo limitado para que a instituição passe a respeitar o limite previsto.
 
-Se for aplicável o montante de 150 milhões de EUR a que se refere o artigo 395.º, n.º 1, as autoridades competentes podem autorizar, numa base casuística, que seja excedido o limite de 100 % em termos dos fundos próprios elegíveis da instituição.
+Se for aplicável o montante de 150 milhões de euros a que se refere o artigo 395.º, n.º 1, as autoridades competentes podem autorizar que seja excedido, numa base casuística, o limite de 100 % em termos de fundos próprios de nível 1 da instituição.
+
+Se, nos casos excecionais a que se referem os primeiro e o segundo parágrafos do presente número, uma autoridade competente autorizar uma instituição a exceder o limite fixado no artigo 395.º, n.º 1, por um período superior a três meses, a instituição apresenta um plano para restabelecer atempadamente o cumprimento desse limite, a contento da autoridade competente, e executa esse plano dentro do prazo acordado com a autoridade competente. A autoridade competente controla a execução do plano e, se adequado, exige que o cumprimento do limite seja restabelecido mais rapidamente.
 
 2. Quando o cumprimento por parte da instituição, em base individual ou subconsolidada, das obrigações impostas na presente parte for derrogado ao abrigo do artigo 7.º, n.º 1, ou quando o artigo 9.º for aplicado a instituições-mãe num Estado-Membro, têm de ser tomadas medidas para assegurar a afetação satisfatória dos riscos no âmbito do grupo.
 

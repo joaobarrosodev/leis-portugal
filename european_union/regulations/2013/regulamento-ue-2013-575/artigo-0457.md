@@ -18,4 +18,4 @@ g) Os requisitos de fundos próprios para risco de liquidação, previstos nos a
 
 h) Os requisitos de fundos próprios para risco de ajustamento da avaliação de crédito, previstos nos artigos 383.º, 384.º e 386.º.
 
-i) A Parte II e o artigo 99.º, apenas em resultado da evolução das normas contabilísticas ou dos requisitos que tenham em conta a legislação da União.
+i) A parte II e o artigo 430.º, apenas em resultado da evolução das normas contabilísticas ou dos requisitos que tenham em conta atos legislativos da União.

@@ -4,25 +4,27 @@
 
 Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
-1) "Instituição de crédito": uma empresa cuja atividade consiste em aceitar do público depósitos ou outros fundos reembolsáveis e em conceder crédito por conta própria;
+1) "Instituição de crédito": uma empresa cuja atividade consista numa das seguintes:
 
-2) "Empresa de investimento": uma pessoa na aceção do artigo 4.º, n.º 1, ponto 1),da Diretiva 2004/39/CE, que está sujeita aos requisitos previstos nessa diretiva, com exceção de:
+a) Aceitar do público depósitos ou outros fundos reembolsáveis e conceder crédito por conta própria;
 
-a) Instituições de crédito,
+b) Exercer qualquer das atividades referidas no anexo I, secção A, pontos 3) e 6), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0006)), caso se verifique uma das seguintes condições, não sendo a empresa um operador em mercadorias e licenças de emissão, nem um organismo de investimento coletivo ou uma empresa de seguros:
 
-b) Empresas locais;
+i) o valor total dos ativos consolidados da empresa é igual ou superior a 30 mil milhões de EUR;
 
-c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anexo I, Secção B, ponto 1), da Diretiva 2004/39/CE, que prestem exclusivamente um ou mais dos serviços e atividades de investimento enumerados no Anexo I, Secção A, pontos 1), 2), 4) e 5), da referida diretiva e que não estejam autorizadas a deter fundos ou valores mobiliários pertencentes aos seus clientes e que, por esse motivo, nunca possam ficar em débito para com esses clientes;
+ii) o valor total dos ativos da empresa é inferior a 30 mil milhões de EUR e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo que individualmente tenham um valor total de ativos inferior a 30 mil milhões de EUR e que exerçam qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE, é igual ou superior a 30 mil milhões de EUR, ou
 
-3) "Instituição": uma instituição de crédito ou uma empresa de investimento;
+iii) o valor total dos ativos da empresa é inferior a 30 mil milhões de EUR e a empresa faz parte de um grupo cujo valor total dos ativos consolidados de todas as empresas do grupo que exerçam qualquer das atividades referidas no anexo I, secção A, pontos 3 e 6, da Diretiva 2014/65/UE é igual ou superior a 30 mil milhões de EUR caso a autoridade responsável pela supervisão em base consolidada, em consulta com o colégio de supervisão, assim o decida para acautelar potenciais riscos de contorno das regras e potenciais riscos para a estabilidade financeira da União.
 
-4) "Empresa local": uma empresa que negoceia por conta própria nos mercados de futuros sobre instrumentos financeiros, de opções ou de outros instrumentos derivados, e nos mercados à vista, com a única finalidade de cobrir posições nos mercados de instrumentos derivados, ou que negoceia por conta de outros membros desses mercados e se encontra coberta pela garantia de membros compensadores dos referidos mercados, quando a garantia de boa execução dos contratos celebrados pela empresa é prestada por membros compensadores dos mesmos mercados;
+2) "Empresa de investimento": uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE, que esteja autorizada nos termos dessa diretiva, com exceção de uma instituição de crédito;
 
-5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^4^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0004));
+3) "Instituição": uma instituição de crédito autorizada nos termos do artigo 8.º da Diretiva 2013/36/UE, ou uma empresa a que se refere o artigo 8.º‐A, n.º 3;
+
+5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^7^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0007));
 
 6) "Empresa de resseguros": uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
-7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0005)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0006));
+7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0008)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0009));
 
 8) "Entidade do setor público: um organismo administrativo não comercial que responde perante as administrações centrais, as administrações regionais ou as autoridades locais ou as autoridades que exerçam as mesmas responsabilidades que as administrações regionais e as autoridades regionais e locais ou uma empresa não comercial detida, ou estabelecida e patrocinada, pelas administrações centrais, pelas administrações regionais ou pelas autoridades locais e que dispõe de acordos específicos de garantia e incluem organismos com autonomia administrativa que estejam sob supervisão pública;
 
@@ -34,7 +36,7 @@ c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anex
 
 12) "Risco do modelo": o risco do modelo na aceção do artigo 3.º, n.º 1, ponto 11 da 2013/36/UE;
 
-13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^7^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0007));
+13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^10^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0010));
 
 14) "Patrocinador": um patrocinador na aceção do artigo 2.º, ponto 5, do Regulamento (UE) 2017/2402;
 
@@ -76,7 +78,7 @@ b) Serem autorizadas num país terceiro;
 
 c) Estarem sujeitas a regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as estabelecidas no presente regulamento ou na Diretiva 2013/36/UE e cumprirem essas regras;
 
-26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma companhia financeira, uma companhia financeira mista, uma instituição de pagamento, na aceção do artigo 4.º, ponto 4), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0008)), e uma sociedade de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações no setor dos seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), respetivamente, da Diretiva 2009/138/CE;
+26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma empresa de investimento, uma companhia financeira, uma companhia financeira mista, uma companhia financeira de investimento, uma instituição de pagamento, na aceção da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0011)), e uma sociedade de gestão de ativos, mas com exclusão das sociedades gestoras de participações no setor dos seguros e das sociedades gestoras de participações de seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), da Diretiva 2009/138/CE;
 
 27) "Entidade do setor financeiro":
 
@@ -104,9 +106,9 @@ l) Uma empresa de um país terceiro com uma atividade de negócios principal com
 
 29) "Instituição-mãe na UE": uma instituição-mãe num Estado-Membro que não seja filial de outra instituição autorizada em qualquer Estado-Membro ou de uma companhia financeira ou companhia financeira mista estabelecida em qualquer Estado-Membro;
 
-29-A) "Empresa de investimento-mãe num Estado-Membro": uma instituição-mãe num Estado-Membro que seja uma empresa de investimento;
+29‐A) "Empresa de investimento‐mãe num Estado‐Membro": uma empresa‐mãe num Estado‐Membro que seja uma empresa de investimento;
 
-29-B) "Empresa de investimento-mãe na UE": uma instituição-mãe na UE que seja uma empresa de investimento;
+29‐B) "Empresa de investimento‐mãe na UE": uma empresa‐mãe na UE que seja uma empresa de investimento;
 
 29-C) "Instituição de crédito-mãe num Estado-Membro": uma instituição-mãe num Estado-Membro que seja uma instituição de crédito;
 
@@ -174,7 +176,7 @@ d) Um instrumento financeiro primário;
 
 e) Um instrumento de caixa;
 
-51) "Capital inicial": o montante e os tipos de fundos próprios especificados no artigo 12.º da Diretiva 2013/36/UE, no caso de instituições de crédito, e no Título IV da referida Diretiva, no caso de empresas de investimento;
+51) "Capital inicial": o montante e os tipos de fundos próprios especificados no artigo 12.º da Diretiva 2013/36/UE;
 
 52) "Risco operacional": o risco de perdas resultantes da inadequação ou deficiência de procedimentos, do pessoal ou dos sistemas internos ou de eventos externos, incluindo os riscos jurídicos;
 
@@ -192,7 +194,7 @@ e) Um instrumento de caixa;
 
 59) "Proteção pessoal de crédito": uma técnica de redução do risco de crédito em que a redução do risco de crédito sobre a posição em risco de uma instituição resulta da obrigação assumida por um terceiro de pagar um determinado montante em caso de incumprimento do mutuário ou da ocorrência de outros eventos de crédito especificados;
 
-60) "Instrumento equiparado a numerário": um certificado de depósito, uma obrigação, incluindo uma obrigação hipotecária ou qualquer outro instrumento não subordinado, que tenha sido emitido pela instituição, pelo qual a instituição já recebeu o pagamento integral, e que é reembolsado incondicionalmente pela instituição pelo seu valor nominal;
+60) "Instrumento equiparado a numerário": um certificado de depósito, uma obrigação, incluindo uma obrigação coberta, ou qualquer outro instrumento não subordinado, que tenha sido emitido por uma instituição ou uma empresa de investimento, pelo qual a instituição ou a empresa de investimento já tenha recebido o pagamento integral, e que seja reembolsado incondicionalmente pela instituição pelo seu valor nominal;
 
 61) "Titularização": uma titularização na aceção do artigo 2.º, ponto 1, do Regulamento (UE) 2017/2402;
 
@@ -232,7 +234,7 @@ ii) fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou 
 
 72) "Bolsa reconhecida": uma bolsa que satisfaz cumulativamente as seguintes condições:
 
-a) É um mercado regulamentado ou um mercado de um país terceiro considerado equivalente a um mercado regulamentado nos termos do procedimento definido no artigo 25.º, n.º 4, alínea a), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0009));
+a) É um mercado regulamentado ou um mercado de país terceiro considerado equivalente a um mercado regulamentado nos termos do procedimento previsto no artigo 25.º, n.º 4, alínea a), da Diretiva 2014/65/UE;
 
 b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerados no Anexo II estão sujeitos a requisitos de margens diárias que garantem, na opinião das autoridades competentes, uma proteção adequada;
 
@@ -292,7 +294,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 97) "Obrigação de referência": uma obrigação utilizada para determinar o valor de liquidação em numerário de um derivado de crédito;
 
-98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^10^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0010)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
+98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^12^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0012)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
 
 99) "ECAI reconhecida": uma ECAI designada por uma instituição;
 
@@ -394,7 +396,7 @@ c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.�
 
 137) "Instrumento de recapitalização interna" (*bail in*): um instrumento de recapitalização interna na aceção do artigo 2.º, n.º 1, ponto 57), da Diretiva 2014/59/UE;
 
-138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0011));
+138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0013));
 
 139) "Operação de financiamento através de valores mobiliários" ou "OFVM": uma operação de recompra, uma operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou uma operação de empréstimo com imposição de margem;
 
@@ -442,7 +444,9 @@ d) O valor total dos seus ativos em base individual ou, se aplicável, com base 
 
 148) "Instituição não cotada": uma instituição que não emitiu valores mobiliários que estejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na aceção do artigo 4.º, n.º 1, ponto 21), da Diretiva 2014/65/UE;
 
-149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0012)).
+149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0014));
+
+150) "Operadores em mercadorias e licenças de emissão": as empresas cuja atividade principal consista exclusivamente na prestação de serviços ou atividades de investimento em relação a derivados de mercadorias ou contratos de derivados de mercadorias a que se refere o anexo I, secção C, pontos 5, 6, 7, 9 e 10, da Diretiva 2014/65/UE, derivados de licenças de emissão a que se refere o anexo I, secção C, ponto 4, dessa diretiva, ou licenças de emissão a que se refere o anexo I, secção C, ponto 11), da mesma diretiva.
 
 [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 2. As referências no presente regulamento a bens imóveis, a imóveis destinados à habitação, a imóveis para fins comerciais ou a hipotecas sobre esses bens imóveis incluem as ações de empresas finlandesas de construção de imóveis destinados à habitação, que atuem de acordo com a Lei finlandesa da construção de habitações, de 1991, ou legislação posterior equivalente. Os Estados-Membros ou respetivas autoridades competentes podem permitir que as ações que constituam uma detenção indireta equivalente de bens imóveis sejam tratadas como uma detenção direta de bens imóveis, desde que**◄** essa detenção indireta esteja expressamente regulada no direito nacional do Estado-Membro em causa e que, quando dada em garantia, proporcione uma proteção equivalente aos credores.
 

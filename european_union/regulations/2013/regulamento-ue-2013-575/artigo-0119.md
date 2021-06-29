@@ -10,8 +10,12 @@
 
 As posições em risco sobre uma instituição que assumam a forma de reservas mínimas exigidas pelo BCE ou pelo banco central de um Estado-Membro a serem detidas por uma instituição podem ser ponderadas pelo risco como posições em risco sobre o banco central do Estado-Membro em causa, desde que:
 
-a) As reservas sejam constituídas nos termos do Regulamento (CE) n.º 1745/2003 do Banco Central Europeu, de 12 de setembro de 2003, relativo à aplicação do regime de reservas mínimas ([^18^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0018)) ou nos termos de requisitos nacionais equivalentes a esse regulamento;
+a) As reservas sejam constituídas nos termos do Regulamento (CE) n.º 1745/2003 do Banco Central Europeu, de 12 de setembro de 2003, relativo à aplicação do regime de reservas mínimas ([^20^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0021)) ou nos termos de requisitos nacionais equivalentes a esse regulamento;
 
 b) Em caso de falência ou insolvência da instituição em que estão constituídas as reservas, estas sejam reembolsadas sem demora e na totalidade à instituição e não possam ser utilizadas para fazer face a outros compromissos da instituição.
 
-5. As posições em risco sobre instituições financeiras autorizadas e supervisionadas pelas autoridades competentes e sujeitas a requisitos prudenciais comparáveis aos aplicados às instituições em termos de solidez devem ser tratadas como posições em risco sobre instituições.
+5.
+
+As posições em risco sobre instituições financeiras autorizadas e supervisionadas pelas autoridades competentes e sujeitas a requisitos prudenciais comparáveis aos aplicados às instituições em termos de solidez são tratadas como posições em risco sobre instituições.
+
+Para efeitos do presente número, os requisitos prudenciais estabelecidos no Regulamento (UE) 2019/2033 são considerados comparáveis aos aplicados às instituições em termos de solidez.

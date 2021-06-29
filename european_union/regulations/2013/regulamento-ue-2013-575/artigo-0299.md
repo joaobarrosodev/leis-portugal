@@ -6,12 +6,6 @@
 
 Ao calcularem os montantes das posições ponderadas pelo risco no que se refere ao risco de contraparte de elementos da carteira de negociação, as instituições devem satisfazer os seguintes princípios:
 
-a) No caso dos derivados de crédito do tipo swap de retorno total e dos derivados de crédito do tipo swap de risco de incumprimento, para obter o risco de crédito potencial futuro de acordo com o método definido na Secção 3, o montante nominal do instrumento é multiplicado pelas seguintes percentagens:
-
-i) 5 %, nos casos em que a obrigação de referência seria considerada um elemento elegível se desse origem a uma posição direta da instituição para efeitos da Parte III, Título IV, Capítulo 2;
-
-ii) 10 %, nos casos em que a obrigação de referência não seria considerada um elemento elegível se desse origem a uma posição direta da instituição para efeitos da Parte III, Título IV, Capítulo 2.
-
 b) As instituições não devem utilizar o Método Simples sobre Cauções Financeiras previsto no artigo 222.º para reconhecimento dos efeitos da caução financeira;
 
 c) No caso de operações de recompra e operações de concessão ou contração de empréstimos de valores mobiliários ou de mercadorias incluídos na carteira de negociação, as instituições podem reconhecer como cauções elegíveis todos os instrumentos financeiros e mercadorias elegíveis para inclusão na carteira de negociação;

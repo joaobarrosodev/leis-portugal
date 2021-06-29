@@ -1,7 +1,12 @@
-###### Artigo 279.º — Tratamento de cauções
+###### Artigo 279.º — Cálculo da posição de risco
 
-Para determinar as posições de risco, as instituições tratam as cauções do seguinte modo:
+Para efeitos do cálculo dos acréscimos das categorias de risco a que se referem os artigos 280.º-A a 280.º-F, as instituições calculam a posição de risco de cada operação de um conjunto de compensação do seguinte modo:
 
-a) As cauções recebidas de uma contraparte são tratadas como uma obrigação perante a contraparte no âmbito de um contrato de derivados (posição curta), devida no dia em que é efetuada a determinação;
+| δ | = | delta de supervisão da operação calculado de acordo com a fórmula estabelecida no artigo 279.º-A; |
+| --- | --- | --- |
 
-b) As cauções entregues a uma contraparte são tratadas como um crédito sobre a contraparte (posição longa), devido no dia em que é efetuada a determinação.
+| AdjNot | = | montante nocional ajustado da operação calculado nos termos do artigo 279.º-B; e |
+| --- | --- | --- |
+
+| MF | = | fator associado ao prazo de vencimento da operação calculado de acordo com a fórmula estabelecida no artigo 279.º-C. |
+| --- | --- | --- |

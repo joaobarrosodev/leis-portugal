@@ -1,34 +1,33 @@
-###### Artigo 276.º — Método Padrão
+###### Artigo 276.º — Reconhecimento e tratamento de cauções
 
-1. As instituições só podem utilizar o Método Padrão (a seguir designado por "MP") no cálculo do valor da posição em risco para derivados OTC e operações de liquidação longa.
+1.
 
-2. Ao aplicarem o MP, as instituições calculam o valor das posições em risco separadamente para cada conjunto de compensação, deduzindo a caução, do seguinte modo:
+Para efeitos da presente secção, as instituições calculam os montantes de caução de VM, VMMA, NICA e NICAMA aplicando cumulativamente os seguintes requisitos:
 
-em que:
+a) Caso todas as operações incluídas num conjunto de compensação pertençam à carteira de negociação, apenas as cauções elegíveis ao abrigo dos artigos 197.º e 299.º são reconhecidas;
 
-| CMV | = | valor corrente de mercado da carteira de operações enquadradas pelo conjunto de compensação com uma contraparte, deduzida a caução, em que: em que: CMVi = valor corrente de mercado da operação i; |
-| --- | --- | --- |
-| CMVi | = | valor corrente de mercado da operação i; |
-| CMC | = | valor corrente de mercado da caução atribuída a um conjunto de compensação, em que: em que: CMCl = valor corrente de mercado da caução l; |
-| CMCl | = | valor corrente de mercado da caução l; |
-| i | = | índice que designa a operação; |
-| l | = | índice que designa a caução; |
-| j | = | índice que designa a categoria do conjunto de cobertura; |
+b) Caso um conjunto de compensação contenha pelo menos uma operação extra carteira de negociação, só são reconhecidas as cauções elegíveis ao abrigo do artigo 197.º;
 
-Os conjuntos de cobertura destinados a este fim correspondem a fatores de risco relativamente aos quais as posições de risco de sinal oposto podem ser compensadas entre si de modo a obter uma posição de risco líquida na qual se baseia seguidamente a medição do risco.
+c) As cauções recebidas de uma contraparte são reconhecidas com um sinal positivo e as cauções dadas a uma contraparte são reconhecidas com um sinal negativo;
 
-| RPTij | = | posição de risco da operação i no que se refere ao conjunto de cobertura j; |
-| --- | --- | --- |
-| RPClj | = | posição de risco da caução l no que se refere ao conjunto de cobertura j; |
-| CCRMj | = | multiplicador do CCR estabelecido no Quadro 5 no que se refere ao conjunto de cobertura j; |
-| β | = | 1,4. |
+d) O valor ajustado pela volatilidade de qualquer tipo de caução recebida ou dada é calculado nos termos do artigo 223.º. Para efeitos deste cálculo, as instituições não podem utilizar o método estabelecido no artigo 225.º;
 
-3. Para efeitos do cálculo nos termos do n.º 2:
+e) O mesmo elemento de caução não pode ser incluído simultaneamente no VM e no NICA;
 
-a) As cauções elegíveis recebidas de uma contraparte têm um sinal positivo e as cauções dadas a uma contraparte têm um sinal negativo;
+f) O mesmo elemento de caução não pode ser incluído simultaneamente no VMMA e no NICAMA;
 
-b) Só as cauções elegíveis nos termos dos artigos 197.º e 198.º e do artigo 299.º, n.º 2, alínea d), devem ser usadas no âmbito do MP;
+g) Uma caução dada à contraparte que seja segregada dos ativos dessa contraparte e, em resultado de tal segregação, esteja em situação de proteção contra a insolvência em caso de incumprimento ou insolvência dessa contraparte, não é reconhecida no cálculo do NICA e do NICAMA.
 
-c) As instituições podem ignorar o risco de taxa de juro das componentes de pagamento com um prazo de vencimento residual inferior a 1 ano;
+2.
 
-d) As instituições podem tratar como uma operação única agregada qualquer operação constituída por duas componentes de pagamento denominadas na mesma divisa. A operação agregada é objeto do mesmo tratamento que as componentes de pagamento.
+Para o cálculo do valor ajustado pela volatilidade da caução dada a que se refere o n.º 1, alínea d), do presente artigo, as instituições substituem a fórmula constante do artigo 223.º, n.º 2, pela seguinte fórmula:
+
+CVA = C · (1 + HC + Hfx) em que:
+
+3.
+
+Para efeitos do n.º 1, alínea d), as instituições definem o período de liquidação relevante para o cálculo do valor ajustado pela volatilidade de todas as cauções recebidas ou dadas de acordo com um dos seguintes horizontes temporais:
+
+a) Um ano para os conjuntos de compensação a que se refere o artigo 275.º, n.º 1;
+
+b) O período de risco relativo à margem determinado nos termos do artigo 279.º-C, n.º 1, alínea b), para os conjuntos de compensação a que se refere o artigo 275.º, n.^os^ 2 e 3.

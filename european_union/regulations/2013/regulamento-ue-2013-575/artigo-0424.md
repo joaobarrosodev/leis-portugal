@@ -14,7 +14,7 @@ b) Foram dadas a clientes que não são clientes financeiros;
 
 c) Não foram dadas para substituir o financiamento do cliente em situações em que este não esteja apto a cobrir as suas necessidades de financiamento nos mercados financeiros.
 
-4. O montante autorizado de uma facilidade de liquidez disponibilizada a uma EOET com o objetivo de permitir que essa EOET adquira ativos distintos dos valores mobiliários de clientes que não sejam clientes financeiros é multiplicado por 10 % na medida em que exceda o montante dos ativos já adquiridos a clientes e caso o montante máximo que pode ser levantado esteja contratualmente limitado ao montante dos ativos já adquiridos.
+4. O montante autorizado de uma facilidade de liquidez disponibilizada a uma EOET com o objetivo de permitir que essa EOET adquira ativos, distintos de títulos, a clientes que não sejam clientes financeiros é multiplicado por 10 %, desde que o montante autorizado exceda o montante dos ativos já adquiridos a clientes e que o montante máximo que pode ser levantado esteja contratualmente limitado ao montante dos ativos já adquiridos.
 
 5.
 

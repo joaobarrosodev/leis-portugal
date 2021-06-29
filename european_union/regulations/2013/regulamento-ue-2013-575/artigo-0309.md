@@ -1,9 +1,18 @@
-###### Artigo 309.º — Requisitos de fundos próprios para contribuições pré-financiadas para o fundo de proteção o de uma CCP não qualificada e de contribuições não financiadas para uma CCP não qualificada
+###### Artigo 309.º — Requisitos de fundos próprios para as contribuições pré-financiadas para o fundo de proteção de uma CCP não qualificada e para as contribuições não financiadas para uma CCP não qualificada
 
-1. A instituição aplica a seguinte fórmula para calcular o requisito de fundos próprios (Ki) aplicável às posições em risco decorrentes das suas contribuições pré-financiadas para o fundo de proteção de uma CCP não qualificada (DFi) e de contribuições não financiadas (UCi) para essa CCP:
+1.
 
-em que c2 e μ são definidos tal como no artigo 308.º, n.º 3.
+As instituições aplicam a seguinte fórmula para calcular o requisito de fundos próprios aplicável às posições em risco resultantes das suas contribuições pré-financiadas para o fundo de proteção de uma CCP não qualificada e das contribuições não financiadas para essa CCP:
 
-2. Para efeitos do n.º 1, entende-se por "contribuições não financiadas" as contribuições que uma instituição que atue na qualidade de membro compensador esteja contratualmente obrigada a efetuar para uma CCP depois de essa CCP ter esgotado o seu fundo de proteção para cobrir as suas perdas decorrentes do incumprimento de um ou mais dos seus membros compensadores.
+K = DF + UC em que:
 
-3. A instituição calcula os montantes das posições ponderadas pelo risco relativos às posições em risco resultantes da contribuição pré-financiada da instituição para efeitos no artigo 92.º, n.º 3, como o requisito de fundos próprios (Ki) determinado nos termos do n.º 1 e multiplicado por 12,5.
+| K | = | requisito de fundos próprios; |
+| --- | --- | --- |
+
+| DF | = | contribuições pré-financiadas para o fundo de proteção de uma CCP não qualificada; e |
+| --- | --- | --- |
+
+| UC | = | contribuições não financiadas para o fundo de proteção de uma CCP não qualificada. |
+| --- | --- | --- |
+
+2. As instituições calculam os montantes das posições ponderadas pelo risco relativos às posições em risco resultantes das suas contribuições para o fundo de proteção de uma CCP não qualificada para efeitos do artigo 92.º, n.º 3, multiplicando o requisito de fundos próprios, calculado nos termos do n.º 1 do presente artigo, por 12,5.;

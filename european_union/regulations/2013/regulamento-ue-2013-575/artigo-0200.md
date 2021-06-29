@@ -6,4 +6,4 @@ a) Depósitos em numerário efetuados junto de uma instituição terceira ou ins
 
 b) Apólices de seguro de vida dadas em garantia à instituição mutuante;
 
-c) Instrumentos emitidos por instituições terceiras que podem ser objeto de recompra, a pedido, por essa instituição.
+c) Instrumentos emitidos por uma instituição terceira ou uma empresa de investimento que serão objeto de recompra, a pedido, por essa instituição ou empresa de investimento.

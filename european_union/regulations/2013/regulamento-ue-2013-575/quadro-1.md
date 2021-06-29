@@ -28,6 +28,12 @@ iii) proveitos da atividade de seguros;
 
 c) Quando a reavaliação de elementos integrados na carteira de negociação faz parte da conta de ganhos e perdas, essa reavaliação pode ser incluída. Se aplicarem o artigo 36.º, n.º 2, da Diretiva 86/635/CEE, as instituições devem incluir a reavaliação contabilizada na conta de ganhos e perdas.
 
+Em derrogação do primeiro parágrafo do presente número, as instituições podem decidir não aplicar as categorias contabilísticas da conta de ganhos e perdas tal como disposto no artigo 27.º da Diretiva 86/635/CEE às locações financeiras e operacionais para efeitos do cálculo do indicador relevante. Em vez disso, podem:
+
+a) Incluir o rendimento de juros provenientes de locações financeiras e operacionais, bem como os lucros provenientes de ativos locados, na categoria referida no ponto 1 do quadro 1;
+
+b) Incluir as despesas com juros resultantes de locações financeiras e operacionais, as perdas, a depreciação e a imparidade dos ativos sujeitos a locação operacional na categoria referida no ponto 2 do quadro 1.
+
 2. Se estiverem sujeitas a um enquadramento contabilístico diferente do estabelecido pela Diretiva 86/635/CEE, as instituições calculam o indicador relevante com base nos dados que melhor correspondem à definição prevista no presente artigo.
 
 3. A EBA elabora projetos de normas técnicas de regulamentação para determinar a metodologia a utilizar no cálculo do indicador relevante a que se refere o n.º 2.

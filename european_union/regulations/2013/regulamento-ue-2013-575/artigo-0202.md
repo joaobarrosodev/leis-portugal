@@ -1,6 +1,6 @@
 ###### Artigo 202.º — Elegibilidade dos prestadores de proteção no âmbito do Método IRB aos quais pode ser aplicado o tratamento estabelecido no artigo 153.º, n.º 3
 
-As instituições podem recorrer a outras instituições, companhias de seguros e de resseguros e agências de crédito à exportação como prestadores de proteção pessoal de crédito elegíveis aos quais pode ser aplicado o tratamento estabelecido no artigo 153.º, n.º 3, se preencherem cumulativamente as seguintes condições:
+As instituições podem recorrer a outras instituições, empresas de investimento, empresas de seguros e de resseguros e agências de crédito à exportação como prestadores de proteção pessoal de crédito elegíveis aos quais pode ser aplicado o tratamento estabelecido no artigo 153.º, n.º 3, se preencherem cumulativamente as seguintes condições:
 
 a) Dispõem de experiência suficiente em matéria de prestação de proteção pessoal de crédito;
 

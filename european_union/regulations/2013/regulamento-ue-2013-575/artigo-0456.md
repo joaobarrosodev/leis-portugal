@@ -1,6 +1,8 @@
 ###### Artigo 456.º — Atos delegados
 
-1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 462.º no que diz respeito às seguintes matérias:
+1.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 462.º no que diz respeito às seguintes matérias:
 
 a) Clarificação das definições constantes dos artigos 4.º, 5.º, 24.º, 142.º, 153.º, 192.º, 242.º, 272º, 300.º, 381.º e 411.º, a fim de assegurar uma aplicação uniforme do presente regulamento;
 
@@ -12,17 +14,17 @@ d) Montante especificado no artigo 123.º, alínea c), no artigo 147.º, n.º 5,
 
 e) A lista e a classificação dos elementos extrapatrimoniais constantes dos Anexos I e II, a fim de ter em conta a evolução dos mercados financeiros;
 
-f) Ajustamento das categorias de empresas de investimento a que se referem o artigo 95.º, n.º 1 e o artigo 96.º, n.º 1, a fim de ter em conta a evolução dos mercados financeiros;
-
-g) Clarificação dos requisitos estabelecidos no artigo 97.º, a fim de garantir uma aplicação uniforme do presente regulamento;
-
 h) Alteração dos requisitos de fundos próprios estabelecidos nos artigos 301.º a 311.º do presente regulamento e nos artigos 50.º-A a 50.º-D do Regulamento (UE) n.º 648/2012 para ter em conta os desenvolvimentos ou as alterações das normas internacionais aplicáveis às posições em risco sobre uma contraparte central;
 
 i) Clarificação dos termos das isenções previstas no artigo 400.º;
 
-j) Alteração da medida dos fundos próprios e da medida da exposição total do rácio de alavancagem previsto no artigo 429.º, n.º 2, a fim de corrigir eventuais lacunas detetadas com base na comunicação a que se refere o artigo 430.º, n.º 1, antes da publicação do rácio de alavancagem pelas instituições, conforme estabelecido no artigo 451, n.º 1, alínea a).
+j) Alteração da medida dos fundos próprios e da medida da exposição total do rácio de alavancagem previsto no artigo 429.º, n.º 2, a fim de corrigir eventuais lacunas detetadas com base na comunicação a que se refere o artigo 430.º, n.º 1, antes da publicação do rácio de alavancagem pelas instituições, conforme estabelecido no artigo 451, n.º 1, alínea a);
 
-2. A EBA controla os requisitos de fundos próprios para risco de ajustamento da avaliação de crédito e apresenta um relatório à Comissão até 1 de janeiro de 2015. O relatório avalia, designadamente:
+k) Alterações aos requisitos de divulgação estabelecidos na parte VIII, títulos II e III, a fim de ter em conta a evolução verificada ou alterações das normas internacionais em matéria de divulgação.
+
+2.
+
+A EBA controla os requisitos de fundos próprios para risco de ajustamento da avaliação de crédito e apresenta um relatório à Comissão até 1 de janeiro de 2015. O relatório avalia, designadamente:
 
 a) O tratamento do risco de CVA como requisito autónomo versus componente integrada do quadro do risco de mercado;
 

@@ -1,16 +1,42 @@
 ###### Artigo 430.º — Reporte em matéria de requisitos prudenciais e de informações financeiras
 
-1. As instituições enviam às autoridades competentes todas as informações necessárias sobre o rácio de alavancagem e respetivas componentes, de acordo com o artigo 429.º. As autoridades competentes têm em consideração essas informações ao exercerem a supervisão a que se refere o artigo 97º da Diretiva 2013/36/UE.
+1.
 
-As instituições enviam também às autoridades competentes as informações solicitadas para efeitos de preparação do relatório a que se refere o artigo 511.º
+As instituições reportam às respetivas autoridades competentes:
 
-As autoridades competentes enviam à EBA, mediante pedido desta, as informações que receberem das instituições, para lhe permitir efetuar a análise a que se refere o artigo 511.º.
+a) Os requisitos de fundos próprios, incluindo o rácio de alavancagem, conforme definido no artigo 92.º e na parte VII;
 
-2. A EBA elabora projetos de normas técnicas de execução para determinar o modelo uniforme de reporte, as respetivas instruções de utilização, a frequência e as datas de reporte, bem como as soluções TI, para efeitos do requisito de reporte previsto no n.º 1.
+b) Os requisitos estabelecidos nos artigos 92.º-A e 92.º-B, para as instituições sujeitas a esses requisitos;
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 28 de julho de 2013.
+c) Os grandes riscos conforme definidos no artigo 394.º;
 
-São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+d) Os requisitos de liquidez conforme definidos no artigo 415.º;
+
+e) Os dados agregados relativamente a cada mercado imobiliário nacional conforme definidos no artigo 430.º-A, n.º 1;
+
+f) Os requisitos e orientações constantes da Diretiva 2013/36/UE em matéria de reporte padronizado, com exceção de eventuais requisitos de reporte de informação adicional previstos no artigo 104.º, n.º 1, alínea j), dessa diretiva;
+
+g) O nível de ónus sobre ativos, incluindo uma desagregação por tipo de ónus sobre ativos, tais como acordos de recompra, concessão de empréstimos de valores mobiliários, posições em risco titularizadas ou empréstimos.
+
+As instituições isentas nos termos do artigo 6.º, n.º 5, não estão sujeitas ao requisito de reporte do rácio de alavancagem definido no primeiro parágrafo, alínea a), do presente número, em base individual.
+
+1-A. Para efeitos do n.º 1, alínea a), do presente artigo, quando as instituições comunicam os requisitos de fundos próprios relativos a titularizações, as informações que comunicam devem incluir informação sobre as titularizações de NPE que beneficiam do tratamento previsto no artigo 269.º-A, informação sobre as titularizações patrimoniais STS que originam e a desagregação dos ativos subjacentes a essas titularizações patrimoniais STS por categoria de ativos.
+
+2. Além do reporte do rácio de alavancagem a que se refere o n.º 1, primeiro parágrafo, alínea a), e de modo a que as autoridades competentes possam monitorizar a volatilidade do rácio de alavancagem, especialmente por volta das datas de referência do reporte, as instituições de grande dimensão reportam às respetivas autoridades competentes componentes específicas do rácio de alavancagem com base nas médias ao longo do período de reporte e os dados utilizados para o cálculo dessas médias.
+
+3.
+
+Além do reporte dos requisitos prudenciais a que se refere o n.º 1 do presente artigo, as instituições reportam informações financeiras às respetivas autoridades competentes caso sejam uma das seguintes entidades:
+
+a) Uma instituição sujeita ao artigo 4.º do Regulamento (CE) n.º 1606/2002;
+
+b) Uma instituição de crédito que elabore as suas contas consolidadas de acordo com as normas internacionais de contabilidade por força do artigo 5.º, alínea b), do Regulamento (CE) n.º 1606/2002.
+
+4. As autoridades competentes podem exigir que as instituições de crédito que determinam os seus fundos próprios em base consolidada de acordo com as normas internacionais de contabilidade por força do artigo 24.º, n.º 2 reportem as informações financeiras nos termos do presente artigo.
+
+5. Os reportes de informações financeiras a que se referem os n.^os^ 3 e 4 englobam apenas as informações necessárias para fornecer uma visão completa do perfil de risco da instituição e dos riscos sistémicos que esta apresenta para o setor financeiro ou a economia real, conforme definido no Regulamento (UE) n.º 1093/2010.
+
+6. Os requisitos de reporte estabelecidos no presente artigo são aplicados às instituições de forma proporcionada, tendo em conta o reporte a que se refere o n.º 8, atendendo à sua dimensão e complexidade, bem como à natureza e ao nível de risco das suas atividades.
 
 7. A EBA elabora projetos de normas técnicas de execução para especificar os formatos e modelos uniformes de reporte, as instruções e a metodologia sobre a forma de utilizar esses modelos, a frequência e as datas de reporte, as definições e as soluções informáticas para o reporte a que se referem os n.^os^ 1 a 4.
 
@@ -32,7 +58,7 @@ A Comissão fica habilitada a adotar as normas técnicas de execução a que se 
 
 8.
 
-A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^20^](http://publications.europa.eu/resource/cellar/6db9d6c1-5a6e-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0020)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
+A EBA avalia os custos e benefícios dos requisitos de reporte estabelecidos no Regulamento de Execução (UE) n.º 680/2014 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0024)) nos termos do presente número e comunica os seus resultados à Comissão até 28 de junho de 2020. Essa avaliação deve ser efetuada em especial no que respeita às instituições de pequena dimensão e não complexas. Para esse efeito, o reporte deve:
 
 a) Classificar as instituições em categorias, com base na sua dimensão, complexidade e natureza e nível de risco das suas atividades;
 
@@ -55,3 +81,23 @@ i) os requisitos de reporte a que se refere o n.º 1, alínea g), poderão ser d
 ii) a frequência de reporte exigida nos termos do n.º 1, alíneas a), c) e g) poderá ser reduzida no que respeita às instituições de pequena dimensão e não complexas.
 
 A EBA faz acompanhar esse dos projetos de normas técnicas de execução a que se refere o n.º 7.
+
+9.
+
+As autoridades competentes consultam a EBA sobre a questão de saber se as instituições, com exceção daquelas a que se referem os n.^os^ 3 e 4, deverão reportar as suas informações financeiras em base consolidada nos termos do n.º 3, desde que estejam cumulativamente reunidas as seguintes condições:
+
+a) As instituições relevantes não estejam já a reportar em base consolidada;
+
+b) As instituições relevantes estão sujeitas a um quadro contabilístico nos termos da Diretiva 86/635/CEE;
+
+c) O reporte financeiro é considerado necessário para fornecer uma visão completa do perfil de risco das atividades daquelas instituições e dos riscos sistémicos que apresentam para o setor financeiro ou a economia real, conforme definido no Regulamento (UE) n.º 1093/2010.
+
+A EBA elabora projetos de normas técnicas de execução para especificar os formatos que as instituições a que se refere o primeiro parágrafo utilizam para os efeitos aí estabelecidos.
+
+A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o segundo parágrafo nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+
+10. Caso uma autoridade competente considere que, para efeitos do n.º 5, são necessárias informações não abrangidas pelas normas técnicas de execução a que se refere o n.º 7, notifica a EBA e o ESRB das informações suplementares que considere necessário incluir nas normas técnicas de execução a que se refere esse número.
+
+11. As autoridades competentes podem dispensar o cumprimento do requisito de apresentação de quaisquer dos dados previstos nos modelos de reporte especificados nas normas técnicas de execução a que se refere o presente artigo caso esses dados sejam redundantes. Para esse efeito, são redundantes quaisquer dados de que as autoridades competentes já disponham por outros meios que não sejam a recolha desses modelos de reporte, inclusive se esses dados puderem ser obtidos a partir de dados de que as autoridades competentes já disponham em diferentes formatos ou níveis de granularidade; a autoridade competente só pode conceder a dispensa a que se refere o presente número se os dados recebidos, coligidos ou agregados através de tais métodos alternativos forem idênticos aos dados que teriam de ser reportados de outra forma nos termos das normas técnicas de execução respetivas;
+
+As autoridades competentes, as autoridades de resolução e as autoridades designadas devem, sempre que possível, recorrer à troca de dados de modo a reduzir os requisitos de reporte. São aplicáveis as disposições em matéria de troca de informações e sigilo profissional estabelecidas no título VII, capítulo I, secção II, da Diretiva 2013/36/UE.

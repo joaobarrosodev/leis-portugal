@@ -12,7 +12,7 @@ Dos requisitos de fundos próprios para risco de CVA são excluídas as seguinte
 
 a) As transações com contrapartes não financeiras, tal como definidas no artigo 2.º, ponto 9, do Regulamento (UE) n.º 648/2012, ou com contrapartes não financeiras estabelecidas num país terceiro, caso essas transações não excedam o limiar de compensação especificado no artigo 10.º, n.^os^ 3 e 4, desse regulamento;
 
-b) As transações intragrupo previstas no artigo 3.º do Regulamento (UE) n.º 648/2012, a não ser que os Estados-Membros adotem legislação nacional que exija a separação estrutural dentro de um grupo bancário, podendo nesse caso as autoridades competentes exigir que essas transações intragrupo, entre as instituições objeto de separação estrutural, sejam incluídas nos requisitos de fundos próprios;
+b) As transações intragrupo previstas no artigo 3.º do Regulamento (UE) n.º 648/2012, a não ser que os Estados‐Membros adotem legislação nacional que exija a separação estrutural dentro de um grupo bancário, podendo nesse caso as autoridades competentes exigir que essas transações intragrupo entre as entidades objeto de separação estrutural sejam incluídas nos requisitos de fundos próprios;
 
 c) As transações com as contrapartes a que se refere o artigo 2.º, ponto 10), do Regulamento (UE) n.º 648/2012 e sob reserva das disposições transitórias do artigo 89.º, n.º 1, do referido regulamento, até que estas deixem de ser aplicáveis;
 

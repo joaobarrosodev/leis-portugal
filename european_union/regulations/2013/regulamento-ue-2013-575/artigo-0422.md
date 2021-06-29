@@ -32,9 +32,9 @@ por 5 % no caso da alínea a), na medida em que sejam abrangidos por um sistema 
 
 Os depósitos de instituições de crédito colocados em instituições de crédito centrais que sejam considerados ativos líquidos nos termos do artigo 416.º, n.º 1, alínea f) são multiplicados pela taxa de saída de 100 %.
 
-4. Os serviços de compensação, custódia, ou gestão de tesouraria, ou outros serviços comparáveis a que se refere o n.º 3, alíneas a) e d), só abrangem este tipo de serviços na medida em que sejam prestados no contexto de uma relação estável da qual o depositante dependa de forma substancial. Esses serviços não se limitam a serviços de correspondente bancário ou serviços de corretagem institucional (prime brokerage) e a instituição deve dispor de provas de que o cliente não pode levantar os montantes legalmente devidos num horizonte temporal de 30 dias sem pôr em causa o seu funcionamento operacional.
+4. Os serviços de compensação, custódia, gestão de tesouraria, ou outros serviços comparáveis a que se refere o n.º 3, alíneas a) e d), só abrangem este tipo de serviços na medida em que sejam prestados no contexto de uma relação estável da qual o depositante dependa de forma substancial. Esses serviços não se podem limitar a serviços de correspondente bancário ou serviços de corretagem institucional (prime brokerage), e as instituições devem dispor de provas de que o cliente não pode levantar os montantes legalmente devidos num horizonte temporal de 30 dias sem pôr em causa o seu funcionamento operacional.
 
-Na pendência de uma definição uniforme de relação operacional estável, a que se refere a alínea c) n.º 3, são as próprias instituições que estabelecem os critérios para identificar uma relação operacional estável relativamente à qual disponham de provas de que o cliente não pode levantar os montantes legalmente devidos num horizonte temporal de 30 dias sem pôr em causa o seu funcionamento operacional e comunicam esses critérios às autoridades competentes. Na falta de uma definição uniforme, as autoridades competentes podem disponibilizar orientações gerais para que as instituições identifiquem os depósitos mantidos pelo depositante no contexto de uma relação operacional estável.
+Na pendência de uma definição uniforme de relação operacional estável, a que se refere o n.º 3, alínea c), são as próprias instituições que estabelecem os critérios para identificar uma relação operacional estável relativamente à qual disponham de provas de que o cliente não pode levantar os montantes legalmente devidos num horizonte temporal de 30 dias sem pôr em causa o seu funcionamento operacional e comunicam esses critérios às autoridades competentes. Na ausência de uma definição uniforme, as autoridades competentes podem fornecer orientações gerais para que as instituições identifiquem os depósitos mantidos pelo depositante no contexto de uma relação operacional estável.
 
 5. As instituições multiplicam por 40 % os passivos resultantes dos depósitos de clientes que não sejam clientes financeiros na medida em que não estejam abrangidos pelos n.^os^ 3 e 4, e multiplicam por 20 % o montante dos passivos cobertos por um sistema de garantia de depósitos nos termos da Diretiva 94/19/CE ou por um sistema de garantia de depósitos equivalente num país terceiro.
 
@@ -44,23 +44,23 @@ Na pendência de uma definição uniforme de relação operacional estável, a q
 
 8.
 
-As autoridades competentes podem autorizar a aplicação de uma percentagem menor de saídas, numa base casuística, aos passivos a que se refere o n.º 7, quando estiverem cumulativamente reunidas as seguintes condições:
+As autoridades competentes podem autorizar a aplicação de uma percentagem menor de saídas aos passivos a que se refere o n.º 7, numa base casuística, desde que estejam cumulativamente reunidas as seguintes condições:
 
-a) O depositante:
+a) A contraparte é qualquer uma das seguintes entidades:
 
-i) é uma instituição-mãe ou uma filial da instituição ou outra filial da mesma instituição-mãe,
+i) é uma instituição‐mãe ou filial, ou uma empresa de investimento‐mãe ou filial, da instituição, ou outra filial da mesma instituição‐mãe ou da mesma empresa de investimento‐mãe;
 
-ii) está ligado à instituição por uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE,
+ii) a contraparte está ligada à instituição por uma relação na aceção do artigo 22.º, n.º 7, da Diretiva 2013/34/UE;
 
-iii) é uma instituição abrangida pelo mesmo regime de proteção institucional que reúne os requisitos do artigo 113.º, n.º 7,
+iii) é uma instituição abrangida pelo mesmo sistema de proteção institucional que preenche os requisitos do artigo 113.º, n.º 7; ou
 
-iv) é a instituição central ou um membro de uma rede conforme com o artigo 400º, n.º 2, alínea d);
+iv) é a instituição central ou um membro de uma rede conforme com o artigo 400.º, n.º 2, alínea d);
 
 b) Existem razões para prever um menor fluxo de saídas nos 30 dias subsequentes, mesmo num cenário combinado de esforço idiossincrático e generalizado do mercado;
 
-c) O depositante aplica uma entrada simétrica correspondente ou mais prudente, em derrogação do artigo 425.º;
+c) A contraparte aplica uma entrada simétrica correspondente ou mais prudente, em derrogação do artigo 425.º;
 
-d) A instituição e o depositante estão estabelecidos no mesmo Estado-Membro.
+d) A instituição e a contraparte estão estabelecidas no mesmo Estado-Membro.
 
 9. As autoridades competentes podem dispensar das condições estabelecidas no n.º 8, alínea d), quando for aplicado o artigo 20.º, n.º 1, alínea b). Nesse caso, têm de ser satisfeitos os critérios objetivos adicionais estabelecidos no ato delegado a que se refere o artigo 460.º. Quando for autorizada a aplicação desse menor fluxo de saídas, as autoridades competentes informam a EBA do resultado do processo a que se refere o artigo 20.º, n.º 1, alínea b). O preenchimento das condições aplicáveis a esse menor fluxo de saídas é regularmente revisto pelas autoridades competentes.
 

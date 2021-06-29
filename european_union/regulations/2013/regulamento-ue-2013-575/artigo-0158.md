@@ -47,6 +47,8 @@ Relativamente às posições em risco sobre ações, se os montantes das posiç�
 
 9. Relativamente às posições em risco sobre ações, se os montantes das posições ponderadas pelo risco forem calculados segundo o método dos modelos internos, os montantes de perdas esperadas são iguais a zero.
 
+9-A. O montante das perdas esperadas de um compromisso de valor mínimo que reúna cumulativamente os requisitos definidos no artigo 132.º-C, n.º 3, é igual a zero.
+
 10.
 
 Os montantes das perdas esperadas relativamente ao risco de redução dos montantes a receber adquiridos são calculados de acordo com a seguinte fórmula:

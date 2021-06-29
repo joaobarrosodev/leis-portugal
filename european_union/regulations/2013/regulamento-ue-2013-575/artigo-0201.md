@@ -22,7 +22,7 @@ i) são objeto de uma avaliação de crédito por parte de uma ECAI;
 
 ii) no caso das instituições que calculam os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas de acordo com o Método IRB, essas outras entidades empresariais não foram objeto de uma avaliação de crédito por parte de uma ECAI reconhecida e são notadas internamente pela instituição;
 
-h) Contrapartes centrais.
+h) Contrapartes centrais qualificadas.
 
 2. Se as instituições calcularem os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas de acordo com o Método IRB, para ser elegível como prestador de proteção pessoal de crédito um garante deve ser objeto de notação interna pela instituição nos termos do Capítulo 3, Secção 6.
 

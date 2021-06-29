@@ -1,22 +1,32 @@
-###### Artigo 277.º — Operações com um perfil de risco linear
+###### Artigo 277.º — Afetação das operações a categorias de risco
 
 1.
 
-As instituições devem atribuir às posições de risco um perfil de risco linear em conformidade com as seguintes disposições:
+As instituições afetam cada operação de um conjunto de compensação a uma das seguintes categorias de risco para determinar a exposição potencial futura do conjunto de compensação a que se refere o artigo 278.º:
 
-a) Às operações com um perfil de risco linear que envolvam ações (incluindo índices de ações), ouro, outros metais preciosos ou outras mercadorias como instrumento subjacente deve ser atribuída uma posição de risco sobre as respetivas ações (ou índices de ações) ou mercadorias e uma posição de risco de taxa de juro para a componente de pagamento;
+a) Risco de taxa de juro;
 
-b) Às operações com um perfil de risco linear que tenham um instrumento de dívida como instrumento subjacente deve ser atribuída uma posição de risco de taxa de juro sobre o instrumento de dívida e outra posição de risco de taxa de juro sobre a componente de pagamento;
+b) Risco cambial;
 
-c) Às operações com um perfil de risco linear que prevejam a troca de pagamento por pagamento, incluindo contratos a prazo sobre divisas, deve ser atribuída uma posição de risco de taxa de juro para cada uma das componentes de pagamento.
+c) Risco de crédito;
 
-Se, numa operação mencionada nas alínea a), b) ou c), uma componente de pagamento ou o instrumento de dívida subjacente estiverem denominados em moeda estrangeira, a essa componente de pagamento ou instrumento subjacente é também atribuída uma posição de risco nessa moeda.
+d) Risco de capital próprio;
 
-2. Para efeitos do n.º 1, a dimensão de uma posição de risco numa operação com um perfil de risco linear consiste no valor nocional efetivo (quantidade vezes preço de mercado) dos instrumentos financeiros ou mercadorias subjacentes, convertido para a moeda nacional da instituição através de multiplicação pela taxa de câmbio relevante, exceto para os instrumentos de dívida.
+e) Risco de mercadorias;
 
-3. Relativamente aos títulos de dívida e às componentes de pagamento, o valor da posição de risco corresponde ao valor nocional efetivo dos pagamentos brutos não vencidos (incluindo o montante nocional), convertido para a moeda do Estado-Membro de origem, multiplicado pela duração modificada do título de dívida ou da componente de pagamento, consoante aplicável.
+f) Outros riscos.
 
-4. A dimensão de uma posição de risco associada a um swap de risco de incumprimento consiste no valor nocional do instrumento de dívida de referência multiplicado pelo prazo de vencimento remanescente desse swap.
+2. As instituições procedem à afetação a que se refere o n.º 1 com base no fator de risco primário da operação de derivados. O fator de risco primário é o único fator de risco significativo de uma operação de derivados.
+
+3. Em derrogação do n.º 2, as instituições afetam as operações de derivados com mais do que um fator de risco significativo a mais do que uma categoria de risco. Caso todos os fatores de risco significativos de uma dessas operações pertençam à mesma categoria de risco, as instituições só são obrigadas a afetar essa operação uma vez a essa categoria de risco com base no fator de risco que for mais significativo. Caso os fatores de risco significativos de uma dessas operações pertençam a diferentes categorias de risco, as instituições afetam essa operação uma vez a cada categoria de risco na qual a operação tenha, pelo menos, um fator de risco significativo, com base no mais significativo dos fatores de risco dessa categoria.
+
+4.
+
+Não obstante os n.^os^ 1, 2 e 3, ao afetar as operações às categorias de risco enumeradas no n.º 1, as instituições aplicam os seguintes requisitos:
+
+a) Caso o fator de risco primário de uma operação, ou o fator de risco mais significativo numa determinada categoria de risco relativamente às operações referidas no n.º 3, seja uma variável de inflação, as instituições afetam a operação à categoria de risco de taxa de juro;
+
+b) Caso o fator de risco primário de uma operação, ou o fator de risco mais significativo numa determinada categoria de risco relativamente às operações referidas no n.º 3, seja uma variável de condições climáticas, as instituições afetam a operação à categoria de risco de mercadorias.
 
 5.
 
