@@ -1,0 +1,3 @@
+###### Artigo 10.º — Apoio às zonas desfavorecidas
+
+Nos termos do artigo 174.º do TFUE, o FEDER consagra especial atenção à resposta aos desafios com que se confrontam as regiões e zonas desfavorecidas, nomeadamente as zonas rurais e as zonas com limitações naturais ou demográficas graves e permanentes. Os Estados-Membros estabelecem nos seus acordos de parceria, se adequado, uma abordagem integrada para fazer face aos desafios demográficos ou às necessidades específicas de tais regiões e zonas, nos termos do artigo 11.º, n.º 1, primeiro parágrafo, alínea i), do Regulamento (UE) 2021/1060. Essa abordagem integrada pode incluir um compromisso sobre um financiamento específico para este fim.
