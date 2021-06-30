@@ -4,7 +4,7 @@ A presente directiva não se aplica, salvo alteração dos respectivos estatutos
 
 1. Na Dinamarca: Falck Danmark;
 
-2. Na Alemanha, os seguintes organismos semi-públicos: a) Postbeamtenkrankenkasse; b) Krankenversorgung der Bundesbahnbeamten;
+2. Na Alemanha, os seguintes organismos semi-públicos:
 
 a) Postbeamtenkrankenkasse;
 

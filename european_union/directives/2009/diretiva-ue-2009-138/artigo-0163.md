@@ -22,7 +22,7 @@ a) Um balanço previsional;
 
 b) As previsões relativas aos meios financeiros destinados a cobrir as provisões técnicas, o requisito de capital mínimo e o requisito de capital de solvência; e
 
-c) Tratando-se de seguro não vida: i) As previsões relativas às despesas de gestão para além dos custos de instalação, nomeadamente as despesas gerais correntes e as comissões; ii) As previsões relativas a prémios ou quotizações e sinistros;
+c) Tratando-se de seguro não vida:
 
 i) As previsões relativas às despesas de gestão para além dos custos de instalação, nomeadamente as despesas gerais correntes e as comissões;
 

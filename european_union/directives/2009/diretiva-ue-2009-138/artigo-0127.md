@@ -1,5 +1,3 @@
-###### Artigo 127.º — Medidas de execução
+###### Artigo 127.º — Atos delegados relativos aos artigos 120.º a 126.º
 
-A fim de assegurar uma abordagem harmonizada quanto à utilização de modelos internos na Comunidade e de melhorar a avaliação do perfil de risco e a gestão de actividades das empresas de seguros e de resseguros, a Comissão aprova medidas de execução relativamente aos artigos 120.º a 126.º.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º.
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 301.º-A, em relação aos artigos 120.º a 126.º e para melhorar a avaliação do perfil de risco e a gestão de atividades das empresas de seguros e de resseguros, no que respeita à utilização de modelos internos na União.

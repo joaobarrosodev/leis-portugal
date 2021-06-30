@@ -4,13 +4,15 @@
 
 a) A troca de informações entre várias autoridades de supervisão de um mesmo Estado-Membro no exercício das suas funções de supervisão;
 
-b) A troca de informações, no exercício das suas funções de supervisão, entre as autoridades de supervisão e qualquer das seguintes entidades do mesmo Estado-Membro: i) as autoridades responsáveis pela supervisão das instituições de crédito e outras instituições financeiras, bem como as autoridades encarregadas da supervisão dos mercados financeiros, ii) os organismos intervenientes na liquidação e em processos de insolvência de empresas de seguros ou empresas de resseguros e noutros processos análogos, iii) as pessoas encarregadas da revisão legal das contas das empresas de seguros, das empresas de resseguros e de outras instituições financeiras;
+b) A troca de informações, no exercício das suas funções de supervisão, entre as autoridades de supervisão e qualquer das seguintes entidades do mesmo Estado-Membro:
 
 i) as autoridades responsáveis pela supervisão das instituições de crédito e outras instituições financeiras, bem como as autoridades encarregadas da supervisão dos mercados financeiros,
 
 ii) os organismos intervenientes na liquidação e em processos de insolvência de empresas de seguros ou empresas de resseguros e noutros processos análogos,
 
-iii) as pessoas encarregadas da revisão legal das contas das empresas de seguros, das empresas de resseguros e de outras instituições financeiras;
+iii) as pessoas encarregadas da revisão legal das contas das empresas de seguros, das empresas de resseguros e de outras instituições financeiras,
+
+iv) autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0009)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1) e 2), daquela diretiva;
 
 c) A transmissão, aos órgãos incumbidos da gestão de processos de liquidação forçada ou da gestão de fundos de garantia, das informações necessárias para o exercício das suas funções.
 

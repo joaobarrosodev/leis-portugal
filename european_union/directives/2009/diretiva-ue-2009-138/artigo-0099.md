@@ -1,9 +1,7 @@
-###### Artigo 99.º — Medidas de execução
+###### Artigo 99.º — Atos delegados sobre a elegibilidade dos fundos próprios
 
-A Comissão aprova medidas de execução destinadas a estabelecer:
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 301.º-A, que especifiquem:
 
-a) Os limites quantitativos referidos nos n.^os^ 1 e 2 do artigo 98.º;
+a) Os limites quantitativos referidos no artigo 98.º, n.^os^ 1 e 2;
 
-b) Os ajustamentos efectuados para reflectir a falta de transferibilidade dos elementos dos fundos próprios que apenas podem ser utilizados para cobrir perdas derivadas de um segmento concreto do passivo ou de riscos específicos (fundos circunscritos para fins específicos).
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º).
+b) Os ajustamentos efetuados para refletir a falta de transmissibilidade dos elementos dos fundos próprios que apenas podem ser utilizados para cobrir perdas derivadas de um segmento concreto do passivo ou de riscos específicos (fundos circunscritos para fins específicos).

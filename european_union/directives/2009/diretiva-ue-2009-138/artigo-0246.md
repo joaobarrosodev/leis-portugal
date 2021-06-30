@@ -12,11 +12,11 @@ b) Procedimentos de prestação de informações e contabilísticos sólidos que
 
 3. Os sistemas e procedimentos de prestação de informações referidos nos n.^os^ 1 e 2 são sujeitos à revisão do supervisor do grupo nos termos do capítulo III.
 
-4. Os Estados-Membros exigem à empresa de seguros ou de resseguros participante ou à sociedade gestora de participações no sector dos seguros que efectuem, ao nível do grupo, a avaliação exigida pelo artigo 45.º. A auto-avaliação do risco e da solvência efectuada a nível do grupo é submetida à revisão do supervisor do grupo nos termos do capítulo III.
+4. Os Estados-Membros exigem à empresa de seguros ou de resseguros participante, à sociedade gestora de participações no sector dos seguros ou à companhia financeira mista que efectuem, ao nível do grupo, a avaliação exigida pelo artigo 45.º. A auto-avaliação do risco e da solvência efectuada a nível do grupo é submetida à apreciação do supervisor do grupo nos termos do capítulo III.
 
-Caso o cálculo da solvência a nível do grupo seja efectuado segundo o método baseado na consolidação contabilística referido no artigo 230.º, a empresa de seguros ou de resseguros participante ou a sociedade gestora de participações no sector dos seguros deve fornecer ao supervisor do grupo uma análise adequada da diferença entre o requisito de capital de solvência do grupo e a soma dos requisitos de capital de solvência de todas as empresas de seguros e de resseguros que pertencem ao grupo.
+Caso o cálculo da solvência a nível do grupo seja efectuado segundo o método 1 a que se refere o artigo 230.º, a empresa de seguros ou de resseguros participante, a sociedade gestora de participações no sector dos seguros ou a companhia financeira mista devem fornecer ao supervisor do grupo uma análise adequada da diferença entre a soma dos requisitos de capital de solvência de todas as empresas de seguros e de resseguros que pertencem ao grupo e o requisito de capital de solvência do grupo.
 
-A empresa de seguros ou de resseguros participante ou a sociedade gestora de participações no sector dos seguros pode, se assim o decidir e com o acordo do supervisor do grupo, efectuar em simultâneo todas as avaliações exigidas pelo artigo 45.º a nível do grupo e a nível de qualquer das filiais do grupo e apresentar um documento único que abranja todas as referidas avaliações.
+A empresa de seguros ou de resseguros participante, a sociedade gestora de participações no sector dos seguros ou a companhia financeira mista podem, sujeito ao acordo do supervisor do grupo, efectuar em simultâneo todas as avaliações exigidas pelo artigo 45.º ao nível do grupo e ao nível de qualquer das filiais do grupo e apresentar um documento único que abranja todas as referidas avaliações.
 
 Antes de dar o acordo previsto no terceiro parágrafo, o supervisor do grupo consulta os membros do colégio de supervisores e tem na devida conta os pareceres e reservas por eles expressos.
 

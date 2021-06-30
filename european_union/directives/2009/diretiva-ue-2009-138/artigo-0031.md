@@ -20,6 +20,10 @@ As informações são divulgadas num formato comum e regularmente actualizadas. 
 
 3. Os Estados-Membros prevêem procedimentos transparentes para a designação e a destituição dos membros dos órgãos de direcção e de gestão das respectivas autoridades de supervisão.
 
-4. A Comissão aprova medidas de execução do disposto no n.º 2, especificando os aspectos fundamentais relativamente aos quais devem ser divulgados dados estatísticos agregados, bem como o formato, estrutura, índice e data de publicação das informações a divulgar.
+4. Sem prejuízo dos artigos 35.º e 51.º, do artigo 254.º, n.º 2, e do artigo 256.º, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 301.º-A, no que diz respeito ao n.º 2 do presente artigo, que especifiquem os aspetos fundamentais relativamente aos quais devem ser divulgados dados estatísticos agregados, bem como o índice e a data de publicação das informações a divulgar.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º.
+5. A fim de assegurar condições uniformes de aplicação do n.º 2 do presente artigo, e sem prejuízo dos artigos 35.º e 51.º, do artigo 254.º, n.º 2, e do artigo 256.º, a EIOPA elabora projetos de normas técnicas de execução que determinem os modelos e a estrutura das informações a divulgar previstas no presente artigo.
+
+A EIOPA apresenta à Comissão esses projetos de normas técnicas de execução até 30 de setembro de 2015.
+
+A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1094/2010.

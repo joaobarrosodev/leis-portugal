@@ -26,6 +26,8 @@ d) 1 de Maio de 2004 para as empresas autorizadas na República Checa, Estónia,
 
 e) 1 de Janeiro de 2007 para as empresas autorizadas na Bulgária e na Roménia;
 
+e–A) 1 de julho de 2013, para as empresas autorizadas na Croácia;
+
 f) 15 de Março de 1979, para todas as outras empresas.
 
 Os Estados-Membros de origem podem impor às empresas de seguros, num prazo por eles determinado, a cessação da acumulação das actividades de seguros de vida e não vida que exerciam às datas referidas no primeiro parágrafo.

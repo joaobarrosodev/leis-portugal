@@ -10,6 +10,8 @@ As autoridades de supervisão do Estado-Membro de origem informam as autoridades
 
 3. Se, apesar das medidas tomadas para o efeito pelo Estado-Membro de origem ou devido à inadequação ou inexistência dessas medidas nesse Estado-Membro, a empresa de seguros persistir em violar as normas legais em vigor no Estado-Membro de acolhimento, as autoridades de supervisão deste último podem, após terem informado as autoridades de supervisão do Estado-Membro de origem, tomar as medidas adequadas para evitar ou punir novas irregularidades e, se for absolutamente necessário, impedir a empresa de celebrar novos contratos de seguro no território do Estado-Membro de acolhimento.
 
+As autoridades de supervisão do Estado-Membro de origem ou de acolhimento podem ainda remeter a questão à EIOPA e solicitar a sua assistência nos termos do artigo 19.º do Regulamento (UE) n.º 1094/2010. Nesse caso, a EIOPA pode exercer as competências que lhe são conferidas por esse artigo.
+
 Os Estados-Membros asseguram a possibilidade de, no seu território, as empresas de seguros serem notificadas dos documentos legais necessários à aplicação dessas medidas.
 
 4. Os n.^os^ 1, 2 e 3 não prejudicam o poder dos Estados-Membros interessados de tomarem as medidas de emergência adequadas para evitar ou sancionar as irregularidades cometidas no seu território. Esse poder inclui a possibilidade de impedir que uma empresa de seguros continue a celebrar novos contratos de seguro no seu território.
@@ -22,6 +24,4 @@ Os Estados-Membros asseguram a possibilidade de, no seu território, as empresas
 
 8. As empresas de seguros devem apresentar às autoridades de supervisão do Estado-Membro de acolhimento, a pedido destas, todos os documentos que lhes sejam solicitados para os efeitos dos n.^os^ 1 a 7, na medida em que tal obrigação se aplique igualmente às empresas de seguros com sede nesse Estado-Membro.
 
-9. Os Estados-Membros informam a Comissão do número e do tipo de casos de recusa nos termos dos artigos 146.º e 148.º em que tenham sido tomadas medidas ao abrigo do n.º 4 do presente artigo.
-
-Com base nessas informações, a Comissão informa o Comité Europeu dos Seguros e Pensões Complementares de Reforma de dois em dois anos.
+9. Os Estados-Membros informam a Comissão e a EIOPA do número e do tipo de casos de recusa nos termos dos artigos 146.º e 148.º, e dos casos em que tenham sido tomadas medidas ao abrigo dos n.^os^ 3 e 4 do presente artigo.

@@ -1,6 +1,6 @@
 ###### Artigo 214.º — Âmbito da supervisão de grupo
 
-1. O exercício da supervisão de grupo, nos termos do artigo 213.º, não pressupõe a obrigatoriedade, por parte das autoridades de supervisão, de desempenhar funções de supervisão relativamente à empresa de seguros do país terceiro, à empresa de resseguros do país terceiro, à sociedade gestora de participações no sector dos seguros ou à sociedade gestora de participações de seguros mista individualmente consideradas, sem prejuízo do artigo 257.º no que respeita às sociedades gestoras de participações no sector dos seguros.
+1. O exercício da supervisão ao nível do grupo nos termos do artigo 213.º não implica a obrigatoriedade, por parte das autoridades de supervisão, de desempenhar funções de supervisão relativamente à empresa de seguros do país terceiro, à empresa de resseguros do país terceiro, à sociedade gestora de participações no sector dos seguros, à companhia financeira mista ou à sociedade gestora de participações de seguros mista individualmente consideradas, sem prejuízo do artigo 257.º no que respeita às sociedades gestoras de participações no sector dos seguros ou às companhias financeiras mistas.
 
 2. O supervisor do grupo pode decidir caso a caso não incluir uma empresa na supervisão de grupo a que se refere o artigo 213.º se:
 

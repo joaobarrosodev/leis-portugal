@@ -14,7 +14,7 @@ O prazo de avaliação é interrompido no intervalo que medeia entre a data do p
 
 a) Se situar fora da Comunidade ou estiver sujeito a regulamentação não comunitária; ou
 
-b) For uma pessoa singular ou colectiva não sujeita a supervisão nos termos da presente directiva, da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) [([^32])](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntr32-L_2009335PT.01000101-E0032), ou das Directivas 2004/39/CE ou 2006/48/CE.
+b) For uma pessoa singular ou colectiva não sujeita a supervisão nos termos da presente directiva, da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^7^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0007)), ou das Directivas 2004/39/CE ou 2006/48/CE.
 
 4. Concluída a avaliação e caso decidam opor-se à proposta de aquisição, as autoridades de supervisão informam por escrito o adquirente potencial da sua decisão e das razões que a motivaram no prazo de dois dias úteis e sem ultrapassar o prazo de avaliação. Sem prejuízo da legislação nacional, pode ser facultada ao público, a pedido do adquirente potencial, uma exposição adequada das razões que motivaram a decisão. Tal não impede que um Estado-Membro autorize a autoridade de supervisão a divulgar essa informação sem que o adquirente potencial o solicite.
 
@@ -24,6 +24,12 @@ b) For uma pessoa singular ou colectiva não sujeita a supervisão nos termos da
 
 7. Os Estados-Membros não podem impor requisitos mais rigorosos que os previstos na presente directiva para a comunicação às autoridades de supervisão ou para a aprovação por parte destas de aquisições directas ou indirectas de direitos de voto ou de participações de capital.
 
-8. A Comissão aprova medidas de execução destinadas a especificar mais pormenorizadamente os ajustamentos dos critérios enunciados no n.º 1 do artigo 59.º, a fim de ter em conta a evolução futura e assegurar uma aplicação uniforme dos artigos 57.º a 63.º.
+8. A fim de garantir uma harmonização coerente relativamente à presente Secção, a EIOPA pode elaborar projetos de normas técnicas de regulamentação destinadas a estabelecer uma lista exaustiva das informações, a que se refere o artigo 59.º, n.º 4, a incluir pelos adquirentes potenciais na sua notificação, sem prejuízo do artigo 58.º, n.º 2.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º.
+A fim de garantir uma harmonização coerente relativamente à presente Secção e de ter em conta a evolução futura, a EIOPA elabora, sem prejuízo do artigo 301.º-B, projetos de normas técnicas de regulamentação destinadas a especificar os ajustamentos dos critérios enunciados no artigo 59.º, n.º 1.
+
+A Comissão fica habilitada a adotar as normas técnicas de regulamentação referidas no primeiro e no segundo parágrafos, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1094/2010.
+
+9. A fim de garantir condições uniformes de aplicação da presente diretiva, a EIOPA pode elaborar projetos de normas técnicas de execução em matéria de procedimentos, formulários e modelos para o processo de consulta entre as autoridades de supervisão competentes a que se refere o artigo 60.º.
+
+A Comissão fica habilitada a adotar as normas técnicas de execução referidas no primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1094/2010.

@@ -1,0 +1,9 @@
+###### Artigo 152.º-A — Notificação
+
+1. Caso a autoridade de supervisão do Estado-Membro de origem pretenda autorizar uma empresa de seguros ou de resseguros cujas atividades, segundo o seu programa de atividades, se baseiem, em parte, na liberdade de prestação de serviços ou na liberdade de estabelecimento noutro Estado-Membro e tenham, também segundo o programa de atividades, provavelmente pertinência para o mercado do Estado-Membro de acolhimento, a autoridade de supervisão do Estado-Membro de origem deve notificar a EIOPA e a autoridade de supervisão do Estado-Membro de acolhimento em causa desse facto.
+
+2. Além da notificação prevista no n.º 1, a autoridade de supervisão do Estado-Membro de origem deve igualmente notificar sem demora a EIOPA e a autoridade de supervisão competente do Estado-Membro de acolhimento sempre que detetar a deterioração das condições financeiras ou outros riscos emergentes, colocados por uma empresa de seguros ou de resseguros no exercício de atividades baseadas na liberdade de prestação de serviços ou na liberdade de estabelecimento, que possam ter um efeito transfronteiriço. A autoridade de supervisão do Estado-Membro de acolhimento pode também notificar a autoridade de supervisão do Estado-Membro de origem pertinente caso tenha preocupações graves e fundamentadas relacionadas com a defesa do consumidor. As autoridades de supervisão podem remeter a questão para a EIOPA e solicitar a sua assistência, caso não seja possível chegar a uma solução bilateral.
+
+3. As notificações referidas nos n.^os^ 1 e 2 devem ser suficientemente pormenorizadas para permitir uma avaliação cabal.
+
+4. As notificações referidas nos n.^os^ 1 e 2 não prejudicam o mandato de supervisão das autoridades de supervisão do Estado-Membro de origem e do Estado-Membro de acolhimento previsto na presente Diretiva.

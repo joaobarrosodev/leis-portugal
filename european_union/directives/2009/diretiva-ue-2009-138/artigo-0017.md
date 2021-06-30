@@ -4,6 +4,4 @@
 
 2. Os Estados-Membros podem criar empresas de direito público, desde que tenham por objecto a realização de operações de seguro ou resseguro em condições equivalentes às das empresas de direito privado.
 
-3. A Comissão pode aprovar medidas de execução relativas ao alargamento da lista das formas jurídicas constante do anexo III.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º.
+3. A Comissão pode adotar atos delegados nos termos do artigo 301.º-A no que diz respeito à lista das formas jurídicas constante do anexo III, com exclusão dos pontos 28 e 29 das partes A, B e C.

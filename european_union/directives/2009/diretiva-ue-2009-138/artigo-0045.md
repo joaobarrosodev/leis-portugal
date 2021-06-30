@@ -12,6 +12,8 @@ c) A medida em que o perfil de risco da empresa diverge dos pressupostos em que 
 
 2. Para efeitos do disposto na alínea a) do n.º 1, a empresa em causa dispõe de processos que sejam proporcionais à natureza, à escala e à complexidade dos riscos inerentes à sua actividade e lhe permitam identificar e avaliar correctamente os riscos com que se defronta a curto e longo prazo e a que está ou poderá vir a estar exposta. A empresa deve demonstrar a adequação dos métodos utilizados nesta avaliação.
 
+2-A. Quando a empresa de seguros ou de resseguros aplicar o ajustamento compensatório referido no artigo 77.º-B, o ajustamento à volatilidade referido no artigo 77.º-D ou as medidas transitórias referidas nos artigos 308.º-C e 308.º-D, efetua a avaliação relativa ao respeito dos requisitos de capital a que se refere o n.º 1, alínea b), tendo e sem ter em conta esses ajustamentos e medidas transitórias.
+
 3. No caso referido na alínea c) do n.º 1, quando seja utilizado um modelo interno, a avaliação é efectuada paralelamente à recalibragem que transforma os valores de risco internos na medida do risco e calibragem do requisito de capital de solvência.
 
 4. A auto-avaliação do risco e da solvência é parte integrante da estratégia de negócio e deve ser permanentemente tida em conta nas decisões estratégicas da empresa.

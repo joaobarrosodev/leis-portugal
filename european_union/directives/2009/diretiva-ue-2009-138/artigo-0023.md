@@ -22,7 +22,7 @@ c) Previsões relativas ao futuro requisito de capital mínimo a que se referem 
 
 d) Previsões relativas aos meios financeiros destinados a satisfazer as provisões técnicas, o requisito de capital mínimo e o requisito de capital de solvência.
 
-e) Em relação ao seguro não vida e ao resseguro, igualmente o seguinte: i) Previsões relativas às despesas de gestão que não correspondam a despesas de instalação, nomeadamente as despesas gerais correntes e as comissões; ii) Estimativas relativas a prémios ou quotizações e sinistros;
+e) Em relação ao seguro não vida e ao resseguro, igualmente o seguinte:
 
 i) Previsões relativas às despesas de gestão que não correspondam a despesas de instalação, nomeadamente as despesas gerais correntes e as comissões;
 

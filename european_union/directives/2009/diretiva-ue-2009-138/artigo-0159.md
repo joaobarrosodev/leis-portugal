@@ -1,11 +1,11 @@
-###### Artigo 159.º — Informação estatística sobre actividades transfronteiriças
+###### Artigo 159.º — Informação estatística sobre atividades transfronteiriças
 
-As empresas de seguros devem comunicar às autoridades de supervisão do seu Estado-Membro de origem, separadamente para as operações efectuadas através de um estabelecimento e para as operações efectuadas ao abrigo da liberdade de prestação de serviços, o montante dos prémios, dos sinistros e das comissões, sem dedução do resseguro, por Estado-Membro, do seguinte modo:
+As empresas de seguros devem comunicar às autoridades de supervisão do seu Estado-Membro de origem, separadamente para as operações efetuadas através de um estabelecimento e para as operações efetuadas ao abrigo da liberdade de prestação de serviços, o montante dos prémios, dos sinistros e das comissões, sem dedução do resseguro, por Estado-Membro, do seguinte modo:
 
-a) Relativamente ao seguro não vida, por grupos de ramos, nos termos do anexo V;
+a) Relativamente ao seguro não vida, por ramos de atividade, conforme estabelecido no ato delegado aplicável;
 
-b) Relativamente ao seguro de vida, por cada ramo, de I a IX, nos termos do anexo II.
+b) Relativamente ao seguro de vida, por cada ramo de atividade, conforme estabelecido no ato delegado aplicável.
 
-Relativamente ao ramo 10 da Parte A do anexo I, com exclusão da responsabilidade dos transportadores, a empresa em causa deve informar igualmente as autoridades de supervisão da frequência e do custo médio dos sinistros.
+Relativamente ao Anexo I, Parte A, ramo 10, excluindo da responsabilidade dos transportadores, a empresa em causa deve informar igualmente as autoridades de supervisão da frequência e do custo médio dos sinistros.
 
-A pedido das autoridades de supervisão de cada um dos Estados-Membros interessados, as autoridades de supervisão do Estado-Membro de origem comunicam-lhes, em tempo útil e de forma agregada, as informações referidas nos primeiro e segundo parágrafos.
+A pedido das autoridades de supervisão de cada um dos Estados-Membros interessados, as autoridades de supervisão do Estado-Membro de origem comunicam-lhes, em tempo útil e de forma agregada, as informações referidas no primeiro e no segundo parágrafos.

@@ -12,7 +12,7 @@ a) Aos seguros de protecção jurídica que digam respeito a litígios ou riscos
 
 b) À actividade exercida pela empresa de seguros que cubra a responsabilidade civil em defesa ou representação do seu segurado em qualquer processo judicial ou administrativo, caso essa actividade seja exercida simultaneamente no interesse da empresa de seguros ao abrigo dessa cobertura;
 
-c) Se um Estado-Membro assim o decidir, à actividade de protecção jurídica exercida pelo segurador de assistência que satisfaça as seguintes condições: i) a actividade ser exercida num Estado-Membro que não seja o da residência habitual do segurado; ii) a actividade estar prevista num contrato que apenas cubra a assistência prestada a pessoas em dificuldades em viagem, quando ausente do seu domicílio ou local de residência permanente.
+c) Se um Estado-Membro assim o decidir, à actividade de protecção jurídica exercida pelo segurador de assistência que satisfaça as seguintes condições:
 
 i) a actividade ser exercida num Estado-Membro que não seja o da residência habitual do segurado;
 

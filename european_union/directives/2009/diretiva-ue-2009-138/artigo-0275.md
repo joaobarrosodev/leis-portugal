@@ -4,7 +4,7 @@
 
 a) No que se refere aos activos representativos das provisões técnicas, os créditos de seguros têm preferência absoluta relativamente a qualquer outro crédito sobre a empresa de seguros;
 
-b) No que se refere ao conjunto dos activos da empresa de seguros, os créditos de seguros têm preferência relativamente a qualquer outro crédito sobre a empresa de seguros, com excepção, exclusivamente, dos seguintes créditos: i) créditos dos trabalhadores da empresa decorrentes da respectiva relação de trabalho; ii) créditos de entidades públicas relativos a impostos; iii) créditos dos sistemas de segurança social; iv) créditos referentes a activos onerados com direitos reais.
+b) No que se refere ao conjunto dos activos da empresa de seguros, os créditos de seguros têm preferência relativamente a qualquer outro crédito sobre a empresa de seguros, com excepção, exclusivamente, dos seguintes créditos:
 
 i) créditos dos trabalhadores da empresa decorrentes da respectiva relação de trabalho;
 

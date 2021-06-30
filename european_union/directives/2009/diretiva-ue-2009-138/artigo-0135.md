@@ -1,15 +1,13 @@
-###### Artigo 135.º — Medidas de execução
+###### Artigo 135.º — Atos delegados e normas técnicas de regulamentação relativas aos requisitos qualitativos
 
-1. A fim de assegurar a aplicação uniforme da presente directiva, a Comissão pode aprovar medidas de execução destinadas a estabelecer requisitos qualitativos nos seguintes domínios:
+1. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 301.º-A, que especifiquem requisitos qualitativos nos seguintes domínios:
 
-a) Identificação, mensuração, monitorização, gestão e comunicação de riscos resultantes de investimentos a que se refere o primeiro parágrafo do n.º 2 do artigo 132.º;
+a) Identificação, mensuração, monitorização e gestão de riscos resultantes de investimentos a que se refere o artigo 132.º, n.º 2, primeiro parágrafo;
 
-b) Identificação, mensuração, monitorização, gestão e comunicação de riscos específicos resultantes de investimentos em instrumentos derivados e activos a que se refere o segundo parágrafo do n.º 4 do artigo 132.º.
+b) Identificação, mensuração, monitorização e gestão de riscos específicos resultantes de investimentos em instrumentos derivados e ativos a que se refere o artigo 132.º, n.º 4, segundo parágrafo, e determinação da medida em que a utilização de tais ativos corresponde a uma redução de riscos ou à gestão eficiente da carteira de títulos a que se refere o artigo 132.º, n.º 4, terceiro parágrafo.
 
-2. A fim de assegurar a coerência intersectorial e de remover as divergências entre os interesses de empresas que «transformam» empréstimos em valores mobiliários negociáveis e outros instrumentos financeiros («emitentes») e os interesses de empresas de seguros e de resseguros que invistam nesses valores ou instrumentos, a Comissão aprova medidas de execução destinadas a estabelecer:
+2. A Comissão adota, nos termos do artigo 301.º-A da presente diretiva, atos delegados que completem a presente diretiva especificando as circunstâncias em que poderá ser imposto um requisito adicional de fundos próprios proporcionado, em caso de incumprimento dos requisitos estabelecidos nos artigos 5.º ou 6.º do Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0012)), sem prejuízo do artigo 101.º, n.º 3 da presente diretiva.
 
-a) Requisitos a cumprir pelo emitente para que uma empresa de seguros ou de resseguros seja autorizada a investir em valores mobiliários ou em instrumentos deste tipo emitidos após 1 de Janeiro de 2011, incluindo requisitos que assegurem que o emitente mentenha um interesse económico líquido não inferior a 5 %;
+3. A fim de garantir uma harmonização coerente no que se refere ao n.º 2 do presente artigo, a EIOPA elabora, sob reserva do artigo 301.º-B, projetos de normas técnicas de regulamentação que especifiquem os métodos de cálculo do requisito adicional de fundos próprios proporcionado aí referido.
 
-b) Requisitos qualitativos a cumprir pelas empresas de seguros ou resseguros que invistam nesses valores ou instrumentos.
-
-3. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 301.º.
+A Comissão fica habilitada a completar a presente diretiva adotando as normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1094/2010.

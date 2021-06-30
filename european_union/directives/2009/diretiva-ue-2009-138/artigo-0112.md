@@ -16,6 +16,8 @@ Além disso, a modelização parcial pode ser aplicada à totalidade da activida
 
 Caso o pedido de aprovação se refira a um modelo interno parcial, os requisitos estabelecidos nos artigos 120.º a 125.º são adaptados por forma a ter em conta o âmbito de aplicação limitado do modelo.
 
+3-A. As autoridades de supervisão informam a EIOPA, em conformidade com o artigo 35.º, n.º 1 do Regulamento (UE) n.º 1094/2010, sobre os pedidos de utilização ou de alteração de um modelo interno. A EIOPA pode, a pedido de uma ou mais autoridades de supervisão em causa, prestar assistência técnica, nos termos do artigo 8.º, n.º 1, alínea b), desse Regulamento, à autoridade ou autoridades de supervisão que solicitaram a assistência, no que respeita à decisão sobre o pedido.
+
 4. As autoridades de supervisão pronunciam-se sobre o pedido no prazo de seis meses a contar da data de recepção do pedido completo.
 
 5. As autoridades de supervisão só aprovam o pedido caso considerem que os sistemas de identificação, mensuração, monitorização, gestão e comunicação do risco utilizados pela empresa de seguros ou de resseguros são adequados e, em especial, que o modelo interno satisfaz os requisitos referidos no n.º 3.

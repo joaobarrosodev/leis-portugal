@@ -92,6 +92,8 @@
 
 [Artigo 25.º — Recusa de autorização](artigo-0025.md)
 
+[Artigo 25.º-A — Notificação e publicação das autorizações ou retiradas de autorizações](artigo-0025-a.md)
+
 [Artigo 26.º — Consulta prévia das autoridades de outros Estados-Membros](artigo-0026.md)
 
 ## CAPÍTULO III
@@ -156,7 +158,7 @@
 
 [Artigo 49.º — Subcontratação](artigo-0049.md)
 
-[Artigo 50.º — Medidas de execução](artigo-0050.md)
+[Artigo 50.º — Atos delegados e normas técnicas de regulamentação](artigo-0050.md)
 
 ## Secção 3
 
@@ -164,7 +166,7 @@
 
 [Artigo 51.º — Relatório sobre a solvência e a situação financeira: conteúdo](artigo-0051.md)
 
-[Artigo 52.º — Informações a prestar ao CAESSPCR e relatórios deste comité](artigo-0052.md)
+[Artigo 52.º — Informações a prestar à Autoridade Europeia dos Seguros e Pensões Complementares de Reforma e relatórios desta autoridade](artigo-0052.md)
 
 [Artigo 53.º — Relatório sobre a solvência e a situação financeira: princípios aplicáveis](artigo-0053.md)
 
@@ -172,7 +174,7 @@
 
 [Artigo 55.º — Relatório sobre a solvência e a situação financeira: política e aprovação](artigo-0055.md)
 
-[Artigo 56.º — Relatório sobre a solvência e a situação financeira: medidas de execução](artigo-0056.md)
+[Artigo 56.º — Relatório sobre a solvência e a situação financeira: atos delegados e normas técnicas de execução](artigo-0056.md)
 
 ## Secção 4
 
@@ -200,15 +202,19 @@
 
 [Artigo 65.º — Troca de informações entre autoridades de supervisão de Estados-Membros](artigo-0065.md)
 
+[Artigo 65.º-A — Cooperação com a EIOPA](artigo-0065-a.md)
+
 [Artigo 66.º — Acordos de cooperação com países terceiros](artigo-0066.md)
 
 [Artigo 67.º — Utilização de informações confidenciais](artigo-0067.md)
+
+[Artigo 67.º-A — Poderes de inquérito do Parlamento Europeu](artigo-0067-a.md)
 
 [Artigo 68.º — Troca de informações com outras autoridades](artigo-0068.md)
 
 [Artigo 69.º — Divulgação de informações aos órgãos da administração central responsáveis pela legislação financeira](artigo-0069.md)
 
-[Artigo 70.º — Transmissão de informações aos bancos centrais e autoridades monetárias](artigo-0070.md)
+[Artigo 70.º — Transmissão de informações aos bancos centrais, às autoridades monetárias, às autoridades de supervisão dos sistemas de pagamento e ao Comité Europeu do Risco Sistémico](artigo-0070.md)
 
 [Artigo 71.º — Convergência no domínio da supervisão](artigo-0071.md)
 
@@ -244,6 +250,18 @@
 
 [Artigo 77.º — Cálculo das provisões técnicas](artigo-0077.md)
 
+[Artigo 77.º-A — Extrapolação da estrutura pertinente das taxas de juro sem risco para os diferentes prazos](artigo-0077-a.md)
+
+[Artigo 77.º-B — Ajustamento compensatório da estrutura pertinente das taxas de juro sem risco para os diferentes prazos](artigo-0077-b.md)
+
+[Artigo 77.º-C — Cálculo do ajustamento compensatório](artigo-0077-c.md)
+
+[Artigo 77.º-D — Ajustamento à volatilidade da estrutura pertinente das taxas de juro sem risco para os diferentes prazos](artigo-0077-d.md)
+
+[Artigo 77.º-E — Informações técnicas produzidas pela Autoridade Europeia dos Seguros e Pensões Complementares de Reforma](artigo-0077-e.md)
+
+[Artigo 77.º-F — Revisão das medidas relativas às garantias a longo prazo e das medidas em matéria de risco acionista](artigo-0077-f.md)
+
 [Artigo 78.º — Outros elementos a ter em consideração no cálculo das provisões técnicas](artigo-0078.md)
 
 [Artigo 79.º — Avaliação das garantias financeiras e opções contratuais constantes de contratos de seguro e resseguro](artigo-0079.md)
@@ -260,7 +278,7 @@
 
 [Artigo 85.º — Reforço das provisões técnicas](artigo-0085.md)
 
-[Artigo 86.º — Medidas de execução](artigo-0086.md)
+[Artigo 86.º — Atos delegados e normas técnicas de regulamentação e de execução](artigo-0086.md)
 
 ## Secção 3
 
@@ -280,7 +298,9 @@
 
 [Artigo 91.º — Fundos excedentários](artigo-0091.md)
 
-[Artigo 92.º — Medidas de execução](artigo-0092.md)
+[Artigo 92.º](artigo-0092.md)
+
+[Atos delegados e normas técnicas de regulamentação e de execução](atos-delegados-e-normas-tecnicas-de-regulamentacao-e-de-exec.md)
 
 ## Subsecção 2
 
@@ -294,7 +314,7 @@
 
 [Artigo 96.º — Classificação dos elementos dos fundos próprios específicos dos seguros](artigo-0096.md)
 
-[Artigo 97.º — Medidas de execução](artigo-0097.md)
+[Artigo 97.º — Atos delegados e normas técnicas de regulamentação](artigo-0097.md)
 
 ## Subsecção 3
 
@@ -302,7 +322,7 @@
 
 [Artigo 98.º — Elegibilidade e limites aplicáveis aos níveis 1, 2 e 3](artigo-0098.md)
 
-[Artigo 99.º — Medidas de execução](artigo-0099.md)
+[Artigo 99.º — Atos delegados sobre a elegibilidade dos fundos próprios](artigo-0099.md)
 
 ## Secção 4
 
@@ -336,9 +356,11 @@
 
 [Artigo 109.º — Simplificações da fórmula-padrão](artigo-0109.md)
 
+[Artigo 109.º-A — Apoio técnico harmonizado para a fórmula-padrão](artigo-0109-a.md)
+
 [Artigo 110.º — Desvios significativas dos pressupostos subjacentes ao cálculo da fórmula-padrão](artigo-0110.md)
 
-[Artigo 111.º — Medidas de execução](artigo-0111.md)
+[Artigo 111.º — Atos delegados e normas técnicas de execução e de regulamentação referentes aos artigos 103.º a 109.º](artigo-0111.md)
 
 ## Subsecção 3
 
@@ -348,7 +370,7 @@
 
 [Artigo 113.º — Disposições específicas relativas à aprovação de modelos internos parciais](artigo-0113.md)
 
-[Artigo 114.º — Medidas de execução](artigo-0114.md)
+[Artigo 114.º — Atos delegados e normas técnicas de execução relativas aos modelos internos para o cálculo do requisito de capital de solvência](artigo-0114.md)
 
 [Artigo 115.º — Política de alteração dos modelos internos totais e parciais](artigo-0115.md)
 
@@ -374,7 +396,7 @@
 
 [Artigo 126.º — Modelos e dados externos](artigo-0126.md)
 
-[Artigo 127.º — Medidas de execução](artigo-0127.md)
+[Artigo 127.º — Atos delegados relativos aos artigos 120.º a 126.º](artigo-0127.md)
 
 ## Secção 5
 
@@ -384,7 +406,7 @@
 
 [Artigo 129.º — Cálculo do requisito de capital mínimo](artigo-0129.md)
 
-[Artigo 130.º — Medidas de execução](artigo-0130.md)
+[Artigo 130.º — Atos delegados](artigo-0130.md)
 
 [Artigo 131.º — Disposições transitórias relativas ao cumprimento do requisito de capital mínimo](artigo-0131.md)
 
@@ -398,7 +420,7 @@
 
 [Artigo 134.º — Localização de activos e proibição do penhor de activos](artigo-0134.md)
 
-[Artigo 135.º — Medidas de execução](artigo-0135.md)
+[Artigo 135.º — Atos delegados e normas técnicas de regulamentação relativas aos requisitos qualitativos](artigo-0135.md)
 
 ## CAPÍTULO VII
 
@@ -418,7 +440,7 @@
 
 [Artigo 142.º — Plano de recuperação e plano de financiamento](artigo-0142.md)
 
-[Artigo 143.º — Medidas de execução](artigo-0143.md)
+[Artigo 143.º — Atos delegados e normas técnicas de regulamentação relativas ao artigo 138.º, n.º 4](artigo-0143.md)
 
 [Artigo 144.º — Revogação da autorização](artigo-0144.md)
 
@@ -458,6 +480,14 @@
 
 [Artigo 152.º — Representante](artigo-0152.md)
 
+## Secção 2-A
+
+### Plataformas de notificação e colaboração
+
+[Artigo 152.º-A — Notificação](artigo-0152-a.md)
+
+[Artigo 152.º-B — Plataformas de colaboração](artigo-0152-b.md)
+
 ## Secção 3
 
 ### Competências das autoridades de supervisão do estado-membro de acolhimento
@@ -486,7 +516,7 @@
 
 ### Informação estatística
 
-[Artigo 159.º — Informação estatística sobre actividades transfronteiriças](artigo-0159.md)
+[Artigo 159.º — Informação estatística sobre atividades transfronteiriças](artigo-0159.md)
 
 ## Secção 5
 
@@ -528,7 +558,7 @@
 
 ### Resseguros
 
-[Artigo 172.º — Equivalência](artigo-0172.md)
+[Artigo 172.º — Regime de equivalência para as empresas de resseguros](artigo-0172.md)
 
 [Artigo 173.º — Proibição do penhor de activos](artigo-0173.md)
 
@@ -540,7 +570,7 @@
 
 ### Filiais de empresas de seguros e de resseguros sujeitas à ordem jurídica de um país terceiro e aquisições de participações por essas empresas
 
-[Artigo 176.º — Informação a prestar pelos Estados-Membros à Comissão](artigo-0176.md)
+[Artigo 176.º — Informação a prestar pelos Estados-Membros à Comissão e à EIOPA](artigo-0176.md)
 
 [Artigo 177.º — Tratamento dado por países terceiros a empresas de seguros e resseguros comunitárias](artigo-0177.md)
 
@@ -754,7 +784,7 @@
 
 [Artigo 226.º — Sociedades gestoras de participações no sector dos seguros intermédias](artigo-0226.md)
 
-[Artigo 227.º — Empresas de seguros e de resseguros de países terceiros coligadas](artigo-0227.md)
+[Artigo 227.º — Regime de equivalência para as empresas de seguros e de resseguros de países terceiros](artigo-0227.md)
 
 [Artigo 228.º — Instituições de crédito, empresas de investimento e instituições financeiras coligadas](artigo-0228.md)
 
@@ -772,13 +802,13 @@
 
 [Artigo 233.º — Método 2 (Método alternativo): método de dedução e agregação](artigo-0233.md)
 
-[Artigo 234.º — Medidas de execução](artigo-0234.md)
+[Artigo 234.º — Atos delegados relativos aos artigos 220.º a 229.º e 230.º a 233.º](artigo-0234.md)
 
 ## Subsecção 5
 
-### Supervisão da solvência do grupo das empresas de seguros e de resseguros filiais de uma sociedade gestora de participações no sector dos seguros
+### Supervisão da solvência do grupo das empresas de seguros e de resseguros filiais de uma sociedade gestora de participações no sector dos seguros ou de uma companhia financeira mista
 
-[Artigo 235.º — Solvência do grupo de uma sociedade gestora de participações no sector dos seguros](artigo-0235.md)
+[Artigo 235.º — Solvência do grupo de uma sociedade gestora de participações no sector dos seguros ou de uma companhia financeira mista](artigo-0235.md)
 
 ## Subsecção 6
 
@@ -794,11 +824,11 @@
 
 [Artigo 240.º — Filiais de uma empresa de seguros ou de resseguros: cessação das derrogações concedidas às filiais](artigo-0240.md)
 
-[Artigo 241.º — Filiais de uma empresa de seguros ou de resseguros: medidas de execução](artigo-0241.md)
+[Artigo 241.º — Filiais de uma empresa de seguros ou de resseguros: atos delegados](artigo-0241.md)
 
 [Artigo 242.º — Revisão](artigo-0242.md)
 
-[Artigo 243.º — Filiais de uma sociedade gestora de participações no sector dos seguros](artigo-0243.md)
+[Artigo 243.º — Filiais de uma sociedade gestora de participações no sector dos seguros ou de uma companhia financeira mista](artigo-0243.md)
 
 ## Secção 2
 
@@ -824,7 +854,7 @@
 
 [Artigo 249.º — Cooperação e intercâmbio de informações entre autoridades de supervisão](artigo-0249.md)
 
-[Artigo 250.º — Consulta entre autoridades de supervisão](artigo-0250.md)
+[Artigo 250.º — Consulta entre as autoridades de supervisão](artigo-0250.md)
 
 [Artigo 251.º — Pedidos do supervisor do grupo a outras autoridades de supervisão](artigo-0251.md)
 
@@ -838,21 +868,23 @@
 
 [Artigo 256.º — Relatório sobre a solvência e a situação financeira do grupo](artigo-0256.md)
 
-[Artigo 257.º — Órgão de direcção, administração ou supervisão das sociedades gestoras de participações no sector dos seguros](artigo-0257.md)
+[Artigo 256.º-A — Estrutura do grupo](artigo-0256-a.md)
+
+[Artigo 257.º — Órgão de direcção, administração ou supervisão das sociedades gestoras de participações no sector dos seguros e das companhias financeiras mistas](artigo-0257.md)
 
 [Artigo 258.º — Medidas de aplicação](artigo-0258.md)
 
-[Artigo 259.º — Prestação de informações pelo CAESSPCR](artigo-0259.md)
+[Artigo 259.º — Prestação de informações pela EIOPA](artigo-0259.md)
 
 ## CAPÍTULO IV
 
 ### Países terceiros
 
-[Artigo 260.º — Empresas-mãe sedeadas fora da Comunidade: verificação da equivalência](artigo-0260.md)
+[Artigo 260.º — Empresas-mãe fora da União: verificação da equivalência](artigo-0260.md)
 
 [Artigo 261.º — Empresas-mãe sedeadas fora da Comunidade: equivalência](artigo-0261.md)
 
-[Artigo 262.º — Empresas-mãe sedeadas fora da Comunidade: falta de equivalência](artigo-0262.md)
+[Artigo 262.º — Empresas-mãe com sede estatutária num país terceiro: falta de equivalência](artigo-0262.md)
 
 [Artigo 263.º — Empresas-mãe sedeadas fora da Comunidade: níveis](artigo-0263.md)
 
@@ -960,9 +992,11 @@
 
 [Artigo 301.º — Procedimento de comité](artigo-0301.md)
 
-[Artigo 302.º — Comunicações apresentadas antes da entrada em vigor das disposições legais, regulamentares eadministrativasnecessárias para dar cumprimento ao disposto nos artigos 57.º a 63.º](artigo-0302.md)
+[Artigo 301.º-A — Exercício da delegação](artigo-0301-a.md)
 
-[Artigo 303.º — Alterações à Directiva 2003/41/CE](artigo-0303.md)
+[Artigo 301.º-B — Disposição sobre a aplicação diferida de normas técnicas de regulamentação](artigo-0301-b.md)
+
+[Artigo 302.º — Comunicações apresentadas antes da entrada em vigor das disposições legais, regulamentares eadministrativasnecessárias para dar cumprimento ao disposto nos artigos 57.º a 63.º](artigo-0302.md)
 
 [Artigo 304.º — Submódulo de risco relativo a acções baseadas na duração](artigo-0304.md)
 
@@ -990,6 +1024,20 @@
 
 [Artigo 308.º — Direitos adquiridos pelas empresas de resseguros existentes](artigo-0308.md)
 
+## Secção 3
+
+### Seguro e resseguro
+
+[Artigo 308.º-A — Introdução gradual](artigo-0308-a.md)
+
+[Artigo 308.º-B — Medidas transitórias](artigo-0308-b.md)
+
+[Artigo 308.º-C — Medidas transitórias relativas às taxas de juro sem risco](artigo-0308-c.md)
+
+[Artigo 308.º-D — Medidas transitórias relativas às provisões técnicas](artigo-0308-d.md)
+
+[Artigo 308.º-E — Plano de introdução gradual sobre as medidas transitórias relativas às taxas de juro sem risco e às provisões técnicas](artigo-0308-e.md)
+
 ## CAPÍTULO II
 
 ### Disposições finais
@@ -998,80 +1046,136 @@
 
 [Artigo 310.º — Revogação](artigo-0310.md)
 
+[Artigo 310.º-A — Pessoal e recursos da EIOPA](artigo-0310-a.md)
+
 [Artigo 311.º — Entrada em vigor](artigo-0311.md)
 
 [Artigo 312.º — Destinatários](artigo-0312.md)
 
+## ANEXO I
+
+### RAMOS DE SEGURO NÃO VIDA
+
+### A. Classificação dos riscos por ramos de seguros
+
+[1. Acidentes (incluindo os acidentes de trabalho e as doenças profissionais):](anexo-i/1-acidentes-incluindo-os-acidentes-de-trabalho-e-as-doencas.md)
+
+[2. Doença:](anexo-i/2-doenca.md)
+
+[3. Veículos terrestres (não ferroviários)](anexo-i/3-veiculos-terrestres-nao-ferroviarios.md)
+
+[4. Veículos ferroviários](anexo-i/4-veiculos-ferroviarios.md)
+
+[5. Aeronaves](anexo-i/5-aeronaves.md)
+
+[6. Embarcações marítimas, lacustres ou fluviais](anexo-i/6-embarcacoes-maritimas-lacustres-ou-fluviais.md)
+
+[7. Mercadorias transportadas (incluindo mercadorias, bagagens e quaisquer outros bens)](anexo-i/7-mercadorias-transportadas-incluindo-mercadorias-bagagens-e.md)
+
+[8. Incêndio e elementos da natureza](anexo-i/8-incendio-e-elementos-da-natureza.md)
+
+[9. Outros danos em coisas](anexo-i/9-outros-danos-em-coisas.md)
+
+[10. Responsabilidade civil de veículos terrestres motorizados](anexo-i/10-responsabilidade-civil-de-veiculos-terrestres-motorizados.md)
+
+[11. Responsabilidade civil de aeronaves](anexo-i/11-responsabilidade-civil-de-aeronaves.md)
+
+[12. Responsabilidade civil de embarcações marítimas, lacustres ou fluviais](anexo-i/12-responsabilidade-civil-de-embarcacoes-maritimas-lacustres.md)
+
+[13. Responsabilidade civil geral](anexo-i/13-responsabilidade-civil-geral.md)
+
+[14. Crédito:](anexo-i/14-credito.md)
+
+[15. Caução:](anexo-i/15-caucao.md)
+
+[16. Perdas pecuniárias diversas:](anexo-i/16-perdas-pecuniarias-diversas.md)
+
+[17. Protecção jurídica](anexo-i/17-proteccao-juridica.md)
+
+[18. Assistência](anexo-i/18-assistencia.md)
+
+[B. Denominação das autorizações concedidas simultaneamente para vários ramos](anexo-i/b-denominacao-das-autorizacoes-concedidas-simultaneamente-pa.md)
+
+## ANEXO II
+
+[RAMOS DE SEGUROS DE VIDA](anexo-ii/ramos-de-seguros-de-vida.md)
+
+## ANEXO III
+
+### FORMAS JURÍDICAS DAS EMPRESAS
+
+[A. Formas jurídicas das empresas de seguros não vida:](anexo-iii/a-formas-juridicas-das-empresas-de-seguros-nao-vida.md)
+
+[B. Formas jurídicas das empresas de seguros de vida:](anexo-iii/b-formas-juridicas-das-empresas-de-seguros-de-vida.md)
+
+[C. Formas das empresas de resseguros:](anexo-iii/c-formas-das-empresas-de-resseguros.md)
+
+## ANEXO IV
+
+### FÓRMULA-PADRÃO PARA O CÁLCULO DO REQUISITO DE CAPITAL DE SOLVÊNCIA (SCR)
+
+[1. Cálculo do requisito de capital de solvência de base](anexo-iv/1-calculo-do-requisito-de-capital-de-solvencia-de-base.md)
+
+[2. Cálculo do módulo de risco de subscrição do seguro não vida](anexo-iv/2-calculo-do-modulo-de-risco-de-subscricao-do-seguro-nao-vid.md)
+
+[3. Cálculo do módulo de risco de subscrição do seguro de vida](anexo-iv/3-calculo-do-modulo-de-risco-de-subscricao-do-seguro-de-vida.md)
+
+[4. Cálculo do módulo de risco de mercado](anexo-iv/4-calculo-do-modulo-de-risco-de-mercado.md)
+
+## ANEXO V
+
+[GRUPOS DE RAMOS DE SEGUROS NÃO VIDA PARA EFEITOS DO ARTIGO 159.º](anexo-v/grupos-de-ramos-de-seguros-nao-vida-para-efeitos-do-artigo-1.md)
+
+## ANEXO VI
+
+### PARTE A
+
+[Directivas revogadas e lista das suas sucessivas alterações](anexo-vi/directivas-revogadas-e-lista-das-suas-sucessivas-alteracoes.md)
+
+### PARTE B
+
+[Prazos de transposição para o direito nacional](anexo-vi/prazos-de-transposicao-para-o-direito-nacional.md)
+
+## ANEXO VII
+
+[TABELA DE CORRESPONDÊNCIA](anexo-vii/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc1-L_2009335PT.01000101-E0001) [JO C 224 de 30.8.2008, p. 11](http://publications.europa.eu/resource/oj/JOC_2008_224_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc2-L_2009335PT.01000101-E0002) Parecer do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial) e dcisão do Conselho de 10 de Novembro de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 222 de 14.8.1978, p. 11.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc3-L_2009335PT.01000101-E0003) [JO L 228 de 16.8.1973, p. 3](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc4-L_2009335PT.01000101-E0004) [JO L 151 de 7.6.1978, p. 25](http://publications.europa.eu/resource/oj/JOL_1978_151_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco (JO L 302 de 17.11.2009, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc5-L_2009335PT.01000101-E0005) [JO L 185 de 4.7.1987, p. 77](http://publications.europa.eu/resource/oj/JOL_1987_185_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc6-L_2009335PT.01000101-E0006) [JO L 172 de 4.7.1988, p. 1](http://publications.europa.eu/resource/oj/JOL_1988_172_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc7-L_2009335PT.01000101-E0007) [JO L 228 de 11.8.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_228_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc8-L_2009335PT.01000101-E0008) [JO L 330 de 5.12.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_330_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 309 de 25.11.2005, p. 15.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc9-L_2009335PT.01000101-E0009) [JO L 110 de 20.4.2001, p. 28](http://publications.europa.eu/resource/oj/JOL_2001_110_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc10-L_2009335PT.01000101-E0010) [JO L 345 de 19.12.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_345_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico (JO L 331 de 15.12.2010, p. 1).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc11-L_2009335PT.01000101-E0011) [JO L 323 de 9.12.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_323_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 126 de 12.5.1984, p. 20.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc12-L_2009335PT.01000101-E0012) [JO L 103 de 2.5.1972, p. 1](http://publications.europa.eu/resource/oj/JOL_1972_103_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc13-L_2009335PT.01000101-E0013) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 78 de 26.3.1977, p. 17.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc14-L_2009335PT.01000101-E0014) [JO L 8 de 11.1.1984, p. 17](http://publications.europa.eu/resource/oj/JOL_1984_008_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 331 de 15.12.2010, p. 12.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc15-L_2009335PT.01000101-E0015) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 331 de 15.12.2010, p. 48.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc16-L_2009335PT.01000101-E0016) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 331 de 15.12.2010, p. 84.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc17-L_2009335PT.01000101-E0017) [JO L 181 de 20.7.2000, p. 65](http://publications.europa.eu/resource/oj/JOL_2000_181_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0017)) Decisão 2004/9/CE da Comissão, de 5 de novembro de 2003, que institui o Comité Europeu dos Seguros e Pensões Complementares de Reforma (JO L 3 de 7.1.2004, p. 34).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc18-L_2009335PT.01000101-E0018) [JO L 35 de 11.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_035_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0020)) JO L 294 de 10.11.2001, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc19-L_2009335PT.01000101-E0019) [JO L 25 de 29.1.2009, p. 28](http://publications.europa.eu/resource/oj/JOL_2009_025_R_TOC).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc20-L_2009335PT.01000101-E0020) [JO L 157 de 9.6.2006, p. 87](http://publications.europa.eu/resource/oj/JOL_2006_157_R_TOC).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc21-L_2009335PT.01000101-E0021) [JO L 177 de 4.7.2008, p. 6](http://publications.europa.eu/resource/oj/JOL_2008_177_R_TOC).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc22-L_2009335PT.01000101-E0022) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc23-L_2009335PT.01000101-E0023) [JO 56 de 4.4.1964, p. 878](http://publications.europa.eu/resource/oj/JOP_1964_056_R_TOC).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc24-L_2009335PT.01000101-E0024) [JO L 228 de 16.8.1973, p. 20](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc25-L_2009335PT.01000101-E0025) [JO L 189 de 13.7.1976, p. 13](http://publications.europa.eu/resource/oj/JOL_1976_189_R_TOC).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc26-L_2009335PT.01000101-E0026) [JO L 339 de 27.12.1984, p. 21](http://publications.europa.eu/resource/oj/JOL_1984_339_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc27-L_2009335PT.01000101-E0027) [JO L 235 de 23.9.2003, p. 10](http://publications.europa.eu/resource/oj/JOL_2003_235_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc28-L_2009335PT.01000101-E0028) [JO L 9 de 15.1.2003, p. 3](http://publications.europa.eu/resource/oj/JOL_2003_009_R_TOC).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc29-L_2009335PT.01000101-E0029) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc30-L_2009335PT.01000101-E0030) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc31-L_2009335PT.01000101-E0031) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc32-L_2009335PT.01000101-E0032) [JO L 375 de 31.12.1985, p. 3](http://publications.europa.eu/resource/oj/JOL_1985_375_R_TOC).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc33-L_2009335PT.01000101-E0033) [JO L 309 de 25.11.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC).
-
-> [(^34^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc34-L_2009335PT.01000101-E0034) [JO L 126 de 12.5.1984, p. 20](http://publications.europa.eu/resource/oj/JOL_1984_126_R_TOC).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc35-L_2009335PT.01000101-E0035) [JO L 3 de 7.1.2004, p. 34](http://publications.europa.eu/resource/oj/JOL_2004_003_R_TOC).
-
-> [(^36^)](http://publications.europa.eu/resource/cellar/b11ac130-fd92-46f8-a63a-940b0663bd79.0018.03/DOC_1#ntc36-L_2009335PT.01000101-E0036) [JO L 78 de 26.3.1977, p. 17](http://publications.europa.eu/resource/oj/JOL_1977_078_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#src.E0021)) Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de julho de 2003, relativo ao estatuto da Sociedade Cooperativa Europeia (SCE) (JO L 207 de 18.8.2003, p. 1).
