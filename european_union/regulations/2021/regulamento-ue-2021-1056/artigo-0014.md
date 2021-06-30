@@ -1,0 +1,3 @@
+###### Artigo 14.º — Reexame
+
+Até 30 de junho de 2025, a Comissão deve rever a execução do FTJ no que respeita ao objetivo específico estabelecido no artigo 2.º, tendo em conta eventuais alterações do Regulamento (UE) 2020/852 e os objetivos climáticos da União estabelecidos num regulamento do Parlamento Europeu e do Conselho que crie o regime para alcançar a neutralidade climática e que altere os Regulamentos (CE) n.º 401/2009 e (UE) 2018/1999 («Lei Europeia em matéria de Clima») e a evolução da execução do plano de ação sobre o investimento europeu sustentável. Nessa base, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório, que poderá ser acompanhado de uma proposta legislativa.
