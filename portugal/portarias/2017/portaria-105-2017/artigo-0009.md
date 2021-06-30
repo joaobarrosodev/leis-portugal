@@ -20,7 +20,7 @@ i) Até 100 mil euros, nas Intervenções GAL;
 
 ii) Superior a 100 mil e até 235 mil euros, nas Intervenções CIM/AM;
 
-b) O período de investimento deve ter uma duração máxima de 18 meses, contado a partir da data da primeira despesa ou da criação do primeiro posto de trabalho, podendo o mesmo ser prorrogado por um período adicional de 6 meses, em casos devidamente justificados;
+b) O período de investimento deve ter uma duração máxima de 18 meses, contado a partir da data da primeira despesa ou da criação do primeiro posto de trabalho, podendo o mesmo ser prorrogado por um período adicional de 6 meses, em casos devidamente justificados, ou por prazo superior quando se trate de força maior, nomeadamente, de facto natural ou situação imprevisível ou inevitável cujos efeitos se produzem independentemente da vontade ou circunstâncias próprias do beneficiário, desde que inequivocamente suportado por evidência documental e respeitadas as orientações de encerramento dos Portugal 2020 em matéria de prazos de execução dos projetos.
 
 c) Demonstrar que se encontram asseguradas as fontes de financiamento;
 
@@ -37,5 +37,7 @@ b) Manter os postos de trabalho;
 c) Nos casos devidamente justificados, os avisos de abertura de candidatura, observando o limite máximo, podem fixar um limite diferente do identificado nas subalíneas i) e ii) da alínea a) do n.º 2 do presente artigo.
 
 5 - No âmbito das operações incluídas no número anterior são admitidas intervenções das AG, das CIM/AM ou GAL.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 129/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/129-2021-165797127), em vigor a partir de 2021-06-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 266/2020 - Diário da República n.º 225/2020, Série I de 2020-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/266-2020-148853504), em vigor a partir de 2020-11-19
