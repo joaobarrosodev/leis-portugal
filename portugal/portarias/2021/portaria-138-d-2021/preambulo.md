@@ -1,0 +1,11 @@
+Portaria n.º 138-D/2021
+
+de 30 de junho
+
+Sumário: Regulamenta o novo regime de descontos a aplicar em vários lanços e sublanços de autoestradas.
+
+A Lei n.º 75-B/2020, de 31 de dezembro de 2020, que aprova o Orçamento do Estado para 2021 (adiante LOE), determina, no artigo 425.º, a alteração ao artigo 5.º do Decreto-Lei n.º 67-A/2010, de 14 de junho, que procedeu à identificação dos lanços e sublanços das autoestradas que integram o objeto das concessões da Costa da Prata, Grande Porto e Norte Litoral, sujeitos a isenções e descontos na cobrança de taxas de portagem. Por sua vez, o artigo 426.º da LOE determina a alteração ao artigo 4.º do Decreto-Lei n.º 111/2011, de 28 de novembro, que procedeu à identificação das isenções e descontos na cobrança de taxas de portagem por referência nos lanços e sublanços das autoestradas que integram o objeto das Concessões do Algarve, da Infraestruturas de Portugal, S. A., da Beira Interior, do Interior Norte e da Beira Litoral/Beira Alta, ambas com efeitos a 1 de julho de 2021.
+
+A presente portaria procede à regulamentação do novo regime de desconto aprovado pelos artigos 425.º e 426.º da LOE, a aplicar: i) aos lanços e sublanços identificados no anexo i do Decreto-Lei n.º 67-A/2010, de 14 de junho; ii) aos lanços e sublanços identificados no Decreto-Lei n.º 111/2011, de 28 de novembro. Por outro lado, regulamenta ainda o regime de descontos a aplicar ao lanço da autoestrada A 4 Túnel do Marão e aos lanços e sublanços que integram o objeto da subconcessão da autoestrada transmontana e da subconcessão do Pinhal Interior, anteriormente abrangidos pela Portaria n.º 309-B/2020, de 31 de dezembro. Procede-se, ainda, à definição do regime de modulação do valor das taxas de portagem aplicável aos veículos das classes 2, 3 e 4 afetos ao transporte rodoviário de mercadorias e de passageiros por conta de outrem ou público, por forma a manter os benefícios atualmente em vigor.
+
+Assim, nos termos e em cumprimento do disposto nos artigos 425.º e 426.º da Lei n.º 75-B/2020, de 31 de dezembro de 2020, que aprova o Orçamento do Estado para 2021, e da Resolução do Conselho de Ministros n.º 80/2021, de 28 de junho, manda o Governo, pelo Ministro de Estado e das Finanças, pelo Ministro das Infraestruturas e da Habitação e pela Ministra da Coesão Territorial, o seguinte:
