@@ -4,7 +4,7 @@ A Diretiva 97/68/CE é alterada do seguinte modo:
 
 1) Ao artigo 9.º, n.º 4-A, da Diretiva 97/68/CE são aditados os seguintes parágrafos:
 
-«Em derrogação ao disposto no primeiro parágrafo, os Estados-Membros podem autorizar, a pedido de um OEM, a colocação no mercado de motores que cumpram os valores-limite de emissão da fase III-A, desde que esses motores se destinem a ser instalados em máquinas móveis não rodoviárias para utilização em atmosferas potencialmente explosivas, como definido no artigo 2.º, ponto 5, da Diretiva 2014/34/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/39c42f61-d6be-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0009)).
+«Em derrogação ao disposto no primeiro parágrafo, os Estados-Membros podem autorizar, a pedido de um OEM, a colocação no mercado de motores que cumpram os valores-limite de emissão da fase III-A, desde que esses motores se destinem a ser instalados em máquinas móveis não rodoviárias para utilização em atmosferas potencialmente explosivas, como definido no artigo 2.º, ponto 5, da Diretiva 2014/34/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0009)).
 
 Os fabricantes facultam à entidade homologadora as devidas provas de que os motores são exclusivamente instalados em máquinas móveis não rodoviárias certificadas como satisfazendo esses requisitos. Em todos esses motores é aposta, a seguir à marcação regulamentar do motor prevista no ponto 3 do anexo I, uma etiqueta com o texto «Motor a utilizar unicamente em máquinas fabricadas por», seguido do nome do OEM e da referência única associada à derrogação.
 

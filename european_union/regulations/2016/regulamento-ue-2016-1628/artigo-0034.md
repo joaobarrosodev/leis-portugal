@@ -10,7 +10,7 @@ Para efeitos do presente número, serviços de bombeiros, serviços de proteçã
 
 4. Não obstante o artigo 5.º, n.º 3, os Estados-Membros autorizam a colocação temporária no mercado, para efeitos de ensaios de campo, de motores que não tenham obtido a homologação UE em conformidade com o presente regulamento.
 
-5. Não obstante o artigo 18.º, n.º 2, e o artigo 22.º, n.º 3, os Estados-Membros concedem a homologação UE a motores que cumpram os valores-limite das emissões de gases e partículas poluentes para motores para fins especiais estabelecidos no anexo VI e autorizam a sua colocação no mercado, na condição de esses motores se destinarem a ser instalados em máquinas móveis não rodoviárias para utilização em atmosferas potencialmente explosivas, como definido no artigo 2.º, n.º 5, da Diretiva 2014/34/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/39c42f61-d6be-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0007)).
+5. Não obstante o artigo 18.º, n.º 2, e o artigo 22.º, n.º 3, os Estados-Membros concedem a homologação UE a motores que cumpram os valores-limite das emissões de gases e partículas poluentes para motores para fins especiais estabelecidos no anexo VI e autorizam a sua colocação no mercado, na condição de esses motores se destinarem a ser instalados em máquinas móveis não rodoviárias para utilização em atmosferas potencialmente explosivas, como definido no artigo 2.º, n.º 5, da Diretiva 2014/34/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
 6. Não obstante o artigo 18.º, n.º 2, e o artigo 22.º, n.º 3, os Estados-Membros podem, mediante pedido, conceder a homologação UE e autorizar a colocação no mercado de motores que cumpram os valores-limite das emissões de gases e partículas poluentes para motores para fins especiais estabelecidos no anexo VI e autorizar a sua colocação no mercado, na condição de esses motores se destinarem a ser instalados em máquinas móveis não rodoviárias exclusivamente utilizadas no lançamento e recuperação de embarcações salva-vidas operadas pelos serviços de emergência nacionais.
 
@@ -18,7 +18,9 @@ Para efeitos do presente número, serviços de bombeiros, serviços de proteçã
 
 No que diz respeito aos motores das categorias RLL ou RLR que tenham sido colocados no mercado da União depois de 31 de dezembro de 2011, os Estados-Membros podem autorizar a colocação no mercado de motores de substituição que cumpram os limites de emissão que os motores a substituir tiveram de cumprir quando foram inicialmente colocados no mercado da União.
 
-8. No que diz respeito aos motores das categorias RLL ou RLR, os Estados-Membros podem autorizar a colocação no mercado de motores que cumpram os limites de emissão mais recentes aplicáveis definidos na legislação relevante aplicável em 5 de outubro de 2016, desde que:
+8.
+
+No que diz respeito aos motores das categorias RLL ou RLR, os Estados-Membros podem autorizar a colocação no mercado de motores que cumpram os limites de emissão mais recentes aplicáveis definidos na legislação relevante aplicável em 5 de outubro de 2016, desde que:
 
 a) Esses motores façam parte de um projeto que estejam em fase avançada de desenvolvimento em 6 de outubro de 2016, na aceção da Diretiva 2008/57/CE; e
 
@@ -26,7 +28,9 @@ b) A utilização de motores que cumpram os limites de emissão aplicáveis defi
 
 Até 17 de setembro de 2017, os Estados-Membros transmitem à Comissão uma lista de todos esses projetos.
 
-9. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 55.º, a fim de completar o presente regulamento com as especificações técnicas pormenorizadas e as condições para:
+9.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 55.º, a fim de completar o presente regulamento com as especificações técnicas pormenorizadas e as condições para:
 
 a) A entrega por um fabricante a um OEM de um motor separadamente do seu sistema de pós-tratamento dos gases de escape por um fabricante, conforme referido no n.º 3;
 
