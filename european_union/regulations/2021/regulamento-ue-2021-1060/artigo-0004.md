@@ -1,0 +1,3 @@
+###### Artigo 4.º — Tratamento e proteção de dados pessoais
+
+Os Estados-Membros e a Comissão só são autorizados a proceder ao tratamento de dados pessoais quando tal seja necessário para o cumprimento das suas obrigações respetivas previstas no presente regulamento, nomeadamente para fins de acompanhamento, elaboração de relatórios, comunicação, publicação, avaliação, gestão financeira, verificações e auditorias e, se for caso disso, para determinar a elegibilidade dos participantes. Os dados pessoais são tratados nos termos do Regulamento (UE) 2016/679 ou do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0008)), consoante o que for aplicável.

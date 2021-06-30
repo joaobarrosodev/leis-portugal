@@ -1,0 +1,5 @@
+###### Artigo 78.º — Estratégia de auditoria
+
+1. Após consulta da autoridade de gestão, a autoridade de auditoria elabora uma estratégia de auditoria assente numa avaliação dos riscos, que tenha em conta a descrição do sistema de gestão e de controlo prevista no artigo 69.º, n.º 11, e abranja as auditorias aos sistemas e as auditorias às operações. A estratégia de auditoria inclui auditorias aos sistemas das autoridades de gestão e autoridades encarregadas da função contabilística que tenham sido recentemente designadas. Tais auditorias são efetuadas no prazo de 21 meses a contar da decisão que aprova o programa ou a alteração do programa que designa tais autoridades. A estratégia de auditoria é elaborada em conformidade com o modelo constante do anexo XXII e atualizada anualmente após o primeiro relatório anual de controlo e o primeiro parecer de auditoria apresentados à Comissão. A estratégia pode abranger um ou vários programas.
+
+2. A estratégia de auditoria é apresentada à Comissão, mediante pedido.

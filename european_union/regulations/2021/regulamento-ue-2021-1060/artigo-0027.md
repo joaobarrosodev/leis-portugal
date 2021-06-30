@@ -1,0 +1,7 @@
+###### Artigo 27.º — Transferência de recursos do FEDER e do FSE+ para o FTJ
+
+1. Os Estados-Membros podem solicitar, numa base voluntária, que o montante dos recursos disponíveis para o FTJ no âmbito do objetivo de Investimento no Emprego e no Crescimento, nos termos do artigo 3.º do Regulamento FTJ, seja complementado com recursos provenientes do FEDER ou do FSE+ da categoria de região em que o território em causa está situado. O total dos recursos do FEDER e do FSE+ transferidos para o FTJ não pode exceder três vezes o montante da dotação do FTJ referida no artigo 110.º, n.º 1, alínea g). Os recursos transferidos do FEDER ou do FSE+ não podem exceder 15 % da respetiva dotação do FEDER e do FSE+ para o Estado-Membro em causa. Os Estados-Membros indicam nesses pedidos o montante total transferido em cada ano, por categoria de região.
+
+2. As transferências de recursos do FEDER e do FSE+ para a prioridade ou prioridades apoiadas pelo FTJ devem refletir os tipos de intervenção em conformidade com as informações estabelecidas no programa nos termos do artigo 22.º, n.º 3, alínea d), subalínea ix). Estas transferências são consideradas definitivas.
+
+3. Os recursos do FTJ, incluindo os recursos transferidos do FEDER e do FSE+, são executados em conformidade com as regras estabelecidas no presente regulamento e no Regulamento FTJ. As regras estabelecidas no Regulamento FEDER e FC e no Regulamento FSE+ não se aplicam aos recursos do FEDER e do FSE+ transferidos nos termos do n.º 1.
