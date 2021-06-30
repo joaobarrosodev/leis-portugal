@@ -1,0 +1,3 @@
+###### Artigo 17.º
+
+[**►M2**](http://publications.europa.eu/resource/celex/32019L2177) Até 26 de junho de 2017, as ESA emitem orientações, dirigidas às autoridades competentes e às instituições de crédito e instituições financeiras, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, sobre os fatores de risco a ter em consideração e as medidas a adotar nas situações em que são aplicáveis medidas de diligência simplificada quanto à clientela. A partir de 1 de janeiro de 2020, a EBA deve, se apropriado, emitir essas orientações.**◄** Deve ter-se especificamente em conta a natureza e a dimensão da atividade, e, sempre que adequado e proporcionado, devem ser previstas medidas específicas.

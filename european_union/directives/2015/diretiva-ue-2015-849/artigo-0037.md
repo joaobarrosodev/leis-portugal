@@ -1,0 +1,3 @@
+###### Artigo 37.º
+
+A divulgação de informações de boa-fé, por uma entidade obrigada, ou por um funcionário ou administrador da mesma, nos termos dos artigos 33.º e 34.º, não constitui violação de quaisquer restrições à divulgação de informações, impostas por contrato ou por qualquer disposição legislativa, regulamentar ou administrativa, nem implica qualquer tipo de responsabilidade para a entidade obrigada em causa, nem para os administradores ou funcionários da mesma, mesmo em circunstâncias em que não tivessem um conhecimento preciso da atividade criminosa subjacente e independentemente de a atividade ilegal de que suspeitavam ter realmente ocorrido.

@@ -1,0 +1,3 @@
+###### Artigo 49.º
+
+Os Estados-Membros asseguram que os decisores políticos, as UIF, as autoridades de supervisão e as demais autoridades com responsabilidades ABC/CFT, bem como as autoridades fiscais e as autoridades competentes para a aplicação da lei quando atuam no âmbito da presente diretiva, dispõem de mecanismos eficazes que lhes permitam cooperar e coordenar-se a nível nacional no desenvolvimento e na execução de políticas e atividades de combate ao branqueamento de capitais e o financiamento do terrorismo, designadamente tendo em vista o cumprimento das obrigações que lhes incumbem nos termos do artigo 7.º.
