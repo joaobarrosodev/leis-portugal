@@ -14,6 +14,8 @@ Infante D. Henrique;
 
 Liberdade;
 
+Camões;
+
 Mérito;
 
 Instrução Pública;
@@ -35,3 +37,5 @@ b) Os agraciados com os graus de Oficial, Comendador, Grande-Oficial e Grã-Cruz
 6 - Nos uniformes em que é permitido o uso de fitas são elas aplicadas, sem fivelas, numa ou mais placas metálicas colocadas horizontalmente, sem intervalo, sobrepondo-se às fitas as rosetas definidas na alínea b) do n.º 4 para o respectivo grau.
 
 7 - As miniaturas das senhoras podem suspender de um pequeno laço das cores da Ordem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 55/2021 - Diário da República n.º 124/2021, Série I de 2021-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2021-165950845), em vigor a partir de 2021-06-30

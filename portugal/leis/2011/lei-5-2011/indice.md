@@ -80,6 +80,16 @@
 
 [Artigo 30.º — Distintivo e insígnias](artigo-0030.md)
 
+#### Secção III — Ordem de Camões
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 55/2021 - Diário da República n.º 124/2021, Série I de 2021-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2021-165950845), em vigor a partir de 2021-06-30
+
+[Artigo 30.º-A — Finalidade específica](artigo-0030-a.md)
+
+[Artigo 30.º-B — Graus](artigo-0030-b.md)
+
+[Artigo 30.º-C — Distintivo e insígnias](artigo-0030-c.md)
+
 ### Capítulo IV — Ordens de Mérito Civil
 
 #### Secção I — Ordem do Mérito
@@ -185,5 +195,7 @@
 [Artigo 70.º — Revogações](artigo-0070.md)
 
 [Artigo 71.º — Entrada em vigor](artigo-0071.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Esboços das insígnias das Ordens Honoríficas Portuguesas](anexo/anexo.md)

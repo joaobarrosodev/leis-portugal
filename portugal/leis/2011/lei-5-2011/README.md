@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-03-02 | Lei n.º 5/2011 |
+| 2021-06-30 | Decreto-Lei n.º 55/2021 |
