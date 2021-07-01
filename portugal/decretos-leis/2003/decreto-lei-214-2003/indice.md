@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Destino das coimas](artigo-0010.md)
 
+[Artigo 10.º-A — Reconhecimento mútuo](artigo-0010-a.md)
+
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
 [Artigo 12.º — Norma transitória](artigo-0012.md)
