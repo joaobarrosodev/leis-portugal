@@ -12,7 +12,7 @@
 
 6 - A não apresentação da declaração prevista no número anterior determina, quando aplicável, a obrigatoriedade de liquidação dos valores de prestação financeira em causa.
 
-7 - Sem prejuízo do disposto no n.º 10, os produtores e distribuidores discriminam ao longo da cadeia, nas transações entre operadores económicos, num item específico a consagrar na respetiva fatura, o valor correspondente à prestação financeira fixada a favor da entidade gestora.
+7 - Sem prejuízo do disposto nos n.os 9 e 10, os produtores e distribuidores discriminam ao longo da cadeia, nas transações entre operadores económicos, num item específico a consagrar na respetiva fatura, o valor correspondente à prestação financeira fixada a favor da entidade gestora
 
 8 - No caso específico do fluxo de pneus e pneus usados, a obrigação prevista no número anterior aplica-se também nas transações com o consumidor final.
 
@@ -21,5 +21,7 @@
 10 - No caso específico do fluxo de pilhas portáteis, os produtores e distribuidores não podem discriminar na fatura, ao longo da cadeia até ao consumidor final, o valor correspondente à prestação financeira fixada a favor da entidade gestora.
 
 11 - Os produtores de óleos podem ser dispensados do pagamento da prestação financeira, através de despacho dos membros do Governo responsáveis pelas áreas da economia e do ambiente, quando esses óleos sejam totalmente consumidos nos processos a que se destinam.
+
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

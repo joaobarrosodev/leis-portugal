@@ -230,7 +230,7 @@
 
 [Artigo 90.º — Contraordenações ambientais](artigo-0090.md)
 
-[Artigo 91.º — Outras contraordenações](artigo-0091.md)
+[Artigo 91.º — Contraordenações económicas](artigo-0091.md)
 
 [Artigo 92.º — Instrução e decisão dos processos](artigo-0092.md)
 

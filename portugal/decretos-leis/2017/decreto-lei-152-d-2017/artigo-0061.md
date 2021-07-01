@@ -24,4 +24,6 @@ g) A receção de REEE provenientes de utilizadores particulares por operadores 
 
 5 - Para além do previsto no n.º 3 do artigo 58.º, as entidades gestoras devem igualmente aplicar critérios de diferenciação aos demais operadores de tratamento, de acordo com a qualidade e integridade dos REEE, prevendo em particular os casos em que os equipamentos não contenham os componentes essenciais ou contenham outros resíduos que não sejam REEE.
 
+> Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

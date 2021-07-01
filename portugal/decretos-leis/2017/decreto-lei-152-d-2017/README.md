@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-06-22 | Lei n.º 41/2019 |
 | 2020-10-15 | Decreto-Lei n.º 86/2020 |
 | 2020-12-15 | Decreto-Lei n.º 102-D/2020 |
+| 2021-07-01 | Declaração de Retificação n.º 3/2021 |

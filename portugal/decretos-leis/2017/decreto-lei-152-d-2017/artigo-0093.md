@@ -1,3 +1,5 @@
 ###### Artigo 93.º — Apreensão cautelar
 
-A entidade competente pode, sempre que necessário, determinar a apreensão provisória de bens e documentos, ao abrigo do artigo 42.º da Lei Quadro das Contraordenações Ambientais, ou a apreensão de objetos nos termos previstos no artigo 48.º-A do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
+As entidades competentes podem determinar a apreensão provisória de bens e documentos, ao abrigo do artigo 42.º da Lei-Quadro das Contraordenações Ambientais, ou a apreensão de objetos, nos termos previstos no RJCE.
+
+> Alterado pelo/a Artigo 168.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
