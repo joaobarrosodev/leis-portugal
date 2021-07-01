@@ -10,4 +10,6 @@ c) Às informações concretas e aos documentos de referência relativos às alt
 
 d) Às informações relativas à saúde humana ou a doenças humanas, desde que não façam referência, ainda que indirecta, a um medicamento.
 
-2 - O presente capítulo não se aplica às medidas ou práticas comerciais em matéria de margens, preços e descontos.
+2 - O presente capítulo não se aplica às medidas ou práticas comerciais em matéria de margens, preços e descontos, sem prejuízo do disposto no n.º 6 do artigo 153.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2021 - Diário da República n.º 97/2021, Série I de 2021-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2021-163631333), em vigor a partir de 2021-07-01
