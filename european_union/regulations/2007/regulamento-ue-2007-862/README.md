@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-08-20 | leis-portugal (ato por identificar) |
 | 2020-07-12 | REGULAMENTO (UE) 2020/851 |
 | 2021-03-01 | leis-portugal (ato por identificar) |
+| 2021-07-01 | leis-portugal (ato por identificar) |

@@ -8,4 +8,4 @@ a) O desenvolvimento de novas metodologias para fins estatísticos nos termos do
 
 b) O desenvolvimento ou aplicação das novas recolhas de dados e desagregações no âmbito do presente regulamento, incluindo a atualização das fontes de dados e dos sistemas informáticos, por um período máximo de cinco anos.
 
-2. As contribuições financeiras da União, a que se refere o n.º 1 do presente artigo, são concedidas nos termos do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0010)).
+2. As contribuições financeiras da União, a que se refere o n.º 1 do presente artigo, são concedidas nos termos do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0010)).

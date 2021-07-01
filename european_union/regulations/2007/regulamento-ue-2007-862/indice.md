@@ -36,24 +36,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 16 de 23.1.2004, p. 44.
+> ([^1^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 16 de 23.1.2004, p. 44.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 337 de 20.12.2011, p. 9.
+> ([^2^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 337 de 20.12.2011, p. 9.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 180 de 29.6.2013, p. 31.
+> ([^3^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 180 de 29.6.2013, p. 31.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 212 de 7.8.2001, p. 12.
+> ([^4^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 212 de 7.8.2001, p. 12.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 77 de 23.3.2016, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 77 de 23.3.2016, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2013/32/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa a procedimentos comuns de concessão e retirada do estatuto de proteção internacional (JO L 180 de 29.6.2013, p. 60).
+> ([^6^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 2013/32/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa a procedimentos comuns de concessão e retirada do estatuto de proteção internacional (JO L 180 de 29.6.2013, p. 60).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2013/33/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que estabelece normas em matéria de acolhimento dos requerentes de proteção internacional (JO L 180 de 29.6.2013, p. 96).
+> ([^7^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2013/33/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que estabelece normas em matéria de acolhimento dos requerentes de proteção internacional (JO L 180 de 29.6.2013, p. 96).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 222 de 5.9.2003, p. 3.
+> ([^8^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 222 de 5.9.2003, p. 3.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
+> ([^9^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e0d45388-8120-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^11^](http://publications.europa.eu/resource/cellar/e39cc558-d8e3-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
