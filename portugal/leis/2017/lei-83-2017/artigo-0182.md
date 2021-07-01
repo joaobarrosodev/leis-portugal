@@ -26,6 +26,8 @@ iii) Dos capítulos VIII e IX do Decreto-Lei n.º 31/2011, de 4 de março;
 
 iv) Do regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro;
 
-e) No caso dos procedimentos contraordenacionais em que a competência instrutória cabe a outras autoridades setoriais, as disposições constantes do regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro.
+e) No caso dos procedimentos contraordenacionais em que a competência instrutória cabe a outras autoridades setoriais, as disposições constantes do Regime Jurídico das Contraordenações Económicas.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

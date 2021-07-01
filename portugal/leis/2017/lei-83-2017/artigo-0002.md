@@ -16,7 +16,7 @@ iv) Promoção imobiliária;
 
 c) «Auditores», os revisores oficiais de contas, as sociedades de revisores oficiais de contas, os auditores de Estados-Membros da União Europeia e os auditores de países terceiros registados na CMVM;
 
-d) «Autoridades Europeias de Supervisão», a Autoridade Bancária Europeia, criada pelo Regulamento (UE) 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, a Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criada pelo Regulamento (UE) 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, e a Autoridade Europeia dos Valores Mobiliários e dos Mercados, criada pelo Regulamento (UE) 1095/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
+d) 'Autoridade Bancária Europeia', Autoridade Europeia de Supervisão criada pelo Regulamento (UE) 1093/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010;
 
 e) «Autoridades policiais», os órgãos de polícia criminal competentes para a investigação dos crimes de branqueamento e de financiamento do terrorismo, nos termos da lei, bem como para a investigação dos respetivos crimes subjacentes;
 
@@ -211,5 +211,7 @@ g) Gerir essa entidade como se ambas constituíssem uma única entidade.
 a) Adicionados aos direitos de voto, de designação e de destituição da empresa-mãe os direitos de qualquer outra sua filial e os das filiais desta, bem como os de qualquer pessoa que atue em nome próprio, mas por conta da empresa-mãe ou de qualquer outra filial;
 
 b) Deduzidos à totalidade dos direitos de voto dos titulares de capital da filial os direitos de voto relativos às ações ou quotas próprias detidas por esta entidade, por uma filial desta ou por uma pessoa que atue em nome próprio, mas por conta destas entidades.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

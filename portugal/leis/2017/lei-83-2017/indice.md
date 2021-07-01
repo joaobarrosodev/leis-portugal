@@ -412,9 +412,11 @@
 
 [Artigo 140.º — Recusa e restrições na prestação de informação](artigo-0140.md)
 
-##### Subsecção III — Cooperação com as Autoridades Europeias de Supervisão e com o Banco Central Europeu
+##### Subsecção III — Cooperação com o Banco Central Europeu e com a Autoridade Bancária Europeia
 
-[Artigo 141.º — Cooperação com as Autoridades Europeias de Supervisão](artigo-0141.md)
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
+
+[Artigo 141.º — Cooperação com a Autoridade Bancária Europeia](artigo-0141.md)
 
 [Artigo 142.º — Cooperação com o Banco Central Europeu](artigo-0142.md)
 
