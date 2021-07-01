@@ -190,9 +190,7 @@ Os brinquedos devem respeitar as medidas aplicáveis aprovadas ao abrigo do cap�
 
 APÊNDICE A
 
-Lista das substâncias classificadas como CMR e das suas formas de utilização autorizadas
-
-em conformidade com os n.os 4, 5 e 6 da parte III
+Lista das substâncias classificadas como CMR e das suas formas de utilização autorizadas em conformidade com os n.os 4, 5 e 6 da parte III
 
 (ver documento original)
 
@@ -278,13 +276,7 @@ A partir de 1 de Junho de 2015, o disposto no n.º 3 do artigo 46.º da Directiv
 
 APÊNDICE C
 
-Valores limite específicos para os produtos químicos utilizados em brinquedos que se destinam a
-
-serem usados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem
-
-colocados na boca, definidos nos termos do n.º 2 do artigo 46.º da Diretiva n.º 2009/48/CE, do
-
-Parlamento Europeu e do Conselho, de 18 de junho.
+Valores-limite específicos para os produtos químicos utilizados em brinquedos que se destinam a serem usados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem colocados na boca, definidos nos termos do n.º 2 do artigo 46.º da Diretiva 2009/48/CE, do Parlamento Europeu e do Conselho, de 18 de junho.
 
 (ver documento original)
 
@@ -293,6 +285,8 @@ Parlamento Europeu e do Conselho, de 18 de junho.
 > Nota: [Artigo 3.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) O anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, passa a ter a redação constante do anexo ao decreto-lei n.º 104/2015.
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos II ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2021-165036158), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
 
