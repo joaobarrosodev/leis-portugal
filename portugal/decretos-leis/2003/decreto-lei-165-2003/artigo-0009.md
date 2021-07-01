@@ -22,4 +22,6 @@ b) Aos navios relativamente aos quais da verificação da informação fornecida
 
 9 - A autoridade portuária deve estabelecer procedimentos de controlo das embarcações de pesca e embarcações de recreio com lotação máxima autorizada para 12 passageiros, destinados a assegurar o cumprimento das disposições aplicáveis do presente diploma.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a [Decreto-Lei n.º 197/2004 - Diário da República n.º 193/2004, Série I-A de 2004-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2004-480913), em vigor a partir de 2004-08-22

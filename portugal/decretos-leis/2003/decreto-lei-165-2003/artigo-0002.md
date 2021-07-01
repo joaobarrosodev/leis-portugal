@@ -23,3 +23,5 @@ i) «Autoridade marítima» os órgãos locais da Direcção-Geral da Autoridade
 j) «Autoridade portuária» as administrações portuárias, as delegações portuárias do Instituto Portuário e dos Transportes Marítimos (IPTM), a administração dos portos da Região Autónoma da Madeira e as juntas autónomas dos portos de Ponta Delgada, de Angra do Heroísmo e da Horta, na Região Autónoma dos Açores;
 
 l) «Companhia» o proprietário, o afretador em casco nu ou qualquer outra organização ou pessoa que tenha assumido a responsabilidade pela exploração de um navio, de uma embarcação de pesca ou de recreio.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01

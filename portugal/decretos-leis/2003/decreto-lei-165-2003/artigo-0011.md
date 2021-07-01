@@ -13,3 +13,5 @@
 6 - A autoridade portuária deve informar o IPTM das reclamações referidas no número anterior, para conhecimento da Comissão Europeia.
 
 7 - Compete ao IPTM prestar à Comissão Europeia a colaboração requerida para o cumprimento da Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0059" title="Link para Directiva da Comunidade Europeia">2000/59/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Novembro, relativa às instalações dos meios portuários de recepção de resíduos gerados em navios e de resíduos da carga.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01

@@ -12,6 +12,8 @@
 
 6 - Do valor das taxas referidas nos números anteriores, 10 % reverte para o Fundo Azul, criado pelo Decreto-Lei n.º 16/2016, de 9 de março.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2017 - Diário da República n.º 137/2017, Série I de 2017-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2017-107703392), em vigor a partir de 2017-07-19
 
 > Alterado pelo/a [Decreto-Lei n.º 197/2004 - Diário da República n.º 193/2004, Série I-A de 2004-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2004-480913), em vigor a partir de 2004-08-22

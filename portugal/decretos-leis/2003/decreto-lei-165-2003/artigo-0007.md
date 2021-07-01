@@ -10,4 +10,6 @@
 
 5 - No que diz respeito aos esgotos sanitários referidos na alínea c) do artigo 2.º, a execução do presente diploma fica suspensa até 24 de Setembro de 2004, sendo contudo respeitada a distinção feita no anexo IV da Convenção Marpol 73/78 entre navios novos e navios existentes.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a [Decreto-Lei n.º 197/2004 - Diário da República n.º 193/2004, Série I-A de 2004-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2004-480913), em vigor a partir de 2004-08-22

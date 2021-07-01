@@ -11,3 +11,5 @@ c) O mais tardar à partida do porto precedente, se a viagem for inferior a vint
 2 - A informação a que se refere o número anterior pode ser comunicada directamente ao operador do meio portuário de recepção a fim de este a transmitir à respectiva autoridade portuária.
 
 3 - O formulário referido no n.º 1 deve ser conservado a bordo dos navios, pelo menos até ao porto de escala seguinte, para ser facultado à autoridade portuária desse porto, quando solicitado.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 102/2020 - Diário da República n.º 238/2020, Série I de 2020-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2020-150509334), em vigor a partir de 2021-07-01
