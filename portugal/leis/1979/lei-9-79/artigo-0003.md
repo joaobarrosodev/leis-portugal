@@ -8,6 +8,8 @@ b) Escolas particulares - aquelas cuja criação e funcionamento seja da respons
 
 c) Escolas cooperativas - aquelas que forem constituídas de acordo com as disposições legais respectivas.
 
-2 - As escolas particulares e as escolas cooperativas, quando ministrem ensino colectivo que se enquadre nos objectivos do Sistema Nacional de Educação, gozam das prerrogativas das pessoas colectivas de utilidade pública e, consequentemente, são abrangidas pela Lei n.º 2/78, de 17 de Janeiro.
+2 - (Revogado).
 
 3 - As remunerações pelo exercício de funções docentes nas escolas referidas no n.º 2 são isentas de imposto profissional, nos termos da alínea c) do artigo 4.º do Código do Imposto Profissional.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
