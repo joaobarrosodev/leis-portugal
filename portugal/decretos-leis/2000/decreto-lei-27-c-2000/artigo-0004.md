@@ -26,7 +26,15 @@ c) [Revogada].
 
 6 - [Revogado].
 
-7 - Em caso de recusa da abertura de uma conta de serviços mínimos bancários, as instituições de crédito informam imediatamente o interessado, mediante comunicação em papel ou noutro suporte duradouro, e de forma gratuita, sobre os motivos que justificaram aquela recusa.
+7 - Em caso de recusa da abertura de uma conta de serviços mínimos bancários, as instituições de crédito informam imediatamente o interessado, mediante comunicação em papel ou noutro suporte duradouro, e de forma gratuita, sobre:
+
+a) Os motivos que justificaram a recusa;
+
+b) Os mecanismos de reação à disposição do interessado, nomeadamente a possibilidade de apresentação de reclamação à autoridade de supervisão e o recurso a meios de resolução alternativa de litígios, bem como os dados de contacto para esses efeitos.
+
+8 - O disposto no número anterior não se aplica se a prestação dessas informações for proibida pela legislação nacional ou da União, ou se for contrária a objetivos de ordem pública ou de segurança pública.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 21/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/lei/21-2018-115235753), em vigor a partir de 2018-05-09
 
