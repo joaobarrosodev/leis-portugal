@@ -50,6 +50,8 @@ j) Às centrais de valores mobiliários, exceto nos termos previstos no artigo 7
 
 k) Às entidades habilitadas por lei especial a exercer atividades de intermediação financeira.
 
+l) Aos prestadores de serviços de financiamento colaborativo.
+
 4 - (Revogado.)
 
 5 - (Revogado.)
@@ -67,6 +69,8 @@ b) Os serviços prestados a clientes ou fornecedores como atividade auxiliar.
 9 - Os membros ou participantes de mercado regulamentado ou sistema de negociação multilateral que não sejam intermediários financeiros estão sujeitos aos deveres previstos na Secção IV-A do Capítulo I do presente título.
 
 10 - A CMVM pode definir, através de regulamento, o conteúdo e o modo como deve ser prestada a comunicação prevista na subalínea iii) da alínea g) do n.º 3 e a informação prevista no n.º 7 do presente artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 
