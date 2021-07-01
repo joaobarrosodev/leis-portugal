@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1988-03-31 | Decreto-Lei n.º 106/88 |
+| 2021-07-01 | leis-portugal (ato por identificar) |
