@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Dever de reporte à CMVM](artigo-0002.md)
+[Artigo 2.º — Reporte de informação à CMVM](artigo-0002.md)
 
 [Artigo 3.º — Conteúdo e forma da informação](artigo-0003.md)
 
@@ -17,3 +17,5 @@
 [Anexo I — Prestação de Informação a enviar através do domínio de extranet da CMVM](anexo-i/anexo.md)
 
 [Anexo II — Prestação de informação a enviar através de correio eletrónico (peritos@cmvm.pt)](anexo-ii/anexo.md)
+
+[Anexo III — Reporte de atividade de perito avaliador de imóveis registado na CMVM](anexo-iii/anexo.md)

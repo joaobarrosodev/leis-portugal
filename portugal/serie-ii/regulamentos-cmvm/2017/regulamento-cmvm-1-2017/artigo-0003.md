@@ -13,3 +13,5 @@ a) Peritos avaliadores de imóveis pessoas singulares cujo montante anual de fat
 b) Peritos avaliadores de imóveis pessoas singulares cuja atividade tenha sido unicamente exercida em nome e por conta de um ou mais peritos avaliadores de imóveis pessoas coletivas;
 
 c) Peritos avaliadores de imóveis pessoas singulares registados na CMVM que, no período coberto pelo reporte, não tenham faturado serviços de avaliação de imóveis diretamente a entidades do sistema financeiro nacional nem prestado serviços de avaliação de imóveis a peritos avaliadores pessoas coletivas.
+
+> Revogado pelo/a Artigo 22.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
