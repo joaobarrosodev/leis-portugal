@@ -1,6 +1,6 @@
 ###### Artigo 32.º — Modalidades de autorização
 
-1 - A autorização de funcionamento de uma escola particular especifica a denominação da escola, as modalidades e níveis de educação e formação, os edifícios e localidades onde é ministrado, o nome da entidade requerente e o diretor pedagógico ou presidente da direção pedagógica, bem como a lotação global e a outorga das prerrogativas das pessoas coletivas de utilidade pública, nos termos do disposto no artigo seguinte.
+1 - A autorização de funcionamento de uma escola particular especifica a denominação da escola, as modalidades e níveis de educação e formação, os edifícios e localidades onde é ministrado o ensino, o nome da entidade requerente e o diretor pedagógico ou presidente da direção pedagógica, bem como a lotação global.
 
 2 - A autorização das escolas com cursos ou planos próprios deve conter os requisitos dos cursos e respetivos currículos e programas, bem como a respetiva equivalência aos percursos escolares nacionais.
 
@@ -15,3 +15,5 @@
 7 - A autorização é definitiva sempre que estejam preenchidos os requisitos e verificadas as condições exigíveis.
 
 8 - As escolas particulares autorizadas nos termos do presente Estatuto integram a rede de entidades formadoras do Sistema Nacional de Qualificações, nos termos do n.º 1 do artigo 16.º do Decreto-Lei n.º 396/2007, de 31 de dezembro.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

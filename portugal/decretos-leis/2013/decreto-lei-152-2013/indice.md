@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Estatuto do Ensino Particular e Cooperativo de nível não superior](anexo/anexo.md)
 
 ## Título I — Princípios gerais e ação do Estado
@@ -45,6 +47,14 @@
 [Artigo 7.º — Fiscalização](anexo/artigo-0007.md)
 
 #### Secção III — Contratos e apoio à família
+
+[Artigo 8.º — Âmbito e finalidade](anexo/artigo-0008.md)
+
+[Artigo 9.º — Modalidades de contratos](anexo/artigo-0009.md)
+
+[Artigo 10.º — Princípios da contratação](anexo/artigo-0010.md)
+
+[Artigo 11.º — Obrigações das entidades titulares](anexo/artigo-0011.md)
 
 ##### Subsecção I — Contratos de apoio à família
 
