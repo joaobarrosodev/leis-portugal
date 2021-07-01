@@ -45,3 +45,5 @@
 [Artigo 21.º — Regiões Autónomas](artigo-0021.md)
 
 [Artigo 22.º — Norma transitória](artigo-0022.md)
+
+[Assinatura](assinatura.md)
