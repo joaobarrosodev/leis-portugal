@@ -8,8 +8,14 @@
 
 4 - Aos intermediários financeiros que disponibilizem plataformas de negociação eletrónica não se aplica o disposto nos números anteriores, remetendo os mesmos à CMVM informação relativa aos PRIIPs negociados na plataforma, incluindo volumes negociados por PRIIP, nos termos previstos no Anexo 7 ao presente regulamento, com referência a 30 de junho e 31 de dezembro de cada ano, no prazo de quinze dias úteis após o termo de cada período semestral.
 
-5 - A informação requerida nos Anexos 5, 6 e 7 é enviada à CMVM em ficheiro informático, nos termos previstos no Regulamento da CMVM n.º 3/2016 relativo aos Deveres de Reporte de Informação, através do domínio de extranet da CMVM.
+5 - No caso de PRIIPs com a tipologia de instrumentos financeiros derivados não admitidos à negociação e que não sejam comercializados em plataformas de negociação eletrónica não se aplica o disposto nos números anteriores, sendo enviada à CMVM, pelo comercializador de PRIIPs ou um representante comum dos comercializadores designado pelo produtor, a informação prevista no Anexo 8 ao presente regulamento com referência a 30 de junho e 31 de dezembro de cada ano, no prazo de quinze dias úteis após o termo de cada período semestral.
 
-6 - Nos casos em que o dever de comunicação incumba a mais de uma entidade, pode ser feita uma única comunicação, que exonera as demais entidades do dever de comunicar na medida em que a comunicação se considere feita.
+6 - A informação prevista nos Anexos 5, 6, 7 e 8 é enviada à CMVM em ficheiro informático, nos termos do Regulamento da CMVM n.º 3/2016.
 
-7 - A CMVM pode divulgar a informação recebida ao abrigo deste artigo.
+7 - Na inexistência de informação a enviar nos termos previstos nos Anexos referidos no número anterior, os referidos Anexos são enviados no mesmo prazo, de acordo com as instruções aí previstas.
+
+8 - Nos casos em que o dever de comunicação incumba a mais de uma entidade, pode ser feita uma única comunicação, que exonera as demais entidades do dever de comunicar na medida em que a comunicação se considere feita.
+
+9 - A CMVM pode divulgar a informação recebida ao abrigo deste artigo.
+
+> Alterado pelo/a Artigo 8.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

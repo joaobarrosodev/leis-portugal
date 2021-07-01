@@ -62,6 +62,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo 1 — Notificação prévia do DIF à CMVM](anexo-1/anexo.md)
 
 [Anexo 2 — Disponibilização de outra versão linguística do DIF](anexo-2/anexo.md)
@@ -75,3 +77,11 @@
 [Anexo 6 — Informação sobre fluxos monetários e preço unitário representativo](anexo-6/anexo.md)
 
 [Anexo 7 — Reporte plataformas de negociação eletrónica](anexo-7/anexo.md)
+
+[Anexo 8 — Reporte de PRIIPs com tipologia de derivados não admitidos à negociação e que não sejam comercializados em plataformas de negociação eletrónica](anexo-8/anexo.md)
+
+[Anexo 9 — Regras relativas à informação a prestar à CMVM durante a vigência de produtos financeiros complexos](anexo-9/anexo.md)
+
+[Anexo 10 — Regras relativas à informação a prestar à CMVM no termo dos produtos financeiros complexos](anexo-10/anexo.md)
+
+[Anexo 11 — Informação Relevante de produtos financeiros complexos](anexo-11/anexo.md)

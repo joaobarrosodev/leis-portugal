@@ -1,6 +1,6 @@
 ## Anexo 4 — Notificação prévia do DIF revisto à CMVM
 
-O produtor de PRIIPs, o comercializador de PRIIPs ou um representante comum dos comercializadores designado pelo produtor que tenha enviado o Anexo 1 envia um ficheiro agregador com extensão ".ZIP", agregando três ficheiros, um com extensão ".DAT" e dois com extensão ".PDF":
+É enviado à CMVM um ficheiro agregador com extensão ".ZIP", agregando três ficheiros, um com extensão ".XML" e dois com extensão ".PDF":
 
 a) Um dos ficheiros com extensão ".PDF" deve conter o DIF revisto em versão limpa, correspondendo ao documento divulgado no sítio da Internet do produtor de PRIIPs;
 
@@ -8,142 +8,186 @@ b) O outro ficheiro com extensão ".PDF" deve conter o DIF revisto com alteraç�
 
 Caso exista mais do que uma versão linguística do mesmo DIF, nos termos admitidos pelo artigo 4.º do presente regulamento, os ficheiros com extensão ".PDF" referidos nas alíneas a) e b) do parágrafo anterior incluem cada uma das versões linguísticas.
 
-A notificação é feita com a antecedência mínima de 2 dias úteis relativamente à data indicada como data de divulgação do DIF revisto no sítio da Internet do produtor de PRIIPs.
-
 Quanto aos nomes dos ficheiros:
 
 (ver documento original)
 
-Conteúdo do ficheiro de dados:
+Quanto à estrutura e conteúdo do ficheiro de dados:
 
-Rubrica 1 = R01 (Campo 1): Informação sobre o procedimento de revisão do DIF. Este registo tem o valor "R01" e é composto pelos seguintes campos:
+As especificações técnicas relativas ao ficheiro "ZRD" a enviar à CMVM constam do documento "2020_reporte_ZRD_schemas.zip" ou em versões atualizadas do mesmo, disponível no sítio da internet da CMVM.
 
-Data de divulgação no sítio da Internet do produtor (Campo 2): Campo de preenchimento obrigatório, que identifica a data em que o Produtor irá divulgar o DIF revisto no seu sítio da Internet.
+Opção de reporte com conteúdo
 
-Observações complementares (Campo 3): Campo de preenchimento opcional para inclusão de eventuais observações e informações de enquadramento sobre os factos comunicados.
+No conteúdo a reportar o elemento ConteudoReporte do cabeçalho deve conter a indicação "REPO" e o elemento identificador de reporte nulo do corpo do ficheiro não deve ser preenchido, sendo preenchidos os restantes elementos do corpo do ficheiro de acordo com as instruções infra.
 
-Rubrica 2 = R02 (Campo 1): Secções revistas. Este registo tem o valor "R02" e é composto pelos seguintes Campos:
+Bloco de informação n.º 1: Informação sobre o procedimento de revisão do DIF, com os seguintes campos:
 
-Identificação das Secções do DIF objeto de revisão (Campo 2): Campo de preenchimento obrigatório, que identifica o número da(s) Secção(ões) alterada(s) de acordo com os seguintes Códigos:
+Data de divulgação no sítio da Internet do produtor (Campo 1): Campo de preenchimento obrigatório, que identifica a data em que o Produtor irá divulgar o DIF revisto no seu sítio da Internet.
+
+Observações complementares (Campo 2): Campo de preenchimento opcional para inclusão de eventuais observações e informações de enquadramento sobre os factos comunicados.
+
+Bloco de informação n.º 2: Informação sobre as secções revistas, com os seguintes campos:
+
+Identificação das Secções do DIF objeto de revisão (Campo 1): Campo de preenchimento obrigatório, que identifica o número da(s) Secção(ões) alterada(s) de acordo com os seguintes Códigos:
 
 (ver documento original)
 
-Descrição sintética dos fundamentos da revisão (Campo 3): Campo de preenchimento obrigatório, com texto sucinto, que identifica de forma sintética, para cada Secção objeto de revisão, quais os fundamentos considerados para rever o DIF.
+Descrição sintética dos fundamentos da revisão (Campo 2): Campo de preenchimento obrigatório, com texto sucinto, que identifica de forma sintética, para cada Secção objeto de revisão, quais os fundamentos considerados para rever o DIF.
 
-Rubrica 3 = R03 (Campo 1): Informação que identifica o produtor do PRIIP («Produtor») a que se refere o DIF notificado, tendo no primeiro campo o valor "R03", seguido dos seguintes campos:
+Bloco de informação n.º 3: Informação que identifica o produtor do PRIIP («Produtor») a que se refere o DIF notificado, com os seguintes campos:
 
-Denominação (Campo 2): Campo de preenchimento obrigatório, que indica a denominação legal do Produtor.
+Denominação (Campo 1): Campo de preenchimento obrigatório, que indica a denominação legal do Produtor.
 
-LEI (Campo 3): Campo de preenchimento obrigatório, que indica o código LEI (legal entity identifier) do Produtor.
+LEI (Campo 2): Campo de preenchimento obrigatório, que indica o código LEI (legal entity identifier) do Produtor.
 
-País (Campo 4): Campo de preenchimento obrigatório, que indica o país do domicílio fiscal ou sede efetiva do Produtor.
+País (Campo 3): Campo de preenchimento obrigatório, que indica o país do domicílio fiscal ou sede efetiva do Produtor.
 
-Autoridade (Campo 5): Campo de preenchimento obrigatório, que indica o nome da autoridade competente responsável pela supervisão do produtor do PRIIP no que diz respeito ao DIF.
+Autoridade (Campo 4): Campo de preenchimento obrigatório, que indica o nome da autoridade competente responsável pela supervisão do produtor do PRIIP no que diz respeito ao DIF.
 
-Website (Campo 6): Campo de preenchimento obrigatório, que indica o endereço do sítio da Internet do produtor onde será publicado o DIF notificado.
+Website (Campo 5): Campo de preenchimento obrigatório, que indica o endereço do sítio da Internet do produtor onde será publicado o DIF notificado.
 
-Rubrica 4 = R04 (Campo 1): Informação que identifica o PRIIP a que se refere o DIF notificado («PRIIP»), tendo no primeiro campo o valor "R04", seguido dos seguintes campos:
+Bloco de informação n.º 4: Informação que identifica o PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos:
 
-Designação (Campo 2): Campo de preenchimento obrigatório, que indica o nome do PRIIP, tal como consta do DIF.
+Designação (Campo 1): Campo de preenchimento obrigatório, que indica o nome do PRIIP, tal como consta do DIF.
 
-ISIN (Campo 3): Campo que indica, caso exista, o International Securities Identification Number (ISIN) do PRIIP.
+ISIN (Campo 2): Campo que indica, caso exista, o International Securities Identification Number (ISIN) do PRIIP.
 
-UPI (Campo 4): Campo que indica, caso exista, o Unique Product Identifier (UPI) do PRIIP.
+UPI (Campo 3): Campo que indica, caso exista, o Unique Product Identifier (UPI) do PRIIP.
 
-Rubrica 5 = R05 (Campo 1): Informação que identifica as opções de investimento referidas no DIF de tipo «GEN» de um MOP. Todos os campos são de preenchimento obrigatório se o Campo 3 da Rubrica 5 do Anexo 1 tiver sido preenchido com o código «GEN», inserindo-se uma linha por cada opção de investimento. O primeiro campo é preenchido com o valor "R05", seguido dos seguintes campos:
+Bloco de informação n.º 5: Informação que identifica as opções de investimento referidas no DIF de tipo «GEN», com os seguintes campos. Todos os campos são de preenchimento obrigatório se o campo 1 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «S», com um registo por cada opção de investimento.
 
-Número da opção (Campo 2): Campo de controlo que indica a ordem em que a opção de investimento surge apresentada no DIF notificado, devendo ser preenchido, para cada linha, com o número de ordem em termos sequenciais, começando no número 1.
+Número da opção (Campo 1): Campo de controlo que indica a ordem em que a opção de investimento surge apresentada no DIF notificado, devendo ser preenchido, para cada registo, com o número de ordem em termos sequenciais, começando no n.º 1.
 
-Nome da opção (Campo 3): Campo que indica o nome da opção de investimento correspondente ao número de ordem indicado no Campo 2, devendo esse nome ser igual ao constante do DIF notificado.
+Nome da opção (Campo 2): Campo que indica o nome da opção de investimento correspondente ao número de ordem indicado no campo 1, devendo esse nome ser igual ao constante do DIF notificado.
 
-Rubrica 6 = R06 (Campo 1): Informação relativa à comercialização do PRIIP a que se refere o DIF notificado («Comercialização»), tendo no primeiro campo o valor "R06", seguido dos seguintes campos:
+Bloco de informação n.º 6: Informação relativa à comercialização do PRIIP a que se refere o DIF notificado («Comercialização»), com os seguintes campos:
 
-Tipo de comercialização (Campo 2): Campo de preenchimento obrigatório, que indica se a Comercialização é contínua ou não, sendo preenchido com um dos seguintes códigos:
+Tipo de comercialização (Campo 1): Campo de preenchimento obrigatório, que indica se a Comercialização é contínua ou não, sendo preenchido com um dos seguintes códigos:
 
-S - sim (a comercialização é contínua)
+S - sim (a comercialização é contínua);
 
-N - não (a comercialização não é contínua)
+N - não (a comercialização não é contínua).
 
-Data de fim da oferta (Campo 3): Campo de preenchimento obrigatório se o Campo 2 for preenchido com o código «N», que indica a data de fim da oferta inerente à Comercialização.
+Data de fim da oferta (Campo 2): Campo de preenchimento obrigatório se o campo 1 for preenchido com o código «N», que indica a data de fim da oferta inerente à Comercialização.
 
-Rubrica 7 = R07 (Campo 1): Informação relativa a datas relevantes do PRIIP a que se refere o DIF notificado («PRIIP»), tendo no primeiro campo o valor "R07", seguido dos seguintes campos:
+Bloco de informação n.º 7: Informação relativa a datas relevantes do PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos:
 
-Data de emissão ou produção (Campo 2): Campo que indica a data de emissão ou produção do PRIIP, quando exista ou seja determinada
+Data de emissão ou produção (Campo 1): Campo que indica a data de emissão ou produção do PRIIP, quando exista ou seja determinada.
 
-Maturidade (Campo3): Campo de preenchimento obrigatório, que indica se o PRIIP tem uma data de maturidade definida no DIF notificado, sendo preenchido com um dos seguintes códigos:
+Maturidade (Campo 2): Campo de preenchimento obrigatório, que indica se o PRIIP tem uma data de maturidade definida no DIF notificado, sendo preenchido com um dos seguintes códigos:
 
-S - sim (o PRIIP tem uma data de maturidade)
+S - sim (o PRIIP tem uma data de maturidade);
 
-N - não (o PRIIP não tem uma data de maturidade)
+N - não (o PRIIP não tem uma data de maturidade).
 
-Data de maturidade (Campo 4): Campo de preenchimento obrigatório se o Campo 3 for preenchido com o código «S», que indica a data de maturidade do PRIIP definida no DIF notificado.
+Data de maturidade (Campo 3): Campo de preenchimento obrigatório se o campo 2 for preenchido com o código «S», que indica a data de maturidade do PRIIP definida no DIF notificado.
 
-Rubrica 8 = R08 (Campo 1): Informação relativa ao risco do PRIIP a que se refere o DIF notificado («PRIIP»). Se o Campo 3 da Rubrica 5 do Anexo 1 tiver sido preenchido com o código «GEN», insere-se uma linha por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos Campos 3 a 6 como uma referência a cada opção de investimento. O primeiro campo tem o valor "R08", seguido dos seguintes campos:
+Bloco de informação n.º 8: Informação relativa ao risco do PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos. Se o campo 1 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «S», insere-se um registo por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos campos 2 a 5 como uma referência a cada opção de investimento.
 
-Número da opção (Campo 2): Campo de preenchimento obrigatório se o Campo 3 da Rubrica 5 do Anexo 1 tiver sido preenchido com o código «GEN», preenchendo-se com o número de cada opção de investimento indicado no Campo 2 da Rubrica 6; se o Campo 3 da Rubrica 5 do Anexo 1 não for preenchido com o código «GEN», este campo é preenchido com '0'.
+Número da opção (Campo 1): Campo de preenchimento obrigatório se o campo 1 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «S», preenchendo-se com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6 do Anexo 1; caso contrário, este campo é preenchido com '0'.
 
-Classe da medida de risco de mercado (Campo 3): Campo de preenchimento obrigatório, que indica a classe da medida de risco de mercado (MRM) do PRIIP, sendo preenchido com um número de 1 a 7.
+Classe da medida de risco de mercado (Campo 2): Campo de preenchimento obrigatório, que indica a classe da medida de risco de mercado (MRM) do PRIIP, sendo preenchido com um número de 1 a 7.
 
-Categoria do risco de mercado (Campo 4): Campo de preenchimento obrigatório, que indica a categoria do risco de mercado do PRIIP, sendo preenchido com um número de 1 a 4.
+Categoria do risco de mercado (Campo 3): Campo de preenchimento obrigatório, que indica a categoria do risco de mercado do PRIIP, sendo preenchido com um número de 1 a 4.
 
-Medida de risco de crédito (Campo 5): Campo de preenchimento obrigatório, que indica a medida de risco de crédito (CRM) do PRIIP, sendo preenchido com um número de 1 a 6.
+Medida de risco de crédito (Campo 4): Campo de preenchimento obrigatório, que indica a medida de risco de crédito (CRM) do PRIIP, sendo preenchido com um número de 1 a 6.
 
-Indicador sumário de risco (Campo 6): Campo de preenchimento obrigatório, que indica o indicador sumário de risco (SRI) do PRIIP, sendo preenchido com um número de 1 a 7.
+Indicador sumário de risco (Campo 5): Campo de preenchimento obrigatório, que indica o indicador sumário de risco (SRI) do PRIIP, sendo preenchido com um número de 1 a 7.
 
-Rubrica 9 = R09 (Campo 1): Informação relativa a outros dados relevantes do PRIIP a que se refere o DIF notificado («PRIIP»). Se o Campo 3 da Rubrica 5 do Anexo 1 tiver sido preenchido com o código «GEN», insere-se uma linha por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos Campos 3 a 10 como uma referência a cada opção de investimento. O primeiro campo tem o valor "R09", seguido dos seguintes campos:
+Bloco de informação n.º 9: Informação relativa a outros dados relevantes do PRIIP a que se refere o DIF notificado («PRIIP»), com os seguintes campos. Se o campo 1 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «S», insere-se um registo por cada opção de investimento, devendo entender-se a referência a PRIIP constante dos campos 2 a 9 como uma referência a cada opção de investimento.
 
-Número da opção (Campo 2): Campo de preenchimento obrigatório se o Campo 3 da Rubrica 5 do Anexo 1 tiver sido preenchido com o código «GEN», preenchendo-se com o número de cada opção de investimento indicado no Campo 2 da Rubrica 6 do Anexo 1; se o Campo 3 da Rubrica 5 do Anexo 1 não for preenchido com o código «GEN», este campo é preenchido com '0'.
+Número da opção (Campo 1): Campo de preenchimento obrigatório se o campo 1 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «GEN» e o campo 2 do bloco de informação n.º 5 do Anexo 1 tiver sido preenchido com o código «S», preenchendo-se com o número de cada opção de investimento indicado no campo 1 do bloco de informação n.º 6 do Anexo 1; caso contrário, este campo é preenchido com '0'.
 
-Período de detenção recomendado (Campo 3): Campo de preenchimento obrigatório, que indica o horizonte temporal do período de detenção recomendado do PRIIP, sendo preenchido com o número de dias; caso o horizonte temporal seja apresentado no DIF com referência a uma data específica, este campo deverá ser preenchido com essa data.
+Período de detenção recomendado (Campo 2): Campo de preenchimento obrigatório, que indica o horizonte temporal do período de detenção recomendado do PRIIP, sendo preenchido com o número de dias; caso o horizonte temporal seja apresentado no DIF com referência a uma data específica, este campo deverá ser preenchido com essa data.
 
-Iliquidez (Campo 4): Campo de preenchimento obrigatório, que indica se o PRIIP é ilíquido ou comporta um risco de liquidez substancialmente relevante, sendo preenchido com um dos seguintes códigos:
+Tipo de ativos subjacentes (Campo 3): Campo de preenchimento obrigatório que indica o tipo valores de referência ou de ativos subjacentes ao PRIIP, sendo preenchido com um ou vários dos seguintes códigos:
 
-S - sim (o PRIIP é ilíquido ou comporta um risco de liquidez substancialmente relevante)
+STK - Ações;
 
-N - não (o PRIIP não é ilíquido, nem comporta um risco de liquidez substancialmente relevante)
+SVD - Dívida Pública;
 
-Tipo de ativos subjacentes (Campo 5): Campo de preenchimento obrigatório que indica o tipo valores de referência ou de ativos subjacentes ao PRIIP, sendo preenchido com um ou vários dos seguintes códigos:
+IDX - Índices;
 
-STK - Ações
+DBT - Entidades/Obrigações/Ativos de Referência;
 
-SVD - Dívida Pública
+IRB - Taxas de juro de referência;
 
-IDX - Índices
+CUR - Moeda/Taxas de câmbio;
 
-DBT - Entidades/Obrigações/Ativos de Referência
+FTR - Contratos de Futuros;
 
-IRB - Taxas de juro de referência
+COM - Commodities;
 
-CUR - Moeda/Taxas de câmbio
+OIC - Organismos de investimento coletivo em valores mobiliários;
 
-FTR - Contratos de Futuros
+OIA - Organismos de investimento alternativo;
 
-COM - Commodities
+ETF - ETF;
 
-OIC - Organismos de investimento coletivo em valores mobiliários
+OUT - Outros.
 
-OIA - Organismos de investimento alternativo
+Proteção de capital (Campo 4): Campo de preenchimento obrigatório, que indica se o PRIIP garante o reembolso do capital investido, sendo preenchido com um dos seguintes códigos:
 
-ETF - ETF
+TOTAL - para PRIIP que garantam a 100 % o reembolso do capital investido;
 
-OUT - Outros
+PARCIAL - para PRIIP que garantam menos do que 100 % o reembolso do capital investido;
 
-Proteção de capital (Campo 6): Campo de preenchimento obrigatório, que indica se o PRIIP garante o reembolso do capital investido, sendo preenchido com um dos seguintes códigos:
+NADA - para PRIIP que não garantam o reembolso do capital investido.
 
-S - sim (o PRIIP garante o reembolso do capital investido)
+Rendibilidade garantida (Campo 5): Campo de preenchimento obrigatório, que indica se o PRIIP apresenta rendibilidade garantida, sendo preenchido com um dos seguintes códigos:
 
-N - não (o PRIIP não garante o reembolso do capital investido)
+S - sim (o PRIIP apresenta rendibilidade garantida);
 
-Rendibilidade garantida (Campo 7): Campo de preenchimento obrigatório, que indica se o PRIIP apresenta rendibilidade garantida, sendo preenchido com um dos seguintes códigos:
+N - não (o PRIIP não apresenta rendibilidade garantida).
 
-S - sim (o PRIIP apresenta rendibilidade garantida)
+Custos ao longo do tempo (Campo 6): Campo de preenchimento obrigatório, que indica a percentagem de custos em caso de resgate no fim do período de detenção recomendado, tal como consta do DIF notificado.
 
-N - não (o PRIIP apresenta rendibilidade garantida)
+Custos de entrada (Campo 7): Campo de preenchimento obrigatório, que indica a percentagem de custos de entrada, tal como consta do DIF notificado.
 
-Custos ao longo do tempo (Campo 8): Campo de preenchimento obrigatório, que indica a percentagem de custos em caso de resgate no fim do período de detenção recomendado, tal como consta do DIF notificado.
+Custos de saída (Campo 8): Campo de preenchimento obrigatório, que indica a percentagem de custos de saída, tal como consta do DIF notificado.
 
-Custos de entrada (Campo 9): Campo de preenchimento obrigatório, que indica a percentagem de custos de entrada, tal como consta do DIF notificado.
+Barreiras do PRIIP (Campo 9): Campo de preenchimento obrigatório, que indica as barreiras do PRIIP, sendo preenchido com, pelo menos, um dos seguintes códigos, consoante aplicável:
 
-Custos de saída (Campo 10): Campo de preenchimento obrigatório, que indica a percentagem de custos de saída, tal como consta do DIF notificado.
+KN - O PRIIP prevê barreira de knock (inclui knock-out, knock-in ou knock-opt);
+
+BI - O PRIIP incorpora opção binária;
+
+NA - Nenhuma das anteriores.
+
+Informação sobre o procedimento de revisão do DIF
 
 (ver documento original)
+
+Secções Revistas
+
+(ver documento original)
+
+Produtor do PRIIP
+
+(ver documento original)
+
+Identificação do PRIIP
+
+(ver documento original)
+
+DIF genérico de um MOP
+
+(ver documento original)
+
+Comercialização do PRIIP
+
+(ver documento original)
+
+Datas relevantes do PRIIP
+
+(ver documento original)
+
+Risco do PRIIP
+
+(ver documento original)
+
+Outros dados relevantes
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
