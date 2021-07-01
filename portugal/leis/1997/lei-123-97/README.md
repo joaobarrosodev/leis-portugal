@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-11-13 | Lei n.º 123/97 |
+| 2021-07-01 | Lei n.º 36/2021 |

@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Natureza
 
-Às OI de âmbito nacional que forem reconhecidas nos termos da presente lei e legislação complementar é atribuído o estatuto de pessoa colectiva de direito privado e utilidade pública.
+(Revogado.)
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), publicado em 2021-06-14.
