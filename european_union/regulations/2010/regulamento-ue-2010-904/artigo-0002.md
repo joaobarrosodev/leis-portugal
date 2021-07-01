@@ -1,49 +1,43 @@
 ###### Artigo 2.º
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
 
-a) **«Serviço central de ligação»**: o serviço designado nos termos do n.º 1 do artigo 4.º, dotado da responsabilidade principal pelos contactos com os outros Estados-Membros em matéria de cooperação administrativa;
+Para efeitos do presente regulamento, entende-se por:
 
-b) **«Serviço de ligação»**: qualquer serviço, com excepção do serviço central de ligação, que tenha sido designado como tal pela autoridade competente por força do n.º 2 do artigo 4.º para trocar directamente informações com base no presente regulamento;
+a) «Serviço central de ligação»: o serviço designado nos termos do n.º 1 do artigo 4.º, dotado da responsabilidade principal pelos contactos com os outros Estados-Membros em matéria de cooperação administrativa;
 
-c) **«Funcionário competente»**: qualquer funcionário que possa proceder à troca directa de informações com base no presente regulamento, tendo sido autorizado para o efeito por força do n.º 3 do artigo 4.º;
+b) «Serviço de ligação»: qualquer serviço, com excepção do serviço central de ligação, que tenha sido designado como tal pela autoridade competente por força do n.º 2 do artigo 4.º para trocar directamente informações com base no presente regulamento;
 
-d) **«Autoridade requerente»**: o serviço central de ligação, um serviço de ligação ou um funcionário competente de um Estado-Membro que formule um pedido de assistência em nome da autoridade competente;
+c) «Funcionário competente»: qualquer funcionário que possa proceder à troca directa de informações com base no presente regulamento, tendo sido autorizado para o efeito por força do n.º 3 do artigo 4.º;
 
-e) **«Autoridade requerida»**: o serviço central de ligação, um serviço de ligação ou um funcionário competente de um Estado-Membro a quem seja dirigido um pedido de assistência em nome da autoridade competente;
+d) «Autoridade requerente»: o serviço central de ligação, um serviço de ligação ou um funcionário competente de um Estado-Membro que formule um pedido de assistência em nome da autoridade competente;
 
-f) **«Operações intracomunitárias»**: a entrega intracomunitária de bens e a prestação intracomunitária de serviços;
+e) «Autoridade requerida»: o serviço central de ligação, um serviço de ligação ou um funcionário competente de um Estado-Membro a quem seja dirigido um pedido de assistência em nome da autoridade competente;
 
-g) **«Entrega intracomunitária de bens»**: uma entrega de bens que deva ser declarada no mapa recapitulativo previsto no artigo 262.º da Directiva 2006/112/CE;
+f) «Operações intracomunitárias»: a entrega intracomunitária de bens e a prestação intracomunitária de serviços;
 
-h) **«Prestação intracomunitária de serviços»**: uma prestação de serviços que deva ser declarada no mapa recapitulativo previsto no artigo 262.º da Directiva 2006/112/CE;
+g) «Entrega intracomunitária de bens»: uma entrega de bens que deva ser declarada no mapa recapitulativo previsto no artigo 262.º da Directiva 2006/112/CE;
 
-i) **«Aquisição intracomunitária de bens»**: a obtenção do poder de dispor, como proprietário, de um bem móvel corpóreo, ao abrigo do artigo 20.º da Directiva 2006/112/CE;
+h) «Prestação intracomunitária de serviços»: uma prestação de serviços que deva ser declarada no mapa recapitulativo previsto no artigo 262.º da Directiva 2006/112/CE;
 
-j) **«Número de identificação IVA»**: o número previsto nos artigos 214.º, 215.º e 216.º da Directiva 2006/112/CE;
+i) «Aquisição intracomunitária de bens»: a obtenção do poder de dispor, como proprietário, de um bem móvel corpóreo, ao abrigo do artigo 20.º da Directiva 2006/112/CE;
 
-k) **«Inquérito administrativo»**: todos os controlos, verificações e acções empreendidos pelos Estados-Membros no desempenho das suas atribuições, com o objectivo de assegurar a correcta aplicação da legislação sobre o IVA;
+j) «Número de identificação IVA»: o número previsto nos artigos 214.º, 215.º e 216.º da Directiva 2006/112/CE;
 
-l) **«Troca automática»**: a comunicação sistemática de informações previamente definidas a outro Estado-Membro, sem pedido prévio;
+k) «Inquérito administrativo»: todos os controlos, verificações e acções empreendidos pelos Estados-Membros no desempenho das suas atribuições, com o objectivo de assegurar a correcta aplicação da legislação sobre o IVA;
 
-m) **«Troca espontânea»**: a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
+l) «Troca automática»: a comunicação sistemática de informações previamente definidas a outro Estado-Membro, sem pedido prévio;
 
-n) **«Pessoa»**:
+m) «Troca espontânea»: a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
 
-i) Uma pessoa singular,
+n) «Pessoa»: i) Uma pessoa singular, ii) Uma pessoa colectiva, iii) Sempre que a legislação em vigor o preveja, uma associação de pessoas à qual tenha sido reconhecida capacidade para praticar actos jurídicos, mas que não possua o estatuto legal de pessoa colectiva, ou iv) Qualquer outra estrutura jurídica seja qual for a sua natureza ou forma, dotada ou não de personalidade jurídica, que efectue operações sujeitas a IVA;
 
-ii) Uma pessoa colectiva,
+o) «Acesso automatizado»: a possibilidade de acesso sem demora a um sistema electrónico para consultar certas informações nele contidas;
 
-iii) Sempre que a legislação em vigor o preveja, uma associação de pessoas à qual tenha sido reconhecida capacidade para praticar actos jurídicos, mas que não possua o estatuto legal de pessoa colectiva, ou
+p) «Por via electrónica»: a utilização de equipamento electrónico de processamento (incluindo a compressão digital) e de armazenagem de dados, através de fios, radiocomunicações, meios ópticos ou outros meios electromagnéticos;
 
-iv) Qualquer outra estrutura jurídica seja qual for a sua natureza ou forma, dotada ou não de personalidade jurídica, que efectue operações sujeitas a IVA;
+q) «Rede CCN/CSI»: a plataforma comum baseada na Rede Comum de Comunicações (a seguir, «CCN») e na Interface Comum de Sistemas (a seguir, «CSI»), desenvolvida pela União para assegurar todas as transmissões por via electrónica entre as autoridades competentes nos domínios aduaneiro e fiscal;
 
-o) **«Acesso automatizado»**: a possibilidade de acesso sem demora a um sistema electrónico para consultar certas informações nele contidas;
+r) «Controlo simultâneo»: o controlo coordenado da situação fiscal de um ou mais sujeitos passivos ligados entre si, organizado por dois ou mais Estados-Membros participantes, com interesses comuns ou complementares.
 
-p) **«Por via electrónica»**: a utilização de equipamento electrónico de processamento (incluindo a compressão digital) e de armazenagem de dados, através de fios, radiocomunicações, meios ópticos ou outros meios electromagnéticos;
-
-q) **«Rede CCN/CSI»**: a plataforma comum baseada na Rede Comum de Comunicações (a seguir, «CCN») e na Interface Comum de Sistemas (a seguir, «CSI»), desenvolvida pela União para assegurar todas as transmissões por via electrónica entre as autoridades competentes nos domínios aduaneiro e fiscal;
-
-r) **«Controlo simultâneo»**: o controlo coordenado da situação fiscal de um ou mais sujeitos passivos ligados entre si, organizado por dois ou mais Estados-Membros participantes, com interesses comuns ou complementares.
-
-2. A partir de 1 de Janeiro de 2015, as definições constantes dos artigos 358.º, 358.º-A e 369.º-A da Directiva 2006/112/CE aplicam-se igualmente para efeitos do presente regulamento.
+2. As definições constantes dos artigos 358.º, 358.º-A, 369.º-A e 369.º-L da Diretiva 2006/112/CE para efeitos de cada regime especial aplicam-se igualmente para efeitos do presente regulamento.

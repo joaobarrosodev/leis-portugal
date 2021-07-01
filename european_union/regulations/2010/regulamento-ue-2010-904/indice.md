@@ -146,7 +146,7 @@
 
 ## SECÇÃO 2
 
-### Disposições aplicáveis a partir de 1 de Janeiro de 2015
+### Disposições aplicáveis de 1 de janeiro de 2015 a 30 de junho de 2021
 
 [Artigo 43.º](artigo-0043.md)
 
@@ -157,6 +157,54 @@
 [Artigo 46.º](artigo-0046.md)
 
 [Artigo 47.º](artigo-0047.md)
+
+## SECÇÃO 3
+
+### Disposições aplicáveis a partir de 1 de julho de 2021
+
+## Subsecção 1
+
+### Disposições gerais
+
+[Artigo 47.º-A](artigo-0047-a.md)
+
+## Subsecção 2
+
+### Troca de informações
+
+[Artigo 47.º-B](artigo-0047-b.md)
+
+[Artigo 47.º-C](artigo-0047-c.md)
+
+[Artigo 47.º-D](artigo-0047-d.md)
+
+[Artigo 47.º-E](artigo-0047-e.md)
+
+[Artigo 47.º-F](artigo-0047-f.md)
+
+[Artigo 47.º-G](artigo-0047-g.md)
+
+## Subsecção 3
+
+### Controlo das operações e dos sujeitos passivos
+
+[Artigo 47.º-H](artigo-0047-h.md)
+
+[Artigo 47.º-I](artigo-0047-i.md)
+
+[Artigo 47.º-J](artigo-0047-j.md)
+
+## Subsecção 4
+
+### Informações estatísticas
+
+[Artigo 47.º-K](artigo-0047-k.md)
+
+## Subsecção 5
+
+### Atribuição de competências de execução
+
+[Artigo 47.º-L](artigo-0047-l.md)
 
 ## CAPÍTULO XII
 
@@ -214,12 +262,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 393 de 30.12.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 393 de 30.12.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 150 de 10.6.2008, p. 28.
+> ([^2^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 150 de 10.6.2008, p. 28.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^5^](http://publications.europa.eu/resource/cellar/dd7e23cd-de85-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

@@ -1,0 +1,7 @@
+###### Artigo 47.º-C
+
+1. Os Estados-Membros devem estabelecer que as informações prestadas pelo sujeito passivo que utiliza o regime especial previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE, ou pelo seu intermediário, ao Estado-Membro de identificação quando inicia a sua atividade, nos termos do artigo 369.º-P, n.^os^ 1, 2 e 3, da referida diretiva sejam apresentadas por via eletrónica. Quaisquer alterações a essas informações prestadas nos termos do artigo 369.º-P, n.º 4, da Diretiva 2006/112/CE são igualmente apresentadas por via eletrónica.
+
+2. O Estado-Membro de identificação transmite as informações a que se refere o n.º 1 por via eletrónica às autoridades competentes dos restantes Estados-Membros no prazo de 10 dias a contar do final do mês em que as informações foram recebidas do sujeito passivo que utiliza o regime especial previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE, ou, se aplicável, do seu intermediário. Do mesmo modo, o Estado-Membro de identificação informa as autoridades competentes dos outros Estados-Membros do número individual de identificação IVA atribuído para a aplicação desse regime especial.
+
+3. O Estado-Membro de identificação informa imediatamente, por via eletrónica, as autoridades competentes dos outros Estados-Membros caso o sujeito passivo que utiliza o regime especial previsto no título XII, capítulo 6, secção 4, da Diretiva 2006/112/CE ou, se aplicável, o seu intermediário, seja apagado do registo de identificação.
