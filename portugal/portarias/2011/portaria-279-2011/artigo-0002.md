@@ -42,6 +42,8 @@ p(índice 2) = diferença entre i e a maturidade da obrigação RmI(índice i).
 
 7 - Os parâmetros taxa de juro sem risco («R(índice F)»), prémio de risco da dívida («R(índice DP)») e valor médio da taxa de juro em mercado secundário («Rm(índice i)») referidos no presente artigo são estabelecidos por despacho do membro do Governo responsável pela área da energia até ao dia 30 de novembro do ano anterior àquele a que dizem respeito os proveitos permitidos, ouvida a ERSE.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 138/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/138-2021-166099799), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 262-A/2016 - Diário da República n.º 194/2016, 1º Suplemento, Série I de 2016-10-10](https://diariodarepublica.pt/dr/detalhe/portaria/262-a-2016-75503400), em vigor a partir de 2016-10-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 146/2013 - Diário da República n.º 71/2013, Série I de 2013-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/146-2013-260457), em vigor a partir de 2013-04-12, produz efeitos a partir de 2013-01-01
