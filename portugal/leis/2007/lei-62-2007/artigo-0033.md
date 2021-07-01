@@ -4,10 +4,12 @@
 
 2 - O reconhecimento de interesse público de um estabelecimento de ensino superior privado determina a sua integração no sistema de ensino superior, incluindo o poder de atribuição de graus académicos dotados de valor oficial.
 
-3 - Salvo quando tenham fins lucrativos, as entidades instituidoras de estabelecimentos de ensino superior privadas gozam dos direitos e regalias das pessoas colectivas de utilidade pública relativamente às actividades conexas com a criação e o funcionamento desse estabelecimento.
+3 - (Revogado).
 
 4 - O funcionamento de um estabelecimento de ensino superior privado só pode ter lugar após o reconhecimento de interesse público e o registo dos respectivos estatutos.
 
 5 - A manutenção dos pressupostos do reconhecimento de interesse público deve ser verificada pelo menos uma vez em cada 10 anos, bem como sempre que existam indícios de não verificação de algum deles.
 
 6 - A não verificação de algum dos pressupostos do reconhecimento de interesse público de um estabelecimento de ensino superior privado determina a revogação daquele, nos termos desta lei.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

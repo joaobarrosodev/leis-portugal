@@ -463,3 +463,5 @@
 [Artigo 184.º — Entrada em vigor](artigo-0184.md)
 
 [Artigo 185.º — Avaliação da aplicação](artigo-0185.md)
+
+[Assinatura](assinatura.md)
