@@ -17,3 +17,5 @@ a) Com a extinção da pessoa colectiva;
 b) Por decisão do Primeiro-Ministro, se tiver deixado de se verificar algum dos pressupostos da declaração;
 
 c) Com a suspensão ou anulação do registo junto do IPAMB.
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

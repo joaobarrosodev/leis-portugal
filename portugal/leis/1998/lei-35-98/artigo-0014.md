@@ -14,7 +14,7 @@ c) Responsabilidade civil e criminal nos termos gerais.
 
 4 - O IPAMB procede, semestralmente, à publicação no Diário da República da lista dos apoios financeiros concedidos, nos termos da Lei n.º 26/94, de 29 de Agosto.
 
-5 - Uma quota equivalente a 0,5 % do imposto sobre o rendimento das pessoas singulares, liquidado com base nas declarações anuais, pode ser destinada pelo contribuinte, para fins ambientais, a uma entidade referida no artigo 1.º que tenha sido reconhecida como pessoa coletiva de utilidade pública, nos termos do artigo 4.º, através da indicação dessa entidade na declaração de rendimentos, e desde que essa entidade tenha requerido o respetivo benefício fiscal.
+5 - Uma quota equivalente a 0,5 % do imposto sobre o rendimento das pessoas singulares, liquidado com base nas declarações anuais, pode ser destinada pelo contribuinte, para fins ambientais, a uma entidade referida no artigo 1.º à qual tenha sido atribuído o estatuto de utilidade pública, através da indicação dessa entidade na declaração de rendimentos, e desde que essa entidade tenha requerido o respetivo benefício fiscal.
 
 6 - As verbas destinadas, nos termos do número anterior, às ONGA são entregues pelo Tesouro às mesmas, que apresentam à Autoridade Tributária e Aduaneira um relatório anual do destino dado aos montantes recebidos.
 
@@ -33,5 +33,7 @@ c) Responsabilidade civil e criminal nos termos gerais.
 13 - As verbas referidas nos n.os 5 e 7, respeitantes a imposto sobre o rendimento das pessoas singulares liquidado com base nas declarações de rendimentos entregues dentro do prazo legal, devem ser transferidas para as entidades beneficiárias até 31 de março do ano seguinte ao da entrega da referida declaração.
 
 14 - A consignação fiscal prevista no presente artigo não é cumulável com a consignação fiscal prevista na Lei n.º 16/2001, de 22 de junho, sendo alternativa face a essa consignação.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05
