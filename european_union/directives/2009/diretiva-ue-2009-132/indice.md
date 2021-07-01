@@ -70,14 +70,6 @@
 
 [Artigo 22.º](artigo-0022.md)
 
-## TÍTULO IV
-
-### IMPORTAÇÕES DE VALOR INSIGNIFICANTE
-
-[Artigo 23.º](artigo-0023.md)
-
-[Artigo 24.º](artigo-0024.md)
-
 ## TÍTULO V
 
 ### BENS DE INVESTIMENTO E OUTROS BENS DE EQUIPAMENTO IMPORTADOS POR OCASIÃO DA TRANSFERÊNCIA DE ACTIVIDADES
@@ -358,16 +350,16 @@
 
 [Artigo 98.º](artigo-0098.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[PARTE A](anexo-ii/parte-a.md)
+
+[PARTE B](anexo-ii/parte-b.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc1-L_2009292PT.01000501-E0001) Parecer de 11 de Março de 2009 (ainda não publicado no Jornal Oficial).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc2-L_2009292PT.01000501-E0002) [JO C 175 de 28.7.2009, p. 123](http://publications.europa.eu/resource/oj/JOC_2009_175_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc3-L_2009292PT.01000501-E0003) [JO L 105 de 23.4.1983, p. 38](http://publications.europa.eu/resource/oj/JOL_1983_105_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc4-L_2009292PT.01000501-E0004) Ver parte A do anexo II.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc5-L_2009292PT.01000501-E0005) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/55c1a1d7-39c8-437e-aa44-3b336765ed23.0018.02/DOC_1#ntc6-L_2009292PT.01000501-E0006) [JO L 105 de 23.4.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_105_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/e107262a-f45d-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 105 de 23.4.1983, p. 1.
