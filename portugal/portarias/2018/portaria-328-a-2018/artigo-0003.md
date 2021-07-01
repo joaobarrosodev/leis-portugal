@@ -19,3 +19,5 @@ a) Veículos das Classes 1, 2, 3 e 4, afetos ao transporte rodoviário de mercad
 b) Veículos afetos a empresas com sede e atividades em territórios de baixa densidade;
 
 c) Veículos equipados com um dispositivo eletrónico de uma entidade de cobrança.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 138-D/2021 - Diário da República n.º 125/2021, 3º Suplemento, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/138-d-2021-166153631), em vigor a partir de 2021-07-01

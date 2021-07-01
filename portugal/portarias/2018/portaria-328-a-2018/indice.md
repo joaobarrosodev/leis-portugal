@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º, n.º 2)](anexo-i/anexo.md)

@@ -19,3 +19,5 @@ b) O respetivo montante potencial do auxílio expresso em equivalente-subvençã
 7 - Os apoios previstos nos artigos 3.º e 4.º respeitam o Regulamento (UE) n.º 1408/2013, de 18 de dezembro, relativo aos auxílios de minimis.
 
 8 - Os representantes das empresas beneficiárias do regime alargado são responsáveis pela autenticidade e conformidade dos documentos e declarações apresentados, pelo que, se, em qualquer momento após o deferimento do pedido, se concluir que deixa de estar verificada uma condição de elegibilidade, são os mesmos responsáveis pela restituição dos montantes resultantes da aplicação indevida do referido regime de descontos.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 138-D/2021 - Diário da República n.º 125/2021, 3º Suplemento, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/138-d-2021-166153631), em vigor a partir de 2021-07-01
