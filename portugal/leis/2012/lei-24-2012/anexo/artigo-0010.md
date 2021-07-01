@@ -8,6 +8,8 @@ b) Quanto às fundações cuja atividade consista predominantemente na prestaç�
 
 2 - Para efeitos de enquadramento da atividade da fundação numa das duas alíneas do número anterior deve atender-se à componente que tenha maior expressão nas contas da fundação, sendo aplicável, em caso de igualdade dos respetivos valores, o regime que for mais favorável para a fundação.
 
-3 - O incumprimento durante dois anos consecutivos ou interpolados do disposto no n.º 1 determina a caducidade do estatuto de utilidade pública que lhes tenha sido atribuído.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

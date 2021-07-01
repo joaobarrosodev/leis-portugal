@@ -12,4 +12,6 @@ d) Possuírem os meios humanos e materiais adequados ao cumprimento dos objetivo
 
 2 - As fundações privadas só podem solicitar o estatuto de utilidade pública ao fim de três anos de efetivo e relevante funcionamento, salvo se o instituidor ou instituidores maioritários já possuírem estatuto de utilidade pública, caso em que esse estatuto pode ser solicitado imediatamente após o reconhecimento.
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

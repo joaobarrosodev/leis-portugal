@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-01-01 | leis-portugal (ato por identificar) |
 | 2015-10-10 | Lei n.º 150/2015 |
+| 2021-07-01 | Lei n.º 36/2021 |
