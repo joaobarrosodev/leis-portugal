@@ -1,6 +1,6 @@
 ###### Artigo 369.º-K
 
-1. O sujeito passivo não estabelecido no Estado-Membro de consumo deve conservar um registo das operações abrangidas pelo presente regime especial. Esse registo deve ser suficientemente pormenorizado para permitir à administração fiscal do Estado-Membro de consumo verificar a exactidão da declaração de IVA.
+1. O sujeito passivo que utilize o presente regime especial deve conservar um registo das operações abrangidas por esse regime. Esse registo deve ser suficientemente detalhado para que a administração fiscal do Estado-Membro de consumo possa verificar a exatidão da declaração de IVA.
 
 2. Se solicitado, o registo referido no n.º 1 deve ser disponibilizado electronicamente ao Estado-Membro de consumo e ao Estado-Membro de identificação.
 

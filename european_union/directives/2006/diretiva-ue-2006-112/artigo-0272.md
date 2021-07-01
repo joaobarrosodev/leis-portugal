@@ -1,10 +1,12 @@
 ###### Artigo 272.º
 
-1. Os Estados-Membros podem dispensar os sujeitos passivos seguintes do cumprimento de determinadas obrigações ou de todas as obrigações referidas nos Capítulos 2 a 6:
+1.
+
+Os Estados-Membros podem dispensar os sujeitos passivos seguintes do cumprimento de determinadas obrigações ou de todas as obrigações referidas nos Capítulos 2 a 6:
 
 a) Os sujeitos passivos cujas aquisições intracomunitárias de bens não estejam sujeitas ao IVA, em conformidade com o n.º 1 do artigo 3.º;
 
-b) Os sujeitos passivos que não efectuem nenhuma das operações referidas nos artigos 20.º, 21.º, 22.º, 33.º, 36.º, 138.º e 141.º;
+b) Os sujeitos passivos que não efetuem nenhuma das operações referidas nos artigos 20.º, 21.º, 22.º, 33.º, 36.º, 136.º‐A, 138.º e 141.º;
 
 c) Os sujeitos passivos que apenas efectuem entregas de bens ou prestações de serviços isentas ao abrigo do disposto nos artigos 132.º, 135.º e 136.º, 146.º a 149.º, 151.º, 152.º e 153.º;
 

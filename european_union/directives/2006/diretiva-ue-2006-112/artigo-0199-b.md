@@ -14,6 +14,6 @@ Por imperativos de urgência previstos no n.º 1 do presente artigo, o procedime
 
 4. A Comissão adota um ato de execução que estabelece um formulário normalizado para a apresentação da notificação da medida especial no âmbito do MRR a que se refere o n.º 2 e das informações a que se refere o primeiro parágrafo desse número. Esse ato de execução é adotado pelo procedimento de exame a que se refere o n.º 5.
 
-5. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0a969258-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0010)), sendo competente para esse efeito o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/0a969258-5ff8-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0011)).
+5. Caso se faça referência ao presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/f1224182-d8e0-11eb-895a-01aa75ed71a1.0019.02/DOC_2#E0010)), sendo competente para esse efeito o comité criado pelo artigo 58.º do Regulamento (UE) n.º 904/2010 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f1224182-d8e0-11eb-895a-01aa75ed71a1.0019.02/DOC_2#E0011)).
 
 6. A medida especial no âmbito do MRR prevista no n.º 1 é aplicável até 30 de junho de 2022.

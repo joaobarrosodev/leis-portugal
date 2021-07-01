@@ -34,6 +34,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Subsecção 8 - | Prestações de serviços de telecomunicações, de radiodifusão e televisão e serviços electrónicos a pessoas que não sejam sujeitos passivos |
 | Subsecção 9 - | Prestações de serviços efectuadas a pessoas que não sejam sujeitos passivos e que estejam estabelecidas fora da Comunidade |
 | Subsecção 10 - | Prevenção da dupla tributação ou da não tributação |
+| Capítulo 3a - | Limiar aplicável aos sujeitos passivos que efetuam entregas de bens abrangidas pelo artigo 33.º, alínea a), e prestações de serviços abrangidas pelo artigo 58.º |
 | Capítulo 4 - | Lugar das importações de bens |
 | TÍTULO - | VI FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO |
 | Capítulo 1 - | Disposições gerais |
@@ -52,7 +53,6 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Secção 1 - | Taxa normal |
 | Secção 2 - | Taxas reduzidas |
 | Secção 3 - | Disposições específicas |
-| Capítulo 3 - | Disposições temporárias relativas a determinados serviços com grande intensidade do factor trabalho |
 | Capítulo 4 - | Disposições específicas aplicáveis até à introdução do regime definitivo |
 | Capítulo 5 - | Disposições temporárias |
 | TÍTULO - | IX ISENÇÕES |
@@ -124,7 +124,10 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 6 - | Regimes especiais para sujeitos passivos não estabelecidos que prestam serviços de telecomunicações, de radiodifusão e televisão ou serviços electrónicos a pessoas que não sejam sujeitos passivos |
 | Secção 1 - | Disposições gerais |
 | Secção 2 - | Regime especial para a prestação de serviços de telecomunicações, de radiodifusão e televisão ou de serviços electrónicos efectuada por sujeitos passivos não estabelecidos na Comunidade |
-| Secção 3 - | Regime especial para a prestação de serviços de telecomunicações, de radiodifusão e televisão ou de serviços electrónicos efectuada por sujeitos passivos estabelecidos na Comunidade, mas não no Estado-Membro de consumo |
+| Secção 3 - | Regime especial aplicável às vendas à distância intracomunitárias de bens, às entregas de bens num Estado Membro efetuadas por interfaces eletrónicas que facilitam essas entregas e aos serviços prestados por sujeitos passivos estabelecidos na Comunidade, mas não no Estado Membro de consumo |
+| Section 4— | Special scheme for distance sales of goods imported from third territories or third countries |
+| Capítulo 7 - | Regime especial para a declaração e o pagamento do IVA na importação |
+| Capítulo 8 - | Contravalores |
 | TÍTULO XIII - | DERROGAÇÕES |
 | Capítulo 1 - | Derrogações aplicáveis até à introdução do regime definitivo |
 | Secção 1 - | Derrogações aplicáveis aos Estados que já faziam parte da Comunidade em 1 de Janeiro de 1978 |

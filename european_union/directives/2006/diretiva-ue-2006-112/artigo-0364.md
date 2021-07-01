@@ -1,3 +1,3 @@
 ###### Artigo 364.º
 
-O sujeito passivo não estabelecido na Comunidade deve apresentar ao Estado-Membro de identificação, por via electrónica, uma declaração de IVA relativa a cada trimestre civil, independentemente de terem sido prestados ou não serviços de telecomunicações, de radiodifusão e televisão ou serviços electrónicos. A declaração de IVA deve ser apresentada no prazo de 20 dias a contar do termo do período de tributação abrangido pela declaração.
+O sujeito passivo não estabelecido na Comunidade que utilize o presente regime especial deve apresentar ao Estado-Membro de identificação, por via eletrónica, uma declaração de IVA relativa a cada trimestre civil, independentemente de terem sido ou não prestados serviços abrangidos pelo presente regime especial. A declaração de IVA deve ser apresentada até ao fim do mês subsequente ao termo do período de tributação abrangido pela declaração.

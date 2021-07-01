@@ -2,7 +2,7 @@
 
 O Estado-Membro de identificação deve cancelar do registo de identificação o sujeito passivo não estabelecido na Comunidade, nos seguintes casos:
 
-a) Se o sujeito passivo comunicar que deixou de prestar serviços de telecomunicações, de radiodifusão e televisão ou serviços electrónicos;
+a) Se este o informar que deixou de prestar serviços abrangidos pelo presente regime especial;
 
 b) Se for possível presumir, por outros meios, que cessaram as suas actividades tributáveis;
 

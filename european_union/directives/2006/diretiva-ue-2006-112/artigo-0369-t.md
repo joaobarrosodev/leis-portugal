@@ -1,0 +1,5 @@
+###### Artigo 369.º-T
+
+1. A declaração de IVA deve mencionar o número de identificação IVA a que se refere o artigo 369.º-Q e, para cada Estado-Membro de consumo em que o IVA é devido, o valor total, líquido de IVA, das vendas à distância de bens importados de territórios terceiros ou de países terceiros relativamente às quais o imposto se tenha tornado exigível durante o período de tributação, bem como o montante total do IVA correspondente, discriminado por taxa. Devem ser igualmente indicadas na declaração as taxas de IVA aplicáveis e o montante total do IVA devido.
+
+2. Se for necessário efetuar alterações à declaração de IVA após a sua apresentação, tais alterações devem ser incluídas numa declaração posterior, no prazo de três anos a contar da data em que deveria ser apresentada a declaração inicial nos termos do artigo 369.º-S. Essa declaração de IVA posterior deve identificar o Estado-Membro de consumo relevante, o período de tributação e o montante do IVA em relação ao qual é necessário efetuar alterações.

@@ -1,8 +1,8 @@
 ###### Artigo 369.º-E
 
-O Estado-Membro de identificação deve excluir o sujeito passivo não estabelecido no Estado-Membro de consumo do presente regime especial nos seguintes casos:
+O Estado-Membro de identificação deve excluir o sujeito passivo do regime especial nos seguintes casos:
 
-a) Se o sujeito passivo comunicar que deixou de prestar serviços de telecomunicações, de radiodifusão e televisão ou serviços electrónicos;
+a) Se o sujeito passivo comunicar que deixou de efetuar entrega de bens e prestações de serviços abrangidas pelo presente regime especial;
 
 b) Se for possível presumir, por outros meios, que cessaram as suas actividades tributáveis abrangidas pelo presente regime especial;
 
