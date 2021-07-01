@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-12 | leis-portugal (ato por identificar) |
 | 2014-07-27 | REGULAMENTO (UE) N. o 4/2014 DA COMISSÃO de 6 de janeiro de 2014 |
 | 2017-01-09 | REGULAMENTO (UE) 2016/2282 |
+| 2021-07-01 | leis-portugal (ato por identificar) |
