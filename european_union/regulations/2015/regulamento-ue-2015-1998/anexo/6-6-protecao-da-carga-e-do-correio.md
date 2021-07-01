@@ -4,6 +4,12 @@
 
 6.6.1.2. O ponto 6.6.1.1, alíneas b) e c), não é aplicável durante o transporte do lado ar.
 
+6.6.1.3. O transportador deve assegurar que o pessoal que procede à recolha, transporte, armazenamento e entrega de carga e correio aéreos sujeitos a controlos de segurança é submetido, pelo menos, ao seguinte: a) Verificação da integridade pessoal, que consiste no controlo da identidade e na confirmação do curriculum vitae e/ou das referências facultadas; b) Formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7.
+
+6.6.1.4. Os membros do pessoal do transportador a quem tenha sido concedido acesso sem supervisão à carga e ao correio durante o desempenho de qualquer das funções referidas no ponto 6.6.1.3, ou durante a execução de qualquer dos controlos de segurança previstos no presente capítulo, devem: a) Ter concluído com êxito um inquérito pessoal; b) Ter recebido formação em matéria de segurança, em conformidade com o ponto 11.2.3.9.
+
+6.6.1.5. Caso o transportador utilize os serviços de outra companhia para desempenhar uma ou mais das funções referidas no ponto 6.6.1.3, essa companhia deve satisfazer as seguintes condições: a) Assinar um contrato de transportador com o transportador; b) Abster-se de subcontratar; c) Aplicar o disposto nos pontos 6.6.1.3 e 6.6.1.4, conforme aplicável. O transportador subcontratado é inteiramente responsável por toda a operação de transporte em nome do agente ou expedidor.
+
 6.6.2.1. As remessas de carga e correio localizadas numa área crítica consideram-se protegidas contra interferências não autorizadas.
 
 6.6.2.2. As remessas de carga e correio localizadas numa área não crítica de uma zona restrita de segurança devem ser protegidas contra interferências não autorizadas até serem entregues a outro agente reconhecido ou à transportadora aérea. As remessas devem ser colocadas em áreas de acesso controlado das instalações de um agente reconhecido ou, quando localizadas fora dessas áreas, ser consideradas protegidas contra interferências não autorizadas se: a) Estiverem fisicamente protegidas, de modo a impedir a introdução de artigos proibidos; ou b) Não forem abandonadas sem vigilância e o respetivo acesso for limitado aos responsáveis pela proteção e pelo carregamento da carga e do correio a bordo da aeronave.
