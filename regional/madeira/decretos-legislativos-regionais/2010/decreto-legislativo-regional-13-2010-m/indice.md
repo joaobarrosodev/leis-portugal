@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
+
 #### Secção I — Sector empresarial da Região Autónoma da Madeira
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -20,6 +24,8 @@
 
 #### Secção II — Direito aplicável
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
+
 [Artigo 7.º — Regime jurídico geral](artigo-0007.md)
 
 [Artigo 8.º — Sujeição às regras da concorrência](artigo-0008.md)
@@ -27,6 +33,8 @@
 [Artigo 9.º — Derrogações](artigo-0009.md)
 
 #### Secção III — Outras disposições
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
 
 [Artigo 10.º — Direitos de titular do capital](artigo-0010.md)
 
@@ -52,6 +60,8 @@
 
 #### Secção IV — Estruturas de gestão
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
+
 [Artigo 21.º — Estruturas dos órgãos sociais das empresas públicas regionais](artigo-0021.md)
 
 [Artigo 22.º — Membros dos órgãos de gestão e administração executivos e não executivos](artigo-0022.md)
@@ -70,6 +80,8 @@
 
 ### Capítulo II — Empresas públicas encarregadas da gestão de serviços de interesse económico geral
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
+
 [Artigo 29.º — Noção](artigo-0029.md)
 
 [Artigo 30.º — Princípios orientadores](artigo-0030.md)
@@ -77,6 +89,8 @@
 [Artigo 31.º — Contratos com a Região](artigo-0031.md)
 
 ### Capítulo III — Entidades públicas empresariais da Região Autónoma da Madeira
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
 
 [Artigo 32.º — Âmbito de aplicação](artigo-0032.md)
 
@@ -103,6 +117,8 @@
 [Artigo 43.º — Extinção](artigo-0043.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
 
 [Artigo 44.º — Prevalência de normas](artigo-0044.md)
 

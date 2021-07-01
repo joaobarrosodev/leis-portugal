@@ -9,3 +9,5 @@ a) A aprovação dos planos estratégicos plurianuais, orçamentos anuais e cont
 b) A homologação de preços ou tarifas a praticar por empresas que explorem serviços de interesse económico geral ou exerçam a respectiva actividade em regime de exclusivo, salvo quando a sua definição competir a outras entidades independentes;
 
 c) Os demais poderes expressamente referidos nos estatutos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

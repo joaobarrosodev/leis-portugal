@@ -13,3 +13,5 @@ d) Garantir o fornecimento de serviços ou a gestão de actividades cuja rendibi
 e) Zelar pela eficácia da gestão das redes de serviços públicos, procurando, designadamente, que a produção, o transporte e distribuição, a construção de infra-estruturas e a prestação do conjunto de tais serviços se procedam de forma articulada, tendo em atenção as modificações organizacionais impostas por inovações técnicas ou tecnológicas;
 
 f) Cumprir obrigações específicas, relacionadas com a segurança, com a continuidade e qualidade dos serviços e com a protecção do ambiente, devendo tais obrigações ser claramente definidas, transparentes, não discriminatórias e susceptíveis de controlo.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

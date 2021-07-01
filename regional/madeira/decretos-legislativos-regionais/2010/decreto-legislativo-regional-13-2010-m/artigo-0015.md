@@ -11,3 +11,5 @@ c) Quando seja o caso, os cargos ocupados pelos membros do órgão de gestão e 
 d) As remunerações totais, variáveis e fixas auferidas anualmente por cada um dos membros dos órgãos de gestão, bem como as remunerações auferidas por cada membro do órgão de fiscalização;
 
 e) Outros elementos que sejam fixados em resolução do Conselho de Governo Regional.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

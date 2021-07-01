@@ -17,3 +17,5 @@ c) Orientações sobre remunerações e benefícios dos gestores públicos, defi
 5 - Compete ao membro do Governo Regional responsável pelo sector e ao membro do Governo Regional responsável pela área das finanças, que podem delegar, directamente ou através das sociedades previstas no n.º 3 do artigo anterior, a verificação do cumprimento das orientações previstas nos n.os 1 e 2 do presente artigo, assim como emitir recomendações para a sua prossecução.
 
 6 - O disposto nos números anteriores não prejudica a especificação nos estatutos das empresas públicas regionais, de outros poderes de tutela ou de superintendência.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

@@ -19,3 +19,5 @@ g) A indicação do número de reuniões do órgão de gestão e administração
 h) Os montantes das remunerações dos membros do órgão de gestão e administração e o modo como são determinados, incluindo todos os complementos remuneratórios de qualquer espécie, os regimes de previdência e eventuais planos complementares de reforma de que esses beneficiem, bem como o custo total dos encargos respeitantes a cada membro para a empresa em cada exercício;
 
 i) Os relatórios de auditoria externa, com indicação das pessoas e das entidades responsáveis.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

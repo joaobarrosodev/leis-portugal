@@ -15,3 +15,5 @@ d) Grave deterioração dos resultados do exercício ou da situação patrimonia
 3 - A dissolução implica a cessação do mandato de todos os membros do órgão dissolvido, não havendo lugar a qualquer subvenção ou compensação pela cessação de funções.
 
 4 - O conselho de administração, a comissão executiva, o conselho de administração executivo ou o conselho de supervisão podem ser livremente dissolvidos, ou o gestor público livremente demitido, conforme os casos, independentemente dos fundamentos constantes nos números anteriores.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

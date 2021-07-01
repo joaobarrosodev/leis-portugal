@@ -11,3 +11,5 @@
 5 - À cedência referida nos números anteriores é ainda aplicável o disposto no regime de mobilidade em vigor na Administração Regional da Região Autónoma da Madeira.
 
 6 - O disposto nos n.os 1 e 2 do presente artigo não prejudica a aplicação de outros instrumentos de mobilidade previstos em lei especial.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

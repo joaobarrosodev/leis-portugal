@@ -9,3 +9,5 @@
 4 - Às empresas privadas encarregadas da gestão de serviços de interesse económico geral, por força de concessão ou da atribuição de direitos especiais ou exclusivos, é aplicável o disposto no capítulo ii do presente diploma.
 
 5 - Podem ser sujeitas ao regime estabelecido no presente diploma, no todo ou em parte, com excepção do constante do seu capítulo iii, as empresas nas quais a Região ou outras entidades públicas disponham de direitos especiais, desde que os respectivos estatutos assim o prevejam.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01

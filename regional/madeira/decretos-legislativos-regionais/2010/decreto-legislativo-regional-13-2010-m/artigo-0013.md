@@ -21,3 +21,5 @@ g) Quaisquer outras informações e documentos solicitados para o acompanhamento
 3 - As informações abrangidas pelo n.º 1 são prestadas pelas empresas públicas regionais nas condições e prazos que forem estabelecidas por despacho conjunto do membro do Governo Regional responsável pelo sector e do membro do Governo Regional responsável pela área das finanças, sem prejuízo de serem prestadas sempre que solicitadas.
 
 4 - As empresas públicas regionais indirectamente participadas, designadamente através de sociedades de capitais exclusivamente públicos a que se refere o n.º 3 do artigo 10.º deste diploma, remetem através destas as informações abrangidas pelo n.º 1 do presente artigo.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01
