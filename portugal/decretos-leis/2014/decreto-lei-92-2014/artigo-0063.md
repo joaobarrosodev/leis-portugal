@@ -6,4 +6,6 @@
 
 3 - O incumprimento do previsto no artigo 55.º, bem como a existência de irregularidades financeiras graves, comprovadas pelos serviços inspetivos da Administração Pública, determina a rescisão do contrato-programa, podendo ainda determinar a sanção referida no n.º 1.
 
-4 - Comprovando-se as irregularidades referidas no número anterior cessam de imediato os benefícios previstos no artigo 56.º, bem como o estatuto referido no artigo 19.º
+4 - Comprovando-se as irregularidades referidas no número anterior, cessam de imediato os benefícios previstos no artigo 56.º.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
