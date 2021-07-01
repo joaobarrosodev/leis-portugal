@@ -8,4 +8,6 @@
 
 4 - Para efeitos dos números anteriores, a verificação da viabilidade do registo é apreciada nos termos legais aplicáveis, designadamente observando o disposto no artigo 47.º do Código do Registo Comercial, na sua redação atual, sendo que, no que respeita aos factos resultantes de decisão da entidade competente nos termos da Lei-Quadro das Fundações, essa verificação não incide sobre os aspetos que foram objeto de decisão desta entidade, nem implica uma reapreciação da mesma.
 
-5 - A concessão do estatuto de utilidade pública, o respetivo prazo de validade e a cessação dos seus efeitos devem constar do extrato da matrícula.
+5 - (Revogada).
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

@@ -36,6 +36,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se referem os artigos 5.º, 6.º, 9.º e 11.º)](anexo/anexo.md)
 
 ### Capítulo I — Fins e objeto do registo

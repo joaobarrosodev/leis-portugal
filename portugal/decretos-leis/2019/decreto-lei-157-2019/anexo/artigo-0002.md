@@ -4,7 +4,7 @@ Estão sujeitos a registo os seguintes factos relativos à situação jurídica 
 
 a) O pedido de reconhecimento de fundação, bem como o reconhecimento ou a recusa do reconhecimento da fundação, após a sua conclusão;
 
-b) A concessão do estatuto de utilidade pública, a renovação e a sua cessação;
+b) (Revogada);
 
 c) A alteração dos estatutos, incluindo a ampliação e mudança dos fins da fundação;
 
@@ -17,3 +17,5 @@ f) A extinção da fundação;
 g) O encerramento da liquidação do património;
 
 h) A designação e cessação de funções, anterior ao encerramento da liquidação, dos liquidatários.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
