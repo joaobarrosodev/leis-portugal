@@ -9,3 +9,5 @@ O governador civil remeterá ao agente do Ministério Público competente:
 3.º A participação de quaisquer actos ou omissões por que sejam responsáveis os gerentes das associações ou institutos e que dêem lugar a aplicação de sanções penais.
 
 § único. Para o efeito do disposto no n.º 1.º incumbe às pessoas colectivas de utilidade pública administrativa o dever de satisfazer prontamente todos os pedidos de cópias das actas e mais documentos dos seus arquivos ou de informações complementares que lhes forem feitos de ordem do governador civil.
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01

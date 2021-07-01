@@ -1112,9 +1112,15 @@
 
 ## Título VIII — Das pessoas colectivas de utilidade pública administrativa
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 ### Capítulo I — Disposições comuns
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 #### Secção I — Regime geral e tutelar
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 416.º](anexo-codigo-administrativo/artigo-0416.md)
 
@@ -1136,17 +1142,23 @@
 
 #### Secção II — Pessoal
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 [Artigo 425.º](anexo-codigo-administrativo/artigo-0425.md)
 
 [Artigo 426.º](anexo-codigo-administrativo/artigo-0426.md)
 
 #### Secção III — Orçamento, contabilidade e tesouraria
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 [Artigo 427.º](anexo-codigo-administrativo/artigo-0427.md)
 
 [Artigo 428.º](anexo-codigo-administrativo/artigo-0428.md)
 
 #### Secção IV — Dissolução e extinção
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 429.º](anexo-codigo-administrativo/artigo-0429.md)
 
@@ -1158,7 +1170,11 @@
 
 ### Capítulo II — Das associações beneficentes ou humanitárias
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 #### Secção I — Misericórdias
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 433.º](anexo-codigo-administrativo/artigo-0433.md)
 
@@ -1174,11 +1190,15 @@
 
 #### Secção II — Outras associações de beneficência
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 [Artigo 439.º](anexo-codigo-administrativo/artigo-0439.md)
 
 [Artigo 440.º](anexo-codigo-administrativo/artigo-0440.md)
 
 #### Secção III — Associações humanitárias
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 441.º](anexo-codigo-administrativo/artigo-0441.md)
 
@@ -1187,6 +1207,8 @@
 [Artigo 443.º](anexo-codigo-administrativo/artigo-0443.md)
 
 ### Capítulo III — Dos Institutos de utilidade local
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 444.º](anexo-codigo-administrativo/artigo-0444.md)
 
@@ -1199,6 +1221,8 @@
 [Artigo 448.º](anexo-codigo-administrativo/artigo-0448.md)
 
 ## Título IX — Das associações religiosas e sua actividade beneficente ou de assistência
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 [Artigo 449.º](anexo-codigo-administrativo/artigo-0449.md)
 
