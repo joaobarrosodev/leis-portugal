@@ -14,4 +14,6 @@ a) Abster-se de fazer uso do seu estatuto de utilidade pública para exercer act
 
 b) Assegurar que, nos documentos de prestação de contas a remeter à Secretaria-Geral da Presidência do Conselho de Ministros e sempre que tal se aplique, se encontrem devidamente autonomizados os custos e receitas relativos às actividades que não podem ser abrangidas pelos benefícios que o estatuto de utilidade pública comporta sem que se verifique a violação das regras da concorrência.
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 391/2007 - Diário da República n.º 240/2007, Série I de 2007-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-2007-627799), em vigor a partir de 2007-12-18
