@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-10-15 | eu:celex:32013D0488:por |
 | 2014-04-26 | Decisão do Conselho de 14 de abril de 2014 |
 | 2019-12-30 | REGULAMENTO (UE) 2019/2247 |
+| 2021-07-01 | DECISÃO (UE) 2021/1075 DO CONSELHO de 21 de junho de 2021 |
