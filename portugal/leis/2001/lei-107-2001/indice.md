@@ -299,3 +299,5 @@
 [Artigo 114.º — Normas revogatórias e inaplicabilidade](artigo-0114.md)
 
 [Artigo 115.º — Entrada em vigor](artigo-0115.md)
+
+[Assinatura](assinatura.md)

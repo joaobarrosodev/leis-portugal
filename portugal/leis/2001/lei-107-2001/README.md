@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-09-08 | Lei n.º 107/2001 |
+| 2021-07-01 | Lei n.º 36/2021 |

@@ -12,4 +12,6 @@
 
 6 - As administrações central, regional e local poderão ajustar com as estruturas associativas de defesa do património cultural formas de apoio a iniciativas levadas a cabo por estas últimas, em particular no domínio da informação e formação dos cidadãos.
 
-7 - As estruturas associativas de defesa do património cultural gozam dos incentivos e benefícios fiscais atribuídos pela legislação tributária às pessoas colectivas de utilidade pública administrativa.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
