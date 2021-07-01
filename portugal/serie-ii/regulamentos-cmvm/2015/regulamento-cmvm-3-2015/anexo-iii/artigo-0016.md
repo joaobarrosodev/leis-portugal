@@ -1,13 +1,15 @@
 ###### Artigo 16.º — Relatório e contas
 
-As entidades gestoras de fundos de capital de risco, de fundos de empreendedorismo social e de fundos de investimento alternativo especializado, em relação a cada fundo que gerem, as sociedades de capital de risco, as sociedades de investimento em capital de risco, as sociedades de empreendedorismo social e as sociedades de investimento alternativo especializado, e os investidores em capital de risco, enviam à CMVM, no prazo máximo de 30 dias a contar da realização da assembleia anual, respetivamente, dos participantes ou dos acionistas, os seguintes documentos, se aplicáveis:
+As entidades gestoras dos fundos de capital de risco, de fundos de empreendedorismo social e de fundos de investimento alternativo especializado, em relação a cada fundo gerido, as sociedades de investimento em capital de risco e as sociedades de investimento alternativo especializado, heterogeridas, enviam anualmente à CMVM, até ao dia 31 de maio do ano subsequente a que a informação respeite:
 
-a) Relatório de gestão;
+a) O relatório e contas, nos termos previstos no Anexo V ao presente regulamento;
 
-b) Balanço, demonstração dos resultados, demonstração dos fluxos de caixa, demonstração de variações no capital próprio e anexos;
+b) (Revogada.)
 
-c) Relatório de auditor registado na CMVM;
+c) Relatório de auditoria, nos termos previstos no Anexo VI ao presente regulamento;
 
-d) Ata da assembleia anual;
+d) (Revogada.)
 
-e) Demais documentos de prestação de contas exigidos por lei ou regulamento.
+e) (Revogada.)
+
+> Alterado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01

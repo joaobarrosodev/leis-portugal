@@ -62,6 +62,8 @@
 
 [Artigo 9.º-G — Deveres relacionados com os mutuários](artigo-0009-g.md)
 
+[Anexo II — Informação relativa à composição da carteira e aquisição e alienação de elementos patrimoniais dos organismos de investimento em capital de risco (OICR) [fundos de capital de risco (FCR) e sociedades de investimento em capital de risco (SICR)], sociedades gestoras de fundos de capital de risco (SGFCR), sociedades de capital de risco (SCR), sociedades de empreendedorismo social (SES) e fundos de empreendedorismo social (FES).](anexo-ii/anexo.md)
+
 ## Título III — Comercialização
 
 [Artigo 10.º — Investidores qualificados](anexo-ii/artigo-0010.md)
@@ -69,6 +71,8 @@
 [Artigo 11.º — Entidades comercializadoras](anexo-ii/artigo-0011.md)
 
 [Artigo 12.º — Comercialização junto de investidores não qualificados](anexo-ii/artigo-0012.md)
+
+[Anexo III — Informação relativa ao capital e participantes dos Organismos de Investimento em Capital de Risco (OICR) [Fundos de Capital de Risco (FCR) e Sociedades de Investimento em Capital de Risco (SICR)], fundos de empreendedorismo social (FES) e organismos de investimento alternativo especializado (OIAE), incluindo os OIAE de créditos.](anexo-iii/anexo.md)
 
 ## Título IV — Informação
 
@@ -82,7 +86,9 @@
 
 [Artigo 16.º-A — Informação relativa a OIAE de créditos](anexo-iii/artigo-0016-a.md)
 
-[Artigo 17.º — Forma de reporte da informação](anexo-iii/artigo-0017.md)
+[Artigo 17.º — Envio do Regulamento de Gestão](anexo-iii/artigo-0017.md)
+
+[Anexo IV — Informação financeira relativa ao balanço e demonstração dos resultados dos fundos de capital de risco (FCR), sociedades de investimento em capital de risco (SICR) heterogeridas, fundos de empreendedorismo social (FES), fundos de investimento alternativo especializado (FIAE), sociedades de investimento alternativo especializado (SIAE) heterogeridas e organismos de investimento alternativo especializado (OIAE), incluindo os OIAE de créditos.](anexo-iv/anexo.md)
 
 ## Título V — Vicissitudes
 
@@ -90,8 +96,14 @@
 
 [Artigo 19.º — Cisão](anexo-iv/artigo-0019.md)
 
+[Anexo V — Informação relativa aos documentos de prestação de contas anuais dos fundos de capital de risco (FCR), sociedades de investimento em capital de risco (SICR) heterogeridas, fundos de empreendedorismo social (FES), sociedades de investimento alternativo especializado (SIAE) heterogeridas, fundos de investimento alternativo especializado (FIAE) e organismos de investimento alternativo especializado (OIAE), incluindo os OIAE de créditos.](anexo-v/anexo.md)
+
 ## Título VI — Disposições finais
 
 [Artigo 20.º — Entrada em vigor](anexo-v/artigo-0020.md)
+
+[Anexo VI — Informação relativa ao relatório de auditoria (RDA) dos fundos de capital de risco (FCR), sociedades de investimento em capital de risco (SICR) heterogeridas, fundos de empreendedorismo social (FES), sociedades de investimento alternativo especializado (SIAE) heterogeridas, fundos de investimento alternativo especializado (FIAE) e organismos de investimento alternativo especializado (OIAE), incluindo os OIAE de créditos.](anexo-vi/anexo.md)
+
+[Anexo VII — Informação relativa ao regulamento de gestão dos organismos de investimento em capital de risco (OICR) [Fundos de Capital de Risco (FCR) e Sociedades de Investimento em Capital de Risco (SICR)], fundos de empreendedorismo social (FES) e organismos de investimento alternativo especializado (OIAE), incluindo OIAE de créditos.](anexo-vii/anexo.md)
 
 [Anexo — Informação instrutória relativa ao pedido de autorização de Sociedade Gestora de Fundos de Capital de Risco e Sociedade de Investimento em Capital de Risco](anexo/anexo.md)
