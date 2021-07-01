@@ -20,11 +20,11 @@ h) «Dia útil», o dia em que o prestador de serviços de pagamento relevante s
 
 i) «Facilidade de descoberto», o contrato de crédito pelo qual um prestador de serviços de pagamento permite expressamente a um consumidor dispor de fundos que excedem o saldo da conta de pagamento do consumidor;
 
-j) «Fundos», as notas de banco e moedas, a moeda escritural e a moeda eletrónica conforme definida na alínea d) do artigo 2.º do Regime Jurídico dos Serviços de Pagamento e de Moeda Eletrónica, aprovado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, alterado pelos Decretos-Leis n.os 242/2012, de 7 de novembro, e 157/2014, de 24 de outubro (RJSPME);
+j) 'Fundos', as notas de banco e moedas, a moeda escritural e a moeda eletrónica conforme definida no Regime Jurídico dos Serviços de Pagamento e de Moeda Eletrónica, aprovado pelo Decreto-Lei n.º 91/2018, de 12 de novembro (RJSPME);
 
-k) «Instituição de crédito», a instituição de crédito na aceção da alínea w) do artigo 2.º-A do RGICSF;
+k) 'Instituição de crédito', a instituição qualificada como tal na legislação relativa ao setor bancário;
 
-l) «Instrumento de pagamento», um instrumento de pagamento na aceção da alínea z) do artigo 2.º do RJSPME;
+l) 'Instrumento de pagamento', um instrumento de pagamento nos termos do RJSPME;
 
 m) «Lista de serviços mais representativos», o elenco de 10 a 20 serviços mais representativos associados a uma conta de pagamento e sujeitos a comissões, e respetivos termos e definições, oferecidos por, pelo menos, um prestador de serviços de pagamento a nível nacional;
 
@@ -36,7 +36,7 @@ p) «Ordem permanente», a instrução, dada pelo ordenante ao prestador de serv
 
 q) «Ordenante», a pessoa singular ou coletiva que detém uma conta de pagamento e que autoriza uma ordem de pagamento a partir dessa conta ou, na ausência de conta de pagamento do ordenante, uma pessoa singular ou coletiva que emite uma ordem de pagamento a favor da conta de pagamento de um beneficiário;
 
-r) «Prestador de serviços de pagamento», o prestador de serviços de pagamento na aceção do artigo 7.º do RJSPME;
+r) 'Prestador de serviços de pagamento', o prestador de serviços de pagamento nos termos do RJSPME;
 
 s) «Prestador de serviços de pagamento recetor», o prestador de serviços de pagamento para o qual é transferida a informação necessária para a realização do serviço de mudança de conta de pagamento;
 
@@ -46,7 +46,7 @@ u) «Residente legal na União Europeia», a pessoa singular que tem o direito d
 
 v) «Serviço de mudança de conta», a comunicação, entre prestadores de serviços de pagamento, a pedido do consumidor, da informação relativa à totalidade ou a parte das ordens de transferências a crédito permanentes, débitos diretos recorrentes e transferências a crédito recorrentes a favor do consumidor, executados numa conta de pagamento, ou a transferência do saldo de uma conta de pagamento para outra, ou ambas, com ou sem encerramento da conta de pagamento de origem;
 
-w) «Serviço de pagamento», o serviço de pagamento na aceção do artigo 4.º do RJSPME;
+w) 'Serviço de pagamento', o serviço de pagamento nos termos do RJSPME;
 
 x) «Serviços associados à conta de pagamento», todos os serviços relacionados com a abertura, a movimentação e o encerramento de uma conta de pagamento, nomeadamente os serviços de pagamento e as operações de pagamento elencadas na alínea g) do n.º 1 do artigo 5.º do RJSPME, as facilidades de descoberto e as ultrapassagens de crédito;
 
@@ -59,3 +59,5 @@ aa) «Terminologia normalizada», a nomenclatura dos serviços associados a uma 
 bb) «Transferência a crédito», o serviço de pagamento nacional ou transfronteiriço que consiste em creditar na conta de pagamento de um beneficiário uma operação de pagamento ou uma série de operações de pagamento, a partir da conta de pagamento de um ordenante, e que é efetuado pelo prestador de serviços de pagamento que detém a conta de pagamento do ordenante e com base em instruções deste;
 
 cc) «Ultrapassagem de crédito», o descoberto aceite tacitamente pelo prestador de serviços de pagamento permitindo a um consumidor dispor de fundos que excedem o saldo da conta de pagamento do consumidor ou da facilidade de descoberto acordada.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01

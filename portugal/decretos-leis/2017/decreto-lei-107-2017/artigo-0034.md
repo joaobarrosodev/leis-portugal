@@ -1,6 +1,6 @@
 ###### Artigo 34.º — Infrações
 
-1 - São puníveis, nos termos da alínea m) do artigo 210.º e do artigo 212.º do RGICSF, quando praticadas por instituições de crédito ou sociedades financeiras, ou por pessoas singulares que desempenhem funções nestas entidades, e nos termos da alínea o) do artigo 94.º e do artigo 96.º do RJSPME, quando praticadas por instituições de pagamento ou instituições de moeda eletrónica, ou por pessoas singulares que desempenhem funções nestas entidades, as seguintes infrações:
+1 - São puníveis, nos termos da alínea m) do artigo 210.º e do artigo 212.º do RGICSF, quando praticadas por instituições de crédito ou sociedades financeiras, ou por pessoas singulares que desempenhem funções nestas entidades, e nos termos da alínea y) do n.º 1 do artigo 150.º e do artigo 152.º do RJSPME, quando praticadas por instituições de pagamento ou instituições de moeda eletrónica, ou por pessoas singulares que desempenhem funções nestas entidades, as seguintes infrações:
 
 a) A não utilização da terminologia normalizada, nos termos em que a mesma é exigível, em violação do disposto nos n.os 1 ou 3 do artigo 4.º;
 
@@ -60,4 +60,6 @@ bb) O incumprimento, no prazo determinado, do dever de comunicação ao Banco de
 
 cc) A violação de outras normas que imponham deveres ou estabeleçam proibições, previstas no presente regime jurídico ou em regulamentos emitidos pelo Banco de Portugal em execução do mesmo.
 
-2 - Ao apuramento da responsabilidade pelas contraordenações a que se refere o presente artigo e ao respetivo processamento são aplicáveis as disposições previstas no título XI do RGICSF, incluindo no que respeita à tentativa e negligência, quando praticadas por instituições de crédito ou sociedades financeiras, ou por pessoas singulares que desempenhem funções nestas entidades, ou são aplicáveis as disposições previstas no título VI do RJSPME, incluindo no que respeita à tentativa e negligência, quando praticadas por instituições de pagamento ou instituições de moeda eletrónica, ou por pessoas singulares que desempenhem funções nestas entidades.
+2 - Ao apuramento da responsabilidade pelas contraordenações a que se refere o presente artigo e ao respetivo processamento são aplicáveis as disposições previstas no título xi do RGICSF, incluindo no que respeita à tentativa e negligência, quando praticadas por instituições de crédito ou sociedades financeiras, ou por pessoas singulares que desempenhem funções nestas entidades, ou são aplicáveis as disposições previstas no título vii do RJSPME, incluindo no que respeita à tentativa e negligência, quando praticadas por instituições de pagamento ou instituições de moeda eletrónica, ou por pessoas singulares que desempenhem funções nestas entidades.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01

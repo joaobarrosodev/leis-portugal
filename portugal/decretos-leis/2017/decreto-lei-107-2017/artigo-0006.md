@@ -4,4 +4,6 @@
 
 2 - A pedido do consumidor, o documento de informação sobre comissões deve ser disponibilizado, gratuitamente, em papel ou noutro suporte duradouro.
 
-3 - Sem prejuízo do disposto na alínea c) do artigo 53.º do RJSPME e no capítulo II do Decreto-Lei n.º 133/2009, de 2 de junho, alterado pelos Decretos-Leis n.os 72-A/2010, de 18 de junho, e 42-A/2013, de 28 de março, e de outras normas legais e regulamentares aplicáveis, o prestador de serviços de pagamento deve entregar, em papel ou noutro suporte duradouro, gratuitamente e em momento prévio à celebração do contrato quadro relativo a uma conta de pagamento, o documento de informação sobre comissões, com a antecedência necessária para permitir a sua análise pelo consumidor.
+3 - Sem prejuízo do disposto no RJSPME relativamente à informação pré-contratual sobre encargos, taxas de juro e de câmbio, no capítulo ii do Decreto-Lei n.º 133/2009, de 2 de junho, na sua redação atual, e de outras normas legais e regulamentares aplicáveis, o prestador de serviços de pagamento entrega, em papel ou noutro suporte duradouro, gratuitamente e em momento prévio à celebração do contrato quadro relativo a uma conta de pagamento, o documento de informação sobre comissões, com a antecedência necessária para permitir a sua análise pelo consumidor.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01

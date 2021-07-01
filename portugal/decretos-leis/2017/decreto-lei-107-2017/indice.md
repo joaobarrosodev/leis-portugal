@@ -94,6 +94,8 @@
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Republicação do Decreto-Lei n.º 27-C/2000, de 10 de março](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)

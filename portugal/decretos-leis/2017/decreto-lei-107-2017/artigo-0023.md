@@ -6,10 +6,12 @@ a) Fornece gratuitamente ao consumidor uma lista das ordens de transferências a
 
 b) Transfere o saldo positivo da conta de pagamento para a conta de pagamento detida pelo consumidor junto do novo prestador de serviços de pagamento, desde que o pedido do consumidor inclua todos os elementos que permitam a identificação do novo prestador de serviços de pagamento e da conta de pagamento do consumidor;
 
-c) Sem prejuízo do disposto no n.º 1 do artigo 56.º do RJSPME, encerra, de forma gratuita, a conta de pagamento na data especificada na autorização, ou na data que resulte da aplicação do n.º 4 do artigo 17.º
+c) Encerra, de forma gratuita, a conta de pagamento na data especificada na autorização, ou na data que resulte da aplicação do n.º 4 do artigo 17.º, sem prejuízo do disposto no RJSPME relativamente à denúncia de contratos-quadro.
 
 2 - Se o consumidor não tiver obrigações pendentes na conta de pagamento, o prestador de serviços de pagamento junto do qual o consumidor detém essa conta dá cumprimento ao disposto no número anterior, na data especificada pelo consumidor, que corresponde, no mínimo, a seis dias úteis após a data em que esse prestador de serviços de pagamento recebe a autorização do consumidor, salvo acordo em contrário das partes.
 
 3 - Caso se verifique a existência de obrigações pendentes que impeçam a conta de pagamento de ser encerrada, o prestador de serviços de pagamento informa imediatamente o consumidor.
 
 4 - Caso existam outras relações jurídicas que possam ser afetadas pelo encerramento da conta na data prevista na autorização prestada pelo consumidor, o prestador de serviços de pagamento transmitente informa imediatamente o consumidor desse facto e respetivas consequências.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
