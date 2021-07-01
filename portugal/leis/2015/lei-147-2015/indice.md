@@ -420,6 +420,8 @@
 
 [Artigo 136.º — Política de alteração dos modelos internos totais e parciais](anexo-i/artigo-0136.md)
 
+[Artigo 136.º-A — Cooperação e informação a prestar à EIOPA](anexo-i/artigo-0136-a.md)
+
 [Artigo 137.º — Utilização da fórmula-padrão](anexo-i/artigo-0137.md)
 
 [Artigo 138.º — Incumprimento do modelo interno](anexo-i/artigo-0138.md)
@@ -550,7 +552,7 @@
 
 [Artigo 188.º — Comunicação do montante dos prémios](anexo-i/artigo-0188.md)
 
-[Artigo 189.º — Risco para a solidez financeira](anexo-i/artigo-0189.md)
+[Artigo 189.º — Riscos do exercício da atividade transfronteiras](anexo-i/artigo-0189.md)
 
 [Artigo 190.º — Procedimento em caso de incumprimento do regime aplicável](anexo-i/artigo-0190.md)
 
@@ -687,6 +689,12 @@
 [Artigo 246.º — Falta de reconhecimento da equivalência do regime de solvência](anexo-i/artigo-0246.md)
 
 [Artigo 247.º — Reconhecimento da equivalência do regime de solvência](anexo-i/artigo-0247.md)
+
+### Capítulo XI-A — Plataformas de cooperação
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
+
+[Artigo 247.º-A — Estabelecimento de plataformas de cooperação](anexo-i/artigo-0247-a.md)
 
 ### Capítulo XII — Cosseguro comunitário
 

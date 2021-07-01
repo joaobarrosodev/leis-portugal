@@ -27,3 +27,5 @@ i) A sucursal violar as leis ou os regulamentos que disciplinam a sua atividade,
 4 - Se a decisão tiver por fundamento a alínea h) do n.º 1, a ASF informa as autoridades de supervisão dos restantes Estados membros, que procedem igualmente à revogação das respetivas autorizações.
 
 5 - À revogação da autorização das sucursais a que se refere o presente capítulo aplica-se, com as devidas adaptações, o previsto nos artigos 175.º e 176.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01

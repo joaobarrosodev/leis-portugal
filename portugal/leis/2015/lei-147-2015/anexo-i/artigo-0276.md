@@ -6,7 +6,7 @@
 
 3 - No prazo referido no número anterior, e desde que ainda não tenha sido adotada uma decisão conjunta, qualquer das autoridades de supervisão interessadas pode submeter a questão à EIOPA nos termos do artigo 19.º do Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, considerando-se tal prazo como o prazo de conciliação na aceção do n.º 2 do referido artigo.
 
-4 - No caso previsto no número anterior a EIOPA adota, no prazo de um mês, uma decisão nos termos do n.º 3 do artigo 19.º, dos n.os 2 e 3 do artigo 41.º e do n.os 1 e 3 do artigo 44.º, todos do Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+4 - No caso previsto no número anterior, a EIOPA adota, no prazo de um mês, uma decisão nos termos do n.º 3 do artigo 19.º do Regulamento (UE) n.º 1094/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
 
 5 - O supervisor do grupo aguarda a decisão a adotar pela EIOPA nos termos do número anterior, conformando a sua decisão com a mesma.
 
@@ -23,3 +23,5 @@ a) As opiniões e reservas das autoridades de supervisão interessadas;
 b) As reservas das outras autoridades de supervisão que façam parte do colégio de supervisores.
 
 10 - A decisão prevista no número anterior deve ser fundamentada e justificar qualquer desvio significativo face às reservas das demais autoridades de supervisão interessadas, sendo transmitida pelo supervisor do grupo ao requerente e às demais autoridades de supervisão interessadas, e devendo ser reconhecida e aplicada por estas autoridades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2021-07-01
