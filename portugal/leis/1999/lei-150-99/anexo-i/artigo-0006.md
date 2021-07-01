@@ -6,11 +6,13 @@ a) O Estado, as Regiões Autónomas, as autarquias locais e as suas associaçõe
 
 b) As instituições de segurança social;
 
-c) As pessoas colectivas de utilidade pública administrativa e de mera utilidade pública;
+c) As pessoas coletivas com estatuto de utilidade pública;
 
 d) As instituições particulares de solidariedade social e entidades a estas legalmente equiparadas;
 
 e) O cônjuge ou unido de facto, descendentes e ascendentes, nas transmissões gratuitas sujeitas à verba 1.2 da tabela geral de que são beneficiários.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
