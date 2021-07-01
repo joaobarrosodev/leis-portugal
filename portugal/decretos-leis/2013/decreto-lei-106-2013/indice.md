@@ -77,3 +77,5 @@
 ### Capítulo VII — Das disposições transitórias e finais
 
 [Artigo 29.º — Regulamentação](artigo-0029.md)
+
+[Assinatura](assinatura.md)
