@@ -70,4 +70,6 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 22.º)](anexo/anexo.md)
