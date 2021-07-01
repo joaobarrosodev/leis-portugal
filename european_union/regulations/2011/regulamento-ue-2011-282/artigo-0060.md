@@ -1,3 +1,3 @@
 ###### Artigo 60.º
 
-Uma vez apresentada uma declaração de IVA conforme previsto no artigo 364.º da Directiva 2006/112/CE, qualquer alteração posterior dos dados nela incluídos só pode ser efectuada através de uma alteração dessa declaração e não de um ajustamento efectuado numa declaração posterior.
+Os montantes constantes das declarações de IVA apresentadas no âmbito dos regimes especiais não podem ser arredondados por excesso nem por defeito para a unidade monetária mais próxima. Deve ser declarado e pago o montante exato do IVA.

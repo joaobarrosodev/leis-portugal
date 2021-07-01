@@ -1,6 +1,8 @@
 ###### Artigo 50.º
 
-1. Para poder ser reconhecido enquanto organismo internacional para efeitos da aplicação da alínea g) do n.º 1 do artigo 143.º e do artigo 151.º, n.º 1, primeiro parágrafo, alínea b), da Directiva 2006/112/CE, um organismo que seja constituído enquanto Consórcio para uma Infra-estrutura Europeia de Investigação (ERIC) a que se refere o Regulamento (CE) n.º 723/2009 do Conselho, de 25 de Junho de 2009, relativo ao quadro jurídico comunitário aplicável ao Consórcio para uma Infra-estrutura Europeia de Investigação (ERIC) [([^8])](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntr8-L_2011077PT.01000101-E0008) tem que preencher cumulativamente as seguintes condições:
+1.
+
+Para poder ser reconhecido enquanto organismo internacional para efeitos da aplicação da alínea g) do n.º 1 do artigo 143.º e do artigo 151.º, n.º 1, primeiro parágrafo, alínea b), da Directiva 2006/112/CE, um organismo que seja constituído enquanto Consórcio para uma Infra-estrutura Europeia de Investigação (ERIC) a que se refere o Regulamento (CE) n.º 723/2009 do Conselho, de 25 de Junho de 2009, relativo ao quadro jurídico comunitário aplicável ao Consórcio para uma Infra-estrutura Europeia de Investigação (ERIC) ([^5^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0005)) tem que preencher cumulativamente as seguintes condições:
 
 a) Possuir personalidade jurídica própria e plena capacidade jurídica;
 

@@ -2,7 +2,9 @@
 
 1. Entende-se por «serviços prestados por via electrónica» a que se refere a Directiva 2006/112/CE, os serviços que são prestados através da Internet ou de uma rede electrónica e cuja natureza torna a sua prestação essencialmente automatizada, requerendo uma intervenção humana mínima, e que são impossíveis de assegurar na ausência de tecnologias da informação.
 
-2. O n.º 1 abrange, em especial, o seguinte:
+2.
+
+O n.º 1 abrange, em especial, o seguinte:
 
 a) Fornecimento de produtos digitalizados em geral, nomeadamente os programas informáticos e respectivas alterações e actualizações;
 
@@ -16,7 +18,9 @@ e) Pacotes de fornecimento de serviços Internet (ISP) em que a componente telec
 
 f) Serviços enumerados no anexo I.
 
-3. O n.º 1 não abrange, em especial, o seguinte:
+3.
+
+O n.º 1 não abrange o seguinte:
 
 a) Serviços de radiodifusão e televisão;
 
@@ -50,8 +54,6 @@ o) Serviços de ensino exclusivamente prestados por correspondência, nomeadamen
 
 p) Serviços tradicionais de vendas em leilão, assentes na intervenção humana directa, independentemente do modo como são feitas as ofertas de compra;
 
-q) Serviços telefónicos com uma componente vídeo, também designados serviços de videofonia;
+t) Bilhetes para manifestações culturais, artísticas, desportivas, científicas, educativas, recreativas e similares reservados pela Internet;
 
-r) Acesso à Internet e à World Wide Web;
-
-s) Serviços telefónicos prestados através da Internet.
+u) Alojamento, aluguer de automóveis, serviços de restauração, de transporte de passageiros ou similares reservados pela Internet.

@@ -13,13 +13,3 @@ Todavia:
 — a alínea c) do n.º 2 do artigo 11.º é aplicável até 31 de Dezembro de 2014.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 15 de Março de 2011.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**MATOLCSY Gy.**
-
----

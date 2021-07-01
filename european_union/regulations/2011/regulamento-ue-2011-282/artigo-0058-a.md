@@ -1,0 +1,3 @@
+###### Artigo 58.º-A
+
+Quando um sujeito passivo que utilize um regime especial não tiver efetuado entregas de bens ou prestações de serviços abrangidas por esse regime em nenhum Estado-Membro de consumo durante um período de dois anos, presume-se que cessou a sua atividade tributável na aceção, respetivamente, do artigo 363.º, alínea b), do artigo 369.º-E, alínea b), do artigo 369.º-R, ponto 1, alínea b), ou do artigo 369.º-R, ponto 3, alínea b), da Diretiva 2006/112/CE. Tal cessação não o impede de utilizar um regime especial caso inicie de novo a sua atividade abrangida por qualquer dos regimes.

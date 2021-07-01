@@ -32,15 +32,41 @@
 
 ### OPERAÇÕES TRIBUTÁVEIS
 
-### (ARTIGOS 24.º A 29.º DA DIRECTIVA 2006/112/CE)
+### (TÍTULO IV DA DIRETIVA 2006/112/CE)
+
+## SECÇÃO 1
+
+### Entregas de Bens
+
+### (Artigos 14.º a 19.º da Diretiva 2006/112/CE)
+
+[Artigo 5.º-A](artigo-0005-a.md)
+
+[Artigo 5.º-B](artigo-0005-b.md)
+
+[Artigo 5.º-C](artigo-0005-c.md)
+
+[Artigo 5.º-D](artigo-0005-d.md)
+
+## SECÇÃO 2
+
+### Prestações de serviços
+
+### (Artigos 24.º a 29.º da Diretiva 2006/112/CE);
 
 [Artigo 6.º](artigo-0006.md)
+
+[Artigo 6.º-A](artigo-0006-a.md)
+
+[Artigo 6.º-B](artigo-0006-b.md)
 
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)
 
 [Artigo 9.º](artigo-0009.md)
+
+[Artigo 9.º-A](artigo-0009-a.md)
 
 ## CAPÍTULO V
 
@@ -58,13 +84,15 @@
 
 [Artigo 13.º](artigo-0013.md)
 
+[Artigo 13.º-A](artigo-0013-a.md)
+
+[Artigo 13.º-B](artigo-0013-b.md)
+
 ## SECÇÃO 2
 
 ### Lugar das entregas de bens
 
 ### (Artigos 31.º a 39.º da Directiva 2006/112/CE)
-
-[Artigo 14.º](artigo-0014.md)
 
 [Artigo 15.º](artigo-0015.md)
 
@@ -110,6 +138,30 @@
 
 [Artigo 24.º](artigo-0024.md)
 
+## Subsecção 3-A
+
+### Presunções relativas à localização do destinatário
+
+[Artigo 24.º-A](artigo-0024-a.md)
+
+[Artigo 24.º-B](artigo-0024-b.md)
+
+[Artigo 24.º-C](artigo-0024-c.md)
+
+## Subsecção 3-B
+
+### Ilisão da presunção
+
+[Artigo 24.º-D](artigo-0024-d.md)
+
+## Subsecção 3-C
+
+### Elementos de prova para a identificação da localização do destinatário e a ilisão da presunção
+
+[Artigo 24.º-E](artigo-0024-e.md)
+
+[Artigo 24.º-F](artigo-0024-f.md)
+
 ## Subsecção 4
 
 ### Disposição comum relativa à determinação do estatuto, da qualidade e do lugar de estabelecimento do destinatário
@@ -136,6 +188,16 @@
 
 [Artigo 31.º](artigo-0031.md)
 
+## Subsecção 6-A
+
+### Prestações de serviços relacionadas com bens imóveis
+
+[Artigo 31.º-A](artigo-0031-a.md)
+
+[Artigo 31.º-B](artigo-0031-b.md)
+
+[Artigo 31.º-C](artigo-0031-c.md)
+
 ## Subsecção 7
 
 ### Prestações de serviços culturais, artísticos, desportivos, científicos, educativos, recreativos e similares
@@ -143,6 +205,8 @@
 [Artigo 32.º](artigo-0032.md)
 
 [Artigo 33.º](artigo-0033.md)
+
+[Artigo 33.º-A](artigo-0033-a.md)
 
 ## Subsecção 8
 
@@ -175,6 +239,14 @@
 ### Prestações de serviços efectuadas a pessoas que não sejam sujeitos passivos e que estejam estabelecidas fora da Comunidade
 
 [Artigo 41.º](artigo-0041.md)
+
+## CAPÍTULO V-A
+
+### FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO
+
+### (TÍTULO VI DA DIRETIVA 2006/112/CE)
+
+[Artigo 41.º-A](artigo-0041-a.md)
 
 ## CAPÍTULO VI
 
@@ -209,6 +281,14 @@
 ### (artigos 135.º, 136.º e 137.º da Directiva 2006/112/CE)
 
 [Artigo 45.º](artigo-0045.md)
+
+## SECÇÃO 2-A
+
+### Isenções relacionadas com as operações intracomunitárias
+
+### (Artigos 138.º A 142.º da Diretiva 2006/112/CE)
+
+[Artigo 45.º-A](artigo-0045-a.md)
 
 ## SECÇÃO 3
 
@@ -264,6 +344,24 @@
 
 [Artigo 54.º](artigo-0054.md)
 
+## SECÇÃO 1-A
+
+### Obrigações gerais
+
+### (Artigos 242.º E 243.º da Diretiva 2006/112/CE)
+
+[Artigo 54.º-A](artigo-0054-a.md)
+
+## SECÇÃO 1-B
+
+### Contabilidade
+
+### (Artigos 241.º a 249.º da Diretiva 2006/112/CE)
+
+[Artigo 54.º-B](artigo-0054-b.md)
+
+[Artigo 54.º-C](artigo-0054-c.md)
+
 ## SECÇÃO 2
 
 ### Disposições diversas
@@ -288,21 +386,111 @@
 
 ## SECÇÃO 2
 
-### Regime especial aplicável aos sujeitos passivos não estabelecidos que prestem serviços electrónicos a pessoas que não sejam sujeitos passivos
+### Regimes especiais aplicáveis aos sujeitos passivos que prestem serviços a pessoas que não sejam sujeitos passivos ou que efetuem vendas à distância de bens ou determinadas entregas internas de bens
 
-### (artigos 357.º a 369.º da Directiva 2006/112/CE)
+### (Artigos 358.º a 369.º-X da Diretiva 2006/112/CE)
+
+## Subsecção 1
+
+### Definições
+
+[Artigo 57.º-A](artigo-0057-a.md)
+
+## Subsecção 2
+
+### Âmbito de aplicação do regime da União
+
+[Artigo 57.º-B](artigo-0057-b.md)
+
+## Subsecção 3
+
+### Âmbito de aplicação do regime da União
+
+[Artigo 57.º-C](artigo-0057-c.md)
+
+## Subsecção 4
+
+### Identificação
+
+[Artigo 57.º-D](artigo-0057-d.md)
+
+[Artigo 57.º-E](artigo-0057-e.md)
+
+[Artigo 57.º-F](artigo-0057-f.md)
+
+[Artigo 57.º-G](artigo-0057-g.md)
+
+## Subsecção 5
+
+### Obrigações declarativas
+
+[Artigo 57.º-H](artigo-0057-h.md)
+
+## Subsecção 6
+
+### Exclusão
 
 [Artigo 58.º](artigo-0058.md)
 
+[Artigo 58.º-A](artigo-0058-a.md)
+
+[Artigo 58.º-B](artigo-0058-b.md)
+
+[Artigo 58.º-C](artigo-0058-c.md)
+
+## Subsecção 7
+
+### Declaração de IVA
+
 [Artigo 59.º](artigo-0059.md)
+
+[Artigo 59.º-A](artigo-0059-a.md)
 
 [Artigo 60.º](artigo-0060.md)
 
+[Artigo 60.º-A](artigo-0060-a.md)
+
 [Artigo 61.º](artigo-0061.md)
+
+[Artigo 61.º-A](artigo-0061-a.md)
+
+## Subsecção 7-A
+
+### Regime de importação – facto gerador
+
+[Artigo 61.º-B](artigo-0061-b.md)
+
+## Subsecção 8
+
+### Moeda
+
+[Artigo 61.º-C](artigo-0061-c.md)
+
+## Subsecção 9
+
+### Pagamentos
 
 [Artigo 62.º](artigo-0062.md)
 
 [Artigo 63.º](artigo-0063.md)
+
+[Artigo 63.º-A](artigo-0063-a.md)
+
+[Artigo 63.º-B](artigo-0063-b.md)
+
+## Subsecção 10
+
+### Registos
+
+[Artigo 63.º-C](artigo-0063-c.md)
+
+## SECÇÃO 3
+
+### Regime especial para a declaração e o pagamento do IVA na importação
+
+### (Artigos 369.º-Y a 369.º-ZB da Diretiva 2006/112/CE)
+
+[Artigo 63.º-D](artigo-0063-d.md)
 
 ## CAPÍTULO XII
 
@@ -312,20 +500,32 @@
 
 [Artigo 65.º](artigo-0065.md)
 
+## ANEXO I
+
+[Artigo 7.º do presente regulamento](anexo-i/artigo-0007-do-presente-regulamento.md)
+
+## ANEXO II
+
+[Artigo 51.º do presente regulamento](anexo-ii/artigo-0051-do-presente-regulamento.md)
+
+[Notas explicativas](anexo-ii/notas-explicativas.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc1-L_2011077PT.01000101-E0001) [JO L 347 de 11.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_347_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 268 de 12.10.2010, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc2-L_2011077PT.01000101-E0002) [JO L 288 de 29.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_288_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 326 de 21.11.1986, p. 40.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc3-L_2011077PT.01000101-E0003) [JO L 44 de 20.2.2008, p. 11](http://publications.europa.eu/resource/oj/JOL_2008_044_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2017/2459 do Conselho, de 5 de dezembro de 2017, que altera o Regulamento de Execução (UE) n.º 282/2011 que estabelece medidas de aplicação da Diretiva 2006/112/CE relativa ao sistema comum do imposto sobre o valor acrescentado (JO L 348 de 29.12.2017, p. 32).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc4-L_2011077PT.01000101-E0004) [JO L 199 de 31.7.1985, p. 1](http://publications.europa.eu/resource/oj/JOL_1985_199_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 44 de 20.2.2008, p. 23.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc5-L_2011077PT.01000101-E0005) [JO L 268 de 12.10.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_268_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 206 de 8.8.2009, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc6-L_2011077PT.01000101-E0006) [JO L 326 de 21.11.1986, p. 40](http://publications.europa.eu/resource/oj/JOL_1986_326_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1)
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc7-L_2011077PT.01000101-E0007) [JO L 44 de 20.2.2008, p. 23](http://publications.europa.eu/resource/oj/JOL_2008_044_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/8c39913b-66f7-4a71-8410-a4ace44e9763.0018.03/DOC_1#ntc8-L_2011077PT.01000101-E0008) [JO L 206 de 8.8.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_206_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) A titulo exemplificativo indicam-se alguns códigos respeitantes a moedas actualmente utilizadas: EUR (euro), BGN (lev búlgaro), CZK (coroa checa), DKK (coroa dinamarquesa), GBP (libra esterlina), HUF (florim húngaro), LTL (litas lituano), PLN (zloti polaco), RON (leu romeno), SEK(coroa sueca), USD (dólar norte-americano).
