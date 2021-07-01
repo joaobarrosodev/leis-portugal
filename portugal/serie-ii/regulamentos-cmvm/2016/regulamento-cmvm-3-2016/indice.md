@@ -28,4 +28,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
-[Anexo — (a que se refere o n.º 3 do artigo 6.º)](anexo-ii/anexo.md)
+[Anexo I — Elementos de informação a constar do cabeçalho para efeitos de controlo de reporte:](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o n.º 3 do artigo 6.º)](anexo-ii/anexo.md)

@@ -10,8 +10,10 @@ b) Garante o não acesso ao sistema de transferência de ficheiros da CMVM por n
 
 c) No caso de quebra de confidencialidade ou risco da mesma, bem como de substituição da pessoa designada, pede imediatamente à CMVM alteração das credenciais de acesso, indicando o fundamento do pedido.
 
-3 - A emissão das credenciais de acesso é solicitada por escrito pela entidade supervisionada, nos termos do anexo ao presente regulamento, que dele faz parte integrante, indicando as pessoas autorizadas a utilizar as mesmas, podendo, consoante o que for pedido pelo supervisionado:
+3 - A emissão das credenciais de acesso é solicitada por escrito pela entidade supervisionada, nos termos do Anexo II ao presente regulamento, que dele faz parte integrante, indicando as pessoas autorizadas a utilizar as mesmas, podendo, consoante o que for pedido pelo supervisionado:
 
 a) Ser levantadas nas instalações da CMVM por colaborador autorizado; ou
 
 b) Ser enviadas por carta registada com aviso de receção para a morada indicada pelo supervisionado.
+
+> Alterado pelo/a Artigo 14.º do/a [Regulamento da CMVM n.º 6/2020 - Diário da República n.º 243/2020, Série II de 2020-12-16](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794), em vigor a partir de 2021-07-01
