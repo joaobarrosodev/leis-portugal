@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Direitos das associações
 
-As associações de imigrantes gozam dos seguintes direitos:
+1- As associações de imigrantes gozam dos seguintes direitos:
 
 a) Participar na definição da política de imigração;
 
@@ -10,7 +10,7 @@ c) Participar em órgãos consultivos, nos termos da lei;
 
 d) Beneficiar de direito de antena nos serviços públicos de rádio e televisão através das respectivas associações representativas de âmbito nacional;
 
-e) Beneficiar de todos os direitos e regalias atribuídos por lei às pessoas colectivas de utilidade pública;
+e) (Revogada);
 
 f) Beneficiar de isenção de imposto do selo;
 
@@ -23,5 +23,7 @@ i) Participar, junto das autarquias locais, na definição e execução das pol�
 j) Beneficiar de apoio técnico e financeiro por parte do Estado, nos termos da presente lei.
 
 2 - Os direitos previstos nas alíneas a) a f) do número anterior só podem ser exercidos pelas associações cuja representatividade seja reconhecida, nos termos do artigo seguinte.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2008-09-01
