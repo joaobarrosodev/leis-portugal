@@ -6,6 +6,8 @@
 
 3 - Os centros são constituídos pela associação de empresas industriais e ou respectivas associações com serviços públicos dotados de personalidade jurídica e com atribuições neste domínio.
 
-4 - Nos termos do presente diploma, os centros são pessoas colectivas de utilidade pública sem fins lucrativos, gozando de autonomia técnica e financeira e dispondo de património próprio.
+4 - Nos termos do presente diploma, os centros são pessoas coletivas privadas sem fins lucrativos, com autonomia técnica e financeira e património próprio.»
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 312/95 - Diário da República n.º 272/1995, Série I-A de 1995-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1995-692423), em vigor a partir de 1995-11-29
