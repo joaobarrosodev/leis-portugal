@@ -244,4 +244,6 @@
 
 [Artigo 104.º — Entrada em vigor](artigo-0104.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 86.º)](anexo/anexo.md)

@@ -1,16 +1,16 @@
 ###### Artigo 65.º — Encargos com contratos de aquisição de serviços
 
-1 - Os encargos globais com contratos de aquisição de serviços, com exceção dos contratos cofinanciados, não podem ultrapassar os encargos globais pagos em 2019.
+1 - Os encargos globais com contratos de aquisição de serviços, com exceção dos contratos cofinanciados, não podem ultrapassar os encargos globais pagos em 2020.
 
-2 - Os valores pagos por contratos de aquisição de serviços que, em 2021, venham a renovar-se ou a celebrar-se com idêntico objeto e/ou contraparte de contrato vigente em 2019, não podem ultrapassar:
+2 - Os valores pagos por contratos de aquisição de serviços que, em 2021, venham a renovar-se ou a celebrar-se com idêntico objeto e/ou contraparte de contrato vigente em 2020, não podem ultrapassar:
 
-a) Os valores pagos em 2019, considerando o valor total agregado dos contratos, sempre que a mesma contraparte preste mais do que um serviço ao mesmo adquirente;
+a) Os valores pagos em 2020, considerando o valor total agregado dos contratos, sempre que a mesma contraparte preste mais do que um serviço ao mesmo adquirente;
 
-b) O preço unitário, caso o mesmo seja aritmeticamente determinável ou tenha servido de base ao cálculo dos valores pagos em 2019.
+b) O preço unitário, caso o mesmo seja aritmeticamente determinável ou tenha servido de base ao cálculo dos valores pagos em 2020.
 
 3 - Em situações excecionais, prévia e devidamente fundamentadas pelo dirigente máximo do serviço com competência para contratar, o membro do Governo Regional responsável em razão da matéria pode autorizar a dispensa do disposto nos números anteriores.
 
-4 - A celebração de um novo contrato de aquisição de serviços com diferente objeto de contrato vigente em 2019, que ultrapasse o limite previsto no n.º 1, carece de autorização prévia do membro do Governo Regional responsável em razão da matéria, a qual pode ser concedida nos seguintes termos:
+4 - A celebração de um novo contrato de aquisição de serviços com diferente objeto de contrato vigente em 2020, que ultrapasse o limite previsto no n.º 1, carece de autorização prévia do membro do Governo Regional responsável em razão da matéria, a qual pode ser concedida nos seguintes termos:
 
 a) Mediante compensação a efetuar para efeitos do cumprimento do disposto no n.º 1, devendo o pedido, por parte do dirigente máximo do serviço com competência para contratar, indicar o valor em causa e a compensação a efetuar;
 
@@ -71,3 +71,5 @@ b) A celebração ou a renovação de contratos de aquisição de bens e ou serv
 11 - A decisão de contratar a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos de serviços de consultoria ou outros trabalhos especializados, incluindo a renovação de eventuais contratos em vigor, ao setor privado, apenas pode ser tomada pelo dirigente máximo do serviço com competência para contratar, em situações excecionais devidamente fundamentadas.
 
 12 - Os atos praticados em violação do disposto no presente artigo são nulos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01, produz efeitos a partir de 2021-01-01

@@ -4,7 +4,7 @@
 
 2 - A competência para autorizar as cedências temporárias das casas de abrigo da Região Autónoma da Madeira é cometida ao Instituto das Florestas e Conservação da Natureza, IP-RAM.
 
-3 - A competência para autorizar a alienação, o arrendamento ou a oneração de imóveis com fins habitacionais e não habitacionais para comércio, pela IHM - Investimentos Habitacionais da Madeira, EPERAM, é cometida ao órgão de administração daquela entidade pública, mediante autorização prévia dos membros do Governo Regional com a tutela do património e com a tutela do setor.
+3 - A competência para autorizar a alienação, o arrendamento ou a oneração de imóveis com fins habitacionais e não habitacionais para comércio, pela IHM - Investimentos Habitacionais da Madeira, EPERAM, é cometida ao órgão de administração daquela entidade pública, mediante autorização prévia do membro do Governo Regional com a tutela do setor.
 
 4 - A competência para autorizar o arrendamento de imóveis com fins não habitacionais e com vista à sua utilização para a prossecução de ações de âmbito não comercial, pela IHM - Investimentos Habitacionais da Madeira, EPERAM, é cometida ao órgão de administração daquela entidade pública, mediante autorização prévia do Conselho do Governo Regional.
 
@@ -13,3 +13,5 @@
 6 - A competência para autorizar a concessão de imóveis localizados em domínio público marítimo, não integrados em área sob jurisdição portuária, é cometida, nos termos do Decreto-Lei n.º 226-A/2007, de 31 de maio, na sua atual redação, ao membro do Governo Regional com a tutela do litoral.
 
 7 - O parecer prévio previsto no n.º 1 não é aplicável nos casos em que os procedimentos identificados naquele normativo sejam promovidos pelo próprio organismo e tenham sido objeto de autorização pelo dirigente máximo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 15/2021/M - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800), em vigor a partir de 2021-07-01, produz efeitos a partir de 2021-01-01
