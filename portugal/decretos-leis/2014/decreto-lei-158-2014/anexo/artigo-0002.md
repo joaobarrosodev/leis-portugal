@@ -16,4 +16,6 @@ f) 'Serviços de telecomunicações', 'serviços de radiodifusão ou televisão'
 
 g) «Declaração de IVA», a declaração que contém as informações necessárias para determinar o montante de imposto devido em cada Estado-membro.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 > Alterado pelo/a Artigo 277.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

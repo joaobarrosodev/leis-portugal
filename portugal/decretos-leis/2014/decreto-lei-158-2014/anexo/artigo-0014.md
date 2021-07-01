@@ -7,3 +7,5 @@
 3 - Quando a contraprestação pelos serviços prestados não for expressa em euros, deve ser aplicada a taxa de câmbio em vigor no último dia do período abrangido pela declaração.
 
 4 - As taxas de câmbio a utilizar são as taxas de câmbio do dia referido no número anterior publicadas pelo Banco Central Europeu ou, quando não haja publicação nesse dia, do dia de publicação seguinte.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01

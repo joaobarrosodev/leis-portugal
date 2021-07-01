@@ -20,7 +20,11 @@
 
 ### Capítulo I — Âmbito de aplicação do regime
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
@@ -32,7 +36,11 @@
 
 #### Secção II — Disposições aplicáveis aos sujeitos passivos estabelecidos na Comunidade
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 ##### Subsecção I — Regime especial aplicável aos sujeitos passivos estabelecidos no território nacional
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
 
 [Artigo 5.º — Opção pelo regime especial](anexo/artigo-0005.md)
 
@@ -44,9 +52,13 @@
 
 ##### Subsecção II — Regime especial aplicável aos sujeitos passivos estabelecidos noutros Estados-membros
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 [Artigo 9.º — Direito ao reembolso](anexo/artigo-0009.md)
 
 #### Secção III — Disposições aplicáveis a sujeitos passivos não estabelecidos na Comunidade
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
 
 [Artigo 10.º — Opção pelo regime especial](anexo/artigo-0010.md)
 
@@ -58,6 +70,8 @@
 
 ### Capítulo II — Obrigações dos sujeitos passivos que optem pelo regime especial
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 [Artigo 14.º — Pagamento do imposto](anexo/artigo-0014.md)
 
 [Artigo 15.º — Obrigações declarativas](anexo/artigo-0015.md)
@@ -68,10 +82,14 @@
 
 ### Capítulo III — Garantias dos sujeitos passivos
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
+
 [Artigo 18.º — Notificações](anexo/artigo-0018.md)
 
 [Artigo 19.º — Meios de defesa](anexo/artigo-0019.md)
 
 ### Capítulo IV — Disposição final
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
 
 [Artigo 20.º — Direito aplicável](anexo/artigo-0020.md)

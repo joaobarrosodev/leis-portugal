@@ -5,3 +5,5 @@
 2 - O direito ao reembolso previsto no número anterior não está subordinado ao disposto no n.º 1 do artigo 5.º do Regime de reembolso do IVA a sujeitos passivos não estabelecidos no Estado-membro de reembolso.
 
 3 - Não obstante o disposto nos números anteriores, se os sujeitos passivos referidos no n.º 1 estiverem registados para efeitos do IVA em território nacional, o direito à dedução do imposto suportado em território nacional para a realização das prestações de serviços abrangidas pelo regime especial deve ser exercido na declaração periódica a que se refere o artigo 41.º do Código do IVA.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-07-01
