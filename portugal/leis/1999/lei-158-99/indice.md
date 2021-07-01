@@ -31,3 +31,5 @@
 [Artigo 14.º — Audição de entidades](artigo-0014.md)
 
 [Artigo 15.º — Norma regulamentar](artigo-0015.md)
+
+[Assinatura](assinatura.md)

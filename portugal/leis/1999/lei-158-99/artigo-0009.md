@@ -1,7 +1,9 @@
 ###### Artigo 9.º — Isenções fiscais
 
-1 - As OIF devidamente registadas nos termos do artigo 4.º têm direito às isenções fiscais atribuídas pela lei às pessoas colectivas de utilidade pública.
+1 - (Revogado).
 
-2 - As OIF beneficiam das regalias previstas no artigo 10.º do Decreto-Lei n.º 460/77, de 7 de Novembro.
+2 - (Revogado).
 
 3 - Os pagamentos efectuados pelos agentes económicos às OIF, a título de taxa, são dedutíveis à respectiva matéria colectável.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
