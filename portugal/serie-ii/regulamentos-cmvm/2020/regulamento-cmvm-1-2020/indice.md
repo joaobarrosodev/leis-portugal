@@ -20,14 +20,20 @@
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
 
-[Anexo I — Informação Sobre Requisitos Prudenciais das Sociedades Gestoras de Organismos de Investimento Coletivo (SGOIC)](anexo-i/anexo.md)
+[Anexo I — Informação sobre requisitos prudenciais das sociedades gestoras de organismos de investimento coletivo (SGOIC)](anexo-i/anexo.md)
 
-[Anexo II — Informação sobre requisitos prudenciais das Sociedades Gestoras de Fundos de Titularização de Créditos (SGFTC)](anexo-ii/anexo.md)
+[Anexo II — Informação sobre requisitos prudenciais das sociedades gestoras de fundos de titularização de créditos (SGFTC)](anexo-ii/anexo.md)
 
-[Anexo III — Informação relativa ao plano de viabilidade económico-financeiro para regularização dos requisitos prudenciais aplicáveis](anexo-iii/anexo.md)
+[Anexo III — Informação relativa ao plano de viabilidade económica e financeira para regularização dos requisitos prudenciais aplicáveis](anexo-iii/anexo.md)
 
 [Anexo IV — Informação financeira relativa ao balanço, demonstração dos resultados e demonstração do outro rendimento integral](anexo-iv/anexo.md)
 
 [Anexo V — Informação relativa aos documentos de prestação de contas anuais](anexo-v/anexo.md)
 
 [Anexo VI — Informação relativa à Certificação legal das Contas (CLC)](anexo-vi/anexo.md)
+
+[Anexo VII — Informação sobre requisitos prudenciais das sociedades de titularização de créditos (STC)](anexo-vii/anexo.md)
+
+[Anexo VIII — Informação sobre requisitos prudenciais das sociedades gestoras de fundos de capital de risco (SGFCR), sociedades de investimento em capital de risco (SICR) autogeridas, e sociedades de investimento alternativo especializado (SIAE) autogeridas](anexo-viii/anexo.md)
+
+[Anexo IX — Informação sobre requisitos prudenciais das sociedades de capital de risco (SCR) e das sociedades de empreendedorismo social (SES)](anexo-ix/anexo.md)
