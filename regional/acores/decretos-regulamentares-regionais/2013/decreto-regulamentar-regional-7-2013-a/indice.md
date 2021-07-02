@@ -348,4 +348,6 @@
 
 [Artigo 154.º — Entrada em vigor](artigo-0154.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
