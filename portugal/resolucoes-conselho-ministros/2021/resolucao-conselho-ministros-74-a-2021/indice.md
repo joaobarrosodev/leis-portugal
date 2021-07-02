@@ -102,6 +102,8 @@
 
 #### Secção II — Medidas aplicáveis a municípios de risco elevado
 
+[Artigo 41.º-A — Limitações à circulação em municípios de risco elevado](artigo-0041-a.md)
+
 [Artigo 42.º — Encerramento de instalações e estabelecimentos em municípios de risco elevado](artigo-0042.md)
 
 [Artigo 43.º — Horários em municípios de risco elevado](artigo-0043.md)
@@ -119,6 +121,8 @@
 #### Secção III — Medidas aplicáveis a municípios de risco muito elevado
 
 > Aditado pelo/a Artigo 6.º do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
+
+[Artigo 48.º-A — Limitações à circulação em municípios de risco muito elevado](artigo-0048-a.md)
 
 [Artigo 49.º — Encerramento de instalações e estabelecimentos em municípios de risco muito elevado](artigo-0049.md)
 

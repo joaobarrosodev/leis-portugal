@@ -46,7 +46,7 @@ f) O reconhecimento da necessidade de requisitar temporariamente bens ou serviç
 
 a) O encerramento dos estabelecimentos e a cessação das atividades previstas no anexo i ao regime anexo à presente resolução e da qual faz parte integrante, bem como nos artigos 39.º e 49.º;
 
-b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto nos artigos 3.º-A, 9.º, 39.º e 49.º do regime anexo à presente resolução e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime;
+b) A cominação e a participação por crime de desobediência, nos termos e para os efeitos da alínea b) do n.º 1 do artigo 348.º do Código Penal, aprovado pelo Decreto-Lei n.º 48/95, de 15 de março, na sua redação atual, do artigo 6.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, por violação do disposto nos artigos 3.º-A, 9.º, 39.º, 41.º-A, 48.º-A e 49.º do regime anexo à presente resolução e, ainda, do confinamento obrigatório por quem a ele esteja sujeito nos termos do artigo 3.º do referido regime;
 
 c) O aconselhamento da não concentração de pessoas na via pública e a dispersão das concentrações superiores a 10 pessoas, salvo se todos forem pertencentes ao mesmo agregado familiar que coabite.
 
@@ -91,6 +91,8 @@ Presidência do Conselho de Ministros, 9 de junho de 2021. - A Ministra de Estad
 ANEXO
 
 [Regime da situação de calamidade a que se referem o n.º 2, a alínea b) do n.º 3 e os n.os 7 e 13 da presente resolução]
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
 

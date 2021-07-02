@@ -2,67 +2,103 @@
 
 1 - Sem prejuízo dos números seguintes, o disposto no presente regime é aplicável a todo o território nacional continental.
 
-2 - O disposto na secção i do capítulo iii é especialmente aplicável aos municípios do território nacional continental que não estejam referidos no número seguinte, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, se enquadram na fase 1 da estratégia do levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19.
+2 - O disposto na secção i do capítulo iii é especialmente aplicável aos municípios do território nacional continental que não estejam referidos nos números seguintes, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, se enquadram na fase 1 da estratégia do levantamento de medidas de confinamento no âmbito do combate à pandemia da doença COVID-19.
 
 3 - O disposto na secção II do capítulo III é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como «Municípios de risco elevado»:
 
 a) Alcochete;
 
-b) Almada;
+b) Alenquer;
 
-c) Amadora;
+c) Arruda dos Vinhos;
 
-d) Arruda dos Vinhos;
+d) Avis;
 
-e) Barreiro;
+e) Braga;
 
-f) Braga;
+f) Castelo de Vide;
 
-g) Cascais;
+g) Faro;
 
 h) Grândola;
 
-i) Lagos;
+i) Lagoa;
 
-j) Loulé;
+j) Lagos;
 
-k) Loures;
+k) Montijo;
 
-l) Mafra;
+l) Odemira;
 
-m) Moita;
+m) Palmela;
 
-n) Montijo;
+n) Paredes de Coura;
 
-o) Odemira;
+o) Portimão;
 
-p) Odivelas;
+p) Porto;
 
-q) Oeiras;
+q) Rio Maior;
 
-r) Palmela;
+r) Santarém;
 
-s) Sardoal;
+s) São Brás de Alportel;
 
-t) Seixal;
+t) Sardoal;
 
 u) Setúbal;
 
-v) Sines;
+v) Silves;
 
-w) Sintra;
+w) Sines;
 
-x) Sobral de Monte Agraço;
+x) Sousel;
 
-y) Vila Franca de Xira.
+y) Torres Vedras;
+
+z) Vila Franca de Xira.
 
 4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
 
 a) Albufeira;
 
-b) Lisboa;
+b) Almada;
 
-c) Sesimbra.
+c) Amadora;
+
+d) Barreiro;
+
+e) Cascais;
+
+f) Constância;
+
+g) Lisboa;
+
+h) Loulé;
+
+i) Loures;
+
+j) Mafra;
+
+k) Mira;
+
+l) Moita;
+
+m) Odivelas;
+
+n) Oeiras;
+
+o) Olhão;
+
+p) Seixal;
+
+q) Sesimbra;
+
+r) Sintra;
+
+s) Sobral de Monte Agraço.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 77-A/2021 - Diário da República n.º 121/2021, 1º Suplemento, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-a-2021-165797150), em vigor a partir de 2021-06-25
 
