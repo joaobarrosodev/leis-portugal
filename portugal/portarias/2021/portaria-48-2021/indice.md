@@ -21,3 +21,5 @@
 [Artigo 9.º — Assunção de encargos plurianuais e encargos com contratos de aquisição de serviços](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)

@@ -25,3 +25,7 @@ g) A aprovação do membro de governo responsável pela área setorial.
 4 - O pedido instruído em conformidade com os n.os 2 e 3 é submetido pela Agência, I. P., para decisão dos membros do Governo responsáveis pelas áreas das finanças e do planeamento.
 
 5 - Os pedidos a formular pelas entidades, a que se refere o presente artigo, são submetidos em plataforma digital disponibilizada no sítio de Internet da Direção-Geral do Orçamento, que assegurará todo o circuito dos referidos pedidos.
+
+6 - Em situações excecionais e devidamente fundamentadas, o montante de antecipação de fundos previsto na alínea e) do n.º 2 pode ser superior à programação financeira aprovada para o ano de 2021 pelos instrumentos financeiros europeus a que refere o artigo 2.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 138-F/2021 - Diário da República n.º 126/2021, 1º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/138-f-2021-166270180), em vigor a partir de 2021-07-02, produz efeitos a partir de 2021-03-05
