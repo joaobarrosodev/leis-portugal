@@ -29,3 +29,5 @@ k) Elaborar o relatório anual de atividades da IRP e apreciar os planos anuais 
 l) Exercer as demais funções que lhe sejam atribuídas por lei.
 
 3 - Nas suas ausências ou impedimentos, o inspetor regional das Pescas é substituído pelo chefe da Divisão de Inspeção e Apoio Jurídico ou por inspetor superior designado para o efeito.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03

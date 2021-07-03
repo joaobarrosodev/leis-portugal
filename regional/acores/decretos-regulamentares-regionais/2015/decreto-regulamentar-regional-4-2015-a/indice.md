@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão e atribuições
@@ -30,11 +32,15 @@
 
 #### Secção I — Órgãos consultivos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
+
 [Artigo 7.º — Conselho Regional das Pescas](anexo/artigo-0007.md)
 
 #### Secção II — Serviços executivos centrais
 
 ##### Subsecção I — Gabinete de Planeamento
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
 
 [Artigo 8.º — Natureza e missão](anexo/artigo-0008.md)
 
@@ -56,6 +62,8 @@
 
 ##### Subsecção III — Direção Regional das Pescas
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
+
 [Artigo 16.º — Natureza e estrutura](anexo/artigo-0016.md)
 
 [Artigo 17.º — Direção de Serviços de Planeamento e Economia Pesqueira](anexo/artigo-0017.md)
@@ -69,6 +77,8 @@
 [Artigo 21.º — Divisão de Formação e Certificação](anexo/artigo-0021.md)
 
 ##### Subsecção IV — Direção Regional dos Assuntos do Mar
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
 
 [Artigo 22.º — Natureza e estrutura](anexo/artigo-0022.md)
 
@@ -89,6 +99,8 @@
 [Artigo 29.º — Divisão para o Desenvolvimento Científico e Tecnológico](anexo/artigo-0029.md)
 
 #### Secção III — Inspeção Regional das Pescas
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
 
 [Artigo 30.º — Natureza e atribuições](anexo/artigo-0030.md)
 

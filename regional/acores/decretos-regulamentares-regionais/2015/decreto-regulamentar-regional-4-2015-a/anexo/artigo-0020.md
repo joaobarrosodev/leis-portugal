@@ -31,3 +31,5 @@ m) Elaborar estudos de situação e perspetivas, bem como propostas de medidas t
 n) Executar as demais tarefas que lhe sejam superiormente determinadas.
 
 2 - A DAM é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03

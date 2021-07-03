@@ -31,3 +31,5 @@ a) Direção de Serviços de Planeamento e Economia Pesqueira;
 b) Direção de Serviços de Recursos, Frota Pesqueira e Aquicultura.
 
 4 - Na dependência da DRP, funcionam, nas ilhas de São Miguel e Terceira, dois núcleos de serviços, dirigidos por chefes, cargos de direção específica de 2.º grau, nomeados por despacho do secretário regional, recrutados e providos nos termos da alínea b) do n.º 2 do artigo 6.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de maio, e alterações subsequentes.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03

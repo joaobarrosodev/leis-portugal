@@ -35,3 +35,5 @@ n) Executar as demais tarefas de natureza técnica e técnico-jurídica que lhe 
 3 - À DIAJ compete ainda disponibilizar a informação estatística relativa a toda a atividade da IRP, nomeadamente no que diz respeito ao controlo da pesca, da qualidade dos produtos e das normas de colocação no mercado dos produtos da pesca, organização e instrução de processos de contraordenação, assegurando os adequados sistemas de segurança e confidencialidade dos dados.
 
 4 - A DIAJ é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03

@@ -27,3 +27,5 @@ k) Executar a digitalização e eliminação da informação de acordo com a lei
 l) Desempenhar outras tarefas de natureza administrativa superiormente determinadas
 
 2 - A SRHEA é dirigida por um coordenador técnico.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03

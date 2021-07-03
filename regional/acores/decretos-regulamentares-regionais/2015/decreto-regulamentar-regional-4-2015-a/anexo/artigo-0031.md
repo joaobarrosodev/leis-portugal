@@ -25,3 +25,5 @@ i) Prosseguir, enquanto autoridade regional de fiscalização da pesca, as compe
 j) Exercer ou executar as demais funções ou tarefas que lhe sejam cometidas por lei, superiormente determinadas ou atribuídas por entidades competentes.
 
 3 - À IRP compete ainda desenvolver outras atribuições que, nos termos da lei, lhe forem cometidas por despacho do secretário regional.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 12/2021/A - Diário da República n.º 127/2021, Série I de 2021-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2021-166296483), em vigor a partir de 2021-07-03
