@@ -109,12 +109,16 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Cloreto de 2,3-epoxipropiltrimetilamónio a … %; Cloreto de glicidiltrimetilamónio a … % | 603-211-00-1 | 221-221-0 | 3033-77-0 | B |
 | Cloridrato de 1-(2-amino-5-clorofenil)-2,2,2-trifluoro-1,1-etanodiol; [contendo < 0,1 % de 4-cloroanilina (n.º CE 203-401-0)] | 603-221-01-3 | 433-580-2 | 214353-17-0 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| 1,2-di-hidroxibenzeno; pirocatecol | 604-016-00-4 | 204-427-5 | 120-80-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 4-Amino-3-fluorfenol | 604-028-00-X | 402-230-0 | 399-95-1 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Fenolftaleína | 604-076-00-1 | 201-004-7 | 77-09-8 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Formaldeído a … % | 605-001-00-5 | 200-001-8 | 50-00-0 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| acetaldeído; etanal | 605-003-00-6 | 200-836-8 | 75-07-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 5-Alil-1,3-benzodioxole; safrole | 605-020-00-9 | 202-345-4 | 94-59-7 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 3-Propanolida; 1,3-propiolactona | 606-031-00-1 | 200-340-1 | 57-57-8 |  |
@@ -131,6 +135,8 @@
 | 1-(2,4-Diclorofenil)-5-(triclorometil)-1*H*-1,2,4-triazole-3-carboxilato de etilo | 607-626-00-9 | 401-290-5 | 103112-35-2 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | N,N′-metilenodimorfolina; N,N′-metilenobismorfolina; [formaldeído libertado por N,N′-metilenobismorfolina]; [MBM] | 607-721-00-5 | 227-062-3 | 5625-90-1 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| espirodiclofena (ISO); 2,2-dimetilbutirato de 3-(2,4-diclorofenil)-2-oxo-1-oxaespiro[4.5]dec-3-en-4-ilo | 607-730-00-4 | — | 148477-71-8 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Acrilonitrilo | 608-003-00-4 | 203-466-5 | 107-13-1 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2-Nitropropano | 609-002-00-1 | 201-209-1 | 79-46-9 |  |

@@ -183,6 +183,8 @@
 | *N*-Metil-2-pirrolidona; 1-Metil-2-pirrolidona | 606-021-00-7 | 212-828-1 | 872-50-4 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | 2-Metil-1-(4-metiltiofenil)-2-morfolinopropan- 1-ona | 606-041-00-6 | 400-600-6 | 71868-10-5 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| 2-benzil-2-dimetilamino-4’morfolinobutirofenona | 606-047-00-9 | 404-360-3 | 119313-12-1 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Tetrahidrotiopirano-3-carboxaldeído | 606-062-00-0 | 407-330-8 | 61571-06-0 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -281,6 +283,8 @@
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 3-Etil-2-metil-2-(3-metilbutil)-1,3-oxazolidina | 613-191-00-6 | 421-150-7 | 143860-04-2 |  |
 | Mistura de: 1,3,5-tris(3-aminometilfenil)-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona; Mistura de oligómeros de 3,5-bis(3-aminometilfenil)-1-poli[3,5-bis(3-aminometilfenil)-2,4,6-trioxo-1,3,5-(1H,3H,5H)-triazin-1-il]-1,3,5-(1H,3H,5H)-triazin-2,4,6-triona | 613-199-00-X | 421-550-1 | — |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| propiconazole (ISO); (*2RS,4RS;2RS,4SR*)-1-[2-(2,4-diclorofenil)-4-propil-1,3-dioxolan-2-il]metilo-1H-1,2,4-triazole | 613-205-00-0 | 262-104-4 | 60207-90-1 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Cetoconazole; 1-[4-[4-[[(2*SR*,4*RS*)-2-(2,4-diclorofenil)-2-(imidazol-1-ilmetil)-1,3-dioxolan-4-il]metoxi]fenil]piperazin-1-il]etanona | 613-283-00-6 | 265-667-4 | 65277-42-1 |  |
 | 1-Metil-3-morfolinocarbonil-4-[3-(1-metil-3-morfolinocarbonil-5-oxo-2-pirazolin-4-ilideno)-1-propenil]pirazol-5-olato de potássio; [contendo ≥ 0,5 % de *N,N*-dimetilformamida (n.º CE 200-679-5)] | 613-286-01-X | 418-260-2 | 183196-57-8 |  |
@@ -290,6 +294,8 @@
 | Triadimenol (ISO); (1RS,2RS;1RS,2SR)-1-(4- clorofenoxi)-3,3-dimetil-1-(1H-1,2,4-triazol-1- il)butan-2-ol; α-terc-butil-β-(4-clorofenoxi)-1H-1,2,4-triazole- 1-etanol | 613-322-00-7 | 259-537-6 | 55219-65-3 |  |
 | Quinolin-8-ol; 8-hidroxiquinolina | 613-324-00-8 | 205-711-1 | 148-24-3 |  |
 | Tiaclopride (ISO); (Z)-3-(6-cloro-3-piridilmetil)-1,3-tiazolidin-2- ilidenocianamida; {(2Z)-3-[(6-cloropiridin-3-il)metil]-1,3-tiazolidin-2-ilideno}cianamida | 613-325-00-3 | — | 111988-49-9 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| 1-vinilimidazole | 613-328-00-X | 214-012-0 | 1072-63-5 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
