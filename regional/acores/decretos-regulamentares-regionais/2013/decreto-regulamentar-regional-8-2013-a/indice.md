@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão e atribuições
@@ -42,9 +44,13 @@
 
 ##### Subsecção II — Divisão de Apoio Técnico
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06
+
 [Artigo 11.º — Natureza e missão](anexo/artigo-0011.md)
 
 ##### Subsecção III — Núcleo de Informática e Telecomunicações
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06
 
 [Artigo 12.º — Natureza e missão](anexo/artigo-0012.md)
 
@@ -57,6 +63,8 @@
 [Artigo 14.º — Natureza e missão](anexo/artigo-0014.md)
 
 ##### Subsecção VI — Direção Regional da Educação
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06
 
 [Artigo 15.º — Natureza e missão](anexo/artigo-0015.md)
 
@@ -147,6 +155,8 @@
 #### Secção II — Serviço inspetivo
 
 ##### Subsecção I — Inspeção Regional da Educação
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06
 
 [Artigo 55.º — Natureza](anexo/artigo-0055.md)
 

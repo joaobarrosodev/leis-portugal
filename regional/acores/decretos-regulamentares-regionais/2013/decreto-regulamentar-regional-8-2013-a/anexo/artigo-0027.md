@@ -25,3 +25,5 @@ j) Efetuar a aquisição de mobiliário e material didático de acordo com as or
 k) Estudar e avaliar os normativos em vigor, propondo as alterações adequadas tendo em vista a racionalização e eficácia dos serviços.
 
 2 - A DIEE é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

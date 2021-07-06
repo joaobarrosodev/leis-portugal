@@ -29,3 +29,5 @@ k) Prestar o apoio necessário às escolas no sentido de concretizar a respetiva
 l) Articular com os diferentes serviços da SRECC o tipo e a forma de acesso à informação, processada em função das atribuições de cada serviço.
 
 3 - O NIT é coordenado pelo trabalhador designado para o efeito através de despacho do secretário regional da Educação, Ciência e Cultura, sendo-lhe aplicável o disposto no artigo 7.º Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

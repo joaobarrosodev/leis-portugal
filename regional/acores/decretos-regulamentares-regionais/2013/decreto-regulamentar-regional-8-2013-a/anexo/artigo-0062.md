@@ -39,3 +39,5 @@ q) Propor ao secretário regional competente em matéria de educação a aprova�
 r) Exercer as competências que lhe sejam delegadas pelo secretário regional competente em matéria de educação;
 
 s) Desempenhar as demais funções necessárias ao bom funcionamento da IRE, bem como as que, por lei ou determinação do secretário regional competente em matéria de educação lhe sejam cometidas enquanto dirigente máximo do serviço.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

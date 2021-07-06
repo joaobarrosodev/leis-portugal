@@ -47,3 +47,5 @@ t) Prestar apoio a todos os serviços da SRECC no âmbito das suas competências
 u) Assegurar a edição de publicações de interesse para as diversas áreas de intervenção da SRECC.
 
 3 - Para além das funções gerais de coordenação do funcionamento da divisão, compete ao chefe de divisão, cargo de direção intermédia de 2.º grau, certificar os atos que integram processos existentes na DAT e exercer as funções notariais previstas na lei.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

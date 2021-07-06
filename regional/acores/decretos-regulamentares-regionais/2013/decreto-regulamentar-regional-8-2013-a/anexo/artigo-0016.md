@@ -47,3 +47,5 @@ u) Assegurar a execução do plano de investimentos e propor eventuais reajustam
 v) Autorizar e atribuir as transferências dos montantes decorrentes dos contratos ARAAL, dos contratos-programa, outros contratos e acordos de colaboração que venham a ser celebrados, e a praticar todos os atos subsequentes;
 
 w) Celebrar contratos previstos no Estatuto do Ensino Particular, Cooperativo e Solidário, autorizar e atribuir os pagamentos a que haja lugar e praticar todos os atos subsequentes.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

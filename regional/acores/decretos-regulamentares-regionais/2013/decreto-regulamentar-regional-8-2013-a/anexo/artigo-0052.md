@@ -41,3 +41,5 @@ r) Facultar espaços e materiais para a realização de eventos desportivos e de
 s) Fiscalizar a correta utilização dos bens referidos nas alíneas anteriores;
 
 t) Promover a cobrança das receitas do FRD.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 15/2021/A - Diário da República n.º 129/2021, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2021-166512677), em vigor a partir de 2021-07-07

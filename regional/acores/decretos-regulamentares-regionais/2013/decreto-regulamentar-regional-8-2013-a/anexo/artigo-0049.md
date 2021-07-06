@@ -51,3 +51,5 @@ w) Promover, cooperar e coordenar os apoios à realização de estudos nas suas 
 x) Estudar e avaliar os normativos em vigor, propondo as alterações adequadas tendo em vista a racionalização e eficiência dos serviços.
 
 2 - A DAFD é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 15/2021/A - Diário da República n.º 129/2021, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2021-166512677), em vigor a partir de 2021-07-07

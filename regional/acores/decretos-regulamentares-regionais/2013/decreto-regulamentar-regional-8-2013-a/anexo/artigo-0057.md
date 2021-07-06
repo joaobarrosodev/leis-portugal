@@ -59,3 +59,5 @@ c) Participar, bem como prestar apoio técnico, em júris, comissões e grupos d
 d) Assegurar, no âmbito da sua missão, a articulação e cooperação com entidades congéneres e com organismos, nacionais ou estrangeiros, em atividades orientadas aos mesmos objetivos;
 
 e) Desempenhar quaisquer outras tarefas de apoio técnico especializado para que se encontre vocacionada.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

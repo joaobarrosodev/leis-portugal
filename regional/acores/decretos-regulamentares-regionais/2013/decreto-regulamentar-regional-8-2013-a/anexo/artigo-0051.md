@@ -9,3 +9,5 @@
 4 - Na ilha do Corvo, o SD é coordenado pelo professor de Educação Física da Escola Básica e Secundária Mouzinho da Silveira, nos termos do n.º 4 do artigo 7.º do Estatuto do Pessoal Dirigente dos Serviços e Organismos da Administração Regional.
 
 5 - Na ilha do Corvo, o SD funciona junto da Escola Básica e Secundária Mouzinho da Silveira, a qual assegura o necessário apoio logístico e administrativo.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 15/2021/A - Diário da República n.º 129/2021, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2021-166512677), em vigor a partir de 2021-07-07

@@ -17,3 +17,5 @@ f) Promover a elaboração e a permanente atualização do cadastro dos bens e z
 g) Aprovar a conta de gerência e remetê-la para julgamento da Secção Regional dos Açores do Tribunal de Contas;
 
 h) Propor as linhas de orientação administrativas a que deve obedecer a organização e funcionamento de cada coordenação e dos seus serviços.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 15/2021/A - Diário da República n.º 129/2021, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2021-166512677), em vigor a partir de 2021-07-07

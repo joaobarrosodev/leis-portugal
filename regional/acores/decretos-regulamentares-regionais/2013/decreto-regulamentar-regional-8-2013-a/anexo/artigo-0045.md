@@ -31,3 +31,5 @@ a) A Divisão de Formação e Promoção Desportiva (DFPD);
 b) A Divisão do Desporto Federado (DDF).
 
 3 - A DSDD é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 15/2021/A - Diário da República n.º 129/2021, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/15-2021-166512677), em vigor a partir de 2021-07-07

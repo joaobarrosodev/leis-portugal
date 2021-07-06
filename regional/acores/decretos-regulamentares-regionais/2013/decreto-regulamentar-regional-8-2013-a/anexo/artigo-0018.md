@@ -59,3 +59,5 @@ a) Divisão da Educação Pré-Escolar e do Ensino Básico (DEPEB);
 b) Divisão do Ensino Secundário e Profissional (DESP).
 
 3 - A DSP é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

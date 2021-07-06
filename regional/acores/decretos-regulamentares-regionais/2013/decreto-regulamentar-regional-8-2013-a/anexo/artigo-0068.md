@@ -9,3 +9,5 @@
 4 - Devem igualmente ser remetidas à IRE cópias dos relatórios de auditoria do Tribunal de Contas e dos órgãos de controlo interno ou inspeção da administração pública regional ou central que reportem factos enunciados no âmbito das suas atribuições ou deficiências de organização dos órgãos, entidades, serviços e organismos auditados suscetíveis de comportar risco da sua ocorrência.
 
 5 - Devem ser fornecidos à IRE exemplares de todas as instruções, circulares e orientações administrativas emanadas de entidades públicas, no âmbito das quais intervenha por força das suas atribuições.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06

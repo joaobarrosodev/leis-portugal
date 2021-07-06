@@ -21,3 +21,5 @@ h) Coordenar os procedimentos relativos à afetação, recrutamento e seleção,
 i) Emitir parecer sobre questões a submeter a despacho superior e propor os normativos adequados.
 
 2 - A DGPNDAT é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 14/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2021-166429420), em vigor a partir de 2021-07-06
