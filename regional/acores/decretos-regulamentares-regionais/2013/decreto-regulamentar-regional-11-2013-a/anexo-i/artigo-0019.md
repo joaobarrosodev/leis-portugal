@@ -23,3 +23,5 @@ i) Prestar apoio a atividades de investigação e desenvolvimento do setor vitiv
 j) Executar as demais tarefas que lhe sejam superiormente determinadas.
 
 2 - O LRE é chefiado por um coordenador, nomeado nos termos do disposto no artigo 7.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de maio e alterações subsequentes.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06

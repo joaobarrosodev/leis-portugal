@@ -39,3 +39,5 @@ i) Serviço Florestal das Flores e do Corvo (SFFC).
 4 - Os Serviços Florestais de Ilha são dirigidos por um diretor, equiparado para todos os efeitos legais a chefe de divisão, cargo de direção intermédia de 2.º grau.
 
 5 - Exceciona-se do número anterior o SFG que é dirigido pelo diretor de serviços florestais.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06

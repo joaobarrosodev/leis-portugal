@@ -14,8 +14,6 @@
 
 [Artigo 6.º — Vigência](artigo-0006.md)
 
-[MAPA I — (a que se refere o artigo 1.º)](mapa-i/anexo.md)
-
 [Assinatura](assinatura.md)
 
 ## Anexo I — Orgânica da Secretaria Regional dos Recursos Naturais
@@ -42,6 +40,8 @@
 
 ##### Subsecção I — Conselho Regional da Agricultura, Florestas e Desenvolvimento Rural
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06
+
 [Artigo 7.º — Natureza e competências](anexo-i/artigo-0007.md)
 
 ##### Subsecção II — Conselho Regional do Ambiente e do Desenvolvimento Sustentável
@@ -59,6 +59,8 @@
 #### Secção II — Serviços Executivos Centrais
 
 ##### Subsecção I — Direção Regional da Agricultura e Desenvolvimento Rural
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06
 
 [Artigo 11.º — Natureza e estrutura](anexo-i/artigo-0011.md)
 
@@ -93,6 +95,8 @@
 [Artigo 26.º — Secção de Apoio Administrativo](anexo-i/artigo-0026.md)
 
 ##### Subsecção II — Direção Regional dos Recursos Florestais
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06
 
 [Artigo 27.º — Natureza e estrutura](anexo-i/artigo-0027.md)
 
@@ -170,6 +174,8 @@
 
 ##### Subsecção I — Serviços de Desenvolvimento Agrário de Ilha
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06
+
 [Artigo 59.º — Natureza e atribuições](anexo-i/artigo-0059.md)
 
 [Artigo 60.º — Serviço de Desenvolvimento Agrário de São Miguel](anexo-i/artigo-0060.md)
@@ -187,6 +193,8 @@
 [Artigo 66.º — Serviço de Desenvolvimento Agrário das Flores e do Corvo](anexo-i/artigo-0066.md)
 
 ##### Subsecção II — Serviços Florestais de Ilha
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 13/2021/A - Diário da República n.º 128/2021, Série I de 2021-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-166429419), em vigor a partir de 2021-07-06
 
 [Artigo 67.º — Natureza e atribuições](anexo-i/artigo-0067.md)
 
@@ -297,3 +305,5 @@
 [Artigo 13.º — Reposicionamento remuneratório](anexo-iii/artigo-0013.md)
 
 [Artigo 14.º — Transições](anexo-iii/artigo-0014.md)
+
+[MAPA I — (a que se refere o artigo 1.º)](mapa-i/anexo.md)
