@@ -13,3 +13,5 @@ d) Garantir a atualização permanente dos conteúdos do Portal da DRaC;
 e) Informar o gabinete do SRECC da atividade da DRaC, prestando todos os esclarecimentos que forem solicitados sobre essa atividade, tendo em vista a sua divulgação pela comunicação social.
 
 2 - O CCA é dirigido por um diretor, cargo de direção específica de 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08

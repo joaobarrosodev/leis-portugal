@@ -41,3 +41,5 @@ r) Preparar, executar e controlar, o plano de investimentos e o orçamento da DR
 2 - A DSEAC integra o Centro de Conhecimento dos Açores (CCA).
 
 3 - A DSEAC é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08

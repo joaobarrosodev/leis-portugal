@@ -37,3 +37,5 @@ p) Apoiar os serviços externos na gestão e conservação do património que lh
 2 - A DSP compreende a Divisão do Património Móvel e Imaterial e Arqueológico (DPMIA).
 
 3 - A DSP é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08

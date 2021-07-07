@@ -23,3 +23,5 @@ i) Realizar os trabalhos de conservação e restauro para os quais disponha de t
 j) Orientar e apoiar a execução da pesquisa e conservação do património arqueológico, de acordo com as políticas superiormente definidas.
 
 2 - A DPMIA é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08
