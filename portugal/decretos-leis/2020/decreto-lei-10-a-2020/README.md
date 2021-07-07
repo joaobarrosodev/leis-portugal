@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-04-08 | Lei n.º 16/2021 |
 | 2021-06-17 | Decreto-Lei n.º 53-A/2021 |
 | 2021-06-26 | Decreto-Lei n.º 54-B/2021 |
+| 2021-07-07 | Decreto-Lei n.º 56-A/2021 |
