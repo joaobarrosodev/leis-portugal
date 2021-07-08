@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Contraordenações
 
-1 - Constitui contraordenação punível com coima de (euro) 100 a (euro) 3740, no caso de pessoa singular, e de (euro) 250 a (euro) 44 890, no caso de pessoa coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O incumprimento das obrigações previstas nos n.os 1 e 2 do artigo 4.º do Regulamento;
 
@@ -106,6 +106,8 @@ yy) A falta de pagamento à DGAV, pelos estabelecimentos de abate, do montante l
 
 zz) O não cumprimento da menção que deve constar das faturas, nos termos do artigo 10.º do presente decreto-lei.
 
-2 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+2 - (Revogado.)
 
-3 - A negligência é punível, sendo os limites referidos no n.º 1 reduzidos para metade.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-08
