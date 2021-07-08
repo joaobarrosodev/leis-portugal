@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-06-22 | Portaria n.º 472/2007 |
+| 2021-07-08 | Portaria n.º 787/2009 e mais 1 ato |
