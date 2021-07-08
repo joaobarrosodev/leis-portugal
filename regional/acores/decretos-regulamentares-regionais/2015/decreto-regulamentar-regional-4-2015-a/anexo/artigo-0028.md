@@ -25,3 +25,5 @@ j) Proceder ao controlo de assiduidade do pessoal;
 k) Executar as demais tarefas que lhe sejam superiormente determinadas.
 
 2 - A SAA depende diretamente da DGFA.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08

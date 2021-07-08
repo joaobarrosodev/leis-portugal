@@ -88,6 +88,8 @@
 
 ##### Subsecção V — Direção Regional da Ciência e Tecnologia
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08
+
 [Artigo 25.º — Natureza e estrutura](anexo/artigo-0025.md)
 
 [Artigo 26.º — Direção de Serviços da Ciência e Tecnologia](anexo/artigo-0026.md)

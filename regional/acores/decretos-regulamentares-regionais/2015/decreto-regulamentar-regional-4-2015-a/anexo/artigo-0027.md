@@ -29,3 +29,5 @@ l) Coordenar e garantir o normal funcionamento dos serviços de apoio administra
 m) Executar as demais tarefas que lhe sejam superiormente determinadas.
 
 2 - A DGFA é dirigida por um chefe de divisão, cargo de direção intermédia do 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-07-08
