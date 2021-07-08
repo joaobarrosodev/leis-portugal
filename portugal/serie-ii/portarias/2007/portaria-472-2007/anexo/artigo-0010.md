@@ -8,6 +8,8 @@ b) Os objectos indivisíveis tenham dimensões e peso iguais ou inferiores aos q
 
 c) O transporte se realize no mesmo itinerário, em qualquer dos sentidos;
 
-d) O veículo ou conjunto que realiza o transporte seja o mesmo.
+d) (Revogada.)
 
 2 - A autorização é válida por um período máximo de seis meses.
+
+> Alterado pelo/a [Portaria n.º 787/2009](https://diariodarepublica.pt/dr/detalhe/portaria/787-2009-492754), publicado em 2009-07-28.
