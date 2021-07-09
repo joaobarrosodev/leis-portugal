@@ -37,3 +37,5 @@ p) Executar outras tarefas que superiormente lhe sejam cometidas;
 q) Desenvolver as suas actividades em articulação com o Centro de Informação;
 
 r) Gerir o parque automóvel da DRT na ilha do Faial.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

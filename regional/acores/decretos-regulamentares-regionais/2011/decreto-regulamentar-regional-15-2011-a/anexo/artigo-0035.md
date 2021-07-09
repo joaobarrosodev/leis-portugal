@@ -31,3 +31,5 @@ h) Prestar apoio logístico e administrativo à actividade da Inspecção Region
 4 - As chefias das Delegações de Turismo das ilhas de São Miguel e Terceira apoiam a promoção de eventos de interesse da DRT, respectivamente, nas ilhas de Santa Maria e Graciosa, bem como outras competências que lhes forem delegadas pelo DRT.
 
 5 - A chefia da Delegação de Turismo de Lisboa é exercida por um director de serviços, cargo de direcção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

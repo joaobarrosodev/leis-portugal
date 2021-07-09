@@ -15,3 +15,5 @@ c) Cedência da utilização de instalações condignas e adequadas e de materia
 4 - Quando devidamente notificadas, as entidades visadas ou seus representantes devem comparecer nos locais e tempo indicados, para a prestação de depoimentos ou declarações.
 
 5 - As entidades inspeccionadas devem dar conhecimento à IRT das medidas adoptadas na sequência das acções de inspecção.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

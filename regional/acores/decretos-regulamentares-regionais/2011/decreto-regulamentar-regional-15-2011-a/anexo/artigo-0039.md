@@ -17,3 +17,5 @@ f) Submeter à aprovação do Secretário Regional da Economia os planos de acti
 g) Emitir instruções gerais sobre todos os aspectos da actividade, organização e funcionamento interno da IRT;
 
 h) Assegurar a gestão dos recursos humanos e materiais afectos à IRT.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

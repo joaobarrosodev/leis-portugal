@@ -31,3 +31,5 @@ m) Fiscalizar as actividades de publicidade de produtos ou serviços turísticos
 n) Fiscalizar o cumprimento do direito vigente em matéria de direito real de habitação periódica e do direito de habitação turística;
 
 o) Desempenhar as demais funções de inspecção e fiscalização cometidas por lei ou regulamento.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

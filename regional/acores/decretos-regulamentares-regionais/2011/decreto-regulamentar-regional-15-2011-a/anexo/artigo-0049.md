@@ -71,3 +71,5 @@ gg) Propor e promover a realização de obras em todos os portos e aeroportos da
 hh) Promover a conciliação e o entendimento entre as autoridades portuárias e os parceiros sociais na área do trabalho portuário;
 
 ii) Zelar pelo cumprimento da legislação aplicável ao transporte aéreo e marítimo e promover a aplicação das normas legais respeitantes ao sector.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09

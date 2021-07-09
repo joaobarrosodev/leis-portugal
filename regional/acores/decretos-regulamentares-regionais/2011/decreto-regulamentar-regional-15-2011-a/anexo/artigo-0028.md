@@ -15,3 +15,5 @@ e) Assegurar, quando para tal for incumbida, a representação da região junto 
 f) Coordenar e supervisionar o funcionamento e as actividades desenvolvidas pelas delegações e postos de turismo;
 
 g) A DRT poderá proceder à exploração comercial de material destinado à promoção da região, designadamente através da edição, promoção, venda, aluguer ou qualquer outra forma de comercialização.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 18/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2021-166658190), em vigor a partir de 2021-07-09
