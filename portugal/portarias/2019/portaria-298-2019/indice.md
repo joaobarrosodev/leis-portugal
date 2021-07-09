@@ -98,6 +98,8 @@
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Setores ou produtos](anexo-i/anexo.md)
 
 [Anexo II — Atividades e objetivos](anexo-ii/anexo.md)
