@@ -47,3 +47,5 @@ i) Serviço de Ambiente do Corvo (SAC).
 5 - O cargo de diretor do serviço de ambiente de ilha é exercido em acumulação não remunerada, com o cargo de diretor do parque natural da respetiva ilha.
 
 6 - Excetua-se do disposto no número anterior o SAC, cujo cargo não pode ser exercido em acumulação não remunerada, com o cargo de diretor do parque natural da respetiva ilha, salvo se tal possibilidade vier a ser consagrada em diploma que altere o Decreto Legislativo Regional n.º 44/2008/A, de 5 de novembro.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09

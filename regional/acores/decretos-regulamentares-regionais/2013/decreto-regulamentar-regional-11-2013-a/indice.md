@@ -114,6 +114,8 @@
 
 ##### Subsecção III — Direção Regional do Ambiente
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
+
 [Artigo 34.º — Natureza e estrutura](anexo-i/artigo-0034.md)
 
 [Artigo 35.º — Direção de Serviços de Planeamento e Gestão de Meios](anexo-i/artigo-0035.md)
@@ -200,9 +202,13 @@
 
 ##### Subsecção III — Serviços de Ambiente de Ilha
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
+
 [Artigo 68.º — Natureza e atribuições](anexo-i/artigo-0068.md)
 
 ##### Subsecção IV — Gabinete Técnico da Paisagem da Cultura da Vinha da Ilha do Pico
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
 
 [Artigo 69.º — Natureza e atribuições](anexo-i/artigo-0069.md)
 
@@ -238,6 +244,8 @@
 
 ##### Subsecção III — Atividade das inspeções
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
+
 [Artigo 82.º — Exercício da atividade inspetiva](anexo-i/artigo-0082.md)
 
 ##### Subsecção IV — Pessoal das carreiras de Inspeção
@@ -247,6 +255,8 @@
 [Artigo 84.º — Conteúdos funcionais do pessoal das carreiras de inspeção da IRA](anexo-i/artigo-0084.md)
 
 #### Secção V — Entidades Reguladoras
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
 
 [Artigo 85.º — Entidade Reguladora dos Serviços de Águas e Resíduos dos Açores](anexo-i/artigo-0085.md)
 

@@ -35,3 +35,5 @@ a) Representar o gabinete;
 b) Coordenar o funcionamento do corpo técnico e do restante pessoal;
 
 c) Aprovar as propostas, os estudos e os pareceres da responsabilidade do gabinete.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09

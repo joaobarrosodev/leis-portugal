@@ -29,3 +29,5 @@ k) Promover e coordenar os procedimentos de contratação de pessoal;
 l) Exercer as demais funções que lhe sejam atribuídas por lei.
 
 3 - Nas suas ausências ou impedimentos, o inspetor regional do Ambiente é substituído pelo chefe da DIAJ.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09

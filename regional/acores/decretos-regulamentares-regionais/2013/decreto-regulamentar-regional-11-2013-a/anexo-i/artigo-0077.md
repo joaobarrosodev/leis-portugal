@@ -21,3 +21,5 @@ g) Emitir parecer sobre os projetos de diplomas com incidência ambiental ou nou
 h) Elaborar estudos de natureza jurídica que visem a coerência e a racionalidade dos vários diplomas nas áreas da sua competência;
 
 i) Exercer ou executar as demais funções ou tarefas que lhe sejam cometidas por lei, superiormente determinadas ou atribuídas por entidades competentes.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2021/A - Diário da República n.º 131/2021, Série I de 2021-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2021-166658189), em vigor a partir de 2021-07-09
