@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, João Rodrigo Reis Carvalho Leão, em 22 de fevereiro de 2021. - A Ministra do Trabalho, Solidariedade e Segurança Social, Ana Manuel Jerónimo Lopes Correia Mendes Godinho, em 22 de fevereiro de 2021. - A Ministra da Saúde, Marta Alexandra Fartura Braga Temido de Almeida Simões, em 19 de fevereiro de 2021.
