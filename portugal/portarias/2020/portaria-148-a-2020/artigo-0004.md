@@ -4,4 +4,6 @@
 
 2 - O regime de apoio é aplicável exclusivamente à destilação de vinhos com denominação de origem (DO) ou indicação geográfica (IG), excluindo-se a categoria de vinhos licorosos.
 
-3 - Não são abrangidos pelo regime de apoio os vinhos declarados como aptos na declaração de colheita e produção e ainda não certificados.
+3 - Não são abrangidos pelo presente regime de apoio os vinhos declarados como aptos na declaração de colheita e produção e ainda não certificados, bem como os volumes de álcool obtido que sejam utilizados para autoconsumo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 145/2021 - Diário da República n.º 132/2021, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/portaria/145-2021-166658252), em vigor a partir de 2021-07-10
