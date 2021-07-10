@@ -6,29 +6,29 @@
 
 3 - O disposto na secção II do capítulo III é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como «Municípios de risco elevado»:
 
-a) Alcochete;
+a) Albergaria-a-Velha;
 
 b) Alenquer;
 
-c) Arruda dos Vinhos;
+c) Aveiro;
 
-d) Avis;
+d) Azambuja;
 
-e) Braga;
+e) Bombarral;
 
-f) Castelo de Vide;
+f) Braga;
 
-g) Faro;
+g) Cartaxo;
 
-h) Grândola;
+h) Constância;
 
-i) Lagoa;
+i) Ílhavo;
 
-j) Lagos;
+j) Lagoa;
 
-k) Montijo;
+k) Matosinhos;
 
-l) Odemira;
+l) Óbidos;
 
 m) Palmela;
 
@@ -36,27 +36,29 @@ n) Paredes de Coura;
 
 o) Portimão;
 
-p) Porto;
+p) Rio Maior;
 
-q) Rio Maior;
+q) Salvaterra de Magos;
 
 r) Santarém;
 
-s) São Brás de Alportel;
+s) Setúbal;
 
-t) Sardoal;
+t) Sines;
 
-u) Setúbal;
+u) Torres Vedras;
 
-v) Silves;
+v) Trancoso;
 
-w) Sines;
+w) Trofa;
 
-x) Sousel;
+x) Viana do Alentejo;
 
-y) Torres Vedras;
+y) Vila Nova de Famalicão;
 
-z) Vila Franca de Xira.
+z) Vila Nova de Gaia;
+
+aa) Viseu.
 
 4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
 
@@ -64,39 +66,69 @@ a) Albufeira;
 
 b) Almada;
 
-c) Amadora;
+c) Alcochete;
 
-d) Barreiro;
+d) Amadora;
 
-e) Cascais;
+e) Arruda dos Vinhos;
 
-f) Constância;
+f) Avis;
 
-g) Lisboa;
+g) Barreiro;
 
-h) Loulé;
+h) Cascais;
 
-i) Loures;
+i) Faro;
 
-j) Mafra;
+j) Lagos;
 
-k) Mira;
+k) Lisboa;
 
-l) Moita;
+l) Loulé;
 
-m) Odivelas;
+m) Loures;
 
-n) Oeiras;
+n) Lourinhã;
 
-o) Olhão;
+o) Mafra;
 
-p) Seixal;
+p) Mira;
 
-q) Sesimbra;
+q) Moita;
 
-r) Sintra;
+r) Montijo;
 
-s) Sobral de Monte Agraço.
+s) Mourão;
+
+t) Nazaré;
+
+u) Odivelas;
+
+v) Oeiras;
+
+w) Olhão;
+
+x) Porto;
+
+y) Santo Tirso;
+
+z) São Brás de Alportel;
+
+aa) Seixal;
+
+bb) Sesimbra;
+
+cc) Silves;
+
+dd) Sintra;
+
+ee) Sobral de Monte Agraço;
+
+ff) Vagos;
+
+gg) Vila Franca de Xira.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
 

@@ -6,7 +6,7 @@
 
 a) Realização de viagens essenciais, considerando-se como tal as que são realizadas por motivos profissionais, de estudo, de reunião familiar, por razões de saúde ou por razões humanitárias;
 
-b) Realização de viagens de e para países e regiões administrativas especiais cuja situação epidemiológica esteja de acordo com a Recomendação (UE) 2020/912 do Conselho, de 30 de junho de 2020, e respetivas atualizações, respeitantes a ligações aéreas com Portugal e constantes da lista a definir nos termos n.º 4 do artigo 21.º, sob reserva de confirmação de reciprocidade, ou de passageiros provenientes desses países ainda que realizem escala em países que constem da listagem prevista no n.º 4 do artigo 21.º;
+b) Realização de viagens de e para países, regiões administrativas especiais e entidades e autoridades territoriais não reconhecidas como países por pelo menos um Estado-Membro, cuja situação epidemiológica esteja de acordo com a Recomendação (UE) 2020/912 do Conselho, de 30 de junho de 2020, e respetivas atualizações, respeitantes a ligações aéreas com Portugal e constantes da lista a definir nos termos n.º 4 do artigo 23.º, sob reserva de confirmação de reciprocidade, ou de passageiros provenientes desses países ainda que realizem escala em países que constem da listagem prevista no n.º 4 do artigo 23.º;
 
 c) Realização de viagens destinadas a permitir o regresso aos respetivos países de cidadãos estrangeiros que se encontrem em Portugal continental, desde que tais voos sejam promovidos pelas autoridades competentes de tais países, sujeitos a pedido e acordo prévio, e no respeito pelo princípio da reciprocidade;
 
@@ -19,3 +19,5 @@ c) Realização de viagens destinadas a permitir o regresso aos respetivos país
 6 - Os passageiros a quem, no âmbito do rastreio a que se refere o número anterior, seja detetada uma temperatura corporal igual ou superior a 38ºC, devem ser encaminhados imediatamente para um espaço adequado à repetição da medição da temperatura corporal, devendo esses passageiros, se a avaliação da situação o justificar, ser sujeitos a teste rápido de antigénio (TRAg) para despiste da infeção por SARS-CoV-2.
 
 7 - O rastreio do controlo da temperatura corporal por infravermelhos e a medição da temperatura corporal são da responsabilidade da ANA, S. A., devendo esta última ser efetuada por profissionais de saúde devidamente habilitados para o efeito, ainda que subcontratados.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10

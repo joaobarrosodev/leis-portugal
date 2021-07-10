@@ -8,6 +8,8 @@
 
 4 - Determinar que o disposto no n.º 1 produz efeitos às 00:00 h do dia 28 de junho de 2021.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 77-A/2021 - Diário da República n.º 121/2021, 1º Suplemento, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/77-a-2021-165797150), em vigor a partir de 2021-06-25

@@ -22,6 +22,8 @@
 
 [Artigo 6.º — Realização de testes de diagnóstico de SARS-CoV-2](artigo-0006.md)
 
+[Artigo 6.º-A — Exceções às regras sobre testagem](artigo-0006-a.md)
+
 [Artigo 7.º — Medidas excecionais no domínio da saúde pública](artigo-0007.md)
 
 [Artigo 8.º — Participação das Forças Armadas em inquéritos epidemiológicos e rastreio de contactos de doentes](artigo-0008.md)
@@ -29,6 +31,10 @@
 #### Secção II — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
 
 [Artigo 9.º — Instalações, estabelecimentos e equipamentos encerrados](artigo-0009.md)
+
+[Artigo 9.º-A — Estabelecimentos turísticos ou de alojamento local](artigo-0009-a.md)
+
+[Artigo 9.º-B — Certificado ou teste para acesso a estabelecimentos](artigo-0009-b.md)
 
 [Artigo 10.º — Exceções às regras de suspensão de atividades, encerramento de estabelecimentos e horários](artigo-0010.md)
 

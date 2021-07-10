@@ -8,7 +8,7 @@
 
 a) Se desloquem em viagens essenciais e cujo período de permanência em território nacional, atestado por bilhete de regresso, não exceda as 48 horas;
 
-b) Se desloquem em viagens essenciais no âmbito dos eventos organizados pela Presidência Portuguesa do Conselho da União Europeia, independentemente do período de permanência;
+b) (Revogado);
 
 c) Se desloquem exclusivamente para a prática de atividades desportivas integradas em competições profissionais internacionais, constantes de lista a definir nos termos do número seguinte, desde que garantido o cumprimento de um conjunto de medidas adequadas à redução máxima de riscos de contágio, nomeadamente evitando contactos não desportivos, e a observância das regras e orientações definidas pela DGS.
 
@@ -17,3 +17,5 @@ c) Se desloquem exclusivamente para a prática de atividades desportivas integra
 5 - As companhias aéreas remetem, no mais curto espaço de tempo, sem exceder 24 horas após a chegada a Portugal continental, às autoridades de saúde a listagem dos passageiros provenientes de voos, diretos ou com escala, com origem nos países que integram a lista prevista no número anterior, com vista a dar cumprimento ao disposto no n.º 1 e na alínea b) do n.º 1 do artigo 3.º
 
 6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao SEF, com base numa análise de risco, verificar o país de origem dos passageiros ou onde estes realizaram o teste para despiste da infeção por SARS-CoV-2, disponibilizando-o informaticamente às autoridades de saúde.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
