@@ -16,14 +16,18 @@
 
 7 - Os empréstimos a que se refere o n.º 1 são concedidos pelo IHRU, I. P., nos termos, designadamente, da competência prevista na alínea k) do n.º 2 do artigo 3.º do Decreto-Lei n.º 175/2012, de 2 de agosto, na sua redação atual, e têm, como primeiras fontes de financiamento, as verbas inscritas no seu orçamento para 2020 e 2021 provenientes da consignação de receita de impostos sobre o rendimento e, se necessário, das verbas a transferir para o IHRU, I. P., pela Direção-Geral do Tesouro e Finanças no âmbito de políticas de promoção de habitação, financiadas por receitas de impostos inscritas no capítulo 60, ambas nos termos previstos no Orçamento do Estado para 2020, aprovado pela Lei n.º 2/2020, de 31 de março, na sua redação atual e no Orçamento do Estado para 2021, bem como nos saldos transitados do Programa SOLARH, criado pelo Decreto-Lei n.º 39/2001, de 9 de fevereiro, na sua redação atual.
 
-8 - O regulamento a ser elaborado pelo IHRU, I. P., com as condições de concessão dos empréstimos referidos nos números anteriores, atendendo à urgência e ao seu especial fim, produz todos os seus efeitos a contar da data da sua divulgação no Portal da Habitação, na sequência de aprovação pelo conselho diretivo do IHRU, I. P., sujeita a homologação do membro do Governo responsável pela área da habitação.
+8 - Para efeitos de mora ou incumprimento do contrato de arrendamento, a contagem dos prazos é suspensa desde o momento da apresentação do pedido de apoio financeiro pelo arrendatário até à decisão final por parte do IHRU, I. P.
 
-9 - Sem prejuízo do disposto nos números anteriores, o beneficiário pode optar pela apresentação de declaração do próprio, sob compromisso de honra, ou de contabilista certificado, sendo o apoio atribuído sem verificação preliminar da quebra de rendimentos.
+9 - O regulamento a ser elaborado pelo IHRU, I. P., com as condições de concessão dos empréstimos referidos nos números anteriores, atendendo à urgência e ao seu especial fim, produz todos os seus efeitos a contar da data da sua divulgação no Portal da Habitação, na sequência de aprovação pelo conselho diretivo do IHRU, I. P., sujeita a homologação do membro do Governo responsável pela área da habitação.
 
-10 - Nos casos previstos no número anterior, o beneficiário deve apresentar, no prazo de 60 dias após a submissão do requerimento, os comprovativos da quebra de rendimentos.
+10 - Sem prejuízo do disposto nos números anteriores, o beneficiário pode optar pela apresentação de declaração do próprio, sob compromisso de honra, ou de contabilista certificado, sendo o apoio atribuído sem verificação preliminar da quebra de rendimentos.
 
-11 - Sempre que o IHRU, I. P., verifique que não são entregues os comprovativos no prazo indicado no número anterior, que foram prestadas falsas declarações ou que exista erro na declaração sob compromisso de honra, devem os valores já pagos ser restituídos pelos respetivos beneficiários.
+11 - Nos casos previstos no número anterior, o beneficiário deve apresentar, no prazo de 60 dias após a submissão do requerimento, os comprovativos da quebra de rendimentos.
 
-12 - A aplicação do apoio previsto no presente artigo, no caso de contratos que venham a ser celebrados ou renovados a partir de 1 de janeiro de 2021, é regulamentada por portaria do membro do Governo responsável pela área da habitação.
+12 - Sempre que o IHRU, I. P., verifique que não são entregues os comprovativos no prazo indicado no número anterior, que foram prestadas falsas declarações ou que exista erro na declaração sob compromisso de honra, devem os valores já pagos ser restituídos pelos respetivos beneficiários.
+
+13 - A aplicação do apoio previsto no presente artigo, no caso de contratos que venham a ser celebrados ou renovados a partir de 1 de janeiro de 2021, é regulamentada por portaria do membro do Governo responsável pela área da habitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56-B/2021 - Diário da República n.º 130/2021, 1º Suplemento, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-b-2021-166660387), em vigor a partir de 2021-07-12, produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821), em vigor a partir de 2020-12-31
