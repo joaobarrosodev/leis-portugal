@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-07-08 | Declaração n.º 13/2021 |
+| 2021-07-13 | Declaração de Retificação n.º 24/2021 |
