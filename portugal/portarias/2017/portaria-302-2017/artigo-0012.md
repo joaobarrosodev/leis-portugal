@@ -13,3 +13,5 @@
 6 - A ata, contendo o resultado da apreciação e a classificação da comissão, é aprovada e assinada por todos os membros e remetida à DGARTES para cumprimento da audiência dos interessados.
 
 7 - Cabe à DGARTES notificar os interessados da ata prevista no número anterior para pronúncia em sede de audiência dos interessados.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

@@ -11,3 +11,5 @@
 5 - É designada, no mínimo, uma comissão de avaliação para cada circunscrição territorial correspondente ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos previstas no Decreto-Lei n.º 46/89, de 15 de fevereiro, na redação atual.
 
 6 - A comissão da unidade territorial da Área Metropolitana de Lisboa é presidida pelo diretor-geral da DGARTES, ou por quem o represente.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

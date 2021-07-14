@@ -7,3 +7,5 @@
 3 - Compete ainda à comissão de avaliação emitir parecer sobre as propostas de plano de atividades e orçamento das entidades beneficiárias relativas aos anos subsequentes ao primeiro ano de atividade, a remeter à DGARTES, coadjuvando-a na negociação de alterações, se necessário.
 
 4 - Cada membro da comissão pode avaliar mais de uma área artística ou domínio de atividade.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

@@ -17,3 +17,5 @@ f) Guardar sigilo relativamente a todos os factos de que tomar conhecimento no e
 g) Comunicar à DGARTES, no prazo máximo de três dias, qualquer motivo de força maior ou circunstância que o impeça de desempenhar as suas funções.
 
 2 - Antes do início efetivo de funções, os membros das comissões atestam, por escrito, a ausência de incompatibilidades ou de qualquer circunstância suscetível de pôr em causa a sua imparcialidade.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

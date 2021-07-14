@@ -11,3 +11,5 @@
 5 - Se do procedimento previsto no número anterior não resultar alteração das candidaturas selecionadas para apoio financeiro não há lugar a nova audiência de interessados.
 
 6 - Sempre que o montante do apoio financeiro atribuído seja inferior ao montante do apoio a que a entidade elegível se candidata, cabe à comissão de apreciação validar, no prazo máximo de 10 dias úteis, que os ajustamentos realizados ao plano de atividades ou projeto e à previsão orçamental não desvirtuam as características que presidiram à atribuição do apoio.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
