@@ -13,3 +13,5 @@ c) Fração de 30 dias de atraso na entrega do relatório de atividades e contas
 3 - Caso não existam pagamentos por realizar, não sendo por isso possível a execução do procedimento previsto no número anterior, a DGARTES procede à emissão de uma guia de reposição, ficando ainda a entidade beneficiária impedida de apresentar candidatura a novos programas de apoio até proceder à liquidação do montante em causa.
 
 4 - O incumprimento previsto na alínea c) do n.º 1 é de conhecimento oficioso, não carecendo de qualquer declaração por parte da DGARTES.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

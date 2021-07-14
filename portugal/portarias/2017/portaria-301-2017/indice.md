@@ -12,7 +12,11 @@
 
 ## Anexo — REGULAMENTO DOS PROGRAMAS DE APOIO ÀS ARTES
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 ### Capítulo I — Disposições genéricas
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
@@ -24,13 +28,19 @@
 
 ### Capítulo II — Programas de apoio
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 #### Secção I — Programa de apoio sustentado
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 5.º — Caracterização](anexo/artigo-0005.md)
 
 [Artigo 6.º — Critérios de apreciação](anexo/artigo-0006.md)
 
 #### Secção II — Programa de apoio a projetos
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 7.º — Caracterização](anexo/artigo-0007.md)
 
@@ -40,15 +50,21 @@
 
 #### Secção III — Programa de apoio em parceria
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 [Artigo 10.º — Caracterização](anexo/artigo-0010.md)
 
 [Artigo 11.º — Critérios de apreciação](anexo/artigo-0011.md)
 
 #### Secção IV — Cumulação de programas de apoio
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 [Artigo 12.º — Impedimento](anexo/artigo-0012.md)
 
 ### Capítulo III — Formas de atribuição do apoio
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 13.º — Concurso](anexo/artigo-0013.md)
 
@@ -59,6 +75,8 @@
 [Artigo 16.º — Protocolo](anexo/artigo-0016.md)
 
 ### Capítulo IV — Tramitação
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 17.º — Balcão Artes](anexo/artigo-0017.md)
 
@@ -76,6 +94,8 @@
 
 ### Capítulo V — Formalização do apoio e relatório de atividades e contas
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 [Artigo 24.º — Entrega de documentação](anexo/artigo-0024.md)
 
 [Artigo 25.º — Ajustamento](anexo/artigo-0025.md)
@@ -86,6 +106,8 @@
 
 ### Capítulo VI — Incumprimento das obrigações contratuais
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 [Artigo 28.º — Incumprimento](anexo/artigo-0028.md)
 
 [Artigo 29.º — Suspensão dos pagamentos](anexo/artigo-0029.md)
@@ -95,5 +117,7 @@
 [Artigo 31.º — Resolução](anexo/artigo-0031.md)
 
 ### Capítulo VII — Disposição final
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
 
 [Artigo 32.º — Comunicações](anexo/artigo-0032.md)

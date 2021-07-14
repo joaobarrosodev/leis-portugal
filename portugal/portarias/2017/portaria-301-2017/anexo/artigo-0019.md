@@ -42,4 +42,6 @@ e) Outros elementos considerados relevantes.
 
 6 - No programa de apoio sustentado as entidades devem apresentar o plano de atividades e orçamento detalhado respeitante ao primeiro ano de atividades, e em relação a cada um dos anos seguintes, deve ser entregue uma síntese dos dados solicitados, de acordo com o formulário disponibilizado.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

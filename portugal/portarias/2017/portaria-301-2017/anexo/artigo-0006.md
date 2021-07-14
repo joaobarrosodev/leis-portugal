@@ -32,4 +32,6 @@ a), b), c), d) e e) - pontuação atribuída a cada critério de apreciação no
 
 7 - As comissões de apreciação, em função da análise global efetuada, podem propor a transição de candidaturas a apoio à modalidade quadrienal para a modalidade bienal.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

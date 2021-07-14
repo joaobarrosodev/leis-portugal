@@ -12,4 +12,6 @@
 
 6 - Considerando a diversidade de entidades elegíveis, de áreas artísticas e conjuntos de atividades que este programa de apoio pode abranger, são fixados em aviso de abertura os elementos diferenciadores para instrução das candidaturas e orientação da sua apreciação.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

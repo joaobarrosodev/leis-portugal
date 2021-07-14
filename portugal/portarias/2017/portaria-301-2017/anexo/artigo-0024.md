@@ -17,3 +17,5 @@ f) No caso dos beneficiários de apoio sustentado, informação relativa às ins
 2 - A atribuição do apoio e a celebração do contrato previsto no artigo 26.º ficam dependentes da submissão no Balcão Artes, no prazo estipulado, da documentação prevista no número anterior.
 
 3 - No caso de grupo informal ou de pessoa singular, pode ser indicada uma pessoa coletiva com a qual se pretende que seja celebrado o contrato, desde que os documentos previstos no n.º 1 respeitantes a esta sejam também entregues no prazo estipulado, ficando a mesma sujeita ao cumprimento das condições e obrigações que impendem sobre a entidade beneficiária.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

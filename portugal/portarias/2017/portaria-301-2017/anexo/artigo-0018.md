@@ -22,4 +22,6 @@ e) As condições e limites de apoio às despesas de funcionamento necessárias 
 
 3 - Os requisitos de admissibilidade referidos na alínea b) do número anterior podem considerar o desenvolvimento sustentável, a diversidade, a quantidade, a amplitude, o âmbito territorial das atividades, o tipo de despesas admitidas, a percentagem máxima de apoio sobre o custo total do plano de atividades proposto ou do projeto, os comprovativos de apoios estruturantes e complementares e/ou recursos próprios, bem como a relação contratual com trabalhadores.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

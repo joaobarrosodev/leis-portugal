@@ -11,3 +11,5 @@
 5 - Quando em sede de audiência dos interessados não resultar alteração das candidaturas selecionadas para apoio financeiro não há lugar à realização de nova audiência.
 
 6 - A decisão final da comissão de apreciação, que inclui a lista definitiva da pontuação e dos apoios financeiros a conceder, é homologada pelo diretor-geral da DGARTES e notificada aos candidatos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14

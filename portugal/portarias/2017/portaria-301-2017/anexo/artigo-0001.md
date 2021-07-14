@@ -17,3 +17,5 @@ b) Artes visuais: arquitetura, artes plásticas, design, fotografia e novos medi
 c) Cruzamento disciplinar.
 
 3 - As entidades que apresentem candidatura ao abrigo dos apoios previstos no presente regulamento devem optar pela área preponderante na sua atividade, sem prejuízo da diversidade de projetos que a integram.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 146/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/portaria/146-2021-167133020), em vigor a partir de 2021-07-14
