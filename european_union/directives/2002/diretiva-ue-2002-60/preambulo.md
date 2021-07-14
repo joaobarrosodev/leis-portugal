@@ -1,33 +1,9 @@
-de 27 de Junho de 2002
+> 02002L0060 — PT — 14.07.2021 — 007.001
 
-que estabelece disposições específicas em relação à luta contra a peste suína africana e que altera a Directiva 92/119/CEE no que respeita à doença de Teschen e à peste suína africana
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32002L0060) [DIRECTIVA 2002/60/CE DO CONSELHO](http://publications.europa.eu/resource/celex/32002L0060) [de 27 de Junho de 2002](http://publications.europa.eu/resource/celex/32002L0060) [que estabelece disposições específicas em relação à luta contra a peste suína africana e que altera a Directiva 92/119/CEE no que respeita à doença de Teschen e à peste suína africana](http://publications.europa.eu/resource/celex/32002L0060) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32002L0060) (JO L 192, 20.7.2002, p.27)
 
-O CONSELHO DA UNIÃO EUROPEIA,
+**Revogada por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 92/119/CEE do Conselho, de 17 de Dezembro de 1992, que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno ([^1^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 15.º e o n.º 1 do seu artigo 24.º,
-
-Tendo em conta a proposta da Comissão,
-
-(1) As medidas gerais estabelecidas na Directiva 92/119/CEE destinam-se a evitar a propagação de certas doenças de animais com elevada importância económica, nomeadamente a controlar os movimentos dos animais e produtos susceptíveis de propagar a infecção.
-
-(2) O Instituto Internacional das Epizootias (OIE) é o organismo técnico de referência, reconhecido pela Organização Mundial do Comércio, no que respeita à sanidade animal. O OIE elaborou uma lista de doenças animais epidémicas com elevada importância económica (lista A).
-
-(3) É necessário e adequado que a Directiva 92/119/CEE se aplique a todas as doenças epidémicas constantes da lista A, com excepção daquelas em relação às quais foram já estabelecidas medidas específicas a nível comunitário.
-
-(4) A doença de Teschen já não consta da lista A. Por conseguinte, afigura-se adequado suprimir esta doença da lista constante do anexo I da Directiva 92/119/CEE.
-
-(5) A peste suína africana é uma doença de elevada importância económica que consta da lista A e ocorre nalgumas zonas limitadas da Comunidade. Afigura-se, portanto, adequado estabelecer medidas comunitárias de luta contra essa doença.
-
-(6) A peste suína africana deve constar da lista estabelecida no anexo I da Directiva 92/119/CEE e devem ser tomadas medidas específicas de luta contra esta doença, em conformidade com o disposto no artigo 15.º da referida directiva.
-
-(7) Devem ser adoptadas medidas relativas ao controlo dos movimentos de suínos e dos respectivos produtos provenientes de zonas sujeitas a restrições decorrentes de surtos de peste suína africana. Tais medidas devem ser análogas às estabelecidas a nível comunitário para a luta contra outras doenças dos suínos, como a doença vesiculosa do suíno e a peste suína clássica.
-
-(8) A Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([^2^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0002)), deve, nomeadamente, ser utilizada como modelo para o estabelecimento de medidas específicas de luta contra a peste suína africana. No entanto, há que introduzir as alterações necessárias, em virtude, designadamente, das diferenças entre estas duas doenças, da inexistência de vacinas na fase actual e, em especial, do período de incubação da peste suína africana e da possibilidade de esta doença ser transmitida por vectores.
-
-(9) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^3^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0003)),
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento Delegado (UE) 2020/687 da Comissão de 17 de dezembro de 2019](http://publications.europa.eu/resource/celex/32020R0687) — L 174 — 64 — 3.6.2020
