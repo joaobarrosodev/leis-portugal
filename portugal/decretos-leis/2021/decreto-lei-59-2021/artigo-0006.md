@@ -1,0 +1,3 @@
+###### Artigo 6.º — Linha telefónica adicional
+
+Sempre que, para além da linha telefónica gratuita ou da linha telefónica a que corresponda uma gama de numeração geográfica ou móvel, a que se referem o n.º 3 do artigo 4.º e o n.º 1 do artigo anterior, seja disponibilizada uma linha telefónica adicional, o fornecedor de bens ou o prestador de serviços e a entidade prestadora de serviços públicos essenciais não podem prestar, nesta linha adicional, um serviço manifestamente mais eficiente ou mais célere ou com melhores condições do que aquele que prestam através da linha telefónica gratuita ou da linha telefónica a que corresponda uma gama de numeração geográfica ou móvel.
