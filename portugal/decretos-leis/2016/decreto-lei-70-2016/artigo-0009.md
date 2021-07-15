@@ -1,8 +1,6 @@
-###### Artigo 9.º — Contraordenações e coimas
+###### Artigo 9.º — Contraordenações
 
-1 - Constituem contraordenação punível com coima no valor de (euro) 100 a (euro) 1500, no caso de pessoas singulares, e de (euro) 500 a (euro) 25 000, no caso de pessoas coletivas, as seguintes infrações:
-
-a) A falta de aplicação pelo fornecedor, do autocolante previsto na alínea a) do n.º 1 do artigo 4.º do Regulamento, ou do rótulo previsto na alínea b) do n.º 1 do artigo 4.º do Regulamento;
+1 - Constituem contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), as seguintes infrações:a) A falta de aplicação pelo fornecedor, do autocolante previsto na alínea a) do n.º 1 do artigo 4.º do Regulamento, ou do rótulo previsto na alínea b) do n.º 1 do artigo 4.º do Regulamento;
 
 b) A desconformidade, da responsabilidade do fornecedor, do formato do autocolante e do rótulo com o disposto no anexo II do Regulamento, nos termos do n.º 2 do artigo 4.º do Regulamento;
 
@@ -22,6 +20,10 @@ i) A prestação, pelo fornecedor, da informação requerida nos artigos 4.º, 5
 
 j) O incumprimento do disposto no artigo 6.º do presente decreto-lei.
 
-2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+3 - (Revogado.)
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 60/2021 - Diário da República n.º 135/2021, Série I de 2021-07-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2021-167281003), em vigor a partir de 2021-07-15
+
+> Alterado pelo/a Artigo 151.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

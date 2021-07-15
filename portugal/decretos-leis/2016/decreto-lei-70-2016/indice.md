@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Fiscalização](artigo-0008.md)
 
-[Artigo 9.º — Contraordenações e coimas](artigo-0009.md)
+[Artigo 9.º — Contraordenações](artigo-0009.md)
 
 [Artigo 10.º — Instrução e decisão de processos](artigo-0010.md)
 
@@ -31,3 +31,5 @@
 [Artigo 14.º — Regiões Autónomas](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
