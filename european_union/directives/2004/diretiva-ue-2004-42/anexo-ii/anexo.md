@@ -2,7 +2,7 @@
 
 A. TEOR MÁXIMO DE COV PARA AS TINTAS E VERNIZES
 
-|  | Subcategoria de produtos | Tipo | Fase I (g/l [(^1^)](http://publications.europa.eu/resource/cellar/a64edc50-ebd8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)) (a partir de 1.1.2007) | Fase II (g/l [(^1^)](http://publications.europa.eu/resource/cellar/a64edc50-ebd8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)) (a partir de 1.1.2010) |
+|  | Subcategoria de produtos | Tipo | Fase I (g/l [(^*1^)](http://publications.europa.eu/resource/cellar/05b98c9c-de78-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)) (a partir de 1.1.2007) | Fase II (g/l [(^*1^)](http://publications.europa.eu/resource/cellar/05b98c9c-de78-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)) (a partir de 1.1.2010) |
 | --- | --- | --- | --- | --- |
 | a | Tintas mate para paredes e tectos interiores (brilho < 25@60°) | BA | 75 | 30 |
 | BS | 400 | 30 |  |  |
@@ -28,11 +28,11 @@ A. TEOR MÁXIMO DE COV PARA AS TINTAS E VERNIZES
 | BS | 400 | 100 |  |  |
 | l | Produtos de revestimento de efeito decorativo | BA | 300 | 200 |
 | BS | 500 | 200 |  |  |
-| (^*1^)g/l no produto pronto a utilizar |  |  |  |  |
+| (^*1^) g/l no produto pronto a utilizar |  |  |  |  |
 
 B. TEOR MÁXIMO DE COV PARA OS PRODUTOS DE RETOQUE DE VEÍCULOS
 
-|  | Subcategoria de produtos | Produtos de revestimento | COV (g/l [(^1^)](http://publications.europa.eu/resource/cellar/a64edc50-ebd8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003) (1.1.2007) |
+|  | Subcategoria de produtos | Produtos de revestimento | COV (g/l [(^*1^)](http://publications.europa.eu/resource/cellar/05b98c9c-de78-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003) (1.1.2007) |
 | --- | --- | --- | --- |
 | a | Produtos de preparação e limpeza | Produtos de preparação | 850 |
 | Pré-detergente | 200 |  |  |
@@ -41,4 +41,4 @@ B. TEOR MÁXIMO DE COV PARA OS PRODUTOS DE RETOQUE DE VEÍCULOS
 | Pré-primários | 780 |  |  |
 | d | Acabamentos | Todos os tipos | 420 |
 | e | Acabamentos especiais | Todos os tipos | 840 |
-| (^*1^)g/l no produto pronto a utilizar. Excepto para a subcategoria a) o teor de água do produto pronto a utilizar não deve ser tomado em consideração. |  |  |  |
+| (^*1^) g/l no produto pronto a utilizar. Excepto para a subcategoria a) o teor de água do produto pronto a utilizar não deve ser tomado em consideração. |  |  |  |

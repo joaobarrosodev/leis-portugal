@@ -12,10 +12,6 @@
 
 [Artigo 5.º — Autoridade competente](artigo-0005.md)
 
-[Artigo 6.º — Controlo](artigo-0006.md)
-
-[Artigo 7.º — Relatórios](artigo-0007.md)
-
 [Artigo 8.º — Livre circulação](artigo-0008.md)
 
 [Artigo 9.º — Avaliação](artigo-0009.md)
@@ -48,4 +44,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a64edc50-ebd8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/05b98c9c-de78-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
