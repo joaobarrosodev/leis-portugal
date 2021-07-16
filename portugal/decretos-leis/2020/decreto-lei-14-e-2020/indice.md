@@ -14,6 +14,8 @@
 
 [Artigo 5.º-A — Licenciamento industrial](artigo-0005-a.md)
 
+[Artigo 5.º-B — Disponibilização no mercado de testes rápidos de antigénio na modalidade de autoteste](artigo-0005-b.md)
+
 [Artigo 6.º — Natureza urgente e prioritária](artigo-0006.md)
 
 [Artigo 7.º — Produção de efeitos](artigo-0007.md)
