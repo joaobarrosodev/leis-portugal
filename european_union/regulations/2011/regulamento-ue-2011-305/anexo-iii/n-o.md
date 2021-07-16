@@ -17,9 +17,3 @@
 7. Desempenho(s) declarado(s):
 
 8. Documentação Técnica Adequada e/ou Documentação Técnica Específica:
-
-[*nome*]
-
-Em [*local*] em [*data de emissão*]
-
-[*Assinatura*]

@@ -254,40 +254,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0001)) JO C 218 de 11.9.2009, p. 15.
+> ([^1^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 24 de Abril de 2009 (JO C 184 E de 8.7.2010, p. 441), posição do Conselho em primeira leitura de 13 de Setembro de 2010 (JO C 282 E de 19.10.2010, p. 1), posição do Parlamento Europeu de 18 de Janeiro de 2011 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 28 de Fevereiro de 2011.
+> ([^2^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 357 de 31.12.2002, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0003)) JO L 40 de 11.2.1989, p. 12.
+> ([^3^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0004)) JO L 218 de 13.8.2008, p. 30.
+> ([^4^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 312 de 23.12.1995, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0005)) JO L 218 de 13.8.2008, p. 82.
+> ([^5^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 292 de 15.11.1996, p. 2.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0006)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0007)) JO L 396 de 30.12.2006, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0008)) JO L 123 de 24.4.1998, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0009)) JO L 327 de 22.12.2000, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0010)) JO L 312 de 22.11.2008, p. 3.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0011)) JO L 353 de 31.12.2008, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0012)) JO L 218 de 13.8.2008, p. 21.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0013)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0014)) JO L 124 de 20.5.2003, p. 36.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0015)) JO L 357 de 31.12.2002, p. 1.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0016)) JO L 248 de 16.9.2002, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0017)) JO L 312 de 23.12.1995, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0018)) JO L 292 de 15.11.1996, p. 2.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#src.E0019)) JO L 136 de 31.5.1999, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 136 de 31.5.1999, p. 1.

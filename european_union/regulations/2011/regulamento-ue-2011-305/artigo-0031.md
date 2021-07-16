@@ -2,11 +2,13 @@
 
 1. Os OAT devem criar uma organização de avaliação técnica.
 
-2. A organização dos OAT deve ser considerada como um organismo que prossegue um fim de interesse geral europeu na acepção do artigo 162.º do Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^15^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#E0015)).
+2. A organização dos OAT deve ser considerada como um organismo que prossegue um fim de interesse geral europeu na acepção do artigo 162.º do Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^2^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0002)).
 
-3. Os objectivos comuns de cooperação e as condições administrativas e financeiras relativas às subvenções atribuídas à organização dos OAT podem ser definidos num acordo-quadro de parceria a celebrar entre a Comissão e aquela organização nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^16^](http://publications.europa.eu/resource/cellar/3d4572e0-3dcd-432d-85ad-ad918607176b.0015.02/DOC_1#E0016)) (a seguir designado «Regulamento Financeiro»), e do Regulamento (CE, Euratom) n.º 2342/2002. O Parlamento Europeu e o Conselho devem ser informados da celebração desse acordo.
+3. Os objectivos comuns de cooperação e as condições administrativas e financeiras relativas às subvenções atribuídas à organização dos OAT podem ser definidos num acordo-quadro de parceria a celebrar entre a Comissão e aquela organização nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^3^](http://publications.europa.eu/resource/cellar/7ccf1f1d-db74-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0003)) (a seguir designado «Regulamento Financeiro»), e do Regulamento (CE, Euratom) n.º 2342/2002. O Parlamento Europeu e o Conselho devem ser informados da celebração desse acordo.
 
-4. A organização dos OAT deve exercer pelo menos as seguintes funções:
+4.
+
+A organização dos OAT deve exercer pelo menos as seguintes funções:
 
 a) Organizar a coordenação dos OAT e, se necessário, assegurar a cooperação e consulta com as outras partes interessadas;
 

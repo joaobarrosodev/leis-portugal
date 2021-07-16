@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-04 | Regulamento (UE) n. ° 305/2011 do Parlamento Europeu e do Conselho, de 9 de Março de 2011 |
 | 2011-04-24 | leis-portugal (ato por identificar) |
 | 2014-06-16 | REGULAMENTO DELEGADO (UE) N. o 568/2014 e mais 1 ato |
+| 2021-07-16 | REGULAMENTO (UE) 2019/1020 |

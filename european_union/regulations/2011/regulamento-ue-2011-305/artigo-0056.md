@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Procedimento aplicável a nível nacional a produtos de construção que constituam um risco
 
-1. Caso as autoridades de fiscalização do mercado de um Estado-Membro tenham tomado medidas nos termos do artigo 20.º do Regulamento (CE) n.º 765/2008, ou tenham motivos suficientes para crer que um produto de construção abrangido por uma norma harmonizada ou para o qual foi emitida uma Avaliação Técnica Europeia não atinge o desempenho declarado e constitui um risco para o cumprimento dos requisitos básicos das obras de construção abrangidos pelo presente regulamento, devem proceder à avaliação do produto em causa, tendo em conta os requisitos aplicáveis estabelecidos no presente regulamento. Os operadores económicos interessados devem cooperar na medida do necessário com as autoridades de fiscalização do mercado.
+1. Caso as autoridades de fiscalização do mercado de um Estado-Membro tenham motivos suficientes para crer que um produto de construção abrangido por uma norma harmonizada ou para o qual foi emitida uma avaliação técnica europeia não alcança o desempenho declarado e representa um risco para o cumprimento das exigências básicas das obras de construção abrangidas pelo presente regulamento, devem proceder a uma avaliação do produto em causa, tendo em conta os requisitos correspondentes estabelecidos no presente regulamento. Os operadores económicos envolvidos devem cooperar, na medida do necessário, com as autoridades de fiscalização do mercado.
 
 Se, no decurso dessa avaliação, as autoridades de fiscalização do mercado verificarem que o produto de construção não cumpre os requisitos do presente regulamento, devem exigir imediatamente que o operador económico interessado tome todas as medidas correctivas adequadas para assegurar a conformidade do produto com esses requisitos, nomeadamente com o desempenho declarado, ou para retirar o produto do mercado ou para o recolher num prazo tão razoável e proporcional à natureza do risco quanto lhes seja possível fixar.
 
@@ -16,7 +16,9 @@ O artigo 21.º do Regulamento (CE) n.º 765/2008 aplica-se às medidas referidas
 
 As autoridades de fiscalização do mercado devem informar sem demora a Comissão e os restantes Estados-Membros dessas medidas.
 
-5. As informações referidas no n.º 4 devem incluir todos os pormenores disponíveis, em especial os dados necessários à identificação do produto de construção não conforme, a origem do produto, a natureza da alegada não conformidade e do risco envolvido, a natureza e a duração das medidas nacionais adoptadas e os argumentos apresentados pelo operador económico interessado. As autoridades de fiscalização do mercado devem, nomeadamente, indicar se a não conformidade se deve a:
+5.
+
+As informações referidas no n.º 4 devem incluir todos os pormenores disponíveis, em especial os dados necessários à identificação do produto de construção não conforme, a origem do produto, a natureza da alegada não conformidade e do risco envolvido, a natureza e a duração das medidas nacionais adoptadas e os argumentos apresentados pelo operador económico interessado. As autoridades de fiscalização do mercado devem, nomeadamente, indicar se a não conformidade se deve a:
 
 a) Incapacidade do produto para atingir o desempenho declarado e/ou de satisfazer os requisitos básicos das obras de construção estabelecidos no presente regulamento; ou
 
