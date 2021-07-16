@@ -56,11 +56,13 @@ a) Navios cuja potência do motor não seja superior a 221 kW com redes de arras
 
 b) Arrastões em parelha cuja potência do motor combinada não seja superior a 221 kW em qualquer momento com redes de arrasto pelo fundo de parelha,
 
-c) Os navios cuja potência do motor seja superior a 221 kW são autorizados a utilizar redes de arrasto pelo fundo ou redes de cerco dinamarquesas, e os arrastões em parelha cuja potência do motor combinada seja superior a 221 kW são autorizados a utilizar redes de arrasto pelo fundo de parelha, desde que não exerçam uma pesca dirigida à solha e ao linguado e que cumpram as regras de malhagem pertinentes contidas na parte B do presente anexo.
+c) Os navios cuja potência do motor seja superior a 221 kW são autorizados a utilizar redes de arrasto pelo fundo com portas e os arrastões em parelha cuja potência do motor combinada seja superior a 221 kW são autorizados a utilizar redes de arrasto pelo fundo de parelha, desde que não exerçam a pesca dirigida à solha e ao linguado e que cumpram as regras de malhagem pertinentes contidas na parte B do presente anexo,
+
+d) Os navios cuja potência do motor seja superior a 221 kW são autorizados a utilizar redes de cerco dinamarquesas, desde que cumpram a malhagem fixada na Parte B, ponto 1.1, do presente anexo.
 
 2.3. Quando os navios referidos no ponto 2.2, alínea a), utilizam redes de arrasto de vara, o comprimento da vara, ou o comprimento agregado de quaisquer redes de arrasto combinadas, constituído pela soma do comprimento de cada vara, não pode exceder nem ser aumentado para mais de 9 m, exceto quando pescam com redes de malhagem compreendida entre 16 e 31 mm. Os navios de pesca cuja atividade primordial seja a pesca do camarão-negro (*Crangon crangon*) são autorizados a utilizar redes de arrasto de vara cujo comprimento total das varas, constituído pela soma do comprimento de cada vara, seja superior a 9 m quando pesquem com redes de malhagem compreendida entre 80 e 99 mm, desde que lhes tenha sido emitida uma autorização de pesca suplementar.
 
-2.4. Os navios autorizados a pescar na zona referida no ponto 2.1 são incluídos numa lista a fornecer por cada Estado-Membro à Comissão. A potência total dos motores dos navios referidos no ponto 2.2, alínea a), que integram a lista não pode exceder a potência total dos motores anunciada por cada Estado-Membro em 1 de janeiro de 1998. Os navios de pesca autorizados devem possuir uma autorização de pesca em conformidade com o artigo 7.º do Regulamento (CE) n.º 1224/2009.
+2.4. Os navios autorizados a pescar na zona referida no ponto 2.1 são incluídos numa lista a fornecer por cada Estado-Membro à Comissão. A potência total dos motores dos navios referidos no ponto 2.2, alínea a), que integram a lista não pode exceder a potência total dos motores anunciada por cada Estado-Membro em 1 de janeiro de 1998. Os navios de pesca autorizados devem possuir uma autorização de pesca em conformidade com o artigo 7.º do Regulamento (CE) n.º 1224/2009. A partir de 1 de julho de 2021, só podem ser acrescentados a essa lista arrastões de vara de comprimento de fora a fora máximo de 24 metros.
 
 3.1. É proibido utilizar qualquer rede de arrasto de vara na zona das 12 milhas marítimas ao largo da costa do Reino Unido, medidas a partir das linhas de base das águas territoriais.
 
@@ -86,6 +88,16 @@ c) Os navios cuja potência do motor seja superior a 221 kW são autorizados a u
 
 — costa oeste da Dinamarca a 57°00′ de latitude norte.
 
+Em derrogação do terceiro travessão do primeiro parágrafo, essa disposição não é aplicável até 31 de dezembro de 2023 à pesca com as seguintes artes:
+
+a) Artes rebocadas de malhagem inferior a 32 mm;
+
+b) Redes de cerco com retenida; ou
+
+c) Redes de emalhar, redes de enredar, tresmalhos e redes de emalhar de deriva de malhagem inferior a 30 mm.
+
+Os Estados-Membros com um interesse direto de gestão devem apresentar à Comissão, até 15 de dezembro de 2023, os dados de monitorização que apoiam a derrogação.
+
 5.1. É proibido pescar com redes de arrasto de vara no Kattegat.
 
 5.2. É proibido aos navios da União pescar, manter a bordo, transbordar, desembarcar, armazenar, vender, expor ou colocar à venda salmão e truta-marisca.
@@ -98,7 +110,7 @@ c) Os navios cuja potência do motor seja superior a 221 kW são autorizados a u
 
 — redes de enredar de malhagem mínima de 250 mm e não mais de 15 malhas de altura utilizadas na pesca dirigida ao tamboril, se o comprimento total do conjunto das redes utilizadas não exceder 100 km e o tempo de imersão não exceder 72 horas.
 
-6.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0019)) a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente Regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo.Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode aplicar o artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 6.1.
+6.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0019)) a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente Regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo.Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode aplicar o artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 6.1.
 
 7.1. Nas águas da zona económica exclusiva da Suécia na divisão CIEM 3a, o lavagante (*Homarus gammarus*) só pode ser pescado com nassas (FPO).
 

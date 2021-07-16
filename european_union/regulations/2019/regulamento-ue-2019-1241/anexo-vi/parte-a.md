@@ -13,13 +13,13 @@
 | Badejo (*Merlangius merlangus*) | 27 cm |
 | Maruca (*Molva molva*) | 63 cm |
 | Maruca-azul (*Molva dypterygia*) | 70 cm |
-| Lagostim (*Nephrops norvegicus*) Caudas de lagostim | Comprimento total 85 mm Comprimento da carapaça 25 mm [(^1^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0021) 46 mm [(^2^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0022) |
-| Sarda/cavala (*Scomber* spp.) | 20 cm [(^6^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0026) |
-| Arenque (*Clupea harengus*) | 20 cm [(^6^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0026) |
-| Carapau (*Trachurus* spp.) | 15 cm [(^6^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0026) |
-| Biqueirão (*Engraulis encrasicolus*) | 12 cm ou 90 peixes por kg [(^6^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0026) |
+| Lagostim (*Nephrops norvegicus*) Caudas de lagostim | Comprimento total 85 mm Comprimento da carapaça 25 mm [(^1^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0021) 46 mm [(^2^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0022) |
+| Sarda/cavala (*Scomber* spp.) | 20 cm [(^6^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0026) |
+| Arenque (*Clupea harengus*) | 20 cm [(^6^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0026) |
+| Carapau (*Trachurus* spp.) | 15 cm [(^6^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0026) |
+| Biqueirão (*Engraulis encrasicolus*) | 12 cm ou 90 peixes por kg [(^6^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0026) |
 | Robalo-legítimo (*Dicentrarchus labrax*) | 42 cm |
-| Sardinha (*Sardina pilchardus*) | 11 cm [(^6^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0026) |
+| Sardinha (*Sardina pilchardus*) | 11 cm [(^6^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0026) |
 | Goraz (*Pagellus bogaraveo*) | 33 cm |
 | Lavagante (*Homarus gammarus*) | 87 mm |
 | Santola-europeia (*Maja squinado*) | 120 mm |
@@ -37,8 +37,8 @@
 | Polvo (*Octopus vulgaris*) | 750 gr |
 | Lagostas (*Palinurus* spp.) | 95 mm |
 | Gamba-branca (*Parapenaeus longirostris)*) | 22 mm (comprimento da carapaça) |
-| Sapateira (*Cancer pagurus*) | 140 mm [(^3^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0023) [(^4^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0024) |
-| Vieira (*Pecten maximus*) | 100 mm [(^5^)](http://publications.europa.eu/resource/cellar/b5aa71af-6af5-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0025) |
+| Sapateira (*Cancer pagurus*) | 140 mm [(^3^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0023) [(^4^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0024) |
+| Vieira (*Pecten maximus*) | 100 mm [(^5^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0025) |
 | (^1^) Nas divisões CIEM 6a,7a, é aplicável um tamanho mínimo de referência de conservação de 70 mm de comprimento total e de 20 mm de comprimento da carapaça. (^2^) Nas divisões CIEM 6a, 7a, é aplicável um tamanho mínimo de referência de conservação de 37 mm. (^3^) Nas águas da UE das subzonas CIEM 5, 6 a sul de 56° N e 7, com exceção das divisões CIEM 7d, 7e, e 7f, é aplicável um tamanho mínimo de referência de conservação de 130 mm. (^4^) No respeitante às sapateiras capturadas com nassas ou covos, um máximo de 1 % em peso das capturas totais de sapateiras pode ser constituído por pinças separadas. No respeitante às sapateiras capturadas com outras artes de pesca, pode ser desembarcado um máximo de 75 kg de pinças separadas. (^5^) Na divisão CIEM 7a a norte de 52° 30′ N e na divisão CIEM 7d, é aplicável um tamanho mínimo de referência de conservação de 110 mm. (^6^) Em derrogação do disposto no artigo 15.º do Regulamento (UE) n.º 1380/2013, os tamanhos mínimos de referência de conservação de sardinha, biqueirão, arenque, carapau e sarda/cavala não são aplicáveis até ao limite de 10 %, em peso vivo das capturas totais mantidas a bordo de cada uma destas espécies. |  |
 
 A percentagem de sardinha, biqueirão, arenque, sarda/cavala ou carapau abaixo do tamanho mínimo de referência de conservação é calculada como sendo a proporção em peso vivo de todos os organismos marinhos a bordo, após separação ou no desembarque.
