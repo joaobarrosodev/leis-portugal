@@ -6,127 +6,191 @@
 
 3 - O disposto na secção II do capítulo III é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como «Municípios de risco elevado»:
 
-a) Albergaria-a-Velha;
+a) Alcobaça;
 
 b) Alenquer;
 
-c) Aveiro;
+c) Arouca;
 
-d) Azambuja;
-
-e) Bombarral;
-
-f) Braga;
-
-g) Cartaxo;
-
-h) Constância;
-
-i) Ílhavo;
-
-j) Lagoa;
-
-k) Matosinhos;
-
-l) Óbidos;
-
-m) Palmela;
-
-n) Paredes de Coura;
-
-o) Portimão;
-
-p) Rio Maior;
-
-q) Salvaterra de Magos;
-
-r) Santarém;
-
-s) Setúbal;
-
-t) Sines;
-
-u) Torres Vedras;
-
-v) Trancoso;
-
-w) Trofa;
-
-x) Viana do Alentejo;
-
-y) Vila Nova de Famalicão;
-
-z) Vila Nova de Gaia;
-
-aa) Viseu.
-
-4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
-
-a) Albufeira;
-
-b) Almada;
-
-c) Alcochete;
-
-d) Amadora;
+d) Arraiolos;
 
 e) Arruda dos Vinhos;
 
-f) Avis;
+f) Azambuja;
 
-g) Barreiro;
+g) Barcelos;
 
-h) Cascais;
+h) Batalha;
 
-i) Faro;
+i) Bombarral;
 
-j) Lagos;
+j) Braga;
 
-k) Lisboa;
+k) Cantanhede;
 
-l) Loulé;
+l) Cartaxo;
 
-m) Loures;
+m) Castro Marim;
 
-n) Lourinhã;
+n) Chaves;
 
-o) Mafra;
+o) Coimbra;
 
-p) Mira;
+p) Constância;
 
-q) Moita;
+q) Espinho;
 
-r) Montijo;
+r) Figueira da Foz;
 
-s) Mourão;
+s) Gondomar;
 
-t) Nazaré;
+t) Guimarães;
 
-u) Odivelas;
+u) Leiria;
 
-v) Oeiras;
+v) Lousada;
 
-w) Olhão;
+w) Maia;
 
-x) Porto;
+x) Monchique;
 
-y) Santo Tirso;
+y) Montemor-o-Novo;
 
-z) São Brás de Alportel;
+z) Óbidos;
 
-aa) Seixal;
+aa) Paredes;
 
-bb) Sesimbra;
+bb) Paredes de Coura;
 
-cc) Silves;
+cc) Pedrógão Grande;
 
-dd) Sintra;
+dd) Porto de Mós;
 
-ee) Sobral de Monte Agraço;
+ee) Póvoa de Varzim;
 
-ff) Vagos;
+ff) Rio Maior;
 
-gg) Vila Franca de Xira.
+gg) Salvaterra de Magos;
+
+hh) Santarém;
+
+ii) Santiago do Cacém;
+
+jj) Tavira;
+
+kk) Torres Vedras;
+
+ll) Trancoso;
+
+mm) Trofa;
+
+nn) Valongo;
+
+oo) Viana do Alentejo;
+
+pp) Vila do Bispo
+
+qq) Vila Nova de Famalicão;
+
+rr) Vila Real de Santo António.
+
+4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
+
+a) Albergaria-a-Velha;
+
+b) Albufeira;
+
+c) Alcochete;
+
+d) Almada;
+
+e) Amadora;
+
+f) Aveiro;
+
+g) Avis;
+
+h) Barreiro;
+
+i) Benavente;
+
+j) Cascais;
+
+k) Elvas;
+
+l) Faro;
+
+m) Ílhavo;
+
+n) Lagoa;
+
+o) Lagos;
+
+p) Lisboa;
+
+q) Loulé;
+
+r) Loures;
+
+s) Lourinhã;
+
+t) Mafra;
+
+u) Matosinhos;
+
+v) Mira;
+
+w) Moita;
+
+x) Montijo;
+
+y) Nazaré;
+
+z) Odivelas;
+
+aa) Oeiras;
+
+bb) Olhão;
+
+cc) Oliveira do Bairro;
+
+dd) Palmela;
+
+ee) Peniche;
+
+ff) Portimão;
+
+gg) Porto;
+
+hh) Santo Tirso;
+
+ii) São Brás de Alportel;
+
+jj) Seixal;
+
+kk) Sesimbra;
+
+ll) Setúbal;
+
+mm) Silves;
+
+nn) Sines;
+
+oo) Sintra;
+
+pp) Sobral de Monte Agraço;
+
+qq) Vagos;
+
+rr) Vila Franca de Xira;
+
+ss) Vila Nova de Gaia;
+
+tt) Viseu.
+
+> Retificado pelo/a [Declaração de Retificação n.º 24-A/2021 - Diário da República n.º 137/2021, 1º Suplemento, Série I de 2021-07-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-a-2021-167651695), em vigor a partir de 2021-07-16
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 92-A/2021 - Diário da República n.º 136/2021, 1º Suplemento, Série I de 2021-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/92-a-2021-167491776), em vigor a partir de 2021-07-16
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
 
