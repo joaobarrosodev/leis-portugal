@@ -15,3 +15,5 @@ e) Ficha do eleitor nacional residente no estrangeiro em país fora da UE, const
 f) Ficha do eleitor nacional de outro país da UE, residente em Portugal, constante do Anexo XI;
 
 g) Ficha do eleitor estrangeiro, nacional de país fora da UE, residente em Portugal, constante do Anexo XII.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 150/2021 - Diário da República n.º 137/2021, Série I de 2021-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/150-2021-167359765), em vigor a partir de 2021-07-17
