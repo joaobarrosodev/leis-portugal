@@ -12,7 +12,7 @@
 
 #### Secção II — Pedido de autorização prévia nos termos do artigo 78.º-B do Código do IVA
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Pedido de autorização prévia a efetuar pelo sujeito passivo fornecedor de bens ou prestador de serviços](artigo-0004.md)
 
 [Artigo 5.º — Certificação do pedido](artigo-0005.md)
 
@@ -45,3 +45,7 @@
 [Artigo 16.º — Período transitório](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 4.º)](anexo/anexo.md)

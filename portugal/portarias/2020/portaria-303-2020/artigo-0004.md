@@ -1,6 +1,4 @@
-###### Artigo 4.º
-
-Pedido de autorização prévia a efetuar pelo sujeito passivo fornecedor de bens ou prestador de serviços
+###### Artigo 4.º — Pedido de autorização prévia a efetuar pelo sujeito passivo fornecedor de bens ou prestador de serviços
 
 1 - O pedido é apresentado por via eletrónica, no Portal das Finanças, no prazo de seis meses contados a partir da data em que os créditos sejam considerados de cobrança duvidosa, nos termos da alínea a) do n.º 2 do artigo 78.º-A do Código do IVA.
 
@@ -25,3 +23,5 @@ g) Base tributável constante da fatura;
 h) Valor total do imposto liquidado na fatura;
 
 i) Valor do imposto a regularizar.
+
+> Alterado pelo/a [Portaria n.º 158/2021 - Diário da República n.º 141/2021, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/portaria/158-2021-168043798), em vigor a partir de 2021-07-23
