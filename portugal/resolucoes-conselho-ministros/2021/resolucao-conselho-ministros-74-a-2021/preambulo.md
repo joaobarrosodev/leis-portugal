@@ -30,7 +30,7 @@ Assim:
 
 Nos termos dos artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, por força do disposto no artigo 2.º da Lei n.º 1-A/2020, de 19 de março, na sua redação atual, do artigo 17.º da Lei n.º 81/2009, de 21 de agosto, do artigo 19.º da Lei n.º 27/2006, de 3 de julho, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 25 de julho de 2021, a situação de calamidade em todo o território nacional continental.
+1 - Declarar, na sequência da situação epidemiológica da COVID-19, até às 23:59 h do dia 8 de agosto de 2021, a situação de calamidade em todo o território nacional continental.
 
 2 - Determinar, sem prejuízo das competências dos membros do Governo responsáveis pelas áreas da economia, da administração interna, da Administração Pública, da saúde, do ambiente e das infraestruturas, as quais podem ser exercidas conjuntamente com os membros do Governo responsáveis pelas respetivas áreas setoriais, quando aplicável, a adoção, em todo o território nacional continental, das seguintes medidas de caráter excecional, necessárias ao combate à doença COVID-19, bem como as previstas no regime anexo à presente resolução e da qual faz parte integrante:
 
@@ -103,3 +103,5 @@ ANEXO
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23

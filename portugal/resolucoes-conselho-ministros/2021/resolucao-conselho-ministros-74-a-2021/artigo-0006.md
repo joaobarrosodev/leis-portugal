@@ -50,9 +50,11 @@ b) Nos casos das alíneas f) e g), em que o é por determinação da autoridade 
 
 7 - A realização de testes a que se refere o presente artigo é determinada de acordo com as orientações específicas da DGS.
 
-8 - O disposto no presente artigo não prejudica o direito à proteção individual de dados, sendo expressamente proibido o registo do resultado do teste associado à identidade da pessoa, salvo com expressa autorização da mesma.
+8 - O disposto no presente artigo não prejudica o direito à proteção de dados pessoais, sendo expressamente proibido o registo ou a conservação de dados pessoais associados ao Certificado Digital COVID da UE ou a resultados de testes, incluindo comprovativos da sua realização, associados à identidade da pessoa, salvo com expressa autorização da mesma, devendo a consulta de dados pessoais para efeitos de verificação do cumprimento do disposto no presente artigo limitar-se ao estritamente necessário.
 
 9 - A apresentação do Certificado Digital COVID da UE dispensa a apresentação de comprovativo de realização de teste para despiste da infeção por SARS-CoV-2 prevista nos n.os 3 e 4.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
 

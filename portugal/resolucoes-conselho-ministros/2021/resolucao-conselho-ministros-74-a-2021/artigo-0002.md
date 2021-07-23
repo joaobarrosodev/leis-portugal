@@ -6,93 +6,115 @@
 
 3 - O disposto na secção II do capítulo III é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como «Municípios de risco elevado»:
 
-a) Alcobaça;
+a) Águeda;
 
-b) Alenquer;
+b) Alcobaça;
 
-c) Arouca;
+c) Alcoutim;
 
-d) Arraiolos;
+d) Amarante;
 
-e) Arruda dos Vinhos;
+e) Anadia;
 
-f) Azambuja;
+f) Arruda dos Vinhos;
 
-g) Barcelos;
+g) Avis;
 
-h) Batalha;
+h) Barcelos;
 
 i) Bombarral;
 
 j) Braga;
 
-k) Cantanhede;
+k) Cadaval;
 
-l) Cartaxo;
+l) Caldas da Rainha;
 
-m) Castro Marim;
+m) Cantanhede;
 
-n) Chaves;
+n) Cartaxo;
 
-o) Coimbra;
+o) Castelo de Paiva;
 
-p) Constância;
+p) Castro Marim;
 
-q) Espinho;
+q) Chaves;
 
-r) Figueira da Foz;
+r) Coimbra;
 
-s) Gondomar;
+s) Constância;
 
-t) Guimarães;
+t) Elvas;
 
-u) Leiria;
+u) Estarreja;
 
-v) Lousada;
+v) Fafe;
 
-w) Maia;
+w) Felgueiras;
 
-x) Monchique;
+x) Figueira da Foz;
 
-y) Montemor-o-Novo;
+y) Guarda;
 
-z) Óbidos;
+z) Guimarães;
 
-aa) Paredes;
+aa) Leiria;
 
-bb) Paredes de Coura;
+bb) Marco de Canaveses;
 
-cc) Pedrógão Grande;
+cc) Marinha Grande;
 
-dd) Porto de Mós;
+dd) Mogadouro;
 
-ee) Póvoa de Varzim;
+ee) Montemor-o-Novo;
 
-ff) Rio Maior;
+ff) Montemor-o-Velho;
 
-gg) Salvaterra de Magos;
+gg) Murtosa;
 
-hh) Santarém;
+hh) Óbidos;
 
-ii) Santiago do Cacém;
+ii) Ourém;
 
-jj) Tavira;
+jj) Ovar;
 
-kk) Torres Vedras;
+kk) Paços de Ferreira;
 
-ll) Trancoso;
+ll) Paredes de Coura;
 
-mm) Trofa;
+mm) Penafiel;
 
-nn) Valongo;
+nn) Porto de Mós;
 
-oo) Viana do Alentejo;
+oo) Rio Maior;
 
-pp) Vila do Bispo
+pp) Salvaterra de Magos;
 
-qq) Vila Nova de Famalicão;
+qq) Santa Maria da Feira;
 
-rr) Vila Real de Santo António.
+rr) Santarém;
+
+ss) Santiago do Cacém;
+
+tt) São João da Madeira;
+
+uu) Serpa;
+
+vv) Torres Vedras;
+
+ww) Trofa;
+
+xx) Valpaços;
+
+yy) Viana do Castelo;
+
+zz) Vila do Conde;
+
+aaa) Vila Real;
+
+bbb) Vila Viçosa;
+
+ccc) Vizela.
 
 4 - O disposto na secção iii do capítulo iii é especialmente aplicável aos seguintes municípios, os quais, de acordo com os critérios definidos na Resolução do Conselho de Ministros n.º 70-B/2021, de 4 de junho, em especial no seu n.º 4, são qualificados, para efeitos do presente regime, como 'municípios de risco muito elevado':
 
@@ -102,91 +124,123 @@ b) Albufeira;
 
 c) Alcochete;
 
-d) Almada;
+d) Alenquer;
 
-e) Amadora;
+e) Aljustrel;
 
-f) Aveiro;
+f) Almada;
 
-g) Avis;
+g) Amadora;
 
-h) Barreiro;
+h) Arraiolos;
 
-i) Benavente;
+i) Aveiro;
 
-j) Cascais;
+j) Azambuja;
 
-k) Elvas;
+k) Barreiro;
 
-l) Faro;
+l) Batalha;
 
-m) Ílhavo;
+m) Benavente;
 
-n) Lagoa;
+n) Cascais;
 
-o) Lagos;
+o) Espinho;
 
-p) Lisboa;
+p) Faro;
 
-q) Loulé;
+q) Gondomar;
 
-r) Loures;
+r) Ílhavo;
 
-s) Lourinhã;
+s) Lagoa;
 
-t) Mafra;
+t) Lagos;
 
-u) Matosinhos;
+u) Lisboa;
 
-v) Mira;
+v) Loulé;
 
-w) Moita;
+w) Loures;
 
-x) Montijo;
+x) Lourinhã;
 
-y) Nazaré;
+y) Lousada;
 
-z) Odivelas;
+z) Mafra;
 
-aa) Oeiras;
+aa) Maia;
 
-bb) Olhão;
+bb) Matosinhos;
 
-cc) Oliveira do Bairro;
+cc) Mira;
 
-dd) Palmela;
+dd) Moita;
 
-ee) Peniche;
+ee) Montijo;
 
-ff) Portimão;
+ff) Nazaré;
 
-gg) Porto;
+gg) Odivelas;
 
-hh) Santo Tirso;
+hh) Oeiras;
 
-ii) São Brás de Alportel;
+ii) Olhão;
 
-jj) Seixal;
+jj) Oliveira do Bairro;
 
-kk) Sesimbra;
+kk) Palmela;
 
-ll) Setúbal;
+ll) Paredes;
 
-mm) Silves;
+mm) Pedrógão Grande;
 
-nn) Sines;
+nn) Peniche;
 
-oo) Sintra;
+oo) Portimão;
 
-pp) Sobral de Monte Agraço;
+pp) Porto;
 
-qq) Vagos;
+qq) Póvoa de Varzim;
 
-rr) Vila Franca de Xira;
+rr) Santo Tirso;
 
-ss) Vila Nova de Gaia;
+ss) São Brás de Alportel;
 
-tt) Viseu.
+tt) Seixal;
+
+uu) Sesimbra;
+
+vv) Setúbal;
+
+ww) Silves;
+
+xx) Sines;
+
+yy) Sintra;
+
+zz) Sobral de Monte Agraço;
+
+aaa) Tavira;
+
+bbb) Vagos;
+
+ccc) Valongo;
+
+ddd) Vila do Bispo;
+
+eee) Vila Franca de Xira;
+
+fff) Vila Nova de Famalicão;
+
+ggg) Vila Nova de Gaia;
+
+hhh) Vila Real de Santo António;
+
+iii) Viseu.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23
 
 > Retificado pelo/a [Declaração de Retificação n.º 24-A/2021 - Diário da República n.º 137/2021, 1º Suplemento, Série I de 2021-07-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-a-2021-167651695), em vigor a partir de 2021-07-16
 
