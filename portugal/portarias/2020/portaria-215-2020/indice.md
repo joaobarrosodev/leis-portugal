@@ -6,4 +6,6 @@
 
 [Artigo 2.º — Produção de efeitos](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Estados-Membros](anexo/anexo.md)
