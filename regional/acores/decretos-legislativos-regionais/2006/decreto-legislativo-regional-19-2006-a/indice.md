@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Acréscimo à retribuição mínima mensal garantida](artigo-0007.md)
 
+[Artigo 7.º-A — Alteração ao artigo 112.º do Código do Trabalho](artigo-0007-a.md)
+
 [Artigo 8.º — Alteração ao artigo 215.º do Código do Trabalho](artigo-0008.md)
 
 [Artigo 9.º — Alteração ao artigo 570.º do Código do Trabalho](artigo-0009.md)
