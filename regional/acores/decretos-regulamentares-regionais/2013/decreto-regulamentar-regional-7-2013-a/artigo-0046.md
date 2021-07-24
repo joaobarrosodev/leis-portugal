@@ -9,3 +9,5 @@ b) Proceder a estudos conducentes à definição da política de pessoal e ao se
 c) Analisar o impacte financeiro das propostas de criação, modificação ou extinção de estruturas orgânicas.
 
 2 - A coordenação do NGRHAO é assegurada por um trabalhador designado ao abrigo do artigo 7.º do Decreto Legislativo Regional n.º 2/2005/A, de 9 de maio.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

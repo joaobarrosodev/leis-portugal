@@ -17,3 +17,5 @@ f) Acompanhar a execução orçamental e do Plano;
 g) Estudar e propor medidas fiscais de caráter normativo, em estreita colaboração com a DSFO, bem como propor métodos de aperfeiçoamento em qualquer matéria da sua competência;
 
 h) Superintender, coordenar e prestar apoio em todas as matérias respeitantes aos orçamentos privativos dos serviços e fundos autónomos.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

@@ -21,3 +21,5 @@ g) Colaborar na preparação do Orçamento e Conta da Região;
 h) Acompanhar a execução orçamental e colaborar na preparação da informação a prestar periodicamente, nos termos da lei.
 
 3 - O recrutamento para a chefia das divisões, acima referidas, faz-se nos termos do regime geral, podendo também ser feito de acordo com o disposto no n.º 3 do artigo 20.º da Lei n.º 2/2004 de 15 de janeiro, adaptado à Região pelo Decreto Legislativo Regional n.º 2/2005/A, de 9 de maio, de entre pessoal integrado na carreira específica de técnico contabilista.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

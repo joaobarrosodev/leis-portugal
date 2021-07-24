@@ -11,3 +11,5 @@ b) A arrecadação e cobrança de outras receitas da Região ou de quaisquer out
 c) O serviço de pagamento das despesas da Região;
 
 d) As ações e procedimentos necessários ao serviço de pagamento de juros, vendas e outras despesas, bem como quaisquer encargos decorrentes de contratos celebrados pelos entes representativos da Região.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

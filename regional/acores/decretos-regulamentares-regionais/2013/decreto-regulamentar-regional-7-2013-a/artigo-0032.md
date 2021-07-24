@@ -19,3 +19,5 @@ g) Preparar, elaborar e acompanhar, em articulação com os restantes departamen
 h) Exercer as funções de gestão, de acompanhamento e monitorização estratégica, de avaliação e de controlo da aplicação dos fundos estruturais, assegurando, quer a nível nacional quer junto da União Europeia, as funções de interlocutor regional para as questões relacionadas com aqueles fundos;
 
 i) Recolher e conservar todos os estudos, relatórios, projetos e outros documentos relacionados com a análise e desenvolvimento da Região, facultando a sua consulta às entidades interessadas, desde que tal não constitua prejuízo para terceiros e para os objetivos que determinaram a respetiva elaboração.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

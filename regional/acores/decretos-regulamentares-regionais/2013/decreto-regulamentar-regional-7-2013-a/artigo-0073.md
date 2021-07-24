@@ -27,3 +27,5 @@ k) Realizar ou acompanhar estudos e relatórios relacionados com a sua área de 
 l) Apoiar os agentes económicos em todos os aspetos informativos relacionados com o ciclo de vida da empresa;
 
 m) Gerir o Regime de Apoio ao Microcrédito Bancário dentro das competências atribuídas no mesmo à DRAIC.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

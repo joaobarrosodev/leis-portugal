@@ -29,3 +29,5 @@ l) Promover a divulgação de informação útil para a definição e formulaç�
 m) Promover ações de formação e de sensibilização no âmbito das suas atribuições;
 
 n) Proceder à recolha de elementos e dados estatísticos, tendo em vista a caracterização dos setores comercial e industrial.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

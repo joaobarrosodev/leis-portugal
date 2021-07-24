@@ -17,3 +17,5 @@ f) Apoiar a realização de atividades dos outros serviços diretamente dependen
 2 - As delegações da DAPL funcionam nas ilhas de S. Miguel e do Faial.
 
 3 - As delegações da DAPL são dirigidas por subcoordenadores, aplicando-se-lhes o disposto no artigo 148.º.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

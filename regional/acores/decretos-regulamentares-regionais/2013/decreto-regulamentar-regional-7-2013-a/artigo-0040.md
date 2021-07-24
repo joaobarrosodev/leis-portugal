@@ -27,3 +27,5 @@ k) Emitir os necessários pareceres tendo em vista habilitar a tomada de posiç�
 2 - Para a prossecução das competências genericamente referidas no número anterior e quando o caráter multidisciplinar das atividades a desenvolver o justifique, podem ser criados grupos de trabalho constituídos por trabalhadores afetos a esta direção regional, independentemente das unidades orgânicas a que se encontrem afetos.
 
 3 - O diretor regional pode, nos termos da lei, delegar competências nos respetivos dirigentes.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

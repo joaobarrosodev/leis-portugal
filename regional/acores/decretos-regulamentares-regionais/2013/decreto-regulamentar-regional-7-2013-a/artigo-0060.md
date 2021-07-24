@@ -35,3 +35,5 @@ vi) Estatísticas ligadas à caraterização da oferta, procura e financiamento 
 vii) Novas formas e modernização dos métodos de recolha de informação, telefónica e eletrónica, nas áreas da sua competência;
 
 viii) Outras estatísticas não económicas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

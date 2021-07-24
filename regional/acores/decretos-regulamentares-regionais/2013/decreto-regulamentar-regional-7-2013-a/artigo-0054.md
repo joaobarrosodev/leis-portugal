@@ -7,3 +7,5 @@
 3 - A cooperação prevista no número anterior pode implicar a delegação de competências do SREA em outros serviços públicos com competências próprias na Região.
 
 4 - Os termos e condições da delegação de competências são publicados no Jornal Oficial da Região Autónoma dos Açores, após homologação dos membros do Governo Regional dos Açores de que dependem.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

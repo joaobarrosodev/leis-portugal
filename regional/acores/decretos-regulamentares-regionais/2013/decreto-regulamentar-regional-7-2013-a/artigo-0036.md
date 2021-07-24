@@ -13,3 +13,5 @@ d) Analisar e elaborar pareceres sobre projetos de investimento, público e priv
 e) Preparar e participar nos trabalhos da comissão técnica de planeamento;
 
 f) Manter uma análise permanente da realidade social, económica e financeira da Região, elaborando estudos de conjuntura.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

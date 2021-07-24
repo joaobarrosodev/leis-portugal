@@ -17,3 +17,5 @@ a) Delegação da DAPL na ilha de S. Miguel;
 b) Delegação da DAPL na ilha do Faial.
 
 4 - Ao chefe de divisão compete dirigir e coordenar os subcoordenadores das delegações.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

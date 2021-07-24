@@ -15,3 +15,5 @@ e) Dinamizar, acompanhar e avaliar as atividades de cooperação estatística;
 f) Assegurar outras atividades associadas ao relacionamento interinstitucional do SREA.
 
 2 - O diretor do SREA é equiparado, para todos os efeitos legais, a diretor regional, cargo de direção superior de 1.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

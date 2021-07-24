@@ -19,3 +19,5 @@ g) Promover ações de informação para eleitos locais e trabalhadores;
 h) Executar, em matéria de eleições, as funções atribuídas por lei ao Governo Regional, traduzidas no apoio jurídico e logístico à preparação de processos eleitorais, operações de escrutínio e divulgação dos resultados eleitorais, bem como assegurar a necessária articulação e colaboração com outras entidades competentes na matéria;
 
 i) Promover ações de divulgação e esclarecimento junto dos eleitores, comissões recenseadoras e órgãos autárquicos.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

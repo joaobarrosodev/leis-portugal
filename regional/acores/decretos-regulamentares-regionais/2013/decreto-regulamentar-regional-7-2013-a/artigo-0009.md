@@ -39,3 +39,5 @@ q) Cooperar com os centros de informação (Biblioteca, Arquivo e Documentação
 r) Prestar apoio, no âmbito das suas competências, a todos os serviços da VPECE.
 
 2 - O centro de informação é dirigido por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

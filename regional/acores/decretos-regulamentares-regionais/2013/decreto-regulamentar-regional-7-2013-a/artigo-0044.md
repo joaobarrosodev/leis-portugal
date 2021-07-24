@@ -41,3 +41,5 @@ g) Promover a articulação com entidades externas em matérias de qualidade;
 h) Assegurar o funcionamento do Sistema de Segurança, Higiene e Saúde no Trabalho da VPECE;
 
 i) Exercer as demais funções que, dentro da sua área funcional, lhe sejam superiormente atribuídas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

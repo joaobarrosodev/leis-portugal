@@ -29,3 +29,5 @@ l) Assegurar o funcionamento adequado do serviço de higiene, saúde e seguranç
 m) Centralizar a receção e expedição de toda a correspondência controlando os respetivos custos;
 
 n) Assegurar o serviço de reprodução e encadernação, no âmbito das atribuições do SREA.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

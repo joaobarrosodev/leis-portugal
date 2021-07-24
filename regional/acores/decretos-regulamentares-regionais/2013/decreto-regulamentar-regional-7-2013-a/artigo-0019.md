@@ -33,3 +33,5 @@ n) Promover a alienação de bens móveis, imóveis e semoventes da Região e o 
 o) Proceder ao registo dos bens móveis e imóveis da Região.
 
 2 - O diretor regional do Orçamento e Tesouro poderá delegar nos respetivos dirigentes e chefias algumas das suas competências, nos termos da lei.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

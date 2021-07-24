@@ -27,3 +27,5 @@ k) Zelar e acompanhar a conservação e valorização do património da Região;
 l) Desempenhar outras tarefas ou atividades indicadas por determinação superior.
 
 2 - O SGP é coordenado por um subdiretor de gestão patrimonial da carreira técnica do património.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

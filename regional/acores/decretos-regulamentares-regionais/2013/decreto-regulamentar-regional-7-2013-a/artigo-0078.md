@@ -81,3 +81,5 @@ ll) Preparar os elementos necessários ao processamento de vencimentos, salário
 mm) Divulgar por todos os serviços e setores as ações de formação a realizar, bem como cursos e seminários suscetíveis de melhorar os níveis profissional e cultural dos funcionários;
 
 nn) Organizar e manter organizada toda a documentação e legislação em matéria de pessoal.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

@@ -29,3 +29,5 @@ l) Emitir os necessários pareceres tendo em vista habilitar a tomada de posiç�
 m) Assegurar o processamento e o pagamento de verbas, no âmbito da legislação regional vigente, sobre cooperação financeira ou outra que atribua à DROAP a responsabilidade de transferência de verbas para as autarquias locais;
 
 n) Coordenar o apoio técnico e financeiro à atuação dos serviços sociais do funcionalismo público regional, bem como o apoio socioeconómico aos trabalhadores em situações socialmente gravosas e urgentes, e assegurar o processamento e o pagamento das respetivas verbas atribuídas.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

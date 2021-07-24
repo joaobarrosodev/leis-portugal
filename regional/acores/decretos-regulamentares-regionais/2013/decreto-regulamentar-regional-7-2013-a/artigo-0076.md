@@ -25,3 +25,5 @@ j) Proceder à tramitação dos processos de autorização prévia de licenciame
 k) Acompanhar os processos e propor medidas em matéria de regime jurídico de preços;
 
 l) Assegurar o licenciamento do comércio externo.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

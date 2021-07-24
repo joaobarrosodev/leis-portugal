@@ -55,3 +55,5 @@ y) Coordenar e acompanhar as atividades dos serviços de metrologia e de outras 
 z) Promover ações de formação dirigidas aos técnicos de metrologia;
 
 aa) Colaborar com o Instituto Português da Qualidade na formulação e promoção de medidas de política da qualidade nas empresas e na elaboração de propostas de legislação e de regulamentação técnica nesse domínio.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

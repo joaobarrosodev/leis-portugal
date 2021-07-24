@@ -31,3 +31,5 @@ a) Divisão de Modernização e Conceção Organizacional (DiMCO);
 b) Divisão de Estudos e Análise Financeira (DEAF);
 
 c) Núcleo de Gestão de Recursos Humanos e Análise Organizacional (NGRHAO).
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

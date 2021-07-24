@@ -11,3 +11,5 @@ c) Assegurar o cumprimento das obrigações em matéria de comunicação, public
 d) Executar tarefas no domínio das políticas horizontais, designadamente na verificação do cumprimento de regras europeias na seleção de candidaturas a financiamento comunitário;
 
 e) Exercer as tarefas e elaborar os relatórios de monitorização estratégica, designadamente os solicitados pelas autoridades nacionais e comunitárias.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

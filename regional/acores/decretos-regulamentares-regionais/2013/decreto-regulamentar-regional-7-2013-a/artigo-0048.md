@@ -13,3 +13,5 @@ d) Propor a transmissão de instruções de caráter geral e obrigatório em mat
 e) Analisar, no plano jurídico, as propostas de diplomas orgânicos dos serviços da administração regional autónoma, tendo em vista a posterior submissão dos mesmos à tomada de posição do vice-presidente do Governo Regional sobre a matéria;
 
 f) Instruir os processos do ponto de vista da legalidade tendo em vista a tomada de posição do vice-presidente do Governo Regional sobre pedidos de mobilidade e sobre todas as admissões de pessoal na administração pública regional, nesta se incluindo as contratações a termo resolutivo ou em regime de prestação de serviços, designadamente tarefa e avença.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

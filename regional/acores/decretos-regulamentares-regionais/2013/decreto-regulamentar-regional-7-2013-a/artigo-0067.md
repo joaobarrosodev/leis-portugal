@@ -39,3 +39,5 @@ q) Gerir os sistemas de transmissão eletrónica de dados e de leitura ótica;
 r) Codificar, registar e validar os dados recolhidos, com base em especificações definidas pelas unidades orgânicas de matéria.
 
 2 - A unidade de informática depende diretamente do diretor.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

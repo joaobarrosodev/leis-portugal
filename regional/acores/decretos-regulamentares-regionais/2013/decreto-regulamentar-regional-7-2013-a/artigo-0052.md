@@ -17,3 +17,5 @@ e) Cooperar com as entidades regionais e nacionais, bem como com organismos inte
 3 - O SREA, no exercício da sua atividade na qualidade de autoridade estatística, pode exigir a prestação de informações, com caráter obrigatório e gratuito, nos termos da lei do SEN.
 
 4 - As atribuições do SREA, enquanto delegação do INE, I.P. relativamente às estatísticas oficiais de âmbito nacional, são as definidas na lei do SEN.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

@@ -27,3 +27,5 @@ k) Propor à aprovação do vice-presidente do Governo Regional os modelos de qu
 l) Expedir as ordens de serviços e as instruções que julgar oportunas para a conveniente orientação e desenvolvimento das atividades da IRAP;
 
 m) Submeter à homologação superior de propostas de cooperação com as estruturas regionais, nacionais e internacionais congéneres.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24

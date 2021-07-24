@@ -37,3 +37,5 @@ v) Participar, no âmbito do SEN, no grupo de trabalho com competência na área
 vi) Coordenar e promover o desenvolvimento de outros indicadores macroeconómicos.
 
 3 - A Unidade de Cooperação Externa, Projetos Regionais e Contabilidade depende diretamente do diretor regional.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 19/2021/A - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701), em vigor a partir de 2021-07-24
