@@ -6,7 +6,7 @@ a) Os trabalhos definidos nos n.os 2, 10 e 13 do artigo 15.º do Decreto-Lei n.�
 
 b) Os trabalhos definidos no n.º 1 do artigo 15.º do Decreto-Lei n.º 124/2006, de 28 de junho, devem decorrer até 31 de maio.
 
-2 - Em 2021, as coimas a que se refere o artigo 38.º do Decreto-Lei n.º 124/2006, de 28 de junho, são aumentadas para o dobro.
+2 - (Revogado.)
 
 3 - Até 31 de maio de 2021, os municípios garantem a realização de todos os trabalhos de gestão de combustível, devendo substituir-se aos proprietários e outros produtores florestais em incumprimento, procedendo à gestão de combustível prevista na lei, mediante comunicação e, na falta de resposta em cinco dias, por aviso a afixar no local dos trabalhos.
 
@@ -45,3 +45,5 @@ b) Arrecadadas através de processos de execução aos proprietários decorrente
 16 - O regime especial das expropriações previsto no Decreto-Lei n.º 123/2010, de 12 de novembro, é aplicável à realização da rede primária de faixas de gestão de combustível.
 
 17 - Os atos de adjudicação de contratos que vierem a ser celebrados na sequência de ajuste direto ao abrigo do disposto no n.º 10 cumprem o especial dever de fundamentação, sem prejuízo dos demais princípios a observar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2021 - Diário da República n.º 142/2021, Série I de 2021-07-23](https://diariodarepublica.pt/dr/detalhe/lei/48-2021-168184696), em vigor a partir de 2021-07-24

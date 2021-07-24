@@ -958,6 +958,8 @@
 
 [Artigo 445.º — Entrada em vigor](artigo-0445.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de alterações e transferências orçamentais](anexo-i/anexo.md)
 
 [Anexo II — MAPA](anexo-ii/anexo.md)

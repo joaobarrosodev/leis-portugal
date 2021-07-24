@@ -61,3 +61,5 @@ UR é a média do número de dias de tempo de uso dos veículos contados desde a
 4 - ...
 
 5 - ...»
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2021 - Diário da República n.º 38/2021, Série I de 2021-02-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2021-158238384), em vigor a partir de 2021-01-01
