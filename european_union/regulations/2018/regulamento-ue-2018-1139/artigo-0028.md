@@ -1,0 +1,5 @@
+###### Artigo 28.º — Poderes delegados
+
+1. No que respeita aos pilotos e aos tripulantes de cabina envolvidos nas operações de aeronaves referidas no artigo 2.º, n.º 1, alínea b), que não sejam aeronaves não tripuladas, e aos dispositivos de treino de simulação de voo e às pessoas e organizações envolvidas na formação, nos exames, nas verificações e na avaliação médica desses pilotos e tripulantes de cabina, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 128.º, para alterar o anexo IV, se tal for necessário para ter em conta o progresso técnico, operacional ou científico, ou dados sobre segurança relacionados com a tripulação de voo, a fim de alcançar os objetivos estabelecidos no artigo 1.º, e na medida do necessário para esse efeito.
+
+2. As regras a que se refere o n.º 1 incluem, conforme adequado, disposições para a emissão de todos os tipos de licenças e de qualificações de piloto exigidos pela Convenção de Chicago. Essas regras podem também incluir disposições para a emissão de outros tipos de licenças e qualificações.

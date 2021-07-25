@@ -1,0 +1,3 @@
+###### Artigo 54.º — Poderes delegados
+
+No que respeita aos controladores de tráfego aéreo, às pessoas e organizações envolvidas na sua formação, exames, verificações e avaliação médica dos controladores de tráfego, bem como aos dispositivos de treino artificial, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 128.º, para alterar o anexo VIII, se tal for necessário para ter em conta o progresso técnico, operacional ou científico, ou dados sobre segurança relacionados com as organizações de formação e os controladores de tráfego aéreo, a fim de alcançar os objetivos estabelecidos no artigo 1.º, e na medida do necessário para esse efeito.

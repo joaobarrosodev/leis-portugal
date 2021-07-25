@@ -1,0 +1,3 @@
+###### Artigo 55.º — Requisitos essenciais para as aeronaves não tripuladas
+
+O projeto, o fabrico, a manutenção e a operação das aeronaves referidas no artigo 2.º, n.º 1, alíneas a) e b), no que diz respeito às aeronaves não tripuladas, e dos seus motores, hélices, peças, equipamento não instalado e equipamento de controlo remoto, bem como o pessoal, incluindo os pilotos remotos, e as organizações envolvidos nestas atividades, devem cumprir os requisitos essenciais estabelecidos no anexo IX e, nos casos previstos nos atos delegados a que se refere o artigo 58.º e nos atos de execução a que se refere o artigo 57.º, os requisitos essenciais estabelecidos nos anexos II, IV e V.
