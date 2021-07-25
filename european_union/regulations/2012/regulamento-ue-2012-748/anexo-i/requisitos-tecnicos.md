@@ -370,7 +370,7 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 ([^2^](http://publications.europa.eu/resource/cellar/5f628aa7-c2fd-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0003)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300, 26.320 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 ([^1^](http://publications.europa.eu/resource/cellar/36a0dcf3-157d-11ec-b4fe-01aa75ed71a1.0014.02/DOC_1#E0002)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300, 26.320 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Para cada alteração, o requerente deve guardar em arquivo, e facultar à Agência, todas as informações de projeto, desenhos e relatórios de ensaio relevantes, incluindo registos da inspeção do produto alterado ensaiado, de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente, a continuidade da validade dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis do produto alterado.
 
@@ -746,9 +746,11 @@ Com base nas informações apresentadas ao abrigo do ponto 21.A.143, a entidade 
 
 a) No que diz respeito aos requisitos gerais de certificação, os meios, as condições de trabalho, os equipamentos e as ferramentas, os processos e materiais associados, a quantidade e competência do pessoal e a organização geral são adequados à execução das obrigações previstas no ponto 21.A.165;
 
-b) No que diz respeito a todos os dados de aeronavegabilidade e ambientais necessários:
+b) [▼M8](http://publications.europa.eu/resource/celex/32021R1088)
 
-1. dispõe de todos os dados atrás referidos, fornecidos pela Agência e pelo titular, ou requerente, do certificado-tipo, certificado-tipo restrito ou aprovação de projeto, incluindo qualquer isenção concedida em relação aos requisitos de cessação de produção de CO2, para determinar a sua conformidade com os dados do projeto aplicáveis;
+No que diz respeito a todos os dados de aeronavegabilidade e ambientais necessários:
+
+1. dispõe de todos os dados atrás referidos, fornecidos pela Agência e pelo titular, ou requerente, do certificado-tipo, certificado-tipo restrito ou aprovação de projeto, incluindo qualquer isenção concedida em relação aos requisitos de proteção ambiental, para determinar a sua conformidade com os dados do projeto aplicáveis;
 
 2. estabeleceu um procedimento para garantir a incorporação correta dos dados de aeronavegabilidade e ambientais nos seus dados de produção e
 
@@ -770,7 +772,7 @@ d) No que diz respeito ao pessoal de certificação, autorizado pela entidade de
 
 3. o pessoal de certificação possui um documento comprovativo do âmbito das suas responsabilidades.
 
-a) Após a emissão da certificação de entidade de produção, qualquer alteração à entidade de produção certificada, considerada importante para a demonstração de conformidade ou para a aeronavegabilidade e as características ambientais do produto, peça ou equipamento, em especial, alterações ao sistema de qualidade, deve ser aprovada pela autoridade competente. O requerimento para a aprovação deve ser submetido por escrito à autoridade competente e a entidade deve demonstrar à autoridade competente que age em conformidade com a presente subparte, antes de implementar a alteração.
+a) Após a emissão da certificação de entidade de produção, qualquer alteração à entidade de produção certificada, considerada importante para a demonstração de conformidade ou para a aeronavegabilidade e as características de proteção ambiental do produto, peça ou equipamento, em especial, alterações ao sistema de qualidade, deve ser aprovada pela autoridade competente. O requerimento para a aprovação deve ser submetido por escrito à autoridade competente e a entidade deve demonstrar à autoridade competente que age em conformidade com a presente subparte, antes de implementar a alteração.
 
 b) No decurso de tais alterações, a autoridade competente fixa as condições de funcionamento para a entidade de produção certificada em conformidade com o disposto na presente subparte, salvo se a primeira decidir suspender a certificação.
 
@@ -908,7 +910,7 @@ iii) o manual de voo, sempre que seja exigido pelas especificações de certific
 
 3. no caso de uma aeronave usada, oriunda de:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/5f628aa7-c2fd-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0004));
+i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/36a0dcf3-157d-11ec-b4fe-01aa75ed71a1.0014.02/DOC_1#E0003));
 
 ii) um país terceiro:
 
@@ -920,7 +922,7 @@ ii) um país terceiro:
 
 — registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^4^](http://publications.europa.eu/resource/cellar/5f628aa7-c2fd-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0005)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
+— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^3^](http://publications.europa.eu/resource/cellar/36a0dcf3-157d-11ec-b4fe-01aa75ed71a1.0014.02/DOC_1#E0004)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
 
 — a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
 
@@ -1592,7 +1594,9 @@ a) Na identificação dos produtos, devem ser incluídos os seguintes dados:
 
 3. o número de série do fabricante;
 
-4. quaisquer outros dados considerados apropriados pela Agência.
+4. a aposição da marca «EXEMPT» («ISENTO»), no caso de um motor, se a autoridade competente tiver concedido uma isenção dos requisitos de proteção ambiental;
+
+5. quaisquer outros dados considerados apropriados pela Agência.
 
 b) Toda e qualquer pessoa singular ou coletiva que fabrique aeronaves ou motores contemplados pelas disposições das subpartes G ou F deve identificar a aeronave ou o respetivo motor com chapas à prova de fogo, que devem ostentar as informações especificadas na alínea a), gravadas, estampadas ou inscritas através de outro método aprovado de marcação à prova de fogo. A chapa de identificação deve ser fixada de modo a ser de fácil acesso e legível, e a não poder ser deformada ou retirada durante o funcionamento normal, perdida ou destruída num acidente.
 

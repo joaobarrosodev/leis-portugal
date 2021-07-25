@@ -8,7 +8,7 @@ Os pilotos e técnicos principais de voo de ensaio devem ter as competências e 
 | Aeronave «vaivém» regional CS-23 ou aeronave com uma velocidade de projeto em voo picado (Md) superior a 0,6 ou um teto máximo superior a 7 260 m (25 000 pés), CS-25, CS-27, CS-29 ou códigos de aeronavegabilidade equivalentes | Nível de competência 1 | Nível de competência 2 | Nível de competência 3 | Nível de competência 4 |
 | Outras aeronaves CS-23 com MTOM igual ou superior a 2 000 kg | Nível de competência 2 | Nível de competência 2 | Nível de competência 3 | Nível de competência 4 |
 
-1.1.1. Os pilotos devem cumprir os requisitos do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011 ([^5^](http://publications.europa.eu/resource/cellar/5f628aa7-c2fd-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0006)).
+1.1.1. Os pilotos devem cumprir os requisitos do anexo I (parte FCL) do Regulamento (UE) n.º 1178/2011 ([^4^](http://publications.europa.eu/resource/cellar/36a0dcf3-157d-11ec-b4fe-01aa75ed71a1.0014.02/DOC_1#E0005)).
 
 1.1.2. O técnico principal de voo de ensaio deve:
 

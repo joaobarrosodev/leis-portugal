@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-08-21 | Regulamento (UE) n. ° 748/2012 da Comissão, de 3 de agosto de 2012 |
 | 2021-05-18 | REGULAMENTO (UE) N. o 7/2013 DA COMISSÃO de 8 de janeiro de 2013 e mais 6 atos |
+| 2021-07-25 | REGULAMENTO DELEGADO (UE) 2021/1088 |

@@ -12,4 +12,4 @@ b) a Agência tenha concluído que o sistema desse Estado pratica o mesmo nível
 
 3. Considera-se que as certificações das entidades de produção emitidas ou reconhecidas em conformidade com os procedimentos aplicáveis das JAA e válidas em data anterior a 28 de setembro de 2003 cumprem o disposto no presente regulamento.
 
-4. Em derrogação ao n.º 1, a entidade de produção pode solicitar à autoridade competente isenções dos requisitos ambientais referidos no artigo 9.º, n.º 2, primeiro parágrafo, do Regulamento (UE) 2018/1139 ([^1^](http://publications.europa.eu/resource/cellar/5f628aa7-c2fd-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0002)).
+4. Em derrogação ao n.º 1, a entidade de produção pode solicitar à autoridade competente isenções dos requisitos ambientais referidos no artigo 9.º, n.º 2, primeiro parágrafo, do Regulamento (UE) 2018/1139.
