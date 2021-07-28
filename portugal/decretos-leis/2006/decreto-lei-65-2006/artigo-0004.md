@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima no montante de (euro) 500 a (euro) 2500, no caso de pessoas singulares, e de (euro) 1500 a (euro) 25000, no caso de pessoas colectivas, a prática dos seguintes actos:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a prática dos seguintes atos:
 
 a) O incumprimento, pelo detentor de material armazenado constituído ou que contenha substância inscrita no anexo I do regulamento e da qual não seja permitida qualquer utilização, da obrigação de proceder à reciclagem desse material como resíduo, nos termos do disposto no n.º 1 do artigo 5.º do regulamento;
 
@@ -16,7 +16,7 @@ f) A violação da proibição constante do n.º 3 do artigo 7.º do regulamento
 
 g) O incumprimento, pelo detentor de resíduos, da obrigação estabelecida pela alínea b) do n.º 5 do artigo 7.º do regulamento de prestar à autoridade competente as informações sobre o teor em poluentes orgânicos persistentes dos resíduos tratados, de acordo com a alínea b) do n.º 4 do artigo 7.º do regulamento.
 
-2 - Constitui contra-ordenação punível com coima no montante de (euro) 1250 a (euro) 3740, no caso de pessoas singulares, e de (euro) 2500 a (euro) 44890, no caso de pessoas colectivas, a prática dos seguintes actos:
+2 - Constitui contraordenação económica muito grave, punível nos termos do RJCE, a prática dos seguintes atos:
 
 a) A produção de substâncias inscritas no anexo I do regulamento, desde que não estejam abrangidas pelas derrogações previstas no artigo 4.º do regulamento;
 
@@ -36,4 +36,6 @@ h) A utilização de preparações que contenham substâncias inscritas no anexo
 
 i) A utilização de artigos que contenham substâncias inscritas no anexo I do regulamento, desde que não estejam abrangidas pelas derrogações previstas no artigo 4.º do regulamento.
 
-3 - A tentativa e a negligência são puníveis nos termos da lei geral.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
