@@ -22,4 +22,10 @@
 
 [Artigo 10.º — Acompanhamento da aplicação](artigo-0010.md)
 
+[Artigo 11.º — Regiões Autónomas](artigo-0011.md)
+
+[Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo — Declaração](anexo/anexo.md)
