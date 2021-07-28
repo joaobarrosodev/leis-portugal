@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Contraordenações
 
-1 - Constituem contraordenações puníveis com coima cujo montante mínimo é de (euro) 1250 e máximo de (euro) 3700, ou mínimo de (euro) 2500 e máximo de (euro) 44 000, consoante o agente seja pessoa singular ou coletiva, as seguintes infrações:
+1 - Constituem contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), as seguintes infrações:
 
 a) A colocação no mercado de produtos fitofarmacêuticos e de adjuvantes não autorizados pela DGAV, em violação do disposto no artigo 3.º e dos artigos 28.º e 58.º do Regulamento;
 
@@ -24,6 +24,8 @@ j) A publicidade de produtos fitofarmacêuticos e de adjuvantes não autorizados
 
 k) A publicidade de produtos fitofarmacêuticos e de adjuvantes colocados no mercado, que não obedeça aos requisitos previstos no segundo parágrafo do n.º 1 e nos n.os 2, 4 a 6 do artigo 66.º do Regulamento.
 
-2 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - A negligência é punível, sendo os limites mínimos e máximos da coima reduzidos para metade.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 143.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
