@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Produção e comercialização irregulares
 
-1 - As infracções adiante referidas constituem contra-ordenações puníveis com coima de (euro) 1000 a (euro) 30000 ou de (euro) 500 a (euro) 10000, consoante o agente seja uma entidade colectiva ou pessoa singular:
+1 - As infrações adiante referidas constituem contraordenação económica grave, punível nos termos do RJCE:
 
 a) Utilização de práticas culturais ou enológicas em infracção à regulamentação nacional e comunitária, ou ao determinado pelas entidades competentes;
 
@@ -10,4 +10,6 @@ c) Armazenagem ou engarrafamento de vinho ou produtos vitivinícolas em instala�
 
 d) Comercialização, oferta para venda, detenção ou armazenagem de vinhos ou produtos vitivinícolas embalados em recipientes não regulamentares e utilização de vasilhame de forma contrária à estabelecida nas normas aplicáveis.
 
-2 - A produção, elaboração, beneficiação ou comercialização de vinhos ou produtos vitivinícolas para além dos limites fixados por lei, regulamento ou pelas entidades certificadoras competentes, incluindo os decorrentes das regras de capacidade de vendas ou do regime de liquidação de existências, constitui contra-ordenação punível com coima correspondente ao dobro do valor de mercado dos produtos em excesso, com um mínimo de (euro) 1000 e um máximo de (euro) 30000, ou de (euro) 500 e de (euro) 10000, consoante o agente seja uma entidade colectiva ou pessoa singular.
+2 - A produção, elaboração, beneficiação ou comercialização de vinhos ou produtos vitivinícolas para além dos limites fixados por lei, regulamento ou pelas entidades certificadoras competentes, incluindo os decorrentes das regras de capacidade de vendas ou do regime de liquidação de existências, constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

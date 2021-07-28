@@ -10,14 +10,8 @@
 
 5 - Em caso de recurso das decisões proferidas pelos presidentes do IVV, do IVDP e do IVM, estes podem participar, através de um representante, na audiência de julgamento, tendo legitimidade para recorrer das decisões proferidas no processo de impugnação que admitam recurso.
 
-6 - O produto das coimas e da venda dos produtos apreendidos é distribuído da seguinte forma:
-
-a) 10% para a entidade que levantou o auto e instruiu o processo;
-
-b) 20% para a entidade que aplicou a coima;
-
-c) 10% para o Instituto de Reinserção Social;
-
-d) 60% para o Estado.
+6 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
 7 - O produto das coimas cobradas nas Regiões Autónomas constitui receita própria destas.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -12,6 +12,8 @@ d) Encerramento de estabelecimento pertencente ou explorado pelo infractor;
 
 e) Publicação da decisão sancionatória pelo IVV, pelo IVDP ou pelo IVM, a expensas do infractor, num dos jornais nacionais mais lidos na região.
 
-2 - Os pressupostos da aplicação das sanções acessórias previstas no número anterior são os estabelecidos no regime geral das contra-ordenações, sem prejuízo do disposto no número seguinte.
+2 - Os pressupostos da aplicação das sanções acessórias previstas no número anterior são os estabelecidos no RJCE, sem prejuízo do disposto no número seguinte.
 
 3 - A perda de produtos e objectos prevista na alínea a) do n.º 1 pode ter lugar ainda que não possa haver procedimento contra o agente ou a este não seja aplicada uma coima, quando estejam em causa vinhos ou produtos vitivinícolas produzidos em violação da respectiva disciplina.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

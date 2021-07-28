@@ -2,6 +2,8 @@
 
 1 - As infracções ao disposto neste diploma constituem crimes puníveis nos termos estabelecidos no capítulo II ou contra-ordenações puníveis com as coimas e as sanções acessórias previstas no capítulo III.
 
-2 - Aos crimes e às contra-ordenações previstos no presente diploma são aplicáveis, subsidiária e respectivamente, o Código Penal, o Código de Processo Penal e legislação complementar e o regime geral das contra-ordenações.
+2 - Aos crimes e às contraordenações previstos no presente diploma são aplicáveis, subsidiária e respetivamente, o Código Penal, o Código de Processo Penal e legislação complementar e o Regime Jurídico das Contraordenações Económicas (RJCE).
 
-3 - Em matéria de contra-ordenações, a tentativa e a negligência são sempre puníveis, com as sanções estabelecidas para o ilícito consumado, reduzindo-se a metade os limites máximo e mínimo das coimas aplicáveis.
+3 - Em matéria de contraordenações, a tentativa e a negligência são sempre puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

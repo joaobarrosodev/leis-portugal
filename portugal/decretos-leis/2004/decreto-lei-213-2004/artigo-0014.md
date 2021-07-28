@@ -1,5 +1,7 @@
 ###### Artigo 14.º — Transporte irregular de vinhos ou produtos vitivinícolas
 
-1 - Constitui contra-ordenação punível com coima de (euro) 500 a (euro) 10000 ou de (euro) 250 a (euro) 5000, consoante o agente seja uma entidade colectiva ou pessoa singular, o transporte de vinhos ou produtos vitivinícolas sem a documentação de acompanhamento obrigatória, ou com documentação contendo indicações falsas ou rasuras, sem prejuízo das sanções aplicáveis à falsificação.
+1 - Constitui contraordenação económica grave, punível nos termos do RJCE, o transporte de vinhos ou produtos vitivinícolas sem a documentação de acompanhamento obrigatória, ou com documentação contendo indicações falsas ou rasuras, sem prejuízo das sanções aplicáveis à falsificação.
 
-2 - Se a documentação referida no número anterior contiver indicações erradas, incompletas ou omissões, a coima será de (euro) 200 a (euro) 5000 ou de (euro) 100 a (euro) 2500, consoante seja aplicada a entidade colectiva ou a pessoa singular.
+2 - Se a documentação referida no número anterior contiver indicações erradas, incompletas ou omissões, o agente é punido por contraordenação económica leve, nos termos do RJCE.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
