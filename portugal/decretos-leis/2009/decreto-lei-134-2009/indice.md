@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Transparência](artigo-0009.md)
 
-[Artigo 10.º — Regime sancionatório](artigo-0010.md)
+[Artigo 10.º — Contraordenações](artigo-0010.md)
 
 [Artigo 11.º — Fiscalização e instrução dos processos de contra-ordenação](artigo-0011.md)
 

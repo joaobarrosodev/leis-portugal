@@ -2,16 +2,12 @@
 
 1 - A fiscalização e a instrução dos processos de contra-ordenação competem ao regulador sectorial, competindo ao seu órgão máximo a aplicação das coimas e demais sanções.
 
-2 - A fiscalização e a instrução dos processos de contra-ordenação por violação do disposto no n.º 5 do artigo 4.º, quando cometidas através de publicidade, e na alínea b) do n.º 1 do artigo 5.º competem à Direcção-Geral do Consumidor, cabendo, neste caso, a aplicação de coimas e demais sanções à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP).
+2 - A fiscalização e a instrução dos processos de contraordenação por violação do disposto no n.º 5 do artigo 4.º, quando cometidas através de publicidade, e na alínea b) do n.º 1 do artigo 5.º competem à Direção-Geral do Consumidor (DGC), cabendo, neste caso, a aplicação de coimas e demais sanções ao diretor-geral da DGC.
 
-3 - Nos restantes casos, a fiscalização e a instrução dos processos de contra-ordenação competem à Autoridade de Segurança Alimentar e Económica, cabendo, neste caso, a aplicação de coimas e demais sanções à CACMEP.
+3 - Nos restantes casos, a fiscalização e a instrução dos processos de contraordenação competem à Autoridade de Segurança Alimentar e Económica (ASAE), cabendo a aplicação de coimas e sanções acessórias ao inspetor-geral da ASAE.
 
-4 - O produto das coimas previstas no presente artigo reverte em:
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-a) 60 % para o Estado;
+5 - (Revogado.)
 
-b) 30 % para a entidade que instrui o processo de contra-ordenação;
-
-c) 10 % para a entidade que aplica a coima, quando esta não coincida com a entidade que faz a instrução.
-
-5 - Caso coincidam na mesma entidade a instrução e a aplicação das coimas, a distribuição da receita é de 60% para o Estado e de 40 % para a entidade que instrui o processo.
+> Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
