@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Contraordenações
 
-1 - Constitui contraordenação punível com coima de (euro) 500 a (euro) 4000, no caso de pessoas singulares, e de (euro) 2500 a (euro) 44 890, no caso de pessoas coletivas, o incumprimento da obrigação de:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), o incumprimento da obrigação de:
 
 a) Elaborar, executar, cumprir ou rever o Plano, nos termos do disposto nos n.os 1 e 2 do artigo 3.º e nos n.os 1 e 5 do artigo 6.º;
 
@@ -12,7 +12,7 @@ d) Proceder ao registo, nos termos do disposto no n.º 1 do artigo 3.º e no n.�
 
 e) Adotar as medidas determinadas pela autoridade de saúde em caso de cluster ou surto, nos termos do n.º 4 do artigo 3.º e do artigo 10.º
 
-2 - Constitui contraordenação punível com coima de (euro) 250 a (euro) 2000, no caso de pessoas singulares, e de (euro) 1500 a (euro) 20 000, no caso de pessoas coletivas:
+2 - Constitui contraordenação económica leve, punível nos termos do RJCE:
 
 a) O incumprimento da obrigação de elaborar e aplicar o programa de manutenção e limpeza previsto no n.º 3 do artigo 3.º;
 
@@ -22,6 +22,8 @@ c) O incumprimento dos prazos para o registo de equipamentos, nos termos dos n.o
 
 d) O incumprimento da obrigação de manutenção de documentos e registos, nos termos do disposto no n.º 6 do artigo 6.º
 
-3 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+3 - A negligência é punível nos termos do RJCE.
 
 4 - A condenação pela prática das contraordenações previstas nos números anteriores é comunicada à DGS no prazo de 15 dias após trânsito em julgado da decisão condenatória.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -12,4 +12,6 @@ d) Privação do direito a subsídio ou benefício outorgado por entidades ou se
 
 2 - As sanções acessórias previstas nas alíneas b) a d) do número anterior têm a duração máxima de dois anos, contados a partir do trânsito em julgado da decisão condenatória.
 
-3 - Pode ser objeto de publicidade, nos termos do disposto no regime geral das contraordenações, a condenação pela prática das infrações previstas no n.º 1 do artigo anterior, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstrata aplicável.
+3 - Pode ser objeto de publicidade, nos termos do disposto no RJCE, a condenação pela prática das infrações previstas na presente lei.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
