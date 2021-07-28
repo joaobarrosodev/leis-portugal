@@ -40,4 +40,6 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Composição essencial dos alimentos dietéticos para fins medicinais específicos](anexo/anexo.md)

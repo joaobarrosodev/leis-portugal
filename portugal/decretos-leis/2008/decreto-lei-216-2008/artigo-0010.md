@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima mínima de (euro) 100 e máxima de (euro) 3740,98 ou de (euro) 14 963,91, consoante se trate de pessoa singular ou colectiva:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O fabrico ou a comercialização de alimentos dietéticos destinados a fins medicinais específicos cuja composição não obedeça ao disposto no artigo 5.º;
 
@@ -10,4 +10,6 @@ c) As faltas de notificação e de informação exigidas nos termos dos n.os 3 e
 
 d) A falta de apresentação dos meios de prova suplementares ou dos trabalhos científicos que comprovem a conformidade do produto com as regras constantes deste decreto-lei.
 
-2 - A negligência é punível, sendo os limites máximo e mínimo das coimas reduzidos para metade.
+2 - A negligência é punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 93.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
