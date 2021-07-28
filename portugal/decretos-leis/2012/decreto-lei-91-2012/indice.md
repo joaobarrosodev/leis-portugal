@@ -53,3 +53,5 @@
 [Artigo 21.º — Aplicação às regiões autónomas](artigo-0021.md)
 
 [Artigo 22.º — Direito subsidiário](artigo-0022.md)
+
+[Assinatura](assinatura.md)
