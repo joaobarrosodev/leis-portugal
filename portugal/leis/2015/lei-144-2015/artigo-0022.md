@@ -6,8 +6,6 @@
 
 3 - As autoridades mencionadas nos números anteriores informam anualmente a Direção-Geral da Política de Justiça sobre os processos instaurados e as decisões adotadas nos termos dos referidos preceitos.
 
-4 - O produto das coimas aplicadas reverte em:
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas na presente lei é repartido nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
-a) 60 % para o Estado;
-
-b) 40 % para a entidade decisora, consoante os casos.
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

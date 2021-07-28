@@ -1,9 +1,7 @@
 ###### Artigo 23.º — Contraordenações
 
-1 - Sem prejuízo do disposto na legislação especial aplicável sectorialmente pelas autoridades a que se refere o n.º 2 do artigo anterior, as infrações ao disposto no n.º 4 do artigo 17.º e no artigo 18.º constituem contraordenações, sendo puníveis com:
+1 - Sem prejuízo do disposto na legislação especial aplicável setorialmente pelas autoridades a que se refere o n.º 2 do artigo anterior, a violação ao disposto no n.º 4 do artigo 17.º e no artigo 18.º constitui contraordenação económica leve, punível nos termos do RJCE.
 
-a) Coima entre (euro) 500 e (euro) 5000, quando cometidas por uma pessoa singular;
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-b) Coima entre (euro) 5000 e (euro) 25 000, quando cometidas por uma pessoa coletiva.
-
-2 - A negligência e a tentativa são puníveis, sendo os limites mínimos e máximos da coima aplicável reduzidos a metade.
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
