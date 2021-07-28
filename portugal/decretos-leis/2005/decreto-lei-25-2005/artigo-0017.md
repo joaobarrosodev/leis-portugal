@@ -1,9 +1,11 @@
 ###### Artigo 17.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima no montante mínimo de (euro) 500 e nos montantes máximos de (euro) 3740 ou (euro) 44891, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A armazenagem e comercialização de produtos com desrespeito pelas normas constantes do artigo 9.º;
 
 b) A comercialização de produtos que não cumpram o disposto nos artigos 4.º a 7.º, no n.º 2 do artigo 8.º e nos artigos 10.º e 15.º
 
-2 - A tentativa e a negligência são puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -1,5 +1,7 @@
-###### Artigo 19.º — Processos de contra-ordenação
+###### Artigo 19.º — Instrução e decisão
 
-1 - A instrução dos processos de contra-ordenação compete à entidade que levantar o auto de notícia ou, caso esta não tenha competência para fazer a instrução, à DGFCQA.
+1 - A instrução dos processos de contraordenação compete à ASAE, a quem devem ser remetidos os autos de notícia levantados por outras entidades.
 
-2 - Compete ao director-geral de Fiscalização e Controlo da Qualidade Alimentar a aplicação das coimas e sanções acessórias.
+2 - A aplicação das coimas e sanções acessórias compete ao inspetor-geral da ASAE.
+
+> Alterado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
