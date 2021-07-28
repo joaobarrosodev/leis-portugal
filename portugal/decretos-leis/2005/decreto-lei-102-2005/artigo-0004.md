@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima, nos montantes mínimo de (euro) 1250 ou (euro) 2500 e máximo de (euro) 3740 ou (euro) 44890, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A colocação no mercado, utilização ou transformação de um OGM destinado à alimentação humana ou de um género alimentício a que se refere o n.º 1 do artigo 3.º do regulamento que, tendo sido autorizado, não cumpre as condições relevantes estabelecidas nessa autorização;
 
@@ -14,4 +14,6 @@ e) O não cumprimento das condições exigidas no n.º 3 dos artigos 9.º e 21.�
 
 f) A falta, inexactidão ou deficiência dos requisitos de rotulagem exigidos pelos artigos 13.º e 25.º do regulamento.
 
-2 - A tentativa e a negligência são puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 58.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
