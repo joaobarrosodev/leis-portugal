@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DE INSTALAÇÃO E DE FUNCIONAMENTO DE RECIPIENTES SOB PRESSÃO SIMPLES E EQUIPAMENTOS SOB PRESSÃO](anexo/anexo.md)
 
 ### Capítulo I — Objeto, âmbito e definições
@@ -92,7 +94,7 @@
 
 [Artigo 28.º — Fiscalização](anexo/artigo-0028.md)
 
-[Artigo 29.º — Contraordenações e coimas](anexo/artigo-0029.md)
+[Artigo 29.º — Contraordenações](anexo/artigo-0029.md)
 
 [Artigo 30.º — Instrução e decisão de processos](anexo/artigo-0030.md)
 
