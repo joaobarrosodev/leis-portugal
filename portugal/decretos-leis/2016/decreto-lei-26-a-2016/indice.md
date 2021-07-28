@@ -108,6 +108,8 @@
 
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 5.º e o n.º 1 do artigo 15.º)](anexo-ii/anexo.md)

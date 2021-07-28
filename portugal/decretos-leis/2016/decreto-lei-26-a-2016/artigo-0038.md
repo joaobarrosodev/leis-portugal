@@ -2,9 +2,9 @@
 
 1 - Às infrações aos princípios previstos no artigo 16.º aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho de 2008.
 
-2 - Constitui contraordenação punível com coima no valor de (euro) 1 000,00 a (euro) 3 740,00, no caso de pessoas singulares, e de (euro) 2 500,00 a (euro) 44 890,00, no caso de pessoas coletivas, a violação das regras e condições de aposição da marcação CE estabelecidas no artigo 18.º
+2 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação das regras e condições de aposição da marcação CE estabelecidas no artigo 18.º
 
-3 - Constituem ainda contraordenação punível com coima no valor de (euro) 500,00 a (euro) 3 740,00, no caso de pessoas singulares, e de (euro) 2 000,00 a (euro) 44 890,00, no caso de pessoas coletivas, as seguintes infrações:
+3 - Constitui, ainda, contraordenação económica grave, punível nos termos do RJCE, a prática dos seguintes atos:
 
 a) A falta de elaboração pelo fabricante da declaração UE de conformidade do produto e da declaração das embarcações semiacabadas, nos termos das alíneas c) e d) do artigo 6.º;
 
@@ -32,6 +32,8 @@ l) O não fornecimento pelo fabricante ou seu mandatário, importador, distribui
 
 m) O não fornecimento pelo fabricante ou seu mandatário, importador, distribuidor e importador privado à autoridade de fiscalização da identificação do operador económico a quem forneceu, ou lhe forneceu, um determinado produto, nos termos previstos no artigo 12.º
 
-4 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+4 - (Revogado.)
 
-5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+5 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 149.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
