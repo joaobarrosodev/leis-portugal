@@ -1,10 +1,10 @@
-###### Artigo 34.º — Contraordenações e coimas
+###### Artigo 34.º — Contraordenações
 
 1 - A violação do disposto no artigo 16.º do presente decreto-lei rege-se pelo disposto no artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro.
 
-2 - Constitui contraordenação punível com coima de (euro) 1 000,00 a (euro) 3 740,00, quando cometida por pessoas singulares, e de (euro) 2 500,00 a (euro) 44 890,00, quando cometida por pessoas coletivas, a violação das regras e condições de aposição da marcação CE previstas no artigo 17.º
+2 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação das regras e condições de aposição da marcação CE previstas no artigo 17.º
 
-3 - Constituem contraordenações puníveis com coima no valor de (euro) 1000 a (euro) 3740, no caso de pessoas singulares, e de (euro) 2500 a (euro) 44 890, no caso de pessoas coletivas, as seguintes infrações:
+3 - Constituem contraordenação económica grave, punível nos termos do RJCE, as seguintes infrações, identificadas de acordo com os operadores em causa:
 
 a) A disponibilização no mercado e/ou a colocação em serviço, por qualquer operador económico, de instrumentos de medição que não satisfaçam os requisitos essenciais constantes do anexo I ao presente decreto-lei, em violação do disposto no n.º 1 do artigo 5.º;
 
@@ -96,6 +96,8 @@ iv) A violação do disposto no n.º 2 do artigo 16.º, em matéria de marcaçã
 
 v) A violação do disposto no artigo 17.º em relação à falta da marcação metrológica suplementar e à falta do(s) número(s) de identificação do organismo ou organismos notificados.
 
-4 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+4 - (Revogado.)
 
-5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+5 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 158.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
