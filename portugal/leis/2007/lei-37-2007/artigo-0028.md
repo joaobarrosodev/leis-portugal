@@ -6,13 +6,9 @@
 
 3 - Cabe ao inspetor-geral da Autoridade de Segurança Alimentar e Económica, ao diretor-geral do Consumidor e ao conselho regulador da Entidade Reguladora para a Comunicação Social, conforme ao caso aplicável, a aplicação das respetivas coimas e sanções acessórias, que delas dão conhecimento à Direção-Geral da Saúde.
 
-4 - O produto das coimas é distribuído da seguinte forma:
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas na presente lei é repartido nos termos do RJCE.
 
-a) 60 % para o Estado;
-
-b) 40 % para a entidade que instruiu o processo e aplicou a coima;
-
-c) (Revogada).
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
