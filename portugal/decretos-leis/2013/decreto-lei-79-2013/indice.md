@@ -48,7 +48,7 @@
 
 [Artigo 19.º — Contraordenações ambientais](artigo-0019.md)
 
-[Artigo 20.º — Contraordenações](artigo-0020.md)
+[Artigo 20.º — Contraordenações económicas](artigo-0020.md)
 
 [Artigo 21.º — Instrução de processos e aplicação de sanções](artigo-0021.md)
 
