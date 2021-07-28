@@ -1,13 +1,7 @@
 ###### Artigo 46.º — Afectação do produto das coimas
 
-1 - A afectação do produto das coimas resultante da aplicação das contra-ordenações previstas no artigo 43.º é realizada nos seguintes termos:
-
-a) 60 % para os cofres do Estado;
-
-b) 10 % para a entidade que levantou o auto de notícia;
-
-c) 20 % para a entidade que instruiu o processo de contra-ordenação;
-
-d) 10 % para a entidade que aplicou a respectiva coima.
+1 - A distribuição do produto das coimas resultante da aplicação das contraordenações económicas previstas no artigo 43.º é efetuada nos termos previstos no RJCE.
 
 2 - A afectação do produto das coimas resultante da aplicação das contra-ordenações ambientais previstas no artigo 44.º é feita nos termos do artigo 72.º da Lei n.º 50/2006, de 29 de Agosto, na sua redacção actual.
+
+> Alterado pelo/a Artigo 107.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

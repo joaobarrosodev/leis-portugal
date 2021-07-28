@@ -106,7 +106,7 @@
 
 ### Capítulo VII — Regime sancionatório
 
-[Artigo 43.º — Contra-ordenações gerais](artigo-0043.md)
+[Artigo 43.º — Contraordenações económicas](artigo-0043.md)
 
 [Artigo 44.º — Contra-ordenações ambientais](artigo-0044.md)
 

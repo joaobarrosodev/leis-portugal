@@ -1,6 +1,6 @@
-###### Artigo 43.º — Contra-ordenações gerais
+###### Artigo 43.º — Contraordenações económicas
 
-1 - Constitui contra-ordenação, punível nos termos do Decreto-Lei n.º 433/82, de 27 de Outubro, na sua redacção actual, a prática dos seguintes actos:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a prática dos seguintes atos:
 
 a) Incumprimento do dever de disponibilização das informações necessárias para a elaboração do plano de emergência externo, em violação do disposto no n.º 2 do artigo 17.º;
 
@@ -10,4 +10,6 @@ c) Inexistência ou deficiente organização do processo relativo ao licenciamen
 
 d) A transmissão da licença sem decisão, expressa ou tácita, da entidade licenciadora em violação do disposto no n.º 2 do artigo 35.º
 
-2 - A tentativa e a negligência são puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 107.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
