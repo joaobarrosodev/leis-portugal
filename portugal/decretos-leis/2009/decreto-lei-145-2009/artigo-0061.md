@@ -82,7 +82,9 @@ qq) O incumprimento do disposto no presente decreto-lei relativamente ao exercí
 
 rr) O incumprimento do disposto nos artigos 67.º e 68.º
 
-2 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos da coima reduzidos a metade dos valores fixados nos números anteriores.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 100.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 51/2014 - Diário da República n.º 162/2014, Série I de 2014-08-25](https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571), em vigor a partir de 2014-08-26
 

@@ -1,15 +1,11 @@
 ###### Artigo 63.º — Procedimento de contra-ordenação e aplicação de coimas
 
-1 - Aos processos de contra-ordenações previstas no presente decreto-lei aplica-se subsidiariamente o disposto no regime geral das contra-ordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de Outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de Outubro, e 244/95, de 14 de Setembro, e pela Lei n.º 109/2001, de 24 de Dezembro.
+1 - Aos processos de contraordenação previstos no presente decreto-lei aplica-se subsidiariamente o disposto no RJCE.
 
 2 - A instrução dos procedimentos de contra-ordenação cabe ao INFARMED, I. P., sem prejuízo da intervenção, no domínio das respectivas atribuições, de outras entidades públicas.
 
 3 - A aplicação das coimas previstas no presente decreto-lei compete ao presidente do órgão máximo do INFARMED, I. P.
 
-4 - O produto das coimas aplicadas ao abrigo do disposto no presente capítulo reverte:
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) Em 10 % para a entidade que levantou o auto de notícia;
-
-b) Em 30 % para o INFARMED, I. P.;
-
-c) Em 60 % para o Estado.
+> Alterado pelo/a Artigo 100.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
