@@ -50,6 +50,8 @@
 
 [Artigo 20.º — tigo 20.º](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Definições do equipamento](anexo-i/anexo.md)
 
 [Anexo II — Declaração CE de conformidade](anexo-ii/anexo.md)
