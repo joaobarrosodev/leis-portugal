@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima no montante mínimo de (euro) 500 e máximo de (euro) 3740 ou (euro) 44890, consoante o agente seja pessoa singular ou colectiva, a violação das normas dos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a> e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a> e das disposições regulamentares publicadas ao abrigo do artigo 11.º do presente decreto-lei, designadamente:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação das normas dos Regulamentos (CE) n.os 852/2004 e 853/2004 e das disposições regulamentares publicadas ao abrigo do artigo 11.º do presente decreto-lei, designadamente:
 
 a) O não cumprimento dos requisitos gerais e específicos de higiene a que se referem os artigos 3.º e 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>;
 
@@ -98,4 +98,6 @@ aaa) A não observância das garantias especiais para os trânsitos previstos no
 
 bbb) O não acompanhamento de remessas de produtos de origem animal por certificados ou outros documentos exigidos nos termos do artigo 7.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>.
 
-2 - Em caso de tentativa e negligência os montantes máximos e mínimos previstos no número anterior são reduzidos a metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
