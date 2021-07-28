@@ -67,3 +67,5 @@
 [Artigo 26.º — Norma transitória](artigo-0026.md)
 
 [Artigo 27.º — Norma revogatória](artigo-0027.md)
+
+[Assinatura](assinatura.md)
