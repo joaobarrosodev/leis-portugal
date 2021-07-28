@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima cujo montante mínimo é de (euro) 500 e máximo de (euro) 3740 ou (euro) 44890, consoante se trate de pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O desrespeito pelas condições de fabrico de alimentos medicamentosos ou produtos intermediários estabelecidas no artigo 3.º;
 
@@ -40,4 +40,6 @@ s) O incumprimento do disposto no n.º 3 do artigo 20.º;
 
 t) A não conservação dos exemplares da receita pelo período de cinco anos.
 
-2 - A negligência e a tentativa são sempre puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 60.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
