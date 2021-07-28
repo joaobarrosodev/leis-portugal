@@ -8,4 +8,6 @@
 
 4 - Os seguros, garantias financeiras ou instrumentos equivalentes celebrados noutro Estado-membro da União Europeia ou do Espaço Económico Europeu são reconhecidos nos termos do artigo 13.º do Decreto-Lei n.º 92/2010, de 26 de julho.
 
-5 - A violação do disposto no presente artigo constitui contraordenação muito grave.
+5 - A violação do disposto no presente artigo constitui contraordenação económica muito grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

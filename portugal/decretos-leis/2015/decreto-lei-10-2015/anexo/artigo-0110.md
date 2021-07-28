@@ -10,4 +10,6 @@
 
 5 - A atividade funerária e as atividades conexas devem ser exercidas em instalações destinadas exclusivamente para essa finalidade e dotadas das condições adequadas.
 
-6 - A violação do disposto nos n.os 4 e 5 constitui contraordenação grave.
+6 - A violação do disposto nos n.os 4 e 5 constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

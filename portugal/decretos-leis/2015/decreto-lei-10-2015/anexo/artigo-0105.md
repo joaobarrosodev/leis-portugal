@@ -14,4 +14,6 @@ e) Declaração a que se refere o artigo anterior.
 
 2 - O centro deve possuir um arquivo organizado das fichas dos utilizadores pelo período de cinco anos.
 
-3 - A violação do disposto no presente artigo constitui contraordenação leve.
+3 - A violação do disposto no presente artigo constitui contraordenação económica leve, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

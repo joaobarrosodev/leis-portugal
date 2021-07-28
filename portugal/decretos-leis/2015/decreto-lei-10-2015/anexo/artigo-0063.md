@@ -24,4 +24,6 @@ d) A conservação e manutenção geral das edificações e instalações técni
 
 3 - A entidade gestora deve promover a atratividade comercial e a divulgação do mercado, a promoção dos operadores económicos e dos seus produtos, a formação e informação dos utentes do mercado.
 
-4 - A violação do disposto nos n.os 1 e 2 constitui contraordenação grave.
+4 - A violação do disposto nos n.os 1 e 2 constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

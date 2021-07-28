@@ -18,4 +18,6 @@ b) Impressão em braille, no ato da compra e numa etiqueta por produto, da infor
 
 7 - Deve ser disponibilizada junto da DGC, bem como das entidades públicas e privadas de defesa do consumidor e das associações de pessoas com deficiências e incapacidades visuais, uma lista atualizada dos estabelecimentos selecionados.
 
-8 - A violação do disposto nos números anteriores constitui contraordenação grave.
+8 - A violação do disposto nos números anteriores constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

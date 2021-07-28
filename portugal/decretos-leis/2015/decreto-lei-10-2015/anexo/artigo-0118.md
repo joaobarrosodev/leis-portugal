@@ -6,4 +6,6 @@
 
 3 - A escolha de entidades habilitadas a exercer a atividade funerária por estabelecimento hospitalar ou estrutura residencial para pessoas idosas só é permitida, nos termos previstos no Decreto-Lei n.º 248/83, de 9 de junho, alterado pelo Decreto-Lei n.º 206/2001, de 27 de Julho, nos casos em que não exista qualquer familiar ou outra pessoa conhecida que assuma a responsabilidade pela contratação do funeral.
 
-4 - A violação do disposto no presente artigo constitui contraordenação muito grave.
+4 - A violação do disposto no presente artigo constitui contraordenação económica muito grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

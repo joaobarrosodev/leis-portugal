@@ -12,6 +12,8 @@ c) A exploração de estabelecimentos de restauração ou de bebidas, nos casos 
 
 3 - A alteração significativa das condições de exercício das atividades referidas no n.º 1, bem como a alteração da titularidade do estabelecimento, quando aplicável, está sujeita a averbamento na autorização, nos termos a definir na portaria referida no n.º 1 do artigo 8.º
 
-4 - A falta de autorização prevista nos termos dos números anteriores constitui contraordenação muito grave.
+4 - A falta de autorização prevista nos termos dos números anteriores constitui contraordenação económica muito grave, punível nos termos do RJCE.
 
-5 - A falta de averbamento prevista nos termos dos números anteriores constitui contraordenação grave.
+5 - A falta de averbamento prevista nos termos dos números anteriores constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

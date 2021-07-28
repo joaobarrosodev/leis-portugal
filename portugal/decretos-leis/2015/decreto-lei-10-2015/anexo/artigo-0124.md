@@ -10,4 +10,6 @@ c) Cumprir e fazer cumprir as demais regras legais e regulamentares aplicáveis 
 
 d) Facultar às autoridades fiscalizadoras competentes o acesso ao estabelecimento e o exame de documentos, livros e registos diretamente relacionados com a respetiva atividade.
 
-2 - A violação dos deveres referidos no número anterior constitui contraordenação grave.
+2 - A violação dos deveres referidos no número anterior constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

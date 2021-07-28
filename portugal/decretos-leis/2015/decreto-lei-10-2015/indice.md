@@ -392,7 +392,7 @@
 
 ### Capítulo II — Regime sancionatório
 
-[Artigo 143.º — Infrações e regime sancionatório](anexo/artigo-0143.md)
+[Artigo 143.º — Contraordenações](anexo/artigo-0143.md)
 
 [Artigo 144.º — Sanções acessórias](anexo/artigo-0144.md)
 

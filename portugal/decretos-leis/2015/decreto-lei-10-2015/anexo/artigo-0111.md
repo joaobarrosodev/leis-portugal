@@ -22,6 +22,8 @@ c) Garantir as medidas de primeiros socorros apropriadas em caso de acidente com
 
 d) Garantir as medidas adequadas de prevenção dos riscos ambientais para a saúde pública decorrentes das atividades funerárias.
 
-3 - A violação do disposto nas alíneas a), c) a e) do n.º 1 e no número anterior constitui contraordenação muito grave.
+3 - A violação do disposto nas alíneas a), c) a e) do n.º 1 e no número anterior constitui contraordenação económica muito grave, punível nos termos do RJCE.
 
-4 - A violação do disposto na alínea b) do n.º 1 constitui contraordenação leve.
+4 - A violação do disposto na alínea b) do n.º 1 constitui contraordenação económica leve, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -14,4 +14,6 @@ c) Ser instalados a menos de 300 metros de estabelecimentos de educação pré-e
 
 4 - É proibida a entrada e permanência de menores de 18 anos nos estabelecimentos sex shop.
 
-5 - A violação do disposto nos números anteriores constitui contraordenação grave.
+5 - A violação do disposto nos números anteriores constitui contraordenação económica grave, punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -6,8 +6,10 @@
 
 3 - As meras comunicações prévias devem conter os dados e ser acompanhadas dos elementos instrutórios constantes de portaria a aprovar pelos membros do Governo responsáveis pelas áreas da modernização administrativa, das autarquias locais, da economia e do ambiente.
 
-4 - O início do exercício das atividades de comércio, serviços e restauração em causa após a apresentação de mera comunicação prévia desconforme com o disposto nos números anteriores constitui contraordenação leve.
+4 - O início do exercício das atividades de comércio, serviços e restauração em causa após a apresentação de mera comunicação prévia desconforme com o disposto nos números anteriores constitui contraordenação económica leve, punível nos termos do RJCE.
 
 5 - Sem prejuízo do disposto no n.º 3, sempre que a instalação de um estabelecimento de comércio, de serviços, de restauração ou de bebidas ou de um armazém para o exercício de uma atividade de comércio ou de serviços abrangida pelo presente decreto-lei envolva a realização de operações urbanísticas sujeitas a controlo prévio municipal nos termos do RJUE, a mera comunicação prévia deve ser instruída com o competente título urbanístico ou com o respetivo código de acesso.
 
 6 - Sem prejuízo do disposto no n.º 1, as meras comunicações prévias referidas na alínea h) do n.º 1 do artigo 4.º são comunicadas automaticamente pelo «Balcão do empreendedor» ao Instituto da Mobilidade e Transportes, I. P. (IMT, I. P.).
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

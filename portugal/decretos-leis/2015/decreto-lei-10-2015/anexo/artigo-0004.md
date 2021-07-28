@@ -42,4 +42,6 @@ n) Atividade funerária.
 
 7 - A falta de apresentação de mera comunicação prévia nos termos dos números anteriores constitui contraordenação leve.
 
-8 - A falta de comunicação de encerramento ou cessação da atividade constitui contraordenação leve.
+8 - A falta de comunicação de encerramento ou cessação da atividade constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
+
+> Alterado pelo/a Artigo 138.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
