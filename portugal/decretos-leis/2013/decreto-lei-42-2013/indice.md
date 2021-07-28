@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Acompanhamento e monitorização](artigo-0007.md)
 
-[Artigo 8.º — Regime sancionatório](artigo-0008.md)
+[Artigo 8.º — Contraordenações](artigo-0008.md)
 
 [Artigo 9.º — Fiscalização, instrução e decisão](artigo-0009.md)
 
@@ -25,3 +25,5 @@
 [Artigo 11.º — Regiões Autónomas](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)

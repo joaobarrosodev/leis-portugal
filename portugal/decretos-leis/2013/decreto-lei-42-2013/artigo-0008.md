@@ -1,6 +1,6 @@
-###### Artigo 8.º — Regime sancionatório
+###### Artigo 8.º — Contraordenações
 
-1 - Constitui contraordenação, punível com coima de (euro) 150 a (euro) 3 740, no caso de pessoa singular, e de (euro) 500 a (euro) 44 891, no caso de pessoa coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A não celebração de contrato escrito de compra e venda de leite, em violação do disposto no n.º 1 do artigo 2.º;
 
@@ -14,9 +14,9 @@ e) A celebração de um contrato de compra e venda de leite em violação dos te
 
 f) O incumprimento das obrigações de prestação de informação por parte dos compradores de leite, em violação do disposto nos n.os 3 e 4 do artigo anterior.
 
-2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+3 - (Revogado.)
 
 4 - Consoante a gravidade da contraordenação e a culpa do agente, podem ser aplicadas, simultaneamente com a coima, as seguintes sanções acessórias:
 
@@ -28,4 +28,6 @@ c) Privação do direito a subsídio ou benefício outorgado por entidades ou se
 
 d) Suspensão de autorizações, licenças e alvarás.
 
-5 - Às contraordenações previstas no presente decreto-lei é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+5 - Às contraordenações económicas previstas no presente decreto-lei é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 126.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
