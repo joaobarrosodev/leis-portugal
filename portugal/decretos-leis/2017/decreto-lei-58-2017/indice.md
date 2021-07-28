@@ -110,6 +110,8 @@
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Requisitos essenciais de segurança e de saúde](anexo-i/anexo.md)
 
 ## Anexo II

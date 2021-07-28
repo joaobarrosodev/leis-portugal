@@ -1,3 +1,5 @@
 ###### Artigo 42.º — Direito subsidiário
 
-Às contraordenações previstas no presente decreto-lei é subsidiariamente aplicável o regime jurídico do ilícito de mera ordenação social aprovado pelo Decreto-Lei n.º 433/82 de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+Às contraordenações económicas previstas no presente decreto-lei é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
