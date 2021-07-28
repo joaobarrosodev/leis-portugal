@@ -37,3 +37,5 @@
 [Artigo 17.º — Regiões autónomas](artigo-0017.md)
 
 [Artigo 18.º — Disposição transitória](artigo-0018.md)
+
+[Assinatura](assinatura.md)

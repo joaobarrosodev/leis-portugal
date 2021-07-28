@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Contraordenações
 
-1 - Constituem contraordenações, punidas com coima de (euro) 500 a (euro) 2 500, no caso de pessoa singular, e de (euro) 2 000 a (euro) 25 000, no caso de pessoa coletiva:
+1 - Constitui contraordenação económica grave, nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A utilização da referência «porco preto», ou equivalente, ou «porco preto de produção intensiva» nos produtos que não cumpram as condições exigidas no presente decreto-lei, em violação do disposto nos n.os 1 e 2 do artigo 5.º;
 
@@ -10,6 +10,8 @@ c) A falta de instalação de um sistema que permita comprovar o respeito pelo d
 
 d) A utilização da referência «porco preto», ou equivalente, ou «porco preto de produção intensiva» nos produtos resultantes de misturas cárneas, sempre que aquelas incluam carne que não cumpra os requisitos fixados no presente decreto-lei, em violação do disposto no n.º 2 do artigo 10.º
 
-2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 135.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
