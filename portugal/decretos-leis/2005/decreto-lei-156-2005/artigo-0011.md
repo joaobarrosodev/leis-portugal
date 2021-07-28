@@ -48,9 +48,11 @@ b) À ASAE, quando a fiscalização e a instrução dos processos é efetuada pe
 
 3 - Compete à ASAE a fiscalização, a instrução dos processos e a aplicação de coimas e sanções acessórias relativas às contraordenações previstas no n.º 1 do artigo 9.º quando praticadas em estabelecimentos de fornecimento de bens e de prestação de serviços não mencionados no anexo ao presente decreto-lei e quando não exista entidade de controlo de mercado competente e entidade reguladora do setor.
 
-4 - A receita das coimas reverte em 60 % para o Estado, em 30 % para a entidade que instrui o processo contraordenacional e em 10 % para a entidade que aplica a coima quando esta não coincida com a entidade que faz a instrução.
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-5 - Coincidindo na mesma entidade a instrução e a aplicação das coimas, a distribuição da receita é de 60 % para o Estado e de 40 % para a entidade que instrui o processo.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2017-107541411), em vigor a partir de 2017-07-01
 

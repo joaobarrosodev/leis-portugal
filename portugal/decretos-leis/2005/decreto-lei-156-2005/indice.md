@@ -48,7 +48,7 @@
 
 [Artigo 9.º — Contraordenações](artigo-0009.md)
 
-[Artigo 9.º-A — Notificação](artigo-0009-a.md)
+[Artigo 9.º-A — Advertência](artigo-0009-a.md)
 
 [Artigo 10.º — Sanções acessórias](artigo-0010.md)
 
