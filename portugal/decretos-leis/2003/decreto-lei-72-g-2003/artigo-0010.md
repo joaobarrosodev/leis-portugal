@@ -1,9 +1,11 @@
-###### Artigo 10.º — Processos de contra-ordenação
+###### Artigo 10.º — Instrução e decisão
 
-1 - O levantamento dos autos de contra-ordenação é da competência da Inspecção-Geral das Actividades Económicas e da Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar, tendo em conta as competências definidas no artigo 7.º, sem prejuízo das competências das autoridades policiais.
+1 - (Revogado.)
 
-2 - A instrução dos processos de contra-ordenação compete à Inspecção-Geral das Actividades Económicas.
+2 - A instrução dos processos de contraordenação compete à ASAE, a quem devem ser remetidos os autos de notícia levantados por outras entidades.
 
-3 - A aplicação de coimas e sanções acessórias compete aos directores regionais do Ministério da Economia.
+3 - A aplicação das coimas e sanções acessórias compete ao inspetor-geral da ASAE.
 
-4 - As direcções regionais de economia remetem à Direcção-Geral de Fiscalização e Controlo da Qualidade Alimentar cópia das decisões finais proferidas nos processos instaurados pelas contra-ordenações previstas no presente diploma.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
