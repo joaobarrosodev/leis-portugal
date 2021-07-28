@@ -1,9 +1,11 @@
 ###### Artigo 32.º — Contra-ordenações
 
-1 - As infracções ao disposto no presente decreto-lei constituem contra-ordenações puníveis com as seguintes coimas:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
-a) De (euro) 1500 a (euro) 3740 ou de (euro) 5000 a (euro) 15 000, consoante se trate de pessoa singular ou colectiva, pela violação do disposto nos artigos 5.º a 10.º e pela aposição indevida da marcação de conformidade;
+a) A violação do disposto nos artigos 5.º a 10.º e a aposição indevida da marcação de conformidade;
 
-b) De (euro) 750 a (euro) 2250 ou de (euro) 1500 a (euro) 4500, consoante se trate de pessoa singular ou colectiva, pela violação do disposto nos artigos 12.º, 13.º, 14.º, 15.º, 16.º, n.os 2 e 3, 22.º e 23.º
+b) A violação do disposto nos artigos 12.º, 13.º, 14.º, 15.º e 16.º, nos n.os 2 e 3 do artigo 22.º e no artigo 23.º
 
-2 - A tentativa e a negligência são sempre puníveis, sendo os limites máximo e mínimo das coimas previstas no número anterior reduzidos para metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 118.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

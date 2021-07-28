@@ -1,9 +1,5 @@
 ###### Artigo 34.º — Produto das coimas
 
-A afectação do produto das coimas faz-se da seguinte forma:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE
 
-a) 20 % para a entidade competente para a instrução do processo de contra-ordenação, constituindo receita própria;
-
-b) 20 % para as entidades fiscalizadoras, excepto quando estas não disponham da faculdade de arrecadar receitas próprias, revertendo, nesse caso, esta percentagem para os cofres do Estado;
-
-c) 60 % para o Estado.
+> Alterado pelo/a Artigo 118.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

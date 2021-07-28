@@ -92,6 +92,8 @@
 
 [Artigo 38.º — Aplicação da lei no tempo](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem os artigos 3.º e 15.º)](anexo-ii/anexo.md)
