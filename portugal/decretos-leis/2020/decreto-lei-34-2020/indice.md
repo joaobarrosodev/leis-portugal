@@ -92,4 +92,6 @@
 
 [Artigo 35.º — Entrada em vigor](artigo-0035.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 29.º)](anexo/anexo.md)

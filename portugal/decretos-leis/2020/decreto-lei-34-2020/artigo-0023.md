@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Contraordenações
 
-1 - Constituem contraordenação, punível com coima no valor de (euro) 250 a (euro) 3500, caso se trate de pessoa singular, e de (euro) 2500 a (euro) 40 000, caso se trate de pessoa coletiva, as seguintes infrações:
+1 - Constituem contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), as seguintes infrações:
 
 a) A construção de instalações e as alterações que impliquem modificações de conceção ou de construção significativas sem a autorização prevista no n.º 1 do artigo 3.º;
 
@@ -26,8 +26,12 @@ k) A violação do disposto no artigo 14.º;
 
 l) A violação, pelo fabricante, pelos mandatários, pelos importadores ou pelos distribuidores, do disposto no artigo 15.º
 
-2 - Constitui contraordenação, punível com coima no valor de (euro) 1000 a (euro) 3740, caso se trate de pessoa singular, e de (euro) 2500 a (euro) 44 890, caso se trate de pessoa coletiva, a infração das regras e condições de aposição da marca CE, previstas no artigo 17.º, e de outras marcações previstas no n.º 2 do mesmo artigo.
+m) A violação das regras e condições de aposição da marca CE, previstas no artigo 17.º, e de outras marcações previstas no n.º 2 do mesmo artigo.
 
-3 - A negligência é punível, sendo nesse caso os limites mínimo e máximo da coima aplicável reduzidos a metade.
+2 - (Revogado.)
 
-4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+3 - (Revogado.)
+
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 177.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
