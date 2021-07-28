@@ -53,3 +53,7 @@ o) Não notificar a autoridade competente de importação do trânsito de OGM, s
 2 - O prazo a que se refere a alínea d) do número anterior suspende-se sempre que a autoridade competente de importação solicite informações complementares ao exportador.
 
 3 - A subalínea ii) da alínea j) do n.º 1 não é aplicável aos produtos constituídos por OGM ou que contenham misturas de OGM destinados a serem utilizados exclusiva e directamente como géneros alimentícios ou como alimentos para animais ou a serem transformados, aos quais é aplicável o Decreto-Lei n.º 168/2004, de 7 de Julho.
+
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

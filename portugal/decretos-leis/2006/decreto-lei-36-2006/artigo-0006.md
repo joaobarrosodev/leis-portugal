@@ -1,13 +1,9 @@
-###### Artigo 6.º — Coimas
+###### Artigo 6.º — Distribuição do produto das coimas
 
-1 - As contra-ordenações previstas no artigo anterior são punidas com coima de (euro) 1250 a (euro) 3740, quando praticadas por pessoa singular, e de (euro) 2490 a (euro) 44890, quando praticadas por pessoa colectiva.
+1 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-2 - A afectação do produto das coimas, independentemente da fase processual em que estas forem liquidadas, faz-se da seguinte forma:
+2 - (Revogado.)
 
-a) 60% para o Estado;
+3 - (Revogado.)
 
-b) 20% para a entidade que tiver aplicado a coima;
-
-c) 20% para a entidade autuante.
-
-3 - A tentativa e a negligência são puníveis.
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Contra-ordenações](artigo-0005.md)
 
-[Artigo 6.º — Coimas](artigo-0006.md)
+[Artigo 6.º — Distribuição do produto das coimas](artigo-0006.md)
 
 [Artigo 7.º — Sanções acessórias](artigo-0007.md)
 
@@ -21,5 +21,7 @@
 [Artigo 9.º — Processamento e aplicação das coimas](artigo-0009.md)
 
 [Artigo 10.º — Aplicação às Regiões Autónomas](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)

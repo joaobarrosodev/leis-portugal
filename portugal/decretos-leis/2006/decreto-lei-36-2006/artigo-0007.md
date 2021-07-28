@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Sanções acessórias
 
-1 - A autoridade competente para aplicação da coima pode ainda determinar, nos termos da lei geral e sempre que a gravidade da infracção o justifique, a aplicação das seguintes sanções acessórias:
+1 - A autoridade competente para aplicação da coima pode ainda determinar, nos termos do RJCE e sempre que a gravidade da infração o justifique, a aplicação das seguintes sanções acessórias:
 
 a) Perda de máquinas ou utensílios pertencentes ao agente utilizados na prática da infracção;
 
@@ -17,3 +17,5 @@ f) Suspensão de autorizações, licenças e alvarás.
 2 - As sanções referidas nas alíneas b) a f) do número anterior podem vigorar por um prazo máximo de dois anos, contado a partir da data da decisão condenatória definitiva.
 
 3 - Sem prejuízo do disposto no número anterior, o reinício de actividade ou de utilização de bens depende de autorização expressa da respectiva entidade licenciadora.
+
+> Alterado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
