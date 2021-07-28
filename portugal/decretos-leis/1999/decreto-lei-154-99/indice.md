@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Sanções acessórias](artigo-0012.md)
 
-[Artigo 13.º — Processamento de contra-ordenação e aplicação de coima e sanção acessória](artigo-0013.md)
+[Artigo 13.º — Instrução e decisão dos processos](artigo-0013.md)
+
+[Assinatura](assinatura.md)
