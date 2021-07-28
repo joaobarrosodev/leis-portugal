@@ -1,6 +1,6 @@
-###### Artigo 9.º — Regime sancionatório
+###### Artigo 9.º — Contraordenações
 
-1 - Constitui contra-ordenação punível em coima, cujo montante mínimo é de 20000$00 e máximo de 750000$00 ou 9000000$00, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A produção ou a comercialização de aguardente de medronho com falta de características legais;
 
@@ -8,6 +8,8 @@ b) O acondicionamento de aguardente de medronho com destino ao mercado nacional 
 
 c) A falta, inexactidão ou deficiência da rotulagem da aguardente de medronho.
 
-2 - A tentativa e a negligência são puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - Às contra-ordenações previstas nos números anteriores é subsidiariamente aplicável o regime constante do Decreto-Lei n.º 433/82, com as alterações que lhe foram introduzidas pelos Decretos-Leis n.os 356/89, de 17 de Outubro, e 244/95, de 14 de Setembro.
+3 - Às contraordenações económicas previstas no presente artigo é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
