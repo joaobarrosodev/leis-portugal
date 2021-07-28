@@ -1,6 +1,6 @@
-###### Artigo 35.º — Contraordenações e coimas
+###### Artigo 35.º — Contraordenações
 
-1 - Constituem contraordenações, punidas com coima de (euro) 250,00 a (euro) 3.500,00, caso se trate de pessoa singular, e de (euro) 2.500,00 a (euro) 40.000,00, caso se trate de pessoa coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A violação do disposto nos n.os 1 e 2 do artigo 4.º;
 
@@ -16,12 +16,16 @@ f) O incumprimento, pelo distribuidor, dos deveres previstos no artigo 10.º;
 
 g) O incumprimento, pelo operador económico, dos deveres previstos no artigo 12.º;
 
-h) O incumprimento, pelo fabricante, do dever previsto no n.º 4 do artigo 14.º
+h) O incumprimento, pelo fabricante, do dever previsto no n.º 4 do artigo 14.º;
+
+i) A violação das regras e condições de aposição da marcação CE e de outras marcações, previstas no artigo 17.º
 
 2 - A violação do disposto no artigo 16.º rege-se pelo disposto no artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro.
 
-3 - Constitui contraordenação punível com coima no valor de (euro) 1.000,00 a (euro) 3.740,00, quando cometida por pessoas singulares, e de (euro) 2.500,00 a (euro) 44.890,00, quando cometida por pessoas coletivas, a infração das regras e condições de aposição da marcação CE e de outras marcações, previstas no artigo 17.º
+3 - (Revogado.)
 
-4 - A negligência é punível, sendo os limites mínimo e máximo da coima aplicável reduzidos a metade.
+4 - (Revogado.)
 
-5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+5 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 164.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

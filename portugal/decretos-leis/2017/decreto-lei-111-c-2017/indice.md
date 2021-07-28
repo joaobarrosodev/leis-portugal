@@ -82,7 +82,7 @@
 
 [Artigo 34.º — Controlo na fronteira externa](artigo-0034.md)
 
-[Artigo 35.º — Contraordenações e coimas](artigo-0035.md)
+[Artigo 35.º — Contraordenações](artigo-0035.md)
 
 [Artigo 36.º — Sanções acessórias](artigo-0036.md)
 
@@ -103,6 +103,8 @@
 [Artigo 43.º — Norma revogatória](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se referem as alíneas f), m) e n) do artigo 3.º]](anexo-i/anexo.md)
 
