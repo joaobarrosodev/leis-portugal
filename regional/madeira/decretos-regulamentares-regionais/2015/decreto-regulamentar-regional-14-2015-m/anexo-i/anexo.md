@@ -2,4 +2,6 @@
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7/2021/M - Diário da República n.º 144/2021, Série I de 2021-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2021-168398505), em vigor a partir de 2021-07-28
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 4/2017/M - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2017-106579666), em vigor a partir de 2017-03-11, produz efeitos a partir de 2017-03-01
