@@ -1,11 +1,5 @@
 ###### Artigo 25.º — Destino das coimas
 
-O valor das coimas aplicadas às contra-ordenações previstas no presente decreto-lei reverte em:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 10 % para a DGADR;
-
-b) 5 % para a CACMEP;
-
-c) 25 % para a ASAE;
-
-d) 60 % para o Estado.
+> Alterado pelo/a Artigo 104.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
