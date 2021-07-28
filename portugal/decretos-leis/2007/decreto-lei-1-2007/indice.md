@@ -29,3 +29,5 @@
 [Artigo 13.º — Afectação do produto das coimas](artigo-0013.md)
 
 [Artigo 14.º — Regiões Autónomas](artigo-0014.md)
+
+[Assinatura](assinatura.md)
