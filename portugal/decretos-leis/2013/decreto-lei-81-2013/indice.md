@@ -120,7 +120,7 @@
 
 ### Capítulo IV — Sanções
 
-[Artigo 46.º — Contraordenações e coimas](artigo-0046.md)
+[Artigo 46.º — Contraordenações económicas](artigo-0046.md)
 
 [Artigo 47.º — Sanções acessórias](artigo-0047.md)
 

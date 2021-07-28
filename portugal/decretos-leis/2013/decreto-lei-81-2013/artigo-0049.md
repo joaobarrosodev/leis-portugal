@@ -1,19 +1,7 @@
 ###### Artigo 49.º — Destino das coimas
 
-1 - O produto das coimas aplicadas reverte a favor das seguintes entidades:
+1 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 10 % para a entidade que levanta o auto de notícia;
+2 - (Revogado.)
 
-b) 25 % para a DRAP que procede à instrução do processo e aplica a coima;
-
-c) 5 % para a entidade responsável pela gestão dos sistemas de informação de suporte ao NREAP;
-
-d) 60 % para o Estado.
-
-2 - O produto das coimas cobradas nos termos do n.º 3 do artigo anterior faz-se da seguinte forma:
-
-a) 35 % para a ASAE;
-
-b) 5 % para a entidade responsável pela gestão dos sistemas de informação de suporte ao NREAP;
-
-c) 60 % para o Estado.
+> Alterado pelo/a Artigo 130.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
