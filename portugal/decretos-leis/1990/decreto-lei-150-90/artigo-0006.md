@@ -1,7 +1,5 @@
-###### Artigo 6.º — Destino da receita das coimas
+###### Artigo 6.º — Distribuição do produto da coima
 
-A receita das coimas previstas no presente diploma tem a seguinte distribuição:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-a) 60% para a Direcção-Geral de Inspecção Económica;
-
-b) 40% para o Estado.
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
