@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Moedas retiradas de circulação](artigo-0015.md)
 
-[Artigo 16.º — Regime contra-ordenacional](artigo-0016.md)
+[Artigo 16.º — Contraordenações](artigo-0016.md)
 
 [Artigo 17.º — Apreensão de objectos](artigo-0017.md)
 
