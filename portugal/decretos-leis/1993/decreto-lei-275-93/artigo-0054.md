@@ -1,6 +1,6 @@
 ###### Artigo 54.º — Contra-ordenações
 
-1 - Constituem contra-ordenações puníveis com coima de (euro) 9975,94 (2000000$00) a (euro) 99759,40 (20000000$00):
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A comercialização de direito real de habitação periódica não validamente constituído;
 
@@ -28,7 +28,7 @@ m) A não prestação das cauções previstas no artigo 52.º;
 
 n) O incumprimento do disposto no n.º 5 do artigo 60.º
 
-2 - Constituem contra-ordenações puníveis com coima de (euro) 4987,98 (1000000$00) a (euro) 49879,79 (10000000$00):
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
 a) A infracção ao disposto no n.º 3 do artigo 4.º;
 
@@ -54,7 +54,9 @@ k) A infracção ao disposto no n.º 2 do artigo 50.º;
 
 l) A infracção ao disposto nos n.os 1 a 4 do artigo 50.º-A.
 
-3 - A negligência e a tentativa são puníveis.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 245/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2015-70748598), em vigor a partir de 2015-10-21
 
