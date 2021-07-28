@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Contraordenações ambientais](artigo-0013.md)
 
-[Artigo 14.º — Outras contraordenações](artigo-0014.md)
+[Artigo 14.º — Contraordenações económicas](artigo-0014.md)
 
 [Artigo 15.º — Instrução de processos e aplicação de sanções](artigo-0015.md)
 
@@ -43,3 +43,5 @@
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

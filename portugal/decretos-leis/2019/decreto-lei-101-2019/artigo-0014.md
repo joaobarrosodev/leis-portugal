@@ -1,6 +1,6 @@
-###### Artigo 14.º — Outras contraordenações
+###### Artigo 14.º — Contraordenações económicas
 
-1 - Constitui ainda contraordenação, nos termos do regime geral das contraordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual, punível com coima de (euro) 1250 a (euro) 3740 ou de (euro) 2500 a (euro) 44 890, consoante o agente seja pessoa singular ou coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A exportação de mercúrio, em violação do disposto no n.º 1 do artigo 3.º do Regulamento;
 
@@ -30,4 +30,6 @@ m) O incumprimento, pelos médicos dentistas, da obrigação de equipar os consu
 
 n) O incumprimento, pelos médicos dentistas, da obrigação de assegurar que os separadores de amálgama possuem um nível de retenção de pelo menos 95 % das partículas de amálgama, nos termos do segundo parágrafo do n.º 4 do artigo 10.º do Regulamento.
 
-2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+2 - A negligência é punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 173.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

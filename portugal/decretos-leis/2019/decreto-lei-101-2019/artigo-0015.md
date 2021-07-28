@@ -2,4 +2,6 @@
 
 1 - Compete à IGAMAOT, à ASAE e à AT, no âmbito das respetivas competências, a instrução dos processos de contraordenação instaurados no âmbito do presente decreto-lei, bem como a aplicação das correspondentes coimas.
 
-2 - A entidade competente para a aplicação da coima aplica as sanções acessórias que se mostrem adequadas, nos termos previstos na Lei-Quadro das Contraordenações Ambientais.
+2 - A entidade competente para a aplicação da coima aplica as sanções acessórias que se mostrem adequadas, nos termos previstos na Lei-Quadro das Contraordenações Ambientais, no caso das contraordenações ambientais, e nos termos previstos no RJCE, no caso das contraordenações económicas.
+
+> Alterado pelo/a Artigo 173.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
