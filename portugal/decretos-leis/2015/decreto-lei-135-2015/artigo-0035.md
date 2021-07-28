@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Contraordenações
 
-1 - Constitui contraordenação punível, com a coima de (euro) 1 850 a (euro) 3 740 se o infrator for pessoa singular e de (euro) 5 550 a (euro) 44 890 se o infrator for pessoa coletiva:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A violação dos limites de idade para disponibilização, previstos nos n.os 1 a 3 do artigo 7.º;
 
@@ -18,40 +18,30 @@ g) A violação do cumprimento da obrigação dos organismos notificados, previs
 
 h) A violação das normas relativas à credenciação de pessoas com conhecimentos especializados e a disponibilização para além dos limites máximos estabelecidos, previstos em regulamentação própria.
 
-2 - A utilização de artigos de pirotecnia em violação das prescrições contidas nos respetivos rótulos ou em norma técnica que regulamente essa utilização, nomeadamente quanto ao local, utilização ou incumprimento das distâncias mínimas de segurança exigíveis, constitui contraordenação punível com coima de:
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
-a) De (euro) 125 a (euro) 875, quando se trate de fogos-de-artifício da categoria F1;
+a) A utilização de fogos de artifício da categoria F3 e F4 em violação das prescrições contidas nos respetivos rótulos ou em norma técnica que regulamente essa utilização, nomeadamente quanto ao local, utilização ou incumprimento das distâncias mínimas de segurança exigíveis;
 
-b) De (euro) 250 a (euro) 1 750, quando se trate de fogos-de-artifício da categoria F2;
+b) A utilização de artigos de pirotecnia da categoria T1, T2, P1 e P2 em violação das prescrições contidas nos respetivos rótulos ou em norma técnica que regulamente essa utilização, nomeadamente quanto ao local, utilização ou incumprimento das distâncias mínimas de segurança exigíveis;
 
-c) De (euro) 500 a (euro) 3 500, quando se trate de fogos-de-artifício da categoria F3;
+c) A posse, transporte e armazenagem de qualquer categoria de artigo de pirotecnia em desrespeito das prescrições contidas em regulamentação ao presente decreto-lei;
 
-d) De (euro) 1 500 a (euro) 3 740, quando se trate de fogos-de-artifício da categoria F4;
+d) (Revogada.)
 
-e) De (euro) 250 a (euro) 1 750, quando se trate de artigos de pirotecnia da categoria T1;
+e) (Revogada.)
 
-f) De (euro) 1 500 a 3 740, quando se trate de artigos de pirotecnia da categoria T2;
+f) (Revogada.)
 
-g) De (euro) 250 a (euro) 1 750, quando se trate de artigos de pirotecnia da categoria P1;
+g) (Revogada.)
 
-h) De (euro) 1 500 a (euro) 3 740, quando se trate de artigos de pirotecnia da categoria P2.
+h) (Revogada.)
 
-3 - Se outra sanção mais grave não punir tal infração, a posse, transporte e armazenagem de artigos de pirotecnia em desrespeito das prescrições contidas em regulamentação ao presente decreto-lei, constitui contraordenação punível com coima de:
-
-a) De (euro) 125 a (euro) 875, quando se trate de fogos-de-artifício da categoria F1;
-
-b) De (euro) 250 a (euro) 1 750, quando se trate de fogos-de-artifício da categoria F2;
-
-c) De (euro) 500 a (euro) 3 500, quando se trate de fogos-de-artifício da categoria F3;
-
-d) De (euro) 1 500 a (euro) 3 740, quando se trate de fogos-de-artifício da categoria F4;
-
-e) De (euro) 250 a (euro) 1 750, quando se trate de artigos de pirotecnia da categoria T1;
-
-f) De (euro) 250 a (euro) 1 750, quando se trate de artigos de pirotecnia da categoria P1.
+3 - Constitui contraordenação económica leve, punível nos termos do RJCE, a utilização de fogos de artifício da categoria F1 e F2 em violação das prescrições contidas nos respetivos rótulos ou em norma técnica que regulamente essa utilização, nomeadamente quanto ao local, utilização ou incumprimento das distâncias mínimas de segurança exigíveis.
 
 4 - Às infrações previstas no artigo 19.º aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho de 2008.
 
-5 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+5 - (Revogado.)
 
-6 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+6 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 142.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

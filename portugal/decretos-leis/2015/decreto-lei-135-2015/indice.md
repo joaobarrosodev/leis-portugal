@@ -102,6 +102,8 @@
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
