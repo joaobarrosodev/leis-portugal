@@ -1,9 +1,5 @@
 ###### Artigo 11.º — Afectação do produto das coimas
 
-O produto das coimas é repartido da seguinte forma:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 60 % para os cofres do Estado;
-
-b) 30 % para a ASAE;
-
-c) 10 % para a CACMEP.
+> Alterado pelo/a Artigo 84.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
