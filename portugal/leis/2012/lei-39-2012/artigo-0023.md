@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Contraordenações
 
-Constitui contraordenação, para efeitos do disposto na presente lei:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O planeamento e prescrição das atividades desportivas aos utentes por parte do técnico de exercício físico sem a coordenação e supervisão do DT;
 
@@ -14,18 +14,26 @@ e) A contratação de recursos humanos para o desempenho de funções de técnic
 
 f) O exercício da atividade de formação por entidade formadora não certificada nos termos do artigo 15.º;
 
-g) O exercício da atividade de formação em violação do disposto no n.º 4 do artigo 15.º;
+g) A falta do seguro a que se refere o artigo 17.º;
 
-h) A falta ou indisponibilização da identificação do DT, conforme previsto no artigo 16.º;
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
-i) A falta do seguro a que se refere o artigo 17.º;
+a) O exercício da atividade de formação em violação do disposto no n.º 4 do artigo 15.º;
 
-j) A recomendação ou comercialização das substâncias ou métodos a que se refere o artigo 18.º;
+b) A recomendação ou comercialização das substâncias ou métodos a que se refere o artigo 18.º;
 
-k) A oposição ou obstrução aos atos de inspeção e vistorias a realizar pelas entidades competentes e a recusa em facultar a estas entidades os elementos e esclarecimentos por elas solicitados;
+c) A oposição ou obstrução aos atos de inspeção e vistorias a realizar pelas entidades competentes e a recusa em facultar a estas entidades os elementos e esclarecimentos por elas solicitados;
 
-l) A falta de afixação de informação sobre a existência do seguro a que se refere o artigo 17.º;
+3 - Constitui contraordenação económica leve, punível nos termos do RJCE:
 
-m) A falta ou indisponibilização do regulamento a que se refere o artigo 19.º
+a) A falta ou indisponibilização da identificação do DT, conforme previsto no artigo 16.º;
 
-n) A falta ou indisponibilização do manual a que se refere o artigo 21.º
+b) A falta de afixação de informação sobre a existência do seguro a que se refere o artigo 17.º;
+
+c) A falta ou indisponibilização do regulamento a que se refere o artigo 19.º
+
+d) A falta ou indisponibilização do manual a que se refere o artigo 21.º
+
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
