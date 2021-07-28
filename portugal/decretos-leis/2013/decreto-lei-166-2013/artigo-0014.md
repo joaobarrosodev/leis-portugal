@@ -1,13 +1,7 @@
 ###### Artigo 14.º — Destino do montante das coimas
 
-1 - O produto das coimas e sanções pecuniárias compulsórias cobradas por infração ao disposto no presente decreto-lei reverte:
+1 - O produto das coimas e sanções pecuniárias compulsórias cobradas por infração ao disposto no presente decreto-lei é repartido nos termos do RJCE.
 
-a) Em 60% para os cofres do Estado;
+2 - (Revogado).
 
-b) Em 20 % para a ASAE;
-
-c) Em 10% para a Direção-Geral das Atividades Económicas (DGAE);
-
-d) Em 10% para o financiamento do mecanismo previsto no artigo 16.º, caso exista.
-
-2 - Caso não seja aplicável a alínea d) do número anterior, o produto do montante das coimas reverte para a ASAE.
+> Alterado pelo/a Artigo 132.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
