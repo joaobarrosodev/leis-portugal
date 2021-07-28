@@ -1,6 +1,6 @@
-###### Artigo 59.º — Contra-ordenações e coimas
+###### Artigo 59.º — Contraordenações
 
-1 - Constitui contra-ordenação punível com coima de (euro) 2493,99 a (euro) 44 891,81:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A pesquisa e exploração de massas minerais sem licença;
 
@@ -8,7 +8,7 @@ b) A inobservância do disposto no n.º 1 do artigo 34.º;
 
 c) A inobservância do disposto no n.º 1 do artigo 37.º
 
-2 - Constitui contra-ordenação punível com coima de (euro) 498,79 a (euro) 44 891,81:
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
 a) A não promoção da revisão do plano de pedreira nos termos do disposto no n.º 5 do artigo 41.º;
 
@@ -20,7 +20,7 @@ d) A inobservância do disposto no artigo 58.º;
 
 e) A inobservância do disposto no artigo 63.º
 
-3 - Constitui contra-ordenação punível com coima de (euro) 249,39 a (euro) 14 963,94 o incumprimento das condições impostas nas licenças de pesquisa e de exploração, com excepção das relativas ao PARP aprovado, bem como:
+3 - Constitui, ainda, contraordenação económica grave, punível nos termos do RJCE, o incumprimento das condições impostas nas licenças de pesquisa e de exploração, com exceção das relativas ao PARP aprovado, bem como:
 
 a) A inobservância do disposto no n.º 5 do artigo 10.º;
 
@@ -36,7 +36,7 @@ f) A inobservância do disposto nos n.os 1, 2, 5 e 6 do artigo 51.º;
 
 g) A inobservância do disposto no artigo 57.º
 
-4 - O limite máximo das coimas a aplicar a pessoas singulares, nos termos dos n.os 1, 2 e 3 do presente artigo, é de (euro) 3740,98.
+4 - (Revogado.)
 
 5 - Constitui contra-ordenação ambiental muito grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, a inobservância do disposto no n.º 1 do artigo 49.º, o exercício da actividade de exploração sem PARP aprovado e o abandono não autorizado nos termos do artigo 50.º
 
@@ -44,6 +44,8 @@ g) A inobservância do disposto no artigo 57.º
 
 7 - Constitui contra-ordenação ambiental leve, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, a inobservância do disposto no artigo 48.º e no n.º 2 do artigo 49.º
 
-8 - A tentativa e a negligência são puníveis.
+8 - A tentativa e a negligência são puníveis nos termos do RJCE, com exceção das contraordenações ambientais previstas nos n.os 5 a 7 que se regem pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13

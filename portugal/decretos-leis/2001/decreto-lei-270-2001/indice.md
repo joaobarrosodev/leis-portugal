@@ -28,9 +28,9 @@
 
 [Artigo 10.º — Licença de pesquisa e de exploração](artigo-0010.md)
 
-[Artigo 11.º — Entidades competentes para a atribuição de licença de pesquisa ou de exploração](artigo-0011.md)
-
 [Artigo 10.º-A — Classes de pedreiras](artigo-0010-a.md)
+
+[Artigo 11.º — Entidades competentes para a atribuição de licença de pesquisa ou de exploração](artigo-0011.md)
 
 ### Capítulo IV — Do contrato de pesquisa e exploração ou só de exploração
 
@@ -138,15 +138,15 @@
 
 ### Capítulo IX — Das sanções
 
-[Artigo 59.º — Contra-ordenações e coimas](artigo-0059.md)
+[Artigo 59.º — Contraordenações](artigo-0059.md)
 
 [Artigo 60.º — Sanções acessórias](artigo-0060.md)
 
 [Artigo 61.º — Instrução dos processos e aplicação das coimas](artigo-0061.md)
 
-[Artigo 62.º — Reposição da situação anterior à infracção](artigo-0062.md)
-
 [Artigo 61.º-A — Afectação do produto das coimas](artigo-0061-a.md)
+
+[Artigo 62.º — Reposição da situação anterior à infracção](artigo-0062.md)
 
 ### Capítulo X — Disposições transitórias
 
@@ -162,9 +162,9 @@
 
 [Artigo 67.º — Taxas](artigo-0067.md)
 
-[Artigo 68.º — Norma revogatória](artigo-0068.md)
-
 [Artigo 67.º-A — Regiões Autónomas](artigo-0067-a.md)
+
+[Artigo 68.º — Norma revogatória](artigo-0068.md)
 
 [Assinatura](assinatura.md)
 
