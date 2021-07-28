@@ -16,4 +16,6 @@ e) Publicidade da decisão condenatória.
 
 3 - A sanção acessória prevista na alínea e) do n.º 1 pode ser feita através da publicação no Boletim da Propriedade Industrial, da divulgação em qualquer meio de comunicação que se considere adequado ou da afixação no próprio estabelecimento ou local do exercício da atividade do agente.
 
-4 - Os pressupostos da aplicação das sanções acessórias previstas no presente artigo são os estabelecidos no Decreto-Lei n.º 28/84, de 20 de janeiro, na sua redação atual, e no regime geral das contraordenações.
+4 - Os pressupostos da aplicação das sanções acessórias previstas no presente artigo são os estabelecidos no Decreto-Lei n.º 28/84, de 20 de janeiro, na sua redação atual, e no RJCE.
+
+> Alterado pelo/a Artigo 171.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

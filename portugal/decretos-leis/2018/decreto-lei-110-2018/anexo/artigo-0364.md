@@ -1,9 +1,5 @@
 ###### Artigo 364.º — Destino do montante das coimas
 
-O produto resultante da aplicação de coimas tem a seguinte distribuição:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 60 % para o Estado;
-
-b) 20 % para a Autoridade de Segurança Alimentar e Económica;
-
-c) 20 % para o INPI, I. P.
+> Alterado pelo/a Artigo 171.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

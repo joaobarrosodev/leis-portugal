@@ -42,6 +42,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Código da Propriedade Industrial](anexo/anexo.md)
 
 ## Título I — Parte geral
@@ -130,6 +132,8 @@
 
 ### Capítulo V — Recurso
 
+### Subcapítulo I — Recurso judicial
+
 [Artigo 38.º — Decisões que admitem recurso](anexo/artigo-0038.md)
 
 [Artigo 39.º — Tribunal competente](anexo/artigo-0039.md)
@@ -148,6 +152,8 @@
 
 [Artigo 46.º — Publicação da decisão definitiva](anexo/artigo-0046.md)
 
+### Subcapítulo II — Recurso arbitral
+
 [Artigo 47.º — Tribunal arbitral](anexo/artigo-0047.md)
 
 [Artigo 48.º — Compromisso arbitral](anexo/artigo-0048.md)
@@ -157,6 +163,8 @@
 ## Título II — Regimes jurídicos da propriedade industrial
 
 ### Capítulo I — Invenções
+
+### Subcapítulo I — Patentes
 
 #### Secção I — Disposições gerais
 
@@ -313,6 +321,8 @@
 [Artigo 117.º — Pedido de prorrogação da validade de um certificado](anexo/artigo-0117.md)
 
 [Artigo 118.º — Exame e publicação](anexo/artigo-0118.md)
+
+### Subcapítulo II — Modelos de utilidade
 
 #### Secção I — Disposições gerais
 
