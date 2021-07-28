@@ -2,7 +2,7 @@
 
 1 - As infrações ao disposto no presente decreto-lei constituem contraordenações, nos termos do presente artigo.
 
-2 - Constitui contraordenação punível com coima, cujo montante mínimo é de (euro) 100 e máximo é de (euro) 3740, no caso de o agente ser pessoa singular, e cujo montante mínimo é de (euro) 250 e máximo é de (euro) 44 890, caso o agente seja pessoa coletiva:
+2 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O incumprimento do artigo 4.º relativo às menções obrigatórias no rótulo do leite e do leite utilizado como ingrediente nos produtos lácteos;
 
@@ -38,8 +38,10 @@ p) O fabrico ou a comercialização de leites conservados parcial ou totalmente 
 
 q) A comercialização de leites conservados parcial ou totalmente desidratados cuja rotulagem não cumpra o disposto no artigo 23.º
 
-3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-4 - A negligência é punível, sendo os limites mínimos e máximos da coima reduzidos para metade.
+4 - (Revogado.)
 
-5 - Às contraordenações previstas no presente artigo é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+5 - Às contraordenações económicas previstas no presente artigo é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 161.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

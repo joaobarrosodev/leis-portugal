@@ -70,6 +70,28 @@
 
 ### Capítulo VII — Disposições complementares, transitórias e finais
 
+[Artigo 28.º — Taxas](artigo-0028.md)
+
+[Artigo 29.º — Reconhecimento mútuo](artigo-0029.md)
+
+[Artigo 30.º — Regiões Autónomas](artigo-0030.md)
+
+[Artigo 31.º — Revisão](artigo-0031.md)
+
+[Artigo 32.º — Cessação de vigência](artigo-0032.md)
+
+[Artigo 33.º — Norma transitória](artigo-0033.md)
+
+[Artigo 34.º — Norma revogatória](artigo-0034.md)
+
+[Artigo 35.º — Entrada em vigor](artigo-0035.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — [a que se referem o n.º 1 do artigo 2.º e o n.º 5 do artigo 7.º e a alínea b) do n.º 2 do artigo 24.º]](anexo-i/anexo.md)
+
+[Anexo II — Caseínas alimentares](anexo-ii/anexo.md)
+
 [Secção I — Normas aplicáveis às caseínas ácidas alimentares](anexo-ii/seccao-i.md)
 
 [Secção II — Normas aplicáveis à «Caseína de coalho alimentar»](anexo-ii/seccao-ii.md)
@@ -91,6 +113,10 @@
 [Anexo X — Valores de referência para a rotulagem nutricional dos alimentos destinados a lactentes e crianças de pouca idade](anexo-x/anexo.md)
 
 [Anexo XI — Pesticidas que não podem ser utilizados em produtos agrícolas destinados à produção de fórmulas para lactentes e fórmulas de transição](anexo-xi/anexo.md)
+
+[Quadro 1 — Denominação química da substância (definição de resíduo)](quadro-1/anexo.md)
+
+[Quadro 2 — Denominação química da substância](quadro-2/anexo.md)
 
 [Anexo XII — Limites máximos específicos de resíduos específicos para os pesticidas ou metabolitos de pesticidas em fórmulas para lactentes e fórmulas de transição](anexo-xii/anexo.md)
 
