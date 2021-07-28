@@ -1,16 +1,16 @@
 ###### Artigo 36.º — Contra-ordenações
 
-1 - Para efeitos do presente decreto-lei, constituem contra-ordenações:
+1 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
-a) O funcionamento de um CAMV sem observância do disposto quanto ao procedimento de declaração prévia ou autorização prévia;
+a) (Revogada.)
 
 b) A não comunicação ou não sujeição a autorização de alterações às condições do direito ao exercício da actividade de funcionamento em cumprimento do disposto no artigo 29.º;
 
 c) A não cessação da actividade quando a mesma seja determinada;
 
-d) A reabertura de um CAMV em desrespeito pelo disposto no artigo 31.º;
+d) (Revogada.)
 
-e) A não conservação do CAMV e suas imediações em condições de limpeza e salubridade adequadas, em conformidade com o disposto no artigo 9.º;
+e) (Revogada.)
 
 f) A inexistência de um director clínico ou a acumulação de funções em desrespeito pelo disposto no presente decreto-lei;
 
@@ -28,8 +28,16 @@ m) O incumprimento dos requisitos específicos previstos nos artigos 16.º, 17.�
 
 n) A abertura e o funcionamento de locais, instalações ou estabelecimentos de qualquer natureza, nas condições previstas no n.º 3 do artigo 19.º
 
-2 - A contra-ordenação prevista nas alíneas a), d) e e) do número anterior são puníveis com coima cujo montante mínimo é de (euro) 1500 e máximo de (euro) 3740, no caso das pessoas singulares, e de (euro) 44890, no caso das pessoas colectivas.
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
-3 - As restantes contra-ordenações previstas no n.º 1 são puníveis com coima cujo montante mínimo é de (euro) 500 e máximo de (euro) 3740, no caso das pessoas singulares, e de (euro) 44890, no caso das pessoas colectivas.
+a) O funcionamento de um CAMV sem observância do disposto quanto ao procedimento de declaração prévia ou autorização prévia;
 
-4 - A tentativa e a negligência são sempre puníveis, sendo reduzidos a metade os limites mínimos e máximos previstos nos números anteriores.
+b) A reabertura de um CAMV em desrespeito pelo disposto no artigo 31.º;
+
+c) A não conservação do CAMV e suas imediações em condições de limpeza e salubridade adequadas, em conformidade com o disposto no artigo 9.º
+
+3 - (Revogado.)
+
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 102.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

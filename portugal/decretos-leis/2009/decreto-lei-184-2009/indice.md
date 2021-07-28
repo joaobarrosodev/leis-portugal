@@ -123,3 +123,5 @@
 [Artigo 43.º — Norma transitória](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
