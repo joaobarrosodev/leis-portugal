@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo da responsabilidade civil ou criminal a que houver lugar, designadamente pela prestação de falsas declarações ou por falsificação dos comprovativos de apresentação das comunicações, ou outros documentos obrigatórios previstos no presente decreto-lei, constituem:
 
-a) Contraordenações muito graves:
+aa) Contraordenações económicas muito graves:
 
 i) O exercício da atividade sem o título de autorização referido no n.º 3 do artigo 5.º;
 
@@ -10,7 +10,7 @@ ii) O exercício da atividade com o título de autorização caducado por aplica
 
 iii) O incumprimento do disposto nos n.os 2 e 3 do artigo 16.º;
 
-b) Contraordenações graves:
+b) Contraordenações económicas graves:
 
 i) O incumprimento do disposto no n.º 4 do artigo 5.º e no n.º 7 do artigo 10.º;
 
@@ -28,18 +28,20 @@ vii) O incumprimento do disposto nos n.os 2 e 3 do artigo 17.º;
 
 viii) O incumprimento do disposto no artigo 20.º;
 
-c) Contraordenações leves:
+c) Contraordenações económicas leves:
 
 i) O incumprimento do disposto no n.º 2 do artigo 8.º;
 
 ii) O incumprimento do disposto no n.º 3 do artigo 11.º
 
-2 - As contraordenações muito graves são puníveis com coima de (euro) 1 500,00 a (euro) 3 740,00 ou de (euro) 10 000,00 a (euro) 44 000,00, consoante se trate de pessoa singular ou pessoa coletiva.
+2 - As contraordenações económicas previstas no número anterior são puníveis nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
-3 - As contraordenações graves são puníveis com coima de (euro) 1 000,00 a (euro) 2 500,00 ou de (euro) 5 000,00 a (euro) 25 000,00, consoante se trate de pessoa singular ou pessoa coletiva.
+3 - (Revogado.)
 
-4 - As contraordenações leves são puníveis com coima de (euro) 750,00 a (euro) 1 500,00 ou de (euro) 2 000,00 a (euro) 20 000,00, consoante se trate de pessoa singular ou pessoa coletiva.
+4 - (Revogado.)
 
-5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+5 - (Revogado.)
 
-6 - A negligência é punível, sendo os limites mínimos e máximos da coima reduzidos para metade.
+6 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 144.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
