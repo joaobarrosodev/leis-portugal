@@ -26,7 +26,7 @@
 
 [Artigo 12.º — Sanções acessórias](artigo-0012.md)
 
-[Artigo 13.º — Processos de contra-ordenação](artigo-0013.md)
+[Artigo 13.º — Instrução e decisão](artigo-0013.md)
 
 [Artigo 14.º — Afectação do produto das coimas](artigo-0014.md)
 
@@ -35,6 +35,8 @@
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
 [Artigo 17.º — Produção de efeitos](artigo-0017.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 7.º)](anexo-i/anexo.md)
 

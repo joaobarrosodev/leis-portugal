@@ -2,7 +2,7 @@
 
 1 - Os produtos congelados, ultracongelados e descongelados podem apresentar-se crus, prontos a cozinhar ou prontos a consumir.
 
-2 - Os produtos congelados podem ser comercializados sob as seguintes formas de apresentação:
+2 - Os produtos congelados, não preembalados, podem ser
 
 a) Inteiro;
 
@@ -15,3 +15,5 @@ c) Produto descabeçado eviscerado: inteiro sem cabeça e sem vísceras.
 4 - As cabeças de peixe e as caras de bacalhau, congeladas, podem ser comercializadas não preembaladas.
 
 5 - Os produtos congelados e descongelados, preembalados, e os ultracongelados podem ser comercializados sob qualquer forma de apresentação.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 35/2004 - Diário da República n.º 96/2004, Série I-A de 2004-04-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/35-2004-223176), produz efeitos a partir de 2004-02-27
