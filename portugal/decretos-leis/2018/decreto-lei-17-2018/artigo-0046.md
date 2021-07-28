@@ -1,6 +1,6 @@
 ###### Artigo 46.º — Contraordenações
 
-1 - Constituem contraordenações muito graves:
+1 - Constitui contraordenação económica muito grave:
 
 a) A infração ao disposto no n.º 1 do artigo 4.º;
 
@@ -12,7 +12,7 @@ d) A infração ao disposto no n.º 3 do artigo 6.º;
 
 e) A prestação de serviços ao abrigo do disposto no artigo 10.º por pessoa singular ou coletiva que não se encontre legalmente estabelecida em Estado-Membro da União Europeia ou do espaço económico europeu.
 
-2 - Constituem contraordenações graves:
+2 - Constitui contraordenação económica grave:
 
 a) A infração ao disposto no n.º 3 do artigo 3.º;
 
@@ -28,7 +28,7 @@ f) A infração ao disposto no n.º 3 do artigo 39.º;
 
 g) A oposição à realização de inspeções e vistorias pelas entidades competentes e a recusa de prestação, a estas entidades, dos elementos solicitados.
 
-3 - Constituem contraordenações leves:
+3 - Constitui contraordenação económica leve:
 
 a) A infração ao disposto nos n.os 3 e 4 do artigo 5.º;
 
@@ -46,32 +46,10 @@ g) A violação do disposto no n.º 6 do artigo 25.º e no n.º 5 do artigo 27.�
 
 h) O incumprimento das obrigações de informação previstas no artigo 34.º, quando estejam em causa situações em que o facilitador não receba pagamentos respeitantes a serviços prestados por terceiros.
 
-4 - As contraordenações cometidas nos termos do número anterior, são punidas com as seguintes coimas:
+4 - As contraordenações económicas previstas nos números anteriores são puníveis nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
-a) Contraordenação muito grave:
-
-i) Tratando-se de pessoa singular, de (euro) 2500,00 a (euro) 3740,00;
-
-ii) Tratando-se de micro, pequena ou média empresa, de (euro) 7500,00 a (euro) 22 000,00;
-
-iii) Tratando-se de grande empresa, de (euro) 15 000,00 a (euro) 44 000,00;
-
-b) Contraordenação grave:
-
-i) Tratando-se de pessoa singular, de (euro) 1000,00 a (euro) 3000,00;
-
-ii) Tratando-se de micro, pequena ou média empresa, de (euro) 1500,00 a (euro) 10 000,00;
-
-iii) Tratando-se de grande empresa, de (euro) 2500,00 a (euro) 20 000,00;
-
-c) Contraordenação leve:
-
-i) Tratando-se de pessoa singular, de (euro) 250,00 a (euro) 1500,00;
-
-ii) Tratando-se de micro, pequena ou média empresa, de (euro) 500,00 a (euro) 3500,00;
-
-iii) Tratando-se de grande empresa, de (euro) 750,00 a (euro) 5000,00.
-
-5 - Para efeitos de classificação da empresa como micro, pequena e média empresa ou grande empresa, são utilizados os critérios definidos na Recomendação n.º 2003/361/CE, da Comissão Europeia, de 6 de maio de 2003.
+5 - (Revogado.)
 
 6 - A infração ao disposto no artigo 14.º constitui contraordenação punida nos termos previstos no Decreto-Lei n.º 156/2005, de 15 de setembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 170.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

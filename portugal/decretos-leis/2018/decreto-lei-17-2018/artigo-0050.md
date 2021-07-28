@@ -1,15 +1,7 @@
 ###### Artigo 50.º — Produto das coimas
 
-1 - O produto das coimas resultantes da infração ao disposto no presente decreto-lei reverte:
+1 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) Em 60 % para o Estado;
+2 - (Revogado.)
 
-b) Em 40 % para a ASAE.
-
-2 - Quando o produto da coima resultar de infração a disposições relativas ao FGVT, o seu produto reverte:
-
-a) Em 60 % para o Estado;
-
-b) Em 30 % para a ASAE;
-
-c) Em 10 % para o FGVT.
+> Alterado pelo/a Artigo 170.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -138,6 +138,8 @@
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 2 do artigo 38.º)](anexo-i/anexo.md)
 
 ## Anexo II — (a que se referem os n.os 1, 2 e 3 do artigo 17.º e o n.º 2 do artigo 18.º)
