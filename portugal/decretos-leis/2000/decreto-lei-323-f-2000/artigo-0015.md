@@ -1,6 +1,6 @@
-###### Artigo 15.º — Tipificação das contra-ordenações
+###### Artigo 15.º — Contraordenações
 
-1 - Constitui contra-ordenação, punível com coima, cujo montante mínimo é de 50000$00 ou 250000$00 e o máximo de 750000$00 ou 9000000$00, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A falta, inexactidão ou deficiência das indicações na rotulagem da carne de bovino;
 
@@ -18,4 +18,6 @@ g) A falta, inexactidão ou deficiência nos registos, assim como o incumpriment
 
 h) O incumprimento quanto às regras para a formação de lotes.
 
-2 - A tentativa e a negligência são puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

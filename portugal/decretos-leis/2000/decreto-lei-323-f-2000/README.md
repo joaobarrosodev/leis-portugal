@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-20 | Decreto-Lei n.º 323-F/2000 |
+| 2021-07-28 | Decreto-Lei n.º 9/2021 |

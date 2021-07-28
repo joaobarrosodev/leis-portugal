@@ -12,8 +12,6 @@
 
 ### Capítulo III — Disposições gerais
 
-## Anexo
-
 [Artigo 3.º — Menções obrigatórias no rótulo](artigo-0003.md)
 
 [Artigo 4.º — Características do rótulo](artigo-0004.md)
@@ -38,13 +36,13 @@
 
 [Artigo 14.º — Restrições à comercialização](artigo-0014.md)
 
-[Artigo 15.º — Tipificação das contra-ordenações](artigo-0015.md)
+[Artigo 15.º — Contraordenações](artigo-0015.md)
 
 [Artigo 16.º — Entidades responsáveis](artigo-0016.md)
 
 [Artigo 17.º — Sanções acessórias](artigo-0017.md)
 
-[Artigo 18.º — Instrução dos processos de contra-ordenação](artigo-0018.md)
+[Artigo 18.º — Instrução e decisão](artigo-0018.md)
 
 [Artigo 19.º — Disposições complementares](artigo-0019.md)
 
