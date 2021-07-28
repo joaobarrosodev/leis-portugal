@@ -31,3 +31,5 @@
 [Artigo 14.º — Aplicação às Regiões Autónomas](artigo-0014.md)
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
+
+[Assinatura](assinatura.md)
