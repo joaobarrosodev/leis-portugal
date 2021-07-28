@@ -22,7 +22,7 @@
 
 ### Capítulo III — Regime sancionatório relativo à atividade de financiamento colaborativo através de donativo ou com recompensa
 
-[Artigo 8.º — Tipos contraordenacionais](artigo-0008.md)
+[Artigo 8.º — Contraordenações](artigo-0008.md)
 
 [Artigo 9.º — Sanções acessórias](artigo-0009.md)
 
@@ -37,3 +37,5 @@
 [Artigo 13.º — Avaliação legislativa](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
