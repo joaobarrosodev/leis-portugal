@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Contra-ordenações
 
-1 - Constituem contra-ordenações puníveis com coima cujo montante mínimo é de (euro) 250 e máximo de (euro) 3740,98, no caso das pessoas singulares, e de (euro) 500 a (euro) 44891,81, no caso das pessoas colectivas:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A comercialização de alimentos compostos para animais que não apresentem qualidade adequada à sua utilização, não respeitando o disposto no presente diploma, designadamente as disposições gerais da parte A do anexo ao mesmo e que dele faz parte integrante;
 
@@ -16,4 +16,6 @@ f) A comercialização de alimentos compostos para animais sem que estejam inser
 
 g) A declaração das matérias-primas para alimentação animal dos alimentos compostos para animais em desconformidade com o disposto no artigo 9.º do presente diploma.
 
-2 - A tentativa e a negligência são sempre puníveis.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
