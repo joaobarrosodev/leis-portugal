@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Instrução e decisão](artigo-0007.md)
 
-[Artigo 8.º — Contraordenações](artigo-0008.md)
+[Artigo 8.º — Contraordenações económicas](artigo-0008.md)
 
 [Artigo 9.º — Produto das coimas](artigo-0009.md)
 
@@ -27,3 +27,5 @@
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

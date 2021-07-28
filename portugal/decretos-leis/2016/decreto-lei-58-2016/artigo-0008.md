@@ -1,5 +1,5 @@
-###### Artigo 8.º — Contraordenações
+###### Artigo 8.º — Contraordenações económicas
 
-1 - A entidade que não prestar atendimento prioritário, encontrando-se a isso obrigada de acordo com o disposto no artigo 3.º incorre na prática de uma contraordenação.
+A entidade que não prestar atendimento prioritário, quando exista essa obrigatoriedade de acordo com o disposto no artigo 3.º, incorre na prática de uma contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
-2 - A contraordenação prevista no número anterior é punível com coima de (euro) 50 a (euro) 500 ou de (euro) 100 a (euro) 1000, consoante a entidade infratora seja pessoa singular ou coletiva.
+> Alterado pelo/a Artigo 150.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
