@@ -36,7 +36,7 @@
 
 [Artigo 17.º — Sanções acessórias](artigo-0017.md)
 
-[Artigo 18.º — Processos de contra-ordenação](artigo-0018.md)
+[Artigo 18.º — Instrução e decisão](artigo-0018.md)
 
 [Artigo 19.º — Afectação do produto das coimas](artigo-0019.md)
 
