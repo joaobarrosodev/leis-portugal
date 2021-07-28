@@ -268,7 +268,7 @@
 
 #### Secção II — Regime sancionatório
 
-[Artigo 75.º — Sanções](anexo/artigo-0075.md)
+[Artigo 75.º — Contraordenações](anexo/artigo-0075.md)
 
 [Artigo 76.º — Sanções acessórias](anexo/artigo-0076.md)
 
