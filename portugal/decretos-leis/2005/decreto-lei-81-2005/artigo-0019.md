@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Sanções acessórias
 
-Cumulativamente com a coima, podem ser aplicadas, nos termos da lei geral, as seguintes sanções acessórias:
+Cumulativamente com a coima, podem ser aplicadas, nos termos do RJCE, as seguintes sanções acessórias:
 
 a) Perda, a favor do Estado, do pescado objecto de transacção ou movimentação ou de outros objectos pertencentes ao agente;
 
@@ -15,3 +15,5 @@ e) Privação do direito de participar em arrematações ou concursos públicos 
 f) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autorização ou licença de autoridade administrativa;
 
 g) Suspensão de autorizações, licenças e alvarás.
+
+> Alterado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
