@@ -36,7 +36,7 @@
 
 [Artigo 12.º-B — Sanções acessórias](artigo-0012-b.md)
 
-[Artigo 12.º-C — Fiscalização e instrução dos processos de contra-ordenação](artigo-0012-c.md)
+[Artigo 12.º-C — Fiscalização, instrução e decisão](artigo-0012-c.md)
 
 [Artigo 13.º — Alterações à Lei de Defesa dos Consumidores](artigo-0013.md)
 
