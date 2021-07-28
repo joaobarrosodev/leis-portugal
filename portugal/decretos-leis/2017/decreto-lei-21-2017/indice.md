@@ -56,7 +56,7 @@
 
 ### Capítulo V — Regime contraordenacional
 
-[Artigo 23.º — Contraordenações e coimas](artigo-0023.md)
+[Artigo 23.º — Contraordenações](artigo-0023.md)
 
 [Artigo 24.º — Sanções acessórias](artigo-0024.md)
 
@@ -77,6 +77,8 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 
