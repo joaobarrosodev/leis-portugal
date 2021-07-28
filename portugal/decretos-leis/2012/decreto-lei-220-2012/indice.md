@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Contraordenações ambientais](artigo-0014.md)
 
-[Artigo 15.º — Contraordenações](artigo-0015.md)
+[Artigo 15.º — Contraordenações económicas](artigo-0015.md)
 
 [Artigo 16.º — Instrução de processos e aplicação de sanções](artigo-0016.md)
 
@@ -41,3 +41,5 @@
 [Artigo 19.º — Norma transitória](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
-###### Artigo 15.º — Contraordenações
+###### Artigo 15.º — Contraordenações económicas
 
-1 - Sem prejuízo das contraordenações ambientais previstas no artigo anterior, constitui contraordenação nos termos da lei geral punível com coima de (euro) 1250 a (euro) 3740,98 ou de (euro) 2500 a (euro) 44 891,81, consoante o agente seja pessoa singular ou coletiva:
+1 - Sem prejuízo das contraordenações ambientais previstas no artigo anterior, constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A colocação no mercado, pelo fornecedor, de qualquer artigo referido no n.º 2.1 do anexo i do Regulamento CLP, sem que seja classificado, rotulado e embalado em conformidade com as regras relativas às substâncias e misturas, nos termos previstos no n.º 8 do artigo 4.º do Regulamento CLP;
 
@@ -12,4 +12,6 @@ d) O incumprimento, pelo fornecedor de uma substância ou mistura, da obrigaçã
 
 e) O incumprimento, pelo fornecedor de substância ou mistura classificada como perigosa, dos requisitos de embalagem fixados no artigo 35.º do Regulamento CLP.
 
-2 - A tentativa e a negligência são puníveis nos termos gerais.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 124.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

@@ -12,14 +12,8 @@ b) Do inspetor-geral da ASAE, no caso de processos instruídos pela ASAE;
 
 c) Do diretor-geral da AT, no caso de processos instruídos pela AT.
 
-4 - A entidade competente para a aplicação da coima aplica as sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de agosto, alterada pela Lei n.º 89/2009, de 31 de agosto.
+4 - A entidade competente para a aplicação da coima aplica as sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de agosto, na sua redação atual, ou nos termos previstos no RJCE, consoante se trate, respetivamente, de contraordenações ambientais ou económicas.
 
-5 - O produto de aplicação das coimas previstas no artigo anterior é distribuído da seguinte forma:
+5 - A distribuição do produto das coimas rege-se pela Lei n.º 50/2006, de 29 de agosto, na sua redação atual, ou pelo RJCE, consoante se trate, respetivamente, de contraordenações ambientais ou económicas.
 
-a) 60 % para o Estado;
-
-b) 10 % para a entidade autuante;
-
-c) 20 % para a ASAE;
-
-d) 10 % para a DGAE.
+> Alterado pelo/a Artigo 124.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
