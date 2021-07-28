@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Composição dos alimentos à base de cereais destinados a lactentes e crianças de pouca idade](anexo-i/anexo.md)
 
 [Anexo II — Composição dos alimentos para bebés destinados a lactentes e crianças de pouca idade](anexo-ii/anexo.md)

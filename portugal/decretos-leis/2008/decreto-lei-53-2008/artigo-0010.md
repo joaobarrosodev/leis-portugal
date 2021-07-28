@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima mínima de (euro) 100 e máxima de (euro) 3 740,98 ou de (euro) 14 963,91, consoante se trate de pessoa singular ou colectiva:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A comercialização de produtos cuja composição não obedeça aos critérios referidos no artigo 4.º ou que contenham resíduos de pesticidas específicos superiores ao teor máximo fixado no artigo 5.º ou ainda em que sejam utilizados ou se encontrem presentes em produtos agrícolas destinados à sua produção pesticidas constantes do anexo vii;
 
@@ -8,4 +8,6 @@ b) A falta de menção na rotulagem do produto de qualquer das indicações esta
 
 c) A falta das comunicações a que se refere o artigo 8.º
 
-2 - A negligência é punível, sendo reduzidos a metade os limites mínimos e máximos das coimas fixadas.
+2 - A negligência é punível nos termos do RJCE.
+
+> Alterado pelo/a Artigo 87.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
