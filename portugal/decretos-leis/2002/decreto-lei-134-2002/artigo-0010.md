@@ -1,11 +1,9 @@
 ###### Artigo 10.º — Instrução, aplicação e destino das coimas
 
-1 - A entidade que levantar o auto de notícia remeterá o mesmo, após a instrução do competente processo, ao director-geral da DGFCQA para aplicação da coima.
+1 - A instrução dos processos de contraordenação compete à ASAE, a quem devem ser remetidos os autos de notícia levantados por outras entidades.
 
-2 - A afectação do produto das coimas cobradas far-se-á da seguinte forma:
+2 - A aplicação das coimas e sanções acessórias compete ao inspetor-geral da ASAE.
 
-a) 20% para a entidade que levantou o auto e que instruiu o processo;
+3 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-b) 20% para a entidade que aplicou a coima;
-
-c) 60% para os cofres do Estado.
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
