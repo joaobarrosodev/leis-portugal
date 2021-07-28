@@ -36,7 +36,7 @@
 
 [Artigo 17.º — Individualização da venda](artigo-0017.md)
 
-[Artigo 18.º — Ilícito de mera ordenação social](artigo-0018.md)
+[Artigo 18.º — Contraordenações](artigo-0018.md)
 
 [Artigo 19.º — Ação social](artigo-0019.md)
 
@@ -45,3 +45,5 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

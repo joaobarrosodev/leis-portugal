@@ -1,6 +1,6 @@
-###### Artigo 18.º — Ilícito de mera ordenação social
+###### Artigo 18.º — Contraordenações
 
-1 - Constitui contraordenação punível com coima até (euro) 3 700, caso se trate de pessoa singular, e entre (euro) 2 500 e (euro) 44 000, caso se trate de pessoa coletiva:
+1 - Constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A não introdução das alterações necessárias aos manuais, em conformidade com a decisão das entidades acreditadas, nos termos previstos nos n.os 2, 3 e 4 do artigo 13.º e no n.º 5 do artigo 15.º;
 
@@ -13,3 +13,5 @@ c) O incumprimento do dever de envio à DGE de um exemplar do manual escolar na 
 3 - A instrução dos procedimentos de contraordenação e a aplicação das coimas nas situações previstas na alínea b) do n.º 1 regem-se pelo disposto no n.º 2 e na alínea b) do n.º 3, ambos do artigo 31.º da Lei n.º 47/2006, de 28 de agosto.
 
 4 - À distribuição do produto das coimas previstas no n.º 1 aplica-se o artigo 32.º da Lei n.º 47/2006, de 28 de agosto.
+
+> Alterado pelo/a Artigo 133.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
