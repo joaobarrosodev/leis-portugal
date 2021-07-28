@@ -24,7 +24,7 @@
 
 [Artigo 11.º — Fiscalização do mercado](artigo-0011.md)
 
-[Artigo 12.º — Contraordenações e coimas](artigo-0012.md)
+[Artigo 12.º — Contraordenações](artigo-0012.md)
 
 [Artigo 13.º — Sanções acessórias](artigo-0013.md)
 
@@ -37,3 +37,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
