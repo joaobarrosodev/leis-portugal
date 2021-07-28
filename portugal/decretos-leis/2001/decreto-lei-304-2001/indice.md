@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Fiscalização](artigo-0008.md)
 
-[Artigo 9.º — Sanções](artigo-0009.md)
+[Artigo 9.º — Contraordenações](artigo-0009.md)
 
 [Artigo 10.º — Sanções acessórias](artigo-0010.md)
 

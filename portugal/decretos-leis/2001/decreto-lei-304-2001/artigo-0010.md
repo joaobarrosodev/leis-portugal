@@ -6,6 +6,8 @@ a) Interdição do exercício de profissões ou actividades cujo exercício depe
 
 b) Privação do direito a subsídios ou benefícios outorgados por entidades ou serviços públicos.
 
-2 - As sanções referidas nas alíneas do número anterior têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva e a sua aplicação está sujeita ao disposto no regime geral das contra-ordenações.
+2 - A aplicação das sanções referidas no número anterior rege-se pelo disposto no RJCE.
 
 3 - Nos casos previstos no n.º 1 do artigo anterior, pode a autoridade competente para a aplicação da coima, a expensas do infractor, dar publicidade à punição pela prática das contra-ordenações aí previstas.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
