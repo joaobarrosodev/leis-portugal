@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Regime sancionatório](artigo-0002.md)
+[Artigo 2.º — Contraordenações](artigo-0002.md)
 
 [Artigo 3.º — Fiscalização](artigo-0003.md)
 

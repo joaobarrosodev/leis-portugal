@@ -1,8 +1,8 @@
-###### Artigo 2.º — Regime sancionatório
+###### Artigo 2.º — Contraordenações
 
-1 - As infracções ao Regulamento constituem contra-ordenações rodoviárias, com excepção das previstas nas alíneas c) e d) do número seguinte.
+1 - As infrações ao Regulamento constituem contraordenações rodoviárias, com exceção das previstas no número seguinte.
 
-2 - Constituem contra-ordenações puníveis com coima de (euro) 250 a (euro) 1250 as seguintes infracções ao Regulamento:
+2 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a prática dos seguintes atos:
 
 a) O incumprimento do estabelecido no artigo 15.º;
 
@@ -13,6 +13,8 @@ c) A comercialização de chapas de matrícula por entidade que não obedeça ao
 d) A comercialização de chapas de matrícula de modelo não homologado.
 
 3 - Em caso de reincidência no incumprimento por parte de uma entidade detentora da autorização a que se refere o artigo 13.º, de qualquer das disposições constantes do capítulo ii do Regulamento ora aprovado, ou sempre que se verifique incumprimento das instruções do Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT, I. P.), relativas à comercialização de chapas de matrícula, pode o IMTT, I. P., cancelar a referida autorização.
+
+> Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 112/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2009-608684), em vigor a partir de 2009-05-19
 
