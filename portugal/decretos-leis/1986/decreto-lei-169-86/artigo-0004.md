@@ -1,4 +1,6 @@
-###### Artigo 4.º — - 1 - O requerimento referido no artigo anterior conterá obrigatoriamente os seguintes elementos:
+###### Artigo 4.º
+
+1 - O requerimento referido no artigo anterior conterá obrigatoriamente os seguintes elementos:
 
 a) Identificação do requerente pelo nome, data de nascimento e residência, número, data e local de emissão do documento de identificação e indicação do respectivo número fiscal de contribuinte, quando se trate de pessoa singular;
 

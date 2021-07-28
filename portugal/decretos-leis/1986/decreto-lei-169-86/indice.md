@@ -8,7 +8,7 @@
 
 [Artigo 3.º](artigo-0003.md)
 
-[Artigo 4.º — - 1 - O requerimento referido no artigo anterior conterá obrigatoriamente os seguintes elementos:](artigo-0004.md)
+[Artigo 4.º](artigo-0004.md)
 
 [Artigo 5.º](artigo-0005.md)
 
@@ -33,5 +33,7 @@
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (Modelo a que se refere o n.º 3 do artigo 6.º)](anexo/anexo.md)

@@ -1,5 +1,11 @@
 ###### Artigo 13.º
 
-- 1 - As infracções ao disposto no presente diploma constituem contra-ordenações, aplicando-se-lhes as disposições gerais do Decreto-Lei n.º 433/82, de 27 de Outubro, e as disposições especiais do Decreto-Lei n.º 28/84, de 20 de Janeiro.
+1 - Sem prejuízo do disposto no número seguinte, as infrações ao disposto no presente diploma constituem contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
-2 - Relativamente às infracções previstas no número anterior, a aplicação das respectivas coimas e sanções acessórias caberá à comissão referida no n.º 2 do artigo 52.º do Decreto-Lei n.º 28/84, de 20 de Janeiro.
+2 - O exercício da atividade sem a prévia inscrição referida no artigo 1.º ou cuja inscrição se encontre revogada, bem como o não cumprimento do disposto nos n.os 1 e 2 do artigo 7.º rege-se pelo disposto no artigo 66.º do Decreto-Lei n.º 28/84, de 20 de janeiro, na sua redação atual.
+
+3 - A aplicação das coimas e sanções acessórias compete ao inspetor-geral da ASAE.
+
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no n.º 1 é repartido nos termos do RJCE.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
