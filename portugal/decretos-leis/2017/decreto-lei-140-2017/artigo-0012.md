@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Contraordenações
 
-1 - Sem prejuízo da responsabilidade civil ou criminal por violação de obrigações legais, designadamente pela prestação de falsas declarações ou por falsificação de documentos, constitui contraordenação muito grave punível com coima de (euro) 2 000 a (euro) 3 700 ou de (euro) 6 000 a (euro) 30 000, consoante o agente seja pessoa singular ou coletiva, a prática das seguintes infrações:
+1 - Sem prejuízo da responsabilidade civil ou criminal por violação de obrigações legais, designadamente pela prestação de falsas declarações ou por falsificação de documentos, constitui contraordenação económica muito grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a prática das seguintes infrações:
 
 a) A colocação no mercado de substâncias ativas em violação do disposto no n.º 2 do artigo 4.º e do n.º 2 do artigo 9.º do Regulamento;
 
@@ -16,7 +16,7 @@ f) O incumprimento dos critérios de classificação, embalagem e rotulagem de p
 
 g) O incumprimento dos critérios de rotulagem de produtos biocidas nos termos do n.º 2 do artigo 69.º do Regulamento.
 
-2 - Constitui contraordenação grave punível com coima de (euro) 1 500 a (euro) 1 875 ou de (euro) 3 000 a (euro) 16 850, consoante o agente seja pessoa singular ou coletiva, a prática das seguintes infrações:
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE, a prática das seguintes infrações:
 
 a) A colocação no mercado de artigos tratados, em violação do disposto nos n.os 2 a 6 do artigo 58.º do Regulamento;
 
@@ -38,7 +38,7 @@ i) A colocação no mercado de artigos tratados em violação do disposto no art
 
 j) A colocação no mercado de um produto ou de uma substância ativa biocida que consista, contenha ou gere uma substância ativa, em violação do disposto no artigo 95.º do Regulamento, designadamente se proveniente de fornecedor do produto ou de fornecedor da substância ativa, no que respeita ao tipo de produto a que o produto biocida pertence, e que não se encontre listado na lista da ECHA criada e disponibilizada para o efeito.
 
-3 - Constitui contraordenação leve punível com coima de (euro) 1 000 a (euro) 1 250 ou de (euro) 2 500 a (euro) 10 000, consoante o agente seja pessoa singular ou coletiva, a prática das seguintes infrações:
+3 - Constitui contraordenação económica leve, punível nos termos do RJCE, a prática das seguintes infrações:
 
 a) A prestação de dados falsos ou enganosos quanto aos factos que serviram de base à concessão da autorização do produto biocida, em violação do disposto nos artigos 19.º e 20.º do Regulamento;
 
@@ -48,10 +48,12 @@ c) A não comunicação, à respetiva autoridade competente, do comprovativo da 
 
 d) O incumprimento das disposições do Regulamento relativas às condições de utilização dos produtos biocidas, em violação do disposto no artigo 22.º do Regulamento.
 
-4 - A negligência é punível, sendo os limites mínimos e máximos das coimas aplicáveis reduzidos a metade.
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-5 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+5 - (Revogado.)
 
-6 - É aplicável o regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual, às contraordenações previstas no presente decreto-lei e a tudo quanto nele se não encontre especialmente regulado.
+6 - É aplicável às contraordenações económicas previstas no presente artigo o RJCE.
 
 7 - É aplicável o regime de contraordenações previsto na Lei de Proteção de Dados Pessoais, aprovada pela Lei n.º 67/98, de 26 de outubro, às infrações em matéria de proteção de dados pessoais, confidencialidade e segurança no tratamento de dados.
+
+> Alterado pelo/a Artigo 166.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

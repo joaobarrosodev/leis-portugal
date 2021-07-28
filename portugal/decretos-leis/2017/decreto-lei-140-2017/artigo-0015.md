@@ -1,9 +1,5 @@
 ###### Artigo 15.º — Destino do produto das coimas
 
-O produto da aplicação das coimas reverte a favor das seguintes entidades:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-a) 10 % para a entidade que fiscaliza;
-
-b) 30 % para a ASAE, que faz a instrução do processo e que aplica a coima;
-
-c) 60 % para os cofres do Estado.
+> Alterado pelo/a Artigo 166.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
