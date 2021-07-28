@@ -8,4 +8,6 @@
 
 4 - Compete à ASAE e às inspecções regionais das actividades económicas, no respectivo âmbito territorial de actuação, instruir os processos de contra-ordenação previstos no artigo 17.º
 
-5 - Nos casos previstos no número anterior, compete à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP) e às inspecções regionais das actividades económicas, no seu âmbito territorial de actuação, aplicar as respectivas coimas.
+5 - Nos casos previstos no número anterior, compete ao inspetor-geral da ASAE a aplicação das respetivas coimas e sanções acessórias.
+
+> Alterado pelo/a Artigo 63.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

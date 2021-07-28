@@ -52,10 +52,12 @@
 
 [Artigo 20.º — Instrução de processos e aplicação de sanções](artigo-0020.md)
 
-[Artigo 21.º — Receitas](artigo-0021.md)
+[Artigo 21.º — Distribuição do produto das coimas](artigo-0021.md)
 
 ### Capítulo VI — Disposições finais
 
 [Artigo 22.º — Cobertura de encargos](artigo-0022.md)
 
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
+
+[Assinatura](assinatura.md)
