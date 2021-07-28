@@ -1,15 +1,13 @@
 ###### Artigo 10.º — Contra-ordenações
 
-1 - Sem prejuízo de outras sanções previstas na lei, a colocação no mercado de embalagens aerossóis em violação do disposto no artigo 4.º, bem como a introdução em livre prática e no consumo de embalagens aerossóis que não exibem as inscrições obrigatórias a que se refere o artigo 5.º constitui contra-ordenação punível com as seguintes coimas:
+1 - Sem prejuízo de outras sanções previstas na lei, constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a colocação no mercado de embalagens aerossóis em violação do disposto no artigo 4.º, bem como a introdução em livre prática e no consumo de embalagens aerossóis que não exibam as inscrições obrigatórias a que se refere o artigo 5.º
 
-a) De (euro) 750 a (euro) 2500, se o infractor for pessoa singular;
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-b) De (euro) 2500 a (euro) 30 000, se o infractor for pessoa colectiva.
-
-2 - A negligência e a tentativa são puníveis.
-
-3 - Em função da gravidade da contra-ordenação, podem ainda ser aplicadas as seguintes sanções acessórias, nos termos do regime geral das contra-ordenações e coimas:
+3 - Em função da gravidade da contraordenação, podem ainda ser aplicadas as seguintes sanções acessórias, nos termos do RJCE:
 
 a) Privação de subsídios ou de benefícios de qualquer natureza atribuídos pela Administração Pública e relativos ao estabelecimento em que se verifique a infracção;
 
 b) Suspensão de licenças ou autorizações relacionadas com a respectiva actividade.
+
+> Alterado pelo/a Artigo 109.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
