@@ -1,14 +1,8 @@
 ###### Artigo 71.º — Afectação do produto das coimas
 
-A afetação do produto das coimas faz-se da seguinte forma:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 10 /prct. para a autoridade autuante;
-
-b) 30 /prct. para a autoridade instrutória;
-
-c) (Revogada.)
-
-d) 60 /prct. para o Estado.
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 

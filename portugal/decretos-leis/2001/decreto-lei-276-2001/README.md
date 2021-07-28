@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-08-24 | Lei n.º 95/2017 |
 | 2019-01-31 | Decreto-Lei n.º 20/2019 |
 | 2019-08-13 | Resolução da Assembleia da República n.º 138/2019 |
+| 2021-07-28 | Decreto-Lei n.º 9/2021 |

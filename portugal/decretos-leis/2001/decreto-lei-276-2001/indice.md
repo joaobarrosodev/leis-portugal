@@ -150,8 +150,6 @@
 
 [Artigo 53.º-A — Plataformas de Internet para anunciar a venda de animais](artigo-0053-a.md)
 
-[Artigo 53.º-A — Plataformas de Internet para anunciar a venda de animais](artigo-0053-a-2.md)
-
 [Artigo 54.º — Requisitos de validade da transmissão de propriedade de animal de companhia](artigo-0054.md)
 
 [Artigo 55.º — Proibição de venda na Internet de animais selvagens](artigo-0055.md)
