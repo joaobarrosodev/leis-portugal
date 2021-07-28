@@ -62,7 +62,7 @@
 
 [Artigo 24.º — Contra-ordenações](artigo-0024.md)
 
-[Artigo 25.º — Coimas](artigo-0025.md)
+[Artigo 25.º — Instrução e decisão](artigo-0025.md)
 
 ### Capítulo VI — Cooperação entre Estados membros
 
