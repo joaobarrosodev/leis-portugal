@@ -1,5 +1,7 @@
 ###### Artigo 6.º — Aplicação das coimas
 
-1 - Compete à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade a aplicação das coimas previstas no presente decreto-lei.
+1 - Compete ao inspetor-geral da ASAE e, no que respeita a ilícitos em matéria de publicidade, ao diretor-geral da Direção-Geral do Consumidor a aplicação das coimas e sanções acessórias.
 
-2 - O produto das coimas previstas no artigo anterior reverte em 60 % para o Estado, em 30 % para a Autoridade de Segurança Alimentar e Económica e em 10 % para a Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade.
+2 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
+
+> Alterado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
