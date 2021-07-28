@@ -184,7 +184,7 @@
 
 [Artigo 77.º — (Publicidade)](artigo-0077.md)
 
-[Artigo 78.º — Destino do produto das coimas e sanções acessórias](artigo-0078.md)
+[Artigo 78.º — Distribuição do produto das coimas](artigo-0078.md)
 
 [Artigo 79.º — (Recurso)](artigo-0079.md)
 
