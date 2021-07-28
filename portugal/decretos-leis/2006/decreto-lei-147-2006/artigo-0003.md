@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima, cujo montante mínimo é de (euro) 100 e máximo de (euro) 3740 ou (euro) 44891, consoante o agente da infracção seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A distribuição, preparação e venda de carnes e seus produtos com desrespeito das normas higiénicas e técnicas constantes dos artigos 2.º, 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 13.º, 14.º, 15.º, 16.º, 17.º, 19.º, 20.º e 21.º do Regulamento anexo ao presente decreto-lei;
 
@@ -10,4 +10,6 @@ c) A distribuição, preparação e venda de carnes e seus produtos por pessoal 
 
 d) O desrespeito pelas operações de separação, identificação, pesagem, registo e encaminhamento para eliminação ou aproveitamento dos subprodutos de origem animal não destinados a consumo humano, conforme previsto no artigo 11.º do Regulamento anexo ao presente decreto-lei.
 
-2 - A negligência e a tentativa são puníveis, reduzindo-se a metade os montantes das coimas estabelecidos no número anterior.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 67.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28.
