@@ -1,12 +1,8 @@
 ###### Artigo 11.º — Contraordenações
 
-1 - Constitui contraordenação punível com coima, cujo montante mínimo é de (euro) 100 e máximo é de (euro) 3 740, no caso de o agente ser pessoa singular, e cujo montante mínimo é de (euro) 250 e máximo é de (euro) 44 890, caso o agente seja pessoa coletiva:
+1 - (Revogado.)
 
-a) O incumprimento dos artigos 3.º a 8.º do presente decreto-lei relativos às informações sobre géneros alimentícios não pré-embalados;
-
-b) O incumprimento dos artigos 9.º e 10.º do presente decreto-lei relativos à indicação das menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício.
-
-2 - Constitui contraordenação punível com coima, cujo montante mínimo é de (euro) 100 e máximo é de (euro) 3 740, no caso de o agente ser pessoa singular, e cujo montante mínimo é de (euro) 250 e máximo é de (euro) 44 890, caso o agente seja pessoa coletiva:
+2 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O incumprimento do artigo 7.º do Regulamento, relativo às práticas leais de informação;
 
@@ -48,8 +44,14 @@ s) O incumprimento dos artigos 36.º e 37.º do Regulamento, relativo aos requis
 
 t) O incumprimento do artigo 3.º sobre a rastreabilidade, e do artigo 5.º relativo à rotulagem da carne, previstos no Regulamento de Execução (UE) n.º 1337/2013, da Comissão, de 13 de dezembro de 2013.
 
-3 - A negligência e a tentativa são puníveis.
+u) O incumprimento dos artigos 3.º a 8.º do presente decreto-lei relativos às informações sobre géneros alimentícios não pré-embalados;
+
+v) O incumprimento dos artigos 9.º e 10.º do presente decreto-lei relativos à indicação das menções ou marcas que permitem identificar o lote ao qual pertence um género alimentício.
+
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
 4 - Para além da aplicação da coima, pode ser determinada, enquanto sanção acessória, a perda de objetos pertencentes ao agente da infração.
 
-5 - Às contraordenações previstas no presente decreto-lei é aplicável o regime geral das contraordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, alterado pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, 323/2001, de 17 de dezembro, e pela Lei n.º 109/2001, de 24 de dezembro.
+5 - Às contraordenações económicas previstas no presente decreto-lei é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 148.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
