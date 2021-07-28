@@ -1,7 +1,5 @@
 ###### Artigo 40.º — Destino das coimas
 
-O produto das coimas reverte:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) No que respeita ao disposto no n.º 3 do artigo anterior, em 15% para a DGPC, 25% para a DRA e o restante para os cofres do Estado;
-
-b) No que respeita ao disposto no n.º 4 do artigo anterior, em 5% para a DGPC, 5% para a DRA, 30% para a ASAE e o restante para os cofres do Estado.
+> Alterado pelo/a Artigo 68.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
