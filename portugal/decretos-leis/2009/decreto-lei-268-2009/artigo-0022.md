@@ -2,12 +2,8 @@
 
 1 - A instauração dos processos de contra-ordenação relativos às infracções previstas no artigo anterior compete à ASAE.
 
-2 - A aplicação das coimas, bem como das sanções acessórias previstas no Decreto-Lei n.º 433/82, de 27 de Outubro, no âmbito dos processos instaurados pela entidade referida no número anterior competem à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP).
+2 - A aplicação das coimas e das sanções acessórias previstas no RJCE compete ao inspetor-geral da ASAE.
 
-3 - O produto das coimas aplicadas no âmbito das infracções referidas no artigo anterior reverte:
+3 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) Em 60 % para o Estado;
-
-b) Em 30 % para a ASAE;
-
-c) Em 10 % para a CACMEP.
+> Alterado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
