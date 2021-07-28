@@ -98,6 +98,8 @@
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tipos de matérias fertilizantes não harmonizadas](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
