@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Inspetor fitossanitário
 
-1 - O inspetor fitossanitário é uma pessoa singular com o grau de licenciatura ou bacharelato na área das ciências agrárias, pertencente aos serviços oficiais responsáveis em matéria de proteção fitossanitária.
+1 - O inspetor fitossanitário é uma pessoa singular com o grau de licenciatura ou bacharelato na área das ciências agrárias, pertencente aos serviços oficiais responsáveis em matéria de proteção fitossanitária. !!!!!
 
 2 - Os candidatos a inspetor fitossanitário são propostos pelos respetivos serviços mediante parecer prévio dirigido ao diretor-geral de Alimentação e Veterinária.
 
@@ -15,3 +15,5 @@
 7 - O inspetor fitossanitário assume, pelos atos praticados no exercício das suas funções, a responsabilidade pelas obrigações de confidencialidade previstas no artigo 8.º do Regulamento (UE) n.º 2017/625.
 
 8 - O inspetor fitossanitário está obrigado a informar a DGAV da existência de qualquer situação de conflito de interesses que obste ou seja suscetível de obstar ao desempenho das suas funções.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595).

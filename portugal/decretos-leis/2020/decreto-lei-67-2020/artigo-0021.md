@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Contraordenações
 
-1 - Constitui contraordenação punível com coima de montante mínimo de (euro) 100,00 e máximo de (euro) 3740,00, ou mínimo de (euro) 500,00 e máximo de (euro) 44 890,00, consoante o agente seja pessoa singular ou coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A introdução, circulação, manutenção, multiplicação ou libertação, no território nacional, de pragas de quarentena da União e de pragas de quarentena de zonas protegidas nestas zonas, em violação, respetivamente, do n.º 1 do artigo 5.º e do n.º 2 do artigo 32.º do Regulamento (UE) n.º 2016/2031;
 
@@ -30,7 +30,7 @@ m) A não notificação imediata, pelos operadores profissionais, às autoridade
 
 n) A não notificação imediata, pelos operadores profissionais, às autoridades competentes da suspeita ou presença de uma praga de quarentena de uma zona protegida nessa zona do território nacional, bem como a não tomada imediata de medidas de precaução contra essa praga, em violação do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e do n.º 4 do artigo 8.º do presente decreto-lei;
 
-o) A não notificação imediata, por pessoas que não sejam operadores profissionais, às autoridades competentes da suspeita ou presença de uma praga de quarentena de uma zona protegida nessa zona, em violação do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea b) do artigo 9.º do presente decreto-lei;
+o) A não notificação imediata, por pessoas que não sejam operadores profissionais, às autoridades competentes da suspeita ou presença de uma praga de quarentena de uma zona protegida nessa zona, em violação do n.º 1 do artigo 33.º do Regulamento (UE) n.º 2016/2031, e da alínea a) do artigo 9.º do presente decreto-lei;
 
 p) A introdução ou colocação em circulação no território da União Europeia pelos operadores profissionais de pragas regulamentadas não sujeitas a quarentena da União Europeia nos vegetais para plantação através dos quais são transmitidas, acima dos limiares indicados na lista referida no n.º 2 do artigo 37.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 1 do mesmo artigo;
 
@@ -88,7 +88,7 @@ pp) A aplicação da marca em material de embalagem de madeira, madeira ou outro
 
 qq) A reparação do material de embalagem de madeira por um operador não autorizado a reparar e marcar nos termos do artigo 98.º do Regulamento (UE) n.º 2016/2031, em violação do n.º 1 do artigo 97.º do mesmo Regulamento;
 
-rr) O exercício de atividades relativamente às quais o respetivo registo oficial se encontre suspenso ou revogado, em violação, respetivamente, das alíneas a) e b) do n.º 6 do artigo 7.º do presente decreto-lei;
+rr) O exercício de atividades relativamente às quais o respetivo registo oficial se encontre suspenso ou revogado, em violação do n.º 8 do artigo 7.º do presente decreto-lei;
 
 ss) O não cumprimento das medidas fitossanitárias notificadas pelas autoridades competentes relativas a remessas destinadas à importação não conformes ou que comportam risco fitossanitário, em violação do n.º 3 do artigo 13.º do presente decreto-lei;
 
@@ -114,8 +114,12 @@ ccc) O não cumprimento de medidas de proteção fitossanitária notificadas, em
 
 ddd) O incumprimento pelos responsáveis pelos locais, estabelecimentos, instalações, maquinarias, embalagens ou meios de transporte onde se exerçam atividades a inspecionar ou tenham lugar quaisquer atos a executar no âmbito de ações de controlo oficial, da obrigação de facultar a entrada e a permanência às autoridades de inspeção, fiscalização ou vigilância, bem como às que tenham como incumbência a execução de atos de cumprimento de normas previstas no presente decreto-lei, desde que se encontrem no exercício das suas funções, em violação dos n.os 1 e 2 do artigo 20.º do presente decreto-lei.
 
-2 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-3 - A negligência é punível, sendo os limites mínimos e máximos da coima reduzidos para metade.
+3 - (Revogado.)
 
-4 - Às contraordenações previstas nos números anteriores é subsidiariamente aplicável o regime geral do ilícito de mera ordenação social, aprovado pelo Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
+4 - Às contraordenações económicas previstas nos números anteriores é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 178.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
+
+> Retificado pelo/a [Declaração de Retificação n.º 45/2020 - Diário da República n.º 220/2020, Série I de 2020-11-11](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-2020-148214579), em vigor a partir de 2020-09-16

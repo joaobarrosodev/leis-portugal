@@ -79,3 +79,5 @@
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
