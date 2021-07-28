@@ -84,7 +84,7 @@
 
 [Artigo 35.º — Controlo na fronteira externa](artigo-0035.md)
 
-[Artigo 36.º — Contraordenações e coimas](artigo-0036.md)
+[Artigo 36.º — Contraordenações](artigo-0036.md)
 
 [Artigo 37.º — Sanções acessórias](artigo-0037.md)
 
