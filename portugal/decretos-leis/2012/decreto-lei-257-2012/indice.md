@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Fiscalização](artigo-0004.md)
 
-[Artigo 5.º — Regime contraordenacional](artigo-0005.md)
+[Artigo 5.º — Contraordenações](artigo-0005.md)
 
 [Artigo 6.º — Distribuição do produto das coimas](artigo-0006.md)
 
@@ -23,3 +23,5 @@
 [Artigo 10.º — Regiões Autónomas](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
