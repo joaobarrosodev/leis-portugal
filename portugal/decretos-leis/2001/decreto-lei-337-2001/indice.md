@@ -24,11 +24,11 @@
 
 [Artigo 11.º — Acondicionamento](artigo-0011.md)
 
-[Artigo 12.º — Regime sancionatório](artigo-0012.md)
+[Artigo 12.º — Contraordenações](artigo-0012.md)
 
 [Artigo 13.º — Sanções acessórias](artigo-0013.md)
 
-[Artigo 14.º — Fiscalização, instrução, aplicação e destino das coimas](artigo-0014.md)
+[Artigo 14.º — Fiscalização, instrução e decisão](artigo-0014.md)
 
 [Artigo 15.º — Proibição de comercialização](artigo-0015.md)
 

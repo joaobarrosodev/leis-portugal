@@ -1,6 +1,6 @@
-###### Artigo 12.º — Regime sancionatório
+###### Artigo 12.º — Contraordenações
 
-1 - Constitui contra-ordenação punível com coima de 20000$00 ((euro) 99,76) até 750000$00 ((euro) 3740,98) ou até 9000000$00 ((euro) 44891,81), consoante o agente da infracção seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O tratamento por radiação ionizante excedendo a dose global média prevista neste diploma;
 
@@ -16,8 +16,10 @@ f) A falta, inexactidão ou deficiência do registo da fonte de radiação ioniz
 
 g) A irradiação de géneros alimentícios não previstos no anexo IV.
 
-2 - A infracção ao disposto no artigo 11.º constitui contra-ordenação prevista e punida nos termos do Decreto-Lei n.º 193/88, de 30 de Maio, e respectiva regulamentação.
+2 - A infração ao disposto no artigo 11.º constitui contraordenação prevista e punida nos termos do Decreto-Lei n.º 175/2007, de 8 de maio, na sua redação atual.
 
-3 - A negligência e a tentativa são puníveis.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-4 - Às contra-ordenações previstas nos números anteriores aplica-se ainda o disposto no Decreto-Lei n.º 433/82, de 23 de Outubro, com as alterações que lhe foram introduzidas pelos Decretos-Leis n.os 356/89, de 17 de Outubro, e 244/95, de 14 de Setembro.
+4 - Às contraordenações económicas previstas no presente artigo é subsidiariamente aplicável o RJCE.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

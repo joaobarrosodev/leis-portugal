@@ -1,13 +1,11 @@
-###### Artigo 14.º — Fiscalização, instrução, aplicação e destino das coimas
+###### Artigo 14.º — Fiscalização, instrução e decisão
 
-1 - Sem prejuízo das competências atribuídas por lei a outras entidades, compete especialmente à DGFCQA a fiscalização das regras previstas no presente diploma.
+1 - Sem prejuízo das competências atribuídas por lei a outras entidades, compete à Autoridade de Segurança Alimentar e Económica (ASAE) a fiscalização das regras previstas no presente diploma.
 
-2 - A entidade fiscalizadora que levantar o auto de notícia, após a instrução do competente processo por contra-ordenação, remete o mesmo ao director-geral da DGFCQA, a quem compete a aplicação da coima e da sanção acessória.
+2 - A instrução dos processos de contraordenação compete à ASAE, a quem devem ser remetidos os autos de notícia levantados por outras entidades.
 
-3 - O montante das coimas aplicadas pelas contra-ordenações previstas neste diploma é afectado da seguinte forma:
+3 - A aplicação das coimas e sanções acessórias compete ao inspetor-geral da ASAE.
 
-a) 20% para a entidade que levantou o auto de notícia e instruiu o processo por contra-ordenação;
+4 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente diploma é repartido nos termos do RJCE.
 
-b) 20% para a entidade que aplicou a coima;
-
-c) 60% para os cofres do Estado.
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
