@@ -22,9 +22,9 @@
 
 [Artigo 10.º — Pagamento da taxa](artigo-0010.md)
 
-[Artigo 11.º — Comprovativo](artigo-0011.md)
+[Artigo 11.º — Conservação e apresentação de comprovativos](artigo-0011.md)
 
-[Artigo 12.º — Regime sancionatório](artigo-0012.md)
+[Artigo 12.º — Contraordenações](artigo-0012.md)
 
 [Artigo 13.º — Sanções acessórias](artigo-0013.md)
 
@@ -39,3 +39,5 @@
 [Artigo 18.º — Aplicação às Regiões Autónomas](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
