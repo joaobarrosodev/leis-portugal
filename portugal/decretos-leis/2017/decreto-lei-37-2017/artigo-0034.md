@@ -1,12 +1,10 @@
-###### Artigo 34.º — Contraordenações e coimas
+###### Artigo 34.º — Contraordenações
 
 1 - A infração ao disposto no artigo 16.º do presente decreto-lei rege-se pelo disposto no artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro.
 
-2 - Constituem contraordenações puníveis com coima no valor de (euro) 1000 a (euro) 3740, quando cometida por pessoas singulares, e de (euro) 2500 a (euro) 44 890, quando cometida por pessoas coletivas, a infração das regras e condições de aposição da marcação CE previstas no artigo 17.º
+2 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação das regras e condições de aposição da marcação CE previstas no artigo 17.º
 
-3 - Constituem contraordenações puníveis com coima de (euro) 1850 a (euro) 3740, quando cometidas por pessoas singulares, e de (euro) 5550 a (euro) 44 890, quando cometidas por pessoas coletivas, as seguintes infrações:
-
-a) No caso dos importadores:
+3 - Constituem contraordenação económica muito grave, nos termos do RJCE, as seguintes infrações, identificadas de acordo com os operadores em causa:a) No caso dos importadores:
 
 i) A colocação no mercado de recipientes desconformes com o presente decreto-lei, nos termos da alínea a) do n.º 2 do artigo 9.º;
 
@@ -22,9 +20,7 @@ ii) Não tomar as medidas corretivas necessárias previstas nem informar as auto
 
 c) No caso de qualquer operador económico, o incumprimento dos requisitos essenciais de segurança previstos nos termos do n.º 1 do artigo 5.º
 
-4 - Constituem contraordenações puníveis com coima de (euro) 500 a (euro) 2500, quando cometida por pessoas singulares, e de (euro) 3740 a (euro) 44 890, quando cometida por pessoas coletivas, as seguintes infrações:
-
-a) No caso dos fabricantes:
+4 - Constituem contraordenação económica grave, nos termos do RJCE, as seguintes infrações, identificadas de acordo com os operadores em causa:a) No caso dos fabricantes:
 
 i) A falta de declaração UE de conformidade e da aposição da marcação CE e demais inscrições, conforme previsto nos termos da alínea d) do artigo 7.º;
 
@@ -82,6 +78,8 @@ ii) A falta de conservação, por qualquer operador, do registo das informaçõe
 
 iii) O incumprimento do previsto quanto à declaração UE de conformidade, nos termos do n.º 2 do artigo 15.º
 
-5 - A negligência é punível, sendo os montantes das coimas referidos nos números anteriores reduzidos para metade.
+5 - (Revogado.)
 
-6 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+6 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 155.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

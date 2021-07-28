@@ -80,7 +80,7 @@
 
 [Artigo 33.º — Controlo na fronteira externa](artigo-0033.md)
 
-[Artigo 34.º — Contraordenações e coimas](artigo-0034.md)
+[Artigo 34.º — Contraordenações](artigo-0034.md)
 
 [Artigo 35.º — Sanções acessórias](artigo-0035.md)
 
@@ -101,6 +101,8 @@
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 
