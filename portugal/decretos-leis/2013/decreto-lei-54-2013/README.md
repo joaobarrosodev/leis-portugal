@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-04-17 | Decreto-Lei n.º 54/2013 |
+| 2021-07-28 | Decreto-Lei n.º 9/2021 |

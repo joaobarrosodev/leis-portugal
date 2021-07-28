@@ -30,7 +30,7 @@
 
 [Artigo 14.º — Notificação](artigo-0014.md)
 
-[Artigo 15.º — Receitas](artigo-0015.md)
+[Artigo 15.º — Distribuição do produto da coima](artigo-0015.md)
 
 [Artigo 16.º — Âmbito territorial de aplicação](artigo-0016.md)
 
@@ -39,5 +39,7 @@
 [Artigo 18.º — Disposições finais](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 3 do artigo 14.º)](anexo/anexo.md)
