@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Publicidade](artigo-0005.md)
 
-[Artigo 6.º — Fiscalização](artigo-0006.md)
+[Artigo 6.º — Fiscalização, instrução e decisão](artigo-0006.md)
 
 [Artigo 7.º — Contra-ordenações](artigo-0007.md)
 
@@ -21,3 +21,5 @@
 [Artigo 9.º — Avaliação da execução do diploma](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)

@@ -1,7 +1,9 @@
-###### Artigo 6.º — Fiscalização
+###### Artigo 6.º — Fiscalização, instrução e decisão
 
-1 - A fiscalização do disposto no presente decreto-lei, bem como a instrução dos respectivos processos de contra-ordenação, compete à Autoridade de Segurança Alimentar e Económica.
+1 - A fiscalização do disposto no presente decreto-lei e a instrução dos respetivos processos de contraordenação competem à Autoridade de Segurança Alimentar e Económica (ASAE).
 
-2 - Exclui-se do número anterior a fiscalização ao disposto no artigo 5.º, cuja competência e instrução dos respectivos processos é do Instituto do Consumidor.
+2 - Exclui-se do número anterior a fiscalização ao disposto no artigo anterior, cuja competência e instrução dos respetivos processos é da Direção-Geral do Consumidor (DGC).
 
-3 - Compete à Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP) a aplicação das respectivas coimas.
+3 - Compete ao inspetor-geral da ASAE e, no que respeita a ilícitos em matéria de publicidade, ao diretor-geral da DGC, a aplicação das coimas e sanções acessórias.
+
+> Alterado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
