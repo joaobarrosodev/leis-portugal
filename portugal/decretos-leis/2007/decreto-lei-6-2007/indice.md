@@ -56,6 +56,8 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

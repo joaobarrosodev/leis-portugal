@@ -1,17 +1,7 @@
 ###### Artigo 17.º — Afectação do produto das coimas
 
-1 - O produto das coimas aplicadas nos processos de contra-ordenação cuja competência para a instrução e decisão seja da ASAE e da CACMEP, respectivamente, é distribuído da seguinte forma:
+1 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.
 
-a) 40% para a ASAE;
+2 - (Revogado.)
 
-b) 60% para o Estado.
-
-2 - Nos restantes processos de contra-ordenação, o produto das coimas é distribuído da seguinte forma:
-
-a) 10% para a entidade que levantou o auto;
-
-b) 10% para a entidade que procedeu à instrução do processo;
-
-c) 20% para a entidade que aplicou a coima;
-
-d) 60% para os cofres do Estado.
+> Alterado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
