@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Fiscalização](artigo-0015.md)
 
-[Artigo 16.º — Contra-ordenações e coimas](artigo-0016.md)
+[Artigo 16.º — Contraordenações](artigo-0016.md)
 
 ### Capítulo IV — Disposições finais
 
@@ -47,6 +47,8 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se referem o n.º 1 do artigo 9.º e os n.os 1 e 2 do artigo 10.º)](anexo-i/anexo.md)
 
