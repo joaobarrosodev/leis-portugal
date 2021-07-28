@@ -1,6 +1,6 @@
 ###### Artigo 27.º — Sanções acessórias
 
-1 - Para além das coimas referidas no artigo anterior, podem ainda ser aplicáveis, nos estritos limites fixados na lei geral, as seguintes sanções acessórias:
+1 - Para além das coimas referidas no artigo anterior, podem ainda ser aplicáveis, nos estritos limites fixados no RJCE, as seguintes sanções acessórias:
 
 a) Publicidade da punição por qualquer contra-ordenação prevista e punida nos termos do artigo anterior, a expensas do agente;
 
@@ -19,3 +19,5 @@ g) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 h) Suspensão de autorizações, licenças e alvarás.
 
 2 - São passíveis de apreensão e retirada do mercado, nos termos dos artigos 74.º e seguintes do Decreto-Lei n.º 28/84, de 20 de Janeiro, os produtos que, nos termos do presente diploma, possam ser considerados perigosos.
+
+> Alterado pelo/a Artigo 56.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
