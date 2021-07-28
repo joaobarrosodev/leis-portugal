@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Direito subsidiário
 
-Ao processamento das contraordenações e à aplicação das correspondentes sanções previstas na presente lei aplica-se subsidiariamente o regime geral das contraordenações.
+O processamento das contraordenações económicas e a aplicação das sanções previstas na presente lei estão sujeitas ao regime previsto no RJCE.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
