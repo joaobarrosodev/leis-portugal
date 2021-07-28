@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima cujo montante mínimo é de (euro) 100 ou (euro) 250 e o máximo de (euro) 3740 ou (euro) 44 890, consoante o agente seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O fabrico e a introdução no mercado dos PUV que não tenham a autorização a que se refere o n.º 1 do artigo 4.º;
 
@@ -16,4 +16,6 @@ f) O não cumprimento das obrigações do responsável pela introdução no merc
 
 g) A publicidade aos PUV que não cumpra o disposto nos artigos 30.º e 31.º
 
-2 - A tentativa e a negligência são puníveis, sendo os limites máximos e mínimos das coimas reduzidos a metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
