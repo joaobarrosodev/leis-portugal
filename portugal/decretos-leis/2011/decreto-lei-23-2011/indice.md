@@ -40,4 +40,6 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Lista de diplomas a que se refere o artigo 13.º](anexo/anexo.md)

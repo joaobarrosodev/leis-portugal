@@ -1,13 +1,5 @@
 ###### Artigo 10.º — Distribuição do produto das coimas
 
-O produto das coimas reverte em:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE
 
-a) 60 % para o Estado;
-
-b) 10 % para a entidade que levantou o auto;
-
-c) 10 % para a entidade que procedeu à instrução do processo;
-
-d) 10 % para a entidade decisora;
-
-e) 10 % para a DGAE.
+> Alterado pelo/a Artigo 115.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
