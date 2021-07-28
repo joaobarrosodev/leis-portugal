@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Incumprimento](artigo-0005.md)
 
-[Artigo 6.º — Contra-ordenação](artigo-0006.md)
+[Artigo 6.º — Contraordenações](artigo-0006.md)
 
 [Artigo 6.º-A — Autorregulação](artigo-0006-a.md)
 

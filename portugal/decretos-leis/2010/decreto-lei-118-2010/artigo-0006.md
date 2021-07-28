@@ -1,3 +1,5 @@
-###### Artigo 6.º — Contra-ordenação
+###### Artigo 6.º — Contraordenações
 
-O incumprimento da obrigação de pagamento do preço no prazo de vencimento referido nos n.os 1, 2 e 3 do artigo 3.º constitui contra-ordenação punível, nos termos do Decreto-Lei n.º 433/82, de 27 de Outubro, na sua redacção actual, com coima cujo montante mínimo é de (euro) 150 e máximo de (euro) 3740,98 ou mínimo de (euro) 500 e máximo de (euro) 44 891,81 consoante o agente seja pessoa singular ou colectiva.
+Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), o incumprimento da obrigação de pagamento do preço no prazo de vencimento referido nos n.os 1, 2 e 3 do artigo 3.º
+
+> Alterado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
