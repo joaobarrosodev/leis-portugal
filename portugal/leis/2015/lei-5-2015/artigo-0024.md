@@ -8,6 +8,8 @@ b) O encerramento provisório dos estabelecimento, na sua totalidade ou em parte
 
 c) A apreensão dos diamantes que se encontrem nessas condições.
 
-2 - As medidas cautelares referidas no número anterior vigoram até à decisão final no respetivo processo-crime ou processo contraordenacional, sem prejuízo da possibilidade, a todo o tempo, da sua alteração, substituição ou revogação nos termos gerais.
+2 - As medidas cautelares referidas no número anterior vigoram até à decisão final no respetivo processo-crime ou processo contraordenacional, sem prejuízo da possibilidade, a todo o tempo, da sua alteração, substituição ou revogação nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
 3 - Da decisão de aplicação da medida cautelar cabe recurso para o tribunal judicial competente, nos termos legais.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
