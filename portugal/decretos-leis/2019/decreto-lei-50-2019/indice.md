@@ -28,7 +28,7 @@
 
 ### Capítulo IV — Contraordenações
 
-[Artigo 10.º — Contraordenações e coimas](artigo-0010.md)
+[Artigo 10.º — Contraordenações](artigo-0010.md)
 
 [Artigo 11.º — Instrução de processos e aplicação de sanções](artigo-0011.md)
 
@@ -45,3 +45,5 @@
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)

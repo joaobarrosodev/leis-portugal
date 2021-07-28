@@ -1,8 +1,8 @@
-###### Artigo 10.º — Contraordenações e coimas
+###### Artigo 10.º — Contraordenações
 
-1 - A violação das regras previstas no Regulamento constitui contraordenação punível nos termos do presente artigo.
+1 - A violação das regras previstas no Regulamento constitui contraordenação económica punível nos termos do presente artigo.
 
-2 - Sem prejuízo da responsabilidade civil ou criminal, são puníveis com coima no valor de (euro) 1 000 a (euro) 3 740, quando cometidas por pessoas singulares, e de (euro) 2 500 a (euro) 44 890, quando cometidas por pessoas coletivas, as seguintes infrações:
+2 - Sem prejuízo da responsabilidade civil ou criminal, constituem contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), as seguintes infrações:
 
 a) A prestação de falsas declarações, em especial durante os procedimentos de homologação UE, procedimentos de recolha ou procedimentos relativos às isenções;
 
@@ -76,6 +76,8 @@ ii) A colocação no mercado de máquinas móveis não rodoviárias nas quais es
 
 jj) A colocação no mercado de máquinas móveis não rodoviárias em violação de uma restrição relativa às máquinas móveis não rodoviárias prevista no n.º 8 do artigo 34.º do Regulamento.
 
-3 - A negligência é punível, sendo os limites mínimos e máximos reduzidos para metade.
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 172.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
