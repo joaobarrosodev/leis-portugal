@@ -48,4 +48,6 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 6.º)](anexo/anexo.md)
