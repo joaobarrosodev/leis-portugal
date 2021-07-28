@@ -62,7 +62,7 @@
 
 ### Capítulo IV — Processo contra-ordenacional
 
-[Artigo 25.º — Contra-ordenações e coimas](artigo-0025.md)
+[Artigo 25.º — Contraordenações](artigo-0025.md)
 
 [Artigo 26.º — Sanções acessórias](artigo-0026.md)
 
