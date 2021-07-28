@@ -16,9 +16,9 @@
 
 [Artigo 7.º — Sanções acessórias](artigo-0007.md)
 
-[Artigo 8.º — Autoridades competentes](artigo-0008.md)
+[Artigo 8.º — Fiscalização](artigo-0008.md)
 
-[Artigo 9.º — Instrução dos processos, aplicação e destino das coimas](artigo-0009.md)
+[Artigo 9.º — Instrução e decisão](artigo-0009.md)
 
 [Artigo 10.º — Destino das coimas](artigo-0010.md)
 
@@ -27,6 +27,8 @@
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Denominações de venda, definições e características dos produtos](anexo-i/anexo.md)
 

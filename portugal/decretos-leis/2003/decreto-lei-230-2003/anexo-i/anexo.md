@@ -12,7 +12,7 @@ As quantidades de polpa e ou polme utilizadas no fabrico de 1000 g de produto ac
 
 150 g, no caso do gengibre;
 
-130 g, no caso das castanhas de caju;
+160 g, no caso das castanhas de caju;
 
 60 g, no caso dos maracujás;
 
@@ -53,3 +53,5 @@ II - O resíduo seco solúvel dos produtos definidos na parte I, determinado por
 No mercado nacional poderão ainda ser produzidos e comercializados os produtos definidos no anexo I, com um resíduo seco solúvel inferior a 60%, mas superior a 30%, desde que sejam observadas as restantes regras fixadas neste diploma.
 
 III - No caso de misturas de frutos, os teores mínimos fixados na parte I para os diferentes tipos de frutos serão reduzidos proporcionalmente às percentagens utilizadas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-C/2003 - Diário da República n.º 253/2003, 1º Suplemento, Série I-A de 2003-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-c-2003-152940), produz efeitos a partir de 2003-09-28

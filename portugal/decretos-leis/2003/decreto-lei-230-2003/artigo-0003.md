@@ -4,7 +4,7 @@ A rotulagem dos produtos abrangidos por este diploma obedece ao disposto na legi
 
 a) As denominações de venda constantes do anexo I são reservadas aos produtos nele referidos e devem ser utilizadas no comércio para designar esses produtos;
 
-b) Sem prejuízo do disposto no n.º 1 do artigo 2.º, as referidas denominações de venda podem ainda ser utilizadas a título complementar e de acordo com as práticas usuais para designar outros produtos que não possam ser confundidos com os definidos no anexo I;
+b) Sem prejuízo do disposto na alínea a), as referidas denominações de venda podem ainda ser utilizadas a título complementar e de acordo com as práticas usuais para designar outros produtos que não possam ser confundidos com os definidos no anexo I;
 
 c) A denominação de venda deve ser completada pela indicação do ou dos frutos utilizados, por ordem decrescente da sua proporção ponderal no momento da incorporação;
 
@@ -19,3 +19,5 @@ g) A indicação referida na alínea anterior não é obrigatória se na rotulag
 h) As indicações previstas nas alíneas e) e f) devem figurar em caracteres claramente visíveis no mesmo campo visual da denominação de venda;
 
 i) Quando o teor residual de dióxido de enxofre ultrapassar 10 mg/kg, a presença deste aditivo deve ser indicada na lista dos ingredientes, sem prejuízo do disposto na legislação geral sobre rotulagem dos géneros alimentícios.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 16-C/2003 - Diário da República n.º 253/2003, 1º Suplemento, Série I-A de 2003-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-c-2003-152940), produz efeitos a partir de 2003-09-28
