@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima de (euro) 100 a (euro) 3740,98 ou de (euro) 250 a (euro) 44 890, consoante o infractor seja pessoa singular ou colectiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A obtenção e tratamento do azeite por processos e operações tecnológicas diferentes dos previstos no artigo 4.º;
 
@@ -14,4 +14,6 @@ e) A falta de apresentação das justificações que comprovem as menções de r
 
 f) A apresentação do azeite e do óleo de bagaço de azeitona ao consumidor final, bem como a restaurantes, hospitais, cantinas e similares, em embalagens de capacidades não permitidas pelo artigo 10.º
 
-2 - A tentativa e a negligência são puníveis, sendo os limites mínimos e máximos das coimas reduzidos para metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 111.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

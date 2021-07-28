@@ -34,4 +34,6 @@
 
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 1 do artigo 6.º)](anexo/anexo.md)
