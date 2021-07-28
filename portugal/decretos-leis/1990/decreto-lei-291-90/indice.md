@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Competências](artigo-0008.md)
 
-[Artigo 9.º — Acção fiscalizadora](artigo-0009.md)
+[Artigo 9.º — Fiscalização](artigo-0009.md)
 
 [Artigo 10.º — Certificação facultativa de instrumentos de medição](artigo-0010.md)
 
@@ -26,10 +26,12 @@
 
 [Artigo 12.º — Taxas](artigo-0012.md)
 
-[Artigo 13.º — Sanções](artigo-0013.md)
+[Artigo 13.º — Contraordenações](artigo-0013.md)
 
 [Artigo 14.º — Disposições transitórias](artigo-0014.md)
 
 [Artigo 15.º — Regulamentação](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
+
+[Assinatura](assinatura.md)
