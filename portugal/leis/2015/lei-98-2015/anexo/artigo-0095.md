@@ -12,10 +12,12 @@
 
 6 - As pessoas singulares e coletivas objeto de ações de fiscalização no âmbito do RJOC encontram-se vinculadas aos deveres de informação e cooperação, designadamente fornecendo os elementos necessários ao desenvolvimento da atividade das autoridades fiscalizadores, nos moldes, suportes e com a periodicidade e urgência requeridos.
 
-7 - A não prestação ou prestação de informações inexatas ou incompletas, em resposta a pedido da Contrastaria ou das autoridades fiscalizadoras constitui contraordenação grave.
+7 - A não prestação ou prestação de informações inexatas ou incompletas, em resposta a pedido da Contrastaria ou das autoridades fiscalizadoras constitui contraordenação económica grave, punível nos termos do RJCE.
 
 8 - Sem prejuízo do estabelecido dos números seguintes, a decisão de aplicação das coimas e das sanções acessórias é da competência do diretor da Contrastaria, do inspetor-geral da ASAE e do diretor-geral da AT, relativamente aos processos instruídos pelas respetivas entidades.
 
 9 - A decisão de aplicação das coimas e sanções acessórias por violação das obrigações constantes dos n.os 5 e 6 do artigo 66.º e dos n.os 1 e 2 do artigo 69.º é do diretor nacional da Polícia Judiciária.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

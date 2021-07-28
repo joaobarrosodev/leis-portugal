@@ -276,7 +276,7 @@
 
 [Artigo 95.º — Fiscalização e instrução dos processos contraordenacionais](anexo/artigo-0095.md)
 
-[Artigo 96.º — Coimas](anexo/artigo-0096.md)
+[Artigo 96.º — Contraordenações](anexo/artigo-0096.md)
 
 [Artigo 97.º — Sanções acessórias](anexo/artigo-0097.md)
 

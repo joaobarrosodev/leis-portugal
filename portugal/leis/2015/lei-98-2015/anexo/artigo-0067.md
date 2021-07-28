@@ -6,4 +6,6 @@
 
 3 - Sem prejuízo do disposto no número anterior, o prazo de preservação das imagens do sistema de videovigilância é de 90 dias.
 
-4 - Constitui contraordenação grave a violação do disposto nos n.os 1 ou 3.
+4 - Constitui contraordenação económica grave, punível nos termos do RJCE, a violação do disposto nos n.os 1 ou 3.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
