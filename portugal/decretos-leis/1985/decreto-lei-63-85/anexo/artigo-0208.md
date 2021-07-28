@@ -1,12 +1,8 @@
 ###### Artigo 208.º — (Destino do produto das coimas)
 
-O produto das coimas reverte:
+O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente decreto-lei é repartido nos termos do RJCE.»
 
-a) Em 60 % para o Estado;
-
-b) Em 30 % para a IGAC;
-
-c) Em 10 % para a entidade que levanta o auto de notícia.
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
 

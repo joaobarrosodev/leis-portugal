@@ -518,7 +518,7 @@
 
 [Artigo 204.º — (Regime das contra-ordenações)](anexo/artigo-0204.md)
 
-[Artigo 205.º — Das contra-ordenações](anexo/artigo-0205.md)
+[Artigo 205.º — Contraordenações](anexo/artigo-0205.md)
 
 [Artigo 206.º — Competência para o processamento das contra-ordenações e aplicação das coimas](anexo/artigo-0206.md)
 
