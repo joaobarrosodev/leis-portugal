@@ -145,3 +145,5 @@ Os nomes das unidades começam sempre por uma minúscula, salvo se se trata do p
 Os símbolos das grandezas são sempre escritos em itálico e ficam invariáveis no plural.
 
 > Nota: [Declaração de Retificação n.º 47-A/2020 - Diário da República n.º 228/2020, 2º Suplemento, Série I de 2020-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-a-2020-149220149) A Declaração de Retificação n.º 47-A/2020, de 23 de novembro, reporta-se a erros nas designações dos nomes das unidades e valores em unidades SI.
+
+> Retificado pelo/a [Declaração de Retificação n.º 47-A/2020 - Diário da República n.º 228/2020, 2º Suplemento, Série I de 2020-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-a-2020-149220149), em vigor a partir de 2020-09-26

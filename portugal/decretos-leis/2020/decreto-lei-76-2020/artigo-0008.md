@@ -1,6 +1,6 @@
-###### Artigo 8.º — Contraordenações e coimas
+###### Artigo 8.º — Contraordenações
 
-1 - A utilização de unidades de medida não autorizadas pelo presente decreto-lei constitui contraordenação punível com coima de (euro) 1000,00 a (euro) 3740,00, quando cometida por pessoas singulares, e de (euro) 2500,00 a (euro) 44 890,00, quando cometida por pessoas coletivas.
+1 - A utilização de unidades de medida não autorizadas pelo presente decreto-lei constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
 
 2 - A instrução dos processos de contraordenação compete à ASAE, a quem devem ser enviados os autos relativos a infrações verificadas por outras entidades.
 
@@ -15,3 +15,5 @@ b) 20 % para a ASAE;
 c) 10 % para a entidade que levanta o auto de notícia;
 
 d) 10 % para o IPQ, I. P.
+
+> Alterado pelo/a Artigo 179.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

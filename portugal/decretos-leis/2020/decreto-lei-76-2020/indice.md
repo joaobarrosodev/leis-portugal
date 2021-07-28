@@ -16,12 +16,14 @@
 
 [Artigo 7.º — Fiscalização](artigo-0007.md)
 
-[Artigo 8.º — Contraordenações e coimas](artigo-0008.md)
+[Artigo 8.º — Contraordenações](artigo-0008.md)
 
 [Artigo 9.º — Regiões autónomas](artigo-0009.md)
 
 [Artigo 10.º — Norma revogatória](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Sistema Internacional de Unidades](anexo/anexo.md)
