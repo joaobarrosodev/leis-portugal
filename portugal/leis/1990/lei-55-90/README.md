@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-09-05 | Lei n.º 55/90 |
+| 2021-07-28 | Decreto-Lei n.º 9/2021 |

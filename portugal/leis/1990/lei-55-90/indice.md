@@ -20,6 +20,8 @@
 
 [Artigo 9.º](artigo-0009.md)
 
-[Artigo 10.º — O produto das coimas referidas no artigo 8.º constitui receita da Região Autónoma da Madeira.](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
+
+[Assinatura](assinatura.md)
