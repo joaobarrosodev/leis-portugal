@@ -2,4 +2,6 @@
 
 1 - Às infrações aos princípios previstos no artigo 20.º aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro, que dá execução na ordem jurídica nacional ao Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho de 2008.
 
-2 - Constitui contraordenação punível com coima no valor de (euro) 1 000,00 a (euro) 3 740,00, no caso de pessoas singulares, e de (euro) 2 500,00 a (euro) 44 890,00, no caso de pessoas coletivas, a violação das regras e condições de aposição da marcação CE estabelecidas no artigo 19.º do presente decreto-lei.
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE, a violação das regras e condições de aposição da marcação CE estabelecidas no artigo 19.º do presente decreto-lei.
+
+> Alterado pelo/a Artigo 159.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

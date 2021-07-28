@@ -122,6 +122,8 @@
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea a) do n.º 1 do artigo 2.º]](anexo-i/anexo.md)
 
 [Anexo II — [a que se referem a alínea a) do n.º 4 e a alínea a) do n.º 5 do artigo 17.º e as alíneas f) e i) do n.º 3 do artigo 44.º]](anexo-ii/anexo.md)
