@@ -6,7 +6,7 @@
 
 3 - Estão igualmente sujeitos às obrigações referidas nos números anteriores os arrendatários cujos contratos lhes outorgam poderes de disposição sobre árvores coníferas hospedeiras que apresentem sintomas de declínio.
 
-4 - Os proprietários e os titulares de outros direitos reais referidos nos números anteriores ficam ainda obrigados ao cumprimento das exigências estabelecidas nos artigos 9.º e 10.º e no anexo I ao presente decreto-lei, do qual faz parte integrante.
+4 - Os proprietários e os titulares de outros direitos reais referidos nos números anteriores ficam ainda obrigados ao cumprimento das exigências estabelecidas nos artigos 6.º, 10.º e 11.º e no anexo I do presente decreto-lei, do qual faz parte integrante.
 
 5 - Sem prejuízo da comunicação prevista no artigo 6.º, no caso de deteção de árvores com sintomas de declínio na ZT, os sujeitos referidos nos números anteriores ficam ainda obrigados a comunicar de imediato, logo após a deteção dos sintomas, este facto ao ICNF, I. P., para efeitos de colheita de amostras.
 
@@ -15,5 +15,7 @@
 7 - O Estado utiliza o valor da madeira abatida nos termos do disposto no número anterior, quando for caso disso, para suportar as despesas com tais acções.
 
 8 - O Estado tem direito de regresso contra os titulares referidos nos números anteriores, nos termos gerais de direito, caso o montante obtido com o valor da madeira não cubra a totalidade das despesas relacionadas com as operações realizadas ao abrigo do n.º 6.
+
+> Retificado pelo/a [Declaração de Retificação n.º 38/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2015-70152050), produz efeitos a partir de 2015-07-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08

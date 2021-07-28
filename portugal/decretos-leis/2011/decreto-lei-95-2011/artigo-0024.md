@@ -38,11 +38,11 @@ q) O não abate ou a não eliminação dos sobrantes de árvores sem sintomas de
 
 r) O não cumprimento das exigências fitossanitárias estabelecidas para a circulação da madeira e sobrantes de coníferas, com e sem sintomas de declínio, na ZR, em violação das alíneas a) e b) do n.º 1 do artigo 10.º;
 
-s) O não cumprimento das exigências fitossanitárias estabelecidas para a circulação da madeira e sobrantes de coníferas, com e sem sintomas de declínio, na ZR, em violação das alíneas c) e d) do n.º 1 do artigo 11.º;
+s) O não cumprimento das exigências fitossanitárias estabelecidas para a circulação da madeira e sobrantes de coníferas, com e sem sintomas de declínio, na ZR, em violação das alíneas c) e d) do n.º 1 do artigo 10.º;
 
 t) O não cumprimento das exigências fitossanitárias estabelecidas para o armazenamento na ZR de madeira de coníferas com ou sem sintomas de declínio e respetivos sobrantes, em violação do artigo 11.º;
 
-u) A circulação e expedição de coníferas hospedeiras provenientes da ZR, destinadas ou não à plantação, que não se encontrem acompanhadas pelo respetivo passaporte fitossanitário, em violação dos n.os 1 e 2 do artigo 12.º;
+u) A circulação e expedição de coníferas hospedeiras provenientes da ZR, nos termos definidos no n.º 1 do artigo 12.º, que não se encontrem acompanhadas pelo respetivo passaporte fitossanitário, em violação dos n.os 1 e 2 do artigo 12.º;
 
 v) A não destruição sob controlo das coníferas hospedeiras infestadas e a não aplicação às restantes coníferas hospedeiras das medidas de proteção fitossanitária notificadas, em violação do n.º 3 do artigo 12.º;
 
@@ -62,17 +62,17 @@ cc) A colocação em circulação pelos fabricantes ou reparadores de material d
 
 dd) A expedição para fora da ZR de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado e se destine aos outros Estados-Membros ou à ZI, em violação do n.º 3 do artigo 20.º e do artigo 21.º;
 
-ee) A expedição para a ZT de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, proveniente da restante ZR, em violação do n.º 4 do artigo 20.º e do artigo 21.º;
+ee) A expedição para a ZT de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, bem como de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, não tratada e desacompanhada do passaporte fitossanitário provenientes da restante ZR, em violação do n.º 4 do artigo 20.º e do artigo 21.º;
 
-ff) A receção, armazenamento ou expedição na ZT de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, proveniente da ZR, exceto ZT, em violação do n.º 5 do artigo 20.º e do artigo 21.º;
+ff) A receção, armazenamento ou expedição na ZT de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, proveniente da ZR, exceto ZT, em violação do n.º 8 do artigo 20.º e do artigo 21.º;
 
-gg) A receção, armazenamento ou expedição na ZI de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, proveniente da ZR, em violação do n.º 6 do artigo 20.º e do artigo 21.º;
+gg) A receção, armazenamento ou expedição na ZI de material de embalagem de madeira de coníferas e de colmeias e ninhos, que não se encontre tratado e marcado, proveniente da ZR, em violação do n.º 9 do artigo 20.º e do artigo 21.º;
 
-hh) A exportação para países terceiros de material de embalagem de madeira de qualquer espécie, que não se encontre tratado e marcado, em violação do n.º 7 do artigo 20.º e do artigo 21.º;
+hh) A exportação para países terceiros de material de embalagem de madeira de qualquer espécie, que não se encontre tratado e marcado, em violação do n.º 5 do artigo 20.º e do artigo 21.º;
 
-ii) A circulação entre o território continental e a ilha da Madeira de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, que não se encontre tratada e acompanhada do passaporte fitossanitário, em violação do n.º 8 do artigo 20.º e do artigo 21.º;
+ii) A circulação entre o território continental e a ilha da Madeira de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, que não se encontre tratada e acompanhada do passaporte fitossanitário, em violação do n.º 6 do artigo 20.º e do artigo 21.º;
 
-jj) A circulação para fora da ZR de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, que não se encontre tratada e acompanhada do passaporte fitossanitário, em violação do n.º 9 do artigo 20.º e do artigo 21.º;
+jj) A expedição para fora da ZR de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, que não se encontre tratada e acompanhada do passaporte fitossanitário, em violação do n.º 7 do artigo 20.º e do artigo 21.º;
 
 kk) A receção, armazenamento ou expedição na ZT de madeira não processada de coníferas, incluindo casca isolada, estilha, partículas, aparas e desperdícios, proveniente da restante ZR, que não se encontre tratada e acompanhada do passaporte fitossanitário, em violação do n.º 10 do artigo 20.º e do artigo 21.º;
 
@@ -86,25 +86,17 @@ oo) A não informação imediata aos serviços oficiais do conhecimento ou suspe
 
 2 - As contraordenações previstas nas alíneas dd), hh) e jj) do número anterior são puníveis, ainda que o conhecimento da realização da respetiva expedição ou exportação venha a ser obtido por notificação oficial emitida por um Estado-Membro ou país terceiro.
 
-3 - As contraordenações previstas nas alíneas a), b), c), f), g), i), j) e w) do n.º 1 são puníveis com as seguintes coimas:
+3 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), o incumprimento do disposto nas alíneas a), b), c), f), g), i), j) e w) do n.º 1.
 
-a) De (euro) 50 a (euro) 500, quando cometidas por pessoas singulares;
+4 - Constitui contraordenação económica grave, punível nos termos do RJCE, o incumprimento do disposto nas alíneas d), e), l), m), n), q), s), t), u), x), y), aa), bb), cc), gg), hh), ii), jj), nn) e oo) do n.º 1.
 
-b) De (euro) 250 a (euro) 5000, quando cometidas por pessoas colectivas.
+5 - Constitui contraordenação económica muito grave, punível nos termos do RJCE, o incumprimento do disposto nas alíneas h), k), o), p), r), v), z), dd), ee), ff), kk), ll) e mm) do n.º 1.
 
-4 - As contraordenações previstas nas alíneas d), e), l), m), n), q), s), t), u), x), y), aa), bb), cc), gg), hh), ii), jj), nn) e oo) do n.º 1 são puníveis com as seguintes coimas:
+6 - A tentativa e a negligência são puníveis nos termos do RJCE.
 
-a) De (euro) 250 a (euro) 2500, quando cometidas por pessoas singulares;
+> Alterado pelo/a Artigo 120.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
-b) De (euro) 2500 a (euro) 25 000, quando cometidas por pessoas colectivas.
-
-5 - As contraordenações previstas nas alíneas h), k), o), p), r), v), z), dd), ee), ff), kk), ll) e mm) do n.º 1 são puníveis com as seguintes coimas:
-
-a) De (euro) 1000 a (euro) 3700, quando cometidas por pessoas singulares;
-
-b) De (euro) 10 000 a (euro) 44 000, quando cometidas por pessoas colectivas.
-
-6 - A tentativa e a negligência são puníveis, reduzindo-se para metade os limites mínimos e máximos dos montantes das coimas.
+> Retificado pelo/a [Declaração de Retificação n.º 38/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2015-70152050), produz efeitos a partir de 2015-07-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08
 

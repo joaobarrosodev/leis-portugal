@@ -2,9 +2,9 @@
 
 1 - Sem prejuízo das competências atribuídas por lei às autoridades policiais, fiscalizadoras e de inspeção, a instrução de processos de contraordenação são da competência:
 
-a) Do ICNF, I. P., relativamente às infrações previstas nas alíneas a) e c) a w), bem como nas alíneas mm) e nn) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelo ICNF, I. P.;
+a) Do ICNF, I. P., relativamente às infrações previstas nas alíneas a) e c) a w), bem como nas alíneas mm) a oo) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelo ICNF, I. P.;
 
-b) Das DRAP, relativamente às infrações previstas nas alíneas b) e x) a aa), bem como nas alíneas mm) e nn) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelas DRAP;
+b) Das DRAP, relativamente às infrações previstas nas alíneas b) e x) a aa), bem como nas alíneas mm) a oo) do n.º 1 do artigo 24.º, no que se refere a atos fiscalizados pelas DRAP;
 
 c) Da ASAE, relativamente às infrações previstas nas alíneas bb) a ll) do n.º 1 do artigo 24.º
 
@@ -31,6 +31,8 @@ c) Deslocar-se, sob controlo oficial, com a mercadoria a um local de queima apro
 6 - Como medida cautelar do cumprimento do disposto nos n.os 4 e 5, a entidade autuante pode proceder à apreensão dos meios ou da documentação que suporta a infracção, os quais devem ser levantados pelo agente em infracção após apresentação de comprovativo idóneo do cumprimento da notificação.
 
 7 - [Revogado.]
+
+> Retificado pelo/a [Declaração de Retificação n.º 38/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-2015-70152050), produz efeitos a partir de 2015-07-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2015 - Diário da República n.º 128/2015, Série I de 2015-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2015-67664950), em vigor a partir de 2015-07-08
 
