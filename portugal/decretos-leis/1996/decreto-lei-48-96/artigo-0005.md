@@ -2,11 +2,11 @@
 
 1 - (Revogado.)
 
-2 - Constitui contra-ordenação punível com coima:
+2 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas, a prática dos seguintes atos:
 
-a) De (euro) 150,00 a (euro) 450,00, para pessoas singulares, e de (euro) 450,00 a (euro) 1 500,00, para pessoas coletivas, a falta da afixação do mapa de horário de funcionamento, em violação do disposto no n.º 2 do artigo anterior;
+a) A falta da afixação do mapa de horário de funcionamento, em violação do disposto no n.º 2 do artigo 4.º-A;
 
-b) De (euro) 250,00 a (euro) 3 740,00, para pessoas singulares, e de (euro) 2 500,00 a (euro) 25 000,00, para pessoas coletivas, o funcionamento fora do horário estabelecido.
+b) O funcionamento do estabelecimento fora do horário estabelecido.
 
 3 - (Revogado pelo Decreto-Lei n.º 111/2010, de 15 de Outubro.)
 
@@ -17,6 +17,8 @@ b) De (euro) 250,00 a (euro) 3 740,00, para pessoas singulares, e de (euro) 2 50
 6 - As autoridades de fiscalização mencionadas no n.º 4 podem determinar o encerramento imediato do estabelecimento que se encontre a laborar fora do horário de funcionamento estabelecido.
 
 7 - O produto das coimas reverte para a câmara municipal da área em que se situa o estabelecimento.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-01-21
 
