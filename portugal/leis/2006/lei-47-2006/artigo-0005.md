@@ -6,6 +6,14 @@
 
 3 - Os docentes podem elaborar materiais didáctico-pedagógicos próprios, em ordem ao desenvolvimento dos conteúdos programáticos e de acordo com os objectivos pedagógicos definidos nos programas, desde que tal não implique despesas suplementares para os alunos.
 
-> Nota: [Artigo 4.º, Decreto-Lei n.º 111/2025 - Diário da República n.º 195/2025, Série I de 2025-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2025-938923390) O disposto no n.º 4 do presente artigo, produz efeitos desde o início do ano letivo de 2025-2026.
+4 - O membro do Governo responsável pela área da educação define os procedimentos e condições de disponibilização gratuita, uso, devolução e reutilização dos manuais escolares, podendo os mesmos ser reutilizados na mesma escola ou em qualquer outra escola ou agrupamento que o tenha adotado, garantindo que:
+
+a) Os alunos dos 1.º, 2.º e 3.º ciclos do ensino básico devolvem os manuais no final do ano letivo, excetuando-se os manuais das disciplinas sujeitas a prova final de ciclo, que ocorre no 9.º ano, devendo a devolução efetuar-se, neste caso, no momento da conclusão, com aproveitamento, do ano letivo;
+
+b) Os alunos do ensino secundário devolvem os manuais no final do ano letivo, à exceção dos manuais das disciplinas relativamente às quais pretendam realizar exame, permanecendo os mesmos na sua posse, nesse caso, até à conclusão, com aproveitamento, dessas disciplinas;
+
+c) Os alunos do ensino profissional devolvem os manuais no momento da conclusão, com aproveitamento, dos módulos correspondentes ao respetivo manual.
 
 > Nota: [Artigo 4.º, Lei n.º 96/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/96-2019-124417109) As alterações operadas entram em vigor com o Orçamento do Estado subsequente à sua publicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 96/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/96-2019-124417109)

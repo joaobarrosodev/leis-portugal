@@ -76,13 +76,13 @@
 
 [Artigo 27.º — Princípios](artigo-0027.md)
 
-[Artigo 28.º — Apoios económicos para aquisição de manuais escolares e de outros recursos didáctico-pedagógicos](artigo-0028.md)
+[Artigo 28.º — Apoios económicos para aquisição de outros recursos didático-pedagógicos](artigo-0028.md)
 
 [Artigo 29.º — Empréstimo de manuais escolares e de outros recursos didáctico-pedagógicos](artigo-0029.md)
 
 ### Capítulo VI — Regime sancionatório
 
-[Artigo 30.º — Ilícito de mera ordenação social](artigo-0030.md)
+[Artigo 30.º — Contraordenações](artigo-0030.md)
 
 [Artigo 31.º — Instrução dos procedimentos e aplicação de coimas](artigo-0031.md)
 

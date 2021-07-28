@@ -1,21 +1,23 @@
-###### Artigo 30.º — Ilícito de mera ordenação social
+###### Artigo 30.º — Contraordenações
 
-1 - Constitui contra-ordenação punível com coima de (euro) 500 a (euro) 2000 a violação da proibição constante do artigo 22.º
+1 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), a violação da proibição constante do artigo 22.º
 
-2 - Constituem contra-ordenação punível com coima de (euro) 2500 a (euro) 22000:
+2 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
 a) O incumprimento dos compromissos decorrentes das declarações apresentadas no âmbito do processo de candidatura à avaliação de manuais escolares previstas na alínea b) do n.º 4 do artigo 10.º;
 
-b) A falsidade na atestação da revisão linguística e científica, nos termos previstos na alínea c) do n.º 4 do artigo 10.º
+b) A falsidade na atestação da revisão linguística e científica, nos termos previstos na alínea c) do n.º 4 do artigo 10.º ;
 
-3 - Constituem contra-ordenação punível com coima de (euro) 5000 a (euro) 44000:
+c) A não indicação do preço de venda ao público na capa ou na contracapa dos manuais escolares ou de outros recursos didáctico-pedagógicos;
 
-a) A não indicação do preço de venda ao público na capa ou na contracapa dos manuais escolares ou de outros recursos didáctico-pedagógicos;
+d) A substituição, alteração ou violação do carácter máximo do preço de venda ao público indicado em cada manual escolar ou outro recurso didáctico-pedagógico;
 
-b) A substituição, alteração ou violação do carácter máximo do preço de venda ao público indicado em cada manual escolar ou outro recurso didáctico-pedagógico;
+e) As actividades de promoção, directa ou indirecta, de manuais escolares e de outros recursos didáctico-pedagógicos dentro dos estabelecimentos de ensino que se prolonguem por mais de duas semanas ou que ocorram após o fim da 1.ª semana do 3.º período do ano escolar anterior ao início do período de vigência da adopção dos manuais escolares;
 
-c) As actividades de promoção, directa ou indirecta, de manuais escolares e de outros recursos didáctico-pedagógicos dentro dos estabelecimentos de ensino que se prolonguem por mais de duas semanas ou que ocorram após o fim da 1.ª semana do 3.º período do ano escolar anterior ao início do período de vigência da adopção dos manuais escolares;
+f) Qualquer actividade promocional desenvolvida por entidade promotora dirigida a professor individualmente considerado e susceptível de condicionar a decisão de adopção.
 
-d) Qualquer actividade promocional desenvolvida por entidade promotora dirigida a professor individualmente considerado e susceptível de condicionar a decisão de adopção.
+3 - (Revogado).
 
-4 - A negligência e a tentativa são puníveis, sendo os montantes das coimas previstas reduzidos para metade.
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
