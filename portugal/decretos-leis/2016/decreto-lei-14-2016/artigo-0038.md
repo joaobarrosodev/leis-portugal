@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Contraordenações quanto à produção e certificação de batata-semente
 
-1 - As seguintes infrações constituem contraordenações puníveis com coima cujo montante mínimo é de (euro) 1200 e máximo de (euro) 3740,98 ou (euro) 44 891,81 consoante o agente seja pessoa singular ou coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do RJCE:
 
 a) A intervenção no processo de produção de batata-semente por quem não se encontre registado na DGAV, em violação do n.º 2 do artigo 12.º conjugado com o artigo 20.º;
 
@@ -30,8 +30,10 @@ c) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 
 d) Suspensão de autorizações.
 
-3 - A negligência é punível, sendo os limites mínimos e máximos das coimas previstos no número anterior reduzidos para metade.
+3 - (Revogado.)
 
-4 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+4 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 147.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
