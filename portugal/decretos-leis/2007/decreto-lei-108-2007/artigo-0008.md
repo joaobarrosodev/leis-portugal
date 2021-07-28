@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima de (euro) 250 a (euro) 3740,98, no caso de pessoas singulares, e com coima de (euro) 2500 a (euro) 44891,88, no caso de pessoas colectivas:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) O não pagamento das taxas no prazo estabelecido no n.º 2 do artigo 4.º;
 
@@ -10,12 +10,8 @@ c) O incumprimento do disposto no n.º 5 do artigo 6.º;
 
 d) A prestação de informações falsas no âmbito dos deveres de informação previstos no artigo 6.º
 
-2 - A negligência é punível, sendo os limites referidos no número anterior reduzidos a metade.
+2 - A negligência é punível nos termos do RJCE.
 
-3 - A receita resultante da aplicação das coimas reverte:
+3 - O produto das coimas aplicadas pela prática das contraordenações económicas previstas no presente artigo é repartido nos termos do RJCE
 
-a) 60% para o Estado;
-
-b) 30% para a entidade instrutora;
-
-c) 10% para a entidade que aplica a coima.
+> Alterado pelo/a Artigo 75.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
