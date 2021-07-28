@@ -140,7 +140,7 @@
 
 [Artigo 54.º — Fiscalização, instrução e decisão](artigo-0054.md)
 
-[Artigo 55.º — Contraordenações](artigo-0055.md)
+[Artigo 55.º — Contraordenações económicas](artigo-0055.md)
 
 [Artigo 56.º — Sanções acessórias](artigo-0056.md)
 
