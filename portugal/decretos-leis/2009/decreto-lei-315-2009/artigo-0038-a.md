@@ -8,4 +8,6 @@
 
 4 - Em caso de reincidência, os limites mínimo e máximo da coima são elevados em metade do respetivo valor.
 
+> Revogado pelo/a Artigo 181.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03

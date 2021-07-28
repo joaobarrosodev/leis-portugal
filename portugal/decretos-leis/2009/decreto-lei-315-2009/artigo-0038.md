@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Contra-ordenações
 
-1 - Constituem contraordenações puníveis com coima de (euro) 750 a (euro) 5000, no caso de pessoa singular, e de (euro) 1500 a (euro) 60 000, no caso de pessoa coletiva:
+1 - Constitui contraordenação económica grave, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE):
 
 a) A falta de licença, de identificação ou registo a que se referem os artigos 5.º a 7.º;
 
@@ -38,6 +38,8 @@ q) A falta de entrega à DGAV do título profissional de treinador de cães peri
 
 r) A não observância de deveres de cuidado ou vigilância que der azo a que um animal ofenda o corpo ou a saúde de outra pessoa causando-lhe ofensas à integridade física que não sejam consideradas graves.
 
-2 - A tentativa e a negligência são punidas, sendo os limites mínimos e máximos das coimas reduzidos a metade.
+2 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 106.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03
