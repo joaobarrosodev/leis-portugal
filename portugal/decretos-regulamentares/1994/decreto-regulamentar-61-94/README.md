@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-11-11 | Decreto Regulamentar n.º 28/2009 |
 | 2019-02-01 | Decreto-Lei n.º 8/2019 |
 | 2020-08-05 | Decreto Regulamentar n.º 2/2020 |
+| 2021-07-28 | Decreto-Lei n.º 9/2021 |
