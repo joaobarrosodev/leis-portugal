@@ -1,0 +1,3 @@
+### Recálculo de dados NPD para condições distintas das condições de referência
+
+Determina-se a contribuição de cada segmento da trajetória de voo para o nível de ruído recorrendo aos dados NPD constantes da base de dados internacional ANP. Porém, importa referir que esses dados foram normalizados utilizando as taxas médias de atenuação atmosférica definidas pela SAE para a atmosfera AIR-1845. Essas taxas são médias dos valores determinados durante ensaios de certificação de aeronaves no domínio do ruído realizados na Europa e nos E.U.A. A **figura D-1** ilustra a grande amplitude de variação das condições atmosféricas (temperatura e humidade relativa) registadas nos ensaios realizados.

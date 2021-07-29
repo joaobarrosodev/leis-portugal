@@ -1,0 +1,3 @@
+### B7 REDUÇÃO DA POTÊNCIA (SEGMENTO DE TRANSIÇÃO)
+
+A potência regulada para a descolagem é reduzida após a descolagem para prolongar a vida útil dos motores e, com frequência, para diminuir o ruído em certas zonas. A força propulsora é normalmente reduzida durante um segmento de subida a velocidade constante (**secção B6**) ou durante um segmento de aceleração (**secção B8**). Como se trata de um processo relativamente rápido, que normalmente dura 3 a 5 segundos, esta redução é traduzida no modelo acrescentando um «segmento de transição» ao segmento primário. Em geral, considera-se que corresponde a uma distância horizontal de 1 000 pés (305 m) percorrida no solo.

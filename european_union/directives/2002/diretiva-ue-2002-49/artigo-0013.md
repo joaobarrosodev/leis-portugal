@@ -1,7 +1,7 @@
 ###### Artigo 13.º — Comité
 
-O prazo previsto no n.o 6 do artigo 5.o da Decisão 1999/468/CE é fixado em três meses.
+1. A Comissão será assistida pelo comité instituído pelo artigo 18.º da Directiva 2000/14/CE.
 
-[▼M4](http://publications.europa.eu/resource/celex/32019R1243) —————
+2. Nos casos em que se remete para o presente número, serão aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo em conta o disposto no seu artigo 8.º
 
-[▼B](http://publications.europa.eu/resource/celex/32002L0049)
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é fixado em três meses.

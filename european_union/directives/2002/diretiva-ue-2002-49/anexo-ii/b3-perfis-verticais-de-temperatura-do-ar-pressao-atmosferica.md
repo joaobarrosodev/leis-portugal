@@ -1,0 +1,5 @@
+### B3 PERFIS VERTICAIS DE TEMPERATURA DO AR, PRESSÃO ATMOSFÉRICA, DENSIDADE DO AR E VELOCIDADE DO VENTO
+
+Para os efeitos deste documento, considera-se que a variação da temperatura, da pressão e da densidade com a altura acima do nível médio das águas do mar é a correspondente à atmosfera padrão internacional. As metodologias adiante descritas foram validadas para altitudes de aeroportos até 4 000 pés acima do nível do mar e temperaturas do ar até 43 °C (109 °F).
+
+Embora, na realidade, a velocidade média do vento varie com a altura e ao longo do tempo, normalmente é inviável ter estas variações em conta nos modelos de curvas de ruído. Em vez disso, as equações de desempenho em voo a seguir apresentadas baseiam-se na hipótese comum de que o voo da aeronave se realiza sempre diretamente contra vento frontal (predefinido) de 8 nós, independentemente do rumo seguido (sendo que a velocidade média do vento não é tida explicitamente em conta nos cálculos de propagação sonora). Indicam-se métodos de adaptação dos resultados a outras velocidades do vento.

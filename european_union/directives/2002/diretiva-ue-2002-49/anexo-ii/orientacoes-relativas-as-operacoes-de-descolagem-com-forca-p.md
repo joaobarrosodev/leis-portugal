@@ -1,0 +1,15 @@
+#### Orientações relativas às operações de descolagem com força propulsora reduzida
+
+É frequente o peso das aeronaves à descolagem ser inferior ao máximo autorizado e/ou o comprimento disponível de pista exceder o mínimo necessário quando se utiliza a força propulsora máxima de descolagem. Nestes casos, é habitual reduzir a força propulsora dos motores para níveis inferiores ao máximo, a fim de prolongar a vida útil dos motores e, por vezes, para reduzir o ruído. A força propulsora dos motores só pode ser reduzida para níveis que mantenham a margem de segurança definida. O processo de cálculo utilizado pelos operadores de linhas aéreas para determinar a redução de força propulsora é regulamentado em conformidade: é um processo complexo que tem em conta numerosos fatores, nomeadamente o peso à descolagem, a temperatura do ar ambiente, as extensões declaradas da pista, a elevação da pista e os critérios de ausência de obstáculos da pista. Por conseguinte, a redução de força propulsora varia de voo para voo.
+
+Uma vez que as operações que decorrem com força propulsora reduzida podem ter efeitos profundos nas curvas de ruído associadas às partidas, os construtores de modelos devem tê-las devidamente em conta e, tendo em vista a obtenção de resultados o mais rigorosos possível, procurar obter aconselhamento prático dos operadores.
+
+Se não for possível obter esse aconselhamento, continua a ser recomendável ter essas operações em conta por outros meios. Na prática, não é possível reproduzir, para efeitos de modelos de ruído, os cálculos efetuados pelos operadores nem esses cálculos seriam consentâneos com as aproximações e simplificações convencionais adotadas nos cálculos de níveis médios de ruído a longo prazo. Dão-se em seguida algumas orientações, como alternativa prática. Importa salientar que estão em curso numerosos estudos neste domínio, pelo que estas orientações podem sofrer alterações.
+
+A análise de dados dos registadores de dados de voo das aeronaves mostrou que o nível de redução da força propulsora se correlaciona fortemente com a razão entre o peso real à descolagem e o peso à descolagem regulamentado, até um limite inferior fixo ([^31^](http://publications.europa.eu/resource/cellar/b24a9f90-0520-11ec-b5d3-01aa75ed71a1.0003.02/DOC_1#E0034)). Concretamente:
+
+*Fn/δ* = (*Fn/δ*) *max* · *W/WRTOW* (B-7)
+
+em que (*Fn*/δ)*max* é a força propulsora nominal máxima, *W* é o peso total real à descolagem e *WRTOW* é o peso à descolagem regulamentado.
+
+O peso à descolagem regulamentado é o peso máximo à descolagem que pode ser utilizado com segurança, satisfeitos os requisitos de comprimento da pista de descolagem, perda de um motor e ausência de obstáculos. Este peso depende do comprimento disponível de pista, da elevação do aeroporto, da temperatura, do vento frontal e do ângulo dos *flaps*. Estas informações podem obter-se dos operadores, normalmente com maior facilidade do que dados relativos aos níveis reais de força propulsora reduzida. Outra possibilidade, é calcular esse peso utilizando os dados constantes dos manuais de voo das aeronaves.
