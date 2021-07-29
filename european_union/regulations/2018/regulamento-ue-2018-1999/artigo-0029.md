@@ -6,7 +6,7 @@ Até 31 de outubro de 2021 e de dois em dois anos após essa data, a Comissão d
 
 a) O progresso registado ao nível da União no cumprimento dos objetivos da União da Energia, incluindo as metas da União para 2030 em matéria de energia e de clima nos primeiros dez anos, em particular com o objetivo de evitar desvios em relação às metas da União para 2030 para a energia renovável e a eficiência energética;
 
-b) O progresso realizado por cada Estado-Membro no cumprimento dos seus objetivos, das suas metas e dos seus contributos e na aplicação das políticas e medidas indicadas no seu plano nacional integrado em matéria de energia e de clima;
+b) O progresso realizado por cada Estado-Membro no cumprimento dos seus objetivos, incluindo os progressos com vista a alcançar o objetivo de neutralidade climática da União definido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119, das suas metas e dos seus contributos e na aplicação das políticas e medidas indicadas no seu plano nacional integrado em matéria de energia e de clima;
 
 c) O impacto global da aviação no clima mundial, incluindo o que não decorre das emissões de CO2, ou dos seus efeitos, com base nos dados sobre emissões comunicados pelos Estados-Membros nos termos do artigo 26.º, aperfeiçoando essa avaliação tendo em conta o progresso científico e os dados sobre o tráfego aéreo, se adequado;
 

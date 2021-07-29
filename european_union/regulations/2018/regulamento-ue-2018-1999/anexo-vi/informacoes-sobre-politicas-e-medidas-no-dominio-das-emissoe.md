@@ -26,7 +26,7 @@ vi) as estimativas disponíveis relativas aos custos e benefícios previstos das
 
 vii) todas as referências existentes às avaliações dos custos e dos efeitos das políticas e medidas nacionais, às informações sobre a aplicação das políticas e medidas da União destinadas a limitar ou reduzir as emissões dos GEE por fontes ou a aumentar as suas remoções por sumidouros e aos relatórios técnicos em que se baseiam,
 
-viii) uma avaliação da contribuição da política ou medida para a realização da estratégia de longo prazo referida no artigo 15.º;
+viii) uma avaliação da contribuição da política ou medida para a consecução do objetivo de neutralidade climática da União definido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119 e para a realização da estratégia de longo prazo referida no artigo 15.º do presente regulamento;
 
 d) Informações sobre as políticas e medidas, ou grupos de medidas, suplementares planeadas com vista a limitar as emissões de GEE para além dos compromissos assumidos no âmbito do Regulamento (UE) 2018/842 e do Regulamento (UE) 2018/841;
 

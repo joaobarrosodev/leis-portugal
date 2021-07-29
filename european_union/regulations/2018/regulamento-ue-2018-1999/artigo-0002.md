@@ -14,7 +14,7 @@ Entende-se por:
 
 6) «Sistema de políticas, medidas e projeções», um sistema de disposições institucionais, jurídicas e processuais estabelecido para a comunicação das políticas, medidas e projeções relativas às emissões antropogénicas por fontes e às remoções por sumidouros de gases com efeito de estufa e para o sistema energético, nomeadamente nos termos do artigo 39.º;
 
-7) «Projeções», as previsões de emissões antropogénicas de gases com efeito de estufa por fontes e de remoções por sumidouros, ou de desenvolvimentos do sistema energético, que incluam, pelo menos, estimativas quantitativas para uma sequência de quatro anos terminados em 0 ou 5, imediatamente seguintes ao ano do relatório;
+7) «Projeções», as previsões de emissões antropogénicas de gases com efeito de estufa por fontes e de remoções por sumidouros, ou de desenvolvimentos do sistema energético, que incluam, pelo menos, estimativas quantitativas para uma sequência de seis anos futuros terminados em 0 ou 5, imediatamente a seguir ao ano do relatório;
 
 8) «Projeções sem medidas», as projeções de emissões antropogénicas por fontes e de remoções por sumidouros de gases com efeito de estufa, que excluem os efeitos de todas as políticas e medidas planeadas, adotadas ou aplicadas após o ano escolhido como ponto de partida da projeção em causa;
 

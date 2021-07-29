@@ -16,7 +16,7 @@ d) Uma descrição da situação atual das cinco dimensões da União da Energia
 
 e) Se aplicável, uma descrição das barreiras e dos entraves regulamentares e não regulamentares ao cumprimento dos objetivos, das metas ou dos contributos relacionados com a energia renovável e a eficiência energética;
 
-f) Uma avaliação dos impactos das políticas e medidas planeadas para o cumprimento dos objetivos enunciados na alínea b), nomeadamente a sua coerência com os objetivos de longo prazo de redução das emissões de gases com efeito de estufa no âmbito do Acordo de Paris e as estratégias de longo prazo referidas no artigo 15.º;
+f) Uma avaliação dos impactos das políticas e medidas planeadas para o cumprimento dos objetivos enunciados na alínea b) do presente número, nomeadamente a sua compatibilidade com o objetivo de neutralidade climática da União definido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119, com os objetivos de longo prazo de redução das emissões de gases com efeito de estufa no âmbito do Acordo de Paris e com as estratégias de longo prazo referidas no artigo 15.º do presente regulamento;
 
 g) Uma avaliação geral dos impactos das políticas e medidas planeadas em matéria de competitividade relacionadas com as cinco dimensões da União da Energia;
 

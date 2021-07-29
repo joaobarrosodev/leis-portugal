@@ -14,7 +14,7 @@ No domínio da eficiência energética, a Comissão deve propor medidas e exerce
 
 No domínio da eficiência energética, essas medidas adicionais podem, em particular, aumentar a eficiência energética de:
 
-a) Produtos, de acordo com a Diretiva 2009/125/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0001)) e o Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1a9b7b3a-7615-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0002));
+a) Produtos, de acordo com a Diretiva 2009/125/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bd1d579c-15c5-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0002)) e o Regulamento (UE) 2017/1369 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bd1d579c-15c5-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 b) Edifícios, de acordo com as Diretivas 2010/31/UE e 2012/27/UE; e
 

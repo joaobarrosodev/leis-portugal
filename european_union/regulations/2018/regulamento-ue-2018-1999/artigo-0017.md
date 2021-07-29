@@ -2,9 +2,11 @@
 
 1. Sem prejuízo do artigo 26.º, até 15 de março de 2023, e de dois em dois anos após essa data, cada Estado-Membro deve comunicar à Comissão o estado de execução do seu plano nacional integrado em matéria de energia e de clima, através de um relatório nacional integrado de progresso em matéria de energia e de clima que abranja as cinco dimensões da União da Energia.
 
-2. O relatório nacional integrado de progresso em matéria de energia e de clima deve conter os seguintes elementos:
+2.
 
-a) Informações sobre o progresso alcançado no cumprimento dos objetivos, das metas e dos contributos fixados no plano nacional integrado em matéria de energia e de clima e no financiamento e na aplicação das políticas e medidas necessárias para o seu cumprimento, incluindo uma análise do investimento efetivo relativamente às previsões iniciais de investimento;
+O relatório nacional integrado de progresso em matéria de energia e de clima deve conter os seguintes elementos:
+
+a) Informações sobre o progresso alcançado no cumprimento dos objetivos, incluindo os progressos com vista a alcançar o objetivo de neutralidade climática da União definido no artigo 2.º, n.º 1, do Regulamento (UE) 2021/1119 das metas e dos contributos fixados no plano nacional integrado em matéria de energia e de clima e no financiamento e na aplicação das políticas e medidas necessárias para o seu cumprimento, incluindo uma análise do investimento efetivo relativamente às previsões iniciais de investimento;
 
 b) Se aplicável, informações sobre os progressos realizados no estabelecimento do diálogo referido no artigo 11.º;
 
@@ -18,7 +20,7 @@ A União e os Estados-Membros devem apresentar ao Secretariado da CQNUAC relató
 
 3. O relatório nacional integrado de progresso em matéria de energia e de clima deve abranger a informação contida nos relatórios anuais a que se refere o artigo 26.º, n.º 3, bem como as informações sobre as políticas, as medidas e as projeções relativas às emissões antropogénicas de gases com efeito de estufa por fontes e às remoções por sumidouros contidas nos relatórios referidos no artigo 18.º.
 
-4. A Comissão, assistida pelo Comité da União da Energia a que se refere o artigo 44.º, n.º 1, alínea b), adota atos de execução que definam a estrutura, o formato, os pormenores técnicos e o processo aplicáveis às informações referidas nos n.^os^ 1 e 2 do presente artigo.
+4. [**►M2**](http://publications.europa.eu/resource/celex/32021R1119) A Comissão, assistida pelo Comité da União da Energia referido no artigo 44.º, n.º 1, alínea b), adota atos de execução que definam a estrutura, o formato, os pormenores técnicos e o processo aplicáveis às informações referidas nos n.^os^ 1 e 2 do presente artigo, incluindo uma metodologia para a comunicação dos progressos realizados na eliminação gradual dos subsídios ao setor da energia, sobretudo às fontes de energia fósseis, nos termos do artigo 25.º, alínea d).**◄**
 
 Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 44.º, n.º 6.
 
