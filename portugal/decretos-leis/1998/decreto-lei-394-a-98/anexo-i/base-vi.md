@@ -2,7 +2,7 @@
 
 1 - A rede do sistema é composta pelos seguintes troços:
 
-a) Hospital de São João-Trindade-João de Deus;
+a) Hospital de São João-Trindade-Santo Ovídio;
 
 b) Antas-Campanhã -Trindade-Senhora da Hora-Matosinhos;
 
@@ -16,7 +16,7 @@ f) Ligação ao concelho da Trofa, através da extensão entre ISMAI-Trofa;
 
 g) Ligação ao concelho de Gondomar, através da extensão entre Dragão-Venda Nova, e ligação ao centro urbano de Gondomar;
 
-h) Prolongamento da ligação no concelho de Gaia, através da extensão entre São João de Deus e Laborim;
+h) Prolongamento da ligação no concelho de Gaia, através da extensão entre Santo Ovídio e Vila d'Este;
 
 i) Reforço de ligações circulares nos concelhos de Matosinhos e do Porto.
 
@@ -32,7 +32,7 @@ d) Servir zonas densamente ocupadas e pólos geradores de viagens maximizando a 
 
 e) Contribuir para a estruturação da rede do metro contemplando uma estrutura fundamentalmente radial com elementos circulares que promovam e facilitem a sua articulação e funcionamento em rede.
 
-3 - A concessionária deve desenvolver ainda os estudos relativos a futuras extensões da rede do metro, designadamente:
+3 - A concessionária deve desenvolver ainda os estudos relativos a futuras extensões da rede do metro e de outros sistemas de mobilidade em canal dedicado, designadamente:
 
 a) Hospital de São João-Maia;
 
@@ -40,7 +40,7 @@ b) Desenvolvimento a sul do rio Douro;
 
 c) Zonas ocidental e oriental de Vila Nova de Gaia.
 
-4 - O sistema de metro tem as seguintes características gerais:
+4 - O sistema tem as seguintes características gerais:
 
 a) O serviço será efectuado de forma regular e contínua, de acordo com os horários preestabelecidos e anunciados junto do público, só podendo ser interrompido em caso de força maior, designadamente por avaria grave, insurreição, sedição, cataclismo, catástrofe natural ou em caso de ordem das autoridades;
 
@@ -49,5 +49,7 @@ b) A energia utilizada na tracção será eléctrica ou outra tecnológica e amb
 c) Os padrões de segurança e de qualidade do sistema serão mantidos em níveis elevados e sujeitos a actualizações;
 
 d) Os clientes, as instalações e o material circulante serão sujeitos a vigilância e protecção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2021 - Diário da República n.º 147/2021, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2021-168697991), em vigor a partir de 2021-07-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02

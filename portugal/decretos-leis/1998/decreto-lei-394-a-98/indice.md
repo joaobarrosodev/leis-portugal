@@ -48,7 +48,7 @@
 
 [Base X — Utilização do domínio público](anexo-i/base-x.md)
 
-[Base XI — Servidões e expropriações](anexo-i/base-xi.md)
+[Base XI — Expropriações e servidões](anexo-i/base-xi.md)
 
 [Base XI-A — Servidões de implantação de catenária](anexo-i/base-xi-a.md)
 
