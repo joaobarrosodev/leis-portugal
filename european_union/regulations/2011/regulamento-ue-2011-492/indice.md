@@ -88,18 +88,6 @@
 
 ### Do Comité Técnico
 
-[Artigo 29.º](artigo-0029.md)
-
-[Artigo 30.º](artigo-0030.md)
-
-[Artigo 31.º](artigo-0031.md)
-
-[Artigo 32.º](artigo-0032.md)
-
-[Artigo 33.º](artigo-0033.md)
-
-[Artigo 34.º](artigo-0034.md)
-
 ## CAPÍTULO IV
 
 ### DISPOSIÇÕES FINAIS
@@ -128,6 +116,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/562cecf5-db97-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 255 de 30.9.2005, p. 22.
+> ([^1^](http://publications.europa.eu/resource/cellar/7045452e-f479-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 255 de 30.9.2005, p. 22.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/562cecf5-db97-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) 2019/1149 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que institui uma Autoridade Europeia do Trabalho, altera os Regulamentos (CE) n.º 883/2004, (UE) n.º 492/2011 e (UE) 2016/589 e revoga a Decisão (UE) 2016/344 (JO L 186 de 11.7.2019, p. 21).
+> ([^2^](http://publications.europa.eu/resource/cellar/7045452e-f479-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2019/1149 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que institui uma Autoridade Europeia do Trabalho, altera os Regulamentos (CE) n.º 883/2004, (UE) n.º 492/2011 e (UE) 2016/589 e revoga a Decisão (UE) 2016/344 (JO L 186 de 11.7.2019, p. 21).
