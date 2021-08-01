@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Taxas a cobrar pelos serviços mencionados nas alíneas a) a e) do n.º 1 do artigo 2.º](anexo-i/anexo.md)
 
-[Anexo II — Taxas a cobrar pelos serviços mencionados nas alíneas f) a i) do n.º 1 do artigo 2.º](anexo-ii/anexo.md)
+[Anexo II — Taxas a cobrar pelos serviços mencionados nas alíneas f) a h) do n.º 1 do artigo 2.º](anexo-ii/anexo.md)
