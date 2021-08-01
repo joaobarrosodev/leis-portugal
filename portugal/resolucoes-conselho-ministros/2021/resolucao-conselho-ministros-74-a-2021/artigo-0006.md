@@ -54,6 +54,8 @@ b) Nos casos das alíneas f) e g), em que o é por determinação da autoridade 
 
 9 - A apresentação do Certificado Digital COVID da UE dispensa a apresentação de comprovativo de realização de teste para despiste da infeção por SARS-CoV-2 prevista nos n.os 3 e 4.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10

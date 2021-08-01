@@ -4,13 +4,19 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais aplicáveis a todo o território nacional continental
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 #### Secção I — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -29,6 +35,8 @@
 [Artigo 8.º — Participação das Forças Armadas em inquéritos epidemiológicos e rastreio de contactos de doentes](artigo-0008.md)
 
 #### Secção II — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
 
 [Artigo 9.º — Instalações, estabelecimentos e equipamentos encerrados](artigo-0009.md)
 
@@ -94,6 +102,8 @@
 
 #### Secção I — Medidas aplicáveis a municípios que se enquadrem na fase 1
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 [Artigo 36.º — Horários em municípios de fase 1](artigo-0036.md)
 
 [Artigo 37.º — Restauração e similares em municípios de fase 1](artigo-0037.md)
@@ -107,6 +117,8 @@
 [Artigo 41.º — Transportes em municípios de fase 1](artigo-0041.md)
 
 #### Secção II — Medidas aplicáveis a municípios de risco elevado
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
 
 [Artigo 41.º-A — Limitações à circulação em municípios de risco elevado](artigo-0041-a.md)
 
@@ -125,6 +137,8 @@
 [Artigo 48.º — Transportes em municípios de risco elevado](artigo-0048.md)
 
 #### Secção III — Medidas aplicáveis a municípios de risco muito elevado
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
 
 > Aditado pelo/a Artigo 6.º do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
 

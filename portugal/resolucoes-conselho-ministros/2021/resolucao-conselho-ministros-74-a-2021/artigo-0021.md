@@ -18,4 +18,6 @@ c) Se desloquem exclusivamente para a prática de atividades desportivas integra
 
 6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao SEF, com base numa análise de risco, verificar o país de origem dos passageiros ou onde estes realizaram o teste para despiste da infeção por SARS-CoV-2, disponibilizando-o informaticamente às autoridades de saúde.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10

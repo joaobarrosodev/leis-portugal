@@ -13,3 +13,5 @@
 6 - No caso de estabelecimentos autorizados a funcionar durante 24 horas por dia ficam os mesmos autorizados a reabrir a partir das 08:00 h.
 
 7 - Os horários de funcionamento dos estabelecimentos de comércio a retalho ou de prestação de serviços podem ser limitados ou modificados por despacho do membro do Governo responsável pela área da economia.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01

@@ -20,4 +20,6 @@ c) Realização de viagens destinadas a permitir o regresso aos respetivos país
 
 7 - O rastreio do controlo da temperatura corporal por infravermelhos e a medição da temperatura corporal são da responsabilidade da ANA, S. A., devendo esta última ser efetuada por profissionais de saúde devidamente habilitados para o efeito, ainda que subcontratados.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10

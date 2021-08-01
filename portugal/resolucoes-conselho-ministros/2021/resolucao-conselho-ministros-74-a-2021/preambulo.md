@@ -95,13 +95,3 @@ Presidência do Conselho de Ministros, 9 de junho de 2021. - A Ministra de Estad
 ANEXO
 
 [Regime da situação de calamidade a que se referem o n.º 2, a alínea b) do n.º 3 e os n.os 7 e 13 da presente resolução]
-
-> Retificado pelo/a [Declaração de Retificação n.º 18-A/2021 - Diário da República n.º 113/2021, 3º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-a-2021-165129405), em vigor a partir de 2021-06-10
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 86-A/2021 - Diário da República n.º 126/2021, 3º Suplemento, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/86-a-2021-166302778), em vigor a partir de 2021-07-02
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 91-A/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/91-a-2021-166981178), em vigor a partir de 2021-07-10
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23

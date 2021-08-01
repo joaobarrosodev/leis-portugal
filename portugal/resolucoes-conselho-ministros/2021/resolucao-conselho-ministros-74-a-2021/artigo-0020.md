@@ -22,4 +22,6 @@
 
 11 - Para efeitos da alínea q) do artigo 2.º do Decreto-Lei n.º 28-B/2020, de 26 de junho, na sua redação atual, não são considerados os cidadãos nacionais e os cidadãos estrangeiros com residência legal em território nacional e seus familiares na aceção da Diretiva 2004/38/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, bem como o pessoal diplomático colocado em Portugal, que embarquem sem o teste referido no n.º 1 em voos com origem em países africanos de língua oficial portuguesa e em voos de apoio ao regresso dos cidadãos nacionais ou titulares de autorização de residência em Portugal continental ou de natureza humanitária.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 > Alterado pelo/a Artigo 6.º do/a [Resolução do Conselho de Ministros n.º 76-A/2021 - Diário da República n.º 116/2021, 2º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/76-a-2021-165373331), em vigor a partir de 2021-06-18

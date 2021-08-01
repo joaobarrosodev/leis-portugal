@@ -240,6 +240,8 @@ hhh) Vila Real de Santo António;
 
 iii) Viseu.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 101-A/2021 - Diário da República n.º 147/2021, 1º Suplemento, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/101-a-2021-168788654), em vigor a partir de 2021-08-01
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 96-A/2021 - Diário da República n.º 141/2021, 1º Suplemento, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-a-2021-168184705), em vigor a partir de 2021-07-23
 
 > Retificado pelo/a [Declaração de Retificação n.º 24-A/2021 - Diário da República n.º 137/2021, 1º Suplemento, Série I de 2021-07-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-a-2021-167651695), em vigor a partir de 2021-07-16
