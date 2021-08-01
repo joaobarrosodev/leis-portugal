@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Auxílios a projetos de investigação e desenvolvimento
 
-1. Os auxílios a projetos de investigação e desenvolvimento, incluindo projetos que receberam um rótulo de qualidade Selo de Excelência ao abrigo do instrumento a favor das PME do programa Horizonte 2020, devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
+1. Os auxílios a projetos de investigação e desenvolvimento, incluindo projetos de investigação e desenvolvimento que tenham recebido um rótulo de qualidade Selo de Excelência ao abrigo do programa Horizonte 2020 ou ao abrigo do programa Horizonte Europa e a projetos cofinanciados de investigação e desenvolvimento e, se for caso disso, os auxílios a ações cofinanciadas de associação de equipas, devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
 2.
 

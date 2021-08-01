@@ -56,4 +56,12 @@ f) Auxílios destinados a remediar os danos causados por certas calamidades natu
 
 g) Auxílios sociais ao transporte para habitantes de regiões periféricas, se forem satisfeitas as condições definidas no artigo 51.º;
 
-h) Auxílios à cultura e conservação do património, se forem satisfeitas as condições definidas no artigo 53.º
+h) Auxílios à cultura e conservação do património, se forem satisfeitas as condições definidas no artigo 53.º;
+
+i) auxílios a empresas que participam em projetos de cooperação territorial europeia, se estiverem preenchidas as condições pertinentes previstas no artigo 20.º ou no artigo 20.º-A;
+
+j) auxílios a projetos de investigação e desenvolvimento aos quais tenha sido atribuído um rótulo de qualidade Selo de Excelência, às ações Marie Skłodowska-Curie e às ações ao abrigo da prova de conceito do ERC às quais tenha sido atribuído um rótulo de qualidade Selo de Excelência, auxílios incluídos em projetos de cofinanciamento e ações de associação de equipas cofinanciadas, se estiverem preenchidas as condições pertinentes previstas no artigo 25.º-A, no artigo 25.º-B, no artigo 25.º-C ou no artigo 25.º-D;
+
+k) auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU, se estiverem preenchidas as condições previstas na secção 16 do capítulo III;
+
+l) auxílios às PME que participam ou beneficiam de projetos de desenvolvimento local de base comunitária («DLBC») e em projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI»), se estiverem preenchidas as condições pertinentes previstas no artigo 19.º-A ou no artigo 19.º-B

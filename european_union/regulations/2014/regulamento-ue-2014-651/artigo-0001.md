@@ -28,15 +28,19 @@ k) Auxílios a infraestruturas desportivas e recreativas multifuncionais;
 
 l) Auxílios a infraestruturas locais;
 
-m) Auxílios a aeroportos regionais; e
+m) Auxílios a aeroportos regionais;
 
-n) Auxílios a portos.
+n) Auxílios a portos;
+
+o) Auxílios a projetos de cooperação territorial europeia; e
+
+p) Auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU.
 
 2.
 
 O presente regulamento não é aplicável aos seguintes auxílios:
 
-a) Regimes ao abrigo das secções 1 (com exceção do artigo 15.º), 2, 3, 4, 7 (com exceção do artigo 44.º) e 10 do capítulo III do presente regulamento, se o orçamento médio anual dos auxílios estatais exceder 150 milhões de EUR, no prazo de seis meses após a sua entrada em vigor. A Comissão pode decidir que o presente regulamento continuará a ser aplicável durante um período mais longo a qualquer desses regimes de auxílio, após ter apreciado o plano de avaliação pertinente notificado pelo Estado-Membro à Comissão, no prazo de 20 dias úteis a contar da entrada em vigor do regime. Caso a Comissão já tenha prorrogado a aplicação do presente regulamento para além dos seis meses iniciais no que diz respeito a esses regimes, os Estados-Membros podem decidir prorrogar esses regimes até ao fim do período de aplicação do presente regulamento, desde que o Estado-Membro em causa tenha apresentado um relatório de avaliação em conformidade com o plano de avaliação aprovado pela Comissão. No entanto, os auxílios com finalidade regional concedidos ao abrigo do presente regulamento podem ser prorrogados, por derrogação, até ao final do período de validade dos mapas dos auxílios com finalidade regional pertinentes;
+a) Regimes ao abrigo das secções 1 (com exceção do artigo 15.º), 2, 3, 4, 7 (com exceção do artigo 44.º) e 10 do capítulo III do presente regulamento e auxílios concedidos sob a forma de produtos financeiros ao abrigo da secção 16 desse mesmo capítulo, se o orçamento médio anual dos auxílios estatais por Estado-Membro exceder 150 milhões de euros no prazo de seis meses após a sua entrada em vigor. No caso dos auxílios abrangidos pela secção 16 do capítulo III do presente regulamento, apenas as contribuições de um Estado-Membro para uma componente da garantia da UE reservada aos Estados-Membros, a que se refere o artigo 9.º, n.º 1, alínea b), do Regulamento (UE) 2021/523 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0001)), que sejam destinadas a um produto financeiro específico, devem ser tidas em conta para apreciar se o orçamento médio anual dos auxílios estatais desse Estado-Membro relativo ao produto financeiro excede 150 milhões de euros. A Comissão pode decidir que o presente regulamento deve continuar a ser aplicável a qualquer destes regimes de auxílio, durante um período mais longo, após ter apreciado o plano de avaliação pertinente notificado pelo Estado-Membro à Comissão, no prazo de 20 dias úteis a contar da entrada em vigor do regime. Caso a Comissão já tenha prorrogado a aplicação do presente regulamento para além dos seis meses iniciais no que diz respeito a esses regimes, os Estados-Membros podem decidir prorrogar esses regimes até ao final do período de aplicação do presente regulamento, desde que o Estado-Membro em causa tenha apresentado um relatório de avaliação em conformidade com o plano de avaliação aprovado pela Comissão. No entanto, os auxílios com finalidade regional concedidos ao abrigo do presente regulamento podem ser prorrogados, por derrogação, até ao final do período de validade dos mapas dos auxílios com finalidade regional pertinentes;
 
 b) Quaisquer alterações aos regimes referidos no artigo 1.º, n.º 2, alínea a), que não sejam alterações que não podem afetar a compatibilidade do regime de auxílio ao abrigo do presente regulamento ou que não podem afetar significativamente o conteúdo do plano de avaliação aprovado;
 
@@ -46,11 +50,11 @@ d) Auxílios subordinados à utilização de produtos nacionais em detrimento de
 
 3.
 
-[**►M1**](http://publications.europa.eu/resource/celex/32017R1084) O presente regulamento não é aplicável aos seguintes auxílios:
+O presente regulamento não é aplicável aos seguintes auxílios:
 
-a) Auxílios concedidos no setor da pesca e da aquicultura, nos termos do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0001)), com exceção dos auxílios à formação, dos auxílios ao acesso das PME ao financiamento, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios a trabalhadores desfavorecidos e trabalhadores com deficiência, dos auxílios regionais ao investimento nas regiões ultraperiféricas e dos regimes de auxílio regional ao funcionamento;
+a) auxílios concedidos no setor da pesca e da aquicultura, nos termos do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0002)), com exceção dos auxílios à formação, dos auxílios ao acesso das PME ao financiamento, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios a trabalhadores desfavorecidos e trabalhadores com deficiência, dos auxílios regionais ao investimento nas regiões ultraperiféricas, dos regimes de auxílio regional ao funcionamento, dos auxílios a projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI»), dos auxílios a projetos de desenvolvimento local de base comunitária («DLBC»), dos auxílios a projetos de cooperação territorial europeia, e dos auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU, com exceção das operações enumeradas no artigo 1.º, n.º 1, do Regulamento (UE) da Comissão n.º 717/2014 ([^3^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0003));
 
-b) Auxílios concedidos no setor da produção agrícola primária, com exceção dos auxílios regionais ao investimento nas regiões ultraperiféricas, dos regimes de auxílio regional ao funcionamento, dos auxílios em matéria de consultoria a favor das PME, dos auxílios ao financiamento de risco, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios à proteção do ambiente, dos auxílios à formação e dos auxílios a trabalhadores desfavorecidos e a trabalhadores com deficiência;
+b) auxílios concedidos no setor da produção agrícola primária, com exceção dos auxílios regionais ao investimento nas regiões ultraperiféricas, dos regimes de auxílio regional ao funcionamento, dos auxílios em matéria de consultoria a favor das PME, dos auxílios ao financiamento de risco, dos auxílios à investigação e desenvolvimento, dos auxílios à inovação a favor das PME, dos auxílios à proteção do ambiente, dos auxílios à formação, dos auxílios a trabalhadores desfavorecidos e a trabalhadores com deficiência, dos auxílios a projetos do grupo operacional da Parceria Europeia de Inovação para a produtividade e a sustentabilidade agrícolas («PEI»), dos auxílios a projetos de desenvolvimento local de base comunitária («DLBC»), dos auxílios a projetos de cooperação territorial europeia e dos auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU;
 
 c) Auxílios concedidos no setor da transformação e comercialização de produtos agrícolas, nos seguintes casos:
 
@@ -58,9 +62,9 @@ i) sempre que o montante do auxílio for fixado com base no preço ou na quantid
 
 ii) sempre que o auxílio for subordinado à condição de ser total ou parcialmente repercutido nos produtores primários;
 
-d) Auxílios destinados a facilitar o encerramento de minas de carvão não competitivas, nos termos da Decisão 2010/787/UE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0002));
+d) Auxílios destinados a facilitar o encerramento de minas de carvão não competitivas, nos termos da Decisão 2010/787/UE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0004));
 
-e) As categorias de auxílio com finalidade regional referidas no artigo 13.º.**◄**
+e) As categorias de auxílio com finalidade regional referidas no artigo 13.º.
 
 Sempre que uma empresa exercer atividades nos setores excluídos, referidos nas alíneas a), b) ou c) do primeiro parágrafo, bem como em setores abrangidos pelo âmbito de aplicação do presente regulamento, este apenas se aplica aos auxílios concedidos a esses últimos setores ou atividades, desde que os Estados-Membros assegurem, através de meios adequados como a separação das atividades ou a distinção dos custos, que as atividades nos setores excluídos não beneficiam dos auxílios concedidos em conformidade com o presente regulamento.
 
@@ -68,11 +72,11 @@ Sempre que uma empresa exercer atividades nos setores excluídos, referidos nas 
 
 O presente regulamento não é aplicável aos seguintes auxílios:
 
-a) Regimes de auxílio que não excluem expressamente o pagamento de auxílios individuais a favor de empresas sujeitas a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão que declara um auxílio concedido pelo mesmo Estado-Membro ilegal e incompatível com o mercado interno, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais;
+a) regimes de auxílio que não excluem expressamente o pagamento de auxílios individuais a favor de empresas sujeitas a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão que declara um auxílio concedido pelo mesmo Estado-Membro ilegal e incompatível com o mercado interno, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais e dos regimes de auxílio abrangidos pelo artigo 19.º-B, pela secção 2-A, bem como pela secção 16 do capítulo III;
 
-b) Auxílios *ad hoc* a favor de uma empresa, tal como referido na alínea a);
+b) auxílios *ad hoc* a favor de empresas, tal como referido na alínea a);
 
-c) Auxílios às empresas em dificuldade, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais, dos regimes de auxílio a empresas em fase de arranque e dos regimes de auxílio regional ao funcionamento, desde que esses regimes não tratem as empresas em dificuldade mais favoravelmente do que outras empresas. Contudo, o presente regulamento é aplicável por derrogação a empresas que não se encontravam em dificuldade a 31 de dezembro de 2019, mas que passaram a ser empresas em dificuldade no período compreendido entre 1 de janeiro de 2020 e 30 de junho de 2021.
+c) auxílios às empresas em dificuldade, com exceção dos regimes de auxílio destinados a remediar os danos causados por certas calamidades naturais, dos regimes de auxílio a empresas em fase de arranque, dos regimes de auxílio regional ao funcionamento, dos regimes de auxílio abrangidos pelo artigo 19.º-B, dos auxílios às PME ao abrigo do artigo 56.º-F e dos auxílios aos intermediários financeiros ao abrigo dos artigos 16.º, 21.°, 22.° e 39.°, bem como da secção 16 do capítulo III, desde que as empresas em dificuldade não recebam um tratamento mais favorável do que as outras empresas. Contudo, o presente regulamento é aplicável por derrogação a empresas que não se encontravam em dificuldade a 31 de dezembro de 2019, mas que passaram a ser empresas em dificuldade durante o período compreendido entre 1 de janeiro de 2020 e 31 de dezembro de 2021.
 
 5.
 

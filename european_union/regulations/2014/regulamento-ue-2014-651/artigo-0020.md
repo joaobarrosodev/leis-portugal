@@ -1,15 +1,21 @@
-###### Artigo 20.º — Auxílios aos custos de cooperação incorridos pelas PME que participam em projetos de cooperação territorial europeia
+###### Artigo 20.º — Auxílios aos custos suportados pelas empresas que participam em projetos de cooperação territorial europeia
 
-1. Os auxílios aos custos de cooperação incorridos pelas PME que participam em projetos de cooperação territorial europeia abrangidos pelo Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
+1. Os auxílios aos custos suportados pelas empresas que participam em projetos de cooperação territorial europeia abrangidos pelo Regulamento (UE) n.º 1299/2013 ou pelo Regulamento (UE) 2021/1059 do Parlamento Europeu e do Conselho devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
 
-2. Os custos elegíveis devem ser os seguintes:
+2.
 
-a) Os custos de cooperação organizacional, incluindo os custos do pessoal e escritórios, na medida em que estejam relacionados com o projeto de cooperação;
+Na medida em que estejam relacionados com o projeto de cooperação, os custos seguintes, que terão o significado que lhes é atribuído pelo Regulamento Delegado (UE) n.º 481/2014 da Comissão ([^38^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0038)) ou pelos artigos 38.º a 44.° do Regulamento (UE) 2021/1059, conforme aplicável, são custos elegíveis:
 
-b) Os custos dos serviços de aconselhamento e de apoio ligados à cooperação e prestados por consultores externos e por prestadores de serviços;
+a) os custos do pessoal;
 
-c) As despesas de deslocação, os custos do equipamento e as despesas de investimento diretamente relacionados com o projeto e a amortização dos instrumentos e equipamentos utilizados diretamente no projeto.
+b) as despesas com instalações e administrativas;
 
-3. Os serviços referidos no n.º 2, alínea b), não devem constituir uma atividade contínua nem periódica, nem estar relacionados com os custos normais de funcionamento da empresa, como os serviços em matéria de consultoria fiscal de rotina, os serviços jurídicos regulares ou a publicidade de rotina.
+c) as despesas de deslocação e alojamento;
 
-4. A intensidade de auxílio não deve exceder 50 % dos custos elegíveis.
+d) os custos de peritagem e serviços externos;
+
+e) as despesas de equipamento; e
+
+f) os custos de infraestruturas e de obras.
+
+3. A intensidade de auxílio não deve exceder a taxa máxima de cofinanciamento prevista no Regulamento (UE) n.º 1303/2013 ou no Regulamento (UE) 2021/1060 e/ou no Regulamento (UE) 2021/1059 do Parlamento Europeu e do Conselho, conforme aplicável.

@@ -11,6 +11,7 @@ que declara certas categorias de auxílio compatíveis com o mercado interno, em
 | CAPÍTULO III | Disposições específicas aplicáveis às diferentes categorias de auxílio |
 | Secção 1 — | Auxílios com finalidade regional |
 | Secção 2 — | Auxílios às PME |
+| SECÇÃO 2-A: — | Auxílios à Cooperação Territorial Europeia |
 | Secção 3 — | Auxílios ao acesso das PME ao financiamento |
 | Secção 4 — | Auxílios à investigação e desenvolvimento e inovação |
 | Secção 5 — | Auxílios à formação |
@@ -24,4 +25,5 @@ que declara certas categorias de auxílio compatíveis com o mercado interno, em
 | Secção 13 — | Auxílios a infraestruturas locais |
 | Secção 14 — | Auxílios a favor de aeroportos regionais |
 | Secção 15 — | Auxílios a favor de portos |
+| Secção 16 — | Auxílios incluídos em produtos financeiros apoiados pelo Fundo InvestEU |
 | CAPÍTULO IV | Disposições finais |

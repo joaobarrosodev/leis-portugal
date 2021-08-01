@@ -2,7 +2,7 @@
 
 144) «Infraestruturas aeroportuárias», infraestruturas e equipamentos para a prestação de serviços aeroportuários pelo aeroporto às companhias aéreas e aos vários prestadores de serviços, incluindo pistas, terminais, plataformas de estacionamento, caminhos de circulação, infraestruturas centralizadas de assistência em escala, bem como quaisquer outras instalações que apoiem diretamente os serviços aeroportuários, excluindo infraestruturas e equipamentos que, em primeira linha, são necessários para a prossecução de atividades não aeronáuticas;
 
-145) «Companhia aérea», qualquer companhia aérea com uma licença de exploração válida emitida por um Estado-Membro ou um membro do Espaço de Aviação Comum Europeu nos termos do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0017));
+145) «Companhia aérea», qualquer companhia aérea com uma licença de exploração válida emitida por um Estado-Membro ou um membro do Espaço de Aviação Comum Europeu nos termos do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0022));
 
 146) «Aeroporto», entidade ou grupo de entidades que efetuam a atividade económica da prestação de serviços aeroportuários às companhias aéreas;
 
@@ -14,7 +14,7 @@
 
 150) «Comboio de alta velocidade», um comboio capaz de atingir velocidades superiores a 200 km/h;
 
-151) «Serviços de assistência em escala», os serviços prestados num aeroporto a um utilizador, conforme descritos no anexo da Diretiva 96/67/CE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0018));
+151) «Serviços de assistência em escala», os serviços prestados num aeroporto a um utilizador, conforme descritos no anexo da Diretiva 96/67/CE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/97c46dbe-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0023));
 
 152) «Atividades não aeronáuticas», serviços comerciais prestados às companhias aéreas ou a outros utilizadores do aeroporto, incluindo serviços auxiliares a passageiros, transitários ou outros prestadores de serviços, aluguer de escritórios e lojas, parques de estacionamento e hotéis;
 

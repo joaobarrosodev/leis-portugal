@@ -1,0 +1,11 @@
+###### Artigo 25.º-C — Auxílios incluídos em projetos cofinanciados de investigação e desenvolvimento
+
+1. Os auxílios concedidos a um projeto cofinanciado de investigação e desenvolvimento ou a um estudo de viabilidade cofinanciado (incluindo projetos de investigação e desenvolvimento executados ao abrigo de uma parceria europeia institucionalizada nos termos do artigo 185.º ou 187.° do Tratado ou de uma ação de cofinanciamento do programa, tal como definida nas regras do programa Horizonte Europa) executados, pelo menos, por três Estados-Membros ou, em alternativa, por dois Estados-Membros e pelo menos um país associado, e selecionados com base na avaliação e classificação efetuadas por peritos independentes na sequência de convites à apresentação de propostas transnacionais, em conformidade com as regras do programa Horizonte 2020 ou do programa Horizonte Europa, devem ser compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, do Tratado, e devem ser isentos da obrigação de notificação imposta pelo artigo 108.º, n.º 3, do Tratado, desde que preencham as condições estabelecidas no presente artigo e no capítulo I.
+
+2. As atividades elegíveis do projeto de investigação e desenvolvimento ou do estudo de viabilidade que beneficia de auxílio são as definidas como elegíveis ao abrigo das regras do programa Horizonte 2020 ou do programa Horizonte Europa, excluindo as atividades que vão além das atividades de desenvolvimento experimental.
+
+3. As categorias, os montantes máximos e os métodos de cálculo dos custos elegíveis da ação são os definidos como elegíveis ao abrigo das regras do programa Horizonte 2020 ou do programa Horizonte Europa.
+
+4. O financiamento público total concedido não deve ser superior à taxa de financiamento estabelecida para o projeto de investigação e desenvolvimento ou para o estudo de viabilidade, na sequência da seleção, classificação e avaliação ao abrigo das regras do programa Horizonte 2020 ou do programa Horizonte Europa.
+
+5. O financiamento concedido pelo programa Horizonte 2020 ou pelo programa Horizonte Europa deve cobrir, pelo menos, 30% dos custos totais elegíveis de uma ação de investigação e inovação ou de uma ação de inovação, tal como definida no programa Horizonte 2020 ou no programa Horizonte Europa.

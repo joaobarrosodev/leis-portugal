@@ -14,7 +14,7 @@ c) Apoiam a implementação de uma «estratégia integrada de desenvolvimento ur
 
 3. O investimento total num projeto de desenvolvimento urbano, no âmbito de qualquer medida de auxílio ao desenvolvimento urbano, não deve exceder 20 milhões de EUR.
 
-4. Os custos elegíveis devem ser os custos globais do projeto de desenvolvimento urbano na medida em que sejam conformes com os artigos 65.º e 37.º do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/4473d2ac-96cf-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0027)).
+4. Os custos elegíveis devem ser os custos globais do projeto de desenvolvimento urbano na medida em que sejam conformes com os artigos 37.º e 65.° do Regulamento (UE) n.º 1303/2013, ou com os artigos 67.º e 68.º do Regulamento (UE) 2021/1060, conforme aplicável.
 
 5. Os auxílios concedidos por um fundo de desenvolvimento urbano a projetos de desenvolvimento urbano elegíveis podem assumir a forma de instrumentos de capital próprio, quase-capital, empréstimos, garantias, ou uma combinação dos mesmos.
 
