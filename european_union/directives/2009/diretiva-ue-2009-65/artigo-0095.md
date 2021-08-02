@@ -1,12 +1,14 @@
 ###### Artigo 95.º
 
-1. A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem:
+1.
 
-a) O âmbito das informações referidas no n.º 3 do artigo 91.º;
+A Comissão pode adoptar, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas que especifiquem:
 
 b) A forma como é facultado o acesso das autoridades competentes dos Estados-Membros de acolhimento dos OICVM às informações e documentos referidos nos n.^os^ 1, 2 e 3 do artigo 93.º nos termos do n.º 7 do mesmo artigo.
 
-2. A fim de assegurar condições uniformes de aplicação do artigo 93.º, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
+2.
+
+A fim de assegurar condições uniformes de aplicação do artigo 93.º, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
 
 a) A forma e o conteúdo de uma minuta de carta de notificação a utilizar pelo OICVM para efeitos da notificação a que se refere o n.º 1 do artigo 93.º, incluindo a identificação dos documentos a que respeita a tradução;
 

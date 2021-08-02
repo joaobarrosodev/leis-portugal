@@ -40,7 +40,7 @@ b) Organismos intervenientes em processos de liquidação ou falência e outros 
 
 c) Pessoas responsáveis pela revisão legal das contas de empresas de seguros, instituições de crédito, empresas de investimento e outras instituições financeiras;
 
-d) A ESMA, a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0022)), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0023)) e o ESRB.
+d) A ESMA, a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#E0023)), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#E0024)) e o ESRB.
 
 O disposto nos n.^os^ 1 e 4 não obsta, nomeadamente, ao exercício, pelas autoridades competentes acima enumeradas, das suas funções de supervisão, nem à transmissão, aos organismos encarregados da gestão dos sistemas de indemnização, das informações necessárias ao desempenho das suas funções.
 

@@ -260,8 +260,6 @@
 
 [Artigo 76.º](artigo-0076.md)
 
-[Artigo 77.º](artigo-0077.md)
-
 ## SECÇÃO 3
 
 ### Informações fundamentais destinadas aos investidores
@@ -305,6 +303,8 @@
 [Artigo 92.º](artigo-0092.md)
 
 [Artigo 93.º](artigo-0093.md)
+
+[Artigo 93.º-A](artigo-0093-a.md)
 
 [Artigo 94.º](artigo-0094.md)
 
@@ -424,52 +424,54 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^2^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 390 de 31.12.2004, p. 38.
+> ([^3^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0003)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 331 de 15.12.2010, p. 84.
+> ([^4^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0005)) [**►C2**](http://publications.europa.eu/resource/celex/32019L2034R%2802%29) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).**◄**
+> ([^5^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0005)) [**►C2**](http://publications.europa.eu/resource/celex/32019L2034R%2802%29) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).**◄**
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 84 de 26.3.1997, p. 22.
+> ([^6^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0006)) JO L 84 de 26.3.1997, p. 22.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Recomendação 2009/384/CE da Comissão, de 30 de abril de 2009, relativa às políticas de remuneração no setor dos serviços financeiros (JO L 120 de 15.5.2009, p. 22).
+> ([^7^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0007)) Recomendação 2009/384/CE da Comissão, de 30 de abril de 2009, relativa às políticas de remuneração no setor dos serviços financeiros (JO L 120 de 15.5.2009, p. 22).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
+> ([^8^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0009)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^10^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0010)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Diretiva 2006/73/CE da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da atividade das empresas de investimento e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 26).
+> ([^11^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0011)) Diretiva 2006/73/CE da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da atividade das empresas de investimento e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 26).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
+> ([^12^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0012)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0013)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 157 de 9.6.2006, p. 87.
+> ([^14^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0014)) JO L 157 de 9.6.2006, p. 87.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 222 de 14.8.1978, p. 11.
+> ([^15^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0015)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0016)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
+> ([^16^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0016)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0017)) JO L 302 de 17.11.2009, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0017)) JO L 302 de 17.11.2009, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0018)) JO L 331 de 15.12.2010, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0018)) JO L 331 de 15.12.2010, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).
+> ([^19^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0019)) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0020)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^20^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0020)) Regulamento (UE) 2019/1156 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que visa facilitar a distribuição transfronteiriça de organismos de investimento coletivo e que altera os Regulamentos (UE) n.º 345/2013, (UE) n.º 346/2013 e (UE) n.º 1286/2014 (JO L 188 de 12.7.2019, p. 55).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0021)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^21^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0021)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 331 de 15.12.2010, p. 12.
+> ([^22^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0022)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0023)) JO L 331 de 15.12.2010, p. 48.
+> ([^23^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0023)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^24^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0024)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/ac97c6e3-eef8-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0025)) Decisão da Comissão 2001/528/CE, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
+> ([^25^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0025)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+
+> ([^26^](http://publications.europa.eu/resource/cellar/b62f8d13-0c27-11ec-adb1-01aa75ed71a1.0019.02/DOC_2#src.E0026)) Decisão da Comissão 2001/528/CE, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
