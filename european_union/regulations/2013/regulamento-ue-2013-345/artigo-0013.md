@@ -1,6 +1,8 @@
 ###### Artigo 13.º
 
-1. Os gestores de fundos de capital de risco qualificados devem, em relação aos fundos de capital de risco qualificados por eles geridos, fornecer de uma forma clara e compreensível aos respetivos investidores, antes de estes tomarem decisões de investimento, os seguintes elementos:
+1.
+
+Os gestores de fundos de capital de risco qualificados devem, em relação aos fundos de capital de risco qualificados por eles geridos, fornecer de uma forma clara e compreensível aos respetivos investidores, antes de estes tomarem decisões de investimento, os seguintes elementos:
 
 a) A identidade do gestor e de quaisquer outros prestadores de serviços contratados pelo gestor no âmbito da sua gestão dos referidos fundos de capital de risco qualificados, bem como uma descrição das respetivas obrigações;
 
@@ -36,4 +38,4 @@ j) Uma descrição dos procedimentos pelos quais o fundo de capital de risco qua
 
 2. As informações referidas no n.º 1 devem ser corretas, claras e não suscetíveis de induzir em erro. Devem, se for caso disso, ser atualizadas e revistas periodicamente.
 
-3. Caso o fundo de capital de risco qualificado deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^6^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#E0006)), ou por força de legislação nacional aplicável aos fundos de capital de risco qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
+3. Caso o fundo de capital de risco qualificado deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^8^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#E0008)), ou por força de legislação nacional aplicável aos fundos de capital de risco qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.

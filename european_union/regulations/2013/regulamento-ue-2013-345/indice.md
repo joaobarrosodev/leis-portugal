@@ -18,6 +18,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Artigo 4.º-A](artigo-0004-a.md)
+
 [Artigo 5.º](artigo-0005.md)
 
 [Artigo 6.º](artigo-0006.md)
@@ -84,14 +86,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^1^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0002)) JO L 177 de 30.6.2006, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 177 de 30.6.2006, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0004)) Regulamento (UE) n.º 651/2014 da Comissão, de 17 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado (JO L 187 de 26.6.2014, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
+> ([^5^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0006)) JO L 345 de 31.12.2003, p. 64.
+> ([^6^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 651/2014 da Comissão, de 17 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado (JO L 187 de 26.6.2014, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 390 de 31.12.2004, p. 38.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/7d79a9f4-e951-11eb-93a8-01aa75ed71a1.0020.02/DOC_1#src.E0008)) JO L 345 de 31.12.2003, p. 64.
