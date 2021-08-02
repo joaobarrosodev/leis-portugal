@@ -1,6 +1,8 @@
 ###### Artigo 14.º
 
-1. Os gestores de fundos de empreendedorismo social qualificados devem, relativamente aos fundos de empreendedorismo social qualificados que gerem, fornecer de uma forma clara e compreensível aos respetivos investidores, antes de estes tomarem decisões de investimento, os seguintes elementos:
+1.
+
+Os gestores de fundos de empreendedorismo social qualificados devem, relativamente aos fundos de empreendedorismo social qualificados que gerem, fornecer de uma forma clara e compreensível aos respetivos investidores, antes de estes tomarem decisões de investimento, os seguintes elementos:
 
 a) A identidade do gestor e de quaisquer outros prestadores de serviços contratados pelo gestor no âmbito da sua gestão, bem como uma descrição das respetivas obrigações;
 
@@ -42,9 +44,11 @@ m) Uma descrição dos procedimentos pelos quais o fundo de empreendedorismo soc
 
 2. As informações referidas no n.º 1 devem ser corretas, claras e não suscetíveis de induzir em erro. Devem, se for caso disso, ser atualizadas e revistas periodicamente.
 
-3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^2^](http://publications.europa.eu/resource/cellar/f798cbc3-c58e-4089-ae49-8937ea88c85b.0016.02/DOC_1#E0002)), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
+3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^4^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0004)), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
 
-4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, para especificar:
+4.
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, para especificar:
 
 a) O conteúdo das informações referidas no n.º 1, alíneas c) a f) e l), do presente artigo;
 

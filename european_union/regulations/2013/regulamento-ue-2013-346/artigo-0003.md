@@ -1,6 +1,8 @@
 ###### Artigo 3.º
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 a) «Organismo de investimento coletivo», um FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE;
 
@@ -76,7 +78,9 @@ ii) para os gestores a que se refere o artigo 2.º, n.º 2, do presente regulame
 
 iii) para os fundos de empreendedorismo social qualificados, a autoridade competente do Estado-Membro em cujo território o fundo de empreendedorismo social qualificado está estabelecido;
 
-n) «Autoridade competente do Estado Membro de acolhimento»: a autoridade de um Estado-Membro, que não o Estado-Membro de origem, em que o fundo de empreendedorismo social qualificado seja comercializado.
+n) «Autoridade competente do Estado Membro de acolhimento»: a autoridade de um Estado-Membro, que não o Estado-Membro de origem, em que o fundo de empreendedorismo social qualificado seja comercializado;
+
+o) «Pré-comercialização», a prestação de informações ou a comunicação, direta ou indireta, sobre estratégias de investimento ou ideias de investimento por um gestor de um fundo de empreendedorismo social qualificado, ou em seu nome, a potenciais investidores com domicílio ou sede social na União, a fim de aferir o seu interesse num fundo de empreendedorismo social qualificado que ainda não esteja estabelecido, ou num fundo de empreendedorismo social qualificado que esteja estabelecido, mas ainda não notificado para comercialização, nos termos do artigo 16.º, no Estado-Membro em que os potenciais investidores têm domicílio ou sede social, e que não corresponda, em caso algum, a uma oferta ou colocação no sentido de o potencial investidor investir nas unidades de participação ou ações desse fundo de empreendedorismo social qualificado.
 
 Relativamente ao primeiro parágrafo, alínea c), caso a forma jurídica do fundo de empreendedorismo social qualificado permita a gestão interna e o órgão de direção do fundo não nomeie um gestor externo, é registado como gestor do fundo de empreendedorismo social qualificado, nos termos do artigo 15.º, o próprio fundo de empreendedorismo social qualificado. Um fundo de empreendedorismo social qualificado registado como seu gestor interno não pode ser registado como gestor externo de fundos de empreendedorismo social qualificados ou de outros organismos de investimento coletivo.
 

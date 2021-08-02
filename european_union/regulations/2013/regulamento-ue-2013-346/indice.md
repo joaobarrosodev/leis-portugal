@@ -18,6 +18,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Artigo 4.º-A](artigo-0004-a.md)
+
 [Artigo 5.º](artigo-0005.md)
 
 [Artigo 6.º](artigo-0006.md)
@@ -86,6 +88,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f798cbc3-c58e-4089-ae49-8937ea88c85b.0016.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 38.
+> ([^1^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f798cbc3-c58e-4089-ae49-8937ea88c85b.0016.02/DOC_1#src.E0002)) JO L 345 de 31.12.2003, p. 64.
+> ([^2^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 390 de 31.12.2004, p. 38.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/e9e7ef56-f47e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 345 de 31.12.2003, p. 64.
