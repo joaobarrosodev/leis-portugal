@@ -1,18 +1,24 @@
 ##### Condições para a gestão de FIA da UE estabelecidos noutros Estados-Membros e para a prestação de serviços noutros Estados-Membros
 
-1. Os Estados-Membros garantem que um GFIA da UE autorizado possa, diretamente ou estabelecendo uma sucursal:
+1.
+
+Os Estados-Membros garantem que um GFIA da UE autorizado possa, diretamente ou estabelecendo uma sucursal:
 
 a) Gerir os FIA da UE estabelecidos noutro Estado-Membro, desde que o GFIA esteja autorizado a gerir esse tipo de FIA;
 
 b) Prestar noutro Estado-Membro os serviços referidos no artigo 6.º, n.º 4, para que foi autorizado.
 
-2. Um GFIA que se propõe exercer as atividades e prestar os serviços referidos no n.º 1, pela primeira vez, deve transmitir as seguintes informações às autoridades competentes do seu Estado-Membro de origem:
+2.
+
+Um GFIA que se propõe exercer as atividades e prestar os serviços referidos no n.º 1, pela primeira vez, deve transmitir as seguintes informações às autoridades competentes do seu Estado-Membro de origem:
 
 a) O Estado-Membro em que pretende gerir FIA, diretamente ou estabelecendo uma sucursal, e/ou prestar os serviços referidos no artigo 6.º, n.º 4;
 
 b) Um programa de atividades que indique, especificamente, os serviços que pretende prestar e/ou que identifique os FIA que se propõe gerir.
 
-3. Se pretender criar uma sucursal, o GFIA deve comunicar, além das informações previstas no n.º 2, as seguintes informações:
+3.
+
+Se pretender criar uma sucursal, o GFIA deve comunicar, além das informações previstas no n.º 2, as seguintes informações:
 
 a) Estrutura organizativa da sucursal;
 
@@ -32,9 +38,9 @@ O GFIA pode começar a prestar serviços no seu Estado-Membro de acolhimento log
 
 6. Caso se verifique uma alteração de qualquer das informações comunicadas nos termos do n.º 2 e, se for o caso, do n.º 3, o GFIA deve notificar por escrito essa alteração às autoridades competentes do seu Estado-Membro de origem pelo menos um mês antes de pôr em prática quaisquer alterações previstas ou imediatamente após a ocorrência de qualquer alteração imprevista.
 
-Se, em consequência de uma alteração prevista, a gestão do FIA pelo GFIA deixar de cumprir o disposto na presente directiva ou se por qualquer outra razão o GFIA deixar de cumprir o disposto na presente directiva, as autoridades competentes do Estado-Membro de origem do GFIA devem informar de imediato o GFIA de que não pode pôr em prática a alteração.
+Se, em consequência de uma alteração prevista, a gestão do FIA pelo GFIA deixar de cumprir o disposto na presente diretiva ou se, por qualquer outra razão, o GFIA deixar de cumprir o disposto na presente diretiva, as autoridades competentes do Estado-Membro de origem do GFIA informam o GFIA, no prazo de 15 dias úteis a contar da receção de todas as informações referidas no primeiro parágrafo, de que não deve proceder à alteração.
 
-Se, não obstante o disposto nos primeiro e segundo parágrafos, a alteração prevista for posta em vigor ou ocorrer uma alteração imprevista que faça com que a gestão do FIA pelo GFIA deixe de cumprir o disposto na presente directiva, ou se, por qualquer outra razão, o GFIA tiver deixado de cumprir o disposto na presente directiva, as autoridades competentes do Estado-Membro de origem do FIA devem tomar todas as medidas previstas no artigo 46.º.
+Se, não obstante o disposto nos primeiro e segundo parágrafos, a alteração prevista for posta em prática ou ocorrer uma alteração imprevista que faça com que a gestão do FIA pelo GFIA deixe de cumprir o disposto na presente diretiva, ou se, por qualquer outra razão, o GFIA tiver deixado de cumprir o disposto na presente diretiva, as autoridades competentes do Estado-Membro de origem do FIA devem tomar todas as medidas previstas no artigo 46.º e notificar, sem demora indevida, as autoridades competentes do Estado-Membro de acolhimento do GFIA em conformidade.
 
 Se as alterações forem aceitáveis por não influenciarem a gestão do FIA pelo GFIA nos termos da presente directiva, ou, de uma maneira geral, o cumprimento da presente directiva pelo GFIA, as autoridades competentes do Estado-Membro de origem do GFIA devem informar sem demora as autoridades competentes dos Estados-Membros de acolhimento do GFIA das alterações.
 

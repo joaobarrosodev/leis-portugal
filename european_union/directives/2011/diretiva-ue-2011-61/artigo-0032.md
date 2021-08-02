@@ -24,13 +24,15 @@ Cabe aos Estados-Membros assegurar que a transmissão e o arquivo electrónicos 
 
 7. Caso se verifique uma alteração substancial de qualquer dos elementos comunicados nos termos do n.º 2, o GFIA deve notificar por escrito essa alteração às autoridades competentes do seu Estado-Membro de origem, pelo menos um mês antes de pôr em prática quaisquer alterações previstas ou imediatamente após a ocorrência de qualquer alteração imprevista.
 
-Se, em consequência de uma alteração prevista, a gestão do FIA pelo GFIA deixar de cumprir o disposto na presente directiva ou se por qualquer outra razão o GFIA deixar de cumprir o disposto na presente directiva, as autoridades competentes devem informar de imediato o GFIA de que não pode pôr em prática a alteração.
+Se, em consequência de uma alteração prevista, a gestão do FIA pelo GFIA deixar de cumprir o disposto na presente diretiva ou se, por qualquer outra razão, o GFIA deixar de cumprir o disposto na presente diretiva, as autoridades competentes do Estado-Membro de origem do GFIA informam o GFIA, no prazo de 15 dias úteis a contar da receção de todas as informações referidas no primeiro parágrafo, de que não deve proceder à alteração. Nesse caso, as autoridades competentes do Estado-Membro de origem do GFIA notificam as autoridades competentes dos Estados-Membros de acolhimento do GFIA em conformidade.
 
-Se, não obstante o disposto nos primeiro e segundo parágrafos, a alteração prevista for posta em vigor ou ocorrer uma alteração imprevista que faça com que a gestão do FIA pelo GFIA deixe de cumprir o disposto na presente directiva, ou se, por qualquer outra razão, o GFIA tiver deixado de cumprir o disposto na presente directiva, as autoridades competentes do Estado-Membro de origem do FIA devem tomar todas as medidas previstas no artigo 46.º, incluindo, se necessário, a proibição expressa da comercialização do FIA.
+Se, não obstante o disposto nos primeiro e segundo parágrafos, a alteração prevista for posta em prática ou ocorrer uma alteração imprevista que faça com que a gestão do FIA pelo GFIA deixe de cumprir o disposto na presente diretiva, ou se, por qualquer outra razão, o GFIA tiver deixado de cumprir o disposto na presente diretiva, as autoridades competentes do Estado-Membro de origem do FIA devem tomar todas as medidas previstas no artigo 46.º, incluindo, se necessário, a proibição expressa da comercialização do FIA, e notificar, sem demora indevida, as autoridades competentes do Estado-Membro de acolhimento do GFIA em conformidade.
 
-Se as alterações forem aceitáveis por não influenciarem o cumprimento da presente directiva no que se refere à gestão do FIA pelo GFIA, ou, de uma maneira geral, o cumprimento da presente directiva pelo GFIA, as autoridades competentes do Estado-Membro de origem do GFIA devem informar sem demora as autoridades competentes dos Estados-Membros de acolhimento do GFIA das alterações.
+Se as alterações não prejudicarem o cumprimento da presente diretiva no que se refere à gestão do FIA pelo GFIA, ou, de uma forma geral, o cumprimento da presente diretiva pelo GFIA, as autoridades competentes do Estado-Membro de origem do GFIA informam, no prazo de um mês, as autoridades competentes dos Estados-Membros de acolhimento do GFIA dessas alterações.
 
-8. A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
+8.
+
+A fim de assegurar condições uniformes de aplicação do presente artigo, a ESMA pode elaborar projectos de normas técnicas de execução destinadas a determinar:
 
 a) A forma e o teor de uma minuta da notificação a que se refere o n.º 2;
 
