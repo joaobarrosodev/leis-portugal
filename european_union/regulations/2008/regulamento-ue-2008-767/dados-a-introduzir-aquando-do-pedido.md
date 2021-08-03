@@ -45,3 +45,7 @@ m) No caso dos menores, o apelido e o(s) nome(s) próprio(s) [**►M1**](http://
 5. Uma fotografia do requerente, nos termos do Regulamento (CE) n.º 1683/95;
 
 6. As impressões digitais do requerente, nos termos das disposições aplicáveis das Instruções Consulares Comuns.
+
+O requerente indica a sua profissão atual (tipo de emprego) a partir de uma lista predefinida.
+
+A Comissão adota atos delegados, nos termos do artigo 48.º-A, para estabelecer a lista de profissões (tipos de emprego) predefinida.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-04-05 | REGULAMENTO (CE) N. o 810/2009 |
 | 2013-10-18 | REGULAMENTO (UE) N. o 610/2013 |
 | 2019-06-11 | REGULAMENTO (UE) 2017/2226 e mais 1 ato |
+| 2021-08-03 | REGULAMENTO (UE) 2021/1134 e mais 1 ato |
