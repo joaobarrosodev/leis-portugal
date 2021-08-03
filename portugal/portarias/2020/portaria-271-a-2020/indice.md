@@ -82,6 +82,8 @@
 
 [Anexo A — Lista de Códigos de Atividades Elegíveis](anexo-a/anexo.md)
 
+[Artigo 18.º — Novos apoios](anexo/artigo-0018.md)
+
 [Secção I — - Alojamento, Restauração e Similares](anexo-a/seccao-i.md)
 
 [Anexo B — Lista de Códigos de Atividade Elegíveis no APOIAR RESTAURAÇÃO](anexo-b/anexo.md)
