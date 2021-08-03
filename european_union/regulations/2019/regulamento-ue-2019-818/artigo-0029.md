@@ -1,6 +1,8 @@
 ###### Artigo 29.º — Verificação manual das diferentes identidades e autoridades responsáveis
 
-1. Sem prejuízo do disposto no n.º 2, a autoridade responsável pela verificação manual das diferentes identidades deve ser:
+1.
+
+Sem prejuízo do disposto no n.º 2, a autoridade responsável pela verificação manual das diferentes identidades deve ser:
 
 a) O gabinete SIRENE do Estado-Membro para correspondências que ocorreram aquando da criação ou atualização de uma indicação no SIS em conformidade com o Regulamento (UE) 2018/1862;
 
@@ -8,7 +10,9 @@ b) Autoridades centrais do Estado-Membro de condenação ao registar ou alterar 
 
 O MID deve indicar a autoridade responsável pela verificação manual das diferentes identidades no processo de confirmação da identidade.
 
-2. A autoridade responsável pela verificação manual das diferentes identidades no processo de confirmação de identidade é o gabinete SIRENE do Estado-Membro que criou a indicação quando é estabelecida uma ligação com os dados contidos numa indicação relativa a:
+2.
+
+A autoridade responsável pela verificação manual das diferentes identidades no processo de confirmação de identidade é o gabinete SIRENE do Estado-Membro que criou a indicação quando é estabelecida uma ligação com os dados contidos numa indicação relativa a:
 
 a) Pessoas procuradas para efeitos de detenção, entrega ou extradição, tal como referido no artigo 26.º do Regulamento (UE) 2018/1862;
 
@@ -16,7 +20,7 @@ b) Pessoas desaparecidas ou vulneráveis, tal como referido no artigo 32.º do R
 
 c) Pessoas procuradas no âmbito de um processo judicial, tal como referido no artigo 34.º do Regulamento (UE) 2018/1862;
 
-d) Pessoas para efeitos de vigilância discreta, controlo de verificação ou de controlo específico referido no artigo 36.º do Regulamento (UE) 2018/1862.
+d) Pessoas para efeitos de controlo discreto, controlo de verificação ou controlo específico referido no artigo 36.º do Regulamento (UE) 2018/1862.
 
 3. A autoridade responsável pela verificação manual das diferentes identidades deve ter acesso aos dados ligados contidos no ficheiro de confirmação de identidade pertinente e aos dados de identificação ligados nos sistemas de informação pertinentes e, se for caso disso, no SIS. A referida autoridade deve avaliar sem demora as diversas identidades. Uma vez concluída a avaliação, deve atualizar a ligação, em conformidade com os artigos 31.º, 32.º e 33.º e adicioná-la ao processo de confirmação de identidade sem demora.
 

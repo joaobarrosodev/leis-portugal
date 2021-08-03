@@ -1,6 +1,8 @@
 ###### Artigo 68.º — Início das operações
 
-1. A Comissão deve fixar a data a partir da qual o ESP entra em funcionamento por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
+1.
+
+A Comissão deve fixar a data a partir da qual o ESP entra em funcionamento por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
 
 a) A adoção das medidas a que se referem o artigo 8.º, n.º 2, artigo 9.º, n.º 7, e artigo 43.º, n.º 5;
 
@@ -12,7 +14,11 @@ O ESP só pode consultar as bases de dados da Interpol se as disposições técn
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após da data de adoção do ato de execução.
 
-2. A Comissão deve determinar a data a partir da qual o serviço partilhado BMS entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
+1-B. Sem prejuízo do disposto no n.º 1 do presente artigo, o ESP apenas entra em funcionamento, para efeitos das verificações automatizadas nos termos do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), do Regulamento (UE) 2018/1240, depois de se encontrarem preenchidas as condições estabelecidas no artigo 88.º desse regulamento.
+
+2.
+
+A Comissão deve determinar a data a partir da qual o serviço partilhado BMS entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
 
 a) Tiverem sido adotadas as medidas a que se referem o artigo 13.º, n.º 5, e o artigo 43.º, n.º 5;
 
@@ -24,7 +30,9 @@ d) A eu-LISA tiver notificado a conclusão com êxito do teste referido no n.º 
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após a data de adoção do ato de execução.
 
-3. A Comissão deve fixar a data a partir da qual o CIR entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
+3.
+
+A Comissão deve fixar a data a partir da qual o CIR entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
 
 a) Tiverem sido adotadas as medidas a que se referem o artigo 43, n.º 5, e o artigo 74.º, n.º 10;
 
@@ -36,7 +44,9 @@ d) A eu-LISA tiver notificado a conclusão com êxito do teste referido no n.º 
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após a data de adoção do ato de execução.
 
-4. A Comissão deve fixar a data a partir da qual o MID entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
+4.
+
+A Comissão deve fixar a data a partir da qual o MID entra em funcionamento, por meio de um ato de execução, logo que estejam preenchidas as seguintes condições:
 
 a) Tiverem sido adotadas as medidas a que se referem o artigo 28.º, n.^os^ 5 e 7, o artigo 32.º, n.º 5, o artigo 33.º, n.º 6, o artigo 43.º, n.º 5, e o artigo 49.º, n.º 6;
 
@@ -50,7 +60,9 @@ e) A eu-LISA tiver declarado a conclusão com êxito dos testes referidos no n.�
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após a data de adoção do ato de execução.
 
-5. A Comissão deve fixar por meio de atos de execução a data a partir da qual os mecanismos e procedimentos automatizados de controlo da qualidade, os indicadores comuns de qualidade dos dados e as normas mínimas de qualidade devem ser utilizados, logo que estejam reunidas as seguintes condições:
+5.
+
+A Comissão deve fixar por meio de atos de execução a data a partir da qual os mecanismos e procedimentos automatizados de controlo da qualidade, os indicadores comuns de qualidade dos dados e as normas mínimas de qualidade devem ser utilizados, logo que estejam reunidas as seguintes condições:
 
 a) Tiverem sido adotadas as medidas previstas no artigo 37.º, n.º 4;
 
@@ -58,7 +70,9 @@ b) A eu-LISA tiver declarado a conclusão com êxito de um teste global dos meca
 
 A Comissão fixa a data a que se refere o primeiro parágrafo, que não pode ser posterior a 30 dias após a data de adoção do ato de execução.
 
-6. A Comissão deve fixa a data a partir da qual o CRRS entra em funcionamento, por meio de um ato de execução, logo que reunidas as seguintes condições:
+6.
+
+A Comissão deve fixa a data a partir da qual o CRRS entra em funcionamento, por meio de um ato de execução, logo que reunidas as seguintes condições:
 
 a) Tiverem sido adotadas as medidas previstas no artigo 39.º, n.º 5, e no artigo 43.º, n.º 5;
 

@@ -4,7 +4,9 @@
 
 Os dados não podem permitir a identificação de pessoas.
 
-2. O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA deve ter acesso ao sistema para consultar os seguintes dados relacionados com o CIR, unicamente para efeitos da elaboração de relatórios e estatísticas:
+2.
+
+O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA deve ter acesso ao sistema para consultar os seguintes dados relacionados com o CIR, unicamente para efeitos da elaboração de relatórios e estatísticas:
 
 a) Número de consultas para os efeitos dos artigos 20.º, 21.º e 22.º;
 
@@ -16,7 +18,9 @@ d) Número de consultas efetuadas com e sem dados biométricos.
 
 Os dados não podem permitir a identificação de pessoas.
 
-3. O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA deve ter acesso ao sistema para consultar os seguintes dados relativos ao MID unicamente para efeitos da elaboração de relatórios e estatísticas:
+3.
+
+O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA deve ter acesso ao sistema para consultar os seguintes dados relativos ao MID unicamente para efeitos da elaboração de relatórios e estatísticas:
 
 a) Número de consultas efetuadas com e sem dados biométricos;
 
@@ -26,7 +30,7 @@ c) Período de tempo durante o qual uma ligação amarela e vermelha permaneceu 
 
 Os dados não podem permitir a identificação de pessoas.
 
-4. O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, deve ter acesso ao sistema para consultar os dados referidos nos n.^os^ 1, 2 e 3, do presente artigo, para efeitos de realização de análises de risco e avaliações da vulnerabilidade, tal como referido nos artigos 11.º e 13.º do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/35f39d91-5982-11ea-8b81-01aa75ed71a1.0020.03/DOC_1#E0018)).
+4. O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, deve ter acesso ao sistema para consultar os dados referidos nos n.^os^ 1, 2 e 3, do presente artigo, para efeitos de realização de análises de risco e avaliações da vulnerabilidade, tal como referido nos artigos 11.º e 13.º do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/1c9328c6-050e-11ec-b5d3-01aa75ed71a1.0003.02/DOC_3#E0018)).
 
 5. O pessoal devidamente autorizado da Europol tem acesso ao sistema para consultar os dados a que se referem os n.^os^ 2 e 3, do presente artigo, para efeitos de realização de análises estratégicas, temáticas e operacionais referidas no artigo 18.º, n.º 2, alíneas b) e c), do Regulamento (UE) 2016/794.
 

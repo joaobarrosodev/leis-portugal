@@ -2,6 +2,8 @@
 
 1. O CIR deve armazenar os dados a seguir indicados, separados segundo um método lógico, de acordo com o sistema de informação de onde os dados são originários: os dados referidos no artigo 5.º, n.º 1, alínea b) e n.º 2, e os seguintes dados do artigo 5.º, n.º 1, alínea a), do Regulamento (UE) 2019/816: apelidos; nomes próprios, data de nascimento, local de nascimento (localidade e país), nacionalidade ou nacionalidades, sexo, nomes anteriores e, se aplicável, pseudónimos ou outros nomes, bem como, se estiverem disponíveis, informações sobre os documentos de viagem.
 
+1-B. Para efeitos do artigo 20.º do Regulamento (UE) 2018/1240, o CIR deve também armazenar, logicamente separados dos dados referidos no n.º 1 do presente artigo, os dados a que se refere o artigo 5.º, n.º 1, alínea c), do Regulamento (UE) 2019/816. Os dados a que se refere o artigo 5.º, n.º 1, alínea c), do Regulamento (UE) 2019/816 só serão acessíveis nos termos referidos no artigo 5.º, n.º 7, desse regulamento.
+
 2. Para cada série de dados a que se refere o n.º 1, o CIR deve incluir uma referência aos sistemas de informação da UE a que os dados pertencem.
 
 3. As autoridades que acedem ao CIR devem fazê-lo em conformidade com os seus direitos de acesso, tal como referido nos atos jurídicos que regem os sistemas de informação da UE e no direito nacional e em conformidade com os seus direitos de acesso nos termos do presente regulamento para os efeitos referidos nos artigos 20.º, 21.º e 22.º.

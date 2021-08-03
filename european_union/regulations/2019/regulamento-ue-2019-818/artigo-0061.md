@@ -4,7 +4,7 @@ O Regulamento (UE) 2019/816 é alterado do seguinte modo:
 
 1) No artigo 1.º é inserida a seguinte alínea:
 
-«c) As condições em que o ECRIS-TCN contribui para facilitar e apoiar a identificação correta das pessoas registadas no ECRIS-TCN nas condições e para efeitos do artigo 20.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/35f39d91-5982-11ea-8b81-01aa75ed71a1.0020.03/DOC_1#E0017)), através do armazenamento dados de identificação, documentos de viagem e dados biométricos no CIR.
+«c) As condições em que o ECRIS-TCN contribui para facilitar e apoiar a identificação correta das pessoas registadas no ECRIS-TCN nas condições e para efeitos do artigo 20.º do Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/1c9328c6-050e-11ec-b5d3-01aa75ed71a1.0003.02/DOC_3#E0017)), através do armazenamento dados de identificação, documentos de viagem e dados biométricos no CIR.
 
 2) O artigo 2.º passa a ter a seguinte redação:
 
@@ -88,7 +88,9 @@ b) É aditado o seguinte número:
 
 15) N artigo 41.º, o n.º 2 passa a ter a seguinte redação:
 
-«2. No respeitante às condenações proferidas antes da data de início da introdução dos dados nos termos do artigo 35.º, n.º 1, as autoridades centrais criam os ficheiros individuais no sistema central e no CIR do seguinte modo:
+«2.
+
+No respeitante às condenações proferidas antes da data de início da introdução dos dados nos termos do artigo 35.º, n.º 1, as autoridades centrais criam os ficheiros individuais no sistema central e no CIR do seguinte modo:
 
 a) Os dados alfanuméricos devem ser introduzidos no sistema central e no CIR até ao final do período referido no artigo 35.º, n.º 2;
 
