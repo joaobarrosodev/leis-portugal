@@ -24,6 +24,8 @@
 
 [Artigo 7.º — Utilização do ECRIS-TCN para determinar o Estado-Membro ou Estados-Membros que possuem informações sobre registos criminais](artigo-0007.md)
 
+[Artigo 7.º-B — Utilização do ECRIS-TCN para verificações ETIAS](artigo-0007-b.md)
+
 ## CAPÍTULO III
 
 ### Conservação e alteração dos dados
@@ -84,6 +86,8 @@
 
 [Artigo 31.º — Conservação de registos](artigo-0031.md)
 
+[Artigo 31.º-B — Conservação de registos para efeitos de interoperabilidade com o ETIAS](artigo-0031-b.md)
+
 ## CAPÍTULO VI
 
 ### Disposições finais
@@ -110,38 +114,20 @@
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
+## ANEXO
+
+### FORMULÁRIO NORMALIZADO DE PEDIDO DE INFORMAÇÕES, NOS TERMOS DO ARTIGO 17.º, N.º 1, DO REGULAMENTO (UE) 2019/816, A FIM DE OBTER INFORMAÇÕES SOBRE QUAL O ESTADO-MEMBRO DA UE, SE ALGUM HOUVER, QUE POSSUI INFORMAÇÕES SOBRE OS REGISTOS CRIMINAIS DE UM NACIONAL DE UM PAÍS TERCEIRO
+
+## ANEXO II
+
+[Tabela de correspondência](anexo-ii/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2019135PT.01000101-E0001) Posição do Parlamento Europeu de 12 de março de 2019 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 9 de abril de 2019.
+> ([^1^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio da cooperação policial e judiciária, asilo e migração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816 (JO L 135 de 22.5.2019, p. 85).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2019135PT.01000101-E0002) Decisão-Quadro 2008/675/JAI do Conselho, de 24 de julho de 2008, relativa à tomada em consideração das decisões de condenação nos Estados-Membros da União Europeia por ocasião de um novo procedimento penal ([JO L 220 de 15.8.2008, p. 32](http://publications.europa.eu/resource/oj/JOL_2008_220_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho, de 12 de setembro de 2018, que cria um Sistema Europeu de Informação e Autorização de Viagem (ETIAS) e altera os Regulamentos (UE) n.º 1077/2011, (UE) n.º 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226 (JO L 236 de 19.9.2018, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2019135PT.01000101-E0003) Decisão-Quadro 2009/315/JAI do Conselho, de 26 de fevereiro de 2009, relativa à organização e ao conteúdo do intercâmbio de informações extraídas do registo criminal entre os Estados-Membros ([JO L 93 de 7.4.2009, p. 23](http://publications.europa.eu/resource/oj/JOL_2009_093_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 56 de 4.3.1968, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2019135PT.01000101-E0004) Decisão 2009/316/JAI do Conselho, de 6 de abril de 2009, relativa à criação do sistema europeu de informação sobre os registos criminais (ECRIS) em aplicação do artigo 11.º da Decisão-Quadro 2009/315/JAI ([JO L 93 de 7.4.2009, p. 33](http://publications.europa.eu/resource/oj/JOL_2009_093_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2019135PT.01000101-E0005) Regulamento (UE) 2018/1726 do Parlamento Europeu e do Conselho, de 14 de novembro de 2018, relativo à Agência da União Europeia para a Gestão Operacional de Sistemas Informáticos de Grande Escala no Espaço de Liberdade, Segurança e Justiça (eu-LISA), que altera o Regulamento (CE) n.º 1987/2006 e a Decisão 2007/533/JAI do Conselho, e que revoga o Regulamento (UE) n.º 1077/2011 ([JO L 295 de 21.11.2018, p. 99](http://publications.europa.eu/resource/oj/JOL_2018_295_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2019135PT.01000101-E0006) Diretiva 2011/93/UE do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, relativa à luta contra o abuso sexual e a exploração sexual de crianças e a pornografia infantil, e que substitui a Decisão-Quadro 2004/68/JAI do Conselho ([JO L 335 de 17.12.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_335_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2019135PT.01000101-E0007) Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho, de 14 de novembro de 2018, que cria a Agência da União Europeia para a Cooperação Judiciária Penal (Eurojust), e que substitui e revoga a Decisão 2002/187/JAI do Conselho ([JO L 295 de 21.11.2018, p. 138](http://publications.europa.eu/resource/oj/JOL_2018_295_R_TOC)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2019135PT.01000101-E0008) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho ([JO L 135 de 24.5.2016, p. 53](http://publications.europa.eu/resource/oj/JOL_2016_135_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2019135PT.01000101-E0009) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia ([JO L 283 de 31.10.2017, p. 1](http://publications.europa.eu/resource/oj/JOL_2017_283_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2019135PT.01000101-E0010) Diretiva (UE) 2016/680 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas autoridades competentes para efeitos de prevenção, investigação, deteção e repressão de infrações penais ou de execução de sanções penais, e à livre circulação desses dados e que revoga a Decisão-Quadro 2008/977/JAI do Conselho ([JO L 119 de 4.5.2016, p. 89](http://publications.europa.eu/resource/oj/JOL_2016_119_R_TOC)).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2019135PT.01000101-E0011) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) ([JO L 119 de 4.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_119_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc12-L_2019135PT.01000101-E0012) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento dos dados pessoais por parte das instituições, órgãos, organismos e agências da União e à livre circulação desses dados e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE ([JO L 295 de 21.11.2018, p. 39](http://publications.europa.eu/resource/oj/JOL_2018_295_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc13-L_2019135PT.01000101-E0013) [JO L 123 de 12.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_123_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc14-L_2019135PT.01000101-E0014) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc15-L_2019135PT.01000101-E0015) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC)).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc16-L_2019135PT.01000101-E0016) [JO C 55 de 14.2.2018, p. 4](http://publications.europa.eu/resource/oj/JOC_2018_055_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntc17-L_2019135PT.01000101-E0017) [JO L 56 de 4.3.1968, p. 1](http://publications.europa.eu/resource/oj/JOL_1968_056_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, que cria um sistema centralizado para a determinação dos Estados-Membros que possuem informações sobre condenação de nacionais de países terceiros e de apátridas (ECRIS-TCN) tendo em vista completar o Sistema Europeu de Informação sobre Registos Criminais e que altera o Regulamento (UE) 2018/1726 (HL L 135., 2019.5.22., 1. o.).»;

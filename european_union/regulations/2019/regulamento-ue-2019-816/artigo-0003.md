@@ -12,11 +12,9 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Autoridade central», uma autoridade designada em conformidade com o artigo 3.º, n.º 1, da Decisão-Quadro 2009/315/JAI;
 
-6) «Autoridades competentes», as autoridades centrais e a Eurojust, a Europol e EPPO), que são competentes para, em conformidade com o presente regulamento, aceder ao ECRIS-TCN ou consultá-lo;
+6) «Autoridades competentes», as autoridades centrais, a Eurojust, a Europol, a Procuradoria Europeia, as autoridades designadas VIS referidas no artigo 9.º-D e no artigo 22.º-B, n.º 13, do Regulamento (CE) n.º 767/2008, e a unidade central ETIAS, com competência para aceder ao ECRIS-TCN, e proceder à respetiva consulta, em conformidade com o presente regulamento;
 
 7) «Nacional de um país terceiro», qualquer pessoa que não seja cidadão da União, na aceção do artigo 20.º, n.º 1, do TFUE, ou que seja um apátrida ou pessoa cuja nacionalidade seja desconhecida;
-
-8) «Sistema central», a base ou bases de dados, desenvolvidas e geridas pela eu-LISA, que contêm informações sobre a identidade de nacionais de países terceiros que tenham sido objeto de condenações nos Estados-Membros;
 
 9) «*Software* de interface», o *software* utilizado pelas autoridades competentes que lhes permite aceder ao sistema central através da infraestrutura de comunicação referida no artigo 4.º, n.º 1, alínea d);
 
@@ -36,4 +34,10 @@ Para efeitos do presente regulamento, entende-se por:
 
 17) «Autoridade nacional de controlo», uma autoridade pública independente criada por um Estado-Membro nos termos das regras da União aplicáveis em matéria de proteção de dados;
 
-18) «Autoridades de controlo», a Autoridade Europeia para a Proteção de Dados e as autoridades nacionais de controlo.
+18) «Autoridades de controlo», a Autoridade Europeia para a Proteção de Dados e as autoridades nacionais de controlo;
+
+19) «CIR», o repositório comum de dados de identificação criado pelo artigo 17.º, n.º 1, do Regulamento (UE) 2019/818;
+
+20) «Dados ECRIS-TCN», todos os dados armazenados no Sistema Central e no CIR em conformidade com o artigo 5.º;
+
+21) «ESP», o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818.

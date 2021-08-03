@@ -1,6 +1,8 @@
 ###### Artigo 10.º — Adoção de atos de execução pela Comissão
 
-1. A Comissão adota o mais rapidamente possível os atos de execução necessários ao desenvolvimento técnico e à execução técnica do ECRIS-TCN e, em especial, os atos sobre:
+1.
+
+A Comissão adota o mais rapidamente possível os atos de execução necessários ao desenvolvimento técnico e à execução técnica do ECRIS-TCN e, em especial, os atos sobre:
 
 a) As especificações técnicas para o tratamento dos dados alfanuméricos;
 
@@ -19,8 +21,6 @@ g) O acesso e a consulta ao ECRIS-TCN, em conformidade com o artigo 7.º;
 h) A alteração e o apagamento de dados, em conformidade com os artigos 8.º e 9.º;
 
 i) A conservação de registos e o acesso aos mesmos, em conformidade com o artigo 31.º;
-
-j) funcionamento do repositório central e das regras de proteção e segurança dos dados aplicáveis ao repositório, em conformidade com o artigo 32.º;
 
 k) A disponibilização de estatísticas, em conformidade com o artigo 32.º;
 

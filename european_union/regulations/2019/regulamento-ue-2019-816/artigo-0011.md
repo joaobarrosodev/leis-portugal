@@ -16,7 +16,9 @@ A eu-LISA participa nos trabalhos do Comité de Gestão do Programa. Para o efei
 
 O Comité de Gestão do Programa reúne-se pelo menos uma vez de três em três meses, ou com maior frequência, se necessário. O Comité de Gestão do Programa garante a gestão adequada da fase de conceção e desenvolvimento do ECRIS-TCN e assegura a coerência entre o projeto ECRIS-TCN central e os projetos ECRIS nacionais e com o *software* nacional de aplicação. O Comité de Gestão do Programa apresenta regularmente e, se possível mensalmente, por escrito, ao Conselho de Administração da eu-LISA relatórios sobre os progressos do projeto. O Comité de Gestão do Programa não tem poder de decisão nem de mandato para representar os membros do Conselho de Administração.
 
-6. O Comité de Gestão do Programa estabelece o seu regulamento interno, que inclui, em particular, regras sobre:
+6.
+
+O Comité de Gestão do Programa estabelece o seu regulamento interno, que inclui, em particular, regras sobre:
 
 a) O exercício da presidência;
 
@@ -36,7 +38,9 @@ e) Os planos de comunicação que assegurem a disponibilização de informaçõe
 
 10. A fim de assegurar a confidencialidade e a integridade dos dados armazenados no ECRIS-TCN a todo o tempo, a eu-LISA prevê, em cooperação com os Estados-Membros, as medidas técnicas e organizativas adequadas, tendo em conta o estado da arte, os custos de execução e os riscos colocados pelo tratamento.
 
-11. A eu-LISA é igualmente responsável pelas funções seguintes relacionadas com a infraestrutura de comunicação a que se refere o artigo 4.º, n.º 1, alínea d):
+11.
+
+A eu-LISA é igualmente responsável pelas funções seguintes relacionadas com a infraestrutura de comunicação a que se refere o artigo 4.º, n.º 1, alínea d):
 
 a) Supervisão;
 
@@ -44,7 +48,9 @@ b) Segurança;
 
 c) Coordenação das relações entre os Estados-Membros e o fornecedor da infraestrutura de comunicação.
 
-12. A Comissão é responsável por todas as outras funções relacionadas com a infraestrutura de comunicação a que se refere o artigo 4.º, n.º 1, alínea d), em especial:
+12.
+
+A Comissão é responsável por todas as outras funções relacionadas com a infraestrutura de comunicação a que se refere o artigo 4.º, n.º 1, alínea d), em especial:
 
 a) As relativas à execução do orçamento;
 
@@ -58,4 +64,4 @@ c) Questões contratuais.
 
 15. A eu-LISA realiza tarefas relacionadas com a prestação de formação sobre a utilização técnica do ECRIS-TCN e da aplicação de referência do ECRIS.
 
-16. Sem prejuízo do disposto no artigo 17.º do Estatuto dos Funcionários da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho [([^17])](http://publications.europa.eu/resource/cellar/d2837a44-7c5f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntr17-L_2019135PT.01000101-E0017), a eu-LISA aplica as normas de sigilo profissional adequadas, ou outros deveres de confidencialidade equivalentes, a todos os elementos do seu pessoal que tenham de trabalhar com os dados registados no sistema central. Tal dever continua a aplicar-se depois de esses elementos do pessoal cessarem funções ou após a cessação da sua relação contratual ou atividade.
+16. Sem prejuízo do disposto no artigo 17.º do Estatuto dos Funcionários da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ed8a16d5-f5f3-11eb-9037-01aa75ed71a1.0020.02/DOC_1#E0003)), a eu-LISA aplica as normas de sigilo profissional adequadas, ou outros deveres de confidencialidade equivalentes, a todos os elementos do seu pessoal que tenham de trabalhar com os dados registados no sistema central. Tal dever continua a aplicar-se depois de esses elementos do pessoal cessarem funções ou após a cessação da sua relação contratual ou atividade.

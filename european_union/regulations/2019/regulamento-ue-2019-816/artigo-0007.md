@@ -1,6 +1,8 @@
 ###### Artigo 7.º — Utilização do ECRIS-TCN para determinar o Estado-Membro ou Estados-Membros que possuem informações sobre registos criminais
 
-1. As autoridades centrais utilizam o ECRIS-TCN para determinar os Estados-Membros que possuem informações sobre os registos criminais de um nacional de país terceiro, de modo que obtenha informações sobre anteriores condenações através do ECRIS, caso sejam exigidas no Estado-Membro em causa informações sobre o registo criminal da referida pessoa para efeitos de processo penal contra ela instaurado ou para qualquer uma das seguintes finalidades, nos termos do direito nacional e se este assim o previr:
+1.
+
+As autoridades centrais utilizam o ECRIS-TCN para determinar os Estados-Membros que possuem informações sobre os registos criminais de um nacional de país terceiro, de modo que obtenha informações sobre anteriores condenações através do ECRIS, caso sejam exigidas no Estado-Membro em causa informações sobre o registo criminal da referida pessoa para efeitos de processo penal contra ela instaurado ou para qualquer uma das seguintes finalidades, nos termos do direito nacional e se este assim o previr:
 
 — verificação do registo criminal dessa pessoa, efetuada a seu pedido;
 
@@ -28,6 +30,16 @@ No entanto, em casos específicos, para além dos casos em que o nacional de pa�
 
 6. As autoridades competentes também podem consultar o ECRIS-TCN utilizando imagens faciais, desde que esta funcionalidade tenha sido implementada em conformidade com o artigo 6.º, n.º 2.
 
-7. Em caso de resposta positiva, o sistema central transmite automaticamente à autoridade competente informações sobre os Estados-Membros que possuem informações sobre o registo criminal do nacional de país terceiro, juntamente com o número ou números de referência associados e qualquer dado de identificação correspondente. Estas informações sobre a identificação são utilizadas exclusivamente para efeitos de verificação da identidade do nacional de país terceiro em causa. O resultado de consultas ao sistema central só pode ser utilizado para efeitos de apresentação de pedidos nos termos do artigo 6.º da Decisão-Quadro 2009/315/JAI ou de pedidos referidos no artigo 17.º, n.º 3, do presente regulamento.
+7.
+
+Em caso de resposta positiva, o Sistema Central ou o CIR transmite automaticamente à autoridade competente informações sobre os Estados-Membros que possuem informações sobre o registo criminal do nacional de país terceiro, juntamente com os números de referência associados referidos no artigo 5.º, n.º 1, e qualquer dado de identidade conexo. Estas informações sobre a identificação são utilizadas exclusivamente para efeitos de verificação da identidade do nacional de país terceiro em causa. O resultado das consultas no Sistema Central só é utilizado para:
+
+a) apresentar um pedido nos termos do artigo 6.º da Decisão-Quadro 2009/315/JAI;
+
+b) apresentar um pedido, tal como referido no artigo 17.º, n.º 3, do presente regulamento;
+
+c) apoiar o objetivo do VIS de avaliar se o requerente de um visto, de um visto de longa duração ou de uma autorização de residência constituiria uma ameaça à ordem pública ou à segurança interna, em conformidade com o Regulamento (CE) n.º 767/2008; ou
+
+d) apoiar o objetivo do ETIAS de contribuir para garantir um elevado nível de segurança, em conformidade com o Regulamento (UE) 2018/1240.
 
 8. Em caso de resposta negativa, o sistema central informa automaticamente deste facto a autoridade competente.

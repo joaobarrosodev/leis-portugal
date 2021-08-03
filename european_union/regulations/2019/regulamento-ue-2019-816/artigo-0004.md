@@ -1,14 +1,20 @@
 ###### Artigo 4.º — Arquitetura técnica do ECRIS-TCN
 
-1. O ECRIS-TCN é composto por:
+1.
 
-a) Um sistema central em que são armazenadas informações sobre a identidade de nacionais de países terceiros objeto de condenação;
+O ECRIS-TCN é composto por:
+
+a) Um Sistema Central;
+
+a-a) O CIR;
 
 b) Um ponto de acesso central nacional em cada Estado-Membro;
 
 c) Um *software* de interface que permite a conexão das autoridades competentes ao sistema central através do ponto de acesso central nacional e da infraestrutura de comunicação referida na alínea d);
 
-d) Uma infraestrutura de comunicação entre o sistema central e os pontos de acesso central nacional.
+d) Uma infraestrutura de comunicação entre o sistema central e os pontos de acesso central nacional;
+
+e) Uma infraestrutura de comunicação entre o sistema central e as infraestruturas centrais do ESP.
 
 2. O sistema central é acolhido pela eu-LISA nas suas instalações técnicas.
 
