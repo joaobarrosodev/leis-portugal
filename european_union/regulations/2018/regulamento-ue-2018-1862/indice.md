@@ -50,6 +50,8 @@
 
 [Artigo 18.º — Manutenção de registos a nível central](artigo-0018.md)
 
+[Artigo 18.º-B — Conservação de registos para efeitos de interoperabilidade com o ETIAS](artigo-0018-b.md)
+
 ## CAPÍTULO IV
 
 ### Informação do público
@@ -106,7 +108,7 @@
 
 ## CAPÍTULO IX
 
-### Indicações relativas a pessoas e objetos para efeitos de vigilância discreta, controlo de verificação ou controlo específico
+### Indicações relativas a pessoas e objetos para efeitos de controlo discreto, controlo de verificação ou controlo específico
 
 [Artigo 36.º — Objetivos e condições para a introdução de indicações](artigo-0036.md)
 
@@ -152,7 +154,11 @@
 
 [Artigo 49.º — Acesso da Eurojust aos dados do SIS](artigo-0049.md)
 
+[Artigo 49.º-A — Acesso da unidade central ETIAS aos dados no SIS](artigo-0049-a.md)
+
 [Artigo 50.º — Acesso aos dados no SIS pelas equipas europeias de guardas de fronteiras e costeiros, pelas equipas que participam na execução de funções relacionadas com o regresso e pelos membros das equipas de apoio à gestão dos fluxos migratórios](artigo-0050.md)
+
+[Artigo 50.º-B — Interoperabilidade com o ETIAS](artigo-0050-b.md)
 
 [Artigo 51.º — Avaliação da utilização do SIS pela Europol, pela Eurojust e pela Agência Europeia da Guarda de Fronteiras e Costeira](artigo-0051.md)
 
@@ -238,24 +244,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativa à luta contra o terrorismo e que substitui a Decisão-Quadro 2002/475/JAI do Conselho e altera a Decisão 2005/671/JAI do Conselho (JO L 88 de 31.3.2017, p. 6).
+> ([^1^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativa à luta contra o terrorismo e que substitui a Decisão-Quadro 2002/475/JAI do Conselho e altera a Decisão 2005/671/JAI do Conselho (JO L 88 de 31.3.2017, p. 6).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio da cooperação policial e judiciária, asilo e migração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816 (JO L 135 de 22.5.2019, p. 85).
+> ([^3^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Regulamento (UE) 2019/818 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio da cooperação policial e judiciária, asilo e migração, e que altera os Regulamentos (UE) 2018/1726, (UE) 2018/1862 e (UE) 2019/816 (JO L 135 de 22.5.2019, p. 85).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) n.º 1053/2013 do Conselho, de 7 de outubro de 2013, que cria um mecanismo de avaliação e de monitorização para verificar a aplicação do acervo de Schengen e que revoga a Decisão do Comité Executivo de 16 de setembro de 1998 relativa à criação de uma comissão permanente de avaliação e de aplicação de Schengen (JO L 295 de 6.11.2013, p. 27).
+> ([^4^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) n.º 1053/2013 do Conselho, de 7 de outubro de 2013, que cria um mecanismo de avaliação e de monitorização para verificar a aplicação do acervo de Schengen e que revoga a Decisão do Comité Executivo de 16 de setembro de 1998 relativa à criação de uma comissão permanente de avaliação e de aplicação de Schengen (JO L 295 de 6.11.2013, p. 27).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Diretiva 2013/32/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa a procedimentos comuns de concessão e retirada do estatuto de proteção internacional (JO L 180 de 29.6.2013, p. 60).
+> ([^5^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho, de 12 de setembro de 2018, que cria um Sistema Europeu de Informação e Autorização de Viagem (ETIAS) e altera os Regulamentos (UE) n.º 1077/2011, (UE) n.º 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226 (JO L 236 de 19.9.2018, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (CE) n.º 377/2004 do Conselho, de 19 de fevereiro de 2004, relativo à criação de uma rede de agentes de ligação da imigração (JO L 64 de 2.3.2004, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0006)) Diretiva 2013/32/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa a procedimentos comuns de concessão e retirada do estatuto de proteção internacional (JO L 180 de 29.6.2013, p. 60).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Diretiva 1999/37/CE do Conselho, de 29 de abril de 1999, relativa aos documentos de matrícula dos veículos (JO L 138 de 1.6.1999, p. 57).
+> ([^7^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Regulamento (CE) n.º 377/2004 do Conselho, de 19 de fevereiro de 2004, relativo à criação de uma rede de agentes de ligação da imigração (JO L 64 de 2.3.2004, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho, de 14 de novembro de 2018, que cria a Agência da União Europeia para a Cooperação Judiciária Penal (Eurojust) e que substitui e revoga a Decisão 2002/187/JAI do Conselho (JO L 295 de 21.11.2018, p. 138).
+> ([^8^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Diretiva 1999/37/CE do Conselho, de 29 de abril de 1999, relativa aos documentos de matrícula dos veículos (JO L 138 de 1.6.1999, p. 57).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).»;
+> ([^9^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho, de 14 de novembro de 2018, que cria a Agência da União Europeia para a Cooperação Judiciária Penal (Eurojust) e que substitui e revoga a Decisão 2002/187/JAI do Conselho (JO L 295 de 21.11.2018, p. 138).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
+> ([^*1^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).»;
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).».
+> ([^*2^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).».

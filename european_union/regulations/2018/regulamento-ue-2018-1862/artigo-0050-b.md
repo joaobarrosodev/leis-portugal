@@ -1,0 +1,9 @@
+###### Artigo 50.º-B — Interoperabilidade com o ETIAS
+
+1. A partir da data de entrada em funcionamento do ETIAS, determinada nos termos do artigo 88.º, n.º 1, do Regulamento (UE) 2018/1240, o SIS Central é ligado ao ESP a fim de permitir as verificações automáticas ao abrigo do artigo 20.º, do artigo 23.º, do artigo 24.º, n.º 6, alínea c), subalínea ii), do artigo 41.º e do artigo 54.º, n.º 1, alínea b), desse regulamento e as verificações ulteriores previstas nos artigos 22.º, 23.º e 26.º desse regulamento.
+
+2. Para efeitos de realização das verificações referidas no artigo 20.º, n.º 2, alíneas a), d) e m), subalínea i), e no artigo 23.º, n.º 1, do Regulamento (UE) 2018/1240, o Sistema Central ETIAS, definido no artigo 3.º, n.º 1, ponto 25 desse regulamento, utiliza o ESP para comparar os dados referidos no artigo 11.º, n.º 5, desse regulamento, com os dados do SIS, nos termos do artigo 11.º, n.º 8, desse regulamento.
+
+3. Para efeitos de realização das verificações a que se refere o artigo 24.º, n.º 6, alínea c), subalínea ii), e o artigo 54.º, n.º 1, alínea b), do Regulamento (UE) 2018/1240, o Sistema Central ETIAS utiliza o ESP para verificar regularmente se foi suprimida uma indicação relativa a documentos oficiais em branco ou a documentos de identidade introduzidos no SIS, tal como referido no artigo 38.º, n.º 2, alíneas k) e l) do presente regulamento, que deu origem à recusa, anulação ou revogação de uma autorização de viagem.
+
+4. Sempre que seja introduzida no SIS uma nova indicação relativa a um documento de viagem que tenha sido declarado extraviado, furtado, desviado ou inválido, o SIS Central transmite ao Sistema Central ETIAS, nos termos do artigo 41.º, n.º 3, do Regulamento (UE) 2018/1240, as informações sobre essa indicação, utilizando um tratamento automatizado e o ESP, para que esse sistema possa verificar se essa nova indicação corresponde a uma autorização de viagem válida.

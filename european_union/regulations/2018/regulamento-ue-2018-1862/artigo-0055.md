@@ -2,7 +2,9 @@
 
 1. As indicações, introduzidas nos termos do artigo 26.º, tendo em vista a detenção para efeitos de entrega ou extradição, são suprimidas quando a pessoa for entregue às autoridades competentes do Estado-Membro autor da indicação ou extraditada para este Estado. São igualmente suprimidas quando a decisão judicial em que se baseou a indicação for revogada pela autoridade judiciária competente nos termos do direito nacional. As indicações são igualmente suprimidas quando caducarem nos termos do artigo 53.º.
 
-2. As indicações relativas a pessoas desaparecidas ou pessoas vulneráveis que devam ser impedidas de viajar, nos termos do artigo 32.º, são suprimidas de acordo com as seguintes regras:
+2.
+
+As indicações relativas a pessoas desaparecidas ou pessoas vulneráveis que devam ser impedidas de viajar, nos termos do artigo 32.º, são suprimidas de acordo com as seguintes regras:
 
 a) Em relação a crianças desaparecidas e crianças que corram risco de rapto, a indicação é suprimida:
 
@@ -38,7 +40,9 @@ iii) por decisão da autoridade competente do Estado-Membro autor da indicação
 
 Sem prejuízo das disposições do direito nacional, quando uma pessoa for institucionalizada por decisão de uma autoridade competente, a indicação pode ser mantida até ao repatriamento dessa pessoa.
 
-3. As indicações relativas a pessoas procuradas no âmbito de processos judiciais, nos termos do artigo 34.º, são suprimidas:
+3.
+
+As indicações relativas a pessoas procuradas no âmbito de processos judiciais, nos termos do artigo 34.º, são suprimidas:
 
 a) Quando o paradeiro da pessoa for comunicado à autoridade competente do Estado-Membro autor da indicação;
 
@@ -50,13 +54,17 @@ Sempre que não possa ser dado seguimento às informações comunicadas, o Gabin
 
 Se se obtiver uma resposta positiva, sendo o endereço transmitido ao Estado-Membro autor da indicação e se, posteriormente, outra resposta positiva obtida no mesmo Estado-Membro de execução revelar o mesmo endereço, a resposta positiva é registada no Estado-Membro de execução, mas o endereço e as informações suplementares não são reenviados ao Estado-Membro autor da indicação. Nestes casos, o Estado-Membro de execução informa o Estado-Membro autor da indicação das respostas positivas repetidas, e este último efetua uma avaliação individual exaustiva da necessidade de manter a indicação.
 
-4. As indicações relativas a vigilâncias discretas, controlos de verificação e controlos específicos, nos termos do artigo 36.º, são suprimidas:
+4.
+
+[**►C1**](http://publications.europa.eu/resource/celex/32018R1862R%2804%29) As indicações relativas a controlos discretos, controlos de verificação e controlos específicos,**◄** nos termos do artigo 36.º, são suprimidas:
 
 a) Quando expirar a indicação, nos termos do artigo 53.º; ou
 
 b) Por decisão de supressão das indicações, tomada pela autoridade competente do Estado-Membro autor da indicação.
 
-5. As indicações relativas a objetos para efeitos de apreensão ou de utilização como prova em processos penais, nos termos do artigo 38.º, são suprimidas:
+5.
+
+As indicações relativas a objetos para efeitos de apreensão ou de utilização como prova em processos penais, nos termos do artigo 38.º, são suprimidas:
 
 a) Aquando da apreensão do objeto ou medida equivalente, quando o necessário intercâmbio consecutivo de informações suplementares tiver tido lugar entre os Gabinetes SIRENE em causa ou quando esse objeto passar a ser visado por outro procedimento judicial ou administrativo;
 
@@ -64,7 +72,9 @@ b) Quando expirar a indicação, nos termos do artigo 53.º; ou
 
 c) Por decisão de supressão das indicações, tomada pela autoridade competente do Estado-Membro autor da indicação.
 
-6. As indicações relativas a pessoas procuradas desconhecidas, nos termos do artigo 40.º são suprimidas:
+6.
+
+As indicações relativas a pessoas procuradas desconhecidas, nos termos do artigo 40.º são suprimidas:
 
 a) Aquando da identificação da pessoa; ou
 

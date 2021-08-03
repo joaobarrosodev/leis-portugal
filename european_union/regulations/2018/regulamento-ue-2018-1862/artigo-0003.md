@@ -42,7 +42,7 @@ ii) pela autoridade competente em conformidade com os procedimentos nacionais, c
 
 b) são necessárias outras medidas;
 
-8) «Referência», a suspensão da validade de uma indicação a nível nacional, que pode ser aposta nas indicações para efeitos de detenção, nas indicações relativas a pessoas desaparecidas e vulneráveis e nas indicações para efeitos de vigilância discreta, controlo de verificação e controlo específico;
+8) «Referência», a suspensão da validade de uma indicação a nível nacional, que pode ser aposta nas indicações para efeitos de detenção, nas indicações relativas a pessoas desaparecidas e vulneráveis e nas indicações [**►C1**](http://publications.europa.eu/resource/celex/32018R1862R%2804%29) para efeitos de controlo discreto, controlo de verificação e controlo específico;**◄**
 
 9) «Estado-Membro autor da indicação», o Estado-Membro que introduziu a indicação no SIS;
 
@@ -58,11 +58,11 @@ b) são necessárias outras medidas;
 
 15) «Perfil de ADN», um código alfanumérico que representa um conjunto de características de identificação da região não codificante de uma amostra de ADN humano analisada, a saber, a estrutura molecular específica presente nos diversos segmentos (loci) de ADN;
 
-16) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
+16) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#E0001)), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
 
-17) «Ameaça para a saúde pública», uma ameaça para a saúde pública na aceção do artigo 2.º, ponto 21, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002));
+17) «Ameaça para a saúde pública», uma ameaça para a saúde pública na aceção do artigo 2.º, ponto 21, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#E0002));
 
-18) «ESP», o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818 ([^3^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003));
+18) «ESP», o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818 ([^3^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#E0003));
 
 19) «serviço partilhado BMS», o serviço partilhado de correspondências biométricas criado pelo artigo 12.º, n.º 1, do Regulamento (UE) 2019/818;
 
