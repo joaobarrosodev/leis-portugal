@@ -12,7 +12,9 @@ Quando o desenvolvimento estiver concluído, a eu-LISA apresenta ao Parlamento E
 
 4. Dois anos após a entrada em funcionamento do ETIAS e, posteriormente, de dois em dois anos, a eu-LISA apresenta ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre o funcionamento técnico do sistema de informação ETIAS, incluindo os aspetos de segurança e dados estatísticos relativos à lista de vigilância ETIAS, em conformidade com o procedimento de reexame a que se refere o artigo 29.º-A, n.^os^ 5 e 6.
 
-5. Três anos após a entrada em funcionamento do ETIAS e, posteriormente, de quatro em quatro anos, a Comissão avalia o ETIAS e dirige as recomendações necessárias ao Parlamento Europeu e ao Conselho. Essa avaliação inclui:
+5.
+
+Três anos após a entrada em funcionamento do ETIAS e, posteriormente, de quatro em quatro anos, a Comissão avalia o ETIAS e dirige as recomendações necessárias ao Parlamento Europeu e ao Conselho. Essa avaliação inclui:
 
 a) A consulta das bases de dados SLTD e TDAWN da Interpol através do ETIAS, incluindo informações sobre o número de respostas positivas por confronto com essas bases de dados da Interpol, o número de autorizações de viagem recusadas na sequência dessas respostas positivas e informações sobre eventuais problemas encontrados, bem como, se for caso disso, uma avaliação da necessidade de uma proposta legislativa para alterar o presente regulamento;
 
@@ -40,11 +42,27 @@ l) O número de requerentes convidados para uma entrevista e a percentagem que r
 
 A Comissão transmite o relatório de avaliação ao Parlamento Europeu, ao Conselho, à Autoridade Europeia para a Proteção de Dados e à Agência dos Direitos Fundamentais da União Europeia.
 
+5-A Um ano após o termo do período de transição referido no artigo 83.º, n.º 1, e, posteriormente, de quatro em quatro anos, a Comissão avalia a consulta do ECRIS-TCN através do Sistema Central ETIAS. A Comissão transmite essas avaliações, juntamente com o parecer do Conselho de Orientação para os Direitos Humanos do ETIAS e as recomendações eventualmente necessárias, ao Parlamento Europeu e ao Conselho.
+
+A fim de avaliar em que medida a consulta do ECRIS-TCN através do Sistema Central ETIAS contribuiu para a realização do objetivo do ETIAS, as avaliações a que se refere o primeiro parágrafo incluem os seguintes pontos:
+
+a) uma comparação do número de respostas positivas simultâneas, para o mesmo pedido, no ECRIS-TCN relativas a condenações por infrações terroristas enumeradas no anexo ao presente regulamento e no SIS respeitantes a indicações para efeitos de recusa de entrada e de estada;
+
+b) uma comparação do número de respostas positivas simultâneas, para o mesmo pedido, no ECRIS-TCN relativas a quaisquer outras infrações penais enumeradas no anexo ao presente regulamento e no SIS respeitantes a indicações para efeitos de recusa de entrada e de estada;
+
+c) para os pedidos relativamente aos quais a única resposta positiva tenha sido obtida no ECRIS-TCN, uma comparação do número de recusas de autorizações de viagem com o número total de respostas positivas detetadas pela consulta do ECRIS-TCN.
+
+O Conselho de Orientação para os Direitos Humanos do ETIAS emite pareceres sobre as avaliações a que se refere o presente número.
+
+As avaliações podem, se necessário, ser acompanhadas de propostas legislativas.
+
 6. Os Estados-Membros e a Europol fornecem à eu-LISA, à unidade central ETIAS e à Comissão as informações necessárias à elaboração dos relatórios referidos nos n.^os^ 4 e 5. Essas informações não podem, em caso algum, prejudicar os métodos de trabalho nem incluir dados que revelem as fontes, a identificação dos membros do pessoal ou as investigações das autoridades designadas.
 
 7. A eu-LISA e a unidade central ETIAS comunicam à Comissão as informações necessárias à elaboração das avaliações referidas no n.º 5.
 
-8. Sem deixar de respeitar as disposições do direito nacional sobre a publicação de informações sensíveis, cada Estado-Membro e a Europol elaboram relatórios anuais sobre a eficácia do acesso aos dados armazenados no sistema central ETIAS para efeitos de aplicação da lei, de que constem informações e estatísticas sobre:
+8.
+
+Sem deixar de respeitar as disposições do direito nacional sobre a publicação de informações sensíveis, cada Estado-Membro e a Europol elaboram relatórios anuais sobre a eficácia do acesso aos dados armazenados no sistema central ETIAS para efeitos de aplicação da lei, de que constem informações e estatísticas sobre:
 
 a) A finalidade exata da consulta, incluindo o tipo de infração terrorista ou outra infração penal grave;
 

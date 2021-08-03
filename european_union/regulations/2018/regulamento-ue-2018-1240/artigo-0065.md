@@ -4,7 +4,9 @@
 
 2. Os dados pessoais consultados a partir do sistema central ETIAS por um Estado-Membro ou pela Europol para os fins referidos no artigo 1.º, n.º 2, não podem ser transferidos nem disponibilizados a países terceiros, organizações internacionais ou entidades privadas. A proibição aplica-se também se esses dados forem objeto de tratamento ulterior a nível nacional ou entre Estados-Membros.
 
-3. Em derrogação do disposto no artigo 49.º do presente regulamento, se necessário para efeitos de regresso, as autoridades responsáveis pela imigração podem aceder ao sistema central ETIAS para extrair dados com vista à sua transferência para um país terceiro em casos individuais, mas apenas se estiverem preenchidas todas as seguintes condições:
+3.
+
+Em derrogação do disposto no artigo 49.º do presente regulamento, se necessário para efeitos de regresso, as autoridades responsáveis pela imigração podem aceder ao sistema central ETIAS para extrair dados com vista à sua transferência para um país terceiro em casos individuais, mas apenas se estiverem preenchidas todas as seguintes condições:
 
 a) Foi realizada uma pesquisa prévia no SES nos termos do artigo 26.º do Regulamento (UE) 2017/2226; e
 
@@ -28,11 +30,13 @@ a) A transferência dos dados é efetuada em conformidade com as disposições a
 
 b) O país terceiro aceitou tratar os dados exclusivamente para a finalidade para a qual foram transmitidos; e
 
-c) Relativamente ao nacional de país terceiro em causa, foi emitida uma decisão de regresso, adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/9655ca4f-c4ff-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0010)), desde que a execução dessa decisão de regresso não esteja suspensa e desde que não tenha sido interposto recurso que possa levar à suspensão da sua execução.
+c) Relativamente ao nacional de país terceiro em causa, foi emitida uma decisão de regresso, adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/a57a1a4f-0110-11ec-8f47-01aa75ed71a1.0017.02/DOC_1#E0017)), desde que a execução dessa decisão de regresso não esteja suspensa e desde que não tenha sido interposto recurso que possa levar à suspensão da sua execução.
 
 4. As transferências de dados pessoais para países terceiros ao abrigo do n.º 3 não afetam os direitos dos requerentes ou dos beneficiários de proteção internacional, em especial em matéria de não repulsão.
 
-5. Em derrogação do disposto no n.º 2 do presente artigo, os dados do sistema central ETIAS a que se refere o artigo 52.º, n.º 4, consultados pelas autoridades designadas para os fins referidos no artigo 1.º, n.º 2, podem ser transferidos ou disponibilizados pela autoridade designada a um país terceiro em casos individuais, mas apenas se estiverem reunidas todas as seguintes condições:
+5.
+
+Em derrogação do disposto no n.º 2 do presente artigo, os dados do sistema central ETIAS a que se refere o artigo 52.º, n.º 4, consultados pelas autoridades designadas para os fins referidos no artigo 1.º, n.º 2, podem ser transferidos ou disponibilizados pela autoridade designada a um país terceiro em casos individuais, mas apenas se estiverem reunidas todas as seguintes condições:
 
 a) Verifica-se um caso de urgência excecional, em que exista:
 

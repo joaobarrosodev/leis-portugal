@@ -15,3 +15,5 @@ Sempre que a unidade central ETIAS ou uma unidade nacional ETIAS alterar uma aut
 5. Os pedidos apresentados nos termos do n.º 2 incluem as informações necessárias para identificar a pessoa em causa. Essas informações são utilizadas exclusivamente para permitir o exercício dos direitos referidos no n.º 2, após o que são imediatamente apagadas.
 
 6. A unidade central ETIAS ou a unidade nacional ETIAS do Estado-Membro responsável conserva um registo, sob a forma de documento escrito, da apresentação de um pedido nos termos do n.º 2, bem como da forma como foi tratado, disponibilizando prontamente esse documento às autoridades nacionais competentes em matéria de proteção de dados, no prazo máximo de sete dias a contar da decisão de retificar ou eliminar os dados a que se refere o n.º 2, segundo parágrafo, ou na sequência da decisão a que se refere o n.º 3, respetivamente.
+
+7. O direito de acesso aos dados pessoais nos termos do presente artigo aplica-se sem prejuízo do artigo 53.º do Regulamento (UE) 2018/1861 e do artigo 67.º do Regulamento (UE) 2018/1862.

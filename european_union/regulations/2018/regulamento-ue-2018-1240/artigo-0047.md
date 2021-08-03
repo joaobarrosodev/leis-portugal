@@ -2,9 +2,11 @@
 
 1. As autoridades de fronteira competentes para efetuar os controlos nos pontos de passagem das fronteiras externas, em conformidade com o Regulamento (UE) 2016/399, consultam o sistema central ETIAS utilizando os dados constantes da zona de leitura ótica do documento de viagem.
 
-2. O sistema central ETIAS responde indicando:
+2.
 
-a) Se pessoa possui ou não uma autorização de viagem válida e, no caso de uma autorização de viagem com validade territorial limitada, tal como referido no artigo 44.º, indica o Estado-Membro ou Estados-Membros para os quais essa autorização é válida;
+O sistema central ETIAS responde indicando:
+
+a) se a pessoa possui ou não uma autorização de viagem válida, incluindo se o seu estatuto corresponde ao estatuto referido no artigo 2.º, n.º 1, alínea c), e, no caso de uma autorização de viagem com validade territorial limitada, tal como referido no artigo 44.º, indica o Estado-Membro ou Estados-Membros para os quais essa autorização é válida;
 
 b) Qualquer referência anexa à autorização de viagem nos termos do artigo 36.º, n.º 2 e n.º 3;
 

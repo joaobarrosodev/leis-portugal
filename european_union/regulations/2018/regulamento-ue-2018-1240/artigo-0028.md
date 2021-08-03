@@ -4,13 +4,17 @@
 
 2. As unidades nacionais ETIAS dos Estados-Membros consultados têm acesso ao processo de pedido para efeitos da consulta.
 
-3. A unidade nacional ETIAS do Estado-Membro consultado:
+3.
+
+A unidade nacional ETIAS do Estado-Membro consultado:
 
 a) Emite um parecer positivo fundamentado sobre o pedido; ou
 
 b) Emite um parecer negativo fundamentado sobre o pedido.
 
 A unidade nacional ETIAS do Estado-Membro consultado regista o parecer positivo ou negativo no processo de pedido.
+
+Para efeitos do tratamento manual nos termos do artigo 26.º, o parecer fundamentado, positivo ou negativo, sobre o pedido, só é visível pela unidade nacional ETIAS do Estado-Membro consultado e pela unidade nacional ETIAS do Estado-Membro responsável.
 
 4. A unidade nacional ETIAS do Estado-Membro responsável pode consultar igualmente as unidades nacionais ETIAS de um ou vários Estados-Membros na sequência da resposta do requerente a um pedido de informações suplementares. Se essas informações suplementares forem solicitadas em nome de um Estado-Membro consultado nos termos do artigo 27.º, n.º 1, a unidade nacional ETIAS do Estado-Membro responsável consulta a unidade nacional ETIAS do Estado-Membro consultado na sequência da resposta do requerente a esse pedido de informações suplementares. Nesses casos, as unidades nacionais ETIAS dos Estados-Membros consultados têm também acesso às informações ou documentos suplementares pertinentes transmitidos pelo requerente na sequência do pedido feito pela unidade nacional do Estado-Membro responsável relativamente à matéria objeto da consulta. Sempre que forem consultados vários Estados-Membros, a coordenação incumbe à unidade nacional ETIAS do Estado-Membro responsável.
 

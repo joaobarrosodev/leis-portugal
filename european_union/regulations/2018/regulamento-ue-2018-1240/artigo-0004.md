@@ -10,7 +10,9 @@ c) Contribui para a proteção da saúde pública por via de uma avaliação que
 
 d) Melhora a eficácia dos controlos de fronteira;
 
-e) Apoia os objetivos do SIS no que respeita a indicações sobre nacionais de países terceiros objeto de uma recusa de entrada e de estada, a indicações sobre pessoas procuradas para efeitos de detenção, entrega ou extradição, indicações sobre pessoas desaparecidas, indicações sobre pessoas procuradas no âmbito de um processo judicial e indicações sobre pessoas para efeitos de vigilância discreta ou de controlos específicos;
+e) apoia os objetivos do SIS no que respeita a indicações sobre nacionais de países terceiros objeto de uma recusa de entrada e de estada, a indicações sobre pessoas procuradas para efeitos de detenção, entrega ou extradição, indicações sobre pessoas desaparecidas, indicações sobre pessoas procuradas no âmbito de um processo judicial, indicações sobre pessoas para efeitos de vigilância discreta ou de controlos específicos e indicações sobre nacionais de países terceiros visados por decisões de regresso;
+
+e-A) Apoia os objetivos do SES;
 
 f) Contribui para prevenir, detetar e investigar infrações terroristas ou outras infrações penais graves;
 

@@ -8,21 +8,21 @@
 
 A eu-LISA define a conceção da arquitetura física do sistema, incluindo a sua infraestrutura de comunicação, bem como as suas especificações técnicas e a sua evolução e as IUN. Essas especificações técnicas são adotadas pelo Conselho de Administração da eu-LISA, sob reserva de parecer favorável da Comissão. A eu-LISA executa também qualquer adaptação necessária do EES, do SIS, do Eurodac, ou do VIS decorrentes do estabelecimento da interoperabilidade com o ETIAS.
 
-A eu-LISA desenvolve e executa o sistema central ETIAS, incluindo a lista de vigilância ETIAS, as IUN e as infraestruturas de comunicação logo que possível após a entrada em vigor do presente regulamento e a adoção, pela Comissão:
+A eu-LISA desenvolve e executa o Sistema Central ETIAS, incluindo a lista de vigilância ETIAS, as IUN, a infraestrutura de comunicação, e o canal de comunicação seguro entre o Sistema Central ETIAS e o Sistema Central do SES, logo que possível após a entrada em vigor do presente regulamento e a adoção, pela Comissão:
 
-a) Das medidas previstas no artigo 6.º, n.º 4, artigo 16.º, n.º 10, artigo 17.º, n.º 9, no artigo 31.º, no artigo 35.º, n.º 7, no artigo 45.º, n.º 2, no artigo 54.º, n.º 2, no artigo 74.º, n.º 5, no artigo 84.º, n.º 2, e no artigo 92.º, n.º 8; e
+a) das medidas previstas no artigo 6.º, n.º 4, no artigo 16.º, n.º 10, no artigo 17.º, n.º 9, no artigo 31.º e no artigo 35.º, n.º 7, no artigo 45.º, n.º 2, no artigo 54.º, n.º 2, no artigo 74.º, n.º 5, no artigo 84.º, n.º 2, e no artigo 92.º, n.º 8; e
 
-b) Das medidas, adotadas em conformidade com o procedimento de exame a que se refere o artigo 90.º, n.º 2, necessárias para o desenvolvimento e a execução técnica do sistema central ETIAS, das IUN, da infraestrutura de comunicação e do portal para as transportadoras, em especial atos de execução para:
+b) das medidas, adotadas em conformidade com o procedimento de exame a que se refere o artigo 90.º, n.º 2, necessárias para o desenvolvimento e a execução técnica do Sistema Central ETIAS, das IUN, da infraestrutura de comunicação, do canal de comunicação seguro entre o Sistema Central ETIAS e o Sistema Central do SES e do portal para os transportadores, em especial atos de execução para:
 
 i) ter acesso aos dados nos termos dos artigos 22.º a 29.º e dos artigos 33.º a 53.º,
 
-ii) alterar, apagar e apagar antecipadamente os dados, em conformidade com o artigo 55.º,
+ii) alterar, apagar e apagar antecipadamente os dados, nos termos do artigo 55.º,
 
-iii) conservar e aceder aos registos, em conformidade com o artigo 45.º e artigo 69.º,
+iii) conservar e aceder aos registos, nos termos do artigo 45.º e do artigo 69.º,
 
 iv) requisitos de desempenho,
 
-v) estabelecer especificações de soluções técnicas destinadas a conectar os pontos centrais de acesso, em conformidade com os artigos 51.º a 53.º
+v) estabelecer especificações de soluções técnicas destinadas a conectar os pontos centrais de acesso, nos termos dos artigos 51.º, 52.º e 53.º.
 
 O desenvolvimento consiste na elaboração e execução das especificações técnicas, na realização de testes e na coordenação global do projeto. Neste contexto, as atribuições da eu-LISA consistem igualmente no seguinte:
 
@@ -34,7 +34,9 @@ c) Realizar uma avaliação dos riscos de segurança respeitantes à interoperab
 
 4. Durante a fase de conceção e desenvolvimento, é criado um Comité de Gestão do Programa composto por um máximo de 10 membros. O referido comité é constituído por seis membros nomeados pelo Conselho de Administração da eu-LISA de entre os seus membros efetivos ou suplentes, pelo presidente do Grupo Consultivo SES-ETIAS referido no artigo 91.º, por um membro representante da eu-LISA nomeado pelo seu diretor executivo, por um membro em representação da Agência Europeia da Guarda de Fronteiras e Costeira nomeado pelo seu diretor executivo e por um membro nomeado pela Comissão. Os membros nomeados pelo Conselho de Administração da eu-LISA são eleitos exclusivamente entre os Estados-Membros que estejam plenamente vinculados, por força do direito da União, pelos instrumentos legislativos que regem o desenvolvimento, a criação, o funcionamento e a utilização de todos os sistemas informáticos de grande escala geridos pela eu-LISA, e que participarão no ETIAS. O Comité de Gestão do Programa reúne-se regularmente, pelo menos três vezes por trimestre, e garante a gestão adequada da fase de conceção e desenvolvimento do ETIAS. O Comité de Gestão do Programa apresenta ao Conselho de Administração da eu-LISA relatórios escritos mensais sobre a evolução do projeto. O Comité de Gestão do Programa não dispõe de poderes de decisão nem de mandato para representar os membros do Conselho de Administração da eu-LISA.
 
-5. O Conselho de Administração da eu-LISA estabelece o regulamento interno do Comité de Gestão do Programa, que inclui, em particular, regras sobre:
+5.
+
+O Conselho de Administração da eu-LISA estabelece o regulamento interno do Comité de Gestão do Programa, que inclui, em particular, regras sobre:
 
 a) A presidência;
 

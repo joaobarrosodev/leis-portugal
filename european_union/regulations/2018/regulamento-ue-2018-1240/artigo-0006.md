@@ -2,7 +2,9 @@
 
 1. A Agência Europeia para a Gestão Operacional de Sistemas Informáticos de Grande Escala no Espaço de Liberdade, Segurança e Justiça («eu-LISA») desenvolve o sistema de informação ETIAS e assegura a sua gestão técnica.
 
-2. O sistema de informação ETIAS é composto por:
+2.
+
+O sistema de informação ETIAS é composto por:
 
 a) Um sistema central, incluindo a lista de vigilância ETIAS a que se refere o artigo 34.º;
 
@@ -13,6 +15,8 @@ b) Uma interface uniforme nacional (IUN) em cada Estado-Membro, baseada em espec
 c) Uma infraestrutura de comunicação segura e encriptada entre o sistema central ETIAS e as IUN;
 
 d) Numa infraestrutura de comunicação segura entre o sistema central e as infraestruturas centrais do ESP e o CIR;
+
+d-A) um canal de comunicação seguro entre o Sistema Central ETIAS e o Sistema Central do SES;
 
 e) Um sítio Web público e uma aplicação para dispositivos móveis;
 

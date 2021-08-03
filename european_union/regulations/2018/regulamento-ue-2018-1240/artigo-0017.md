@@ -2,7 +2,9 @@
 
 1. Cada requerente apresenta um formulário de pedido preenchido, acompanhado de uma declaração de autenticidade, de exaustividade, exatidão e de fiabilidade dos dados fornecidos, e de uma declaração de veracidade e de fiabilidade das suas declarações. Cada requerente declara ainda que compreendeu as condições de entrada a que se refere o artigo 6.º do Regulamento (UE) 2016/399 e que compreendeu que, em cada entrada, lhe pode ser pedido que apresente os documentos justificativos pertinentes. Os menores apresentam um formulário de pedido assinado eletronicamente por uma pessoa que exerça, temporária ou permanentemente, a autoridade parental ou a tutela legal.
 
-2. O requerente indica os seguintes dados pessoais no formulário de pedido:
+2.
+
+O requerente indica os seguintes dados pessoais no formulário de pedido:
 
 a) Apelido, nome(s) próprio(s), apelidos de nascimento, data de nascimento, local de nascimento, sexo, nacionalidade atual;
 
@@ -40,9 +42,11 @@ m) No caso de um pedido preenchido por uma pessoa que não seja o requerente: o 
 
 3. O requerente seleciona sua profissão atual (tipo de emprego) a partir de uma lista predefinida. A Comissão adota atos delegados nos termos do artigo 89.º a fim de estabelecer a referida lista predefinida.
 
-4. Além disso, o requerente responde às seguintes perguntas:
+4.
 
-a) Se foi condenado por qualquer das infrações penais enumeradas no anexo no decurso dos 10 anos anteriores e, no caso de infrações terroristas, no decurso dos 20 anos anteriores, e, em caso afirmativo, quando e em que país;
+Além disso, o requerente responde às seguintes perguntas:
+
+a) se foi condenado, no decurso dos 25 anos anteriores, por infrações terroristas ou, no decurso dos 15 anos anteriores, por qualquer outra infração penal enumerada no anexo e, em caso afirmativo, quando e em que país;
 
 b) Se esteve presente numa zona específica de guerra ou de conflito nos 10 anos anteriores, especificando os motivos dessa estada;
 

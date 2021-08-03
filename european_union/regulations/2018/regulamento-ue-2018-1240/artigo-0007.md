@@ -2,9 +2,11 @@
 
 1. É criada uma unidade central ETIAS no âmbito da Agência Europeia da Guarda de Fronteiras e Costeira.
 
-2. A unidade central ETIAS funciona 24 horas por dia, 7 dias por semana. A unidade central ETIAS tem as seguintes atribuições:
+2.
 
-a) Nos casos em que o tratamento automatizado do pedido tenha detetado uma resposta positiva, verificar, em conformidade com o artigo 22.º, se os dados pessoais do requerente correspondem aos dados pessoais da pessoa que desencadeou essa resposta positiva no sistema central ETIAS, inclusive na lista de vigilância ETIAS a que se refere o artigo 34.º, em qualquer um dos sistemas de informação da UE consultados, nos dados da Europol, em qualquer uma das bases de dados da Europol referida no artigo 12.º, ou aos indicadores de risco específicos a que se refere o artigo 33.º e, quando uma correspondência seja confirmada ou quando subsistam dúvidas, lançar o tratamento manual do pedido, a que se refere o artigo 26.º;
+A unidade central ETIAS funciona 24 horas por dia, 7 dias por semana. A unidade central ETIAS tem as seguintes atribuições:
+
+a) nos casos em que o tratamento automatizado do pedido tenha detetado uma resposta positiva, verificar, nos termos do artigo 22.º, se os dados pessoais do requerente correspondem aos dados pessoais da pessoa que desencadeou essa resposta positiva no Sistema Central ETIAS, em qualquer um dos sistemas de informação da UE consultados, nos dados da Europol, em qualquer uma das bases de dados da Europol a que se refere o artigo 12.º, ou aos indicadores de risco específicos a que se refere o artigo 33.º e, quando uma correspondência seja confirmada ou quando depois dessa verificação subsistam dúvidas, lançar o tratamento manual do pedido, a que se refere o artigo 26.º;
 
 b) Assegurar que os dados que introduz nos processos de pedido estão atualizados de acordo com as disposições pertinentes dos artigos 55.º e 64.º;
 
@@ -32,7 +34,9 @@ m) Prestar apoio por escrito aos viajantes que se tenham deparado com problemas 
 
 n) Assegurar o seguimento e a comunicação periódica à Comissão das denúncias de abusos cometidos pelos intermediários comerciais, conforme referido no artigo 15.º, n.º 5.
 
-3. A unidade central do ETIAS publica um relatório anual de atividades. Esse relatório inclui:
+3.
+
+A unidade central do ETIAS publica um relatório anual de atividades. Esse relatório inclui:
 
 a) Estatísticas sobre:
 
@@ -49,3 +53,5 @@ v) o nível de cumprimento dos prazos previstos no artigo 22.º, n.º 6, e nos a
 b) Informações gerais sobre o funcionamento da unidade central ETIAS, as suas atividades a que se refere o presente artigo e as informações sobre as atuais tendências e desafios que afetam o desempenho das suas funções.
 
 O relatório anual de atividades é transmitido ao Parlamento Europeu, ao Conselho e à Comissão até 31 de março do ano seguinte.
+
+4. A unidade central ETIAS fornece relatórios periódicos à Comissão e à eu-LISA sobre falsas respostas positivas a que se refere o artigo 22.º, n.º 4, geradas durante as verificações automatizadas nos termos do artigo 20.º, n.º 2.
