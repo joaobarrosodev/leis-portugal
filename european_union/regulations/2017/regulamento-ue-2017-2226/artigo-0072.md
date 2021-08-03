@@ -8,7 +8,9 @@
 
 4. Dois anos após a entrada em funcionamento do SES e, posteriormente, de dois em dois anos, a eu-LISA apresenta ao Parlamento Europeu, ao Conselho e à Comissão um relatório sobre o funcionamento técnico do SES, inclusive sobre a sua segurança.
 
-5. Três anos após a entrada em funcionamento do SES e, posteriormente, de quatro em quatro anos, a Comissão elabora uma avaliação global do SES. Esta avaliação global inclui:
+5.
+
+Três anos após a entrada em funcionamento do SES e, posteriormente, de quatro em quatro anos, a Comissão elabora uma avaliação global do SES. Esta avaliação global inclui:
 
 a) Uma apreciação da aplicação do presente regulamento;
 
@@ -24,7 +26,7 @@ f) Uma apreciação da segurança do SES;
 
 g) Uma apreciação de quaisquer implicações, incluindo um impacto desproporcionado no fluxo de tráfego nos pontos de passagem de fronteira e implicações com impacto no orçamento da União.
 
-As avaliações incluem as recomendações eventualmente necessárias. A Comissão transmite o relatório de avaliação ao Parlamento Europeu, ao Conselho, à Autoridade Europeia para a Proteção de Dados e à Agência dos Direitos Fundamentais da União Europeia criada pelo Regulamento (CE) n.º 168/2007 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0021)).
+As avaliações incluem as recomendações eventualmente necessárias. A Comissão transmite o relatório de avaliação ao Parlamento Europeu, ao Conselho, à Autoridade Europeia para a Proteção de Dados e à Agência dos Direitos Fundamentais da União Europeia criada pelo Regulamento (CE) n.º 168/2007 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0022)).
 
 Essas avaliações incluem também uma apreciação da utilização das disposições referidas no artigo 60.º, quer em termos de frequência – número de nacionais de países terceiros que utilizam estas disposições por Estado-Membro, nacionalidade dos mesmos e duração média da sua estada – quer quanto às implicações práticas, e têm em conta quaisquer desenvolvimentos conexos na política de vistos da União. O primeiro relatório de avaliação pode incluir opções tendo em vista a supressão gradual das disposições a que se refere o artigo 60.º e a sua substituição por um instrumento da União. É acompanhado, sendo o caso, de uma proposta legislativa de alteração das disposições referidas no artigo 60.º.
 
@@ -32,7 +34,9 @@ Essas avaliações incluem também uma apreciação da utilização das disposi�
 
 7. A eu-LISA comunica à Comissão as informações necessárias à elaboração das avaliações globais referidas no n.º 5.
 
-8. Sem deixar de respeitar as disposições do direito nacional sobre a publicação de informações sensíveis, cada Estado-Membro e a Europol elaboram relatórios anuais sobre a eficácia do acesso aos dados do SES para efeitos de aplicação da lei, de que constem informações e estatísticas sobre:
+8.
+
+Sem deixar de respeitar as disposições do direito nacional sobre a publicação de informações sensíveis, cada Estado-Membro e a Europol elaboram relatórios anuais sobre a eficácia do acesso aos dados do SES para efeitos de aplicação da lei, de que constem informações e estatísticas sobre:
 
 a) A questão de saber se a consulta foi efetuada para efeitos de identificação ou de registos de entrada/saída, e o tipo de infração terrorista ou infração penal grave que levou à consulta;
 

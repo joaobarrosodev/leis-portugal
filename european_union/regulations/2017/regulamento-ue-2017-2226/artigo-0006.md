@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Objetivos do SES
 
-1. Mediante o registo e o armazenamento de dados no SES e mediante a disponibilização do acesso dos Estados-Membros a esses dados, os objetivos do SES são os seguintes:
+1.
+
+Mediante o registo e o armazenamento de dados no SES e mediante a disponibilização do acesso dos Estados-Membros a esses dados, os objetivos do SES são os seguintes:
 
 a) Melhorar a eficiência dos controlos de fronteira graças ao cálculo e controlo da duração da estada autorizada aquando da entrada e da saída dos nacionais de países terceiros admitidos para estadas de curta duração;
 
@@ -20,15 +22,21 @@ h) Recolher dados estatísticos sobre as entradas e saídas, as recusas de entra
 
 i) Lutar contra a fraude de identidade e a utilização fraudulenta de documentos de viagem;
 
-j) Garantir a identificação correta das pessoas.
+j) Garantir a identificação correta das pessoas;
 
-2. Ao conceder acesso às autoridades designadas em conformidade com as condições estabelecidas no presente regulamento, os objetivos do SES são:
+k) Apoiar os objetivos do Sistema Europeu de Informação e Autorização de Viagem (ETIAS) estabelecidos pelo Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0008)).
+
+2.
+
+Ao conceder acesso às autoridades designadas em conformidade com as condições estabelecidas no presente regulamento, os objetivos do SES são:
 
 a) Contribuir para prevenir, detetar e investigar infrações terroristas ou outras infrações penais graves;
 
 b) Permitir a obtenção de informações para investigações relacionadas com infrações terroristas ou com outras infrações penais graves, nomeadamente a identificação dos autores, dos suspeitos e das vítimas de tais infrações que tenham atravessado as fronteiras externas.
 
-3. Quando pertinente, o SES apoia os Estados-Membros na execução dos seus programas nacionais de facilitação criados nos termos do artigo 8.º-D do Regulamento (UE) 2016/399 para facilitar a passagem de fronteiras pelos nacionais de países terceiros ao:
+3.
+
+Quando pertinente, o SES apoia os Estados-Membros na execução dos seus programas nacionais de facilitação criados nos termos do artigo 8.º-D do Regulamento (UE) 2016/399 para facilitar a passagem de fronteiras pelos nacionais de países terceiros ao:
 
 a) Permitir que as autoridades nacionais competentes referidas no artigo 8.º-D do Regulamento (UE) 2016/399 tenham acesso a informações sobre estadas de curta duração ou recusas de entrada anteriores para efeitos de análise dos pedidos de acesso a programas nacionais de facilitação e adoção das decisões referidas no artigo 25.º do presente regulamento;
 

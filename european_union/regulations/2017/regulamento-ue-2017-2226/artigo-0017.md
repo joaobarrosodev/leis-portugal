@@ -1,6 +1,8 @@
 ###### Artigo 17.º — Dados pessoais de nacionais de países terceiros isentos de visto
 
-1. A autoridade responsável pelas fronteiras cria o processo individual dos nacionais de países terceiros isentos de visto, introduzindo os seguintes elementos:
+1.
+
+A autoridade responsável pelas fronteiras cria o processo individual dos nacionais de países terceiros isentos de visto, introduzindo os seguintes elementos:
 
 a) Os dados previstos no artigo 16.º, n.º 1, alíneas a), b) e c);
 
@@ -11,6 +13,14 @@ c) Os dados dactiloscópicos da mão direita, se possível, ou, caso contrário,
 d) Os dados a que se refere o artigo 16.º, n.º 6, se for caso disso.
 
 2. No caso dos nacionais de países terceiros isentos de visto, aplica-se, *mutatis mutandis*, o artigo 16.º, n.º 2, alíneas a), b) e c), n.º 3, alíneas a) e b), e n.º 4.
+
+No registo de entrada/saída são igualmente introduzidos os seguintes dados:
+
+a) o número do pedido ETIAS;
+
+b) a data de termo de validade da autorização de viagem ETIAS;
+
+c) no caso de uma autorização de viagem ETIAS com validade territorial limitada, o Estado-Membro ou Estados-Membros para o qual é válida.
 
 3. São dispensadas da recolha de impressões digitais as crianças com menos de 12 anos.
 

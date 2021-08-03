@@ -1,12 +1,16 @@
 ###### Artigo 18.º — Dados pessoais de nacionais de países terceiros a quem tenha sido recusada a entrada
 
-1. Sempre que tenha sido tomada uma decisão pela autoridade responsável pelas fronteiras, nos termos do artigo 14.º e do anexo V do Regulamento (UE) 2016/399, de recusar a entrada a um nacional de país terceiro para uma estada de curta duração no território dos Estados-Membros, e caso não tenha sido registado anteriormente no SES um processo para esse nacional de país terceiro, a referida autoridade cria um processo individual no qual introduz:
+1.
+
+Sempre que tenha sido tomada uma decisão pela autoridade responsável pelas fronteiras, nos termos do artigo 14.º e do anexo V do Regulamento (UE) 2016/399, de recusar a entrada a um nacional de país terceiro para uma estada de curta duração no território dos Estados-Membros, e caso não tenha sido registado anteriormente no SES um processo para esse nacional de país terceiro, a referida autoridade cria um processo individual no qual introduz:
 
 a) Relativamente a nacionais de países terceiros sujeitos à obrigação de visto, os dados alfanuméricos exigidos nos termos do artigo 16.º, n.º 1, do presente regulamento, e, se necessário, os dados referidos no artigo 16.º, n.º 6, do presente regulamento;
 
-b) No caso de nacionais de países terceiros isentos da obrigação de visto: os dados alfanuméricos exigidos nos termos do artigo 17.º, n.º 1, do presente regulamento.
+b) No caso de nacionais de países terceiros isentos da obrigação de visto: os dados alfanuméricos exigidos nos termos do artigo 17.º, n.^os^ 1 e 2, do presente regulamento.
 
-2. No caso de ser recusada a entrada ao nacional de país terceiro com base num motivo correspondente aos pontos B, D ou H do anexo V, parte B, do Regulamento (UE) 2016/399, e caso não tenha sido registado no SES um processo anterior com dados biométricos para esse nacional de país terceiro, a autoridade responsável pelas fronteiras cria um processo individual no qual introduz os dados alfanuméricos exigidos nos termos do artigo 16.º, n.º 1, ou do artigo 17.º, n.º 1, do presente regulamento, consoante o caso, bem como os seguintes dados:
+2.
+
+No caso de ser recusada a entrada ao nacional de país terceiro com base num motivo correspondente aos pontos B, D ou H do anexo V, parte B, do Regulamento (UE) 2016/399, e caso não tenha sido registado no SES um processo anterior com dados biométricos para esse nacional de país terceiro, a autoridade responsável pelas fronteiras cria um processo individual no qual introduz os dados alfanuméricos exigidos nos termos do artigo 16.º, n.º 1, ou do artigo 17.º, n.º 1, do presente regulamento, consoante o caso, bem como os seguintes dados:
 
 a) Relativamente a nacionais de países terceiros sujeitos à obrigação de visto, a imagem facial mencionada no artigo 16.º, n.º 1, alínea d), do presente regulamento;
 
@@ -20,7 +24,9 @@ c) Relativamente a nacionais de países terceiros sujeitos à obrigação de vis
 
 5. Se a entrada for recusada a um nacional de país terceiro com base num motivo correspondente ao ponto J do anexo V, parte B, do Regulamento (UE) 2016/399, a autoridade responsável pelas fronteiras cria o processo individual desse nacional de país terceiro sem adicionar dados biométricos. Caso o nacional de país terceiro possua um documento de viagem eletrónico de leitura automática (eMRTD), a imagem facial é extraída desse eMRTD.
 
-6. Sempre que tenha sido tomada uma decisão pela autoridade responsável pelas fronteiras, nos termos do artigo 14.º e do anexo V do Regulamento (UE) 2016/399, de recusar a entrada a um nacional de país terceiro para uma estada de curta duração no território dos Estados-Membros, são introduzidos os seguintes dados num registo distinto de recusa de entrada:
+6.
+
+Sempre que tenha sido tomada uma decisão pela autoridade responsável pelas fronteiras, nos termos do artigo 14.º e do anexo V do Regulamento (UE) 2016/399, de recusar a entrada a um nacional de país terceiro para uma estada de curta duração no território dos Estados-Membros, são introduzidos os seguintes dados num registo distinto de recusa de entrada:
 
 a) A data e a hora da recusa de entrada;
 

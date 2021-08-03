@@ -1,6 +1,8 @@
 ###### Artigo 7.º — Arquitetura técnica do SES
 
-1. O SES é composto por:
+1.
+
+O SES é composto por:
 
 a) Um sistema central (Sistema Central do SES);
 
@@ -20,4 +22,4 @@ f) Uma infraestrutura de comunicação segura entre o sistema central do SES e a
 
 2. O Sistema Central do SES é alojado pela eu-LISA nas suas instalações técnicas. Fornece as funcionalidades estabelecidas no presente regulamento, no respeito das condições de disponibilidade, qualidade e rapidez em conformidade com o artigo 37.º, n.º 3.
 
-3. Sem prejuízo da Decisão 2008/602/CE da Comissão ([^8^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0008)), determinados componentes do equipamento (hardware) e dos programas informáticos (software) da infraestrutura de comunicação do SES são partilhados com a infraestrutura de comunicação do VIS referida no artigo 1.º, n.º 2, da Decisão 2004/512/CE. É assegurada uma separação lógica entre os dados do VIS e os do SES.
+3. Sem prejuízo da Decisão 2008/602/CE da Comissão ([^9^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0009)), determinados componentes do equipamento (hardware) e dos programas informáticos (software) da infraestrutura de comunicação do SES são partilhados com a infraestrutura de comunicação do VIS referida no artigo 1.º, n.º 2, da Decisão 2004/512/CE. É assegurada uma separação lógica entre os dados do VIS e os do SES.

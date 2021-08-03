@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 1) «Fronteiras externas», as fronteiras externas na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2016/399;
 
@@ -12,7 +14,7 @@
 
 a) Controlar, no interior do território dos Estados-Membros, se estão preenchidas as condições de entrada ou de estada no território dos Estados-Membros;
 
-b) Analisar as condições e tomar decisões relacionadas com a residência de nacionais de países terceiros no território dos Estados-Membros, desde que essa autoridade não seja um «órgão de decisão» na aceção do artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0005)), e, se for caso disso, prestar aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0006));
+b) Analisar as condições e tomar decisões relacionadas com a residência de nacionais de países terceiros no território dos Estados-Membros, desde que essa autoridade não seja um «órgão de decisão» na aceção do artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0005)), e, se for caso disso, prestar aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0006));
 
 c) Pelo regresso dos nacionais de países terceiros a um país terceiro de origem ou de trânsito;
 
@@ -24,7 +26,7 @@ c) Pelo regresso dos nacionais de países terceiros a um país terceiro de orige
 
 8) «Estada de curta duração», uma estada no território dos Estados-Membros de duração não superior a 90 dias em qualquer período de 180 dias, a que se refere o artigo 6.º, n.º 1, do Regulamento (UE) 2016/399;
 
-9) «Visto de curta duração», um visto na aceção do artigo 2.º, ponto 2, alínea a), do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0007));
+9) «Visto de curta duração», um visto na aceção do artigo 2.º, ponto 2, alínea a), do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0007));
 
 10) «Visto nacional de curta duração», uma autorização emitida por um Estado-Membro que não aplica integralmente o acervo de Schengen para uma estada prevista no território desse Estado-Membro com uma duração não superior a 90 dias em qualquer período de 180 dias;
 
@@ -50,7 +52,7 @@ c) Pelo regresso dos nacionais de países terceiros a um país terceiro de orige
 
 21) «Autoridades de controlo», a autoridade de controlo criada nos termos do artigo 51.º, n.º 1, do Regulamento (UE) 2016/679 e a autoridade de controlo criada nos termos do artigo 41.º, n.º 1, da Diretiva (UE) 2016/680;
 
-22) «Dados VIS», todos os dados armazenados no sistema central do VIS e no CIR em conformidade com os artigos 15.º a 20.º;
+22) «Dados do SES», todos os dados armazenados no Sistema Central do SES e no CIR em conformidade com os artigos 15.º a 20.º;
 
 22-A) «Dados de identificação», os dados a que se refere o artigo 16.º, n.º 1, alínea a), bem como os dados relevantes referidos nos artigos 17.º, n.º 1, e 18.º, n.º 1;
 

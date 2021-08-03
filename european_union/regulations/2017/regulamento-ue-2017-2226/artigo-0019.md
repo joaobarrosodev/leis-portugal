@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Dados a acrescentar em caso de revogação, anulação ou prorrogação de uma autorização de estada de curta duração
 
-1. Sempre que tenha sido decidido revogar ou anular uma autorização de estada de curta duração ou um visto ou prorrogar a duração de uma estada autorizada ou de um visto, a autoridade competente que tomou essa decisão acrescenta os seguintes dados ao último registo de entrada/saída pertinente:
+1.
+
+Sempre que tenha sido decidido revogar ou anular uma autorização de estada de curta duração ou um visto ou prorrogar a duração de uma estada autorizada ou de um visto, a autoridade competente que tomou essa decisão acrescenta os seguintes dados ao último registo de entrada/saída pertinente:
 
 a) A informação relativa ao estatuto, indicando que a autorização de estada de curta duração ou o visto foi revogado ou anulado ou que a duração da estada autorizada ou do visto foi prorrogada;
 
@@ -18,9 +20,11 @@ f) Se for caso disso, a nova data de termo de validade da estada ou do visto aut
 
 3. Sempre que tenha sido decidido anular, revogar ou prorrogar um visto, a autoridade responsável pelos vistos que tomou essa decisão extrai imediatamente os dados previstos no n.º 1 do presente artigo do VIS e importa-os diretamente para o SES, em conformidade com os artigos 13.º e 14.º do Regulamento (CE) n.º 767/2008.
 
-4. O registo de entrada/saída deve indicar o ou os motivos da revogação ou anulação da estada de curta duração, a saber:
+4.
 
-a) Uma decisão de regresso adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0010));
+O registo de entrada/saída deve indicar o ou os motivos da revogação ou anulação da estada de curta duração, a saber:
+
+a) Uma decisão de regresso adotada nos termos da Diretiva 2008/115/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0011));
 
 b) Qualquer outra decisão tomada pelas autoridades competentes do Estado-Membro, em conformidade com o direito nacional, que implique o regresso, o afastamento ou a partida voluntária do nacional de país terceiro que não preenche ou que deixou de preencher as condições de entrada ou de estada no território dos Estados-Membros.
 

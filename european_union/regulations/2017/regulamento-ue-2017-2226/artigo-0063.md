@@ -1,6 +1,8 @@
 ###### Artigo 63.º — Utilização de dados para efeitos de relatórios e de estatísticas
 
-1. O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA tem acesso ao sistema para consultar os seguintes dados, exclusivamente com a finalidade de elaborar relatórios e estatísticas sem possibilitar a identificação individual e em conformidade com as garantias relativas à não descriminação a que se refere o artigo 10.º, n.º 2:
+1.
+
+O pessoal devidamente autorizado das autoridades competentes dos Estados-Membros, da Comissão e da eu-LISA tem acesso ao sistema para consultar os seguintes dados, exclusivamente com a finalidade de elaborar relatórios e estatísticas sem possibilitar a identificação individual e em conformidade com as garantias relativas à não descriminação a que se refere o artigo 10.º, n.º 2:
 
 a) Informação sobre a situação;
 
@@ -20,7 +22,7 @@ h) Número de pessoas dispensadas da recolha de impressões digitais, ao abrigo 
 
 i) Número de nacionais de países terceiros a quem foi recusada a entrada, nacionalidades dos nacionais de países terceiros a quem foi recusada a entrada, tipo de fronteira (terrestre, aérea ou marítima) do ponto de passagem de fronteira no qual a entrada foi recusada e motivos pelos quais a entrada foi recusada tal como referido no artigo 18.º, n.º 6, alínea d).
 
-O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, criada pelo Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0020)), deve ter acesso à consulta dos dados referidos no primeiro parágrafo do presente número para efeitos de efetuar as análises de risco e as avaliações da vulnerabilidade a que se referem os artigos 11.º e 13.º desse regulamento.
+O pessoal devidamente autorizado da Agência Europeia da Guarda de Fronteiras e Costeira, criada pelo Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0021)), deve ter acesso à consulta dos dados referidos no primeiro parágrafo do presente número para efeitos de efetuar as análises de risco e as avaliações da vulnerabilidade a que se referem os artigos 11.º e 13.º desse regulamento.
 
 2. Para os efeitos do n.º 1 do presente artigo, a eu-LISA armazena os dados referidos nesse número no repositório central para a elaboração de relatórios e estatísticas referido no artigo 39.º do Regulamento (UE) 2019/817.
 

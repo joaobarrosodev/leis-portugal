@@ -4,7 +4,9 @@ O artigo 20.º da Convenção de Aplicação do Acordo de Schengen é alterado d
 
 1) O n.º 2 passa a ter a seguinte redação:
 
-«2. O n.º 1 não prejudica o direito de cada parte contratante de prorrogar para além de 90 dias em qualquer período de 180 dias a estada de um estrangeiro no seu território:
+«2.
+
+O n.º 1 não prejudica o direito de cada parte contratante de prorrogar para além de 90 dias em qualquer período de 180 dias a estada de um estrangeiro no seu território:
 
 a) Em circunstâncias excecionais; ou
 
@@ -16,7 +18,7 @@ b) Ao abrigo de um acordo bilateral celebrado antes da entrada em vigor da prese
 
 Se o estrangeiro não tiver apresentado um pedido durante a estada de 90 dias em qualquer período de 180 dias, a sua estada pode ser prorrogada nos termos de um acordo bilateral celebrado por uma parte contratante, e a sua estada para além do período de 90 dias em qualquer período de 180 dias anterior a essa prorrogação pode presumir-se lícita pelas autoridades competentes dessa parte contratante, desde que esse estrangeiro apresente elementos de prova credíveis que demonstrem ter permanecido exclusivamente no território dessa parte contratante durante o referido período.
 
-2-B. Caso a estada seja prorrogada nos termos do n.º 2 do presente artigo, as autoridades competentes dessa parte contratante introduzem os dados relativos à prorrogação no último registo de entrada/saída pertinente ligado ao processo individual do estrangeiro incluído no Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0014)). Tais dados devem ser introduzidos em conformidade com o artigo 19.º desse regulamento.
+2-B. Caso a estada seja prorrogada nos termos do n.º 2 do presente artigo, as autoridades competentes dessa parte contratante introduzem os dados relativos à prorrogação no último registo de entrada/saída pertinente ligado ao processo individual do estrangeiro incluído no Sistema de Entrada/Saída criado pelo Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/a9d6d1ca-0516-11ec-b5d3-01aa75ed71a1.0001.02/DOC_2#E0015)). Tais dados devem ser introduzidos em conformidade com o artigo 19.º desse regulamento.
 
 2-C. Caso a estada seja prorrogada nos termos do n.º 2, o estrangeiro em causa é autorizado a permanecer exclusivamente no território dessa parte contratante e a sair pelas fronteiras externas dessa parte contratante.
 
