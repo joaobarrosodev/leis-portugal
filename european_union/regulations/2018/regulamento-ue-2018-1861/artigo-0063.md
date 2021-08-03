@@ -64,7 +64,7 @@ Os Estados-Membros estabelecem os procedimentos necessários para introduzir, at
 
 9) São inseridos os seguintes artigos:
 
-1. Se for necessário para cumprir o seu mandato, a Agência da União Europeia para a Cooperação Policial (Europol), estabelecida pelo Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0008)), tem o direito de aceder e consultar os dados no SIS II. A Europol pode igualmente proceder ao intercâmbio de informações suplementares, e solicitar mais informações suplementares, em conformidade com as disposições constantes do Manual SIRENE.
+1. Se for necessário para cumprir o seu mandato, a Agência da União Europeia para a Cooperação Policial (Europol), estabelecida pelo Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0009)), tem o direito de aceder e consultar os dados no SIS II. A Europol pode igualmente proceder ao intercâmbio de informações suplementares, e solicitar mais informações suplementares, em conformidade com as disposições constantes do Manual SIRENE.
 
 2. Sempre que uma consulta efetuada pela Europol revelar a existência de uma indicação no SIS II, a Europol informa o Estado-Membro autor da indicação através do intercâmbio de informações suplementares, por intermédio da infraestrutura de comunicação e em conformidade com as disposições previstas no Manual SIRENE. Até estar em condições de utilizar as funcionalidades previstas para o intercâmbio de informações suplementares, a Europol informa o Estado-Membro autor da indicação através dos canais definidos no Regulamento (UE) 2016/794.
 
@@ -72,7 +72,9 @@ Os Estados-Membros estabelecem os procedimentos necessários para introduzir, at
 
 4. A utilização pela Europol das informações obtidas através de uma consulta no SIS II ou do tratamento de informações suplementares está sujeita ao consentimento do Estado-Membro autor da indicação. Se este autorizar a utilização de tais informações, o seu tratamento pela Europol rege-se pelo disposto no Regulamento (UE) 2016/794. A Europol só comunica essas informações a países terceiros e a organismos terceiros com o consentimento do Estado-Membro autor da indicação e no pleno respeito do direito da União em matéria de proteção de dados.
 
-5. A Europol:
+5.
+
+A Europol:
 
 a) Sem prejuízo dos n.^os^ 4 e 6, abstém-se de ligar partes do SIS II a outro sistema de recolha e tratamento de dados gerido pela Europol ou que funcione nas suas instalações, bem como de transferir para esse sistema os dados contidos no SIS II a que tenha acesso, e de descarregar ou copiar por outros meios qualquer parte do SIS II;
 
@@ -94,7 +96,7 @@ f) Sem prejuízo do Regulamento (UE) 2016/794, permite que a Autoridade Europeia
 
 9. O n.º 8 aplica-se a partir da data em que a Europol possa receber informações suplementares em conformidade com o n.º 1.
 
-1. Nos termos do artigo 40.º, n.º 8, do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0009)), os membros das equipas referidas no artigo 2.º, pontos 8 e 9, desse regulamento, no âmbito do seu mandato e desde que autorizados a realizar controlos em conformidade com o artigo 27.º, n.º 1, do presente regulamento, e tendo recebido a formação requerida em conformidade com o artigo 14.º do presente regulamento, têm o direito de aceder e consultar os dados no SIS II, na medida em que isso for necessário para o exercício das suas funções e exigido pelo plano operacional de uma operação específica. O acesso aos dados no SIS II não é extensivo aos outros membros das equipas.
+1. Nos termos do artigo 40.º, n.º 8, do Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0010)), os membros das equipas referidas no artigo 2.º, pontos 8 e 9, desse regulamento, no âmbito do seu mandato e desde que autorizados a realizar controlos em conformidade com o artigo 27.º, n.º 1, do presente regulamento, e tendo recebido a formação requerida em conformidade com o artigo 14.º do presente regulamento, têm o direito de aceder e consultar os dados no SIS II, na medida em que isso for necessário para o exercício das suas funções e exigido pelo plano operacional de uma operação específica. O acesso aos dados no SIS II não é extensivo aos outros membros das equipas.
 
 2. Os membros das equipas referidas no n.º 1 exercem o direito de aceder e consultar os dados i no SIS II em conformidade com disposto no n.º 1 através de uma interface técnica. A interface técnica é criada e mantida pela Agência Europeia da Guarda de Fronteiras e Costeira e permite a ligação direta ao SIS II Central.
 
@@ -108,4 +110,4 @@ f) Sem prejuízo do Regulamento (UE) 2016/794, permite que a Autoridade Europeia
 
 7. Sem prejuízo do n.º 2, nenhuma parte do SIS II pode ser ligada a outro sistema de recolha e tratamento de dados gerido pelas equipas referidas no n.º 1 ou pela Agência Europeia da Guarda de Fronteiras e Costeira, nem os dados do SIS II a que essas equipas tenham acesso podem ser transferidos para esse sistema. Nenhuma parte do SIS II pode ser descarregada ou copiada. O registo dos acessos e consultas não é considerado descarregamento ou cópia ilícito dos dados do SIS II.
 
-8. A Agência Europeia da Guarda de Fronteiras e Costeira permite que a Autoridade Europeia para a Proteção de Dados acompanhe e analise as atividades das equipas referidas no presente artigo no exercício do seu direito de aceder e consultar os dados no SIS II. Tal não prejudica as outras disposições do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0010)).
+8. A Agência Europeia da Guarda de Fronteiras e Costeira permite que a Autoridade Europeia para a Proteção de Dados acompanhe e analise as atividades das equipas referidas no presente artigo no exercício do seu direito de aceder e consultar os dados no SIS II. Tal não prejudica as outras disposições do Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0011)).

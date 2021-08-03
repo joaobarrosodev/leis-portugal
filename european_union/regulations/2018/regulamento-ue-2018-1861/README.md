@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2018-12-07 | Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho, de 28 de novembro de 2018 |
 | 2019-06-11 | REGULAMENTO (UE) 2019/817 |
+| 2021-08-03 | REGULAMENTO (UE) 2021/1152 |

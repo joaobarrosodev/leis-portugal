@@ -62,15 +62,15 @@ b) são necessárias outras medidas;
 
 17) «Proibição de entrada», a proibição de entrada na aceção do artigo 3.º, ponto 6, da Diretiva 2008/115/CE;
 
-18) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
+18) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0001)), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
 
-19) «Título de residência», um título de residência na aceção do artigo 2.º, ponto 16, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002));
+19) «Título de residência», um título de residência na aceção do artigo 2.º, ponto 16, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0002));
 
 20) «Visto de longa duração», um visto de longa duração a que se refere o artigo 18.º, ponto 1, da Convenção de Aplicação do Acordo de Schengen;
 
 21) «Ameaça para a saúde pública», uma ameaça para a saúde pública na aceção do artigo 2.º, ponto 21, do Regulamento (UE) 2016/399;
 
-22) «ESP», o portal europeu de pesquisa estabelecido pelo artigo 6.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003));
+22) «ESP», o portal europeu de pesquisa estabelecido pelo artigo 6.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0003));
 
 23) «BMS», o serviço partilhado de correspondências biométricas estabelecido pelo artigo 12.º, n.º 1, do Regulamento (UE) 2019/817;
 

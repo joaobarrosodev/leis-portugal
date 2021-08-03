@@ -1,6 +1,8 @@
 ###### Artigo 34.º. — Autoridades nacionais competentes com direito de acesso aos dados no SIS
 
-1. As autoridades nacionais competentes responsáveis pela identificação de nacionais de países terceiros têm acesso aos dados introduzidos no SIS, bem como direito a consultá-los, diretamente ou através de uma cópia da base de dados do SIS, para efeitos de:
+1.
+
+As autoridades nacionais competentes responsáveis pela identificação de nacionais de países terceiros têm acesso aos dados introduzidos no SIS, bem como direito a consultá-los, diretamente ou através de uma cópia da base de dados do SIS, para efeitos de:
 
 a) Controlos de fronteira, em conformidade com o disposto no Regulamento (UE) 2016/399;
 
@@ -10,11 +12,13 @@ c) Prevenção, deteção, investigação ou repressão de infrações terrorist
 
 d) Análise das condições e tomada de decisões relativas à entrada e permanência de nacionais de países terceiros no território dos Estados-Membros, inclusive no que respeita aos títulos de residência e vistos de longa duração, e ao regresso de nacionais de países terceiros, bem como da realização de controlos de nacionais de países terceiros que tenham entrado ilegalmente ou estejam em situação irregular no território dos Estados-Membros;
 
-e) Controlos de segurança de nacionais de países terceiros que tenham requerido proteção internacional, desde que as autoridades que efetuam esses controlos não sejam «órgãos de decisão», tal como definidos no artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0005)), e, se aplicável, prestação de aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0006));
+e) Controlos de segurança de nacionais de países terceiros que tenham requerido proteção internacional, desde que as autoridades que efetuam esses controlos não sejam «órgãos de decisão», tal como definidos no artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0006)), e, se aplicável, prestação de aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0007));
 
-f) Análise dos pedidos de visto e tomada de decisões relativas a esses pedidos, inclusive sobre a anulação, revogação ou prorrogação de vistos, em conformidade com o Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/cdfc2cc5-aeff-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0007));
+f) Análise dos pedidos de visto e tomada de decisões relativas a esses pedidos, inclusive sobre a anulação, revogação ou prorrogação de vistos, em conformidade com o Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e2f961c0-00fe-11ec-8f47-01aa75ed71a1.0018.02/DOC_1#E0008));
 
-g) Verificação das diferentes identidades e luta contra a fraude de identidade, em conformidade com o capítulo V do Regulamento (UE) 2019/817.
+g) Verificação das diferentes identidades e luta contra a fraude de identidade, em conformidade com o capítulo V do Regulamento (UE) 2019/817;
+
+h) tratamento manual dos pedidos do ETIAS pela unidade nacional ETIAS, nos termos do artigo 8.º do Regulamento (UE) 2018/1240.
 
 2. O direito de acesso aos dados no SIS, bem como o direito de os consultar diretamente, pode ser exercido pelas autoridades nacionais competentes responsáveis pela naturalização, nos termos previstos no direito nacional, para efeitos de análise de um pedido de naturalização.
 
