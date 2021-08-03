@@ -1,0 +1,3 @@
+###### Artigo 19.º — Aplicabilidade do Regulamento (UE) 2018/1861
+
+Na medida em que não sejam estabelecidas no presente regulamento, as disposições relativas à introdução, ao tratamento e à atualização de indicações, às responsabilidades dos Estados-Membros e da eu-LISA, às condições relativas ao acesso e ao período de revisão das indicações, ao tratamento de dados, à proteção de dados, à responsabilidade e ao controlo e estatísticas, que figuram nos artigos 6.º a 19.°, no artigo 20.º, n.^os^ 3 e 4, nos artigos 21.º, 23.°, 32.° e 33.°, no artigo 34.º, n.º 5, e nos artigos 36.º-A, 36.°-B, 36.°-C e 38.° a 60.° do Regulamento (UE) 2018/1861 aplicam-se aos dados introduzidos e tratados no SIS em conformidade com o presente regulamento.
