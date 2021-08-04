@@ -92,6 +92,8 @@
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ensino básico geral (1.º ciclo)](anexo-i/anexo.md)
 
 [Anexo II — Ensino básico geral (2.º ciclo)](anexo-ii/anexo.md)
