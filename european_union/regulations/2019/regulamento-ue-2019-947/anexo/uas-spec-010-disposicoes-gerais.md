@@ -1,0 +1,3 @@
+#### UAS.SPEC.010 Disposições gerais
+
+O operador de UAS deve fornecer à autoridade competente uma avaliação do risco operacional para a operação pretendida, em conformidade com o artigo 11.º, ou apresentar uma declaração sempre que for aplicável a rubrica UAS.SPEC.020, exceto se o operador for titular de um certificado de Operador de UAS Ligeiro (LUC), com os privilégios apropriados, em conformidade com o presente anexo, parte C. O operador de UAS deve avaliar regularmente a adequação das medidas de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) mitigação**◄** adotadas e atualizá-las quando necessário.

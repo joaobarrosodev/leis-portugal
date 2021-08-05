@@ -1,0 +1,11 @@
+#### UAS.OPEN.070 [►C2](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) Duração e validade da competência do piloto remoto em conhecimentos teóricos obtidos em linha◄ [►C2](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto◄ e dos certificados de competência de [►C2](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto◄
+
+1. As qualificações de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) conhecimentos teóricos do piloto remoto obtidos em linha**◄** [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄**, requeridas no ponto 4, alínea b), da rubrica UAS.OPEN.020 e no ponto 3 da rubrica UAS.OPEN.040, e o certificado de competência de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄**, requerido pelo ponto 2 da rubrica UAS.OPEN.030, são válidos por cinco anos.
+
+2. A revalidação dos [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) conhecimentos teóricos do piloto remoto obtidos em linha**◄** [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** e dos certificados de competência de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** está sujeita, dentro do período de validade, aos seguintes elementos:
+
+a) uma demonstração de competências, respetivamente, em conformidade com o ponto 4, alínea b), da rubrica UAS.OPEN.020 ou ponto 2 da rubrica UAS.OPEN.030; ou
+
+b) conclusão de uma formação de refrescamento que aborde, respetivamente, os conhecimentos teóricos, tal como definido no ponto 4, alínea b), da rubrica UAS.OPEN.020 ou no ponto 2 da rubrica UAS.OPEN.030, fornecida pela autoridade competente ou por uma entidade designada pela autoridade competente
+
+3. Para revalidar os [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) conhecimentos teóricos do piloto remoto obtidos em linha**◄** e os certificados de competência de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** após a sua expiração, o [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** deve cumprir o ponto 2, alínea a).
