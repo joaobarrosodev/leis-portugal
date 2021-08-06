@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, competências e estrutura
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-08-06
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Competências](artigo-0002.md)
@@ -20,6 +22,8 @@
 
 ### Capítulo II — Conselho Técnico para Espectáculos
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-08-06
+
 [Artigo 8.º — Natureza e competências](artigo-0008.md)
 
 [Artigo 9.º — Presidência e constituição](artigo-0009.md)
@@ -28,11 +32,15 @@
 
 ### Capítulo III — Pessoal
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-08-06
+
 [Artigo 11.º — Quadro de pessoal](artigo-0011.md)
 
 [Artigo 12.º — Carreira de inspector-adjunto de actividades culturais](artigo-0012.md)
 
 ### Capítulo IV — Estatuto do pessoal de inspecção da IRACA
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-08-06
 
 [Artigo 13.º — Poderes de autoridade](artigo-0013.md)
 
@@ -43,6 +51,8 @@
 [Artigo 16.º — Suplemento de função inspectiva](artigo-0016.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto Regulamentar Regional n.º 16/2021/A - Diário da República n.º 130/2021, Série I de 2021-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-166569091), em vigor a partir de 2021-08-06
 
 [Artigo 17.º — Transição de pessoal](artigo-0017.md)
 
