@@ -4,12 +4,14 @@
 
 2 - Sem prejuízo do disposto no número anterior, a instituição de crédito está obrigada a iniciar o PERSI sempre que:
 
-a) O cliente bancário se encontre em mora relativamente ao cumprimento das obrigações decorrentes do contrato de crédito e solicite, através de comunicação em suporte duradouro, a sua integração no PERSI, considerando-se, para todos os efeitos, que essa integração ocorre na data em que a instituição de crédito recebe a referida comunicação;
+a) O cliente bancário se encontre em mora relativamente ao cumprimento das obrigações decorrentes do contrato de crédito e solicite, através de comunicação em suporte duradouro, a sua integração no PERSI, devendo a instituição de crédito assegurar que essa integração ocorre na data em que recebe a referida comunicação;
 
-b) O cliente bancário, que alertou para o risco de incumprimento das obrigações decorrentes do contrato de crédito, entre em mora, devendo, para todos os efeitos, considerar-se que a integração desse cliente no PERSI ocorre na data do referido incumprimento.
+b) O cliente bancário que alertou para o risco de incumprimento das obrigações decorrentes do contrato de crédito entre em mora, devendo a instituição de crédito assegurar que a integração desse cliente no PERSI ocorre na data do referido incumprimento.
 
 3 - Quando, na pendência do PERSI, o cliente bancário entre em mora relativamente ao cumprimento de obrigações decorrentes de outros contratos de crédito celebrados com a mesma instituição, a instituição de crédito deve procurar obter a regularização do incumprimento no âmbito de um único procedimento, informando o cliente bancário desse facto nos termos previstos no número seguinte.
 
 4 - No prazo máximo de cinco dias após a ocorrência dos eventos previstos no presente artigo, a instituição de crédito deve informar o cliente bancário da sua integração no PERSI, através de comunicação em suporte duradouro.
 
 5 - O Banco de Portugal define, mediante aviso, os elementos informativos que devem acompanhar a comunicação prevista no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

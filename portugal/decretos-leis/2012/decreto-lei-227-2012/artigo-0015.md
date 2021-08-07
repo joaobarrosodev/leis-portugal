@@ -12,4 +12,26 @@ a) Comunicar ao cliente bancário o resultado da avaliação desenvolvida nos te
 
 b) Apresentar ao cliente bancário uma ou mais propostas de regularização adequadas à sua situação financeira, objetivos e necessidades, quando conclua que aquele dispõe de capacidade financeira para reembolsar o capital ou para pagar os juros vencidos e vincendos do contrato de crédito através, designadamente, da renegociação das condições do contrato ou da sua consolidação com outros contratos de crédito.
 
-5 - Na apresentação de propostas aos clientes bancários, as instituições de crédito observam os deveres de informação previstos na legislação e regulamentação específicas.
+5 - As propostas a que se refere a alínea b) do número anterior podem incluir, nomeadamente, as seguintes soluções:
+
+a) A celebração de um novo contrato de crédito tendo como finalidade o refinanciamento da dívida do contrato de crédito existente;
+
+b) A alteração de uma ou mais das condições do contrato de crédito, incluindo através:
+
+i) Do alargamento do prazo de amortização;
+
+ii) Da fixação de um período de carência de reembolso do capital ou de reembolso do capital e de pagamento de juros;
+
+iii) Do diferimento de parte do capital para uma prestação em data futura;
+
+iv) Da redução da taxa de juro aplicável ao contrato durante um determinado período temporal;
+
+c) A consolidação de vários contratos de crédito.
+
+6 - As comunicações e propostas previstas nas alíneas a) e b) do n.º 4 incluem informação expressa sobre a existência da rede extrajudicial de apoio a clientes bancários, a sua composição e atribuições, nos termos dos n.os 1 e 2 do artigo 27.º
+
+7 - Sem prejuízo do disposto no número anterior, na apresentação de propostas aos clientes bancários, as instituições de crédito observam os demais deveres de informação previstos na legislação e regulamentação específicas.
+
+8 - As instituições de crédito acompanham a eficácia das soluções acordadas com os clientes bancários, avaliando regularmente a adequação dessas soluções à capacidade financeira, objetivos e necessidades dos clientes bancários e propondo, sempre que tal se revele adequado, outras soluções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

@@ -8,18 +8,22 @@ a) Os procedimentos adotados para o acompanhamento permanente e sistemático da 
 
 b) Os factos que, no âmbito dos procedimentos aludidos na alínea anterior, são considerados como indícios da degradação da capacidade financeira do cliente bancário para cumprir as obrigações decorrentes do contrato de crédito;
 
-c) Os procedimentos desenvolvidos para a recolha, o tratamento e a análise da informação referente a clientes bancários que estejam em risco efetivo de incumprimento;
+c) Os procedimentos a adotar pelos seus trabalhadores envolvidos no atendimento ao público, presencialmente ou através de meios de comunicação à distância, quando, por comunicação do próprio cliente bancário, tomem conhecimento de factos que indiciem o risco de incumprimento de obrigações decorrentes de contratos de crédito;
 
-d) Os procedimentos implementados para o contacto com os clientes bancários em risco efetivo de incumprimento, incluindo, designadamente o prazo para a realização do primeiro contacto após a deteção de um dos factos a que se alude na alínea b), o qual não pode exceder 10 dias;
+d) Os procedimentos desenvolvidos para a recolha, tratamento, análise e registo da informação referente a clientes bancários que apresentem indícios de risco de incumprimento;
 
-e) As soluções suscetíveis de serem propostas aos clientes bancários em risco efetivo de incumprimento;
+e) Os procedimentos implementados para o contacto com os clientes bancários que apresentem indícios de risco de incumprimento, incluindo, designadamente, o prazo para a realização do primeiro contacto após a deteção de um dos factos a que se alude na alínea b) ou do conhecimento dos factos referidos na alínea c), o qual não pode exceder 10 dias;
 
-f) As estruturas responsáveis pelo desenvolvimento dos procedimentos e ações previstas no PARI, indicando, com detalhe, as respetivas competências e descrevendo os mecanismos previstos para a sua articulação com outras estruturas ou entidades potencialmente envolvidas nesses procedimentos e ações;
+f) As soluções suscetíveis de serem propostas aos clientes bancários em risco de incumprimento;
 
-g) Os planos de formação dos trabalhadores a quem sejam atribuídas tarefas no âmbito do PARI;
+g) As estruturas responsáveis pelo desenvolvimento dos procedimentos e ações previstas no PARI, indicando, com detalhe, as respetivas competências e descrevendo os mecanismos previstos para a sua articulação com outras estruturas ou entidades potencialmente envolvidas nesses procedimentos e ações;
 
-h) Os prestadores de serviços de gestão do incumprimento responsáveis pelo desenvolvimento de procedimentos e ações previstos no PARI, caso existam, detalhando os serviços contratados e os mecanismos previstos para a sua articulação com as estruturas ou com outras entidades potencialmente envolvidas nesses procedimentos e ações.
+h) Os planos de formação dos trabalhadores a quem sejam atribuídas tarefas no âmbito do PARI;
+
+i) Os prestadores de serviços de gestão do incumprimento responsáveis pelo desenvolvimento de procedimentos e ações previstos no PARI, caso existam, detalhando os serviços contratados e os mecanismos previstos para a sua articulação com as estruturas ou com outras entidades potencialmente envolvidas nesses procedimentos e ações.
 
 3 - As instituições de crédito devem disponibilizar o PARI aos seus trabalhadores em moldes que permitam a sua consulta imediata e permanente.
 
-4 - O Banco de Portugal define, mediante aviso, os factos e os procedimentos relevantes nos termos e para os efeitos das alíneas a), b), c) e d) do n.º 2.
+4 - O Banco de Portugal define, mediante aviso, os factos e os procedimentos relevantes nos termos e para os efeitos das alíneas a), b), c), d) e e) do n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

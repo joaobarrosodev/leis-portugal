@@ -6,7 +6,7 @@
 
 a) Os procedimentos para o contacto com os clientes bancários nas várias fases do PERSI;
 
-b) Os procedimentos para a recolha, tratamento e análise da informação referente aos clientes bancários;
+b) Os procedimentos para a recolha, tratamento, análise e registo da informação referente aos clientes bancários;
 
 c) As soluções suscetíveis de serem propostas aos clientes bancários em incumprimento;
 
@@ -15,3 +15,5 @@ d) As estruturas ou, se for o caso, os prestadores de serviços de gestão do in
 e) Os planos de formação dos trabalhadores a quem sejam atribuídas tarefas no âmbito do PERSI.
 
 3 - As instituições de crédito disponibilizam aos seus trabalhadores o documento referido nos números anteriores de modo a permitir a sua consulta imediata e permanente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

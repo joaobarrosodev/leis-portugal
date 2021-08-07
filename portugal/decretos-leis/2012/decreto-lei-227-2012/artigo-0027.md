@@ -20,10 +20,14 @@ e) Apoiar o cliente bancário na avaliação da sua capacidade de endividamento,
 
 a) A atuação junto de instituições de crédito, em representação ou por conta dos clientes bancários, nomeadamente aquando da negociação das propostas apresentadas no âmbito do PARI e do PERSI; e
 
-b) A adoção de mecanismos de conciliação, mediação ou arbitragem tendo em vista a obtenção de acordos entre os clientes bancários e as instituições de crédito.
+b) A adoção de mecanismos de conciliação, mediação ou arbitragem no âmbito do PARI e do PERSI.
 
-5 - A intervenção das entidades que integram a rede extrajudicial de apoio a clientes bancários cessa logo que tenham conhecimento de que foi intentada ação judicial relacionada com o contrato de crédito a que se refere o apoio prestado.
+5 - O disposto na alínea b) do número anterior não obsta ao desenvolvimento, pelos centros de informação, mediação e arbitragem de conflitos de consumo referidos no n.º 1 do artigo 23.º-A, das atividades previstas nos n.os 1 e 2.
 
-6 - Para os efeitos previstos no número anterior, o cliente bancário informa a instituição de crédito com a qual tenha celebrado um contrato de crédito que recorreu a uma entidade da rede extrajudicial de apoio a clientes bancários, no âmbito da atribuição prevista na alínea c) do n.º 2.
+6 - A intervenção das entidades que integram a rede extrajudicial de apoio a clientes bancários cessa logo que tenham conhecimento de que foi intentada ação judicial relacionada com o contrato de crédito a que se refere o apoio prestado.
 
-7 - Sempre que seja intentada uma ação judicial relacionada com o contrato de crédito, o cliente bancário comunica tal facto à entidade a que recorreu no âmbito da rede extrajudicial de apoio a clientes bancários.
+7 - Para os efeitos previstos no número anterior, o cliente bancário informa a instituição de crédito com a qual tenha celebrado um contrato de crédito que recorreu a uma entidade da rede extrajudicial de apoio a clientes bancários, no âmbito da atribuição prevista na alínea c) do n.º 2.
+
+8 - Sempre que seja intentada uma ação judicial relacionada com o contrato de crédito, o cliente bancário comunica tal facto à entidade a que recorreu no âmbito da rede extrajudicial de apoio a clientes bancários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

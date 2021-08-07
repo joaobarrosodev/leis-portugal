@@ -11,3 +11,5 @@
 5 - As propostas a que se refere o número anterior são apresentadas ao cliente bancário através de comunicação em suporte duradouro, estando as instituições de crédito obrigadas a observar os deveres de informação previstos na legislação e regulamentação específicas.
 
 6 - Sem prejuízo do disposto no n.º 2 do artigo anterior, o Banco de Portugal define, mediante aviso, os critérios para aferição dos indícios de degradação e de avaliação da capacidade financeira do cliente bancário para cumprir a serem utilizados pelas instituições de crédito no âmbito do presente diploma.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 70-B/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-b-2021-169269296), em vigor a partir de 2021-08-07

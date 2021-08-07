@@ -18,7 +18,7 @@
 
 [Artigo 7.º — Divulgação de informação sobre o incumprimento de contratos de crédito](artigo-0007.md)
 
-[Artigo 8.º — Proibição de cobrança de comissões](artigo-0008.md)
+[Artigo 8.º — Proibição de cobrança de comissões e de agravamento da taxa de juro](artigo-0008.md)
 
 ### Capítulo II — Gestão do risco de incumprimento
 
@@ -27,6 +27,12 @@
 [Artigo 10.º — Avaliação e apresentação de propostas](artigo-0010.md)
 
 [Artigo 11.º — Plano de ação para o risco de incumprimento](artigo-0011.md)
+
+[Artigo 11.º-A — Avaliação dos indícios de degradação da capacidade financeira do cliente bancário](artigo-0011-a.md)
+
+[Artigo 11.º-B — Apresentação de propostas](artigo-0011-b.md)
+
+[Artigo 11.º-C — Processos individuais](artigo-0011-c.md)
 
 ### Capítulo III — Regularização das situações de incumprimento
 
@@ -62,11 +68,15 @@
 
 [Artigo 23.º — Reconhecimento](artigo-0023.md)
 
+[Artigo 23.º-A — Composição da rede](artigo-0023-a.md)
+
 [Artigo 24.º — Condições gerais](artigo-0024.md)
 
 [Artigo 25.º — Funcionários e colaboradores](artigo-0025.md)
 
 [Artigo 26.º — Regulamentação](artigo-0026.md)
+
+[Artigo 26.º-A — Formação](artigo-0026-a.md)
 
 #### Secção II — Atuação das entidades que integram a rede
 
@@ -101,3 +111,5 @@
 [Artigo 39.º — Aplicação no tempo](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)
