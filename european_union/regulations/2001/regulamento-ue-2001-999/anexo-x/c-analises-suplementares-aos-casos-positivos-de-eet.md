@@ -1,3 +1,0 @@
-### c) Análises suplementares aos casos positivos de EET
-
-As amostras de todos os casos positivos de BSE devem ser enviadas para um laboratório, designado pela autoridade competente, que tenha participado com sucesso no teste de proficiência mais recente organizado pelo laboratório de referência da UE para testes discriminatórios de casos confirmados de BSE, onde serão novamente testadas em conformidade com os métodos e os protocolos estabelecidos no método do laboratório de referência da UE para a classificação de isolados de EET de bovinos (método duplo — *two-blot* — para a classificação provisória de isolados de EET em bovinos).

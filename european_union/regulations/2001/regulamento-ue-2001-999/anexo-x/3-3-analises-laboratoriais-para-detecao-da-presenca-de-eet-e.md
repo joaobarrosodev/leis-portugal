@@ -1,5 +1,0 @@
-### 3.3. Análises laboratoriais para deteção da presença de EET em espécies que não as referidas nos pontos 3.1 e 3.2.
-
-Sempre que estejam estabelecidos métodos e protocolos relativos a testes realizados para confirmar a presença suspeita de uma EET numa espécie animal que não a bovina, ovina e caprina, os mesmos devem compreender pelo menos um exame histopatológico de tecido cerebral. A autoridade competente pode igualmente requerer exames laboratoriais, como exames imunohistoquímicos, *Western blotting*, demonstração das estruturas fibrilares características por microscopia eletrónica ou outros métodos destinados a detetar a forma da proteína priónica associada à doença. Em qualquer caso, se o exame histopatológico inicial for negativo ou inconclusivo será necessário efetuar pelo menos outra análise laboratorial. Caso se esteja face à primeira ocorrência da doença, devem ser efetuados pelo menos três exames diferentes com resultados positivos.
-
-Em especial, se se suspeitar da existência de EEB numa espécie que não a bovina, os casos devem ser remetidos ao laboratório de referência da UE, assistido pelo STEG, para caracterização complementar.

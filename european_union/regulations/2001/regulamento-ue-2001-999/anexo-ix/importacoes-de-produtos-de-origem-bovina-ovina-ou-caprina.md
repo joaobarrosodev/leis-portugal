@@ -48,7 +48,11 @@ b) os animais de que derivam os produtos de origem bovina, ovina e caprina foram
 
 c) os animais de que derivam os produtos de origem bovina, ovina e caprina destinados à exportação não foram abatidos por laceração, após atordoamento, do tecido nervoso central através de um instrumento comprido de forma cilíndrica introduzido na cavidade craniana, ou através da injeção de gás na cavidade craniana;
 
-d) os produtos de origem bovina, ovina ou caprina não contêm e não derivam de matérias de risco especificadas, tal como definidas no anexo V, ponto 1, do presente regulamento, nem de carne separada mecanicamente obtida a partir de ossos de bovinos, ovinos ou caprinos.
+d) os produtos de origem bovina, ovina ou caprina não contêm e não derivam de matérias de risco especificadas, tal como definidas no anexo V, ponto 1, do presente regulamento, nem de carne separada mecanicamente obtida a partir de ossos de bovinos, ovinos ou caprinos;
+
+e) se os animais de que derivam os produtos de origem bovina, ovina e caprina forem originários de um país ou região classificado, em conformidade com a Decisão 2007/453/CE, como país ou região apresentando um risco indeterminado de EEB, os animais não foram alimentados com farinhas de carne e de ossos ou torresmos, tal como definidos no Código Sanitário para os Animais Terrestres da OIE;
+
+f) se os animais de que derivam os produtos de origem bovina, ovina e caprina forem originários de um país ou região classificado, em conformidade com a Decisão 2007/453/CE, como país ou região apresentando um risco indeterminado de EEB, os produtos foram produzidos e manuseados de forma a garantir que não contêm e não estão contaminados com tecido nervoso e linfático exposto durante o processo de desossa.
 
 2. Para os produtos de origem bovina, em derrogação ao disposto no ponto 1, alínea d), podem importar-se carcaças, meias-carcaças ou meias-carcaças cortadas num máximo de três partes destinadas ao comércio grossista e quartos que apenas contenham como matérias de risco especificadas a coluna vertebral, incluindo os gânglios das raízes dorsais.
 

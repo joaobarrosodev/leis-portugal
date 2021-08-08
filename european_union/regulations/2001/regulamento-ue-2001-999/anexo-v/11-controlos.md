@@ -1,4 +1,4 @@
-### 11. Controlos
+#### 11. Controlos
 
 11.1. Os Estados-Membros devem efetuar controlos oficiais frequentes destinados a verificar a aplicação correta do presente anexo e garantir a tomada de medidas para evitar qualquer contaminação, nomeadamente em matadouros, instalações de desmancha ou noutros locais onde sejam removidas matérias de risco especificadas, tais como talhos ou estabelecimentos referidos no ponto 4.1, alínea c).
 
@@ -8,6 +8,6 @@
 
 a) Até 30 de junho de 2017, sempre que não seja exigida a remoção da coluna vertebral, as carcaças de bovinos ou as partes de carcaças de bovinos destinadas ao comércio grossista contendo a coluna vertebral devem ser identificadas através de uma risca azul bem visível no rótulo referido no artigo 13.º do Regulamento (CE) n.º 1760/2000.
 
-b) Quando aplicável, deve aditar-se ao documento comercial relativo às remessas de carne informação específica sobre o número de carcaças de bovinos ou de partes de carcaças de bovinos destinadas ao comércio grossista das quais é obrigatório remover a coluna vertebral. Quando aplicável, no caso das importações, essa informação específica deve ser aditada ao Documento Veterinário Comum de Entrada (DVCE) referido no artigo 2.º, n.º 1, do Regulamento (CE) n.º 136/2004 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/207ed244-291b-11eb-9d7e-01aa75ed71a1.0019.02/DOC_1#E0033));
+b) Quando aplicável, deve aditar-se ao documento comercial relativo às remessas de carne informação específica sobre o número de carcaças de bovinos ou de partes de carcaças de bovinos destinadas ao comércio grossista das quais é obrigatório remover a coluna vertebral. Quando aplicável, no caso das importações, essa informação específica deve ser aditada ao Documento Veterinário Comum de Entrada (DVCE) referido no artigo 2.º, n.º 1, do Regulamento (CE) n.º 136/2004 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/7cc7c025-fa08-11eb-b520-01aa75ed71a1.0020.02/DOC_1#E0033));
 
 c) Os talhos devem manter durante, pelo menos, um ano os documentos comerciais referidos na alínea b).

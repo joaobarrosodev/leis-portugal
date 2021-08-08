@@ -1,4 +1,4 @@
-### A. Informações a apresentar nos relatórios anuais dos Estados-Membros, nos termos do artigo 6.º, n.º 4
+#### I. OBRIGAÇÕES DOS ESTADOS MEMBROS
 
 1. Número de casos suspeitos, por espécie animal, sujeitos a restrições oficiais de circulação em conformidade com o artigo 12.º, n.º 1.
 
@@ -14,7 +14,7 @@
 
 7. Em animais que não bovinos, ovinos e caprinos, bem como em cervídeos, com exceção dos abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o número de amostras e de casos confirmados de EET, por espécie.
 
-8. Genótipo e, sempre que possível, raça dos ovinos com resultados positivos às EET e objeto de amostragem em conformidade com o disposto no capítulo A, parte II, ponto 8.
+8. Genótipo e, sempre que possível, a raça de cada ovino e caprino com resultados positivos às EET e objeto de amostragem em conformidade com o disposto no capítulo A, parte II, ponto 8.
 
 9. Para os Estados-Membros abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o relatório anual para os anos de 2018, 2019 e 2020 deve incluir:
 
@@ -37,3 +37,5 @@ c) a localização geográfica, incluindo o país de origem dos casos positivos 
 d) o genótipo e a espécie de cada cervídeo que tenha tido resultados positivos no teste às EET;
 
 e) quando testado, o genótipo dos cervídeos testados e que tenham tido resultados negativos no teste às EET.
+
+O conjunto dos relatórios que contêm as informações referidas na secção A e que são apresentados mensalmente à Comissão (que os enviará à Autoridade Europeia para a Segurança dos Alimentos) no formato eletrónico acordado entre os Estados-Membros, a Comissão e a Autoridade Europeia para a Segurança dos Alimentos, ou trimestralmente no caso das informações referidas no ponto 8, pode constituir o relatório anual exigido nos termos do artigo 6.º, n.º 4, desde que as informações sejam atualizadas sempre que se disponha de novos dados.

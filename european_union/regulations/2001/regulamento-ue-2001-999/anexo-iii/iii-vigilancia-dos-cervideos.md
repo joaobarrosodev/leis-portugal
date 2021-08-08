@@ -1,4 +1,22 @@
-### 2. Conceção da amostragem
+#### III. VIGILÂNCIA DOS CERVÍDEOS
+
+1.1. Os Estados-Membros que têm populações de alces e/ou renas selvagens e/ou de criação e/ou semidomesticadas (Estónia, Finlândia, Letónia, Lituânia, Polónia e Suécia) devem realizar um programa trienal de vigilância da doença emaciante crónica dos cervídeos, de 1 de janeiro de 2018 a 31 de dezembro de 2020. Para fins deste programa de vigilância, os testes de deteção de EET devem ser realizados entre 1 de janeiro de 2018 e 31 de dezembro de 2020, no entanto, a colheita de amostras pode começar em 2017.
+
+1.2. O programa trienal de vigilância da doença emaciante crónica deve abranger as seguintes espécies de cervídeos:
+
+— rena da tundra eurasiática (*Rangifer tarandus tarandus*),
+
+— rena da floresta finlandesa (*Rangifer tarandus fennicus*),
+
+— alce (*Alces alces*),
+
+— cabrito-montês (*Capreolus capreolus*),
+
+— veado de cauda branca (*Odocoileus virginianus*),
+
+— veado (*Cervus elaphus*).
+
+1.3. Em derrogação do disposto no ponto 1.2, um Estado-Membro pode, com base numa avaliação dos riscos documentada apresentada à Comissão Europeia, selecionar um subconjunto das espécies enumeradas nesse ponto para o programa trienal de vigilância da doença emaciante crónica.
 
 2.1. Os Estados-Membros referidos no ponto 1.1 devem identificar as unidades amostrais primárias (UAP), que devem abranger todos os territórios em que estão presentes populações de cervídeos, utilizando pelo menos os seguintes elementos:
 
@@ -69,3 +87,35 @@ iv) cervídeos selvagens caçados e cervídeos semidomesticados abatidos que ten
 v) cervídeos selvagens caçados e cervídeos semidomesticados abatidos considerados próprios para o consumo humano se um Estado-Membro identificar menos de 3 000 cervídeos selvagens e semidomesticados nos grupos i) a iv).
 
 2.5. Em caso de um resultado positivo de EET num cervídeo, deve aumentar-se o número de amostras colhidas de cervídeos na zona em que foi detetado o caso positivo de EET, com base numa avaliação realizada pelo Estado-Membro em causa.
+
+3.1. Para cada cervídeo selecionado em conformidade com o ponto 2, deve ser colhida uma amostra de obex e testada para deteção de EET.
+
+a) gânglios linfáticos retrofaríngeos;
+
+b) amígdalas;
+
+c) outros gânglios linfáticos da cabeça.
+
+3.2. Até que sejam publicadas orientações relativas aos testes de EET em cervídeos pelo laboratório de referência da UE para as EET, deve ser utilizado o seguinte método laboratorial para efeitos do programa de vigilância da doença emaciante crónica:
+
+a) testes rápidos:
+
+b) testes de confirmação:
+
+— método imuno-histoquímico (IHC),
+
+— Western blot.
+
+c) caracterização de isolados:
+
+3.3. Por cada resultado positivo de EET nos cervídeos deve determinar-se o genótipo da proteína do prião.
+
+— é determinado o genótipo da proteína do prião do animal testado e considerado negativo para EET, ou
+
+— deve manter-se congelada uma amostra de tecido, que pode ser o obex, até, pelo menos, 31 de dezembro de 2021, a fim de permitir a genotipagem, se assim for decidido.
+
+Os Estados-Membros devem realizar vigilância adicional para as EET em cervídeos, com base numa avaliação dos riscos que pode ter em conta a deteção de uma EET em cervídeos na mesma região ou em regiões vizinhas.
+
+Os Estados-Membros que não os mencionados no ponto 1.1 da Parte A podem, a título facultativo, proceder à vigilância das EET em cervídeos.
+
+Após a conclusão do programa trienal de vigilância referido na parte A, os Estados-Membros mencionados no ponto 1.1 podem, a título facultativo, proceder à vigilância das EET em cervídeos.

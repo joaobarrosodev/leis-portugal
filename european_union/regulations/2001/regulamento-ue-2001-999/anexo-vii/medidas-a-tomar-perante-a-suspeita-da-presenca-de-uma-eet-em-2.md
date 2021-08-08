@@ -86,8 +86,6 @@ d) Opção 3 — inexistência de obrigação de abate e destruição total dos 
 
 — é considerado necessário pelo Estado-Membro com base numa ponderação fundamentada de todos os fatores epidemiológicos.
 
-2.2.3. Nos casos em que se confirma o tremor epizoótico atípico
-
 2.3. Se um animal infetado com EET tiver provindo de outra exploração:
 
 a) um Estado-Membro pode decidir, com base nos antecedentes animal infetado, aplicar medidas de erradicação na exploração de origem para além, ou em vez, da exploração em que a infeção foi confirmada;
@@ -154,7 +152,7 @@ b) até à data em que todos os caprinos da exploração sejam portadores de, pe
 
 c) até à data de obtenção do estatuto ARR/ARR por todos os ovinos da exploração e em que todos os caprinos da exploração sejam portadores de, pelo menos, um dos alelos K222, D146 ou S146; ou
 
-d) por um período de dois anos a partir da data em que todas as medidas referidas no ponto 2.2.1, no ponto 2.2.2, alínea b), ou no ponto 2.2.2, alínea c), estiverem concluídas, desde que não seja detetado nenhum caso de EET para além do tremor epizoótico atípico durante esse período de dois anos. Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
+d) por um período de dois anos a partir da data em que todas as medidas referidas no ponto 2.2.1, no ponto 2.2.2, alínea b), ou no ponto 2.2.2, alínea c), estiverem concluídas, desde que não seja detetado nenhum caso de EET para além do tremor epizoótico atípico durante esse período de dois anos.
 
 4. Na sequência da decisão de aplicar a opção 3 prevista no ponto 2.2.2, alínea d), ou da derrogação prevista no ponto 2.2.2, alínea c), subalínea iii), devem ser aplicadas de imediato à exploração as seguintes medidas:
 
@@ -192,4 +190,4 @@ b) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transfer
 
 4.5. A pastagem comum de todos os ovinos e caprinos da exploração com ovinos e caprinos de outras explorações deve ser proibida durante o período de parição.
 
-4.6. As restrições estabelecidas nos pontos 4.1 a 4.5 aplicam-se durante um período de dois anos após a deteção do último caso de EET que não seja de tremor epizoótico atípico às explorações onde foi aplicada a opção 3 prevista no ponto 2.2.2, alínea d). Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
+4.6. As restrições estabelecidas nos pontos 4.1 a 4.5 aplicam-se durante um período de dois anos após a deteção do último caso de EET que não seja de tremor epizoótico atípico às explorações onde foi aplicada a opção 3 prevista no ponto 2.2.2, alínea d).
