@@ -1,4 +1,85 @@
-### 3. Aditivos alimentares, com excepção dos corantes e dos edulcorantes
+#### LISTA DE TODOS OS ADITIVOS
+
+| Número E | Designação |
+| --- | --- |
+| E 100 | Curcumina |
+| E 101 | Riboflavinas |
+| E 102 | Tartarazina |
+| E 104 | Amarelo de quinoleína |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1472) |  |
+| E 120 | Ácido carmínico, carmina |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 122 | Azorubina, carmosina |
+| E 123 | Amarante |
+| E 124 | Ponceau 4R, vermelho cochonilha A |
+| E 127 | Eritrosina |
+| E 129 | Vermelho allura AC |
+| E 131 | Azul patenteado V |
+| E 132 | Indigotina, carmim de índigo |
+| E 133 | Azul brilhante FCF |
+| E 140 | Clorofilas e clorofilinas |
+| E 141 | Complexos cúpricos de clorofilas e clorofilinas |
+| E 142 | Verde S |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0019) |
+| E 150b | Caramelo sulfítico cáustico |
+| E 150c | Caramelo de amónia |
+| E 150d | Caramelo sulfítico de amónia |
+| [▼M35](http://publications.europa.eu/resource/celex/32013R1274) |  |
+| E 151 | Negro brilhante PN |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 153 | Carvão vegetal |
+| E 155 | Castanho HT |
+| E 160a | Carotenos |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |
+| E 160b i) | Bixina de anato |
+| E 160b ii) | Norbixina de anato |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 160c | Extracto de pimentão, capsantina, capsorubina |
+| E 160d | Licopeno |
+| E 160e | Beta-apo-8′-carotenal (C 30) |
+| E 161b | Luteína |
+| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0020) |
+| E 162 | Vermelho de beterraba, betanina |
+| E 163 | Antocianinas |
+| E 170 | Carbonato de cálcio |
+| E 171 | Dióxido de titânio |
+| E 172 | Óxidos e hidróxidos de ferro |
+| E 173 | Alumínio |
+| E 174 | Prata |
+| E 175 | Ouro |
+| E 180 | Litol-rubina BK |
+| (^1^) O termo caramelo está relacionado com produtos de cor castanha mais ou menos intensa usados como corantes. Não corresponde ao produto açucarado aromático obtido pelo aquecimento dos açúcares e usado como aroma (por exemplo, em produtos de confeitaria e pastelaria ou em bebidas alcoólicas). (^*1^) A cantaxantina não está autorizada nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Directiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). |  |
+
+| Número E | Designação |
+| --- | --- |
+| E 420 | Sorbitóis |
+| E 421 | Manitol |
+| E 950 | Acessulfame K |
+| E 951 | Aspartame |
+| E 952 | Ciclamatos |
+| E 953 | Isomalte |
+| E 954 | Sacarinas |
+| E 955 | Sucralose |
+| E 957 | Taumatina |
+| E 959 | Neo-hesperidina DC |
+| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |
+| E 960a | Glicosídeos de esteviol provenientes de estévia |
+| [▼M96](http://publications.europa.eu/resource/celex/32021R1156) |  |
+| E 960c | Glicosídeos de esteviol produzidos enzimaticamente |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 961 | Neotame |
+| E 962 | Sal de aspartame-acessulfame |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |
+| E 964 | Xarope de poliglicitol |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 965 | Maltitóis |
+| E 966 | Lactitol |
+| E 967 | Xilitol |
+| E 968 | Eritritol |
+| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |
+| E 969 | Advantame |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 
 | Número E | Designação |
 | --- | --- |
@@ -10,10 +91,10 @@
 | E 202 | Sorbato de potássio |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -39,7 +120,7 @@
 | E 252 | Nitrato de potássio |
 | E 260 | Ácido acético |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0024) |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0024) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
@@ -218,9 +299,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0022) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0023) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/5c1609c2-4451-11eb-b59f-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0023) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |
@@ -308,4 +389,4 @@
 | E 1519 | Álcool benzílico |
 | E 1520 | Propano-1,2-diol (propilenoglicol) |
 | E 1521 | Polietilenoglicol |
-| (^1^) O ácido benzóico pode estar presente em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico. (^2^) autorizado até 31 de janeiro de 2014. (^3^) autorizado até 31 de maio de 2013. (^4^) Período de aplicação: A partir de 6 de fevereiro de 2013. |  |
+| (^1^) O ácido benzóico pode estar presente em determinados produtos fermentados como resultado dos processos de fermentação em condições de boas práticas de fabrico. [**►M7**](http://publications.europa.eu/resource/celex/32012R0380) (^2^) autorizado até 31 de janeiro de 2014. (^3^) autorizado até 31 de maio de 2013. **◄** [**►M20**](http://publications.europa.eu/resource/celex/32013R0025) (^4^) Período de aplicação: A partir de 6 de fevereiro de 2013. **◄** |  |

@@ -60,3 +60,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-07-02 | REGULAMENTO (UE) 2020/771 DA COMISSÃO de 11 de junho de 2020 |
 | 2020-10-28 | REGULAMENTO (UE) 2020/1419 |
 | 2020-12-23 | REGULAMENTO (UE) 2020/1819 |
+| 2021-08-08 | REGULAMENTO (UE) 2021/1156 e mais 1 ato |
