@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-04-26 | Regulamento de Execução (UE) 2017/717 da Comissão, de 10 de abril de 2017 |
+| 2021-08-10 | REGULAMENTO DE EXECUÇÃO (UE) 2020/602 e mais 1 ato |

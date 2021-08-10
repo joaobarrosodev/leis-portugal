@@ -10,6 +10,82 @@
 
 [Artigo 4.º — Entrada em vigor e aplicabilidade](artigo-0004.md)
 
-## Notas
+## ANEXO I
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b3b444d1-2a08-11e7-ab65-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2017109PT.01000901-E0001) [JO L 171 de 29.6.2016, p. 66](http://publications.europa.eu/resource/oj/JOL_2016_171_R_TOC).
+### FORMULÁRIOS NORMALIZADOS DOS CERTIFICADOS ZOOTÉCNICOS PARA O COMÉRCIO DE ANIMAIS REPRODUTORES DE RAÇA PURA E RESPETIVOS PRODUTOS GERMINAIS
+
+### SECÇÃO A
+
+[Certificado zootécnico para o comércio de animais reprodutores de raça pura das espécies bovina, suína, ovina e caprina](anexo-i/certificado-zootecnico-para-o-comercio-de-animais-reprodutor.md)
+
+### SECÇÃO B
+
+[Certificado zootécnico para o comércio de sémen de animais reprodutores de raça pura](anexo-i/certificado-zootecnico-para-o-comercio-de-semen-de-animais-r.md)
+
+### SECÇÃO C
+
+[Certificado zootécnico para o comércio de oócitos de animais reprodutores de raça pura](anexo-i/certificado-zootecnico-para-o-comercio-de-oocitos-de-animais.md)
+
+### SECÇÃO D
+
+[Certificado zootécnico para o comércio de embriões de animais reprodutores de raça pura](anexo-i/certificado-zootecnico-para-o-comercio-de-embrioes-de-animai.md)
+
+## ANEXO II
+
+### FORMULÁRIOS NORMALIZADOS DOS CERTIFICADOS ZOOTÉCNICOS PARA O COMÉRCIO DE SUÍNOS REPRODUTORES HÍBRIDOS E RESPETIVOS PRODUTOS GERMINAIS
+
+### SECÇÃO A
+
+[Certificado zootécnico para o comércio de suínos reprodutores híbridos](anexo-ii/certificado-zootecnico-para-o-comercio-de-suinos-reprodutore.md)
+
+### SECÇÃO B
+
+[Certificado zootécnico para o comércio de sémen de suínos reprodutores híbridos](anexo-ii/certificado-zootecnico-para-o-comercio-de-semen-de-suinos-re.md)
+
+### SECÇÃO C
+
+[Certificado zootécnico para o comércio de oócitos de suínos reprodutores híbridos](anexo-ii/certificado-zootecnico-para-o-comercio-de-oocitos-de-suinos.md)
+
+### SECÇÃO D
+
+[Certificado zootécnico para o comércio de embriões de suínos reprodutores híbridos](anexo-ii/certificado-zootecnico-para-o-comercio-de-embrioes-de-suinos.md)
+
+## ANEXO III
+
+### FORMULÁRIOS NORMALIZADOS DOS CERTIFICADOS ZOOTÉCNICOS PARA A ENTRADA NA UNIÃO DE ANIMAIS REPRODUTORES DE RAÇA PURA E RESPETIVOS PRODUTOS GERMINAIS
+
+### SECÇÃO A
+
+[Certificado zootécnico para a entrada na União de animais reprodutores de raça pura das espécies bovina, suína, ovina, caprina e equina](anexo-iii/certificado-zootecnico-para-a-entrada-na-uniao-de-animais-re.md)
+
+### SECÇÃO B
+
+[Certificado zootécnico para a entrada na União de sémen de animais reprodutores de raça pura](anexo-iii/certificado-zootecnico-para-a-entrada-na-uniao-de-semen-de-a.md)
+
+### SECÇÃO C
+
+[Certificado zootécnico para a entrada na União de oócitos de animais reprodutores de raça pura](anexo-iii/certificado-zootecnico-para-a-entrada-na-uniao-de-oocitos-de.md)
+
+### SECÇÃO D
+
+[Certificado zootécnico para a entrada na União de embriões de animais reprodutores de raça pura](anexo-iii/certificado-zootecnico-para-a-entrada-na-uniao-de-embrioes-d.md)
+
+## ANEXO IV
+
+### FORMULÁRIOS NORMALIZADOS DOS CERTIFICADOS ZOOTÉCNICOS PARA A ENTRADA NA UNIÃO DE SUÍNOS REPRODUTORES HÍBRIDOS E RESPETIVOS PRODUTOS GERMINAIS
+
+### SECÇÃO A
+
+[Certificado zootécnico para a entrada na União de suínos reprodutores híbridos](anexo-iv/certificado-zootecnico-para-a-entrada-na-uniao-de-suinos-rep.md)
+
+### SECÇÃO B
+
+[Certificado zootécnico para a entrada na União de sémen de suínos reprodutores híbridos](anexo-iv/certificado-zootecnico-para-a-entrada-na-uniao-de-semen-de-s.md)
+
+### SECÇÃO C
+
+[Certificado zootécnico para a entrada na União de oócitos de suínos reprodutores híbridos](anexo-iv/certificado-zootecnico-para-a-entrada-na-uniao-de-oocitos-de.md)
+
+### SECÇÃO D
+
+[Certificado zootécnico para a entrada na União de embriões de suínos reprodutores híbridos](anexo-iv/certificado-zootecnico-para-a-entrada-na-uniao-de-embrioes-d.md)
