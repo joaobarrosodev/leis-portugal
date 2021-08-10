@@ -17,3 +17,5 @@ f) Colaborar em missões de protecção civil e em tarefas relacionadas com a sa
 2 - As Forças Armadas podem ser empregues, nos termos da Constituição e da lei, quando se verifique o estado de sítio ou de emergência.
 
 3 - As missões específicas das Forças Armadas decorrentes das missões enunciadas nos números anteriores são aprovadas pelo Conselho Superior de Defesa Nacional, sob proposta do Ministro da Defesa Nacional, elaborada com base em projecto do Conselho de Chefes de Estado-Maior.
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10

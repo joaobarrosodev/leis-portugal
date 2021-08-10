@@ -38,4 +38,6 @@ g) Propor o estabelecimento de restrições ao exercício do direito de propried
 
 h) Submeter ao Ministro da Defesa Nacional os assuntos específicos do ramo respetivo não relacionados com as competências próprias do Chefe do Estado-Maior-General das Forças Armadas.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

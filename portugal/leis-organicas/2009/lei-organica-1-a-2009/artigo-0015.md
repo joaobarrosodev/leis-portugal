@@ -38,4 +38,6 @@ b) A administração e direcção das unidades e órgãos da componente fixa col
 
 10 - Integram ainda a orgânica dos ramos, na Marinha, o Instituto Hidrográfico e o Serviço de Busca e Salvamento Marítimo, e, na Força Aérea, o Serviço de Busca e Salvamento Aéreo.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929), em vigor a partir de 2014-09-02

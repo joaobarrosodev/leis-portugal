@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 [Artigo 1.º — Forças Armadas](artigo-0001.md)
 
 [Artigo 2.º — Funcionamento das Forças Armadas](artigo-0002.md)
@@ -22,13 +24,19 @@
 
 ### Capítulo II — Organização das Forças Armadas
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 #### Secção I — Estado-Maior-General das Forças Armadas
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
 
 [Artigo 8.º — Estado-Maior-General das Forças Armadas](artigo-0008.md)
 
 [Artigo 9.º — Organização do Estado-Maior-General das Forças Armadas](artigo-0009.md)
 
 #### Secção II — Chefe do Estado-Maior-General das Forças Armadas
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
 
 [Artigo 10.º — Chefe do Estado-Maior-General das Forças Armadas](artigo-0010.md)
 
@@ -40,11 +48,15 @@
 
 #### Secção III — Ramos das Forças Armadas
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 [Artigo 14.º — Ramos das Forças Armadas](artigo-0014.md)
 
 [Artigo 15.º — Organização dos ramos das Forças Armadas](artigo-0015.md)
 
 #### Secção IV — Chefes de Estado-Maior dos ramos
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
 
 > Alterado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 6/2014 - Diário da República n.º 167/2014, Série I de 2014-09-01](https://diariodarepublica.pt/dr/detalhe/lei-organica/6-2014-56384929)
 
@@ -56,19 +68,27 @@
 
 #### Secção V — Órgãos militares de conselho
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 [Artigo 19.º — Conselho de Chefes de Estado-Maior](artigo-0019.md)
 
 [Artigo 20.º — Conselhos superiores dos ramos e órgãos semelhantes](artigo-0020.md)
 
 #### Secção VI — Disposições comuns
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 [Artigo 21.º — Disposições comuns](artigo-0021.md)
 
 ### Capítulo III — As Forças Armadas em estado de guerra
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
+
 [Artigo 22.º — As Forças Armadas em estado de guerra](artigo-0022.md)
 
 ### Capítulo IV — Nomeações e promoções
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
 
 [Artigo 23.º — Regras comuns quanto à nomeação dos Chefes de Estado-Maior](artigo-0023.md)
 
@@ -77,6 +97,8 @@
 [Artigo 25.º — Promoções](artigo-0025.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2021 - Diário da República n.º 153/2021, Série I de 2021-08-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2021-169256653), em vigor a partir de 2021-08-10
 
 [Artigo 26.º — Articulação operacional entre as Forças Armadas e as forças e serviços de segurança](artigo-0026.md)
 
