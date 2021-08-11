@@ -32,7 +32,13 @@
 
 [Artigo 11.º — Critérios de seleção](artigo-0011.md)
 
-[Artigo 12.º — Procedimento de seleção](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
+
+[Procedimento de seleção relativo ao processo de candidatura em duas fases](procedimento-de-selecao-relativo-ao-processo-de-candidatura.md)
+
+[Artigo 12.º-A — Procedimento de seleção relativo ao processo de candidatura numa só fase](artigo-0012-a.md)
+
+[Artigo 12.º-B — Procedimento de seleção para projetos de pequena escala](artigo-0012-b.md)
 
 [Artigo 13.º — Assistência ao desenvolvimento de projetos](artigo-0013.md)
 
@@ -88,14 +94,4 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2019140PT.01000601-E0001) [JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2019140PT.01000601-E0002) Decisão 2010/670/UE da Comissão, de 3 de novembro de 2010, que estabelece critérios e medidas para o financiamento de projetos de demonstração comercial tendo em vista a captura e o armazenamento geológico de CO2 em condições de segurança ambiental, bem como de projetos de demonstração de tecnologias inovadoras de aproveitamento de energias renováveis no contexto do regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade estabelecido pela Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([JO L 290 de 6.11.2010, p. 39](http://publications.europa.eu/resource/oj/JOL_2010_290_R_TOC)).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2019140PT.01000601-E0003) Relatório Especial n.º 24/2018, de 5 de setembro de 2018: «Demonstração da captura e armazenamento de dióxido de carbono e de energias renováveis inovadoras a uma escala comercial na UE: os progressos pretendidos não foram alcançados na última década», disponível no sítio do Tribunal de Contas no seguinte endereço: https://www.eca.europa.eu/Lists/ECADocuments/SR18_24/SR_CCS_PT.pdf.
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2019140PT.01000601-E0004) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 ([JO L 193 de 30.7.2018, p. 1](http://publications.europa.eu/resource/oj/JOL_2018_193_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2019140PT.01000601-E0005) Regulamento (UE) n.º 1031/2010 da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([JO L 302 de 18.11.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_302_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/b6d43f0e-8115-11e9-9f05-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2019140PT.01000601-E0006) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários ([JO L 11 de 16.1.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_011_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/e5e9a114-fa3b-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 58/2003 do Conselho, de 19 de dezembro de 2002, que define o estatuto das agências de execução encarregadas de determinadas funções de gestão de programas comunitários (JO L 11 de 16.1.2003, p. 1).

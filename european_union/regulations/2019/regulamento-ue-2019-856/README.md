@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-05-28 | Regulamento Delegado (UE) 2019/856 da Comissão, de 26 de fevereiro de 2019 |
+| 2021-08-11 | REGULAMENTO DELEGADO (UE) 2021/1204 |
