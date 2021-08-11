@@ -110,24 +110,46 @@
 
 [Artigo 42.º — Destinatários](artigo-0042.md)
 
+## ANEXO I
+
+[MARCA DA RODA DO LEME](anexo-i/marca-da-roda-do-leme.md)
+
+## ANEXO II
+
+### PROCEDIMENTOS DE AVALIAÇÃO DA CONFORMIDADE
+
+[I. MÓDULO B: EXAME CE DE TIPO](anexo-ii/i-modulo-b-exame-ce-de-tipo.md)
+
+[II. MÓDULO D: CONFORMIDADE COM O TIPO BASEADA NA GARANTIA DA QUALIDADE DO PROCESSO DE PRODUÇÃO](anexo-ii/ii-modulo-d-conformidade-com-o-tipo-baseada-na-garantia-da-q.md)
+
+[III. MÓDULO E: CONFORMIDADE COM O TIPO BASEADA NA GARANTIA DA QUALIDADE DO PRODUTO](anexo-ii/iii-modulo-e-conformidade-com-o-tipo-baseada-na-garantia-da.md)
+
+[IV. MÓDULO F: CONFORMIDADE COM O TIPO BASEADA NA VERIFICAÇÃO DO PRODUTO](anexo-ii/iv-modulo-f-conformidade-com-o-tipo-baseada-na-verificacao-d.md)
+
+[V. MÓDULO G: CONFORMIDADE BASEADA NA VERIFICAÇÃO POR UNIDADE](anexo-ii/v-modulo-g-conformidade-baseada-na-verificacao-por-unidade.md)
+
+## ANEXO III
+
+[REQUISITOS A CUMPRIR PELOS ORGANISMOS DE AVALIAÇÃO DA CONFORMIDADE PARA SE TORNAREM ORGANISMOS NOTIFICADOS](anexo-iii/requisitos-a-cumprir-pelos-organismos-de-avaliacao-da-confor.md)
+
+## ANEXO IV
+
+### PROCEDIMENTO DE NOTIFICAÇÃO
+
+[1. Pedido de notificação](anexo-iv/1-pedido-de-notificacao.md)
+
+[2. Procedimento de notificação](anexo-iv/2-procedimento-de-notificacao.md)
+
+[3. Números de identificação e listas dos organismos notificados](anexo-iv/3-numeros-de-identificacao-e-listas-dos-organismos-notificad.md)
+
+## ANEXO V
+
+[REQUISITOS A CUMPRIR PELAS AUTORIDADES NOTIFICADORAS](anexo-v/requisitos-a-cumprir-pelas-autoridades-notificadoras.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2014257PT.01014601-E0001) [JO C 161 de 6.6.2013, p. 93](http://publications.europa.eu/resource/oj/JOC_2013_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2023b47e-fa3a-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) (JO L 324 de 29.11.2002, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2014257PT.01014601-E0002) Posição do Parlamento Europeu de 15 de abril de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 23 de julho de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/2023b47e-fa3a-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2014257PT.01014601-E0003) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos ([JO L 46 de 17.2.1997, p. 25](http://publications.europa.eu/resource/oj/JOL_1997_046_R_TOC)).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2014257PT.01014601-E0004) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE ([JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2014257PT.01014601-E0005) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos ([JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2014257PT.01014601-E0006) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2014257PT.01014601-E0007) Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima ([JO L 208 de 5.8.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_208_R_TOC)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2014257PT.01014601-E0008) Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([JO L 324 de 29.11.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_324_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2014257PT.01014601-E0009) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/e368582c-2e82-11e4-8c3c-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2014257PT.01014601-E0010) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho ([JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/2023b47e-fa3a-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho (JO L 316 de 14.11.2012, p. 12).

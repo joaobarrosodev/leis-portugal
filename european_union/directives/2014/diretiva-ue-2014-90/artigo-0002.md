@@ -6,7 +6,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 2) «Navio da UE»: um navio que arvora a bandeira de um Estado-Membro e é abrangido pelas convenções internacionais;
 
-3) «Convenções internacionais»: as convenções que adiante se enumeram, juntamente com os respetivos protocolos e códigos de aplicação obrigatória, adotadas sob os auspícios da Organização Marítima Internacional (OMI), que entraram em vigor e que estabelecem prescrições específicas para a homologação pelo Estado de bandeira dos equipamentos a instalar a bordo dos navios: — Convenção sobre o Regulamento Internacional para Evitar Abalroamentos no Mar, de 1972 (Colreg), — Convenção Internacional para a Prevenção da Poluição por Navios, de 1973 (Marpol), — Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974 (SOLAS);
+3) «Convenções internacionais»: as convenções que adiante se enumeram, juntamente com os respetivos protocolos e códigos de aplicação obrigatória, adotadas sob os auspícios da Organização Marítima Internacional (OMI), que entraram em vigor e que estabelecem prescrições específicas para a homologação pelo Estado de bandeira dos equipamentos a instalar a bordo dos navios:
 
 — Convenção sobre o Regulamento Internacional para Evitar Abalroamentos no Mar, de 1972 (Colreg),
 
@@ -14,7 +14,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 — Convenção Internacional para a Salvaguarda da Vida Humana no Mar, de 1974 (SOLAS);
 
-4) «Normas de ensaio»: as normas de ensaio para equipamentos marítimos estabelecidas pelos seguintes organismos e entidades: — Organização Marítima Internacional (OMI), — Organização Internacional de Normalização (ISO), — Comissão Eletrotécnica Internacional (CEI), — Comité Europeu de Normalização (CEN), — Comité Europeu de Normalização Eletrotécnica (Cenelec), — União Internacional das Telecomunicações (UIT), — Instituto Europeu de Normas de Telecomunicações (ETSI), — Comissão, nos termos do artigo 8.º e do artigo 27.º, n.º 6, da presente diretiva, — Entidades regulamentadoras reconhecidas pelos acordos de reconhecimento mútuo nos quais a União é Parte;
+4) «Normas de ensaio»: as normas de ensaio para equipamentos marítimos estabelecidas pelos seguintes organismos e entidades:
 
 — Organização Marítima Internacional (OMI),
 
