@@ -26,7 +26,7 @@ ii) fornecer a cada operador os dados necessários para o planeamento das ativid
 
 c) Os tripulantes não podem desempenhar funções a bordo de uma aeronave nos seguintes casos:
 
-1) Se estiverem sob a influência de substâncias psicoativas ou de álcool ou incapacitados devido a ferimentos, fadiga, medicação, doença ou outras causas similares;
+1) Se estiver sob a influência de substâncias psicoativas ou incapacitado devido a ferimentos, fadiga, medicação, doença ou outras causas similares;
 
 2) Na sequência de um mergulho de profundidade ou de uma doação de sangue, salvo se já tiver decorrido um período de tempo razoável;
 
@@ -178,13 +178,27 @@ a) Com o objetivo de tomar as medidas necessárias à segurança da aeronave ou 
 
 b) A uma parte da aeronave onde sejam transportados carga ou aprovisionamentos, no caso dos locais concebidos para permitir o acesso a pessoas durante o voo.
 
-O operador deve tomar todas as medidas razoáveis para impedir o acesso ou a permanência a bordo de uma aeronave de pessoas sob a influência de álcool ou de drogas, que possam constituir um risco para a segurança da aeronave ou dos seus ocupantes.
+a) O operador deve tomar todas as medidas razoáveis para impedir o acesso ou a permanência a bordo de uma aeronave de pessoas sob a influência de substâncias psicoativas, que possam constituir um risco para a segurança da aeronave ou dos seus ocupantes;
 
-O operador deve tomar todas as medidas razoáveis para impedir comportamentos irresponsáveis ou negligentes ou omissões que:
+b) O operador deve elaborar e aplicar uma política de prevenção e deteção da utilização indevida de substâncias psicoativas pelos tripulantes de voo e de cabina e por outro pessoal crítico para a segurança sob o seu controlo direto, a fim de garantir que a segurança da aeronave ou dos seus ocupantes não é posta em causa;
 
-a) Ponham em perigo a aeronave ou as pessoas a bordo; ou
+c) Sem prejuízo do disposto na legislação nacional aplicável em matéria de proteção de dados relativos ao controlo de pessoas, o operador deve elaborar e aplicar um procedimento objetivo, transparente e não discriminatório para a prevenção e deteção de casos de utilização indevida de substâncias psicoativas pelos tripulantes de voo e de cabina e por outro pessoal crítico para a segurança;
 
-b) Conduzam a aeronave a pôr em perigo pessoas ou bens, ou permitam que tal aconteça.
+d) Caso seja confirmado um resultado de teste positivo, o operador deve informar a autoridade competente e a autoridade responsável pelo pessoal em questão, como o avaliador médico da autoridade de licenciamento.
+
+a) O operador deve tomar todas as medidas razoáveis para impedir comportamentos irresponsáveis, deliberados ou negligentes ou omissões que:
+
+1) Ponham em perigo a aeronave ou as pessoas a bordo; ou
+
+2) Conduzam a aeronave a pôr em perigo pessoas ou bens, ou permitam que tal aconteça.
+
+b) O operador deve certificar-se de que os tripulantes de voo foram submetidos a uma avaliação psicológica antes de iniciarem voos de linha, a fim de:
+
+1) determinar as características psicológicas e a adequação dos tripulantes de voo no que respeita ao ambiente de trabalho; e ainda
+
+2) reduzir a probabilidade de interferência negativa na operação segura da aeronave.
+
+c) Tendo em consideração a dimensão, a natureza e a complexidade da sua atividade, um operador pode substituir a avaliação psicológica a que se refere a alínea b) por uma avaliação interna das características psicológicas e da adequação dos tripulantes de voo.
 
 a) Salvo indicação em contrário, todos os voos devem dispor, a bordo, dos seguintes documentos, manuais e informações (ou cópias dos mesmos):
 
@@ -286,7 +300,7 @@ d) O operador deve conservar e manter atualizada a documentação de que consta 
 
 e) Mediante decisão da autoridade competente, o operador deve disponibilizar todos os registos do equipamento de registo de voo que tenham sido conservados;
 
-f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0088)):
+f) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010 e no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0088)):
 
 1) Os registos sonoros de um equipamento de registo de voo não devem ser divulgados nem utilizados, exceto para garantir o bom funcionamento do equipamento, salvo se preenchidas todas as seguintes condições:
 
@@ -363,3 +377,7 @@ Os aviões enumerados abaixo devem estar equipados com meios automáticos e efic
 1) Todos os aviões com uma MCTOM superior a 27 000 kg, com uma MOPSC superior a 19 lugares de passageiros e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2023;
 
 2) Todos os aviões com uma MCTOM superior a 45 500 kg e cujo primeiro CofA individual tenha sido emitido em ou após 1 de janeiro de 2023.
+
+a) O operador deve permitir, facilitar e garantir o acesso a um programa de apoio proativo e não punitivo que apoie e ajude os tripulantes de voo a reconhecerem, enfrentarem e superarem quaisquer problemas que possam comprometer a sua capacidade para exercer com segurança os privilégios conferidos pela sua licença. O acesso a este programa deve ser disponibilizado a todos os tripulantes de voo;
+
+b) Sem prejuízo do disposto na legislação nacional aplicável em matéria de proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados, a proteção da confidencialidade dos dados deve ser uma condição prévia para a aplicação de um programa de apoio eficaz, uma vez que promove o recurso a um tal programa e garante a sua integridade.

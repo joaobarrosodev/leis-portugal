@@ -272,7 +272,7 @@ b) executar exercícios predeterminados agindo, no lugar de piloto, como piloto 
 
 ►M1 76. ◄ «Operação da categoria I abaixo da norma (LTS CAT I)», operação de aproximação e aterragem por instrumentos da categoria I, que utiliza uma DH da categoria I, com um RVR inferior ao normalmente associado à DH aplicável, mas não inferior a 400 m;
 
-76-A. «Voo de verificação de manutenção («MCF»)», um voo de uma aeronave com um certificado de aeronavegabilidade ou com uma licença de voo, efetuado para efeitos de deteção de deficiências ou para verificar o funcionamento de um ou mais sistemas, peças ou equipamentos após manutenção, se o funcionamento dos sistemas, peças ou equipamentos não puder ser estabelecido durante os controlos no solo, realizado em qualquer das seguintes situações:
+76-A. «Voo de verificação de manutenção (“MCF”)», um voo de uma aeronave com um certificado de aeronavegabilidade ou com uma licença de voo, efetuado para efeitos de deteção de deficiências ou para verificar o funcionamento de um ou mais sistemas, peças ou equipamentos após manutenção, se o funcionamento dos sistemas, peças ou equipamentos não puder ser estabelecido durante os controlos no solo, realizado em qualquer das seguintes situações:
 
 a) tal como exigido pelo manual de manutenção da aeronave («AMM») ou quaisquer outros dados de manutenção emitidos pelo titular da certificação de projeto responsável pela aeronavegabilidade permanente da aeronave;
 
@@ -346,11 +346,11 @@ b) Um RVR igual ou superior a 350 m;
 
 ►M1 95. ◄ «Aviões da classe de desempenho C», aviões a motor alternativo, com uma MOPSC superior a nove lugares de passageiros ou uma massa máxima à descolagem superior a 5 700 kg;
 
-95-A. «Sistema de dispositivos de transporte de pessoal («PCDS»)», um sistema que inclui um ou mais dispositivos montados num guincho ou gancho de carga ou numa aeronave de asas rotativas durante operações de carga externa humana («HEC») ou operações de helicóptero com guincho («HHO»). Esses dispositivos têm a capacidade estrutural e as características necessárias para transportar os ocupantes no exterior do helicóptero, por exemplo, com arnês de segurança, com ou sem libertação rápida e estropo com um conector, um cesto rígido ou uma gaiola;
+95-A. «Sistema de dispositivos de transporte de pessoal (“PCDS”)», um sistema que inclui um ou mais dispositivos montados num guincho ou gancho de carga ou numa aeronave de asas rotativas durante operações de carga externa humana («HEC») ou operações de helicóptero com guincho («HHO»). Esses dispositivos têm a capacidade estrutural e as características necessárias para transportar os ocupantes no exterior do helicóptero, por exemplo, com arnês de segurança, com ou sem libertação rápida e estropo com um conector, um cesto rígido ou uma gaiola;
 
-95-B. «Sistema de dispositivo simples de transporte de pessoal («PCDS» simples)», um PCDS que cumpre as seguintes condições:
+95-B. «Sistema de dispositivo simples de transporte de pessoal (“PCDS” simples)», um PCDS que cumpre as seguintes condições:
 
-a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0005));
+a) Satisfaz uma norma harmonizada ao abrigo do Regulamento (UE) 2016/425 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2006/42/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 b) Foi concebido para alojar uma única pessoa (por exemplo, um operador de guincho ou gancho, um técnico especializado ou um fotógrafo) no interior da cabina, ou duas pessoas, no máximo, no exterior da cabina;
 
@@ -368,6 +368,8 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 98-A. «Proficiente», que demonstrou as competências, o conhecimento e as atitudes necessários para executar as tarefas definidas com a qualidade prescrita;
 
+98-B. «Substâncias psicoativas», álcool, opiáceos, canabinóides, sedativos e hipnóticos, cocaína, outros psicoestimulantes, alucinogénios e solventes voláteis, com exceção da cafeína e do tabaco;
+
 ►M1 99. ◄ «Sítio de interesse público (PIS)», um local utilizado exclusivamente para realizar operações de interesse público;
 
 ►M1 100. ◄ «Inspeção na plataforma de estacionamento», a inspeção efetuada a aeronaves, qualificações da tripulação de voo e de cabina e documentação de voo para verificar a conformidade com os requisitos aplicáveis;
@@ -380,13 +382,15 @@ c) Não se trata de uma estrutura rígida, como uma gaiola, uma plataforma ou um
 
 103-A. «Especificação RNP (desempenho de navegação exigido)», especificação de navegação para operações PBN que inclui um requisito de vigilância e alerta a bordo do desempenho de navegação;
 
-103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0006));
+103-B. «Regras do ar», as regras estabelecidas no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 103-C. «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e o seu efeito sobre o desempenho à aterragem e à descolagem do avião, descritos por meio dos códigos relativos às condições da pista;
 
 ►M1 104. ◄ «Alcance visual da pista (RVR)», a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
 ►M1 105. ◄ «Aterragem forçada segura», uma aterragem ou amaragem inevitável com uma razoável expectativa de não causar ferimentos nas pessoas a bordo ou na superfície;
+
+105-A. «Pessoal crítico para a segurança», pessoas que podem pôr em perigo a segurança da aviação se cumprirem as suas obrigações e desempenharem as suas funções de forma inadequada, incluindo os tripulantes de voo e de cabina, o pessoal afeto à manutenção das aeronaves e os controladores de tráfego aéreo;
 
 105-B. «Fase de formação baseada em cenários», uma fase de um módulo EBT centrada no desenvolvimento de competências, sendo o piloto treinado para atenuar os riscos mais críticos identificados para a geração de aeronaves. Deve incluir a gestão de ameaças e erros específicos para o operador, num ambiente orientado para a linha em tempo real;
 

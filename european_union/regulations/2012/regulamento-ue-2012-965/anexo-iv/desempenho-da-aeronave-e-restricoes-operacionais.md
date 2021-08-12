@@ -14,7 +14,7 @@ b) Os dados de desempenho aprovados constantes do AFM devem ser utilizados para 
 
 c) Devem ser tidas em conta a configuração do avião, as condições ambientais e o funcionamento dos sistemas que apresentam efeitos adversos no desempenho;
 
-d) Para efeitos de desempenho, uma pista húmida, que não seja uma pista relvada, pode ser considerada uma pista seca;
+d) O operador deve ter em conta a exatidão dos mapas quando avalia o cumprimento dos requisitos de descolagem dos capítulos aplicáveis;
 
 a) Os dados de desempenho aprovados, constantes do AFM, devem ser completados, conforme necessário, com outros dados, se os dados de desempenho aprovados incluídos no AFM forem insuficientes relativamente a matérias como:
 
@@ -262,6 +262,50 @@ b) Para obter a aprovação, o operador deve comprovar que satisfaz as seguintes
 
 12) Foram definidos requisitos adicionais, se especificados pela autoridade competente, tendo em conta as características de tipo do avião, as características orográficas da área de aproximação, as ajudas à aproximação disponíveis e as questões ligadas às aproximações falhadas/aterragens interrompidas.
 
+a) Um operador de aviões pode realizar operações de aterragem dentro do limite de 80 % da distância disponível para aterragem (LDA) se satisfizer as seguintes condições:
+
+1) o avião tem uma MOPSC igual ou inferior a 19;
+
+2) o avião dispõe de uma declaração de elegibilidade para uma distância para aterragem reduzida requerida no AFM;
+
+3) o avião é utilizado em operações de transporte aéreo comercial (CAT) não regulares realizadas a pedido;
+
+4) a massa à aterragem do avião permite uma aterragem com paragem completa do avião dentro dessa distância para aterragem reduzida;
+
+5) o operador obteve a aprovação prévia da autoridade competente.
+
+b) Para obter a aprovação referida na alínea a), ponto 5), o operador deve fornecer provas de uma das seguintes circunstâncias:
+
+1) foi efetuada uma avaliação dos riscos para demonstrar que é garantido um nível de segurança equivalente ao previsto na subsecção CAT.POL.A.230, alínea a), ponto 1) ou 2), conforme aplicável;
+
+2) as seguintes condições estão preenchidas:
+
+i) são proibidos procedimentos de aproximação especiais, tais como procedimentos de aproximação com gradiente muito elevado, alturas-limite de ultrapassagem de obstáculos planeadas superiores a 60 pés ou inferiores a 35 pés, operações de baixa visibilidade, aproximações que não cumpram os critérios de aproximação estabilizada aprovados nos termos da subsecção CAT.OP.MPA.115, alínea a);
+
+ii) são proibidas as operações de aterragem curta de acordo com a subsecção CAT.POL.A.250;
+
+iii) é proibida a aterragem em pistas contaminadas;
+
+iv) é estabelecido um processo adequado de formação, controlo e monitorização da tripulação de voo;
+
+v) o operador estabelece um programa de análise de aterragem do aeródromo (ALAP) para garantir o cumprimento das seguintes condições:
+
+A) na hora prevista de chegada, não está previsto vento de cauda;
+
+B) se segundo as previsões a pista estiver molhada na hora prevista de chegada, a distância para aterragem no despacho será determinada em conformidade com a subsecção CAT.OP.MPA.303, alínea a) ou b), conforme aplicável, ou corresponderá a 115 % da distância para aterragem determinada para pistas secas, conforme o valor que for mais elevado;
+
+C) não estão previstas condições de pista contaminada na hora de chegada prevista;
+
+D) não existem previsões meteorológicas adversas para a hora de chegada prevista;
+
+vi) todos os equipamentos que afetam o desempenho à aterragem estão operacionais antes de iniciar o voo;
+
+vii) a tripulação de voo é composta por, pelo menos, dois pilotos com formação e qualificação, que têm experiência de operações com uma distância para aterragem reduzida requerida;
+
+viii) com base nas condições existentes para o voo pretendido, o comandante deve tomar a decisão final de proceder a operações com uma distância para aterragem reduzida requerida, podendo optar por não realizar esse tipo de operações por razões de segurança;
+
+ix) condições adicionais relacionadas com o aeródromo, se especificadas pela autoridade competente que o certificou, tendo em conta as características orográficas da área de aproximação, as ajudas à aproximação disponíveis, as condições de aproximação falhada ou de aterragem interrompida.
+
 a) Salvo autorização da autoridade competente nos termos do anexo V (Parte-SPA), subparte L — OPERAÇÕES DE AVIÕES MONOMOTOR DE TURBINA EM VOOS NOTURNOS OU EM IMC (SET-IMC), os operadores não podem realizar operações de aviões monomotor:
 
 1) Em período noturno; ou
@@ -499,6 +543,44 @@ b) Para obter a aprovação, o operador deve comprovar que satisfaz as seguintes
 9) São especificados e cumpridos os requisitos em matéria de experiência e de formação dos pilotos, bem como de familiarização especial com o aeródromo;
 
 10) Foram definidos requisitos adicionais, se especificados pela autoridade competente, tendo em conta as características de tipo do avião, as características orográficas da área de aproximação, as ajudas à aproximação disponíveis e as questões ligadas às aproximações falhadas/aterragens interrompidas.
+
+a) As operações com uma massa à aterragem do avião que permita uma aterragem com paragem completa do avião dentro do limite de 80 % da distância disponível para aterragem (LDA), requerem a aprovação prévia da autoridade competente. Esta aprovação deve ser obtida para cada pista na qual sejam efetuadas operações com distância para aterragem reduzida requerida.
+
+b) Para obter a aprovação referida na alínea a), o operador deve realizar uma avaliação dos riscos, a fim de demonstrar que é garantido um nível de segurança equivalente ao previsto na subsecção CAT.POL.A.330, alínea a), e que se encontram preenchidas, pelo menos, as seguintes condições:
+
+1) O Estado do aeródromo invocou razões de interesse público e necessidade operacional para a operação, devido ao afastamento do aeródromo ou às limitações físicas relacionadas com o alargamento da pista;
+
+2) São proibidas as operações de aterragem curta de acordo com a subsecção CAT.POL.A.350 e as aproximações que não cumpram os critérios de aproximação estabilizada aprovados na subsecção CAT.OP.MPA.115, alínea a);
+
+3) é proibida a aterragem em pistas contaminadas;
+
+4) É aplicado um procedimento de controlo específico da zona de toque definido no manual de operações (MO); este procedimento deve incluir instruções de «borrego» e aterragem interrompida adequadas quando o toque na área definida não puder ser cumprido;
+
+5) É estabelecido um programa de formação e verificação de aeródromos adequado para a tripulação de voo;
+
+6) A tripulação de voo é qualificada e tem experiência em operações de distância para aterragem reduzida requerida no aeródromo em causa;
+
+7) O operador estabelece um programa de análise de aterragem do aeródromo (ALAP) para garantir o cumprimento das seguintes condições:
+
+i) na hora prevista de chegada, não está previsto vento de cauda;
+
+ii) se as previsões indicarem que a pista estará molhada na hora prevista de chegada, a distância para aterragem no despacho será determinada em conformidade com a subsecção CAT.OP.MPA.303, alínea c), conforme aplicável, ou corresponderá a 115 % da distância de aterragem determinada para as pistas secas, conforme o valor que for mais elevado;
+
+iii) não estão previstas condições de pista contaminada na hora de chegada prevista;
+
+iv) não existem previsões meteorológicas adversas para a hora de chegada prevista;
+
+8) Estão previstos procedimentos operacionais para assegurar que:
+
+i) todos os equipamentos que afetam o desempenho à aterragem e a distância para aterragem estão operacionais antes de iniciar o voo;
+
+ii) os dispositivos de desaceleração são corretamente utilizados pela tripulação de voo;
+
+9) São estabelecidas instruções específicas de manutenção e procedimentos operacionais para os dispositivos de desaceleração do avião, a fim de aumentar a fiabilidade desses sistemas;
+
+10) A aproximação final e a aterragem são efetuadas apenas em condições meteorológicas de voo visual (VMC);
+
+11) condições adicionais relacionadas com o aeródromo, se especificadas pela autoridade competente que o certificou, tendo em conta as características orográficas da área de aproximação, as ajudas à aproximação disponíveis, as condições de aproximação falhada ou de aterragem interrompida.
 
 a) A massa à descolagem não deve exceder a massa máxima à descolagem indicada no AFM para a altitude de pressão e a temperatura ambiente no aeródromo de partida;
 

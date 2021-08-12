@@ -572,7 +572,41 @@ Se um tripulante de voo ou um sistema de aviso de proximidade do solo detetar um
 
 Quando o sistema ACAS estiver instalado e operacional, o operador deve estabelecer procedimentos operacionais e programas de formação para que a tripulação de voo adquira treino adequado no evitamento de colisões e as competências necessárias para utilizar o equipamento ACAS II.
 
-Antes de iniciar uma aproximação para aterragem, o comandante deve certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo como as condições da pista ou FATO que pretende utilizar permitem realizar uma aproximação e uma aterragem ou aproximação falhada em segurança, tendo em conta a informação de desempenho constante do manual de operações.
+Antes de iniciar uma aproximação para aterragem, o comandante deve:
+
+a) certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo como as condições da pista que pretende utilizar permitem realizar uma aproximação e uma aterragem ou aproximação falhada em segurança, tendo em conta a informação de desempenho constante do manual de operações (MO);
+
+b) efetuar uma avaliação da distância para aterragem em conformidade com a subsecção CAT.OP.MPA.303.
+
+Antes de iniciar uma aproximação para aterragem, o comandante deve certificar-se de que, em face das informações de que dispõe, tanto as condições meteorológicas do aeródromo como as condições da área de aproximação final e descolagem (FATO) que pretende utilizar permitem realizar uma aproximação e uma aterragem ou aproximação falhada em segurança, tendo em conta a informação de desempenho constante do manual de operações.
+
+a) A aproximação para aterragem não deve ser prosseguida a não ser que a distância disponível para aterragem (LDA) na pista programada seja pelo menos 115 % da distância para aterragem na hora prevista de aterragem, determinada em conformidade com as informações de desempenho para a avaliação da distância para aterragem à chegada (LDTA), e que a aproximação para aterragem seja efetuada com aviões da classe de desempenho A certificados de acordo com uma das seguintes especificações de certificação, conforme indicado no certificado-tipo:
+
+(1) CS-25 ou equivalente;
+
+(2) CS-23 a nível 4 com nível de desempenho «alta velocidade» ou equivalente.
+
+b) No caso dos aviões da classe de desempenho A não referidos na alínea a), não deve ser prosseguida a aproximação para aterragem, exceto numa das seguintes situações:
+
+(1) a LDA na pista programada é, pelo menos, 115 % da distância para aterragem à hora prevista de aterragem, determinada de acordo com as informações de desempenho para a avaliação da LDTA;
+
+(2) se as informações de desempenho para a avaliação da LDTA não estiverem disponíveis, a LDA, na pista programada à hora prevista de aterragem, é pelo menos a distância para aterragem requerida, determinada de acordo com a subsecção CAT.POL.A.230 ou com a subsecção CAT.POL.A.235, conforme aplicável.
+
+c) No caso dos aviões da classe de desempenho B, não deve ser prosseguida qualquer aproximação para aterragem, exceto numa das seguintes situações:
+
+(1) a LDA na pista programada é, pelo menos, 115 % da distância para aterragem à hora prevista de aterragem, determinada de acordo com as informações de desempenho para a avaliação da LDTA;
+
+(2) se as informações de desempenho para a avaliação da LDTA não estiverem disponíveis, a LDA, na pista programada à hora prevista de aterragem, é pelo menos a distância para aterragem requerida, determinada de acordo com a subsecção CAT.POL.A.330 ou com a subsecção CAT.POL.A.335, conforme aplicável.
+
+d) No caso dos aviões da classe de desempenho C, não deve ser prosseguida qualquer aproximação para aterragem, exceto numa das seguintes situações:
+
+(1) a LDA na pista programada é, pelo menos, 115 % da distância para aterragem à hora prevista de aterragem, determinada de acordo com as informações de desempenho para a avaliação da LDTA;
+
+(2) se as informações de desempenho para a avaliação da LDTA não estiverem disponíveis, a LDA, na pista programada à hora prevista de aterragem, é pelo menos a distância para aterragem requerida, determinada de acordo com a subsecção CAT.POL.A.430 ou com a subsecção CAT.POL.A.435, conforme aplicável.
+
+e) As informações de desempenho para a avaliação da LDTA devem basear-se em dados aprovados constantes do AFM. Se os dados aprovados incluídos no AFM forem insuficientes no que diz respeito à avaliação da LDTA, devem ser complementados com outros dados determinados de acordo com as normas de certificação aplicáveis aos aviões ou determinados em conformidade com os meios de conformidade aceitáveis emitidos pela Agência.
+
+f) O operador deve especificar no MO as informações de desempenho para a avaliação da LDTA e as hipóteses a ela subjacentes, incluindo outros dados que, em conformidade com a alínea e), possam ser utilizados para complementar os constantes do AFM.
 
 a) O comandante, ou o piloto em quem tenha sido delegada a condução do voo, pode iniciar uma aproximação por instrumentos independentemente dos valores RVR/VIS comunicados;
 
@@ -591,6 +625,8 @@ e) Se for estabelecida e mantida a referência visual adequada para o tipo de op
 f) O valor RVR na zona de toque é sempre determinante. Se forem comunicados e pertinentes, os RVR do ponto médio e do extremo de pista são igualmente determinantes. O valor mínimo de RVR para o ponto médio da pista é de 125 m ou igual ao RVR requerido para a zona de toque, se este for inferior, sendo de 75 m para o extremo da pista. No caso das aeronaves equipadas com um sistema de guiamento ou de controlo da apresentação no solo, o valor mínimo do RVR para o ponto médio da pista é de 75 m.
 
 O operador deve estabelecer procedimentos operacionais para assegurar que, ao efetuarem aproximações de precisão, os aviões atravessam a soleira da pista com uma margem de segurança na configuração e atitude de aterragem.
+
+Sempre que a ação de travagem na pista encontrada durante a corrida de aterragem não seja tão boa como a relatada pelo operador do aeródromo no relatório sobre o estado da pista (RCR), o comandante deve notificar os serviços de tráfego aéreo (ATS) por meio de um reporte aéreo especial (AIREP), logo que possível.
 
 O operador deve comunicar à autoridade competente o número de horas voadas por cada helicóptero operado no ano civil anterior.
 

@@ -28,12 +28,15 @@ Para efeitos da presente subparte, entende-se por:
 
 7) «Adiamento da hora de apresentação ao serviço»: o adiamento, pelo operador, de um período de serviço de voo programado, antes de um tripulante ter partido do local de repouso;
 
-| 8) | «Horário irregular»: escala de serviço de um tripulante que prejudica a possibilidade de dormir durante o período de sono ideal dado incluir um período de serviço de voo ou uma combinação de períodos de serviço de voo que se sobrepõem, começam ou terminam durante qualquer porção do dia ou da noite a que o tripulante está aclimatado. Um horário pode ser irregular devido a entrada matinal ou a saída tardia do serviço ou à prestação de serviços noturnos. a) Por horário irregular de «tipo matinal» entende-se: em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 05h59 no fuso horário a que o tripulante está aclimatado, e em caso de «largada de serviço tardia»: um período de serviço que termina entre as 23h00 e as 01h59 no fuso horário a que o tripulante está aclimatado. b) Por horário irregular de «tipo tardio» entende-se: em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 06h59 no fuso horário a que o tripulante está aclimatado; e em caso de «largada de serviço tardia»: um período de serviço que termina entre as 00h00 e as 01h59 no fuso horário a que o tripulante está aclimatado; |  |
-| --- | --- | --- |
-| em caso de «entrada ao serviço matinal» | : | um período de serviço que começa entre as 05h00 e as 05h59 no fuso horário a que o tripulante está aclimatado, e |
-| em caso de «largada de serviço tardia» | : | um período de serviço que termina entre as 23h00 e as 01h59 no fuso horário a que o tripulante está aclimatado. |
-| em caso de «entrada ao serviço matinal» | : | um período de serviço que começa entre as 05h00 e as 06h59 no fuso horário a que o tripulante está aclimatado; e |
-| em caso de «largada de serviço tardia» | : | um período de serviço que termina entre as 00h00 e as 01h59 no fuso horário a que o tripulante está aclimatado; |
+8) «Horário irregular»: escala de serviço de um tripulante que prejudica a possibilidade de dormir durante o período de sono ideal dado incluir um período de serviço de voo ou uma combinação de períodos de serviço de voo que se sobrepõem, começam ou terminam durante qualquer porção do dia ou da noite a que o tripulante está aclimatado. Um horário pode ser irregular devido a entrada matinal ou a saída tardia do serviço ou à prestação de serviços noturnos. a) Por horário irregular de «tipo matinal» entende-se: i) em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 05h59 no fuso horário a que o tripulante está aclimatado, e ii) em caso de «largada de serviço tardia»: um período de serviço que termina entre as 23h00 e as 01h59 no fuso horário a que o tripulante está aclimatado. b) Por horário irregular de «tipo tardio» entende-se: i) em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 06h59 no fuso horário a que o tripulante está aclimatado; e ii) em caso de «largada de serviço tardia»: um período de serviço que termina entre as 00h00 e as 01h59 no fuso horário a que o tripulante está aclimatado;
+
+i) em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 05h59 no fuso horário a que o tripulante está aclimatado, e
+
+ii) em caso de «largada de serviço tardia»: um período de serviço que termina entre as 23h00 e as 01h59 no fuso horário a que o tripulante está aclimatado.
+
+i) em caso de «entrada ao serviço matinal»: um período de serviço que começa entre as 05h00 e as 06h59 no fuso horário a que o tripulante está aclimatado; e
+
+ii) em caso de «largada de serviço tardia»: um período de serviço que termina entre as 00h00 e as 01h59 no fuso horário a que o tripulante está aclimatado;
 
 9) «Serviço noturno»: um período de serviço que se sobrepõe a parte do período entre as 02h00 e as 04h59 no fuso horário a que a tripulação está aclimatada;
 
@@ -63,7 +66,7 @@ Para efeitos da presente subparte, entende-se por:
 
 22) «Rotação»: um serviço ou série de serviços, incluindo pelo menos um serviço de voo e períodos de repouso fora da base, que começa na base e termina com o regresso à base para um período de repouso, em que o operador deixa de ser responsável pelo alojamento do tripulante;
 
-23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/4740775e-5a51-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0083)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
+23) «Dia de folga único»: para efeitos do cumprimento do disposto na Diretiva 2000/79/CE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0083)), um período em que o tripulante é libertado de todas as tarefas, incluindo o serviço de assistência, composto por um dia ou duas noites locais, e que é comunicado com antecedência. Pode incluir um período de repouso;
 
 24) «Setor»: o segmento de um período de serviço de voo compreendido entre o primeiro movimento de uma aeronave para efeitos de descolagem e a sua imobilização após a aterragem na posição de estacionamento designada;
 

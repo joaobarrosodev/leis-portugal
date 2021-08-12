@@ -40,6 +40,20 @@ ii) nas informações transmitidas pelos Estados-Membros à Comissão Europeia n
 
 c) Em conformidade com os procedimentos estabelecidos pela Agência, a lista deve ser elaborada após cada atualização da lista UE de operadores sujeitos a uma proibição de operação nos termos do Regulamento (CE) n.º 2111/2005 e, em qualquer caso, no mínimo todos os quadrimestres.
 
+a) A autoridade competente deve realizar testes de alcoolemia aos tripulantes de voo e de cabina;
+
+b) A Agência fornece às autoridades competentes uma lista dos operadores da União e de países terceiros tendo em vista a definição de prioridades em matéria de testes de alcoolemia no âmbito do programa de inspeções na plataforma de estacionamento em conformidade com a secção ARO.RAMP.105, com base numa avaliação dos riscos realizada pela Agência, tendo em conta a fiabilidade e eficácia dos programas para despistagem de substâncias psicoativas em vigor;
+
+c) Na seleção dos operadores com vista à realização de testes de alcoolemia aos tripulantes de voo e de cabina, a autoridade competente deve utilizar a lista estabelecida em conformidade com a alínea b);
+
+d) Sempre que os dados relativos aos testes de alcoolemia são introduzidos na base de dados centralizada em conformidade com a secção ARO.RAMP.145, alínea b), a autoridade competente deve assegurar que esses dados não incluem quaisquer dados pessoais do membro da tripulação em causa;
+
+e) Caso existam motivos ou suspeitas razoáveis, podem ser realizados testes de alcoolemia em qualquer altura;
+
+f) A metodologia para a realização de testes de alcoolemia deve aplicar normas reconhecidas de qualidade reconhecidas que assegurem resultados precisos.
+
+g) Um tripulante de voo ou de cabina que se recuse a cooperar durante os testes ou que tenha sido identificado como estando sob o efeito do álcool na sequência de um teste positivo não será autorizado a prosseguir o exercício das suas funções.
+
 A autoridade competente recolhe e trata todas as informações que considerar úteis para a realização de inspeções na plataforma de estacionamento.
 
 a) A autoridade competente e a Agência devem dispor de inspetores qualificados para conduzir inspeções na plataforma de estacionamento;

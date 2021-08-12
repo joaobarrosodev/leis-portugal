@@ -18,7 +18,7 @@ e) Os tripulantes não podem desempenhar funções a bordo de uma aeronave caso 
 
 1) Se tiverem conhecimento ou suspeitarem que sofrem de fadiga, conforme previsto no anexo IV, ponto 7.f, do Regulamento (CE) n.º 216/2008, ou se sentirem de algum modo incapacitados, a ponto de tal poder representar um risco para a segurança do voo; ou
 
-2) Se estiverem sob a influência de substâncias psicoativas ou de álcool ou por outros motivos previstos no anexo IV, ponto 7.g, do Regulamento (CE) n.º 216/2008;
+2) Se estiverem sob a influência de substâncias psicoativas ou por outros motivos previstos no anexo IV, ponto 7.g., do Regulamento (CE) n.º 216/2008.
 
 f) Caso desempenhem funções para mais do que um operador, os tripulantes devem:
 
