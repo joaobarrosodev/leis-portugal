@@ -1,6 +1,8 @@
 ###### Artigo 4.º — Isenções para operações especiais
 
-1. As autoridades competentes podem, quer por iniciativa própria quer com base em pedidos apresentados pelas entidades interessadas, conceder a entidades individuais ou a categorias de entidades isenções do cumprimento de qualquer dos requisitos do presente regulamento, no caso das atividades de interesse público a seguir enumeradas e da formação necessária para realizar essas atividades de forma segura:
+1.
+
+As autoridades competentes podem, quer por iniciativa própria quer com base em pedidos apresentados pelas entidades interessadas, conceder a entidades individuais ou a categorias de entidades isenções do cumprimento de qualquer dos requisitos do presente regulamento, no caso das atividades de interesse público a seguir enumeradas e da formação necessária para realizar essas atividades de forma segura:
 
 a) Missões policiais e aduaneiras;
 
@@ -22,4 +24,4 @@ h) Isenções requeridas para garantir a segurança dos voos de chefes de Estado
 
 3. O presente artigo não prejudica o disposto no artigo 3.º e pode ser aplicado nos casos em que as atividades referidas no n.º 1 não possam ser realizadas como tráfego aéreo operacional ou em que não possam, de outro modo, beneficiar das disposições em matéria de flexibilidade constantes do presente regulamento.
 
-O presente artigo também não prejudica os mínimos de operação de helicóptero que figuram nas aprovações específicas concedidas pela autoridade competente, nos termos do anexo V do Regulamento (UE) n.º 965/2012 ([^1^](http://publications.europa.eu/resource/cellar/6c605ad9-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0001)).
+O presente artigo também não prejudica os mínimos de operação de helicóptero que figuram nas aprovações específicas concedidas pela autoridade competente, nos termos do anexo V do Regulamento (UE) n.º 965/2012 ([^1^](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0001)).

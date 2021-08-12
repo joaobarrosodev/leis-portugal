@@ -2,7 +2,7 @@
 
 1.1. Os níveis de cruzeiro a observar são os seguintes:
 
-| ROTA [(^*1^)](http://publications.europa.eu/resource/cellar/6c605ad9-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0015) |  |  |  |  |  |  |  |  |  |  |  |
+| ROTA [(^*1^)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0015) |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | De 000 graus a 179 graus | De 180 graus a 359 graus |  |  |  |  |  |  |  |  |  |  |
 | Voos IFR | Voos VFR | Voos IFR | Voos VFR |  |  |  |  |  |  |  |  |
@@ -32,4 +32,4 @@
 | 450 | 45 000 | 13 700 |  |  |  | 470 | 47 000 | 14 350 |  |  |  |
 | 490 | 49 000 | 14 950 |  |  |  | 510 | 51 000 | 15 550 |  |  |  |
 | etc. | etc. | etc. etc. |  |  |  | etc. | etc. | etc. |  |  |  |
-| (^*1^)Rota magnética, ou em zonas polares a latitudes acima de 70 graus e nas extensões dessas zonas, conforme prescrito pelas autoridades competentes, rotas constantes da quadrícula conforme determinado por uma rede de linhas paralelas ao Meridiano de Greenwich sobrepostas numa carta estereográfica polar em que o Norte assinalado na quadrícula corresponde à direção do Polo Norte. |  |  |  |  |  |  |  |  |  |  |  |
+| (^*1^) Rota magnética, ou em zonas polares a latitudes acima de 70 graus e nas extensões dessas zonas, conforme prescrito pelas autoridades competentes, rotas constantes da quadrícula conforme determinado por uma rede de linhas paralelas ao Meridiano de Greenwich sobrepostas numa carta estereográfica polar em que o Norte assinalado na quadrícula corresponde à direção do Polo Norte. |  |  |  |  |  |  |  |  |  |  |  |
