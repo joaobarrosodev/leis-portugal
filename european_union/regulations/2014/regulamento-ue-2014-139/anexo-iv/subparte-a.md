@@ -96,6 +96,8 @@ d) Além disso, o operador de aeródromo deve assegurar que:
 
 3) um NOTAM tem origem em língua inglesa ou nacional, conforme acordado com o prestador de serviços de informação aeronáutica competente;
 
+4) as informações relativas à neve, à neve fundida, ao gelo, à geada, às águas paradas ou à água associada à neve, neve fundida, gelo ou geada na área de movimento devem ser divulgadas por meio de um SNOWTAM e devem conter as informações na ordem indicada no formato SNOWTAM constante do apêndice 2 ao presente anexo;
+
 5) sempre que ocorrem erros num NOTAM, tal deve dar origem a um NOTAM com um novo número, para substituir o NOTAM incorreto, ou este deve ser cancelado e um novo NOTAM deve ter origem em seu lugar;
 
 6) quando um NOTAM tem origem, este anula ou substitui o anterior NOTAM:
@@ -121,3 +123,67 @@ f) O operador de aeródromo deve manter registos:
 1) dos NOTAM por si originados e dos que foram emitidos;
 
 2) relativamente à aplicação do disposto na alínea a), pontos 2) e 3).
+
+O operador de aeródromo notifica aos serviços de informação aeronáutica e aos órgãos dos serviços de tráfego aéreo matérias de importância operacional significativas que afetem as operações das aeronaves e do aeródromo na área de movimento, nomeadamente no que se refere à presença dos seguintes elementos:
+
+a) água;
+
+b) neve;
+
+c) neve fundida;
+
+d) gelo;
+
+e) geada;
+
+f) químicos líquidos antigelo ou para remoção de gelo ou outros contaminantes;
+
+g) bancos ou barrancos de neve.
+
+a) O operador de aeródromo notifica as condições da superfície da pista a cada terço da pista utilizando um relatório sobre o estado da pista (RCR). O relatório deve incluir um código de condição da pista (RWYCC) fazendo uso dos números 0 a 6, e indicando a cobertura e profundidade dos contaminantes, bem como uma descrição utilizando os seguintes termos:
+
+1) NEVE COMPACTADA;
+
+2) SECA;
+
+3) NEVE SECA;
+
+4) NEVE SECA SOBRE NEVE COMPACTADA;
+
+5) NEVE SECA SOBRE GELO;
+
+6) GEADA;
+
+7) GELO;
+
+8) MOLHADA ESCORREGADIA;
+
+9) NEVE FUNDIDA;
+
+10) PISTA DE INVERNO ESPECIALMENTE PREPARADA;
+
+11) ÁGUAS PARADAS;
+
+12) ÁGUA SOBRE NEVE COMPACTADA;
+
+13) MOLHADA;
+
+14) GELO MOLHADO;
+
+15) NEVE MOLHADA;
+
+16) NEVE MOLHADA SOBRE NEVE COMPACTADA;
+
+17) NEVE MOLHADA SOBRE GELO;
+
+18) COM TRATAMENTO QUÍMICO;
+
+19) AREIA SOLTA.
+
+b) A notificação tem lugar assim que ocorre uma alteração significativa nas condições da superfície da pista devido a água, neve, neve fundida, gelo ou geada.
+
+c) A notificação da condição da superfície da pista deve continuar a refletir as alterações significativas até a pista deixar de estar contaminada. Quando assim for, operador de aeródromo emite um RCR onde declara que a pista se encontra molhada ou seca conforme adequado.
+
+d) Não são notificadas as medições de atrito.
+
+e) Sempre que uma pista pavimentada ou parte dela estiver escorregadia, o operador de aeródromo deve disponibilizar essas informações aos utilizadores do aeródromo pertinentes. Tal deve ser feito ao dar-se origem a um NOTAM com a descrição da localização da parte afetada.

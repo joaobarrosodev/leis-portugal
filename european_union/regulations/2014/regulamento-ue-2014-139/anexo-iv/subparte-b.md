@@ -282,7 +282,7 @@ a) estabelecer procedimentos de manobra das aeronaves e designar as rotas a util
 
 b) assegurar o fornecimento de orientações adequadas e apropriadas durante as operações de reboque;
 
-c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/e4d065f1-656f-11eb-aeb5-01aa75ed71a1.0019.02/DOC_1#E0005));
+c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/252f7b24-f47d-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 d) estabelecer e aplicar procedimentos para assegurar uma comunicação e coordenação adequadas entre a organização que executa a operação de reboque, o órgão de serviços de gestão da placa de estacionamento e o órgão dos serviços de tráfego aéreo, conforme adequado à operação de reboque;
 
@@ -384,7 +384,57 @@ ii) obtém a devida autorização do órgão dos serviços de tráfego aéreo an
 
 iii) não entra na área de manobra quando estão em curso procedimentos com baixa visibilidade.
 
-O operador do aeródromo deve assegurar o estabelecimento e a aplicação de meios e procedimentos com vista a garantir a segurança operacional das operações do aeródromo em condições invernais.
+a) O operador de aeródromo deve, sempre que se prevê que o aeródromo opere em condições em que a neve, a neve fundida ou o gelo se possam acumular na área de movimento, elaborar e aplicar um plano em caso de neve. Como parte do plano em caso de neve, o operador de aeródromo deve:
+
+1) dispor de material para a remoção ou prevenção da formação de gelo e geada ou para a melhoria das características de atrito da superfície da pista;
+
+2) assegurar, tanto quanto for razoavelmente prático, a remoção da neve, da neve fundida ou do gelo das pistas em utilização e das outras partes da área de movimento que se pretendam utilizar para a operação de aeronaves.
+
+b) O operador de aeródromo deve publicar na AIP informações sobre:
+
+1) a disponibilidade de equipamento de remoção da neve e as operações de controlo da neve e do gelo;
+
+2) o estatuto de aprovação, se aplicável, relativamente à utilização de pistas de inverno especialmente preparadas;
+
+3) o tipo de materiais utilizados para o tratamento da superfície da área de movimento.
+
+a) O operador de aeródromo pode, mediante aprovação pela autoridade competente, estabelecer e utilizar procedimentos para a operação de aviões em pistas de inverno especialmente preparadas, sempre que o tipo de contaminante é constituído por neve compactada ou gelo. As pistas de inverno especialmente preparadas podem ser associadas ao código RWYCC 4; todavia, se o tratamento não justificar um RWYCC 4, aplica-se o procedimento normal em conformidade com a secção ADR.OPS.B.037.
+
+b) A fim de obter a aprovação prévia da autoridade competente, o operador de aeródromo deve:
+
+1) estabelecer procedimentos que incluam o seguinte:
+
+i) o tipo de equipamento ou o tipo, qualidade e quantidade do material, ou ambos, utilizados para melhorar as condições da superfície da pista e o método de aplicação;
+
+ii) monitorização dos parâmetros meteorológicos;
+
+iii) gestão de contaminantes soltos;
+
+iv) avaliação dos resultados alcançados;
+
+2) obtenção de dados de avião relacionados com o desempenho à imobilização numa pista com o tratamento especial provenientes de pelo menos um operador aéreo;
+
+3) analisar e tratar os dados obtidos no ponto 2), de forma a demonstrar a capacidade de estabelecer as condições da pista em conformidade com um dado RWYCC;
+
+4) estabelecer um programa de manutenção que abranja tanto a manutenção preventiva como a manutenção corretiva do equipamento utilizado a fim de alcançar um desempenho coerente.
+
+c) O operador de aeródromo deve estabelecer e executar um programa para monitorizar a eficácia contínua do procedimento. O programa deve utilizar os relatórios da ação de travagem provenientes dos dados de aviões que devem ser comparados com as condições da pista reportadas.
+
+d) O operador de aeródromo deve avaliar o desempenho das operações de inverno após o final da estação de forma a identificar a necessidade de:
+
+1) requisitos adicionais de formação;
+
+2) atualização dos procedimentos;
+
+3) equipamento e materiais adicionais ou diferentes.
+
+Sempre que estejam presentes na superfície de uma pista os contaminantes enumerados nas alíneas a) a e) da secção ADR.OPS.A.060, o operador de aeródromo deve:
+
+a) atribuir um RWYCC com base no tipo e na profundidade do contaminante e da temperatura;
+
+b) inspecionar a pista sempre que as condições da superfície da pista possam ter mudado devido a condições meteorológicas, avaliar as condições da superfície da pista e atribuir um novo RWYCC;
+
+c) utilizar os reportes aéreos especiais para desencadear a reavaliação do RWYCC.
 
 O operador do aeródromo deve assegurar o estabelecimento e a aplicação de meios e procedimentos com vista a garantir a segurança operacional das operações noturnas do aeródromo.
 
