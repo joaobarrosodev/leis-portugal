@@ -30,11 +30,11 @@ Nota 2: as explicações das abreviaturas constam do documento 8400 da ICAO Proc
 | Variações significativas da velocidade (C) | G[P]nn[n] | 12003G09MPS (12006G18KT) 24008G14MPS (24016G28KT) |  |  |  |
 | Unidades de medida (M) | MPS (ou KT) |  |  |  |  |
 | Visibilidade (M) | Visibilidade prevalecente (M) | nnnn | C A V O K | 0350 CAVOK 7000 9000 9999 |  |
-| Tempo (C) | Intensidade do fenómeno meteorológico (C) [(^1^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0012) | – ou + | — |  |  |
+| Tempo (C) | Intensidade do fenómeno meteorológico (C) [(^1^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0013) | – ou + | — |  |  |
 | Características e tipo do fenómeno meteorológico (C) | DZ ou RA ou SN ou SG ou PL ou DS ou SS ou FZDZ ou FZRA ou SHGR ou SHGS ou SHRA ou SHSN ou TSGR ou TSGS ou TSRA ou TSSN | FG ou BR ou SA ou DU ou HZ ou FU ou VA ou SQ ou PO ou FC ou TS ou BCFG ou BLDU ou BLSA ou BLSN ou DRDU ou DRSA ou DRSN ou FZFG ou MIFG ou PRFG | RA HZ + TSRA FG –FZDZ PRFG + TSRASN SNRA FG |  |  |
-| Nuvens (M) [(^2^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0013) | Quantidade de nuvens e altura da base ou visibilidade vertical (M) | FEWnnn ou SCTnnn ou BKNnnn ou OVCnnn | VVnnn ou VV/// | NSC | FEW010 VV005 OVC020 VV/// NSC SCT005 BKN012 |
+| Nuvens (M) [(^2^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0014) | Quantidade de nuvens e altura da base ou visibilidade vertical (M) | FEWnnn ou SCTnnn ou BKNnnn ou OVCnnn | VVnnn ou VV/// | NSC | FEW010 VV005 OVC020 VV/// NSC SCT005 BKN012 |
 | Tipo de nuvens (C) | CB ou TCU | — |  | SCT008 BKN025CB |  |
-| Temperatura (O) [(^3^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0014) | Nome do elemento (M) | TX | TX25/1013Z TN09/1005Z TX05/2112Z TNM02/2103Z |  |  |
+| Temperatura (O) [(^3^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0015) | Nome do elemento (M) | TX | TX25/1013Z TN09/1005Z TX05/2112Z TNM02/2103Z |  |  |
 | Temperatura máxima (M) | [M]nn/ |  |  |  |  |
 | Dia e hora de ocorrência da temperatura máxima (M) | nnnnZ |  |  |  |  |
 | Nome do elemento (M) | TN |  |  |  |  |

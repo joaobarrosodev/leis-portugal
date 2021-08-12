@@ -160,7 +160,7 @@ c) Demonstrar que as medidas corretivas foram implementadas a contento da autori
 
 O prestador de serviços deve aplicar todas as medidas de segurança, incluindo diretrizes de segurança, exigidas pela autoridade competente, em conformidade com o disposto no ponto ATM/ANS.AR.A.025, alínea c).
 
-a) O prestador de serviços deve comunicar à autoridade competente, e a qualquer outra organização requerida pelo Estado-Membro em que o prestador de serviços fornece os seus serviços, qualquer acidente, incidente grave e ocorrência definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0007)) e no Regulamento (UE) n.º 376/2014.
+a) O prestador de serviços deve comunicar à autoridade competente, e a qualquer outra organização requerida pelo Estado-Membro em que o prestador de serviços fornece os seus serviços, qualquer acidente, incidente grave e ocorrência definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0007)) e no Regulamento (UE) n.º 376/2014.
 
 b) Sem prejuízo do disposto na alínea a), o prestador de serviços deve comunicar à autoridade competente e à organização responsável pelo projeto do sistema e dos componentes, se for diferente do prestador de serviços, qualquer avaria, defeito técnico, superação das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em perigo a segurança dos serviços e que não tenham resultado num acidente ou incidente grave.
 

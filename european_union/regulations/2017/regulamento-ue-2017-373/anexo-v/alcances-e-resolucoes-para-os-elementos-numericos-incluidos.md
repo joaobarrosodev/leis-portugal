@@ -1,29 +1,28 @@
-### Alcances e resoluções para os elementos numéricos incluídos no aviso de cinzas vulcânicas, no aviso de ciclone tropical, no SIGMET, no AIRMET, no aviso de aeródromo e no aviso de cisalhamento de vento
+### Alcances e resoluções para os elementos numéricos incluídos nos METAR
 
 | Elementos | Alcance | Resolução |  |
 | --- | --- | --- | --- |
-| Elevação de topo: | M | 000-8 100 | 1 |
-|  | FT | 000-27 000 | 1 |
-| Número do aviso: | para VA (índice) [(^1^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0029) | 000-2 000 | 1 |
-|  | para TC (índice) [(^1^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0029) | 00-99 | 1 |
-| Vento máximo à superfície: | MPS | 00-99 | 1 |
-|  | KT | 00-199 | 1 |
-| Pressão no centro: | hPa | 850-1 050 | 1 |
-| Velocidade do vento à superfície: | MPS | 15-49 | 1 |
-|  | KT | 30-99 | 1 |
-| Visibilidade à superfície: | M | 0000-0750 | 50 |
-|  | M | 0800-5 000 | 100 |
-| Nuvens: altura da base: | M | 000-300 | 30 |
-|  | FT | 000-1 000 | 100 |
-| Nuvens: altura do topo: | M | 000–2 970 | 30 |
-|  | M | 3 000-20 000 | 300 |
-|  | FT | 000-9 900 | 100 |
-|  | FT | 10 000-60 000 | 1000 |
-| Latitudes: | ° (graus) | 00-90 | 1 |
-|  | (minutos) | 00-60 | 1 |
-| Longitudes: | ° (graus) | 000-180 | 1 |
-|  | (minutos) | 00-60 | 1 |
-| Níveis de voo: |  | 000-650 | 10 |
-| Movimento: | KMH | 0-300 | 10 |
-|  | KT | 0-150 | 5 |
-| (^1^) Sem dimensões. |  |  |  |
+| Pista: (sem unidades) | 01–36 | 1 |  |
+| Direção do vento: | °verdadeiro | 000–360 | 10 |
+| Velocidade do vento: | MPS | 00–99 | 1 |
+|  | KT | 00–199 [(^*1^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0012) | 1 |
+| Visibilidade: | M | 0000–0750 | 50 |
+|  | M | 0800–4 900 | 100 |
+|  | M | 5 000–9 000 | 1 000 |
+|  | M | 10 000– | 0 (valor fixo: 9 999 ) |
+| Alcance visual da pista: | M | 0000–0375 | 25 |
+|  | M | 0400–0750 | 50 |
+|  | M | 0800–2 000 | 100 |
+| Visibilidade vertical: | 30’s M (100’s pés) | 000–020 | 1 |
+| Nuvens: altura da base das nuvens: | 30’s M (100’s pés) | 000–099 100-200 | 1 10 |
+| Temperatura do ar; Temperatura do ponto de orvalho: | °C | –80 – +60 | 1 |
+| QNH: | hPa | 0850–1 100 | 1 |
+| Temperatura da superfície do mar: | °C | –10 – +40 | 1 |
+| Estado do mar: (no units) |  | 0–9 | 1 |
+| Altura significativa da onda: | M | 0–999 | 0,1 |
+| Estado da pista | Designador da pista: (sem unidades) | 01–36; 88; 99 | 1 |
+| Depósitos na pista: (sem unidades) | 0–9 | 1 |  |
+| Extenção da contaminação da pista: (sem unidades) | 1; 2; 5; 9 | — |  |
+| Profundidade do depósito: (sem unidades) | 00–90; 92–99 | 1 |  |
+| Coeficiente de fricção/ação de travagem: (sem unidades) | 00–95; 99 | 1 |  |
+| (^*1^) Não existe qualquer requisito aeronáutico para comunicar velocidades do vento à superfície de 50 m/s (100 kt) ou mais; contudo, está previsto comunicar velocidades do vento até 99 m/s (199 kt) para fins não aeronáuticos, se necessário. |  |  |  |

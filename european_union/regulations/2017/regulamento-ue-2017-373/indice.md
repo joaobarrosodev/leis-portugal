@@ -80,12 +80,6 @@
 
 [SUBPARTE D — REQUISITOS ESPECÍFICOS EM MATÉRIA DE ORGANIZAÇÃO APLICÁVEIS AOS PRESTADORES DE ANS E DE ATFM E AO GESTOR DA REDE (ATM/ANS.OR.D)](anexo-iii/subparte-d.md)
 
-[a) Plano de atividades](anexo-iii/a-plano-de-atividades.md)
-
-[b) Plano anual](anexo-iii/b-plano-anual.md)
-
-[c) Parte dos planos relativa ao desempenho](anexo-iii/c-parte-dos-planos-relativa-ao-desempenho.md)
-
 ## ANEXO IV
 
 ### REQUISITOS ESPECÍFICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE TRÁFEGO AÉREO
@@ -106,73 +100,11 @@
 
 [SUBPARTE B — REQUISITOS TÉCNICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS METEOROLÓGICOS (MET.TR)](anexo-v/subparte-b.md)
 
-[a) Direção e velocidade do vento à superfície](anexo-v/a-direcao-e-velocidade-do-vento-a-superficie.md)
+## Apêndice 1
 
-[b) Visibilidade](anexo-v/b-visibilidade.md)
+[Matriz para METAR](anexo-v/matriz-para-metar.md)
 
-[c) Alcance visual da pista (RVR)](anexo-v/c-alcance-visual-da-pista-rvr.md)
-
-[d) Fenómenos de tempo presente](anexo-v/d-fenomenos-de-tempo-presente.md)
-
-[e) Nebulosidade](anexo-v/e-nebulosidade.md)
-
-[f) Temperatura do ar e temperatura do ponto de orvalho](anexo-v/f-temperatura-do-ar-e-temperatura-do-ponto-de-orvalho.md)
-
-[g) Pressão atmosférica](anexo-v/g-pressao-atmosferica.md)
-
-[a) Direção e velocidade do vento à superfície](anexo-v/a-direcao-e-velocidade-do-vento-a-superficie-2.md)
-
-[1) Localização](anexo-v/1-localizacao.md)
-
-[2) Monitor](anexo-v/2-monitor.md)
-
-[3) Estabelecimento de uma média](anexo-v/3-estabelecimento-de-uma-media.md)
-
-[b) Visibilidade](anexo-v/b-visibilidade-2.md)
-
-### c) Alcance visual da pista (RVR)
-
-[1) Localização](anexo-v/1-localizacao-2.md)
-
-[2) Sistemas por instrumentos](anexo-v/2-sistemas-por-instrumentos.md)
-
-[3) Monitor](anexo-v/3-monitor.md)
-
-[4) Estabelecimento de uma média](anexo-v/4-estabelecimento-de-uma-media.md)
-
-[d) Fenómenos de tempo presente](anexo-v/d-fenomenos-de-tempo-presente-2.md)
-
-[e) Nuvens](anexo-v/e-nuvens.md)
-
-[f) Temperatura do ar e temperatura do ponto de orvalho](anexo-v/f-temperatura-do-ar-e-temperatura-do-ponto-de-orvalho-2.md)
-
-[g) Pressão atmosférica](anexo-v/g-pressao-atmosferica-2.md)
-
-[1) Vento à superfície](anexo-v/1-vento-a-superficie.md)
-
-[2) Visibilidade](anexo-v/2-visibilidade.md)
-
-[3) Fenómenos meteorológicos](anexo-v/3-fenomenos-meteorologicos.md)
-
-[4) Nuvens](anexo-v/4-nuvens.md)
-
-[1) Vento à superfície](anexo-v/1-vento-a-superficie-2.md)
-
-[2) Visibilidade](anexo-v/2-visibilidade-2.md)
-
-[3) Fenómenos meteorológicos](anexo-v/3-fenomenos-meteorologicos-2.md)
-
-[4) Nuvens](anexo-v/4-nuvens-2.md)
-
-[5) Visibilidade vertical](anexo-v/5-visibilidade-vertical.md)
-
-[6) Critérios adicionais](anexo-v/6-criterios-adicionais.md)
-
-[7) Utilização de grupos de mudanças](anexo-v/7-utilizacao-de-grupos-de-mudancas.md)
-
-[8) Utilização do indicador de probabilidade](anexo-v/8-utilizacao-do-indicador-de-probabilidade.md)
-
-[Apêndice 1](anexo-v/apendice-1.md)
+[Alcances e resoluções para os elementos numéricos incluídos nos METAR](anexo-v/alcances-e-resolucoes-para-os-elementos-numericos-incluidos.md)
 
 ## Apêndice 2
 
@@ -212,7 +144,7 @@
 
 ## Apêndice 8
 
-[Alcances e resoluções para os elementos numéricos incluídos no aviso de cinzas vulcânicas, no aviso de ciclone tropical, no SIGMET, no AIRMET, no aviso de aeródromo e no aviso de cisalhamento de vento](anexo-v/alcances-e-resolucoes-para-os-elementos-numericos-incluidos.md)
+[Alcances e resoluções para os elementos numéricos incluídos no aviso de cinzas vulcânicas, no aviso de ciclone tropical, no SIGMET, no AIRMET, no aviso de aeródromo e no aviso de cisalhamento de vento](anexo-v/alcances-e-resolucoes-para-os-elementos-numericos-incluidos-2.md)
 
 ## ANEXO VI
 
@@ -223,6 +155,18 @@
 [SUBPARTE A — REQUISITOS DE ORGANIZAÇÃO ADICIONAIS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.OR)](anexo-vi/subparte-a.md)
 
 [SUBPARTE B — REQUISITOS TÉCNICOS APLICÁVEIS AOS SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.TR)](anexo-vi/subparte-b.md)
+
+## Apêndice 3
+
+### FORMATO SNOWTAM
+
+### INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO SNOWTAM
+
+[1. Generalidades](anexo-vi/1-generalidades.md)
+
+[2. Secção de cálculo do desempenho do avião](anexo-vi/2-seccao-de-calculo-do-desempenho-do-aviao.md)
+
+[3. Secção relativa ao conhecimento da situação](anexo-vi/3-seccao-relativa-ao-conhecimento-da-situacao.md)
 
 ## ANEXO VII
 
@@ -342,18 +286,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento relativo à interoperabilidade») (JO L 96 de 31.3.2004, p. 26).
+> ([^1^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 552/2004 do Parlamento Europeu e do Conselho, de 10 de março de 2004, relativo à interoperabilidade da rede europeia de gestão do tráfego aéreo («regulamento relativo à interoperabilidade») (JO L 96 de 31.3.2004, p. 26).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^2^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho, de 20 de outubro de 2010, relativo à investigação e prevenção de acidentes e incidentes na aviação civil e que revoga a Diretiva 94/56/CE (JO L 295 de 12.11.2010, p. 35).
+> ([^3^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho, de 20 de outubro de 2010, relativo à investigação e prevenção de acidentes e incidentes na aviação civil e que revoga a Diretiva 94/56/CE (JO L 295 de 12.11.2010, p. 35).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^5^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Regulamento (UE) n.º 73/2010 da Comissão, de 26 de janeiro de 2010, que estabelece os requisitos aplicáveis à qualidade dos dados aeronáuticos e da informação aeronáutica no Céu Único Europeu (JO L 23 de 27.1.2010, p. 6).
+> ([^6^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Regulamento (UE) n.º 73/2010 da Comissão, de 26 de janeiro de 2010, que estabelece os requisitos aplicáveis à qualidade dos dados aeronáuticos e da informação aeronáutica no Céu Único Europeu (JO L 23 de 27.1.2010, p. 6).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
+> ([^7^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).
+> ([^8^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#src.E0033)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).

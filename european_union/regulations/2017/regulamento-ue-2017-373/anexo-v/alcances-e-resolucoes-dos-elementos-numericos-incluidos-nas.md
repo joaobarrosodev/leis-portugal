@@ -3,8 +3,8 @@
 | Elementos | Alcance | Resolução |  |
 | --- | --- | --- | --- |
 | Direção do vento: | ° geográficos | 000-360 | 10 |
-| Velocidade do vento: | MPS | 00–99 [(^*1^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0015) | 1 |
-|  | KT | 0–199 [(^*1^)](http://publications.europa.eu/resource/cellar/d97fe7f6-185f-11eb-b57e-01aa75ed71a1.0019.02/DOC_1#E0015) | 1 |
+| Velocidade do vento: | MPS | 00–99 [(^*1^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0016) | 1 |
+|  | KT | 0–199 [(^*1^)](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0016) | 1 |
 | Visibilidade: | M | 0000-0750 | 50 |
 |  | M | 0800-4 900 | 100 |
 |  | M | 5 000–9 000 | 1000 |
