@@ -22,7 +22,11 @@ b) Programa Operacional Competitividade e Internacionalização (POCI).
 
 9 - Aos membros de órgãos estatutários a que se refere o número anterior são aplicados os limites de redução do PNT das alíneas a) a c) do n.º 1 do artigo 5.º, até ao limite da redução do PNT aplicável aos trabalhadores a seu cargo.
 
-10 - Independentemente da data de apresentação do pedido de apoio previsto no presente artigo, o empregador só pode beneficiar desse apoio até 30 de setembro de 2021.
+10 - Independentemente da data de apresentação do pedido de apoio previsto no presente artigo, o empregador só pode beneficiar desse apoio até ao final do mês em que, por determinação legislativa ou administrativa de fonte governamental, vigorem medidas restritivas de atividades económicas, tais como regras em matérias de horário de funcionamento, de ocupação ou de lotação de estabelecimentos ou eventos, bem como limitações à circulação de pessoas no território, ou condicionamento de acesso de turistas oriundos dos principais mercados emissores de turistas, no âmbito da pandemia da doença COVID-19.
+
+11 - Para efeitos do número anterior, consideram-se como principais mercados emissores de turistas os definidos, mediante despacho, pelos membros do Governo responsáveis pelas áreas da economia, das finanças e do trabalho, solidariedade e segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71-A/2021 - Diário da República n.º 157/2021, 1º Suplemento, Série I de 2021-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-a-2021-169529634), em vigor a partir de 2021-08-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25
 
