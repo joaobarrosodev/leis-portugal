@@ -10,4 +10,8 @@
 
 5 - Os fabricantes nacionais de EEE devem evidenciar à APA, I. P., e à DGAE, até 30 de abril de cada ano, as medidas tomadas no ano anterior para cumprimento do disposto no n.º 3, com o devido respeito pelo segredo comercial, industrial ou relativo à propriedade científica, e de acordo com o modelo a ser publicitado nos respetivos sítios na Internet.
 
+6 - Os fabricantes internacionais de EEE devem evidenciar à APA, I. P., e à DGAE, através de formulário, a definir por portaria do Governo, as medidas tomadas no ano anterior para cumprimento do disposto no n.º 3, sem prejuízo dos direitos de propriedade intelectual e industrial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

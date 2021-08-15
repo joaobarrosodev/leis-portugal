@@ -1,4 +1,6 @@
-## Anexo V — [a que se refere a alínea a) do n.º 6 do artigo 19.º]
+## Anexo V — [a que se refere a alínea b) do n.º 6 do artigo 19.º]
+
+Informações para o registo de REEE
 
 A. Informações a apresentar pelo produtor no ato do registo:
 
@@ -29,5 +31,7 @@ B. Informações a apresentar nos relatórios:
 4 - Quantidade, em unidades e em peso, de EEE colocado no mercado nacional, por categoria.
 
 5 - Quantidade, em peso, de resíduos de EEE recolhidos seletivamente, reciclados (incluindo preparados para reutilização), valorizados e eliminados em Portugal, bem como transferidos para dentro ou fora da União Europeia, por categoria.
+
+> Alterado pelo/a Anexo V do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

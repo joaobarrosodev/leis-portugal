@@ -2,7 +2,7 @@
 
 1 - Os produtores, através de sistemas individuais ou integrados de gestão, devem adotar medidas para garantir um elevado nível de recolha seletiva de REEE, em especial no que respeita aos equipamentos de regulação da temperatura que contêm substâncias que empobrecem a camada de ozono e gases fluorados com efeito de estufa, às lâmpadas fluorescentes que contêm mercúrio, aos painéis fotovoltaicos, e aos equipamentos de pequenas dimensões referidos nas categorias 5 e 6 previstas nas subalíneas v) e vi) da alínea e) do n.º 1 do artigo 2.º
 
-2 - Para efeitos do disposto no número anterior, os produtores, através de sistemas individuais ou integrados de gestão, devem estruturar uma rede de recolha com vista a reduzir a eliminação de REEE sob a forma de resíduos urbanos não triados, assegurar o tratamento de todos os REEE recolhidos e incluir nos seus planos de sensibilização, comunicação e educação ações concretas com vista a priorizar a recolha seletiva dos REEE especificados no número anterior.
+2 - Para efeitos do disposto no número anterior, os produtores, através de sistemas individuais ou integrados de gestão, devem estruturar uma rede de recolha, que pode incluir formas de recolha de maior proximidade como a recolha porta-a-porta, com vista a reduzir a eliminação de REEE sob a forma de resíduos urbanos não triados, assegurar o tratamento de todos os REEE recolhidos e incluir nos seus planos de sensibilização, comunicação e educação ações concretas com vista a priorizar a recolha seletiva dos REEE especificados no número anterior.
 
 3 - O modelo de cálculo das contrapartidas financeiras previstas na alínea c) do n.º 1 do artigo 12.º, bem como as contrapartidas financeiras a prestar aos distribuidores e/ou comerciantes previstos na alínea b) do n.º 2 do artigo 13.º, e respetivos valores, são fixados por despacho dos membros do Governo responsáveis pelas áreas da economia e do ambiente, ouvida a ERSAR, as entidades gestoras dos sistemas integrados, os SGRU e demais entidades que se entenda relevante consultar, e devem atender a critérios de qualidade e eficiência.
 
@@ -11,5 +11,7 @@
 5 - Para efeitos do previsto nos números anteriores, a APA, I. P., e a DGAE elaboram especificações técnicas que devem ser publicitadas nos respetivos sítios na Internet.
 
 6 - As entidades gestoras de sistemas integrados devem, em conjunto, apresentar à APA, I. P., e à DGAE, até 30 de setembro de 2021, um estudo de viabilidade de implementação de um sistema de incentivo ou de depósito para o fluxo de REEE, coordenado pelo presidente da CAGER, acompanhado, se for o caso, de propostas de medidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01

@@ -38,7 +38,7 @@ d) O exercício da atividade de tratamento de resíduos por parte de operadores 
 
 e) O incumprimento pelos produtores de produtos ou pelos fornecedores de embalagens de serviço, do pagamento dos valores de prestação financeira a que se refere o n.º 2 do artigo 10.º;
 
-f) A celebração de contratos com operadores de gestão de resíduos que impeçam o livre acesso à atividade de gestão de resíduos por parte de outros operadores, em violação do disposto no n.º 17 do artigo 11.º;
+f) A celebração de contratos com operadores de gestão de resíduos que impeçam o livre acesso à atividade de gestão de resíduos por parte de outros operadores, em violação do disposto no n.º 18 do artigo 11.º;
 
 g) O incumprimento pelos comerciantes de EEE das obrigações estabelecidas no n.º 4 do artigo 13.º;
 
@@ -170,7 +170,7 @@ rrr) O incumprimento por parte dos operadores de desmantelamento da realização
 
 sss) O incumprimento de alguma das proibições referidas nas alíneas a) a e) do n.º 9 do artigo 87.º;
 
-ttt) O incumprimento das proibições referidas nos n.os 1 a 4 do artigo 88.º.
+ttt) O incumprimento das proibições referidas nos n.os 1 a 4 do artigo 88.º
 
 3 - Constitui contraordenação ambiental leve, punível nos termos da Lei-Quadro das Contraordenações Ambientais, a prática dos seguintes atos:
 
@@ -235,6 +235,8 @@ aa) O incumprimento por parte dos produtores de veículos das obrigações de in
 6 - A condenação pela prática das infrações muito graves e graves previstas nos n.os 1 e 2 pode ser objeto de publicidade quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável, nos termos do disposto na Lei-Quadro das Contraordenações Ambientais.
 
 7 - A condenação pela prática da infração prevista na alínea p) do n.º 2, relativa ao incumprimento do n.º 8 do artigo 18.º, pode, em função da culpa do agente, implicar a cassação da licença da entidade gestora.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
 
 > Retificado pelo/a [Declaração de Retificação n.º 3/2021 - Diário da República n.º 14/2021, Série I de 2021-01-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684), em vigor a partir de 2021-07-01
 

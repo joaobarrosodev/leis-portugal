@@ -270,7 +270,7 @@
 
 [Anexo IV — (a que se refere o n.º 8 do artigo 6.º)](anexo-iv/anexo.md)
 
-[Anexo V — [a que se refere a alínea a) do n.º 6 do artigo 19.º]](anexo-v/anexo.md)
+[Anexo V — [a que se refere a alínea b) do n.º 6 do artigo 19.º]](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o n.º 5 do artigo 19.º)](anexo-vi/anexo.md)
 

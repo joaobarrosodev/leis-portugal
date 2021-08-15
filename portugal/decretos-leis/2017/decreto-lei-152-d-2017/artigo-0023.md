@@ -40,4 +40,10 @@ d) Ser claramente identificado na embalagem e ou no suporte utilizado para a ind
 
 16 - Em linha com as melhores práticas a nível internacional e no sentido de melhorar o desempenho ambiental dos sistemas de reutilização de embalagens, os produtores de um mesmo setor devem privilegiar embalagens normalizadas.
 
+17 - Até 2030, 30 % das embalagens colocadas anualmente no mercado, independentemente do material em que são produzidas, são reutilizáveis.
+
+18 - O Governo regulamenta a estatuição prevista no número anterior, até 2025, garantindo a sua aplicação às empresas a partir de um determinado número de embalagens colocadas no mercado e com escalões crescentes para a sua aplicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2021 - Diário da República n.º 154/2021, Série I de 2021-08-10](https://diariodarepublica.pt/dr/detalhe/lei/52-2021-169360995), em vigor a partir de 2021-08-15
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 102-D/2020 - Diário da República n.º 239/2020, 1º Suplemento, Série I de 2020-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012), em vigor a partir de 2020-12-15, produz efeitos a partir de 2021-07-01
