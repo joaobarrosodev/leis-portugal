@@ -1,0 +1,7 @@
+###### Artigo 31.º — Montantes e pagamentos no setor do leite e dos produtos lácteos
+
+1. Para a ajuda concedida ao fornecimento de determinados produtos lácteos a alunos de estabelecimentos de ensino, prevista no artigo 1.º do Regulamento (CE) n.º 657/2008 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/344ddd8c-15d8-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0012)), o facto gerador da taxa de câmbio é o primeiro dia do período a que se refere o pedido de pagamento da ajuda mencionado no artigo 11.º do mesmo regulamento.
+
+2. Para o pagamento da imposição referida no artigo 1.º do Regulamento (CE) n.º 595/2004 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/344ddd8c-15d8-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0013)), relativamente a um determinado período de doze meses na aceção da parte II, título I, capítulo III, do Regulamento (UE) n.º 1234/2007 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/344ddd8c-15d8-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0014)), o facto gerador da taxa de câmbio é o dia 1 de abril seguinte ao período em causa.
+
+3. Para os custos de transporte referidos no artigo 30.º, n.º 3, do Regulamento (UE) n.º 1272/2009 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/344ddd8c-15d8-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0015)), o facto gerador da taxa de câmbio é o dia em que a proposta válida foi recebida pela autoridade competente.

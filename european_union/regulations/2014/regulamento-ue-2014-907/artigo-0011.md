@@ -1,0 +1,9 @@
+###### Artigo 11.º — Taxa de câmbio aplicável na elaboração das declarações de despesas
+
+1. Em conformidade com o artigo 106.º, n.º 4 do Regulamento (UE) n.º 1306/2013, ao elaborarem as suas declarações de despesas respeitantes ao FEAGA, os Estados-Membros que não adotaram o euro devem aplicar a taxa de câmbio que utilizaram nos pagamentos aos beneficiários ou no recebimento das receitas, em conformidade com o capítulo V e com a legislação agrícola setorial. Para as decisões de apuramento referidas nos artigos 51.º e 52.º do Regulamento (UE) n.º 1306/2013, os Estados-Membros devem utilizar a primeira taxa de câmbio estabelecida pelo Banco Central Europeu após a data de adoção dessas decisões.
+
+Nos casos diferentes dos referidos no primeiro parágrafo, nomeadamente no tocante a programas de promoção aprovados ao abrigo do Regulamento (CE) n.º 3/2008 ([^6^](http://publications.europa.eu/resource/cellar/344ddd8c-15d8-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0009)) do Conselho e medidas de promoção no setor vitivinícola, bem como no que se refere às operações para as quais a legislação agrícola setorial não tenha fixado um facto gerador, é aplicável a penúltima taxa de câmbio estabelecida pelo Banco Central Europeu antes do mês a título do qual é declarada a despesa ou afetada a receita.
+
+2. Para elaborarem as suas declarações de despesas respeitantes aos programas de desenvolvimento rural, os Estados-Membros não pertencentes à área do euro devem aplicar a cada operação de pagamento ou de cobrança a penúltima taxa de câmbio estabelecida pelo Banco Central Europeu antes do mês em que as operações são registadas nas contas do organismo pagador.
+
+A taxa de câmbio aplicável às operações cujo facto gerador não tenha sido fixado pela legislação agrícola setorial é a penúltima taxa de câmbio estabelecida pelo Banco Central Europeu antes do último mês do período para o qual é declarada a despesa ou a receita afetada.
