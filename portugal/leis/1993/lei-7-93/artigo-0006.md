@@ -10,6 +10,8 @@ c) No caso da alínea c) do n.º 1 do artigo 4.º, pela cessação da função i
 
 2 - Com a retoma pelo Deputado do exercício do mandato, cessam automaticamente todos os poderes do último Deputado da respectiva lista que nessa data esteja a exercer o mandato.
 
-3 - O regresso antecipado do Deputado não pode ocorrer antes de decorridos os 50 dias previstos no n.º 5 do artigo 5.º, sem prejuízo do disposto na alínea b) do n.º 3 do artigo 11.º
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 60/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/lei/60-2019-123930784)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)

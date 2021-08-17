@@ -10,7 +10,7 @@ a) Adiamento do serviço militar, do serviço cívico ou da mobilização civil;
 
 b) Livre trânsito, considerado como livre circulação em locais públicos de acesso condicionado, mediante exibição do cartão especial de identificação;
 
-c) Passaporte diplomático por legislatura, renovado em cada sessão legislativa;
+c) Passaporte diplomático, por legislatura;
 
 d) Cartão de Deputado, cujo modelo e emissão são fixados por despacho do Presidente da Assembleia da República;
 
@@ -28,9 +28,11 @@ h) Prioridade nas reservas de passagem nas empresas públicas de navegação aé
 
 6 - O passaporte diplomático e o cartão de identificação devem ser devolvidos, de imediato, ao Presidente da Assembleia da República quando se verifique a cessação ou a suspensão do mandato de Deputado.
 
-7 - Para efeitos de detenção, manifesto, uso e porte de armas e suas munições, são aplicáveis aos Deputados as disposições constantes do artigo 5.º da Lei n.º 5/2006, de 23 de Fevereiro.
+7 - Para efeitos de detenção, manifesto, uso e porte de armas e suas munições, são aplicáveis aos Deputados as disposições constantes do regime jurídico das armas e suas munições.
 
 > Nota: [Artigo 3.º, Lei n.º 55/98 - Diário da República n.º 189/1998, Série I-A de 1998-08-18](https://diariodarepublica.pt/dr/detalhe/lei/55-1998-437238) A presente lei entra em vigor com a aprovação do Orçamento do Estado para o ano económico de 1999.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/lei/60-2019-123930784)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 16/2009 - Diário da República n.º 64/2009, Série I de 2009-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2009-603217), em vigor a partir de 2009-04-06
 

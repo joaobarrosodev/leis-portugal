@@ -4,4 +4,10 @@
 
 2 - Os Deputados dispõem de estatuto único, aplicando-se-lhes os mesmos direitos e deveres, salvaguardadas condições específicas do seu exercício e o regime das diferentes funções parlamentares que desempenhem, nos termos da lei.
 
+3 - Além das normas constitucionais diretamente aplicáveis, o estatuto único dos Deputados é integrado pela presente lei, pelas demais disposições legais aplicáveis, pelas disposições do Regimento da Assembleia da República e pelas disposições regulamentares emitidas ao abrigo da lei.
+
+4 - De acordo com o disposto no número anterior, aplicam-se aos Deputados as normas que lhes digam respeito da lei que define os direitos e deveres dos titulares de cargos políticos, da lei que define o estatuto remuneratório e da lei que define os crimes de responsabilidade dos titulares de cargos políticos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/lei/60-2019-123930784)
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)

@@ -58,7 +58,9 @@
 
 [Artigo 21.º-A — Impedimentos aplicáveis a sociedades](artigo-0021-a.md)
 
-[Artigo 22.º — Dever de declaração](artigo-0022.md)
+[Artigo 21.º-B — Consequências do incumprimento de regras sobre incompatibilidade e impedimentos](artigo-0021-b.md)
+
+[Artigo 22.º — Dever de declaração de ausência de incompatibilidades e impedimentos](artigo-0022.md)
 
 [Artigo 23.º — Faltas](artigo-0023.md)
 
@@ -66,29 +68,31 @@
 
 [Artigo 25.º — Protocolo](artigo-0025.md)
 
-### Capítulo IV — Antigos Deputados e Deputados honorários
+### Capítulo IV — Registo de Interesses
 
-[Artigo 26.º — Registo de interesses](artigo-0026.md)
+> Alterado pelo/a Anexo do/a [Lei n.º 60/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/lei/60-2019-123930784)
+
+[Artigo 26.º — Obrigações declarativas e registo de interesses](artigo-0026.md)
 
 [Artigo 27.º — Eventual conflito de interesses](artigo-0027.md)
 
-[Artigo 27.º-A — Comissão parlamentar competente em matéria de aplicação do Estatuto dos Deputados](artigo-0027-a.md)
+[Artigo 27.º-A — Comissão Parlamentar de Transparência e Estatuto dos Deputados](artigo-0027-a.md)
 
-### Capítulo V — Disposições finais e transitórias
+### Capítulo V — Antigos Deputados e Deputados Honorários
+
+> Alterado pelo/a Anexo do/a [Lei n.º 60/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/lei/60-2019-123930784)
 
 [Artigo 28.º — Antigos Deputados](artigo-0028.md)
 
 [Artigo 29.º — Deputado honorário](artigo-0029.md)
 
-### Capítulo VI — Disposições finais e tansitórias
+### Capítulo VI — Disposições finais e transitórias
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)
 
 [Artigo 30.º — Encargos](artigo-0030.md)
 
-[Artigo 31.º — Encargos](artigo-0031.md)
-
-[Artigo 32.º — Disposição revogatória](artigo-0032.md)
+[Artigo 31.º — Disposição revogatória](artigo-0031.md)
 
 [Assinatura](assinatura.md)
 
