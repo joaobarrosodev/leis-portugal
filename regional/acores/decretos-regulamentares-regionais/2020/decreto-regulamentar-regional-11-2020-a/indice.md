@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão e atribuições
@@ -48,4 +50,4 @@
 
 [Artigo 13.º — Regime aplicável](anexo/artigo-0013.md)
 
-[Anexo — (a que se refere o artigo 4.º)](anexo-2/anexo.md)
+[Anexo — Quadro de pessoal](anexo-2/anexo.md)
