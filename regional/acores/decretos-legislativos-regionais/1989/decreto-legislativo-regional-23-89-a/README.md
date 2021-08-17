@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-11-20 | Decreto Legislativo Regional n.º 23/89/A |
+| 2021-08-17 | Decreto Legislativo Regional n.º 27/2021/A |
