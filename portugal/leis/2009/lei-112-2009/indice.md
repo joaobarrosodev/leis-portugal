@@ -98,7 +98,7 @@
 
 [Artigo 37.º — Comunicação obrigatória e tratamento de dados](artigo-0037.md)
 
-[Artigo 37.º-A — Base de Dados de Violência Doméstica](artigo-0037-a.md)
+[Artigo 37.º-A — Base de Dados de Violência contra as Mulheres e Violência Doméstica](artigo-0037-a.md)
 
 [Artigo 37.º-B — Comunicação obrigatória de decisões judiciais](artigo-0037-b.md)
 

@@ -4,11 +4,11 @@
 
 2 - Para efeitos do número anterior, é constituída uma Equipa de Análise Retrospetiva de Homicídio em Violência Doméstica composta por:
 
-a) Um representante designado pelo Ministério da Justiça;
+a) Um representante designado pelo membro do Governo responsável pela área da justiça;
 
-b) Um representante designado pelo Ministério da Saúde;
+b) Um representante designado pelo membro do Governo responsável pela área da saúde;
 
-c) Um representante designado pelo Ministério da Solidariedade, Emprego e Segurança Social;
+c) Um representante designado pelo membro do Governo responsável pela área do trabalho, solidariedade e segurança social;
 
 d) Um representante da Secretaria-Geral do Ministério da Administração Interna (SGMAI);
 
@@ -16,7 +16,9 @@ e) Um representante do organismo da Administração Pública responsável pela �
 
 f) Um representante do Ministério Público;
 
-g) Um representante da força de segurança territorialmente competente na área em que tiver sido praticado o crime.
+g) Um representante da Comissão Nacional de Promoção dos Direitos e Proteção das Crianças e Jovens;
+
+h) Um representante da força de segurança territorialmente competente na área em que tiver sido praticado o crime.
 
 3 - Para além dos elementos referidos no número anterior, podem ainda integrar a equipa um ou mais representantes de entidades locais, incluindo organizações da sociedade civil, que tenham tido intervenção no caso.
 
@@ -39,5 +41,7 @@ d) Demais documentação de natureza técnica considerada relevante.
 8 - Os representantes das entidades que integram a Equipa de Análise Retrospetiva de Homicídio em Violência Doméstica não têm, pelo exercício destas funções, direito a receber qualquer tipo de remuneração ou abono.
 
 9 - O procedimento previsto no presente artigo é regulamentado por portaria aprovada pelos membros do Governo responsáveis pelas áreas da administração interna, da cidadania e da igualdade de género, da saúde, da justiça e da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03

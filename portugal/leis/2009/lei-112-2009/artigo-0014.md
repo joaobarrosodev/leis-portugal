@@ -10,4 +10,10 @@
 
 5 - A vítima e as autoridades competentes estão obrigadas a um dever especial de cooperação, devendo agir sob os ditames da boa fé.
 
+6 - Sempre que existam filhos menores, a atribuição de estatuto de vítima à criança e à pessoa adulta é comunicada imediatamente pelas autoridades judiciárias ou pelos órgãos de polícia criminal à comissão de proteção de crianças e jovens e ao tribunal de família e menores territorialmente competentes.
+
+7 - Sempre que a comunicação referida no número anterior tenha por destinatário o tribunal de família e menores territorialmente competente, deve ser acompanhada de cópia do respetivo auto de notícia ou da apresentação de denúncia, incluindo cópia da documentação relativa a diligências complementares entretanto efetuadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03

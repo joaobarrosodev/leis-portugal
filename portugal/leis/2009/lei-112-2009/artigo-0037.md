@@ -8,4 +8,6 @@
 
 4 - O disposto no n.º 1 não prejudica as regras de tratamento de dados para efeitos estatísticos, na área da justiça, em matéria de violência doméstica, de acordo com a legislação aplicável.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03

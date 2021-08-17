@@ -2,7 +2,7 @@
 
 Para efeitos de aplicação da presente lei, considera-se:
 
-a) 'Vítima' a pessoa singular que sofreu um dano, nomeadamente um atentado à sua integridade física ou psíquica, um dano emocional ou moral, ou uma perda material, diretamente causada por ação ou omissão, no âmbito do crime de violência doméstica previsto no artigo 152.º do Código Penal;
+a) «Vítima» a pessoa singular que sofreu um dano, nomeadamente um atentado à sua integridade física ou psíquica, um dano emocional ou moral, ou uma perda material, diretamente causada por ação ou omissão, no âmbito do crime de violência doméstica previsto no artigo 152.º do Código Penal, incluindo as crianças ou os jovens até aos 18 anos que sofreram maus tratos relacionados com exposição a contextos de violência doméstica;
 
 b) «Vítima especialmente vulnerável» a vítima cuja especial fragilidade resulte, nomeadamente, da sua diminuta ou avançada idade, do seu estado de saúde ou do facto de o tipo, o grau e a duração da vitimização haver resultado em lesões com consequências graves no seu equilíbrio psicológico ou nas condições da sua integração social;
 
@@ -13,5 +13,7 @@ d) 'Rede nacional de apoio às vítimas de violência doméstica' o conjunto dos
 e) «Organizações de apoio à vítima» as organizações da sociedade civil, não governamentais (organizações não governamentais, organizações não governamentais de mulheres, instituições particulares de solidariedade social, fundações ou outras associações sem fins lucrativos), legalmente estabelecidas, cuja actividade se processa em cooperação com a acção do Estado e demais organismos públicos;
 
 f) «Programa para autores de crimes no contexto da violência doméstica» a intervenção estruturada junto dos autores de crimes no contexto da violência doméstica, que promova a mudança do seu comportamento criminal, contribuindo para a prevenção da reincidência, proposta e executada pelos serviços de reinserção social, ou por outras entidades competentes em razão da matéria.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 129/2015 - Diário da República n.º 172/2015, Série I de 2015-09-03](https://diariodarepublica.pt/dr/detalhe/lei/129-2015-70179158), em vigor a partir de 2015-10-03
