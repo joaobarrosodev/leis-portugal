@@ -802,9 +802,9 @@
 
 [Artigo 278.º-B — Dispensa ou atenuação da pena](codigo-penal/artigo-0278-b.md)
 
-[Artigo 279.º — Poluição](codigo-penal/artigo-0279.md)
-
 [Artigo 279.º-A — Actividades perigosas para o ambiente](codigo-penal/artigo-0279-a.md)
+
+[Artigo 279.º — Poluição](codigo-penal/artigo-0279.md)
 
 [Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
 
