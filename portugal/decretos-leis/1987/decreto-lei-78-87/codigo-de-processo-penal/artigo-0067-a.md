@@ -8,6 +8,8 @@ i) A pessoa singular que sofreu um dano, nomeadamente um atentado à sua integri
 
 ii) Os familiares de uma pessoa cuja morte tenha sido diretamente causada por um crime e que tenham sofrido um dano em consequência dessa morte;
 
+iii) A criança ou jovem até aos 18 anos que sofreu um dano causado por ação ou omissão no âmbito da prática de um crime, incluindo os que sofreram maus tratos relacionados com a exposição a contextos de violência doméstica;
+
 b) 'Vítima especialmente vulnerável', a vítima cuja especial fragilidade resulte, nomeadamente, da sua idade, do seu estado de saúde ou de deficiência, bem como do facto de o tipo, o grau e a duração da vitimização haver resultado em lesões com consequências graves no seu equilíbrio psicológico ou nas condições da sua integração social;
 
 c) 'Familiares', o cônjuge da vítima ou a pessoa que convivesse com a vítima em condições análogas às dos cônjuges, os seus parentes em linha reta, os irmãos e as pessoas economicamente dependentes da vítima;
@@ -21,5 +23,7 @@ d) 'Criança ou jovem', uma pessoa singular com idade inferior a 18 anos.
 4 - Assistem à vítima os direitos de informação, de assistência, de proteção e de participação ativa no processo penal, previstos neste Código e no Estatuto da Vítima.
 
 5 - A vítima tem direito a colaborar com as autoridades policiais ou judiciárias competentes, prestando informações e facultando provas que se revelem necessárias à descoberta da verdade e à boa decisão da causa.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 57/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019), em vigor a partir de 2021-08-17
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 130/2015 - Diário da República n.º 173/2015, Série I de 2015-09-04](https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239), em vigor a partir de 2015-10-04
