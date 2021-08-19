@@ -16,8 +16,10 @@ a) Comparticipação financeira destinada a viagens aéreas e apoios complementa
 
 b) Majoração dos apoios complementares em 20 %;
 
-c) Comparticipação financeira pela utilização de atletas formados nos Açores nos termos dos artigos 42.º e 43.º, aplicando-se os índices para o último nível competitivo constantes da tabela do anexo iii do presente diploma.
+c) Comparticipação financeira pela utilização de atletas formados na Região Autónoma dos Açores, nos termos dos artigos 42.º e 43.º, aplicando-se os índices competitivos constantes da portaria a que se refere o n.º 2 do artigo 42.º
 
 4 - O número limite de equipas a apoiar será de 10 equipas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 29/2021/A - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2021-169780055), em vigor a partir de 2021-08-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 4/2014/A - Diário da República n.º 34/2014, Série I de 2014-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2014-572471), em vigor a partir de 2014-02-19

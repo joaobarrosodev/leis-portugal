@@ -102,6 +102,8 @@
 
 [Artigo 43.º — Organização do processo](artigo-0043.md)
 
+[Artigo 43.º-A — Utilização de atletas internacionais](artigo-0043-a.md)
+
 ### Capítulo VI — Recursos humanos no desporto
 
 [Artigo 44.º — Formação dos recursos humanos](artigo-0044.md)

@@ -4,4 +4,8 @@
 
 2 - Excecionalmente para a época desportiva 2020/21 e até ao final do ano de 2021, sempre que seja decretada quarentena à totalidade da comitiva ou a elementos da mesma, quando se encontrarem fora da ilha onde esteja sediada a entidade beneficiária, podem ser concedidos apoios à estada, sendo acrescida de mais dias ou parcelas de 50 % de dia de apoios complementares, até ao limite máximo do valor, devidamente justificado, que corresponda às despesas inerentes a essa quarentena.
 
+3 - Excecionalmente para a época desportiva 2020/2021, sempre que as atividades desportivas enquadradas pelo artigo 29.º fiquem impossibilitadas de serem desenvolvidas por decisão do Governo Regional dos Açores, por orientação da autoridade regional de saúde ou por interrupção federativa e/ou associativa, fica autorizado o organismo regional competente em matéria de desporto, através de despacho devidamente fundamentado e que tenha em consideração a realidade desportiva e a classificação de níveis de risco provocados pela situação epidemiológica em cada ilha, a considerar cumpridas as condições para atribuição das comparticipações financeiras previstas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 29/2021/A - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2021-169780055), em vigor a partir de 2021-08-19
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2021/A - Diário da República n.º 87/2021, Série I de 2021-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2021-162753747), em vigor a partir de 2021-05-06
