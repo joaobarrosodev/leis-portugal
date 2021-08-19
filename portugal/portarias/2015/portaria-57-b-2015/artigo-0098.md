@@ -20,6 +20,10 @@ f) Nos casos de beneficiários que constituam entidades gestoras de sistemas de 
 
 4 - No caso de beneficiários constituídos há menos de um ano ou de beneficiários cuja abrangência territorial ou atividade tenha sido alterada também há menos de um ano, face à data de apresentação de candidatura, o cumprimento dos critérios de elegibilidade previstos nas alíneas b), c) e d) do n.º 1, que não seja possível comprovar na candidatura, são comprovados através da ficha de avaliação individual da ERSAR que vier a ser publicitada no sítio eletrónico desta entidade reguladora, no prazo máximo afixado para o efeito.
 
+5 - Sem prejuízo do disposto nos n.os 3 e 4, podem ainda, com base em especiais vulnerabilidades territoriais e a título excecional devidamente fundamentado e desde que esta faculdade seja prevista em aviso, considerar-se elegíveis entidades que não evidenciem o cumprimento dos critérios previstos nas alíneas b), c) e d) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 171/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/portaria/171-2021-169780054), em vigor a partir de 2021-08-19
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2020 - Diário da República n.º 203/2020, Série I de 2020-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/247-2020-145714401), em vigor a partir de 2020-10-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

@@ -2,8 +2,6 @@
 
 [Diploma](preambulo.md)
 
-## Anexo — REGULAMENTO ESPECÍFICO DO DOMÍNIO DA SUSTENTABILIDADE E EFICIÊNCIA NO USO DE RECURSOS
-
 ### Capítulo I — Disposições Gerais
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
@@ -24,9 +22,9 @@
 
 [Artigo 9.º — Procedimentos de análise e seleção das candidaturas](artigo-0009.md)
 
-[Artigo 9.º-A — Pagamentos](artigo-0009-a.md)
-
 [Artigo 10.º — Procedimentos para apresentação, análise e decisão dos pedidos de pagamento](artigo-0010.md)
+
+[Artigo 9.º-A — Pagamentos](artigo-0009-a.md)
 
 [Artigo 11.º — Acompanhamento e controlo da execução das operações](artigo-0011.md)
 
@@ -156,9 +154,9 @@
 
 [Artigo 64.º — Forma dos Apoios](artigo-0064.md)
 
-[Artigo 65.º — Objetivos Específicos](artigo-0065.md)
-
 #### Secção 9 — Promoção de estratégias de baixo teor de carbono para todos os tipos de territórios, nomeadamente as zonas urbanas, incluindo a promoção da mobilidade urbana multimodal sustentável.
+
+[Artigo 65.º — Objetivos Específicos](artigo-0065.md)
 
 [Artigo 66.º — Tipologias das operações](artigo-0066.md)
 
@@ -309,3 +307,5 @@
 [Artigo 129.º — Regulamentos nacionais e comunitários de atribuição dos Fundos](artigo-0129.md)
 
 [Artigo 130.º — Dúvidas e omissões](artigo-0130.md)
+
+## Anexo — REGULAMENTO ESPECÍFICO DO DOMÍNIO DA SUSTENTABILIDADE E EFICIÊNCIA NO USO DE RECURSOS
