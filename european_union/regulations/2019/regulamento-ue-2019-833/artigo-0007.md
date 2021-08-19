@@ -2,15 +2,19 @@
 
 1. O capitão do navio, incluindo os navios afretados nos termos do artigo 23.º, deve assegurar que o navio reduz ao mínimo as capturas acessórias, efetuadas na Área de Regulamentação, de espécies objeto das respetivas possibilidades de pesca vigentes.
 
-2. Uma espécie incluída na lista das possibilidades de pesca vigentes é classificada como captura acessória se for capturada numa divisão em que se verifique qualquer das seguintes situações:
+2.
 
-a) Não foi atribuída ao Estado-Membro em causa uma quota para essa unidade populacional na divisão em questão, de acordo com as possibilidades de pesca vigentes;
+Uma espécie incluída na lista das possibilidades de pesca vigentes é classificada como captura acessória se for capturada numa divisão em que se verifique qualquer das seguintes situações:
+
+a) Não foi atribuída à União uma quota para essa unidade populacional na divisão em questão, no âmbito das possibilidades de pesca vigentes;
 
 b) A pesca dessa unidade populacional está proibida (moratória); ou
 
 c) A quota «Outros» para uma determinada unidade populacional foi totalmente utilizada, nos termos da notificação efetuada pela Comissão por força do artigo 6.º.
 
-3. O capitão do navio, incluindo os navios afretados nos termos do artigo 23.º, assegura que o navio limita a manutenção a bordo de espécies classificadas como capturas acessórias aos seguintes valores máximos:
+3.
+
+O capitão do navio, incluindo os navios afretados nos termos do artigo 23.º, assegura que o navio limita a manutenção a bordo de espécies classificadas como capturas acessórias aos seguintes valores máximos:
 
 a) Para o bacalhau na divisão 3M, o cantarilho na divisão 3LN e o solhão na divisão 3NO: 1 250 kg ou 5 %, consoante o valor que for mais elevado;
 

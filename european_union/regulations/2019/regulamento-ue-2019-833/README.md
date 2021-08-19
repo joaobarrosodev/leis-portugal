@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-05-28 | Regulamento (UE) 2019/833 do Parlamento Europeu e do Conselho, de 20 de maio de 2019 |
+| 2021-08-19 | REGULAMENTO (UE) 2021/1231 |

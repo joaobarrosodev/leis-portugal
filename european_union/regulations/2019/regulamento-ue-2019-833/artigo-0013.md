@@ -1,10 +1,12 @@
 ###### Artigo 13.º — Malhagens
 
-1. Para efeitos do presente artigo, a malhagem deve ser medida, recorrendo às bitolas especificadas no Regulamento (CE) n.º 517/2008 da Comissão [([^15])](http://publications.europa.eu/resource/cellar/8ebb1b13-810f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntr15-L_2019141PT.01000101-E0015), em conformidade com o anexo III.A das MCE referidas no ponto 10 do anexo ao presente regulamento.
+1. Para efeitos do presente artigo, a malhagem deve ser medida em conformidade com o anexo III.A das MCE referidas no ponto 10 do anexo do presente regulamento.
 
-2. Os navios não podem pescar com redes de malhagem inferior à prescrita para cada uma das seguintes espécies:
+2.
 
-a) 40 mm para o camarão-ártico e os camarões (PRA);
+Os navios não podem pescar com redes de malhagem inferior à prescrita para cada uma das seguintes espécies:
+
+a) 40 mm para os camarões, incluindo o camarão-ártico (PRA);
 
 b) 60 mm para a pota-do-norte (SQI);
 

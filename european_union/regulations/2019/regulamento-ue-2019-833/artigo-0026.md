@@ -1,6 +1,8 @@
 ###### Artigo 26.º — Sistema de localização de navios por satélite de navios (VMS)
 
-1. Todos os navios de pesca que operam na Área de Regulamentação são equipados com um dispositivo de monitorização dos navios por satélite capaz de transmitir automática e continuamente a sua posição para o seu CVP, situado em terra, pelo menos uma vez por hora, com os seguintes dados do VMS:
+1.
+
+Todos os navios de pesca que operam na Área de Regulamentação são equipados com um dispositivo de monitorização dos navios por satélite capaz de transmitir automática e continuamente a sua posição para o seu CVP, situado em terra, pelo menos uma vez por hora, com os seguintes dados do VMS:
 
 a) A identificação do navio;
 
@@ -10,9 +12,11 @@ c) A data e hora UTC da determinação da posição geográfica; e
 
 d) O rumo/aproamento e velocidade do navio.
 
-2. Os Estados-Membros asseguram que o seu CVP:
+2.
 
-a) Recebe os dados de posição a que se refere o n.º 1 e os regista, utilizando os seguintes códigos de 3 letras: i) «ENT», primeira posição VMS transmitida por cada navio ao entrar na Área de Regulamentação, ii) «POS», cada posição VMS seguinte transmitida por cada navio na Área de Regulamentação, e iii) «EXI», primeira posição VMS transmitida por cada navio ao sair da Área de Regulamentação;
+Os Estados-Membros asseguram que o seu CVP:
+
+a) Recebe os dados de posição a que se refere o n.º 1 e os regista, utilizando os seguintes códigos de 3 letras:
 
 i) «ENT», primeira posição VMS transmitida por cada navio ao entrar na Área de Regulamentação,
 
@@ -36,7 +40,9 @@ c) Notifica à Comissão e à EFCA o nome, endereço, telefone, telex, correio e
 
 8. Todos os navios de pesca que operem com um dispositivo de monitorização por satélite avariado transmitem, pelo menos uma vez em cada período de 4 horas, os dados de posição VMS ao CVP do Estado-Membro de pavilhão por outros meios de comunicação disponíveis, em particular via satélite, correio eletrónico, rádio, fax ou telex.
 
-9. Os Estados-Membros de pavilhão asseguram que:
+9.
+
+Os Estados-Membros de pavilhão asseguram que:
 
 a) O CVP transmite os dados de posição VMS ao secretário executivo da NAFO, com cópia para a Comissão e a EFCA, logo que possível, mas o mais tardar no prazo de 24 horas após a sua receção, e pode autorizar os navios de pesca que arvorem o seu pavilhão a transmitir diretamente ao secretário executivo da NAFO os dados de posição VMS, via satélite, correio eletrónico, rádio, fax ou telex; e
 

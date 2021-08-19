@@ -2,11 +2,13 @@
 
 1. Os capitães de navios de partes não contratantes devem pedir à autoridade competente do Estado-Membro do porto autorização para entrar no porto, nos termos do artigo 41.º.
 
-2. Os Estados-Membros do porto devem:
+2.
+
+Os Estados-Membros do porto devem:
 
 a) Transmitir sem demora ao Estados de pavilhão dos navios e à Comissão as informações recebidas nos termos do artigo 41.º;
 
-b) Recusar o acesso aos portos a quaisquer navios de partes não contratantes sempre que: i) os capitães dos navios não tenham cumprido os requisitos estabelecidos no artigo 41.º, n.º 1; ou ii) os Estados de pavilhão não tenham confirmado as atividades de pesca dos navios nos termos do artigo 40.º, n.º 2;
+b) Recusar o acesso aos portos a quaisquer navios de partes não contratantes sempre que:
 
 i) os capitães dos navios não tenham cumprido os requisitos estabelecidos no artigo 41.º, n.º 1; ou
 

@@ -14,7 +14,7 @@ e) Limitam cada equipa de inspeção a, no máximo, quatro inspetores, incluindo
 
 f) Ao subir a bordo do navio, apresentam ao capitão do navio os documentos de identidade emitidos pelo secretário executivo da NAFO, nos termos do artigo 32.º, n.º 3, alínea b), das MCE;
 
-g) Limitam as inspeções a quatro horas ou ao tempo necessário para proceder à alagem e inspeção da rede e das capturas, aplicando-se o período que for mais longo, exceto numa das seguintes situações: i) em caso de infração, ou ii) se estimarem que a quantidade de capturas a bordo difere da registada no diário de pesca, caso em que acrescentarão uma hora suplementar para verificar os cálculos e os procedimentos e reexaminar a documentação relevante utilizada para calcular as capturas efetuadas na Área de Regulamentação e as capturas a bordo do navio;
+g) Limitam as inspeções a quatro horas ou ao tempo necessário para proceder à alagem e inspeção da rede e das capturas, aplicando-se o período que for mais longo, exceto numa das seguintes situações:
 
 i) em caso de infração, ou
 

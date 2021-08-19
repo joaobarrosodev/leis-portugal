@@ -1,12 +1,16 @@
 ###### Artigo 22.º — Requisitos aplicáveis aos navios
 
-1. Os Estados-Membros comunicam, por via eletrónica, à Comissão:
+1.
+
+Os Estados-Membros comunicam, por via eletrónica, à Comissão:
 
 a) A lista dos navios que arvorem o seu pavilhão aos quais podem autorizar o exercício de atividades de pesca na Área de Regulamentação, («navios notificados»), no formato estabelecido no anexo II.C1 das MCE a que se refere o ponto 25 do anexo do presente regulamento;
 
 b) Qualquer exclusão da lista dos navios notificados, no formato estabelecido no anexo II.C2 das MCE a que se refere o ponto 26 do anexo ao presente regulamento.
 
-2. Nenhum navio de pesca pode exercer atividades de pesca na Área de Regulamentação, salvo se:
+2.
+
+Nenhum navio de pesca pode exercer atividades de pesca na Área de Regulamentação, salvo se:
 
 a) Constar da lista de navios notificados;
 
@@ -18,9 +22,11 @@ c) O Estado-Membro do pavilhão tiver emitido uma autorização que o autorize a
 
 4. Os Estados-Membros gerem o número de navios de pesca autorizados e o correspondente esforço de pesca tendo devidamente em conta as possibilidades de pesca na Área de Regulamentação de que disponham.
 
-5. Os Estados-Membros transmitem à Comissão, por via eletrónica:
+5.
 
-a) A autorização individual de cada navio constante da lista dos navios notificados ao qual tenham autorizado o exercício de atividades de pesca na Área de Regulamentação, no formato estabelecido no anexo II.C3 das MCE a que se refere o ponto 27 do anexo do presente regulamento, o mais tardar 40 dias antes do início das atividades de pesca no ano civil em causa. As autorizações indicam, em especial, as datas de início e fim da validade e as espécies às quais é permitida a pesca dirigida, salvo isenção prevista no anexo II.C3 das MCE a que se refere o ponto 27 do anexo do presente regulamento. Caso o navio pretenda pescar espécies regulamentadas referidas nas possibilidades de pesca, identifica a unidade populacional correspondente à espécie regulamentada e à zona em causa;
+Os Estados-Membros transmitem à Comissão, por via eletrónica:
+
+a) A autorização individual de cada navio constante da lista dos navios notificados ao qual tenham autorizado o exercício de atividades de pesca na Área de Regulamentação, no formato estabelecido no anexo II.C3 das MCE a que se refere o ponto 27 do anexo do presente regulamento, o mais tardar 40 dias antes do início das atividades de pesca no ano civil em causa.
 
 b) A suspensão da autorização, no formato estabelecido no anexo II.C4 das MCE a que se refere o ponto 28 do anexo do presente regulamento, sem demora, se a autorização em causa for retirada ou o seu conteúdo alterado, caso a retirada ou a alteração ocorram durante o período de validade;
 
@@ -30,7 +36,9 @@ c) A retoma de uma autorização que tenha sido suspensa, transmitida pelo proce
 
 7. Todos os navios de pesca ostentam marcas facilmente identificáveis, em conformidade com normas internacionalmente reconhecidas, como as Normas Técnicas relativas à Marcação e Identificação dos Navios de Pesca da FAO.
 
-8. Nenhum navio de pesca pode operar na Área de Regulamentação se não tiver a bordo documentos válidos emitidos pela autoridade competente do Estado-Membro de pavilhão de que constem, pelo menos, os seguintes dados relativos ao navio:
+8.
+
+Nenhum navio de pesca pode operar na Área de Regulamentação se não tiver a bordo documentos válidos emitidos pela autoridade competente do Estado-Membro de pavilhão de que constem, pelo menos, os seguintes dados relativos ao navio:
 
 a) O nome, caso exista;
 
@@ -54,7 +62,9 @@ j) A estimativa da capacidade de congelação ou certificação de sistema de re
 
 9. Nenhum navio de pesca pode exercer atividades de pesca na Área de Regulamentação se não tiver a bordo um plano de capacidade exato e atualizado, certificado por uma autoridade competente ou reconhecido pelo respetivo Estado-Membro de pavilhão.
 
-10. O plano de capacidade:
+10.
+
+O plano de capacidade:
 
 a) Consiste num plano ou numa descrição do local de armazenagem do peixe, que inclua a capacidade de armazenagem de cada local de armazenagem do peixe, em metros cúbicos; o plano apresenta a secção longitudinal do navio, com um plano de cada convés em que se situe um local de armazenagem do peixe e a localização dos congeladores;
 

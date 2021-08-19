@@ -32,7 +32,7 @@ n) Remove, a pedido dos inspetores, qualquer parte das artes de pesca que aparen
 
 o) Fornece aos inspetores, quando estes tenham inserido anotações nos diários de bordo, uma cópia de cada página em que tais anotações figuram e assina cada página, a pedido dos inspetores, para confirmar que se trata de uma cópia autêntica; e
 
-p) Não retoma a pesca, se lhe tiver sido pedido que a interrompesse, antes: i) do final da inspeção e da salvaguarda de todos os elementos de prova pelos inspetores; e ii) de assinar a secção pertinente do relatório de inspeção a que se refere a alínea k).
+p) Não retoma a pesca, se lhe tiver sido pedido que a interrompesse, antes:
 
 i) do final da inspeção e da salvaguarda de todos os elementos de prova pelos inspetores; e
 
