@@ -50,8 +50,10 @@ b) A meios de transporte externos ao estabelecimento, exceto os referidos na al�
 
 c) Aos encargos de funcionamento;
 
-d) A bens cuja amortização a legislação fiscal permita que seja efetuada num único ano;
+d) (Revogada.)
 
 e) Ao pré-financiamento, constituição de processo de empréstimo e de fundos de maneio.
 
 5 - Sem prejuízo do disposto nos números anteriores, podem ser consideradas elegíveis outras despesas, desde que sejam imprescindíveis aos objetivos da operação e sejam aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 176/2021 - Diário da República n.º 162/2021, Série I de 2021-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/176-2021-169945280), em vigor a partir de 2021-08-21
