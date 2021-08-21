@@ -86,7 +86,7 @@ ii) Em meios de transporte externos ao estabelecimento, exceto os referidos na s
 
 iii) Encargos de funcionamento;
 
-iv) Com bens cujo custo unitário seja igual ou inferior a mil euros, exceto quando façam parte integrante de um conjunto de elementos e não possam ser avaliados e utilizados individualmente;
+iv) (Revogada.)
 
 v) Com a aquisição de ovos, larvas, juvenis, ou progenitores;
 
@@ -95,5 +95,7 @@ vi) De pré-financiamento, constituição de processo de empréstimo e de fundos
 vii) Que visem o cumprimento de normas europeias em vigor, após a data em que as mesmas se tornem obrigatórias, com a exceção da instalação ou ampliação de estabelecimentos.
 
 5 - Sem prejuízo do disposto dos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 176/2021 - Diário da República n.º 162/2021, Série I de 2021-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/176-2021-169945280), em vigor a partir de 2021-08-21
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-12-03, produz efeitos a partir de 2016-08-05
