@@ -30,7 +30,7 @@ Um contrato não deve ser considerado um contrato à vista se, independentemente
 
 3.
 
-Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e7d8142e-ad0d-11eb-9767-01aa75ed71a1.0019.02/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
+Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/be3dde89-0106-11ec-8f47-01aa75ed71a1.0019.02/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
 
 a) O contrato é liquidado em numerário ou pode ser liquidado em numerário por opção de uma ou mais das partes, por uma razão diferente da insolvência ou de outro acontecimento que determina a rescisão;
 

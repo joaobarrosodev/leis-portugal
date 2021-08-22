@@ -6,7 +6,7 @@ Declarações relativas aos instrumentos financeiros ou aos fundos dos clientes
 
 1. As empresas de investimento que detêm instrumentos financeiros ou fundos dos clientes devem enviar, pelo menos trimestralmente, a todos os clientes cujos instrumentos financeiros ou fundos sejam por si detidos, uma declaração em suporte duradouro relativa a esses instrumentos financeiros ou fundos, salvo se essa declaração já tiver sido fornecida no quadro de qualquer outra declaração periódica. A pedido do cliente, as empresas devem fornecer a declaração mais frequentemente a um custo comercial.
 
-O primeiro parágrafo não é aplicável a uma instituição de crédito autorizada ao abrigo da Diretiva 2000/12/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e7d8142e-ad0d-11eb-9767-01aa75ed71a1.0019.02/DOC_1#E0012)) relativamente aos depósitos, na aceção dessa diretiva, que sejam detidos por essa instituição.
+O primeiro parágrafo não é aplicável a uma instituição de crédito autorizada ao abrigo da Diretiva 2000/12/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/be3dde89-0106-11ec-8f47-01aa75ed71a1.0019.02/DOC_1#E0012)) relativamente aos depósitos, na aceção dessa diretiva, que sejam detidos por essa instituição.
 
 2.
 
