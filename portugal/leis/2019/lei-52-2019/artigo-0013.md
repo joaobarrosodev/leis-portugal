@@ -12,6 +12,8 @@ c) A descrição do seu passivo, designadamente em relação ao Estado ou quaisq
 
 d) A menção de cargos sociais que exerçam ou tenham exercido nos três anos que precederam a declaração, no País ou no estrangeiro, em empresas, fundações ou associações.
 
+e) A menção da filiação, participação ou desempenho de quaisquer funções em quaisquer entidades de natureza associativa, exercidas nos últimos três anos ou a exercer cumulativamente com o mandato, desde que essa menção não seja suscetível de revelar dados constitucionalmente protegidos como sejam os relativos à saúde, orientação sexual, filiação sindical ou convicções religiosas ou políticas, casos em que tal menção é meramente facultativa.
+
 3 - A declaração referida também deve incluir os atos e atividades suscetíveis de gerar incompatibilidades e impedimentos, designadamente:
 
 a) A inscrição de atividades exercidas, independentemente da sua forma ou regime, designadamente:
@@ -45,5 +47,7 @@ iii) Participação em associações profissionais ou representativas de interes
 5 - Os serviços administrativos das entidades em que se integrem os titulares de cargos a que se aplica a presente lei comunicam à entidade responsável pela análise e fiscalização das declarações apresentadas a data do início e da cessação das correspondentes funções.
 
 6 - A publicitação, nos termos do artigo 17.º, dos elementos constantes do campo do registo de interesses integrado na declaração única deve permitir visualizar autonomamente os cargos, as funções e as atividades exercidos em acumulação com o mandato e aqueles exercidos nos três anos anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 58/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/lei/58-2021-169780049), em vigor a partir de 2021-08-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2020 - Diário da República n.º 218/2020, Série I de 2020-11-09](https://diariodarepublica.pt/dr/detalhe/lei/69-2020-147814625), em vigor a partir de 2020-11-14
