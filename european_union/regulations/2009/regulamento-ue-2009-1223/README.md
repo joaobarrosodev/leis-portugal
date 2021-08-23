@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-03 | REGULAMENTO (UE) N. o 344/2013 e mais 36 atos |
 | 2021-05-26 | REGULAMENTO (UE) 2017/745 e mais 1 ato |
 | 2021-06-17 | REGULAMENTO (UE) 2021/850 DA COMISSÃO de 26 de maio de 2021 |
+| 2021-08-23 | REGULAMENTO (UE) 2021/1099 DA COMISSÃO de 5 de julho de 2021 |

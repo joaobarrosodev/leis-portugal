@@ -151,9 +151,9 @@ Sem prejuízo das demais disposições do presente regulamento, um corante inclu
 | 140 | Difosfato de amónio e manganês(3+) | 77742 |  |  | Violeta |  |  |  |  |
 | 141 | Bis(ortofosfato) de trimanganês | 77745 |  |  | Vermelha |  |  |  |  |
 | 142 | Prata | 77820 |  | 231-131-3 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 174) |  |
-| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/2f321b47-de68-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0048) | 77891 |  | 236-675-5 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 171) |  |
+| 143 | Dióxido de titânio [(^1^)](http://publications.europa.eu/resource/cellar/1b159542-0529-11ec-b5d3-01aa75ed71a1.0001.02/DOC_1#E0049) | 77891 |  | 236-675-5 | Branca |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 171) |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32017R1413) |  |  |  |  |  |  |  |  |  |
-| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/2f321b47-de68-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0049) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
+| 144 | Óxido de zinco [(^2^)](http://publications.europa.eu/resource/cellar/1b159542-0529-11ec-b5d3-01aa75ed71a1.0001.02/DOC_1#E0050) | CI 77947 | 1314-13-2 | 215-222-5 | Branca |  |  | Não utilizar em aplicações que possam conduzir à exposição dos pulmões do utilizador final por inalação. |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009R1223) |  |  |  |  |  |  |  |  |  |
 | 145 | Lactoflavina (riboflavina) | Lactoflavin |  | 201-507-1/204-988-6 | Amarela |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 101) |  |
 | 146 | Caramelo | Caramel |  | 232-435-9 | Castanha |  |  | Critérios de pureza tal como estabelecidos na Directiva 95/45/CE da Comissão (E 150) |  |
