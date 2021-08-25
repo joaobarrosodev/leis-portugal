@@ -18,4 +18,8 @@ g) Modifiquem os critérios de repartição do ónus da prova ou restrinjam a ut
 
 h) Excluam ou limitem de antemão a possibilidade de requerer tutela judicial para situações litigiosas que surjam entre os contratantes ou prevejam modalidades de arbitragem que não assegurem as garantias de procedimento estabelecidas na lei.
 
+i) Se encontrem redigidas com um tamanho de letra inferior a 11 ou a 2,5 milímetros, e com um espaçamento entre linhas inferior a 1,15
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2021 - Diário da República n.º 103/2021, Série I de 2021-05-27](https://diariodarepublica.pt/dr/detalhe/lei/32-2021-164144641), em vigor a partir de 2021-08-25
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
