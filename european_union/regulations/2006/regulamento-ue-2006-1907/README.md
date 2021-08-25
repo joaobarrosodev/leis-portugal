@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | REGULAMENTO (UE) 2020/878 DA COMISSÃO de 18 de junho de 2020 |
 | 2021-02-15 | REGULAMENTO (UE) 2019/1148 e mais 4 atos |
 | 2021-07-05 | leis-portugal (ato por identificar) |
+| 2021-08-25 | REGULAMENTO (UE) 2021/1199 e mais 1 ato |
