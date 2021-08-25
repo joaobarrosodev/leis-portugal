@@ -170,7 +170,7 @@
 
 [Artigo 50.º — Proibição de estacionamento](anexo/artigo-0050.md)
 
-[Artigo 50.º-A — Proibição de pernoita e aparcamento de autocaravanas](anexo/artigo-0050-a.md)
+[Artigo 50.º-A — Pernoita e aparcamento de autocaravanas](anexo/artigo-0050-a.md)
 
 [Artigo 51.º — Contagem das distâncias](anexo/artigo-0051.md)
 
