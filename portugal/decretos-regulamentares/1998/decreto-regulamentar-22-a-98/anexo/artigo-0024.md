@@ -80,6 +80,8 @@ C14c - Proibição de ultrapassar para motociclos e ciclomotores: indicação de
 
 C15 - estacionamento proibido: indicação da proibição permanente de estacionar quaisquer veículos;
 
+C15a - pictograma de autocaravana acrescido de painéis adicionais para identificação de proibição de utilização fora dos estacionamentos exclusivos de autocaravanas e respetivas restrições horárias, bem como das áreas de serviço para autocaravanas;
+
 C16 - paragem e estacionamento proibidos: indicação da proibição permanente de parar ou estacionar quaisquer veículos;
 
 C17 - proibição de sinais sonoros: indicação da proibição de utilizar sinais sonoros;
@@ -101,5 +103,7 @@ C20e - Fim da proibição de ultrapassar para motociclos e ciclomotores: indica�
 C21 - fim da paragem ou estacionamento proibidos: indicação do local a partir do qual termina a proibição imposta pelos sinais C15 ou C16;
 
 C22 - fim da proibição de sinais sonoros: indicação do local a partir do qual termina a proibição imposta pelo sinal C17.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 66/2021 - Diário da República n.º 164/2021, Série I de 2021-08-24](https://diariodarepublica.pt/dr/detalhe/lei/66-2021-170083315), em vigor a partir de 2021-08-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

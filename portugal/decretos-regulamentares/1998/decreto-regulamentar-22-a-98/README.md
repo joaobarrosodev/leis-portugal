@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-05-01 | Decreto-Lei n.º 39/2010 |
 | 2011-03-08 | Decreto Regulamentar n.º 2/2011 |
 | 2020-04-19 | Decreto Regulamentar n.º 6/2019 |
+| 2021-08-25 | Lei n.º 66/2021 |
