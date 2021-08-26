@@ -16,7 +16,7 @@ e) Tendo passado à situação de reserva ou de reforma, aguarde a publicação 
 
 f) Esteja sustada a transição para a situação de reserva, nos termos do artigo 159.º;
 
-g) Seja deficiente das Forças Armadas e tenha, nos termos da lei, optado pela prestação de serviço no ativo;
+g) Seja considerado deficiente militar e tenha, nos termos da lei, optado pela prestação de serviço no ativo;
 
 h) Seja considerado prisioneiro de guerra ou desaparecido;
 
@@ -25,3 +25,5 @@ i) Seja considerado desertor;
 j) Seja colocado nessa situação por expressa disposição legal.
 
 3 - O militar adido ao quadro não é contado nos efetivos do respetivo quadro especial.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 75/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2021-170175412), em vigor a partir de 2021-08-26

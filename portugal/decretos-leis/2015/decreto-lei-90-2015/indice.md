@@ -96,9 +96,9 @@
 
 [Artigo 16.º — Direitos, liberdades e garantias](anexo/artigo-0016.md)
 
-[Artigo 17.º — Honras militares](anexo/artigo-0017.md)
-
 [Artigo 16.º-A — Direito de associação](anexo/artigo-0016-a.md)
+
+[Artigo 17.º — Honras militares](anexo/artigo-0017.md)
 
 [Artigo 18.º — Remuneração](anexo/artigo-0018.md)
 
