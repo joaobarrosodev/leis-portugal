@@ -20,12 +20,14 @@ b) Se demonstrar fundamentadamente ser titular de um interesse direto, pessoal, 
 
 a) Afetar a eficácia da fiscalização ou supervisão, incluindo os planos, metodologias e estratégias de supervisão ou de fiscalização;
 
-b) Colocar em causa a capacidade operacional ou a segurança das instalações ou do pessoal das Forças Armadas, dos serviços de informações da República Portuguesa, das forças e serviços de segurança e dos órgãos de polícia criminal, bem com a segurança das representações diplomáticas e consulares; ou
+b) Colocar em causa a capacidade operacional ou a segurança das instalações ou do pessoal das Forças Armadas, dos serviços de informações da República Portuguesa, das forças e serviços de segurança e dos órgãos de polícia criminal, dos estabelecimentos de reinserção e serviços prisionais e dos centros educativos previstos na Lei n.º 166/99, de 14 de setembro, que aprova a Lei Tutelar Educativa, bem como a segurança das representações diplomáticas e consulares e das infraestruturas críticas; ou
 
 c) Causar danos graves e dificilmente reversíveis a bens ou interesses patrimoniais de terceiros que sejam superiores aos bens e interesses protegidos pelo direito de acesso à informação administrativa.
 
 8 - Os documentos administrativos sujeitos a restrições de acesso são objeto de comunicação parcial sempre que seja possível expurgar a informação relativa à matéria reservada.
 
 9 - Sem prejuízo das ponderações previstas nos números anteriores, nos pedidos de acesso a documentos nominativos que não contenham dados pessoais que revelem a origem étnica, as opiniões políticas, as convicções religiosas ou filosóficas, a filiação sindical, dados genéticos, biométricos ou relativos à saúde, ou dados relativos à intimidade da vida privada, à vida sexual ou à orientação sexual de uma pessoa, presume-se, na falta de outro indicado pelo requerente, que o pedido se fundamenta no direito de acesso a documentos administrativos.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27
 
 > Alterado pelo/a Artigo 65.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

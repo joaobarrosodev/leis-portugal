@@ -12,9 +12,9 @@ iii) Gestão orçamental e financeira dos órgãos e entidades;
 
 iv) Gestão de recursos humanos, nomeadamente os dos procedimentos de recrutamento, avaliação, exercício do poder disciplinar e quaisquer modificações das respetivas relações jurídicas.
 
-b) «Documento nominativo» o documento administrativo que contenha dados pessoais, definidos nos termos do regime legal de proteção de dados pessoais;
+b) 'Documento nominativo', o documento que contenha dados pessoais, na aceção do regime jurídico de proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados;
 
-c) «Formato aberto» um formato de ficheiro disponibilizado ao público e reutilizável independentemente da plataforma utilizada, nos termos do regime jurídico que regula a adoção de normas abertas para a informação em suporte digital na Administração Pública;
+c) 'Formato aberto', um formato de dados disponibilizado ao público sem qualquer restrição e reutilizável, independentemente da plataforma utilizada, nos termos do regime jurídico que estabelece a adoção de normas abertas nos sistemas informáticos do Estado;
 
 d) «Formato legível por máquina» um formato de ficheiro estruturado de modo a ser possível, por meio de aplicações de software, nele identificar, reconhecer e extrair dados específicos, incluindo declarações de facto, bem como a sua estrutura interna;
 
@@ -34,7 +34,17 @@ vi) Ao estado da saúde e à segurança das pessoas, incluindo designadamente a 
 
 f) «Norma formal aberta» uma norma estabelecida em forma escrita, que pormenoriza especificações no que diz respeito aos requisitos para assegurar a interoperabilidade de software;
 
-g) «Reutilização» a utilização, por pessoas singulares ou coletivas, de documentos administrativos, para fins comerciais ou não comerciais diferentes do fim inicial de serviço público para o qual os documentos foram produzidos.
+g) 'Reutilização', a utilização, por pessoas singulares ou coletivas, de documentos administrativos ou dados na posse dos órgãos e entidades referidos no artigo seguinte, ou detidos em nome destes, para fins comerciais ou não comerciais diferentes do fim inicial para o qual os documentos foram produzidos;
+
+h) 'Anonimização', o processo de transformar informações, dados ou documentos, qualquer que seja a sua forma ou formato, de modo a que não possam revelar pessoa singular identificada ou identificável neles referida, ou o processo de tornar anónimos os dados pessoais, por forma a que a pessoa em causa não seja ou deixe de ser identificável;
+
+i) 'Conjuntos de dados de elevado valor', documentos ou dados identificados por atos de execução da Comissão Europeia cuja reutilização está associada a importantes benefícios socioeconómicos;
+
+j) 'Dados abertos', dados em formato aberto que podem ser utilizados, reutilizados e partilhados por qualquer pessoa e para qualquer finalidade, nos termos da presente lei e demais legislação sobre acesso à informação e documentos administrativos;
+
+k) 'Dados dinâmicos', documentos ou dados em formato digital, sujeitos a atualizações frequentes ou em tempo real, em particular devido à sua volatilidade ou rápida obsolescência, como os dados gerados por sensores;
+
+l) 'Dados de investigação', documentos ou dados em formato digital, com exceção das publicações científicas, que são recolhidos ou produzidos no decurso de atividades de investigação científica e utilizados como elementos de prova no processo de investigação, ou que são geralmente considerados na comunidade de investigação como necessários para validar os resultados da investigação.
 
 2 - Não se consideram documentos administrativos, para efeitos da presente lei:
 
@@ -43,3 +53,5 @@ a) As notas pessoais, esboços, apontamentos, comunicações eletrónicas pessoa
 b) Os documentos cuja elaboração não releve da atividade administrativa, designadamente aqueles referentes à reunião do Conselho de Ministros e ou à reunião de Secretários de Estado, bem como à sua preparação;
 
 c) Os documentos produzidos no âmbito das relações diplomáticas do Estado português.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

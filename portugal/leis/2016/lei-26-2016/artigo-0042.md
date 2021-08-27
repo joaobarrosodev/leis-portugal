@@ -1,4 +1,4 @@
-###### Artigo 37.º — Decurso do processo judicial
+###### Artigo 42.º — Decurso do processo judicial
 
 1 - Compete à CADA remeter toda a informação necessária e relevante para o processo ao Ministério Público, para que este conclua os autos e os apresente ao juiz.
 
@@ -9,3 +9,5 @@
 4 - O juiz tem sempre competência para arbitrar uma indemnização a quem entenda ter a ela direito.
 
 5 - Da decisão final do juiz cabe recurso per saltum para o Supremo Tribunal Administrativo, que decide de direito.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

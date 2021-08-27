@@ -2,7 +2,7 @@
 
 1 - A presente lei regula o acesso aos documentos administrativos e à informação administrativa, incluindo em matéria ambiental, transpondo para a ordem jurídica interna a Diretiva 2003/4/CE, do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho.
 
-2 - A presente lei regula ainda a reutilização de documentos relativos a atividades desenvolvidas pelos órgãos e entidades referidas no artigo 4.º, transpondo para a ordem jurídica interna a Diretiva 2003/98/CE, do Parlamento Europeu e do Conselho, de 17 de novembro de 2003, relativa à reutilização de informações do setor público, alterada pela Diretiva 2013/37/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013.
+2 - A presente lei regula ainda a reutilização de documentos relativos a atividades desenvolvidas pelos órgãos e entidades referidas no artigo 4.º, transpondo para a ordem jurídica interna a Diretiva (UE) 2019/1024 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativa aos dados abertos e à reutilização de informações do setor público.
 
 3 - O acesso a informação e a documentos nominativos, nomeadamente quando incluam dados de saúde, produzidos ou detidos pelos órgãos ou entidades referidos no artigo 4.º, quando efetuado pelo titular dos dados, por terceiro autorizado pelo titular ou por quem demonstre ser titular de um interesse direto, pessoal, legítimo e constitucionalmente protegido na informação, rege-se pela presente lei, sem prejuízo do regime legal de proteção de dados pessoais.
 
@@ -15,3 +15,5 @@ b) Ao acesso a informação e a documentos relativos à segurança interna e ext
 c) Ao acesso a documentos notariais e registrais, a documentos de identificação civil e criminal, a informação e documentação constantes do recenseamento eleitoral, bem como ao acesso a documentos objeto de outros sistemas de informação regulados por legislação especial;
 
 d) Ao acesso a informação e documentos abrangidos pelo segredo de justiça, segredo fiscal, segredo estatístico, segredo bancário, segredo médico e demais segredos profissionais, bem como a documentos na posse de inspeções-gerais e de outras entidades, quando digam respeito a matérias de que resulte responsabilidade financeira, disciplinar ou meramente administrativa, desde que o procedimento esteja sujeito a regime de segredo, nos termos da lei aplicável.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

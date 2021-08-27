@@ -1,11 +1,27 @@
 ###### Artigo 20.º — Documentos excluídos
 
-Não podem ser objeto de reutilização:
+Não podem ser objeto de reutilização os documentos:
 
-a) Documentos elaborados no exercício de uma atividade de gestão privada da entidade em causa;
+a) Decorrentes do exercício de uma atividade de gestão privada da entidade em causa;
 
-b) Documentos cujos direitos de autor ou direitos conexos pertençam a terceiros ou cuja reprodução, difusão ou utilização possam configurar práticas de concorrência desleal;
+b) Cujos direitos de propriedade intelectual sejam detidos por terceiros ou cuja reprodução, difusão ou utilização possam configurar práticas de concorrência desleal;
 
-c) Documentos nominativos, salvo autorização do titular, disposição legal que a preveja expressamente ou quando os dados pessoais possam ser anonimizados sem possibilidade de reversão, devendo nesse caso aplicar-se, no âmbito da autorização concedida e nos termos do n.º 1 do artigo 23.º, a previsão de medidas especiais de segurança destinadas a proteger os dados sensíveis, de acordo com o regime legal de proteção de dados pessoais;
+c) Nominativos, salvo autorização do titular, disposição legal que a preveja expressamente, fundamento legal ao abrigo da legislação aplicável em matéria de dados pessoais para o seu tratamento ou quando os dados pessoais possam ser anonimizados sem possibilidade de reversão, devendo nesse caso prever-se, no âmbito da autorização concedida e nos termos do n.º 1 do artigo 23.º, medidas especiais de segurança destinadas a proteger as categorias especiais de dados, e em geral aqueles cujo acesso ou reutilização seja excluído ou restrito por força do regime legal de proteção de dados pessoais;
 
-d) Partes de documentos que contêm apenas logótipos, brasões e insígnias.
+d) Que contenham apenas logótipos, brasões e insígnias;
+
+e) Na posse de empresas públicas quando relacionados com atividades diretamente expostas à concorrência;
+
+f) Que contenham categorias especiais de dados em razão de:
+
+i) Proteção da segurança interna ou defesa nacional;
+
+ii) Confidencialidade de dados estatísticos;
+
+iii) Confidencialidade de dados comerciais, nomeadamente, segredos comerciais, profissionais ou empresariais;
+
+g) Na posse de instituições culturais, exceto bibliotecas, incluindo bibliotecas de estabelecimentos de ensino superior, museus e arquivos;
+
+h) Na posse de estabelecimentos de educação de ensino básico e secundário, de estabelecimentos de ensino superior e de estabelecimentos de investigação, incluindo organizações criadas com vista à transferência de resultados de investigação, salvo documentos de investigação, nos termos do artigo 27.º-B.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

@@ -1,4 +1,4 @@
-###### Artigo 43.º — Alteração ao Regulamento Orgânico da CADA
+###### Artigo 45.º — Alteração ao Regulamento Orgânico da CADA
 
 O artigo 3.º do Regulamento Orgânico da CADA, aprovado em anexo à Lei n.º 10/2012, de 29 de fevereiro, passa a ter a seguinte redação:
 
@@ -15,3 +15,5 @@ O artigo 3.º do Regulamento Orgânico da CADA, aprovado em anexo à Lei n.º 10
 4 - Aos técnicos superiores juristas a que se refere o n.º 1 é aplicável, enquanto desempenharem funções na CADA, o disposto no artigo 26.º do Decreto-Lei n.º 545/99, de 14 de dezembro, alterado pelo Decreto-Lei n.º 181/2015, de 16 de setembro.
 
 5 - Os demais trabalhadores a que se refere o n.º 1, enquanto desempenharem funções na CADA, auferem a remuneração correspondente à posição remuneratória imediatamente seguinte da respetiva categoria ou carreira.»
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

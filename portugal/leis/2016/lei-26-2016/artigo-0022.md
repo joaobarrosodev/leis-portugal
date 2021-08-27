@@ -4,7 +4,7 @@
 
 a) Autorizar a reutilização do documento, indicando, se existirem, quais as condições ou licenças aplicáveis, nos termos do artigo seguinte; ou
 
-b) Indicar as razões de recusa, total ou parcial, de reutilização do documento, bem como quais as garantias de recurso administrativo e contencioso de que dispõe o requerente contra essa decisão, nomeadamente a apresentação de queixa junto da CADA e a intimação judicial da entidade requerida.
+b) Responder ao requerente da reutilização, indicando as razões da recusa, total ou parcial, do pedido, bem como quais as garantias de recurso administrativo e contencioso de que dispõe o requerente contra essa decisão, nomeadamente a apresentação de queixa junto da CADA e a intimação judicial da entidade requerida.
 
 2 - O pedido de reutilização do documento só pode ser indeferido com fundamento na violação de disposições legais, nomeadamente de alguma das disposições da presente lei relativa ao direito de acesso e reutilização, ou quando o órgão ou entidade já não tenha uma obrigação de elaborar, deter ou armazenar a informação.
 
@@ -13,3 +13,9 @@ b) Indicar as razões de recusa, total ou parcial, de reutilização do document
 4 - As indicações referidas no número anterior não são obrigatórias se a entidade requerida for uma biblioteca, incluindo as bibliotecas das instituições de ensino superior, um museu ou um arquivo.
 
 5 - O prazo previsto no n.º 1 pode ser prorrogado uma vez, por igual período, nos casos de pedidos extensos ou complexos, devendo o requerente ser informado desse facto, com indicação dos respetivos fundamentos, no prazo máximo de cinco dias.
+
+6 - O disposto nos números anteriores não é aplicável aos estabelecimentos de ensino, organismos que realizam investigação e organismos financiadores de investigação.
+
+7 - O cumprimento do dever de disponibilização de documentos ou dados para reutilização, nos termos da presente lei, deve, sempre que possível, ser realizado através da publicação, catalogação ou carregamento dos dados solicitados no portal dados.gov e do envio ao requerente do endereço de acesso aos mesmos nesse portal.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27

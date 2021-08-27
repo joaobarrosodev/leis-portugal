@@ -48,7 +48,9 @@
 
 #### Secção III — Da reutilização de documentos
 
-[Artigo 19.º — Princípios gerais](artigo-0019.md)
+[Artigo 19.º — Âmbito de reutilização](artigo-0019.md)
+
+[Artigo 19.º-A — Dados dinâmicos](artigo-0019-a.md)
 
 [Artigo 20.º — Documentos excluídos](artigo-0020.md)
 
@@ -58,13 +60,19 @@
 
 [Artigo 23.º — Condições de reutilização](artigo-0023.md)
 
+[Artigo 23.º-A — Taxas devidas pela reutilização](artigo-0023-a.md)
+
 [Artigo 24.º — Publicidade](artigo-0024.md)
 
-[Artigo 25.º — Proibição de acordos exclusivos](artigo-0025.md)
+[Artigo 25.º — Acordos de exclusividade](artigo-0025.md)
 
 [Artigo 26.º — Intimação para a reutilização de documentos](artigo-0026.md)
 
 [Artigo 27.º — Divulgação de documentos disponíveis para reutilização](artigo-0027.md)
+
+[Artigo 27.º-A — Conjuntos de dados de elevado valor](artigo-0027-a.md)
+
+[Artigo 27.º-B — Dados de investigação](artigo-0027-b.md)
 
 ### Capítulo III — Comissão de Acesso aos Documentos Administrativos
 
@@ -84,10 +92,6 @@
 
 [Artigo 35.º — Serviços de apoio](artigo-0035.md)
 
-[Artigo 36.º — Impugnação judicial](artigo-0041.md)
-
-[Artigo 37.º — Decurso do processo judicial](artigo-0042.md)
-
 ### Capítulo IV — Regime sancionatório
 
 [Artigo 38.º — Acesso indevido a dados nominativos](artigo-0038.md)
@@ -96,24 +100,28 @@
 
 [Artigo 40.º — Aplicação das coimas](artigo-0040.md)
 
-[Artigo 41.º — Destino das receitas cobradas](artigo-0043.md)
+[Artigo 41.º — Impugnação judicial](artigo-0041.md)
 
-[Artigo 42.º — Omissão de dever](artigo-0044.md)
+[Artigo 42.º — Decurso do processo judicial](artigo-0042.md)
+
+[Artigo 43.º — Destino das receitas cobradas](artigo-0043.md)
+
+[Artigo 44.º — Omissão de dever](artigo-0044.md)
 
 ### Capítulo V — Alterações legislativas
 
-[Artigo 43.º — Alteração ao Regulamento Orgânico da CADA](artigo-0045.md)
+[Artigo 45.º — Alteração ao Regulamento Orgânico da CADA](artigo-0045.md)
 
-[Artigo 44.º — Alteração ao Decreto-Lei n.º 16/93, de 23 de janeiro](artigo-0046.md)
+[Artigo 46.º — Alteração ao Decreto-Lei n.º 16/93, de 23 de janeiro](artigo-0046.md)
 
-[Artigo 45.º — Alteração à Lei n.º 12/2005, de 26 de janeiro](artigo-0047.md)
+[Artigo 47.º — Alteração à Lei n.º 12/2005, de 26 de janeiro](artigo-0047.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
 [Artigo 46.º — Disposições transitórias](artigo-0046-2.md)
 
-[Artigo 47.º — Norma revogatória](artigo-0049.md)
+[Artigo 49.º — Norma revogatória](artigo-0049.md)
 
-[Artigo 48.º — Entrada em vigor e aplicação da lei no tempo](artigo-0050.md)
+[Artigo 50.º — Entrada em vigor e aplicação da lei no tempo](artigo-0050.md)
 
 [Assinatura](assinatura.md)

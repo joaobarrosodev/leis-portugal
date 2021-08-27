@@ -1,4 +1,4 @@
-###### Artigo 44.º — Alteração ao Decreto-Lei n.º 16/93, de 23 de janeiro
+###### Artigo 46.º — Alteração ao Decreto-Lei n.º 16/93, de 23 de janeiro
 
 O artigo 17.º do Decreto-Lei n.º 16/93, de 23 de janeiro (Estabelece o regime geral dos arquivos e do património arquivístico), alterado pelas Leis n.os 14/94, de 11 de maio, e 107/2001, de 8 de setembro, passa a ter a seguinte redação:
 
@@ -17,3 +17,5 @@ b) Não sendo conhecida a data da morte, decorridos 40 anos sobre a data dos doc
 3 - Os dados sensíveis respeitantes a pessoas coletivas, como tal definidos por lei, são comunicáveis decorridos 30 anos sobre a data da extinção da pessoa coletiva, caso a lei não determine prazo mais curto.
 
 4 - ...»
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 68/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042), em vigor a partir de 2021-08-27
