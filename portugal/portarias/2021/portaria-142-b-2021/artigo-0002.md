@@ -20,7 +20,7 @@ Artigo 2.º
 
 Candidaturas
 
-1 - A submissão da candidatura é feita por via eletrónica, mediante o preenchimento de formulário próprio, disponibilizado online após o registo no portal do Instituto Português do Desporto e Juventude, I. P. (IPDJ, I. P.), entre o dia 9 de julho de 2021 e o dia 16 de agosto de 2021.
+1 - A submissão da candidatura é feita por via eletrónica, mediante o preenchimento de formulário próprio, disponibilizado online após o registo no portal do Instituto Português do Desporto e Juventude, I. P. (IPDJ, I. P.), entre o dia 9 de julho de 2021 e o dia 4 de setembro de 2021.
 
 2 - O clube desportivo que pretenda submeter candidatura nos termos do número anterior, deve preencher, à data da mesma, os seguintes requisitos:
 
@@ -58,7 +58,7 @@ f) Identificação dos treinadores de desporto inscritos em federações desport
 
 a) Cartão de identificação de pessoa coletiva ou comprovativo do número de identificação de pessoa coletiva;
 
-b) Número de Identificação da Segurança Social;
+b) Número de identificação da segurança social ou declaração da segurança social em como não se encontra inscrito;
 
 c) Cópia da escritura pública de constituição, quando aplicável;
 
@@ -72,4 +72,6 @@ g) Certidão de situação contributiva regularizada ou autorização para consu
 
 h) Dados de identificação bancária.
 
-7 - Os elementos previstos no n.º 5 são de preenchimento obrigatório no formulário de submissão de candidatura que, igualmente, disponibiliza uma área para submissão dos documentos previstos no número anterior.
+7 - Os elementos previstos no n.º 5 são de disponibilização obrigatória no momento da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 178/2021 - Diário da República n.º 166/2021, Série I de 2021-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/178-2021-170221045), em vigor a partir de 2021-08-27
