@@ -4,9 +4,13 @@
 
 ### Capítulo I — Do Governo Regional da Madeira
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28
+
 [Artigo 1.º — Estrutura do Governo Regional da Madeira](artigo-0001.md)
 
 ### Capítulo II — Da Presidência, Vice-Presidência e Secretarias Regionais
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28
 
 [Artigo 2.º — Presidência do Governo](artigo-0002.md)
 
@@ -32,9 +36,13 @@
 
 ### Capítulo III — Gabinetes dos membros do Governo Regional
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28
+
 [Artigo 13.º — Composição dos Gabinetes](artigo-0013.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28
 
 [Artigo 14.º — Alterações e reestruturações orgânicas](artigo-0014.md)
 
@@ -53,3 +61,5 @@
 [Artigo 21.º — Produção de efeitos](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

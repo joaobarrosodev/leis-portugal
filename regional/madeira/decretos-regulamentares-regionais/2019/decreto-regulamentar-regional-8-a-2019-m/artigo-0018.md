@@ -9,3 +9,5 @@
 4 - Os projetos integrados no PIDDAR mantêm a expressão orçamental decorrente do Orçamento da Região Autónoma da Madeira para 2019, sendo os encargos processados pelos serviços ou organismos que tutelam os respetivos setores.
 
 5 - Todos os atos do Governo Regional relacionados com a aplicação do presente diploma que envolvam aumento de despesas ou diminuição de receitas são aprovados pelo Vice-Presidente do Governo Regional e dos Assuntos Parlamentares.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28

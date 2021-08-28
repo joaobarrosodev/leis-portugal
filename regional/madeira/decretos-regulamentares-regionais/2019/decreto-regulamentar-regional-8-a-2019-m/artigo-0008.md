@@ -39,3 +39,5 @@ b) Instituto de Segurança Social da Madeira, IP-RAM.
 4 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes competem à Secretaria Regional de Inclusão Social e Cidadania.
 
 5 - A Secretaria Regional de Inclusão Social e Cidadania presta ainda apoio ao Conselho Económico e da Concertação Social da Região Autónoma da Madeira.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28

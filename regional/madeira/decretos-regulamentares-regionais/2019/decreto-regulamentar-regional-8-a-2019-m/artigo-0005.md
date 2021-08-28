@@ -35,3 +35,5 @@ c) EPHTM - Escola Profissional de Hotelaria e Turismo da Madeira.
 4 - São ainda da responsabilidade da Secretaria Regional de Educação, Ciência e Tecnologia os encargos relativos às iniciativas das instituições de defesa e militares.
 
 5 - É criada a Direção Regional de Juventude, a qual, sem prejuízo das competências próprias que lhe possam ser cometidas através de diploma orgânico ou delegadas, tem como missão coadjuvar o Secretário Regional de Educação, Ciência e Tecnologia no exercício de funções na área da juventude.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28

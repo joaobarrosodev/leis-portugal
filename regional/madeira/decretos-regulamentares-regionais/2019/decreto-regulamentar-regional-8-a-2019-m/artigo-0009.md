@@ -33,3 +33,5 @@ m) Paisagem.
 3 - A Secretaria Regional de Ambiente, Recursos Naturais e Alterações Climáticas exerce a tutela sobre a ARM - Águas e Resíduos da Madeira, S. A.
 
 4 - A orientação da participação pública na AREAM - Agência Regional da Energia e Ambiente da Região Autónoma da Madeira é da competência da Secretaria Regional de Ambiente, Recursos Naturais e Alterações Climáticas.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto Regulamentar Regional n.º 9/2021/M - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931), em vigor a partir de 2021-08-28
