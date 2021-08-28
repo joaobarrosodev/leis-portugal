@@ -30,10 +30,12 @@ c) Do cumprimento dos limites definidos no ato de acreditação dos ciclos de es
 
 8 - A Direção-Geral do Ensino Superior procede à divulgação do número de vagas fixado.
 
-9- As vagas a que se refere o presente artigo não são transferíveis entre regimes de acesso e ingresso, ciclos de estudos ou instituições.
+9- (Revogado.)
 
 10 - O prazo de apresentação das candidaturas é fixado anualmente pelo órgão legal e estatutariamente competente da instituição de ensino superior, devendo ser adequado a que o início da atividade letiva do estudante colocado ocorra em momento semelhante aos estudantes colocados através das demais vias de ingresso.
 
 11 - Os prazos fixados são divulgados no sítio na Internet da instituição de ensino superior e comunicados à Direção-Geral do Ensino Superior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77-A/2021 - Diário da República n.º 167/2021, 1º Suplemento, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-a-2021-170384602), em vigor a partir de 2021-08-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2018 - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), em vigor a partir de 2018-08-07
