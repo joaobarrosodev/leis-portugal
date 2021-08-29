@@ -27,7 +27,7 @@
 | — | Artigo 21.º |
 | Artigo 17.º | Artigo 22.º |
 | Artigo 5.º | Artigo 23.º |
-| Artigo 6.º, suprimido pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0008) | — |
+| Artigo 6.º, suprimido pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0008) | — |
 | Artigo 7.º, n.^os^ 1 a 3 | Artigo 24.º |
 | — | Artigo 25.º |
 | — | Artigo 26.º |
@@ -50,6 +50,6 @@
 | Artigo 25.º | — |
 | Artigo 26.º | — |
 | Artigo 27.º | Artigo 40.º |
-| (^1^)Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13). |  |
+| (^1^) Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13). |  |
 
 ---

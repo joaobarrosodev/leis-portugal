@@ -104,9 +104,15 @@
 
 ### LISTA DAS VIAS NAVEGÁVEIS INTERIORES DA UNIÃO EUROPEIA REPARTIDAS GEOGRAFICAMENTE NAS ZONAS 1, 2 E 3
 
-[CAPÍTULO 1](anexo-i/capitulo-1.md)
+### CAPÍTULO 1
 
-[CAPÍTULO 2](anexo-i/capitulo-2.md)
+[Zona 1](anexo-i/zona-1.md)
+
+[Zona 2](anexo-i/zona-2.md)
+
+### CAPÍTULO 2
+
+[Zona 3](anexo-i/zona-3.md)
 
 ## ANEXO II
 
@@ -196,14 +202,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2009/45/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa às regras e normas de segurança para os navios de passageiros (JO L 163 de 25.6.2009, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2009/45/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa às regras e normas de segurança para os navios de passageiros (JO L 163 de 25.6.2009, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral da Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral da Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade (JO L 255 de 30.9.2005, p. 152).
+> ([^4^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade (JO L 255 de 30.9.2005, p. 152).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 82/714/CEE do Conselho, de 4 de outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior (JO L 301 de 28.10.1982, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 82/714/CEE do Conselho, de 4 de outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior (JO L 301 de 28.10.1982, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Diretiva 91/672/CEE do Conselho, de 16 de dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior (JO L 373 de 31.12.1991, p. 29).
+> ([^6^](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 91/672/CEE do Conselho, de 16 de dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior (JO L 373 de 31.12.1991, p. 29).
