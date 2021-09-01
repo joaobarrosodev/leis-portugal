@@ -15,3 +15,5 @@ e) O reforço da ligação dos portugueses residentes no estrangeiro à vida soc
 f) O intercâmbio entre jovens portugueses e luso-descendentes;
 
 g) A participação cívica dos cidadãos portugueses, no respeito da legislação local.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

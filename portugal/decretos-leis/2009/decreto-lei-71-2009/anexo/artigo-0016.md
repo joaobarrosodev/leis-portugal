@@ -29,3 +29,5 @@ d) O coordenador do ensino português no estrangeiro da respectiva área de juri
 4 - Compete ao conselho produzir informações e pareceres sobre as matérias que afectem os portugueses residentes na respectiva área de jurisdição consular, assim como elaborar e propor recomendações respeitantes à aplicação das políticas dirigidas às comunidades portuguesas.
 
 5 - O conselho reúne ordinariamente três vezes por ano, em data a convocar pelo presidente, e extraordinariamente por iniciativa do seu presidente ou a requerimento de, pelo menos, um terço dos seus membros.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

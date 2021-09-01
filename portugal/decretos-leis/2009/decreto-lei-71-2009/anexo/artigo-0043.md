@@ -17,3 +17,5 @@ c) Expulsão.
 5 - O transporte do repatriando é feito pelo meio mais conveniente, atendendo a factores de rapidez e economia.
 
 6 - É aplicável às despesas efectuadas com a repatriação de portugueses o disposto no artigo anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

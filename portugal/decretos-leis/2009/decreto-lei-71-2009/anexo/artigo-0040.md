@@ -25,3 +25,5 @@ j) Diligências para localização de portugueses desaparecidos no estrangeiro;
 l) Assistência à navegação marítima e à aeronáutica civil.
 
 2 - Os postos e as secções consulares prestam também a assistência necessária e possível a apátridas e a refugiados residentes habitualmente em Portugal.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

@@ -9,3 +9,5 @@
 4 - Os escritórios consulares são extensões dos consulados-gerais, consulados ou missões diplomáticas de que dependem, não dispondo de autonomia funcional.
 
 5 - Os titulares dos postos consulares prestam ao embaixador acreditado no respectivo país as informações por este solicitadas em matéria política, económica, social e cultural ou outra.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

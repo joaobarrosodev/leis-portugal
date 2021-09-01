@@ -25,3 +25,5 @@ d) Trabalho por turnos.
 8 - Fora dos períodos de atendimento, os postos e secções consulares colocam ao dispor dos utentes meios adequados de comunicação que permitam o registo dos pedidos para o seu adequado tratamento.
 
 9 - A todo o tempo, através da Internet, são ainda disponibilizados aos utentes, por via electrónica, determinados serviços consulares.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01

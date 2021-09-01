@@ -14,11 +14,17 @@
 
 ## Anexo — REGULAMENTO CONSULAR
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 1.º — Definições](anexo/artigo-0001.md)
 
 ### Capítulo II — Organização da rede consular
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 2.º — Rede consular](anexo/artigo-0002.md)
 
@@ -35,6 +41,8 @@
 [Artigo 8.º — Atribuições dos postos e secções consulares](anexo/artigo-0008.md)
 
 ### Capítulo III — Organização e estrutura dos postos consulares
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 9.º — Estrutura dos postos consulares](anexo/artigo-0009.md)
 
@@ -54,6 +62,8 @@
 
 ### Capítulo IV — Titulares dos postos consulares
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 17.º — Natureza e cargos](anexo/artigo-0017.md)
 
 [Artigo 18.º — Nomeação](anexo/artigo-0018.md)
@@ -70,6 +80,8 @@
 
 ### Capítulo V — Cônsules honorários
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 24.º — Estatuto dos cônsules honorários](anexo/artigo-0024.md)
 
 [Artigo 25.º — Funções e competências dos cônsules honorários](anexo/artigo-0025.md)
@@ -78,17 +90,25 @@
 
 ### Capítulo VI — Facilidades, privilégios e imunidades
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 27.º — Facilidades, privilégios e imunidades](anexo/artigo-0027.md)
 
 ### Capítulo VII — Dos membros do pessoal consular
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 #### Secção I — Pessoal especializado
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 28.º — Conselheiros e adidos](anexo/artigo-0028.md)
 
 [Artigo 29.º — Assessores consulares](anexo/artigo-0029.md)
 
 ### Capítulo VII — Outro pessoal não diplomático dos serviços consulares externos
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 30.º — Trabalhadores não diplomáticos do mapa de pessoal do Ministério](anexo/artigo-0030.md)
 
@@ -104,7 +124,11 @@
 
 ### Capítulo VIII — Da acção consular
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 #### Secção I — Das funções consulares
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 36.º — Definição da acção consular](anexo/artigo-0036.md)
 
@@ -115,6 +139,8 @@
 [Artigo 39.º — Organização da actividade](anexo/artigo-0039.md)
 
 #### Secção II — Protecção consular
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 40.º — Actos de protecção consular](anexo/artigo-0040.md)
 
@@ -150,6 +176,8 @@
 
 #### Secção III — Emissão de documentos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 48.º — Passaportes e outros documentos de viagem](anexo/artigo-0048.md)
 
 [Artigo 49.º — Cartão de cidadão](anexo/artigo-0049.md)
@@ -158,7 +186,11 @@
 
 #### Secção IV — Registo civil e notariado
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 ##### Subsecção I — Registo civil
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 51.º — Órgãos especiais](anexo/artigo-0051.md)
 
@@ -170,6 +202,8 @@
 
 ##### Subsecção II — Notariado
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 55.º — Órgãos especiais](anexo/artigo-0055.md)
 
 [Artigo 56.º — Competência](anexo/artigo-0056.md)
@@ -178,13 +212,19 @@
 
 ##### Subsecção III — Formação de pessoal
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 58.º — Formação de pessoal](anexo/artigo-0058.md)
 
 #### Secção IV — Emolumentos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 59.º — Cobrança de emolumentos](anexo/artigo-0059.md)
 
 #### Secção V — Inscrição consular
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 60.º — Inscrição consular](anexo/artigo-0060.md)
 
@@ -196,6 +236,8 @@
 
 ##### Subsecção I — Funções culturais, educativas, económicas, comerciais e sociais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 64.º — Funções culturais e educativas](anexo/artigo-0064.md)
 
 [Artigo 65.º — Funções económicas e comerciais](anexo/artigo-0065.md)
@@ -203,6 +245,8 @@
 [Artigo 66.º — Funções de apoio social](anexo/artigo-0066.md)
 
 ##### Subsecção II — Outras funções
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 67.º — Nacionalidade portuguesa](anexo/artigo-0067.md)
 
@@ -214,7 +258,11 @@
 
 ### Capítulo IX — Gestão por objectivos e avaliação da actuação consular
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 #### Secção I — Relatórios
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 71.º — Relatório sobre a actividade consular](anexo/artigo-0071.md)
 
@@ -222,9 +270,13 @@
 
 #### Secção II — Inspecção consular
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
+
 [Artigo 73.º — Inspecção consular](anexo/artigo-0073.md)
 
 ### Capítulo X — Cooperação com autoridades nacionais e estrangeiras
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
 
 [Artigo 74.º — Cooperação judiciária e administrativa](anexo/artigo-0074.md)
 

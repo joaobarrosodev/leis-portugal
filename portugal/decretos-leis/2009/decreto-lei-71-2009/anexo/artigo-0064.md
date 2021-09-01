@@ -21,3 +21,5 @@ h) O desenvolvimento de acções tendentes à melhoria da integração escolar d
 i) O incentivo à obtenção de graus elevados de ensino.
 
 2 - Na prossecução destas funções, os postos e as secções consulares devem articular a sua actividade com as instituições nacionais que tenham competências nas áreas do ensino português no estrangeiro, ao nível superior e não superior, e da cultura, nos termos do artigo 5.º
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2021 - Diário da República n.º 114/2021, Série I de 2021-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2021-165129790), em vigor a partir de 2021-09-01
