@@ -2,7 +2,7 @@
 
 a) A autoridade competente deve estabelecer e manter um sistema de gestão que inclua, no mínimo, os seguintes elementos:
 
-1) Políticas e procedimentos documentados para descrever a sua organização, os meios e os métodos utilizados para garantir a conformidade com o Regulamento (CE) n.º 216/2008 e as respetivas regras de execução, necessários ao exercício das suas funções de certificação, supervisão e fiscalização ao abrigo do presente regulamento. Os procedimentos devem manter-se atualizados e servir como documentos de trabalho básicos nessa autoridade competente para todas as funções conexas;
+1) Políticas e procedimentos documentados para descrever a sua organização, os meios e os métodos utilizados para garantir a conformidade com o Regulamento (UE) 2018/1139 e os atos delegados e de execução adotados com base neste, necessários ao exercício das suas funções de certificação, supervisão e fiscalização. Os procedimentos devem ser mantidos atualizados e servir de documentos de trabalho de base dessa autoridade competente para todas as funções conexas;
 
 2) Meios humanos em número suficiente, incluindo inspetores, para exercer a sua atividade e cumprir as suas responsabilidades ao abrigo do presente regulamento. Esses meios humanos devem ter as qualificações exigidas para desempenharem as funções que lhes são atribuídas, bem como os conhecimentos, experiência e formação inicial, prática e contínua para manterem o seu nível de competências. Deve ser estabelecido um sistema que permita planear a disponibilidade do pessoal, de modo a garantir a boa execução de todas as tarefas;
 
@@ -14,7 +14,11 @@ a) A autoridade competente deve estabelecer e manter um sistema de gestão que i
 
 b) A autoridade competente deve nomear, para cada área de atividade incluída no sistema de gestão, uma ou mais pessoas com a responsabilidade geral pela gestão das tarefas em causa.
 
-c) A autoridade competente deve estabelecer procedimentos para participação num intercâmbio mútuo de todas as informações e assistência necessárias com outras autoridades competentes interessadas, nomeadamente no que respeita a todas as constatações comunicadas e às medidas de acompanhamento tomadas na sequência da certificação e da supervisão de prestadores de serviços que exercem a sua atividade no território de um Estado-Membro, mas que tenham sido certificados pela autoridade competente de outro Estado-Membro ou pela Agência.
+c) A autoridade competente deve estabelecer procedimentos para a participação num intercâmbio de todas as informações e assistência necessárias com as outras autoridades competentes em causa, quer no interior do Estado-Membro quer noutros Estados-Membros, incluindo as seguintes informações:
+
+1) As constatações pertinentes e as medidas de acompanhamento tomadas na sequência da supervisão dos prestadores de serviços ATM/ANS que exercem atividades no território de um Estado-Membro, mas certificados pela autoridade competente de outro Estado-Membro ou pela Agência; bem como
+
+2) As informações decorrentes da comunicação de ocorrências, obrigatória ou voluntária, tal como exigido pelo anexo VII, subsecção ATM/ANS.OR.A.065.
 
 d) Para efeitos de normalização, é disponibilizada à Agência uma cópia dos procedimentos inerentes ao sistema de gestão e das respetivas alterações.
 
@@ -36,11 +40,11 @@ v) a proteção das informações recolhidas no desempenho dessas funções.
 
 b) A autoridade competente deve assegurar que os processos de auditoria interna e de gestão dos riscos em matéria de segurança exigidos pela secção ATM/ANS.AR.B.001, alínea a), ponto 4, abrangem todas as funções desempenhadas em seu nome pela entidade qualificada.
 
-a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetam a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem ao abrigo do presente regulamento. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para assegurar que o sistema de gestão permanece adequado e eficaz.
+a) A autoridade competente deve instituir um sistema que lhe permita identificar as alterações que afetem a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem por força do Regulamento (UE) 2018/1139 e dos atos delegados e de execução com base nele adotados. Esse sistema deve permitir-lhe tomar todas as medidas adequadas para garantir a adequação e a eficácia do seu sistema de gestão.
 
-b) A autoridade competente deve atualizar o seu sistema de gestão, de modo a refletir qualquer alteração ao presente regulamento, em tempo oportuno, de modo a assegurar uma aplicação eficaz.
+b) A autoridade competente deve atualizar, em tempo útil, o seu sistema de gestão, de modo a refletir quaisquer alterações no Regulamento (UE) 2018/1139 ou nos atos delegados e de execução com base nele adotados, a fim de garantir uma aplicação eficaz desse sistema de gestão.
 
-c) A autoridade competente deve notificar a Agência das alterações significativas que afetam a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem nos termos do presente regulamento.
+c) A autoridade competente deve notificar a Agência das alterações que afetam a sua capacidade para desempenhar as funções e cumprir as responsabilidades que lhe incumbem por força do Regulamento (UE) 2018/1139 e dos atos delegados e de execução com base nele adotados.
 
 a) A autoridade competente deve instituir um sistema de conservação de registos que garanta um armazenamento adequado, a acessibilidade e uma rastreabilidade fiável do seguinte:
 

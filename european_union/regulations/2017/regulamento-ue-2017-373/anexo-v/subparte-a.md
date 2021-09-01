@@ -14,27 +14,29 @@ a) Permitir o intercâmbio de informações meteorológicas operacionais com out
 
 b) Fornecer as informações meteorológicas requeridas aos utilizadores de forma atempada.
 
-O prestador de serviços meteorológicos responsável pela área em causa deve fornecer boletins meteorológicos aos utilizadores relevantes, através do serviço fixo aeronáutico ou da Internet.
+O prestador de serviços meteorológicos responsável pela área em causa deve fornecer boletins meteorológicos aos utilizadores relevantes.
 
-Um prestador de serviços meteorológicos que utilize as SIGWX do WAFS em formato binário universal para a representação de dados meteorológicos (BUFR) deverá notificar imediatamente os WAFC em causa caso sejam detetadas ou comunicadas discrepâncias significativas nas previsões SIGWX do WAFS relativamente a:
+O prestador de serviços meteorológicos que utiliza as previsões SIGWX do WAFS deve notificar imediatamente o WAFC em causa caso sejam detetadas ou comunicadas discrepâncias significativas em relação às previsões do SIGWX do WAFS relativas a:
 
-a) Formação de gelo, turbulência, cumulo nimbos obscurecidos, frequentes, embutidos ou numa linha de borrasca, e tempestades de areia/poeira;
+a) Formação de gelo, turbulência, cumulonimbos obscurecidos, frequentes, embutidos ou numa linha de borrasca, e tempestades de areia/poeira;
 
 b) Erupções vulcânicas ou descargas de materiais radioativos para a atmosfera com significado para as operações das aeronaves.
 
-a) A estação meteorológica aeronáutica deve difundir:
+a) A estação meteorológica aeronáutica deve comunicar:
 
-1) Comunicados locais de rotina a intervalos fixos, apenas para difusão no aeródromo de origem;
+1) comunicados locais de rotina a intervalos fixos, apenas para difusão no aeródromo de origem;
 
-2) Comunicados locais especiais, apenas para difusão no aeródromo de origem;
+2) comunicados locais especiais, apenas para difusão no aeródromo de origem;
 
-3) METAR (Comunicado de Rotina de Informação Meteorológica Aeronáutica), de meia em meia hora, nos aeródromos em que são realizadas operações regulares de transporte aéreo comercial internacionais, para difusão para além do aeródromo de origem.
+3) METAR (Comunicado de Rotina de Informação Meteorológica Aeronáutica), de meia em meia hora, nos aeródromos em que são realizadas operações regulares de transporte aéreo comercial internacionais, para difusão para além do aeródromo de origem;
 
-b) A estação meteorológica aeronáutica deve informar os órgãos dos serviços de tráfego aéreo e os serviços de informação aeronáutica do aeródromo sobre as alterações no estado de funcionamento do equipamento automático utilizado para avaliar o alcance visual da pista.
+b) Não obstante o disposto na alínea a), ponto 3), a estação meteorológica aeronáutica pode emitir METAR e SPECI de hora a hora, para divulgação fora do aeródromo de origem, para aeródromos que não servem operações de transporte aéreo comercial internacional regular, conforme determinado pela autoridade competente;
 
-c) A estação meteorológica aeronáutica deve comunicar ao órgão dos serviços de tráfego aéreo, aos serviços de informação aeronáutica e ao centro de observação meteorológica que lhe estão associados a ocorrência de atividade vulcânica pré-eruptiva, de erupções vulcânicas e de nuvens de cinzas vulcânicas.
+c) A estação meteorológica aeronáutica deve informar os órgãos dos serviços de tráfego aéreo e os serviços de informação aeronáutica do aeródromo sobre as alterações no estado de funcionamento do equipamento automático utilizado para avaliar o alcance visual da pista;
 
-d) A estação meteorológica aeronáutica deve estabelecer uma lista de critérios para difusão de comunicados locais especiais em consulta com os devidos órgãos ATS, os operadores e outras partes interessadas.
+d) A estação meteorológica aeronáutica deve comunicar ao órgão dos serviços de tráfego aéreo, aos serviços de informação aeronáutica e ao centro de observação meteorológica que lhe estão associados a ocorrência de atividade vulcânica pré-eruptiva, de erupções vulcânicas e de nuvens de cinzas vulcânicas;
+
+e) A estação meteorológica aeronáutica deve estabelecer uma lista de critérios para difusão de comunicados locais especiais em consulta com os devidos órgãos ATS, os operadores e outras partes interessadas.
 
 A estação meteorológica aeronáutica deve comunicar:
 
@@ -124,35 +126,29 @@ c) Emitir, nos aeródromos em que o cisalhamento de vento é detetado por equipa
 
 d) Cancelar os avisos quando as condições da sua ocorrência deixarem de se verificar e/ou prever no aeródromo.
 
-a) O centro meteorológico de aeródromo deve fornecer aos operadores e aos membros da tripulação de voo:
+O centro meteorológico de aeródromo deve fornecer aos operadores e aos membros da tripulação de voo:
 
-1) Previsões, originárias do WAFS, dos elementos enumerados no ponto MET.OR.275, alínea a), pontos 1) e 2);
+a) Previsões atualizadas, originárias do WAFS, dos elementos enumerados na subsecção MET.OR.275, alínea a), pontos 1) e 2);
 
-2) METAR ou SPECI, incluindo previsões TREND, TAF ou TAF com emendas para os aeródromos de partida e de destino previstos, assim como para os aeródromos alternantes de descolagem, em rota e de destino;
+b) METAR ou SPECI atualizados, incluindo previsões TREND, TAF ou TAF atualizadas para os aeródromos de partida e de destino previstos, assim como para os aeródromos alternativos de descolagem, em rota e de destino;
 
-3) Previsões de aeródromo para descolagem;
+c) Previsões atualizadas de aeródromo para descolagem;
 
-4) SIGMET e reportes aéreos especiais relevantes para toda a rota;
+d) SIGMET e reportes aéreos especiais relevantes atualizados para toda a rota;
 
-5) Informações de aconselhamento sobre cinzas vulcânicas e ciclones tropicais relevantes para toda a rota;
+e) Informações de aconselhamento sobre cinzas vulcânicas e ciclones tropicais e informações meteorológicas espaciais relevantes para toda a rota;
 
-6) Previsões de área para voos a baixa altitude, no formato de carta, elaboradas em apoio à emissão de uma mensagem AIRMET, assim como uma mensagem AIRMET para os voos a baixa altitude, relevantes para toda a rota;
+f) Previsões de área para voos a baixa altitude, elaboradas em combinação com a emissão de uma mensagem AIRMET, assim como AIRMET relevantes para toda a rota;
 
-7) Avisos de aeródromo para o aeródromo local;
+g) Avisos de aeródromo para o aeródromo local;
 
-8) Imagens de satélite meteorológico;
+h) Imagens de satélite meteorológico;
 
-9) Informações de radar meteorológico terrestre.
-
-b) Sempre que as informações meteorológicas a incluir na documentação de voo difiram substancialmente das disponibilizadas para o planeamento de voo, o centro meteorológico de aeródromo deve:
-
-1) informar imediatamente o operador ou a tripulação de voo em causa;
-
-2) se possível, fornecer as informações meteorológicas revistas em concertação com o operador.
+i) Informações de radar meteorológico terrestre.
 
 a) O centro meteorológico de aeródromo deve facultar, consoante o necessário, à respetiva torre de controlo de aeródromo e ao órgão AFIS os seguintes dados:
 
-1) Comunicado local de rotina, comunicado local especial, METAR, TAF e TREND e respetivas alterações;
+1) Reporte local de rotina, reporte local especial, METAR, SPECI, TAF e TREND e respetivas alterações;
 
 2) SIGMET, AIRMET, avisos e alertas de cisalhamento de vento e avisos de aeródromo;
 
@@ -164,7 +160,7 @@ a) O centro meteorológico de aeródromo deve facultar, consoante o necessário,
 
 b) O centro meteorológico de aeródromo deve facultar ao respetivo órgão de controlo de aproximação os seguintes dados:
 
-1) Reporte local de rotina, reporte local especial, METAR, TAF e TREND e respetivas alterações;
+1) Reporte local de rotina, reporte local especial, METAR, SPECI, TAF e TREND e respetivas alterações;
 
 2) SIGMET, AIRMET, avisos e alertas de cisalhamento de vento, reportes aéreos especiais e avisos de aeródromo relevantes;
 
@@ -188,7 +184,7 @@ e) Fornecer aos respetivos órgãos dos serviços de informação aeronáutica a
 
 f) Fornecer ao centro de controlo de área e ao centro de informação de voo (ACC/FIC) que lhe estão associados, na medida do necessário, os seguintes dados relevantes:
 
-1) METAR, incluindo os dados correntes de pressão respeitantes aos aeródromos e outros locais, TAF e TREND e respetivas emendas;
+1) METAR e SPECI, incluindo os dados correntes de pressão respeitantes aos aeródromos e outros locais, TAF e TREND e respetivas atualizações;
 
 2) Previsões de ventos e temperaturas do ar em altitude e de fenómenos de tempo significativo em rota e respetivas emendas, informação SIGMET, AIRMET e reportes aéreos especiais relevantes;
 
@@ -208,7 +204,7 @@ g) Se disponíveis, fornecer aos serviços de tráfego aéreo competentes, em co
 
 O centro de observação meteorológica deve:
 
-a) Facultar e difundir mensagens SIGMET;
+a) Emitir SIGMET;
 
 b) Assegurar que a SIGMET é anulada se os fenómenos já não se verificarem ou se a sua ocorrência na área abrangida pela mensagem SIGMET deixar de estar prevista;
 
@@ -218,23 +214,21 @@ d) Garantir que a SIGMET é emitida no máximo quatro horas antes do início do 
 
 O centro de observação meteorológica deve:
 
-a) Facultar e difundir a AIRMET sempre que a autoridade competente tenha determinado que a densidade de tráfego abaixo do nível de voo 100, ou até ao nível de voo 150 em zonas montanhosas, ou acima, se necessário, justifica a emissão e a divulgação de previsões de área para tais operações;
+a) Facultar e difundir a informação AIRMET sempre que a autoridade competente tenha determinado que a densidade de tráfego abaixo do nível de voo 100, ou até ao nível de voo 150 em zonas montanhosas, ou acima, se necessário, justifica a emissão da informação AIRMET em combinação com previsões de área para voos a baixa altitude;
 
 b) Anular a AIRMET se os fenómenos já não se verificarem ou se a sua ocorrência na área deixar de estar prevista;
 
 c) Assegurar que o período de validade da AIRMET não é superior a quatro horas.
 
-O centro de observação meteorológica deve:
+Um centro de observação meteorológica deve assegurar que:
 
-a) Facultar previsões de área para voos a baixa altitude sempre que a densidade de tráfego abaixo do nível de voo 100, ou até ao nível de voo 150 em zonas montanhosas, ou acima, se necessário, justifica a emissão e a difusão de previsões de área para tais operações;
+a) no caso de a informação AIRMET ser emitida em combinação com previsões de área para voos a baixa altitude, em conformidade com a subsecção MET.OR.255, alínea a), as previsões de área para voos a baixa altitude são emitidas de seis em seis horas por um período de validade de seis horas e transmitidas aos centros de observação meteorológica em causa o mais tardar uma hora antes do início do seu período de validade;
 
-b) Garantir que a frequência de emissão, a forma e o prazo ou o período de validade das previsões de área para voos a baixa altitude e os respetivos critérios de emenda são os definidos pela autoridade competente;
-
-c) Garantir que as previsões de área para voos a baixa altitude, elaboradas em apoio da emissão de uma AIRMET são emitidas de seis em seis horas por um período de validade de seis horas e transmitidas aos centros de observação meteorológica em causa o mais tardar uma hora antes do início do seu período de validade.
+b) no caso de a autoridade competente ter determinado que a densidade de tráfego que opere abaixo do nível de voo 100, ou até ao nível de voo 150 em zonas montanhosas, ou acima, se necessário, justifica a emissão rotineira de previsões de área para voos de baixa altitude não combinada com AIRMET, a frequência de emissão, a forma e o prazo definido ou o período de validade da previsão de área para voos de baixa altitude, bem como os critérios para as respetivas alterações, serão determinados pela autoridade competente.
 
 Na sua área de responsabilidade, o VAAC deve:
 
-a) Sempre que se verifica ou se preveja uma erupção vulcânica ou que seja comunicada a presença de cinzas vulcânicas, prestar aconselhamento sobre a extensão e movimento previsto da nuvem de cinzas vulcânicas:
+a) Sempre que se verifique ou se preveja uma erupção vulcânica ou que seja comunicada a presença de cinzas vulcânicas, prestar aconselhamento sobre a extensão e movimento previsto da nuvem de cinzas vulcânicas:
 
 1) à Célula de Coordenação de Crises da Aviação Europeia;
 
@@ -244,7 +238,7 @@ a) Sempre que se verifica ou se preveja uma erupção vulcânica ou que seja com
 
 4) os WAFC, os bancos de dados internacionais OPMET, os gabinetes e centros internacionais NOTAM, designados por acordos regionais de navegação aérea para a exploração de serviços aéreos com base nos serviços fixos baseados na Internet;
 
-5) aos outros VAAC cujos domínios de responsabilidade possam ser afetados.
+5) aos outros VAAC cujos domínios de responsabilidade possam ser afetados;
 
 b) Coordenar-se com determinados observatórios vulcanológicos, a fim de assegurar que as informações sobre atividade vulcânica são recebidas de forma eficaz e atempada;
 
@@ -252,9 +246,9 @@ c) Fornecer as informações meteorológicas de aconselhamento a que se refere a
 
 d) Manter uma observação 24 horas por dia.
 
-A TCAC deve fornecer:
+Na sua área de responsabilidade, o TCAC deve prestar:
 
-a) Informações de aconselhamento sobre a posição do centro do ciclone, a sua direção e velocidade do movimento, a pressão central e o máximo de vento à superfície perto do centro em linguagem simples e abreviada dirigidas:
+a) informações consultivas sobre a posição do centro do ciclone, alterações da intensidade no momento da observação, a sua direção e a sua velocidade de movimento, a pressão central e o vento máximo de superfície perto do centro:
 
 1) aos centros de observação meteorológica na sua área de responsabilidade;
 
@@ -264,7 +258,7 @@ a) Informações de aconselhamento sobre a posição do centro do ciclone, a sua
 
 b) Informações de aconselhamento atualizadas aos centros de observação meteorológica relativas a cada ciclone tropical, sempre que necessário, mas, pelo menos, todas as seis horas.
 
-a) O WAFC emite, em formato digital:
+a) O WAFC emite:
 
 1) Previsões globais em grelha de:
 

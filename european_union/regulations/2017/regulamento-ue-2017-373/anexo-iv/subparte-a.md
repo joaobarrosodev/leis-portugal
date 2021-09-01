@@ -110,7 +110,7 @@ c) Prevenir e atenuar os efeitos negativos da fadiga sobre os controladores de t
 
 a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar uma política e procedimentos conexos, a fim de garantir que a utilização problemática de substâncias psicoativas não afeta a prestação do serviço de controlo de tráfego aéreo.
 
-b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0009)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
+b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0007)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
 
 c) O procedimento a que se refere a alínea b) deve ser aprovado pela autoridade competente.
 

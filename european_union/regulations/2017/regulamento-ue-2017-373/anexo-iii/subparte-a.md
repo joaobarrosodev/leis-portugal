@@ -160,15 +160,35 @@ c) Demonstrar que as medidas corretivas foram implementadas a contento da autori
 
 O prestador de serviços deve aplicar todas as medidas de segurança, incluindo diretrizes de segurança, exigidas pela autoridade competente, em conformidade com o disposto no ponto ATM/ANS.AR.A.025, alínea c).
 
-a) O prestador de serviços deve comunicar à autoridade competente, e a qualquer outra organização requerida pelo Estado-Membro em que o prestador de serviços fornece os seus serviços, qualquer acidente, incidente grave e ocorrência definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0007)) e no Regulamento (UE) n.º 376/2014.
+a) O prestador de serviços de ATM/ANS deve estabelecer e manter um sistema de comunicação de ocorrências, obrigatória ou voluntária, no quadro dos seus sistemas de gestão. Os prestadores de serviços ATM/ANS estabelecidos num Estado-Membro devem assegurar que o sistema cumpre os requisitos do Regulamento (UE) n.º 376/2014 e do Regulamento (UE) 2018/1139, bem como os atos delegados e de execução adotados com base nesses regulamentos.
 
-b) Sem prejuízo do disposto na alínea a), o prestador de serviços deve comunicar à autoridade competente e à organização responsável pelo projeto do sistema e dos componentes, se for diferente do prestador de serviços, qualquer avaria, defeito técnico, superação das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em perigo a segurança dos serviços e que não tenham resultado num acidente ou incidente grave.
+b) O prestador de serviços ATM/ANS deve comunicar à autoridade competente e a qualquer outra organização que deva ser informada pelo Estado-Membro em causa, qualquer ocorrência ou condição relacionada com a segurança que coloque em perigo ou, se não for retificada ou resolvida, possa colocar em perigo uma aeronave, os seus ocupantes ou qualquer outra pessoa e, em especial, qualquer acidente ou incidente grave.
 
-c) Sem prejuízo do disposto nos Regulamentos (UE) n.º 996/2010 e (UE) n.º 376/2014, as comunicações a que se referem as alíneas a) e b) são efetuadas na forma e do modo estabelecidos pela autoridade competente e contêm todas as informações pertinentes sobre os acontecimentos que são do conhecimento do prestador de serviços.
+c) Sem prejuízo do disposto na alínea b), o prestador de serviços de ATM/ANS deve comunicar à autoridade competente e à organização responsável pelo projeto e/ou a manutenção dos sistemas e componentes de ATM/ANS, se for diferente do prestador de serviços de ATM/ANS, qualquer avaria, defeito técnico, superação das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em perigo a segurança dos serviços e que não tenham resultado num acidente ou incidente grave.
 
-d) As comunicações devem ser elaboradas tão rapidamente quanto possível e, em qualquer caso, no prazo de 72 horas após o prestador de serviços ter identificado os detalhes dos acontecimentos a que a comunicação se reporta, salvo circunstâncias excecionais que o impeçam.
+d) Sem prejuízo do Regulamento (UE) n.º 376/2014 e dos atos delegados e de execução adotados com base nele, os relatórios devem:
 
-e) Sem prejuízo do Regulamento (UE) n.º 376/2014, sempre que pertinente, o prestador de serviços deve elaborar um relatório de acompanhamento com informações detalhadas das medidas que pretende tomar para evitar a ocorrência de situações similares no futuro, assim que tais medidas forem definidas. O relatório deve ser elaborado na forma e do modo estabelecidos pela autoridade competente.
+1) ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo máximo de 72 horas após o prestador de serviços de ATM/ANS ter identificado o problema a que se reportam, salvo circunstâncias excecionais que o impeçam;
+
+2) ser elaborados na forma e do modo estabelecidos pela autoridade competente;
+
+3) conter todas as informações pertinentes sobre a situação conhecida do prestador de serviços de ATM/ANS.
+
+e) Para os prestadores de serviços ATM/ANS que não estejam estabelecidos num Estado-Membro, os relatórios obrigatórios iniciais devem:
+
+1) salvaguardar adequadamente a confidencialidade da identidade do autor da comunicação e das pessoas mencionadas no relatório;
+
+2) ser elaborados tão rapidamente quanto possível e, em qualquer caso, no prazo máximo de 72 horas após o prestador de serviços de ATM/ANS ter tomado conhecimento da ocorrência, salvo circunstâncias excecionais que o impeçam;
+
+3) ser elaborados na forma e do modo estabelecidos pela autoridade competente;
+
+4) conter todas as informações pertinentes sobre a situação conhecida do o prestador de serviços de ATM/ANS.
+
+f) Sem prejuízo do Regulamento (UE) n.º 376/2014 e dos atos delegados e de execução com base nele adotados, sempre que pertinente, será elaborado um relatório de acompanhamento com informações detalhadas das medidas a adotar para evitar a ocorrência de situações similares no futuro, assim que tais medidas forem definidas; esses relatórios de acompanhamento devem:
+
+1) ser enviados às entidades relevantes inicialmente referidas nos termos das alíneas b) e c); e
+
+2) ser elaborados na forma e do modo estabelecidos pela autoridade competente.
 
 O prestador de serviços deve implantar planos de contingência para todos os serviços por ele prestados para o caso de acontecimentos que resultem numa degradação significativa ou na interrupção dos seus serviços.
 

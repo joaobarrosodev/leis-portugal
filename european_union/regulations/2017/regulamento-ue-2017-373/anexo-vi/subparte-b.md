@@ -4,4 +4,4 @@ Os prestadores de serviços de informação aeronáutica devem ser capazes de de
 
 a) Anexo 4 — Cartas aeronáuticas, na sua 11.ª edição de julho de 2009, incluindo todas as emendas até ao n.º 58, inclusive;
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 73/2010 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0031)), anexo 15 — Serviços de informação aeronáutica, na sua 14.ª edição de julho de 2013, incluindo todas as emendas até ao n.º 38.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 73/2010 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0045)), anexo 15 — Serviços de informação aeronáutica, na sua 14.ª edição de julho de 2013, incluindo todas as emendas até ao n.º 38.

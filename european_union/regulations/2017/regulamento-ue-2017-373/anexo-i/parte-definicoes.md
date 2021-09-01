@@ -78,7 +78,7 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 36) «Aplicação certificada para aeronave», uma aplicação informática aprovada pela Agência como parte da aeronave, sem prejuízo do disposto no artigo 4.º do Regulamento (CE) n.º 216/2008;
 
-37) «Nuvem com significado operacional», uma nuvem cuja base está abaixo de 1 500 m (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior, um cúmulo-nimbo ou cúmulos-nimbos em torre independentemente da sua altura;
+37) «Nuvem com significado operacional», uma nuvem cuja base está abaixo de 5 000 pés ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior, ou um cumulonimbo ou cumulonimbos em torre, independentemente da sua altura;
 
 38) «Transporte aéreo comercial», uma operação realizada por uma aeronave para transportar passageiros, carga ou correio, mediante remuneração ou outra retribuição;
 
@@ -232,8 +232,16 @@ a) A maior distância a que um objeto de cor negra de dimensões adequadas, loca
 
 b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas podem ser avistadas e identificadas contra um fundo não iluminado;
 
-107) «Centro de Aviso de Cinzas Vulcânicas (VAAC)», um centro meteorológico que presta aconselhamento aos centros de observação meteorológica, aos centros de controlo de área, centros de informação de voo, centros mundiais de previsão de área e aos bancos internacionais de dados OPMET, respeitante à extensão lateral e vertical de cinzas vulcânicas na atmosfera e respetiva previsão do seu movimento posterior às erupções vulcânicas;
+107) «Centro de Aviso de Cinzas Vulcânicas (VAAC)», um centro meteorológico que presta aconselhamento aos centros de observação meteorológica, aos centros de controlo de área, centros de informação de voo, centros mundiais de previsão de área e aos bancos internacionais de dados OPMET, respeitante à extensão lateral e vertical de cinzas vulcânicas na atmosfera e respetiva previsão do seu movimento;
 
 108) «Centro Mundial de Previsão de Área (WAFC)», um centro meteorológico designado para preparar e emitir previsões de tempo significativo e de vento e temperatura em altitude em formato digital numa base global e dirigida aos Estados-Membros, por meios adequados como parte do serviço fixo aeronáutico;
 
-109) «Sistema Mundial de Previsão de Área (WAFS)», o sistema mundial mediante o qual os centros mundiais de previsão de área fornecem previsões meteorológicas aeronáuticas de rota com formato uniforme e normalizado.
+109) «Sistema Mundial de Previsão de Área (WAFS)», o sistema mundial mediante o qual os centros mundiais de previsão de área fornecem previsões meteorológicas aeronáuticas de rota com formato uniforme e normalizado;
+
+168) «Ligação de dados VOLMET (D-VOLMET)», a disponibilização de comunicados meteorológicos de rotina de aeródromo (METAR), de comunicados meteorológicos especiais de aeródromo (SPECI), de previsões do aeródromo (TAF), de SIGMET, de reportes aéreos especiais não abrangidos por uma ligação SIGMET e, se disponível, de AIRMET através de ligações de dados;
+
+264) «Observatório vulcanológico», um prestador de serviços, selecionado pela autoridade competente, que observa a atividade de um vulcão ou de um grupo de vulcões e disponibiliza estas observações a uma lista aprovada de destinatários do setor da aviação;
+
+265) «Linguagem de marcação geográfica (GML)», uma norma de codificação do Open Geospatial Consortium (OGC);
+
+266) «Centro de Previsão Meteorológica Espacial (SWXC)», um centro designado para monitorizar e prestar informações de aconselhamento sobre fenómenos meteorológicos espaciais suscetíveis de afetarem radiocomunicações de alta frequência, comunicações via satélite, sistemas GNSS de navegação e vigilância e/ou apresentar um risco de radiação para os ocupantes das aeronaves.

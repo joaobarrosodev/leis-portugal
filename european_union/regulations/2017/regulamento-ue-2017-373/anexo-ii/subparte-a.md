@@ -36,9 +36,9 @@ e) Sempre que a própria autoridade competente utilizar AltMOC para garantir a c
 
 2) Notificar imediatamente a Agência.
 
-a) A autoridade competente deve, sem demora, notificar a Agência em caso de problemas significativos com a aplicação das disposições pertinentes do Regulamento (CE) n.º 216/2008 e respetivas regras de execução ou dos Regulamentos (CE) n.º 549/2004, (CE) n.º 550/2004, (CE) n.º 551/2004 e (CE) n.º 552/2004 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0001)) aplicáveis aos prestadores de serviços.
+a) A autoridade competente notifica a Agência em caso de problemas importantes relacionados com a aplicação do Regulamento (UE) 2018/1139 e dos seus atos delegados e de execução, no prazo de 30 dias a contar da data em que a autoridade tomou conhecimento dos problemas.
 
-b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/94b257e9-f9fd-11eb-b520-01aa75ed71a1.0019.02/DOC_1#E0002)), a autoridade competente deve fornecer à Agência as informações pertinentes do ponto de vista da segurança constantes dos relatórios de ocorrência que recebeu.
+b) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0001)) e nos respetivos atos delegados e de execução, a autoridade competente deve fornecer à Agência, o mais rapidamente possível, informações importantes do ponto de vista da segurança, decorrentes dos relatórios de ocorrências carregados na base de dados nacional em conformidade com o artigo 6.º, n.º 6, do Regulamento (UE) n.º 376/2014.
 
 a) Sem prejuízo do Regulamento (UE) n.º 376/2014, a autoridade competente deve implementar um sistema para recolher, analisar e divulgar adequadamente a informação de segurança.
 
