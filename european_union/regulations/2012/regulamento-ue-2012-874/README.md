@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-09-26 | Regulamento Delegado (UE) n. ° 874/2012 da Comissão, de 12 de julho de 2012 |
 | 2020-08-09 | REGULAMENTO DELEGADO (UE) N. o 518/2014 e mais 3 atos |
+| 2021-09-01 | leis-portugal (ato por identificar) |
