@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-03-24 | Regulamento (CE) n. o 245/2009 da Comissão, de 18 de Março de 2009 |
+| 2021-09-01 | leis-portugal (ato por identificar) |
