@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto
 
-O presente Regime Jurídico regula o exercício da atividade de investimento através de:
+1- O presente Regime Jurídico regula o exercício da atividade de investimento através de:
 
 a) Sociedades de capital de risco;
 
@@ -21,5 +21,9 @@ h) Sociedades de investimento alternativo especializado; e
 i) Fundos de investimento alternativo especializado.
 
 j) Fundos de investimento de longo prazo da União Europeia com a designação 'ELTIF', autorizados nos termos do Regulamento (UE) 2015/760, do Parlamento Europeu e do Conselho, de 29 de abril de 2015.
+
+2 - As sociedades de investimento mobiliário para fomento da economia regem-se por legislação especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2021-169602021), em vigor a partir de 2021-09-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
