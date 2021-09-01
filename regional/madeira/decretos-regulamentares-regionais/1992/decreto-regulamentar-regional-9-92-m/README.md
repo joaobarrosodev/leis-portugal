@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-04-02 | Decreto Regulamentar Regional n.º 9/92/M |
+| 2021-09-01 | Decreto Legislativo Regional n.º 25/2021/M |
