@@ -1,15 +1,17 @@
 ###### Artigo 5.º — Operações proibidas e limites de investimento
 
-1 - A SIMFE não pode investir mais de 15 % do seu património em ativos emitidos por uma única empresa elegível ou por várias empresas elegíveis que estejam entre si em relação de grupo.
+1 - À exceção do primeiro ano de seleção de ativos de empresas elegíveis, a SIMFE não pode investir mais de 30 % dos seus ativos em ativos emitidos por uma única empresa elegível ou por várias empresas elegíveis em relação de grupo, ou em créditos detidos sobre uma única empresa elegível ou sobre várias empresas elegíveis em relação de grupo.
 
-2 - A SIMFE não pode contrair empréstimos sob qualquer forma num montante superior a 10 % do respetivo capital.
+2 - A SIMFE não pode contrair empréstimos sob qualquer forma num montante superior a 30 % dos ativos detidos.
 
-3 - O investimento em ações e outras partes sociais representativas do capital de empresas elegíveis deve representar, a todo o tempo, um mínimo de 50 % dos ativos da SIMFE.
+3 - O investimento em ações e outras partes sociais representativas do capital de empresas elegíveis deve representar, a todo o tempo, um mínimo de 20 % dos ativos da SIMFE.
 
-4 - Durante o primeiro ano de seleção de ativos de empresas elegíveis, e até que seja atingida a percentagem mínima prevista no número anterior, o montante em falta para completar essa percentagem deve estar aplicado em ativos referidos no n.º 1 do artigo 172.º do Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro, emitidos por entidades nacionais.
+4 - (Revogado.)
 
 5 - (Revogado.)
 
-6 - É vedado às SIMFE adquirir por sua conta bens imóveis, salvo os necessários à instalação das suas próprias atividades.
+6 - É vedado às SIMFE adquirir por sua conta bens imóveis, salvo os necessários à instalação das suas próprias atividades ou os adquiridos em resultado da execução de garantias associadas a créditos detidos pela SIMFE ou quando sejam objeto de dação em cumprimento pelo respetivo devedor.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 72/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2021-169602021), em vigor a partir de 2021-09-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

@@ -4,10 +4,18 @@
 
 a) Ações e outras partes sociais representativas do capital de empresas elegíveis;
 
-b) Obrigações e outros valores mobiliários representativos de dívida emitidos por empresas elegíveis, desde que os mesmos não tenham sido objeto de oferta pública e tenham, de acordo com as condições originárias de emissão, uma maturidade igual ou superior a cinco anos;
+b) Obrigações e outros valores mobiliários representativos de dívida ou de quase-capital emitidos por empresas elegíveis, nomeadamente os que tenham garantia do Estado, do Banco Português de Fomento, S. A., ou de outra instituição do Sistema Português de Garantia Mútua;
+
+c) Unidades de participação ou ações representativas do capital de organismos de investimento coletivo e unidades de participação em fundos de capital de risco cujos documentos constitutivos prevejam o investimento de pelo menos 50 % do respetivo capital em empresas elegíveis;
+
+d) Créditos concedidos a sociedades em que participem ou em que se proponham participar.
 
 2 - Com exceção dos ativos referidos nas alíneas anteriores, a SIMFE só pode adquirir:
 
 a) Os ativos fixos tangíveis e intangíveis necessários à prossecução da sua atividade; e
 
-b) Os ativos referidos no n.º 1 do artigo 172.º do Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro.
+b) (Revogada.)
+
+3 - As SIMFE podem deter instrumentos financeiros e ativos em contitularidade com outras entidades de natureza pública ou privada.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 72/2021 - Diário da República n.º 158/2021, Série I de 2021-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2021-169602021), em vigor a partir de 2021-09-01
