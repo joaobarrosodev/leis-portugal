@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Objeto e natureza
@@ -61,6 +63,16 @@
 [Artigo 20.º — Diretor do Arquipélago - Centro de Artes Contemporâneas](anexo/artigo-0020.md)
 
 [Artigo 21.º — Competências do diretor](anexo/artigo-0021.md)
+
+#### Secção III-A — Centro Histórico e Documental da Autonomia
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 21/2021/A - Diário da República n.º 169/2021, Série I de 2021-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2021-170514957), em vigor a partir de 2021-09-01
+
+[Artigo 21.º-A — Centro Histórico e Documental da Autonomia](anexo/artigo-0021-a.md)
+
+[Artigo 21.º-B — Competências do Centro Histórico e Documental da Autonomia](anexo/artigo-0021-b.md)
+
+[Artigo 21.º-C — Rede do Conhecimento dos Açores](anexo/artigo-0021-c.md)
 
 #### Secção IV — Organização interna e funcionamento
 

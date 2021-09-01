@@ -1,9 +1,3 @@
-Decreto Regulamentar Regional n.º 3/2020/A
-
-Sumário: Aprova a orgânica e o quadro de pessoal dirigente dos serviços externos da Direção Regional da Cultura.
-
-Aprova a orgânica e o quadro de pessoal dirigente dos serviços externos da Direção Regional da Cultura
-
 A Direção Regional da Cultura é o serviço executivo da Secretaria Regional da Educação e Cultura com funções de conceção, coordenação e avaliação no âmbito da cultura.
 
 A sua estrutura nuclear integra, entre outras unidades orgânicas, serviços externos que o Decreto Regulamentar Regional n.º 13/2001/A, de 7 de novembro, com a alteração introduzida pelo Decreto Regulamentar Regional n.º 3/2006/A, de 10 de janeiro, identifica como sendo os museus regionais e de ilha e as bibliotecas públicas e arquivos regionais.
