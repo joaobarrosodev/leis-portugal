@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-06-30 | Portaria n.º 138-B/2021 |
 | 2021-08-01 | Portaria n.º 164-A/2021 |
+| 2021-09-01 | Portaria n.º 182/2021 |
