@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Divisão de Caça e Pesca
 
-1 - À Divisão de Caça e Pesca, doravante designada por DCP, compete:
+1 - À Divisão de Caça, Pesca e Parques, doravante designada por DCPP, compete:
 
 a) Planear e promover o ordenamento e a gestão dos recursos cinegéticos e piscícolas das águas interiores;
 
@@ -20,6 +20,12 @@ h) Recolher, tratar e analisar elementos estatísticos relativos às atividades 
 
 i) Propor normas com vista à uniformização de procedimentos, no âmbito das atividades da divisão;
 
-j) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+j) Promover a gestão das reservas florestais de recreio, em estreita colaboração com os serviços de ilha;
 
-2 - A DCP é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+k) Promover a gestão das áreas de pastagem baldia, sob gestão da administração regional, em estreita colaboração com os serviços de ilha;
+
+l) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+2 - A DCPP é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

@@ -14,26 +14,30 @@ d) Desenvolver e executar o plano regional de melhoramento florestal, promover a
 
 e) Assegurar a gestão das matas públicas regionais e das áreas pertencentes aos perímetros florestais, submetidas aos Regimes Florestais Total e Parcial, de acordo com a legislação aplicável, nomeadamente das Reservas Florestais de Recreio, das áreas de pastagem baldia e dos viveiros florestais públicos;
 
-f) Assegurar a gestão dos recursos cinegéticos e o exercício da caça, bem como a gestão dos recursos piscícolas e a pesca desportiva nas águas interiores, de acordo com os regimes jurídicos aplicáveis;
+f) Garantir a manutenção e gestão da Rede Viária Rural e Florestal por intermédio de meios de administração direta;
 
-g) Licenciar, vistoriar e fiscalizar ações relacionadas com a proteção, ordenamento e gestão do património florestal, nos termos do regime jurídico aplicável;
+g) Assegurar a gestão dos recursos cinegéticos e o exercício da caça, bem como a gestão dos recursos piscícolas e a pesca desportiva nas águas interiores, de acordo com os regimes jurídicos aplicáveis;
 
-h) Garantir a divulgação generalizada de informação e o acesso público a serviços de interesse para os cidadãos e outras entidades, nos domínios da sua missão;
+h) Licenciar, vistoriar e fiscalizar ações relacionadas com a proteção, ordenamento e gestão do património florestal, nos termos do regime jurídico aplicável;
 
-i) Contribuir para a formulação da legislação regional e pronunciar-se sobre documentação e legislação regional, nacional e comunitária, nos domínios da sua missão;
+i) Garantir a divulgação generalizada de informação e o acesso público a serviços de interesse para os cidadãos e outras entidades, nos domínios da sua missão;
 
-j) Assegurar as ligações adequadas com os organismos internacionais, comunitários, nacionais e regionais nas áreas de relevância para o correto desempenho das suas atribuições;
+j) Contribuir para a formulação da legislação regional e pronunciar-se sobre documentação e legislação regional, nacional e comunitária, nos domínios da sua missão;
 
-k) Exercer as funções de autoridade florestal, nos termos legalmente fixados;
+k) Assegurar as ligações adequadas com os organismos internacionais, comunitários, nacionais e regionais nas áreas de relevância para o correto desempenho das suas atribuições;
 
-l) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+l) Exercer as funções de autoridade florestal, nos termos legalmente fixados;
+
+m) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 3 - A DRRF integra os serviços seguintes:
 
 a) Direção de Serviços Técnicos e Desenvolvimento Florestal;
 
-b) Divisão Administrativa, Financeira e de Recursos Humanos.
+b) Divisão Administrativa, Financeira e de Planeamento
 
 4 - A DRRF é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
 
 5 - No âmbito das suas competências, a DRRF é apoiada pelos serviços florestais de ilha, que funcionam na dependência do diretor regional dos Recursos Florestais.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

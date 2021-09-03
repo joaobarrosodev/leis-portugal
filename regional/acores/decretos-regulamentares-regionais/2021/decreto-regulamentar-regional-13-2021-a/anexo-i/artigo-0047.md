@@ -26,14 +26,20 @@ i) SDA do Corvo.
 
 3 - Aos SDA de Ilha compete:
 
-a) Exercer na ilha a que respeitam o prosseguimento das competências da DRAg e da DRRF;
+a) Elaborar planos de ilha relativos à agricultura e desenvolvimento rural;
 
-b) Elaborar o planeamento operacional das ações necessárias à execução dos diversos programas e projetos;
+b) Definir os objetivos, no âmbito da agrosustentabilidade, na respetiva ilha;
 
-c) Gerir os recursos humanos, financeiros e materiais que lhes estão afetos;
+c) Exercer na ilha a que respeitam o prosseguimento das competências da DRAg e da DRDR;
 
-d) Promover a aplicação das disposições legais e regulamentares nas áreas da sua atividade;
+d) Elaborar o planeamento operacional das ações necessárias à execução dos diversos programas e projetos;
 
-e) Colaborar com outros órgãos e serviços da SRADR;
+e) Gerir os recursos humanos, financeiros e materiais que lhes estão afetos;
 
-f) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+f) Promover a aplicação das disposições legais e regulamentares nas áreas da sua atividade;
+
+g) Colaborar com outros órgãos e serviços da SRADR;
+
+h) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

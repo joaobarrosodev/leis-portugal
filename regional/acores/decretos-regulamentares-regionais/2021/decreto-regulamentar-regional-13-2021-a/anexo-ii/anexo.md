@@ -5,3 +5,5 @@ Quadro do pessoal dirigente, de direção específica e de chefia das unidades o
 (ver documento original)
 
 114354142
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

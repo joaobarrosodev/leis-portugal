@@ -30,6 +30,8 @@ l) Contribuir para a formulação da legislação regional e pronunciar-se sobre
 
 m) Assegurar as ligações adequadas com os organismos internacionais, comunitários, nacionais e regionais nas áreas de relevância para o correto desempenho das suas atribuições.
 
+n) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
+
 3 - A DRAg integra os serviços seguintes:
 
 a) Direção de Serviços de Veterinária;
@@ -41,3 +43,5 @@ c) Divisão Administrativa, Financeira e de Planeamento.
 4 - A DRAg é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
 
 5 - No exercício das suas competências a DRAg é apoiada pelos serviços de desenvolvimento agrário de ilha.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03

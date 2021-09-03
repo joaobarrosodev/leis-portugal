@@ -10,11 +10,13 @@
 
 [Artigo 4.º — Concursos pendentes](artigo-0004.md)
 
-[Artigo 5.º — Comissões de serviço](artigo-0005.md)
+[Artigo 5.º — Transferência de direitos, obrigações e arquivos documentais](artigo-0005.md)
 
-[Artigo 6.º — Transferência de direitos, obrigações e arquivos documentais](artigo-0006.md)
+[Artigo 6.º — Revogação](artigo-0006.md)
 
-[Artigo 7.º — Revogação](artigo-0007.md)
+[Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo I — Orgânica da Secretaria Regional da Agricultura e do Desenvolvimento Rural
 
@@ -126,7 +128,7 @@
 
 [Artigo 44.º — Serviço de Parcelário e Inventário Florestal](anexo-i/artigo-0044.md)
 
-[Artigo 45.º — Divisão Administrativa, Financeira e de Recursos Humanos](anexo-i/artigo-0045.md)
+[Artigo 45.º — Divisão Administrativa, Financeira e de Planeamento](anexo-i/artigo-0045.md)
 
 [Artigo 46.º — Secção de Apoio Administrativo](anexo-i/artigo-0046.md)
 

@@ -12,17 +12,17 @@ b) Elaborar o planeamento operacional das ações necessárias à execução loc
 
 c) Gerir os recursos humanos, financeiros e materiais que lhes estão afetos;
 
-d) Assegurar os procedimentos contabilísticos das despesas e receitas administradas pelo respetivo serviço, em colaboração com a DSTDF;
+d) Assegurar os procedimentos contabilísticos das despesas e receitas administradas pelo respetivo serviço, em colaboração com a DAFeP;
 
 e) Promover a aplicação das disposições legais e regulamentares nas áreas da sua atividade;
 
 f) Manter atualizadas, em colaboração com a DOSI, as bases de dados do sistema de informação da DRRF;
 
-g) Organizar e manter atualizado o cadastro do património afeto ao respetivo Serviço, em colaboração com a DSTDF;
+g) Organizar e manter atualizado o cadastro do património afeto ao respetivo serviço, em colaboração com a DAFeP;
 
-h) Promover a gestão das áreas de pastagem baldia, sob gestão da administração regional, em estreita colaboração com a DSTDF;
+h) Promover a gestão das áreas de pastagem baldia, sob gestão da administração regional, em estreita colaboração com a DCPP;
 
-i) Promover a gestão das reservas florestais de recreio, em estreita colaboração com a DSTDF;
+i) Promover a gestão das reservas florestais de recreio, em estreita colaboração com a DCPP;
 
 j) Coordenar o corpo de Polícia Florestal afeto ao respetivo Serviço, bem como gerir as questões correntes relacionadas com a sua carreira, fardamento e armamento, em estreita colaboração com a DSTDF;
 
@@ -53,3 +53,5 @@ i) Serviço Florestal das Flores e do Corvo.
 5 - Salvo o disposto no número seguinte, os SFI são dirigidos por um diretor, equiparado para todos os efeitos legais a chefe de divisão, cargo de direção intermédia de 2.º grau.
 
 6 - O Serviço Florestal da Graciosa é dirigido pelo diretor de serviços da DSTDF.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03
