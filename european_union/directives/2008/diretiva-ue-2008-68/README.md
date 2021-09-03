@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
 | 2020-09-01 | DECISÃO DE EXECUÇÃO (UE) 2020/1241 |
 | 2020-12-24 | DIRETIVA DELEGADA (UE) 2020/1833 |
+| 2021-09-03 | DECISÃO DE EXECUÇÃO (UE) 2021/1436 |

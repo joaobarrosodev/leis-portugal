@@ -1,19 +1,19 @@
-### II.3. Derrogações nacionais
+#### II.3. Derrogações nacionais
 
 Derrogações para os Estados-Membros, relativas ao transporte de mercadorias perigosas no seu território, nos termos do artigo 6.º, n.º 2, da Diretiva 2008/68/CE.
 
-Numeração das derrogações: RA–a/bi/bii–EM–nn
+Numeração das derrogações: RA-a/bi/bii-EM-nn
 
-| **RA** | = | caminho de-ferro |
+| RA | = | caminho de-ferro |
 | --- | --- | --- |
 
-| **a/bi/bii** | = | artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii) |
+| a/bi/bii | = | artigo 6.º, n.º 2, alínea a) ou alínea b) i)/ii) |
 | --- | --- | --- |
 
-| **EM** | = | Designação abreviada do Estado-Membro |
+| EM | = | Designação abreviada do Estado-Membro |
 | --- | --- | --- |
 
-| **nn** | = | Número de ordem |
+| nn | = | Número de ordem |
 | --- | --- | --- |
 
 Assunto: Autorização de embalagem combinada.
@@ -22,13 +22,13 @@ Referência ao anexo II, secção II.1, da Diretiva 2008/68/CE: 4.1.10.4 MP2.
 
 Teor do anexo da diretiva: Interdição de embalagem combinada.
 
-Teor da legislação nacional: Classes 1.4S, 2, 3 e 6.1; autorização de embalagem combinada de objetos da classe 1.4S (cartuchos para armas de pequeno calibre), aerossóis (classe 2) e produtos de limpeza e tratamento das classes 3 e 6.1 (n.^os^ ONU indicados) como conjuntos para venda em embalagens combinadas do grupo de embalagem II, em pequenas quantidades.
+Teor da legislação nacional: Classes 1.4S, 2, 3 e 6.1; autorização de embalagem combinada de objetos da classe 1.4S (cartuchos para armas de pequeno calibre), aerossóis (classe 2) e produtos de limpeza e tratamento das classes 3 e 6.1 (n. os ONU indicados) como conjuntos para venda em embalagens combinadas do grupo de embalagem II, em pequenas quantidades.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Ausnahme 21.*
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Derrogação 21.*
 
 Observações: 30*, 30a, 30b, 30c, 30d, 30e, 30f e 30g na lista.
 
-Data de vencimento: 30 de junho de 2021
+Data do termo de validade: 30 de junho de 2027
 
 Assunto: Transporte para fins próprios do transportador ferroviário.
 
@@ -40,7 +40,7 @@ Teor da legislação nacional: O transporte de mercadorias perigosas em quantida
 
 Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer, artigo 20.º, n.º 2.*
 
-Data de vencimento: 30 de junho de 2021
+Data de vencimento: 30 de junho de 2027
 
 Assunto: Isenção da obrigação de etiquetagem de certos furgões postais.
 
@@ -52,7 +52,7 @@ Teor da legislação nacional: Apenas devem ser etiquetados os furgões postais 
 
 Referência inicial à legislação nacional: *Arrêté du 5 juin 2001 relatif au transport des marchandises dangereuses par chemin de fer, artigo 20.º, n.º 2.*
 
-Data de vencimento: 30 de junho de 2021
+Data do termo de validade: 30 de junho de 2027
 
 Assunto: Os vagões que transportam mercadorias perigosas como encomendas expresso não precisam de levar etiquetas.
 
@@ -66,7 +66,7 @@ Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa
 
 Observações: O RID define limites de quantidade para uma mercadoria poder ser considerada «encomenda expresso». Trata-se, portanto, de pequenas quantidades.
 
-Data de vencimento: 30 de junho de 2021
+Data do termo de validade: 30 de junho de 2027
 
 Assunto: Transporte de mercadorias perigosas em túneis.
 
@@ -80,7 +80,7 @@ Referência inicial à legislação nacional: *Bestemmelser om transport af eksp
 
 Observações:
 
-Data de vencimento: 30 de junho de 2022
+Data do termo de validade: 30 de junho de 2027
 
 Assunto: Transporte de mercadorias perigosas em túneis.
 
@@ -94,7 +94,7 @@ Referência inicial à legislação nacional: *Bestemmelser om transport af eksp
 
 Observações:
 
-Data de vencimento: 28 de fevereiro de 2022
+Data do termo de validade: 28 de fevereiro de 2022
 
 Assunto: Transporte de resíduos perigosos embalados.
 
@@ -104,11 +104,11 @@ Teor do anexo da diretiva: Classificação, embalagem e marcação.
 
 Teor da legislação nacional: Classes 2 a 6.1, 8 e 9: embalagem em comum e transporte de resíduos perigosos em volumes e em GRG; os resíduos devem ser acondicionados em embalagens interiores (tal como recolhidos) e classificados por grupos específicos (para evitar reações perigosas num grupo de resíduos); utilização de instruções escritas especiais de acordo com os grupos de resíduos, que servem também de documento de transporte; recolha de resíduos domésticos e de laboratórios, etc.
 
-Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Ausnahme 20.*
+Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung — GGAV 2002 vom 6.11.2002 (BGBl. I S. 4350); Derrogação 20.*
 
 Observações: n.º 6* na lista.
 
-Data de vencimento: 30 de junho de 2021
+Data do termo de validade: 30 de junho de 2027
 
 Assunto: Transporte local, em vagões-cisterna, de mercadorias com o n.º ONU 1381 (fósforo, amarelo, coberto de água), classe 4.2, grupo de embalagem I.
 
@@ -120,7 +120,7 @@ Teor da legislação nacional: Transporte local de mercadorias com o n.º ONU 13
 
 Referência inicial à legislação nacional: *Ausnahme Eisenbahn-Bundesamt E 1/92.*
 
-Data de vencimento: 30 de janeiro de 2025.
+Data do termo de validade: 30 de janeiro de 2025.
 
 Assunto: Transporte de resíduos perigosos para instalações de eliminação.
 
@@ -140,15 +140,15 @@ Tal é permitido, desde que:
 
 — as pequenas embalagens sejam acondicionadas num material absorvente capaz de reter todo o líquido livre que possa derramar-se nas embalagens exteriores, GRG ou grandes embalagens durante o transporte, e
 
-— a massa bruta das embalagens, GRG ou grandes embalagens preparados para o transporte não seja superior à massa bruta autorizada indicada na marca «UN» do modelo-tipo para os grupos de embalagem I ou II das embalagens, os GRG ou as grandes embalagens, e
+— a massa bruta das embalagens, GRG ou grandes embalagens preparadas para o transporte não seja superior à massa bruta autorizada indicada na marca «UN» do modelo-tipo para os grupos de embalagem I ou II das embalagens, os GRG ou as grandes embalagens, e
 
 — o documento de transporte contenha a menção «Embalado de acordo com a parte 16 do ADR-S».
 
-Referência inicial à legislação nacional: *Apêndice S — Regras específicas para o transporte nacional rodoviário de mercadorias perigosas, definidas em conformidade com a lei relativa ao transporte de mercadorias perigosas*.
+Referência inicial à legislação nacional: Apêndice S — Regras específicas para o transporte nacional rodoviário de mercadorias perigosas, definidas em conformidade com a lei relativa ao transporte de mercadorias perigosas.
 
 Observações: As disposições do anexo II, secção II.1, subsecções 6.1.5.2.1, 6.1.5.8.2, 6.5.6.1.2, 6.5.6.14.2, 6.6.5.2.1 e 6.6.5.4.3, da diretiva são difíceis de aplicar, em virtude de as embalagens, GRG e grandes embalagens deverem ser submetidas a ensaios por meio de uma amostra representativa dos resíduos, o que é difícil de prever de antemão.
 
-Data de vencimento: 30 de junho de 2021.
+Data do termo de validade: 30 de junho de 2027.
 
 Assunto: Transporte local de cianeto de hidrogénio estabilizado, líquido (ONU 1051), com 1 % ou menos de água em massa, em vagões-cisterna, em derrogação ao disposto no anexo II, secção II.1, ponto 1, da Diretiva 2008/68/CE.
 
@@ -172,4 +172,4 @@ Teor da legislação nacional: Transporte local por caminho de ferro de mercador
 
 Referência inicial à legislação nacional: *Ausnahme Eisenbahn-Bundesamt E 3/10.*
 
-Data de vencimento: 15 de janeiro de 2024.
+Data do termo de validade: 15 de janeiro de 2024

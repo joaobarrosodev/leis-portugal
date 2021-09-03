@@ -42,12 +42,6 @@
 
 [I.3. Derrogações nacionais](anexo-i/i-3-derrogacoes-nacionais.md)
 
-[1. Prescrições aplicáveis aos contentores-cisterna](anexo-i/1-prescricoes-aplicaveis-aos-contentores-cisterna.md)
-
-[2. Rotulagem](anexo-i/2-rotulagem.md)
-
-[3. Prescrições relativas à exploração](anexo-i/3-prescricoes-relativas-a-exploracao.md)
-
 ## ANEXO II
 
 ### TRANSPORTE FERROVIÁRIO
@@ -70,4 +64,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/75ed650f-444b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/401ce0d3-2041-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
