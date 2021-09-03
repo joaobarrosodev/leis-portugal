@@ -4,7 +4,7 @@
 
 Aplicam-se igualmente as seguintes definições:
 
-(1) «Beneficiário»: o agricultor, conforme definido no artigo 4.º, n.º 1, alínea a), do Regulamento (UE) n.º 1307/2013 e referido no artigo 9.º do mesmo regulamento, o beneficiário sujeito à condicionalidade, na aceção do artigo 92.º do Regulamento (UE) n.º 1306/2013, e/ou o beneficiário que recebe apoio no âmbito do desenvolvimento rural, a que se refere o artigo 2.º, n.º 10, do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/aa9b6015-d36c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0001));
+(1) «Beneficiário»: o agricultor, conforme definido no artigo 4.º, n.º 1, alínea a), do Regulamento (UE) n.º 1307/2013 e referido no artigo 9.º do mesmo regulamento, o beneficiário sujeito à condicionalidade, na aceção do artigo 92.º do Regulamento (UE) n.º 1306/2013, e/ou o beneficiário que recebe apoio no âmbito do desenvolvimento rural, a que se refere o artigo 2.º, n.º 10, do Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e6961ca3-1698-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 (2) «Incumprimento»:
 
@@ -20,7 +20,7 @@ b) no respeitante à condicionalidade, o incumprimento dos requisitos legais de 
 
 (6) «Medidas de desenvolvimento rural no âmbito do sistema integrado»: medidas de apoio concedidas em conformidade com o artigo 21.º, n.º 1, alíneas a) e b), e os artigos 28.º a 31.º, 33.º, 34.º e 40.º do Regulamento (UE) n.º 1305/2013 e, se aplicável, o artigo 35.º, n.º 1, alíneas b) e c), do Regulamento (UE) n.º 1303/2013, excetuadas as medidas referidas no artigo 28.º, n.º 9, do Regulamento (UE) n.º 1305/2013, e as medidas a título do artigo 21.º, n.º 1, alíneas a) e b), daquele regulamento, no que respeita aos custos de implantação;
 
-(7) «Sistema de identificação e registo de animais»: consoante o caso, o sistema de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/aa9b6015-d36c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0002)) e/ou o sistema de identificação e registo de ovinos e caprinos estabelecido pelo Regulamento (CE) n.º 21/2004 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/aa9b6015-d36c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0003));
+(7) «Sistema de identificação e registo de animais»: consoante o caso, o sistema de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e6961ca3-1698-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0002)) e/ou o sistema de identificação e registo de ovinos e caprinos estabelecido pelo Regulamento (CE) n.º 21/2004 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e6961ca3-1698-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 (8) «Marca auricular»: consoante o caso, a marca auricular para identificação individual de bovinos a que se referem o artigo 3.º, alínea a), e o artigo 4.º do Regulamento (CE) n.º 1760/2000 e/ou a marca auricular para identificação individual de ovinos e caprinos a que se refere o ponto A. 3 do anexo do Regulamento (CE) n.º 21/2004;
 
@@ -50,7 +50,7 @@ b) no âmbito de uma medida de apoio «animais», um animal identificado atravé
 
 (19) «Detentor de animais»: qualquer pessoa singular ou coletiva responsável por animais, a título permanente ou temporário, nomeadamente durante o transporte ou num mercado;
 
-(20) «Regimes de ajuda superfícies»: os pagamentos diretos baseados na superfície, na aceção do artigo 67.º, n.º 4, alínea b), do Regulamento (UE) n.º 1306/2013, excluídas as medidas específicas do domínio agrícola a favor das regiões ultraperiféricas da União, a que se refere o capítulo IV do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/aa9b6015-d36c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0004)), e as medidas específicas do domínio agrícola a favor das ilhas menores do mar Egeu, a que se refere o capítulo IV do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/aa9b6015-d36c-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0005));
+(20) «Regimes de ajuda superfícies»: os pagamentos diretos baseados na superfície, na aceção do artigo 67.º, n.º 4, alínea b), do Regulamento (UE) n.º 1306/2013, excluídas as medidas específicas do domínio agrícola a favor das regiões ultraperiféricas da União, a que se refere o capítulo IV do Regulamento (UE) n.º 228/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e6961ca3-1698-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0004)), e as medidas específicas do domínio agrícola a favor das ilhas menores do mar Egeu, a que se refere o capítulo IV do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e6961ca3-1698-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 (21) «Medidas de apoio superfícies»: medidas de desenvolvimento rural ou tipo de operações para as quais o apoio se baseia na dimensão da superfície declarada;
 

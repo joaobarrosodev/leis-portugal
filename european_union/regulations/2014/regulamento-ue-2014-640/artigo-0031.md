@@ -6,11 +6,11 @@ O montante total da ajuda ou do apoio a que o beneficiário tem direito ao abrig
 
 a) Não sejam detetados mais de três animais não determinados;
 
-b) Os animais não determinados possam ser identificados individualmente por qualquer meio estabelecido no Regulamento (CE) n.º 1760/2000 ou no Regulamento (CE) n.º 21/2004.
+b) Os bovinos, ovinos e caprinos não determinados possam ser identificados individualmente por qualquer meio estabelecido no sistema de identificação e registo de animais.
 
 2.
 
-Se forem detetados mais de três animais não determinados, o montante total da ajuda ou apoio a que o beneficiário tenha direito ao abrigo dos regimes ou das medidas de apoio ou tipos de operações ao abrigo dessas medidas de apoio referidos no n.º 1 para o exercício em causa é reduzido:
+[**►M4**](http://publications.europa.eu/resource/celex/32021R1418) Se forem detetados mais de três animais não determinados, ou no caso de bovinos, ovinos e caprinos não determinados que não possam ser identificados individualmente por qualquer meio estabelecido no sistema de identificação e registo de animais, o montante total da ajuda ou apoio a que o beneficiário tenha direito ao abrigo do regime de ajuda ou medida de apoio ou tipo de operação no âmbito dessa medida de apoio referido no n.º 1 para o exercício em causa é reduzido:**◄**
 
 a) Da percentagem estabelecida de acordo com o n.º 3, se a mesma não for superior a 20%;
 

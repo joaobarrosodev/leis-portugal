@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-08-22 | leis-portugal (ato por identificar) |
 | 2021-01-01 | REGULAMENTO DELEGADO (UE) 2017/723 e mais 1 ato |
+| 2021-09-03 | REGULAMENTO DELEGADO (UE) 2021/1418 |
