@@ -42,4 +42,16 @@ i) o nível da contaminação,
 
 ii) a natureza e a fonte da contaminação,
 
-iii) a utilização prevista dos alimentos para animais contaminados.
+iii) a utilização prevista dos alimentos para animais contaminados;
+
+f) aves de capoeira com as seguintes matérias-primas para a alimentação animal e alimentos compostos para animais:
+
+i) proteínas animais transformadas provenientes de suínos e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção G,
+
+ii) proteínas animais transformadas provenientes de insetos de criação e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção F;
+
+g) suínos com as seguintes matérias-primas para a alimentação animal e alimentos compostos para animais:
+
+i) proteínas animais transformadas provenientes de aves de capoeira e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção H,
+
+ii) proteínas animais transformadas provenientes de insetos de criação e alimentos compostos para animais que contenham essas proteínas animais transformadas, produzidos, colocados no mercado e utilizados em conformidade com as condições gerais estabelecidas no capítulo III e com as condições específicas estabelecidas no capítulo IV, secção F.

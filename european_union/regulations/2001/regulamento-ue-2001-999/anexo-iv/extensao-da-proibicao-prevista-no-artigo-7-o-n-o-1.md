@@ -8,12 +8,10 @@ b) de animais de criação não ruminantes, com exceção dos animais destinados
 
 i) proteínas animais transformadas,
 
-ii) colagénio e gelatina de ruminantes,
+ii) produtos derivados do sangue,
 
-iii) produtos derivados do sangue,
+iii) proteínas hidrolisadas de origem animal,
 
-iv) proteínas hidrolisadas de origem animal,
+iv) fosfato dicálcico e fosfato tricálcico de origem animal,
 
-v) fosfato dicálcico e fosfato tricálcico de origem animal,
-
-vi) alimentos para animais que contenham os produtos enumerados nas alíneas i) a v).
+v) alimentos para animais que contenham os produtos enumerados nas subalíneas i) a iv).

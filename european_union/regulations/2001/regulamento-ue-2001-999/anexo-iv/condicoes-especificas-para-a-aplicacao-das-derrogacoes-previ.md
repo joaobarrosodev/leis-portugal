@@ -42,21 +42,23 @@ d) A menção «Produtos derivados do sangue de não ruminantes — não utiliza
 
 As seguintes condições específicas aplicam-se à produção e à utilização de proteínas animais transformadas provenientes de não ruminantes, com exceção da farinha de peixe e das proteínas animais transformadas provenientes de insetos de criação, e de alimentos compostos para animais que contenham essas proteínas, destinados à alimentação de animais de aquicultura:
 
-a) Os subprodutos animais destinados a ser utilizados na produção das proteínas animais transformadas referidas na presente secção devem ser provenientes de:
+a) Os subprodutos animais destinados a ser utilizados na produção das proteínas animais transformadas referidas na presente secção devem provir de um ou mais dos seguintes estabelecimentos:
 
-i) matadouros que não abatam ruminantes e que estejam como tal registados pela autoridade competente, ou
+i) matadouros aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não abatam ruminantes e que estejam como tal registados pela autoridade competente,
 
-ii) instalações de desmancha que não desossem nem desmanchem carne de ruminantes e que estejam como tal registadas pela autoridade competente, ou
+ii) instalações de desmancha aprovadas em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não desossem nem desmanchem carne de ruminantes e que estejam como tal registadas pela autoridade competente,
 
-iii) outros estabelecimentos, exceto os referidos em i) ou ii), que não manipulem produtos provenientes de ruminantes e que estejam como tal registados pela autoridade competente.
+iii) outros estabelecimentos, exceto os referidos em i) ou ii), registados ou aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não manipulem produtos provenientes de ruminantes e que estejam como tal registados pela autoridade competente,
 
-i) o abate de não ruminantes deve ser efetuado em linhas de abate que se encontrem fisicamente separadas das linhas utilizadas para o abate de ruminantes,
+iv) estabelecimentos aprovados referidos no artigo 24.º, n.º 1, alíneas h) e i), do Regulamento (CE) n.º 1069/2009, registados pela autoridade competente como manipulando ou armazenando apenas subprodutos animais provenientes de não ruminantes de estabelecimentos referidos nas subalíneas i), ii) e iii).
 
-ii) os produtos de origem não ruminante devem ser manipulados em linhas de produção que se encontrem fisicamente separadas das linhas utilizadas para a manipulação de produtos de origem ruminante,
+1) o abate de não ruminantes deve ser efetuado em linhas de abate que se encontrem fisicamente separadas das linhas utilizadas para o abate de ruminantes;
 
-iii) as instalações de colheita, armazenagem, transporte e embalagem dos subprodutos animais de origem não ruminante devem ser mantidas separadas das instalações utilizadas para os subprodutos animais de origem ruminante,
+2) os produtos de origem não ruminante devem ser manipulados em linhas de produção que se encontrem fisicamente separadas das linhas utilizadas para a manipulação de produtos de origem ruminante;
 
-iv) há que efetuar regularmente colheitas e análises dos subprodutos animais de origem não ruminante para detetar a presença de proteínas de ruminantes. O método de análise utilizado deve ser cientificamente validado para esse efeito. A frequência da colheita e da análise deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos com base nos princípios HACCP;
+3) as instalações de colheita, armazenagem, transporte e embalagem dos subprodutos animais de origem não ruminante devem ser mantidas separadas das instalações utilizadas para os subprodutos animais de origem ruminante;
+
+4) devem ser efetuadas regularmente a colheita e análise de amostras dos subprodutos animais de origem não ruminante para detetar a presença de proteínas de ruminantes. O método de análise utilizado deve ser cientificamente validado para esse efeito. A frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP;
 
 b) Os subprodutos animais de origem não ruminante destinados a ser utilizados na produção das proteínas animais transformadas referidas na presente secção devem ser transportados para uma unidade de transformação em veículos e contentores que não sejam utilizados no transporte de subprodutos animais de origem ruminante.
 
@@ -130,34 +132,156 @@ g) Os substitutos do leite a granel que contenham farinha de peixe destinados a 
 
 h) Em explorações nas quais são mantidos ruminantes, devem estar em vigor medidas internas que impeçam a utilização de substitutos do leite contendo farinha de peixe na alimentação de outros ruminantes que não os desmamados. A autoridade competente deve estabelecer uma lista das explorações em que se utilizam substitutos do leite contendo farinha de peixe, através de um sistema de notificação prévia por parte das explorações ou de outro sistema que assegure o cumprimento desta condição específica.
 
-As seguintes condições específicas aplicam-se à produção e utilização de proteínas animais transformadas provenientes de insetos de criação e de alimentos compostos para animais que contenham essas proteínas animais transformadas, destinados à alimentação de animais de aquicultura:
+As seguintes condições específicas aplicam-se à produção e utilização de proteínas animais transformadas provenientes de insetos de criação e de alimentos compostos para animais que contenham essas proteínas animais transformadas, destinados à alimentação de animais de aquicultura, aves de capoeira e suínos:
 
-a) As proteínas animais transformadas provenientes de insetos de criação devem:
+a) as proteínas animais transformadas provenientes de insetos de criação devem ser produzidas:
 
-i) ser produzidas em unidades de transformação aprovadas em conformidade com o artigo 24.º, n.º 1, alínea a), do Regulamento (CE) n.º 1069/2009 e dedicadas exclusivamente à produção de produtos derivados de insetos de criação, e
+i) em unidades de transformação aprovadas em conformidade com o artigo 24.º, n.º 1, alínea a), do Regulamento (CE) n.º 1069/2009 e dedicadas exclusivamente à produção de produtos provenientes de insetos de criação,
 
-ii) ser produzidas em conformidade com os requisitos estabelecidos no anexo X, capítulo II, secção 1, do Regulamento (UE) n.º 142/2011;
+ii) em conformidade com os requisitos estabelecidos no anexo X, capítulo II, secção 1, do Regulamento (UE) n.º 142/2011.
 
-b) Os alimentos compostos para animais que contenham proteínas animais transformadas provenientes de insetos de criação devem ser produzidos em estabelecimentos autorizados para esse efeito pela autoridade competente e que se dediquem exclusivamente à produção de alimentos para animais de aquicultura.
+— a produção de proteínas animais transformadas provenientes de ruminantes ou de não ruminantes, com exceção de insetos, deve ser realizada num sistema fechado que seja mantido fisicamente separado do sistema utilizado para a produção das proteínas animais transformadas provenientes de insetos de criação,
 
-i) a produção de alimentos compostos, que contenham proteínas animais transformadas provenientes de insetos de criação, para animais de aquicultura em estabelecimentos que também produzam alimentos compostos destinados a outros animais de criação, exceto animais destinados à produção de peles com pelo, pode ser autorizada pela autoridade competente na sequência da realização de uma inspeção no local e desde que sejam respeitadas as seguintes condições:
+— os subprodutos animais provenientes de ruminantes ou de não ruminantes, com exceção de insetos, devem ser mantidos, durante a armazenagem e o transporte, em instalações fisicamente separadas das instalações utilizadas para os subprodutos animais provenientes de insetos de criação;
 
-— os alimentos compostos para ruminantes devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para não ruminantes,
+— as proteínas animais transformadas provenientes de ruminantes ou de não ruminantes, com exceção de insetos, devem ser mantidas, durante a armazenagem e a embalagem, em instalações fisicamente separadas das instalações utilizadas para os produtos acabados provenientes de insetos de criação,
 
-— os alimentos compostos para animais de aquicultura devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para outros não ruminantes,
+— devem ser efetuadas regularmente a colheita e análise de amostras das proteínas animais transformadas provenientes de insetos de criação para comprovar a ausência de contaminação cruzada com proteínas animais transformadas provenientes de ruminantes ou de outros não ruminantes, utilizando os métodos de análise para a determinação de constituintes de origem animal para o controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos com base nos princípios HACCP; os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de pelo menos cinco anos;
 
-— os registos detalhados das compras e das utilizações das proteínas animais transformadas provenientes de insetos de criação, assim como das vendas de alimentos compostos para animais que contenham essas proteínas devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos,
+b) os alimentos compostos para animais que contenham proteínas animais transformadas provenientes de insetos de criação devem ser produzidos em estabelecimentos:
 
-— há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para animais de criação, com exceção dos animais de aquicultura, a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e da análise deve ser determinada com base numa avaliação do risco, realizada pelo operador no âmbito dos seus procedimentos com base nos princípios HACCP; os resultados devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos,
+i) autorizados para o efeito pela autoridade competente,
 
-ii) uma autorização específica para a produção de alimentos completos para animais a partir de alimentos compostos que contenham proteínas animais transformadas provenientes de insetos de criação não deve ser exigida aos autoprodutores que cumpram as seguintes condições:
+ii) dedicados à produção de alimentos para animais de aquicultura, aves de capoeira ou suínos.
 
 — estejam registados pela autoridade competente como produzindo alimentos completos para animais a partir de alimentos compostos que contenham proteínas animais transformadas provenientes de insetos de criação,
 
-— mantenham unicamente animais de aquicultura, e
+— não detenham animais de criação, tal como definidos no artigo 3.º, ponto 6, alínea a), do Regulamento (CE) n.º 1069/2009, com exceção de animais de aquicultura, aves de capoeira, suínos ou animais destinados à produção de peles com pelo,
 
-— utilizem na produção alimentos compostos para animais contendo proteínas animais transformadas provenientes de insetos de criação com menos de 50 % de proteína bruta;
+— utilizem na respetiva produção alimentos compostos para animais contendo proteínas animais transformadas provenientes de insetos de criação com menos de 50% de proteína bruta.
 
-c) O documento comercial ou certificado sanitário de acompanhamento a que se refere o artigo 21.º, n.º 2, do Regulamento (CE) n.º 1069/2009, consoante o caso, das proteínas animais transformadas provenientes de insetos de criação e o respetivo rótulo devem ostentar claramente a menção: «Proteínas transformadas provenientes de insetos — não utilizar na alimentação de animais de criação, exceto animais de aquicultura e animais destinados à produção de peles com pelo».
+— os alimentos compostos para ruminantes devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para não ruminantes,
 
-«Contém proteínas animais transformadas de origem não ruminante — não utilizar na alimentação de animais de criação, exceto animais de aquicultura e animais destinados à produção de peles com pelo».
+— os alimentos compostos destinados a animais de aquicultura, aves de capoeira ou suínos devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para outros não ruminantes,
+
+— os registos detalhados das compras e das utilizações das proteínas animais transformadas provenientes de insetos de criação, assim como das vendas de alimentos compostos para animais que contenham essas proteínas devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos,
+
+— devem ser efetuadas regularmente a colheita e análise de amostras dos alimentos compostos para animais de criação, com exceção dos animais de aquicultura, aves de capoeira e suínos, para comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação do risco, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP; os resultados devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
+
+c) o documento comercial ou, conforme adequado, o certificado sanitário que acompanha as proteínas animais transformadas provenientes de insetos de criação, em conformidade com o artigo 21.º, n.º 2, do Regulamento (CE) n.º 1069/2009, o rótulo dessas proteínas animais transformadas provenientes de insetos de criação e o rótulo dos alimentos compostos para animais que contenham proteínas animais transformadas provenientes de insetos de criação devem ser claramente marcados em conformidade com o capítulo V, secção G, do presente anexo.
+
+As seguintes condições específicas aplicam-se à produção e utilização de proteínas animais transformadas provenientes de suínos e de alimentos compostos para animais que contenham essas proteínas, destinados à alimentação de aves de capoeira («proteínas animais transformadas provenientes de suínos»):
+
+a) os subprodutos animais destinados a ser utilizados na produção de proteínas animais transformadas provenientes de suínos devem provir de um ou mais dos seguintes estabelecimentos:
+
+i) matadouros aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não abatam ruminantes nem aves de capoeira e que estejam como tal registados pela autoridade competente,
+
+ii) instalações de desmancha aprovadas em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não desossem nem desmanchem carne de ruminantes nem de aves de capoeira e que estejam como tal registadas pela autoridade competente,
+
+iii) outros estabelecimentos, exceto os referidos em i) ou ii), registados ou aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não manipulem produtos provenientes de ruminantes nem de aves de capoeira e que estejam como tal registados pela autoridade competente,
+
+iv) estabelecimentos aprovados referidos no artigo 24.º, n.º 1, alíneas h) e i), do Regulamento (CE) n.º 1069/2009, registados pela autoridade competente como manipulando ou armazenando apenas subprodutos animais provenientes de não ruminantes de estabelecimentos referidos nas subalíneas i), ii) e iii).
+
+1) o abate de suínos deve ser efetuado em linhas de abate que se encontrem fisicamente separadas das linhas utilizadas para o abate de ruminantes ou de aves de capoeira;
+
+2) os produtos provenientes de suínos devem ser manipulados em linhas de produção que se encontrem fisicamente separadas das linhas utilizadas para a manipulação de produtos de provenientes de ruminante ou de aves de capoeira;
+
+3) as instalações de recolha, armazenagem, transporte e embalagem dos subprodutos animais provenientes de suínos devem ser mantidas separadas das instalações utilizadas para os subprodutos animais provenientes de ruminantes ou de aves de capoeira;
+
+4) devem ser efetuadas regularmente a colheita e análise de amostras dos subprodutos animais de origem suína para detetar a presença de proteínas de ruminantes ou de aves de capoeira. O método de análise utilizado deve ser cientificamente validado para esse efeito. A frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP;
+
+b) os subprodutos animais de origem suína destinados a ser utilizados na produção das proteínas animais transformadas provenientes de suínos devem ser transportados para uma unidade de transformação em veículos e contentores que não sejam utilizados no transporte de subprodutos animais provenientes de ruminantes ou de aves de capoeira.
+
+c) as proteínas animais transformadas provenientes de suínos devem ser produzidas em unidades de transformação:
+
+i) dedicadas à transformação de subprodutos obtidos em matadouros, instalações de desmancha ou outros estabelecimentos referidos na alínea a),
+
+ii) registadas pela autoridade competente como não transformando subprodutos de ruminantes ou de aves de capoeira.
+
+1) a produção de proteínas animais transformadas provenientes de ruminantes ou de aves de capoeira deve ser realizada num sistema fechado que seja mantido fisicamente separado do sistema utilizado para a produção das proteínas animais transformadas provenientes de suínos;
+
+2) os subprodutos animais provenientes de ruminantes e de aves de capoeira devem ser mantidos, durante a armazenagem e o transporte, em instalações fisicamente separadas das instalações utilizadas para os subprodutos animais provenientes de suínos;
+
+3) as proteínas animais transformadas provenientes de ruminante ou de aves de capoeira devem ser mantidas, durante a armazenagem e a embalagem, em instalações fisicamente separadas das instalações utilizadas para os produtos acabados provenientes de suínos;
+
+4) devem ser efetuadas regularmente a colheita e análise de amostras das proteínas animais transformadas provenientes de suínos para comprovar a ausência de contaminação cruzada com proteínas animais transformadas provenientes de ruminantes ou de aves de capoeira, utilizando os métodos de análise para a determinação de constituintes de origem animal para o controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos com base nos princípios HACCP; os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de pelo menos cinco anos;
+
+d) os alimentos compostos para animais que contenham proteínas animais transformadas provenientes de suínos devem ser produzidos em estabelecimentos:
+
+i) autorizados para o efeito pela autoridade competente,
+
+ii) exclusivamente dedicados à produção de alimentos para aves de capoeira, animais de aquicultura ou animais destinados à produção de peles com pelo.
+
+— estejam registados pela autoridade competente como produzindo alimentos completos para animais a partir de alimentos compostos que contenham proteínas animais transformadas provenientes de suínos,
+
+— não detenham animais de criação, tal como definidos no artigo 3.º, ponto 6, alínea a), do Regulamento (CE) n.º 1069/2009, com exceção de aves de capoeira, animais de aquicultura ou animais destinados à produção de peles com pelo,
+
+— utilizem na respetiva produção alimentos compostos para animais contendo proteínas animais transformadas provenientes de suínos com menos de 50% de proteína bruta.
+
+— os alimentos compostos para ruminantes devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para não ruminantes,
+
+— os alimentos compostos para suínos devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para outros não ruminantes,
+
+— os registos detalhados das compras e das utilizações das proteínas animais transformadas provenientes de suínos e das vendas de alimentos compostos para animais que contenham essas proteínas devem ser mantidos à disposição da autoridade competente durante um período de pelo menos cinco anos,
+
+— devem ser efetuadas regularmente a colheita e análise de amostras dos alimentos compostos para animais de criação, com exceção de aves de capoeira, animais de aquicultura e animais destinados à produção de peles com pelo, para comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação do risco, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP; os resultados devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
+
+e) o documento comercial ou, conforme adequado, o certificado sanitário que acompanha as proteínas animais transformadas provenientes de suínos, em conformidade com o artigo 21.º, n.º 2, do Regulamento (CE) n.º 1069/2009, o rótulo dessas proteínas animais transformadas provenientes de suínos e o rótulo dos alimentos compostos para animais que contenham proteínas animais transformadas provenientes de suínos devem ser claramente marcados em conformidade com o capítulo V, secção G, do presente anexo.
+
+As seguintes condições específicas aplicam-se à produção e utilização de proteínas animais transformadas provenientes de aves de capoeira e alimentos compostos para animais que contenham essas proteínas, destinados à alimentação de suínos («proteínas animais transformadas provenientes de aves de capoeira»):
+
+a) os subprodutos animais destinados a ser utilizados na produção de proteínas animais transformadas provenientes de aves de capoeira devem provir de um ou vários dos seguintes estabelecimentos:
+
+i) matadouros aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não abatam ruminantes nem suínos e que estejam como tal registados pela autoridade competente,
+
+ii) instalações de desmancha aprovadas em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não desossem nem desmanchem carne de ruminantes nem de suínos e que estejam como tal registadas pela autoridade competente,
+
+iii) outros estabelecimentos, exceto os referidos em i) ou ii), registados ou aprovados em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 que não manipulem produtos provenientes de ruminantes nem de suínos e que estejam como tal registados pela autoridade competente,
+
+iv) estabelecimentos aprovados referidos no artigo 24.º, n.º 1, alíneas h) e i), do Regulamento (CE) n.º 1069/2009, registados pela autoridade competente como manipulando ou armazenando apenas subprodutos animais provenientes de não ruminantes de estabelecimentos referidos nas subalíneas i), ii) e iii).
+
+1) o abate de aves de capoeira deve ser efetuado em linhas de abate que se encontrem fisicamente separadas das linhas utilizadas para o abate de ruminantes ou de suínos;
+
+2) os produtos provenientes de aves de capoeira devem ser manipulados em linhas de produção que se encontrem fisicamente separadas das linhas utilizadas para a manipulação de produtos provenientes de ruminantes ou de suínos;
+
+3) as instalações de recolha, armazenagem, transporte e embalagem dos subprodutos animais provenientes de aves de capoeira devem ser mantidas separadas das instalações utilizadas para os subprodutos animais provenientes de ruminantes ou de suínos;
+
+4) devem ser efetuadas regularmente a colheita e análise de amostras dos subprodutos animais provenientes de aves de capoeira para detetar a presença de proteínas de ruminantes ou de suínos. O método de análise utilizado deve ser cientificamente validado para esse efeito. A frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP;
+
+b) os subprodutos animais provenientes de aves de capoeira destinados a ser utilizados na produção das proteínas animais transformadas provenientes de aves de capoeira devem ser transportados para uma unidade de transformação em veículos e contentores que não sejam utilizados no transporte de subprodutos animais provenientes de ruminantes ou de suínos.
+
+c) as proteínas animais transformadas provenientes de aves de capoeira devem ser produzidas em unidades de transformação:
+
+i) dedicadas à transformação de subprodutos animais obtidos em matadouros, instalações de desmancha ou outros estabelecimentos referidos na alínea a),
+
+ii) registadas pela autoridade competente como não transformando subprodutos animais provenientes de ruminantes ou suínos.
+
+1) a produção de proteínas animais transformadas provenientes de ruminantes ou de suínos deve ser realizada num sistema fechado que seja mantido fisicamente separado do sistema utilizado para a produção das proteínas animais transformadas provenientes de aves de capoeira;
+
+2) os subprodutos animais provenientes de ruminantes e de suínos devem ser mantidos, durante a armazenagem e o transporte, em instalações fisicamente separadas das instalações utilizadas para os subprodutos animais provenientes de aves de capoeira;
+
+3) as proteínas animais transformadas provenientes de ruminantes ou de suínos devem ser mantidas, durante a armazenagem e a embalagem, em instalações fisicamente separadas das instalações utilizadas para os produtos acabados provenientes de aves de capoeira;
+
+4) devem ser efetuadas regularmente a colheita e análise de amostras das proteínas animais transformadas provenientes de aves de capoeira para comprovar a ausência de contaminação cruzada com proteínas animais transformadas provenientes de ruminantes ou de suínos, utilizando os métodos de análise para a determinação de constituintes de origem animal para o controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação dos riscos, realizada pelo operador no âmbito dos seus procedimentos com base nos princípios HACCP; os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de pelo menos cinco anos;
+
+d) os alimentos compostos para animais que contenham proteínas animais transformadas provenientes de aves de capoeira devem ser produzidos em estabelecimentos:
+
+i) autorizados para o efeito pela autoridade competente,
+
+ii) exclusivamente dedicados à produção de alimentos para suínos, animais de aquicultura ou animais destinados à produção de peles com pelo.
+
+— estejam registados pela autoridade competente como produzindo alimentos completos para animais a partir de alimentos compostos que contenham proteínas animais transformadas provenientes de aves de capoeira,
+
+— não detenham animais de criação, tal como definidos no artigo 3.º, ponto 6, alínea a), do Regulamento (CE) n.º 1069/2009, com exceção de suínos, animais de aquicultura ou animais destinados à produção de peles com pelo,
+
+— utilizem na respetiva produção alimentos compostos para animais contendo proteínas animais transformadas provenientes de aves de capoeira com menos de 50% de proteína bruta.
+
+— os alimentos compostos para ruminantes devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para não ruminantes,
+
+— os alimentos compostos para aves de capoeira devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para outros não ruminantes,
+
+— os registos detalhados das compras e das utilizações das proteínas animais transformadas provenientes de aves de capoeira e das vendas de alimentos compostos para animais que contenham essas proteínas devem ser mantidos à disposição da autoridade competente durante um período de pelo menos cinco anos,
+
+— devem ser efetuadas regularmente a colheita e análise de amostras dos alimentos compostos para animais de criação, com exceção de aves de capoeira, animais de aquicultura e animais destinados à produção de peles com pelo, para comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecidos no anexo VI do Regulamento (CE) n.º 152/2009; a frequência da colheita e análise das amostras deve ser determinada com base numa avaliação do risco, realizada pelo operador no âmbito dos seus procedimentos baseados nos princípios HACCP; os resultados devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
+
+e) o documento comercial ou, conforme adequado, o certificado sanitário que acompanha as proteínas animais transformadas provenientes de aves de capoeira, em conformidade com o artigo 21.º, n.º 2, do Regulamento (CE) n.º 1069/2009, o rótulo dessas proteínas animais transformadas provenientes de aves de capoeira e o rótulo dos alimentos compostos para animais que contenham proteínas animais transformadas provenientes de aves de capoeira devem ser claramente marcados em conformidade com o capítulo V, secção G, do presente anexo.
