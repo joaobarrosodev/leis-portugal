@@ -49,3 +49,7 @@ v) Estudar e avaliar a legislação em vigor, propondo as alterações adequadas
 w) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DAFDI é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+3 - A DAFDI integra a Secção de Pessoal, Expediente e Arquivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 24/2021/A - Diário da República n.º 173/2021, Série I de 2021-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2021-170794630), em vigor a partir de 2021-09-07

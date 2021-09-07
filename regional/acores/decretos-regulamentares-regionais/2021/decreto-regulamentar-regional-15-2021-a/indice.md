@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [ANEXO I — Orgânica da Secretaria Regional da Saúde e Desporto](anexo-i/anexo.md)
 
 ### Capítulo I — Missão, atribuições e competências
@@ -111,6 +113,8 @@
 [Artigo 37.º — Divisão da Atividade Física Desportiva e Instalações](anexo-i/artigo-0037.md)
 
 [Artigo 38.º — Núcleo da Contabilidade, Informática e Gestão Financeira](anexo-i/artigo-0038.md)
+
+[Artigo 37.º-A — Secção de Pessoal, Expediente e Arquivo](anexo-i/artigo-0037-a.md)
 
 #### Secção III — Serviços Executivos Periféricos
 
