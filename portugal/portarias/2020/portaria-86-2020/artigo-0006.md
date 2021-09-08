@@ -6,4 +6,6 @@
 
 > Nota: [Artigo 3.º, Portaria n.º 107/2020 - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/107-2020-132965079) A presente portaria aplica-se aos avisos de abertura de candidaturas ainda não encerrados.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 107/2020 - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/107-2020-132965079), em vigor a partir de 2020-05-05
