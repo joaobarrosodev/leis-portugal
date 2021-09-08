@@ -1,8 +1,10 @@
-###### Artigo 54.º — Transição de candidaturas
+###### Artigo 54.º — Pedidos de alteração
 
-1 - As candidaturas que tenham obtido classificação igual ou superior à pontuação mínima necessária para seleção das operações e para as quais não tenha existido dotação orçamental, transitam para o período de apresentação de candidaturas seguinte, no qual são analisadas e hierarquizadas de acordo com os critérios de seleção desse novo período.
+1 - Após a data da submissão autenticada do termo de aceitação, caso se verifique qualquer ocorrência excecional e impossível de prever aquando da apresentação da candidatura, que justifique a necessidade de proceder a alterações ao projeto aprovado, nomeadamente no que diz respeito à sua titularidade, localização, componentes de investimento e prazos de execução, os beneficiários podem apresentar pedido de alteração, nos termos previstos em orientação técnica geral (OTG) divulgada no portal do PDR 2020, em www.pdr-2020.pt.
 
-2 - A transição referida no número anterior é aplicável em dois períodos consecutivos, findos os quais a candidatura é indeferida.
+2 - A alteração proposta não pode alterar substancialmente a natureza do projeto aprovado, os seus objetivos ou as condições de realização, de forma a comprometer os seus objetivos originais.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
 > Revogado pelo/a Artigo 28.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 

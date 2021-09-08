@@ -4,4 +4,6 @@
 
 2 - Os níveis de apoio a conceder constam do anexo II da presente portaria, da qual faz parte integrante.
 
-3 - O limite máximo do apoio a conceder, por beneficiário, é de 25.000 euros durante o período de programação.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08

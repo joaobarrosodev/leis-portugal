@@ -2,7 +2,7 @@
 
 1 - Podem beneficiar dos apoios previstos no presente capítulo os projetos de investimento que se enquadrem nos objetivos previstos no artigo 13.º e que reúnam as seguintes condições:
 
-a) Se enquadrem num dos setores industriais identificados no anexo III da presente portaria, da qual faz parte integrante, ou se insiram no âmbito da comercialização dos produtos desses setores ou de produtos agrícolas;
+a) Incidam sobre a conservação, preparação e comercialização ou transformação de produtos agrícolas, cujo produto final resultante seja um produto agrícola;
 
 b) Incidam na área geográfica correspondente ao território de intervenção do GAL;
 
@@ -25,3 +25,7 @@ i) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 a) Intervenção de natureza ambiental;
 
 b) Eficiência energética.
+
+c) Produção de energias renováveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08

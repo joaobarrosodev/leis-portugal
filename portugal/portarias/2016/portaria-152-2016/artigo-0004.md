@@ -44,7 +44,7 @@ p) «Pontos de venda coletivos», os espaços comerciais ou inseridos em zonas c
 
 q) «Produtos agrícolas», os produtos abrangidos pelo anexo I do Tratado de Funcionamento da União Europeia (TFUE), com exceção dos produtos da pesca e da aquicultura abrangidos pelo Regulamento (CE) n.º 1379/2013, do Parlamento Europeu e do Conselho, de 11 de dezembro;
 
-r) «Produtos agroalimentares», os produtos alimentares resultantes da transformação de produtos agrícolas;
+r) 'Produtos agroalimentares', os produtos alimentares resultantes da transformação de produtos agrícolas, cujo produto final resultante seja um produto agrícola;
 
 s) «Produção local», os produtos agrícolas ou agroalimentares, produzidos nos concelhos da área geográfica correspondente aos territórios de intervenção dos GAL, podendo abranger a área dos concelhos limítrofes;
 
@@ -55,5 +55,9 @@ u) «Titular de exploração agrícola», o detentor, a qualquer título, do pat
 v) «Vendas de proximidade», as vendas efetuadas pelos produtores agrícolas ou agroalimentares ao consumidor, diretamente ou através de um único intermediário, em que se incluem, designadamente, as vendas realizadas em mercados locais, feiras de produtos locais, pontos de venda coletivos, e as vendas para entidades coletivas de direito público ou privado, como sejam as cantinas de escolas, dos hospitais e das instituições particulares de solidariedade social;
 
 w) 'Membro de agrupamento ou organização de produtores reconhecidos', a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
+
+x) 'Pontos específicos', os pontos destinados à concentração da entrega de produtos locais agrícolas e agroalimentares, sob a gestão de uma entidade diversa do consumidor final e que comprova a entrega, localizados nos concelhos da área geográfica correspondente aos territórios de intervenção do GAL, ou ainda, no caso de estruturas móveis, na área dos concelhos limítrofes e dos concelhos que integram a mesma comunidade intermunicipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29

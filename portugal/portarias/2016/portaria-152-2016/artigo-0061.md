@@ -14,6 +14,10 @@
 
 7 - A não comprovação do início da execução física da operação no prazo previsto na alínea n) do n.º 1 do artigo 50.º ou no n.º 2 do artigo 50.º, quando aplicável, constitui fundamento suscetível de determinar a revogação do apoio à operação.
 
+8 - O incumprimento do critério de seleção relativo à criação de postos de trabalho na operação 10.2.1.3, desde que comprovadamente devido à quebra de receitas, durante a pandemia de COVID-19, não implicará a redução dos pagamentos efetuados e a efetuar em 25 %, mas apenas a retirada da majoração de 10 %.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
+
 > Alterado pelo/a Artigo 16.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 23.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13

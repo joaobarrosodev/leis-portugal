@@ -10,9 +10,11 @@ a) 50 % do investimento material elegível;
 
 b) 80 % do investimento imaterial elegível, no qual se incluem as despesas definidas no n.º 14 do anexo ix.
 
-4 - O montante máximo de apoio relativo a deslocações, por titular de uma exploração agrícola, no âmbito da operação, não pode exceder os 7.488 euros, durante a vigência do projeto, correspondente a um apoio de 48 euros por deslocação.
+4 - O montante máximo de apoio relativo a deslocações, por titular de uma exploração agrícola, no âmbito da operação, não pode exceder os 7 488 euros, durante a vigência do projeto, correspondente a um apoio de 48 euros por deslocação, considerando-se um dia de entregas equivalente a uma deslocação.
 
 5 - Sem prejuízo do disposto no artigo 5.º, o limite máximo do apoio a conceder, por beneficiário, é de 200 000 euros, durante o período de programação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 338/2019 - Diário da República n.º 187/2019, Série I de 2019-09-30](https://diariodarepublica.pt/dr/detalhe/portaria/338-2019-125016448), em vigor a partir de 2019-10-01
 

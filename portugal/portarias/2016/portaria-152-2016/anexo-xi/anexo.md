@@ -10,7 +10,7 @@ São consideradas elegíveis as despesas relacionadas com as atividades a desenv
 
 1 - Estudos e elaboração do projeto, desde que realizadas até seis meses antes da data de apresentação da candidatura, até ao limite de 5 % da despesa elegível total aprovada da operação;
 
-2 - Obras de recuperação e beneficiação e seu apetrechamento, incluindo obras e equipamentos associados à preservação de património imaterial;
+2 - Obras de recuperação e beneficiação e seu apetrechamento, incluindo obras e equipamentos.
 
 3 - Sinalética de itinerários paisagísticos, ambientais e agroturísticos;
 
@@ -31,5 +31,7 @@ Despesas não elegíveis
 10 - Custos relacionados com contratos de locação financeira, como a margem do locador, os custos de refinanciamento dos juros, as despesas gerais e os prémios de seguro.
 
 11 - Placas de toponímia.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 133/2019 - Diário da República n.º 89/2019, Série I de 2019-05-09](https://diariodarepublica.pt/dr/detalhe/portaria/133-2019-122253266), em vigor a partir de 2019-05-10

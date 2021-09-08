@@ -126,7 +126,7 @@
 
 [Artigo 53.º — Análise e decisão das candidaturas](artigo-0053.md)
 
-[Artigo 54.º — Transição de candidaturas](artigo-0054.md)
+[Artigo 54.º — Pedidos de alteração](artigo-0054.md)
 
 [Artigo 55.º — Termo de aceitação](artigo-0055.md)
 

@@ -28,4 +28,8 @@ h) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 
 i) Terem reconhecido interesse para as populações ou para a economia local, certificado pela entidade competente identificada em OTE, tendo em conta a estratégia de desenvolvimento local.
 
+j) No caso das autarquias locais, apresentem, à data da submissão da candidatura, evidência de registo do projeto nas Grandes Opções do Plano e Plano Plurianual de Investimentos, aprovados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29
