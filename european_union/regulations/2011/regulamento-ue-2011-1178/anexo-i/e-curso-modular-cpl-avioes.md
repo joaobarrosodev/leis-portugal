@@ -34,7 +34,7 @@ b) Treino de voo à vista e por instrumentos.
 
 8. Os requerentes que não sejam titulares de uma IR devem receber pelo menos 25 horas de instrução em duplo comando, nelas incluídas 10 horas de instrução em instrumentos, das quais até cinco horas podem ser de instrumentos em terra num BITD, FNPT I ou II, FTD 2 ou FFS.
 
-9. Os requerentes que sejam titulares de uma IR(A) válida serão creditados na totalidade para efeitos de cumprimento do tempo de instrução de instrumentos em duplo comando. Os requerentes titulares de uma IR(H) válida serão creditados até cinco horas do tempo de instrução de instrumentos em duplo comando, caso em que pelo menos cinco horas de tempo instrução de instrumentos em duplo comando devem ser efectuadas num avião. A um requerente titular de um certificado de conclusão do Módulo de Voo Básico por Instrumentos serão creditadas até 10 horas no tempo de instrução de instrumentos exigido.
+9. Aos requerentes que sejam titulares de uma IR(A) válida serão creditados para efeitos de cumprimento do tempo de instrução de instrumentos em duplo comando. Aos requerentes titulares de uma IR(H) válida serão creditadas até cinco horas do tempo de instrução de instrumentos em duplo comando, caso em que pelo menos cinco horas de tempo instrução de instrumentos em duplo comando devem ser efetuadas num avião. Aos requerentes que sejam titulares de uma BIR ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos serão creditadas até 10 horas no tempo de instrução de instrumentos exigido.
 
 a) Os requerentes com uma IR válida receberão pelo menos 15 horas de instrução de voo à vista em duplo comando.
 
@@ -48,7 +48,7 @@ a) 100 horas como PIC, das quais 20 horas de voo de navegação como PIC, que de
 
 b) Cinco horas de voo devem ser efectuadas à noite, das quais três horas de instrução em duplo comando, que devem incluir pelo menos uma hora de navegação, cinco descolagens a solo e cinco aterragens com paragem completa a solo; e
 
-c) 10 horas de instrução de voo por instrumentos, das quais um máximo de cinco horas pode ser em tempo de instrumentos em terra num FNPT I, FNPT II ou FFS. Um requerente que seja titular de um certificado de conclusão do Módulo de Voo Básico por Instrumentos será creditado até 10 horas no tempo de instrução de instrumentos exigido. As horas efectuadas num BITD não serão creditadas;
+c) 10 horas de instrução de voo por instrumentos, das quais um máximo de cinco horas pode ser em tempo de instrumentos em terra num FNPT I, FNPT II ou FFS. Aos requerentes que sejam titulares de uma BIR ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos serão creditadas até 10 horas no tempo de instrução de instrumentos exigido. As horas efetuadas num BITD não serão creditadas;
 
 d) Seis horas de tempo de voo devem ser completadas num avião multimotor, se for utilizado um avião multimotor na prova de perícia;
 

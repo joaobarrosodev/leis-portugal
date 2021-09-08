@@ -1,4 +1,4 @@
-### D. Curso integrado CPL – Aviões
+#### D. Curso integrado CPL – Aviões
 
 1. O objectivo de um curso integrado CPL(A) consiste em treinar pilotos para o nível de proficiência necessário para a emissão de uma CPL(A).
 
@@ -28,7 +28,7 @@ c) 20 horas de voo de navegação como PIC, incluindo um voo de navegação VFR 
 
 d) Cinco horas de voo efectuadas à noite, das quais três horas de instrução em duplo comando, que devem incluir pelo menos uma hora de navegação, cinco descolagens a solo e cinco aterragens com paragem completa a solo;
 
-e) 10 horas de instrução de voo por instrumentos, das quais até cinco horas podem ser de instrumentos em terra num FNPT I, FTD 2, FNPT II ou FFS. Um requerente que seja titular de um certificado de conclusão do Módulo de Voo Básico por Instrumentos será creditado até 10 horas no tempo de instrução de instrumentos exigido. As horas efectuadas num BITD não serão creditadas;
+e) 10 horas de instrução de voo por instrumentos, das quais até cinco horas podem ser de instrumentos em terra num FNPT I, FTD 2, FNPT II ou FFS. Aos requerentes que sejam titulares de uma BIR ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos serão creditadas até 10 horas no tempo de instrução de instrumentos exigido. As horas efetuadas num BITD não serão creditadas;
 
 f) Cinco horas efectuadas numa aeronave certificada para o transporte de pelo menos quatro pessoas, dotada de uma hélice de passo variável e de um trem de aterragem retráctil.
 

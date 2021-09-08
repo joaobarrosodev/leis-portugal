@@ -6,7 +6,7 @@ Até 8 de setembro de 2022 inclusive, os titulares de uma qualificação de voo 
 
 a) Ter o direito de continuar a exercer os privilégios da sua EIR;
 
-b) Receber a revalidação ou renovação da sua EIR, em conformidade com a secção FCL.825, alínea g) do Regulamento Delegado (UE) da Comissão ([^4^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#E0004));
+b) Receber a revalidação ou renovação da sua EIR, em conformidade com a secção FCL.825, alínea g) do Regulamento Delegado (UE) da Comissão ([^4^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 c) Ter o direito de receber crédito total pelos requisitos de formação da secção FCL.835, alínea c), ponto 2, subalíneas i) e ii), do anexo I (Parte FCL), ao requerer a emissão de uma qualificação de voo básico por instrumentos (BIR) em conformidade com a secção FCL.835 do anexo I (Parte FCL); e
 

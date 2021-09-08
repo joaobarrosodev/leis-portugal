@@ -40,9 +40,9 @@
 
 — comunicações VFR.
 
-4.1. A um requerente de uma IR ou de uma EIR que tenha passado os exames teóricos pertinentes para uma CPL na mesma categoria de aeronave serão atribuídos créditos correspondentes aos requisitos de conhecimentos teóricos sobre as seguintes matérias:
+4.1. Aos requerentes de uma IR ou de uma BIR que tenham passado os exames teóricos pertinentes para uma CPL na mesma categoria de aeronave serão atribuídos créditos correspondentes aos requisitos de conhecimentos teóricos sobre as seguintes matérias:
 
-— *performance* humana,
+— performance humana,
 
 — meteorologia.
 

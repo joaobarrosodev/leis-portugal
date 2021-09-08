@@ -152,7 +152,7 @@ ii) uma operação comercial diferente do balonismo comercial de passageiros, co
 
 d) Se for aditada uma qualificação de voo noturno a uma PPL ou a uma LAPL, o titular da licença deve ter competência cromática.
 
-e) Se for aditada uma qualificação de voo por instrumentos ou uma qualificação de voo por instrumentos em rota a uma PPL, o titular da licença deve efetuar exames audiométricos de som puro de acordo com a periodicidade e o nível exigidos para os titulares de certificados médicos de classe 1.
+e) Se for aditada uma qualificação de voo por instrumentos ou uma qualificação de voo básico por instrumentos a uma PPL, o titular da licença deve efetuar exames audiométricos de som puro de acordo com a periodicidade e o nível exigidos para os titulares de certificados médicos de classe 1.
 
 f) Um titular de uma licença não pode nunca ser titular de mais do que um certificado médico emitido em conformidade com o presente anexo (Parte MED).
 

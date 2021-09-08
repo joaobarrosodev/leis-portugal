@@ -92,7 +92,7 @@ Um requerente de um certificado FE deve:
 
 ser titular de um certificado FI na categoria de aeronave adequada.
 
-a) TRE(A) and TRE(PL). Os privilégios de um TRE para aviões ou para aeronaves de descolagem vertical habilitam-no a conduzir: 1. Provas de perícia para a emissão inicial de qualificações de tipo de aviões ou aeronaves de descolagem vertical, consoante o caso; [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 2. Verificações de proficiência para a revalidação ou renovação de qualificações de tipo, de EIR e de IR; [▼B](http://publications.europa.eu/resource/celex/32011R1178) 3. Provas de perícia para a emissão de uma ATPL(A); 4. Provas de perícia para a emissão de uma MPL, desde que o examinador tenha cumprido os requisitos estabelecidos em FCL.925; [▼M11](http://publications.europa.eu/resource/celex/32019R1747) 5. Avaliações de competências para emissão, revalidação ou renovação de certificados TRI ou SFI na categoria de aeronave aplicável, desde que tenham cumprido pelo menos três anos como TRE e tenham frequentado treino específico para a avaliação de competências em conformidade com a secção FCL.1015, alínea b). [▼B](http://publications.europa.eu/resource/celex/32011R1178)
+a) TRE(A) and TRE(PL). Os privilégios de um TRE para aviões ou para aeronaves de descolagem vertical habilitam-no a conduzir: 1. Provas de perícia para a emissão inicial de qualificações de tipo de aviões ou aeronaves de descolagem vertical, consoante o caso; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 2. Verificações de proficiência para a revalidação ou renovação de qualificações de tipo e de IR; [▼B](http://publications.europa.eu/resource/celex/32011R1178) 3. Provas de perícia para a emissão de uma ATPL(A); 4. Provas de perícia para a emissão de uma MPL, desde que o examinador tenha cumprido os requisitos estabelecidos em FCL.925; [▼M11](http://publications.europa.eu/resource/celex/32019R1747) 5. Avaliações de competências para emissão, revalidação ou renovação de certificados TRI ou SFI na categoria de aeronave aplicável, desde que tenham cumprido pelo menos três anos como TRE e tenham frequentado treino específico para a avaliação de competências em conformidade com a secção FCL.1015, alínea b). [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
 b) TRE(H). Os privilégios de um TRE(H) habilitam-no a conduzir: 1. Provas de perícia e verificações de proficiência para a emissão, revalidação e renovação de qualificações de tipo de helicópteros; 2. Verificações de proficiência para a revalidação ou renovação de IR, ou para a extensão da IR(H) de helicópteros monomotor a helicópteros multimotor, desde que o TRE(H) seja titular de uma IR(H) válida; 3. Provas de perícia para a emissão de uma ATPL(H); [▼M11](http://publications.europa.eu/resource/celex/32019R1747) 4. Avaliações de competências para emissão, revalidação ou renovação de certificados TRI(H) ou SFI(H), desde que tenham cumprido pelo menos três anos como TRE e tenham frequentado treino específico para a avaliação de competências em conformidade com a secção FCL.1015, alínea b). [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
@@ -112,7 +112,11 @@ b) Verificações de proficiência para:
 
 3. A renovação de IR, desde que os CRE cumpram os requisitos estabelecidos na secção FCL.1010.IRE, alínea a); e
 
-4. A revalidação e a renovação de EIR, desde que os CRE tenham realizado pelo menos 1 500 horas de voo como pilotos de aviões e cumpram os requisitos constantes da parte FCL.1010.IRE, alínea a), ponto 2;
+4. Revalidação e renovação de BIR, desde que o CRE tenha completado:
+
+i) 1 500 horas de voo como piloto em aviões; e
+
+ii) 450 horas de voo em IFR; e
 
 c) Provas de perícia para a extensão dos privilégios da LAPL(A) a outra classe ou variante de avião.
 
@@ -124,7 +128,7 @@ b) Ser titulares de um certificado CRI ou FI para a classe ou o tipo aplicável;
 
 c) Ter completado 500 horas de voo como pilotos em aviões.
 
-Os privilégios do titular de um certificado IRE habilitam-no a realizar provas de perícia para a emissão de EIR ou IR e verificações de proficiência para a revalidação e a renovação de EIR ou IR.
+Os privilégios dos titulares de um certificado de examinador de qualificação de voo por instrumentos (IRE) habilitam-no a realizar provas de perícia para a emissão e verificações de proficiência para a revalidação e a renovação de BIR ou IR.
 
 a) IRE(A)
 

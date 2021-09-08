@@ -110,13 +110,15 @@ f) Qualificação de voo noturno, desde que os FI preencham todas as condições
 
 g) Uma qualificação de reboque ou de voo acrobático, desde que seja titular de tais privilégios e que o FI tenha demonstrado a um FI certificado em conformidade com a alínea j) aptidão para dar instrução para essa qualificação;
 
-h) Uma EIR ou IR na categoria de aeronave adequada, desde que os FI preencham todas as condições seguintes:
+h) Uma BIR ou IR na categoria de aeronave adequada, desde que o FI preencha todas as condições seguintes:
 
-1. Tenham completado pelo menos 200 horas de voo em IFR, das quais até 50 horas podem ser de instrumentos em terra num FFS, num FTD 2/3 ou num FNPT II;
+1. Tenham completado como alunos piloto o curso de formação IRI e superado uma avaliação de competência para um certificado IRI;
 
-2. Tenham completado como alunos piloto o curso de formação IRI e superado uma avaliação de competência para um certificado IRI;
+2. Cumpram o disposto nas secções FCL.915.CRI, alínea a), FCL.930.CRI e FCL.935, no caso dos aviões multimotor, e nas secções FCL.910.TRI, alínea c), ponto 1, e FCL.915.TRI, alínea d), ponto 2, no caso de helicópteros multimotor;
 
-3. Cumpram o disposto nas secções FCL.915.CRI, alínea a), FCL.930.CRI e FCL.935, no caso dos aviões multimotor, e nas secções FCL.910.TRI, alínea c), ponto 1, e FCL.915.TRI, alínea d), ponto 2, no caso de helicópteros multimotor;
+3. Se durante um curso de formação aprovado numa ATO, o FI prestar formação em FSTD ou supervisar voos de treino de SPIC em IFR, o FI deve ter completado pelo menos 50 horas de voo em IFR após emissão da BIR ou da IR, das quais até 10 horas podem ser de instrumentos em terra num FFS, num FTD 2/3 ou num FNPT II;
+
+4. Se o FI prestar formação num avião, deve ter completado pelo menos 200 horas de voo em IFR, das quais até 50 horas podem ser de instrumentos em terra num FFS, num FTD 2/3 ou num FNPT II;
 
 i) Qualificações de classe ou de tipo monopiloto e multimotor, exceto para aviões complexos monopiloto e de alta performance, desde que cumpram as seguintes condições:
 
@@ -202,7 +204,7 @@ a) Revalidação
 
 i) cumpriram:
 
-A) No caso de um FI(A) e de um FI(H), pelo menos 50 horas de instrução de voo na categoria de aeronave adequada como FI, TRI, CRI, IRI, MI ou examinadores. Caso se trate de revalidar os privilégios de instrução para a IR, pelo menos 10 das referidas horas devem ser de instrução de voo para uma IR e devem ter sido realizadas nos 12 meses imediatamente anteriores à data de expiração do certificado FI;
+A) No caso de um FI(A) e de um FI(H), pelo menos 50 horas de instrução de voo na categoria de aeronave adequada como FI, TRI, CRI, IRI, MI ou examinadores. Caso se trate de revalidar os privilégios de instrução para a BIR e a IR, 10 dessas 50 horas devem ser de instrução de voo para uma BIR ou uma IR e devem ter sido realizadas nos últimos 12 meses imediatamente anteriores à data de expiração do certificado de FI;
 
 B) No caso de um FI(As), pelos menos 20 horas de instrução de voo em aeróstatos como FI, IRI ou como examinadores. Caso se trate de revalidar os privilégios de instrução para a IR, 10 das referidas horas devem ser de instrução de voo para uma IR e devem ter sido realizadas nos 12 meses imediatamente anteriores à data de expiração do certificado FI;
 
@@ -216,7 +218,7 @@ b) Renovação.
 
 a) Os privilégios de um TRI habilitam-no a dar instrução para:
 
-1) A revalidação e a renovação da IR, desde que o TRI seja titular de uma IR válida;
+1) [**►M12**](http://publications.europa.eu/resource/celex/32020R0359) A revalidação e a renovação da IR, desde que o TRI seja titular de uma IR válida;**◄**
 
 2) A emissão de um certificado TRI ou SFI, desde que o titular preencha cumulativamente as seguintes condições:
 
@@ -432,7 +434,7 @@ c) Renovação
 
 2. Tiverem completado a avaliação de competência tal como requerido na secção FCL.935.
 
-a) Os privilégios de um IRI habilitam-no a ministrar instrução para a emissão, revalidação e renovação de uma EIR ou de uma IR na categoria de aeronave adequada;
+a) Os privilégios dos IRI habilitam-nos a ministrar instrução para a emissão, revalidação e renovação de uma BIR e de uma IR na categoria de aeronave adequada.
 
 b) Requisitos específicos para o curso MPL. Para ministrar instrução sobre a fase básica da formação num curso MPL, o IRI(A) deve: 1. Possuir uma IR para aviões multipiloto; e 2. Ter realizado pelo menos 1 500 horas de voo em operações de tripulação múltipla. 3. No caso de um IRI já certificado para dar instrução em cursos integrados ATP(A) ou CPL(A)/IR, o requisito da alínea b)2 pode ser substituído pela realização do curso previsto em FCL.905.FI, alínea j)3.
 
@@ -592,7 +594,7 @@ a) Para a revalidação de um certificado MCCI, o requerente deve ter completado
 
 b) Renovação. Caso o certificado MCCI tenha caducado, o requerente deve completar os requisitos estipulados em FCL.930.MCCI a), pontos 2 e 3, no tipo de FNPT II/III, FTD 2/3 ou FFS pertinente.
 
-a) Os privilégios de um STI habilitam-no a ministrar instrução de voo artificial, na categoria de aeronave adequada, para: 1. A emissão de uma licença; 2. A emissão, revalidação e renovação de uma IR e de uma qualificação de classe ou de tipo para aeronaves monopiloto, com excepção de aviões complexos monopiloto e de alta performance;
+a) Os privilégios de um STI habilitam-no a ministrar instrução de voo artificial, na categoria de aeronave adequada, para: 1. A emissão de uma licença; [▼M12](http://publications.europa.eu/resource/celex/32020R0359) 2. A emissão, revalidação e renovação de uma BIR, IR, e de uma qualificação de classe ou de tipo para aeronaves monopiloto, com exceção de aviões complexos monopiloto e de alta performance. [▼B](http://publications.europa.eu/resource/celex/32011R1178)
 
 b) Privilégios adicionais para o STI(A). Os privilégios de um STI(A) incluirão instrução de voo artificial durante o treino de perícia de voo elementar do curso de formação integrado MPL.
 

@@ -1,4 +1,4 @@
-### Aa IR(A) — Curso de formação de voo modular baseado na competência
+#### Aa IR(A) — Curso de formação de voo modular baseado na competência
 
 1. O objetivo do curso modular de treino de voo baseado na competência consiste em treinar os titulares de PPL ou CPL para obtenção da qualificação de voo por instrumentos, tendo em conta a instrução e experiência prévias neste tipo de voo. Destina-se a fornecer o nível de proficiência necessário para operar aviões em condições de IFR e IMC. O curso deve ser ministrado numa ATO ou consistir numa combinação de instrução de voo por instrumentos, fornecida por um IRI(A) ou por um FI(A) com privilégios para ministrar formação para a IR, e de instrução de voo numa ATO.
 
@@ -108,6 +108,22 @@ b) demonstrar, perante o examinador da prova de perícia, que adquiriram um nív
 
 c) possuir uma experiência mínima de, pelo menos, 50 horas de tempo de voo em IFR como PIC em aviões.
 
-9. O conteúdo e a duração da prova de voo de entrada serão determinados pela ATO com base na experiência prévia do requerente em matéria de voo por instrumentos.
+9. Aos requerentes de uma IR(A) modular baseada nas competências que sejam titulares de uma BIR em conformidade com a secção FCL.835 e que tenham recebido pelo menos 10 horas de instrução numa ATO de tempo de voo por instrumentos podem ser creditados a título do curso de formação referido no ponto 4, desde que todos os tópicos de qualificação de voo por instrumentos baseados nas competências tenham sido incluídos nessa formação de BIR e sejam avaliados pela ATO que forneça o curso modular de treino de voo baseado nas competências.
 
-10. Os titulares de uma IR(A) monomotor que também possuam uma qualificação de classe ou de tipo multimotor e que pretendam obter uma IR(A) multimotor pela primeira vez devem concluir um curso numa ATO que inclua, pelo menos, 5 horas de instrução de voo por instrumentos em aviões multimotor, das quais três horas poderão ser realizadas num FFS ou FNPT II, devendo ainda obter aprovação numa prova de perícia.
+10. Os requerentes de uma IR(A) modular baseada nas competências que sejam titulares de uma BIR e possuam experiência de pelo menos 50 horas de voo em IFR como PIC em aviões devem:
+
+a) Numa ATO:
+
+i) ser avaliados como possuindo um nível aceitável de conhecimentos teóricos de qualificação de voo por instrumentos baseada nas competências;
+
+ii) receber treino de voo adequado para alargar os seus privilégios de IFR em conformidade com a secção FCL.605.IR, alínea a);
+
+b) Após conclusão do disposto na alínea a);
+
+i) obter aprovação na prova de perícia para a IR(A), em conformidade com o apêndice 7;
+
+ii) demonstrar, oralmente, perante o examinador da prova de perícia, que adquiriram um nível de conhecimentos teóricos adequado em matéria de direito aéreo, meteorologia e planeamento e performance de voo.
+
+[**►M12**](http://publications.europa.eu/resource/celex/32020R0359) 11.**◄** O conteúdo e a duração da prova de voo de entrada serão determinados pela ATO com base na experiência prévia do requerente em matéria de voo por instrumentos.
+
+[**►M12**](http://publications.europa.eu/resource/celex/32020R0359) 12.**◄** Os titulares de uma IR(A) monomotor que também possuam uma qualificação de classe ou de tipo multimotor e que pretendam obter uma IR(A) multimotor pela primeira vez devem concluir um curso numa ATO que inclua, pelo menos, 5 horas de instrução de voo por instrumentos em aviões multimotor, das quais três horas poderão ser realizadas num FFS ou FNPT II, devendo ainda obter aprovação numa prova de perícia.

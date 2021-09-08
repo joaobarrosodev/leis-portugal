@@ -50,64 +50,90 @@ e) Os privilégios dos titulares de uma qualificação de [**►C1**](http://pub
 
 a) Privilégios e condições
 
-1. Os privilégios do titular de uma qualificação de voo por instrumentos em rota (EIR) habilitam-no a operar voos diurnos IFR na fase em rota do voo, em aeronaves para as quais possua uma qualificação de classe ou tipo. O privilégio pode ser alargado à operação de voos noturnos em IFR na fase em rota do voo, desde que o piloto seja titular de uma qualificação de voo noturno em conformidade com a parte FCL.810.
+1. Os privilégios de um titular de uma BIR consistem em conduzir voos IFR em aviões monopiloto para os quais são detidas qualificações de classe, à exceção de aviões de alta performance e de variantes de aviões caso os dados de adequação operacional tenham determinado que é necessária uma IR.
 
-2. O titular de uma EIR só deve iniciar ou continuar um voo nos termos dos privilégios atribuídos ao abrigo da sua qualificação se as mais recentes informações meteorológicas indicarem que:
+2. Os privilégios BIR só podem ser exercidos em conformidade com a secção FCL.205.A.
 
-i) as condições meteorológicas à partida permitem a realização do segmento de voo desde a descolagem até à transição planeada de VFR-para-IFR em conformidade com a VFR; e
+3. Os privilégios BIR só podem ser exercidos durante a noite se o piloto for titular de uma qualificação de voo noturno em conformidade com a secção FCL.810.
 
-ii) à hora prevista de chegada ao aeródromo de destino programado, as condições meteorológicas permitem a realização do segmento de voo desde a transição de IFR-para-VFR até à aterragem em conformidade com as VFR.
+4. Os privilégios de uma BIR multimotor devem igualmente ser válidos em aviões monomotor para os quais o piloto seja titular de uma qualificação de classe monomotor válida.
 
-b) Pré-requisitos. Os requerentes de uma EIR devem ser, pelo menos, titulares de uma PPL(A) e ter completado no mínimo 20 horas de tempo de voo de navegação como PIC em aviões.
+5. O exercício de privilégios BIR está sujeito às seguintes condições:
 
-c) Curso de formação. Os requerentes de uma EIR devem ter completado, num período de 36 meses numa ATO:
+i) a altura de decisão (DH) ou altitude de descida mínima (MDH) utilizada nos mínimos de operação de aeródromo deve ser pelo menos 200 pés superior à que seria calculada em conformidade com a secção «NCO.OP.110 Mínimos de operação de aeródromo — aviões e helicópteros» e a secção «NCO.OP.111 Mínimos de operação de aeródromo — operações NPA, APV e CAT I» do anexo VII do Regulamento (UE) n.º 965/2012; e
 
-1. Pelo menos, 80 horas de instrução teórica em conformidade com a parte FCL.615; e
+ii) a visibilidade utilizada nos mínimos de operação de aeródromo não deve ser inferior a 1 500 m;
 
-2. Instrução de voo por instrumentos, em que:
+iii) o piloto-comandante não deve iniciar um voo em IFR nem efetuar uma transição VFR-para-IFR, exceto se:
 
-i) o treino de voo para uma EIR monomotor tenha incluído, pelo menos, 15 horas de instrução de voo por instrumentos; e
+A) no aeródromo de partida, a visibilidade for de pelo menos 1 500 m e o teto de nuvens for de pelo menos 600 pés, ou o mínimo de aproximação em circuito publicada aplicável à categoria de avião, consoante o que for maior; e
 
-ii) o treino de voo para uma EIR multimotor tenha incluído, pelo menos, 16 horas de instrução de voo por instrumentos, das quais, no mínimo, 4 terão de ter sido em aviões multimotor.
+B) no aeródromo de destino, e em qualquer aeródromo alternativo necessário, as informações meteorológicas atuais disponíveis indicarem, para o período compreendido entre 1 hora antes até 1 hora depois da hora prevista de chegada, ou a partir da hora efetiva de partida até 1 hora após a hora prevista de chegada, consoante o período que for mais curto, uma visibilidade de pelo menos 1 500 m e um teto de nuvens de pelo menos 600 pés, ou o mínimo de aproximação em circuito publicada aplicável à categoria de avião, ou a DH/MDH incrementada em 200 pés em conformidade com a subalínea i), seja qual for maior.
 
-d) Conhecimentos teóricos. Antes de efetuarem a prova de perícia, os requerentes devem demonstrar um nível de conhecimentos teóricos adequado aos privilégios concedidos, nas matérias referidas na parte FCL.615, alínea b).
+b) Pré-requisitos. Os requerentes de uma BIR devem ser titulares de, pelo menos, uma PPL(A).
 
-e) Prova de perícia. Após a realização do treino, os requerentes terão de passar uma prova de perícia num avião com um IRE. No que se refere às EIR multimotor, a prova de perícia é realizada num avião multimotor. Para as EIR monomotor, a prova de perícia é realizada num avião monomotor.
+c) Curso de formação. Os requerentes de uma BIR devem ter realizado numa ATO:
 
-f) Em derrogação das alíneas c) e d), os titulares de uma EIR monomotor que também possuam uma qualificação de classe ou de tipo multimotor e que pretendam obter uma EIR multimotor pela primeira vez, devem concluir um curso numa ATO que inclua, pelo menos, 2 horas de instrução de voo por instrumentos, na fase em rota do voo em aviões multimotor, devendo ainda obter aprovação na prova de perícia referida na alínea e).
+1. A instrução de conhecimentos teóricos em conformidade com a secção FCL.615, alínea a); e
+
+2. Instrução de voo que compreenda os seguintes módulos de instrução de voo por instrumentos:
+
+i) módulo 1 — o módulo central de treino de voo de competências de voo exclusivamente por referência a instrumentos;
+
+ii) módulo 2 — o módulo aplicado de treino de voo para os procedimentos de saída, espera e de aproximação 2D e 3D em IFR;
+
+iii) módulo 3 — o módulo aplicado de treino de voo para os procedimentos IFR em rota; e
+
+iv) módulo 4 — se o que se pretender for uma BIR multimotor, o módulo aplicado de treino de voo com um motor inoperativo deve incluir procedimentos de aproximação por instrumentos assimétrica e de borrego; e
+
+3. Instrução de voo, com as seguintes características:
+
+i) o módulo especificado na alínea c), ponto 2), subalínea i), deve ser concluído em primeiro lugar. Os módulos especificados nas subalíneas ii), iii) e, se aplicável, na subalínea iv), podem ser concluídos na ordem escolhida pelo requerente.
+
+ii) os módulos especificados na alínea c), ponto 2), podem ser concluídos em aviões, FSTD ou numa combinação dos dois. De qualquer forma, o requerente deve receber formação no avião a utilizar para a prova de perícia.
+
+iii) os módulos especificados na alínea c), ponto 2), subalíneas i), ii) e iv), podem ser iniciados fora de uma ATO, mas devem ser concluídos numa ATO. O módulo especificado na alínea c), ponto 2), subalínea iii), pode ser concluído fora de uma ATO.
+
+iv) antes de iniciar o módulo especificado na alínea c), ponto 2, subalínea iv), um piloto que não seja titular de uma qualificação de classe ou de tipo de avião multimotor deve ter recebido a formação multimotor especificada na Subparte H do presente anexo (Parte FCL).
+
+d) Conhecimentos teóricos. Antes de efetuar a prova de perícia e através de exames nas matérias referidas na secção FCL.615, alínea b), os requerentes devem demonstrar um nível de conhecimentos teóricos adequado aos privilégios concedidos. O exame de conhecimentos teóricos consistirá num exame associado a cada módulo, tal como especificado na alínea c), ponto 2), subalíneas i), ii) e iii).
+
+e) Prova de perícia. Após a realização do curso de formação especificado na alínea c), os requerentes terão de passar uma prova de perícia num avião em conformidade com o disposto no apêndice 7 do presente anexo. No que se refere à BIR multimotor, a prova de perícia é realizada num avião multimotor. Para a BIR monomotor, a prova de perícia é realizada num avião monomotor. Um avião multimotor de impulso axial será considerado um avião monomotor para efeitos da presente alínea.
+
+f) Em derrogação da alínea d), os titulares de uma BIR monomotor que também possuam uma qualificação de classe multimotor e que pretendam obter uma BIR multimotor pela primeira vez, devem concluir um curso de formação numa ATO que inclua a instrução especificada na alínea c), ponto 2, subalínea iv), e devem concluir com aproveitamento a prova de perícia referida na alínea e).
 
 g) Validade, revalidação e renovação.
 
-1. A EIR será válida por um ano.
+1. A BIR será válida por um ano.
 
-2. Os requerentes da revalidação de uma EIR devem:
+2. Os requerentes da revalidação de uma BIR devem:
 
-i) superar uma verificação de proficiência efetuada num avião nos 3 meses imediatamente anteriores à data de expiração da qualificação; ou
+i) nos três meses imediatamente anteriores à data de expiração da qualificação, passar uma verificação de proficiência em conformidade com o apêndice 9 da presente parte; ou
 
-ii) nos 12 meses que precedem a data de expiração da qualificação, completar 6 horas como PIC em IFR e um voo de treino de, pelo menos, 1 hora com um instrutor com privilégios para ministrar formação em IR(A) ou EIR.
+ii) dentro do período de validade, completar seis horas como PIC em IFR, incluindo três procedimentos de aproximação por instrumentos, e um voo de treino de, pelo menos, uma hora com um instrutor com privilégios para ministrar formação para BIR.
 
-3. A cada duas revalidações subsequentes, o titular de uma EIR terá de superar uma verificação de proficiência em conformidade com a alínea g), ponto 2, subalínea i).
+3. A cada duas revalidações subsequentes, o titular de uma BIR terá de superar uma verificação de proficiência em conformidade com o ponto 2, subalínea i), num avião.
 
-4. Caso uma EIR expire, de modo a renovar os seus privilégios, os requerentes devem:
+4. Caso o piloto optar por cumprir os requisitos de revalidação especificados na alínea g), ponto 2, subalínea i), antes do previsto naquela alínea, o novo período de validade tem início a partir da data da verificação de proficiência.
 
-i) concluir uma formação de reciclagem ministrada por um instrutor com privilégios para ministrar formação em matéria de IR(A) ou EIR, com vista a alcançar o nível de proficiência necessária; e
+5. Os requerentes que reprovem na secção pertinente de uma verificação de proficiência BIR antes da data de expiração da BIR não poderão exercer os privilégios da BIR enquanto não passarem na verificação de proficiência.
 
-ii) realizar uma verificação de proficiência.
+6. Caso uma BIR expire, de modo a renovar os seus privilégios, os requerentes devem:
 
-5. Caso a EIR não tenha sido revalidada ou renovada no prazo de 7 anos após a última data de expiração, o titular terá de passar novamente o exame de conhecimentos teóricos em EIR, em conformidade com a parte FCL.615, alínea b).
+i) sempre que necessário para atingir o nível de proficiência necessário, completar uma formação de refrescamento prestada por uma ATO ou, caso a BIR tenha expirado há três anos ou menos, por um instrutor que possua privilégios para prestar formação para efeitos da BIR; e
 
-6. No que se refere à EIR multimotor, a verificação de proficiência para efeitos de revalidação ou renovação, bem como o voo de treino exigido na alínea g), ponto 2, subalínea ii), terão de ser concluídos num avião multimotor. Se o piloto também for titular de uma EIR monomotor, esta verificação de proficiência abarcará também a revalidação ou renovação da EIR monomotor. O voo de treino realizado num avião multimotor deve igualmente cumprir o requisito de voo de treino para a EIR monomotor.
+ii) superar uma verificação de proficiência num avião.
 
-h) Se o requerente da EIR tiver completado o tempo de instrução de voo por instrumentos com um IRI(A) ou um FI(A) com privilégios para ministrar formação para IR ou EIR, tais horas poderão ser creditadas nas horas exigidas na alínea c), ponto 2, subalíneas i) e ii), até um máximo de 5 e 6 horas respetivamente. As 4 horas de instrução de voo por instrumentos em aviões multimotor exigidas na alínea c), ponto 2, subalínea ii), não admitem creditação.
+7. No que se refere à BIR multimotor, a verificação de proficiência para efeitos de revalidação ou renovação, bem como o voo de treino exigido na alínea g), ponto 2, subalínea ii), terão de ser concluídos num avião multimotor.
 
-1. Para determinar a quantidade de horas a creditar e estabelecer as necessidades de formação, os requerentes devem submeter-se a uma prova de voo de entrada na ATO.
+8. A verificação de proficiência para revalidação ou renovação de uma BIR pode ser combinada com uma verificação de proficiência para revalidação ou renovação de uma qualificação de classe de aviões monopiloto relativamente à qual possam ser exercidos privilégios BIR em conformidade com a secção FCL.835, alínea a), ponto 1.
 
-2. A conclusão da instrução de voo por instrumentos ministrada por um IRI(A) ou FI(A) deve ser documentada num registo de formação específico, assinado pelo instrutor.
+h) Aos requerentes de uma BIR, titulares de uma PPL ou CPL emitida em conformidade com o anexo I (Parte FCL) e de uma IR(A) válida, emitida por um país terceiro ao abrigo dos requisitos do anexo 1 da Convenção de Chicago, podem ser atribuídos todos os créditos correspondentes ao curso de formação referido na alínea c), ponto 2. Por forma a obterem a BIR, os requerentes devem:
 
-i) Aos requerentes de uma EIR, titulares de uma PPL ou CPL nos termos da Parte FCL e de uma IR(A) válida, emitidas por um país terceiro ao abrigo dos requisitos do anexo 1 da Convenção de Chicago, podem ser atribuídos todos os créditos correspondentes aos requisitos relativos ao curso de formação referido na alínea c). Por forma a obterem a EIR, os requerentes devem:
+1. Obter aprovação na prova de perícia referida na alínea e);
 
-1. Obter aprovação na prova de perícia relativa à EIR.
+2. Demonstrar, oralmente, perante o examinador da prova de perícia, que adquiriram um nível de conhecimentos teóricos adequado em matéria de direito aéreo, meteorologia e planeamento e performance de voo; e
 
-2. Em derrogação da alínea d), demonstrar, perante o examinador da prova de perícia, que adquiriram um nível de conhecimentos teóricos adequado em matéria de direito aéreo, meteorologia e planeamento e *performance* de voo (IR).
+3. Possuir uma experiência de, pelo menos, 25 horas de voo em IFR como PIC em aviões.
 
-3. Possuir uma experiência mínima de, pelo menos, 25 horas de tempo de voo em IFR como PIC em aviões.
+j) Ao titular de uma IR devem ser atribuídos todos os créditos correspondentes ao requisito previsto na alínea c), ponto 2.

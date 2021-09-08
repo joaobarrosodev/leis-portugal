@@ -172,7 +172,7 @@
 
 ## Apêndice 7
 
-[Prova de perícia para obtenção de uma IR](anexo-i/prova-de-pericia-para-obtencao-de-uma-ir.md)
+[Prova de perícia para obtenção de uma BIR e de uma IR](anexo-i/prova-de-pericia-para-obtencao-de-uma-bir-e-de-uma-ir.md)
 
 [CONDUÇÃO DA PROVA](anexo-i/conducao-da-prova.md)
 
@@ -188,7 +188,7 @@
 
 ## Apêndice 9
 
-### Treino, prova de perícia e verificação de proficiência para MPL, ATPL, qualificações de tipo e de classe e verificações de proficiência para qualificações de instrumentos (IR)
+### Treino, prova de perícia e verificação de proficiência para MPL, ATPL, qualificações de tipo e de classe e verificações de proficiência para obtenção de BIR e IR
 
 [A. Aspetos gerais](anexo-i/a-aspetos-gerais.md)
 
@@ -374,18 +374,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2018/395 da Comissão, de 13 de março de 2018, que estabelece regras pormenorizadas para as operações aéreas com balões, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 71 de 14.3.2018, p. 10).
+> ([^1^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2018/395 da Comissão, de 13 de março de 2018, que estabelece regras pormenorizadas para as operações aéreas com balões, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 71 de 14.3.2018, p. 10).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/1976 da Comissão, de 14 de dezembro de 2018, que estabelece regras pormenorizadas para as operações aéreas com planadores, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho (JO L 326 de 20.12.2018, p. 64).
+> ([^2^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento de Execução (UE) 2018/1976 da Comissão, de 14 de dezembro de 2018, que estabelece regras pormenorizadas para as operações aéreas com planadores, em conformidade com o Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho (JO L 326 de 20.12.2018, p. 64).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1065 da Comissão, de 27 de julho de 2018, que altera o Regulamento (UE) n.º 1178/2011 no respeitante à validação automática das licenças de tripulante de voo da União e à formação sobre descolagem e aterragem (JO L 192 de 30.7.2018, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1065 da Comissão, de 27 de julho de 2018, que altera o Regulamento (UE) n.º 1178/2011 no respeitante à validação automática das licenças de tripulante de voo da União e à formação sobre descolagem e aterragem (JO L 192 de 30.7.2018, p. 31).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) da Comissão, de 4 de março de 2020, (ainda não publicado no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento Delegado (UE) da Comissão, de 4 de março de 2020, (ainda não publicado no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 243 de 27.9.2003, p. 6.
+> ([^5^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 243 de 27.9.2003, p. 6.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010 e (UE) n.º 376/2014 e as Diretivas 2014/30/UE e 2014/53/UE do Parlamento Europeu e do Conselho, e revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento (CEE) n.º 3922/91 do Conselho (JO L 212 de 22.8.2018, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010 e (UE) n.º 376/2014 e as Diretivas 2014/30/UE e 2014/53/UE do Parlamento Europeu e do Conselho, e revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento (CEE) n.º 3922/91 do Conselho (JO L 212 de 22.8.2018, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^7^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0022)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/109c41cd-8802-11eb-ac4c-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Regulamento (CE) n.o 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/91ec6956-1b61-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Regulamento (CE) n.o 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).

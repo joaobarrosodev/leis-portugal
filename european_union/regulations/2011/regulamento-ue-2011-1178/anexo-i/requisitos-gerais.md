@@ -42,7 +42,7 @@ b) Antes do seu primeiro voo a solo, um aluno piloto deve ter pelo menos 16 anos
 
 2. Salvo especificação em contrário na presente parte, um requerente obtém aprovação no exame de conhecimentos teóricos necessário para a licença de piloto ou para a qualificação adequada se for aprovado em todos os testes escritos do exame de conhecimentos teóricos exigidos num período de 18 meses a contar do fim do mês civil em que se apresentou a exame pela primeira vez.
 
-3. Se um requerente do exame de conhecimentos teóricos relativo à ATPL, ou à emissão de uma licença de piloto comercial (CPL), de uma qualificação de voo por instrumentos (IR) ou de uma qualificação de voo por instrumentos em rota (EIR) reprovar num dos testes escritos do exame de conhecimentos teóricos após quatro tentativas, ou se reprovar em todos os testes escritos do exame após seis sessões de exame ou no período de tempo mencionado na alínea b), ponto 2, deve repetir o conjunto completo de testes escritos que compõem o exame de conhecimentos teóricos.
+3. Se um requerente do exame de conhecimentos teóricos relativo à ATPL, ou à emissão de uma licença de piloto comercial (CPL) ou de uma qualificação de voo por instrumentos (IR), reprovar num dos testes escritos do exame de conhecimentos teóricos após quatro tentativas, ou se reprovar em todos os testes escritos do exame após seis sessões de exame ou no período de tempo mencionado na alínea b), ponto 2, deve repetir o conjunto completo de testes escritos que compõem o exame de conhecimentos teóricos.
 
 4. Se os requerentes à emissão de uma licença de piloto de aeronaves ligeiras (LAPL) ou de uma licença de piloto particular (PPL) reprovarem num dos testes escritos do exame de conhecimentos teóricos após quatro tentativas, ou se reprovarem em todos os testes escritos no período de tempo mencionado na alínea b), ponto 2, devem repetir o conjunto completo de testes escritos que compõem o exame de conhecimentos teóricos.
 
@@ -52,9 +52,9 @@ b) Antes do seu primeiro voo a solo, um aluno piloto deve ter pelo menos 16 anos
 
 i) por um período de 24 meses, para a emissão de uma licença de piloto de aeronaves ligeiras ou de uma licença de piloto particular;
 
-ii) por um período de 36 meses, para a emissão de uma licença de piloto comercial, de uma qualificação de voo por instrumentos (IR) ou de uma qualificação de voo por instrumentos em rota (EIR),
+ii) por um período de 36 meses, para a emissão de uma licença de piloto comercial ou de uma qualificação de voo por instrumentos (IR);
 
-iii) os períodos referidos em i) e ii) são contados a partir do dia em que o piloto conclui com sucesso o exame de conhecimentos teóricos, em conformidade com a alínea b)2.
+iii) por um período ilimitado, para a emissão de uma qualificação de voo básico por instrumentos (BIR).
 
 2. A aprovação nos exames de conhecimentos teóricos para a licença de piloto de linha aérea permanece válida para a emissão de uma ATPL por um período de sete anos contado a partir da última data de validade:
 
@@ -65,6 +65,8 @@ ii) no caso de helicópteros, de uma qualificação de tipo para helicópteros a
 a) Antes da realização de uma prova de perícia para a emissão de uma licença, qualificação ou certificado, o requerente deve ter obtido aprovação nos exames de conhecimentos teóricos exigidos, excepto no caso dos requerentes que estejam a frequentar um curso de treino de voo integrado. Em qualquer caso, a instrução de conhecimentos teóricos terá sempre que ser completada antes da realização das provas de perícia;
 
 b) Excepto para a emissão de uma licença de piloto de linha aérea, o requerente de uma prova de perícia tem de ser recomendado para a prova pela organização/pessoa responsável pela formação uma vez concluída a mesma. Os registos de formação devem ser disponibilizados pelo examinador.
+
+c) Para a emissão de uma BIR, o requerente de uma prova de perícia deve primeiro completar todos os módulos de formação e ser recomendado para a prova de perícia por uma ATO. Os registos de formação devem ser disponibilizados ao examinador pela ATO.
 
 1. Salvo especificação em contrário na presente parte, o tempo de voo a ser creditado para a obtenção de uma licença, de uma qualificação ou de um certificado deve ter sido completado na mesma categoria de aeronave para a qual a licença, a qualificação ou o certificado é requerido.
 
@@ -84,17 +86,25 @@ i) O avião ou o TMG em causa deve ser da mesma categoria e da mesma classe que 
 
 ii) No caso de voos de treino com um instrutor, o avião ou o TMG utilizado está sujeito a uma autorização, especificada nos pontos ORA.ATO.135 do anexo VII (parte ORA) ou DTO.GEN.240 do anexo VIII (parte DTO).
 
-1. A um requerente que tenha sido aprovado no exame de conhecimentos teóricos para uma licença de piloto de linha aérea devem ser atribuídos os créditos correspondentes aos requisitos dos conhecimentos teóricos para a licença de piloto de aeronaves ligeiras, licença de piloto privado, licença de piloto comercial e, exceto no caso de helicópteros, IR e EIR na mesma categoria de aeronave.
+1. Aos requerentes que tenham sido aprovados no exame de conhecimentos teóricos para uma licença de piloto de linha aérea devem ser atribuídos os créditos correspondentes aos requisitos dos conhecimentos teóricos para a licença de piloto de aeronaves ligeiras, licença de piloto particular, licença de piloto comercial e, exceto no caso de helicópteros, IR e BIR na mesma categoria de aeronave.
 
-2. A um requerente que tenha sido aprovado nos exames de conhecimentos teóricos para uma licença de piloto comercial devem ser atribuídos créditos correspondentes ao requisito de conhecimentos teóricos para uma licença de piloto de aeronaves ligeiras ou uma licença de piloto privado na mesma categoria de aeronave.
+2. Aos requerentes que tenham sido aprovados no exame de conhecimentos teóricos para uma licença de piloto comercial devem ser atribuídos os créditos correspondentes aos requisitos dos conhecimentos teóricos para:
 
-3. Ao titular de uma IR ou a um requerente que tenha sido aprovado nos exames de conhecimentos teóricos de instrumentos para uma categoria de aeronave devem ser atribuídos créditos correspondentes à totalidade dos requisitos em termos de instrução e de exame teóricos para uma IR noutra categoria de aeronave.
+i) a licença de piloto de aeronaves ligeiras na mesma categoria de aeronave;
 
-4. Ao titular de uma licença de piloto devem ser atribuídos créditos correspondentes aos requisitos em termos de instrução e exame teóricos para uma licença noutra categoria de aeronave em conformidade com o Apêndice 1 da presente parte.
+ii) a licença de piloto particular na mesma categoria de aeronave; e
 
-5. Sem prejuízo do disposto na alínea b), ponto 3, ao titular de uma IR(A) que tenha concluído um curso modular IR(A) baseado nas competências ou ao titular de uma EIR só devem ser atribuídos todos os créditos correspondentes aos requisitos de instrução teórica e exame de IR noutras categorias de aeronaves quando também tiverem sido aprovados na instrução teórica e exame da parte IFR do curso, em conformidade com a parte [**►M14**](http://publications.europa.eu/resource/celex/32020R2193) FCL.720.ª., alínea a), ponto 2, subalínea ii), ponto A)**◄**.
+iii) a matéria «comunicações» no caso da BIR. Este crédito incluirá a Parte IFR da matéria «comunicações» apenas se essa matéria tiver sido concluída em conformidade com a secção FCL.310, com aplicação a partir de 20 de dezembro de 2019.
 
-Este crédito também se aplica aos requerentes de uma licença de piloto que já tenham obtido aprovação nos exames de conhecimentos teóricos para a emissão da dita licença numa outra categoria de aeronave, desde que esteja dentro do período de validade especificado em FCL.025 c).
+3. Aos titulares de uma IR ou aos requerentes que tenham sido aprovados nos exames de conhecimentos teóricos de IR para uma categoria de aeronave devem ser atribuídos créditos correspondentes aos requisitos em termos de instrução e de exame teóricos para:
+
+i) uma IR noutra categoria de aeronave; e
+
+ii) a BIR.
+
+4. Aos titulares de uma licença de piloto devem ser atribuídos créditos correspondentes aos requisitos em termos de instrução e exame teóricos para uma licença noutra categoria de aeronave em conformidade com o apêndice 1 da presente parte. Este crédito também se aplica aos requerentes de uma licença de piloto que já tenham obtido aprovação nos exames de conhecimentos teóricos para a emissão da dita licença noutra categoria de aeronave, desde que o exame de conhecimentos teóricos esteja dentro do período de validade especificado na secção FCL.025, alínea c).
+
+5. Em derrogação do disposto na alínea b), ponto 3, aos titulares de uma IR(A) que tenham concluído um curso modular IR(A) baseado nas competências só devem ser atribuídos todos os créditos correspondentes aos requisitos de instrução teórica e exame de IR noutras categorias de aeronaves quando também tiverem sido aprovados na instrução teórica e exame da Parte IFR do curso, em conformidade com a secção FCL.720.A, alínea b), ponto 2, subalínea i).
 
 O exercício dos privilégios conferidos por uma licença depende da validade das qualificações nela averbadas, se for o caso, e do certificado médico, consoante os privilégios exercidos.
 
@@ -130,9 +140,9 @@ c) Exceto no caso dos pilotos que tenham demonstrado possuir proficiência lingu
 
 2. Seis anos, se o nível demonstrado for avançado (nível 5).
 
-d) Requisitos específicos para titulares de qualificação de voo por instrumentos (IR) ou de qualificação de voo por instrumentos em rota (EIR). Sem prejuízo dos pontos *supra*, os titulares de uma IR ou de uma EIR devem ter demonstrado a sua aptidão para utilizar a língua inglesa ao nível de proficiência adequado tal como definido no apêndice 2 do presente anexo.
+d) Requisitos específicos para titulares de uma qualificação de voo por instrumentos (IR). Em derrogação dos pontos *supra*, os titulares de uma IR devem ter demonstrado a sua aptidão para utilizar a língua inglesa ao nível de proficiência adequado tal como definido no apêndice 2 do presente anexo.
 
-e) A demonstração de proficiência linguística e a utilização da língua inglesa por parte dos titulares de uma IR ou de uma EIR será feita através de um método de avaliação estabelecido por uma autoridade competente.
+e) A demonstração de proficiência linguística e a utilização da língua inglesa por parte dos titulares de uma IR será feita através de um método de avaliação estabelecido pela autoridade competente.
 
 b) [▼M12](http://publications.europa.eu/resource/celex/32020R0359) Aviões, helicópteros, aeronaves de descolagem vertical e aeróstatos. Um piloto não pode operar uma aeronave no transporte aéreo comercial ou no transporte de passageiros: [▼B](http://publications.europa.eu/resource/celex/32011R1178) 1. Como PIC ou co-piloto, se não tiver efectuado, nos 90 dias anteriores, pelo menos três descolagens, aproximações e aterragens numa aeronave do mesmo tipo ou da mesma classe ou num FFS que represente esse tipo ou essa classe de aeronave. As três descolagens e aterragens devem ser efectuadas quer em operações multipiloto quer em operações monopiloto, dependendo dos privilégios que o piloto possuir; e 2. Como PIC à noite, se não: i) tiver efectuado, nos 90 dias anteriores, pelo menos uma descolagem, aproximação e aterragem à noite como piloto numa aeronave do mesmo tipo ou da mesma classe ou num FFS que represente esse tipo ou essa classe de aeronave, ou ii) for titular de uma IR; [▼M3](http://publications.europa.eu/resource/celex/32014R0245) 3. Como co-piloto de substituição em cruzeiro, se não: i) tiver cumprido os requisitos da alínea b), ponto 1, ou ii) tiver efetuado, nos 90 dias anteriores, pelo menos três setores como co-piloto de substituição em cruzeiro no mesmo tipo ou classe de aeronave, ou iii) tiver efetuado formação recente e de reciclagem de perícia de voo num FFS a intervalos não superiores a 90 dias. Esta formação de reciclagem poderá ser combinada com a formação de reciclagem do operador prescrita nos requisitos pertinentes da Parte ORO. [▼B](http://publications.europa.eu/resource/celex/32011R1178) 4. Se um piloto possuir o privilégio para operar mais do que um tipo de avião com características de manobra e operação similares, as três descolagens, aproximações e aterragens exigidas em 1 podem ser realizadas conforme definido nos dados de adequação operacional estabelecidos em conformidade com a Parte 21. 5. Se um piloto possuir o privilégio para operar mais do que um tipo de helicóptero não complexo com características de manobra e operação similares, tal como definido nos dados de adequação operacional estabelecidos em conformidade com a Parte 21, as três descolagens, aproximações e aterragens exigidas no ponto 1 podem ser realizadas em apenas um dos tipos, desde que o piloto tenha completado pelo menos duas horas de voo em cada um dos tipos de helicóptero durante os seis meses anteriores;
 

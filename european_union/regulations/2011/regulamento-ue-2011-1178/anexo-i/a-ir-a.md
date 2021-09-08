@@ -1,4 +1,4 @@
-### A. IR(A) — Curso modular de treino de voo
+#### A. IR(A) — Curso modular de treino de voo
 
 1. O objectivo do curso modular de treino de voo IR(A) consiste em treinar pilotos ao nível de proficiência necessário para operarem aviões em condições IFR e em IMC. O curso consiste em dois módulos, que podem ser realizados separadamente ou combinados:
 
@@ -6,7 +6,7 @@ a) Módulo de Voo Básico por Instrumentos
 
 b) Módulo de Procedimentos de Voo por Instrumentos
 
-2. Um requerente de um curso modular IR(A) deve ser titular de uma PPL(A) ou de uma CPL(A). Um requerente do Módulo de Procedimentos de Voo por Instrumentos que não seja titular de uma CPL(A) deve ser titular de um certificado de conclusão do Módulo de Voo Básico por Instrumentos.
+2. Os requerentes de um curso modular IR(A) devem ser titulares de uma PPL(A) ou de uma CPL(A). Os requerentes do Módulo de Procedimentos de Voo por Instrumentos que não sejam titulares de uma CPL(A) devem ser titulares de uma BIR ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos.
 
 3. Um requerente que pretenda realizar o Módulo de Procedimentos de Voo por Instrumentos de um curso modular IR(A) deve realizar todas as fases de instrução de voo num curso de formação contínua certificado. Antes de dar início ao Módulo de Procedimentos de Voo por Instrumentos, a ATO certificar-se-á da competência do requerente no que respeita a aptidões básicas de voo por instrumentos. Deve ser ministrada formação de refrescamento quando necessário.
 
@@ -26,7 +26,7 @@ b) Instrução de voo por instrumentos.
 
 9. O titular de uma IR(A) monomotor que também seja titular de uma qualificação de classe ou de tipo multimotor e que pretenda obter uma IR(A) multimotor pela primeira vez terá de realizar um curso numa ATO que compreenda pelo menos cinco horas de instrução de voo por instrumentos em aviões multimotor, das quais três horas podem ser realizadas num FFS ou FNPT II.
 
-10.1. O total da formação exigida nos números 7 ou 8 acima pode ser reduzido em 10 horas para o titular de uma CPL(A) ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos.
+10.1. Aos titulares de uma CPL(A), de uma BIR, ou de um certificado de conclusão do Módulo de Voo Básico por Instrumentos devem ser creditadas até 10 horas do total de formação exigido nos pontos 7 ou 8 anteriores.
 
 10.2. O total da formação exigida nos números 7 ou 8 ao titular de uma IR(H) pode ser reduzido para 10 horas.
 
