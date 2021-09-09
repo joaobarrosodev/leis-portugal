@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-05-28 | Decreto Regulamentar n.º 2-A/2021 |
+| 2021-09-09 | Decreto Regulamentar n.º 6-A/2021 |

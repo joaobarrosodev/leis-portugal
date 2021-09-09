@@ -94,4 +94,12 @@ ss) 91041 Atividades dos jardins zoológicos, botânicos e aquários.
 
 tt) 91042 Atividade dos parques e reservas naturais.
 
+uu) 47630 Comércio a retalho de discos, CD, DVD, cassetes e similares, em estabelecimentos especializados;
+
+vv) 58110 Edição de livros;
+
+ww) 94991 Associações culturais e recreativas.
+
 114282611
+
+> Alterado pelo/a Anexo do/a [Decreto Regulamentar n.º 6-A/2021 - Diário da República n.º 175/2021, 1º Suplemento, Série I de 2021-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-a-2021-171022810), em vigor a partir de 2021-09-09, produz efeitos a partir de 2021-06-01
