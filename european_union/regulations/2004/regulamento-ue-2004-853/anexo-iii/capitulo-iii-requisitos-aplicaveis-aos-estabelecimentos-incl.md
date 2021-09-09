@@ -8,11 +8,11 @@ Os operadores das empresas do sector alimentar têm de garantir o cumprimento do
 
 3. As operações como a filetagem e o corte devem ser efectuadas de modo a evitar a contaminação ou conspurcação dos filetes e postas. Os filetes e postas não devem permanecer nas mesas de trabalho para além do tempo necessário para a sua preparação. Os filetes e postas devem ser embalados e, sempre que necessário, acondicionados e devem ser refrigerados o mais rapidamente possível após a sua preparação.
 
-4. Os contentores utilizados para a distribuição ou a armazenagem em gelo dos produtos da pesca frescos preparados e não embalados devem evitar que a água de fusão do gelo fique em contacto com os produtos.
+4. Os contentores utilizados para a distribuição ou a armazenagem em gelo dos produtos da pesca frescos preparados e não embalados têm de assegurar que a água de fusão do gelo seja escoada e não fique em contacto com qualquer produto da pesca.
 
 5. Os produtos da pesca frescos inteiros e eviscerados podem ser transportados e armazenados em água refrigerada a bordo dos navios. Também podem continuar a ser transportados em água refrigerada após o desembarque, e ser transportados de estabelecimentos de aquicultura, até chegarem ao primeiro estabelecimento em terra que proceda a qualquer actividade que não o transporte ou a triagem.
 
-Os estabelecimentos em terra que procedam à congelação de produtos da pesca devem possuir equipamento que satisfaça os requisitos estabelecidos para os navios-frigorífico constantes do capítulo I, parte I. C, pontos 1 e 2.
+Os estabelecimentos em terra que procedam à congelação ou armazenagem de produtos da pesca congelados têm de dispor de equipamento, adaptado à atividade exercida, que satisfaça os requisitos aplicáveis aos navios congeladores estabelecidos na secção VIII, capítulo I, parte I. C, pontos 1 e 2.
 
 Os operadores das empresas do sector alimentar que produzam produtos da pesca mecanicamente separados devem garantir o cumprimento dos requisitos seguintes.
 

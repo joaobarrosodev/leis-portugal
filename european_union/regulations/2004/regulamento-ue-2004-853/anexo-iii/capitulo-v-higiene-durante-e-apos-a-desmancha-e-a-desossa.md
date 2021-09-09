@@ -1,4 +1,4 @@
-### CAPÍTULO V: HIGIENE DURANTE E APÓS A DESMANCHA E A DESOSSA
+#### CAPÍTULO V: HIGIENE DURANTE E APÓS A DESMANCHA E A DESOSSA
 
 Os operadores das empresas do sector alimentar devem garantir que a desmancha e a desossa de carne de aves de capoeira e de lagomorfos sejam efectuadas em conformidade com os seguintes requisitos.
 
@@ -24,6 +24,16 @@ a) Esse transporte seja efectuado de acordo com os requisitos especificados pela
 
 b) A carne deixe imediatamente o matadouro, ou uma sala de desmancha, e o transporte não dure mais de duas horas.
 
-5. A carne de aves de capoeira e de lagomorfos destinada a congelação deve ser congelada sem demora injustificada.
+5. A carne destinada a congelação tem de ser congelada sem demoras injustificadas.
+
+i) no caso de carne para a qual é aplicada uma data-limite de consumo em conformidade com o artigo 24.º do Regulamento (UE) n.º 1169/2011, antes do termo dessa data,
+
+ii) sem demoras injustificadas, a uma temperatura igual ou inferior a -18 °C,
+
+iii) garantir que a data de congelação é documentada e indicada no rótulo ou por outros meios,
+
+iv) com exclusão da carne que tenha sido congelada antes (carne descongelada), e
+
+v) em conformidade com qualquer condição estabelecida pelas autoridades competentes para a congelação e posterior utilização como género alimentício.
 
 6. A carne exposta deve ser armazenada e transportada separadamente da carne embalada, a menos que seja armazenada ou transportada em alturas diferentes ou de forma a que o material de embalagem e o modo de armazenagem ou de transporte não possam ser fonte de contaminação para a carne.

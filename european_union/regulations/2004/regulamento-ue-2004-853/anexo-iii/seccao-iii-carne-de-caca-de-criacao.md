@@ -1,6 +1,6 @@
 ### SECÇÃO III: CARNE DE CAÇA DE CRIAÇÃO
 
-1. As disposições da secção I aplicam-se à produção e colocação no mercado de carne de caça de criação de mamíferos biungulados (*Cervidae* e *Suida*e), a menos que a autoridade competente as considere inadequadas.
+1. As disposições da secção I aplicam-se à produção e colocação no mercado de carne de caça de criação de mamíferos biungulados, a menos que a autoridade competente as considere inadequadas.
 
 2. As disposições da secção II aplicam-se à produção e colocação no mercado de carne de ratites. No entanto, as disposições da secção I aplicam-se quando a autoridade competente as considerar adequadas. Devem ser previstas instalações adequadas, adaptadas ao tamanho dos animais.
 
@@ -24,7 +24,7 @@ h) Os animais abatidos e sangrados forem transportados para o matadouro em condi
 
 i) Os animais abatidos forem enviados para o matadouro juntamente com uma declaração do operador da empresa do sector alimentar que os criou, de onde conste a identidade do animal e a indicação de quaisquer medicamentos veterinários ou outros tratamentos administrados, datas de administração e intervalos de segurança;
 
-j) Durante o transporte para o estabelecimento aprovado, os animais abatidos forem acompanhados de um atestado emitido e assinado pelo veterinário oficial ou pelo veterinário autorizado que ateste o resultado favorável da inspecção *ante mortem*, o abate e sangria correctos e a data e hora do abate.
+j) O certificado oficial estabelecido no anexo IV, capítulo 3, do Regulamento de Execução (UE) 2020/2235, emitido e assinado pelo veterinário oficial, que ateste o resultado favorável da inspeção *ante mortem*, o abate e a sangria corretos e a data e hora do abate, acompanhar o animal abatido durante o transporte até ao matadouro ou tiver sido enviado antecipadamente em qualquer formato.
 
 3A. Em derrogação ao disposto no ponto 3, alínea j), a autoridade competente pode autorizar que a atestação da correcta realização do abate e da sangria, assim como da data e hora do abate conste apenas da declaração efectuada pelo operador da empresa do sector alimentar referida no ponto 3, alínea i), desde que:
 

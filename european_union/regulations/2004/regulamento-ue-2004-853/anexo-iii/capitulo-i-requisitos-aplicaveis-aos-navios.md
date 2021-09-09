@@ -2,7 +2,7 @@
 
 Os operadores das empresas do sector alimentar devem garantir que:
 
-1. Os navios utilizados na colheita de produtos da pesca do seu ambiente natural, ou no seu manuseamento ou transformação após a colheita, cumpram os requisitos estruturais e em matéria de equipamento estabelecidos na parte I do presente capítulo;
+1. Os navios utilizados na apanha de produtos da pesca do seu ambiente natural, ou no seu manuseamento ou transformação após a apanha, e os navios-frigoríficos cumprem os requisitos estruturais e em matéria de equipamento estabelecidos na parte I do presente capítulo; e
 
 2. As operações efectuadas a bordo de navios sejam efectuadas em conformidade com as regras estabelecidas na parte II.
 
@@ -14,6 +14,8 @@ Os operadores das empresas do sector alimentar devem garantir que:
 
 4. Quando os navios têm uma entrada de água para a água usada com os produtos da pesca, essa entrada deve estar situada numa posição que evite a contaminação do abastecimento de água.
 
+5. Os navios têm de ser concebidos e construídos de forma a não provocar a contaminação dos produtos da pesca com águas residuais do fundo do porão, resíduos de esgotos, fumos, combustível, óleo, lubrificantes ou outras substâncias nocivas. Os porões, as cisternas ou os contentores utilizados para armazenar, arrefecer ou congelar produtos da pesca não protegidos, incluindo os que se destinam à produção de alimentos para animais, bem como o gelo ou a salmoura utilizados para esse efeito, não podem ser utilizados para outros fins que não a armazenagem, o arrefecimento ou a congelação desses produtos. No caso dos navios-frigoríficos, as disposições aplicáveis aos produtos da pesca não protegidos aplicam-se a todos os produtos transportados.
+
 1. Os navios designados e equipados para conservar os produtos da pesca durante mais de 24 horas devem estar equipados com porões, cisternas ou contentores para a armazenagem dos produtos da pesca no estado refrigerado ou congelado às temperaturas estabelecidas no capítulo VII.
 
 2. Os porões devem estar separados do compartimento dos motores e dos locais reservados à tripulação por meio de divisórias suficientes para evitar qualquer contaminação dos produtos da pesca armazenados. Os porões e os contentores utilizados para a armazenagem dos produtos da pesca devem permitir assegurar a sua conservação em condições de higiene satisfatórias e, sempre que necessário, assegurar que a água de fusão não fica em contacto com os produtos.
@@ -22,9 +24,9 @@ Os operadores das empresas do sector alimentar devem garantir que:
 
 Os navios congeladores devem:
 
-1. Dispor de equipamento de congelação com uma potência suficiente para submeter os produtos a um abaixamento de temperatura rápido, que permita obter uma temperatura interna não superior a - 18 °C;
+1. Dispor de equipamento de congelação com capacidade suficiente para congelar o mais rapidamente possível num processo contínuo e com um período de paragem térmica tão curto quanto possível, de modo a atingir uma temperatura interna não superior a -18 °C.;
 
-2. Dispor de equipamento de refrigeração com uma potência suficiente para manter nos porões de armazenagem os produtos da pesca a uma temperatura não superior a - 18 °C. Os porões de armazenagem devem estar equipados com um dispositivo registador da temperatura colocado de forma a permitir uma leitura fácil. O sensor de temperatura do leitor deve estar situado na zona do porão onde a temperatura é mais elevada;
+2. Dispor de equipamento de refrigeração com capacidade suficiente para manter nos porões de armazenagem os produtos da pesca a uma temperatura não superior a -18 °C. Os porões de armazenagem não podem ser utilizados para congelação, a menos que satisfaçam as condições estabelecidas no ponto 1, e têm de estar equipados com um dispositivo registador da temperatura colocado de forma a permitir uma leitura fácil. O sensor de temperatura do leitor tem de estar situado na zona do porão onde a temperatura é mais elevada;
 
 3. Cumprir os requisitos para os navios concebidos e equipados para conservar os produtos da pesca frescos durante mais de 24 horas estabelecidos no ponto 2 da parte B.
 
@@ -58,6 +60,6 @@ h) Equipamento de lavagem das mãos para uso do pessoal que procede ao manuseame
 
 4. Os produtos da pesca, com exclusão dos produtos que forem mantidos vivos, devem ser refrigerados o mais rapidamente possível após a sua colocação a bordo. No entanto, quando a refrigeração não for possível, os produtos da pesca devem ser desembarcados logo que possível.
 
-6. Quando os peixes forem descabeçados e/ou eviscerados a bordo, essas operações devem ser efectuadas de modo higiénico, assim que possível após a captura, e os produtos devem ser lavados imediata e cuidadosamente. Nesse caso, as vísceras e as partes que possam representar um perigo para a saúde pública devem ser separadas assim que possível e afastadas dos produtos destinados ao consumo humano. Os fígados e as ovas destinados ao consumo humano devem ser conservados sob gelo, a uma temperatura que se aproxime da do gelo fundente, ou ser congelados.
+6. Quando os peixes forem descabeçados e/ou eviscerados a bordo, essas operações têm de ser efetuadas de modo higiénico, assim que possível após a captura, e os produtos da pesca têm de ser imediatamente lavados. As vísceras e as partes que possam representar um perigo para a saúde pública têm de ser separadas assim que possível e afastadas dos produtos da pesca destinados ao consumo humano. Os fígados e as ovas destinados ao consumo humano têm de ser refrigerados ou conservados sob gelo, a uma temperatura que se aproxime da do gelo fundente, ou ser congelados.
 
-7. Sempre que o peixe inteiro para conserva seja congelado em salmoura, o produto deve atingir uma temperatura não superior a - 9 °C. A salmoura não deve constituir uma fonte de contaminação do peixe.
+7. Sempre que o peixe inteiro para conserva seja congelado em salmoura, o produto da pesca não pode atingir uma temperatura superior a -9 °C. Mesmo que seja posteriormente congelado a uma temperatura de -18 °C, o peixe inteiro inicialmente congelado em salmoura a uma temperatura não superior a -9 °C tem de ser destinado a conserva. A salmoura não pode constituir uma fonte de contaminação do peixe.

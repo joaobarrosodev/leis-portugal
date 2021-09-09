@@ -13,3 +13,7 @@ Os operadores das empresas do sector alimentar que preparem coxas de rã e carac
 5. Imediatamente após a sua preparação, as coxas de rã devem ser abundantemente lavadas com água potável corrente e ser imediatamente refrigeradas a temperatura próxima do gelo fundente, congeladas, ou transformadas.
 
 6. Após o abate, os hepato-pâncreas dos caracóis devem, se puderem representar um risco, ser removidos e não devem ser utilizados para consumo humano.
+
+7. Os requisitos estabelecidos nos pontos 1, 3, 4 e 6 aplicam-se igualmente a quaisquer outros caracóis da família dos Helicidae, Hygromiidae ou Sphincterochilidae, quando destinados ao consumo humano.
+
+8. Os requisitos estabelecidos nos pontos 1 a 5 aplicam-se igualmente às coxas de rã do género *Pelophylax* da família dos *Ranidae* e dos géneros *Fejervarya*, *Limnonectes* e *Hoplobatrachus* da família dos *Dicroglossidae*, quando destinadas ao consumo humano.

@@ -38,29 +38,39 @@ vii) o operador da empresa do setor alimentar de destino deve notificar as autor
 
 viii) a carne é transportada em conformidade com os seguintes parâmetros:
 
-— Para um tempo de transporte máximo ([^9^](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009)) de seis horas:
+— Para um tempo de transporte máximo ([^13^](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0013)) de seis horas:
 
-| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0010) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0011) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0012) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0013) |
+| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0014) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0015) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0016) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0017) |
 | --- | --- | --- | --- | --- |
 | Ovinos e caprinos | 7 °C | 8 horas | 6 °C | log10 3,5 ufc/cm^2^ |
 | Bovinos | 20 horas | log10 3,5 ufc/cm^2^ |  |  |
 | Suínos | 16 horas | log10 4 ufc/cm^2^ |  |  |
 | (^1^) Temperatura máxima da superfície autorizada aquando do carregamento e posteriormente, medida na parte mais espessa das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças. (^2^) Tempo máximo permitido a partir do momento do abate até se atingir a temperatura máxima da superfície autorizada aquando do carregamento. (^3^) A temperatura máxima do ar a que a carne pode estar sujeita a partir do momento em que se inicia o carregamento e ao longo de todo o período de transporte. (^4^) Limite máximo da média logarítmica diária do número de colónias aeróbias em carcaças no matadouro determinada com base em sessões de amostragem consecutivas num período contínuo deslizante (*rolling window*) de 10 semanas, autorizado para as carcaças da espécie em causa, tal como avaliado pelo operador a contento da autoridade competente, de acordo com os procedimentos de amostragem e análise estabelecidos no anexo I, capítulo 2, pontos 2.1.1 e 2.1.2, e capítulo 3, ponto 3.2, do Regulamento (CE) n.º 2073/2005 da Comissão, de 15 de novembro de 2005, relativo a critérios microbiológicos aplicáveis aos géneros alimentícios (JO L 338 de 22.12.2005, p. 1). |  |  |  |  |
 
-— Para um tempo de transporte máximo [(9)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009) de 30 horas:
+— Para um tempo de transporte máximo [(13)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0013) de 30 horas:
 
-| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0014) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
+| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central [(^1^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0018) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
 | --- | --- | --- | --- | --- | --- |
 | Suínos | 7 °C | 16 horas | 15 °C | 6 °C | log10 4 ufc/cm^2^ |
 | (^1^) Temperatura central máxima da carne autorizada no momento do carregamento e posteriormente. |  |  |  |  |  |
 
-— Para um tempo de transporte máximo [(9)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0009) de 60 horas:
+— Para um tempo de transporte máximo [(13)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0013) de 60 horas:
 
 | Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central (^6^) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
 | --- | --- | --- | --- | --- | --- |
 | Ovinos e caprinos | 4 °C | 12 horas | 15 °C | 3 °C | log10 3 ufc/cm^2^ |
 | Bovinos | 24 horas |  |  |  |  |
 
-4. A carne destinada à congelação deve ser congelada sem demoras injustificadas, tendo em conta, sempre que necessário, um período de estabilização antes da congelação.
+4. A carne destinada à congelação tem de ser congelada sem demoras injustificadas, tendo em conta, sempre que necessário, um período de estabilização antes da congelação.
+
+i) no caso de carne para a qual é aplicada uma data-limite de consumo em conformidade com o artigo 24.º do Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0019)), antes do termo dessa data,
+
+ii) sem demoras injustificadas, a uma temperatura igual ou inferior a -18 °C,
+
+iii) garantir que a data de congelação é documentada e indicada no rótulo ou por outros meios,
+
+iv) com exclusão da carne que tenha sido congelada antes (carne descongelada), e
+
+v) em conformidade com qualquer condição estabelecida pelas autoridades competentes para a congelação e posterior utilização como género alimentício.
 
 5. A carne exposta deve ser armazenada e transportada separadamente da carne embalada, a menos que seja armazenada ou transportada em momentos diferentes ou de forma a que o material de embalagem e o modo de armazenagem ou de transporte não possam ser uma fonte de contaminação para a carne.

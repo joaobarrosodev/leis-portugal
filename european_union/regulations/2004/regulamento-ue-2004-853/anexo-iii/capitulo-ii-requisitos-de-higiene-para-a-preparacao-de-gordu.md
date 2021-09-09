@@ -21,25 +21,9 @@ d) Até à extracção das gorduras, ser transportadas e armazenadas em boas con
 |  | Ruminantes | Suínos | Outras gorduras animais |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sebo comestível | Sebo para refinação | Gorduras comestíveis | Banha e outras gorduras para renação | Cestíveis | Para refinação |  |  |  |
-| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0027) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/7fb0250d-5fed-11eb-8146-01aa75ed71a1.0019.02/DOC_1#E0028) | Outra |  |  |  |  |  |
+| Primeira extracção [(^1^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0031) | Outra | Banha [(^2^)](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0032) | Outra |  |  |  |  |  |
 | Ácidos gordos livres (m/m % de ácido oleico), no máximo | 0,75 | 1,25 | 3,0 | 0,75 | 1,25 | 2,0 | 1,25 | 3,0 |
 | Peróxido, no máximo | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 4 meq/kg | 6 meq/kg | 4 meq/kg | 10 meq/kg |
 | Impurezas insolúveis totais | 0,15 %, no máximo | 0,5 %, no máximo |  |  |  |  |  |  |
 | Cheiro, sabor, cor | Normal |  |  |  |  |  |  |  |
 | (^1^) Gorduras animais fundidas extraídas a baixa temperatura de gorduras frescas do coração, omento, rins e mesentério de bovinos, bem como gorduras provenientes de salas de desmancha. (^2^) Gorduras animais fundidas extraídas dos tecidos adiposos dos suínos. |  |  |  |  |  |  |  |  |
-
-5. Os torresmos destinados ao consumo humano devem ser armazenados em conformidade com os seguintes requisitos de temperatura.
-
-a) Sempre que os torresmos sejam obtidos a uma temperatura não superior a 70 °C, devem ser armazenados:
-
-i) a uma temperatura não superior a 7 °C durante um período que não exceda 24 horas,
-
-ii) a uma temperatura não superior a - 18 °C.
-
-b) Sempre que os torresmos sejam obtidos a uma temperatura superior a 70 °C e tenham um teor de humidade igual ou superior a 10 % (m/m), devem ser armazenados:
-
-i) a uma temperatura não superior a 7 °C durante um período que não exceda 48 horas,
-
-ii) a uma temperatura não superior a - 18 °C.
-
-c) Sempre que os torresmos sejam obtidos a uma temperatura superior a 70 °C e tenham um teor de humidade inferior a 10 % (m/m), não há qualquer requisito específico.

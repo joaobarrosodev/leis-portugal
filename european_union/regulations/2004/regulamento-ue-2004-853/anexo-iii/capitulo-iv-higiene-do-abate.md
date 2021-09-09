@@ -12,7 +12,7 @@ b) Só podem ser levados para as instalações de abate animais vivos destinados
 
 i) dos animais que tenham sido submetidos a abate de emergência fora do matadouro, em conformidade com o capítulo VI,
 
-ii) dos animais abatidos no local de produção em conformidade com a secção III,
+ii) dos animais abatidos na exploração de proveniência em conformidade com o capítulo VI-A da presente secção ou em conformidade com a secção III, ponto 3,
 
 iii) da caça selvagem, em conformidade com a secção IV, capítulo II.
 
@@ -72,13 +72,17 @@ d) As vísceras ou partes de vísceras que permaneçam na carcaça, com excepç�
 
 17. Após a conclusão do abate e da inspecção *post mortem*, a carne deve ser armazenada em conformidade com os requisitos do capítulo VII.
 
-18. Quando se destinarem a posterior transformação:
+18. A menos que se destinem a ser utilizados como subproduto animal em conformidade com o Regulamento (UE) n.º 1069/2009 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0009)):
 
-a) Os estômagos devem ser escaldados ou limpos; contudo, no caso dos estômagos de ruminantes jovens destinados à produção de coalho, só é necessário esvaziar os estômagos;
+a) Os estômagos têm de ser escaldados ou limpos; contudo, quando se destinam à produção de coalho, os estômagos:
 
-b) Os intestinos devem ser esvaziados e limpos;
+i) só têm de ser esvaziados no caso de bovinos jovens,
 
-c) As cabeças e os pés devem ser esfolados ou escaldados e depilados; contudo, quando a autoridade competente o autorize, os pés visivelmente limpos podem ser transportados para um estabelecimento aprovado que efetua a manipulação posterior dos pés para a transformação em géneros alimentícios e aí ser esfolados ou escaldados e depilados.
+ii) não têm de ser esvaziados, escaldados ou limpos no caso de ovinos e caprinos jovens;
+
+b) Os intestinos têm de ser esvaziados e limpos;
+
+c) As cabeças e os pés têm de ser esfolados ou escaldados e depilados; contudo, quando a autoridade competente o autorize, as cabeças visivelmente limpas que não contenham matérias de risco especificadas em conformidade com o artigo 8.º do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0010)), e os pés visivelmente limpos, destinados a transformação em géneros alimentícios, podem ser transportados para um estabelecimento aprovado e aí ser esfolados ou escaldados e depilados.
 
 19. Quando os estabelecimentos tiverem sido aprovados para o abate de diferentes espécies de animais ou para o manuseamento de carcaças de caça de criação e de caça selvagem, devem ser tomadas precauções para evitar a contaminação cruzada, separando, no tempo ou no espaço, as operações efectuadas nas diferentes espécies. Devem existir instalações separadas para a recepção e a armazenagem de carcaças não esfoladas de caça de criação abatida na exploração e para a caça selvagem.
 

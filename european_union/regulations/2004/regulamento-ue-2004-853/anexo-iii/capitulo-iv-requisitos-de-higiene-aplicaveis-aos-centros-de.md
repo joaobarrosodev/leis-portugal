@@ -2,7 +2,7 @@
 
 Os operadores das empresas do sector alimentar que procedam à depuração dos moluscos bivalves vivos devem garantir o cumprimento dos requisitos seguintes.
 
-1. Antes do início da depuração, os moluscos bivalves vivos devem ser lavados em água limpa, de modo a retirar-lhes o lodo e os resíduos acumulados.
+1. Antes do início da depuração, os moluscos bivalves vivos têm de estar livres de lodo e de resíduos acumulados e, se necessário, ser lavados em água limpa.
 
 2. O funcionamento do sistema de depuração deve permitir que os moluscos bivalves vivos recomecem rapidamente a alimentar-se por filtração e mantenham essa forma de alimentação, eliminem a contaminação residual, não voltem a ser contaminados e possam permanecer vivos após depuração em boas condições para o seu acondicionamento, armazenagem e transporte, antes de serem colocados no mercado.
 
