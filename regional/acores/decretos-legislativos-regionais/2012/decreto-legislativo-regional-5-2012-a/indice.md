@@ -18,9 +18,13 @@
 
 [Artigo 6.º — Localização](artigo-0006.md)
 
+[Artigo 6.º-A — Regime especial de localização](artigo-0006-a.md)
+
 [Artigo 7.º — Licença de instalação ou alteração](artigo-0007.md)
 
 [Artigo 8.º — Tipologia](artigo-0008.md)
+
+[Artigo 8.º-A — Procedimento para instalação e exploração de estabelecimento industrial](artigo-0008-a.md)
 
 [Artigo 9.º — Licença de exploração](artigo-0009.md)
 
@@ -60,4 +64,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
+
+[Secção II — Atividade produtiva local](anexo/seccao-ii.md)
