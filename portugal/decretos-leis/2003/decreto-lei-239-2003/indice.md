@@ -56,14 +56,36 @@
 
 [Artigo 23.º — Determinação do valor da mercadoria](artigo-0023.md)
 
-### Capítulo IV — Disposições finais
+### Capítulo IV — Das operações de carga e descarga
+
+[Artigo 23.º-A — Tempo de espera](artigo-0023-a.md)
+
+[Artigo 23.º-B — Responsabilidade pelo tempo de espera](artigo-0023-b.md)
+
+[Artigo 23.º-C — Cargas e descargas](artigo-0023-c.md)
+
+[Artigo 23.º-D — Cargas e descargas de mercadorias de matérias perigosas](artigo-0023-d.md)
+
+[Artigo 23.º-E — Condições dos motoristas durante o tempo de espera](artigo-0023-e.md)
+
+[Artigo 23.º-F — Fiscalização](artigo-0023-f.md)
+
+[Artigo 23.º-G — Contraordenações](artigo-0023-g.md)
+
+[Artigo 23.º-H — Processamento das contraordenações](artigo-0023-h.md)
+
+[Artigo 23.º-I — Produto das coimas](artigo-0023-i.md)
+
+### Capítulo V — Disposições finais
 
 [Artigo 24.º — Prescrição](artigo-0024.md)
 
-[Artigo 25.º — Tribunal arbitral](artigo-0025.md)
-
 [Artigo 26.º — Revogação](artigo-0026.md)
 
+[Artigo 25.º — Tribunal arbitral](artigo-0025.md)
+
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Anexo — (a que se refere o n.º 4 do artigo 23.º-B)](anexo/anexo.md)
 
 [Assinatura](anexo/assinatura.md)

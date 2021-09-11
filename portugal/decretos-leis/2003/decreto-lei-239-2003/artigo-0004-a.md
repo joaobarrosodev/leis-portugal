@@ -26,8 +26,10 @@ b) O preço de referência do combustível do dia imediatamente anterior a cada 
 
 7 - O pagamento do serviço de transporte pelo expedidor deve ser realizado no prazo máximo de 30 dias, salvo se prazo superior não resultar de disposição contratual, após a apresentação da respectiva factura pelo transportador.
 
-8 - O incumprimento do disposto nos n.os 2, 3, 4, 5 e 7 constitui contra-ordenação punível com uma coima de (euro) 1250 a (euro) 3740 e de (euro) 5000 a (euro) 15 000, consoante se trate de pessoa singular ou colectiva.
+8 - (Revogado).
 
-9 - Ao procedimento contra-ordenacional previsto no número anterior aplicam-se as disposições constantes do capítulo iv do Decreto-Lei n.º 257/2007, de 16 de Julho, sendo competente para o processamento das contra-ordenações o Instituto da Mobilidade e dos Transportes Terrestres, I. P., e para aplicação das coimas o presidente do respectivo conselho directivo.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 57/2021 - Diário da República n.º 134/2021, Série I de 2021-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2021-167133018), em vigor a partir de 2021-09-11
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 145/2008 - Diário da República n.º 144/2008, Série I de 2008-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2008-454779), em vigor a partir de 2008-07-29
