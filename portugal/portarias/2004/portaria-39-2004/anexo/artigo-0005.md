@@ -1,16 +1,16 @@
 ###### Artigo 5.º — Distribuição das receitas para prémios
 
-1 - Da receita de cada concurso, constituída pelo valor do montante total das apostas admitidas, é destinada a prémios a importância correspondente a 60 %.
+1 - Da receita de cada concurso, constituída pelo valor do montante total das apostas admitidas, é destinada a prémios a importância correspondente a 65 %.
 
 2 - A importância destinada a prémios, depois de deduzidos os encargos legais que sobre ela recaírem, é dividida pelas quatro categorias de prémios do seguinte modo:
 
-a) 1.º prémio - 30%;
+a) 1.º prémio - 26 %;
 
-b) 2.º prémio - 25%;
+b) 2.º prémio - 22 %;
 
-c) 3.º prémio - 25%;
+c) 3.º prémio - 22 %;
 
-d) Super 14 - 20%.
+d) Super 14 - 30 %.
 
 3 - Têm direito a prémio as apostas que apresentem os seguintes resultados:
 
@@ -49,6 +49,10 @@ b) Nos concursos extraordinários, ao montante do prémio Super 14 do segundo co
 12 - A importância de cada classe de prémios é repartida em quinhões iguais pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 3, arredondada para a quantia em cêntimos imediatamente inferior.
 
 13 - Se o quinhão de cada uma das apostas com direito a prémio for menor do que o quinhão que cabe a cada uma das apostas com direito a prémio da categoria imediatamente inferior, os montantes correspondentes às duas categorias são adicionados, sendo o total dividido entre ambas, em quinhões iguais.
+
+> Nota: [Artigo 3.º, Portaria n.º 189/2021 - Diário da República n.º 177/2021, Série I de 2021-09-10](https://diariodarepublica.pt/dr/detalhe/portaria/189-2021-171096338) A presente portaria produz efeitos a partir do concurso ordinário n.º 39 do Totobola.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189/2021 - Diário da República n.º 177/2021, Série I de 2021-09-10](https://diariodarepublica.pt/dr/detalhe/portaria/189-2021-171096338), em vigor a partir de 2021-09-11
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 

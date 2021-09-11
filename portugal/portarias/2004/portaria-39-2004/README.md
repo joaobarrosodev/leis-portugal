@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-23 | Portaria n.º 116/2013 |
 | 2014-01-26 | Portaria n.º 15/2014 |
 | 2017-07-28 | Portaria n.º 232/2017 |
+| 2021-09-11 | Portaria n.º 189/2021 |
