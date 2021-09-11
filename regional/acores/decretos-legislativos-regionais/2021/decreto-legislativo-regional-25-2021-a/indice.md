@@ -2,6 +2,28 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 1.º — Alteração ao Decreto Legislativo Regional n.º 5/2012/A, de 17 de janeiro](artigo-0001.md)
+
+[Artigo 2.º — Aditamento ao Decreto Legislativo Regional n.º 5/2012/A, de 17 janeiro](artigo-0002.md)
+
+[Artigo 3.º — Republicação](artigo-0003.md)
+
+[Artigo 4.º — Entrada em vigor](artigo-0004.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo/artigo-0002.md)
+
+[Artigo 3.º — Definições](anexo/artigo-0003.md)
+
+[Artigo 4.º — Princípios orientadores](anexo/artigo-0004.md)
+
 ### Capítulo II — Processo de licenciamento
 
 [Artigo 5.º — Licenciamento](anexo/artigo-0005.md)
