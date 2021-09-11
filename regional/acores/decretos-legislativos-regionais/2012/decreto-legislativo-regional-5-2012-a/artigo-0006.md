@@ -9,3 +9,7 @@
 4 - Os pedidos de licença de alteração industrial que não impliquem mudança de localização, não carecem de autorização de localização da respetiva câmara municipal.
 
 5 - Os estabelecimentos a localizar em zona portuária, ou em área de servidão militar carecem de autorização prévia de localização a emitir pelas entidades que detêm a jurisdição sobre aquelas zonas.
+
+6 - Sempre que se aplique o regime jurídico de avaliação de impacte ambiental ou o regime de prevenção de acidentes graves que envolvam substâncias perigosas, a consulta de entidades da administração regional e local que se devam pronunciar em razão da localização é efetuada no âmbito daqueles regimes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 25/2021/A - Diário da República n.º 156/2021, Série I de 2021-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2021-169491467), em vigor a partir de 2021-09-11
