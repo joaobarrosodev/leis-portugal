@@ -12,4 +12,6 @@
 
 6 - Compete à ANACOM determinar a alteração das tarifas, sempre que estas não observem as exigências estabelecidas.
 
-7 - Caso a ANACOM não se pronuncie no prazo de 10 dias a contar da comunicação referida no n.º 3 do presente artigo, as ofertas consideram-se aprovadas, devendo as empresas que oferecem serviços de acesso à Internet em banda larga dar início ao procedimento previsto no artigo 9.º
+7 - Caso a ANACOM não se pronuncie no prazo de 10 dias a contar da comunicação referida no n.º 4 do presente artigo, as ofertas consideram-se aprovadas, devendo as empresas que oferecem serviços de acesso à Internet em banda larga dar início ao procedimento previsto no artigo 9.º
+
+> Alterado pelo/a [Declaração de Retificação n.º 30/2021](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2021-171441501), publicado em 2021-09-16.
