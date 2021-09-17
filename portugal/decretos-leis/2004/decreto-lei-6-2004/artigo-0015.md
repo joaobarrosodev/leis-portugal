@@ -4,6 +4,12 @@
 
 2 - Sem prejuízo do disposto no n.º 1, o empreiteiro poderá apresentar por sua iniciativa os cálculos da revisão de preços, elaborados nos mesmos termos dos fixados para o dono da obra.
 
-3 - Nos contratos em que se prevejam situações de trabalhos mensais atender-se-á, para a revisão, aos indicadores económicos relativos ao mês a que ela se reporta.
+3 - O dono da obra dispõe de 60 dias para se pronunciar sobre os cálculos da revisão de preços apresentados pelo empreiteiro, nos termos do disposto no número anterior, podendo, em caso de não aceitação dos mesmos, apresentar uma contraproposta, aplicando-se com as necessárias adaptações o disposto no n.º 5 do artigo 373.º do CCP.
 
-4 - Quando não se efectuem situações de trabalhos mensais e a revisão for feita por fórmula, aplicar-se-ão os indicadores económicos à parcela dos trabalhos realizada no mês respectivo, de acordo com o plano de pagamentos em vigor.
+4 - Se o dono da obra não efetuar nenhuma comunicação ao empreiteiro dentro do prazo previsto no número anterior considera-se que os cálculos foram aceites.
+
+5 - Nos contratos em que se prevejam situações de trabalhos mensais atender-se-á, para a revisão, aos indicadores económicos relativos ao mês a que ela se reporta.
+
+6 - Quando não se efectuem situações de trabalhos mensais e a revisão for feita por fórmula, aplicar-se-ão os indicadores económicos à parcela dos trabalhos realizada no mês respectivo, de acordo com o plano de pagamentos em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

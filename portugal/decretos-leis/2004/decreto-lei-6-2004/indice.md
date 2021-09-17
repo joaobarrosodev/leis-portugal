@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Revisão de preços por garantia de custos](artigo-0010.md)
 
-[Artigo 11.º — Trabalhos a mais](artigo-0011.md)
+[Artigo 11.º — Trabalhos complementares](artigo-0011.md)
 
 [Artigo 12.º — Trabalhos a menos](artigo-0012.md)
 
@@ -46,6 +46,10 @@
 
 [Artigo 22.º — Disposição transitória](artigo-0022.md)
 
+[Artigo 22.º-A — Fórmulas tipo](artigo-0022-a.md)
+
 [Artigo 23.º — Legislação revogada](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)

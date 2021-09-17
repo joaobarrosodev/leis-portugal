@@ -24,11 +24,11 @@ a, b, b', b'', ..., c são os coeficientes correspondentes ao peso dos custos de
 
 d é o coeficiente que representa, na estrutura de custos, a parte não revisível da adjudicação, com aproximação às centésimas; o seu valor é 0,10 quando a revisão de preços dos trabalhos seja apenas feita por fórmula e, em qualquer caso, a soma de a + b + b'+ b'' + ... + c + d deverá ser igual à unidade.
 
-2 - Nas fórmulas tipo que vierem a ser publicadas por despacho do Ministro das Obras Públicas, Transportes e Habitação, os índices S(índice t) e S(índice o) referidos no número anterior terão o seguinte significado:
+2 - Nas fórmulas tipo, publicadas por despacho do membro do Governo responsável pela área das infraestruturas, os índices S (índice t) e S (índice o) referidos no número anterior têm o seguinte significado:
 
-S(índice t) é o índice dos custos de mão-de-obra da equipa de mão-de-obra referente ao tipo de obra que cada fórmula tipo representa relativo ao mês a que respeita a revisão;
+S (índice t) é o índice dos custos de mão-de-obra da equipa de mão-de-obra referente ao tipo de obra que cada fórmula tipo representa relativo ao mês a que respeita a revisão;
 
-S(índice o) é o mesmo índice, mas relativo ao mês anterior ao da data limite fixada para a entrega das propostas.
+S (índice o) é o mesmo índice, mas relativo ao mês anterior ao da data limite fixada para a entrega das propostas.
 
 3 - O monómio de mão-de-obra constante da fórmula geral prevista no n.º 1 poderá, quando a natureza da obra o justifique, dar lugar a um polinómio da forma:
 
@@ -39,3 +39,5 @@ no qual S, S', S'', ... são os índices dos custos das profissões mais signifi
 4 - Poderá estabelecer-se mais de uma fórmula de revisão para o mesmo contrato, designadamente em atenção à natureza dos diversos trabalhos ou às respectivas fases, mas a fórmula ou fórmulas estipuladas não poderão ser alteradas depois da adjudicação.
 
 5 - No caso de existirem tipos de mão-de-obra e de materiais para os quais não haja indicadores económicos específicos e que representem pelo menos 3% do valor da proposta, poderá o contrato estabelecer que, para eles, se aplique um método de revisão de preços por garantia de custos, sendo o valor da parte restante da empreitada revisto pela fórmula devidamente adaptada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

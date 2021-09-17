@@ -1,5 +1,7 @@
 ###### Artigo 16.º — Revisão provisória
 
-1 - Se nas datas dos autos de medição ou nas de apresentação dos mapas de quantidades de trabalhos a que se refere o n.º 1 do artigo 208.º do Decreto-Lei n.º 59/99, de 2 de Março, ainda não forem conhecidos os valores finais dos indicadores económicos a utilizar na revisão de preços dos trabalhos executados, o dono da obra deverá proceder ao pagamento provisório com base no respectivo valor inicial do contrato, revisto em função dos últimos indicadores conhecidos, que poderão ser de meses diferentes.
+1 - Se nas datas de elaboração da conta corrente, a que se refere o n.º 1 do artigo 389.º do CCP, ainda não se conhecerem os valores finais dos indicadores económicos a utilizar na revisão de preços dos trabalhos executados, o dono da obra deve proceder ao pagamento provisório com base no respetivo valor inicial do contrato, revisto em função dos últimos indicadores conhecidos, que podem ser de meses diferentes.
 
 2 - Nos casos do número anterior, logo que sejam publicados os indicadores económicos respeitantes ao mês da execução dos trabalhos ou do período para tal previsto no plano de trabalhos, o dono da obra procederá ao cálculo definitivo da revisão, pagando ao empreiteiro ou deduzindo, na situação que se seguir, a diferença apurada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

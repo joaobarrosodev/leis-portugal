@@ -1,7 +1,9 @@
 ###### Artigo 14.º — Desvios de prazos
 
-1 - Sempre que se verifique atraso por caso de força maior ou imputável ao dono da obra, devidamente justificado e comprovado, o empreiteiro deverá submeter à aprovação do dono da obra novo plano de trabalhos e correspondente plano de pagamentos, ajustados à situação, que servirá de base ao cálculo da revisão de preços dos trabalhos por executar.
+1 - Sempre que se verifique atraso por caso de força maior ou imputável ao dono da obra, o empreiteiro deve submeter à aprovação do dono da obra um novo plano de pagamentos reajustado, que serve de base ao cálculo da revisão de preços dos trabalhos por executar.
 
-2 - Quando se verifique, por facto imputável ao empreiteiro, atraso no cumprimento do plano de trabalhos e do correspondente plano de pagamentos aprovados, os indicadores económicos a considerar na revisão serão os correspondentes ao período em que os trabalhos por ela abrangidos deveriam ter sido executados, atendendo-se, caso seja inferior, ao valor do coeficiente de actualização (C(índice t)) relativo ao mês em que os trabalhos foram efectivamente executados.
+2 - Quando se verifique atraso por facto imputável ao empreiteiro, os indicadores económicos a considerar na revisão de preços são os correspondentes ao período em que os trabalhos por ela abrangidos deveriam ter sido executados, exceto quando o C (índice t) resultante desse cálculo for inferior ao que resultaria da aplicação dos indicadores económicos do mês em que os trabalhos foram efetivamente executados, caso em que deve ser considerado o C (índice t) de menor valor.
 
 3 - Quando se verifique avanço no cumprimento do plano de trabalhos e do correspondente plano de pagamentos aprovados, os indicadores económicos a considerar na revisão serão os correspondentes ao período em que os trabalhos por ela abrangidos foram efectivamente executados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

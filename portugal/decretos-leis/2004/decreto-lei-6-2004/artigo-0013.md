@@ -1,7 +1,9 @@
 ###### Artigo 13.º — Prorrogações
 
-1 - Sempre que sejam concedidas ao empreiteiro prorrogações legais, a revisão de preços será calculada com base no plano de pagamentos reajustado.
+1 - Sempre que o prazo de execução do contrato seja prorrogado a revisão de preços é calculada com base no plano de pagamentos reajustado.
 
-2 - Se a prorrogação for graciosa, o empreiteiro não terá direito a qualquer acréscimo de valor da revisão de preços em relação ao prazo acrescido, devendo esta fazer-se pelo plano de pagamentos que, na data da prorrogação, se encontrar em vigor.
+2 - Se a prorrogação de prazo se dever a factos imputáveis ao empreiteiro este não tem direito a qualquer acréscimo de valor da revisão de preços em relação ao prazo acrescido, devendo esta fazer-se pelo plano de pagamentos que, na data da prorrogação de prazo, se encontrar em vigor.
 
-3 - Considera-se que a prorrogação de prazo é graciosa quando derive de causas imputáveis ao empreiteiro, mas que o dono da obra entenda não merecerem a aplicação da multa contratual.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

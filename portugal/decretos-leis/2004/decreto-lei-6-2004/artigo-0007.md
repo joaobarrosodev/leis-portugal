@@ -33,3 +33,5 @@ TA(índice o) é a taxa alfandegária em vigor no último dia útil do mês ante
 3 - Nos contratos em que se aplique o disposto no n.º 1, o valor daqueles materiais ou equipamentos será deduzido da situação de trabalhos respectiva, sendo a diferença obtida revista pela aplicação da fórmula contratual
 
 4 - O contrato poderá estabelecer para estes materiais ou equipamentos a revisão de preços por garantia de custos, com observância do disposto no n.º 4 do artigo 3.º
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

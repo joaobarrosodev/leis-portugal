@@ -1,9 +1,11 @@
 ###### Artigo 18.º — Mora no pagamento
 
-1 - Se o atraso no pagamento exceder o prazo estipulado no contrato ou, quando este seja omisso, o indicado no artigo 17.º, o empreiteiro terá direito a juros de mora, calculados segundo o previsto no Decreto-Lei n.º 32/2003, de 17 de Fevereiro.
+1 - Em caso de atraso do dono da obra no cumprimento de obrigações pecuniárias, o empreiteiro tem direito aos juros de mora sobre o montante em dívida à taxa legalmente fixada para o efeito pelo período correspondente à mora, aplicando-se com as necessárias adaptações o disposto no artigo 326.º do CCP.
 
-2 - Em caso de desacordo sobre o montante indicado numa revisão de preços, o pagamento será efectuado sobre a base provisória das somas aceites pelo dono da obra.
+2 - (Revogado.)
 
-3 - Quando as somas pagas ao empreiteiro forem inferiores àquelas que, finalmente, sejam devidas ao empreiteiro, este terá direito aos juros de mora calculados sobre a diferença e devidos desde a data em que deviam ter sido efectivamente pagos nos termos do artigo 17.º do presente diploma.
+3 - (Revogado.)
 
-4 - Os juros previstos neste artigo serão obrigatoriamente pagos ao empreiteiro, independentemente de este o solicitar, até 22 dias da data em que haja tido lugar o pagamento das revisões.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

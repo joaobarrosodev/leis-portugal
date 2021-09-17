@@ -1,50 +1,50 @@
 ###### Artigo 8.º — Adiantamentos na revisão de preços por fórmula
 
-1 - Sendo concedidos adiantamentos ao adjudicatário, ao abrigo do disposto no artigo 214.º do Decreto-Lei n.º 59/99, de 2 de Março, as fórmulas de revisão serão corrigidas, de acordo com o critério seguinte:
+1 - Sendo concedidos adiantamentos ao empreiteiro, ao abrigo do disposto no artigo 292.º do CCP, as fórmulas de revisão devem ser corrigidas de acordo com os critérios seguintes:
 
-a) Quando sejam concedidos adiantamentos para aquisição da generalidade dos materiais, os coeficientes b, b', b'' serão multiplicados pelo factor:
+a) Quando sejam concedidos adiantamentos para aquisição da generalidade dos materiais, os coeficientes b, b', b" são multiplicados pelo fator:
 
-1 - A/[V(b(M(índice a)/M(índice o)) + b'(M'(índice a)/M'(índice o)) + b''(M''(índice a)/M''(índice o)) + ...)]
-
-em que:
-
-A é o valor do adiantamento concedido;
-
-M(índice a), M'(índice a), M''(índice a), ... são os índices dos custos dos materiais relativos ao mês do pagamento do adiantamento;
-
-V é o valor dos trabalhos contratuais por executar à data do pagamento do adiantamento;
-
-O coeficiente d será adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade;
-
-b) No caso de o adiantamento se destinar à aquisição de um material específico, o coeficiente referente a esse material será multiplicado pelo factor:
-
-1 - A/[V(b(M(índice a)/M(índice o)))]
+1 - A/[V (b (M (índice a)/M (índice o)) + b' (M' (índice a)/M' (índice o)) + b" (M" (índice a)/M" (índice o)) +...)]
 
 em que:
 
 A é o valor do adiantamento concedido;
 
-M(índice a) é o índice do custo do respectivo material específico relativo ao mês do pagamento do adiantamento;
+M (índice a), M' (índice a), M" (índice a),... são os índices dos custos dos materiais relativos ao mês do pagamento do adiantamento;
 
 V é o valor dos trabalhos contratuais por executar à data do pagamento do adiantamento;
 
-O coeficiente d será adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade;
+O coeficiente d é adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade;
 
-c) Quando sejam concedidos adiantamentos para aquisição de equipamentos de apoio, o coeficiente c será multiplicado pelo factor:
+b) Quando sejam concedidos adiantamentos para aquisição de um material específico, o coeficiente referente a esse material é multiplicado pelo fator:
 
-1 - A/[V(c(E(índice a)/E(índice o)))]
+1 - A/[V (b (M (índice a)/M (índice o)))]
 
 em que:
 
 A é o valor do adiantamento concedido;
 
-E(índice a) é o índice dos custos dos equipamentos de apoio relativo ao mês do pagamento do adiantamento;
+M (índice a) é o índice do custo do respetivo material específico relativo ao mês do pagamento do adiantamento;
 
 V é o valor dos trabalhos contratuais por executar à data do pagamento do adiantamento;
 
-O coeficiente d será adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade.
+O coeficiente d é adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade;
 
-2 - Quando se verifique atraso imputável ao adjudicatário em relação ao plano de trabalhos e de pagamentos em vigor, o valor V a considerar na correcção da fórmula de revisão será a diferença entre o valor total dos trabalhos contratuais aprovados até à data do pagamento do adiantamento e o valor dos trabalhos contratuais que deveriam ter sido executados até essa mesma data, de acordo com o plano de pagamentos em vigor.
+c) Quando sejam concedidos adiantamentos para aquisição de equipamentos de apoio, o coeficiente c é multiplicado pelo fator:
+
+1 - A/[V (c (E (índice a)/E (índice o)))]
+
+em que:
+
+A é o valor do adiantamento concedido;
+
+E (índice a) é o índice dos custos dos equipamentos de apoio relativo ao mês do pagamento do adiantamento;
+
+V é o valor dos trabalhos contratuais por executar à data do pagamento do adiantamento;
+
+O coeficiente d é adicionado ao valor A/V, podendo a soma dos coeficientes da fórmula corrigida ser diferente da unidade.
+
+2 - Quando se verifique atraso imputável ao empreiteiro em relação ao plano de trabalhos e de pagamentos em vigor, o valor V a considerar na correção da fórmula de revisão corresponde à diferença entre o valor total dos trabalhos contratuais aprovados até à data do pagamento do adiantamento e o valor dos trabalhos contratuais que deveriam ter sido executados até essa mesma data, de acordo com o plano de pagamentos em vigor.
 
 3 - O adiantamento a conceder, em cada momento, não pode exceder o valor dos materiais que falta incorporar na obra nem o dos equipamentos de apoio a utilizar, consoante o fim a que se destine, a preços desse momento, ou seja, respectivamente:
 
@@ -72,6 +72,8 @@ c(E(índice a)/E(índice o))
 
 7 - Quando, durante a obra, sejam concedidos vários adiantamentos, a correcção da fórmula, para cada um deles, far-se-á a partir da fórmula corrigida do último adiantamento pago.
 
-8 - Verificando-se a execução de trabalhos a mais após o pagamento dos adiantamentos, os seus valores serão revistos aplicando-se a fórmula contratual independentemente da fórmula corrigida.
+8 - No caso de se verificar a execução de trabalhos complementares após o pagamento dos adiantamentos, os seus valores são revistos aplicando-se a fórmula contratual, independentemente da fórmula corrigida.
 
-9 - Quando seja concedido adiantamento para aquisição de equipamentos a que se aplique o mecanismo de revisão previsto no artigo 7.º, os valores de IPM(índice t), IPC(índice t) e CM(índice t) serão reportados à data do pagamento do adiantamento, para efeito de revisão da parcela do valor dos equipamentos a que se refere o adiantamento.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17

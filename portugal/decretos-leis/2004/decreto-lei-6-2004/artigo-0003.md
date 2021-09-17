@@ -1,11 +1,15 @@
 ###### Artigo 3.º — Cláusulas de revisão de preços
 
-1 - Sem prejuízo da apresentação obrigatória de proposta base que contemple as cláusulas de revisão de preços previstas no caderno de encargos, os concorrentes poderão propor outras em alternativa, devidamente justificadas, ainda que o programa de concurso não admita expressamente propostas condicionadas ou variantes.
+1 - Os interessados podem apresentar pedidos de correção ou de alteração do regime da revisão de preços estabelecido no caderno de encargos no primeiro terço do prazo concedido para a apresentação de propostas.
 
-2 - No caso de eventual omissão do caderno de encargos relativamente à fórmula de revisão de preços, os concorrentes podem propor, justificadamente, em documento anexo à sua proposta base, a fórmula ou fórmulas a considerar no cálculo da revisão de preços.
+2 - No caso de omissão do caderno de encargos relativamente à fórmula de revisão de preços, os interessados podem propor o regime aplicável no primeiro terço do prazo concedido para a apresentação de propostas.
 
-3 - Nos casos de concurso em que o respectivo programa preveja a apresentação do projecto base por parte dos concorrentes ou em que seja admitida a apresentação de variantes ao projecto patenteado, deverão os concorrentes apresentar cláusulas de revisão adequadas à solução proposta, sem obrigação de considerar as especificadas no caderno de encargos.
+3 - O órgão competente para a decisão de contratar deve, no segundo terço do prazo referido nos números anteriores, informar os interessados sobre a fórmula ou fórmulas do regime de revisão de preços a constar das propostas a apresentar, sob pena de não aceitação de nenhum dos pedidos.
 
-4 - No caso de revisão de preços da proposta por fórmula, sempre que não conste dos indicadores económicos o índice de qualquer material cujo preço no mercado multiplicado pela quantidade prevista no mapa de medições exceda 3% do valor da proposta ou da parte a que determinada fórmula parcelar se referir, os concorrentes podem propor, justificadamente, em documento anexo à sua proposta base, o preço do referido material, que servirá como índice ou preço garantido, uma vez assegurada a possibilidade de confirmar a sua evolução.
+4 - Para efeitos do disposto no número anterior, são excluídas as propostas das quais não constem as fórmulas do regime de revisão de preços comunicadas nos termos do mesmo número.
 
-5 - Na hipótese do número anterior, deve o concorrente, no mesmo documento, propor e justificar o consequente reajustamento da fórmula.
+5 - No caso de revisão de preços da proposta por fórmula, sempre que não conste dos indicadores económicos o índice de qualquer material cujo preço no mercado multiplicado pela quantidade prevista no mapa de medições exceda 3% do valor da proposta ou da parte a que determinada fórmula parcelar se referir, os concorrentes podem propor, justificadamente, em documento anexo à sua proposta base, o preço do referido material, que servirá como índice ou preço garantido, uma vez assegurada a possibilidade de confirmar a sua evolução.
+
+6 - Na hipótese do número anterior, deve o concorrente, no mesmo documento, propor e justificar o consequente reajustamento da fórmula.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2021 - Diário da República n.º 160/2021, Série I de 2021-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2021-169780051), em vigor a partir de 2021-09-17
