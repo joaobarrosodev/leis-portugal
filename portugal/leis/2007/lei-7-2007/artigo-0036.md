@@ -20,4 +20,6 @@ g) Execução dos pedidos de activação e de revogação dos certificados digit
 
 h) Comunicação às autoridades policiais competentes do número de documento do cartão de cidadão cancelado por perda, furto ou roubo.
 
-3 - A recolha e o tratamento dos dados necessários às operações referidas no número anterior, com excepção da prevista na alínea c), só podem ser efectuados por entidades ou serviços do Estado e da Administração Pública, respectivos trabalhadores.
+3 - A recolha e o tratamento dos dados necessários às operações referidas no número anterior, com exceção da prevista na alínea c), só podem ser efetuados por entidades ou serviços do Estado e da Administração Pública e respetivo pessoal qualificado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2021 - Diário da República n.º 161/2021, Série I de 2021-08-19](https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468), em vigor a partir de 2021-09-18

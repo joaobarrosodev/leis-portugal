@@ -14,8 +14,10 @@ b) Por via telefónica ou eletrónica, nos termos a definir por portaria dos mem
 
 5 - O cartão de cidadão, os certificados digitais e os mecanismos de autenticação associados ao cartão de cidadão são cancelados nos casos de perda de nacionalidade, de morte do titular ou de usurpação de identidade judicialmente declarada.
 
-6 - Se o titular é menor, interdito ou inabilitado por anomalia psíquica, o prazo referido no n.º 1 conta-se a partir da data em que a pessoa que exerce o poder paternal, a tutela ou a curatela teve conhecimento da perda, destruição, furto ou roubo.
+6 - Se o titular for menor ou maior acompanhado que careça de representação para o ato, o prazo referido no n.º 1 conta-se a partir da data em que a pessoa que exerça responsabilidades parentais ou represente o maior acompanhado teve conhecimento da perda, destruição, furto ou roubo.
 
-7 - Nas situações de incapacidade ou justificado impedimento do titular do cartão de cidadão, o pedido de cancelamento pode ser feito por terceiro, nos termos a regulamentar na portaria prevista no n.º 2.
+7 - Nas situações em que o titular do cartão de cidadão seja menor ou maior acompanhado que careça de representação para o ato, bem como nos casos em que seja apresentado justificado impedimento do titular do cartão de cidadão, o pedido de cancelamento pode ser feito por terceiro, nos termos a regulamentar na portaria prevista na alínea b) do n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2021 - Diário da República n.º 161/2021, Série I de 2021-08-19](https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468), em vigor a partir de 2021-09-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01

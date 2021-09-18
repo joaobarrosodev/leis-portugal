@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-02-05 | Lei n.º 7/2007 |
 | 2015-08-13 | Lei n.º 91/2015 |
 | 2017-10-01 | Lei n.º 32/2017 |
+| 2021-09-18 | Lei n.º 61/2021 |
