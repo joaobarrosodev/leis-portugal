@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-25 | Directiva 2009/45/CE do Parlamento Europeu e do Conselho, de 6 de Maio de 2009 |
+| 2021-09-19 | DIRECTIVA 2010/36/UE DA COMISSÃO de 1 de Junho de 2010 e mais 3 atos |

@@ -1,19 +1,41 @@
-###### Artigo 4.º — Classes de navios de passageiros
+###### Artigo 4.º — Categorização das zonas marítimas e das classes de navios de passageiros
 
-1. Os navios de passageiros dividem-se nas classes a seguir indicadas, de acordo com a zona marítima em que operam:
+1.
 
-| «Classe A» | : | navios de passageiros que efectuam viagens domésticas, excluindo as correspondentes às classes B, C e D. |
-| --- | --- | --- |
-| «Classe B» | : | navios de passageiros que efectuam viagens domésticas no decurso das quais nunca se afastam mais de 20 milhas da linha da costa, onde as pessoas naufragadas podem desembarcar, correspondente ao nível médio da maré. |
-| «Classe C» | : | navios de passageiros que efectuam viagens domésticas em zonas marítimas em que a probabilidade de a altura significativa de vaga exceder 2,5 metros é inferior a 10 % ao longo de todo o ano, caso a exploração se faça durante todo o ano, ou ao longo de um período restrito específico, caso a exploração se faça exclusivamente nesse período (por exemplo, no período de Verão), e no decurso das quais nunca se encontram a mais de 15 milhas de um refúgio nem se afastam mais de 5 milhas da linha da costa, onde as pessoas naufragadas podem desembarcar, correspondente ao nível médio da maré. |
-| «Classe D» | : | navios de passageiros que efectuam viagens domésticas em zonas marítimas em que a probabilidade de a altura significativa de vaga exceder 1,5 metros é inferior a 10 % ao longo de todo o ano, caso a exploração se faça durante todo o ano, ou ao longo de um período restrito específico, caso a exploração se faça exclusivamente nesse período (por exemplo, no período de Verão), e no decurso das quais nunca se encontram a mais de 6 milhas de um refúgio nem se afastam mais de 3 milhas da linha da costa, onde as pessoas naufragadas podem desembarcar, correspondente ao nível médio da maré. |
+As zonas marítimas dividem-se nas seguintes categorias:
 
-2. Cada Estado-Membro deve:
+«Zona A» uma zona marítima fora das zonas B, C e D.
 
-a) Elaborar e actualizar, sempre que necessário, a lista de zonas marítimas sob sua jurisdição, delimitando as zonas de exploração ao longo do ano, ou, quando apropriado, limitada a períodos restritos, das diferentes classes de navios, utilizando os critérios de classificação estabelecidos no n.º 1;
+«Zona B» uma zona marítima cujas coordenadas geográficas não se afastam em nenhum ponto mais de 20 milhas da linha da costa, correspondente ao nível médio da maré, mas se situam fora das zonas C e D.
 
-b) Publicar essa lista numa base de dados disponível no sítio internet da autoridade marítima competente;
+«Zona C» uma zona marítima cujas coordenadas geográficas em nenhum ponto se afastam mais de 5 milhas da linha da costa, correspondente ao nível médio da maré, mas se situam fora da zona D, se existir. Além disso, a probabilidade de a altura significativa de vaga exceder 2,5 metros é inferior a 10 % durante um período de um ano de exploração ao longo de todo o ano, ou durante um período determinado de exploração sazonal, por exemplo na época de verão.
 
-c) Notificar a Comissão da localização da referida informação, bem como as eventuais alterações à lista.
+«Zona D» uma zona marítima cujas coordenadas geográficas em nenhum ponto se afastam mais de 3 milhas da linha da costa, correspondente ao nível médio da maré. Além disso, a probabilidade de a altura significativa de vaga exceder 1,5 metros é inferior a 10 % durante um período de um ano de exploração ao longo de todo o ano, ou durante um período determinado de exploração sazonal, por exemplo na época de verão.
 
-3. Relativamente às embarcações de passageiros de alta velocidade, aplicam-se as categorias definidas nos parágrafos 1.4.10 e 1.4.11 do capítulo 1 do Código das Embarcações de Alta Velocidade.
+2.
+
+Cada Estado-Membro:
+
+a) Elabora e atualiza, sempre que necessário, a lista de zonas marítimas sob a sua jurisdição;
+
+b) Determina a fronteira interna da zona marítima mais próxima da linha da sua costa;
+
+c) Publica essa lista numa base de dados pública disponível no sítio *web* da autoridade marítima competente;
+
+d) Informa a Comissão da localização dessas informações, e sempre que sejam feitas alterações à lista.
+
+3. Em derrogação da obrigação de elaborar uma lista das zonas marítimas, a Grécia pode elaborar, e atualiza, sempre que necessário, uma lista de rotas marítimas que abranja as rotas marítimas na Grécia, utilizando os critérios correspondentes para as categorias definidas no n.º 1.
+
+4.
+
+Os navios de passageiros dividem-se nas classes a seguir indicadas, de acordo com a zona marítima em que operam:
+
+«Classe A» navios de passageiros que efetuam viagens domésticas nas zonas A, B, C e D.
+
+«Classe B» navios de passageiros que efetuam viagens domésticas nas zonas B, C e D.
+
+«Classe C» navios de passageiros que efetuam viagens domésticas nas zonas C e D.
+
+«Classe D» navios de passageiros que efetuam viagens domésticas na zona D.
+
+5. Às embarcações de passageiros de alta velocidade aplicam-se as categorias definidas no capítulo 1 (1.4.10) e (1.4.11) do Código das Embarcações de Alta Velocidade de 1994, ou no capítulo 1 (1.4.12) e (1.4.13) do Código das Embarcações de Alta Velocidade de 2000.

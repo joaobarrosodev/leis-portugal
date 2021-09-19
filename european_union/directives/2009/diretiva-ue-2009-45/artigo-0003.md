@@ -1,37 +1,51 @@
 ###### Artigo 3.º — Âmbito
 
-1. A presente directiva aplica-se aos seguintes navios de passageiros e embarcações que efectuem viagens domésticas, independentemente das suas bandeiras:
+1.
 
-a) Navios de passageiros novos;
+A presente diretiva aplica-se aos seguintes navios e embarcações de passageiros que efetuem viagens domésticas, independentemente das suas bandeiras:
 
-b) Navios de passageiros existentes de comprimento igual ou superior a 24 metros;
+a) Navios de passageiros novos e existentes de comprimento igual ou superior a 24 metros;
 
-c) Embarcações de passageiros de alta velocidade.
+b) Embarcações de passageiros de alta velocidade.
 
-Cada Estado-Membro, na sua qualidade de Estado de acolhimento, deve garantir que os navios de passageiros e as embarcações de passageiros de alta velocidade que arvorem a bandeira de um Estado que não seja um Estado-Membro satisfaçam plenamente as prescrições da presente directiva antes de poderem efectuar viagens domésticas nesse Estado-Membro.
+Cada Estado-Membro, na sua qualidade de Estado do porto, garante que os navios de passageiros e as embarcações de passageiros de alta velocidade que arvorem bandeira de um Estado que não seja um Estado-Membro satisfaçam plenamente as prescrições da presente diretiva, antes de poderem efetuar viagens domésticas nesse Estado-Membro.
 
-2. A presente directiva não se aplica a:
+2.
 
-a) Navios de passageiros que sejam: i) Navios de guerra ou de transporte de tropas, ii) Navios sem propulsão mecânica, iii) Navios construídos noutros materiais que não o aço ou materiais equivalentes, não abrangidos pelas normas relativas às embarcações de alta velocidade [Resolução MSC 36 (63)] ou às embarcações com sustentação dinâmica [Resolução A.373 (X)], iv) Navios de madeira de construção primitiva, v) Originais ou réplicas de navios históricos de passageiros projectados antes de 1965 e construídos predominantemente com os materiais originais, vi) Iates, excepto se forem tripulados e transportarem mais de 12 passageiros para fins comerciais, ou vii) Navios utilizados exclusivamente em zonas portuárias;
+A presente diretiva não se aplica a:
 
-i) Navios de guerra ou de transporte de tropas,
+a) Navios de passageiros que sejam:
 
-ii) Navios sem propulsão mecânica,
+i) navios de guerra ou de transporte de tropas,
 
-iii) Navios construídos noutros materiais que não o aço ou materiais equivalentes, não abrangidos pelas normas relativas às embarcações de alta velocidade [Resolução MSC 36 (63)] ou às embarcações com sustentação dinâmica [Resolução A.373 (X)],
+ii) veleiros,
 
-iv) Navios de madeira de construção primitiva,
+iii) navios sem propulsão mecânica,
 
-v) Originais ou réplicas de navios históricos de passageiros projectados antes de 1965 e construídos predominantemente com os materiais originais,
+iv) navios construídos com materiais distintos do aço ou com materiais equivalentes, não abrangidos pelas normas relativas às embarcações de alta velocidade [Resolução MSC.36(63) ou MSC.97(73)] ou às embarcações com sustentação dinâmica [Resolução A.373(X)],
 
-vi) Iates, excepto se forem tripulados e transportarem mais de 12 passageiros para fins comerciais, ou
+v) navios de madeira de construção primitiva,
 
-vii) Navios utilizados exclusivamente em zonas portuárias;
+vi) navios tradicionais,
 
-b) Embarcações de passageiros de alta velocidade que sejam: i) Embarcações de guerra ou de transporte de tropas, ii) Embarcações de recreio, excepto se forem tripuladas e transportarem mais de 12 passageiros para fins comerciais, ou iii) Embarcações utilizadas exclusivamente em zonas portuárias.
+vii) iates de recreio,
 
-i) Embarcações de guerra ou de transporte de tropas,
+viii) navios utilizados exclusivamente em zonas portuárias,
 
-ii) Embarcações de recreio, excepto se forem tripuladas e transportarem mais de 12 passageiros para fins comerciais, ou
+ix) navios de serviço ao largo, ou
 
-iii) Embarcações utilizadas exclusivamente em zonas portuárias.
+x) anexos;
+
+b) Embarcações de passageiros de alta velocidade que sejam:
+
+i) embarcações de guerra ou de transporte de tropas,
+
+ii) embarcações de recreio,
+
+iii) embarcações utilizadas exclusivamente em zonas portuárias, ou
+
+iv) embarcações de serviço ao largo.
+
+3. Os Estados-Membros que não têm portos marítimos nem navios ou embarcações de passageiros que arvorem a sua bandeira que se insiram no âmbito de aplicação da presente diretiva podem derrogar das disposições da presente diretiva, com exceção da obrigação estabelecida no segundo parágrafo.
+
+Os Estados-Membros que pretendam recorrer a essa derrogação comunicam à Comissão, até 21 de dezembro de 2019, se estão preenchidas as condições e, em seguida, informam-na anualmente de qualquer alteração subsequente. Esses Estados-Membros não podem autorizar navios ou embarcações de passageiros que se insiram no âmbito de aplicação da presente diretiva a arvorar a sua bandeira antes de terem transposto e aplicado a presente diretiva.
