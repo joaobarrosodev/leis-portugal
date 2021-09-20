@@ -36,8 +36,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
-### Capítulo I — Disposições gerais
-
 [Artigo 1.º — Objeto](artigo-0001-2.md)
 
 [Artigo 2.º — Princípio da administração aberta](artigo-0002-2.md)
