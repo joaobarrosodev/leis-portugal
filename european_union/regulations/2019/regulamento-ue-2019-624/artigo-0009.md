@@ -1,0 +1,3 @@
+###### Artigo 9.º — Critérios e condições aplicáveis à realização de atividades de auditoria nos matadouros e estabelecimentos de manuseamento de caça
+
+As atividades de auditoria referidas no artigo 18.º, n.º 2, alínea d), subalínea iii), do Regulamento (UE) 2017/625 podem ser realizadas nos matadouros e nos estabelecimentos de manuseamento de caça por auxiliares oficiais sob a responsabilidade do veterinário oficial apenas no que diz respeito à recolha de informações sobre as boas práticas de higiene e os procedimentos baseados nos princípios APPCC, e sob reserva do cumprimento do disposto no anexo II, capítulo II, do presente regulamento.

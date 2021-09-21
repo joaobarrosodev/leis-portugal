@@ -1,0 +1,5 @@
+###### Artigo 4.º — Critérios e condições que determinam os casos em que as inspeções ante mortem podem ser efetuadas fora do matadouro em caso de abate de emergência
+
+Em derrogação do artigo 18.º, n.º 2, alínea a), do Regulamento (UE) 2017/625, o veterinário oficial pode efetuar inspeções *ante mortem* fora do matadouro no caso de abate de emergência, apenas em relação a ungulados domésticos e sob reserva do cumprimento dos requisitos aplicáveis ao abate de emergência estabelecidos no anexo III, secção I, capítulo VI, pontos 1, 2 e 6, do Regulamento (CE) n.º 853/2004.
+
+Deve ser emitido um certificado sanitário de acordo com o modelo constante do anexo V do Regulamento de Execução (UE) 2019/628 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/2e79abb6-1690-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0004)) para os animais aptos para abate. O certificado sanitário deve acompanhar os animais até ao matadouro ou ser enviado previamente sob qualquer formato. Devem ser registadas no certificado sanitário todas as observações pertinentes para a inspeção das carnes subsequente.

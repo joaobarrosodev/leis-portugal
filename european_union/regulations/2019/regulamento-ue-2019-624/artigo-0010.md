@@ -1,0 +1,3 @@
+###### Artigo 10.º — Critérios e condições para a realização de controlos oficiais, incluindo atividades de auditoria, nas salas de desmancha
+
+Os controlos oficiais referidos no artigo 18.º, n.º 2, alínea d), incluindo as atividades de auditoria, efetuados em salas de desmancha podem também ser realizados por outro pessoal designado pelas autoridades competentes, em derrogação dos requisitos estabelecidos no artigo 18.º, n.º 2, alínea d), do Regulamento (UE) 2017/625, desde que as autoridades competentes controlem periodicamente o trabalho desse pessoal. A realização destas atividades está subordinada ao cumprimento do disposto no anexo II, capítulo III, do presente regulamento.
