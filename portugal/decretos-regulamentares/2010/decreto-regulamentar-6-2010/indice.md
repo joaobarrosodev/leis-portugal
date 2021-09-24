@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Parte geral
@@ -148,4 +150,6 @@
 
 [Artigo 53.º — Publicitação das normas técnicas e de segurança](anexo/artigo-0053.md)
 
-[Artigo 54.º — Período de funcionamento e ruído](anexo/artigo-0054.md)
+[Artigo 54.º — Períodos de funcionamento](anexo/artigo-0054.md)
+
+[Artigo 55.º — Normas ambientais](anexo/artigo-0055.md)

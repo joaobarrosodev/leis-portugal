@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-12-28 | Decreto Regulamentar n.º 6/2010 |
+| 2021-09-24 | Decreto Regulamentar n.º 4/2021 |
