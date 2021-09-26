@@ -1,0 +1,15 @@
+#### 3. Homologação em várias fases
+
+3.1. No caso de uma homologação em várias fases, o fabricante final é responsável por facultar o acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, no que respeita à sua fase ou fases de fabrico e à ligação à fase ou fases anteriores.
+
+3.2. Além disso, o fabricante final deve fornecer aos operadores independentes no seu sítio Web as seguintes informações: 3.2.1. Endereço do sítio Web do fabricante ou fabricantes responsáveis pela fase ou fases anteriores; 3.2.2. Nome e endereço de todos os fabricantes responsáveis pela fase ou fases anteriores; 3.2.3. Número(s) de homologação da fase ou fases anteriores; 3.2.4. Número do motor.
+
+3.3. Cada fabricante responsável por uma determinada fase ou fases de homologação é responsável por fornecer através do seu sítio Web acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos no que se refere à fase ou fases da homologação por que é responsável e a ligação à fase ou fases anteriores.
+
+3.4. O fabricante responsável por uma determinada fase, ou fases, de homologação deve fornecer as informações seguintes ao fabricante responsável pela fase seguinte: 3.4.1. Certificado de conformidade relativo à fase ou fases por que é responsável; 3.4.2. Certificado de acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, incluindo os respetivos anexos; 3.4.3. Número de homologação correspondente à fase ou fases por que é responsável; 3.4.4. Documentos referidos nos pontos 3.4.1, 3.4.2 e 3.4.3, tal como facultados pelo fabricante ou fabricantes envolvidos na fase ou fases anteriores;
+
+3.5. Cada fabricante deve autorizar o fabricante responsável pela fase seguinte a remeter os documentos fornecidos aos fabricantes responsáveis por quaisquer fases subsequentes e pela fase final.
+
+3.6. Além disso, numa base contratual, o fabricante responsável por uma determinada fase, ou fases, da homologação deve: 3.6.1. Fornecer ao fabricante responsável pela fase seguinte acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, bem como à informação sobre a interface correspondente à fase ou fases específicas por que é responsável; 3.6.2. Fornecer, a pedido de um fabricante responsável por uma fase subsequente da homologação, acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos e às informações sobre a interface correspondentes à fase ou fases específicas por que é responsável.
+
+3.7. Um fabricante, incluindo um fabricante final, só pode cobrar taxas nos termos do artigo 63.º no que respeita especificamente à fase ou fases por que é responsável. Um fabricante, incluindo o fabricante final, não pode exigir pagamentos por prestar informações sobre o endereço Web ou os dados de contacto de qualquer outro fabricante.

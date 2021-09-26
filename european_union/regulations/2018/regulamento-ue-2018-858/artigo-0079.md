@@ -1,0 +1,5 @@
+###### Artigo 79.º — Cooperação com os organismos nacionais de acreditação
+
+1. Caso a designação de um serviço técnico se baseie na acreditação, na aceção do Regulamento (CE) n.º 765/2008, o organismo nacional de acreditação e a entidade homologadora cooperam plenamente e procedem ao intercâmbio das informações pertinentes, em cumprimento do Regulamento (CE) n.º 765/2008, incluindo relatórios de incidentes e outras informações que digam respeito a questões sob controlo do serviço técnico, sempre que essas informações forem relevantes para a avaliação do desempenho do serviço técnico.
+
+2. Os Estados-Membros garantem que a entidade homologadora do Estado-Membro em que o serviço técnico está estabelecido mantenha o organismo nacional de acreditação responsável pela acreditação de um serviço técnico informado das conclusões pertinentes para a acreditação. O organismo nacional de acreditação informa a entidade homologadora do Estado-Membro em que o serviço técnico está estabelecido das suas conclusões.

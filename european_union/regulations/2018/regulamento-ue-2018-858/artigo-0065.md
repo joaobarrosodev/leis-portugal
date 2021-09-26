@@ -1,0 +1,11 @@
+###### Artigo 65.º — Cumprimento das obrigações respeitantes ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos
+
+1. Uma entidade homologadora pode verificar em qualquer momento, por sua própria iniciativa, com base numa reclamação, ou com base numa avaliação efetuada por um serviço técnico, se um fabricante cumpre o disposto no presente capítulo e no certificado do fabricante respeitante ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos a que se refere o anexo X, apêndice 1.
+
+2. Caso uma entidade homologadora conclua que o fabricante não cumpriu as suas obrigações no que respeita ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos, a entidade homologadora que concedeu a homologação em causa adota as medidas necessárias para corrigir a situação.
+
+Essas medidas podem incluir a revogação ou a suspensão da homologação, a aplicação de coimas ou outras medidas adotadas nos termos do artigo 84.º.
+
+3. Caso um operador independente ou uma associação profissional que represente operadores independentes apresente uma queixa à entidade homologadora sobre o incumprimento do presente capítulo pelo fabricante, a entidade homologadora realiza uma auditoria a fim de verificar o cumprimento pelo fabricante. A entidade homologadora solicita que a entidade homologadora que concedeu a homologação de veículos completos investigue a queixa e peça, subsequentemente, ao fabricante do veículo para fornecer provas de que o sistema que aplica está conforme com o presente regulamento. Os resultados dessa investigação devem ser comunicados à entidade homologadora nacional e ao operador independente, ou à associação profissional em causa, no prazo de três meses a contar da apresentação do pedido.
+
+4. No âmbito dessa auditoria, a entidade homologadora pode solicitar a um serviço técnico ou a outro perito independente que proceda a uma avaliação para verificar se as obrigações relativas ao acesso às informações do sistema OBD do veículo e às informações relativas à reparação e à manutenção de veículos foram cumpridas.

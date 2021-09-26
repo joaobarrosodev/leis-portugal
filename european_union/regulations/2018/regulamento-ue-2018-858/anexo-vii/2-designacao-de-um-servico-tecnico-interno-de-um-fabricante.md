@@ -1,0 +1,3 @@
+#### 2. Designação de um serviço técnico interno de um fabricante como serviço técnico
+
+2.1. Um serviço técnico interno de um fabricante designado como serviço técnico é um fabricante que foi designado pela entidade homologadora como laboratório de ensaios para efetuar os ensaios de homologação em seu nome. A expressão «efetuar ensaios» não se limita à medição de desempenhos, abrangendo também o registo dos resultados de ensaios e a apresentação de relatórios à entidade homologadora, incluindo as conclusões r pertinentes. Abrange ainda a verificação da conformidade com as disposições que não exijam necessariamente medições. É o caso da avaliação que determina se o projeto é ou não conforme com os requisitos legislativos.
