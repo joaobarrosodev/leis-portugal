@@ -4,6 +4,10 @@
 
 2 - Até 30 de junho de 2021, para efeitos do n.º 4 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, os requerimentos do reconhecimento do Estatuto do Cuidador Informal podem ser apresentados e decididos sem os documentos comprovativos da propositura da ação de acompanhamento.
 
-3 - Para efeito dos números anteriores, é concedido um prazo de 180 dias, a contar da data de deferimento, para apresentação dos documentos previstos na alínea b) do n.º 2 e no n.º 4 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, sob pena de caducidade.
+3 - Para efeitos do disposto nos números anteriores, os documentos previstos na alínea b) do n.º 2 e no n.º 4 do artigo 7.º da Portaria n.º 2/2020, de 10 de janeiro, podem ser apresentados até 30 de novembro de 2021, sob pena de caducidade.
+
+> Nota: [Artigo 3.º, Portaria n.º 202/2021 - Diário da República n.º 188/2021, Série I de 2021-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/202-2021-171942717) A presente portaria aplica-se aos processos que se encontram a aguardar a entrega dos documentos a que faz referência o artigo 3.º da Portaria n.º 256/2020, de 28 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 202/2021 - Diário da República n.º 188/2021, Série I de 2021-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/202-2021-171942717), em vigor a partir de 2021-09-28
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 37/2021 - Diário da República n.º 31/2021, Série I de 2021-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/37-2021-157362797), em vigor a partir de 2021-02-16, produz efeitos a partir de 2021-01-01
