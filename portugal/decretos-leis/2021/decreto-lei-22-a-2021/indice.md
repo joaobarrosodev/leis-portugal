@@ -24,8 +24,12 @@
 
 [Artigo 11.º — Apoio a medidas de prevenção nas respostas sociais e unidades prestadoras de apoio social](artigo-0011.md)
 
+[Artigo 11.º-A — Aquisição de serviços de realização de testes de diagnóstico de SARS-CoV-2](artigo-0011-a.md)
+
 [Artigo 12.º — Repristinação](artigo-0012.md)
 
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
