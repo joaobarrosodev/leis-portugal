@@ -8,4 +8,6 @@
 
 4 - A declaração referida no n.º 1 considera-se também, para todos os efeitos, fundamento para a alegação do justo impedimento à prática de atos processuais e procedimentais que podem ser praticados remotamente quando o sujeito não tenha acesso a meios de comunicação à distância ou esteja incapacitado por infeção por COVID-19 para os praticar, no âmbito dos processos, procedimentos, atos e diligências referidos nesse número.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 16/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/16-2020-134762423), em vigor a partir de 2020-06-03
