@@ -8,10 +8,12 @@ b) Assegurar o distanciamento físico de segurança entre utentes no acesso e na
 
 c) Proceder à higienização frequente das mãos;
 
-d) Usar máscara até chegar ao areal sempre que o distanciamento físico recomendado pelas autoridades de saúde se mostre impraticável;
+d) Revogada;
 
 e) Evitar o acesso a zonas identificadas com ocupação elevada ou plena;
 
 f) Cumprir as determinações das autoridades competentes;
 
 g) Depositar os resíduos gerados nos locais destinados a esse efeito.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30, produz efeitos a partir de 2021-10-01

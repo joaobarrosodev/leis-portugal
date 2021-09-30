@@ -6,7 +6,7 @@ a) Incumprimento pelos utentes dos deveres gerais que sobre eles impendem nos te
 
 b) Incumprimento pelas entidades concessionárias dos deveres gerais que sobre elas impendem nos termos do artigo 6.º, sem prejuízo do disposto nas alíneas seguintes;
 
-c) Violação da obrigação de uso de máscara no acesso à praia, nos apoios de praia, restaurantes ou instalações sanitárias, prevista na alínea d) do artigo 5.º, no n.º 4 do artigo 14.º, no n.º 1 do artigo 15.º, no n.º 2 do artigo 20.º, no n.º 2 do artigo 24.º e no n.º 2 do artigo 27.º;
+c) Violação da obrigação de uso de máscara prevista no n.º 2 do artigo 24.º e no n.º 2 do artigo 27.º;
 
 d) Violação das regras e das indicações no terreno de circulação nos acessos à praia, nas passadeiras, em paredão e em marginal, ou no areal, previstas respetivamente nos artigos 14.º, 15.º e 22.º;
 
@@ -23,3 +23,5 @@ i) Incumprimento das obrigações relativas à correta gestão de resíduos, pre
 j) Prática de atividades não individuais no mar ou na área definida para uso balnear em violação do disposto no artigo 26.º
 
 2 - Aos processos de contraordenação previstos no presente decreto-lei é aplicável o disposto no Decreto-Lei n.º 28-B/2020, de 26 de junho, na sua redação atual.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30, produz efeitos a partir de 2021-10-01

@@ -81,3 +81,5 @@
 ### Capítulo VII — Disposição final
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
