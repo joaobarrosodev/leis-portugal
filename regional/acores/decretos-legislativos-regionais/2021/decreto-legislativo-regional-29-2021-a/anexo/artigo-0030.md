@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Série Açores
 
-1 - A atividade competitiva de âmbito nacional integrada na Série Açores, considerada como tal nos termos da alínea p) do artigo 2.º do presente diploma, beneficia de comparticipação financeira a conceder às entidades do movimento associativo desportivo.
+1 - A atividade competitiva de âmbito nacional integrada na Série Açores, considerada como tal nos termos da alínea q) do artigo 2.º do presente diploma, beneficia de comparticipação financeira a conceder às entidades do movimento associativo desportivo.
 
 2 - Os valores dos apoios para viagens e apoios complementares são determinados de acordo com o artigo 25.º do presente diploma.
 
@@ -9,3 +9,5 @@
 4 - Os apoios para a realização e participação na Série Açores estão dependentes da existência na Região de, pelo menos, duas vezes o número de equipas em atividade na mesma modalidade, sexo e escalão.
 
 5 - Acedem à majoração para a última divisão ou nível competitivo previsto na alínea a) do n.º 1 do artigo anterior as entidades que no mínimo utilizem em 85 % dos jogos pelo menos 65 % de atletas formados nos Açores e utilizem exclusivamente atletas com residência fiscal nos Açores.
+
+> Alterado pelo/a [Declaração de Retificação n.º 14/2021/A](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2021-172212378), publicado em 2021-09-30.
