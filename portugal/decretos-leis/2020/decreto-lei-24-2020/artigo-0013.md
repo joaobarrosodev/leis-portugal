@@ -7,3 +7,5 @@
 3 - Para efeitos do número anterior, são definidos, por despacho dos membros do Governo responsáveis pelas áreas do ambiente e das comunicações, os operadores autorizados a fornecer aquela informação à APA, I. P., bem como as entidades responsáveis pela fiscalização e pelo cumprimento dos limites nele estabelecidos, em observância pelo regime de tratamento de dados pessoais e à livre circulação dos mesmos.
 
 4 - A informação prevista nos números anteriores deve ser divulgada, sempre que possível, nos órgãos de comunicação social, nos acessos, nos transportes coletivos de passageiros, estações e paragens que servem as praias.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30

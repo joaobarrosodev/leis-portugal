@@ -7,3 +7,5 @@
 3 - Nas passadeiras deve destinar-se, preferencialmente, uma para o acesso e outra para a saída, com marcações de espaçamento e de sentido do movimento ou, quando não seja possível, em virtude de a circulação entre as unidades balneares se realizar por uma só passadeira, afixar-se sinalização que informe a necessidade de cumprimento da distância de segurança entre utentes.
 
 4 - Deve ser assegurada a limpeza e desinfeção frequentes das superfícies, de acordo com as orientações definidas pelas autoridades de saúde, e aumentada a periodicidade de manutenção das passadeiras.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30

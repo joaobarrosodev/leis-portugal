@@ -9,3 +9,5 @@
 4 - Na limpeza dos equipamentos prevista no número anterior, é proibida a utilização de produtos com hipoclorito de sódio e de produtos biocidas.
 
 5 - As atividades culturais e religiosas na área definida para uso balnear das praias devem respeitar as regras de distanciamento social e de higiene e segurança.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30

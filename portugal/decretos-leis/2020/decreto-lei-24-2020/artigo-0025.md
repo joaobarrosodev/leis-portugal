@@ -16,4 +16,6 @@ c) Cumprimento das obrigações enunciadas no número seguinte.
 
 5 - Após cada utilização, cada cadeira anfíbia deve ser lavada no mar, ou, no caso das águas interiores, com uma mangueira.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2020 - Diário da República n.º 153/2020, Série I de 2020-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2020-139804819), em vigor a partir de 2020-08-08

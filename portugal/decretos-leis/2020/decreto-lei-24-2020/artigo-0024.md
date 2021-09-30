@@ -25,3 +25,5 @@ b) Um metro e meio entre os limites das barracas, contados a partir do limite ex
 10 - A entidade concessionária deve proceder à limpeza dos toldos, colmos e barracas sempre que se regista mudança de utente.
 
 11 - Nas praias com elevada afluência de utentes e em que a hidrodinâmica sedimentar tenha reduzido a área útil da praia, pode ser determinado, pelas autoridades competentes, a redução da área concessionada, por forma a assegurar a necessidade de manter o distanciamento físico de segurança entre os utentes da praia.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30

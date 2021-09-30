@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-05-25 | Decreto-Lei n.º 24/2020 |
 | 2020-08-08 | Decreto-Lei n.º 51/2020 |
+| 2021-09-30 | Decreto-Lei n.º 78-A/2021 |

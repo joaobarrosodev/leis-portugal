@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -20,6 +22,8 @@
 
 ### Capítulo II — Gestão dos estacionamentos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 8.º — Interdições](artigo-0008.md)
 
 [Artigo 9.º — Delimitação do espaço de estacionamento](artigo-0009.md)
@@ -27,6 +31,8 @@
 [Artigo 10.º — Regras de higiene e segurança](artigo-0010.md)
 
 ### Capítulo III — Acessos às praias de banhos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 11.º — Capacidade potencial de ocupação](artigo-0011.md)
 
@@ -38,9 +44,13 @@
 
 ### Capítulo IV — Passadeiras, paredão e marginal
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 15.º — Regras de circulação](artigo-0015.md)
 
 ### Capítulo V — Acesso e funcionamento dos estabelecimentos de praia
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 16.º — Sinalética e informação](artigo-0016.md)
 
@@ -54,11 +64,15 @@
 
 ### Capítulo VI — Resíduos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 21.º — Gestão de resíduos](artigo-0021.md)
 
 [Artigo 22.º — Recolha de resíduos](artigo-0022.md)
 
 ### Capítulo VII — Utilização do areal ou da área definida para uso balnear
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 23.º — Utilização do areal ou da área definida para uso balnear](artigo-0023.md)
 
@@ -76,9 +90,13 @@
 
 ### Capítulo VIII — Piscinas ao ar livre
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 30.º — Piscinas ao ar livre](artigo-0030.md)
 
 ### Capítulo IX — Assistência e fiscalização
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 31.º — Assistência a banhistas](artigo-0031.md)
 
@@ -87,6 +105,8 @@
 [Artigo 33.º — Interdição de praias](artigo-0033.md)
 
 ### Capítulo X — Disposição final
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
 
