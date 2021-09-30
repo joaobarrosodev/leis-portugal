@@ -18,6 +18,10 @@
 
 [Artigo 8.º — Renovação dos exames médico-desportivos](artigo-0008.md)
 
+[Artigo 8.º-A — Apoios a clubes desportivos](artigo-0008-a.md)
+
+[Artigo 8.º-B — Garantia de crédito](artigo-0008-b.md)
+
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
 [Assinatura](assinatura.md)
