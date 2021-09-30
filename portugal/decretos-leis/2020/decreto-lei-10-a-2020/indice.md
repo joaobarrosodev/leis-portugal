@@ -66,6 +66,8 @@
 
 [Artigo 13.º-D — Financiamento de barreiras de proteção](artigo-0013-d.md)
 
+[Artigo 13.º-E — Atendimento adicional ao sábado em serviços públicos](artigo-0013-e.md)
+
 ### Capítulo VI — Atos e diligências processuais e procedimentais
 
 [Artigo 14.º — Justo impedimento, justificação de faltas e adiamento de diligências processuais e procedimentais](artigo-0014.md)
@@ -108,7 +110,7 @@
 
 [Artigo 25.º — Trabalhadores do regime de proteção social convergente](artigo-0025.md)
 
-[Artigo 25.º-A — Regime excecional de proteção de imunodeprimidos e doentes crónicos](artigo-0025-a.md)
+[Artigo 25.º-A — Regime excecional de proteção de pessoas com condições de imunossupressão](artigo-0025-a.md)
 
 [Artigo 25.º-B — Regime excecional de atividades de apoio social](artigo-0025-b.md)
 
@@ -192,7 +194,7 @@
 
 [Artigo 35.º-U — Apoios autárquicos de combate aos efeitos da pandemia](artigo-0035-u.md)
 
-[Artigo 35.º-V — Revisão anual das declarações dos trabalhadores independentes relativas a 2019](artigo-0035-v.md)
+[Artigo 35.º-V — Revisão anual das declarações dos trabalhadores independentes](artigo-0035-v.md)
 
 [Artigo 35.º-W — Prorrogação de contratos de concessão](artigo-0035-w.md)
 

@@ -43,3 +43,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-17 | Decreto-Lei n.º 53-A/2021 |
 | 2021-06-26 | Decreto-Lei n.º 54-B/2021 |
 | 2021-07-07 | Decreto-Lei n.º 56-A/2021 |
+| 2021-09-30 | Declaração de Retificação n.º 33/2021 e mais 1 ato |
