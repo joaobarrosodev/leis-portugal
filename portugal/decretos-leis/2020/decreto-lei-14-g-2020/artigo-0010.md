@@ -10,4 +10,6 @@
 
 5 - O disposto no presente artigo não prejudica o gozo de férias por parte dos alunos.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/lei/20-2020-136990466), em vigor a partir de 2020-07-02

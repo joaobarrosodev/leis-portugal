@@ -4,9 +4,13 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 ### Capítulo II — Regime excecional em matéria de realização, avaliação e certificação das aprendizagens
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 2.º — Realização das aprendizagens em regime não presencial](artigo-0002.md)
 
@@ -32,9 +36,13 @@
 
 ### Capítulo III — Regime excecional relativo ao calendário escolar
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 [Artigo 10.º — Regime excecional relativo ao calendário escolar](artigo-0010.md)
 
 ### Capítulo IV — Regime excecional relativo a matrículas e renovação de matrículas
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 11.º — Matrícula e período de matrícula](artigo-0011.md)
 
@@ -44,6 +52,8 @@
 
 ### Capítulo V — Provas e exames finais nacionais
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 20-H/2020 - Diário da República n.º 94/2020, 2º Suplemento, Série I de 2020-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-h-2020-133723695), em vigor a partir de 2020-05-15
 
 [Artigo 14.º — Inscrição nos exames finais nacionais](artigo-0014.md)
@@ -51,6 +61,8 @@
 [Artigo 14.º-A — Da realização de provas e exames](artigo-0014-a.md)
 
 ### Capítulo VI — Disposições relativas a pessoal
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 15.º — Carreira docente e funções análogas](artigo-0015.md)
 
@@ -61,6 +73,8 @@
 [Artigo 17.º — Contratos a termo resolutivo](artigo-0017.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 

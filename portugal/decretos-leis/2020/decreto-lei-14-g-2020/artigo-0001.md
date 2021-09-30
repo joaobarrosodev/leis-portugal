@@ -16,4 +16,6 @@ e) Pessoal docente e não docente.
 
 3 - O disposto no presente decreto-lei aplica-se ainda, com as necessárias adaptações, ao ensino a distância, regulado pelas Portarias n.os 85/2014, de 15 de abril, e 359/2019, de 8 de outubro, e aos ensinos individual e doméstico, regulado pela Portaria n.º 69/2019, de 26 de fevereiro.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20-H/2020 - Diário da República n.º 94/2020, 2º Suplemento, Série I de 2020-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-h-2020-133723695), em vigor a partir de 2020-05-15

@@ -24,4 +24,6 @@ iii) Do estabelecimento de normas relativas às refeições.
 
 3 - Para efeitos do disposto no presente artigo, e sem prejuízo dos limites legalmente estabelecidos, os diretores dos agrupamentos de escolas e escolas não agrupadas procedem às necessárias adaptações no horário semanal dos docentes.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20-H/2020 - Diário da República n.º 94/2020, 2º Suplemento, Série I de 2020-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-h-2020-133723695), em vigor a partir de 2020-05-15
