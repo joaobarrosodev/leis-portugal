@@ -2,7 +2,7 @@
 
 1.
 
-As instituições calculam a medida do risco de perda esperada condicional a que se refere o artigo 325.º-BA, n.º 1, alínea a), para uma determinada data «t» e para uma determinada carteira de posições da carteira de negociação do seguinte modo:
+As instituições calculam a medida do risco de perda esperada condicional a que se refere o artigo 325.º-BA, n.° 1, alínea a), para uma determinada data «t» e para uma determinada carteira de posições da carteira de negociação e de posições extra carteira de negociação que estão sujeitas a risco cambial ou de mercadorias do seguinte modo:
 
 em que:
 

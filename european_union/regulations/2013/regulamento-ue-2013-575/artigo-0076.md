@@ -2,7 +2,7 @@
 
 1.
 
-Para efeitos do artigo 42.º, alínea a), do artigo 45.º, alínea a), do artigo 57.º, alínea a), do artigo 59.º, alínea a), do artigo 67.º, alínea a), do artigo 69.º, alínea a), e do artigo 72.º-H, alínea a), as instituições podem deduzir ao montante de uma posição longa num instrumento de fundos próprios a parcela do índice constituída pela mesma posição em risco subjacente objeto de cobertura, desde que estejam cumulativamente reunidas as seguintes condições:
+Para efeitos do artigo 42.º, alínea a), do artigo 45.º, alínea a), do artigo 57.º, alínea a), do artigo 59.º, alínea a), do artigo 67.º, alínea a), do artigo 69.º, alínea a), do artigo 72.º-F, alínea a), e do artigo 72.º-H, alínea a), as instituições podem deduzir ao montante de uma posição longa num instrumento de fundos próprios ou num passivo a parcela do índice constituída pela mesma posição em risco subjacente objeto de cobertura, desde que estejam cumulativamente reunidas as seguintes condições:
 
 a) A posição longa objeto de cobertura e a posição curta incluída no índice utilizado para cobrir essa posição longa são ambas detidas na carteira de negociação ou são ambas detidas extra carteira de negociação;
 
@@ -14,7 +14,7 @@ d) As autoridades competentes avaliam a adequação dos procedimentos de control
 
 2.
 
-Caso a autoridade competente tenha concedido prévia autorização, a instituição pode utilizar uma estimativa prudente da posição em risco subjacente da instituição aos instrumentos incluídos nos índices em alternativa ao cálculo das suas posições em risco sobre os elementos a que se referem uma ou mais das seguintes alíneas:
+Caso a autoridade competente tenha concedido prévia autorização, a instituição pode utilizar uma estimativa prudente da posição em risco subjacente da instituição aos instrumentos de fundos próprios e aos passivos incluídos nos índices em alternativa ao cálculo das suas posições em risco sobre os elementos a que se referem uma ou mais das seguintes alíneas:
 
 a) Instrumentos próprios de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1, de fundos próprios de nível 2 e de passivos elegíveis incluídos em índices;
 

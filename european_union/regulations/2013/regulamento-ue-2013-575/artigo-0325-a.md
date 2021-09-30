@@ -16,7 +16,7 @@ a) São incluídas todas as posições atribuídas à carteira de negociação, 
 
 b) São incluídas todas as posições extra carteira de negociação que estão sujeitas a risco cambial ou a risco de mercadorias;
 
-c) Todas as posições são avaliadas aos respetivos valores de mercado naquela data, com exceção das posições a que se refere a alínea b); caso o valor de mercado de uma posição não esteja disponível numa determinada data, as instituições utilizam o justo valor da posição nessa data; caso o justo valor e o valor de mercado de uma posição não estejam disponíveis numa determinada data, as instituições utilizam o valor de mercado ou o justo valor mais recente daquela posição;
+c) Todas as posições são avaliadas aos respetivos valores de mercado naquela data, com exceção das posições a que se refere a alínea b); caso o valor de mercado de uma posição da carteira de negociação não esteja disponível numa determinada data, as instituições utilizam o justo valor da posição da carteira de negociação nessa data; caso o justo valor e o valor de mercado de uma posição da carteira de negociação não estejam disponíveis numa determinada data, as instituições utilizam o valor de mercado ou o justo valor mais recente daquela posição;
 
 d) Todas as posições extra carteira de negociação que estão sujeitas a risco cambial são consideradas uma posição líquida global em divisas e avaliadas nos termos do artigo 352.º;
 

@@ -1,6 +1,6 @@
 ###### Artigo 82.º — Fundos próprios adicionais de nível 1, fundos próprios de nível 1 e fundos próprios de nível 2 elegíveis e fundos próprios elegíveis
 
-Os fundos próprios adicionais de nível 1, os fundos próprios de nível 1 e os fundos próprios de nível 2 elegíveis e os fundos próprios elegíveis incluem o interesse minoritário e os instrumentos de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, consoante aplicável, acrescidos dos resultados retidos e prémios de emissão conexos de uma filial, se estiverem reunidas as seguintes condições:
+Os fundos próprios adicionais de nível 1, os fundos próprios de nível 1 e os fundos próprios de nível 2 elegíveis e os fundos próprios elegíveis incluem o interesse minoritário e os instrumentos de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, consoante aplicável, acrescidos dos prémios de emissão conexos de uma filial, se estiverem reunidas as seguintes condições:
 
 a) A filial é uma das seguintes entidades:
 
@@ -16,4 +16,4 @@ v) uma companhia financeira intermediária num país terceiro, desde que essa co
 
 b) A filial está integralmente incluída no perímetro de consolidação por força da parte I, título II, capítulo 2;
 
-c) Esses instrumentos são detidos por pessoas que não sejam empresas incluídas na consolidação por força da parte I, título II, capítulo 2.
+c) Os elementos de fundos próprios principais de nível 1, os elementos de fundos próprios adicionais de nível 1 e os elementos de fundos próprios de nível 2 a que se refere o proémio do presente parágrafo são detidos por pessoas que não sejam empresas incluídas na consolidação por força da parte I, título II, capítulo 2.

@@ -109,7 +109,7 @@ em que:
 | CTYk | = | valor do fator de risco k; |
 | --- | --- | --- |
 
-| Vi (.) | = | valor de mercado do instrumento i como função do fator de risco k; e |
+| Vi (.) | = | função de fixação de preços do instrumento i; e |
 | --- | --- | --- |
 
 | y, z | = | fatores de risco distintos de CTYk no modelo de fixação de preços do instrumento i. |
@@ -130,7 +130,7 @@ em que:
 | FXk | = | valor do fator de risco; |
 | --- | --- | --- |
 
-| Vi (.) | = | valor de mercado do instrumento i como função do fator de risco k; e |
+| Vi (.) | = | função de fixação de preços do instrumento i; e |
 | --- | --- | --- |
 
 | y, z | = | fatores de risco distintos de FXk no modelo de fixação de preços do instrumento i. |

@@ -4,7 +4,7 @@
 
 Em derrogação do artigo 52.º, os instrumentos de fundos próprios não emitidos diretamente por uma instituição só podem qualificar-se como instrumentos de fundos próprios adicionais de nível 1 até 31 de dezembro de 2021 se estiverem cumulativamente reunidas as seguintes condições:
 
-a) As condições definidas no artigo 52.º, n.º 1, exceto a condição de que os instrumentos sejam diretamente emitidos pela instituição;
+a) As condições definidas no artigo 63.º, exceto a condição de que os instrumentos sejam diretamente emitidos pela instituição;
 
 b) Os instrumentos são emitidos através de uma entidade incluída no perímetro da consolidação nos termos da parte I, título II, capítulo 2;
 

@@ -30,7 +30,7 @@ a) Nas opções de compra e venda que concedam ao comprador da opção o direito
 | K | = | preço de exercício da opção; |
 | --- | --- | --- |
 
-| T | = | data de vencimento da opção; relativamente às opções que só possam ser exercidas numa data futura, a data de vencimento é igual a essa data; relativamente às opções que possam ser exercidas em múltiplas datas futuras, a data de vencimento é a última dessas datas; a data de vencimento é expressa em anos usando a convenção de dias úteis relevante; e |
+| T | = | período compreendido entre a data de vencimento da opção (Texp) e a data de reporte; relativamente às opções que só possam ser exercidas apenas numa data futura, a Texp é igual a essa data; relativamente às opções que possam ser exercidas em múltiplas datas futuras, a Texp é igual à última dessas datas; T é expresso em anos usando a convenção de dias úteis relevante; |
 | --- | --- | --- |
 
 | σ | = | volatilidade regulamentar da opção, determinada de acordo com o quadro 1 com base na categoria de risco da operação e na natureza do instrumento subjacente da opção. |

@@ -6,13 +6,13 @@ As instituições calculam o montante nocional ajustado do seguinte modo:
 
 a) Nas operações afetadas à categoria de risco de taxa de juro ou à categoria de risco de crédito, as instituições calculam o montante nocional ajustado multiplicando o montante nocional do contrato de derivados pelo fator de duração prudencial, que é calculado do seguinte modo:
 
-| R | = | taxa de desconto prudencial; R = 5 %; |
+| R | = | taxa de desconto prudencial; R = 5%; |
 | --- | --- | --- |
 
-| S | = | período compreendido entre a data de início de uma operação e a data de reporte, expresso em anos usando a convenção de dias úteis relevante; e |
+| S | = | período compreendido entre a data de início de uma operação e a data de reporte, expresso em anos usando a convenção de dias úteis relevante; |
 | --- | --- | --- |
 
-| E | = | período compreendido entre a data de termo de uma operação e a data de reporte, que será expresso em anos usando a convenção de dias úteis relevante. |
+| E | = | período compreendido entre a data de termo de uma operação e a data de reporte, que será expresso em anos usando a convenção de dias úteis relevante; e OneBusinessYear = um ano expresso em dias úteis usando a convenção de dias úteis relevante. |
 | --- | --- | --- |
 
 i) a data, ou a primeira das múltiplas datas futuras, na qual a instituição ou a contraparte pode decidir terminar a operação, antes da sua data de vencimento contratual;

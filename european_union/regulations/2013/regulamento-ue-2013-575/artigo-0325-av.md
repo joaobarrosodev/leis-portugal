@@ -1,6 +1,6 @@
 ###### Artigo 325.º-AV — Ponderadores de risco para risco cambial
 
-1. O ponderador de risco para todas as sensibilidades aos fatores de risco cambial é especificado no ato delegado a que se refere o artigo 461.º-A.
+1. Aplica-se um ponderador de risco de 15% a todas as sensibilidades aos fatores de risco cambial.
 
 2.
 

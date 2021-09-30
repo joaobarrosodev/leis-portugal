@@ -47,10 +47,10 @@ mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
 | OPi | = | montante dos instrumentos de fundos próprios emitidos pela filial i e detidos pela instituição-mãe; |
 | --- | --- | --- |
 
-| LPi | = | montante dos elementos de passivos elegíveis emitidos pela filial i e detidos pela instituição-mãe; |
+| LPi | = | montante dos instrumentos de passivos elegíveis emitidos pela filial i e detidos pela instituição-mãe; |
 | --- | --- | --- |
 
-| β | = | percentagem de instrumentos de fundos próprios e de elementos de passivos elegíveis emitidos pela filial i e detidos pela empresa-mãe; |
+| β | = | percentagem de instrumentos de fundos próprios e de instrumentos de passivos elegíveis emitidos pela filial i e detidos pela empresa-mãe, calculada como:; |
 | --- | --- | --- |
 
 | Oi | = | montante dos fundos próprios da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
@@ -59,7 +59,7 @@ mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
 | Li | = | montante dos passivos elegíveis da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
 | --- | --- | --- |
 
-| ri | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea a), do presente regulamento e do artigo 45.º-D da Diretiva 2014/59/UE; e |
+| ri | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea a), do presente regulamento e do artigo 45.º-C, n.º 3, primeiro parágrafo, alínea a), da Diretiva 2014/59/UE; e |
 | --- | --- | --- |
 
 | aRWAi | = | montante total das posições em risco da entidade G-SII i calculado nos termos do artigo 92.º, n.ºs 3 e 4, tendo em conta os ajustamentos estabelecidos no artigo 12.º-A. |

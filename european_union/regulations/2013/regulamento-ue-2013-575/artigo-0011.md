@@ -14,7 +14,7 @@ c) Uma companhia financeira, uma companhia financeira mista ou uma instituição
 
 A situação consolidada das empresas a que se refere o primeiro parágrafo, alínea b), do presente número, é a situação consolidada da companhia financeira-mãe ou da companhia financeira mista-mãe que não esteja sujeita a aprovação nos termos do artigo 21.º-A, n.º 4, da Diretiva 2013/36/UE. A situação consolidada das empresas a que se refere o primeiro parágrafo, alínea c), do presente número, é a situação consolidada da sua companhia financeira-mãe ou companhia financeira mista-mãe.
 
-3-A. Em derrogação do n.º 1 do presente artigo, só cumprem o artigo 92.º-A do presente regulamento em base consolidada, na medida e da forma estabelecidas no artigo 18.º do presente regulamento, as instituições-mãe identificadas como entidades de resolução que sejam G-SII ou façam parte de G-SII ou de G-SII extra-UE.
+3-A. Em derrogação do n.º 1 do presente artigo, só cumprem o artigo 92.º-A do presente regulamento em base consolidada, na medida e da forma estabelecidas no artigo 18.º do presente regulamento, as instituições-mãe identificadas como entidades de resolução que sejam entidades G-SII.
 
 Só cumprem o artigo 92.º-B do presente regulamento em base consolidada, na medida e da forma estabelecidas no artigo 18.º do presente regulamento, as empresas-mãe na UE que sejam filiais importantes de G-SII extra-UE e que não sejam entidades de resolução. Caso seja aplicável o artigo 21.º-B, n.º 2, da Diretiva 2013/36/UE, cada uma das duas empresas-mãe intermediárias na UE identificadas conjuntamente como filial importante cumpre o artigo 92.º-B do presente regulamento com base na sua situação consolidada.
 

@@ -8,7 +8,9 @@ a) Cálculos diários das medidas das perdas esperadas condicionais parciais;
 
 b) Num intervalo de confiança unilateral de 97,5 %;
 
-c) Para uma determinada carteira de posições da carteira de negociação, a instituição calcula a medida da perda esperada condicional parcial no momento «t» de acordo com a seguinte fórmula:
+c) [▼C7](http://publications.europa.eu/resource/celex/32019R0876R%2811%29)
+
+Para uma determinada carteira de posições da carteira de negociação e de posições extra carteira de negociação que estão sujeitas a risco cambial ou de mercadorias, as instituições calculam a medida da perda esperada condicional parcial no momento «t»de acordo com a seguinte fórmula:
 
 | PESt | = | medida da perda esperada condicional parcial no momento «t»; |
 | --- | --- | --- |

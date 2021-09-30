@@ -12,23 +12,16 @@ em que:
 
 RWk = ponderador de risco para um determinado fator de risco vega k; RWσ é fixado em 55 %; e LHcategoria de risco é o horizonte de liquidez regulamentar a ter em conta na determinação de cada fator de risco vega k. LHcategoria de risco, é determinado de acordo com o seguinte quadro:
 
-Categoria de risco LHcategoria de risco
-
-GIRR 60
-
-CSR não titularizações 120
-
-CSR titularizações (ACTP) 120
-
-CSR titularizações (não ACTP) 120
-
-Capitais próprios (grande capitalização) 20
-
-Capitais próprios (pequena capitalização) 60
-
-Mercadoria 120
-
-Cambial 40
+| Categoria de risco | LHcategoria de risco | Ponderadores de risco |
+| --- | --- | --- |
+| GIRR | 60 | 100% |
+| CSR não titularizações | 120 | 100% |
+| CSR titularizações (ACTP) | 120 | 100% |
+| CSR titularizações (não ACTP) | 120 | 100% |
+| Capital próprio (grande capitalização e índices) | 20 | 77,78% |
+| Capital próprio (pequena capitalização e outros setores) | 60 | 100% |
+| Mercadoria | 120 | 100% |
+| Cambial | 40 | 100% |
 
 4. Os escalões utilizados no contexto do risco delta na subsecção 1 são utilizados no contexto do risco de curvatura, salvo indicação em contrário no presente capítulo.
 

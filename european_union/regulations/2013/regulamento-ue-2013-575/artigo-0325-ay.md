@@ -2,7 +2,7 @@
 
 1.
 
-Entre as sensibilidades ao risco vega dentro do mesmo escalão da categoria de risco de taxa de juro geral (GIRR), o parâmetro de correlação rkl é fixado do seguinte modo:
+Entre as sensibilidades ao risco vega dentro do mesmo escalão da categoria de risco de taxa de juro geral (GIRR), o parâmetro de correlação ρkl é fixado do seguinte modo:
 
 em que:
 

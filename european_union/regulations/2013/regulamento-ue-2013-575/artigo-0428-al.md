@@ -18,7 +18,7 @@ b) 100 %, se o prazo de vencimento residual efetivo do passivo por impostos dife
 
 3.
 
-Ficam sujeitos a um fator de financiamento estável disponível de 0 % os seguintes passivos:
+Ficam sujeitos a um fator de financiamento estável disponível de 0% os seguintes passivos e elementos ou instrumentos de fundos próprios:
 
 a) Montantes a pagar à data da negociação por aquisições de instrumentos financeiros, de moedas estrangeiras e de mercadorias, cuja liquidação esteja prevista dentro do ciclo de liquidação normal ou do período que seja habitual para a bolsa ou tipo de operações relevante, ou cuja liquidação não tenha sido efetuada, mas esteja no entanto prevista;
 

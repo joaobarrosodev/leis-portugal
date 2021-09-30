@@ -2,7 +2,7 @@
 
 1.
 
-Em derrogação do artigo 92.º-A, a partir de 27 de junho de 2019 até 31 de dezembro de 2021, as instituições identificadas como entidades de resolução que sejam G-SII ou façam parte de G-SII satisfazem, de forma permanente, os seguintes requisitos de fundos próprios e de passivos elegíveis:
+Em derrogação do artigo 92.º-A, a partir de 27 de junho de 2019 até 31 de dezembro de 2021, as instituições identificadas como entidades de resolução que sejam entidades G-SII satisfazem, de forma permanente, os seguintes requisitos de fundos próprios e de passivos elegíveis:
 
 a) Um rácio baseado no risco de 16 %, que represente os fundos próprios e os passivos elegíveis da instituição expressos em percentagem do montante total das posições em risco calculado nos termos do artigo 92.º, n.^os^ 3 e 4;
 

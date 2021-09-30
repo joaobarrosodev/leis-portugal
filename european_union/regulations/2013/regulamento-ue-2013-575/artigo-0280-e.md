@@ -49,7 +49,7 @@ em que:
 |  | = | o acréscimo do tipo de mercadorias de referência k; |
 | --- | --- | --- |
 
-|  | = | fator prudencial aplicável ao tipo de mercadorias de referência «k»; caso o tipo de mercadorias de referência «k» corresponda a operações atribuídas ao conjunto de cobertura a que se refere o artigo 277.º-A, n.º 1, alínea e), subalínea i), com exceção das operações relativas à eletricidade,; para operações relativas à eletricidade,; e |
+|  | = | fator prudencial aplicável ao tipo de mercadorias de referência «k»; caso o tipo de mercadorias de referência «k» corresponda a operações atribuídas ao conjunto de cobertura a que se refere o artigo 277.º-A, n.º 1, alínea e), subalínea i), com exceção das operações relativas à eletricidade,; para operações relativas à eletricidade, |
 | --- | --- | --- |
 
 |  | = | montante nocional efetivo do tipo de mercadorias de referência «k», calculado do seguinte modo: em que: l = índice que designa a posição de risco. |

@@ -10,7 +10,7 @@ A instituição notifica às autoridades competentes as mesas de negociação e 
 
 4.
 
-Para efeitos do cálculo das medidas das perdas esperadas condicionais parciais nos termos do artigo 325.º-BC, n.º 1, alínea c), o horizonte de liquidez efetivo «EffectiveLH» de um determinado fator de risco modelizável de uma determinada posição da carteira de negociação é calculado do seguinte modo:
+Para efeitos do cálculo das medidas das perdas esperadas condicionais parciais nos termos do artigo 325.º- -BC, n.º 1, alínea c), o horizonte de liquidez efetivo de um determinado fator de risco modelizável de uma determinada posição da carteira de negociação ou uma posição extra carteira de negociação que está sujeita a risco cambial ou de mercadorias é calculado do seguinte modo:
 
 | EffectiveLH = |  | SubCatLH se Mat > LH5 |
 | --- | --- | --- |

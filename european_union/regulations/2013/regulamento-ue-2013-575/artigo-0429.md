@@ -30,7 +30,7 @@ As instituições podem subtrair aos valores das posições em risco a que se re
 
 Em derrogação do n.º 4, alínea d), aplicam-se as seguintes disposições:
 
-a) Os instrumentos derivados que sejam considerados elementos extrapatrimoniais nos termos do n.º 4, alínea d), mas sejam tratados como derivados de acordo com o quadro contabilístico aplicável, ficam sujeitos ao tratamento definido nessa alínea;
+a) Os elementos extrapatrimoniais nos termos do n.º 4, alínea d), que sejam tratados como derivados de acordo com o quadro contabilístico aplicável ficam sujeitos ao tratamento definido na alínea b) desse número;
 
 b) Caso o cliente de uma instituição que atue como membro compensador participe diretamente numa operação sobre derivados com uma CCP e a instituição garanta o desempenho das posições em risco comercial do cliente sobre a CCP decorrente dessa operação, a instituição calcula a sua exposição resultante da garantia, nos termos do n.º 4, alínea b), como se a instituição tivesse efetuado diretamente a operação com o cliente, nomeadamente no que diz respeito ao recebimento ou fornecimento da margem de variação em numerário.
 

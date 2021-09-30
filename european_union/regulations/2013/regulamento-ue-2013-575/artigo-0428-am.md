@@ -1,10 +1,12 @@
 ###### Artigo 428.º-AM — Fator de financiamento estável disponível de 50 %
 
-Ficam sujeitos a um fator de financiamento estável disponível de 50 % os seguintes passivos:
+Ficam sujeitos a um fator de financiamento estável disponível de 50% os seguintes passivos e elementos ou instrumentos de fundos próprios:
 
 a) Depósitos recebidos que satisfaçam os critérios aplicáveis aos depósitos operacionais definidos no ato delegado a que se refere o artigo 460.º, n.º 1;
 
-b) Passivos com prazo de vencimento residual inferior a um ano provenientes:
+b) [▼C7](http://publications.europa.eu/resource/celex/32019R0876R%2811%29)
+
+Passivos e elementos ou instrumentos de fundos próprios com prazo de vencimento residual inferior a um ano provenientes:
 
 i) da administração central de um Estado-Membro ou de um país terceiro;
 

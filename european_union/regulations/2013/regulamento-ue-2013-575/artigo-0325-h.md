@@ -10,7 +10,7 @@ a) O cenário de correlações médias, em que os parâmetros de correlação ρ
 
 b) O cenário de correlações elevadas, em que os parâmetros de correlação ρkl e γbc especificados na secção 6 são multiplicados de modo uniforme por 1,25, ficando ρkl e γbc sujeitos a um limite máximo de 100 %;
 
-c) O cenário de correlações baixas é especificado no ato delegado a que se refere o artigo 461.º-A.
+c) O cenário de correlações fracas, em que os parâmetros de correlação ρkl e γbc especificados na secção 6 são substituídos, respetivamente, por e.
 
 3. As instituições calculam a soma dos requisitos de fundos próprios específicos de uma categoria de risco para riscos delta, vega e de curvatura para cada cenário a fim de determinarem três requisitos de fundos próprios específicos de cada cenário.
 

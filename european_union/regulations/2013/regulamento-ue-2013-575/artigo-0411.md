@@ -8,7 +8,7 @@ Para efeitos da presente parte, aplicam-se as seguintes definições:
 
 3) «Empresa de investimento pessoal» ou «PIC»: uma empresa ou um fundo fiduciário (trust) cujo proprietário ou beneficiário efetivo seja uma pessoa singular, ou um grupo de pessoas singulares estreitamente relacionadas, que não exerça qualquer outra atividade comercial, industrial ou profissional e que seja criada com a finalidade exclusiva de gerir o património do proprietário ou dos proprietários, incluindo atividades conexas, como segregar os ativos dos proprietários dos ativos das empresas, facilitar a transmissão de ativos dentro de uma mesma família ou impedir a cisão dos ativos após a morte de um membro da família, desde que essas atividades estejam relacionadas com a finalidade principal de gestão do património dos proprietários;
 
-4) «Corretor de depósito»: uma pessoa singular ou uma empresa que coloque depósitos de terceiros, incluindo depósitos de retalho e depósitos de empresas, com exceção dos depósitos de instituições financeiras, junto de instituições de crédito, mediante remuneração;
+4) «Corretor de depósito»: uma pessoa singular ou uma empresa que coloque depósitos de terceiros, incluindo depósitos de retalho e depósitos de empresas, com exceção dos depósitos de clientes financeiros, junto de instituições de crédito, mediante remuneração;
 
 5) «Ativos não onerados»: ativos que não estejam sujeitos a qualquer restrição legal, contratual, regulamentar ou de outra natureza que impeça a instituição de liquidar, vender, transferir, afetar ou, de um modo geral, alienar esses ativos através de uma venda definitiva ou de um acordo de recompra;
 

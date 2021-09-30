@@ -9,13 +9,13 @@ JTDlonga = max{LGD · Vnocional + P&Llonga + Ajustamentolonga; 0} em que:
 | JTD longa | = | montantes brutos por JTD para cada posição em risco longa; |
 | --- | --- | --- |
 
-| Vnocional | = | montante nocional do instrumento; |
+| Vnocional | = | montante nocional do instrumento do qual resulta a posição em risco; |
 | --- | --- | --- |
 
-| P&Llonga | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco longa; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas com um sinal negativo; e |
+| P&Llonga | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco longa; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas são introduzidas na fórmula com um sinal negativo; e |
 | --- | --- | --- |
 
-| Ajustamentolonga | = | valor pelo qual, devido à estrutura do instrumento derivado, a perda da instituição em caso de incumprimento seria aumentada ou reduzida em relação à perda total no instrumento subjacente; os aumentos integram o termo Ajustamentolonga com um sinal positivo e as diminuições com um sinal negativo. |
+| Ajustamentolonga | = | caso o instrumento do qual resulta a posição em risco seja um instrumento derivado, o valor pelo qual, devido à estrutura do instrumento derivado, a perda da instituição em caso de incumprimento seria aumentada ou diminuída em relação à perda total no instrumento subjacente; os aumentos são introduzidos na fórmula com um sinal positivo e as diminuições são introduzidas na fórmula com um sinal negativo. |
 | --- | --- | --- |
 
 2.
@@ -27,13 +27,13 @@ JTDcurta = min{LGD · Vnocional + P&Lcurta + Ajustamentocurta; 0} em que:
 | JTDcurta | = | montantes brutos por JTD para cada posição em risco curta; |
 | --- | --- | --- |
 
-| Vnocional | = | montante nocional do instrumento, que é introduzido na fórmula com um sinal negativo; |
+| Vnocional | = | montante nocional do instrumento do qual resulta a posição em risco, que é introduzido na fórmula com um sinal negativo; |
 | --- | --- | --- |
 
-| P&Lshort (curta) | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco curta; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas com um sinal negativo; e |
+| P&Lcurta | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco curta; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas são introduzidas na fórmula com um sinal negativo; e |
 | --- | --- | --- |
 
-| Ajustamentocurta | = | valor pelo qual, devido à estrutura do instrumento derivado, o ganho da instituição em caso de incumprimento seria aumentado ou diminuído em relação à perda total no instrumento subjacente; As diminuições integram o termo Ajustamentocurta com um sinal positivo e os aumentos com um sinal negativo. |
+| Ajustamentocurta | = | caso o instrumento do qual resulta a posição em risco seja um instrumento derivado, o valor pelo qual, devido à estrutura do instrumento derivado, o ganho da instituição em caso de incumprimento seria aumentado ou diminuído em relação à perda total no instrumento subjacente; as diminuições são introduzidas na fórmula com um sinal positivo e os aumentos são introduzidos na fórmula com um sinal negativo. |
 | --- | --- | --- |
 
 3.
@@ -50,23 +50,39 @@ c) Às posições em risco sobre obrigações cobertas, a que se refere o artigo
 
 Para efeitos dos cálculos definidos nos n.^os^ 1 e 2, os montantes nocionais são determinados do seguinte modo:
 
-a) No caso dos instrumentos de dívida, o montante nocional é o valor facial do instrumento de dívida;
+a) No caso de uma obrigação, o montante nocional é o valor facial da obrigação;
 
-b) No caso dos instrumentos derivados com títulos de dívida subjacentes, o montante nocional é o montante nocional do instrumento derivado;
+b) No caso de uma opção de venda vendida sobre uma obrigação, o montante nocional é o montante nocional da opção; no caso de uma opção de compra adquirida sobre uma obrigação, o montante nocional é 0.
 
 5.
 
-Para as posições em risco sobre títulos de capital, as instituições calculam os montantes brutos por JTD do seguinte modo, em vez de utilizarem as fórmulas referidas nos n.^os^ 1 e 2:
+Para as posições em risco sobre títulos de capital, as instituições calculam os montantes brutos por JTD do seguinte modo:
 
-JTDlonga = max {LGD · V + P&Llonga + Ajustamentolonga; 0} JTDcurta = min {LGD · V + P&Lcurta + Ajustamentocurta; 0} em que:
+JTDlonga = max {LGD · Vnocional + P&Llonga + Ajustamentolonga; 0}
+
+JTDcurta = min {LGD · Vnocional + P&Lcurta + Ajustamentocurta; 0}
+
+em que:
 
 | JTDlonga | = | montantes brutos por JTD para cada posição em risco longa; |
 | --- | --- | --- |
 
-| JTDcurta | = | montantes brutos por JTD para cada posição em risco curta; e |
+| Vnocional | = | montante nocional do instrumento do qual resulta a posição em risco; o montante nocional é o justo valor do título de capital em instrumento de caixa; na fórmula JTDcurta, o montante nocional do instrumento é introduzido com um sinal negativo; |
 | --- | --- | --- |
 
-| V | = | justo valor do instrumento de capital próprio ou, no caso de instrumentos derivados com subjacentes de capital próprio, justo valor do subjacente de capital próprio. |
+| P&Llonga | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco longa; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas são introduzidas na fórmula com um sinal negativo; |
+| --- | --- | --- |
+
+| Ajustamentolonga | = | valor pelo qual, devido à estrutura do instrumento derivado, a perda da instituição em caso de incumprimento seria aumentada ou diminuída em relação à perda total no instrumento subjacente; os aumentos são introduzidos na fórmula com um sinal positivo e as diminuições são introduzidas na fórmula com um sinal negativo; |
+| --- | --- | --- |
+
+| JTDcurta | = | montantes brutos por JTD para cada posição em risco curta; |
+| --- | --- | --- |
+
+| P&Lcurta | = | termo que faz o ajustamento pelos ganhos ou perdas já contabilizados pela instituição devido a alterações no justo valor do instrumento que cria a posição em risco curta; os ganhos são introduzidos na fórmula com um sinal positivo e as perdas são introduzidas na fórmula com um sinal negativo; e |
+| --- | --- | --- |
+
+| Ajustamentocurta | = | valor pelo qual, devido à estrutura do instrumento derivado, o ganho da instituição em caso de incumprimento seria aumentado ou diminuído em relação à perda total no instrumento subjacente; as diminuições são introduzidas na fórmula com um sinal positivo e os aumentos são introduzidos na fórmula com um sinal negativo. |
 | --- | --- | --- |
 
 6. As instituições atribuem uma LGD de 100 % aos títulos de capital para efeitos do cálculo definido no n.º 5.
@@ -77,7 +93,7 @@ JTDlonga = max {LGD · V + P&Llonga + Ajustamentolonga; 0} JTDcurta = min {LGD �
 
 A EBA elabora projetos de normas técnicas de regulamentação para especificar:
 
-a) A forma como as instituições calculam os montantes por JTD para os diferentes tipos de instrumentos nos termos do presente artigo;
+a) A forma como as instituições determinam os componentes P&Llonga, P&Lcurta, Ajustamentolonga e Ajustamentocurta quando calcularem os montantes por JTD para os diferentes tipos de instrumentos nos termos do presente artigo;
 
 b) Quais as metodologias alternativas a utilizar pelas instituições para efeitos da estimativa dos montantes brutos por JTD a que se refere o n.º 7.
 

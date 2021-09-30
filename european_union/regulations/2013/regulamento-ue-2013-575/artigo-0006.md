@@ -2,7 +2,7 @@
 
 1. As instituições cumprem as obrigações previstas nas partes II, III, IV, VII, VII-A e VIII do presente regulamento e no capítulo 2 do Regulamento (UE) 2017/2402 em base individual, com exceção do artigo 430.º, n.º 1, alínea d), do presente regulamento.
 
-1-A. Em derrogação do n.º 1 do presente artigo, só cumprem o requisito estabelecido no artigo 92.º-A em base individual as instituições identificadas como entidades de resolução que sejam igualmente G-SII ou que façam parte de G-SII e que não tenham filiais.
+1-A. Em derrogação do n.º 1 do presente artigo, só cumprem os requisitos estabelecidos no artigo 92.º-A em base individual as instituições identificadas como entidades de resolução que sejam igualmente entidades G-SII e que não tenham filiais.
 
 As filiais importantes de uma G-SII extra-UE cumprem o artigo 92.º-B em base individual se reunirem cumulativamente as seguintes condições:
 
@@ -26,7 +26,7 @@ As seguintes instituições podem não cumprir o disposto no artigo 413.º, n.º
 
 a) As instituições que estejam também autorizadas nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012;
 
-b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/6ccc0e0b-1c56-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0015)), desde que não efetuem alterações significativas dos prazos de vencimento; e
+b) As instituições que estejam também autorizadas nos termos do artigo 16.º e do artigo 54.º, n.º 2, alínea a), do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/8b511bae-327a-11ec-bd8e-01aa75ed71a1.0020.02/DOC_2#E0015)), desde que não efetuem alterações significativas dos prazos de vencimento; e
 
 c) As instituições que sejam designadas nos termos do artigo 54.º, n.º 2, alínea b), do Regulamento (UE) n.º 909/2014, desde que:
 
