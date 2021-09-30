@@ -18,6 +18,8 @@
 
 [Artigo 3.º-E — Estudo de diagnóstico](artigo-0003-e.md)
 
+[Artigo 3.º-F — Gratuitidade de manuais escolares](artigo-0003-f.md)
+
 [Artigo 4.º — Carreira docente e funções análogas](artigo-0004.md)
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
