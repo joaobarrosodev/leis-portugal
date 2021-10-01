@@ -45,6 +45,9 @@
 | Cromato de crómio III; cromato crómico; sal de crómio III do ácido crómico VI | 024-010-00-X | 246-356-2 | 24613-89-6 |  |
 | Compostos de crómio (VI), com excepção do cromato de bário e dos expressamente designados no [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) anexo VI do Regulamento (CE) n.º 1272/2008**◄** | 024-017-00-8 | — | — |  |
 | Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Cobalto | 027-001-00-9 | 231-158-0 | 7440-48-4 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Dicloreto de cobalto | 027-004-00-5 | 231-589-4 | 7646-79-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Sulfato de cobalto | 027-005-00-0 | 233-334-2 | 10124-43-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -79,6 +82,10 @@
 | Dibenze[a, h]antraceno | 601-041-00-2 | 200-181-8 | 53-70-3 |  |
 | Criseno | 601-048-00-0 | 205-923-4 | 218-01-9 |  |
 | Benzo[e]pireno | 601-049-00-6 | 205-892-7 | 192-97-2 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Benzo[*rst]*pentafeno | 601-090-00-X | 205-877-5 | 189-55-9 |  |
+| Dibenzo[*b,def*]criseno; dibenzo[*a,h*]pireno | 601-091-00-5 | 205-878-0 | 189-64-0 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 1,2-Dibromoetano; dibrometo de etileno | 602-010-00-6 | 203-444-5 | 106-93-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 1,2-Dicloroetano; cloreto de etileno | 602-012-00-7 | 203-458-1 | 107-06-2 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |

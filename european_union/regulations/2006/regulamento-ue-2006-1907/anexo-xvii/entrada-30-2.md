@@ -56,6 +56,8 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) ————— |  |  |  |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Cromato de sódio | 024-018-00-3 | 231-889-5 | 7775-11-3 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Cobalto | 027-001-00-9 | 231-158-0 | 7440-48-4 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Dicloreto de cobalto | 027-004-00-5 | 231-589-4 | 7646-79-9 |  |
 | Sulfato de cobalto | 027-005-00-0 | 233-334-2 | 10124-43-3 |  |
@@ -158,6 +160,9 @@
 | éter difenílico, derivado octabromado | 602-094-00-4 | 251-087-9 | 32536-52-0 |  |
 | 2-Metoxietanol; éter monometílico de etilenoglicol; metilglicol | 603-011-00-4 | 203-713-7 | 109-86-4 |  |
 | 2-Etoxietanol; éter monoetílico do etilenoglicol; etilglicol | 603-012-00-X | 203-804-1 | 110-80-5 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Óxido de etileno; oxirano | 603-023-00-X | 200-849-9 | 75-21-8 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 1,2-dimetoxietano éter dimetílico de etilenoglicol EGDME | 603-031-00-3 | 203-794-9 | 110-71-4 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Tetra-hidro-2-furil-metanol; álcool tetra-hidrofurfurílico | 603-061-00-7 | 202-625-6 | 97-99-4 |  |
@@ -170,6 +175,8 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | 2-(2-Aminoetilamino)etanol (AEEA) | 603-194-00-0 | 203-867-5 | 111-41-1 |  |
 | 1,2-Dietoxietano | 603-208-00-5 | 211-076-1 | 629-14-1 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Derivados 2,2’-iminobis-, *N*-(alquílicos C13-15 lineares ou ramificados) do etanol | 603-236-00-8 | 308-208-6 | 97925-95-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 4,4'-Isobutiletilidenodifenol; 2,2-bis (4'-hidroxifenil)-4-metilpentano | 604-024-00-8 | 401-720-1 | 6807-17-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
@@ -249,6 +256,8 @@
 | Ftalato de diciclo-hexilo | 607-719-00-4 | 201-545-9 | 84-61-7 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Ácido nonadecafluorodecanoico; [1] nonadecafluorodecanoato de amónio; [2] nonadecafluorodecanoato de sódio [3] | 607-720-00-X | 206-400-3 [1] 221-470-5 [2] [3] | 335-76-2 [1] 3108-42-7 [2] 3830-45-3 [3] |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Ftalato de di-iso-hexilo | 607-737-00-2 | 276-090-2 | 71850-09-4 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Nitrobenzeno | 609-003-00-7 | 202-716-0 | 98-95-3 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -296,6 +305,8 @@
 | Tiaclopride (ISO); (Z)-3-(6-cloro-3-piridilmetil)-1,3-tiazolidin-2- ilidenocianamida; {(2Z)-3-[(6-cloropiridin-3-il)metil]-1,3-tiazolidin-2-ilideno}cianamida | 613-325-00-3 | — | 111988-49-9 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | 1-vinilimidazole | 613-328-00-X | 214-012-0 | 1072-63-5 |  |
+| Halossulfurão-metilo (ISO); 3-cloro-5-{[(4,6-dimetoxipirimidin-2-il)carbamoil]sulfamoil}-1-metil-1H-pirazolo-4-carboxilato de metilo | 613-329-00-5 | — | 100784-20-1 |  |
+| 2-metilimidazole | 613-330-00-0 | 211-765-7 | 693-98-1 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -313,4 +324,6 @@
 | Breu, alcatrão de carvão, de temperatura elevada; [Resíduo proveniente da destilação de alcatrão de hulha de temperatura elevada. Sólido negro com um ponto de amolecimento aproximado de 30 °C a 180 °C (86 °F a 356 °F). Constituído principalmente por uma mistura complexa de hidrocarbonetos aromáticos com três ou mais anéis condensados] | 648-055-00-5 | 266-028-2 | 65996-93-2 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Ciproconazol (ISO); (2RS,3RS;2RS,3SR)-2-(4- clorofenil)-3-ciclopropil-1-(1H-1,2,4-triazol-1- il)butan-2-ol | 650-032-00-X | — | 94361-06-5 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Dibutilbis(pentano-2,4-dionato-O,O’)estanho | 650-056-00-0 | 245-152-0 | 22673-19-4 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |

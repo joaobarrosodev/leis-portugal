@@ -7,6 +7,8 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Lamas e sedimentos, da refinação eletrolítica de cobre, das quais foi removido o cobre | 028-015-00-8 | 305-433-1 | 94551-87-8 |  |
 | Ácido silícico, sal de chumbo e níquel | 028-050-00-9 | — | 68130-19-8 |  |
+| [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
+| Cloreto metilmercúrico | 080-012-00-0 | 204-064-2 | 115-09-3 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Compostos de chumbo, com excepção dos expressamente referidos no presente anexo | 082-001-00-6 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Alquilos de chumbo | 082-002-00-1 |  |  | A [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
