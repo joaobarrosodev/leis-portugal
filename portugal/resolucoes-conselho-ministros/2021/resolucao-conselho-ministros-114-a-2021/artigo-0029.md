@@ -15,3 +15,5 @@ b) Se desloquem exclusivamente para a prática de atividades desportivas integra
 5 - As companhias aéreas remetem, no mais curto espaço de tempo, sem exceder 24 horas após a chegada a Portugal continental, às autoridades de saúde a listagem dos passageiros provenientes de voos, diretos ou com escala, com origem nos países que integram a lista prevista no número anterior, com vista a dar cumprimento ao disposto no n.º 1 e na alínea b) do n.º 1 do artigo 3.º
 
 6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao SEF, com base numa análise de risco, verificar o país de origem dos passageiros ou onde estes realizaram o teste para despiste da infeção por SARS-CoV-2, disponibilizando-o informaticamente às autoridades de saúde.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01

@@ -4,11 +4,15 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -27,6 +31,8 @@
 [Artigo 10.º — Participação das Forças Armadas em inquéritos epidemiológicos e rastreio de contactos de doentes](artigo-0010.md)
 
 ### Capítulo III — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01
 
 [Artigo 11.º — Disposições gerais aplicáveis a estabelecimentos ou locais abertos ao público](artigo-0011.md)
 
@@ -77,6 +83,8 @@
 [Artigo 32.º — Regras de certificação](artigo-0032.md)
 
 ### Capítulo VI — Medidas aplicáveis em função da progressão do desconfinamento
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01
 
 [Artigo 33.º — Progressão do desconfinamento](artigo-0033.md)
 

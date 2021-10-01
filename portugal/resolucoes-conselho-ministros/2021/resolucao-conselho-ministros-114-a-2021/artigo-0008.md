@@ -15,3 +15,5 @@ iii) A realização de teste rápido de antigénio (TRAg), na modalidade de auto
 iv) A realização de teste rápido de antigénio (TRAg), na modalidade de autoteste, no momento, à porta do estabelecimento ou do espaço cuja frequência se pretende, com a supervisão dos responsáveis pelos mesmos.
 
 2 - O disposto no presente artigo não prejudica o direito à proteção de dados pessoais, sendo expressamente proibido o registo ou a conservação de dados pessoais associados ao Certificado Digital COVID da UE ou a resultados de testes, incluindo comprovativos da sua realização, associados à identidade da pessoa, salvo com expressa autorização da mesma, devendo a consulta de dados pessoais para efeitos de verificação do cumprimento do disposto no presente artigo limitar-se ao estritamente necessário.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01

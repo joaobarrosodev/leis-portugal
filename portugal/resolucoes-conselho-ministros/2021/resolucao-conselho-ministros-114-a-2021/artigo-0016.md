@@ -31,3 +31,5 @@ b) Qualquer espaço do estabelecimento, desde que exterior e ao ar livre.
 7 - Às esplanadas que não integrem o conceito de esplanada aberta são aplicáveis as regras dos estabelecimentos de restauração e similares em interior.
 
 8 - Nas áreas de consumo de comidas e bebidas (food-courts) dos conjuntos comerciais deve prever-se a organização do espaço por forma a evitar aglomerações de pessoas e a respeitar, com as necessárias adaptações, as orientações da DGS para o setor da restauração, aplicando-se as regras previstas nos n.os 2 a 4.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 135-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/135-a-2021-172153528), em vigor a partir de 2021-10-01
