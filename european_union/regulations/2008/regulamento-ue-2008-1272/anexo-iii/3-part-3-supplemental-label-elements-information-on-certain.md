@@ -290,6 +290,60 @@
 |  | FI | Käyttöturvallisuustiedote toimitetaan pyynnöstä. |
 |  | SV | Säkerhetsdatablad finns att rekvirera. |
 
+| EUH211 | Língua |  |
+| --- | --- | --- |
+|  | BG | Внимание! При пулверизация могат да се образуват опасни респирабилни капки. Не вдишвайте пулверизираната струя или мъгла. |
+|  | ES | ¡Atención! Al rociar pueden formarse gotas respirables peligrosas. No respirar el aerosol. |
+|  | CS | Pozor! Při postřiku se mohou vytvářet nebezpečné respirabilní kapičky. Nevdechujte aerosoly nebo mlhu. |
+|  | DA | Advarsel! Der kan danne sig farlige respirable dråber, når der sprayes. Undgå indånding af spray eller tåge. |
+|  | DE | Achtung! Beim Sprühen können gefährliche lungengängige Tröpfchen entstehen. Aerosol oder Nebel nicht einatmen. |
+|  | ET | Hoiatus! Pihustamisel võivad tekkida ohtlikud sissehingatavad piisad. Pihustatud ainet või udu mitte sisse hingata. |
+|  | EL | Προσοχή! Κατά τον ψεκασμό μπορούν να σχηματιστούν επικίνδυνα εισπνεύσιμα σταγονίδια. Μην αναπνέετε το εκνέφωμα ή τα σταγονίδια. |
+|  | EN | Warning! Hazardous respirable droplets may be formed when sprayed. Do not breathe spray or mist. |
+|  | FR | Attention! Des gouttelettes respirables dangereuses peuvent se former lors de la pulvérisation. Ne pas respirer les aérosols ni les brouillards. |
+|  | GA | Aire! D’fhéadfaí braoiníní guaiseacha inanálaithe a chruthú nuair a spraeáiltear an táirge seo. Ná hanálaigh sprae ná ceo. |
+|  | HR | Upozorenje! Pri prskanju mogu nastati opasne respirabilne kapljice. Ne udisati aerosol ni maglicu. |
+|  | IT | Attenzione! In caso di vaporizzazione possono formarsi goccioline respirabili pericolose. Non respirare i vapori o le nebbie. |
+|  | LV | Uzmanību! Izsmidzinot var veidoties bīstami ieelpojami pilieni. Ne smidzinājumu, ne miglu neieelpot. |
+|  | LT | Atsargiai! Purškiant gali susidaryti pavojingų įkvepiamų lašelių. Neįkvėpti rūko ar aerozolio. |
+|  | HU | Figyelem! Permetezés közben veszélyes, belélegezhető cseppek képződhetnek. A permetet vagy a ködöt nem szabad belélegezni. |
+|  | MT | Twissija! Jista’ jifforma qtar perikoluż li jinġibed man-nifs meta tisprejja minn dan. Tiġbidx l-isprej jew l-irxiex man-nifs. |
+|  | NL | Let op! Bij verneveling kunnen gevaarlijke inhaleerbare druppels worden gevormd. Spuitnevel niet inademen. |
+|  | PL | Uwaga! W przypadku rozpylania mogą się tworzyć niebezpieczne respirabilne kropelki. Nie wdychać rozpylonej cieczy lub mgły. |
+|  | PT | Atenção! Podem formar-se gotículas inaláveis perigosas ao pulverizar. Não respirar a pulverização ou névoas. |
+|  | RO | Avertizare! Se pot forma picături respirabile periculoase la pulverizare. Nu respirați prin pulverizare sau ceață. |
+|  | SK | Pozor! Pri rozprašovaní sa môžu vytvárať nebezpečné respirabilné kvapôčky. Nevdychujte aerosóly ani hmlu. |
+|  | SL | Pozor! Pri razprševanju lahko nastanejo nevarne vdihljive kapljice. Ne vdihavajte razpršila ali meglic. |
+|  | FI | Varoitus! Vaarallisia keuhkorakkuloihin kulkeutuvia pisaroita saattaa muodostua suihkutuksen yhteydessä. Älä hengitä suihketta tai sumua. |
+|  | SV | Varning! Farliga respirabla droppar kan bildas vid sprejning. Inandas inte sprej eller dimma. |
+
+| EUH212 | Língua |  |
+| --- | --- | --- |
+|  | BG | Внимание! При употреба може да се образува опасен респирабилен прах. Не вдишвайте праха. |
+|  | ES | ¡Atención! Al utilizarse, puede formarse polvo respirable peligroso. No respirar el polvo. |
+|  | CS | Pozor! Při použití se může vytvářet nebezpečný respirabilní prach. Nevdechujte prach. |
+|  | DA | Advarsel! Der kan danne sig farligt respirabelt støv ved anvendelsen. Undgå indånding af støv. |
+|  | DE | Achtung! Bei der Verwendung kann gefährlicher lungengängiger Staub entstehen. Staub nicht einatmen. |
+|  | ET | Hoiatus! Kasutamisel võib tekkida ohtlik sissehingatav tolm. Tolmu mitte sisse hingata. |
+|  | EL | Προσοχή! Κατά τη χρήση μπορεί να σχηματιστεί επικίνδυνη εισπνεύσιμη σκόνη. Μην αναπνέετε τη σκόνη. |
+|  | EN | Warning! Hazardous respirable dust may be formed when used. Do not breathe dust. |
+|  | FR | Attention! Une poussière respirable dangereuse peut se former lors de l’utilisation. Ne pas respirer cette poussière. |
+|  | GA | Aire! D’fhéadfaí deannach guaiseach inanálaithe a chruthú nuair a úsáidtear an táirge seo. Ná hanálaigh deannach. |
+|  | HR | Upozorenje! Pri prskanju može nastati opasna respirabilna prašina. Ne udisati prašinu. |
+|  | IT | Attenzione! In caso di utilizzo possono formarsi polveri respirabili pericolose. Non respirare le polveri. |
+|  | LV | Uzmanību! Izmantojot var veidoties bīstami ieelpojami putekļi. Putekļus neieelpot. |
+|  | LT | Atsargiai! Naudojant gali susidaryti pavojingų įkvepiamų dulkių. Neįkvėpti dulkių. |
+|  | HU | Figyelem! Használatkor veszélyes, belélegezhető por képződhet. A port nem szabad belélegezni. |
+|  | MT | Twissija! Meta jintuża dan, jista’ jifforma trab perikoluż li jinġibed man-nifs. Tiġbidx it-trab man-nifs. |
+|  | NL | Let op! Bij gebruik kunnen gevaarlijke inhaleerbare stofdeeltjes worden gevormd. Stof niet inademen. |
+|  | PL | Uwaga! W przypadku stosowania może się tworzyć niebezpieczny pył respirabilny. Nie wdychać pyłu. |
+|  | PT | Atenção! Podem formar-se poeiras inaláveis perigosas ao pulverizar. Não respirar as poeiras. |
+|  | RO | Avertizare! Se poate forma pulbere respirabilă periculoasă în timpul utilizării. Nu inspirați pulberea. |
+|  | SK | Pozor! Pri použití sa môže vytvárať nebezpečný respirabilný prach. Nevdychujte prach. |
+|  | SL | Pozor! Pri uporabi lahko nastane nevaren vdihljiv prah. Prahu ne vdihavajte. |
+|  | FI | Varoitus! Vaarallista keuhkorakkuloihin kulkeutuvaa pölyä saattaa muodostua käytön yhteydessä. Älä hengitä pölyä. |
+|  | SV | Varning! Farligt respirabelt damm kan bildas vid användning. Inandas inte damm. |
+
 | EUH 401 | Língua |  |
 | --- | --- | --- |
 |  | BG | За да се избегнат рискове за човешкото здраве и околната среда, спазвайте инструкциите за употреба. |

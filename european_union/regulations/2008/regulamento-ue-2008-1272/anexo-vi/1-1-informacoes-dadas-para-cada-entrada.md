@@ -2,7 +2,7 @@
 
 As entradas da Parte 3 estão organizadas em função do número atómico do elemento mais característico das propriedades de cada substância. Dada a sua diversidade, os compostos orgânicos estão organizados por classes. O número de índice de cada substância é uma sequência numérica do tipo: ABC-RST-VW-Y. ABC corresponde ao número atómico do elemento mais característico ou do grupo orgânico mais característico da molécula. RST é o número de ordem da substância na série ABC. VW dá conta da forma na qual a substância é produzida ou colocada no mercado. Y é o algarismo de controlo, calculado segundo o método ISBN. Este número é indicado na coluna intitulada «Número de índice».
 
-O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^18^](http://publications.europa.eu/resource/cellar/e3f31046-b274-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0046))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
+O número CE, ou seja EINECS, ELINCS ou de «ex-polímeros», é o número oficial da substância na União Europeia. O número EINECS figura no inventário europeu das substâncias químicas existentes no mercado [(EINECS ([^18^](http://publications.europa.eu/resource/cellar/67f046c8-1adc-11ec-b4fe-01aa75ed71a1.0017.02/DOC_2#E0046))]. O número ELINCS figura na lista europeia das substâncias químicas notificadas (alterada) (EUR 22543 EN, Serviço das Publicações Oficiais das Comunidades Europeias, 2006, ISSN 1018-5593). O número de «ex-polímero» figura na lista de «ex-polímeros» (documento do Serviço das Publicações Oficiais das Comunidades Europeias, 1997, ISBN 92-827-8995-0). O número CE decorre de um sistema de sete algarismos do tipo XXX-XXX-X, que se inicia em 200-001-8 (EINECS), em 400-010-9 (ELINCS) e em 500-001-0 («ex-polímeros»). Este número é indicado na coluna intitulada «Número CE».
 
 Como complemento da identificação da entrada, também é incluído o número do *Chemical Abstracts Service* (CAS). Note-se que o número EINECS abrange as formas anidra e hidratada das substâncias, sendo frequente que existam números CAS diferentes para cada uma destas formas. Em todos os casos, o número CAS incluído é o correspondente à forma anidra, pelo que este número nem sempre identifica a entrada tão rigorosamente como o número EINECS. Este número é indicado na coluna intitulada «Número CAS».
 
@@ -41,7 +41,7 @@ No Quadro 1.1 apresentam-se os códigos das classes e categorias de perigo usado
 | Aerossol | Aerosol 1 Aerosol 2 Aerosol 3 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |
 | Gás comburente | Ox. Gas 1 |
-| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/e3f31046-b274-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0047) |
+| Gases sob pressão | Press. Gas [(^*1^)](http://publications.europa.eu/resource/cellar/67f046c8-1adc-11ec-b4fe-01aa75ed71a1.0017.02/DOC_2#E0047) |
 | Líquido inflamável | Flam. Liq. 1 Flam. Liq. 2 Flam. Liq. 3 |
 | Sólido inflamável | Flam. Sol. 1 Flam. Sol. 2 |
 | Substância ou mistura auto-reactiva | Self-react. A Self-react. B Self-react. CD Self-react. EF Self-react. G |
@@ -158,7 +158,7 @@ Aplica-se a classificação harmonizada de cancerígeno, salvo se for satisfeita
 
 — um ensaio de longa duração por inalação adequado não revelou efeitos patogénicos nem alterações neoplásicas relevantes.
 
-Aplica-se a classificação harmonizada de cancerígeno, salvo no caso de fibras de diâmetro médio geométrico ponderado em função do comprimento, menos dois desvios-padrão geométricos, superior a 6 μm, medida segundo o método de ensaio A.22 constante do anexo do Regulamento (CE) n.º 440/2008 da Comissão ([^*4^](http://publications.europa.eu/resource/cellar/e3f31046-b274-11eb-8aca-01aa75ed71a1.0020.02/DOC_1#E0048)).
+Aplica-se a classificação harmonizada de cancerígeno, salvo no caso de fibras de diâmetro médio geométrico ponderado em função do comprimento, menos dois desvios-padrão geométricos, superior a 6 μm, medida segundo o método de ensaio A.22 constante do anexo do Regulamento (CE) n.º 440/2008 da Comissão ([^*4^](http://publications.europa.eu/resource/cellar/67f046c8-1adc-11ec-b4fe-01aa75ed71a1.0017.02/DOC_2#E0048)).
 
 Esta substância pode não necessitar de rotulagem em conformidade com o artigo 17.º (ver ponto 1.3 do anexo I) (quadro 3).
 
@@ -167,6 +167,12 @@ Esta substância pode ser comercializada sob uma forma que não tenha os perigos
 Ao serem colocados no mercado, os gases devem ser classificados como «Gases sob pressão» num dos grupos de gases comprimidos, gases liquefeitos, gases refrigerados liquefeitos ou gases dissolvidos. O grupo depende do estado físico em que o gás é embalado e, por conseguinte, deve ser atribuído caso a caso. São atribuídos os seguintes códigos:
 
 Os aerossóis não devem ser classificados como gases sob pressão (ver anexo I, parte 2, ponto 2.3.2.1, nota 2).
+
+Caso se destine a ser colocada no mercado sob a forma de fibras (com diâmetro < 3 μm, comprimento > 5 μm e fator de forma ≥ 3: 1) ou de partículas da substância que satisfaçam os critérios da OMS aplicáveis às fibras ou de partículas com propriedades químicas da superfície modificadas, as características de perigosidade da substância devem ser avaliadas em conformidade com o título II do presente regulamento, a fim de determinar se é necessário aplicar uma categoria mais elevada (Carc. 1B ou 1A) e/ou outras vias de exposição (oral ou cutânea).
+
+Constatou-se que o perigo cancerígeno desta substância se manifesta quando são inaladas poeiras inaláveis em quantidades que danificam consideravelmente os mecanismos de depuramento de partículas nos pulmões.
+
+A presente nota visa descrever a toxicidade específica da substância, não constituindo um critério de classificação nos termos do presente regulamento.;
 
 As concentrações indicadas ou, na ausência de tais concentrações, as concentrações genéricas previstas no presente regulamento são as percentagens ponderais do elemento metálico calculadas relativamente à massa total da mistura.
 
@@ -181,3 +187,5 @@ As ligas que contenham níquel são classificadas em termos de sensibilização 
 Aplica-se a classificação harmonizada de cancerígeno, salvo se for possível demonstrar que a concentração máxima teórica de formaldeído que pode ser libertado de qualquer fonte, na mistura colocada no mercado, é inferior a 0,1%.
 
 Aplica-se a classificação harmonizada de mutagénico, salvo se for possível demonstrar que a concentração máxima teórica de formaldeído que pode ser libertado de qualquer fonte, na mistura colocada no mercado, é inferior a 1%.
+
+A classificação da substância como cancerígena por inalação aplica-se unicamente a misturas colocadas no mercado em formas pulverulentas que contenham 1% ou mais de partículas de dióxido de titânio com diâmetro ≤ 10 μm, não agregadas numa matriz.

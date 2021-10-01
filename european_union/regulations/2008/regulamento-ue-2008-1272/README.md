@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-10-28 | M23 |
 | 2020-11-14 | REGULAMENTO DELEGADO (UE) 2020/1676 e mais 1 ato |
 | 2021-05-10 | REGULAMENTO DELEGADO (UE) 2021/643 |
+| 2021-10-01 | M27 e mais 1 ato |
