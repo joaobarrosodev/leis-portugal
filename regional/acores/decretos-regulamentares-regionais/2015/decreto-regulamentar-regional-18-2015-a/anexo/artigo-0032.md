@@ -25,3 +25,5 @@ j) Desenvolver programas ocupacionais e de tempos livres para jovens;
 k) Elaborar e desenvolver programas e ações que visem a promoção da cidadania e a participação cívica dos jovens.
 
 2 - A DRJ presta apoio logístico e técnico ao Conselho de Juventude dos Açores.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

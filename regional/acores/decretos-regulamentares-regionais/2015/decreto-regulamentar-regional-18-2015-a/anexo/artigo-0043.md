@@ -13,3 +13,5 @@ d) Promover a cooperação funcional dos diversos serviços da DRC;
 e) Promover formas de cooperação, de assistência e de coordenação de ações com outras entidades públicas ou privadas, nacionais ou estrangeiras;
 
 f) Submeter à aprovação do SSRPRE o plano e o relatório de atividades anuais.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

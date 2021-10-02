@@ -12,7 +12,11 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 ### Capítulo I — Natureza, missão e atribuições
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 1.º — Natureza e missão](anexo/artigo-0001.md)
 
@@ -20,7 +24,11 @@
 
 ### Capítulo II — Estrutura orgânica
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 #### Secção I — Serviços e organismos
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 3.º — Estrutura geral](anexo/artigo-0003.md)
 
@@ -32,11 +40,15 @@
 
 #### Secção II — Gabinete do Presidente do Governo
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 7.º — Natureza, missão e atribuições](anexo/artigo-0007.md)
 
 [Secção III — Secretaria-Geral da Presidência](anexo/seccao-iii.md)
 
 ##### Subsecção I — Divisão Administrativa, Financeira e Patrimonial
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 12.º — Natureza](anexo/artigo-0012.md)
 
@@ -50,9 +62,13 @@
 
 ##### Subsecção II — Centro de Informação
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 17.º — Natureza e competências](anexo/artigo-0017.md)
 
 ##### Subsecção III — Gabinete de Apoio à Comunicação Social
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 18.º — Natureza e competências](anexo/artigo-0018.md)
 
@@ -62,21 +78,31 @@
 
 ##### Subsecção IV — Gabinete de Protocolo e Relações Públicas
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 21.º — Competências](anexo/artigo-0021.md)
 
 ##### Subsecção V — Coordenação dos Palácios da Presidência
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 22.º — Competências](anexo/artigo-0022.md)
 
 ##### Subsecção VI — Serviço de Conservação e Manutenção de Jardins
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 23.º — Competências](anexo/artigo-0023.md)
 
 ##### Subsecção VII — Representação do Governo Regional, em Lisboa
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 24.º — Gabinete de Representação do Governo Regional, em Lisboa](anexo/artigo-0024.md)
 
 #### Secção IV — Gabinete Técnico
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 25.º — Natureza e missão](anexo/artigo-0025.md)
 
@@ -86,7 +112,11 @@
 
 > Nota: [Artigo 8.º, Decreto Regulamentar Regional n.º 11/2021/A - Diário da República n.º 126/2021, Série I de 2021-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-166153637) As normas constantes do capítulo iii do Decreto Regulamentar Regional n.º 18/2015/A, de 30 de setembro, e demais normas deste diploma que sejam referentes às competências da SRJQPE, por força do artigo 17.º do Decreto Regulamentar Regional n.º 28/2020/A, de 10 de dezembro, que estabelece a Orgânica do XIII Governo Regional dos Açores.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 #### Secção I — Natureza, competências e atribuições
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 27.º — Natureza e atribuições](anexo/artigo-0027.md)
 
@@ -96,9 +126,13 @@
 
 #### Secção II — Jornal Oficial
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 30.º — Gabinete de Edição do Jornal Oficial](anexo/artigo-0030.md)
 
 #### Secção III — Direção Regional da Juventude
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 31.º — Natureza e missão](anexo/artigo-0031.md)
 
@@ -114,7 +148,11 @@
 
 ### Capítulo IV — Subsecretário Regional da Presidência para as Relações Externas
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 #### Secção I — Natureza, competências e atribuições
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 37.º — Natureza e atribuições](anexo/artigo-0037.md)
 
@@ -124,11 +162,17 @@
 
 #### Secção II — Gabinete do Subsecretário Regional da Presidência para as Relações Externas
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 40.º — Natureza, competências e atribuições](anexo/artigo-0040.md)
 
 #### Secção III — Direção Regional das Comunidades
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 ##### Subsecção I — Natureza e atribuições
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 41.º — Natureza](anexo/artigo-0041.md)
 
@@ -139,6 +183,8 @@
 [Artigo 44.º — Delegação de poderes](anexo/artigo-0044.md)
 
 ##### Subsecção II — Serviços
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 45.º — Estrutura](anexo/artigo-0045.md)
 
@@ -154,11 +200,15 @@
 
 #### Secção IV — Direção de Serviços dos Assuntos Europeus e Cooperação Externa
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 51.º — Natureza](anexo/artigo-0051.md)
 
 [Artigo 52.º — Competências](anexo/artigo-0052.md)
 
 ### Capítulo V — Modelo de funcionamento
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 53.º — Planeamento e articulação de atividades](anexo/artigo-0053.md)
 
@@ -166,11 +216,15 @@
 
 ### Capítulo VI — Pessoal
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
+
 [Artigo 55.º — Quadros de pessoal](anexo/artigo-0055.md)
 
 [Artigo 56.º — Coordenadores](anexo/artigo-0056.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
 
 [Artigo 57.º — Providências orçamentais e patrimoniais](anexo/artigo-0057.md)
 

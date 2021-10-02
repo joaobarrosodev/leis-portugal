@@ -43,3 +43,5 @@ s) Propor e promover ações na Região e nas comunidades açorianas no âmbito 
 t) Apoiar a participação da Região nas diferentes organizações, conferências ou reuniões onde, direta ou indiretamente, sejam tratadas questões de emigração e ou imigração;
 
 u) Assegurar, em articulação com os serviços do SSRPRE, a manutenção da página da DRC no Portal do Governo Regional.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

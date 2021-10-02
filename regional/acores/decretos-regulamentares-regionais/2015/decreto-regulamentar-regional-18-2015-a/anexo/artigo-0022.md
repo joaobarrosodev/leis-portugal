@@ -27,3 +27,5 @@ j) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 3 - A Coordenação dos Palácios da Presidência articula as suas ações com o Gabinete do Presidente, bem como com os serviços competentes da Secretaria-Geral e com os serviços competentes do Governo Regional em matéria de cultura e de obras públicas.
 
 4 - A Coordenação dos Palácios da Presidência será dirigida por um coordenador.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

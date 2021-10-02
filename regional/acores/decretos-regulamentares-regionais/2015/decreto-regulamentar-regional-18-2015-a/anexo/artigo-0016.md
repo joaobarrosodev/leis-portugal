@@ -15,3 +15,5 @@ e) Assegurar a reprodução de documentos;
 f) Orientar o serviço de limpeza, quer o assegurado internamente, quer o que estiver adjudicado a empresas privadas, em articulação com a Secção de Recursos Humanos, Contabilidade e Património, e a Coordenação dos Palácios da Presidência;
 
 g) Exercer as demais funções que lhe sejam determinadas pelo chefe de gabinete ou pelo secretário-geral.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

@@ -31,3 +31,5 @@ a) Secção de Expediente;
 b) Secção de Recursos Humanos, Contabilidade e Património.
 
 3 - No âmbito da DAFP funciona o Núcleo de Apoio Administrativo aos serviços da Presidência do Governo localizados no Palácio de Sant'Ana.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

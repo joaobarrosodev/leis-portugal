@@ -21,3 +21,5 @@ h) Assegurar a participação e desenvolver relações de cooperação, no âmbi
 i) Assegurar a elaboração do plano e relatório anual de atividades da PGR, em articulação com a Secretaria-Geral;
 
 j) Exercer as demais funções que lhe sejam superiormente determinadas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

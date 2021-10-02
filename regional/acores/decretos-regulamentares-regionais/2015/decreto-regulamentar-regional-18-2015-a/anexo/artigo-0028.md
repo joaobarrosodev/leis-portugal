@@ -25,3 +25,5 @@ j) Analisar, preparar e validar os diplomas e atos regulamentares destinados à 
 k) Exercer as demais competências que lhe sejam expressamente cometidas por diploma regional ou que decorram do normal exercício das suas funções.
 
 2 - As competências de coordenação referidas no n.º 1 são exercidas sem prejuízo das competências próprias de outros departamentos do Governo Regional, nomeadamente no âmbito das propostas legislativas sectoriais.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

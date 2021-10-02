@@ -29,3 +29,5 @@ l) Organizar e manter o arquivo geral, a legislação e toda a restante document
 m) Pronunciar-se sobre as necessidades de aperfeiçoamento e formação de pessoal da DRC e fazer divulgar por todos os serviços da DRC as ações de formação, cursos e seminários a realizar;
 
 n) Executar outras funções que lhe sejam superiormente cometidas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02

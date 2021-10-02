@@ -43,3 +43,5 @@ s) Prestar apoio, no âmbito das suas competências, a todos os serviços da PGR
 t) Exercer as demais funções que lhe vierem a ser atribuídas por lei ou por determinação superior.
 
 2 - O Centro de Informação é dirigido por um coordenador.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 25/2021/A - Diário da República n.º 192/2021, Série I de 2021-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2021-172266414), em vigor a partir de 2021-10-02
