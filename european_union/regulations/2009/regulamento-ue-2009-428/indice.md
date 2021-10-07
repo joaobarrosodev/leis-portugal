@@ -826,28 +826,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 335 de 13.12.2008, p. 99.
+> ([^1^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 335 de 13.12.2008, p. 99.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0002)) JO L 82 de 22.3.1997, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 82 de 22.3.1997, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0003)) JO L 281 de 23.11.1995, p. 31.
+> ([^3^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 8 de 12.1.2001, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0005)) JO L 145 de 31.5.2001, p. 43.
+> ([^5^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0006)) https://www.australiagroup.net/
+> ([^6^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0006)) https://www.australiagroup.net/
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0007)) http://mtcr.info/
+> ([^7^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0007)) http://mtcr.info/
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0008)) http://www.nuclearsuppliersgroup.org/
+> ([^8^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0008)) http://www.nuclearsuppliersgroup.org/
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0009)) http://www.wassenaar.org/
+> ([^9^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0009)) http://www.wassenaar.org/
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0010)) https://www.opcw.org/chemical-weapons-convention
+> ([^10^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0010)) https://www.opcw.org/chemical-weapons-convention
 
-> ([^11^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0011)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
+> ([^11^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Os fabricantes que calculam a precisão de posicionamento de acordo com a norma ISO 230-2:1997 ou 2006 devem consultar as autoridades competentes do Estado-Membro da UE onde estão estabelecidos.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0013)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
+> ([^12^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0013)) Acordo sobre a saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica (JO L 29 de 31.1.2020, p. 7).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#src.E0014)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.
+> ([^13^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#src.E0014)) As diferenças de redação/âmbito de aplicação entre o anexo I e o anexo IV estão assinaladas a negrito e em itálico.

@@ -16,7 +16,7 @@ A presente autorização de exportação é válida em toda a União para export
 
 — Confederação Suíça, incluindo o Principado do Listenstaine,
 
-— Reino Unido (sem prejuízo da aplicação do presente regulamento ao Reino Unido e no seu território, no que respeita à Irlanda do Norte, em conformidade com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte (o «Protocolo») anexo ao Acordo de Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^12^](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#E0013)), que enumera as disposições do direito da União a que se refere o artigo 5.º, n.º 4 do Protocolo),
+— Reino Unido (sem prejuízo da aplicação do presente regulamento ao Reino Unido e no seu território, no que respeita à Irlanda do Norte, em conformidade com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte (o «Protocolo») anexo ao Acordo de Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica ([^12^](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#E0013)), que enumera as disposições do direito da União a que se refere o artigo 5.º, n.º 4 do Protocolo),
 
 — Estados Unidos da América.
 

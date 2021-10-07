@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-05-29 | Regulamento (CE) n. o 428/2009 do Conselho, de 5 de Maio de 2009 |
 | 2020-12-15 | REGULAMENTO (UE) N. o 1232/2011 e mais 9 atos |
 | 2021-01-01 | REGULAMENTO (UE) 2020/2171 |
+| 2021-10-07 | M12 |

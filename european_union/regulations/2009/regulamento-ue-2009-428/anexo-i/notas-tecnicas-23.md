@@ -22,7 +22,7 @@ f. «Tecnologia» para a aplicação de revestimentos inorgânicos por cobertura
 
 2E301«Tecnologia», na aceção da Nota Geral sobre Tecnologia, para a «utilização» dos produtos especificados em 2B350 a 2B352.
 
-| 1. Processo de revestimento (1) [(^1^)](http://publications.europa.eu/resource/cellar/f04ddf53-9148-11eb-b85c-01aa75ed71a1.0019.02/DOC_2#E0012) | 2. Substrato | 3. Revestimento resultante |
+| 1. Processo de revestimento (1) [(^1^)](http://publications.europa.eu/resource/cellar/529c1d48-3d55-11ec-89db-01aa75ed71a1.0019.03/DOC_1#E0012) | 2. Substrato | 3. Revestimento resultante |
 | --- | --- | --- |
 | A. Deposição química em fase vapor (CVD) | «Superligas» | Aluminetos para tubulações internas |
 |  | Materiais cerâmicos (19) e vidros de pequena dilatação (14) | Silicietos Carbonetos Camadas dielétricas (15) Diamante Carbono diamante (17) |
