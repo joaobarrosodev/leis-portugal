@@ -6,7 +6,7 @@ a) 'Agricultor ativo', a pessoa singular ou coletiva, de natureza pública ou pr
 
 b) «Atividade agrícola», a produção, a criação ou o cultivo de produtos agrícolas, incluindo a colheita, a ordenha, a criação de animais, e a detenção de animais para fins de produção;
 
-c) «Acontecimento climático adverso», condições climáticas que podem ser equiparadas a catástrofes naturais, como a geada, as tempestades, o granizo, o gelo, chuvas fortes ou secas graves, que destruam mais de 30% da produção anual média de um dado agricultor, calculados com base no período anterior de três anos, ou da sua produção média trienal baseada no período anterior de cinco anos, com exclusão dos valores mais alto e mais baixo;
+c) «Acontecimento climático adverso», condições climáticas que podem ser equiparadas a catástrofes naturais, como a geada, as tempestades, o granizo, o gelo, chuvas fortes ou secas graves;
 
 d) «Acidente ambiental», uma ocorrência específica de poluição, contaminação ou degradação da qualidade do ambiente, que está relacionada com um acontecimento específico e de âmbito geográfico limitado, não abrangendo os riscos ambientais gerais não relacionados com um acontecimento específico, como as alterações climáticas ou a poluição atmosférica;
 
@@ -23,5 +23,9 @@ i) «Exploração agrícola», o conjunto de parcelas ou animais utilizadas para
 j) «Tomador do seguro», pessoa coletiva que celebra o contrato de seguro coletivo ou o agricultor que celebra o contrato individual com a empresa de seguros, sendo responsável pelo pagamento do prémio;
 
 k) «Unidade de produção», o conjunto de parcelas agrícolas ou florestais, contínuas ou não, que constituem uma unidade técnico-económica, caracterizada pela utilização em comum de mão-de-obra e dos meios de produção, submetida a uma gestão única, independentemente do título de posse, do regime jurídico e da área ou localização.
+
+> Nota: [Artigo 3.º, Portaria n.º 204/2021 - Diário da República n.º 195/2021, Série I de 2021-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/204-2021-172481666) A presente portaria entra em vigor no dia seguinte ao da sua publicação, aplicando-se, com as devidas adaptações, às candidaturas respeitantes a apólices de seguro contratadas a partir de 1 de janeiro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 204/2021 - Diário da República n.º 195/2021, Série I de 2021-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/204-2021-172481666), em vigor a partir de 2021-10-08
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
