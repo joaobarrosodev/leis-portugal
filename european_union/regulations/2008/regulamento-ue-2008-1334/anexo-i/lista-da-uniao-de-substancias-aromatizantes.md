@@ -17,12 +17,12 @@ O quadro 1 contém as seguintes informações:
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/5bf6dab3-33df-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0005) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/51d5daa8-25e9-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/5bf6dab3-33df-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/51d5daa8-25e9-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^) JO L 124 de 20.5.2009, p. 21. (^2^) JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -2767,6 +2767,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.125 | (2S,5R)-N-[4-(2-Amino-2-oxoetil)fenil]-5-metil-2-(propan-2-il)ciclo-hexanocarboxamida | 1119711-29-3 |  |  |  |  | 1 | AESA |
 | [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 16.126 | 3-[(4-Amino-2,2-dioxido-1H-2,1,3-benzotiadiazin-5-il)oxi]-2,2-dimetil-N-propilpropanamida | 1093200-92-0 | 2082 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 3 mg/kg. Na categoria 3 — não mais de 5 mg/kg. Na categoria 5 — não mais de 15 mg/kg. Na categoria 5,3 — não mais de 30 mg/kg. Na categoria 5.4 — não mais de 10 mg/kg. Na categoria 6,3 — não mais de 15 mg/kg. Na categoria 7 — não mais de 10 mg/kg. Na categoria 12 — não mais de 10 mg/kg. Na categoria 14,1 — não mais de 5 mg/kg. Na categoria 16, excluindo os produtos abrangidos pelas categorias 1, 3 e 4 — não mais de 5 mg/kg. |  | EFSA |
+| [▼M26](http://publications.europa.eu/resource/celex/32021R1532) |  |  |  |  |  |  |  |  |
+| 16.127 | 3-(1-((3,5-dimetilisoxazol-4-il)metil)-1*H*-pirazol-4-il)-1-(3-hidroxibenzil)imidazolidina-2,4-diona | 1119831-25-2 | 2161 |  | no mínimo 99%, ensaio (HPLC/UV) | Restrições de utilização como substância aromatizante: Na categoria 1.4 – não mais de 4 mg/kg Na categoria 1.8 – não mais de 8 mg/kg Na categoria 3 – não mais de 4 mg/kg Na categoria 5.1 – não mais de 15 mg/kg Na categoria 5.2 – não mais de 16 mg/kg Na categoria 5.3 – não mais de 30 mg/kg Na categoria 5.4 – não mais de 15 mg/kg Na categoria 6.3 – não mais de 25 mg/kg Na categoria 12.1 – não mais de 75 mg/kg Na categoria 12.2 – não mais de 100 mg/kg Na categoria 12.3 – não mais de 25 mg/kg Na categoria 12.4 – não mais de 25 mg/kg Na categoria 12.5 – não mais de 4 mg/kg Na categoria 13.2 – não mais de 4 mg/kg Na categoria 13.3 – não mais de 4 mg/kg Na categoria 14.1.4 – não mais de 4 mg/l (apenas para bebidas à base de produtos lácteos) Na categoria 14.1.5. – não mais de 8 mg/kg Na categoria 15.1 – não mais de 20 mg/kg Na categoria 16 – não mais de 4 mg/l (apenas para sobremesas à base de produtos lácteos) |  | EFSA |
 | [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 17.001 | beta-Alanina | 107-95-9 | 1418 |  |  |  |  | AESA |
 | 17.002 | L-Alanina | 56-41-7 |  | 11729 |  |  |  | AESA |

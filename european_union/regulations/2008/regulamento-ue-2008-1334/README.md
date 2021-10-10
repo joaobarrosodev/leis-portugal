@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-13 | REGULAMENTO (UE) 2017/1250 |
 | 2019-05-21 | REGULAMENTO (UE) N. o 1169/2011 e mais 7 atos |
 | 2020-12-03 | REGULAMENTO (UE) 2020/1681 |
+| 2021-10-10 | REGULAMENTO (UE) 2021/1532 |
