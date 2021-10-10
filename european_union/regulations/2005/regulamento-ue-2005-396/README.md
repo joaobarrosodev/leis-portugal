@@ -56,3 +56,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-05-25 | REGULAMENTO (UE) 2020/1566 e mais 2 atos |
 | 2021-07-26 | REGULAMENTO (UE) 2021/976 DA COMISSÃO de 4 de junho de 2021 e mais 1 ato |
 | 2021-09-02 | REGULAMENTO (UE) 2021/155 e mais 1 ato |
+| 2021-10-10 | REGULAMENTO (UE) 2021/1531 |
