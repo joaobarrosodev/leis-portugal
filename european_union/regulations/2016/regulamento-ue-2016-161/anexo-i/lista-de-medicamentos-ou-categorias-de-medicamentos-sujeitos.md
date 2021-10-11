@@ -16,3 +16,6 @@
 | Meios de contraste com um código ATC que começa por V08 | Qualquer | Qualquer |  |
 | Testes para doenças alérgicas com um código ATC que começa por V04CL | Qualquer | Qualquer |  |
 | Extratos de alergénios com um código ATC que começa por V01AA | Qualquer | Qualquer |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32021R1686) |  |  |  |
+| Cicatrizantes com o código ATC D03AX | Larvas de mosca |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32016R0161) |  |  |  |
