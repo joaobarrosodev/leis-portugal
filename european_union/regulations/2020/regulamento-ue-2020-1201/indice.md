@@ -160,7 +160,7 @@
 
 [A. Análises para deteção e identificação da presença de Xylella fastidiosa](anexo-iv/a-analises-para-detecao-e-identificacao-da-presenca-de-xylel.md)
 
-[B. Análises moleculares para a identificação da subespécie de Xylella fastidiosa](anexo-iv/b-analises-moleculares-para-a-identificacao-da-subespecie-de.md)
+[B. Análises moleculares para a identificação das subespécies de Xylella fastidiosa](anexo-iv/b-analises-moleculares-para-a-identificacao-das-subespecies.md)
 
 ## ANEXO V
 
@@ -180,14 +180,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Orientações para os programas de erradicação de pragas — Norma de referência ISPM n.º 9 do Secretariado da Convenção Fitossanitária Internacional, Roma. Publicada em 15 de dezembro de 2011.
+> ([^1^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Orientações para os programas de erradicação de pragas — Norma de referência ISPM n.º 9 do Secretariado da Convenção Fitossanitária Internacional, Roma. Publicada em 15 de dezembro de 2011.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Utilização de medidas integradas numa abordagem sistémica da gestão do risco de pragas — Norma de referência ISPM n.º 14 do Secretariado da Convenção Fitossanitária Internacional, Roma. Publicada em 8 de janeiro de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Utilização de medidas integradas numa abordagem sistémica da gestão do risco de pragas — Norma de referência ISPM n.º 14 do Secretariado da Convenção Fitossanitária Internacional, Roma. Publicada em 8 de janeiro de 2014.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva de Execução 2014/98/UE da Comissão, de 15 de outubro de 2014, que dá execução à Diretiva 2008/90/CE do Conselho no se refere aos requisitos específicos aplicáveis aos géneros e às espécies de fruteiras referidos no anexo I, aos requisitos específicos aplicáveis aos fornecedores e às normas de execução relativas às inspeções oficiais (JO L 298 de 16.10.2014, p. 22).
+> ([^3^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva de Execução 2014/98/UE da Comissão, de 15 de outubro de 2014, que dá execução à Diretiva 2008/90/CE do Conselho no se refere aos requisitos específicos aplicáveis aos géneros e às espécies de fruteiras referidos no anexo I, aos requisitos específicos aplicáveis aos fornecedores e às normas de execução relativas às inspeções oficiais (JO L 298 de 16.10.2014, p. 22).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2008/90/CE do Conselho, de 29 de setembro de 2008, relativa à comercialização de material de propagação de fruteiras e de fruteiras destinados à produção de frutos (JO L 267 de 8.10.2008, p. 8).
+> ([^4^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2008/90/CE do Conselho, de 29 de setembro de 2008, relativa à comercialização de material de propagação de fruteiras e de fruteiras destinados à produção de frutos (JO L 267 de 8.10.2008, p. 8).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Decisão de Execução (UE) 2017/925 da Comissão, de 29 de maio de 2017, que autoriza temporariamente determinados Estados-Membros a certificar material pré-básico de certas espécies de fruteiras produzidas em campo em condições que não sejam à prova de insetos e que revoga a Decisão de Execução (UE) 2017/167 (JO L 140 de 31.5.2017, p. 7).
+> ([^5^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Decisão de Execução (UE) 2017/925 da Comissão, de 29 de maio de 2017, que autoriza temporariamente determinados Estados-Membros a certificar material pré-básico de certas espécies de fruteiras produzidas em campo em condições que não sejam à prova de insetos e que revoga a Decisão de Execução (UE) 2017/167 (JO L 140 de 31.5.2017, p. 7).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b009f7fe-12d1-11eb-9a54-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2004/103/CE da Comissão, de 7 de outubro de 2004, relativa aos controlos de identidade e fitossanitários das plantas, produtos vegetais ou outros materiais enunciados na parte B do anexo V da Diretiva 2000/29/CE do Conselho, que podem ser efetuados num local diferente do ponto de entrada na Comunidade ou num local próximo, e que especifica as condições respeitantes a esses controlos (JO L 313 de 12.10.2004, p. 16).
+> ([^6^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0006)) DOI: 10.1094/PHYTO-06-10-0168.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0007)) DOI: 10.1094/PHYTO-06-10-0168.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0008)) DOI: 10.1371/journal.pone.0081647.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0009)) DOI:10.1094/Phyto-84-456.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0010)) DOI: 10.1094/PHYTO-100-6-0601.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0011)) DOI: 10.1094/PD-90-1382.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/72b710f3-2603-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#src.E0012)) DOI: 10.1007/BF00294703.

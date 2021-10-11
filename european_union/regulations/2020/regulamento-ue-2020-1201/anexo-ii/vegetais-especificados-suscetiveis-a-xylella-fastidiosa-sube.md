@@ -12,7 +12,7 @@
 
 *Citrus sinensis* (L.) Osbeck
 
-*Coffea arabica* L.
+*Coffea*
 
 *Erysimum*
 
@@ -20,11 +20,9 @@
 
 *Juglans regia* L.
 
-*Lupinus*
+*Lupinus aridorum*
 
 *Magnolia grandiflora* L.
-
-*Malva parviflora* L.
 
 *Medicago sativa* L.
 
@@ -38,15 +36,19 @@
 
 *Polygala myrtifolia* L.
 
+*Psidium*
+
 *Prunus*
 
 *Rhamnus alaternus* L.
 
-*Rosmarinus officinalis* L.
+*Salvia rosmarinum*
 
 *Rubus rigidus* Sm.
 
 *Rubus ursinus* Cham. & Schldl.
+
+*Ruta chalapensis*
 
 *Sambucus*
 
@@ -58,6 +60,8 @@
 
 *Ulmus americana* L.
 
-*Vinca major* L.
+*Vaccinium corymbosum*
+
+*Vinca*
 
 *Vitis*

@@ -4,6 +4,8 @@
 
 *Acer*
 
+*Adenocarpus lainzii*
+
 *Albizia julibrissin* Durazz.
 
 *Alnus rhombifolia* Nutt.
@@ -24,6 +26,8 @@
 
 *Asparagus acutifolius* L.
 
+*Athyrium filix-femina*
+
 *Baccharis*
 
 *Brassica*
@@ -40,7 +44,7 @@
 
 *Carya*
 
-*Catharanthus*
+*Catharanthus roseus*
 
 *Celtis occidentalis* L.
 
@@ -51,8 +55,6 @@
 *Cercis siliquastrum* L.
 
 *Chamaecrista fasciculata* (Michx.) Greene
-
-*Chamaesyce canescens* (L.) Prokh.
 
 *Chenopodium album* L.
 
@@ -66,9 +68,7 @@
 
 *Clematis cirrhosa* L.
 
-*Coelorachis cylindrica (Michx.)* Nash
-
-*Coffea*
+*Coelorachis cylindrica* (Michx.) Nash *Coffea*
 
 *Conium maculatum* L.
 
@@ -76,9 +76,7 @@
 
 *Coprosma repens* A.Rich.
 
-*Coronilla glauca* (L.) Batt.
-
-*Coronilla valentina* L.
+*Coronilla*
 
 *Cyperus eragrostis* Lam.
 
@@ -86,13 +84,13 @@
 
 *Digitaria*
 
-*Dimorphoteca*
-
 *Diospyros kaki* L.f.
 
 *Diplocyclos palmatus* (L.) C.Jeffrey
 
 *Dodonaea viscosa* (L.) Jacq.
+
+*Echium plantagineum*
 
 *Elaeagnus angustifolia* L.
 
@@ -102,9 +100,9 @@
 
 *Erigeron*
 
-*Erodium moschatum* (L.) L’Hérit.
+*Erodium moschatum* (L.) L'Hérit.
 
-*Erysimum*
+*Erysimum hybrids*
 
 *Euphorbia chamaesyce* L.
 
@@ -121,6 +119,8 @@
 *Fatsia japonica* (Thunb.) Decne. & Planch.
 
 *Ficus carica* L.
+
+*Fortunella*
 
 *Frangula alnus* Mill.
 
@@ -170,19 +170,23 @@
 
 *Lavandula*
 
+*Lavatera cretica*
+
 *Ligustrum lucidum* L.
 
 *Liquidambar styraciflua* L.
 
+*Lonicera implexa*
+
 *Lonicera japonica* Thunb.
 
-*Lupinus*
+*Lupinus aridorum*
+
+*Lupinus villlosus*
 
 *Magnolia grandiflora* L.
 
 *Mallotus paniculatus* (Lam.) Müll.Arg.
-
-*Malva parviflora* L.
 
 *Medicago arborea* L.
 
@@ -218,6 +222,8 @@
 
 *Pelargonium*
 
+*Perovskia abrotanoides*
+
 *Persea americana* Mill.
 
 *Phagnalon saxatile* (L.) Cass.
@@ -228,9 +234,7 @@
 
 *Phlomis fruticosa* L.
 
-*Phoenix reclinata* Jacq.
-
-*Phoenix roebelenii* O’ Brien
+*Phoenix*
 
 *Pinus taeda* L.
 
@@ -242,13 +246,15 @@
 
 *Pluchea odorata* (L.) Cass.
 
-*Polygala myrtifolia* L.
+*Polygala grandiflora*
 
-*Polygala* x *grandiflora* Nana
+*Polygala myrtifolia* L.
 
 *Prunus*
 
-*Pterospartum tridentatum* (L.) Willk.
+*Psidium*
+
+*Pteridium aquilinum*
 
 *Pyrus*
 
@@ -256,7 +262,7 @@
 
 *Ratibida columnifera* (Nutt.) Wooton & Standl.
 
-*Rhamnus alaternus* L.
+*Rhamnus*
 
 *Rhus*
 
@@ -264,15 +270,23 @@
 
 *Rosa*
 
-*Rosmarinus officinalis* L.
+*Rosmarinus*
 
 *Rubus*
 
+*Ruta chalapensis*
+
 *Salvia mellifera* Greene
+
+*Salvia officinalis*
+
+*Salvia rosmarinus*
 
 *Sambucus*
 
 *Santolina chamaecyparissus* L.
+
+*Santolina magonica*
 
 *Sapindus saponaria* L.
 

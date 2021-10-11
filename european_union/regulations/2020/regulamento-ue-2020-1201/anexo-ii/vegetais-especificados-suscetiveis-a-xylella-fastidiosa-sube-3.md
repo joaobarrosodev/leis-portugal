@@ -8,8 +8,6 @@
 
 *Catharanthus roseus* (L.) G. Don
 
-*Chamaesyce canescens* (L.) Prokh.
-
 *Chenopodium album* L.
 
 *Cistus albidus* L.
@@ -19,8 +17,6 @@
 *Citrus*
 
 *Coffea*
-
-*Dimorphoteca fruticosa* (L.) DC.
 
 *Dodonaea viscosa* (L.) Jacq.
 
@@ -42,11 +38,7 @@
 
 *Laurus nobilis* L.
 
-*Lavandula angustifolia* Mill.
-
-*Lavandula dentata* L.
-
-*Lavandula stoechas* L.
+*Lavandula*
 
 *Myoporum insulare* Br.
 
@@ -58,9 +50,11 @@
 
 *Osteospermum fruticosum* (L.) Norl.
 
-*Pelargonium* x *fragrans* Willd. (syn. *Pelargonium fragrans* E. Mey.)
+*Pelargonium*
 
 *Phillyrea latifolia* L.
+
+*Pistacia vera*
 
 *Polygala myrtifolia* L.
 
@@ -68,9 +62,9 @@
 
 *Rhamnus alaternus* L.
 
-*Rosmarinus officinalis* L.
-
 *Spartium junceum* L.
+
+*Ulmus parviflorus*
 
 *Vinca minor* L.
 

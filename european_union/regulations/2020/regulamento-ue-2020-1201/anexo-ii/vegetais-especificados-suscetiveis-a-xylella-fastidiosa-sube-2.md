@@ -8,17 +8,19 @@
 
 *Acer rubrum* L.
 
+*Adenocarpus lainzii*
+
 *Alnus rhombifolia* Nutt.
 
-*Ambrosia psilostachya* DC.
-
-*Ambrosia trifida* L.
+*Ambrosia*
 
 *Ampelopsis cordata* Michx.
 
 *Anthyllis hermanniae* L.
 
 *Artemisia*
+
+*Athyrium filix-femina*
 
 *Asparagus acutifolius* L.
 
@@ -52,21 +54,21 @@
 
 *Coprosma repens* A. Rich.
 
-*Coronilla glauca* (L.) Batt.
-
-*Coronilla valentina* L.
+*Coronilla*
 
 *Cytisus*
 
-*Dimorphoteca*
-
 *Dodonaea viscosa* (L.) Jacq.
+
+*Echium plantagineum*
 
 *Elaeagnus angustifolia* L.
 
 *Encelia farinosa* Gray ex Torr.
 
-*Erigeron karvinskianus* DC.
+*Erigeron*
+
+*Erodium moschatum*
 
 *Euryops chrysanthemoides* (DC.) B.Nord.
 
@@ -94,6 +96,8 @@
 
 *Helichrysum*
 
+*Hibiscus syriacus*
+
 *Ilex aquifolium* L.
 
 *Iva annua* L.
@@ -106,7 +110,13 @@
 
 *Lavandula*
 
+*Lavatera cretica*
+
 *Liquidambar styraciflua* L.
+
+*Lonicera*
+
+*Lupinus aridorum*
 
 *Lupinus villosus* Willd.
 
@@ -116,11 +126,11 @@
 
 *Medicago sativa* L.
 
-*Metrosideros excelsa* Rich.
-
-*Morus*
+*Metrosideros*
 
 *Myrtus communis* L.
+
+*Nerium oleander*
 
 *Olea*
 
@@ -128,9 +138,13 @@
 
 *Pelargonium*
 
+*Perovskia abrotanoides*
+
 *Phagnalon saxatile* (L.) Cass.
 
 *Phillyrea angustifolia* L.
+
+*Phillyrea latifolia*
 
 *Phlomis fruticosa* L.
 
@@ -142,31 +156,37 @@
 
 *Polygala myrtifolia* L.
 
-*Polygala* x *grandiflora* Nana
+*Polygala grandiflora*
 
 *Prunus*
 
-*Pterospartum tridentatum* (L.) Willk.
+*Pteridium aquilinum*
 
 *Quercus*
 
 *Ratibida columnifera* (Nutt.) Wooton & Standl.
 
-*Rhamnus alaternus* L.
+*Rhamnus*
 
 *Robinia pseudoacacia* L.
 
 *Rosa*
 
-*Rosmarinus officinalis* L.
+*Rosmarinus*
 
 *Rubus*
 
 *Salvia mellifera* Greene
 
+*Salvia officinalis*
+
+*Salvia rosmarinus*
+
 *Sambucus*
 
 *Santolina chamaecyparissus* L.
+
+*Santolina magonica*
 
 *Sapindus saponaria* L.
 
@@ -178,9 +198,7 @@
 
 *Ulex*
 
-*Ulmus americana* L.
-
-*Ulmus crassifolia* Nutt.
+*Ulmus*
 
 *Vaccinium*
 
