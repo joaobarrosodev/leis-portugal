@@ -1,6 +1,6 @@
 ###### Artigo 652.º — Função do relator
 
-1 - O juiz a quem o processo for distribuído fica a ser o relator, incumbindo-lhe deferir todos os termos do recurso até final, designadamente:
+1 - Ao relator incumbe deferir todos os termos do recurso até final, designadamente:
 
 a) Corrigir o efeito atribuído ao recurso e o respetivo modo de subida, ou convidar as partes a aperfeiçoar as conclusões das respetivas alegações, nos termos do n.º 3 do artigo 639.º;
 
@@ -29,3 +29,5 @@ h) Julgar extinta a instância por causa diversa do julgamento ou julgar findo o
 a) Reclamar, com efeito suspensivo, da decisão proferida sobre a competência relativa da Relação para o Presidente do Supremo Tribunal de Justiça, o qual decide definitivamente a questão;
 
 b) Recorrer nos termos gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 55/2021 - Diário da República n.º 157/2021, Série I de 2021-08-13](https://diariodarepublica.pt/dr/detalhe/lei/55-2021-169529624), em vigor a partir de 2021-10-12
