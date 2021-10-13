@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 82/2021
+
+Estabelece o Sistema de Gestão Integrada de Fogos Rurais no território continental e define as suas regras de funcionamento
+
+- Identificador: `pt:dre:172745163:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2021-172745166)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2021/decreto-lei-82-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-10-13 | Decreto-Lei n.º 82/2021 |
