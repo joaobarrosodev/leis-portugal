@@ -1,6 +1,6 @@
 ###### Artigo 44.º — Medidas em caso de incumprimento dos requisitos respeitantes ao bem-estar dos animais
 
-1. Em caso de incumprimento das regras relativas à proteção dos animais no abate ou occisão estabelecidas nos artigos 3.º a 9.º e nos artigos 14.º a 17.º, 19.º e 22.º do Regulamento (CE) n.º 1099/2009 do Conselho, o veterinário oficial deve certificar-se de que o operador da empresa do setor alimentar toma imediatamente as medidas corretivas necessárias e previne novas recorrências.
+1. Em caso de incumprimento das regras relativas à proteção dos animais no abate ou occisão estabelecidas nos artigos 3.º a 9.º e nos artigos 14.º a 17.º e 19.º do Regulamento (CE) n.º 1099/2009, o veterinário oficial deve certificar-se de que o operador da empresa do setor alimentar toma imediatamente as medidas corretivas necessárias e previne novas recorrências.
 
 2. O veterinário oficial deve encarar as medidas coercivas de forma proporcionada e progressiva, podendo estas ir desde a emissão de instruções até ao abrandamento e suspensão da produção, em função da natureza e gravidade do problema.
 

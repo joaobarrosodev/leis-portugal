@@ -20,7 +20,7 @@ iv) as autoridades competentes responsáveis pela supervisão da exploração de
 
 c) Se os animais em causa tiverem sido criados noutro país, o veterinário oficial deve assegurar que as autoridades competentes desse país são informadas.
 
-3. As autoridades competentes devem registar os resultados dos controlos oficiais nas bases de dados pertinentes, pelo menos quando a recolha dessas informações for exigida nos termos do artigo 4.º da Diretiva 2003/99/CE, do artigo 8.º da Diretiva 64/432/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/560650da-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0012)) e do anexo III da Diretiva 2007/43/CE.
+3. As autoridades competentes devem registar os resultados dos controlos oficiais nas bases de dados pertinentes, pelo menos quando a recolha dessas informações for exigida nos termos do artigo 4.º da Diretiva 2003/99/CE, do artigo 8.º da Diretiva 64/432/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/feb9efb5-2b4c-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0012)) e do anexo III da Diretiva 2007/43/CE.
 
 4. Sempre que, ao realizar inspeções *ante mortem* ou *post mortem* ou qualquer outro controlo oficial, o veterinário oficial suspeite da presença de uma doença dos animais para a qual tenham sido estabelecidas normas de saúde animal no Regulamento (UE) 2016/429, deve notificar do facto as autoridades competentes. O veterinário oficial e as autoridades competentes devem tomar, no âmbito das respetivas competências, todas as medidas e precauções necessárias para impedir a eventual propagação do agente da doença.
 

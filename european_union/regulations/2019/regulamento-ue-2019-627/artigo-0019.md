@@ -28,11 +28,11 @@ k) Inspeção visual do úbere e dos seus gânglios linfáticos (*Lnn. supramamm
 
 2.
 
-O veterinário oficial deve levar a cabo os seguintes procedimentos de inspeção *post mortem*, utilizando a incisão e a palpação da carcaça e das miudezas, quando houver indicações de um possível risco para a saúde humana, a saúde animal ou o bem-estar dos animais, em conformidade com o artigo 24.º:
+[**►M2**](http://publications.europa.eu/resource/celex/32021R1709) Os procedimentos de inspeção *post mortem* devem ser levados a cabo em conformidade com o artigo 18.º, n.º 2, alínea c), do Regulamento (UE) 2017/625 e com os artigos 7.º e 8.º do Regulamento Delegado (UE) 2019/624, utilizando a incisão e palpação da carcaça e das miudezas, quando houver indicações de um possível risco para a saúde humana, a saúde animal ou o bem-estar dos animais, em conformidade com o artigo 24.º:**◄**
 
 a) Incisão e exame dos gânglios linfáticos submaxilares e parotídeos (*Lnn. mandibulares* e *parotidei*); palpação da língua e das fauces;
 
-b) Incisão dos gânglios linfáticos brônquicos e mediastínicos (*Lnn. bifurcationes, eparteriales* e *mediastinales*); abertura longitudinal da traqueia e dos brônquios principais; incisão dos pulmões, perpendicular aos eixos principais, no seu terço posterior; estas incisões não são necessárias se os pulmões não forem destinados ao consumo humano;
+b) [**►M2**](http://publications.europa.eu/resource/celex/32021R1709) —————*Lnn. bifurcationes, eparteriales*—————*mediastinales*—————**◄** abertura longitudinal da traqueia e dos brônquios principais; incisão dos pulmões, perpendicular aos eixos principais, no seu terço posterior; estas incisões não são necessárias se os pulmões não forem destinados ao consumo humano;
 
 c) Palpação do fígado e dos gânglios linfáticos hepáticos e pancreáticos (*Lnn. portales*); incisão da superfície gástrica do fígado e na base do lobo caudado para exame dos canais biliares;
 

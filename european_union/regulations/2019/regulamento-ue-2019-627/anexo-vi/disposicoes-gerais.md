@@ -1,6 +1,6 @@
 #### DISPOSIÇÕES GERAIS
 
-Devem ser efetuados controlos organoléticos aleatórios em todas as fases da produção, transformação e distribuição. Um dos objetivos desses controlos é verificar o cumprimento dos critérios de frescura estabelecidos em conformidade com o presente regulamento. Tal inclui, em especial, verificar, em todas as fases da produção, transformação e distribuição, se os produtos da pesca satisfazem pelo menos os critérios básicos de frescura estabelecidos em conformidade com o Regulamento (CE) n.º 2406/96 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/560650da-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0017)).
+Devem ser efetuados controlos organoléticos aleatórios em todas as fases da produção, transformação e distribuição. Um dos objetivos desses controlos é verificar o cumprimento dos critérios de frescura estabelecidos em conformidade com o presente regulamento. Tal inclui, em especial, verificar, em todas as fases da produção, transformação e distribuição, se os produtos da pesca satisfazem pelo menos os critérios básicos de frescura estabelecidos em conformidade com o Regulamento (CE) n.º 2406/96 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/feb9efb5-2b4c-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0019)).
 
 Se o exame organolético levantar qualquer dúvida quanto à frescura dos produtos da pesca, podem ser colhidas amostras que serão submetidas a testes laboratoriais para determinação dos teores de azoto básico volátil total (ABVT) e de azoto trimetilamínico (ATMA), em conformidade com as disposições técnicas estabelecidas no capítulo II.
 
@@ -19,6 +19,8 @@ Devem ser estabelecidas disposições de monitorização em conformidade com a D
 — contaminantes, em conformidade com o Regulamento (CE) n.º 1881/2006 que fixa os teores máximos de certos contaminantes presentes nos géneros alimentícios; e
 
 — resíduos de pesticidas, em conformidade com o Regulamento (CE) n.º 396/2005.
+
+No caso dos produtos da pesca capturados em meio selvagem, devem ser estabelecidas disposições de monitorização a fim de controlar o cumprimento da legislação da UE em matéria de contaminantes, em conformidade com o Regulamento (CE) n.º 1881/2006 que fixa os teores máximos de certos contaminantes presentes nos géneros alimentícios.
 
 Sempre que necessário, devem ser efetuados controlos de acordo com as regras e os critérios pertinentes estabelecidos no Regulamento (CE) n.º 2073/2005.
 

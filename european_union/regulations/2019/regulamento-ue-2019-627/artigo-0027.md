@@ -8,7 +8,7 @@ a) No caso de cervídeos pequenos (< 100 kg), os procedimentos *post mortem* apl
 
 b) No caso de animais de caça da família *Suidae*, os procedimentos *post mortem* aplicáveis aos suínos domésticos estabelecidos no artigo 23.º;
 
-c) No caso de caça grossa da família *Cervidae* e outra caça grossa não abrangida pela alínea a), bem como no caso de caça grossa da família *Suidae* não abrangida pela alínea b), os procedimentos *post mortem* aplicáveis aos bovinos estabelecidos no artigo 19.º;
+c) No caso de outros ungulados de caça não abrangidos pelas alíneas a) e b), os procedimentos *post mortem* aplicáveis aos bovinos estabelecidos no artigo 19.º;
 
 d) No caso de ratites, os procedimentos *post mortem* aplicáveis às aves de capoeira estabelecidos no artigo 25.º, n.º 1.
 

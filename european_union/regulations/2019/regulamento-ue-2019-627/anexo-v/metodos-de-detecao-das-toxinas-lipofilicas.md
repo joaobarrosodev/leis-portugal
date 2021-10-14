@@ -4,8 +4,6 @@ A. O método de referência para a deteção das toxinas marinhas referidas no a
 
 a) Toxinas do grupo do ácido ocadaico: OA, DTX1 e DTX2, incluindo os respetivos ésteres (DTX3);
 
-b) Toxinas do grupo das pectenotoxinas: PTX1 e PTX2;
-
 c) Toxinas do grupo das iessotoxinas: YTX, 45 OH YTX, homo YTX e 45 OH homo YTX;
 
 d) Toxinas do grupo dos azaspirácidos: AZA 1, AZA 2 e AZA 3.
