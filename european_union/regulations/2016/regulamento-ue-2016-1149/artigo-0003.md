@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Beneficiários
 
-Os beneficiários do apoio referido no artigo 45.º do Regulamento (UE) n.º 1308/2013 são as organizações profissionais, as organizações de produtores de vinho, as associações de organizações de produtores de vinho, as associações temporárias ou permanentes de dois ou mais produtores, as organizações interprofissionais ou, se o Estado-Membro assim o decidir, os organismos de direito público na aceção do artigo 1.º, n.º 9, da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e4f9f1e2-9157-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0001)).
+Os beneficiários do apoio referido no artigo 45.º do Regulamento (UE) n.º 1308/2013 são as organizações profissionais, as organizações de produtores de vinho, as associações de organizações de produtores de vinho, as associações temporárias ou permanentes de dois ou mais produtores, as organizações interprofissionais ou, se o Estado-Membro assim o decidir, os organismos de direito público na aceção do artigo 1.º, n.º 9, da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/95ae3c53-5ce6-11ec-a2ab-01aa75ed71a1.0007.02/DOC_1#E0001)).
 
 As empresas privadas podem ser beneficiárias da medida referida no artigo 45.º, n.º 1, alínea b), do Regulamento (UE) n.º 1308/2013.
 

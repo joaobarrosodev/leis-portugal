@@ -16,6 +16,6 @@ Os estudos de viabilidade referidos no n.º 1, alínea c), continuam a ser despe
 
 2. As despesas relacionadas com um contrato de locação, com exceção das referidas no n.º 1, primeiro parágrafo, alíneas a) e b), nomeadamente a margem do locador, os custos do refinanciamento dos juros, as despesas indiretas e os prémios de seguros, não constituem despesas elegíveis.
 
-3. Em derrogação do n.º 1, primeiro parágrafo, alínea b), no caso das micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/e4f9f1e2-9157-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0005)), os Estados-Membros podem, se devidamente justificado pelo respetivo programa de apoio, estabelecer as condições em que a compra de equipamento em segunda mão pode ser considerada despesa elegível.
+3. Em derrogação do n.º 1, primeiro parágrafo, alínea b), no caso das micro, pequenas e médias empresas, na aceção da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/95ae3c53-5ce6-11ec-a2ab-01aa75ed71a1.0007.02/DOC_1#E0005)), os Estados-Membros podem, se devidamente justificado pelo respetivo programa de apoio, estabelecer as condições em que a compra de equipamento em segunda mão pode ser considerada despesa elegível.
 
 4. Os investimentos relativos a simples operações de substituição não constituem despesas elegíveis.
