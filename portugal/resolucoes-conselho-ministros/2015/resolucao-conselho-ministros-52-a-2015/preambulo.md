@@ -62,7 +62,9 @@ i) Prestação de apoio técnico às autoridades de gestão dos PO financiadores
 
 j) Elaboração da estratégia e do programa de comunicação do IFFRU 2020, a propor ao Comité de Investimento, e respetiva execução, em articulação com as instituições representadas neste Comité e com as entidades gestoras dos fundos retalhistas regionais;
 
-k) Prestação de apoio técnico às entidades gestoras dos fundos retalhistas regionais.
+k) Prestação de apoio técnico às entidades gestoras dos fundos retalhistas regionais;
+
+l) Prestação de apoio técnico para definição e implementação de novas formas de financiamento para a habitação, reabilitação e regeneração urbana.
 
 3 - Determinar que a Estrutura de Gestão do IFRRU 2020 integra uma comissão diretiva, composta por um presidente e dois vogais executivos, e um secretariado técnico, integrando este um máximo de oito elementos, sendo um deles coordenador de projeto e os demais técnicos superiores, assistentes técnicos e assistentes operacionais.
 
@@ -159,3 +161,5 @@ e) Designar o revisor oficial de contas do IFRRU 2020 e os auditores, na sequên
 19 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 84-O/2016 - Diário da República n.º 250/2016, 2º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/84-o-2016-105657344), em vigor a partir de 2017-01-04
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 140/2021 - Diário da República n.º 201/2021, Série I de 2021-10-15](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/140-2021-172878294), em vigor a partir de 2021-10-16
