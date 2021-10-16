@@ -4,7 +4,7 @@
 
 2 - Da importância prevista no número anterior poderá ser destinada a um fundo especial para jackpots a percentagem que venha a ser definida legalmente.
 
-3 - Da importância para prémios 10 % destinam-se à constituição e manutenção de um fundo que garante o valor mínimo de (euro) 1 000 000 para o 1.º prémio e assegura, quando necessário, o direito ao pagamento dos prémios da categoria especial de prémios, denominada «Número da Sorte».
+3 - Da importância para prémios, 10 % destinam-se à constituição e manutenção de um fundo que garanta o valor mínimo de 1 000 000,00 (euro) para o primeiro prémio, assegure, quando necessário, o direito ao pagamento dos prémios da categoria especial de prémios, denominada 'Número da Sorte' e, ainda, quando o Departamento de Jogos o determine, seja utilizado para incrementar o valor do primeiro prémio ou de outras categorias de prémios a concurso.
 
 4 - A importância destinada a prémios, depois de deduzidos os montantes referidos nos números anteriores, é dividida em seis partes, na forma seguinte:
 
@@ -55,3 +55,5 @@ f) Ao prémio de categoria especial denominado «Número da Sorte», as que tenh
 15 - Quando não forem escrutinadas apostas com direito ao prémio de categoria especial denominado «Número da Sorte» ou o montante correspondente ao número de apostas com prémio não atingir a totalidade do valor a elas destinado, o remanescente integra o fundo previsto no n.º 3.
 
 > Nota: [Artigo 3.º, Portaria n.º 207/2021 - Diário da República n.º 201/2021, Série I de 2021-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/207-2021-172878296) A presente alteração entra em vigor no dia seguinte ao da sua publicação e produz efeitos a partir do concurso n.º 85 do «Totoloto».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 207/2021 - Diário da República n.º 201/2021, Série I de 2021-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/207-2021-172878296), em vigor a partir de 2021-10-16
