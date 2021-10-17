@@ -532,34 +532,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
+> ([^1^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).
+> ([^2^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
+> ([^3^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
+> ([^4^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
+> ([^5^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 135 de 30.5.1991, p. 40.
+> ([^6^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 135 de 30.5.1991, p. 40.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
+> ([^7^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+> ([^9^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) https://www.bic-code.org/identification-number/
+> ([^11^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0011)) https://www.bic-code.org/identification-number/
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0013)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
+> ([^*1^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0013)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0014)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.
+> ([^*2^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0014)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0015)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
+> ([^*3^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0015)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b9e2b497-d362-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0018)) Regulamento de Execução (UE) 2019/1715 da Comissão, de 30 de setembro de 2019, que estabelece regras aplicáveis ao funcionamento do sistema de gestão da informação sobre os controlos oficiais e dos seus componentes de sistema („Regulamento IMSOC”) (JO L 261 de 14.10.2019, p. 37).
+> ([^13^](http://publications.europa.eu/resource/cellar/4c20093c-30e3-11ec-bd8e-01aa75ed71a1.0019.03/DOC_1#src.E0018)) Regulamento de Execução (UE) 2019/1715 da Comissão, de 30 de setembro de 2019, que estabelece regras aplicáveis ao funcionamento do sistema de gestão da informação sobre os controlos oficiais e dos seus componentes de sistema («Regulamento IMSOC») (JO L 261 de 14.10.2019, p. 37).
