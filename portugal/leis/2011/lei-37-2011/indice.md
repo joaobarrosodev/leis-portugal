@@ -120,4 +120,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
+[Anexo I — Lista de produtos relacionados com a defesa](anexo-i/anexo.md)
