@@ -1,10 +1,14 @@
 ###### Artigo 213.º — Casos de aplicação da supervisão de grupo
 
-1. Os Estados-Membros prevêem a supervisão, ao nível do grupo, das empresas de seguros e de resseguros que pertencem a um grupo, nos termos do presente título.
+1.
+
+Os Estados-Membros prevêem a supervisão, ao nível do grupo, das empresas de seguros e de resseguros que pertencem a um grupo, nos termos do presente título.
 
 Salvo disposição do presente título em contrário, as disposições da presente directiva que estabelecem as regras de supervisão das empresas de seguros e de resseguros individualmente consideradas continuam a aplicar-se a estas empresas.
 
-2. Os Estados-Membros asseguram que a supervisão ao nível do grupo se aplique às seguintes empresas:
+2.
+
+Os Estados-Membros asseguram que a supervisão ao nível do grupo se aplique às seguintes empresas:
 
 a) Empresas de seguros ou de resseguros que sejam empresas participantes de pelo menos uma empresa de seguros, uma empresa de resseguros ou uma empresa de seguros ou de resseguros de um país terceiro, nos termos dos artigos 218.º a 258.º;
 
@@ -20,6 +24,6 @@ d) Empresas de seguros ou de resseguros cuja empresa-mãe seja uma sociedade ges
 
 5. Caso uma companhia financeira mista esteja sujeita a disposições equivalentes da presente directiva e da Directiva 2006/48/CE, nomeadamente em termos de supervisão baseada no risco, o supervisor do grupo pode, de comum acordo com a autoridade responsável pela supervisão numa base consolidada no sector bancário e dos serviços de investimento, aplicar apenas as disposições da directiva relativa ao sector mais significativo, a determinar nos termos do artigo 3.º, n.º 2, da Directiva 2002/87/CE.
 
-6. O supervisor do grupo informa a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0014)) (EBA), e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0015)) (EIOPA), das decisões tomadas ao abrigo dos n.^os^ 4 e 5. A EBA, a EIOPA e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 ([^16^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0016)) (ESMA), desenvolvem, através do Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), orientações destinadas a fazer convergir as práticas de supervisão e elaboram projectos de normas técnicas de regulamentação que apresentam à Comissão no prazo de três anos a contar da data da aprovação das referidas orientações.
+6. O supervisor do grupo informa a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/f021edd4-516b-11ee-9220-01aa75ed71a1.0018.02/DOC_1#E0014)) (EBA), e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/f021edd4-516b-11ee-9220-01aa75ed71a1.0018.02/DOC_1#E0015)) (EIOPA), das decisões tomadas ao abrigo dos n.^os^ 4 e 5. A EBA, a EIOPA e a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), criada pelo Regulamento (UE) n.º 1095/2010 ([^16^](http://publications.europa.eu/resource/cellar/f021edd4-516b-11ee-9220-01aa75ed71a1.0018.02/DOC_1#E0016)) (ESMA), desenvolvem, através do Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), orientações destinadas a fazer convergir as práticas de supervisão e elaboram projectos de normas técnicas de regulamentação que apresentam à Comissão no prazo de três anos a contar da data da aprovação das referidas orientações.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 e do Regulamento (UE) n.º 1095/2010, respectivamente.

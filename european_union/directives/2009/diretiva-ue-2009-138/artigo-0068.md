@@ -1,6 +1,8 @@
 ###### Artigo 68.º — Troca de informações com outras autoridades
 
-1. Os artigos 64.º e 67.º não impedem:
+1.
+
+Os artigos 64.º e 67.º não impedem:
 
 a) A troca de informações entre várias autoridades de supervisão de um mesmo Estado-Membro no exercício das suas funções de supervisão;
 
@@ -12,7 +14,7 @@ ii) os organismos intervenientes na liquidação e em processos de insolvência 
 
 iii) as pessoas encarregadas da revisão legal das contas das empresas de seguros, das empresas de resseguros e de outras instituições financeiras,
 
-iv) autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/40c4b067-f1e8-11ea-991b-01aa75ed71a1.0019.02/DOC_1#E0009)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1) e 2), daquela diretiva;
+iv) autoridades responsáveis por supervisionar o cumprimento da Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/f021edd4-516b-11ee-9220-01aa75ed71a1.0018.02/DOC_1#E0009)) pelas entidades obrigadas enumeradas no artigo 2.º, n.º 1, pontos 1) e 2), daquela diretiva;
 
 c) A transmissão, aos órgãos incumbidos da gestão de processos de liquidação forçada ou da gestão de fundos de garantia, das informações necessárias para o exercício das suas funções.
 
@@ -20,7 +22,9 @@ As trocas de informações referidas nas alíneas b) e c) podem ocorrer igualmen
 
 As informações recebidas por tais autoridades, organismos e pessoas estão sujeitas à obrigação de sigilo profissional estabelecida no artigo 64.º.
 
-2. O disposto nos artigos 64.º a 67.º não impede os Estados-Membros de autorizarem trocas de informações entre, por um lado, as autoridades de supervisão e, por outro:
+2.
+
+O disposto nos artigos 64.º a 67.º não impede os Estados-Membros de autorizarem trocas de informações entre, por um lado, as autoridades de supervisão e, por outro:
 
 a) As autoridades responsáveis pela supervisão dos organismos intervenientes na liquidação e em processos de insolvência de empresas de seguros ou empresas de resseguros e noutros processos análogos;
 
@@ -38,7 +42,9 @@ c) Se as informações forem provenientes de outro Estado-Membro, só podem ser 
 
 Os Estados-Membros comunicam à Comissão e aos outros Estados-Membros a identidade das autoridades, pessoas e organismos que podem receber informações nos termos dos primeiro e segundo parágrafos.
 
-3. O disposto nos artigos 64.º a 67.º não impede os Estados-Membros de, com o objectivo de reforçar a estabilidade e integridade do sistema financeiro, autorizarem a troca de informações entre as autoridades de supervisão e as autoridades ou organismos encarregados da detecção e investigação de infracções ao direito das sociedades.
+3.
+
+O disposto nos artigos 64.º a 67.º não impede os Estados-Membros de, com o objectivo de reforçar a estabilidade e integridade do sistema financeiro, autorizarem a troca de informações entre as autoridades de supervisão e as autoridades ou organismos encarregados da detecção e investigação de infracções ao direito das sociedades.
 
 Os Estados-Membros que apliquem o primeiro parágrafo exigem que sejam preenchidas pelo menos as seguintes condições:
 
