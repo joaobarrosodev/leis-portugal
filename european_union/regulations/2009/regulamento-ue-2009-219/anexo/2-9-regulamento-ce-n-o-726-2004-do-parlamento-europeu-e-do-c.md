@@ -1,4 +1,4 @@
-### 2.9. Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^9^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0013))
+#### 2.9. Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^9^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0013))
 
 No que se refere ao Regulamento (CE) n.º 726/2004, deverá ser atribuída competência à Comissão para adaptar determinadas disposições e anexos, para aprovar novas disposições e para definir condições específicas de aplicação. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 726/2004, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -6,7 +6,9 @@ Por conseguinte, o Regulamento (CE) n.º 726/2004 é alterado do seguinte modo:
 
 1. O n.º 4 do artigo 3.º passa a ter a seguinte redacção:
 
-«4. Após consulta ao comité competente da Agência, a Comissão pode adaptar o anexo à luz dos progressos técnicos e científicos e aprovar as alterações necessárias, sem ampliar o âmbito do procedimento centralizado.
+«4.
+
+Após consulta ao comité competente da Agência, a Comissão pode adaptar o anexo à luz dos progressos técnicos e científicos e aprovar as alterações necessárias, sem ampliar o âmbito do procedimento centralizado.
 
 Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.»;
 

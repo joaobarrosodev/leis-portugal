@@ -1,4 +1,4 @@
-### 6.8. Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^28^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0041))
+#### 6.8. Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^28^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0041))
 
 No que se refere ao Regulamento (CE) n.º 853/2004, deverá ser atribuída competência à Comissão para aprovar disposições relativas às obrigações gerais dos operadores do sector alimentar e às garantias especiais para a colocação de alimentos no mercado na Suécia e na Finlândia, bem como para conceder, sob determinadas condições, derrogações aos anexos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 853/2004, completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -9,6 +9,8 @@ Por conseguinte, o Regulamento (CE) n.º 853/2004 é alterado do seguinte modo:
 «Os operadores das empresas do sector alimentar não podem utilizar nenhuma substância além de água potável — ou, quando o Regulamento (CE) n.º 852/2004 ou o presente regulamento permitam a sua utilização, água limpa — para removerem qualquer eventual contaminação da superfície dos produtos de origem animal, excepto se a utilização dessa substância tiver sido aprovada pela Comissão. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.»;
 
 2. O n.º 3 do artigo 8.º passa a ter a seguinte redacção:
+
+«3.
 
 a) A Comissão pode actualizar os requisitos previstos nos n.^os^ 1 e 2 para ter em conta, designadamente as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º;
 

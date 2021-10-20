@@ -1,4 +1,4 @@
-### 7.3. Directiva 1999/35/CE do Conselho, de 29 de Abril de 1999, relativa a um sistema de vistorias obrigatórias para a exploração segura de serviços regulares de ferries ro-ro e embarcações de passageiros de alta velocidade ([^32^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0048))
+#### 7.3. Directiva 1999/35/CE do Conselho, de 29 de Abril de 1999, relativa a um sistema de vistorias obrigatórias para a exploração segura de serviços regulares de ferries ro-ro e embarcações de passageiros de alta velocidade ([^32^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0048))
 
 No que se refere à Directiva 1999/35/CE, deverá ser atribuída competência à Comissão para adaptar os anexos, as definições e as referências aos instrumentos da Comunidade e da Organização Marítima Internacional (OMI) para assegurar a sua conformidade com as medidas da Comunidade ou da OMI que, entretanto, entrem em vigor. Deverá igualmente ser atribuída competência à Comissão para alterar os anexos a fim de melhorar o regime instituído pela referida directiva. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 1999/35/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -10,9 +10,11 @@ Por conseguinte, a Directiva 1999/35/CE é alterada do seguinte modo:
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^*9^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0049)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^*9^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0049)).
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+2.
+
+Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de dois meses.
 

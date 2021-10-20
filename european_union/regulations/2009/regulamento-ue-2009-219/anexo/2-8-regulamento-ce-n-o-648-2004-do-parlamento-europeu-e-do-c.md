@@ -1,4 +1,4 @@
-### 2.8. Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo aos detergentes ([^8^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0012))
+#### 2.8. Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo aos detergentes ([^8^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0012))
 
 No que se refere ao Regulamento (CE) n.º 648/2004, deverá ser atribuída competência à Comissão para adaptar os anexos deste e para aprovar eventuais alterações ou aditamentos necessários para aplicar as regras do referido regulamento aos detergentes à base de solventes, sempre que necessário. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 648/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -12,7 +12,9 @@ Procedimento de comité
 
 1. A Comissão é assistida por um comité.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+2.
+
+Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 

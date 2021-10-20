@@ -1,4 +1,4 @@
-### 3.9. Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos ([^16^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0022))
+#### 3.9. Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos ([^16^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0022))
 
 No que se refere ao Regulamento (CE) n.º 1013/2006, deverá ser atribuída competência à Comissão para alterar os anexos tal como previsto no artigo 58.º e para aprovar certas medidas adicionais nos termos do artigo 59.º do mesmo regulamento. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 1013/2006, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -12,7 +12,9 @@ Por conseguinte, o Regulamento (CE) n.º 1013/2006 é alterado do seguinte modo:
 
 Alteração dos anexos
 
-1. A Comissão pode alterar os anexos a fim de ter em conta o progresso científico e técnico. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 59.º-A. Além disso:
+1.
+
+A Comissão pode alterar os anexos a fim de ter em conta o progresso científico e técnico. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 59.º-A. Além disso:
 
 a) Os anexos I, II, III, III-A, IV e V são alterados a fim de ter em conta as modificações acordadas no âmbito da Convenção de Basileia e da Decisão da OCDE;
 
@@ -26,13 +28,15 @@ e) O anexo V deve ser alterado a fim de reflectir as alterações acordadas rela
 
 f) O anexo VIII deve ser alterado a fim de reflectir as convenções e acordos internacionais relevantes.
 
-2. O comité criado pela Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^*4^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0023)) deve ser plenamente associado às deliberações no quadro da alteração do anexo IX.
+2. O comité criado pela Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^*4^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0023)) deve ser plenamente associado às deliberações no quadro da alteração do anexo IX.
 
 3. O artigo 59.º passa a ter a seguinte redacção:
 
 Medidas adicionais
 
-1. A Comissão pode aprovar, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 59.º-A, as seguintes medidas adicionais relacionadas com a aplicação do presente regulamento:
+1.
+
+A Comissão pode aprovar, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 59.º-A, as seguintes medidas adicionais relacionadas com a aplicação do presente regulamento:
 
 a) Orientações para a aplicação da alínea g) do n.º 1 do artigo 12.º;
 
@@ -48,7 +52,9 @@ f) Esclarecimentos suplementares sobre os requisitos processuais do título II n
 
 g) Recomendações adicionais no que diz respeito a conceitos jurídicos não definidos.
 
-2. A Comissão pode aprovar medidas de execução nas seguintes matérias:
+2.
+
+A Comissão pode aprovar medidas de execução nas seguintes matérias:
 
 a) Método para o cálculo da garantia financeira ou do seguro equivalente, nos termos do artigo 6.º;
 
@@ -62,7 +68,9 @@ Procedimento de comité
 
 1. A Comissão é assistida pelo comité criado pelo n.º 1 do artigo 18.º da Directiva 2006/12/CE.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+2.
+
+Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 

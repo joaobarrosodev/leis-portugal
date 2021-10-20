@@ -46,8 +46,6 @@
 
 [3.8. Directiva 2004/107/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente (^15^)](anexo/3-8-directiva-2004-107-ce-do-parlamento-europeu-e-do-conselh.md)
 
-[«V. Técnicas de modelização de referência da qualidade do ar](anexo/v-tecnicas-de-modelizacao-de-referencia-da-qualidade-do-ar.md)
-
 [3.9. Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos (^16^)](anexo/3-9-regulamento-ce-n-o-1013-2006-do-parlamento-europeu-e-do.md)
 
 ### 4. EUROSTAT
@@ -92,15 +90,13 @@
 
 [7.5. Regulamento (CE) n.º 782/2003 do Parlamento Europeu e do Conselho, de 14 de Abril de 2003, relativo à proibição dos compostos organoestânicos nos navios (^33^)](anexo/7-5-regulamento-ce-n-o-782-2003-do-parlamento-europeu-e-do-c.md)
 
-[7.7. Directiva 2004/52/CE do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativa à interoperabilidade dos sistemas electrónicos de portagem rodoviária (^34^)](anexo/7-7-directiva-2004-52-ce-do-parlamento-europeu-e-do-conselho.md)
+[7.8. Regulamento (CE) n.º 725/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo ao reforço da protecção dos navios e das instalações portuárias (^34^)](anexo/7-8-regulamento-ce-n-o-725-2004-do-parlamento-europeu-e-do-c.md)
 
-[7.8. Regulamento (CE) n.º 725/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo ao reforço da protecção dos navios e das instalações portuárias (^35^)](anexo/7-8-regulamento-ce-n-o-725-2004-do-parlamento-europeu-e-do-c.md)
+[7.9. Regulamento (CE) n.º 789/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo à transferência de navios de carga e de passageiros entre registos na Comunidade (^35^)](anexo/7-9-regulamento-ce-n-o-789-2004-do-parlamento-europeu-e-do-c.md)
 
-[7.9. Regulamento (CE) n.º 789/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo à transferência de navios de carga e de passageiros entre registos na Comunidade (^36^)](anexo/7-9-regulamento-ce-n-o-789-2004-do-parlamento-europeu-e-do-c.md)
+[7.10. Directiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade (^36^)](anexo/7-10-directiva-2005-44-ce-do-parlamento-europeu-e-do-conselh.md)
 
-[7.10. Directiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade (^37^)](anexo/7-10-directiva-2005-44-ce-do-parlamento-europeu-e-do-conselh.md)
-
-[7.11. Directiva 2005/65/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa ao reforço da segurança nos portos (^38^)](anexo/7-11-directiva-2005-65-ce-do-parlamento-europeu-e-do-conselh.md)
+[7.11. Directiva 2005/65/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa ao reforço da segurança nos portos (^37^)](anexo/7-11-directiva-2005-65-ce-do-parlamento-europeu-e-do-conselh.md)
 
 [Índice cronológico](anexo/indice-cronologico.md)
 
@@ -116,15 +112,15 @@
 
 > () JO L 50 de 20.2.2004, p. 28.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO 196 de 16.8.1967, p. 1.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO 196 de 16.8.1967, p. 1.»;
 
 > () JO L 50 de 20.2.2004, p. 44.
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO 196 de 16.8.1967, p. 1.»;
+> ([^*2^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO 196 de 16.8.1967, p. 1.»;
 
 > () JO L 47 de 18.2.2004, p. 1.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 22 de 26.1.2005, p. 1.».
+> ([^*3^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0011)) JO L 22 de 26.1.2005, p. 1.».
 
 > () JO L 104 de 8.4.2004, p. 1.
 
@@ -144,11 +140,11 @@
 
 > () JO L 190 de 12.7.2006, p. 1.
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0023)) JO L 377 de 31.12.1991, p. 48.»;
+> ([^*4^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0023)) JO L 377 de 31.12.1991, p. 48.»;
 
 > () JO L 374 de 31.12.1991, p. 1.
 
-> ([^*5^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0025)) JO L 181 de 28.6.1989, p. 47.».
+> ([^*5^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0025)) JO L 181 de 28.6.1989, p. 47.».
 
 > () JO L 78 de 28.3.1996, p. 27.
 
@@ -166,7 +162,7 @@
 
 > () JO L 140 de 30.5.2002, p. 10.
 
-> ([^*6^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0037)) JO L 170 de 3.8.1970, p. 1.»;
+> ([^*6^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0037)) JO L 170 de 3.8.1970, p. 1.»;
 
 > () JO L 325 de 12.12.2003, p. 31.
 
@@ -180,28 +176,26 @@
 
 > () JO L 34 de 9.2.1998, p. 1.
 
-> ([^*7^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0046)) JO L 324 de 29.11.2002, p. 1.
+> ([^*7^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0046)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^*8^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0047)) JO L 184 de 17.7.1999, p. 23.».
+> ([^*8^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0047)) JO L 184 de 17.7.1999, p. 23.».
 
 > () JO L 138 de 1.6.1999, p. 1.
 
-> ([^*9^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0049)) JO L 324 de 29.11.2002, p. 1.»;
+> ([^*9^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0049)) JO L 324 de 29.11.2002, p. 1.»;
 
 > () JO L 115 de 9.5.2003, p. 1.
 
-> ([^*10^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0053)) JO L 324 de 29.11.2002, p. 1.».
-
-> () JO L 166 de 30.4.2004, p. 124.
+> ([^*10^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0053)) JO L 324 de 29.11.2002, p. 1.».
 
 > () JO L 129 de 29.4.2004, p. 6.
 
 > () JO L 138 de 30.4.2004, p. 19.
 
-> ([^*11^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0058)) JO L 324 de 29.11.2002, p. 1.»;
+> ([^*11^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0058)) JO L 324 de 29.11.2002, p. 1.»;
 
 > () JO L 255 de 30.9.2005, p. 152.
 
-> ([^*12^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0060)) JO L 373 de 31.12.1991, p. 29.».
+> ([^*12^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#src.E0060)) JO L 373 de 31.12.1991, p. 29.».
 
 > () JO L 310 de 25.11.2005, p. 28.

@@ -1,4 +1,4 @@
-### 3.6. Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^14^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0019))
+#### 3.6. Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^14^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0019))
 
 No que se refere à Directiva 2003/87/CE, deverá ser atribuída competência à Comissão para aprovar as disposições necessárias à execução do n.º 5 do artigo 11.º-B, para aprovar orientações para a monitorização e a comunicação de informações relativas a emissões, para aprovar um regulamento com vista à criação de um sistema de registos normalizado e seguro, dispondo nomeadamente sobre a utilização e identificação de RCE e URE no regime comunitário e sobre a observação do nível dessa utilização, para alterar o anexo III nos termos do artigo 22.º, para aprovar a inclusão de actividades e gases com efeito de estufa que não constem do anexo I, para elaborar quaisquer disposições necessárias em matéria de reconhecimento mútuo de licenças de emissão ao abrigo de acordos com países terceiros e para aprovar métodos normalizados ou reconhecidos de vigilância de emissões de outros gases com efeito de estufa. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2003/87/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -30,7 +30,9 @@ A Comissão pode alterar o anexo III, salvo os critérios 1), 5) e 7), para o pe
 
 a) O n.º 1 passa a ter a seguinte redacção:
 
-«1. Tendo em conta todos os critérios aplicáveis, nomeadamente os efeitos no mercado interno, as potenciais distorções da concorrência, a integridade ambiental do regime e a fiabilidade do sistema de monitorização e de comunicação de informações previsto, os Estados-Membros podem, a partir de 2008, aplicar o regime de comércio de licenças de emissão nos termos da presente directiva a:
+«1.
+
+Tendo em conta todos os critérios aplicáveis, nomeadamente os efeitos no mercado interno, as potenciais distorções da concorrência, a integridade ambiental do regime e a fiabilidade do sistema de monitorização e de comunicação de informações previsto, os Estados-Membros podem, a partir de 2008, aplicar o regime de comércio de licenças de emissão nos termos da presente directiva a:
 
 a) Instalações não enumeradas no anexo I, desde que a inclusão dessas instalações seja aprovada pela Comissão pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 23.º; e
 
@@ -40,7 +42,9 @@ A partir de 2005, os Estados-Membros podem, nas mesmas condições, aplicar o re
 
 b) O n.º 3 passa a ter a seguinte redacção:
 
-«3. A Comissão pode, por sua própria iniciativa, ou deve, a pedido de um Estado-Membro, aprovar orientações para a monitorização e a comunicação de emissões resultantes de actividades, instalações e gases com efeito de estufa não enumerados no anexo I, desde que essa monitorização e comunicação possam ser efectuadas com suficiente precisão.
+«3.
+
+A Comissão pode, por sua própria iniciativa, ou deve, a pedido de um Estado-Membro, aprovar orientações para a monitorização e a comunicação de emissões resultantes de actividades, instalações e gases com efeito de estufa não enumerados no anexo I, desde que essa monitorização e comunicação possam ser efectuadas com suficiente precisão.
 
 Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 23.º.»;
 

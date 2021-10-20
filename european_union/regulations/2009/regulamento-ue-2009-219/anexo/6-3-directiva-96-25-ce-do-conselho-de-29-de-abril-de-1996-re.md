@@ -1,4 +1,4 @@
-### 6.3. Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação e à utilização de matérias-primas para alimentação animal ([^24^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0035))
+#### 6.3. Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação e à utilização de matérias-primas para alimentação animal ([^24^](http://publications.europa.eu/resource/cellar/d008843c-2b5b-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0035))
 
 No que se refere à Directiva 96/25/CE, deverá ser atribuída competência à Comissão para estabelecer e alterar a lista de substâncias cuja circulação ou utilização para alimentação animal seja proibida ou limitada e para alterar o anexo em função da evolução dos conhecimentos científicos e técnicos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 96/25/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -9,6 +9,8 @@ Por razões de eficácia, os prazos normalmente aplicáveis no âmbito do proced
 Por conseguinte, a Directiva 96/25/CE é alterada do seguinte modo:
 
 1. O segundo travessão da alínea g) do n.º 1 do artigo 5.º passa a ter a seguinte redacção:
+
+—
 
 «— em medidas comunitárias incluídas numa lista a elaborar pela Comissão. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 13.º;»;
 
@@ -30,7 +32,9 @@ a) O n.º 3 passa a ter a seguinte redacção:
 
 b) São aditados os seguintes números:
 
-«4. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 e a alínea b) do n.º 5 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+«4.
+
+Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 e a alínea b) do n.º 5 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
 Os prazos previstos na alínea c) do n.º 3 e nas alíneas b) e e) do n.º 4 do artigo 5.º-A da Decisão 1999/468/CE são de dois meses, um mês e dois meses, respectivamente.
 
