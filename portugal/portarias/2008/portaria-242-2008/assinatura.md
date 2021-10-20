@@ -17,3 +17,5 @@ F = montante fixo de (euro) 500;
 VM = valor fixo de (euro) 50 por movimento;
 
 NM = número total de movimentos previsto na notific
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 213/2021 - Diário da República n.º 203/2021, Série I de 2021-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/213-2021-173054075), em vigor a partir de 2021-10-20
