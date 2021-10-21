@@ -41,3 +41,5 @@ b) A massa máxima operacional da UA; e
 c) O período de permanência em território nacional.
 
 6 - O registo é público, com referência ao nome e contacto do operador, número de registo e informação sobre a existência de eventuais mecanismos suscetíveis de afetar a privacidade dos cidadãos, designadamente equipamento que permita a captação de som ou imagens.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 87/2021 - Diário da República n.º 204/2021, Série I de 2021-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2021-173109815), em vigor a partir de 2021-10-21

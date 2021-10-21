@@ -35,3 +35,5 @@
 [Artigo 16.º — Norma transitória](artigo-0016.md)
 
 [Artigo 17.º — Regulamentação](artigo-0017.md)
+
+[Assinatura](assinatura.md)

@@ -23,3 +23,5 @@ f) «Operador», pessoa singular ou coletiva envolvida, ou que se propõe envolv
 g) «Piloto remoto», uma pessoa singular responsável por conduzir em segurança o voo de uma aeronave não tripulada operando os seus comandos de voo manualmente ou, no caso das aeronaves não tripuladas em voo automático, controlando a sua rota e apto para intervir e alterar a rota a qualquer momento;
 
 h) «Sistema de aeronave não tripulada (UAS, Unmanned Aircraft System)», sistema que compreende a aeronave não tripulada e o equipamento de controlo remoto da mesma.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 87/2021 - Diário da República n.º 204/2021, Série I de 2021-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2021-173109815), em vigor a partir de 2021-10-21

@@ -7,3 +7,5 @@
 3 - Ao operador de UAS não residente em território nacional, mencionado no n.º 5 do artigo 3.º, é atribuído um código de identificação provisório com uma referência «TEMP», com validade correspondente ao tempo de permanência em território nacional e referência expressa à data da referida comunicação, devendo o mesmo ser colocado pelo próprio na estrutura da UA, designadamente através de uma etiqueta, autocolante ou de qualquer outro meio que possa ser fixado ou inscrito na aeronave de forma indelével.
 
 4 - O disposto nos números anteriores não é aplicável se a ANAC determinar a obrigatoriedade de instalação de equipamento de identificação eletrónica da aeronave, tal como previsto na parte final do n.º 3 do artigo 4.º, o qual deve ser afixado na estrutura da UA e mantido em condições de funcionamento, de acordo com o regulamento da ANAC que aprove as condições dessa identificação.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 87/2021 - Diário da República n.º 204/2021, Série I de 2021-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2021-173109815), em vigor a partir de 2021-10-21
