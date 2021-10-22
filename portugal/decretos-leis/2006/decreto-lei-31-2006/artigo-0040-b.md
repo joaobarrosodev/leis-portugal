@@ -16,8 +16,12 @@ f) O incumprimento, pelos intervenientes referidos no n.º 1 do artigo 24.º, da
 
 g) O incumprimento, pelos intervenientes do SPN que exercem as atividades referidas nas alíneas a) a d) do n.º 1 do artigo 12.º, das obrigações de prestação de informação à ENMC, E.P.E., nos termos do artigo 24.º-C.
 
+h) A violação do disposto na portaria prevista no n.º 4 do artigo 8.º
+
 2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
 3 - A tentativa é punível com a coima aplicável à contraordenação consumada, especialmente atenuada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69-A/2021 - Diário da República n.º 205/2021, 1º Suplemento, Série I de 2021-10-21](https://diariodarepublica.pt/dr/detalhe/lei/69-a-2021-173166329), em vigor a partir de 2021-10-22
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20
