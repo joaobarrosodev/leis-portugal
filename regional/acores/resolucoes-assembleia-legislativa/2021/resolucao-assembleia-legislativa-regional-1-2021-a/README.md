@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-01-06 | Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 1/2021/A |
 | 2021-08-12 | Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 49/2021/A |
+| 2021-10-26 | Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 52/2021/A |
