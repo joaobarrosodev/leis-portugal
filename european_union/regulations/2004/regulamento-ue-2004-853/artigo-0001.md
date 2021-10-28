@@ -14,7 +14,7 @@ b) À preparação, manipulação e armazenagem domésticas de géneros aliment�
 
 c) Ao fornecimento directo, pelo produtor, de pequenas quantidades de produtos primários ao consumidor final ou a estabelecimentos de comércio retalhista que abasteçam directamente o consumidor final;
 
-d) Ao fornecimento directo, pelo produtor, de pequenas quantidades de carne de aves de capoeira e de lagomorfos abatidos na exploração, ao consumidor final ou a estabelecimentos de comércio retalhista que abasteçam directamente o consumidor final com esta carne fresca;
+d) Ao fornecimento direto, pelo produtor, de pequenas quantidades de carne de aves de capoeira e de lagomorfos abatidos na exploração ao consumidor final ou a estabelecimentos de comércio retalhista que abasteçam diretamente o consumidor final com essa carne;
 
 e) A caçadores que forneçam pequenas quantidades de caça ou de carne de caça selvagem directamente ao consumidor final ou a estabelecimentos de comércio retalhista que abasteçam directamente o consumidor final.
 

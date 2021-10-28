@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
 | 2021-01-01 | REGULAMENTO DELEGADO (UE) 2020/2192 |
 | 2021-09-09 | REGULAMENTO DELEGADO (UE) 2021/1374 |
+| 2021-10-28 | REGULAMENTO (UE) 2021/1756 |

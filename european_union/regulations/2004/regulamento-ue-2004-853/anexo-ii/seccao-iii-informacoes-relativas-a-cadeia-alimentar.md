@@ -8,7 +8,7 @@ Os operadores das empresas do sector alimentar responsáveis por matadouros deve
 
 3. As informações pertinentes sobre a cadeia alimentar referidas no ponto 1 devem incluir, em especial:
 
-a) O estatuto da exploração de proveniência ou o estatuto sanitário regional e se a exploração está oficialmente reconhecida para aplicar condições de habitação controladas em relação às triquinas, em conformidade com o anexo IV, capítulo I, ponto A, do Regulamento (CE) n.º 2075/2005 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/b8f6cff0-169a-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0008));
+a) O estatuto da exploração de proveniência ou o estatuto sanitário regional e se a exploração está oficialmente reconhecida para aplicar condições de habitação controladas em relação às triquinas, em conformidade com o anexo IV, capítulo I, ponto A, do Regulamento (CE) n.º 2075/2005 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/796cf94d-473b-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 b) O estatuto sanitário dos animais;
 
