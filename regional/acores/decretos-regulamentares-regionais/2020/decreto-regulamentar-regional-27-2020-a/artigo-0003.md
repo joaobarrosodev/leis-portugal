@@ -26,4 +26,6 @@ e) No que concerne às edificações destinadas ao armazenamento, transformaçã
 
 2 - Para verificação das condições previstas no número anterior o requerimento deve ser instruído com o projeto de arquitetura das obras a realizar.
 
-3 - Sem prejuízo do disposto nas alíneas d) e e) do número anterior, a área total de implantação de edificações pode exceder aqueles limites, desde que devidamente justificado com base em elementos técnicos e económicos, mas, em qualquer caso, nunca poderá ser excedido o limite máximo de 2000 m2.
+3 - Sem prejuízo do disposto nas alíneas d) e e) do número anterior, a área total de implantação de edificações pode exceder aqueles limites, desde que devidamente justificado com base em elementos técnicos e económicos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 26/2021/A - Diário da República n.º 209/2021, Série I de 2021-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2021-173452294), em vigor a partir de 2021-10-28

@@ -18,10 +18,12 @@
 
 [Artigo 8.º — Obras decorrentes de exigências legais supervenientes](artigo-0008.md)
 
-[Artigo 9.º](artigo-0009.md)
+[Artigo 9.º — Vias de comunicação, seus acessos e outros empreendimentos e construções de relevante interesse público](artigo-0009.md)
 
 [Artigo 10.º — Obras indispensáveis para a defesa do património cultural e ambiental](artigo-0010.md)
 
 [Artigo 11.º — Obras indispensáveis para a instalação de telecomunicações e postos de abastecimento de combustíveis](artigo-0011.md)
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)

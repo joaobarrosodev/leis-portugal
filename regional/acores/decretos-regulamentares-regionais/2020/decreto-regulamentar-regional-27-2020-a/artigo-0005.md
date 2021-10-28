@@ -10,4 +10,6 @@ c) No caso de se tratar de uma obra de ampliação, a presente exceção não te
 
 d) Seja apresentado o projeto de arquitetura de reconstrução e ampliação das obras a realizar;
 
-e) A área total de implantação, incluindo ampliações, não exceda os 300 m2.
+e) Tratando-se de ampliação, a área total de implantação não exceda os 300 m2.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 26/2021/A - Diário da República n.º 209/2021, Série I de 2021-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2021-173452294), em vigor a partir de 2021-10-28
