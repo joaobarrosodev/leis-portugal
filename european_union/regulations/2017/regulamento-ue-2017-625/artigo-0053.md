@@ -1,6 +1,8 @@
 ###### Artigo 53.º — Controlos oficiais não efetuados nos postos de controlo fronteiriços
 
-1. A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito às regras destinadas a estabelecer os casos e as condições em que:
+1.
+
+A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito às regras destinadas a estabelecer os casos e as condições em que:
 
 a) Os controlos de identidade e os controlos físicos das remessas de animais e mercadorias das categorias referidas no artigo 47.º, n.º 1, podem ser efetuados pelas autoridades competentes em pontos de controlo que não sejam postos de controlo fronteiriços, desde que esses pontos de controlo cumpram os requisitos previstos no artigo 64.º, n.º 3, e nos atos de execução adotados nos termos do artigo 64.º, n.º 4;
 
@@ -16,7 +18,7 @@ ii) bagagens pessoais dos passageiros,
 
 iii) mercadorias encomendadas por vendas através de contratos à distância, inclusive por telefone ou através da Internet,
 
-iv) animais de companhia que reúnam as condições estabelecidas no artigo 5.º do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0014));
+iv) animais de companhia que reúnam as condições estabelecidas no artigo 5.º do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0014));
 
 e) Os controlos documentais de remessas de vegetais, produtos vegetais e outros objetos referidos no artigo 47.º, n.º 1, alínea c), podem ser efetuados à distância do posto de controlo fronteiriço.
 

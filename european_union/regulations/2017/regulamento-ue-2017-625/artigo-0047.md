@@ -1,6 +1,8 @@
 ###### Artigo 47.º — Animais e mercadorias sujeitos a controlos oficiais nos postos de controlo fronteiriços
 
-1. A fim de determinar se são cumpridas as regras a que se refere o artigo 1.º, n.º 2, as autoridades competentes efetuam controlos oficiais, no posto de controlo fronteiriço de primeira chegada à União, de cada remessa das seguintes categorias de animais e mercadorias que entram na União:
+1.
+
+A fim de determinar se são cumpridas as regras a que se refere o artigo 1.º, n.º 2, as autoridades competentes efetuam controlos oficiais, no posto de controlo fronteiriço de primeira chegada à União, de cada remessa das seguintes categorias de animais e mercadorias que entram na União:
 
 a) Animais;
 
@@ -10,11 +12,13 @@ c) Vegetais, produtos vegetais e outros objetos, como referidos nas listas estab
 
 d) Mercadorias de certos países terceiros relativamente às quais a Comissão tenha decidido, por meio dos atos de execução previstos no n.º 2, alínea b), do presente artigo, que é necessário impor um aumento temporário dos controlos oficiais aquando da sua entrada na União devido a um risco conhecido ou emergente ou por haver provas de que pode estar a ocorrer um incumprimento grave em larga escala das regras a que se refere o artigo 1.º, n.º 2;
 
-e) Animais e mercadorias sujeitos a uma medida de emergência prevista em atos adotados nos termos do artigo 53.º do Regulamento (CE) n.º 178/2002, do artigo 249.º do Regulamento (UE) 2016/429, ou do artigo 28.º, n.º 1, do artigo 30.º, n.º 1, do artigo 40.º, n.º 3, do artigo 41.º, n.º 3, do artigo 49.º, n.º 1, do artigo 53.º, n.º 3, e do artigo 54.º, n.º 3, do Regulamento (UE) 2016/2031, que requeira que as remessas desses animais ou mercadorias, identificados através dos respetivos códigos da Nomenclatura Combinada, sejam sujeitas a controlos oficiais aquando da sua entrada na União;
+e) Animais e mercadorias sujeitos a uma medida de emergência prevista em atos adotados nos termos do artigo 53.º do Regulamento (CE) n.º 178/2002, do artigo 261.º do Regulamento (UE) 2016/429, ou do artigo 28.º, n.º 1, do artigo 30.º, n.º 1, do artigo 40.º, n.º 3, do artigo 41.º, n.º 3, do artigo 49.º, n.º 1, do artigo 53.º, n.º 3, e do artigo 54.º, n.º 3, do Regulamento (UE) 2016/2031 que requeira que as remessas desses animais ou mercadorias, identificados através dos respetivos códigos da Nomenclatura Combinada, sejam sujeitas a controlos oficiais aquando da sua entrada na União;
 
 f) Os animais e as mercadorias cuja entrada na União está sujeita a condições ou medidas estabelecidas por atos adotados nos termos, respetivamente, dos artigos 126.º ou 128.º, ou das regras a que se refere o artigo 1.º, n.º 2, que requeiram que o cumprimento dessas condições ou medidas seja verificado aquando da entrada dos animais ou das mercadorias na União.
 
-2. A Comissão, por meio de atos de execução:
+2.
+
+A Comissão, por meio de atos de execução:
 
 a) Estabelece listas de todos os animais e mercadorias referidos no n.º 1, alíneas a) e b), indicando os respetivos códigos da Nomenclatura Combinada; e
 

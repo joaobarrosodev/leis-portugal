@@ -10,13 +10,15 @@ b) São suprimidos os n.^os^ 1 e 2;
 
 c) No n.º 3, o proémio passa a ter a seguinte redação:
 
-«3. Os controlos oficiais efetuados nos termos do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0025)) incluem:
+«3. Os controlos oficiais efetuados nos termos do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0025)) incluem:
 
 2) O artigo 37.º é alterado do seguinte modo:
 
 a) No n.º 1, o primeiro parágrafo passa a ter a seguinte redação:
 
-«1. No que respeita às denominações de origem protegidas, indicações geográficas protegidas e especialidades tradicionais garantidas que designam produtos originários da União, a verificação da conformidade com o caderno de especificações do produto, antes da colocação do produto no mercado, é efetuada:
+«1.
+
+No que respeita às denominações de origem protegidas, indicações geográficas protegidas e especialidades tradicionais garantidas que designam produtos originários da União, a verificação da conformidade com o caderno de especificações do produto, antes da colocação do produto no mercado, é efetuada:
 
 a) Pelas autoridades competentes designadas nos termos do artigo 4.º do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**; ou,
 

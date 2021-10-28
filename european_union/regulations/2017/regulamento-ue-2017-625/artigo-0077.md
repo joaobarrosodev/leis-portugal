@@ -1,8 +1,10 @@
 ###### Artigo 77.º — Regras relativas a controlos oficiais específicos e às medidas a adotar no seguimento desses controlos
 
-1. A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito a regras relativas à realização de controlos oficiais específicos e a medidas em caso de incumprimento, a fim de ter em conta as especificidades das seguintes categorias de animais e mercadorias ou as disposições e meios relativos ao seu transporte:
+1.
 
-a) Remessas de produtos da pesca frescos desembarcados diretamente de navios de pesca que arvorem pavilhão de um país terceiro em portos designados pelos Estados-Membros nos termos do artigo 5.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0016));
+A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito a regras relativas à realização de controlos oficiais específicos e a medidas em caso de incumprimento, a fim de ter em conta as especificidades das seguintes categorias de animais e mercadorias ou as disposições e meios relativos ao seu transporte:
+
+a) Remessas de produtos da pesca frescos desembarcados diretamente de navios de pesca que arvorem pavilhão de um país terceiro em portos designados pelos Estados-Membros nos termos do artigo 5.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0016));
 
 b) Remessas de caça selvagem de pelo, não esfolada;
 
@@ -26,7 +28,9 @@ k) Animais e mercadorias isentos do disposto no artigo 47.º nos termos do artig
 
 2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito às condições de monitorização do transporte e da chegada de remessas de certos animais e mercadorias, desde o posto de controlo fronteiriço de chegada até ao estabelecimento do local de destino na União, ao posto de controlo fronteiriço do local de destino ou ao posto de controlo fronteiriço do local de saída.
 
-3. A Comissão pode, por meio de atos de execução, estabelecer regras respeitantes:
+3.
+
+A Comissão pode, por meio de atos de execução, estabelecer regras respeitantes:
 
 a) Aos modelos de certificados oficiais e às regras de emissão desses certificados; e
 

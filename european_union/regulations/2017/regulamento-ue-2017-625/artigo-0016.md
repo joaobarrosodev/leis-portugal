@@ -2,9 +2,11 @@
 
 1. Nos domínios regidos pelas regras previstas na presente secção, tais regras são aplicáveis adicionalmente às demais regras previstas no presente regulamento.
 
-2. Ao adotar atos delegados e atos de execução previstos na presente secção, a Comissão deve ter em conta o seguinte:
+2.
 
-a) A experiência adquirida pelas autoridades competentes e pelos operadores de empresas do setor alimentar e de alimentos para animais com a aplicação dos procedimentos referidos no artigo 5.º do Regulamento (CE) n.º 852/2004 do parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0007)) e no artigo 6.º do Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0008));
+Ao adotar atos delegados e atos de execução previstos na presente secção, a Comissão deve ter em conta o seguinte:
+
+a) A experiência adquirida pelas autoridades competentes e pelos operadores de empresas do setor alimentar e de alimentos para animais com a aplicação dos procedimentos referidos no artigo 5.º do Regulamento (CE) n.º 852/2004 do parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0007)) e no artigo 6.º do Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 b) A evolução científica e tecnológica;
 
@@ -14,7 +16,9 @@ d) Os riscos para a saúde humana e animal e para a fitossanidade associados aos
 
 e) Informações sobre eventuais infrações intencionais cometidas através de práticas fraudulentas ou enganosas.
 
-3. Ao adotar atos delegados e atos de execução previstos na presente secção, e na medida em que tal não obste à concretização dos objetivos visados pelas regras a que se refere o artigo 1.º, n.º 2, a Comissão deve ter também em conta os seguintes elementos:
+3.
+
+Ao adotar atos delegados e atos de execução previstos na presente secção, e na medida em que tal não obste à concretização dos objetivos visados pelas regras a que se refere o artigo 1.º, n.º 2, a Comissão deve ter também em conta os seguintes elementos:
 
 a) A necessidade de facilitar a aplicação dos atos delegados e dos atos de execução, tendo em conta a natureza e a dimensão das pequenas empresas;
 

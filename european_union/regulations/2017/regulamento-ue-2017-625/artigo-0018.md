@@ -2,7 +2,9 @@
 
 1. Os controlos oficiais efetuados para verificar o cumprimento das regras a que se refere o artigo 1.º, n.º 2, do presente regulamento, em relação a produtos de origem animal destinados ao consumo humano, incluem a verificação do cumprimento dos requisitos estabelecidos nos Regulamentos (CE) n.º 852/2004, (CE) n.º 853/2004, (CE) n.º 1069/2009, e (CE) n.º 1099/2009, consoante o que for aplicável.
 
-2. Os controlos oficiais referidos no n.º 1 efetuados em relação à produção de carne incluem:
+2.
+
+Os controlos oficiais referidos no n.º 1 efetuados em relação à produção de carne incluem:
 
 a) A inspeção *ante-mortem* efetuada no matadouro por um veterinário oficial que pode, no que diz respeito à pré-seleção de animais, ser assistido por auxiliares oficiais formados para o efeito;
 
@@ -18,13 +20,15 @@ ii) presença de resíduos de medicamentos veterinários e de contaminantes em p
 
 iii) auditorias das boas práticas de higiene e dos procedimentos baseados nos princípios da APPCC,
 
-iv) testes laboratoriais destinados a detetar a presença de agentes zoonóticos e de doenças animais e a verificar o cumprimento dos critérios microbiológicos na aceção do artigo 2.º, alínea b), do Regulamento (CE) n.º 2073/2005 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0009)),
+iv) testes laboratoriais destinados a detetar a presença de agentes zoonóticos e de doenças animais e a verificar o cumprimento dos critérios microbiológicos na aceção do artigo 2.º, alínea b), do Regulamento (CE) n.º 2073/2005 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0009)),
 
 v) manuseamento e eliminação de subprodutos animais e de matérias de risco especificadas,
 
 vi) saúde e bem-estar dos animais.
 
-3. A autoridade competente pode, com base numa análise de risco, autorizar o pessoal do matadouro a prestar assistência na execução das tarefas relacionadas com os controlos oficiais referidos no n.º 2 em estabelecimentos de abate de aves de capoeira ou de lagomorfos, ou, em estabelecimentos de abate de animais de outras espécies, a efetuar tarefas específicas de recolha de amostras e de teste, relacionados com aqueles controlos, na condição de o pessoal:
+3.
+
+A autoridade competente pode, com base numa análise de risco, autorizar o pessoal do matadouro a prestar assistência na execução das tarefas relacionadas com os controlos oficiais referidos no n.º 2 em estabelecimentos de abate de aves de capoeira ou de lagomorfos, ou, em estabelecimentos de abate de animais de outras espécies, a efetuar tarefas específicas de recolha de amostras e de teste, relacionados com aqueles controlos, na condição de o pessoal:
 
 a) Atuar independentemente do pessoal de produção do matadouro;
 
@@ -36,9 +40,11 @@ c) Efetuar essas tarefas na presença e seguindo as instruções do veterinário
 
 5. O veterinário oficial permanece responsável pelas decisões tomadas no seguimento dos controlos oficiais previstos nos n.^os^ 2 e 4, mesmo que tenha atribuído ao auxiliar oficial a execução de uma ação.
 
-6. Para efeitos dos controlos oficiais referidos no n.º 1 efetuados sobre moluscos bivalves vivos, as autoridades competentes devem classificar as respetivas zonas de produção e de afinação.
+6. Para efeitos dos controlos oficiais referidos no n.º 1 efetuados sobre moluscos bivalves, equinodermes, tunicados e gastrópodes marinhos vivos, as autoridades competentes devem classificar as respetivas zonas de produção e de afinação.
 
-7. A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito às regras específicas para a execução dos controlos oficiais referidos nos n.^os^ 2 a 6 do presente artigo relativas:
+7.
+
+A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito às regras específicas para a execução dos controlos oficiais referidos nos n.^os^ 2 a 6 do presente artigo relativas:
 
 a) Aos critérios e às condições para determinar, não obstante o disposto no n.º 2, alínea a), os casos em que a inspeção *ante-mortem* em certos matadouros pode ser efetuada sob a supervisão ou sob a responsabilidade de um veterinário oficial, desde que essas exceções não afetem a concretização dos objetivos do presente regulamento;
 
@@ -52,7 +58,11 @@ e) Aos critérios e às condições para determinar os casos em que existem gara
 
 f) Aos critérios e às condições para determinar, não obstante o disposto no n.º 2, alínea c), os casos em que, na hipótese de abate de emergência, a inspeção *post-mortem* deve ser efetuada pelo veterinário oficial;
 
-g) Aos critérios e às condições para determinar, relativamente aos Pectinídeos, aos gastrópodes marinhos e aos Holoturioides, não obstante o disposto no n.º 6, os casos em que as zonas de produção e de afinação não devem ser classificadas;
+g) Aos critérios e às condições para determinar, não obstante o disposto no n.º 6, os casos em que as zonas de produção e de afinação não devem ser classificadas, relativamente a:
+
+i) Pectinídeos, e
+
+ii) quando estes não se alimentam por filtração: equinodermes e gastrópodes marinhos;
 
 h) Às exceções específicas aplicáveis aos *Rangifer tarandus tarandus*, *Lagopus lagopus* e *Lagopus mutus*, a fim de permitir a continuação de costumes e práticas locais e tradicionais ancestrais, desde que as exceções não afetem a concretização dos objetivos do presente regulamento;
 
@@ -62,11 +72,13 @@ j) Aos requisitos mínimos específicos aplicáveis ao pessoal das autoridades c
 
 k) Aos requisitos mínimos adequados em termos de formação aplicáveis ao pessoal dos matadouros que presta assistência na execução das tarefas relacionadas com os controlos oficiais e com outras atividades oficiais nos termos do n.º 3.
 
-8. A Comissão estabelece, por meio de atos de execução, regras sobre as disposições práticas uniformes para a realização dos controlos oficiais referidos no presente artigo no que diz respeito:
+8.
+
+A Comissão estabelece, por meio de atos de execução, regras sobre as disposições práticas uniformes para a realização dos controlos oficiais referidos no presente artigo no que diz respeito:
 
 a) Aos requisitos específicos para a realização de controlos oficiais e à frequência mínima uniforme desses controlos, tendo em conta os perigos e riscos específicos que existem em relação a cada produto de origem animal e aos diferentes procedimentos a que é submetido, caso seja necessário um nível mínimo de controlos oficiais para fazer face a perigos e riscos uniformes reconhecidos que possam ser colocados por produtos de origem animal;
 
-b) Às condições para a classificação e monitorização das zonas de produção e de afinação para os moluscos bivalves vivos;
+b) Às condições para a classificação e monitorização das zonas de produção e de afinação para os moluscos bivalves, equinodermes, tunicados e gastrópodes marinhos vivos;
 
 c) Aos casos em que, relativamente a incumprimentos específicos, as autoridades competentes devem tomar uma ou mais medidas referidas no artigo 137.º, n.º 2, e no artigo 138.º, n.º 2;
 
