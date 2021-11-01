@@ -12,12 +12,16 @@
 
 [Artigo 5.º — Disponibilização de alternativa](artigo-0005.md)
 
-[Artigo 6.º — Regime contraordenacional](artigo-0006.md)
+[Artigo 6.º — Contraordenações](artigo-0006.md)
 
-[Artigo 7.º — Fiscalização](artigo-0007.md)
+[Artigo 7.º — Fiscalização, instrução e decisão](artigo-0007.md)
+
+[Artigo 7.º-A — Produto das coimas](artigo-0007-a.md)
 
 [Artigo 8.º — Sensibilização dos consumidores](artigo-0008.md)
 
 [Artigo 9.º — Regulamentação](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)

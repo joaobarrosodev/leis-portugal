@@ -1,5 +1,13 @@
-###### Artigo 6.º — Regime contraordenacional
+###### Artigo 6.º — Contraordenações
 
-1 - O incumprimento do disposto na presente lei constitui contraordenação.
+1 - Constitui contraordenação económica leve, punível nos termos do Regime Jurídico das Contraordenações Económicas (RJCE), aprovado em anexo ao Decreto-Lei n.º 9/2021, de 29 de janeiro:
 
-2 - A definição do regime contraordenacional, incluindo o montante das coimas a aplicar, o seu destino e processamento, é definido pelo Governo através de regulamentação específica.
+a) A disponibilização de sacos de plástico muito leves e a comercialização e produtos em sacos de plástico muito leves, nos termos da alínea a) do n.º 1 do artigo 4.º;
+
+b) A comercialização de produtos acondicionados em recipientes de plástico de utilização única como cuvetes e caixas, com ou sem tampa, nos termos da alínea b) do n.º 1 do artigo 4.º
+
+2 - A não disponibilização aos consumidores de alternativas reutilizáveis ou feitas de um único material, nos termos do artigo anterior.
+
+3 - A tentativa e a negligência são puníveis nos termos do RJCE.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 78/2021 - Diário da República n.º 187/2021, Série I de 2021-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2021-171871496), em vigor a partir de 2021-11-01
