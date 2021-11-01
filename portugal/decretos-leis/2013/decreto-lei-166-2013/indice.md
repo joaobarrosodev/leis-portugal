@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
+[Artigo 2.º-A — Âmbito subjetivo das práticas negociais no setor agroalimentar](artigo-0002-a.md)
+
 [Artigo 3.º — Aplicação de preços ou de condições de venda discriminatórios](artigo-0003.md)
 
 [Artigo 4.º — Transparência e equilíbrio nas relações comerciais](artigo-0004.md)
@@ -17,6 +19,12 @@
 [Artigo 7.º — Práticas negociais abusivas](artigo-0007.md)
 
 [Artigo 7.º-A — Fiscalização, investigação e denúncia](artigo-0007-a.md)
+
+[Artigo 7.º-B — Práticas negociais proibidas no setor agroalimentar](artigo-0007-b.md)
+
+[Artigo 7.º-C — Práticas negociais sujeitas a acordo no setor agroalimentar](artigo-0007-c.md)
+
+[Artigo 7.º-D — Denúncia e investigação](artigo-0007-d.md)
 
 [Artigo 8.º — Medidas cautelares](artigo-0008.md)
 

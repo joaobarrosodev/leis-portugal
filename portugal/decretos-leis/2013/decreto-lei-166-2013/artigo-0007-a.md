@@ -6,4 +6,6 @@
 
 3 - A disponibilização à entidade fiscalizadora das informações, documentos e demais elementos necessários à investigação não constitui incumprimento de qualquer dever de segredo imposto por regulamento ou contratualmente estabelecido.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76/2021 - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2021-170322928), em vigor a partir de 2021-11-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2019-124283152), em vigor a partir de 2020-01-01

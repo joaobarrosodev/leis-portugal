@@ -6,4 +6,6 @@
 
 3 - Os membros do Governo responsáveis pelas áreas da economia e da agricultura podem criar um mecanismo de acompanhamento da autorregulação, por portaria, que também define as competências e o modo de funcionamento do mesmo.
 
-4 - O financiamento do mecanismo de acompanhamento da autorregulação é assegurado exclusivamente pelas entidades que dele beneficiem, sem prejuízo do disposto na alínea d) do n.º 1 do artigo 14.º
+4 - O financiamento do mecanismo de acompanhamento da autorregulação é assegurado exclusivamente pelas entidades que dele beneficiem.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76/2021 - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2021-170322928), em vigor a partir de 2021-11-01

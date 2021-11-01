@@ -16,6 +16,12 @@ d) Na obtenção de quaisquer contrapartidas por promoções em curso ou já oco
 
 e) Uma alteração retroativa, ainda que extracontratual, de condições estabelecidas em contratos de fornecimento.
 
+f) Na penalização do fornecedor pela dificuldade de fornecimento de encomendas desproporcionadas face às quantidades normais do consumo do adquirente ou aos volumes habituais de entregas do vendedor, quando o fornecimento que, em condições normais, seria concluído o não puder ser, por motivos imprevistos e de força maior, recaindo sobre o fornecedor o ónus de provar esse impedimento;
+
+g) Na aquisição, utilização ou divulgação ilegais de segredos comerciais do fornecedor, como tal configuradas no Código da Propriedade Industrial, aprovado em anexo ao Decreto-Lei n.º 110/2018, de 10 de dezembro, na sua redação atual;
+
+h) Na ameaça ou concretização de atos de retaliação comercial contra o fornecedor que exerce os seus direitos contratuais ou legais, nomeadamente ao apresentar uma queixa às autoridades competentes ou ao cooperar com as autoridades competentes no decurso de uma investigação.
+
 2 - Para efeitos da alínea b) do n.º 1, consideram-se como «exorbitantes relativamente às condições gerais de venda» os preços, condições de pagamento, modalidades de venda, sanções contratuais, ou condições de cooperação comercial que se traduzam na concessão de um benefício ao comprador, ou ao vendedor, não proporcional ao volume de compras ou vendas ou, se for caso disso, ao valor dos serviços prestados.
 
 3 - São ainda proibidas quaisquer práticas negociais entre empresas que se traduzam na dedução, por uma das partes, de valores aos montantes da faturação devidos pelo fornecimento de bens ou prestação de serviços, quando:
@@ -30,7 +36,7 @@ a) Uma imposição de antecipação de cumprimento de contratos, sem indemnizaç
 
 b) Uma imposição de débitos não contratualmente previstos, após o fornecimento dos bens ou serviços.
 
-5 - Quando o fornecedor seja uma micro ou pequena empresa, organização de produtores ou cooperativa, são ainda proibidas as práticas negociais do comprador que se traduzam em impor um pagamento, diretamente ou sob a forma de desconto:
+5 - São ainda proibidas as práticas negociais do comprador que se traduzam em impor um pagamento, diretamente ou sob a forma de desconto:
 
 a) Pela não concretização das expectativas do comprador quanto ao volume ou valor das vendas;
 
@@ -44,15 +50,15 @@ e) Como contribuição para abertura de novos estabelecimentos ou remodelação 
 
 f) Como condição para iniciar uma relação comercial com um fornecedor.
 
-6 - Para além do disposto no número anterior, são proibidas, no setor agroalimentar, as práticas negociais do comprador, quando o fornecedor seja uma micro ou pequena empresa, organização de produtores ou cooperativa, que se traduzam em:
+6 - (Revogado.)
 
-a) Rejeitar ou devolver os produtos entregues, com fundamento na menor qualidade de parte ou da totalidade da encomenda ou no atraso da entrega, sem que seja demonstrada, pelo comprador, a responsabilidade do fornecedor por esse facto;
+7 - O prazo previsto na alínea d) do n.º 1 pode, excecionalmente, ser prolongado no caso de venda de veículos automóveis novos, embarcações de recreio e náutica, máquinas industriais, máquinas agrícolas e autocaravanas, desde que devidamente justificado, designadamente quando a complexidade logística impossibilite o seu cumprimento, e de mútuo acordo entre as partes, não podendo, no entanto, exceder os seis meses.
 
-b) Impor um pagamento, diretamente ou sob a forma de desconto para cobrir qualquer desperdício dos produtos do fornecedor, exceto quando o comprador demonstre que tal se deve a negligência, falha ou incumprimento contratual do fornecedor.
+8 - Qualquer cláusula contratual que viole o disposto no presente artigo é nula e tem-se por não escrita.
 
-7 - Qualquer cláusula contratual que viole o disposto no presente artigo é nula e tem-se por não escrita.
+9 - As práticas negociais não proibidas pelo presente artigo, nomeadamente em virtude da dimensão ou do setor de atividade dos intervenientes, devem ser objeto de autorregulação nos instrumentos a que se refere o artigo 16.º
 
-8 - As práticas negociais não proibidas pelo presente artigo, nomeadamente em virtude da dimensão ou do setor de atividade dos intervenientes, devem ser objeto de autorregulação nos instrumentos a que se refere o artigo 16.º
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76/2021 - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2021-170322928), em vigor a partir de 2021-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2019-124283152), em vigor a partir de 2020-01-01
 
