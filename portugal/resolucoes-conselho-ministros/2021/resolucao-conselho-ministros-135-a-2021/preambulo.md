@@ -69,3 +69,5 @@ Presidência do Conselho de Ministros, 23 de setembro de 2021. - O Primeiro-Mini
 ANEXO
 
 (Regime da situação de alerta a que se referem os n.os 2 e 10 da presente resolução)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 142-A/2021 - Diário da República n.º 211/2021, 2º Suplemento, Série I de 2021-10-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/142-a-2021-173707586), em vigor a partir de 2021-11-01
