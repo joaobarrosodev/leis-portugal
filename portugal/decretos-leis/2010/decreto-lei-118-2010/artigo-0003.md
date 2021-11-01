@@ -12,4 +12,6 @@
 
 6 - As partes podem convencionar prazos de vencimento inferiores.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76/2021 - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2021-170322928), em vigor a partir de 2021-11-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2013 - Diário da República n.º 6/2013, Série I de 2013-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2013-588794), em vigor a partir de 2013-04-09
