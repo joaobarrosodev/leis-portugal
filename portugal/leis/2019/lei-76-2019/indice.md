@@ -31,3 +31,5 @@
 [Artigo 11.º — Relatório de avaliação](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
