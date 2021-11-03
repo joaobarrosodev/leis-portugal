@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Entrada em vigor e produção de efeitos](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Definições](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 2.º e o n.º 3 do artigo 7.º)](anexo-ii/anexo.md)
