@@ -6,7 +6,7 @@ a) Seja proprietário, usufrutuário, arrendatário ou detentor a outro título 
 
 b) Esteja a usufruir de apoios financeiros públicos para fins habitacionais ou seja titular, cônjuge ou unido de facto com o titular de uma habitação pública já atribuída, sem prejuízo do disposto no artigo 14.º;
 
-c) Tenha beneficiado de indemnização em alternativa à atribuição de uma habitação no âmbito de programas de realojamento; ou
+c) (Revogada);
 
 d) Esteja abrangido por uma das situações previstas no n.º 1 do artigo 29.º
 
@@ -17,5 +17,7 @@ d) Esteja abrangido por uma das situações previstas no n.º 1 do artigo 29.º
 4 - O arrendatário deve comunicar ao senhorio a existência de uma situação de impedimento, no seu caso ou no de qualquer membro do seu agregado familiar, no prazo máximo de 30 dias a contar da data da ocorrência.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 89/2021 - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2021-173732851), em vigor a partir de 2021-11-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2016 - Diário da República n.º 162/2016, Série I de 2016-08-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221), em vigor a partir de 2016-09-01
