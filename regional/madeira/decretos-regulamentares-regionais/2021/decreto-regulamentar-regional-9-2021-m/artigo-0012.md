@@ -16,18 +16,24 @@ f) Investigação e monitorização de obras;
 
 g) Produção e fornecimento de energia.
 
+h) Habitação.
+
 2 - A Secretaria Regional de Equipamentos e Infraestruturas exerce a tutela sobre as seguintes entidades:
 
 a) EEM - Empresa de Electricidade da Madeira, S. A.;
 
 b) PATRIRAM - Titularidade e Gestão do Património Público Regional, S. A.;
 
-c) Sociedade de Desenvolvimento do Norte da Madeira, S. A.;
+c) IHM - Investimentos Habitacionais da Madeira, EPERAM;
 
-d) Sociedade de Desenvolvimento do Porto Santo, S. A.;
+d) Sociedade de Desenvolvimento do Norte da Madeira, S. A.;
 
-e) Sociedade Metropolitana de Desenvolvimento, S. A.;
+e) Sociedade de Desenvolvimento do Porto Santo, S. A.;
 
-f) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, S. A.
+f) Sociedade Metropolitana de Desenvolvimento, S. A.;
+
+g) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, S. A.
 
 3 - As competências e definição das orientações na Concessionária de Estradas - VIAEXPRESSO da Madeira, S. A., e na VIALITORAL - Concessões Rodoviárias da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira, são cometidas à Secretaria Regional de Equipamentos e Infraestruturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29

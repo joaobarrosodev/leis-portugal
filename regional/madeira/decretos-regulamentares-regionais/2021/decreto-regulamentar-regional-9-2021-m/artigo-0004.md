@@ -4,7 +4,7 @@
 
 a) Economia e empresas;
 
-b) Comércio, serviços, metrologia e indústria;
+b) Comércio, serviços, metrologia, indústria e energia;
 
 c) Fomento do empreendedorismo, da competitividade e da inovação empresarial;
 
@@ -37,3 +37,5 @@ c) APRAM - Administração dos Portos da Região Autónoma da Madeira, S. A.;
 d) StartUp Madeira.
 
 4 - A Secretaria Regional de Economia assegura ainda os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29

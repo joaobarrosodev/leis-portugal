@@ -8,7 +8,7 @@ b) Solidariedade e segurança social;
 
 c) Emprego;
 
-d) Habitação;
+d) Políticas públicas integradas e longevidade;
 
 e) Trabalho;
 
@@ -34,6 +34,8 @@ a) Instituto de Emprego da Madeira, IP-RAM;
 
 b) Instituto de Segurança Social da Madeira, IP-RAM.
 
-3 - A Secretaria Regional de Inclusão Social e Cidadania exerce a tutela sobre a IHM - Investimentos Habitacionais da Madeira, EPERAM.
+3 - (Revogado.)
 
 4 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes, compete à Secretaria Regional de Inclusão Social e Cidadania.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29

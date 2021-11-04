@@ -32,7 +32,7 @@ n) Modernização administrativa;
 
 o) Assuntos Europeus;
 
-p) Políticas públicas integradas e longevidade;
+p) (Revogada.)
 
 q) Autarquias locais;
 
@@ -56,6 +56,8 @@ b) Instituto de Desenvolvimento Regional, IP-RAM.
 
 5 - A Secretaria Regional das Finanças exerce ainda, em relação às demais empresas públicas do setor empresarial da Região Autónoma da Madeira, as competências que são cometidas ao membro do Governo responsável pela área das finanças.
 
-6 - Sem prejuízo do disposto na alínea p) do n.º 1, compete ainda à Secretaria Regional das Finanças, no âmbito da sua missão de sustentabilidade das finanças públicas, a coordenação intersectorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.
+6 - Compete ainda à Secretaria Regional das Finanças, no âmbito da sua missão de sustentabilidade das finanças públicas, a coordenação intersetorial no desenvolvimento das políticas públicas, nomeadamente nas áreas com maior impacto orçamental.
 
 7 - Podem ainda ser cometidas à Secretaria Regional das Finanças atribuições de coordenação e supervisão de atividades comuns ou de funcionamento em rede, intra ou interdepartamental, nos termos e para os efeitos do disposto nos artigos 8.º e 9.º do Decreto Legislativo Regional n.º 17/2007/M, de 12 de novembro, alterado pelo Decreto Legislativo Regional n.º 24/2012/M, de 30 de agosto e pelo Decreto Legislativo Regional n.º 2/2013/M, de 2 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29
