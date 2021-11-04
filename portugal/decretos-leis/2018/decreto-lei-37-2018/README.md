@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-06-29 | Decreto-Lei n.º 84/2019 |
 | 2020-11-02 | Decreto-Lei n.º 81/2020 |
 | 2021-03-15 | Lei n.º 12/2021 |
+| 2021-11-04 | Decreto-Lei n.º 89/2021 |

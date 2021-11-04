@@ -16,4 +16,8 @@ f) Os atos e os serviços necessários à constituição de uma associação de 
 
 2 - As despesas referidas no número anterior incluem o valor do Imposto sobre o Valor Acrescentado (IVA) aplicável, salvo no caso de a entidade financiada poder exercer o direito à sua dedução.
 
+3 - Nas condições previstas no número anterior, quando o IHRU, I. P., atue como beneficiário intermediário ao abrigo do disposto no artigo 9.º do Decreto-Lei n.º 29-B/2021, de 4 de maio, pode receber as transferências, na qualidade de substituto do respetivo beneficiário final, nos termos do disposto no artigo 16.º do Decreto-Lei n.º 53-B/2021, de 23 de junho, com as necessárias adaptações, incluindo nas situações em que os beneficiários finais que não se enquadrem no âmbito do n.º 1 do artigo 2.º do mesmo decreto-lei.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 89/2021 - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2021-173732851), em vigor a partir de 2021-11-04
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
