@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-06-15 | eu:celex:32011R0543:por |
 | 2021-01-01 | M1 e mais 31 atos |
+| 2021-11-05 | REGULAMENTO DELEGADO (UE) 2021/1890 |

@@ -126,13 +126,157 @@
 
 ### NORMAS DE COMERCIALIZAÇÃO A QUE SE REFERE O ARTIGO 3.º
 
-#### PARTE A
+### PARTE A
 
 [Norma de comercialização geral](anexo-i/norma-de-comercializacao-geral.md)
 
-#### PARTE B
+[1. Características mínimas](anexo-i/1-caracteristicas-minimas.md)
 
-[Normas de comercialização específicas](anexo-i/normas-de-comercializacao-especificas.md)
+[2. Características mínimas de maturação](anexo-i/2-caracteristicas-minimas-de-maturacao.md)
+
+[3. Tolerância](anexo-i/3-tolerancia.md)
+
+[4. Marcação](anexo-i/4-marcacao.md)
+
+### PARTE B
+
+### Normas de comercialização específicas
+
+[PARTE 1: NORMA DE COMERCIALIZAÇÃO APLICÁVEL ÀS MAÇÃS](anexo-i/parte-1-norma-de-comercializacao-aplicavel-as-macas.md)
+
+## Apêndice
+
+[Lista não exaustiva de variedades de maçãs](anexo-i/lista-nao-exaustiva-de-variedades-de-macas.md)
+
+### PARTE 2: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS CITRINOS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao.md)
+
+### PARTE 3: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS QUIVIS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-2.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-2.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-2.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-2.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-2.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-2.md)
+
+### PARTE 4: NORMA DE COMERCIALIZAÇÃO APLICÁVEL ÀS ALFACES, ÀS CHICÓRIAS FRISADAS E ÀS ESCAROLAS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-3.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-3.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-3.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-3.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-3.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-3.md)
+
+### PARTE 5: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS PÊSSEGOS E ÀS NECTARINAS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-4.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-4.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-4.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-4.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-4.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-4.md)
+
+### PARTE 6: NORMA DE COMERCIALIZAÇÃO APLICÁVEL ÀS PERAS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-5.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-5.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-5.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-5.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-5.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-5.md)
+
+## Apêndice
+
+[Lista não exaustiva de variedades de frutos grandes e de peras de verão](anexo-i/lista-nao-exaustiva-de-variedades-de-frutos-grandes-e-de-per.md)
+
+### PARTE 7: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS MORANGOS
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-6.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-6.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-6.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-6.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-6.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-6.md)
+
+### PARTE 8: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS PIMENTOS DOCES OU PIMENTÕES
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-7.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-7.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-7.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-7.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-7.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-7.md)
+
+### PARTE 9: NORMA DE COMERCIALIZAÇÃO APLICÁVEL ÀS UVAS DE MESA
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-8.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-8.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-8.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-8.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-8.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-8.md)
+
+### PARTE 10: NORMA DE COMERCIALIZAÇÃO APLICÁVEL AOS TOMATES
+
+[I. DEFINIÇÃO DO PRODUTO](anexo-i/i-definicao-do-produto-9.md)
+
+[II. DISPOSIÇÕES RELATIVAS À QUALIDADE](anexo-i/ii-disposicoes-relativas-a-qualidade-9.md)
+
+[III. DISPOSIÇÕES RELATIVAS À CALIBRAGEM](anexo-i/iii-disposicoes-relativas-a-calibragem-9.md)
+
+[IV. DISPOSIÇÕES RELATIVAS ÀS TOLERÂNCIAS](anexo-i/iv-disposicoes-relativas-as-tolerancias-9.md)
+
+[V. DISPOSIÇÕES RELATIVAS À APRESENTAÇÃO](anexo-i/v-disposicoes-relativas-a-apresentacao-9.md)
+
+[VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO](anexo-i/vi-disposicoes-relativas-a-marcacao-9.md)
 
 ## ANEXO II
 
@@ -170,116 +314,122 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 144 de 4.6.1997, p. 19.
+> ([^1^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 144 de 4.6.1997, p. 19.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 41 de 14.2.2003, p. 33.
+> ([^2^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 41 de 14.2.2003, p. 33.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^3^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 265 de 26.9.2006, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 265 de 26.9.2006, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 265 de 26.9.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 265 de 26.9.2006, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^6^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^7^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0025)) O apêndice da presente norma inclui uma lista não exaustiva de variedades com uma classificação da coloração e da carepa.
+> ([^8^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0025)) O apêndice da presente norma inclui uma lista não exaustiva de variedades com uma classificação
 
-> ([^9^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0026)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
+> da coloração e da carepa.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0027)) O apêndice da presente norma inclui uma lista não exaustiva de variedades com uma classificação da coloração e da carepa.
+> ([^9^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0026)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0028)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
+> ([^10^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0027)) O apêndice da presente norma inclui uma lista não exaustiva de variedades com uma classificação
 
-> ([^12^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0029)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
+> da coloração e da carepa.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications.
+> ([^11^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0028)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications.
+> ([^12^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0029)) As variedades assinaladas com «R» no apêndice da presente norma estão isentas das disposições respeitantes à carepa.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^13^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0030)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^16^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0033)) A marca comercial pode ser uma marca em relação à qual tenha sido solicitada ou obtida proteção ou qualquer outra denominação comercial.
+> ([^14^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0031)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^17^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0034)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^15^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0032)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0035)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
+> ([^16^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0033)) A marca comercial pode ser uma marca em relação à qual tenha sido solicitada ou obtida proteção ou qualquer outra denominação comercial.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0038)) A utilização de conservantes ou quaisquer outras substâncias químicas que possam deixar odores estranhos na epiderme dos frutos é autorizada se cumprir as disposições aplicáveis da União Europeia.
+> ([^17^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0034)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0039)) A utilização de conservantes ou quaisquer outras substâncias químicas que possam deixar odores estranhos na epiderme dos frutos é autorizada se cumprir as disposições aplicáveis da União Europeia.
+> ([^18^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0035)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^21^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0040)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^19^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0038)) A utilização de conservantes ou quaisquer outras substâncias químicas que possam deixar odores estranhos na epiderme dos frutos é autorizada se cumprir as disposições aplicáveis da União Europeia.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0041)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^20^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0039)) A utilização de conservantes ou quaisquer outras substâncias químicas que possam deixar odores estranhos na epiderme dos frutos é autorizada se cumprir as disposições aplicáveis da União Europeia.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0042)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
+> ([^21^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0040)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^22^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0041)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0044)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^23^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0042)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^26^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0045)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^24^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0043)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0046)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^25^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0044)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
+> ([^26^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0045)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0048)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^27^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0046)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0049)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^28^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^31^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0050)) Consta do apêndice da presente norma uma lista não exaustiva de variedades de frutos grandes e de peras de Verão.
+> ([^29^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0048)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0051)) Consta do apêndice da presente norma uma lista não exaustiva de variedades de frutos grandes e de peras de Verão.
+> ([^30^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0049)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0052)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^31^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0050)) Consta do apêndice da presente norma uma lista não exaustiva de variedades de frutos grandes e de peras de verão.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0053)) A marca comercial pode ser uma marca em relação à qual tenha sido solicitada ou obtida proteção ou qualquer outra denominação comercial.
+> ([^32^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0051)) Consta do apêndice da presente norma uma lista não exaustiva de variedades de frutos grandes e de peras de verão.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0054)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^33^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0052)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0055)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^34^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0053)) A marca comercial pode ser uma marca em relação à qual tenha sido solicitada ou obtida proteção ou qualquer outra denominação comercial.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0056)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^35^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0054)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0057)) Algumas variedades de pimentos doces ou pimentões podem ter sabor picante.
+> ([^36^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0055)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0058)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^37^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0056)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0059)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^38^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0057)) Algumas variedades de pimentos doces ou pimentões podem ter sabor picante. Sivri, Padron e Somborka são exemplos de variedades comerciais de pimentos doces com sabor ligeiramente picante.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0060)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
+> ([^39^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0058)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0061)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^40^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0059)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0062)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^41^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0060)) Calculado conforme descrito nas orientações sobre ensaios objetivos da OCDE, disponíveis no seguinte endereço: http://www.oecd.org/agriculture/fruit-vegetables/publications
 
-> ([^44^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0063)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
+> ([^42^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0061)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^45^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0064)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
+> ([^43^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0062)) A marca comercial pode ser uma marca em relação à qual tenha sido solicitada ou obtida proteção ou qualquer outra denominação comercial.
 
-> ([^46^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0067)) JO L 186 de 30.6.1989, p. 21.
+> ([^44^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0063)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^47^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0089)) JO L 153 de 7.6.1986, p. 1.
+> ([^45^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0064)) Estas disposições de marcação não se aplicam às embalagens para venda que se apresentem em embalagens. No entanto, são aplicáveis às embalagens para venda apresentadas separadamente.
 
-> ([^48^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0090)) JO L 220 de 29.7.1989, p. 54.
+> ([^46^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0065)) Deve ser indicado o nome completo ou o nome utilizado correntemente.
 
-> ([^49^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0091)) JO L 56 de 4.3.1999, p. 8.
+> ([^47^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0068)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^50^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0092)) JO L 187 de 20.7.1999, p. 27.
+> ([^48^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0090)) JO L 153 de 7.6.1986, p. 1.
 
-> ([^51^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0093)) JO L 192 de 24.7.1999, p. 21.
+> ([^49^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0091)) JO L 220 de 29.7.1989, p. 54.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0094)) JO L 197 de 29.7.1999, p. 32.
+> ([^50^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0092)) JO L 56 de 4.3.1999, p. 8.
 
-> ([^53^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0095)) JO L 140 de 24.5.2001, p. 31.
+> ([^51^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0093)) JO L 187 de 20.7.1999, p. 27.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0096)) JO L 35 de 6.2.2002, p. 11.
+> ([^52^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0094)) JO L 192 de 24.7.1999, p. 21.
 
-> ([^55^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0097)) JO L 218 de 30.8.2003, p. 14.
+> ([^53^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0095)) JO L 197 de 29.7.1999, p. 32.
 
-> ([^56^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0098)) JO L 317 de 2.12.2003, p. 5.
+> ([^54^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0096)) JO L 140 de 24.5.2001, p. 31.
 
-> ([^57^](http://publications.europa.eu/resource/cellar/55ac49f9-5a50-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0099)) JO L 288 de 19.10.2006, p. 22.
+> ([^55^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0097)) JO L 35 de 6.2.2002, p. 11.
+
+> ([^56^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0098)) JO L 218 de 30.8.2003, p. 14.
+
+> ([^57^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0099)) JO L 317 de 2.12.2003, p. 5.
+
+> ([^58^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0100)) JO L 288 de 19.10.2006, p. 22.
