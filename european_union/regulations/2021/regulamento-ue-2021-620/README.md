@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-04-16 | Regulamento de Execução (UE) 2021/620 da Comissão de 15 de abril de 2021 |
 | 2021-06-25 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1008 |
+| 2021-11-07 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1911 |

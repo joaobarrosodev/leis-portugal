@@ -1,6 +1,6 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de infeção por Marteilia refringens em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/c620199c-e3da-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0011) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0011) | Território |
 | --- | --- |
 | Irlanda | Todo o território |
 | Reino Unido (Irlanda do Norte) | Toda a costa da Irlanda do Norte, exceto Belfast Lough e Dundrum Bay. |

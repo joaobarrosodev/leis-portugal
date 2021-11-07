@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VRAI
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/c620199c-e3da-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0004) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0004) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Bulgária | Todo o território |

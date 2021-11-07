@@ -1,14 +1,14 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de NHI em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/c620199c-e3da-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0009) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0009) | Território |
 | --- | --- |
-| [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
-| Dinamarca | Todo o território, exceto as bacias hidrográficas de Rohden Å, Sneum Å, Vidå, Lindenborg Å e Århus Å |
+| [▼M2](http://publications.europa.eu/resource/celex/32021R1911) |  |
+| Dinamarca | Todo o território, exceto a área em redor de Hove Kalkgrav até uma distância de 1 km do centro dos lagos e das bacias hidrográficas de Rohden Å, Sneum Å, Vidå, Lindenborg Å, Århus Å, Varde Å, Kolding Å |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Irlanda | Todo o território |
 | Chipre | Todo o território continental |
-| [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
-| Finlândia | Todo o território, exceto: — o compartimento costeiro em Ii, Kuivaniemi, — o compartimento costeiro constituído pelas partes dos municípios de Föglö, Lumparland, Lemland e Vårdö, situadas num círculo com um raio de 11,466 quilómetros, centrado nas coordenadas WGS84 lat. 60,013565060°, long. 20,317617393°, — as bacias hidrográficas: 14.72 Virmasvesi, 14.73 Nilakka, 4.74 zona de Saarijärvi e 4.41 zona de Pielinen |
+| [▼M2](http://publications.europa.eu/resource/celex/32021R1911) |  |
+| Finlândia | Todo o território, exceto o compartimento costeiro constituído pelas partes dos municípios de Föglö, Lumparland, Lemland e Vårdö situadas num círculo com um raio de 11,466 quilómetros, centrado nas coordenadas WGS84 lat. 60,013565060°, long. 20,317617393° |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Suécia | Todo o território |
 | Reino Unido (Irlanda do Norte) | Irlanda do Norte |
