@@ -2,7 +2,7 @@
 
 1.
 
-Os Estados-Membros asseguram que, no mínimo, qualquer pessoa autorizada na aceção da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/0767b5eb-f46a-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0011)), que exerça numa empresa de investimento, num mercado regulamentado ou num prestador de serviços de comunicação de dados as funções descritas no artigo 34.º da Diretiva 2013/34/UE ou no artigo 73.º da Diretiva 2009/65/CE, ou qualquer outra função prevista na lei, tenha o dever de notificar imediatamente às autoridades competentes qualquer facto ou decisão respeitante a essa empresa da qual tenha tido conhecimento no exercício das suas funções e que sejam suscetíveis de:
+Os Estados-Membros asseguram que, no mínimo, qualquer pessoa autorizada na aceção da Diretiva 2006/43/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0012)), que exerça numa empresa de investimento, num mercado regulamentado ou num prestador de serviços de comunicação de dados as funções descritas no artigo 34.º da Diretiva 2013/34/UE ou no artigo 73.º da Diretiva 2009/65/CE, ou qualquer outra função prevista na lei, tenha o dever de notificar imediatamente às autoridades competentes qualquer facto ou decisão respeitante a essa empresa da qual tenha tido conhecimento no exercício das suas funções e que sejam suscetíveis de:
 
 a) Constituir uma infração grave das disposições legislativas, regulamentares ou administrativas que estabelecem as condições de autorização ou que regem especificamente o exercício das atividades das empresas de investimento;
 
