@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Condições](artigo-0003.md)
 
+[Artigo 3.º-A — Entidades com estatuto de agricultura familiar](artigo-0003-a.md)
+
 [Artigo 4.º — Competências](artigo-0004.md)
 
 [Artigo 5.º — Incumprimento](artigo-0005.md)
