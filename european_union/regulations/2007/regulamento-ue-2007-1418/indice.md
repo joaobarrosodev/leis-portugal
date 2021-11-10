@@ -11,3 +11,7 @@
 [Artigo 3.º](artigo-0003.md)
 
 [ANEXO](anexo/anexo.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/f9468a5d-4188-11ec-89db-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Esta designação não prejudica as posições relativas ao estatuto e está conforme com a Resolução 1244 (1999) do CSNU e com o parecer do TIJ sobre a declaração de independência do Kosovo.
