@@ -80,9 +80,9 @@
 
 [Artigo 17.º — Cumulação de auxílios](anexo/artigo-0017.md)
 
-[Anexo A — Lista de Códigos de Atividades Elegíveis](anexo-a/anexo.md)
-
 [Artigo 18.º — Novos apoios](anexo/artigo-0018.md)
+
+[Anexo A — Lista de Códigos de Atividades Elegíveis](anexo-a/anexo.md)
 
 [Secção I — - Alojamento, Restauração e Similares](anexo-a/seccao-i.md)
 
