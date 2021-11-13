@@ -36,7 +36,7 @@ ex 06 02 *Diospyros* L.
 
 ex 06 02 *Fagus* L.
 
-ex 06 02 *Ficus carica* L.
+ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *Ficus carica* L., com exceção de vegetais para plantação com um ano, com a raiz nua, em dormência, sem folhas, com um diâmetro máximo de 2 cm na base do caule, de *Ficus carica* L. e estacas enraizadas com um ano, sem folhas, de vegetais para plantação, com meio de cultura e com um diâmetro máximo de 1 cm na base do caule, de *Ficus carica* L., originários de Israel**◄**
 
 ex 06 02 *Fraxinus* L.
 
@@ -54,7 +54,7 @@ ex 06 02 [**►M3**](http://publications.europa.eu/resource/celex/32020R1361) *M
 
 ex 06 02 *Nerium* L.
 
-ex 06 02 *Persea* Mill.
+ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *Persea* Mill., com exceção de vegetais para plantação enxertados, com folhas, enraizados, com meio de cultura e um diâmetro máximo de 1 cm na base do caule, de *Persea americana* Mill. e estacas não enraizadas de vegetais para plantação, com um diâmetro máximo de 2 cm, de *Persea americana* Mill., originários de Israel**◄**
 
 ex 06 02 *Populus* L.
 

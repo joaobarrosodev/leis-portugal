@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-08-27 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1214 |
 | 2020-10-04 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1361 |
 | 2021-03-13 | REGULAMENTO DE EXECUÇÃO (UE) 2021/419 |
+| 2021-11-13 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1936 |
