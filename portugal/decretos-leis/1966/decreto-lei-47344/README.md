@@ -58,3 +58,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-02-13 | Lei n.º 13/2019 |
 | 2019-10-01 | Lei n.º 85/2019 |
 | 2020-12-01 | Lei n.º 65/2020 |
+| 2021-11-13 | Lei n.º 72/2021 |
