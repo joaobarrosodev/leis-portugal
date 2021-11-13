@@ -54,6 +54,8 @@
 
 [Artigo 22.º — Inseminação post mortem](artigo-0022.md)
 
+[Artigo 22.º-A — Requisitos do consentimento para a inseminação post mortem](artigo-0022-a.md)
+
 [Artigo 23.º — Paternidade](artigo-0023.md)
 
 ### Capítulo IV — Fertilização in vitro
@@ -103,6 +105,8 @@
 [Artigo 41.º — Intervenções e tratamentos](artigo-0041.md)
 
 [Artigo 42.º — Recolha e utilização não consentida de gâmetas](artigo-0042.md)
+
+[Artigo 42.º-A — Procriação post mortem sem consentimento](artigo-0042-a.md)
 
 [Artigo 43.º — Violação do dever de sigilo ou de confidencialidade](artigo-0043.md)
 
