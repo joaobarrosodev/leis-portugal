@@ -14,8 +14,8 @@ Os materiais utilizados no interior das embalagens devem estar limpos e não ser
 
 Os rótulos apostos individualmente nos produtos não devem, ao ser retirados, deixar vestígios visíveis de cola nem danificar a epiderme. As informações impressas nas peças de fruta não devem provocar ferimentos da polpa nem defeitos na epiderme.
 
-Se os frutos forem embrulhados, deve ser utilizado papel fino, seco, novo e inodoro ([^19^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0038)).
+Se os frutos forem embrulhados, deve ser utilizado papel fino, seco, novo e inodoro ([^19^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0038)).
 
-É proibida a utilização de quaisquer substâncias destinadas a alterar as características naturais dos citrinos, nomeadamente o seu odor ou sabor ([^20^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0039)).
+É proibida a utilização de quaisquer substâncias destinadas a alterar as características naturais dos citrinos, nomeadamente o seu odor ou sabor ([^20^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0039)).
 
 As embalagens devem estar isentas de corpos estranhos. É, porém, admitida a presença de um pequeno ramo não lenhoso, com algumas folhas verdes, aderente ao fruto.

@@ -42,7 +42,7 @@ A maturação dos citrinos é definida pelos seguintes parâmetros, para cada um
 
 — teor mínimo de sumo,
 
-— rácio mínimo açúcar/acidez ([^18^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0035)),
+— rácio mínimo açúcar/acidez ([^18^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0035)),
 
 — coloração.
 
@@ -54,7 +54,7 @@ O grau de coloração deve ser tal que, na sequência do seu desenvolvimento nor
 | Satsumas, clementinas, outras variedades de mandarinas e seus híbridos |  |  |  |
 | Satsumas | 33 | 6,5:1 | Deve ser típica da variedade em pelo menos 1/3 da superfície do fruto. |
 | Clementinas | 40 | 7,0:1 |  |
-| Outras variedades de mandarinas e seus híbridos | 33 | 7,5:1 [(^1^)](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0036) |  |
+| Outras variedades de mandarinas e seus híbridos | 33 | 7,5:1 [(^1^)](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0036) |  |
 | Laranjas |  |  |  |
 | Laranjas sanguíneas | 30 | 6,5:1 | Deve ser típica da variedade. No entanto, são admitidos frutos de coloração verde-claro, desde que esta não exceda 1/5 da superfície total do fruto e que os frutos satisfaçam os requisitos mínimos relativos ao teor de sumo. As laranjas produzidas em zonas com elevadas temperaturas e forte humidade relativa durante o período de desenvolvimento podem apresentar cor verde em mais de 1/5 da superfície total do fruto, desde que respeitem os requisitos mínimos relativos ao teor de sumo. |
 | Grupo das laranjas de umbigo (navels) | 33 | 6,5:1 |  |

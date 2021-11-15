@@ -34,7 +34,7 @@ O desenvolvimento e o estado de maturação das peras devem permitir-lhes prosse
 
 As peras são classificadas nas três categorias a seguir definidas:
 
-As peras classificadas nesta categoria devem ser de qualidade superior. Devem apresentar as características da variedade ([^31^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0050)).
+As peras classificadas nesta categoria devem ser de qualidade superior. Devem apresentar as características da variedade ([^31^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0050)).
 
 A polpa não deve apresentar qualquer deterioração e a epiderme deve estar isenta de carepa rugosa.
 
@@ -44,7 +44,7 @@ O pedúnculo deve estar intacto.
 
 As peras não devem apresentar concreções na polpa.
 
-As peras classificadas nesta categoria devem ser de boa qualidade. Devem apresentar as características da variedade ([^32^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0051)).
+As peras classificadas nesta categoria devem ser de boa qualidade. Devem apresentar as características da variedade ([^32^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0051)).
 
 A polpa não deve apresentar qualquer deterioração.
 

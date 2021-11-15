@@ -10,7 +10,7 @@ b) As embalagens apresentam uma rotulagem adequada, em conformidade com o presen
 
 c) A mistura não é de natureza a induzir o consumidor em erro.
 
-2. Os requisitos estabelecidos no n.º 1, alínea a), não se aplicam aos produtos constituintes de uma mistura que não pertençam ao setor dos frutos e produtos hortícolas a que é feita referência no artigo 1.º, n.º 2, alínea i), do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0003)).
+2. Os requisitos estabelecidos no n.º 1, alínea a), não se aplicam aos produtos constituintes de uma mistura que não pertençam ao setor dos frutos e produtos hortícolas a que é feita referência no artigo 1.º, n.º 2, alínea i), do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 3.
 

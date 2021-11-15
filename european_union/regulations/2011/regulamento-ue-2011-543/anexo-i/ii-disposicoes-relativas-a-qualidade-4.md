@@ -32,7 +32,7 @@ O desenvolvimento e o estado dos pêssegos e das nectarinas devem permitir-lhes:
 
 — chegar ao lugar de destino em condições satisfatórias.
 
-Os frutos devem apresentar um desenvolvimento suficiente e encontrar-se num estado de maturação satisfatório. O índice refratométrico mínimo da polpa deve ser igual ou superior a 8° Brix ([^28^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0047)).
+Os frutos devem apresentar um desenvolvimento suficiente e encontrar-se num estado de maturação satisfatório. O índice refratométrico mínimo da polpa deve ser igual ou superior a 8° Brix ([^28^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0047)).
 
 Os pêssegos e as nectarinas são classificados nas três categorias a seguir definidas:
 

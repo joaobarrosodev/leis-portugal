@@ -47,7 +47,7 @@ b) Quando forem aplicados códigos de calibre, devem ser respeitados os códigos
 |  | 3 | 54 - 64 |
 |  | 4 | 50 - 60 |
 |  | 5 | 46 - 56 |
-|  | 6 [(^1^)](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0037) | 43 - 52 |
+|  | 6 [(^1^)](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0037) | 43 - 52 |
 |  | 7 | 41 - 48 |
 |  | 8 | 39 - 46 |
 |  | 9 | 37 - 44 |

@@ -1,6 +1,6 @@
 #### VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO
 
-As embalagens ([^39^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0058)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
+As embalagens ([^39^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0058)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
 
 Nome e morada do embalador e/ou expedidor (por exemplo, rua/cidade/região/código postal e país, se for diferente do país de origem).
 
@@ -14,7 +14,7 @@ Esta menção pode ser substituída:
 
 — «Mistura de pimentos doces» (ou «mistura de pimentões»), ou outra denominação equivalente, no caso das misturas de pimentos doces ou pimentões de tipos comerciais e/ou colorações distintamente diferentes. Se os produtos não forem visíveis do exterior, devem ser indicados os tipos comerciais e/ou colorações e a quantidade de cada produto presente na embalagem.
 
-País de origem ([^40^](http://publications.europa.eu/resource/cellar/6bc07966-4704-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0059)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
+País de origem ([^40^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0059)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
 
 No caso das misturas de tipos comerciais e/ou colorações distintamente diferentes de pimentos doces ou pimentões de diferentes origens, a indicação de cada um dos países de origem deve figurar na proximidade imediata do tipo comercial e/ou coloração correspondente.
 
