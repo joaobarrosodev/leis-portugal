@@ -14,10 +14,12 @@ d) Zonas de protecção.
 
 3 - Nas zonas de pesca lúdica é praticada apenas a pesca lúdica e a pesca desportiva, sujeitas, para além das normas gerais, a normas específicas consignadas nos respectivos planos de gestão e exploração.
 
-4 - Nas zonas de pesca profissional é praticada a pesca como actividade comercial sujeita, para além das normas gerais, a normas específicas consignadas nos respectivos planos de gestão e exploração, os quais poderão prever ainda a prática da pesca desportiva.
+4 - Nas zonas de pesca profissional é praticada a pesca como atividade comercial sujeita, para além das normas gerais, a normas específicas consignadas nos respetivos planos de gestão e exploração, os quais podem prever ainda a prática da pesca lúdica e da pesca desportiva.
 
 5 - As zonas de protecção são criadas nos termos do disposto no artigo 9.º da presente lei pelo membro do Governo responsável pela área da pesca.
 
 6 - Quando estejam em causa espécies com elevado estatuto de ameaça, o membro do Governo responsável pela área do ambiente pode propor zonas de protecção, a criar através de portaria conjunta dos membros do Governo responsáveis pelas áreas da pesca e do ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2021 - Diário da República n.º 221/2021, Série I de 2021-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2021-174340769), em vigor a partir de 2021-11-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 221/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/221-2015-70485722), em vigor a partir de 2015-10-13
