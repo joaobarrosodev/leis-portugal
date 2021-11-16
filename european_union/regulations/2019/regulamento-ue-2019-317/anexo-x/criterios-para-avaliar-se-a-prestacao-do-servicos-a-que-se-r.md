@@ -1,0 +1,13 @@
+### CRITÉRIOS PARA AVALIAR SE A PRESTAÇÃO DO SERVIÇOS A QUE SE REFERE O ARTIGO 35.º, N.º 1, ESTÁ SUJEITA A CONDIÇÕES DE MERCADO
+
+1. Em que medida os prestadores de serviços podem livremente optar por prestar esses serviços ou deixar de os prestar: a) A existência de obstáculos legais, económicos ou outros que impeçam um prestador de serviços de se oferecer para prestar ou continuar a prestar esses serviços; b) O âmbito, a duração e o valor dos contratos de prestação de serviços; c) A existência de procedimentos que permitam a transferência, ou a cedência por outro meio, de ativos tangíveis e intangíveis, de propriedade intelectual e de pessoal do incumbente para outra parte.
+
+2. Em que medida existe liberdade de escolha do prestador de serviços, incluindo, no caso dos aeroportos, a opção de autoprestação de serviços de navegação aérea de terminal: a) A existência de obstáculos legais, contratuais ou práticos à mudança de prestador de serviços ou, no caso dos serviços de navegação aérea de terminal, à opção da autoprestação de serviços de navegação aérea por parte dos aeroportos; b) A existência de um processo de consulta a fim de ter em conta as opiniões dos utilizadores do espaço aéreo na alteração de contratos de prestação de serviços.
+
+3. Em que medida existe concorrência e uma estrutura de mercado ou existe uma perspetiva credível de concorrência: a) A existência de um processo de concurso público (não aplicável no caso da autoprestação); b) Prova de que houve outros prestadores de serviços aptos a participar num processo de concurso e a prestar serviços no passado, incluindo a opção de autoprestação para o aeroporto.
+
+4. No que respeita aos serviços de navegação aérea de terminal, em que medida os aeroportos estão sujeitos a pressões comerciais sobre os custos ou a regulamentação baseada em incentivos: a) Existência ou não de concorrência ativa entre os aeroportos para atrair companhias aéreas; b) Em que medida os aeroportos suportam as taxas dos serviços de navegação aérea; c) Funcionamento ou não dos aeroportos num ambiente concorrencial ou com incentivos económicos destinados a limitar os preços máximos ou a incentivar de outra forma as reduções de custos.
+
+5. Em que medida os prestadores de serviços de navegação aérea de terminal, de serviços CNS, MET ou AIS ou de serviços de dados ATM que também prestem serviços de navegação aérea de rota são obrigados a contabilidade e declaração separadas.
+
+6. No que respeita aos serviços de navegação aérea de terminal, a avaliação prevista no presente anexo deve ser realizada em cada aeroporto ou em grupos de aeroportos.

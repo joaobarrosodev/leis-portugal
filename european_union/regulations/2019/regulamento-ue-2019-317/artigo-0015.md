@@ -1,0 +1,19 @@
+###### Artigo 15.º — Avaliação dos projetos dos planos de desempenho e dos objetivos de desempenho revistos e adoção de medidas corretivas
+
+1. Após a receção do projeto do plano de desempenho revisto e apresentado nos termos do artigo 14.º, n.º 3, a Comissão deve avaliar a sua coerência e a coerência dos objetivos de desempenho revistos nele constantes com os objetivos de desempenho a nível da União, com base nos critérios estabelecidos no anexo IV, ponto 1. A Comissão pode complementar a avaliação com a revisão dos projetos dos planos de desempenho, no que diz respeito aos elementos especificados no anexo IV, ponto 2.
+
+2. Sempre que, com base na avaliação a que se refere o n.º 1, a Comissão considerar que os objetivos de desempenho revistos constantes do projeto do plano de desempenho revisto são coerentes com os objetivos de desempenho a nível da União, deve, no prazo de cinco meses a contar da data de receção do projeto do plano de desempenho revisto, adotar uma decisão de notificação ao ou aos Estados-Membros em causa.
+
+3. Sempre que, com base na avaliação a que se refere o n.º 1, a Comissão considerar que existem dúvidas quanto à coerência dos objetivos de desempenho revistos constantes do projeto do plano de desempenho revisto com os objetivos de desempenho a nível da União, deve, no prazo de cinco meses a contar da data de receção do projeto do plano de desempenho revisto, proceder a uma análise circunstanciada desses objetivos de desempenho e das circunstâncias locais relevantes, solicitando informações suplementares às autoridades supervisoras nacionais, se necessário, e informar desse facto o ou os Estados-Membros em causa.
+
+4. Sempre que, após a análise circunstanciada a que se refere o n.º 3, a Comissão considerar que os objetivos de desempenho revistos constantes do projeto do plano de desempenho revisto são coerentes com os objetivos de desempenho a nível da União, deve, no prazo de cinco meses a contar da data de início da análise circunstanciada, adotar uma decisão de notificação ao ou aos Estados-Membros em causa.
+
+5. Sempre que, após a análise circunstanciada a que se refere o n.º 3, a Comissão considerar que os objetivos de desempenho revistos constantes do projeto do plano de desempenho revisto não são coerentes com os objetivos de desempenho a nível da União, deve, no prazo de cinco meses a contar da data de início da análise circunstanciada, adotar uma decisão que estabeleça as medidas corretivas a adotar pelo ou pelos Estados-Membros em causa, em conformidade com o artigo 11.º, n.º 3, alínea c), terceiro parágrafo, do Regulamento (CE) n.º 549/2004.
+
+6. Sempre que a Comissão tiver adotado a decisão a que se refere o n.º 5, o ou os Estados-Membros em causa devem, no prazo de três meses a contar da data da sua adoção, comunicar à Comissão as medidas adotadas na sequência da decisão, bem como informações que demonstrem que essas medidas estão em conformidade com a decisão.
+
+7. Com base nas informações que lhe são comunicadas nos termos do n.º 6, a Comissão deve avaliar se as medidas adotadas pelo ou Estados-Membros em causa são suficientes para garantir o cumprimento da decisão a que se refere o n.º 5, em conformidade com os requisitos do Regulamento (CE) n.º 549/2004 e do presente regulamento.
+
+Se a Comissão considerar que essas medidas são suficientes para assegurar o cumprimento da decisão a que se refere o n.º 5, deve notificar desse facto o ou os Estados-Membros em causa.
+
+Se a Comissão considerar que essas medidas não são suficientes para assegurar o cumprimento da decisão a que se refere o n.º 5, deve notificar o ou os Estados-Membros em causa e adotar, se for caso disso, medidas para corrigir a situação de incumprimento, nomeadamente através das medidas previstas no artigo 258.º do Tratado sobre o Funcionamento da União Europeia.
