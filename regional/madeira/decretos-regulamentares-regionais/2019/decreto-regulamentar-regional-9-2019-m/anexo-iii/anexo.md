@@ -4,4 +4,4 @@ Cargos de direção intermédia de 1.º grau dos serviços dependentes do Gabine
 
 (ver documento original)
 
-112886748
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 11/2021/M - Diário da República n.º 221/2021, Série I de 2021-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-174357075), em vigor a partir de 2021-11-16

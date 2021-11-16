@@ -2,7 +2,7 @@
 
 Constituem atribuições da SREM:
 
-a) Promover a execução das políticas definidas para as áreas do comércio, serviços, metrologia, indústria, energia, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, apoio às empresas, qualidade, transportes e mobilidade terrestre;
+a) Promover a execução das políticas definidas para as áreas da economia e empresas, comércio, serviços, metrologia, indústria, energia, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, mecanismos de apoio e de resolução de conflitos de consumo, apoio às empresas, qualidade, transportes e mobilidade terrestre, transportes marítimos e acessibilidades marítimas e mobilidade marítima;
 
 b) Coordenar a definição das linhas estratégicas e a formulação dos sistemas e instrumentos regionais de dinamização e valorização do tecido empresarial, bem como promover a execução transversal das políticas definidas para as áreas da inovação, empreendedorismo e apoio às empresas;
 
@@ -14,10 +14,12 @@ e) Promover e desenvolver, no âmbito das linhas estratégicas aplicáveis ao se
 
 f) Assegurar os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira;
 
-g) Contribuir para a formulação de linhas estratégicas que promovam o desenvolvimento sustentado, articulado e equilibrado dos setores da economia e empresas, comércio, serviços, metrologia, indústria, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, apoio às empresas, qualidade, transportes e mobilidade terrestre;
+g) Contribuir para a formulação de linhas estratégicas que promovam o desenvolvimento sustentado, articulado e equilibrado dos setores da economia e empresas, comércio, serviços, metrologia, indústria, energia, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, mecanismos de apoio e de resolução de conflitos de consumo, apoio às empresas, qualidade, transportes e mobilidade terrestre, transportes marítimos e acessibilidades marítimas e mobilidade marítima;
 
-h) Promover a coordenação do setor dos transportes terrestres e a sua complementaridade nos seus diversos modos, bem como a sua competitividade e articulação com os demais setores, com a finalidade de melhorar a satisfação dos utentes e o desenvolvimento da Região Autónoma da Madeira;
+h) Promover a coordenação do setor dos transportes terrestres e marítimos e a sua complementaridade nos seus diversos modos, bem como a sua competitividade e articulação com os demais setores, com a finalidade de melhorar a satisfação dos utentes e o desenvolvimento da Região Autónoma da Madeira;
 
 i) Promover a gestão e a modernização das infraestruturas de transportes terrestres;
 
 j) Promover a regulação e fiscalização dos setores tutelados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2021/M - Diário da República n.º 221/2021, Série I de 2021-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-174357075), em vigor a partir de 2021-11-16
