@@ -19,3 +19,5 @@ c) Propor a aprovação e dar parecer sobre as normas relativas à uniformizaç�
 6 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências no subdiretor regional e em titulares de cargos de direção intermédia.
 
 7 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, pelo subdiretor regional e, na falta deste, por um titular de cargo de direção intermédia de 1.º grau a designar.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

@@ -29,3 +29,5 @@ k) Propor superiormente a constituição de equipas de projeto;
 l) Preparar e coordenar a elaboração do plano e do relatório de atividades;
 
 m) Executar tudo o mais que lhe for expressamente cometido por diploma legal ou que decorra do normal desempenho das suas funções.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

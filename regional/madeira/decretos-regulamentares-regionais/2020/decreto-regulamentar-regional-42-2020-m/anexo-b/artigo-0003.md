@@ -35,3 +35,5 @@ o) Colaborar com os organismos do governo regional nos processos de aquisição 
 p) Estudar, pesquisar, planear, definir, implementar, gerir, monitorizar e promover estratégias e metodologias na área da cibersegurança e ciberdefesa destinadas ao cumprimento da administração pública regional com o regime jurídico e requisitos nacionais e internacionais aplicáveis nesta área de atuação;
 
 q) Exercer todas as demais atribuições que lhe forem expressamente cometidas por diploma regional ou que decorram do normal exercício das suas funções.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

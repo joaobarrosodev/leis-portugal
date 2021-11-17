@@ -5,3 +5,5 @@
 2 - A Direção Regional do Património, em matérias das suas atribuições, pode ainda prestar serviços a outras entidades, nos termos do disposto no artigo 6.º do presente diploma, designadamente de aprovisionamento ou de consultadoria ou suporte técnico.
 
 3 - A gestão do património referida no n.º 1 do presente artigo não inclui a gestão financeira, orçamental e contabilística para efeitos de mensuração no reconhecimento do património no âmbito da contabilidade pública.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

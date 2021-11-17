@@ -23,3 +23,5 @@ i) Promover os procedimentos necessários aos processos de expropriação por ut
 j) Assegurar, em casos excecionais e devidamente fundamentados, a realização de obras, que se revelem estritamente necessárias à adaptação e conservação dos edifícios onde funcionem os serviços da administração direta que integram a estrutura da Vice-Presidência do Governo Regional e dos Assuntos Parlamentares, promovendo, coordenando e processando, respetivamente, os processos de adjudicação, de fiscalização e de despesa.
 
 2 - Não se incluem nas atribuições referidas no número anterior a gestão financeira, orçamental e contabilística dos bens.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

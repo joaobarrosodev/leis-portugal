@@ -10,9 +10,13 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A — Orgânica da Direção Regional do Património](anexo-a/anexo.md)
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 1.º — Natureza](anexo-a/artigo-0001.md)
 
@@ -23,6 +27,8 @@
 [Artigo 4.º — Diretor regional](anexo-a/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento geral
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 5.º — Organização interna](anexo-a/artigo-0005.md)
 
@@ -35,6 +41,8 @@
 [Artigo 9.º — Despesas](anexo-a/artigo-0009.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 10.º — Norma remissiva](anexo-a/artigo-0010.md)
 
@@ -50,6 +58,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 [Artigo 1.º — Natureza](anexo-b/artigo-0001.md)
 
 [Artigo 2.º — Missão](anexo-b/artigo-0002.md)
@@ -59,6 +69,8 @@
 [Artigo 4.º — Diretor Regional](anexo-b/artigo-0004.md)
 
 ### Capítulo II — Estrutura e funcionamento
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 5.º — Organização interna](anexo-b/artigo-0005.md)
 
@@ -73,6 +85,8 @@
 [Artigo 10.º — Despesas](anexo-b/artigo-0010.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 11.º — Norma remissiva](anexo-b/artigo-0011.md)
 

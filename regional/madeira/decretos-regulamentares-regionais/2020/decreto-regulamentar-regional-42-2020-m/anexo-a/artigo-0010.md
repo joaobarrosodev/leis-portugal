@@ -3,3 +3,5 @@
 1 - As referências legais, regulamentares ou contratuais à Direção Regional do Património e de Gestão dos Serviços Partilhados (DRPaGeSP) e à Direção Regional do Património e Informática (DRPI), no âmbito das suas missões e atribuições na área do património, consideram-se, para todos os efeitos, reportados à Direção Regional do Património (DRPA), sem prejuízo do disposto no número seguinte.
 
 2 - Para os contratos que se mantenham na esfera jurídica da DRPA, se tal se revelar necessário por força do disposto no artigo seguinte, pode ser determinada, por despacho do diretor regional do Património, a designação de novos gestores de contrato.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
