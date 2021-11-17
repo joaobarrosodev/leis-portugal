@@ -47,3 +47,5 @@ viii) Programar e promover as ações necessárias à formação dos recursos hu
 ix) Programar e executar as ações relativas à gestão dos recursos humanos afetos ao funcionamento dos serviços da administração pública do Porto Santo;
 
 x) Promover as ações necessárias relativas ao aproveitamento, desenvolvimento e gestão dos recursos patrimoniais e financeiros e dos equipamentos afetos Gabinete do Vice-Presidente no Porto Santo (GVPPS).
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

@@ -19,3 +19,5 @@ b) A Direção Regional para a Administração Pública do Porto Santo.
 5 - A Direção Regional dos Assuntos Europeus e da Cooperação Externa é objeto de reestruturação, passando a designar-se Direção Regional dos Assuntos Europeus, mantendo as atribuições constantes do Decreto Regulamentar Regional n.º 12/2016/M, de 14 de abril, mantendo-se a comissão de serviço do atual titular.
 
 6 - Os diplomas orgânicos relativos à Direção Regional de Património e Informática e à Direção Regional dos Assuntos Europeus e da Cooperação Externa, incluindo os relativos à sua organização interna, mantêm-se em vigor, com as devidas adaptações, até à entrada em vigor dos diplomas que aprovarão as novas estruturas orgânicas das unidades que, nos termos do presente artigo, lhes sucederam.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

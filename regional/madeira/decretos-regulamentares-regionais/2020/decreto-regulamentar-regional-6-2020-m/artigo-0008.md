@@ -29,3 +29,5 @@ j) Exercer as demais funções que lhe forem cometidas e ou delegadas pelo Vice-
 4 - O GVP é coordenado e dirigido pelo Chefe do Gabinete, que representa o Vice-Presidente, exceto nos atos de caráter pessoal, e que exerce ainda as competências delegadas por despacho do Vice-Presidente.
 
 5 - Nas suas ausências e impedimentos, o chefe do Gabinete é substituído pelo adjunto ou membro do Gabinete para o efeito designado pelo Vice-Presidente.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

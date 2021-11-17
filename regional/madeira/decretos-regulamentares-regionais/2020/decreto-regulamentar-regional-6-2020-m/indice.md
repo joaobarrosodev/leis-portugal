@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e competências
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 [Artigo 1.º — Natureza e missão](artigo-0001.md)
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Competências](artigo-0003.md)
 
 ### Capítulo II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 4.º — Estrutura geral](artigo-0004.md)
 
@@ -22,9 +26,15 @@
 
 ### Capítulo III — Dos serviços
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 #### Secção I — Dos serviços da administração direta
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 ##### Subsecção I — Missão, atribuições e organização do Gabinete do Vice-Presidente
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 8.º — Gabinete do Vice-Presidente](artigo-0008.md)
 
@@ -32,11 +42,15 @@
 
 ##### Subsecção II — Missão dos serviços de acompanhamento, controlo e coordenação geral
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 [Artigo 10.º — Direção Regional Adjunta das Finanças](artigo-0010.md)
 
 [Artigo 11.º — Direção Regional Adjunta dos Assuntos Parlamentares, Relações Externas e da Coordenação](artigo-0011.md)
 
 ##### Subsecção III — Missão dos serviços executivos e de controlo, auditoria e de fiscalização
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 12.º — Autoridade Tributária e Assuntos Fiscais da Região Autónoma da Madeira](artigo-0012.md)
 
@@ -58,11 +72,15 @@
 
 #### Secção II — Missão dos serviços da administração indireta
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 [Artigo 21.º — Gabinete de Gestão da Loja do Cidadão da Madeira](artigo-0021.md)
 
 [Artigo 22.º — Instituto de Desenvolvimento Regional](artigo-0022.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 23.º — Sistema de gestão de pessoal](artigo-0023.md)
 
@@ -71,6 +89,8 @@
 [Artigo 25.º — Carreiras subsistentes](artigo-0025.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
 
 [Artigo 26.º — Dotação de cargos de direção](artigo-0026.md)
 

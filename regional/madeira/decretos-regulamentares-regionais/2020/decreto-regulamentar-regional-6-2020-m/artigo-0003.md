@@ -71,3 +71,5 @@ ff) Exercer as demais competências que lhe sejam cometidas por lei ou delegadas
 3 - O Vice-Presidente pode, nos termos da lei, delegar as suas competências, com faculdade de subdelegação, no chefe do Gabinete, nos diretores regionais adjuntos, nos adjuntos do Gabinete e nos titulares dos cargos de direção dos órgãos e serviços que integram a estrutura da VP.
 
 4 - Sem prejuízo do disposto no número anterior, as competências referidas no n.º 2 do artigo 2.º poderão também ser delegadas em titulares de unidades orgânicas nucleares, flexíveis ou outras chefias administrativas desde que afetas ao funcionamento do Gabinete do Vice-Presidente no Porto Santo (GVPPS).
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17

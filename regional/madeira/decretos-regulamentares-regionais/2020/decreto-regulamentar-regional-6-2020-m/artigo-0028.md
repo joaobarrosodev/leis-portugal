@@ -8,4 +8,6 @@
 
 4 - Mantêm-se em vigor as comissões de serviços dos titulares dos cargos de direção superior da Direção Regional do Património e Informática até à aprovação dos diplomas orgânicos relativos à Direção Regional do Património e à Direção Regional de Informática e à nomeação dos respetivos novos titulares.
 
+> Revogado pelo/a Artigo 31.º do/a [Decreto Regulamentar Regional n.º 13/2021/M - Diário da República n.º 222/2021, Série I de 2021-11-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2021-174357145), em vigor a partir de 2021-11-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 42/2020/M - Diário da República n.º 215/2020, Série I de 2020-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/42-2020-147533140), em vigor a partir de 2020-11-05, produz efeitos a partir de 2020-01-18
