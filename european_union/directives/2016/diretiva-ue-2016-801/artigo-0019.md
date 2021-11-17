@@ -1,0 +1,5 @@
+###### Artigo 19.º — Informações complementares
+
+1. Os Estados-Membros podem incluir informações complementares em formato papel ou armazená-las em formato eletrónico, como referido no artigo 4.º do Regulamento (CE) n.º 1030/2002 e no ponto a)16 do respetivo anexo. Essas informações podem dizer respeito à residência e, nos casos abrangidos pelo artigo 24.º da presente diretiva, às atividades económicas do estudante do ensino superior e incluir nomeadamente a lista completa dos Estados-Membros para onde o investigador ou o estudante tenciona ir no quadro da mobilidade, ou informações relevantes sobre um programa específico da União ou multilateral que inclua medidas de mobilidade, ou uma convenção entre duas ou mais instituições de ensino superior.
+
+2. Os Estados-Membros podem também prever que as informações referidas no n.º 1 sejam indicadas no visto de longa duração, de acordo com o ponto 12 do anexo do Regulamento (CE) n.º 1683/95 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/81a044c6-4c88-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0006)).
