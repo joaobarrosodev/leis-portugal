@@ -1,0 +1,16 @@
+# Portaria n.º 255-A/2021
+
+Estabelece um regime excecional e temporário de comparticipação de testes rápidos de antigénio (TRAg) de uso profissional
+
+- Identificador: `pt:dre:174595377:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2021-175399162)
+- Registo no leis-portugal: `data/portugal/portarias/2021/portaria-255-a-2021.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2021-11-18 | Portaria n.º 255-A/2021 |
