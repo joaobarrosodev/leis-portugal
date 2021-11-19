@@ -13,3 +13,5 @@ a) Caracterização do estabelecimento, descrição sumária da atividade, tipos
 b) Planta do estabelecimento industrial, à escala 1:100, devidamente legendada, com indicação das dependências e equipamentos;
 
 c) Justificação de que a atividade exercida não se reveste de especial perigosidade para o ambiente, pessoas e bens.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 28/2021/A - Diário da República n.º 224/2021, Série I de 2021-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2021-174480837), em vigor a partir de 2021-11-19

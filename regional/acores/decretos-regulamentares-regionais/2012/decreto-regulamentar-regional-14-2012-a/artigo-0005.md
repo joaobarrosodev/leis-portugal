@@ -25,3 +25,5 @@ j) Descrição das instalações de caráter social, vestiários, balneários, l
 k) Comprovativos do cumprimento da legislação específica referida no n.º 3 do artigo 7.º do Decreto Legislativo Regional n.º 5/2012/A, de 17 de janeiro, quando aplicável.
 
 2 - Nas situações previstas no n.º 2 do artigo 8.º do Decreto Legislativo Regional n.º 5/2012/A, de 17 de janeiro, a memória descritiva de estabelecimentos industriais do Tipo 1 deve ser apresentada de acordo com o disposto na legislação específica aplicável a esses estabelecimentos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 28/2021/A - Diário da República n.º 224/2021, Série I de 2021-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2021-174480837), em vigor a partir de 2021-11-19

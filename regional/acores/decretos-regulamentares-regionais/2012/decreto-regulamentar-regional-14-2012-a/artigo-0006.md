@@ -19,3 +19,5 @@ c) Instalações de caráter social, escritórios e serviço de medicina no trab
 d) Instalações de queima, de força motriz, e de equipamentos sob pressão e instalações de produção de frio.
 
 3 - No caso de estabelecimentos industriais localizados em zonas previstas para essa localização, é dispensada a apresentação da planta referida na alínea a) do n.º 1.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 28/2021/A - Diário da República n.º 224/2021, Série I de 2021-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2021-174480837), em vigor a partir de 2021-11-19

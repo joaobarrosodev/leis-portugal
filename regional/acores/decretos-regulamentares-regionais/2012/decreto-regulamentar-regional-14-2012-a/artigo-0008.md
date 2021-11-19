@@ -8,4 +8,6 @@ b) As alterações não impliquem efeitos nocivos para a segurança dos trabalha
 
 2 - As situações abrangidas pelo número anterior devem requerer uma vistoria, a pedido do industrial, de verificação das alterações efetuadas.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 28/2021/A - Diário da República n.º 224/2021, Série I de 2021-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2021-174480837), em vigor a partir de 2021-11-19
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 9/2013/A - Diário da República n.º 147/2013, Série I de 2013-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2013-498562), em vigor a partir de 2013-08-02

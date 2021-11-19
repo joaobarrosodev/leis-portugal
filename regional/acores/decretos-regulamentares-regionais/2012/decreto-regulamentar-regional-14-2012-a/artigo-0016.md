@@ -9,3 +9,5 @@
 4 - A exploração pode iniciar-se sob a responsabilidade do industrial, exceto nos casos a que se refere o n.º 4 do artigo 9.º do Decreto Legislativo Regional n.º 5/2012/A, de 17 de janeiro.
 
 5 - Da vistoria é lavrado auto, assinado por todos os intervenientes, o qual deve concluir se estão preenchidas as condições para a emissão da licença de exploração.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 28/2021/A - Diário da República n.º 224/2021, Série I de 2021-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2021-174480837), em vigor a partir de 2021-11-19
