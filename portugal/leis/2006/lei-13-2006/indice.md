@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Licenciamento e identificação de automóveis](artigo-0005.md)
 
+[Artigo 5.º-A — Idade dos veículos afetos ao transporte de crianças](artigo-0005-a.md)
+
 [Artigo 6.º — Certificação de motoristas](artigo-0006.md)
 
 [Artigo 7.º — Idoneidade dos motoristas](artigo-0007.md)
