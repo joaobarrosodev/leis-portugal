@@ -101,3 +101,7 @@ j) Infraestruturas de carregamento de veículos elétricos.
 12 - Os requisitos previstos no n.º 4 são regulamentados por portaria dos membros do Governo responsáveis pelas áreas da energia e da habitação, a aprovar até à data estabelecida no n.º 2 do artigo 46.º
 
 13 - Os requisitos previstos no n.º 9 são regulamentados por despacho do diretor-geral da DGEG, a aprovar até à data estabelecida no n.º 2 do artigo 46.º
+
+14 - O disposto na alínea a) do n.º 5 não invalida, nem condiciona, a obrigatoriedade de apresentação do projeto de conforto térmico enquanto projeto de especialidade.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20

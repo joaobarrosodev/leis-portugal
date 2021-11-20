@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-12-07 | Decreto-Lei n.º 101-D/2020 |
+| 2021-11-20 | Decreto-Lei n.º 102/2021 |

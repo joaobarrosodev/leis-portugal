@@ -4,7 +4,7 @@
 
 2 - Compete à ADENE:
 
-a) Realizar os exames e fazer o registo dos técnicos do SCE, nos termos da Lei n.º 58/2013, de 20 de agosto, na sua redação atual;
+a) Realizar os exames e fazer o registo dos técnicos do SCE, nos termos regulados em diploma próprio;
 
 b) Acompanhar a atividade e prestar apoio, técnico e administrativo, aos técnicos do SCE;
 
@@ -23,3 +23,5 @@ h) Promover o SCE e incentivar a utilização dos seus dados, em conformidade co
 i) Dinamizar a criação, operacionalização e publicitação de sistemas de incentivo à eficiência energética nos edifícios, em particular a promoção de melhores classes de desempenho energético nos edifícios novos e a implementação das oportunidades de melhoria do desempenho identificadas nos certificados energéticos para edifícios existentes, em articulação com o Fundo Ambiental.
 
 3 - O disposto no número anterior é regulamentado na portaria prevista no n.º 2 do artigo 24.º
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20

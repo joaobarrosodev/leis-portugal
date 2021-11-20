@@ -18,6 +18,8 @@
 
 #### Secção II — Requisitos dos edifícios
 
+[Artigo 5.º — Controlo prévio](artigo-0005.md)
+
 ##### Subsecção I — Requisitos para os edifícios novos
 
 [Artigo 6.º — Edifícios novos](artigo-0006.md)
@@ -117,3 +119,5 @@
 [Artigo 45.º — Norma revogatória](artigo-0045.md)
 
 [Artigo 46.º — Entrada em vigor e produção de efeitos](artigo-0046.md)
+
+[Assinatura](assinatura.md)
