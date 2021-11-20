@@ -22,4 +22,6 @@ b) Curriculum vitae.
 
 9 - A entidade gestora do SCE divulga a lista dos técnicos do SCE a operar em território nacional no seu sítio na Internet.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2020 - Diário da República n.º 185/2020, Série I de 2020-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2020-143437624), em vigor a partir de 2020-09-23, produz efeitos a partir de 2020-08-17

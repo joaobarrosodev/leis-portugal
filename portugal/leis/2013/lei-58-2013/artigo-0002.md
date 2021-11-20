@@ -17,3 +17,5 @@ i) Engenheiros mecânicos, engenheiros técnicos mecânicos, engenheiros eletrot
 ii) Cinco anos de experiência profissional em atividades de projeto, construção ou manutenção de sistemas de aquecimento, ventilação e ar condicionado (AVAC), ou de auditorias energéticas em edifícios abrangidos pelo RECS;
 
 iii) Aprovação em exame realizado pela entidade gestora do SCE, cujo conteúdo consta de portaria a aprovar pelo membro do Governo responsável pela área da energia.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20

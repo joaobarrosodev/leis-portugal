@@ -19,3 +19,5 @@ b) Incumprimento dos requisitos previstos nos artigos 26.º a 30.º e nos artigo
 7 - A sanção de suspensão é inscrita no registo do técnico do SCE e implica a retirada do profissional em causa da lista referida no n.º 9 do artigo 4.º, durante o período da suspensão.
 
 8 - A sanção acessória aplicada aos técnicos do SCE é comunicada à respetiva associação pública profissional, nos casos aplicáveis.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 102/2021 - Diário da República n.º 225/2021, Série I de 2021-11-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2021-174614573), em vigor a partir de 2021-11-20
