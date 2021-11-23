@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Estatuto remuneratório](artigo-0009.md)
 
+[Artigo 9.º-A — Direitos e garantias](artigo-0009-a.md)
+
 [Artigo 10.º — Disposições finais e transitórias](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
