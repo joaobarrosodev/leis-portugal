@@ -1,0 +1,3 @@
+###### Artigo 106.º — Noção
+
+A credenciação do museu consiste na avaliação e no reconhecimento oficial da sua qualidade técnica.
