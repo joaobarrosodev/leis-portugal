@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-07-16 | Resolução do Conselho de Ministros n.º 91/2018 |
+| 2021-11-24 | Resolução do Conselho de Ministros n.º 154/2021 |
