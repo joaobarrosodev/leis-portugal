@@ -4,7 +4,7 @@
 
 a) Encontrar-se integralmente executados até 30 de junho da campanha a que se refere e ser objeto dos correspondentes pedidos de pagamento das ajudas e da compensação financeira por perda de receita, sendo o caso, até àquela data ou;
 
-b) Ser objeto, após o início da execução do investimento, de um pedido de adiantamento das ajudas até 30 de junho da campanha a que se refere, de montante igual a 80 % do montante da ajuda aprovada, mediante a prestação de uma garantia a favor do IFAP, I. P., de igual montante, devendo as medidas específicas em causa encontrar-se integralmente executadas até 30 de junho da campanha seguinte e ser objeto, até essa data, de apresentação do pedido de pagamento final.
+b) Ser objeto, após o início da execução do investimento, de um pedido de adiantamento das ajudas até 30 de junho da campanha a que se refere, de montante igual a 80 % do montante da ajuda aprovada, mediante a prestação de uma garantia a favor do IFAP, I. P., de igual montante, devendo as medidas específicas em causa encontrar-se integralmente executadas até 15 de outubro de 2023 e ser objeto, até essa data, de apresentação do pedido de pagamento final.
 
 2 - Os pedidos de pagamento só podem ser submetidos após a submissão das respetivas declarações de plantação no SIvv.
 
@@ -15,3 +15,5 @@ a) Depois de verificada a execução das medidas específicas; ou
 b) Após o início da execução da medida específica, mediante a prestação de uma garantia, nos termos da alínea b) do n.º 1, a qual é liberada no prazo máximo de 45 dias após o controlo no local, desde que se verifique que o investimento está totalmente executado.
 
 4 - Sempre que circunstâncias especiais o determinem, e sem prejuízo do disposto no n.º 3 do presente artigo, o prazo de apresentação dos pedidos de pagamento pode ser prorrogado pelo IFAP, I. P., mediante autorização do membro do Governo responsável pela área da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 265-A/2021 - Diário da República n.º 228/2021, 1º Suplemento, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/265-a-2021-174825423), em vigor a partir de 2021-11-25
