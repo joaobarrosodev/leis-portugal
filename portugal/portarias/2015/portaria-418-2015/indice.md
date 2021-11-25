@@ -34,6 +34,8 @@
 
 [Artigo 13.º — Termo de aceitação](artigo-0013.md)
 
+[Artigo 13.º-A — Pedidos de alteração](artigo-0013-a.md)
+
 [Artigo 14.º — Apresentação dos pedidos de pagamento](artigo-0014.md)
 
 [Artigo 15.º — Análise e decisão dos pedidos de pagamento](artigo-0015.md)
