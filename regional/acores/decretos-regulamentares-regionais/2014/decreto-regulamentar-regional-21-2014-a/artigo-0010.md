@@ -32,7 +32,9 @@ b) Os jovens empreendedores sejam, à data da candidatura, titulares de curso mi
 
 5 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
 
-6 - É atribuída uma majoração de 10 % de incentivo não reembolsável aos projetos de investimento referidos na subalínea ii) da alínea c) e na alínea d) do n.º 1 do artigo 4.º, a incidir sobre o investimento elegível que seja executado entre 1 de janeiro e 30 de junho de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de julho de 2021.
+6 - É atribuída uma majoração de 10 % de incentivo não reembolsável aos projetos de investimento referidos na subalínea ii) da alínea c) e na alínea d) do n.º 1 do artigo 4.º, a incidir sobre o investimento elegível que seja executado entre 1 de julho e 31 de dezembro de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de dezembro de 2021.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 30/2021/A - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/30-2021-174824639), em vigor a partir de 2021-11-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 9/2021/A - Diário da República n.º 117/2021, Série I de 2021-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-165346916), em vigor a partir de 2021-06-21
 
