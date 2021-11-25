@@ -16,6 +16,8 @@ f) A violação do disposto no artigo 38.º;
 
 g) O incumprimento do despacho previsto no n.º 1 do artigo 75.º;
 
-h) A violação do disposto no n.º 2 do artigo 82.º;
+h) A violação do disposto no artigo 82.º;
 
 i) A utilização abusiva de denominação de museu prevista no artigo 94.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 34/2021/A - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2021-174824638), em vigor a partir de 2021-11-25

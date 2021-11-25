@@ -210,7 +210,7 @@
 
 #### Secção II — Cedência
 
-[Artigo 82.º — Cedência temporária](artigo-0082.md)
+[Artigo 82.º — Condições de cedência](artigo-0082.md)
 
 [Artigo 83.º — Documentação da cedência](artigo-0083.md)
 
@@ -401,3 +401,5 @@
 [Artigo 158.º — Regime de exceção](artigo-0158.md)
 
 [Artigo 159.º — Entrada em vigor](artigo-0159.md)
+
+[Assinatura](assinatura.md)
