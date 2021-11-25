@@ -42,7 +42,7 @@ a) 2,5 % de incentivo não reembolsável, se o projeto incluir investimentos ele
 
 b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a classificação de projetos de interesse regional (PIR), de acordo com os critérios definidos em regulamentação específica;
 
-c) 10 % de incentivo não reembolsável, para os projetos a que se refere o n.º 1 do artigo 9.º, a incidir sobre o investimento elegível que seja executado entre 1 de janeiro e 30 de junho de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de julho de 2021.
+c) 10 % de incentivo não reembolsável, para os projetos a que se refere o n.º 1 do artigo 9.º, a incidir sobre o investimento elegível que seja executado entre 1 de julho e 31 de dezembro de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de dezembro de 2021.
 
 8 - O incentivo a conceder às despesas elegíveis para os projetos a que se refere o n.º 2 do artigo 9.º reveste a forma de incentivo não reembolsável e corresponde à aplicação de uma percentagem de 50 % para a ilha de São Miguel e Terceira, de 55 % para as ilhas do Faial e Pico e de 60 % para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo, sem prejuízo do disposto no artigo seguinte.
 
@@ -54,7 +54,9 @@ c) 10 % de incentivo não reembolsável, para os projetos a que se refere o n.º
 
 12 - No caso de projetos com um investimento total superior a (euro) 15 000 000,00 (quinze milhões de euros) e inferior a (euro) 50 000 000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos 120 postos de trabalho.
 
-13 - Para os projetos do setor do turismo, a taxa referida no número anterior pode ser majorada em 10 % sobre o investimento elegível que seja executado entre 1 de janeiro e 30 de junho de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de julho de 2021.
+13 - Para os projetos do setor do turismo, a taxa referida no número anterior pode ser majorada em 10 % sobre o investimento elegível que seja executado entre 1 de julho e 31 de dezembro de 2021, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de dezembro de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 30/2021/A - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/30-2021-174824639), em vigor a partir de 2021-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2021/A - Diário da República n.º 117/2021, Série I de 2021-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-165346916), em vigor a partir de 2021-06-21
 
