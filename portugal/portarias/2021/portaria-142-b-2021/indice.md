@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Fiscalização](artigo-0006.md)
 
-[Artigo 7.º — Relatórios intermédio e final](artigo-0007.md)
+[Artigo 7.º — Relatório final](artigo-0007.md)
 
 [Artigo 8.º — Despesas elegíveis](artigo-0008.md)
 

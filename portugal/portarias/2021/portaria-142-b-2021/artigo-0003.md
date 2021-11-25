@@ -53,3 +53,7 @@ iii) Modalidade desportiva de alto risco: a ponderação é de 10 %.
 3 - O valor do apoio determinado no n.º 1 pode ser majorado, em 15 %, em função da localização geográfica do clube, nos clubes com sede em territórios de baixa densidade, desde que não seja ultrapassado o valor máximo de (euro) 50,00 por cada praticante desportivo federado na época de 2018/2019.
 
 4 - Para efeitos do disposto no número anterior, consideram-se territórios de baixa densidade os concelhos que constam da listagem anexa à Portaria n.º 208/2017, de 13 de julho, sem considerar aqueles cujas freguesias constem autonomamente no mesmo.
+
+5 - O montante de apoio final é fixado em (euro) 300,00, quando o valor do apoio calculado nos termos dos números anteriores seja inferior a esse montante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 263/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/portaria/263-2021-174824635), em vigor a partir de 2021-11-25, produz efeitos a partir de 2021-07-09
