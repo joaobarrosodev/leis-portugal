@@ -20,6 +20,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/09d09ccd-db82-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) As transportadoras aéreas constantes do anexo A podem ser autorizadas a exercer direitos de tráfego se utilizarem aeronaves fretadas com tripulação a uma transportadora aérea que não seja objeto de uma proibição de operação, desde que sejam cumpridas as normas de segurança pertinentes.
+> ([^1^](http://publications.europa.eu/resource/cellar/4cbe3df5-627e-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0001)) As transportadoras aéreas constantes do anexo A podem ser autorizadas a exercer direitos de tráfego se utilizarem aeronaves fretadas com tripulação a uma transportadora aérea que não seja objeto de uma proibição de operação, desde que sejam cumpridas as normas de segurança pertinentes.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/09d09ccd-db82-11eb-895a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) As transportadoras aéreas constantes do anexo B podem ser autorizadas a exercer direitos de tráfego se utilizarem aeronaves fretadas com tripulação a uma transportadora aérea que não seja objeto de uma proibição de operação, desde que sejam cumpridas as normas de segurança pertinentes.
+> ([^2^](http://publications.europa.eu/resource/cellar/4cbe3df5-627e-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0002)) As transportadoras aéreas constantes do anexo B podem ser autorizadas a exercer direitos de tráfego se utilizarem aeronaves fretadas com tripulação a uma transportadora aérea que não seja objeto de uma proibição de operação, desde que sejam cumpridas as normas de segurança pertinentes.
