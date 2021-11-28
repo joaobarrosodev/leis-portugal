@@ -1,16 +1,16 @@
 ###### Artigo 13.º-B — Uso de máscaras e viseiras
 
-1 - É obrigatório o uso de máscaras ou viseiras para o acesso ou permanência no interior dos seguintes locais:
+1 - É obrigatório o uso de máscaras ou viseiras para o acesso ou permanência nos seguintes locais:
 
-a) Espaços e estabelecimentos comerciais, incluindo centros comerciais, com área superior a 400 m2;
+a) Espaços, equipamentos e estabelecimentos comerciais e de prestação de serviços, independentemente da respetiva área;
 
-b) Lojas de Cidadão;
+b) Edifícios públicos ou de uso público onde se prestem serviços ou ocorram atos que envolvam público;
 
 c) Estabelecimentos de educação, de ensino e das creches, salvo nos espaços de recreio ao ar livre;
 
 d) Salas de espetáculos, de exibição de filmes cinematográficos, salas de congressos, recintos de eventos de natureza corporativa, recintos improvisados para eventos, designadamente culturais, ou similares;
 
-e) Recintos para eventos e celebrações desportivas;
+e) Recintos para eventos de qualquer natureza e celebrações desportivas, designadamente em estádios;
 
 f) Estabelecimentos e serviços de saúde;
 
@@ -18,13 +18,13 @@ g) Estruturas residenciais ou de acolhimento ou serviços de apoio domiciliário
 
 h) Locais em que tal seja determinado em normas da Direção-Geral da Saúde.
 
-2 - É obrigatório o uso de máscaras ou viseiras pelos trabalhadores dos bares, discotecas, restaurantes e similares, bem como dos estabelecimentos comerciais e de prestação de serviços em que necessariamente ocorra contacto físico com o cliente.
+2 - (Revogado.)
 
-3 - A obrigatoriedade referida nos números anteriores é dispensada quando, em função da natureza das atividades, o seu uso seja impraticável.
+3 - A obrigatoriedade referida no n.º 1 é dispensada quando, em função da natureza das atividades, o seu uso seja impraticável, devendo tal dispensa limitar-se ao estritamente necessário, ou quando tal seja determinado pela DGS.
 
 4 - É obrigatório o uso de máscaras ou viseiras na utilização de transportes coletivos de passageiros, incluindo o transporte aéreo, bem como no transporte de passageiros em táxi ou TVDE.
 
-5 - Para efeitos do disposto no número anterior, a utilização de transportes coletivos de passageiros inicia-se nos termos do n.º 2 do artigo 2.º da Lei n.º 28/2006, de 4 de julho, na sua redação atual, sendo este preceito aplicável ao transporte aéreo, com as necessárias adaptações.
+5 - Sem prejuízo da aplicabilidade do disposto na alínea a) do n.º 1 quanto aos edifícios em que se localizem as portas de entrada ou os cais de embarque, acesso ou saída, para efeitos do disposto no número anterior a utilização de transportes coletivos de passageiros inicia-se nos termos do n.º 2 do artigo 2.º da Lei n.º 28/2006, de 4 de julho, na sua redação atual, sendo este preceito aplicável ao transporte aéreo, com as necessárias adaptações.
 
 6 - A obrigação de uso de máscara ou viseira nos termos do presente artigo apenas é aplicável às pessoas com idade superior a 10 anos, exceto nos estabelecimentos de educação e ensino, em que a obrigação do uso de máscara por alunos apenas se aplica a partir do 2.º ciclo do ensino básico, independentemente da idade.
 
@@ -41,6 +41,10 @@ b) Declaração médica que ateste que a condição clínica da pessoa não se c
 10 - Sem prejuízo do número seguinte, em caso de incumprimento, as pessoas ou entidades referidas no n.º 8 devem informar os utilizadores não portadores de máscara que não podem aceder, permanecer ou utilizar os espaços, estabelecimentos ou transportes coletivos de passageiros e informar as autoridades e forças de segurança desse facto caso os utilizadores insistam em não cumprir aquela obrigatoriedade.
 
 11 - Nos locais de trabalho, o empregador pode implementar as medidas técnicas e organizacionais que garantam a proteção dos trabalhadores, designadamente a utilização de equipamento de proteção individual adequado, como máscaras ou viseiras, sem prejuízo do disposto no Decreto-Lei n.º 84/97, de 16 de abril, na sua redação atual.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 104/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500), em vigor a partir de 2021-11-28, produz efeitos a partir de 2021-12-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2021-172745164), em vigor a partir de 2021-09-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30
 

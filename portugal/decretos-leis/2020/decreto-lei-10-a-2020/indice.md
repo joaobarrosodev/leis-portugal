@@ -66,7 +66,7 @@
 
 [Artigo 13.º-D — Financiamento de barreiras de proteção](artigo-0013-d.md)
 
-[Artigo 13.º-E — Atendimento adicional ao sábado em serviços públicos](artigo-0013-e.md)
+[Artigo 13.º-E — Atendimento adicional em serviços públicos](artigo-0013-e.md)
 
 ### Capítulo VI — Atos e diligências processuais e procedimentais
 
