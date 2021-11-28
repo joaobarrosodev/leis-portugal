@@ -50,7 +50,7 @@ o) A observância da proibição de comercialização de certos bens em estabele
 
 p) A observância das regras de lotação dos veículos particulares com lotação superior a cinco lugares;
 
-q) O cumprimento das regras aplicáveis ao tráfego aéreo e aos aeroportos, bem como ao tráfego terrestre, marítimo e fluvial, designadamente no que se refere às obrigações de solicitação e apresentação do Certificado Digital COVID da UE, e das obrigações de apresentação de teste com resultado negativo ou de confinamento obrigatório, nos termos do decreto que regulamente a declaração do estado de emergência ou das declarações das respetivas situações de alerta, contingência ou calamidade;
+q) O cumprimento das regras aplicáveis ao tráfego aéreo e aos aeroportos, bem como ao tráfego terrestre, marítimo e fluvial, designadamente no que se refere às obrigações de solicitação e apresentação do Certificado Digital COVID da UE e do formulário de localização de passageiros (PLF), e das obrigações de apresentação de teste de amplificação de ácidos nucleicos (TAAN) ou de teste rápido de antigénio (TRAg) para despiste da infeção por SARS-CoV-2 com resultado negativo ou de confinamento obrigatório, por parte dos passageiros e das companhias aéreas e dos armadores dos navios de passageiros ou respetivos representantes legais, nos termos das declarações das respetivas situações de alerta, contingência ou calamidade;
 
 r) A observância das medidas no âmbito das estruturas residenciais e outras estruturas e respostas de acolhimento;
 
@@ -63,6 +63,8 @@ u) A observância das regras de realização de eventos;
 v) O cumprimento das regras relativas aos limites de lotação máxima da capacidade para o transporte terrestre, fluvial e marítimo, nos termos previstos no artigo 13.º-A do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual;
 
 w) O cumprimento das regras relativas à restrição, suspensão ou encerramento de atividades ou separação de pessoas que não estejam doentes, meios de transporte ou mercadorias, definidas ao abrigo do artigo 17.º da Lei n.º 81/2009, de 21 de agosto, que estabelece o Sistema de Vigilância em Saúde Pública.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 104/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500), em vigor a partir de 2021-11-28, produz efeitos a partir de 2021-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56-C/2021 - Diário da República n.º 132/2021, 1º Suplemento, Série I de 2021-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-c-2021-166981177), em vigor a partir de 2021-07-10
 

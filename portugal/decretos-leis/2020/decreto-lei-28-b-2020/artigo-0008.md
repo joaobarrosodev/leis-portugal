@@ -14,7 +14,9 @@ a) 50 % para o Estado;
 
 b) 25 % para a ANAC;
 
-c) 25 % para o SEF.
+c) 25 % para a entidade que levante o auto de notícia.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 104/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500), em vigor a partir de 2021-11-28, produz efeitos a partir de 2021-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2021-154946851), em vigor a partir de 2021-01-23
 
