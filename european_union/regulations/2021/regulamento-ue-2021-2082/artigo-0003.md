@@ -1,0 +1,5 @@
+###### Artigo 3.º — Revisão, alteração e aprovação da classificação de risco para a segurança
+
+1. A autoridade competente do Estado-Membro ou a Agência devem rever e, se necessário, alterar e aprovar a classificação de risco para a segurança contida no relatório de ocorrências em causa, em conformidade com o ERCS, tal como estabelecido no Regulamento Delegado (UE) 2020/2034 da Comissão.
+
+2. Sem prejuízo do disposto no n.º 1, a autoridade competente do Estado-Membro ou a Agência devem utilizar o procedimento de conversão direta estabelecido no anexo para converter a classificação de risco para a segurança determinada através das metodologias ARMS/ERC 4×4 ou RAT «Global ATM». Para as classificações de risco para a segurança determinadas através de outras metodologias, a autoridade competente do Estado-Membro ou a Agência podem utilizar o procedimento de conversão manual estabelecido no ponto 2 do anexo, ou outros procedimentos de conversão considerados adequados, desde que seja alcançada uma classificação ERCS equivalente.
