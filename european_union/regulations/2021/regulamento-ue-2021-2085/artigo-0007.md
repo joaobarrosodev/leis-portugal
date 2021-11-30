@@ -1,0 +1,7 @@
+###### Artigo 7.º — Seleção de membros associados
+
+1. As empresas comuns podem lançar convites abertos e transparentes à manifestação de interesse com vista a selecionar membros associados com potencial para contribuir para a realização dos seus objetivos. As empresas comuns cujos membros fundadores estão enumerados nos anexos I, II e III lançam tais convites. O convite à manifestação de interesse define as capacidades-chave necessárias para alcançar os objetivos da empresa comum, podendo exigir aos candidatos que indiquem as suas contribuições potenciais. Todos os convites são publicados no sítio Web da empresa comum e comunicados por meio de todos os canais adequados, nomeadamente, se for caso disso, o grupo de representantes dos Estados, a fim de garantir a participação mais ampla possível no interesse da realização dos objetivos da empresa comum.
+
+2. O diretor executivo avalia os pedidos de adesão com a assistência de peritos independentes e, se for caso disso, dos órgãos pertinentes da empresa comum, com base nos conhecimentos, na experiência e no valor acrescentado comprovados do candidato para a realização dos objetivos da empresa comum, na solidez financeira do candidato e no compromisso de longo prazo de efetuar as contribuições financeiras e em espécie para a empresa comum, tendo em conta potenciais conflitos de interesses.
+
+3. Cabe ao conselho diretivo avaliar e deferir ou indeferir os pedidos de adesão.

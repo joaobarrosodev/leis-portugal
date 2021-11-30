@@ -1,0 +1,11 @@
+###### Artigo 119.º — Contribuições de membros que não a União
+
+1. Os membros da Empresa Comum da Iniciativa Saúde Inovadora que não sejam a União contribuem ou tomam medidas para que as respetivas entidades constituintes ou afiliadas contribuam no total com pelo menos 1 000 000 000 EUR, incluindo até 30 212 000 EUR para despesas administrativas no período previsto no artigo 3.º.
+
+2. As contribuições em espécie para atividades adicionais não podem representar mais de 40 % das contribuições em espécie de membros que não a União a nível da Empresa Comum da Iniciativa Saúde Inovadora.
+
+3. As contribuições prestadas por participantes a ações indiretas financiadas pela Empresa Comum da Iniciativa Saúde Inovadora representam pelo menos 45 % das despesas elegíveis de uma ação indireta e das despesas das atividades adicionais conexas. Quando se justifique, o programa de trabalho pode permitir, a título excecional, uma percentagem menor de contribuições ao nível de uma ação indireta individual e das atividades adicionais conexas.
+
+4. As despesas incorridas no âmbito de ações indiretas em países terceiros que não os países associados ao Horizonte Europa devem ser justificadas e pertinentes para os objetivos previstos no artigo 115.º. Não podem exceder 20 % das contribuições em espécie para as despesas operacionais previstas por membros que não a União e pelos parceiros contribuintes a nível da Empresa Comum da Iniciativa Saúde Inovadora. As despesas que excedam 20 % das contribuições em espécie para as despesas operacionais a nível da Empresa Comum da Iniciativa Saúde Inovadora não podem ser consideradas como contribuições em espécie para as despesas operacionais.
+
+5. Em casos devidamente justificados, os programas de trabalho da Empresa Comum da Iniciativa Saúde Inovadora podem definir limites específicos para as contribuições em espécie para as despesas operacionais incorridas em países terceiros que não sejam países associados ao Horizonte Europa ao nível das ações indiretas. As decisões relativas a esses limites específicos têm em conta, nomeadamente, os objetivos e o impacto esperados das ações em causa e não podem resultar numa ultrapassagem do limite máximo previsto no n.º 4 a nível da Empresa Comum da Iniciativa Saúde Inovadora.
