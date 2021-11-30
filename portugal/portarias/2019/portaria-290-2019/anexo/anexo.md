@@ -74,7 +74,9 @@ c) Fiscalização da obra e coordenação de segurança e saúde durante a execu
 
 3.9.1 - A adequação do dimensionamento do projeto é avaliada através da aplicação de um fator de sobredimensionamento ao resultado do produto do número de utentes pelo custo padrão de construção por utente;
 
-3.9.2 - O fator de sobredimensionamento é fixado no aviso de abertura de candidaturas.
+3.9.2 - O fator de sobredimensionamento é fixado no aviso de abertura de candidaturas;
+
+3.9.3 - O fator de sobredimensionamento previsto no ponto anterior pode ser derrogado no âmbito da execução dos projetos.
 
 3.10 - Podem, em aviso de abertura de candidaturas, ser fixadas condições diferenciadas de acesso à candidatura.
 
@@ -114,7 +116,19 @@ c) Fiscalização da obra e coordenação de segurança e saúde durante a execu
 
 8 - Financiamento público:
 
-8.1 - O montante de financiamento público não pode exceder 75 % do investimento total elegível de referência.
+8.1 - O montante de financiamento público não pode exceder 75 % do investimento total elegível de referência, sem prejuízo de poder ser criado um adicional ao financiamento público ao nível do montante elegível comparticipado relativo a infraestruturas, desde que observados os requisitos constantes dos pontos seguintes.
+
+8.1.1 - É criado um adicional ao financiamento público, de valor igual a 29,75 % do montante elegível, para os lugares a criar e relativo à rubrica «infraestruturas», aplicável aos projetos aprovados no âmbito do aviso de abertura do PARES 2.0.
+
+8.1.2 - O adicional ao financiamento público é objeto de uma adenda ao contrato já celebrado, do qual deve constar o novo cronograma do projeto de investimento.
+
+8.1.3 - A execução do projeto deverá ocorrer no prazo de 1 ano após celebração da adenda ao contrato, exceto em situações devidamente justificadas e fundamentadas por parte da entidade promotora, em que o prazo de execução poderá ser prorrogado por mais 6 a 12 meses.
+
+8.1.4 - A inobservância injustificada do novo cronograma do projeto, habilita o ISS a proceder à rescisão do contrato de financiamento.
+
+8.1.5 - O adicional ao financiamento público dá origem ao recálculo da taxa de financiamento do projeto, no que se refere à componente de infraestruturas, refletindo-se nos pedidos de pagamento a apresentar posteriormente, e pode implicar que a taxa de financiamento público possa ser superior ao máximo fixado na Portaria n.º 290/2019, de 5 de setembro.
+
+8.1.6 - Os acertos com repercussão nos pagamentos já efetuados serão realizados no decurso do encerramento do projeto.
 
 8.2 - Podem, em aviso de abertura de candidaturas, ser fixados limites de financiamento público inferiores ao previsto no número anterior.
 
@@ -504,7 +518,7 @@ Para o efeito, a entidade promotora do projeto deve remeter ao ISS, I. P., para 
 
 25.2.3 - A verificação do disposto no número anterior determina a correspondente alteração contratual;
 
-25.2.4 - Em sede de encerramento do projeto, se detetadas situações de incumprimento, designadamente através da aquisição de equipamento móvel não elegível, sendo o montante apurado deduzido ao financiamento público previsto no n.º 27.14, exigindo-se à entidade promotora a restituição do montante remanescente, sempre que esta verba se mostre insuficiente.
+25.2.4 -Em sede de encerramento do projeto, se detetadas situações de incumprimento, designadamente através da aquisição de equipamento móvel não elegível, sendo o montante apurado deduzido ao financiamento público previsto no n.º 27.13, exigindo-se à entidade promotora a restituição do montante remanescente, sempre que esta verba se mostre insuficiente.
 
 26 - Cessação do financiamento/rescisão do contrato:
 
@@ -534,7 +548,7 @@ Para o efeito, a entidade promotora do projeto deve remeter ao ISS, I. P., para 
 
 27 - Execução do projeto e pagamentos à entidade promotora:
 
-27.1 - Os pagamentos, à entidade promotora, do financiamento público relativo a despesas realizadas são efetuados mediante apresentação ao ISS, I. P., do pedido de pagamento e da listagem das despesas realizadas e pagas, por rubrica, na qual constem número de conta e lançamento na contabilidade geral, a descrição das despesas, o tipo de documento e o documento justificativo de pagamento, o número do documento, o valor do documento, o valor imputado ao projeto, a data de emissão, a identificação do fornecedor e o seu Número de Identificação Fiscal (NIF), no prazo máximo de 22 dias úteis, contados a partir da data do pagamento do financiamento público.
+27.1 - Os pagamentos, à entidade promotora, do financiamento público relativo a despesas realizadas são efetuados mediante apresentação ao ISS, I. P., do pedido de pagamento e da listagem das despesas realizadas, por rubrica, na qual constem número de conta e lançamento na contabilidade geral, a descrição das despesas, o tipo de documento e, no prazo máximo de 22 dias úteis, contados a partir da data do pagamento do financiamento público, do documento justificativo de pagamento, o número do documento, o valor do documento, o valor imputado ao projeto, a data de emissão, a identificação do fornecedor e o seu Número de Identificação Fiscal (NIF).
 
 27.2 - Sempre que tal se mostre necessário pode o ISS, I. P., solicitar a entrega de documentos, incluindo comprovativos de quitação, designadamente fotocópia de cheque e de extrato bancário comprovativo do seu desconto.
 
@@ -652,6 +666,6 @@ d) A descrição exaustiva de todas as componentes de investimento e respetiva q
 
 33.4 - A salvaguarda da utilização das infraestruturas e equipamento financiados pelo PARES 2.0 a que se referem os números anteriores é sempre aplicável, salvo autorização do Conselho Diretivo do ISS, I. P., em situações excecionais e mediante pedido, devidamente fundamentado, apresentado pela entidade promotora.
 
-> Nota: [Artigo 2.º, Portaria n.º 334/2023 - Diário da República n.º 213/2023, Série I de 2023-11-03](https://diariodarepublica.pt/dr/detalhe/portaria/334-2023-223700469) Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), cuja obra tenha sido consignada ou venha a ser até 31 de dezembro de 2023, beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 273/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/273-2021-175043512), em vigor a partir de 2021-11-30
 
-> Nota: [Artigo 2.º, Portaria n.º 155/2023 - Diário da República n.º 109/2023, Série I de 2023-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/155-2023-214042399) Os projetos aprovados no âmbito dos avisos de abertura do Programa de Alargamento da Rede de Equipamentos Sociais (PARES), cuja obra tenha sido consignada ou o seja até 31 de outubro de 2023 beneficiam de um adicional ao financiamento público, de valor igual a 20 % do montante elegível comparticipado, que consta do contrato de comparticipação financeira celebrado com a entidade promotora.
+> Retificado pelo/a [Declaração de Retificação n.º 53/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/53-2019-125468545), em vigor a partir de 2019-09-06

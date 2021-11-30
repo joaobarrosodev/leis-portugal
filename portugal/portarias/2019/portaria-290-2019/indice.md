@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regulamento do Programa de Alargamento da Rede de Equipamentos Sociais 2.0](anexo/anexo.md)
 
 [Anexo — (a que se refere o n.º 22.8)](anexo-2/anexo.md)
