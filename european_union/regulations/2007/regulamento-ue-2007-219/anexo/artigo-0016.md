@@ -1,7 +1,0 @@
-###### Artigo 16.º — Plano de actividades e relatórios
-
-a) Num plano de actividades global, dividido em períodos de trinta e seis meses;
-
-b) Em planos de actividades anuais estabelecidos anualmente, descrevendo as actividades, o calendário e os custos da Empresa Comum durante esse período.
-
-2. O relatório anual descreve a evolução do Projecto SESAR, nomeadamente no que respeita ao calendário, custos e resultados.

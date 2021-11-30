@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-08 | Regulamento (CE) n. o 219/2007 do Conselho, de 27 de Fevereiro de 2007 |
 | 2009-01-01 | REGULAMENTO (CE) N. o 1361/2008 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 721/2014 |
+| 2021-11-30 | leis-portugal (ato por identificar) |
