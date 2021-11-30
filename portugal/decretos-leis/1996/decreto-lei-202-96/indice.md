@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Avaliação de incapacidade](artigo-0004.md)
 
+[Artigo 4.º-A — Norma interpretativa](artigo-0004-a.md)
+
 [Artigo 5.º — Recursos](artigo-0005.md)
 
 [Artigo 6.º — Comissão de normalização](artigo-0006.md)
