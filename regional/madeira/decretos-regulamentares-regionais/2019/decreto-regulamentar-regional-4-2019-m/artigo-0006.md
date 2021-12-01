@@ -13,3 +13,5 @@
 6 - A portaria referida no n.º 3 do artigo 4.º poderá ainda regular outras condições associadas à elegibilidade, à partilha de dados entre entidades públicas e privadas envolvidas no processo de aquisição do bilhete, tramitação do subsídio, seu pagamento e auditoria ao seu processamento, e mecanismos de consentimento expresso de partilha de dados pessoais.
 
 > Nota: [Artigo 16.º, Decreto Regulamentar Regional n.º 13-A/2021/M - Diário da República n.º 232/2021, 1º Suplemento, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-a-2021-175128398) A revogação operada pelo Decreto Regulamentar Regional n.º 13-A/2021/M, produz efeitos na data da entrada em vigor da portaria dos membros do Governo Regional que fixa o montante máximo, forma de pagamento, períodos de atribuição e os documentos necessários à obtenção do subsídio social de mobilidade.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto Regulamentar Regional n.º 13-A/2021/M - Diário da República n.º 232/2021, 1º Suplemento, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-a-2021-175128398), em vigor a partir de 2021-12-01
