@@ -25,3 +25,5 @@ h) A manutenção do acompanhamento pelas equipas multidisciplinares.
 4 - Em caso de deteção de casos positivos, a entidade responsável pela análise dos resultados comunica a identificação dos visados diretamente ao responsável da direção técnica da estrutura residencial, o mais brevemente possível, de forma a prevenir contágios.
 
 5 - Para efeitos dos n.os 3 e 4 pode haver lugar ao tratamento de dados pessoais na medida do estritamente indispensável.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01

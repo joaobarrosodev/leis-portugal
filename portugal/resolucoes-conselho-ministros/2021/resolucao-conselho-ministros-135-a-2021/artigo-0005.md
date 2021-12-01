@@ -29,3 +29,5 @@ iii) Os prestadores de serviços e utentes de instalações afetas à atividade 
 7 - O disposto no presente artigo não prejudica o direito à proteção de dados pessoais, sendo expressamente proibido o registo ou a conservação de dados pessoais associados ao Certificado Digital COVID da UE ou a resultados de testes, incluindo comprovativos da sua realização, associados à identidade da pessoa, salvo com expressa autorização da mesma, devendo a consulta de dados pessoais para efeitos de verificação do cumprimento do disposto no presente artigo limitar-se ao estritamente necessário.
 
 8 - A apresentação do Certificado Digital COVID da UE dispensa, quanto aos visitantes, a apresentação de comprovativo de realização de teste para despiste da infeção por SARS-CoV-2 prevista na alínea c) do n.º 1.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01

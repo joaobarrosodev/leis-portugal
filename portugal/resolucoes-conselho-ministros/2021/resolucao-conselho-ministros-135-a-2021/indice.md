@@ -4,11 +4,15 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -21,6 +25,8 @@
 [Artigo 7.º — Participação das Forças Armadas em inquéritos epidemiológicos e rastreio de contactos de doentes](artigo-0007.md)
 
 ### Capítulo III — Outras medidas sanitárias
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01
 
 [Artigo 8.º — Disposições gerais aplicáveis a estabelecimentos, equipamentos ou outros locais abertos ao público](artigo-0008.md)
 

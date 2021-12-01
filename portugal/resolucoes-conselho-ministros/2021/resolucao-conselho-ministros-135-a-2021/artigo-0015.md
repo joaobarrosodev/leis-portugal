@@ -29,3 +29,5 @@
 14 - O rastreio do controlo da temperatura corporal por infravermelhos e a medição da temperatura corporal são da responsabilidade da ANA, S. A., devendo esta última ser efetuada por profissionais de saúde devidamente habilitados para o efeito, ainda que subcontratados.
 
 15 - Para efeitos da alínea q) do artigo 2.º do Decreto-Lei n.º 28-B/2020, de 26 de junho, na sua redação atual, não são considerados os cidadãos nacionais e os cidadãos estrangeiros com residência legal em território nacional e seus familiares na aceção da Diretiva 2004/38/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, bem como o pessoal diplomático colocado em Portugal, que embarquem sem o teste referido no n.º 1 em voos com origem em países africanos de língua oficial portuguesa e em voos de apoio ao regresso dos cidadãos nacionais ou titulares de autorização de residência em Portugal continental ou de natureza humanitária.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01

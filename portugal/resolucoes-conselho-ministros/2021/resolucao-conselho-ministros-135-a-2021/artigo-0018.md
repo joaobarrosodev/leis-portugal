@@ -5,3 +5,5 @@
 2 - O disposto no n.º 4 do artigo 14.º e no artigo 16.º é ainda aplicável aos cidadãos que entrem em território nacional por via terrestre ou fluvial.
 
 114613529
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01

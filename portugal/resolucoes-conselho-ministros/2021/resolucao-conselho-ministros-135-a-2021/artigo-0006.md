@@ -13,3 +13,5 @@ c) As medidas estritamente indispensáveis relativas ao tratamento de dados pess
 a) Circuitos do medicamento e dos dispositivos médicos, bem como de outros produtos de saúde, biocidas, soluções desinfetantes, álcool e equipamentos de proteção individual, designadamente no âmbito do fabrico, distribuição, comercialização, importação, aquisição, dispensa e prescrição, tendentes a assegurar e viabilizar o abastecimento, a disponibilidade e o acesso dos produtos necessários às unidades de saúde, aos doentes e demais utentes;
 
 b) Acesso a medicamentos, designadamente os experimentais, utilizados no âmbito da pandemia e da continuidade dos ensaios clínicos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 157/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2021-175043501), em vigor a partir de 2021-12-01
