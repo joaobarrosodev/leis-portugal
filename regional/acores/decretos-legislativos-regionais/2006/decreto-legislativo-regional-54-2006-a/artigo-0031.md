@@ -13,3 +13,5 @@ d) Verificar a conformidade dos diplomas e textos publicados com os que foram em
 e) Elaborar e rever o texto do Diário da Assembleia e de outras publicações que lhe sejam cometidas no âmbito da actividade parlamentar.
 
 2 - No âmbito do Sector de Actividade Parlamentar funciona uma secção de apoio administrativo.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01

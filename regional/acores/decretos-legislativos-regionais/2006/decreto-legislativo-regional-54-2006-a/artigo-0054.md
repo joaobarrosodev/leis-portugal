@@ -15,3 +15,5 @@ b) Os requisitados auferem por inteiro as remunerações inerentes aos cargos qu
 5 - Decorrido o prazo da requisição ou uma vez caducada, a requisição pode ser autorizada de novo pelo Presidente da Assembleia Legislativa, mediante parecer favorável do Conselho Administrativo.
 
 6 - O pessoal requisitado tem de possuir as habilitações académicas e profissionais exigidas, para as mesmas categorias ou funções, aos funcionários do quadro da Assembleia Legislativa.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01

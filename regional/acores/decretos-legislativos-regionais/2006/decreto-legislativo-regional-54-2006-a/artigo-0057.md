@@ -15,3 +15,5 @@ c) Não terem cargo ou emprego, público ou privado, de carácter permanente.
 4 - O requerimento referido no número anterior é acompanhado de uma declaração do respectivo partido, grupo ou representação parlamentar a confirmar a sua dispensa.
 
 5 - A integração será feita para o lugar de início de carreira, de acordo com as funções desempenhadas e as respectivas habilitações, sem prejuízo do direito de acesso na respectiva carreira, nos termos e condições previstos para o pessoal do quadro.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01

@@ -4,9 +4,13 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 ### Capítulo II — Sede, delegações e segurança
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 2.º — Sede](artigo-0002.md)
 
@@ -18,11 +22,17 @@
 
 ### Capítulo III — Administração da Assembleia Legislativa
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 #### Secção I — Órgãos de administração
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 6.º — Órgãos](artigo-0006.md)
 
 #### Secção II — Presidente da Assembleia Legislativa
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 7.º — Competências](artigo-0007.md)
 
@@ -40,11 +50,15 @@
 
 #### Secção III — A Mesa
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 [Artigo 14.º — Competências](artigo-0014.md)
 
 [Artigo 15.º — Cessação de funções](artigo-0015.md)
 
 #### Secção IV — Conselho Administrativo
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 16.º — Composição](artigo-0016.md)
 
@@ -56,7 +70,11 @@
 
 ### Capítulo IV — Serviços da Assembleia Legislativa
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 20.º — Atribuições](artigo-0020.md)
 
@@ -66,19 +84,27 @@
 
 #### Secção II — Gabinete de Relações Externas, Protocolo e Comunicação Social
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 [Artigo 23.º — Competências](artigo-0023.md)
 
 [Artigo 24.º — Coordenação e apoio](artigo-0024.md)
 
 #### Secção III — Secretaria-Geral
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 ##### Subsecção I — Secretário-geral
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 25.º — Estatuto](artigo-0025.md)
 
 [Artigo 26.º — Atribuições e competências](artigo-0026.md)
 
 ##### Subsecção II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 27.º — Serviços](artigo-0027.md)
 
@@ -98,6 +124,8 @@
 
 ### Capítulo V — Apoio à actividade parlamentar
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 [Artigo 35.º — Locais de trabalho](artigo-0035.md)
 
 [Artigo 36.º — Subvenção mensal](artigo-0036.md)
@@ -114,7 +142,11 @@
 
 ### Capítulo VI — Orçamento e regime financeiro
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 #### Secção I — Processo orçamental
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 40.º — Elaboração e aprovação do orçamento](artigo-0040.md)
 
@@ -130,6 +162,8 @@
 
 #### Secção II — Execução orçamental
 
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
+
 [Artigo 46.º — Execução](artigo-0046.md)
 
 [Artigo 47.º — Requisição de fundos](artigo-0047.md)
@@ -141,6 +175,8 @@
 [Artigo 50.º — Conta](artigo-0050.md)
 
 ### Capítulo VII — Regime do pessoal
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 51.º — Estatuto](artigo-0051.md)
 
@@ -157,6 +193,8 @@
 [Artigo 57.º — Integração de pessoal](artigo-0057.md)
 
 ### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
 
 [Artigo 58.º — Norma revogatória](artigo-0058.md)
 

@@ -23,3 +23,5 @@ h) Autorizar a realização de despesas conforme o disposto nos artigos 44.º e 
 i) Autorizar a prestação de serviço extraordinário ou em dias feriados, de descanso semanal e descanso complementar, bem como autorizar o respectivo processamento, de acordo com as orientações expressas pela Mesa;
 
 j) Exercer outras funções que superiormente lhe sejam atribuídas.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 36/2021/A - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349), em vigor a partir de 2021-12-01
