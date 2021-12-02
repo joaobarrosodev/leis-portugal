@@ -20,9 +20,11 @@
 
 [7.º — Importação e exportação](anexo/7.md)
 
+[7.º-A — Banco Nacional de Provas da PSP](anexo/artigo-0007-a.md)
+
 [8.º — Transferência](anexo/8.md)
 
-[9.º — Aquisição de armas](anexo/9.md)
+[9.º — Autorização para aquisição de armas, componentes essenciais e munições](anexo/9.md)
 
 [10.º — Autorizações especiais](anexo/10.md)
 
@@ -36,13 +38,13 @@
 
 [15.º — Deslocações, alojamento e alimentação](anexo/15.md)
 
-[16.º — Segundas vias, renovações e cedência de alvarás](anexo/16.md)
+[16.º — Segundas vias, substituições, renovações e cedências](anexo/16.md)
 
 [17.º — Taxa de serviço](anexo/17.md)
 
 [18.º — Actualizações](anexo/18.md)
 
-[19.º — Incentivo cultural e à prática desportiva](anexo/19.md)
+[19.º — Incentivo cultural e à prática desportiva e venatória](anexo/19.md)
 
 [20.º — Aluguer de armas](anexo/20.md)
 
