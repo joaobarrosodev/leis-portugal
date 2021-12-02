@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-11-19 | leis-portugal (ato por identificar) |
 | 2021-01-11 | REGULAMENTO DELEGADO (UE) 2020/2173 |
 | 2021-03-01 | leis-portugal (ato por identificar) |
+| 2021-12-02 | REGULAMENTO DELEGADO (UE) 2021/1961 |

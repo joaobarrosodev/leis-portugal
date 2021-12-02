@@ -2,7 +2,7 @@
 
 Modelos a utilizar pelos Estados-Membros na comunicação anual das informações especificadas na parte A, pontos 1 e 3:
 
-| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/ef84a764-b2f2-11eb-8aca-01aa75ed71a1.0005.02/DOC_1#E0008) |  |
+| Estado-Membro [(^1^)](http://publications.europa.eu/resource/cellar/f03aad6f-5775-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0008) |  |
 | --- | --- |
 | Ano |  |
 | Número de novas matrículas de veículos comerciais ligeiros novos objeto da homologação CE |  |
