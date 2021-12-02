@@ -2,6 +2,8 @@
 
 O presente anexo estabelece os requisitos que a entidade de aeronavegabilidade combinada (CAO) deve satisfazer para poder emitir, a pedido, uma certificação para a manutenção e a gestão da aeronavegabilidade permanente de aeronaves ou de componentes nelas instalados, e continuar a exercer essas atividades, caso essas aeronaves não sejam classificadas como aeronaves a motor complexas e não estejam enumeradas no certificado de operador aéreo de uma transportadora aérea à qual tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008.
 
+A CAO deve requerer, junto da autoridade competente, a emissão ou a alteração da certificação da CAO, nos moldes por esta estabelecidos.
+
 a) A entidade pode recorrer a meios de conformidade alternativos em relação aos meios de conformidade aprovados pela Agência, a fim de demonstrar a conformidade com o Regulamento (UE) 2018/1139 e os seus atos delegados e de execução.
 
 b) Se pretender utilizar um meio alternativo de conformidade, a entidade deve, antes de o fazer, fornecer à autoridade competente uma descrição completa desses meios alternativos. Essa descrição deve incluir uma avaliação que demonstre a conformidade dos meios de conformidade alternativos com o Regulamento (UE) 2018/1139 e com os seus atos delegados e de execução.

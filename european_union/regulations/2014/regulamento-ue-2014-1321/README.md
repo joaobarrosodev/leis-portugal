@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-12-17 | Regulamento (UE) n. °1321/2014 da Comissão, de 26 de novembro de 2014 |
 | 2021-02-26 | REGULAMENTO (UE) 2015/1088 DA COMISSÃO de 3 de julho de 2015 e mais 8 atos |
 | 2021-05-18 | M10 e mais 1 ato |
+| 2021-12-02 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1963 |

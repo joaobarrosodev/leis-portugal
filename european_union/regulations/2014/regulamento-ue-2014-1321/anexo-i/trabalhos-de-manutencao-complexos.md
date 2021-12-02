@@ -1,6 +1,6 @@
 ### Trabalhos de Manutenção Complexos
 
-O presente apêndice apresenta os trabalhos de manutenção complexos a que se refere o ponto M.A.801, alínea b), ponto 2, e alínea c):
+O presente apêndice apresenta os trabalhos de manutenção complexos a que se refere o ponto M.A.801, alínea b):
 
 1. A modificação, reparação ou substituição através de rebitagem, colagem, laminagem ou soldadura de qualquer dos seguintes elementos da célula:
 

@@ -96,7 +96,7 @@ a) Qualquer medida de segurança exigida pela autoridade competente em conformid
 
 b) Qualquer informação de segurança obrigatória pertinente emitida pela Agência.
 
-a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/eedc81eb-c2e5-11eb-a925-01aa75ed71a1.0018.02/DOC_1#E0021)).
+a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0021)).
 
 b) Sem prejuízo do disposto na alínea a), a entidade deve assegurar que qualquer incidente, avaria, defeito técnico, ultrapassagem dos limites técnicos ou ocorrência que possa sugerir uma informação imprecisa, incompleta ou ambígua contida nos dados estabelecidos de acordo com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012, ou outra situação irregular que tenha ou possa ter colocado em risco a operação segura da aeronave e que não tenha dado origem a um acidente ou incidente grave, é comunicado à autoridade competente e à entidade responsável pela conceção da aeronave.
 

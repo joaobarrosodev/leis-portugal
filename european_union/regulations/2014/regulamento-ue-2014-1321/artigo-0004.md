@@ -4,7 +4,7 @@
 
 2. Em derrogação ao n.º 1, até 24 de setembro de 2020, as autoridades competentes podem emitir certificados às entidades, a pedido destas, em conformidade com as subpartes F e G do anexo I (parte M). Todas as certificações emitidas em conformidade com as subpartes F e G do anexo I (parte M) são válidas até 24 de março de 2022.
 
-3. Considera-se que os títulos de certificação emitidos ou homologados por um Estado-Membro às entidades de manutenção de acordo com a especificação de certificação JAR-145, referida no anexo II do Regulamento (CEE) n.º 3922/91 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/eedc81eb-c2e5-11eb-a925-01aa75ed71a1.0018.02/DOC_1#E0005)) válidos até 29 de novembro de 2003 foram emitidos em conformidade com os requisitos do anexo II (parte 145) do presente regulamento.
+3. Considera-se que os títulos de certificação emitidos ou homologados por um Estado-Membro às entidades de manutenção de acordo com a especificação de certificação JAR-145, referida no anexo II do Regulamento (CEE) n.º 3922/91 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0005)) válidos até 29 de novembro de 2003 foram emitidos em conformidade com os requisitos do anexo II (parte 145) do presente regulamento.
 
 4. A autoridade competente deve emitir um formulário 3-CAO, tal como indicado no apêndice 1 do anexo V-D (parte CAO), às entidades titulares de uma certificação válida emitida em conformidade com a subparte F ou a subparte G do anexo I (parte M) ou com o anexo II (parte 145), a pedido destas, que deverá ser subsequentemente supervisionado pela autoridade competente em conformidade com o anexo V-D (parte CAO).
 
