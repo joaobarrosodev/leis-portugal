@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-02-19 | Portaria n.º 65/2019 |
+| 2021-12-04 | leis-portugal (ato por identificar) |
