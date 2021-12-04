@@ -14,7 +14,7 @@ b) Aos combustíveis destinados a processamento antes da combustão final;
 
 c) Aos combustíveis destinados a ser processados pela indústria refinadora.
 
-d) Aos combustíveis utilizados e colocados no mercado nas Regiões Autónomas dos Açores e da Madeira, na condição das entidades regionais competentes assegurarem o cumprimento das normas de qualidade do ar e a não utilização de fuelóleo pesado com teor de enxofre igual ou superior a 3 % em massa;
+d) (Revogada.)
 
 e) Aos combustíveis utilizados por navios de guerra e outros navios em serviço militar; no entanto, deve ser assegurado, pelas entidades competentes na matéria, a adopção de medidas apropriadas, que não prejudiquem as operações ou as capacidades operacionais desses navios, que tais navios actuem, na medida do razoável e do praticável, de uma forma coerente com o disposto no presente decreto-lei;
 
@@ -25,6 +25,8 @@ g) Aos combustíveis cuja utilização num navio seja necessária em virtude de 
 h) Aos combustíveis utilizados a bordo de navios que empreguem tecnologias aprovadas de redução de emissões, em conformidade com o artigo 4.º-C.
 
 i) Sem prejuízo do artigo 3.º-A, aos combustíveis utilizados a bordo de navios que utilizem métodos de redução de emissões nos termos dos artigos 4.º-C e 4.º-E.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2021 - Diário da República n.º 234/2021, Série I de 2021-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2021-175336200), em vigor a partir de 2021-12-04, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170-B/2014 - Diário da República n.º 216/2014, 1º Suplemento, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-b-2014-58815311), em vigor a partir de 2014-11-08
 

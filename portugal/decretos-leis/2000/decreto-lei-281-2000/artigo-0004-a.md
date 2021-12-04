@@ -30,7 +30,7 @@ b) 0,50 %, a partir de 1 de janeiro de 2020.
 
 10- Nos termos da regra 18 do anexo vi da Convenção MARPOL, são atribuídas as seguintes obrigações:
 
-a) Os comercializadores de combustível naval devem efetuar junto da Entidade Nacional para o Mercado de Combustíveis, E.P.E. (ENMC, E.P.E.), um registo da sua atividade nos termos a definir na regulamentação prevista no Decreto-Lei n.º 31/2006, de 15 de fevereiro, que é publicitado na sua página eletrónica;
+a) Os comercializadores de combustível naval devem efetuar junto da DGEG o registo da sua atividade, nos termos do disposto no Decreto-Lei n.º 31/2006, de 15 de fevereiro, na sua redação atual, entidade que assegura a respetiva publicitação no seu sítio na Internet;
 
 b) As administrações portuárias e a Docapesca-Portos e Lotas, S.A. (Docapesca), nos portos sob a sua gestão, devem assegurar que a guia de entrega do combustível discrimine o teor de enxofre do combustível fornecido e seja acompanhada de uma amostra selada assinada pelo representante do comercializador e pelo comandante ou pelo oficial responsável pela operação de abastecimento de combustível no final das operações de abastecimento;
 
@@ -48,17 +48,17 @@ h) Na sua ação de inspeção, a DGRM pode obter uma cópia de cada guia de ent
 
 i) A inspeção às guias de entrega de combustível e a obtenção de cópias certificadas pela DGRM, nos termos da alínea anterior, deve ser efetuada de forma expedita, tanto quanto possível, sem originar atrasos indevidos ao navio devendo em caso de irregularidade ocorrida em combustível obtido em território nacional ser dado conhecimento à ENMC, E.P.E.;
 
-j) A ENMC, E.P.E., toma as medidas adequadas contra os comercializadores nacionais de combustível naval, que forneçam, comprovadamente, combustível não conforme ao indicado na guia de entrega de combustível, aplicando nomeadamente a legislação relativa ao exercício desta atividade prevista no Decreto-Lei n.º 31/2006, de 15 de fevereiro;
+j) A Entidade Nacional para o Setor Energético, E. P. E., (ENSE, E. P. E.), adota as medidas adequadas contra os comercializadores nacionais de combustível naval que comprovadamente forneçam combustível não conforme ao indicado na guia de entrega de combustível, procedendo, entre outras medidas, à recolha de amostras e análises, durante o transporte do combustível naval até ao destino, em articulação, nas áreas portuárias, com a DGRM;
 
-k) A ENMC, E.P.E., adota as medidas de regularização necessárias para tornar conforme qualquer combustível naval que seja encontrado em desconformidade com os requisitos aplicáveis.
+k) A ENSE, E. P. E., adota as medidas necessárias para assegurar a regularização das situações em que, nos termos do disposto na alínea anterior, seja detetada a existência de combustível naval não conforme, garantindo, designadamente, a sua substituição por combustível cujo teor de enxofre não exceda, em massa, os limites previstos no presente diploma.
 
-11 - Se a DGRM detetar que um navio não cumpre as disposições aplicáveis aos combustíveis navais que respeitem o disposto no presente diploma, tem o direito de exigir ao navio que:
+11 - Com exceção dos navios que tenham instalado um sistema de redução de emissões aprovado e certificado e dos navios tanques que o transportem como carga, o navio que se dirigir a um porto nacional e utilizar ou transportar combustível que não cumpra os limites previstos no presente diploma, comunica/submete previamente à DGRM e à administração portuária do próximo porto de escala, preferencialmente através da Janela Única Logística, criada pelo Decreto-Lei n.º 158/2019, de 22 de outubro, nos termos do Apêndice I, da Resolução 320 (74), do Comité para a Proteção do Meio Marinho, da Organização Marítima Internacional, o seguinte:
 
-a) Apresente um registo das ações empreendidas com vista a tentar assegurar o seu cumprimento; e
+a) As ações empreendidas com vista a tentar assegurar o cumprimento do disposto no presente diploma;
 
-b) Forneça provas de que tentou adquirir combustível naval que respeite o disposto no presente diploma de acordo com o seu plano de viagem e, caso o combustível não tenha sido disponibilizado onde estava planeado, de que tentou localizar fontes alternativas desse combustível naval e de que, apesar de fazer todos os esforços para obter combustível naval que respeite o disposto no presente diploma, esse combustível naval não estava disponível para compra.
+b) A documentação comprovativa de que tentou adquirir combustível naval que respeite o disposto no presente diploma de acordo com o seu plano de viagem e, caso o combustível não tenha sido disponibilizado onde estava planeado, de que tentou localizar fontes alternativas e de que, apesar de fazer todos os esforços para o obter, esse combustível naval não estava disponível para compra.
 
-12 - Nas situações de não cumprimento referidas no número anterior, não pode ser exigido ao navio o desvio da rota planeada ou o atraso indevido da viagem para assegurar o cumprimento dessas disposições.
+12 - Sem prejuízo das disposições relativas ao controlo pelo Estado do porto, nas situações de não cumprimento referidas no número anterior, não pode ser exigido ao navio o desvio da rota planeada ou o atraso indevido da viagem para assegurar o cumprimento dessas disposições.
 
 13 - Se um navio prestar as informações previstas na alínea b) do n.º 11, a DGRM deve ter em conta todas as circunstâncias relevantes e as provas apresentadas, a fim de determinar as medidas adequadas a tomar, incluindo a não adoção de medidas de controlo.
 
@@ -69,6 +69,8 @@ b) Forneça provas de que tentou adquirir combustível naval que respeite o disp
 16 - Em caso de não disponibilidade de combustíveis navais que cumpram o presente diploma em território nacional, o navio notifica o seu Estado do pavilhão e a autoridade competente do porto de destino relevante.
 
 17 - Não pode ser colocado no mercado nacional óleo diesel naval cujo teor de enxofre exceda 1,5 % em massa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2021 - Diário da República n.º 234/2021, Série I de 2021-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2021-175336200), em vigor a partir de 2021-12-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170-B/2014 - Diário da República n.º 216/2014, 1º Suplemento, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-b-2014-58815311), em vigor a partir de 2014-11-08
 

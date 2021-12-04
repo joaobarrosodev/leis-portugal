@@ -4,13 +4,11 @@
 
 2 - A promoção da verificação referida no número anterior é da competência da ENMC, E.P.E., para os combustíveis constantes dos artigos 3.º e 4.º.
 
-3 - Quando estiverem em causa combustíveis navais, a promoção da verificação prevista no n.º 1 é da competência das administrações portuárias ou, no caso dos portos que se encontram sob gestão direta da Docapesca, da competência deste organismo.
-
-4 - O teor de enxofre dos combustíveis navais deve cumprir o disposto nos artigos 3.º-A, 4.º-A e 4.º-B.
+3 - Quando estiverem em causa combustíveis navais, a promoção da verificação prevista no n.º 1 é da competência das administrações portuárias, incluindo as das Regiões Autónomas, bem como da Docapesca, no caso dos portos que se encontram sob gestão direta deste organismo.4 - O teor de enxofre dos combustíveis navais deve cumprir o disposto nos artigos 3.º-A, 4.º-A e 4.º-B.
 
 5 - O IPTM, I. P., verifica, aleatoriamente, a bordo dos navios, o cumprimento do disposto no número anterior, quando da realização de inspecções para efeitos de certificação, nas acções de inspecções no âmbito do controlo pelo Estado do porto ou através de inspecções aleatórias dedicadas.
 
-6 - Para verificação do cumprimento previsto no n.º 4 é utilizada a vistoria do diário de navegação, diário do serviço de máquinas ou de outro diário do navio e das guias de entrega de combustível, e, se apropriado, cada um dos processos seguintes de amostragem e análise:
+6 - Para efeitos da verificação do teor de enxofre dos combustíveis navais pelas entidades referidas nos n.os 3 e 5, é utilizada a vistoria do diário de navegação, do diário do serviço de máquinas ou de outro diário do navio e das guias de entrega de combustível e, se apropriado, cada um dos seguintes processos de amostragem e análise:
 
 a) Amostragem do combustível naval para queima a bordo, quando do seu fornecimento aos navios, de acordo com as orientações para a colheita de amostras de fuelóleo a fim de determinar o cumprimento do anexo VI revisto da Convenção MARPOL, aprovada em 17 de julho de 2009 nos termos da Resolução 182 (59) do Comité para a Proteção do Meio Marinho da OMI, e análise do seu teor de enxofre; ou
 
@@ -21,6 +19,8 @@ b) Amostragem e análise do teor de enxofre do combustível naval para queima a 
 8 - A fim de determinar se o combustível naval entregue aos navios e neles utilizado cumpre os limites de teor de enxofre exigidos pelos artigos 3.º-A, 4.º, 4.º-A e 4.º-B, deve utilizar-se o procedimento de verificação estabelecido no apêndice VI do anexo VI da Convenção MARPOL.
 
 9 - A interpretação estatística dos resultados da verificação do teor de enxofre é feita de acordo com a norma ISO 4259.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106/2021 - Diário da República n.º 234/2021, Série I de 2021-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2021-175336200), em vigor a partir de 2021-12-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170-B/2014 - Diário da República n.º 216/2014, 1º Suplemento, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-b-2014-58815311), em vigor a partir de 2014-11-08
 

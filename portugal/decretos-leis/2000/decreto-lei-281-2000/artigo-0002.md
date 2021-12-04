@@ -52,7 +52,7 @@ p) (Revogada.)
 
 q) Colocação no mercado, o fornecimento ou disponibilização a terceiros, a título oneroso ou gratuito, em qualquer ponto sob a jurisdição nacional, de combustíveis navais para efeitos de combustão a bordo, excluindo-se o fornecimento ou disponibilização de combustíveis navais para efeitos de exportação em tanques de carga de navios;
 
-r) Regiões ultraperiféricas em Portugal, as Regiões Autónomas dos Açores e da Madeira;
+r) (Revogada.)
 
 s) Método de redução de emissões, qualquer acessório, equipamento, dispositivo ou aparelho destinado a ser instalado num navio, ou outros processos, combustíveis alternativos ou métodos de observância da regulamentação, utilizados como alternativa ao combustível naval com baixo teor de enxofre que cumpra os requisitos do presente diploma, que sejam verificáveis, quantificáveis e fiscalizáveis;
 
@@ -65,6 +65,8 @@ t) Métodos ASTM - os métodos definidos pela American Society for Testing and M
 a) O combustível para motores diesel, tal como definido na alínea g) do artigo 2.º do Decreto-Lei n.º 89/2008, de 30 de maio, alterado pelo Decreto-Lei n.º 142/2010, de 31 de dezembro;
 
 b) Os combustíveis usados em máquinas móveis não rodoviárias e em tractores agrícolas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 106/2021 - Diário da República n.º 234/2021, Série I de 2021-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2021-175336200), em vigor a partir de 2021-12-04, produz efeitos a partir de 2025-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170-B/2014 - Diário da República n.º 216/2014, 1º Suplemento, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-b-2014-58815311), em vigor a partir de 2014-11-08
 
