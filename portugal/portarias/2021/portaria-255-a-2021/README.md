@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-11-18 | Portaria n.º 255-A/2021 |
+| 2021-12-04 | Portaria n.º 281-A/2021 |
