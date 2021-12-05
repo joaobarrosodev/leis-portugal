@@ -4,7 +4,7 @@
 
 2. A autoridade competente de um Estado-Membro comunica, a pedido, os resultados dos controlos oficiais à autoridade competente de outro Estado-Membro, sempre que se utilize um método alternativo pela primeira vez nesse Estado-Membro, a fim de facilitar a introdução do novo método alternativo.
 
-O processo de maturação aeróbia e armazenamento de suínos mortos na exploração e de determinadas outras matérias de suínos e subsequente incineração ou coincineração pode ser utilizado em França, na Irlanda, na Letónia, em Portugal e no Reino Unido.
+O processo de maturação aeróbia e armazenamento de suínos mortos na exploração e de determinadas outras matérias de suínos e subsequente incineração ou coincineração pode ser utilizado em França, na Irlanda, na Letónia, em Portugal e no Reino Unido no que diz respeito à Irlanda do Norte.
 
 Após a maturação aeróbia e o armazenamento das matérias, a autoridade competente do Estado-Membro em causa tem de garantir que as matérias são recolhidas e eliminadas no território do mesmo Estado-Membro.
 
@@ -54,17 +54,17 @@ A autoridade competente pode determinar um prazo máximo para a fase de armazena
 
 O transporte das matérias resultantes, após a fase de maturação, para a instalação de incineração ou de coincineração aprovada está sujeito aos controlos referidos no Regulamento (CE) n.º 1069/2009 ou na Diretiva 2008/98/CE.
 
-O processo de hidrólise com subsequente eliminação pode ser utilizado na Irlanda, em Espanha, na Letónia, em Portugal e no Reino Unido.
+O processo de hidrólise com subsequente eliminação pode ser utilizado na Irlanda, em Espanha, na Letónia, em Portugal e no Reino Unido no que diz respeito à Irlanda do Norte.
 
 Após a hidrólise, a autoridade competente para a autorização tem de garantir que as matérias são recolhidas e eliminadas no território do mesmo Estado-Membro referido acima.
 
-Para este processo, apenas podem ser utilizadas as seguintes matérias provenientes de suínos:
+Para este processo, apenas podem ser utilizadas as seguintes matérias provenientes de suínos, aves de capoeira ou lagomorfos de criação:
 
-a) matérias de categoria 2 referidas no artigo 9.º, alínea f), subalíneas i) a iii), do Regulamento (CE) n.º 1069/2009;
+a) matérias de categoria 2 referidas no artigo 9.º, alínea f), subalíneas i), ii) e iii), do Regulamento (CE) n.º 1069/2009;
 
 b) matérias de categoria 3 referidas no artigo 10.º, alínea h), do mesmo regulamento.
 
-Este método só é aplicável à eliminação de animais da espécie suína originários da mesma exploração e desde que essa exploração não seja objeto de uma proibição devido a suspeita ou confirmação de um surto de uma doença grave transmissível que afete os animais da espécie suína, ou de animais que tenham sido abatidos para efeitos de controlos de doenças.
+Este método só é aplicável à eliminação de suínos, aves de criação ou lagomorfos de criação originários da mesma exploração desde que essa exploração não seja objeto de uma proibição devido a suspeita ou confirmação de um surto de uma doença transmissível grave que afete esses animais, e que os animais não tenham sido occisados para efeitos de controlos de doenças.
 
 A hidrólise com subsequente eliminação consiste num armazenamento temporário no local. Deve ser realizada de acordo com as seguintes normas:
 

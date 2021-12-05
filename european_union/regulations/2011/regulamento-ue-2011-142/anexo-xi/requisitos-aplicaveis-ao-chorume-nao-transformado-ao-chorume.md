@@ -40,7 +40,7 @@ b) Que armazenem o chorume antes da sua aplicação na terra.
 
 6. A autoridade competente pode autorizar a expedição de chorume transportado entre dois pontos localizados na mesma exploração, mediante o cumprimento de condições de controlo dos possíveis riscos para a saúde, tais como a obrigação dos operadores em causa de manter registos adequados.
 
-A colocação no mercado de chorume transformado, produtos derivados de chorume transformado e guano de morcegos está sujeita às seguintes condições. Além disso, no caso do guano de morcegos é necessário o consentimento do Estado-Membro de destino previsto no artigo 48.º, n.º 1, do Regulamento (CE) n.º 1069/2009:
+A colocação no mercado de guano de morcegos, chorume transformado e produtos derivados de chorume transformado está sujeita às condições estabelecidas nas alíneas a) a e) a seguir. Além disso, no caso do guano de morcegos será necessário o consentimento do Estado-Membro de destino como referido no artigo 48.º, n.º 1, do Regulamento (CE) n.º 1069/2009:
 
 a) Esses produtos devem ser provenientes de uma unidade de produtos derivados destinados a utilizações fora da cadeia alimentar animal ou de uma unidade de biogás ou de compostagem ou de uma unidade de fabrico de fertilizantes orgânicos ou de correctivos orgânicos do solo;
 
@@ -90,4 +90,6 @@ e) Devem ser armazenados de forma a minimizar, depois do processamento, qualquer
 
 i) silos bem fechados e isolados ou armazéns de construção adequada, ou
 
-ii) sacos adequadamente fechados, tais como sacos de plástico ou «big bags».
+ii) sacos adequadamente fechados, tais como sacos de plástico ou «big bags»;
+
+f) A colocação no mercado de excrementos de insetos está sujeita às condições estabelecidas nas alíneas a), b), d) e e) da presente secção.

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | REGULAMENTO (UE) 2021/899 DA COMISSÃO de 3 de junho de 2021 |
 | 2021-10-17 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1699 |
 | 2021-11-18 | REGULAMENTO (UE) 2021/1891 |
+| 2021-12-05 | REGULAMENTO (UE) 2021/1925 e mais 2 atos |

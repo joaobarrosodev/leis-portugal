@@ -14,7 +14,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6. «**Farinha de sangue**», proteínas animais transformadas derivadas do tratamento térmico do sangue ou de fracções de sangue, em conformidade com o anexo X, capítulo II, secção 1;
 
-7. «**Farinha de peixe**», proteínas animais transformadas derivadas de animais aquáticos, exceto mamíferos marinhos, incluindo invertebrados aquáticos de criação, incluindo os abrangidos pelo artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e488fb28-472f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0003)), e estrelas-do-mar da espécie *Asterias rubens* colhidas numa zona de produção de moluscos;
+7. «**Farinha de peixe**», proteínas animais transformadas derivadas de animais aquáticos, exceto mamíferos marinhos, incluindo invertebrados aquáticos de criação, incluindo os abrangidos pelo artigo 3.º, n.º 1, alínea e), da Diretiva 2006/88/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0003)), e estrelas-do-mar da espécie *Asterias rubens* colhidas numa zona de produção de moluscos;
 
 8. «**Gorduras fundidas**», gorduras derivadas do processamento de:
 
@@ -196,4 +196,6 @@ c) que, no entanto, necessita de algum tipo de fabrico ou transformação adicio
 
 59. «**Suportes de cultur** **a**», matérias, incluindo terra para vasos, à exceção de terra *in situ*, em que são cultivadas as plantas ou os cogumelos e que são utilizadas independentemente da terra existente *in situ*;
 
-60. «**Critério de higiene dos processos**», critério que indica se o processo de produção funciona de modo aceitável. Não é aplicável aos produtos colocados no mercado. Estabelece um valor de contaminação indicativo, acima do qual se tornam necessárias medidas corretivas para preservar a higiene do processo em conformidade com os requisitos gerais em matéria de segurança dos alimentos para animais.
+60. «**Critério de higiene dos processos**», critério que indica se o processo de produção funciona de modo aceitável. Não é aplicável aos produtos colocados no mercado. Estabelece um valor de contaminação indicativo, acima do qual se tornam necessárias medidas corretivas para preservar a higiene do processo em conformidade com os requisitos gerais em matéria de segurança dos alimentos para animais;
+
+61. «**Excrementos de insetos**», uma mistura de excrementos de insetos de criação, substrato alimentar, partes de insetos de criação, ovos mortos e um teor de insetos de criação mortos não superior a 5 % em volume e não superior a 3 % em peso.
