@@ -1,0 +1,3 @@
+###### Artigo 48.º — Auditoria única
+
+Nos termos do artigo 127.º do Regulamento Financeiro, a Comissão deve ter garantias do trabalho dos organismos de certificação referidos no artigo 12.º do presente regulamento, salvo no caso de ter informado o Estado-Membro em causa de que não pode confiar no trabalho do organismo de certificação para um dado exercício agrícola, e ter em conta esses elementos na avaliação de riscos quanto à necessidade de realizar auditorias nesse Estado-Membro. A Comissão informa esse Estado-Membro das razões pelas quais não pode confiar no trabalho do organismo de certificação em causa.

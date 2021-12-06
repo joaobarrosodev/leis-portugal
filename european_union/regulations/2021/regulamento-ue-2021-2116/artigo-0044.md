@@ -1,0 +1,19 @@
+###### Artigo 44.º — Pagamento aos beneficiários
+
+1. Salvo disposição expressa em contrário no direito da União, os Estados-Membros asseguram que os pagamentos relativos aos financiamentos previstos no presente regulamento são efetuados na íntegra aos beneficiários.
+
+2. Os Estados-Membros asseguram que os pagamentos no âmbito das intervenções e medidas referidas no artigo 65.º, n.º 2, são efetuados não antes de 1 de dezembro e o mais tardar em 30 de junho do ano civil seguinte.
+
+Não obstante o disposto no primeiro parágrafo, os Estados-Membros podem:
+
+a) Pagar, antes de 1 de dezembro, mas não antes de 16 de outubro, adiantamentos até 50 %, no que diz respeito às intervenções sob a forma de pagamentos diretos e às medidas referidas no capítulo IV do Regulamento (UE) n.º 228/2013 e no capítulo IV do Regulamento (UE) n.º 229/2013;
+
+b) Pagar, antes de 1 de dezembro, adiantamentos até 75 %, no que diz respeito ao apoio concedido às intervenções de desenvolvimento rural previstas no artigo 65.º, n.º 2.
+
+3. Os Estados-Membros podem decidir pagar adiantamentos até 50 % no âmbito das intervenções referidas nos artigos 73.º e 77.º do Regulamento (UE) 2021/2115.
+
+4. A fim de assegurar o pagamento dos adiantamentos de forma coerente e não discriminatória, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 102.º que alterem o presente artigo aditando regras que permitam aos Estados-Membros pagar adiantamentos relativos às intervenções referidas no título III, capítulo III, do Regulamento (UE) 2021/2115 e relativos às medidas que regulam ou apoiam os mercados agrícolas, previstas no Regulamento (UE) n.º 1308/2013.
+
+5. A fim de assegurar o pagamento dos adiantamentos de forma coerente e não discriminatória, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 102.º que complementem o presente regulamento estabelecendo condições específicas para o pagamento de adiantamentos.
+
+6. A pedido de um Estado-Membro, em situações de emergência e dentro dos limites estabelecidos no artigo 11.º, n.º 2, alínea b), do Regulamento Financeiro, a Comissão adota, se for caso disso, atos de execução relacionados com a aplicação do presente artigo. Os referidos atos de execução podem derrogar o n.º 2, mas apenas na medida e pelo tempo estritamente necessários. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 103.º, n.º 3.

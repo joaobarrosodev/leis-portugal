@@ -1,0 +1,7 @@
+###### Artigo 81.º — Acesso à informação e controlos pela Comissão
+
+1. Nos termos das disposições legislativas nacionais pertinentes, os agentes da Comissão devem ter acesso a todos os documentos elaborados para os controlos organizados no âmbito do presente capítulo ou após os mesmos, bem como aos dados recolhidos, incluindo os armazenados em sistemas informáticos. Esses dados devem ser apresentados, a pedido, num suporte de dados apropriado.
+
+2. Os controlos referidos no artigo 77.º devem ser efetuados pelos agentes dos Estados-Membros. Os agentes da Comissão podem participar nesses controlos, mas não podem exercer as competências de controlo dos agentes dos Estados-Membros. Devem, no entanto, ter acesso às mesmas instalações e aos mesmos documentos que os agentes do Estado-Membro.
+
+3. Sem prejuízo do disposto nos Regulamentos (Euratom, CE) n.º 2988/95, (Euratom, CE) n.º 2185/96, (UE, Euratom) n.º 883/2013 e (UE) 2017/1939, na medida em que as disposições nacionais em matéria processual penal reservem certos atos a agentes especificamente designados pela lei nacional, os agentes da Comissão, assim como os agentes do Estado-Membro requerente, não participam nesses atos. Não participam, em caso algum, nomeadamente, em buscas domiciliárias ou no interrogatório formal de pessoas no âmbito da lei penal do Estado-Membro em causa. Devem, contudo, ter acesso às informações assim obtidas.

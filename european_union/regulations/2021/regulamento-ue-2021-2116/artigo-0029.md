@@ -1,0 +1,5 @@
+###### Artigo 29.º — Autorizações orçamentais
+
+1. A decisão de execução da Comissão que aprova um plano estratégico da PAC constitui uma decisão de financiamento na aceção do artigo 110.º, n.º 1, do Regulamento Financeiro e, uma vez notificada ao Estado-Membro em causa, corresponde a um compromisso jurídico na aceção do mesmo regulamento. Essa decisão de execução da Comissão especifica a contribuição por ano.
+
+2. As autorizações orçamentais da União relativas a cada plano estratégico da PAC são concedidas sob a forma de parcelas anuais entre 1 de janeiro de 2023 e 31 de dezembro de 2027. Em derrogação do disposto no artigo 111.º, n.º 2, do Regulamento Financeiro, para cada plano estratégico da PAC, as autorizações orçamentais para a primeira parcela são decididas após a aprovação pela Comissão do referido plano estratégico da PAC e a sua notificação ao Estado-Membro em causa. A Comissão concede as autorizações orçamentais para as parcelas subsequentes antes de 1 de maio de cada ano, com base na decisão de execução referida no n.º 1, exceto nos casos em que seja aplicável o artigo 16.º do Regulamento Financeiro.

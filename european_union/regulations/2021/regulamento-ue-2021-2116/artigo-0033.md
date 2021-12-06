@@ -1,0 +1,7 @@
+###### Artigo 33.º — Pagamento do saldo e termo das intervenções de desenvolvimento rural no plano estratégico da PAC
+
+1. Sob reserva das disponibilidades orçamentais, a Comissão paga o saldo após a receção do último relatório anual de desempenho sobre a execução do plano estratégico da PAC, com base no plano financeiro em vigor a nível dos tipos de intervenção do FEADER, nas contas anuais do último ano de execução do plano estratégico da PAC relevante e nas correspondentes decisões de apuramento das contas. Essas contas são apresentadas à Comissão, o mais tardar, seis meses após a data final de elegibilidade das despesas prevista no artigo 86.º, n.º 4, do Regulamento (UE) 2021/2115 e abrangem as despesas efetuadas pelo organismo pagador até à última data de elegibilidade das despesas.
+
+2. O pagamento do saldo é efetuado o mais tardar seis meses após as informações e os documentos referidos no n.º 1 do presente artigo terem sido considerados admissíveis pela Comissão e as mais recentes contas anuais terem sido apuradas. Sem prejuízo do artigo 34.º, n.º 5, após o pagamento do saldo, os montantes autorizados restantes são anulados pela Comissão no prazo de seis meses.
+
+3. No caso de a Comissão não receber o último relatório anual de desempenho nem os documentos necessários para o apuramento das contas anuais do último ano de execução do plano estratégico da PAC no prazo fixado no n.º 1 do presente artigo, o saldo é anulado automaticamente nos termos do artigo 34.º.
