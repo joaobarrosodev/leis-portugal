@@ -1,14 +1,18 @@
 ###### Artigo 15.º — Períodos transitórios para a utilização de denominações de origem protegidas e de indicações geográficas protegidas
 
-1. Sem prejuízo do disposto no artigo 14.º, a Comissão pode adotar atos de execução que concedam um período transitório de cinco anos, no máximo, a fim de permitir que os produtos originários de um Estado-Membro ou de um país terceiro, e cuja denominação consista numa denominação ou contenha uma denominação que viole o artigo 13.º, n.º 1, continuem a utilizar a denominação com que foram comercializados, na condição de uma declaração de oposição admissível, nos termos do artigo 49.º, n.º 3, ou com o artigo 51.º, demonstrar que:
+1.
+
+Sem prejuízo do disposto no artigo 14.º, a Comissão pode adotar atos de execução que concedam um período transitório de cinco anos, no máximo, a fim de permitir que os produtos originários de um Estado-Membro ou de um país terceiro, e cuja denominação consista numa denominação ou contenha uma denominação que viole o artigo 13.º, n.º 1, continuem a utilizar a denominação com que foram comercializados, na condição de uma declaração de oposição admissível, nos termos do artigo 49.º, n.º 3, ou com o artigo 51.º, demonstrar que:
 
 a) O registo da denominação prejudicaria a existência de uma denominação total ou parcialmente homónima; ou
 
 b) Os produtos foram legalmente comercializados com essa denominação no território em causa durante pelo menos os cinco anos anteriores à data de publicação prevista no artigo 50.º, n.º 2, alínea a).
 
-Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 57.º, n.º 2.
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 57.º, n.º 2, exceto se tiver sido apresentada a declaração de oposição admissível nos termos do artigo 49.º, n.º 3.
 
-2. Sem prejuízo do disposto no artigo 14.º, a Comissão pode adotar atos de execução que alarguem para 15 anos o período transitório mencionado no n.º 1 do presente artigo, em casos devidamente justificados, se se demonstrar que:
+2.
+
+[**►M2**](http://publications.europa.eu/resource/celex/32021R2117) Sem prejuízo do disposto no artigo 14.º, a Comissão pode adotar atos de execução que alarguem até 15 anos o período transitório mencionado no n.º 1 do presente artigo, em casos devidamente justificados, se se demonstrar que:**◄**
 
 a) A denominação referida no n.º 1 do presente artigo foi utilizada de forma legal, constante e leal, durante, pelo menos, os 25 anos anteriores à apresentação do pedido de registo à Comissão;
 

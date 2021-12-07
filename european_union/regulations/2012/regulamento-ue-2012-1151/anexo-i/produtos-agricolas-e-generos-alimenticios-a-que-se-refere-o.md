@@ -40,7 +40,13 @@ I. Denominações de origem e indicações geográficas
 
 — peles com pelo,
 
-— penas.
+— penas,
+
+— vinhos aromatizados, na aceção do artigo 3.º, n.º 2, do Regulamento (UE) n.º 251/2014,
+
+— outras bebidas alcoólicas, com exceção das bebidas espirituosas e dos produtos vitivinícolas, na aceção do anexo VII, parte II, do Regulamento (UE) n.º 1308/2013,
+
+— cera de abelhas.
 
 II. Especialidades tradicionais garantidas
 

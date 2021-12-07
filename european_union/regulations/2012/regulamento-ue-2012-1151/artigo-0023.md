@@ -4,7 +4,7 @@
 
 2. Deve ser definido um símbolo da União destinado a publicitar o regime de especialidades tradicionais garantidas.
 
-3. No caso dos produtos originários da União comercializados como especialidade tradicional garantida registada nos termos do presente regulamento, o símbolo referido no n.º 2 deve, sem prejuízo do n.º 4, figurar na rotulagem. Além disso, a denominação do produto deve figurar no mesmo campo visual. Podem ainda figurar na rotulagem a menção «especialidade tradicional garantida» ou a correspondente abreviatura «ETG».
+3. No caso de produtos originários da União comercializados como especialidade tradicional garantida registada nos termos do presente regulamento, o símbolo referido no n.º 2 do presente artigo deve, sem prejuízo do n.º 4 do mesmo, figurar na rotulagem e na publicidade. Os requisitos de rotulagem para a apresentação das menções obrigatórias estabelecidos no artigo 13.º, n.º 1, do Regulamento (UE) n.º 1169/2011 aplicam-se à denominação registada do produto. Podem figurar na rotulagem as menções «especialidade tradicional garantida» ou a correspondente abreviatura «ETG».
 
 No caso das especialidades tradicionais garantidas produzidas fora da União, a indicação do símbolo na rotulagem é facultativa.
 

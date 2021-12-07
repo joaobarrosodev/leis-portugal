@@ -1,24 +1,20 @@
 ###### Artigo 51.º — Procedimento de oposição
 
-1. No prazo de três meses a contar da data de publicação no *Jornal Oficial da União Europeia*, as autoridades de um Estado-Membro ou de um país terceiro, ou uma pessoa singular ou coletiva com um interesse legítimo e estabelecida num país terceiro, podem apresentar um ato de oposição à Comissão.
+1. No prazo de três meses a contar da data de publicação no *Jornal Oficial da União Europeia*, as autoridades de um Estado-Membro ou de um país terceiro, ou qualquer pessoa singular ou coletiva residente ou estabelecida num país terceiro e que tenha um interesse legítimo, podem apresentar à Comissão uma declaração de oposição fundamentada.
 
-Qualquer pessoa singular ou coletiva com um interesse legítimo, estabelecida ou residente num Estado-Membro diferente daquele em que o pedido foi apresentado, pode apresentar um ato de oposição ao Estado-Membro em que está estabelecida, dentro de um prazo que permita a formulação de uma oposição nos termos do primeiro parágrafo.
+Qualquer pessoa singular ou coletiva residente ou estabelecida num Estado-Membro diferente daquele em que o pedido foi apresentado, e que tenha um interesse legítimo, pode apresentar uma declaração de oposição fundamentada ao Estado-Membro em que reside ou está estabelecida, dentro de um prazo que permita a apresentação de uma declaração de oposição nos termos do primeiro parágrafo.
 
-O ato de oposição inclui uma alegação da possibilidade de o pedido infringir as condições estabelecidas no presente regulamento. É nulo o ato de oposição que não inclua essa alegação.
+2. A Comissão examina a admissibilidade das declarações de oposição fundamentadas, à luz dos fundamentos de oposição estabelecidos no artigo 10.º, tratando-se de denominações de origem protegidas e de indicações geográficas protegidas, e à luz dos fundamentos previstos no artigo 21.º, tratando-se de especialidades tradicionais garantidas.
 
-A Comissão transmite sem demora o ato de oposição à autoridade ou organismo que apresentou o pedido.
+3. Se a Comissão considerar admissível a declaração de oposição fundamentada, convida, no prazo de cinco meses a contar da data de publicação do pedido no *Jornal Oficial da União Europeia*, a autoridade ou a pessoa que apresentou a declaração de oposição fundamentada e a autoridade ou o organismo que apresentou o pedido à Comissão a procederem às consultas adequadas durante um prazo razoável, que não pode exceder três meses.
 
-2. Se lhe for apresentado um ato de oposição seguido, no prazo de dois meses, de uma declaração de oposição fundamentada, a Comissão examina a admissibilidade da referida declaração.
+A autoridade ou a pessoa que apresentou a declaração de oposição fundamentada e a autoridade ou o organismo que apresentou o pedido iniciam as referidas consultas adequadas sem atrasos indevidos. Transmitem entre si as informações necessárias para avaliar se o pedido de registo preenche as condições estabelecidas no presente regulamento. Não havendo acordo, essas informações são transmitidas à Comissão.
 
-3. No prazo de dois meses a contar da receção de uma declaração de oposição fundamentada admissível, a Comissão convida a autoridade ou pessoa que apresentou a oposição e a autoridade ou organismo que apresentou o pedido a procederem às consultas adequadas durante um prazo razoável, que não pode exceder três meses.
-
-A autoridade ou pessoa que apresentou a oposição e a autoridade ou organismo que apresentou o pedido iniciam as referidas consultas adequadas sem atrasos indevidos. Transmitem entre si as informações necessárias para avaliar se o pedido de registo preenche as condições estabelecidas no presente regulamento. Não havendo acordo, esta informação deve também ser fornecida à Comissão.
-
-A qualquer momento dos referidos três meses, a Comissão pode, a pedido do requerente, prorrogar o prazo das consultas por um período máximo de três meses.
+A qualquer momento do período de consultas, a Comissão pode, a pedido do requerente, prorrogar o prazo das consultas até três meses, no máximo.
 
 4. Se, após as consultas adequadas referidas no n.º 3 do presente artigo, os elementos publicados nos termos do artigo 50.º, n.º 2, tiverem sido substancialmente alterados, a Comissão procede de novo ao exame previsto no artigo 50.º.
 
-5. O ato de oposição, a declaração de oposição fundamentada e os respetivos documentos enviados à Comissão nos termos dos n.^os^ 1 a 4 do presente artigo são redigidos numa das línguas oficiais da União.
+5. A declaração de oposição fundamentada e outros documentos enviados à Comissão em conformidade com os n.ºs 1, 2 e 3 são redigidos numa das línguas oficiais da União.
 
 6. A fim de estabelecer procedimentos e prazos claros para a oposição, a Comissão fica habilitada a adotar, nos termos do artigo 56.º, atos delegados que completem as regras do procedimento de oposição.
 

@@ -1,6 +1,8 @@
 ###### Artigo 7.º — Caderno de especificações do produto
 
-1. Uma denominação de origem protegida ou uma indicação geográfica protegida deve respeitar um caderno de especificações que inclua, pelo menos:
+1.
+
+Uma denominação de origem protegida ou uma indicação geográfica protegida deve respeitar um caderno de especificações que inclua, pelo menos:
 
 a) A denominação a proteger como denominação de origem ou indicação geográfica, tal como é utilizada no comércio ou na linguagem comum, e apenas nas línguas que são ou foram historicamente utilizadas para descrever o produto em causa na área geográfica delimitada;
 
@@ -14,13 +16,15 @@ e) A descrição do método de obtenção do produto e, se for caso disso, dos m
 
 f) Os elementos que estabelecem:
 
-i) a relação entre a qualidade ou as características do produto e o meio geográfico a que se refere o artigo 5.º, n.º 1, ou
+i) no que diz respeito à denominação de origem protegida, a relação entre a qualidade ou as características do produto e o meio geográfico a que se refere o artigo 5.º, n.º 1; os elementos relativos aos fatores humanos desse meio geográfico podem, se for caso disso, limitar-se à descrição da gestão dos solos e da paisagem, das práticas de cultivo ou de qualquer outra atividade humana que contribua para a conservação dos fatores naturais do meio geográfico a que se refere esse número,
 
-ii) se for o caso, a relação entre determinada qualidade, a reputação ou outra característica do produto e a origem geográfica a que se refere o artigo 5.º, n.º 2;
+ii) no que diz respeito à indicação geográfica protegida, a relação entre uma determinada qualidade, a reputação ou outra característica do produto e a origem geográfica a que se refere o artigo 5.º, n.º 2;;
 
 g) O nome e o endereço das autoridades ou, se disponível, o nome e o endereço dos organismos que verificam o respeito das disposições do caderno de especificações nos termos do artigo 37.º, bem como as suas missões específicas;
 
 h) As eventuais regras específicas de rotulagem do produto em questão.
+
+O caderno de especificações pode conter uma descrição do contributo da denominação de origem ou da indicação geográfica para o desenvolvimento sustentável.
 
 2. A fim de assegurar que o caderno de especificações faculte informações pertinentes e sucintas, a Comissão fica habilitada a adotar, nos termos do artigo 56.º, atos delegados que estabeleçam regras no sentido de limitar as informações contidas no caderno de especificações referido no n.º 1 do presente artigo, caso essa limitação se torne necessária para evitar que os pedidos de registo sejam demasiado volumosos.
 

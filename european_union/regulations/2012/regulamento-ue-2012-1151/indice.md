@@ -42,6 +42,8 @@
 
 [Artigo 16.º — Disposições transitórias](artigo-0016.md)
 
+[Artigo 16.º-A — Indicações geográficas de produtos vitivinícolas aromatizados](artigo-0016-a.md)
+
 ## TÍTULO III
 
 ### ESPECIALIDADES TRADICIONAIS GARANTIDAS
@@ -61,6 +63,8 @@
 [Artigo 23.º — Denominações, símbolos e menções](artigo-0023.md)
 
 [Artigo 24.º — Restrições à utilização de denominações registadas](artigo-0024.md)
+
+[Artigo 24.º-A — Períodos transitórios para utilização de especialidades tradicionais garantidas](artigo-0024-a.md)
 
 [Artigo 25.º — Disposições transitórias](artigo-0025.md)
 
@@ -142,7 +146,7 @@
 
 [Artigo 52.º — Decisão sobre o registo](artigo-0052.md)
 
-[Artigo 53.º — Alteração do caderno de especificações do produto](artigo-0053.md)
+[Artigo 53.º — Alterações do caderno de especificações](artigo-0053.md)
 
 [Artigo 54.º — Cancelamento](artigo-0054.md)
 
@@ -180,8 +184,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 204 de 21.7.1998, p. 37.
+> ([^1^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 78 de 24.3.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 78 de 24.3.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1**◄**).
+> ([^3^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativo à definição, descrição, apresentação, rotulagem e proteção das indicações geográficas dos produtos vitivinícolas aromatizados e que revoga o Regulamento (CEE) n.º 1601/91 do Conselho (JO L 84 de 20.3.2014, p. 14).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1**◄**).

@@ -4,7 +4,7 @@
 
 2. Devem ser estabelecidos os símbolos da União destinados a publicitar as denominações de origem protegidas e as indicações geográficas protegidas.
 
-3. No caso de produtos originários da União que sejam comercializados sob uma denominação de origem protegida ou uma indicação geográfica protegida registada de acordo com os procedimentos definidos no presente regulamento, os símbolos da União a elas associados devem figurar na rotulagem. Além disso, a denominação registada do produto deve figurar no mesmo campo visual. Podem ainda figurar na rotulagem as menções «denominação de origem protegida» ou «indicação geográfica protegida» ou as correspondentes abreviaturas «DOP» ou «IGP».
+3. No caso de produtos originários da União que sejam comercializados sob uma denominação de origem protegida ou uma indicação geográfica protegida registada de acordo com os procedimentos definidos no presente regulamento, os símbolos da União a elas associados devem figurar na rotulagem e na publicidade. Os requisitos de rotulagem para a apresentação das menções obrigatórias estabelecidos no artigo 13.º, n.º 1, do Regulamento (UE) n.º 1169/2011 aplicam-se à denominação registada do produto. Podem ainda figurar na rotulagem as menções «denominação de origem protegida» ou «indicação geográfica protegida» ou as correspondentes abreviaturas «DOP» ou «IGP».
 
 4. Adicionalmente, podem figurar na rotulagem os seguintes elementos: representações da área geográfica de origem, referida no artigo 5.º, e textos, gráficos ou símbolos relativos ao Estado-Membro e/ou à região em que se situa essa área geográfica de origem.
 

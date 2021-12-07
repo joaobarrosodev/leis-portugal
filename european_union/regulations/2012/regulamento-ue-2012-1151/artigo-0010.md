@@ -1,6 +1,8 @@
 ###### Artigo 10.º — Fundamentos de oposição
 
-1. As declarações de oposição fundamentadas, previstas no artigo 51.º, n.º 2, apenas são admissíveis se forem recebidas pela Comissão dentro do prazo previsto nesse número e se:
+1.
+
+[**►M2**](http://publications.europa.eu/resource/celex/32021R2117) As declarações de oposição fundamentadas a que se refere o artigo 51.º, n.º 1, só são admissíveis se forem recebidas pela Comissão no prazo aí fixado e se:**◄**
 
 a) Mostrarem que as condições previstas no artigo 5.º e no artigo 7.º, n.º 1, não se encontram preenchidas;
 

@@ -1,4 +1,4 @@
-###### Artigo 53.º — Alteração do caderno de especificações do produto
+###### Artigo 53.º — Alterações do caderno de especificações
 
 1. Os agrupamentos com um interesse legítimo podem solicitar a aprovação de uma alteração ao caderno de especificações do produto.
 
@@ -30,6 +30,6 @@ c) Incluir uma alteração da denominação do produto ou de uma parte da denomi
 
 O exame do pedido centra-se na alteração proposta.
 
-3. A fim de facilitar o procedimento administrativo dos pedidos de alteração, inclusive nos casos em que a alteração não implica qualquer alteração do documento único e se prende com uma mudança temporária no caderno de especificações, decorrente da imposição de medidas sanitárias ou fitossanitárias obrigatórias pelas autoridades públicas, a Comissão fica habilitada a adotar, nos termos do artigo 56.º, atos delegados que completem as regras do procedimento dos pedidos de alteração.
+3. Para facilitar o processo administrativo das alterações normalizadas e da União relativas ao caderno de especificações, inclusive se as alterações não implicarem modificações no documento único, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 56.º, que complementem as regras do procedimento dos pedidos de alteração.
 
-A Comissão pode adotar atos de execução que estabeleçam regras de execução sobre os procedimentos, a forma e a apresentação dos pedidos de alteração. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 57.º, n.º 2.
+A Comissão fica habilitada a adotar atos de execução que estabeleçam regras pormenorizadas sobre os procedimentos, a forma e a apresentação de um pedido de alteração para alterações da União, e sobre os procedimentos e a forma das alterações normalizadas e a sua comunicação à Comissão. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 57.º, n.º 2.

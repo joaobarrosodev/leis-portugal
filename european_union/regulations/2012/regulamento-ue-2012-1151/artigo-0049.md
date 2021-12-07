@@ -31,3 +31,5 @@ No caso das denominações de origem protegidas e das indicações geográficas 
 7. A fim de facilitar o processo de pedido, a Comissão fica habilitada a adotar, nos termos do artigo 56.º, atos delegados que definam as regras relativas ao procedimento nacional de oposição no caso dos pedidos conjuntos que abrangem mais de um território nacional, e que completem as regras do processo de pedido.
 
 A Comissão pode adotar atos de execução que estabeleçam regras de execução sobre os procedimentos, a forma e a apresentação dos pedidos, incluindo os pedidos que abrangem mais de um território nacional. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 57.º, n.º 2.
+
+8. O Estado-Membro informa a Comissão sem demora de qualquer procedimento iniciado, num tribunal nacional ou noutra instância nacional, relativo a um pedido apresentado à Comissão, nos termos do n.º 4, caso o pedido tenha sido invalidado a nível nacional por uma decisão judicial imediatamente aplicável, mas não definitiva.
