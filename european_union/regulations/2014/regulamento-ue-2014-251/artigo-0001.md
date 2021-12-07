@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito de aplicação
 
-1. O presente regulamento estabelece regras relativas à definição, descrição, apresentação e rotulagem dos produtos vitivinícolas aromatizados, bem como à proteção das indicações geográficas desses produtos.
+1. O presente regulamento estabelece regras relativas à definição, descrição, apresentação e rotulagem dos produtos vitivinícolas aromatizados.
 
 2. O Regulamento (UE) n.º 1169/2011 aplica-se à apresentação e rotulagem dos produtos vitivinícolas aromatizados, salvo disposição em contrário prevista no presente regulamento.
 

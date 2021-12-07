@@ -1,4 +1,4 @@
-### 5) Adição de água
+#### 5) Adição de água
 
 É autorizada a adição de água na elaboração de produtos vitivinícolas aromatizados, desde que a sua utilização se restrinja à quantidade necessária para:
 
@@ -8,7 +8,7 @@
 
 — o ajuste da composição final do produto.
 
-A qualidade da água adicionada deve respeitar os requisitos da Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#E0018)) e da Diretiva 98/83/CE do Conselho ([^19^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#E0019)) e não poderá modificar a natureza do produto.
+A qualidade da água adicionada deve respeitar os requisitos da Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b1bd5bef-681d-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0006)) e da Diretiva 98/83/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b1bd5bef-681d-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0007)) e não poderá modificar a natureza do produto.
 
 Pode ser utilizada água destilada, desmineralizada, resultante de processos de permuta iónica ou amaciada.
 

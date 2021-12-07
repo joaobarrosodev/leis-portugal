@@ -1,4 +1,4 @@
-### 1) Aromatização
+#### 1) Aromatização
 
 a) São autorizados na aromatização de vinhos aromatizados os seguintes produtos:
 
@@ -14,7 +14,9 @@ ii) aromas, na aceção do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) 
 
 — com odor e/ou sabor a ovos, e
 
-iii) ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos;
+iii) ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos; e
+
+iv) bebidas espirituosas em quantidade não superior a 1 % do volume total.
 
 b) São autorizados na aromatização de bebidas aromatizadas à base de vinho e de *cocktails* aromatizados de produtos vitivinícolas os seguintes produtos:
 

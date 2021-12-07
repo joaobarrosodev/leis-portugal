@@ -4,6 +4,6 @@
 
 As menções complementares previstas no presente regulamento devem, se forem expressas em texto, ser indicadas pelo menos numa língua oficial da União.
 
-2. O nome de uma indicação geográfica protegida nos termos do presente regulamento deve figurar no rótulo na língua ou línguas em que esteja registado, mesmo que a indicação geográfica em causa substitua uma denominação de venda nos termos do artigo 5.º, n.º 4.
+2. O nome da indicação geográfica de um produto vitivinícola aromatizado protegida nos termos do Regulamento (UE) n.º 1151/2012 deve figurar no rótulo na língua ou línguas em que esteja registado, mesmo que a indicação geográfica substitua uma denominação de venda nos termos do artigo 5.º, n.º 4.
 
-Caso o nome de uma indicação geográfica protegida nos termos do presente regulamento utilize um alfabeto não-Latino, o nome correspondente pode ser também indicado numa ou mais línguas oficiais da União.
+Caso o nome de uma indicação geográfica de um produto vitivinícola aromatizado protegida nos termos do Regulamento (UE) n.º 1151/2012 esteja escrito num alfabeto não latino, esse nome pode ser também indicado numa ou mais línguas oficiais da União.

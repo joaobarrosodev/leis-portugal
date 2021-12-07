@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-03-20 | Regulamento (UE) n. ° 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014 |
 | 2014-03-27 | leis-portugal (ato por identificar) |
+| 2021-12-07 | REGULAMENTO (UE) 2021/2117 |

@@ -1,5 +1,0 @@
-###### Artigo 24.º — Alterações ao caderno de especificações
-
-1. Qualquer requerente que satisfaça as condições previstas no artigo 12.º pode solicitar a aprovação de alterações ao caderno de especificações de uma indicação geográfica protegida ao abrigo do presente regulamento, nomeadamente a fim de ter em conta a evolução dos conhecimentos científicos e técnicos ou para rever a delimitação da área geográfica referida no artigo 10.º, n.º 2, alínea d). Os pedidos devem descrever e fundamentar as alterações solicitadas.
-
-2. Se a alteração proposta der origem a uma ou várias alterações do documento único referido no artigo 10.º, n.º 1, alínea d), os artigos 13.º a 16.º aplicam-se, com as necessárias adaptações, ao pedido de alteração. Todavia, se a alteração proposta for apenas menor, a Comissão decide, por meio de um ato de execução, sobre o deferimento ou indeferimento do pedido, sem seguir os procedimentos estabelecidos no artigo 14.º, n.º 2, e no artigo 15.º, e, em caso de deferimento, publica os elementos referidos no artigo 14.º, n.º 3. Os referidos atos de execução são adotados de acordo com o procedimento de exame a que se refere o artigo 34.º, n.º 2.

@@ -1,14 +1,14 @@
-### 2) Edulcoração
+#### 2) Edulcoração
 
 São autorizados na edulcoração de produtos vitivinícolas aromatizados os seguintes produtos:
 
-a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutos e, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, definidos na Diretiva 2001/111/CE do Conselho ([^16^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#E0016));
+a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutos e, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, definidos na Diretiva 2001/111/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b1bd5bef-681d-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 b) Mosto de uvas, mosto de uvas concentrado e mosto de uvas concentrado retificado, na aceção do Anexo VII, parte II, pontos 10, 13, e 14, do Regulamento (UE) n.º 1308/2013;
 
 c) Açúcar caramelizado, obtido exclusivamente por aquecimento controlado da sacarose, sem adição de bases, ácidos minerais ou qualquer outro aditivo químico;
 
-d) Mel, como definido na Diretiva 2001/110/CE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/0eb6d69e-fe27-11e3-831f-01aa75ed71a1.0016.02/DOC_1#E0017));
+d) Mel, como definido na Diretiva 2001/110/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b1bd5bef-681d-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 e) Xarope de alfarroba;
 
