@@ -1,18 +1,18 @@
 ###### Artigo 210.º — Acordos e práticas concertadas de organizações interprofissionais reconhecidas
 
-1. O artigo 101.º, n.º 1, do TFUE não é aplicável aos acordos, decisões e práticas concertadas das organizações interprofissionais reconhecidas nos termos do artigo 157.º do presente regulamento, que tenham por objeto a realização das atividades enumeradas no artigo 157.º, n.º 1, alínea c), e, no caso do setor do leite e dos produtos lácteos, no artigo 157.º, n.º 3, alínea c), do presente regulamento e, no caso dos setores do azeite e azeitonas de mesa e do tabaco, no artigo 162.º do presente regulamento.
+1. O artigo 101.º, n.º 1, do TFUE não é aplicável aos acordos, decisões e práticas concertadas das organizações interprofissionais reconhecidas nos termos do artigo 157.º do presente regulamento, que sejam necessários para a realização dos objetivos enumerados no artigo 157.º, n.º 1, alínea c), do presente regulamento ou, no caso dos sectores do azeite e azeitonas de mesa e do tabaco, os objetivos enumerados no artigo 162.º do presente regulamento, e que não sejam incompatíveis com as regras da União nos termos do n.º 4 do presente artigo.
 
-2. O n.º 1 é aplicável na condição de:
+Os acordos, decisões e práticas concertadas que preenchem as condições referidas no primeiro parágrafo do presente número não são proibidos nem sujeitos a decisão prévia da para o efeito.
 
-a) Os acordos, decisões e práticas concertadas terem sido notificados à Comissão;
+2. As organizações interprofissionais reconhecidas podem solicitar um parecer à Comissão sobre a compatibilidade dos acordos, decisões e práticas concertadas referidos no n.º 1 com o presente artigo. A Comissão envia o seu parecer à organização interprofissional requerente no prazo de quatro meses a contar da receção do pedido completo.
 
-b) No prazo de dois meses a contar da receção de todos os elementos necessários, a Comissão não ter declarado esses acordos, decisões ou práticas concertadas incompatíveis com as regras da União.
+Se a Comissão considerar, a qualquer momento após emitir um parecer, que deixaram de estar reunidas as condições referida no n.º 1 do presente artigo, declara que o artigo 101.º, n.º 1, do TFUE se aplica no futuro ao acordo, decisão ou prática concertada em causa e informa do facto a organização interprofissional.
 
-Se a Comissão verificar que os acordos, decisões ou práticas concertadas referidos no n.º 1 são incompatíveis com as regras da União, apresenta as suas conclusões sem aplicar o procedimento a que se refere o artigo 229.º, n.^os^ 2 ou 3.
+A Comissão pode alterar o conteúdo do parecer, por sua iniciativa ou a pedido de um Estado-Membro, nomeadamente se a organização interprofissional requerente tiver fornecido informações inexatas ou tiver utilizado abusivamente o parecer.
 
-3. Os acordos, decisões e práticas concertadas a que se refere o n.º 1 não podem produzir efeitos antes do termo do prazo de dois meses referido no n.º 2, primeiro parágrafo, alínea b).
+4.
 
-4. São em todos os casos declarados incompatíveis com as regras da União os acordos, decisões e práticas concertadas que:
+São em todos os casos declarados incompatíveis com as regras da União os acordos, decisões e práticas concertadas que:
 
 a) Possam dar origem a qualquer forma de compartimentação de mercados na União;
 
@@ -23,11 +23,5 @@ c) Possam criar distorções de concorrência que não sejam indispensáveis par
 d) Impliquem a fixação de preços ou de quotas;
 
 e) Possam criar discriminações ou eliminar a concorrência relativamente a uma parte substancial dos produtos em causa.
-
-5. Se, após o termo do prazo de dois meses referido no n.º 2, primeiro parágrafo, alínea b), verificar que as condições de aplicação do n.º 1 não estão preenchidas, a Comissão adota, sem aplicar o procedimento a que se refere o artigo 229.º, n.^os^ 2 ou 3, uma decisão que declare que o artigo 101.º, n.º 1, do TFUE é aplicável ao acordo, decisão ou prática concertada em causa.
-
-Essa decisão da Comissão não é aplicável antes da data da sua notificação à organização interprofissional em causa, exceto se esta tiver transmitido informações incorretas ou utilizado abusivamente a isenção prevista no n.º 1.
-
-6. No caso dos acordos plurianuais, a notificação referente ao primeiro ano é válida para os anos seguintes do acordo. Todavia, nessa eventualidade, a Comissão pode, por iniciativa própria ou a pedido de outro Estado-Membro, emitir a qualquer momento uma declaração de incompatibilidade.
 
 7. A Comissão pode adotar atos de execução que estabeleçam as medidas necessárias para a aplicação uniforme do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 229.º, n.º 2.

@@ -8,129 +8,79 @@ A) Categoria V: bovinos de idade inferior a oito meses
 
 B) Categoria Z: bovinos de idade igual ou superior a oito meses, mas inferior a doze meses
 
-Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0041)).
+Esta classificação é realizada com base nas informações constantes do passaporte que acompanha os bovinos ou, na sua falta, nos dados constantes da base de dados informatizada prevista no artigo 5.º do Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^31^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0043)).
+
+A pedido de um agrupamento referido no artigo 3.º, n.º 2, do Regulamento (UE) n.º 1151/2012, o Estado-Membro em causa pode decidir que as condições referidas no presente ponto não se aplicam à carne de bovinos com denominação de origem protegida ou indicação geográfica protegida em conformidade com o Regulamento (UE) n.º 1151 /2012 registada antes de 29 de junho de 2007.,
 
 1. A carne de bovinos de idade inferior a doze meses só pode ser comercializada nos Estados-Membros sob as denominações de venda a seguir indicadas, estabelecidas para cada Estado-Membro:
 
 A) No que respeita à carne de bovinos de idade inferior a oito meses (letra de identificação da categoria: V):
 
-País de comercialização Denominações de venda a utilizar
-
-Bélgica veau, viande de veau/kalfsvlees/Kalbfleisch
-
-Bulgária месо от малки телета
-
-República Checa Telecí
-
-Dinamarca Lyst kalvekød
-
-Alemanha Kalbfleisch
-
-Estónia Vasikaliha
-
-Irlanda Veal
-
-Grécia μοσχάρι γάλακτος
-
-Espanha Ternera blanca, carne de ternera blanca
-
-França veau, viande de veau
-
-Croácia teletina
-
-Itália vitello, carne di vitello
-
-Chipre μοσχάρι γάλακτος
-
-Letónia Teļa gaļa
-
-Lituânia Veršiena
-
-Luxemburgo veau, viande de veau/Kalbfleisch
-
-Hungria Borjúhús
-
-Malta Vitella
-
-Países Baixos Kalfsvlees
-
-Áustria Kalbfleisch
-
-Polónia Cielęcina
-
-Portugal Vitela
-
-Roménia carne de vițel
-
-Eslovénia Teletina
-
-Eslováquia Teľacie mäso
-
-Finlândia vaalea vasikanliha/ljust kalvkött
-
-Suécia ljust kalvkött
-
-Reino Unido Veal
+| País de comercialização | Denominações de venda a utilizar |
+| --- | --- |
+| Bélgica | veau, viande de veau/kalfsvlees/Kalbfleisch |
+| Bulgária | месо от малки телета |
+| República Checa | Telecí |
+| Dinamarca | Lyst kalvekød |
+| Alemanha | Kalbfleisch |
+| Estónia | Vasikaliha |
+| Irlanda | Veal |
+| Grécia | μοσχάρι γάλακτος |
+| Espanha | Ternera blanca, carne de ternera blanca |
+| França | veau, viande de veau |
+| Croácia | teletina |
+| Itália | vitello, carne di vitello |
+| Chipre | μοσχάρι γάλακτος |
+| Letónia | Teļa gaļa |
+| Lituânia | Veršiena |
+| Luxemburgo | veau, viande de veau/Kalbfleisch |
+| Hungria | Borjúhús |
+| Malta | Vitella |
+| Países Baixos | Kalfsvlees |
+| Áustria | Kalbfleisch |
+| Polónia | Cielęcina |
+| Portugal | Vitela |
+| Roménia | carne de vițel |
+| Eslovénia | Teletina |
+| Eslováquia | Teľacie mäso |
+| Finlândia | vaalea vasikanliha/ljust kalvkött |
+| Suécia | ljust kalvkött |
+| [▼M7](http://publications.europa.eu/resource/celex/32021R2117) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |
 
 B) No que respeita à carne de bovinos de idade igual ou superior a oito meses mas inferior a 12 meses (letra de identificação da categoria: Z):
 
-País de comercialização Denominações de venda a utilizar
-
-Bélgica jeune bovin, viande de jeune bovin/jongrundvlees/Jungrindfleisch
-
-Bulgária Телешко месо
-
-República Checa hovězí maso z mladého skotu
-
-Dinamarca Kalvekød
-
-Alemanha Jungrindfleisch
-
-Estónia noorloomaliha
-
-Irlanda rosé veal
-
-Grécia νεαρό μοσχάρι
-
-Espanha Ternera, carne de ternera
-
-França jeune bovin, viande de jeune bovin
-
-Croácia mlada junetina
-
-Itália vitellone, carne di vitellone
-
-Chipre νεαρό μοσχάρι
-
-Letónia jaunlopa gaļa
-
-Lituânia Jautiena
-
-Luxemburgo jeune bovin, viande de jeune bovin/Jungrindfleisch
-
-Hungria Növendék marha húsa
-
-Malta Vitellun
-
-Países Baixos rosé kalfsvlees
-
-Áustria Jungrindfleisch
-
-Polónia młoda wołowina
-
-Portugal Vitelão
-
-Roménia carne de tineret bovin
-
-Eslovénia meso težjih telet
-
-Eslováquia mäso z mladého dobytka
-
-Finlândia vasikanliha/kalvkött
-
-Suécia Kalvkött
-
-Reino Unido Beef
+| País de comercialização | Denominações de venda a utilizar |
+| --- | --- |
+| Bélgica | jeune bovin, viande de jeune bovin/jongrundvlees/Jungrindfleisch |
+| Bulgária | Телешко месо |
+| República Checa | hovězí maso z mladého skotu |
+| Dinamarca | Kalvekød |
+| Alemanha | Jungrindfleisch |
+| Estónia | noorloomaliha |
+| Irlanda | rosé veal |
+| Grécia | νεαρό μοσχάρι |
+| Espanha | Ternera, carne de ternera |
+| França | jeune bovin, viande de jeune bovin |
+| Croácia | mlada junetina |
+| Itália | vitellone, carne di vitellone |
+| Chipre | νεαρό μοσχάρι |
+| Letónia | jaunlopa gaļa |
+| Lituânia | Jautiena |
+| Luxemburgo | jeune bovin, viande de jeune bovin/Jungrindfleisch |
+| Hungria | Növendék marha húsa |
+| Malta | Vitellun |
+| Países Baixos | rosé kalfsvlees |
+| Áustria | Jungrindfleisch |
+| Polónia | młoda wołowina |
+| Portugal | Vitelão |
+| Roménia | carne de tineret bovin |
+| Eslovénia | meso težjih telet |
+| Eslováquia | mäso z mladého dobytka |
+| Finlândia | vasikanliha/kalvkött |
+| Suécia | Kalvkött |
+| [▼M7](http://publications.europa.eu/resource/celex/32021R2117) ————— |  |
+| [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |
 
 2. As denominações de venda referidas no n.º 1 podem ser completadas pela indicação do nome ou da designação dos pedaços de carne ou da miudeza em causa.
 
@@ -160,7 +110,7 @@ c) Data de chegada e partida dos animais e da carne no estabelecimento.
 
 1. Os Estados-Membros designam a ou as autoridades competentes responsáveis pelos controlos oficiais realizados para verificar a aplicação do presente anexo e informam desse facto a Comissão.
 
-2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0042)).
+2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^32^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0044)).
 
 3. Os peritos da Comissão efetuam, sempre que necessário, conjuntamente com as autoridades competentes em causa e, se for caso disso, peritos dos Estados-Membros, controlos *in loco* a fim de se assegurarem da execução das disposições do presente anexo.
 

@@ -4,7 +4,7 @@ A ajuda ao armazenamento privado pode ser concedida no que respeita aos seguinte
 
 a) Açúcar branco;
 
-b) Azeite;
+b) Azeite e azeitonas de mesa;
 
 c) Fibras de cânhamo;
 

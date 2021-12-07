@@ -10,4 +10,10 @@ Esse Estado-Membro lança um procedimento nacional que garanta uma publicação 
 
 4. Se o Estado-Membro que examinar o pedido considerar que a denominação de origem ou a indicação geográfica não cumpre as condições estabelecidas na presente subsecção ou é incompatível com o direito da União, recusa o pedido.
 
-5. Se o Estado-Membro que examinar o pedido considerar que as exigências estão satisfeitas, lança um procedimento nacional que garanta uma publicação adequada do caderno de especificações, pelo menos, na Internet e envia o pedido à Comissão.
+5. Se o Estado-Membro que avalia o pedido considerar que os requisitos estão cumpridos, deve executar um procedimento nacional que garanta a publicação adequada do caderno de especificações, pelo menos, na Internet, e enviar o pedido à Comissão.
+
+Ao transmitirem um pedido de proteção à Comissão, nos termos do primeiro parágrafo do presente número, os Estados-Membros incluem uma declaração em que consideram que o pedido apresentado pelo requerente preenche as condições para obter proteção ao abrigo da presente secção e cumpre as disposições adotadas nos termos da mesma e em que certificam que o documento único referido no artigo 94.º, n.º 1, alínea d), constitui um resumo fiel do caderno de especificações.
+
+Os Estados-Membros informam a Comissão de quaisquer declarações de oposição admissíveis recebidas no âmbito do procedimento nacional.
+
+6. O Estado-Membro informa a Comissão sem demora de qualquer procedimento iniciado, num tribunal nacional ou noutra instância nacional, relativa a um pedido de proteção que o Estado-Membro tenha transmitido à Comissão, nos termos do n.º 5, cujo pedido foi invalidado a nível nacional por uma decisão judicial imediatamente aplicável, mas não definitiva.

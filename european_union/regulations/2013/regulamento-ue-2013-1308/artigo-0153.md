@@ -1,6 +1,8 @@
 ###### Artigo 153 — Estatutos das organizações de produtores
 
-1. Os estatutos de uma organização de produtores obrigam os produtores seus membros, nomeadamente, a:
+1.
+
+Os estatutos de uma organização de produtores obrigam os produtores seus membros, nomeadamente, a:
 
 a) Aplicar as regras adotadas pela organização de produtores no que respeita ao conhecimento da produção, à produção, à comercialização e à proteção do ambiente;
 
@@ -8,13 +10,15 @@ b) Ser membro de uma única organização de produtores para cada produto da exp
 
 c) Fornecer as informações solicitadas pela organização de produtores para fins estatísticos.
 
-2. Os estatutos das organizações de produtores contemplam igualmente:
+2.
+
+Os estatutos das organizações de produtores contemplam igualmente:
 
 a) As modalidades de determinação, adoção e alteração das regras referidas no n.º 1, alínea a);
 
 b) A imposição aos membros de contribuições financeiras necessárias para o financiamento da organização de produtores;
 
-c) Regras que permitam aos produtores membros fiscalizar, de forma democrática, a sua organização e as decisões desta;
+c) Regras que permitam aos produtores membros fiscalizar, de forma democrática, a sua organização e as decisões desta, bem como as suas contas e orçamentos;
 
 d) Sanções pela violação das obrigações estatutárias, nomeadamente o não pagamento das contribuições financeiras, ou das regras estabelecidas pela organização de produtores;
 
@@ -22,4 +26,6 @@ e) As regras relativas à admissão de novos membros e, nomeadamente, um períod
 
 f) As regras contabilísticas e orçamentais necessárias para o funcionamento da organização.
 
-3. Os n.^os^ 1 e 2 não são aplicáveis às organizações de produtores do setor do leite e dos produtos lácteos.
+2-A. Os estatutos de uma organização de produtores podem prever a possibilidade de os produtores membros estarem em contacto direto com os compradores, desde que tal contacto direto não comprometa a concentração da oferta e a colocação de produtos no mercado pela organização de produtores. Considerada assegurada a concentração da oferta se os elementos essenciais das vendas, tais como o preço, a qualidade e o volume, forem negociados e determinados pela organização de produtores.
+
+3. Os n.ºs 1, 2 e 2-A não são aplicáveis às organizações de produtores do sector do leite e dos produtos lácteos.

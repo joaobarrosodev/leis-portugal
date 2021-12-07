@@ -1,14 +1,16 @@
 ###### Artigo 23.º-A — Disposições financeiras
 
-1. Sem prejuízo do disposto no n.º 4 do presente artigo, a ajuda prestada ao abrigo do regime escolar para a distribuição de produtos, as medidas educativas de apoio e os custos conexos a que se refere o artigo 23.º, n.º 1, não podem exceder 250 milhões de euros por ano letivo.
+1.
 
-No âmbito desse limite global, a ajuda não pode exceder:
+Sem prejuízo do disposto no n.º 4 do presente artigo, a ajuda prestada ao abrigo do regime escolar para a distribuição de produtos, as medidas educativas de apoio e os custos conexos a que se refere o artigo 23.º, n.º 1, não podem exceder 220 804 135 EUR por ano letivo. No âmbito desse limite global, a ajuda não pode exceder:
 
-a) para a fruta e produtos hortícolas nas escolas: 150 milhões de euros por ano letivo;
+a) Para a fruta e os produtos hortícolas nas escolas: 130 608 466 EUR por ano letivo;
 
-b) para o leite escolar: 100 milhões de euros por ano letivo.
+b) Para o leite escolar: 90 195 669 EUR por ano letivo.
 
-2. A ajuda referida no n.º 1 é atribuída a cada Estado-Membro tendo em consideração o seguinte:
+2.
+
+A ajuda referida no n.º 1 é atribuída a cada Estado-Membro tendo em consideração o seguinte:
 
 a) o número de crianças com idades compreendidas entre os seis e os dez anos no Estado-Membro em causa;
 
@@ -18,13 +20,13 @@ c) no que diz respeito ao leite escolar, para além dos critérios referidos nas
 
 As dotações para os Estados-Membros em causa garantem que seja atribuída uma maior ajuda às regiões ultraperiféricas enumeradas no artigo 349.º do TFUE, a fim de ter em conta a situação específica dessas regiões no que diz respeito ao aprovisionamento em produtos e de promover esse aprovisionamento entre as regiões ultraperiféricas próximas entre si.
 
-As dotações para o leite escolar resultantes da aplicação dos critérios previstos no presente número garantem que todos os Estados-Membros tenham direito a receber pelo menos um montante mínimo da ajuda da União por cada criança da faixa etária referida na alínea a) do primeiro parágrafo. Esse montante não pode ser inferior à utilização média da ajuda da União por criança em todos os Estados-Membros ao abrigo do regime de distribuição de leite escolar aplicável antes de1 de agosto de 2017.
+As dotações para o leite escolar resultantes da aplicação dos critérios previstos no presente número garantem que todos os Estados-Membros tenham direito a receber pelo menos um montante mínimo da ajuda da União por cada criança da faixa etária referida na alínea a) [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) —————**◄**
 
 As medidas relativas à fixação das dotações indicativas e definitivas e à reafetação da ajuda da União relativa à fruta e produtos hortícolas nas escolas e ao leite escolar são adotadas pelo Conselho nos termos do artigo 43.º, n.º 3, do TFUE.
 
 3. Os Estados-Membros que desejem participar no regime escolar devem apresentar anualmente um pedido de ajuda à União, especificando o montante solicitado para a fruta e produtos hortícolas nas escolas e o montante solicitado para o leite escolar que pretendam distribuir.
 
-4. Sem exceder o limite global de 250 milhões de euros estabelecido no n.º 1, os Estados-Membros podem transferir, uma vez por ano letivo, 20 %, no máximo, de uma ou outra das suas dotações indicativas.
+4. Sem exceder o limite global de 220 804 135 EUR estabelecido no n.º 1, os Estados-Membros podem transferir, uma vez por ano letivo, 20 %, no máximo, de uma ou outra das suas dotações indicativas.
 
 Essa percentagem pode ser aumentada para 25 % no caso dos Estados-Membros com regiões ultraperiféricas enumeradas no artigo 349.º do TFUE e noutros casos devidamente justificados, como, por exemplo, no caso de um Estado-Membro se ver confrontado com uma situação específica de mercado no setor abrangido pelo regime escolar, com preocupações específicas relativas ao baixo consumo de um dos grupos de produtos, ou com outras mudanças societais.
 

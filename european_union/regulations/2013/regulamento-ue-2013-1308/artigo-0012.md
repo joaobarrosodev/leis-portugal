@@ -2,10 +2,12 @@
 
 Os períodos de intervenção pública são os seguintes:
 
-a) Para o trigo mole e duro, a cevada e o milho, de 1 de novembro a 31 de maio;
+a) Para o trigo-mole, de 1 de outubro a 31 de maio;
 
-b) Para o arroz com casca (arroz paddy), de 1 de abril a 31 de julho;
+b) Para o trigo-duro, a cevada e o milho, durante toda a campanha;
 
-c) Para a carne de bovino, durante toda a campanha;
+c) Para o arroz com casca (arroz paddy), durante toda a campanha;
 
-d) Para a manteiga e o leite em pó desnatado, de 1 de março a 30 de setembro.
+d) Para a carne de bovino, durante toda a campanha;
+
+e) Para a manteiga e o leite em pó desnatado, de 1 de fevereiro a 30 de setembro.

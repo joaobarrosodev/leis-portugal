@@ -4,9 +4,11 @@
 
 2. Os acordos interprofissionais descritos no Anexo II, Parte II, Secção A, ponto 6, devem ser notificados pelas empresas açucareiras às autoridades competentes do Estado-Membro em que as referidas empresas produzem açúcar.
 
-3. A partir de 1 de outubro de 2017, os acordos interprofissionais devem estar nos termos das condições de compra estabelecidas no Anexo X.
+3. Os acordos interprofissionais devem estar em conformidade com as condições de compra estabelecidas no anexo X.
 
-4. A fim de ter em conta as características específicas do setor do açúcar e o desenvolvimento do setor no período subsequente ao fim das quotas de produção, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, no que respeita:
+4.
+
+A fim de ter em conta as características específicas do setor do açúcar e o desenvolvimento do setor no período subsequente ao fim das quotas de produção, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, no que respeita:
 
 a) À atualização dos termos a que se refere o Anexo II, Parte II, Secção A;
 

@@ -4,8 +4,8 @@ O setor dos cereais abrange os produtos constantes do quadro seguinte:
 
 | Código NC | Designação das mercadorias |  |
 | --- | --- | --- |
-| a) | 0709 99 60 | Milho doce, fresco ou refrigerado |
-| 0712 90 19 | Milho doce seco, inteiro, mesmo cortado em pedaços ou fatias, ou ainda triturado ou em pó, mas sem qualquer outro preparo, com exceção do milho híbrido destinado a sementeira |  |
+| a) | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) **◄** | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) —**◄** |
+| [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) **◄** | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) —**◄** |  |
 | 1001 91 20 | Trigo mole e mistura de trigo com centeio, para sementeira |  |
 | ex 1001 99 00 | Espelta, trigo mole e mistura de trigo com centeio, exceto para sementeira |  |
 | 1002 | Centeio |  |
@@ -20,7 +20,7 @@ O setor dos cereais abrange os produtos constantes do quadro seguinte:
 | 1102 90 70 | Farinha de centeio |  |
 | 1103 11 | Grumos e sêmolas de trigo |  |
 | 1107 | Malte, mesmo torrado |  |
-| d) | 0714 | Raízes de mandioca, de araruta e de salepo, tupinambos, batatas-doces e raízes ou tubérculos semelhantes, com elevado teor de fécula ou de inulina, frescos, refrigerados, congelados ou secos, mesmo cortados em pedaços ou em pellets; |
+| d) | [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) | ex 07 14 – Raízes de mandioca, de araruta e de salepo e raízes ou tubérculos semelhantes, com elevado teor de fécula ou de inulina, frescos, refrigerados, congelados ou secos, mesmo cortados em pedaços ou em pellets, com exclusão das batatas-doces da subposição 0714 20 e dos tupinambos da subposição ex 0714 90 90; medula de sagueiro;**◄** |
 | ex 11 02 | Farinhas de cereais, exceto de trigo ou de mistura de trigo com centeio (méteil): |  |
 | 1102 20 | – Farinha de milho |  |
 | 1102 90 | – Outras: |  |

@@ -1,4 +1,4 @@
-#### Enriquecimento, acidificação e desacidificação em certas zonas vitícolas
+#### Enriquecimento, acidificação, desacidificação em certas zonas vitícolas e desalcoolização,
 
 1. Quando as condições climáticas o tornarem necessário em certas zonas vitícolas da União, os Estados-Membros em causa podem autorizar o aumento do título alcoométrico volúmico natural das uvas frescas, do mosto de uvas, do mosto de uvas parcialmente fermentado, do vinho novo ainda em fermentação e do vinho provenientes de castas de uva de vinho classificáveis nos termos do artigo 81.º.
 
@@ -70,33 +70,23 @@ e) 13,5 % vol na zona vitícola C III.
 
 a) Em relação ao vinho tinto, aumentar o limite máximo do título alcoométrico volúmico total dos produtos referidos no ponto 6 para 12 % vol e 12,5 % vol, nas zonas vitícolas A e B, respetivamente;
 
-b) Aumentar o título alcoométrico volúmico total dos produtos referidos no ponto 6 para a produção de vinhos com denominação de origem para um nível que os próprios Estados-Membros determinarão.
+b) Aumentar o título alcoométrico volúmico total dos produtos referidos no ponto 6 para a produção de vinhos com denominação de origem protegida ou indicação geográfica protegida para um nível que os próprios Estados-Membros determinarão.
 
-1. As uvas frescas, o mosto de uvas, o mosto de uvas parcialmente fermentado, o vinho novo ainda em fermentação e o vinho podem ser objeto:
+1. As uvas frescas, o mosto de uvas, o mosto de uvas parcialmente fermentado, o vinho novo ainda em fermentação e o vinho podem ser objeto de acidificação e de desacidificação.
 
-a) Nas zonas vitícolas A, B e C I, de uma desacidificação;
+2. A acidificação dos produtos referidos no ponto 1 só pode ser efetuada até ao limite máximo de 4 gramas por litro, expresso em ácido tartárico, ou seja, 53,3 miliequivalentes por litro.
 
-b) Nas zonas vitícolas C I, C II e C III a), e sem prejuízo do ponto 7, de uma acidificação e de uma desacidificação;
+3. A desacidificação dos vinhos só pode ser efetuada até ao limite máximo de 1 grama por litro, expresso em ácido tartárico, ou seja, 13,3 miliequivalentes por litro.
 
-c) Na zona vitícola C III b), de uma acidificação.
+4. O mosto de uvas destinado à concentração pode ser objeto de uma desacidificação parcial.
 
-2. A acidificação dos produtos, com exceção do vinho, referidos no ponto 1 só pode ser efetuada até ao limite máximo de 1,50 gramas por litro, expresso em ácido tartárico, ou seja, 20 miliequivalentes por litro.
-
-3. A acidificação dos vinhos só pode ser efetuada até ao limite máximo de 2,50 gramas por litro, expresso em ácido tartárico, ou seja, 33,3 miliequivalentes por litro.
-
-4. A desacidificação dos vinhos só pode ser efetuada até ao limite máximo de 1 grama por litro, expresso em ácido tartárico, ou seja, 13,3 miliequivalentes por litro.
-
-5. O mosto de uvas destinado à concentração pode ser objeto de uma desacidificação parcial.
-
-6. Não obstante o ponto 1, em anos em que as condições climáticas tenham sido excecionais, os Estados-Membros podem autorizar a acidificação dos produtos referidos no ponto 1 nas zonas vitícolas A e B, de acordo com as condições referidas nos pontos 2 e 3.
-
-7. A acidificação e o enriquecimento, salvo derrogação a adotar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, bem como a acidificação e a desacidificação, de um mesmo produto excluem-se mutuamente.
+5. A acidificação e o enriquecimento, salvo derrogação a adotar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, bem como a acidificação e a desacidificação de um mesmo produto excluem-se mutuamente.,
 
 1. Os tratamentos referidos nas Secções B e C, com exceção da acidificação e da desacidificação dos vinhos, só são autorizados se forem efetuados, em condições a determinar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, aquando da transformação das uvas frescas, do mosto de uvas, do mosto de uvas parcialmente fermentado ou do vinho novo ainda em fermentação em vinho ou noutra bebida do setor vitivinícola destinada ao consumo humano direto, com exceção do vinho espumante natural e do vinho espumante gaseificado, na zona vitícola em que as uvas frescas utilizadas tenham sido vindimadas.
 
 2. A concentração dos vinhos deve ser efetuada na zona vitícola em que as uvas frescas utilizadas tenham sido vindimadas.
 
-3. A acidificação e a desacidificação dos vinhos só devem ser efetuadas nas instalações do produtor vinícola e na zona vitícola em que as uvas utilizadas para a produção do vinho em causa tenham sido vindimadas.
+3. A acidificação e a desacidificação dos vinhos só devem ser efetuadas na zona vitícola em que as uvas utilizadas para a produção do vinho em causa tenham sido vindimadas.,
 
 4. Cada tratamento referido nos pontos 1, 2 e 3 deve ser declarado às autoridades competentes. O mesmo se aplica às quantidades de mosto de uvas concentrado, de mosto de uvas concentrado retificado e de sacarose que, para o exercício da sua atividade, se encontrem na posse de pessoas singulares ou coletivas ou agrupamentos de pessoas, nomeadamente produtores, engarrafadores, transformadores e negociantes, a determinar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, ao mesmo tempo e no mesmo local que as uvas frescas, o mosto de uvas, o mosto de uvas parcialmente fermentado ou o vinho a granel. A declaração destas quantidades pode, no entanto ser substituída pela inscrição das mesmas no registo de entrada e de utilização
 
@@ -109,3 +99,13 @@ a) Após 1 de janeiro, na zona vitícola C;
 b) Após 16 de março, nas zonas vitícolas A e B, devendo ser aplicados apenas a produtos resultantes da vindima imediatamente anterior a estas datas.
 
 7. Não obstante o ponto 6, a concentração por arrefecimento e a acidificação e desacidificação dos vinhos podem ser praticadas durante todo o ano.
+
+Cada um dos processos de desalcoolização enumerados a seguir, utilizados isoladamente ou em combinação outros processos de desalcoolização listados, são permitidos para reduzir parte ou a quase totalidade do teor em etanol dos produtos vitivinícolas a que se referem o anexo VII, parte II, ponto 1 e os pontos 4 a 9:
+
+a) Evaporação parcial no vácuo;
+
+b) Técnicas de membrana;
+
+c) Destilação.
+
+Os processos de desalcoolização utilizados não podem resultar em defeitos organolépticos do produto vitivinícola. A eliminação de etanol em produtos vitivinícolas não pode ser feita em conjunto com um aumento do teor em açúcar do mosto de uvas.

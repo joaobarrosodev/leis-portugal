@@ -1,6 +1,8 @@
 ###### Artigo 168.º — Relações contratuais
 
-1. Sem prejuízo do artigo 148.º.º, no que respeita ao setor do leite e dos produtos lácteos, e do artigo 125.º, no que respeita ao setor do açúcar, se um Estado-Membro decidir, em relação aos produtos agrícolas de um setor enumerado no artigo 1.º, n.º 2, excetuando o do leite e produtos lácteos e o do açúcar que:
+1.
+
+Sem prejuízo do artigo 148.º.º, no que respeita ao setor do leite e dos produtos lácteos, e do artigo 125.º, no que respeita ao setor do açúcar, se um Estado-Membro decidir, em relação aos produtos agrícolas de um setor enumerado no artigo 1.º, n.º 2, excetuando o do leite e produtos lácteos e o do açúcar que:
 
 a) Qualquer entrega no seu território por um produtor a um transformador ou distribuidor deve ser objeto de um contrato escrito entre as partes; e/ou
 
@@ -18,7 +20,9 @@ Os Estados-Membros asseguram que as disposições que adotam nos termos do prese
 
 3. No caso descrito no n.º 2, o Estado-Membro pode estabelecer um mecanismo de mediação para cobrir os casos em que não haja mútuo acordo para celebrar tal contrato, garantindo assim relações contratuais justas.
 
-4. Os contratos ou as propostas de contrato referidos nos n.^os^ 1 e 1-A devem:
+4.
+
+Os contratos ou as propostas de contrato referidos nos n.^os^ 1 e 1-A devem:
 
 a) Ser feitos antes da entrega;
 
@@ -28,9 +32,9 @@ c) Incluir, em particular, os seguintes elementos:
 
 i) o preço a pagar pela entrega, o qual deve:
 
-— ser fixo e ser indicado no contrato, e/ou
+— ser fixo e ser indicado no contrato e/ou
 
-— ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, as quantidades entregues e a qualidade ou composição dos produtos agrícolas entregues;
+— ser calculado combinando vários fatores indicados no contrato, que podem incluir indicadores objetivos, índices e métodos de cálculo do preço final, que sejam facilmente acessíveis e compreensíveis e que reflitam a evolução das condições de mercado, as quantidades entregues e a qualidade ou composição dos produtos agrícolas entregues. Tais indicadores podem basear-se nos preços, nos custos de produção e nos custos de mercado pertinentes; para o efeito, os Estados-Membros podem determinar indicadores, de acordo com critérios objetivos baseados em estudos sobre a produção e a cadeia de abastecimento alimentar; as partes contratantes são livres de remeter para estes indicadores ou para quaisquer outros indicadores que considerem relevantes.
 
 ii) a quantidade e a qualidade dos produtos em causa que podem ou devem ser entregues, assim como o calendário dessas entregas;
 

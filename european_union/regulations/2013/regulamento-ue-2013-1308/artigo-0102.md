@@ -1,13 +1,9 @@
 ###### Artigo 102.º — Relação com marcas
 
-1.
+1. Sempre que uma denominação de origem ou uma indicação geográfica seja registada ao abrigo do presente regulamento, o registo de uma marca cuja utilização violaria o disposto no artigo 103.º, n.º 2, e que diga respeito a um produto abrangido por uma das categorias indicadas no anexo VII, parte II, é recusado, caso o pedido de registo da marca seja apresentado após a data de apresentação à Comissão do pedido de registo respeitante à denominação de origem ou à indicação geográfica.
 
-O registo de uma marca que contenha ou consista numa denominação de origem protegida ou numa indicação geográfica protegida que não respeite o caderno de especificações do produto em causa, ou cuja utilização seja abrangida pelo artigo 103.º, n.º 2, e diga respeito a um produto de uma das categorias enumeradas no Anexo VII, Parte II:
+As marcas registadas em violação do disposto no primeiro parágrafo são declaradas nulas.
 
-a) É recusado se o pedido de registo da marca for apresentado após a data de apresentação à Comissão do pedido de proteção da denominação de origem ou da indicação geográfica e se a denominação de origem ou a indicação geográfica for subsequentemente protegida; ou
+2. Sem prejuízo do artigo 101.º, n.º 2, do presente regulamento, uma marca cuja utilização viole o artigo 103.º, n.º 2, do presente regulamento, e que tenha sido objeto de um pedido de registo ou de registo ou, nos casos em que tal esteja previsto na legislação em causa, que tenha sido estabelecida pelo uso de boa-fé no território da União, antes da data da apresentação à Comissão do pedido de proteção da denominação de origem ou da indicação geográfica, pode continuar a ser utilizada e a ser renovada, independentemente do registo de uma denominação de origem ou de uma indicação geográfica, desde que não incorra nas causas de nulidade ou de extinção previstas na Diretiva (UE) 2015/2436do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0014)) ou no Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0015)).
 
-b) Invalidada.
-
-2. Sem prejuízo do artigo 101.º, n.º 2, uma marca a que se refere o n.º 1 do presente artigo, que tenha sido objeto de depósito ou de registo ou, nos casos em que tal esteja previsto pelo direito em causa, estabelecida pelo uso de boa-fé no território da União antes da data de proteção da denominação de origem ou da indicação geográfica no país de origem, ou antes de 1 de janeiro de 1996, pode continuar a ser utilizada e renovada não obstante a proteção de uma denominação de origem ou de uma indicação geográfica, desde que não incorra nas causas de nulidade ou extinção nos termos da Diretiva 2008/95/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0014)) ou do Regulamento (CE) n.º 207/2009 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0015)).
-
-Nesses casos, é permitida a utilização da denominação de origem ou da indicação geográfica, juntamente com a das marcas em causa.
+Nesses casos, é permitida a utilização tanto da denominação de origem ou da indicação geográfica como da marca em questão.

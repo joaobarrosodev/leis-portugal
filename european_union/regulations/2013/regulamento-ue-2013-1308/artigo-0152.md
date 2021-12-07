@@ -1,6 +1,8 @@
 ###### Artigo 152.º — Organizações de produtores
 
-1. Os Estados-Membros podem, mediante pedido, reconhecer as organizações de produtores que:
+1.
+
+Os Estados-Membros podem, mediante pedido, reconhecer as organizações de produtores que:
 
 a) Sejam compostas e controladas, nos termos do artigo 153.º, n.º 2, alínea c), pelos produtores de um setor específico enumerado no artigo 1.º, n.º 2;
 
@@ -36,13 +38,13 @@ v) promover a utilização de práticas de cultivo e técnicas de produção que
 
 vi) promover e prestar assistência técnica à utilização de normas de produção, melhorar a qualidade dos produtos e desenvolver produtos com denominação de origem protegida, com indicação geográfica protegida ou abrangidos por uma marca de qualidade nacional;
 
-vii) gerir os subprodutos e os resíduos, nomeadamente para proteger a qualidade das águas, do solo e da paisagem e para preservar ou fomentar a biodiversidade;
+vii) gerir e valorizar os subprodutos, os fluxos residuais e os resíduos, nomeadamente para proteger a qualidade das águas, do solo e da paisagem, para preservar ou fomentar a biodiversidade e incrementar a circularidade,
 
 viii) contribuir para uma utilização sustentável dos recursos naturais e para a mitigação das alterações climáticas;
 
 ix) desenvolver iniciativas no domínio da promoção e da comercialização;
 
-x) gerir os fundos mutualistas a que se referem os programas operacionais do setor das frutas e produtos hortícolas a que se refere o artigo 33.º, n.º 3, alínea d), do presente regulamento e no âmbito do artigo 36.º do Regulamento (UE) n.º 1305/2013;
+x) Gerir os fundos mutualistas;
 
 xi) prestar a necessária assistência técnica à utilização dos mercados de futuros e de regimes de seguros.
 

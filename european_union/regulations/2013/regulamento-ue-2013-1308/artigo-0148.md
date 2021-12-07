@@ -10,7 +10,9 @@ Para efeitos do presente artigo, entende-se por «recoletor» uma empresa que tr
 
 Se o primeiro comprador for uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE, o contrato ou a proposta de contrato não são obrigatórios, sem prejuízo da possibilidade de as partes utilizarem um contrato-tipo elaborado por uma organização interprofissional.
 
-2. O contrato e/ou a proposta de contrato a que se referem os n.^os^ 1 e 1-A devem:
+2.
+
+O contrato e/ou a proposta de contrato a que se referem os n.^os^ 1 e 1-A devem:
 
 a) Ser feitos antes da entrega,
 
@@ -20,9 +22,9 @@ c) Incluir, em particular, os seguintes elementos:
 
 i) o preço a pagar pela entrega, o qual deve:
 
-— ser fixo e ser indicado no contrato, e/ou
+— ser fixo e ser indicado no contrato ou
 
-— ser calculado através da combinação de vários fatores indicados no contrato, que podem incluir indicadores de mercado que reflitam as alterações das condições de mercado, o volume entregue e a qualidade ou composição do leite cru entregue,
+— ser calculado combinando vários fatores indicados no contrato, que podem incluir indicadores objetivos, índices e métodos de cálculo do preço final, que sejam facilmente acessíveis e compreensíveis e que reflitam a evolução das condições de mercado, o volume entregue e a qualidade ou composição do leite cru entregue. Tais indicadores podem basear-se nos preços, nos custos de produção e nos custos de mercado pertinentes. Para o efeito, os Estados-Membros podem determinar indicadores, de acordo com critérios objetivos baseados em estudos sobre a produção e a cadeia de abastecimento alimentar. As partes contratantes são livres de remeter para estes indicadores ou para quaisquer outros indicadores que considerem relevantes.
 
 ii) o volume de leite cru que pode e/ou deve ser entregue e o calendário dessas entregas,
 

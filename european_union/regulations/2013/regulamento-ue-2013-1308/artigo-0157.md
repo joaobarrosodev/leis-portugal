@@ -1,6 +1,8 @@
 ###### Artigo 157.º — Organizações interprofissionais
 
-1. Os Estados-Membros podem, mediante pedido, reconhecer as organizações interprofissionais de um setor específico enumerado no artigo 1.º, n.º 2, que:
+1.
+
+Os Estados-Membros podem, mediante pedido, reconhecer organizações interprofissionais a nível nacional e regional e a nível das circunscrições económicas referidas no artigo 164.º, n.º 2, num sector específico enumerado no artigo 1.º, n.º 2, que:
 
 a) Sejam constituídas por representantes das atividades económicas ligadas à produção e a pelo menos uma das seguintes fases da cadeia de abastecimento: a transformação ou comercialização, incluindo a distribuição, de produtos num ou mais setores;
 
@@ -22,7 +24,7 @@ vi) maior valorização do potencial dos produtos, incluindo ao nível do escoam
 
 vii) informação e realização da investigação necessária para inovar, racionalizar, melhorar e adaptar a produção e, sendo o caso, a transformação e comercialização, para produtos mais adaptados às exigências do mercado e aos gostos e expectativas dos consumidores, nomeadamente no tocante à qualidade dos produtos, incluindo as características específicas de produtos com uma denominação de origem protegida ou indicação geográfica protegida, e a proteção do ambiente;
 
-viii) procura de métodos que permitam limitar a utilização de produtos zoossanitários ou fitossanitários, gerir melhor outros fatores de produção, garantir a qualidade dos produtos e a preservação dos solos e das águas, promover a segurança sanitária dos alimentos, em particular a rastreabilidade dos produtos, e melhorar a saúde e o bem-estar dos animais;
+vii) informação e realização da investigação necessária para inovar, racionalizar, melhorar e adaptar a produção e, sendo o caso, a transformação e comercialização, para produtos mais adaptados às exigências do mercado e aos gostos e expectativas dos consumidores, nomeadamente no tocante à qualidade dos produtos, incluindo as características específicas de produtos com uma denominação de origem protegida ou indicação geográfica protegida, e a proteção do ambiente, a ação climática, a saúde animal e o bem-estar animal,
 
 ix) desenvolvimento de métodos e instrumentos que permitam melhorar a qualidade dos produtos em todos as fases da produção, e, sendo o caso, da transformação e comercialização,
 
@@ -34,46 +36,12 @@ xii) incentivo ao consumo saudável e responsável dos produtos no mercado inter
 
 xiii) promoção do consumo e/ou fornecimento de informações relativas aos produtos nos mercados interno e externo;
 
-xiv) contribuição para a gestão dos subprodutos e para a redução e gestão dos resíduos;
+xiv) contribuição para a gestão e o desenvolvimento de iniciativas para a valorização dos subprodutos e para a redução e gestão dos resíduos;
 
 xv) definir cláusulas-tipo de partilha de valor, na aceção do artigo 172.º-A, incluindo os ganhos e as perdas registados no mercado, para determinar a forma como qualquer evolução dos preços pertinentes de mercado dos produtos em causa ou de outros mercados de matérias primas deve ser repartida entre eles;
 
-xvi) aplicar medidas para prevenir e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais.
+xvi) promoção e aplicação de medidas para prevenir, controlar e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais, nomeadamente através da criação e da gestão de fundos mútuos ou da contribuição para esses fundos, tendo em vista o pagamento de uma compensação financeira aos agricultores pelos custos e pelas perdas económicas decorrentes da promoção e da execução dessas medidas.
 
-1-A. Mediante pedido, os Estados-Membros podem decidir conceder mais do que um reconhecimento a uma organização interprofissional que opere em vários dos setores referidos no artigo 1.º, n.º 2, desde que a organização interprofissional em causa preencha as condições referidas no n.º 1 e, se for caso disso, no n.º 3, em relação a cada um dos setores para os quais solicita o reconhecimento.
+1-A. Os Estados-Membros podem, mediante pedido, decidir conceder mais de um reconhecimento a uma organização interprofissional que opere em vários sectores referidos no artigo 1.º, n.º 2, desde que a organização interprofissional preencha as condições a que se refere o n.º 1 para cada sector para o qual pretende ser reconhecida.
 
 2. Em casos devidamente justificados, os Estados-Membros podem decidir, com base em critérios objetivos e não discriminatórios que a condição no artigo 158.º, n.º 1, alínea c), é cumprida pela limitação do número de organizações interprofissionais a nível regional ou nacional, se tal estiver previsto pelas regras nacionais em vigor antes de 1 de janeiro de 2014 e desde que tal não prejudique o bom funcionamento do mercado interno.
-
-3. Em derrogação do n.º 1, no que diz respeito ao setor do leite e dos produtos lácteos, os Estados-Membros podem reconhecer organizações interprofissionais que:
-
-a) Tenham requerido formalmente o reconhecimento e sejam compostas por representantes das atividades económicas ligadas à produção de leite cru e, pelo menos, a uma das seguintes fases da cadeia de abastecimento: transformação ou comércio de, incluindo a distribuição, produtos do setor do leite e dos produtos lácteos;
-
-b) Sejam constituídas por iniciativa de todos ou alguns dos representantes referidos na alínea a);
-
-c) Exerçam, numa ou mais regiões da União, tendo em conta os interesses dos membros dessas organizações interprofissionais e dos consumidores, uma ou mais das seguintes atividades:
-
-i) melhorar o conhecimento e a transparência da produção e do mercado, nomeadamente através da publicação de dados estatísticos relativos aos preços, volumes e duração dos contratos anteriormente celebrados para a entrega de leite cru, bem como da disponibilização de análises da evolução potencial do mercado ao nível regional, nacional e internacional;
-
-ii) contribuir para uma melhor coordenação da colocação no mercado dos produtos do setor do leite e dos produtos lácteos, nomeadamente através de pesquisas e de estudos de mercado;
-
-iii) promover o consumo de leite e de produtos lácteos e prestar informações sobre os mesmos nos mercados internos e externos;
-
-iv) explorar potenciais mercados de exportação;
-
-v) elaborar contratos tipo compatíveis com as regras da União para a venda de leite cru a compradores ou o fornecimento de produtos transformados a distribuidores e retalhistas, tendo em conta a necessidade de assegurar condições de concorrência equitativas e de evitar distorções de mercado;
-
-vi) prestar informação e realizar a investigação necessária ao ajustamento da produção para produtos mais adaptados às exigências do mercado e aos gostos e expectativas dos consumidores, nomeadamente no tocante à qualidade dos produtos e à proteção do ambiente;
-
-vii) manter e desenvolver o potencial de produção do setor do leite, designadamente através da promoção da inovação e do apoio a programas de investigação aplicada e desenvolvimento, a fim de explorar todo o potencial do leite e dos produtos lácteos, especialmente a fim de criar produtos com valor acrescentado que sejam mais atraentes para o consumidor;
-
-viii) procurar métodos que permitam limitar a utilização de produtos zoossanitários, melhorar a gestão de outros fatores de produção e reforçar a segurança dos alimentos e a saúde animal;,
-
-ix) desenvolver métodos e instrumentos que permitam melhorar a qualidade dos produtos em todos as fases da produção e da comercialização;
-
-x) explorar o potencial da agricultura biológica e proteger e promover este tipo de agricultura, bem como a produção de produtos com denominações de origem, marcas de qualidade e indicações geográficas; e
-
-xi) promover a produção integrada ou outros métodos de produção respeitadores do ambiente;
-
-xii) definir cláusulas-tipo de partilha de valor, na aceção do artigo 172.º-A, incluindo os ganhos e as perdas registados no mercado, para determinar a forma como qualquer evolução dos preços pertinentes de mercado dos produtos em causa ou de outros mercados de matérias primas deve ser repartida entre eles; e
-
-xiii) aplicar medidas para prevenir e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais.

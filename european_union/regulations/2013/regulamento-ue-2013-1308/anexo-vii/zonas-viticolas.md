@@ -8,7 +8,7 @@ a) Na Alemanha: as superfícies plantadas com vinha que não estejam incluídas 
 
 b) No Luxemburgo: a região vitícola luxemburguesa;
 
-c) Na Bélgica, Dinamarca, Irlanda, Países Baixos, Polónia, Suécia e Reino Unido: as superfícies vitícolas desses Estados-Membros;
+c) Na Bélgica, Dinamarca, Estónia, Irlanda, Lituânia, Países Baixos, Polónia e Suécia: as superfícies vitícolas desses Estados-Membros;,
 
 d) Na República Checa: a região vitícola de Čechy.
 
@@ -42,7 +42,7 @@ f) Na Eslovénia: as superfícies plantadas com vinha das seguintes regiões:
 
 — na região de Posavje: Bizeljsko Sremič, Dolenjska e Bela krajina, bem como as superfícies plantadas com vinha das regiões não incluídas no ponto 4, alínea d);
 
-g) Na Roménia: a região de Podișul Transilvaniei;
+g) Na Roménia: a [**►M7**](http://publications.europa.eu/resource/celex/32021R2117) região vitícola**◄** de Podișul Transilvaniei;
 
 h) Na Croácia: as superfícies plantadas com vinha das seguintes sub-regiões: Moslavina, Prigorje-Bilogora, Plešivica, Pokuplje e Zagorje-Međimurje.
 
@@ -110,9 +110,9 @@ d) Na Eslovénia: as superfícies plantadas com vinha das seguintes regiões: Br
 
 e) Na Bulgária: as superfícies plantadas com vinha das seguintes regiões: Dunavska Ravnina (Дунавска равнина), Chernomorski Rayon (Черноморски район), Rozova Dolina (Розова долина);
 
-f) Na Roménia: as superfícies plantadas com vinha das seguintes regiões:
+f) Na Roménia, as superfícies plantadas com vinha nas seguintes regiões vitícolas: Dealurile Munteniei și Olteniei com as vinhas Dealurile Buzăului, Dealu Mare, Severinului e Plaiurile Drâncei, Colinele Dobrogei e Terasele Dunării, bem como a região vitícola do Sul, incluindo as zonas arenosas e outras regiões favoráveis.,
 
-g) Na Croácia: as superfícies plantadas com vinha das seguintes sub-regiões: Hrvatska Istra, Hrvatsko primorje, Dalmatinska zagora, Sjeverna Dalmacija e Srednja i Južna Dalmacija.
+g) Na Croácia, as superfícies plantadas com vinha das seguintes sub-regiões: Hrvatska Istra, Hrvatsko primorje e Dalmatinska zagora,
 
 5) A zona vitícola C III a) compreende:
 
@@ -142,6 +142,8 @@ e) Em Portugal: as superfícies plantadas com vinha das regiões não incluídas
 
 f) Em Chipre: as superfícies plantadas com vinha situadas a altitudes não superiores a 600 metros;
 
-g) Em Malta: as superfícies plantadas com vinha.
+g) Em Malta: as superfícies plantadas com vinha;
+
+h) Na Croácia, as superfícies plantadas com vinha das seguintes sub-regiões: Sjeverna Dalmacija e Srednja i Južna Dalmacija.
 
 7) A delimitação dos territórios abrangidos pelas unidades administrativas referidas no presente anexo é a resultante das disposições nacionais em vigor em 15 de dezembro de 1981; em relação a Espanha, das disposições nacionais em vigor em 1 de março de 1986; em relação a Portugal, das disposições nacionais em vigor em 1 de março de 1998.

@@ -1,10 +1,12 @@
 ###### Artigo 154.º — Reconhecimento das organizações de produtores
 
-1. A fim de ser reconhecida por um Estado-Membro, a organização de produtores que solicita tal reconhecimento deve ser uma pessoa coletiva ou parte claramente definida de uma pessoa coletiva que:
+1.
+
+A fim de ser reconhecida por um Estado-Membro, a organização de produtores que solicita tal reconhecimento deve ser uma pessoa coletiva ou parte claramente definida de uma pessoa coletiva que:
 
 a) Satisfaça os requisitos previstos no artigo 152.º, n.º 1, alíneas a), b) e c);
 
-b) Reúna um número mínimo de membros e/ou represente um volume ou valor mínimo de produção comercializável, a determinar pelo Estado-Membro interessado, na sua zona de atividade;
+b) Reúna um número mínimo de membros e/ou represente um volume ou valor mínimo de produção comercializável, a determinar pelo Estado-Membro interessado, na sua zona de atividade; tais disposições não impedem o reconhecimento das organizações de produtores dedicadas à produção em pequena escala;
 
 c) Apresente provas suficientes de que está apta a exercer adequadamente as suas atividades, em termos de duração e eficácia, prestação de apoio humano, material e técnico aos seus membros e, eventualmente, de concentração da oferta;
 
@@ -16,7 +18,9 @@ d) Possua estatutos que sejam consentâneos com as alíneas a), b) e c) do prese
 
 3. Caso as organizações de produtores tenham sido reconhecidas antes de 1 de janeiro de 2018, mas não satisfaçam as condições estabelecidas no n.º 1 do presente artigo, os Estados-Membros retiram o seu reconhecimento o mais tardar até 31 de dezembro de 2020.
 
-4. Os Estados-Membros:
+4.
+
+Os Estados-Membros:
 
 a) Decidem sobre a concessão do reconhecimento a uma organização de produtores no prazo de quatro meses após a apresentação de um pedido, que esteja acompanhado de todos os documentos comprovativos pertinentes; este pedido é apresentado ao Estado-Membro em que a organização tem a sua sede;
 

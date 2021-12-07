@@ -1,6 +1,8 @@
 ###### Artigo 122.º — Poderes delegados
 
-1. A fim de ter em conta as características específicas do setor do vinho, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, relativos a regras e restrições no que respeita:
+1.
+
+A fim de ter em conta as características específicas do setor do vinho, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 227.º, relativos a regras e restrições no que respeita:
 
 a) À apresentação e utilização das indicações de rotulagem, com exceção das previstas na presente secção;
 
@@ -8,13 +10,13 @@ b) Às indicações obrigatórias, relativamente:
 
 i) às menções a utilizar para formular as indicações obrigatórias e às respetivas condições de utilização,
 
-ii) às menções a uma exploração e às respetivas condições de utilização,
-
 iii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações obrigatórias,
 
 iv) às disposições que permitem outras derrogações, para além das referidas no artigo 119.º, n.º 2, no que respeita à omissão da referência à categoria do produto vitivinícola; e
 
 v) às disposições relativas à utilização das línguas;
+
+vi) Regras relativas à indicação e designação dos ingredientes para efeitos da aplicação do artigo 119.º, n.º 1, alínea i).
 
 c) Às indicações facultativas, relativamente:
 
@@ -22,9 +24,11 @@ i) às menções a utilizar para formular as indicações facultativas e às res
 
 ii) às disposições que permitem aos Estados-Membros produtores estabelecer regras adicionais relativas a indicações facultativas;
 
+iii) às menções a uma exploração e às respetivas condições de utilização.
+
 d) À apresentação, relativamente:
 
-i) às condições de utilização de determinadas formas de garrafa e a uma lista de determinadas formas de garrafa específicas,
+i) às condições de utilização de determinadas formas de garrafa e dispositivos de fecho, e a uma lista de determinadas formas de garrafa específicas;
 
 ii) às condições de utilização de garrafas e dispositivos de fecho de tipo «vinho espumante»,
 

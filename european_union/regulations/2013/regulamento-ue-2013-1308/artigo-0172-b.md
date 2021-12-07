@@ -1,0 +1,3 @@
+###### Artigo 172.º-B — Orientação por parte de organizações interprofissionais para a venda de uvas para vinhos com denominação de origem protegida ou indicação geográfica protegida.
+
+Em derrogação do artigo 101.º, n.º 1, do TFUE, as organizações interprofissionais reconhecidas ao abrigo do artigo 157.º do presente regulamento que operem no sector vitivinícola podem fornecer indicadores não obrigatórios de orientação dos preços relativos à venda de uvas para a produção de vinhos com uma denominação de origem protegida ou uma indicação geográfica protegida, desde que essas orientações não eliminem a concorrência relativamente a uma parte substancial dos produtos em causa.

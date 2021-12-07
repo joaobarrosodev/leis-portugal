@@ -12,7 +12,7 @@ b) Quer o preço negociado seja ou não o mesmo para a produção conjunta de al
 
 c) Desde que, no que se refere a essa organização de produtores todas as condições seguintes estejam cumpridas:
 
-i) o volume de leite cru objeto dessas negociações não exceda 3,5 % da produção total da União,
+i) o volume de leite cru objeto dessas negociações não exceda 4 % da produção total da União,
 
 ii) o volume de leite cru objeto dessas negociações, produzido em qualquer Estado-Membro, não exceda 33 % da produção nacional total desse Estado-Membro, e
 
@@ -40,7 +40,7 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 Para efeitos do presente artigo, entende-se por:
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0022));
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0022));
 
 b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 

@@ -2,7 +2,7 @@
 
 1. O contrato de entrega estabelece os preços de compra das quantidades de beterraba referidas no Ponto II.
 
-2. O preço referido no n.º 1 é aplicável à [**►C3**](http://publications.europa.eu/resource/celex/32013R1308R%2806%29) beterraba sacarina**◄** de qualidade-tipo definida no Anexo III, ponto B.
+2. O preço referido no n.º 1 é aplicável à beterraba açucareira de qualidade sã, íntegra e comercializável com um teor de açúcar de 16 % no ponto de receção.
 
 3. O contrato de entrega especifica a forma como a evolução dos preços de mercado deve ser repartida entre as partes.
 

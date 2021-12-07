@@ -1,6 +1,6 @@
 #### PONTO XI
 
-1. Os acordos interprofissionais mencionados no Anexo II, Parte II, Secção A, ponto 6, preveem cláusulas de arbitragem.
+1. Os acordos interprofissionais mencionados no anexo II, parte II, secção A, ponto 6, preveem mecanismos de conciliação e/ou de mediação e cláusulas de arbitragem.
 
 2. Os acordos interprofissionais podem estabelecer um modelo normalizado para os contratos de entrega nos termos do presente regulamento e das regras da União.
 

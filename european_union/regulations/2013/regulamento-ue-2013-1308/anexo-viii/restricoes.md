@@ -10,7 +10,7 @@
 
 2. O sumo de uvas e o sumo de uvas concentrado não devem ser vinificados nem adicionados ao vinho. É proibida a fermentação alcoólica destes produtos no território da União.
 
-3. Os pontos 1 e 2 não são aplicáveis aos produtos destinados à produção, na Irlanda, na Polónia, e no Reino Unido, de produtos do código NC 2206 00 relativamente aos quais os Estados-Membros admitam a utilização de um nome composto que inclua a denominação de venda «vinho».
+3. Os pontos 1 e 2 não são aplicáveis aos produtos destinados à produção, na Irlanda e na Polónia, de produtos do código NC 2206 00 relativamente aos quais os Estados-Membros admitam a utilização de um nome composto que inclua a denominação de venda “vinho”.
 
 4. O mosto de uvas parcialmente fermentado extraído de uvas passas só pode ser colocado no mercado para a elaboração de vinhos licorosos nas regiões vitícolas onde essa prática era tradicional em 1 de janeiro de 1985 e para a elaboração de vinhos produzidos a partir de uvas sobreamadurecidas.
 

@@ -1,5 +1,7 @@
 #### Categorias de produtos vitivinícolas
 
+As categorias de produtos vitivinícolas são as fixadas nos pontos 1 a 17. As categorias de produtos vitivinícolas fixadas no ponto 1 e nos pontos 4 a 9 podem ser submetidas a um tratamento de desalcoolização, total ou parcial, em conformidade com o anexo VIII, parte I, secção E, depois de atingirem plenamente as respetivas características descritas nesses pontos.,
+
 Por «vinho» entende-se o produto obtido exclusivamente por fermentação alcoólica, total ou parcial, de uvas frescas, esmagadas ou não, ou de mostos de uvas.
 
 O vinho tem:
@@ -32,7 +34,11 @@ Por «vinho novo ainda em fermentação» entende-se o produto cuja fermentaçã
 
 Por «vinho licoroso» entende-se o produto:
 
-a) Com título alcoométrico adquirido não inferior a 15 % vol e não superior a 22 % vol;
+a) Com um título alcoométrico adquirido não inferior a 15 % vol e não superior a 22 % vol. A título excecional, e para os vinhos de envelhecimento prolongado, esses limites podem diferir em certos vinhos licorosos com uma denominação de origem ou uma indicação geográfica constantes da lista estabelecida pela Comissão por meio de atos delegados adotados nos termos do artigo 75.º, n.º 2, na condição de:
+
+— os vinhos colocados no processo de envelhecimento corresponderem à definição de vinhos licorosos; e
+
+— o título alcoométrico adquirido do vinho envelhecido não ser inferior a 14 % vol.
 
 b) Com título alcoométrico total não inferior a 17,5 % vol, exceto certos vinhos licorosos com uma denominação de origem ou uma indicação geográfica constantes de uma lista a estabelecer pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2;
 

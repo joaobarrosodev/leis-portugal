@@ -12,3 +12,6 @@ O setor vitivinícola abrange os produtos constantes do quadro seguinte:
 | d) | 2206 00 10 | Água-pé |
 | 2307 00 11 2307 00 19 | Borras de vinho |  |
 | 2308 00 11 2308 00 19 | Bagaço de uvas |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32021R2117) |  |  |
+| e) | ex 2202 99 19 | – – – Outros vinhos desalcoolizados com título alcoométrico volúmico não superior a 0,5 % vol. |
+| [▼B](http://publications.europa.eu/resource/celex/32013R1308) |  |  |

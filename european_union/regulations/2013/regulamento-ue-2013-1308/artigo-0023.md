@@ -54,7 +54,7 @@ c) matérias gordas adicionadas;
 
 d) edulcorantes adicionados;
 
-e) intensificadores artificiais de sabor E 620 a E 650 adicionados, conforme definidos no Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bcf20808-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0004)).
+e) intensificadores artificiais de sabor E 620 a E 650 adicionados, conforme definidos no Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/be802e8f-78e8-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 Não obstante o disposto no primeiro parágrafo do presente número, os Estados-Membros podem decidir, após terem obtido a devida autorização das suas autoridades nacionais responsáveis pela saúde e pela nutrição em conformidade com os respetivos procedimentos nacionais, que os produtos elegíveis referidos nos n.^os^ 4 e 5 podem conter quantidades limitadas de açúcar adicionado, de sal adicionado e/ou de matérias gordas adicionadas.
 
@@ -68,6 +68,6 @@ A estratégia pode conter uma especificação de elementos relacionados com a ap
 
 10. Para que o regime escolar seja eficaz, os Estados-Membros devem igualmente prever medidas educativas de apoio, que podem incluir, nomeadamente, medidas e atividades destinadas a reaproximar as crianças da agricultura, como visitas a explorações agrícolas, e a distribuição de uma maior variedade de produtos agrícolas, tal como referido no n.º 7. Essas medidas podem igualmente ser concebidas para educar as crianças relativamente a questões conexas, como hábitos alimentares saudáveis, cadeias alimentares locais, a agricultura biológica, a produção sustentável ou o combate ao desperdício de alimentos.
 
-11. Os Estados-Membros escolhem os produtos a distribuir ou a incluir nas medidas educativas de apoio com base em critérios objetivos, que devem incluir um ou mais dos seguintes elementos: considerações ambientais e de saúde, sazonalidade, variedade e disponibilidade de produtos locais ou regionais, dando prioridade, na medida do possível, a produtos originários da União. Os Estados-Membros podem incentivar, designadamente, as compras locais ou regionais, os produtos biológicos, circuitos de abastecimento curtos ou benefícios ambientais e, se adequado, produtos reconhecidos nos termos dos regimes de qualidade estabelecidos pelo Regulamento (UE) n.º 1151/2012.
+11. Os Estados-Membros escolhem os produtos a distribuir ou a incluir nas medidas educativas de apoio com base em critérios objetivos, que devem incluir um ou mais dos seguintes elementos: considerações ambientais e de saúde, sazonalidade, variedade e disponibilidade de produtos locais ou regionais, dando prioridade, na medida do possível, a produtos originários da União. Os Estados-Membros podem incentivar, designadamente, as compras locais ou regionais, os produtos biológicos, circuitos de abastecimento curtos ou benefícios ambientais, incluindo embalagens sustentáveis, e, se adequado, produtos reconhecidos nos termos dos regimes de qualidade estabelecidos pelo Regulamento (UE) n.º 1151/2012.
 
 Nas suas estratégias, os Estados-Membros podem optar por dar prioridade aos aspetos da sustentabilidade e do comércio justo.
