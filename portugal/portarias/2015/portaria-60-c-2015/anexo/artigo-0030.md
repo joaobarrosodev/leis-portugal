@@ -104,6 +104,8 @@ ii) Criação de redes regionais de coordenação da oferta formativa ou de pact
 
 i) Desenvolvimento de projetos de inovação educativa e ou formativa, designadamente os que visem a igualdade de oportunidades e a criatividade.
 
+j) Desenvolvimento de atividades, de projetos e de outras iniciativas no âmbito do plano integrado para a recuperação das aprendizagens.
+
 9 - No âmbito das operações previstas na alínea h) do n.º 1 são elegíveis ações de apoio aos alunos com Necessidades Educativas Especiais (NEE), designadamente:
 
 a) Produção e adaptação de materiais escolares em formatos acessíveis ou desenho universal;
@@ -117,6 +119,8 @@ c) Disponibilização de produtos e tecnologias de apoio.
 11 - A duração máxima das operações previstas na alínea d) do n.º 1 é de 48 meses.
 
 12-  Em sede de divulgação dos avisos para apresentação de candidaturas podem ser fixados critérios e condições específicas que delimitem as condições de acesso às tipologias de operações previstas nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 279/2021 - Diário da República n.º 233/2021, Série I de 2021-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/279-2021-175264443), em vigor a partir de 2021-12-07, produz efeitos a partir de 2021-12-03
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2021 - Diário da República n.º 122/2021, Série I de 2021-06-25](https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128), em vigor a partir de 2021-06-30, produz efeitos a partir de 2021-06-26
 
