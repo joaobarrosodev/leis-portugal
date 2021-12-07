@@ -12,6 +12,8 @@ c) 25 % do montante total aprovado, no décimo terceiro mês após a data de in�
 
 3 - O pagamento dos apoios previstos nos números anteriores fica sujeito à verificação da manutenção das condições necessárias à sua concessão, conforme o disposto nas alíneas a) a c) do artigo 6.º, bem como das obrigações referidas nas alíneas d) e e) do mesmo artigo.
 
-4 - A comprovação da manutenção dos requisitos previstos nas alíneas a) e b) do artigo 6.º é efetuada, nomeadamente, com recurso à consulta de informação disponibilizada pela segurança social.
+4 - A comprovação da manutenção dos requisitos previstos nas alíneas a) e b) do artigo 6.º é efetuada, nomeadamente, com recurso à consulta de informação disponibilizada pela segurança social ou mediante entrega de documentação adicional, solicitada pelo IEFP, I. P.
 
 > Nota: [Artigo 3.º, Portaria n.º 283/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/283-2021-175397119) O n.º 4 do artigo 7.º, da Portaria n.º 174/2020, de 17 de julho, na redação conferida pela presente portaria, produzem efeitos a 18 de julho de 2020
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/283-2021-175397119), em vigor a partir de 2021-12-07

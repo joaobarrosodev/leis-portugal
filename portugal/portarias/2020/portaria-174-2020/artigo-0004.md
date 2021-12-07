@@ -14,4 +14,8 @@
 
 7 - O apoio previsto no n.º 1 só pode ser concedido uma vez por cada destinatário.
 
+8 - Para as candidaturas referentes a trabalho por conta própria, os apoios financeiros apenas são pagos caso a atividade profissional se mantenha de forma efetiva à data do pagamento das prestações.
+
 > Nota: [Artigo 3.º, Portaria n.º 283/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/283-2021-175397119) O n.º 8 do artigo 4.º, da Portaria n.º 174/2020, de 17 de julho, na redação conferida pela presente portaria, produzem efeitos a 18 de julho de 2020
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/283-2021-175397119), em vigor a partir de 2021-12-07

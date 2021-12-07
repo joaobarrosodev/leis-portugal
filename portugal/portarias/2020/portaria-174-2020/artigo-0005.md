@@ -6,7 +6,7 @@
 
 3 - Com a apresentação da candidatura, o destinatário deve disponibilizar ao IEFP, I. P., nomeadamente, os seguintes documentos:
 
-a) Cópia do contrato de trabalho ou documento comprovativo da criação do próprio emprego ou empresa, que permita verificar o cumprimento dos requisitos aplicáveis nos termos do artigo 3.º, salvo o disposto no n.º 6;
+a) Cópia do contrato de trabalho ou da declaração de início de atividade ou certidão permanente ou outra documentação comprovativa da criação do próprio emprego ou empresa, que permita verificar o cumprimento dos requisitos aplicáveis nos termos do artigo 3.º, salvo o disposto no n.º 6;
 
 b) Documento comprovativo da mudança de residência, que permita verificar o cumprimento dos requisitos aplicáveis nos termos do artigo 3.º;
 
@@ -18,7 +18,7 @@ d) Documento comprovativo da composição do agregado familiar, nos termos do n.
 
 5 - Após a notificação da decisão de aprovação da candidatura, o destinatário deve apresentar ao IEFP, I. P., nomeadamente, os seguintes documentos:
 
-a) Termo de aceitação da decisão de aprovação e comprovativo de IBAN, no prazo de 10 dias úteis;
+a) Termo de aceitação da decisão de aprovação, no prazo de 10 dias úteis;
 
 b) Comprovativos das despesas já efetuadas com o transporte de bens para a nova residência;
 
@@ -27,3 +27,5 @@ c) Documentos comprovativos da mudança de residência dos membros do agregado f
 6 - Nos casos em que a celebração do contrato de trabalho ou a criação do próprio emprego ou empresa não tenha sido efetuada antes da submissão da candidatura, os documentos previstos na alínea a) do n.º 3 devem ser apresentados no prazo de 30 dias úteis após a data da notificação prevista no número anterior.
 
 7 - A falta de envio dos documentos previstos na alínea a) do n.º 5 e no número anterior, bem como o seu envio fora de prazo, salvo apresentação de motivo justificativo que seja aceite, determina a caducidade da decisão de aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/283-2021-175397119), em vigor a partir de 2021-12-07
