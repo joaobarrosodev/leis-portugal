@@ -6,11 +6,13 @@ A Comissão avalia os programas apresentados. A Comissão adota atos de execuç�
 
 2. A União contribui para o financiamento dos programas referidos no n.º 1 com base numa análise técnica das situações regionais.
 
-A participação pode cobrir, no máximo, 75 % das despesas elegíveis. O pagamento é efetuado com base na documentação fornecida pelos Estados-Membros. Se necessário, a Comissão pode organizar controlos, que são efetuados em seu nome pelos peritos referidos no artigo 21.º da Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^6^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#E0006)).
+A participação pode cobrir, no máximo, 75 % das despesas elegíveis. O pagamento é efetuado com base na documentação fornecida pelos Estados-Membros. Se necessário, a Comissão pode organizar controlos, que são efetuados em seu nome pelos peritos referidos no artigo 21.º da Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^6^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0006)).
 
-O financiamento, por parte da União, dos programas para o controlo de pragas nas regiões ultraperiféricas da União é executado nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#E0007)).
+O financiamento, por parte da União, dos programas para o controlo de pragas nas regiões ultraperiféricas da União é executado nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/23d6b8d9-6811-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0007)).
 
-3. A Comissão adota atos de execução para cada região e cada programa, com base nos critérios estabelecidos no n.º 2 e no programa apresentado nos termos do n.º 1, a fim de determinar:
+3.
+
+A Comissão adota atos de execução para cada região e cada programa, com base nos critérios estabelecidos no n.º 2 e no programa apresentado nos termos do n.º 1, a fim de determinar:
 
 a) A participação financeira da União e o montante da ajuda;
 
