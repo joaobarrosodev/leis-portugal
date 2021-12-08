@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-12-10 | Regulamento (CE) n. o 1185/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009 |
 | 2011-07-28 | REGULAMENTO (UE) N. o 656/2011 |
 | 2017-03-09 | REGULAMENTO (UE) 2017/269 |
+| 2021-12-08 | REGULAMENTO (UE) 2021/2010 |
