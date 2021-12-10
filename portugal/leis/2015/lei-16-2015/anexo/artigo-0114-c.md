@@ -10,4 +10,14 @@ b) O endereço no Estado membro de origem do OIA junto do qual pode ser obtida d
 
 c) A identidade e elementos de contacto das pessoas responsáveis pela gestão da sucursal.
 
+3 - A autoridade competente do Estado-Membro de origem da entidade gestora de OIA comunica imediatamente à CMVM as medidas adotadas caso:
+
+a) A entidade gestora efetue uma alteração aos elementos referidos nos números anteriores a que se opôs;
+
+b) Ocorra uma alteração imprevista que faça com que a gestão do OIA deixe de cumprir o disposto no presente Regime Geral ou se, por qualquer outra razão, a entidade gestora deixar de o cumprir.
+
+4 - A autoridade competente do Estado-Membro de origem informa imediatamente a CMVM da sua não oposição a alterações aos elementos referidos nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
+
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

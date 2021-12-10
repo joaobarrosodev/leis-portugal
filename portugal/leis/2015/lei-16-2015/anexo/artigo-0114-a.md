@@ -34,4 +34,12 @@ c) Os dados de eventuais restrições aos tipos de OICVM que a entidade gestora 
 
 6 - Em caso de alteração de quaisquer elementos comunicados nos termos das alíneas a) a c) do n.º 1, a entidade gestora comunica por escrito essa alteração às autoridades competentes do Estado membro de origem e à CMVM pelo menos um mês antes de as mesmas produzirem efeitos, de forma a permitir que aquela se pronuncie sobre essa alteração e a CMVM prepare a supervisão.
 
+7 - A autoridade competente do Estado-Membro de origem da entidade gestora comunica à CMVM:
+
+a) A sua oposição às alterações aos elementos referidos no número anterior;
+
+b) As medidas adotadas caso a entidade gestora efetue a alteração pretendida após a notificação da oposição referida na alínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
+
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

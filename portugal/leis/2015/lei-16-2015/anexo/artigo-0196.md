@@ -1,21 +1,27 @@
 ###### Artigo 196.º — Condições da comercialização em Portugal
 
-1 - É condição de comercialização em Portugal de unidades de participação de um organismo de investimento coletivo em valores mobiliários autorizado noutro Estado membro que a CMVM receba, da autoridade competente do Estado membro de origem, os seguintes elementos:
+1 - A comercialização em Portugal de OICVM da União Europeia é precedida do envio à CMVM, pela autoridade competente do seu Estado-Membro de origem, dos seguintes elementos:
 
-a) Carta de notificação, elaborada nos termos do disposto no Regulamento (UE) n.º 584/2010 da Comissão Europeia, de 1 de julho, contendo as condições particulares de comercialização em Portugal do organismo de investimento coletivo em valores mobiliários incluindo, se aplicável, informações relativas às categorias de unidades de participação;
+a) Carta de notificação, elaborada nos termos do disposto na legislação da União Europeia relativa aos organismos de investimento coletivo, contendo:
 
-b) Anexos da carta de notificação, designadamente, as versões atualizadas dos seguintes documentos:
+i) Condições particulares de comercialização em Portugal do OICVM, incluindo, se aplicável, informações relativas às categorias de unidades de participação;
 
-i) Documentos constitutivos;
+ii) Referência, se aplicável, à comercialização do OICVM pela respetiva entidade gestora;
 
-ii) Se aplicável, o último relatório anual e eventuais relatórios semestrais;
+iii) Informação necessária, nomeadamente o endereço, para faturação ou comunicação de quaisquer taxas ou encargos regulamentares aplicáveis pela CMVM;
 
-c) Informação sobre o modo como a CMVM pode aceder, por via eletrónica, aos documentos referidos nas alíneas anteriores;
+iv) Informação sobre os meios de comercialização referidos no artigo 199.º em território nacional;
 
-d) Certificado emitido pela autoridade competente do Estado membro de origem, obedecendo ao disposto no Regulamento (UE) n.º 584/2010 da Comissão Europeia, de 1 de julho de 2010, atestando que o organismo de investimento coletivo em valores mobiliários reúne as condições estabelecidas na Diretiva n.º 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009.
+b) Versões atualizadas dos documentos constitutivos, o último relatório anual e eventuais relatórios semestrais subsequentes, como anexos à carta de notificação;
 
-2 - Sempre que as unidades de participação do OICVM sejam comercializadas pela respetiva entidade gestora prevista no n.º 1 do artigo 65.º ou entidade gestora da União Europeia, a carta de notificação menciona expressamente esse facto.
+c) Informação sobre o modo como a CMVM pode aceder, por via eletrónica, aos documentos referidos na alínea anterior e, se for caso disso, às respetivas traduções;
 
-3 - A carta de notificação, bem como o certificado, são facultados em português, inglês ou noutro idioma aprovado pela CMVM.
+d) Certificado emitido pela autoridade competente do Estado-Membro de origem do OICVM, obedecendo ao disposto em legislação da União Europeia, atestando que o mesmo cumpre os requisitos previstos nessa legislação.
+
+2 - A partir da data da notificação das entidades gestoras referidas no n.º 1 do artigo 65.º ou das entidades gestoras da União Europeia, pela autoridade competente do Estado-Membro de origem do OICVM, de que transmitiu os elementos referidos nas alíneas a), b) e d) do número anterior à CMVM, as referidas entidades podem iniciar a comercialização em Portugal.
+
+3 - A carta de notificação e o certificado referidos no n.º 1 são redigidos em português, inglês ou noutro idioma aprovado pela CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

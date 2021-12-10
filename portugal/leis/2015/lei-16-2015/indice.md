@@ -748,17 +748,21 @@
 
 [Artigo 198.º — Informações sobre enquadramento jurídico aplicável à comercialização em Portugal](anexo/artigo-0198.md)
 
-[Artigo 199.º — Condições para pagamento aos participantes em Portugal](anexo/artigo-0199.md)
+[Artigo 199.º — Meios de comercialização](anexo/artigo-0199.md)
 
 [Artigo 200.º — Igualdade de tratamento dos investidores](anexo/artigo-0200.md)
 
 [Artigo 201.º — Denominação de organismos de investimento coletivo em valores mobiliários da União Europeia](anexo/artigo-0201.md)
+
+[Artigo 201.º-A — Cessação da comercialização em Portugal](anexo/artigo-0201-a.md)
 
 ##### Subsecção II — Comercialização na União Europeia de organismos de investimento coletivo em valores mobiliários autorizados em Portugal
 
 [Artigo 202.º — Condições da comercialização noutro Estado membro](anexo/artigo-0202.md)
 
 [Artigo 203.º — Atualização de informações](anexo/artigo-0203.md)
+
+[Artigo 203.º-A — Cessação da comercialização de OICVM na União Europeia](anexo/artigo-0203-a.md)
 
 ### Capítulo III — Da atividade dos organismos de investimento alternativo
 
@@ -838,6 +842,18 @@
 
 [Artigo 229.º — Informação aos investidores](anexo/artigo-0229.md)
 
+##### Divisão I-A — Pré-comercialização de OIA
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
+
+[Artigo 229.º-A — Pré-comercialização](anexo/artigo-0229-a.md)
+
+[Artigo 229.º-B — Pré-comercialização de OIA em Portugal](anexo/artigo-0229-b.md)
+
+[Artigo 229.º-C — Informação relativa à pré-comercialização](anexo/artigo-0229-c.md)
+
+[Artigo 229.º-D — Supervisão e cooperação no âmbito da pré-comercialização](anexo/artigo-0229-d.md)
+
 ##### Divisão II — Comercialização em Portugal de organismos de investimento alternativo da União Europeia
 
 [Artigo 230.º — Comercialização por sociedades gestoras nacionais e por entidades gestoras de países terceiros autorizadas em Portugal](anexo/artigo-0230.md)
@@ -847,6 +863,8 @@
 [Artigo 232.º — Comunicação de alteração substancial](anexo/artigo-0232.md)
 
 [Artigo 233.º — Comercialização por entidades gestoras da União Europeia ou de países terceiros autorizadas noutro Estado membro](anexo/artigo-0233.md)
+
+[Artigo 233.º-A — Cessação da comercialização em Portugal de OIA da União Europeia por entidade gestora da União Europeia](anexo/artigo-0233-a.md)
 
 ##### Divisão III — Comercialização em Portugal de organismos de investimento alternativo de país terceiro
 
@@ -862,6 +880,8 @@
 
 [Artigo 237.º-A — Comercialização em Portugal de organismos de investimento alternativo junto de investidores não profissionais](anexo/artigo-0237-a.md)
 
+[Artigo 237.º-B — Meios de comercialização](anexo/artigo-0237-b.md)
+
 ##### Subsecção II — Comercialização na União Europeia
 
 [Artigo 238.º — Comunicação prévia à CMVM](anexo/artigo-0238.md)
@@ -869,6 +889,8 @@
 [Artigo 239.º — Transmissão do processo de comunicação](anexo/artigo-0239.md)
 
 [Artigo 240.º — Alteração substancial de elementos notificados](anexo/artigo-0240.md)
+
+[Artigo 240.º-A — Cessação da comercialização noutro Estado-Membro de OIA da União Europeia por entidade responsável pela gestão](anexo/artigo-0240-a.md)
 
 ## Título IV — Da supervisão, cooperação e regulamentação
 

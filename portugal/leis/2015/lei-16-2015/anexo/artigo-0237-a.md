@@ -18,6 +18,10 @@ d) Último relatório anual e o relatório semestral subsequente se exigível;
 
 e) Identificação da legislação aplicável do país onde esteja constituído o OIA e a identificação da entidade gestora do mesmo.
 
+f) Informação necessária, nomeadamente o endereço, para faturação ou comunicação de quaisquer taxas ou encargos regulamentares aplicáveis pela CMVM;
+
+g) Informação sobre os meios de comercialização referidos no n.º 1 do artigo seguinte em Portugal.
+
 3 - A autorização referida no n.º 1 apenas é concedida quando o OIA e o modo previsto para a comercialização das respetivas unidades de participação confiram aos participantes condições de segurança e proteção similares às dos OIA autorizados em Portugal e caso exista reciprocidade para a comercialização de OIA autorizados em Portugal.
 
 4 - Caso os elementos referidos no n.º 2 não sejam suficientes atendendo à natureza do OIA, a CMVM pode determinar a apresentação de documentos e informações complementares.
@@ -51,5 +55,7 @@ a) No sítio na Internet da entidade gestora e da entidade comercializadora e en
 b) Em momento prévio ao investimento ou sempre que se tornem eficazes, consoante os casos;
 
 c) Em português ou em língua de uso corrente na esfera financeira internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

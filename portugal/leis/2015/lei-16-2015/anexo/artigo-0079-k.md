@@ -16,6 +16,8 @@ e) Aprova e revê periodicamente a adequação dos processos internos de tomada 
 
 f) Aprova e revê periodicamente a política de gestão de riscos e os mecanismos, processos e técnicas de execução dessa política, incluindo o sistema de limitação do risco de cada OICVM gerido.
 
+g) É responsável pela integração dos riscos de sustentabilidade nas atividades referidas nas alíneas anteriores.
+
 3 - As entidades gestoras de OICVM asseguram que a sua direção de topo e, quando apropriado, o seu órgão de fiscalização:
 
 a) Avaliam e reveem periodicamente a eficácia das políticas, mecanismos e procedimentos estabelecidos para dar cumprimento aos deveres das entidades gestoras;
@@ -31,5 +33,7 @@ b) A sua direção de topo recebe regularmente relatórios sobre a aplicação d
 c) O seu órgão de fiscalização recebe numa base regular relatórios escritos sobre as questões referidas na alínea a).
 
 5 - As entidades gestoras de OIA observam, nesta matéria, o disposto no artigo 60.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2022-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -1,6 +1,6 @@
 ###### Artigo 88.º-B — Critérios de identificação de conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários
 
-1 - Para efeitos de identificação dos tipos de conflitos de interesses que surgem no âmbito da sua atividade e que são suscetíveis de prejudicar os interesses dos participantes de um OICVM, as entidades gestoras de OICVM têm em consideração, como critérios mínimos, se, no contexto da gestão de OICVM ou em qualquer outro contexto, a entidade gestora, uma pessoa relevante ou uma pessoa direta ou indiretamente ligada à entidade gestora através de uma relação de controlo:
+1 - Para efeitos de identificação dos tipos de conflitos de interesses que surgem no âmbito da sua atividade e que são suscetíveis de prejudicar os interesses dos participantes de um OICVM, incluindo os que possam decorrer da integração dos riscos de sustentabilidade nos processos, políticas e procedimentos internos, as entidades gestoras de OICVM têm em consideração, como critérios mínimos, se, no contexto da gestão de OICVM ou em qualquer outro contexto, a entidade gestora, uma pessoa relevante ou uma pessoa direta ou indiretamente ligada à entidade gestora através de uma relação de controlo:
 
 a) Poderá obter um ganho financeiro ou evitar uma perda financeira em detrimento do OICVM;
 
@@ -17,5 +17,7 @@ e) Recebe ou receberá de uma pessoa distinta do OICVM um benefício relativo à
 a) Os seus próprios interesses, incluindo os decorrentes da sua integração num grupo ou da prestação de serviços e atividades, os interesses dos clientes e os seus deveres perante cada OICVM por si gerido;
 
 b) Os interesses de dois ou mais OICVM por si geridos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2022-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

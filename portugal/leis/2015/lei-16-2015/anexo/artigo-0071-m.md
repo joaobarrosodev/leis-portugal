@@ -2,7 +2,7 @@
 
 1 - As SGOIC têm a todo o tempo fundos próprios iguais ou superiores ao maior dos seguintes montantes:
 
-a) O montante baseado em despesas gerais fixas previsto nos n.os 1 a 3 do artigo 97.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+a) O montante baseado em despesas gerais fixas nos termos da legislação da União Europeia relativa aos requisitos prudenciais das empresas de investimento;
 
 b) O montante do capital inicial mínimo referido no artigo anterior;
 
@@ -33,5 +33,7 @@ b) Cumprem os requisitos qualitativos previstos no artigo 13.º do Regulamento D
 a) São investidos em ativos líquidos ou prontamente convertíveis em numerário no curto prazo;
 
 b) Não incluem posições especulativas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

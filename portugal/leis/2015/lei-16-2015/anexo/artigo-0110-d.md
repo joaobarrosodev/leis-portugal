@@ -6,16 +6,20 @@ a) Com pelo menos 30 dias de antecedência em relação à data de respetiva pro
 
 b) Imediatamente, no caso de alterações imprevistas.
 
-2 - Recebida a comunicação prevista na alínea a) do número anterior e verificando-se que as alterações previstas implicam uma gestão de OIA em violação do disposto no presente Regime Geral, ou que a SGOIC não cumpre o disposto no mesmo, a CMVM notifica, em tempo útil, a SGOIC de que as alterações previstas não podem ser adotadas.
+2 - Caso, na sequência de qualquer alteração referida no número anterior, a SGOIC deixar de cumprir o disposto no presente Regime Geral relativamente à gestão de OIA, a CMVM:
 
-3 - A CMVM toma as medidas que se adequem à situação em causa, sempre que:
+a) Opõe-se à alteração prevista e notifica a SGOIC, no prazo de 15 dias úteis a contar da data de receção da comunicação;
 
-a) A SGOIC adote as alterações previstas em violação dos termos da notificação feita pela CMVM;
+b) Toma as medidas necessárias e notifica imediatamente a autoridade competente do Estado-Membro de acolhimento da sociedade gestora, caso:
 
-b) Ocorram alterações imprevistas com as consequências referidas no número anterior;
+i) A SGOIC efetue a alteração prevista referida na alínea anterior; ou
 
-c) Se verifique que a SGOIC não cumpre o disposto no presente Regime Geral.
+ii) Ocorra uma alteração imprevista que faça com que a gestão do OIA deixe de cumprir o disposto no presente Regime Geral ou se, por qualquer outra razão, a SGOIC deixar de o cumprir.
+
+3 - [Revogado.]
 
 4 - A CMVM informa imediatamente as autoridades competentes do Estado membro de acolhimento da SGOIC das alterações em relação às quais não se oponha.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

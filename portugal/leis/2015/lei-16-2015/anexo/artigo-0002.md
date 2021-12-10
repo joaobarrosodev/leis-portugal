@@ -174,9 +174,15 @@ ii) Colaboradores da entidade responsável pela gestão e quaisquer outras pesso
 
 iii) Pessoas singulares de entidades subcontratadas, que estejam diretamente envolvidas na prestação de serviços à entidade responsável pela gestão, com vista à prestação por esta entidade da atividade de gestão de organismos de investimento coletivo;
 
-qq) «SGOIC», as sociedades gestoras de organismos de investimento coletivo.
+qq) 'SGOIC', as sociedades gestoras de organismos de investimento coletivo;
+
+rr) 'Risco de sustentabilidade', um risco em matéria de sustentabilidade nos termos da legislação da União Europeia relativa à divulgação de informação sobre sustentabilidade no setor dos serviços financeiros;
+
+ss) 'Fatores de sustentabilidade', fatores de sustentabilidade nos termos da legislação da União Europeia relativa à divulgação de informação sobre sustentabilidade no setor dos serviços financeiros.
 
 2 - Todos os estabelecimentos criados em Portugal por uma entidade gestora da União Europeia são considerados uma única sucursal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2022-08-01
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

@@ -1,8 +1,16 @@
 ###### Artigo 202.º — Condições da comercialização noutro Estado membro
 
-1 - A comercialização noutro Estado membro de unidades de participação de organismo de investimento coletivo em valores mobiliários autorizado em Portugal é precedida do envio à CMVM de carta de notificação elaborada nos termos do disposto no Regulamento (UE) n.º 584/2010 da Comissão Europeia, de 1 de julho de 2010, contendo informações respeitantes às condições particulares de comercialização do organismo de investimento coletivo em valores mobiliários no Estado membro de acolhimento, incluindo, se aplicável, informações relativas às categorias de unidades de participação.
+1 - A comercialização noutro Estado-Membro de OICVM autorizado em Portugal é precedida do envio à CMVM, pela respetiva entidade responsável pela gestão, de carta de notificação elaborada nos termos do disposto na legislação da União Europeia relativa aos organismos de investimento coletivo, contendo:
 
-2 - Sempre que as unidades de participação do organismo de investimento coletivo em valores mobiliários sejam comercializadas pela entidade responsável pela gestão, a carta de notificação deve expressamente mencionar esse facto.
+a) Condições particulares de comercialização do OICVM no Estado-Membro de acolhimento, incluindo, se aplicável, informações relativas às categorias de unidades de participação;
+
+b) Referência, se aplicável, à comercialização do OICVM pela respetiva sociedade gestora;
+
+c) Informação necessária, nomeadamente o endereço, para faturação ou comunicação de quaisquer taxas ou encargos regulamentares aplicáveis no Estado-Membro de acolhimento;
+
+d) Informação sobre os meios de comercialização referidos no artigo 199.º no Estado-Membro de acolhimento.
+
+2 - [Revogado.]
 
 3 - A entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários deve anexar à carta de notificação uma versão atualizada dos seguintes documentos:
 
@@ -21,3 +29,5 @@ b) Se aplicável, o último relatório anual e eventuais relatórios semestrais.
 8 - O organismo de investimento coletivo em valores mobiliários pode aceder ao mercado do Estado membro de acolhimento a partir da data dessa notificação.
 
 9 - A carta de notificação e o certificado referidos nos números anteriores são produzidos em língua de uso corrente na esfera financeira internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10

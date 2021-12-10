@@ -14,4 +14,6 @@ c) Informação relativa às alterações subsequentes aos elementos constantes 
 
 4 - Caso uma autoridade competente que tenha remetido o processo de notificação previsto no n.º 1 recuse um pedido da CMVM de troca de informações nos termos das normas técnicas de regulamentação aprovadas pela Comissão Europeia que especifiquem os procedimentos de coordenação e de troca de informações entre autoridades competentes, a CMVM pode igualmente submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados para os efeitos previstos no n.º 2.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

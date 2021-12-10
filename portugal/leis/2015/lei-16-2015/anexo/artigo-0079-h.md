@@ -12,7 +12,11 @@ d) Estabelecem, aplicam e mantêm um sistema eficaz de relato interno e de comun
 
 e) Mantêm registos adequados e ordenados da sua atividade e organização interna.
 
-2 - Para efeitos do disposto no número anterior, as entidades gestoras de OICVM têm em conta a natureza, a escala e a complexidade da sua atividade, bem como a natureza e a gama de serviços e funções realizadas no decurso dessa atividade.
+2 - Para efeitos do número anterior, as entidades gestoras de OICVM têm em conta:
+
+a) A natureza, a escala e a complexidade da sua atividade, bem como a natureza e a gama de serviços e funções realizadas no decurso dessa atividade;
+
+b) Os riscos de sustentabilidade.
 
 3 - Adicionalmente, as entidades gestoras de OICVM:
 
@@ -25,5 +29,7 @@ c) Estabelecem, aplicam e mantêm políticas e procedimentos de contabilidade no
 4 - As entidades gestoras de OICVM acompanham e avaliam regularmente a adequação e a eficácia dos sistemas, mecanismos de controlo interno e políticas e procedimentos estabelecidos nos termos dos números anteriores, e tomam as medidas adequadas para corrigir eventuais deficiências.
 
 5 - As entidades gestoras de OIA observam, nesta matéria, o disposto no artigo 57.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2022-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -40,8 +40,18 @@ a) A CMVM se pronuncie sobre essa alteração;
 
 b) As autoridades competentes do Estado membro de acolhimento preparem a supervisão.
 
-8 - Em caso de alteração das informações comunicadas nos termos dos n.os 2 e 3, a CMVM informa desse facto as autoridades competentes do respetivo Estado membro de acolhimento.
+8 - Se, na sequência de qualquer alteração referida no número anterior, a SGOIC deixar de cumprir o disposto no presente Regime Geral, a CMVM:
 
-9 - A CMVM atualiza as informações constantes do certificado referido na alínea a) do n.º 5 e informa as autoridades competentes do Estado membro de acolhimento caso haja alteração do âmbito da autorização da SGOIC ou dos dados de quaisquer restrições aos tipos de OICVM que a mesma está autorizada a gerir.
+a) Opõe-se à alteração e notifica a SGOIC, no prazo de 15 dias úteis a contar da data de receção da comunicação;
+
+b) Informa a autoridade competente do Estado-Membro de acolhimento da decisão prevista na alínea anterior;
+
+c) Toma as medidas necessárias e notifica imediatamente a autoridade competente do Estado-Membro de acolhimento das medidas tomadas, caso a SGOIC efetue a alteração pretendida após a notificação referida na alínea a).
+
+9 - Em caso de alteração das informações comunicadas nos termos dos n.os 2 e 3, a CMVM informa desse facto as autoridades competentes do respetivo Estado membro de acolhimento.
+
+10 - A CMVM atualiza as informações constantes do certificado referido na alínea a) do n.º 5 e informa as autoridades competentes do Estado membro de acolhimento caso haja alteração do âmbito da autorização da SGOIC ou dos dados de quaisquer restrições aos tipos de OICVM que a mesma está autorizada a gerir.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
