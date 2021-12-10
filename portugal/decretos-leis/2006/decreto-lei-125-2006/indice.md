@@ -12,11 +12,11 @@
 
 [Artigo 4.º — Interessados](artigo-0004.md)
 
-[Artigo 5.º — Meios de certificação](artigo-0005.md)
+[Artigo 5.º — Autenticação e assinatura eletrónicas](artigo-0005.md)
 
 [Artigo 6.º — Pedido on-line](artigo-0006.md)
 
-[Artigo 7.º — Intervenção de advogados e de solicitadores](artigo-0007.md)
+[Artigo 7.º — Intervenção de advogados, solicitadores e notários](artigo-0007.md)
 
 [Artigo 8.º — Representação dos interessados na subscrição do pacto ou do acto constitutivo da sociedade](artigo-0008.md)
 
@@ -34,11 +34,15 @@
 
 [Artigo 14.º-A — Declaração de intenção de uso](artigo-0014-a.md)
 
+[Artigo 14.º-B — Apresentação subsequente de documentos e informações](artigo-0014-b.md)
+
 [Artigo 15.º — Aplicação subsidiária](artigo-0015.md)
 
 [Artigo 16.º — Protocolos](artigo-0016.md)
 
 [Artigo 17.º — Regulamentação](artigo-0017.md)
+
+[Artigo 17.º-A — Disponibilização de informação](artigo-0017-a.md)
 
 ### Capítulo II — Alterações legislativas
 
