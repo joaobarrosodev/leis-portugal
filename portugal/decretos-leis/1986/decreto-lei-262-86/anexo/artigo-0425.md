@@ -12,7 +12,7 @@ b) Pela assembleia geral, se os estatutos o determinarem.
 
 4 - Em caso de falta definitiva ou de impedimento temporário de administradores, compete ao conselho geral e de supervisão providenciar quanto à substituição, sem prejuízo da possibilidade de designação de administradores suplentes, nos termos previstos no n.º 5 do artigo 390.º, e, no caso da alínea b) do n.º 1, da necessidade de ratificação daquela decisão de substituição pela assembleia geral seguinte.
 
-5 - Os administradores não podem fazer-se representar no exercício do seu cargo, sendo-lhes aplicável, todavia, o disposto no n.º 7 do artigo 391.º e no n.º 5 do artigo 410.º
+5 - Os administradores não podem fazer-se representar no exercício do seu cargo, sendo-lhes aplicável, todavia, o disposto no n.º 8 do artigo 391.º e no n.º 5 do artigo 410.º
 
 6 - Os administradores podem não ser accionistas, mas não podem ser:
 
@@ -27,6 +27,8 @@ d) Pessoas que não sejam dotadas de capacidade jurídica plena.
 7 - As designações feitas contra o disposto no número anterior são nulas e a superveniência de algumas das circunstâncias previstas nas alíneas b), c) e d) do número anterior determina a imediata cessação de funções.
 
 8 - Se uma pessoa colectiva for designada para o cargo de administrador, aplica-se o disposto no n.º 4 do artigo 390.º
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-D/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-d-2021-175659839), em vigor a partir de 2021-12-10.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
