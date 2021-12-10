@@ -2,7 +2,7 @@
 
 1 - No caso dos imóveis que integrem a Bolsa ao abrigo do procedimento previsto no artigo 9.º, o IHRU, I. P., consulta os municípios relativamente aos imóveis localizados nos respetivos territórios, no prazo de 30 dias contados da data da integração do imóvel na Bolsa, para que este indique se pretende promover diretamente a sua disponibilização para habitação, nos termos previstos no n.º 2 do artigo 3.º
 
-2 - A comunicação do IHRU, I. P., referida no número anterior deve conter a informação sobre o prazo máximo para disponibilização de habitação, atento o prazo máximo, em meses, para a disponibilização das habitações e o tipo de intervenção necessária no imóvel, nos seguintes termos:
+2 - A comunicação do IHRU, I. P., referida no número anterior deve conter a informação sobre o prazo máximo para disponibilização de habitação, atento o prazo máximo, em meses, e o tipo de intervenção necessária no imóvel, nos seguintes termos:
 
 a) 18 meses, quando não há intervenção ou só há necessidade de obras de reabilitação ligeira, isto é, aquelas que se centram na execução de pequenas reparações e beneficiações das instalações e equipamentos e em que não é necessária, por regra, a reparação de elementos estruturais ou a substituição ou transformação de soluções construtivas e espaciais existentes, e que apenas impliquem a execução de obras de conservação e de alteração, conforme definição constante no Regime Jurídico da Urbanização e Edificação (RJUE), aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, na sua redação atual;
 
@@ -25,3 +25,5 @@ b) Afetação do uso, nos termos previstos no n.º 2 do artigo 3.º, pelo prazo 
 7 - A transmissão dos imóveis é efetuada sob condição resolutiva do cumprimento do prazo e da afetação do uso referidos no número anterior, constituindo a comunicação de acionamento dessa condição pelo IHRU, I. P., título bastante para efeito da resolução, com direito a compensação apenas em relação às benfeitorias realizadas e sem direito a qualquer indemnização.
 
 8 - Para promoção das obras necessárias à disponibilização dos imóveis para habitação, os municípios podem recorrer aos instrumentos de financiamento disponibilizados pelo IHRU, I. P., e ao Instrumento Financeiro para a Reabilitação e Revitalização Urbanas (IFRRU 2020), bem como a outras fontes de financiamento que venham a estar disponíveis, e que sejam aplicáveis a cada caso concreto.
+
+> Retificado pelo/a [Declaração de Retificação n.º 48-B/2020 - Diário da República n.º 233/2020, 1º Suplemento, Série I de 2020-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/48-b-2020-150109597), em vigor a partir de 2020-10-03

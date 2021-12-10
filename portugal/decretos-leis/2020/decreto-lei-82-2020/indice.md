@@ -30,7 +30,35 @@
 
 [Artigo 10.º — Procedimento especial de integração](artigo-0010.md)
 
-#### Secção II — Da gestão da Bolsa
+#### Secção II — Integração na Bolsa por aquisição a outras entidades
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109-C/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-c-2021-175659838), em vigor a partir de 2021-12-10
+
+##### Subsecção I — Aquisição a outras entidades e integração na Bolsa
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109-C/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-c-2021-175659838), em vigor a partir de 2021-12-10
+
+[Artigo 10.º-A — Aquisição a outras entidades](artigo-0010-a.md)
+
+[Artigo 10.º-B — Autorização](artigo-0010-b.md)
+
+[Artigo 10.º-C — Consulta ao mercado](artigo-0010-c.md)
+
+[Artigo 10.º-D — Procedimento de consulta ao mercado](artigo-0010-d.md)
+
+##### Subsecção II — Da avaliação de imóveis
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109-C/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-c-2021-175659838), em vigor a partir de 2021-12-10
+
+[Artigo 10.º-E — Avaliação de imóveis](artigo-0010-e.md)
+
+[Artigo 10.º-F — Avaliadores qualificados](artigo-0010-f.md)
+
+[Artigo 10.º-G — Critérios a adotar nas avaliações de imóveis](artigo-0010-g.md)
+
+#### Secção III — Da gestão da Bolsa
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109-C/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-c-2021-175659838), em vigor a partir de 2021-12-10
 
 [Artigo 11.º — Gestão e promoção dos imóveis](artigo-0011.md)
 
@@ -63,6 +91,8 @@
 [Artigo 23.º — Prazos](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I](anexo-i/anexo.md)
 

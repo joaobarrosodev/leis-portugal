@@ -13,3 +13,7 @@ c) Alínea f) do artigo 3.º da Lei n.º 10/2017, de 3 de março, na sua redaç�
 3 - O IHRU, I. P., remete ao membro do Governo responsável pela área da habitação, para efeito de submissão à aprovação do Primeiro-Ministro, as propostas de integração dos imóveis a que se refere o presente artigo, acompanhada da informação sobre as condições essenciais do acordo a celebrar nos termos do presente artigo e dos elementos referidos no n.º 4 do artigo anterior.
 
 4 - A integração de imóveis na Bolsa nos termos do presente artigo opera a transferência da respetiva gestão para o IHRU, I. P., nos termos do acordo previsto no n.º 1, e, nos casos em que haja transmissão de direitos sobre os mesmos, a mesma é efetuada por auto de cessão, elaborado e outorgado pelo IHRU, I. P., o qual constitui título bastante para todos os efeitos legais, incluindo os de registo.
+
+5 - Sempre que, nos termos do número anterior, ocorra uma transmissão de direitos reais sobre imóveis são aplicáveis os artigos 10.º-E e seguintes, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-C/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-c-2021-175659838), em vigor a partir de 2021-12-10
