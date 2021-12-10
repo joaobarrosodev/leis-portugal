@@ -1,9 +1,9 @@
-### 5.1.4. Títulos de formação de médico generalista (clínica geral)
+#### 5.1.4. Títulos de formação de médico generalista (clínica geral)
 
-| País | Título de formação | Título profissional | Data de referência |
+| **País** | **Título de formação** | **Título profissional** | **Data de referência** |
 | --- | --- | --- | --- |
 | België/Belgique/Belgien | Bijzondere beroepstitel van huisarts/Titre professionnel particulier de médecin généraliste | Huisarts/Médecin généraliste | 31.12.1994 |
-| България | Свидетелство за признатаспециалност по Обща медицина | Лекар-специалист по Обща медицина | 1.1.2007 |
+| България | Свидетелство за призната специалност по Обща медицина | Лекар-специалист по Обща медицина | 1.1.2007 |
 | Česko | Diplom o specializaci všeobecné praktické lékařství | Všeobecný praktický lékař | 1.5.2004 |
 | Danmark | Bevis for tilladelse til at betegne sig som speciallæge i almen medicin | Alment praktiserende læge/Speciallæge i almen medicin | 31.12.1994 |
 | Deutschland | Zeugnis über die spezifische Ausbildung in der Allgemeinmedizin | Facharzt/Fachärztin für Allgemeinmedizin | 31.12.1994 |
@@ -16,13 +16,11 @@
 | Italia | — Attestato di formazione specifica in medicina generale — Diploma di formazione specifica in medicina generale | Medico di medicina generale | 31.12.1994 |
 | Κύπρος | Τίτλος Ειδικότητας Γενικής Ιατρικής | Ιατρός Γενικής Ιατρικής | 1.5.2004 |
 | Latvija | Ģimenes ārsta sertifikāts | Ģimenes (vispārējās prakses) ārsts | 1.5.2004 |
-| Lietuva | 1. Šeimos gydytojo rezidentūros pažymėjimas | Šeimos medicinos gydytojas | 1.5.2004 |
-| 2. Rezidentūros pažymėjimas (šeimos gydytojo profesinė kvalifikacija) | Šeimos gydytojas |  |  |
+| Lietuva | 1. Šeimos gydytojo rezidentūros pažymėjimas 2. Rezidentūros pažymėjimas (šeimos gydytojo profesinė kvalifikacija) | Šeimos medicinos gydytojas Šeimos gydytojas | 1.5.2004 |
 | Luxembourg | Diplôme de formation spécifique en medicine générale | Médecin généraliste | 31.12.1994 |
 | Magyarország | Háziorvostan szakorvosa bizonyítvány | Háziorvostan szakorvosa | 1.5.2004 |
 | Malta | Ċertifikat ta’ Speċjalista Mediku fil-Mediċina tal-Familja | Tabib Speċjalista fil-Mediċina tal-Familja | 1.5.2004 |
-| Nederland | Certificaat van inschrijving in een specialistenregister van huisartsen | Huisarts, Verpleeghuisarts en arts voor verstandelijk gehandicapte Registratie Commissie (HVRC) | 31.12.1994 |
-| Diploma geneeskundig specialist | Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst [(^1^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0118) |  |  |
+| Nederland | Certificaat van inschrijving in een specialistenregister van huisartsen Diploma geneeskundig specialist | Huisarts | 31.12.1994 |
 | Österreich | Diplom über die besondere Ausbildung in der Allgemeinmedizin | Arzt für Allgemeinmedizin | 31.12.1994 |
 | Polska | Dyplom uzyskania tytułu specjalisty w dziedzinie medycyny rodzinnej | Specjalista w dziedzinie medycyny rodzinnej | 1.5.2004 |
 | Portugal | Título de especialista em medicina geral e familiar | Especialista em medicina geral e familiar | 31.12.1994 |
@@ -31,5 +29,5 @@
 | Slovensko | Diplom o špecializácii v odbore «všeobecné lekárstvo» | Všeobecný lekár | 1.5.2004 |
 | Suomi/Finland | Todistus yleislääketieteen erityiskoulutuksesta/Bevis om särskild allmänläkarutbildning | Yleislääketieteen erityiskoulutuksen suorittanut laillistettu lääkäri/Legitimerad läkare som har fullgjort särskild allmänläkarutbildning | 1.1.1994 |
 | Sverige | Bevis om specialistkompetens i allmänmedicin | Specialist i allmänmedicin | 31.12.1994 |
-| United Kingdom | Certificate of completion of training | General practitioner | 31.12.1994 |
-| (^1^)Desde janeiro de 2013. |  |  |  |
+| United Kingdom | Certificate of completion of training [(^1^)](http://publications.europa.eu/resource/cellar/61065de5-67ed-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0152) | General practitioner | 31.12.1994 |
+| (^1^) Emitido antes de 1.1.2021. |  |  |  |

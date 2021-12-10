@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-05-24 | DECISÃO DELEGADA (UE) 2016/790 |
 | 2019-04-15 | M11 e mais 2 atos |
 | 2020-04-24 | DECISÃO DELEGADA (UE) 2020/548 |
+| 2021-12-10 | DECISÃO DELEGADA (UE) 2021/2183 |

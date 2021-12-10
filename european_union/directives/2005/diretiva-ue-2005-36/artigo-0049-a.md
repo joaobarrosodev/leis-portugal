@@ -2,7 +2,9 @@
 
 1. Para efeitos do presente artigo, entende-se por «quadro de formação comum» um conjunto comum de conhecimentos, aptidões e competências mínimos necessários para o exercício de uma determinada profissão. O quadro comum de formação não substitui os programas nacionais de formação, a menos que um Estado-Membro decida em contrário ao abrigo da legislação nacional. Para efeitos de acesso e exercício de uma profissão ou especialização nos Estados-Membros que a regulamentam, um Estado-Membro, no respetivo território, atribui aos títulos de formação profissional adquiridos com base no quadro de formação comum o mesmo efeito dos títulos de formação por si emitidos, desde que o quadro referido cumpra as condições estabelecidas no n.º 2.
 
-2. Um quadro de formação comum deve satisfazer as seguintes condições:
+2.
+
+Um quadro de formação comum deve satisfazer as seguintes condições:
 
 a) O quadro de formação comum deve permitir a deslocação de um maior número de profissionais entre os Estados-Membros;
 
@@ -10,7 +12,7 @@ b) A profissão a que o quadro de formação comum se aplica deve estar regulame
 
 c) O conjunto comum de conhecimentos, aptidões e competências deve combinar os conhecimentos, aptidões e competências exigidos nos sistemas de estudos e formação aplicáveis em pelo menos um terço dos Estados-Membros; é irrelevante se os conhecimentos, aptidões e competências foram adquiridos no quadro de um curso de formação geral numa universidade ou instituição de ensino superior ou no quadro de um curso de formação profissional;
 
-d) O quadro de formação comum deve ter como base os níveis do QEQ, definidos no anexo II da Recomendação do Parlamento Europeu e do Conselho de 23 de abril de 2008 relativa à instituição do Quadro Europeu de Qualificações para a aprendizagem ao longo da vida ([^5^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0005));
+d) O quadro de formação comum deve ter como base os níveis do QEQ, definidos no anexo II da Recomendação do Parlamento Europeu e do Conselho de 23 de abril de 2008 relativa à instituição do Quadro Europeu de Qualificações para a aprendizagem ao longo da vida ([^5^](http://publications.europa.eu/resource/cellar/61065de5-67ed-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 e) A profissão em causa não deve estar abrangida por nenhum outro quadro de formação comum nem estar sujeita ao reconhecimento automático, ao abrigo do Capítulo III do Título III;
 
@@ -22,7 +24,9 @@ g) Os nacionais de qualquer Estado-Membro devem poder ser elegíveis para a obte
 
 4. A Comissão fica habilitada a adotar, nos termos do artigo 57.º-C, atos delegados com vista ao estabelecimento do quadro de formação comum para uma dada profissão, com base nas condições definidas no n.º 2 do presente artigo.
 
-5. Um Estado-Membro deve ser dispensado da obrigação de introduzir no seu território o quadro de formação comum referido no n.º 4 e da obrigação de conceder o reconhecimento automático aos títulos de formação profissional adquiridos ao abrigo do mesmo se estiver preenchida uma das seguintes condições:
+5.
+
+Um Estado-Membro deve ser dispensado da obrigação de introduzir no seu território o quadro de formação comum referido no n.º 4 e da obrigação de conceder o reconhecimento automático aos títulos de formação profissional adquiridos ao abrigo do mesmo se estiver preenchida uma das seguintes condições:
 
 a) Não existem, no seu território, instituições de ensino ou de formação que ministrem essa formação para a profissão em causa;
 
@@ -30,7 +34,9 @@ b) A introdução do quadro de formação comum teria um efeito negativo na orga
 
 c) Existem diferenças substanciais entre o quadro de formação comum e a formação exigida no seu território, de que resultam graves riscos para a ordem pública, a segurança pública, a saúde pública, a segurança dos beneficiários dos serviços ou a proteção do ambiente.
 
-6. Um Estado-Membro deve, num prazo de seis meses a contar da data de entrada em vigor do ato delegado referido no n.º 4, comunicar à Comissão e aos demais Estados-Membros o seguinte:
+6.
+
+Um Estado-Membro deve, num prazo de seis meses a contar da data de entrada em vigor do ato delegado referido no n.º 4, comunicar à Comissão e aos demais Estados-Membros o seguinte:
 
 a) As qualificações nacionais e, se for caso disso, os títulos profissionais nacionais que respeitam o quadro de formação comum; ou
 
