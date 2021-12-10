@@ -188,7 +188,7 @@
 
 [Artigo 67.º-A — Registo da fusão](anexo/artigo-0067-a.md)
 
-[Artigo 68.º-B — Sociedades comerciais com representações permanentes sediadas noutro Estado-Membro](anexo/artigo-0067-b.md)
+[Artigo 67.º-B — Sociedades comerciais com representações permanentes sediadas noutro Estado-Membro](anexo/artigo-0067-b.md)
 
 [Artigo 68.º — Alteração das inscrições](anexo/artigo-0068.md)
 
@@ -202,7 +202,7 @@
 
 [Artigo 72.º-A — Comunicações obrigatórias](anexo/artigo-0072-a.md)
 
-[Artigo 72.º-B — Disponibilização oficiosa de informação](anexo/artigo-0072-b.md)
+[Artigo 72.º-B — Disponibilização de informação](anexo/artigo-0072-b.md)
 
 ### Capítulo V — Publicidade e prova do registo
 
