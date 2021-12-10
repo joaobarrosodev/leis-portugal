@@ -45,3 +45,5 @@
 [Artigo 16.º — Representações permanentes existentes](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
