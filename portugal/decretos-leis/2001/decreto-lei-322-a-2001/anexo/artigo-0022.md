@@ -38,7 +38,7 @@
 
 4 - Averbamento a inscrição - (euro) 80;
 
-4.1 - Pelo registo da cessação de funções de membros de órgãos sociais, de liquidatários, de administradores de insolvência, revisor oficial de contas, bem como de cessação de funções de administrador judicial e de administrador judicial provisório da insolvência - (euro) 100;
+4.1 - Pelo registo da cessação de funções de membros de órgãos sociais, de representantes, de liquidatários, de administradores de insolvência, revisor oficial de contas, bem como de cessação de funções de administrador judicial e de administrador judicial provisório da insolvência - (euro) 100;
 
 4.2 - (Revogado.)
 
@@ -145,6 +145,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 300.
 25 -(Revogado.)
 
 26 - [Revogado].
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 109-D/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-d-2021-175659839), em vigor a partir de 2021-12-10
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 24/2019 - Diário da República n.º 23/2019, Série I de 2019-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630), em vigor a partir de 2019-07-01
 
