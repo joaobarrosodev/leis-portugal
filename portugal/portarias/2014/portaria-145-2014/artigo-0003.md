@@ -16,12 +16,14 @@ f) Garantir, em articulação com os serviços do MAI, que os orçamentos de for
 
 g) Assegurar todos os procedimentos de contratação pública no domínio das competências específicas atribuídas pelo regime jurídico do sistema nacional de compras públicas;
 
-h) Assegurar todos os procedimentos de contratação pública no domínio das competências específicas atribuídas pelo regime jurídico do sistema nacional de compras públicas e, para as forças e serviços de segurança e restantes serviços do MAI, todas as aquisições superiores a 150 mil euros, bem como desenvolver os processos de negociação, com vista à redução de custos;
+h) Assegurar todos os procedimentos de contratação pública no domínio das competências específicas atribuídas pelo regime jurídico do sistema nacional de compras públicas;
 
 i) Assegurar a gestão dos equipamentos e do parque de veículos automóveis afetos à SG e aos gabinetes dos membros do Governo, bem como aos serviços da psc, celebrando e executando, nesse sentido, todos os contratos necessários à assistência técnica e manutenção de equipamentos;
 
 j) Organizar, manter atualizado o inventário e assegurar a gestão dos bens dos gabinetes dos membros do Governo e da SG;
 
 k) Assegurar as demais funções cometidas por lei ou superiormente determinadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 22/2018 - Diário da República n.º 131/2018, Série I de 2018-07-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-2018-115674375), em vigor a partir de 2018-05-16
 
 > Alterado pelo/a Artigo 169.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
