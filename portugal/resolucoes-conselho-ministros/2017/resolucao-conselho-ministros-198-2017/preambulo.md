@@ -16,7 +16,7 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, do artigo 25.º do Decreto-Lei n.º 155/92, de 28 de julho, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 -  Autorizar a realização da despesa relativa à execução do Programa de Preparação Olímpica Tóquio 2020, até ao montante global de (euro) 18 780 000.
+1 - Autorizar a realização da despesa relativa à execução do Programa de Preparação Olímpica Tóquio 2020, até ao montante global de (euro) 22 535 000.
 
 2 - Determinar que os encargos resultantes do disposto no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
@@ -28,7 +28,7 @@ c) Em 2020, (euro) 5 375 000,00;
 
 d) Em 2021, (euro) 3 755 000;
 
-e) (Revogada).
+e) Em 2022, (euro) 3 755 000.
 
 3 - Estabelecer que o encargo financeiro decorrente da presente resolução é satisfeito pelas verbas inscritas e a inscrever, pelos respetivos montantes, no orçamento do Instituto Português do Desporto e Juventude, I. P.
 
@@ -37,3 +37,5 @@ e) (Revogada).
 5 - Delegar, com faculdade de subdelegação, no Ministro da Educação, a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 167/2021 - Diário da República n.º 238/2021, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/167-2021-175659860), em vigor a partir de 2021-12-15, produz efeitos a partir de 2021-12-02
