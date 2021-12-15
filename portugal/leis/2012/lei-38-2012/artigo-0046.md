@@ -7,3 +7,5 @@
 3 - Para os efeitos do presente artigo, considera-se que existe grupo, organização ou associação quando esteja em causa um conjunto de, pelo menos, três pessoas atuando concertadamente durante um certo período de tempo.
 
 4 - A pena pode ser especialmente atenuada ou não ter lugar a punição, se o agente impedir ou se esforçar seriamente por impedir a continuação dos grupos, organizações ou associações ou comunicar à autoridade a sua existência de modo a esta poder evitar a prática de crimes.
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15

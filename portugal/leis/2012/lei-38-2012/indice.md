@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -38,9 +40,13 @@
 
 ### Capítulo II — Entidades nacionais antidopagem
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 #### Secção I — Autoridade Antidopagem de Portugal
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
@@ -74,9 +80,9 @@
 
 [Artigo 29.º-A — Modelo de funcionamento](artigo-0029-a.md)
 
-[Artigo 29.º-B — Estrutura orçamental](artigo-0029-b.md)
-
 [Artigo 29.º-C — Custas](artigo-0029-c.md)
+
+[Artigo 29.º-B — Estrutura orçamental](artigo-0029-b.md)
 
 [Artigo 29.º-D — Mapas de cargos de direção](artigo-0029-d.md)
 
@@ -84,11 +90,15 @@
 
 #### Secção II — Laboratório de Análises de Dopagem
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 [Artigo 30.º-A — Laboratório de Análises de Dopagem](artigo-0030-a.md)
 
 #### Secção III — Colégio Disciplinar Antidopagem
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 > Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
@@ -101,6 +111,8 @@
 [Artigo 30.º-E — Remuneração dos membros do Colégio Disciplinar Antidopagem](artigo-0030-e.md)
 
 ### Capítulo III — Controlo da dopagem
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 31.º — Controlo de dopagem em competição e fora de competição](artigo-0031.md)
 
@@ -118,7 +130,11 @@
 
 ### Capítulo IV — Proteção de dados
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 #### Secção I — Bases de dados e responsabilidade
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 38.º — Bases de dados](artigo-0038.md)
 
@@ -130,6 +146,8 @@
 
 #### Secção II — Acesso, retificação e cessão de dados
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 [Artigo 41.º — Acesso e retificação](artigo-0041.md)
 
 [Artigo 42.º — Limites ao tratamento de dados pessoais](artigo-0042.md)
@@ -140,11 +158,17 @@
 
 ### Capítulo V — Regime sancionatório
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 43.º — Extinção da responsabilidade](artigo-0043.md)
 
 #### Secção II — Ilícito criminal
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 44.º — Tráfico de substâncias e métodos proibidos](artigo-0044.md)
 
@@ -157,6 +181,8 @@
 [Artigo 48.º — Denúncia obrigatória](artigo-0048.md)
 
 #### Secção III — Ilícito de mera ordenação social
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 49.º — Contraordenações](artigo-0049.md)
 
@@ -173,6 +199,8 @@
 [Artigo 55.º — Direito subsidiário](artigo-0055.md)
 
 #### Secção IV — Ilícito disciplinar
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
 
 [Artigo 56.º — Ilícitos disciplinares](artigo-0056.md)
 
@@ -218,6 +246,8 @@
 
 #### Secção V — Sanções desportivas acessórias
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 [Artigo 74.º — Invalidação de resultados individuais](artigo-0074.md)
 
 [Artigo 75.º — Efeitos para equipas, clubes ou sociedades anónimas desportivas](artigo-0075.md)
@@ -226,15 +256,17 @@
 
 ### Capítulo VI — Disposições transitórias e finais
 
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
+
 [Artigo 77.º — Normas transitórias](artigo-0077.md)
 
 [Artigo 78.º — Reconhecimento mútuo](artigo-0078.md)
 
 [Artigo 79.º — Comité Olímpico de Portugal e Comité Paralímpico de Portugal](artigo-0079.md)
 
-[Artigo 80.º — Ligas profissionais](artigo-0080.md)
-
 [Artigo 79.º-A — Garantias](artigo-0079-a.md)
+
+[Artigo 80.º — Ligas profissionais](artigo-0080.md)
 
 [Artigo 81.º — Regulamentação](artigo-0081.md)
 

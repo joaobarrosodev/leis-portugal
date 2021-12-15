@@ -17,3 +17,5 @@ b) Não recomendar, nem prescrever ou colaborar na utilização de métodos proi
 6 - O incumprimento dos deveres decorrentes do presente artigo por parte dos profissionais de saúde no âmbito do exercício das suas funções junto dos praticantes desportivos não constitui, só por si, causa de exclusão da eventual culpa do praticante desportivo, sem prejuízo da responsabilidade penal, civil ou disciplinar em que incorrem.
 
 7 - A violação dos deveres mencionados no presente artigo por parte de um médico, farmacêutico ou enfermeiro é obrigatoriamente participada às respetivas ordens profissionais.
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15

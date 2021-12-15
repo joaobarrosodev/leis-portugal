@@ -7,3 +7,5 @@
 3 - A obrigação referida nos números anteriores inclui o dever de esclarecer o praticante desportivo sobre a natureza de quaisquer substâncias ou métodos que lhe sejam ministrados e de o manter informado dos que sejam proibidos, bem como das suas consequências e, no âmbito das respetivas competências, tomar todas as providências adequadas a desaconselhar e a prevenir o seu uso por parte daquele.
 
 4 - Tratando-se de treinadores e profissionais de saúde, a obrigação referida nos números anteriores inclui ainda o dever de informar a ADoP sobre os praticantes desportivos em relação aos quais se suspeite que possam estar a utilizar substâncias ou métodos proibidos.
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 81/2021 - Diário da República n.º 232/2021, Série I de 2021-11-30](https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342), em vigor a partir de 2021-12-15
