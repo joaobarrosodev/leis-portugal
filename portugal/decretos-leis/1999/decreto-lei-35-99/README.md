@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-09-23 | Decreto-Lei n.º 374/99 |
 | 2009-11-22 | Decreto-Lei n.º 304/2009 |
 | 2011-03-01 | Decreto-Lei n.º 22/2011 |
+| 2021-12-15 | Decreto-Lei n.º 113/2021 |

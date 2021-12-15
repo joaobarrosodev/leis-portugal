@@ -26,4 +26,6 @@ l) Representar os serviços locais de saúde mental.
 
 3 - O coordenador pode delegar e subdelegar competências no enfermeiro e no administrador referidos no n.º 4 do artigo 12.º, bem como nos responsáveis pelas áreas funcionais dos serviços locais de saúde mental.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 113/2021 - Diário da República n.º 240/2021, Série I de 2021-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938), em vigor a partir de 2021-12-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2009-483170), em vigor a partir de 2009-11-22

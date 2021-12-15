@@ -46,6 +46,8 @@ p) Dois representantes das associações de familiares e utentes dos serviços d
 
 3 - O mandato dos membros do Conselho Nacional de Saúde Mental é de três anos.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 113/2021 - Diário da República n.º 240/2021, Série I de 2021-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938), em vigor a partir de 2021-12-15
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22/2011 - Diário da República n.º 29/2011, Série I de 2011-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2011-280268), em vigor a partir de 2011-03-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2009-483170), em vigor a partir de 2009-11-22
