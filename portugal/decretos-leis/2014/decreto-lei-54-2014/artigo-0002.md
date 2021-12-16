@@ -50,4 +50,8 @@ h) Apoiar as atividades do MAOTE no âmbito da comunicação e das relações p�
 
 4 - A SG tem, ainda, por atribuição a prestação centralizada de serviços comuns, nos domínios da gestão dos recursos humanos, financeiros, patrimoniais e do apoio jurídico e de contencioso, aos serviços da administração direta integrados no MAOTE, sem prejuízo das competências próprias e delegadas dos respetivos dirigentes superiores.
 
+5 - O Fundo Ambiental funciona junto da Secretaria-Geral do Ministério do Ambiente, regendo-se por legislação própria.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 153/2015 - Diário da República n.º 153/2015, Série I de 2015-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2015-69968711), em vigor a partir de 2015-08-08

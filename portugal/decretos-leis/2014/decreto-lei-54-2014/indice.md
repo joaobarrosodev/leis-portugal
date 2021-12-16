@@ -26,4 +26,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o artigo 8.º) Mapa de pessoal dirigente](anexo/anexo.md)
+[Anexo — Mapa de pessoal dirigente (a que se refere o artigo 8.º)](anexo/anexo.md)
