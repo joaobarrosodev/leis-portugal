@@ -8,7 +8,7 @@
 
 4 - No que respeita à magistratura do Ministério Público, o estágio de ingresso decorre:
 
-a) No XXXVI Curso de Formação de Magistrados, entre 19 de abril e 30 de setembro de 2022;
+a) No XXXVI Curso de Formação de Magistrados, entre 19 de abril e 30 de outubro de 2022;
 
 b) No XXXVII Curso de Formação de Magistrados, entre 4 de janeiro e 15 de julho de 2023;
 
@@ -31,3 +31,5 @@ c) No XXXVIII Curso de Formação de Magistrados, entre 1 de setembro de 2023 e 
 a) No XXXVII Curso de Formação de Magistrados, entre 11 de abril de 2023 e 22 de março de 2024;
 
 b) No XXXVIII Curso de Formação de Magistrados, entre 8 de janeiro e 31 de dezembro de 2024.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 115/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2021-175923960), em vigor a partir de 2021-12-16
