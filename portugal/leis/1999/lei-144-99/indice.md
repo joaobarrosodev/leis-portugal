@@ -184,6 +184,24 @@
 
 [Artigo 78.º — Extradição activa](artigo-0078.md)
 
+### Capítulo VI — Aplicação interna do Acordo entre a União Europeia e a Islândia e a Noruega e do Acordo entre a União Europeia e o Reino Unido em matéria de entrega de pessoas
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 87/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/lei/87-2021-175923955), em vigor a partir de 2021-12-16
+
+[Artigo 78.º-A — Objeto](artigo-0078-a.md)
+
+[Artigo 78.º-B — Aplicação do regime do mandado de detenção europeu](artigo-0078-b.md)
+
+[Artigo 78.º-C — Não aplicação da condição da dupla incriminação](artigo-0078-c.md)
+
+[Artigo 78.º-D — Motivos de não execução obrigatória do mandado de detenção](artigo-0078-d.md)
+
+[Artigo 78.º-E — Exceção da nacionalidade](artigo-0078-e.md)
+
+[Artigo 78.º-F — Garantias a fornecer pelo Estado de emissão em casos especiais](artigo-0078-f.md)
+
+[Artigo 78.º-G — Autoridade central para assistência e receção dos pedidos de trânsito](artigo-0078-g.md)
+
 ## Título III — Transmissão de processos penais
 
 ### Capítulo I — Delegação do procedimento penal nas autoridades judiciárias portuguesas
@@ -415,6 +433,8 @@
 [Artigo 163.º — Informações sobre sentenças](artigo-0163.md)
 
 [Artigo 164.º — Encerramento do processo de cooperação](artigo-0164.md)
+
+[Artigo 164.º-A — Aplicação interna do título xi da parte três do Acordo entre a União Europeia e o Reino Unido](artigo-0164-a.md)
 
 ## Título VII — Disposição final
 
