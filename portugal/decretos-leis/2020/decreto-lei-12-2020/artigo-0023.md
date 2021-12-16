@@ -16,6 +16,10 @@ c) 6 % das receitas não utilizadas para os fins previstos na alínea a) são re
 
 5 - No caso de se verificar uma diferença relevante, para efeitos da alínea a) do n.º 3, entre as receitas efetivas e as receitas estimadas, pode ser autorizada, em dezembro de cada ano, por despacho dos membros do Governo responsáveis pelas áreas das finanças e do ambiente, a transferência para o Sistema Elétrico Nacional do valor diferencial entre as referidas receitas.
 
-6 - Os montantes das receitas referidas nas alíneas a) e b) do n.º 3 que não sejam utilizados num determinado ano transitam para os anos seguintes, acrescendo aos montantes disponíveis para as utilizações referidas nessas alíneas, salvo no caso de decisão em contrário, aprovada nos termos do n.º 4.
+6 - Os montantes referidos na alínea a) do n.º 3 podem, em situações excecionais, devidamente justificadas e tendo em vista prosseguir os objetivos de descarbonização do Sistema Elétrico Nacional, ser afetados ao diferencial de custo da produção em regime especial a partir de fontes de energia renovável em cada ano, incluindo o diferencial de custo da produção da cogeração renovável na sua fração renovável, mediante despacho do membro do Governo responsável pela área do ambiente e da ação climática.
 
-7 - O montante devido pela APA, I. P., ao IGCP, E. P. E., pela prática de atos inerentes à função de leiloeiro, nos termos previstos no n.º 3 do artigo 6.º dos seus estatutos, aprovados em anexo ao Decreto-Lei n.º 200/2012, de 27 de agosto, na sua redação atual, é suportado através das receitas previstas na alínea c) do n.º 3 do presente artigo.
+7 - Os montantes das receitas referidas nas alíneas a) e b) do n.º 3 que não sejam utilizados num determinado ano transitam para os anos seguintes, acrescendo aos montantes disponíveis para as utilizações referidas nessas alíneas, salvo no caso de decisão em contrário, aprovada nos termos do n.º 4.
+
+8 - O montante devido pela APA, I. P., ao IGCP, E. P. E., pela prática de atos inerentes à função de leiloeiro, nos termos previstos no n.º 3 do artigo 6.º dos seus estatutos, aprovados em anexo ao Decreto-Lei n.º 200/2012, de 27 de agosto, na sua redação atual, é suportado através das receitas previstas na alínea c) do n.º 3 do presente artigo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, com efeitos a partir de 2022-01-01.
