@@ -22,4 +22,6 @@ h) Elaborar, conjuntamente com a ERSE, relatório anual sobre o impacto nas tari
 
 3 - Para efeitos do disposto na alínea h) do n.º 1, as entidades gestoras devem dar a conhecer à ERSE as previsões dos montantes referidos no artigo 3.º a alocar às tarifas de cada ano, caso aplicável, até 15 de setembro.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-A/2018 - Diário da República n.º 236/2018, 1º Suplemento, Série I de 2018-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2018-117327593), em vigor a partir de 2018-12-08
