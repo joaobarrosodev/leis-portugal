@@ -7,3 +7,5 @@
 3 - Sempre que seja suscitada qualquer questão de conformidade dos apoios com as normas de direito europeu e nacional da concorrência, o acompanhamento da decisão e do procedimento de atribuição de financiamento é efetuado pela Direção-Geral dos Assuntos Europeus.
 
 4 - No âmbito da preparação dos avisos para apresentação de candidaturas, bem como na sua avaliação e no procedimento de atribuição e monitorização dos apoios, e sem prejuízo do recurso a contratos de aquisição de serviços, o Fundo pode estabelecer protocolos de colaboração com entidades da administração direta e indireta do Estado, com atribuições nas diferentes áreas de intervenção do Fundo, ou com estabelecimentos de ensino superior e instituições de investigação científica e tecnológica.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01

@@ -19,3 +19,5 @@ g) No domínio da proteção e da conservação da natureza e biodiversidade, ao
 2 - A proposta de plano anual de atribuição de apoios e utilização das receitas é precedida de consulta às entidades intermunicipais territorialmente competentes, ou à Associação Nacional de Municípios Portugueses, em função do âmbito dos apoios a atribuir.
 
 3 - Os pareceres a que se referem os números anteriores devem ser emitidos no prazo máximo de 30 dias.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 114/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959), em vigor a partir de 2021-12-16, produz efeitos a partir de 2022-01-01
