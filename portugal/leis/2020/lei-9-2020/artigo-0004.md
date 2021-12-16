@@ -25,3 +25,5 @@ c) A inexistência de qualquer situação de evasão, ausência ilegítima ou re
 9 - A concessão da licença de saída referida no n.º 1, bem como a sua cessação, é comunicada, de imediato, ao representante do Ministério Público junto do tribunal de execução das penas, para efeitos do disposto na alínea b) do artigo 141.º do Código da Execução das Penas e Medidas Privativas da Liberdade.
 
 10 - O período de saída é considerado tempo de execução da pena ou da medida privativa da liberdade, exceto se a licença for revogada.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 86/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/lei/86-2021-175923954), em vigor a partir de 2021-12-16

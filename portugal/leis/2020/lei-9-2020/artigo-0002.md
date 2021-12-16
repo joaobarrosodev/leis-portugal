@@ -45,3 +45,5 @@ n) Dos crimes previstos nos artigos 144.º, 145.º, n.º 1, alínea c), e 147.º
 8 - Compete aos tribunais de execução de penas territorialmente competentes proceder à aplicação do perdão estabelecido na presente lei e emitir os respetivos mandados com caráter urgente.
 
 9 - O perdão a que se referem os n.os 1 e 2 só pode ser aplicado uma vez por cada condenado.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 86/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/lei/86-2021-175923954), em vigor a partir de 2021-12-16
