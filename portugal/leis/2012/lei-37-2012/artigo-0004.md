@@ -6,4 +6,10 @@
 
 3 - O carácter das doações, nomeadamente a sua regularidade, definição de unidade de sangue, intervalos das dádivas e outros aspetos relacionados com a dádiva, deve atender aos critérios definidos pelo organismo público responsável, de modo a garantir a disponibilidade e acessibilidade de sangue e componentes sanguíneos de qualidade, seguros e eficazes.
 
-4 - Compete aos serviços de sangue garantir que os dadores de sangue cumprem todos os critérios de elegibilidade.
+4 - Os critérios definidos nos termos do número anterior devem respeitar os princípios da proporcionalidade e da equidade, e não podem discriminar o dador em razão da sua orientação sexual, da sua identidade e expressão de género e das suas características sexuais.
+
+5 - Compete aos serviços de sangue garantir que os dadores de sangue cumprem todos os critérios de elegibilidade e que estes critérios são aplicados de forma objetiva, igual e proporcional a todos os candidatos.
+
+6 - O Instituto Português do Sangue e da Transplantação, I. P., promove a formação dos profissionais de saúde que desempenham funções nos serviços de sangue, consentânea com os critérios e princípios definidos nos termos do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2021 - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/lei/85-2021-175923953), em vigor a partir de 2021-12-16
