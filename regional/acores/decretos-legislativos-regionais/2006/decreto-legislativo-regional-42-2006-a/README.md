@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-10-31 | Decreto Legislativo Regional n.º 42/2006/A |
+| 2021-12-16 | Decreto Legislativo Regional n.º 37/2021/A |
