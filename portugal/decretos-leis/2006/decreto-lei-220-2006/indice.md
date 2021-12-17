@@ -72,6 +72,8 @@
 
 [Artigo 28.º — Montante do subsídio de desemprego](artigo-0028.md)
 
+[Artigo 28.º-A — Majoração do montante do subsídio de desemprego](artigo-0028-a.md)
+
 [Artigo 29.º — Limites ao montante do subsídio de desemprego](artigo-0029.md)
 
 [Artigo 30.º — Montante do subsídio social de desemprego](artigo-0030.md)
