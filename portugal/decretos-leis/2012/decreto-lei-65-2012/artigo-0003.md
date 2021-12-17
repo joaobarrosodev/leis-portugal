@@ -2,4 +2,6 @@
 
 1 - Integram o âmbito pessoal do presente decreto-lei os beneficiários enquadrados no regime dos trabalhadores independentes que sejam economicamente dependentes de uma única entidade contratante.
 
-2 - Consideram-se economicamente dependentes os trabalhadores independentes que obtenham de uma única entidade contratante 80 % ou mais do valor total dos seus rendimentos anuais resultantes da atividade independente que determinem a constituição de obrigação contributiva, nos termos previstos no artigo 150.º do Código dos Regimes Contributivos.
+2 - Consideram-se economicamente dependentes os trabalhadores independentes que reúnam os requisitos previstos no artigo 140.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social (CRC), aprovado pela Lei n.º 110/2009, de 16 de setembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01

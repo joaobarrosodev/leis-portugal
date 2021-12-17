@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Montante do subsídio por cessação de atividade](artigo-0010.md)
 
+[Artigo 10.º-A — Majoração do montante do subsídio por cessação de atividade](artigo-0010-a.md)
+
 [Artigo 11.º — Requerimento](artigo-0011.md)
 
 [Artigo 12.º — Elementos instrutórios do requerimento](artigo-0012.md)

@@ -1,11 +1,13 @@
 ###### Artigo 10.º — Montante do subsídio por cessação de atividade
 
-1 - O montante diário do subsídio por cessação de atividade é calculado de acordo com a seguinte fórmula:
+1 - O montante diário do subsídio por cessação de atividade é calculado na base de 30 dias por mês, de acordo com a seguinte fórmula:
 
-(E x 0,65)/30 x P
+(RR x 0,65) x P
 
-2 - Para efeitos de aplicação da fórmula referida no número anterior entende-se por:
+2 - Para efeitos de aplicação da fórmula referida no número anterior, entende-se por:
 
-a) «E» o escalão de base de incidência contributiva em que o beneficiário se encontra posicionado à data da cessação do contrato de prestação de serviços;
+a) 'RR' a remuneração média diária definida por R/360, em que R representa o total das remunerações registadas nos 12 meses civis que precedem o 2.º mês anterior ao da data da cessação involuntária do contrato de prestação de serviços;
 
-b) «P» a percentagem correspondente à dependência económica do beneficiário relativamente à entidade contratante.
+b) 'P' a percentagem correspondente à dependência económica do beneficiário relativamente à entidade contratante.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01
