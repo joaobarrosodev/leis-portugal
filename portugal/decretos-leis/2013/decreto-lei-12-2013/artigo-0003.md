@@ -14,4 +14,6 @@ b) Titulares de Estabelecimentos Individuais de Responsabilidade Limitada;
 
 c) Cônjuges dos trabalhadores independentes referidos nas alíneas anteriores que com eles exercem efetiva atividade profissional com caráter de regularidade e permanência.
 
-3 - Não são abrangidos pela proteção social regulada no presente diploma os produtores agrícolas que exerçam efetiva atividade profissional na exploração agrícola e respetivos cônjuges que exerçam efetiva e regularmente atividade na exploração, como tal enquadrados no respetivo regime.
+3 - (Revogado);
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01

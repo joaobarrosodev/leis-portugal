@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Montante do subsídio por cessação da atividade profissional](artigo-0011.md)
 
+[Artigo 11.º-A — Majoração do montante do subsídio por cessação de atividade profissional](artigo-0011-a.md)
+
 [Artigo 12.º — Requerimento](artigo-0012.md)
 
 [Artigo 13.º — Elementos instrutórios do requerimento](artigo-0013.md)
@@ -41,3 +43,5 @@
 [Artigo 19.º — Avaliação do regime instituído](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

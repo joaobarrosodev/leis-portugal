@@ -14,7 +14,7 @@ e) Perda de licença administrativa sempre que esta seja exigida para o exercíc
 
 2 - Para efeitos do disposto na alínea a) do número anterior entende-se que existe redução significativa do volume de negócios quando se verifique:
 
-a) Redução do volume de faturação da atividade igual ou superior a 60% no ano relevante e nos dois anos imediatamente anteriores;
+a) Redução do volume de faturação da atividade igual ou superior a 40 % nos dois anos imediatamente anteriores ao ano relevante;
 
 b) Apresentação de resultados negativos contabilísticos e fiscais no ano relevante e no ano imediatamente anterior.
 
@@ -23,3 +23,5 @@ b) Apresentação de resultados negativos contabilísticos e fiscais no ano rele
 4 - Para efeitos do disposto na alínea c) do n.º 1, considera-se existir ocorrência de motivos económicos, técnicos, produtivos e organizativos que inviabilizem a continuação da atividade económica ou profissional, nas situações de impossibilidade superveniente, prática ou legal, de continuação da atividade, que não sejam subsumíveis nas restantes alíneas do n.º 1.
 
 5 - Para efeitos do disposto na alínea d) do n.º 1, exige-se o encerramento do estabelecimento aberto ao público enquanto os beneficiários se encontrem a receber a prestação.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 53/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2018-115620691), em vigor a partir de 2018-07-01
