@@ -1,9 +1,11 @@
 ###### Base XX — (Diferendos)
 
-1 - Todas as questões que venham a suscitar-se entre a AGPL e a concessionária relativas ao contrato de concessão serão resolvidas por um tribunal arbitral, composto de 3 membros, um nomeado pela AGPL, outro pela concessionária e um terceiro por acordo entre as duas partes ou, na falta de acordo, nos termos do artigo 1513.º do Código de Processo Civil.
+1 - Todas as questões de litígio que venham a suscitar-se entre a APL e a concessionária relativas à validade, interpretação, aplicação, integração e execução do contrato são resolvidas por um tribunal arbitral, composto por três membros, um nomeado pela APL, outro pela concessionária e um terceiro por acordo entre as duas partes ou, na falta de acordo, designado em comum acordo pelos dois membros nomeados.
 
-2 - Os árbitros poderão ser assistidos pelos peritos que julgarem necessários.
+2 - Em tudo o que se encontre omisso no presente artigo, o tribunal arbitral é regido nos termos da Lei n.º 63/2011, de 14 de dezembro, podendo as partes aceitar a aplicação de um dos regulamentos de processo e de custos de algum centro de arbitragem institucionalizado, mas sem que isso implique a aceitação da submissão a uma arbitragem institucionalizada.
 
-3 - O tribunal julgará segundo a equidade e das suas decisões não haverá recurso.
+3 - Os árbitros poderão ser assistidos pelos peritos que julgarem necessários.
 
-O Ministro do Mar, Carlos Montez Melancia.
+4 - O tribunal julga segundo o direito constituído e das suas decisões não há lugar a recurso, com exceção das matérias sobre que a lei permita sempre o recurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2021-175983732), em vigor a partir de 2021-12-17

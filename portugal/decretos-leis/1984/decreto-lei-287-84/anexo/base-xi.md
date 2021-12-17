@@ -1,43 +1,51 @@
 ###### Base XI — Taxas devidas à APL
 
-1 - Pela utilização das instalações portuárias postas à disposição da concessionária serão devidas por esta à AGPL as taxas a seguir indicadas:
+1 - Pela utilização das instalações portuárias postas à disposição da concessionária são devidas por esta à APL as taxas a seguir indicadas, a valores de 2018:
 
-a) Pela utilização do muro-cais: 29400$00 (em escudos), por metro de muro-cais e por ano, numa extensão de 620 m;
+a) Pela utilização do edifício sede:
 
-b) Pela utilização da área de terrapleno: 100$00 (em escudos), por metro quadrado e por ano, numa área de cerca de 77000 m2;
+i) Área coberta - (euro) 8,5781, por metro quadrado e por mês;
 
-c) Pela utilização de edifícios: 200$00 (em escudos), por metro quadrado e por mês, numa área de cerca de 11200 m2;
+ii) Área de pátio - (euro) 3,0455, por metro quadrado e por mês;
 
-d) Para amortização da obra de fundação para assentamento do carril interior do caminho de rolamento das gruas portuárias a que se refere o n.º 3 da base IV, se for caso disso: a taxa anual, em percentagem do respectivo custo, de 3%.
+b) Pela utilização da área de terrapleno: (euro) 0,5095, por metro quadrado e por mês;
 
-2 - Serão também devidas à AGPL pela concessionária as seguintes taxas, em escudos, para cada uma das operações:
+c) Pela utilização da linha de cais acostável: (euro) 60,54, por metro linear e por mês; e
 
-a) Por cada movimento de entrada ou de saída de contentores cheios efectuado pelas gruas portuárias: 400$00;
+d) Pela utilização do cais doca: (euro) 30,27, por metro linear e por mês.
 
-b) Por cada movimento de entrada ou de saída de contentores vazios efectuado pelas gruas portuárias: 200$00;
+2 - São também devidas à APL pela concessionária as seguintes taxas, a valores de 2018, para cada uma das operações:
 
-c) Por cada movimento de entrada ou de saída de contentores em regime de trânsito marítimo internacional (transhipment) efectuado pelas gruas portuárias: 100$00.
+a) Por cada movimento de entrada ou de saída de contentores cheios efetuado pelas gruas portuárias: (euro) 7,7427;
+
+b) Por cada movimento de entrada ou de saída de contentores vazios efetuado pelas gruas portuárias: (euro) 3,8959;
+
+c) Por cada movimento de entrada ou de saída de contentores em regime de trânsito marítimo internacional (transhipment) efetuado pelas gruas portuárias: (euro) 1,9863;
+
+d) Por cada tonelada de carga geral não contentorizada movimentada no embarque ou no desembarque: (euro) 0,5623.
 
 3 - Quando a movimentação de contentores referida no número anterior não for efectuada pelas gruas portuárias, as taxas correspondentes terão uma redução de 25%.
 
 4 - No caso de movimentação de viaturas automóveis em navios do tipo «Ro-ro» ou «Con-ro», taxa devida por cada entrada ou saída será idêntica à de um contentor cheio nas condições previstas no número anterior.
 
-5 - As taxas constantes do n.º 1 beneficiam das seguintes reduções:
+5 - (Revogado.)
 
-a) De 75% durante os 18 meses a seguir à data da assinatura do contrato;
+6 - As taxas referidas no presente artigo são pagas à APL:
 
-b) De 35% durante os 12 meses seguintes ao período referido na alínea anterior.
+a) As referidas no n.º 1 são pagas na tesouraria da APL no mês anterior àquele a que disser respeito, no prazo de 30 dias a contar da data da respetiva fatura;
 
-6 - As taxas referidas na presente base serão pagas à AGPL trimestralmente e no mês que se seguir a cada trimestre.
+b) As taxas indicadas no n.º 2 são faturadas imediatamente após a movimentação da mercadoria e pagas no prazo de 30 dias a contar da data da fatura.
 
 7 - Pela mora no pagamento, além de outros efeitos legais, serão devidos à AGPL os juros respectivos.
 
-8 - As taxas referidas na presente base estão sujeitas a revisão anual, que terá por base o índice de preços no consumidor para a cidade de Lisboa, excluindo a habitação.
+8 - As taxas referidas no presente artigo estão sujeitas a revisão anual, a realizar no dia 1 de janeiro de cada ano, que tem por base o coeficiente de atualização das rendas nos contratos de arrendamento não habitacionais.
 
-9 - Ficam isentas de taxas de utilização de instalações portuárias as áreas que acrescem à concessão e em que a concessão realizará investimentos por força da implementação do novo plano de investimentos previsto na base iii.
+9 - (Revogado.)
 
-10 - As isenções previstas no número anterior cessam logo que a procura acumulada a partir de 1 de Janeiro de 2009 exceda 24 936 153 twenty feet equivalent unit (TEU).
+10 - (Revogado.)
 
-11 - Ficam isentas de taxas de operação as movimentações de contentores, expressas em TEU, que se situem no intervalo de quantidade superior a 400 000 TEU por ano e inferior à quantidade máxima prevista para o ano em causa, de acordo com as quantidades indicadas no modelo financeiro utilizado para determinar o período de prorrogação necessário à amortização dos investimentos.
+11 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2021-175983732), em vigor a partir de 2021-12-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/2008 - Diário da República n.º 184/2008, Série I de 2008-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2008-452192), em vigor a partir de 2008-09-24

@@ -16,13 +16,13 @@
 
 [Base I — (Âmbito da concessão)](anexo/base-i.md)
 
-[Base II — (Instalações portuárias)](anexo/base-ii.md)
+[Base II — Estabelecimento da concessão](anexo/base-ii.md)
 
 [Base III — Plano de investimentos](anexo/base-iii.md)
 
-[Base III-A — Ampliação da área de concessão](anexo/base-iii-a.md)
+[Base III-A — Área da concessão](anexo/base-iii-a.md)
 
-[Base IV — (Equipamento portuário)](anexo/base-iv.md)
+[Base IV — Equipamento portuário e instalações que integram o estabelecimento da concessão](anexo/base-iv.md)
 
 ### Capítulo II — Exploração
 
@@ -30,7 +30,7 @@
 
 [Base VI — (Regulamento de exploração)](anexo/base-vi.md)
 
-[Base VII — (Tarifário)](anexo/base-vii.md)
+[Base VII — Regulamento de tarifas](anexo/base-vii.md)
 
 [Base VIII — (Pessoal e regime de trabalho)](anexo/base-viii.md)
 
@@ -46,7 +46,7 @@
 
 [Base XII — (Prazo da concessão)](anexo/base-xii.md)
 
-[Base XIII — (Termo da concessão)](anexo/base-xiii.md)
+[Base XIII — Caducidade](anexo/base-xiii.md)
 
 [Base XIV — (Resgate da concessão)](anexo/base-xiv.md)
 
@@ -60,8 +60,8 @@
 
 ### Capítulo VI — Disposições diversas
 
-[Base XVIII — (Caução)](anexo/base-xviii.md)
+[Base XVIII — Garantia](anexo/base-xviii.md)
 
-[Base XIX — Incumprimento](anexo/base-xix.md)
+[Base XIX — Incumprimento das obrigações](anexo/base-xix.md)
 
 [Base XX — (Diferendos)](anexo/base-xx.md)

@@ -1,21 +1,23 @@
-###### Base IV — (Equipamento portuário)
+###### Base IV — Equipamento portuário e instalações que integram o estabelecimento da concessão
 
-1 - A concessionária obriga-se a dotar o terminal com o equipamento adequado e necessário à carga e descarga de navios e de contentores e à movimentação destes, designadamente o seguinte:
+1 - A concessionária obriga-se a dotar o terminal com o equipamento adequado e necessário à realização das operações a que se refere a base i e a manter em boas condições de operacionalidade e funcionamento as instalações que integram o estabelecimento da concessão.
 
-a) Duas gruas portuárias (gantry-cranes) com características adequadas para o tipo de navios e de contentores a movimentar;
+2 - Para efeitos do disposto no número anterior, a concessionária deve, designadamente:
 
-b) Pórticos de parque de contentores (ou solução técnica equivalente) em número suficiente e com características adequadas ao esquema de utilização que for estabelecido para o parque;
+a) Adquirir ou tomar de aluguer, por locação operacional ou figuras contratuais afins, desde que nos termos previstos no contrato, e instalar os equipamentos de movimentação, gestão, parqueamento e transporte de cargas contemplados no plano de investimentos;
 
-c) Empilhadores, tractores, plataformas, guindastes-automóveis e outro equipamento que considere necessário.
+b) Manter em permanente estado de bom funcionamento, conservação e segurança todos os equipamentos que integram o estabelecimento da concessão, com exceção dos três guindastes de via, os quais devem ser objeto das operações de manutenção que se revelem necessárias para esse efeito ou ser substituídos, sem direito a indemnização, sempre que se destruírem ou mostrarem inadequados para o fim a que se destinam, por desgaste físico, avaria, deterioração ou obsolescência;
 
-2 - A concessionária deve adquirir e instalar os equipamentos de movimentação, gestão, parqueamento e transporte das cargas recebidas, contemplados no novo plano de investimentos referido na base anterior.
+c) Manter em permanente estado de bom funcionamento, conservação e segurança as instalações que integram o estabelecimento da concessão, incluindo as que são propriedade da APL ou integram o domínio público do Estado, as quais devem ser objeto das operações de manutenção que se revelem necessárias para esse efeito ou ser substituídas, sem direito a indemnização, sempre que se destruírem ou mostrarem inadequadas para o fim a que se destinam, por desgaste físico ou deterioração.
 
-3 - A concessionária obriga-se a manter em permanente estado de bom funcionamento, conservação e segurança todo o equipamento do terminal e a substituir, sem direito a indemnização, todo o que se destruir ou mostrar inadequado para o fim a que se destina, por desgaste físico, avaria, deterioração ou obsolescência.
+3 - (Revogado.)
 
-4 - A AGPL obriga-se, após a outorga do contrato, a executar as fundações para assentamento do carril interior (lado terra) do caminho de rolamento das gruas portuárias, em conformidade com as características respectivas, no caso de a concessionária não fazer a declaração a que se refere o n.º 4 da base II.
+4 - (Revogado.)
 
-5 - A AGPL procederá à instalação de um sistema adequado de defensas.
+5 - (Revogado.)
 
-6 - A aquisição pela concessionária do equipamento no estrangeiro fica condicionada à observância das disposições legais existentes aplicáveis aos serviços do Estado.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2021-175983732), em vigor a partir de 2021-12-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/2008 - Diário da República n.º 184/2008, Série I de 2008-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2008-452192), em vigor a partir de 2008-09-24

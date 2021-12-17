@@ -1,13 +1,17 @@
-###### Base VII — (Tarifário)
+###### Base VII — Regulamento de tarifas
 
-1 - As taxas devidas pela execução de operações e pela prestação de serviços no âmbito da concessão serão apresentadas pela concessionária à AGPL, para efeitos de aprovação.
+1 - As tarifas máximas devidas pela execução de operações e pela prestação de serviços no âmbito da concessão constam de um regulamento de tarifas elaborado e apresentado pela concessionária à APL, para efeitos de aprovação, o qual deve conter, pelo menos, para além das tarifas, as quais devem respeitar o previsto no contrato, os procedimentos para a respetiva determinação e cobrança, bem como os meios ao dispor dos utilizadores do terminal para apresentação de reclamação quanto às mesmas.
 
-2 - Os valores das taxas serão calculados para cada operação a realizar ou serviço a prestar, tendo em consideração todos os factores respeitantes à utilização de instalações, de equipamento e de pessoal.
+2 - O valor das tarifas e respetivos regimes de vigência e atualização tomam em conta os interesses gerais do porto de Lisboa, o equilíbrio económico da exploração e os princípios tarifários básicos em vigor na generalidade dos portos nacionais.
 
-3 - Os valores das taxas não poderão ser superiores aos estabelecidos nos termos do Decreto Regulamentar n.º 23/83, de 16 de Março.
+3 - Os valores das tarifas são calculados para cada operação a realizar ou serviço a prestar, tendo em consideração todos os fatores respeitantes à utilização de instalações, de equipamento e de pessoal.
 
-4 - As taxas respeitantes aos movimentos de contentores em regime de trânsito internacional (transhipment) poderão ser propostas e aprovadas na moeda estrangeira mais aconselhável para esta actividade de exportação de serviços.
+4 - (Revogado.)
 
-5 - Se o tarifário incluir taxa de acostagem, esta não poderá ser superior à estabelecida no Regulamento de Tarifas da AGPL.
+5 - As tarifas respeitantes aos movimentos de contentores em regime de trânsito internacional (transhipment) podem ser propostas e aprovadas na moeda estrangeira mais aconselhável para esta atividade de exportação de serviços.
 
-6 - Em conformidade com o seu Regulamento de Tarifas, são devidas directamente à AGPL: pelos navios que acostem ao cais do terminal, a taxa de estacionamento no porto; pelas mercadorias movimentadas no terminal, a taxa de utilização do porto.
+6 - É devida diretamente à APL a tarifa de uso do porto (TUP), pela disponibilidade e uso dos sistemas relativos à entrada, estacionamento e saída de navios, nomeadamente os que acostam no terminal, nos termos do regulamento de tarifas da APL.
+
+7 - O regulamento de tarifas deve ser adequadamente publicitado, de modo a permitir o seu conhecimento expedito pelos utilizadores do terminal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2021-175983732), em vigor a partir de 2021-12-17

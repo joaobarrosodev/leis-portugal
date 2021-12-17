@@ -1,23 +1,31 @@
 ###### Base III — Plano de investimentos
 
-1 - A concessionária apresentará um desenvolvimento da proposta de esquema de funcionamento do terminal (lay-out), que se propõe adoptar na sua exploração, instruído com as necessárias peças escritas e desenhadas.
+1 - (Revogado.)
 
-2 - A concessionária deve cumprir e executar um novo plano de investimentos, que contempla a realização das seguintes obras e infra-estruturas, entre outras:
+2 - A concessionária deve cumprir e executar, nos termos contratualmente previstos, um novo plano de investimentos, a constar como anexo ao contrato de concessão, que contemple, designadamente, a realização das seguintes obras em infraestruturas:
 
-a) Demolição do actual edifício administrativo da LISCONT e das construções situadas entre a vedação norte do terminal e a doca de Alcântara, seguida do reperfilamento e pavimentação de toda a área, com cerca de 45 000 m2;
+a) Repavimentação da área operacional do terminal;
 
-b) Demolição de edifícios e repavimentação da zona portuária localizada imediatamente a poente do topo da doca de Alcântara, com cerca de 30 000 m2;
+b) Melhoria e expansão da zona de portaria;
 
-c) Repavimentação do parque do cais avançado de Alcântara situado a poente da actual área da concessão, com cerca de 37 000 m2;
+c) Modernização das infraestruturas elétricas existentes, da iluminação e da subestação;
 
-d) Prolongamento do cais do terminal para nascente, numa extensão de aproximadamente 500 m, e do terrapleno situado entre o novo cais e o actual, em cerca de 55 000 m2;
+d) Alteração e prolongamento de ramal ferroviário interno do terminal;
 
-e) Construção de uma plataforma de manobra, carga e descarga de composições ferroviárias, com aproximadamente 760 m de comprimento, junto à muralha sul da doca de Alcântara;
+e) Substituição e manutenção de defensas ao longo dos cais;
 
-f) Construção de novos edifícios para a instalação dos serviços técnicos e administrativos da LISCONT, do PIF e do Scanner;
+f) Construção de um novo edifício, para a instalação dos serviços de manutenção do terminal, no qual se incluem novas áreas para a instalação dos serviços técnicos e administrativos do controlo fitossanitário e alfandegário;
 
-g) Implementação de todas as infra-estruturas essenciais ao bom funcionamento das obras referidas nas alíneas anteriores, designadamente infra-estruturas de comunicações, electricidade, águas e esgotos, iluminação exterior, vedações e controlo de acessos.
+g) Demolição do Edifício Vasco da Gama e do Edifício Terlis;
+
+h) Renovação do parque de espera;
+
+i) Redisposição dos contentores em parque;
+
+j) Implementação de todas as infraestruturas essenciais ao bom funcionamento das obras referidas nas alíneas anteriores, designadamente redes de iluminação, abastecimento de água, drenagem de águas residuais, pluviais e contaminadas com hidrocarbonetos, infraestruturas de comunicações, vedações e controlo de acessos.
 
 3 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2021-175983732), em vigor a partir de 2021-12-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/2008 - Diário da República n.º 184/2008, Série I de 2008-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2008-452192), em vigor a partir de 2008-09-24
