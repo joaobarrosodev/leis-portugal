@@ -40,6 +40,8 @@
 
 [Artigo 19.º — Módulo de formação específico de fiscal de exploração de transportes públicos](artigo-0019.md)
 
+[Artigo 19.º-A — Módulo de formação do curso de coordenador de segurança](artigo-0019-a.md)
+
 [Artigo 20.º — Sistema de avaliação](artigo-0020.md)
 
 [Artigo 21.º — Reconhecimento de qualificações](artigo-0021.md)
@@ -85,5 +87,7 @@
 [Anexo XII — Módulo de formação específica de vigilante de transporte de valores (VTV)](anexo-xii/anexo.md)
 
 [Anexo XIII — Módulo de formação específica de fiscal de exploração de transportes públicos (FETP)](anexo-xiii/anexo.md)
+
+[Anexo XIII-A — Módulo de formação específica de coordenador de segurança (CS)](anexo-xiii-a/anexo.md)
 
 [Anexo XIV — Modelo de certificado de formação profissional (a que se refere o n.º 5 do artigo 20.º)](anexo-xiv/anexo.md)
