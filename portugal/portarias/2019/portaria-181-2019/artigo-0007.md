@@ -8,6 +8,8 @@ b) Nenhuma das ofertas educativas e formativas existentes se revele adequada.
 
 2 - O desenho curricular dos percursos curriculares alternativos tem por referência as matrizes curriculares-base dos 2.º e 3.º ciclos do ensino básico geral, constantes dos anexos ii e iii ao Decreto-Lei n.º 55/2018, de 6 de julho.
 
-3 - No desenho curricular destes percursos podem ser alteradas, em circunstâncias excecionais e especialmente fundamentadas, as condições fixadas no artigo anterior.
+3 - Revogado.
 
 4 - O disposto no presente artigo não prejudica a possibilidade de mobilização de medidas de suporte à aprendizagem e à inclusão, a decidir pela equipa multidisciplinar de apoio à educação inclusiva.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 306/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/portaria/306-2021-176075692), em vigor a partir de 2021-12-18
