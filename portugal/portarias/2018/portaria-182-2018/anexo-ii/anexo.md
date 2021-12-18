@@ -4,6 +4,8 @@ Tabela de retribuições mínimas mensais
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/292-2021-175780033), em vigor a partir de 2021-12-18, produz efeitos a partir de 2021-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 275/2020 - Diário da República n.º 236/2020, Série I de 2020-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/275-2020-150368748), em vigor a partir de 2020-12-09, produz efeitos a partir de 2020-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 411-A/2019 - Diário da República n.º 251/2019, 1º Suplemento, Série I de 2019-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/411-a-2019-127621170), em vigor a partir de 2020-01-05
