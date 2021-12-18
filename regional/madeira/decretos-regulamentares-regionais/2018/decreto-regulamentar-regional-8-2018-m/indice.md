@@ -8,7 +8,7 @@
 
 [Artigo 2.º — Beneficiários do SRS-Madeira](artigo-0002.md)
 
-[Artigo 3.º — Prestação de cuidados de saúde](artigo-0003.md)
+[Artigo 3.º — Prestação de cuidados ou prestação de cuidados técnicos de saúde](artigo-0003.md)
 
 ### Capítulo II — Princípios, finalidades e partes
 
@@ -51,3 +51,5 @@
 [Artigo 18.º — Manutenção dos acordos de faturação](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
