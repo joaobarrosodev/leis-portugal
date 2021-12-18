@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Órgãos do poder local
 
-1 - Até 31 de dezembro de 2021, as reuniões dos órgãos deliberativos e executivos das autarquias locais, das entidades intermunicipais e das respetivas conferências de representantes, comissões e grupos de trabalho podem ser realizadas por videoconferência ou outros meios de comunicação digital ou à distância adequados, bem como através de modalidades mistas que combinem o formato presencial com meios de comunicação à distância.
+1 - Até 30 de junho de 2022, as reuniões dos órgãos deliberativos e executivos das autarquias locais, das entidades intermunicipais e das respetivas conferências de representantes, comissões e grupos de trabalho podem ser realizadas por videoconferência ou outros meios de comunicação digital ou à distância adequados, bem como através de modalidades mistas que combinem o formato presencial com meios de comunicação à distância.
 
 2 - As reuniões de realização pública obrigatória devem ser objeto de gravação e colocação no sítio eletrónico da autarquia, podendo ainda ser transmitidas em direto pela Internet ou outro canal de comunicação que assegure a sua publicidade, se a autarquia dispuser de meios para o efeito.
 
@@ -19,6 +19,8 @@ c) Acesso a credencial para intervenção na reunião aos cidadãos que se inscr
 6 - Caso as freguesias, fundamentadamente, não disponham de meios tecnológicos para assegurar o cumprimento do disposto no n.º 2, devem encontrar formas alternativas de assegurar a publicidade das reuniões, nomeadamente através da afixação, por edital, da ata ou da ata em minuta da reunião, no prazo máximo de cinco dias úteis, devendo comunicar, em igual prazo, a impossibilidade de cumprimento à Direção-Geral das Autarquias Locais.
 
 7 - Para efeitos do disposto no n.º 2 do artigo 132.º da Lei n.º 75-B/2020, de 31 de dezembro, que aprova o Orçamento do Estado para 2021, a prestação de contas nas reuniões ordinárias dos órgãos deliberativos das autarquias locais previstas para o mês de abril pode realizar-se até ao dia 30 de junho de 2021.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 91/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/91-2021-176075680), em vigor a partir de 2021-12-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13-B/2021 - Diário da República n.º 65/2021, 2º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/lei/13-b-2021-160893638), em vigor a partir de 2021-04-06
 
