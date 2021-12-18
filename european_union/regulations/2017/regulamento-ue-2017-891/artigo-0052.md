@@ -12,7 +12,7 @@ Para efeitos do cálculo, o valor estabelecido a que se refere o primeiro parág
 
 2. O valor das frutas e produtos hortícolas produzidos na região em causa e comercializados pelas organizações, associações e agrupamentos referidos no n.º 1, alíneas a) e b), deve corresponder apenas aos produtos relativamente aos quais essas organizações de produtores, associações e agrupamentos são reconhecidos. Aplica-se, *mutatis mutandis*, o artigo 22.º.
 
-Ao cálculo do valor total das frutas e produtos hortícolas produzidos na região aplica-se, *mutatis mutandis*, a metodologia fixada no anexo I do Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/cc93c8f9-c2f7-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0007)).
+Ao cálculo do valor total das frutas e produtos hortícolas produzidos na região aplica-se, *mutatis mutandis*, a metodologia fixada no anexo I do Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/9e6dd9f2-7862-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 3. Apenas podem beneficiar de assistência financeira nacional as frutas e produtos hortícolas produzidos na região referida no n.º 4.
 

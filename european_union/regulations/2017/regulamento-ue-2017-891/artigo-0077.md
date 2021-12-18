@@ -16,6 +16,6 @@ d) volumes importados introduzidos em livre prática, conforme previsto no artig
 
 A lista das autoridades ou organismos designados, incluindo os respetivos nomes e endereços, é colocada à disposição dos Estados-Membros e do público por todos os meios adequados, através dos sistemas de informação criados pela Comissão, incluindo a publicação na Internet.
 
-3. As notificações previstas no presente regulamento e no Regulamento de Execução (UE) 2017/892 devem ser efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/cc93c8f9-c2f7-11eb-a925-01aa75ed71a1.0019.02/DOC_1#E0011)).
+3. As notificações previstas no presente regulamento e no Regulamento de Execução (UE) 2017/892 devem ser efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/9e6dd9f2-7862-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0011)).
 
 4. Se um Estado-Membro não notificar as informações exigidas no Regulamento (UE) n.º 1308/2013, no presente regulamento ou no Regulamento de Execução (UE) 2017/892, ou se as informações notificadas se revelarem incorretas, atendendo aos elementos objetivos de que a Comissão dispõe, esta pode suspender a totalidade ou parte dos pagamentos mensais referidos no artigo 17.º do Regulamento (UE) n.º 1306/2013, respeitantes ao setor das frutas e produtos hortícolas, até que a notificação seja efetuada corretamente.
