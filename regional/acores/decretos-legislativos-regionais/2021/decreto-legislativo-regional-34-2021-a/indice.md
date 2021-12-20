@@ -280,8 +280,6 @@
 
 ### Capítulo IX — Credenciação de museus
 
-#### Secção I — Disposições gerais
-
 [Artigo 106.º — Noção](anexo/artigo-0106.md)
 
 [Artigo 107.º — Objetivos da credenciação](anexo/artigo-0107.md)
@@ -334,8 +332,6 @@
 
 ### Capítulo X — Certificação de Coleção Visitável
 
-#### Secção I — Disposições gerais
-
 [Artigo 128.º — Noção](anexo/artigo-0128.md)
 
 [Artigo 129.º — Objetivo da certificação](anexo/artigo-0129.md)
@@ -345,8 +341,6 @@
 [Artigo 131.º — Requisitos de certificação](anexo/artigo-0131.md)
 
 [Artigo 132.º — Formulário de candidatura](anexo/artigo-0132.md)
-
-#### Secção II — Procedimento de credenciação
 
 [Artigo 133.º — Instrução do procedimento](anexo/artigo-0133.md)
 

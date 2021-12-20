@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-11-24 | Decreto Legislativo Regional n.º 34/2021/A |
+| 2021-12-20 | Declaração de Retificação n.º 15/2021/A |
