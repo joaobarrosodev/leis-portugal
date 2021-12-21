@@ -1,0 +1,3 @@
+###### Artigo 48.º-F — Declaração do revisor oficial de contas
+
+Os Estados-Membros exigem que, caso as demonstrações financeiras de uma empresa que se rege pelo direito de um Estado-Membro tenham de ser fiscalizadas por um ou mais revisores oficiais de contas ou sociedades de revisores oficiais de contas, o relatório de auditoria declare se a empresa foi obrigada, nos termos do artigo 48.º-B, a publicar um relatório sobre as informações relativas ao imposto sobre o rendimento para o exercício anterior ao exercício em relação ao qual as declarações financeiras auditadas foram elaboradas, e, em caso afirmativo, se o relatório foi publicado nos termos do artigo 48.º-D.

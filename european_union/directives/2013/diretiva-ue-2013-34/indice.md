@@ -142,6 +142,26 @@
 
 [Artigo 48.º — Revisão](artigo-0048.md)
 
+## CAPÍTULO 10-A
+
+### RELATÓRIO SOBRE AS INFORMAÇÕES RELATIVAS AO IMPOSTO SOBRE O RENDIMENTO
+
+[Artigo 48.º-A — Definições respeitantes à apresentação de relatórios sobre as informações relativas ao imposto sobre o rendimento](artigo-0048-a.md)
+
+[Artigo 48.º-B — Empresas e sucursais obrigadas a relatar informações relativas ao imposto sobre o rendimento](artigo-0048-b.md)
+
+[Artigo 48.º-C — Conteúdo do relatório sobre as informações relativas ao imposto sobre o rendimento](artigo-0048-c.md)
+
+[Artigo 48.º-D — Publicação e acessibilidade](artigo-0048-d.md)
+
+[Artigo 48.º-E — Responsabilidade pela elaboração, publicação e acessibilidade do relatório sobre as informações relativas ao imposto sobre o rendimento](artigo-0048-e.md)
+
+[Artigo 48.º-F — Declaração do revisor oficial de contas](artigo-0048-f.md)
+
+[Artigo 48.º-G — Data de início do relato de informações relativas ao imposto sobre o rendimento](artigo-0048-g.md)
+
+[Artigo 48.º-H — Cláusula de revisão](artigo-0048-h.md)
+
 ## CAPÍTULO 11
 
 ### DISPOSIÇÕES FINAIS
@@ -172,53 +192,9 @@
 
 ### ESTRUTURA HORIZONTAL DO BALANÇO PREVISTA NO ARTIGO 10.º
 
-#### Ativo
+[Ativo](anexo-iii/ativo.md)
 
-[A. Capital subscrito não realizado](anexo-iii/a-capital-subscrito-nao-realizado.md)
-
-[B. Despesas de constituição](anexo-iii/b-despesas-de-constituicao.md)
-
-### C. Ativo fixo
-
-[I. Ativos intangíveis](anexo-iii/i-ativos-intangiveis.md)
-
-[II. Ativos fixos tangíveis](anexo-iii/ii-ativos-fixos-tangiveis.md)
-
-[III. Investimentos financeiros](anexo-iii/iii-investimentos-financeiros.md)
-
-### D. Ativo corrente
-
-[I. Inventários](anexo-iii/i-inventarios.md)
-
-[II. Créditos](anexo-iii/ii-creditos.md)
-
-[III. Investimentos financeiros](anexo-iii/iii-investimentos-financeiros-2.md)
-
-### IV. Depósitos bancários e caixa
-
-[E. Acréscimos e diferimentos](anexo-iii/e-acrescimos-e-diferimentos.md)
-
-#### Capital, reservas e passivo
-
-### A. Capital e reservas
-
-[I. Capital subscrito](anexo-iii/i-capital-subscrito.md)
-
-### II. Prémios de emissão de ações (quotas)
-
-### III. Excedente de revalorização
-
-[IV. Reservas](anexo-iii/iv-reservas.md)
-
-### V. Resultados transitados
-
-### VI. Resultados do período
-
-[B. Provisões](anexo-iii/b-provisoes.md)
-
-[C. Dívidas](anexo-iii/c-dividas.md)
-
-[D. Acréscimos e diferimentos](anexo-iii/d-acrescimos-e-diferimentos.md)
+[Capital, reservas e passivo](anexo-iii/capital-reservas-e-passivo.md)
 
 ## ANEXO IV
 
@@ -228,23 +204,9 @@
 
 [B. Despesas de constituição](anexo-iv/b-despesas-de-constituicao.md)
 
-### C. Ativo fixo
+[C. Ativo fixo](anexo-iv/c-ativo-fixo.md)
 
-[I. Ativos intangíveis](anexo-iv/i-ativos-intangiveis.md)
-
-[II. Ativos fixos tangíveis](anexo-iv/ii-ativos-fixos-tangiveis.md)
-
-[III. Investimentos financeiros](anexo-iv/iii-investimentos-financeiros.md)
-
-### D. Ativo corrente
-
-[I. Inventários](anexo-iv/i-inventarios.md)
-
-[II. Créditos](anexo-iv/ii-creditos.md)
-
-[III. Investimentos financeiros](anexo-iv/iii-investimentos-financeiros-2.md)
-
-### IV. Depósitos bancários e caixa
+[D. Ativo corrente](anexo-iv/d-ativo-corrente.md)
 
 [E. Acréscimos e diferimentos](anexo-iv/e-acrescimos-e-diferimentos.md)
 
@@ -252,7 +214,7 @@
 
 [G. Ativos/passivos correntes líquidos](anexo-iv/g-ativos-passivos-correntes-liquidos.md)
 
-### H. Total do ativo após dedução do passivo corrente
+#### H. Total do ativo após dedução do passivo corrente
 
 [I. Dívidas: montante das dívidas cuja duração residual é superior a um ano](anexo-iv/i-dividas-montante-das-dividas-cuja-duracao-residual-e-super.md)
 
@@ -260,19 +222,7 @@
 
 [K. Acréscimos e diferimentos](anexo-iv/k-acrescimos-e-diferimentos.md)
 
-### L. Capital e reservas
-
-[I. Capital subscrito](anexo-iv/i-capital-subscrito.md)
-
-### II. Prémios de emissão de ações (quotas)
-
-### III. Excedentes de revalorização
-
-[IV. Reservas](anexo-iv/iv-reservas.md)
-
-### V. Resultados transitados
-
-### VI. Resultados do período
+[L. Capital e reservas](anexo-iv/l-capital-e-reservas.md)
 
 ## ANEXO V
 
@@ -286,42 +236,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0001)) JO C 181 de 21.6.2012, p. 84.
+> ([^1^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 12 de junho de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 20 de junho de 2013.
+> ([^2^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 177 de 30.6.2006, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0003)) JO L 222 de 14.8.1978, p. 11.
+> ([^3^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 374 de 31.12.1991, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0004)) JO L 193 de 18.7.1983, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0005)) JO C 45 E de 23.2.2010, p. 58.
+> ([^5^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 142 de 30.4.2004, p. 12.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0006)) JO L 258 de 1.10.2009, p. 11.
+> ([^6^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 340 de 22.12.2007, p. 66.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0007)) JO L 315 de 14.11.2012, p. 74.
+> ([^7^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 182 de 29.6.2013, p. 19.»
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0008)) JO L 157 de 9.6.2006, p. 87.
+> ([^8^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 81 de 21.3.2012, p. 3.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0009)) Definida na Diretiva 2009/28/CE como «floresta e outros terrenos arborizados de espécies indígenas, caso não haja indícios claramente visíveis de atividade humana e os processos ecológicos não se encontrem significativamente perturbados».
+> ([^9^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 393 de 30.12.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0010)) JO L 295 de 12.11.2010, p. 23.
+> ([^10^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0011)) JO L 55 de 28.2.2011, p. 13.
+> ([^11^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Diretiva 2011/16/UE do Conselho, de 15 de fevereiro de 2011, relativa à cooperação administrativa no domínio da fiscalidade e que revoga a Diretiva 77/799/CEE (JO L 64 de 11.3.2011, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0012)) JO L 145 de 30.4.2004, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva (UE) 2017/1132 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativa a determinados aspetos do direito das sociedades (JO L 169 de 30.6.2017, p. 46).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0013)) JO L 177 de 30.6.2006, p. 1.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0014)) JO L 374 de 31.12.1991, p. 7.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0015)) JO L 243 de 11.9.2002, p. 1.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0016)) JO L 142 de 30.4.2004, p. 12.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0017)) JO L 340 de 22.12.2007, p. 66.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0018)) JO L 182 de 29.6.2013, p. 19.»
-
-> ([^19^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0019)) JO L 81 de 21.3.2012, p. 3.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#src.E0020)) JO L 393 de 30.12.2006, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 123 de 12.5.2016, p. 1.

@@ -2,7 +2,9 @@
 
 O artigo 28.º da Diretiva 2006/43/CE passa a ter a seguinte redação:
 
-1. O relatório de auditoria ou certificação legal das contas inclui:
+1.
+
+O relatório de auditoria ou certificação legal das contas inclui:
 
 a) Uma introdução que identifique, no mínimo, as demonstrações financeiras sujeitas a revisão legal de contas, bem como a estrutura de relato financeiro utilizada na sua elaboração;
 
@@ -16,7 +18,7 @@ ii) se for caso disso, a questão de saber se as demonstrações financeiras anu
 
 d) Uma referência a questões para as quais o revisor oficial de contas tenha chamado claramente a atenção sem emitir reservas na opinião de auditoria;
 
-e) O parecer e a declaração a que se refere o artigo 34.º, n.º 1, segundo parágrafo, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho de 26 de junho de 2013 relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas,que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho ([^18^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#E0018)).
+e) O parecer e a declaração a que se refere o artigo 34.º, n.º 1, segundo parágrafo, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho de 26 de junho de 2013 relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas,que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 2. O relatório de auditoria é assinado e datado pelo revisor oficial de contas. Quando uma sociedade de revisores oficiais de contas realizar a revisão legal das contas, o relatório de auditoria ou certificação legal das contas deve ostentar pelo menos a assinatura do revisor ou dos revisores oficiais de contas que realizaram a revisão legal das contas por conta da sociedade de revisores oficiais de contas. Em casos excecionais, os Estados-Membros podem dispor que tal assinatura ou assinaturas não sejam divulgadas ao público, se a sua divulgação puder ocasionar uma ameaça iminente e significativa para a segurança pessoal de qualquer pessoa. Em todo o caso, a identidade da(s) pessoa(s) envolvida(s) deve ser conhecida das autoridades competentes relevantes.
 

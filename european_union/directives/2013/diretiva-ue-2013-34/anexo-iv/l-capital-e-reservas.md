@@ -1,4 +1,6 @@
-### IV. Reservas
+#### L. Capital e reservas
+
+(a não ser que o direito nacional preveja a inscrição do capital exigido nesta rubrica, devendo nesse caso os montantes do capital subscrito e do capital realizado ser indicados separadamente)
 
 1. Reserva legal, na medida em que o direito nacional imponha a constituição de uma tal reserva.
 

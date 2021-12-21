@@ -2,7 +2,7 @@
 
 Para efeitos do presente capítulo, entende-se por:
 
-1) «Empresa ativa na indústria extrativa»: uma empresa que realiza atividades que implicam a exploração, a prospeção, a descoberta, o desenvolvimento e a extração de minérios, de petróleo, de depósitos de gás natural ou de outras matérias, no âmbito das atividades económicas enumeradas na secção B, divisões 05 a 08, do Anexo I do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 ([^20^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#E0020)).
+1) «Empresa ativa na indústria extrativa»: uma empresa que realiza atividades que implicam a exploração, a prospeção, a descoberta, o desenvolvimento e a extração de minérios, de petróleo, de depósitos de gás natural ou de outras matérias, no âmbito das atividades económicas enumeradas na secção B, divisões 05 a 08, do Anexo I do Regulamento (CE) n.º 1893/2006 do Parlamento Europeu e do Conselho, de 20 de dezembro de 2006, que estabelece a nomenclatura estatística das atividades económicas NACE Revisão 2 ([^9^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0009)).
 
 2) «Empresa ativa na exploração de floresta primária»: uma empresa que desenvolve atividades como as referidas na secção A, divisão 02, grupo 02.2, do Anexo I do Regulamento (CE) n.º 1893/2006, em florestas primárias.
 

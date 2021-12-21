@@ -1,6 +1,8 @@
 ###### Artigo 20.º — Declaração sobre a governação da sociedade
 
-1. As empresas referidas no artigo 2.º, n.º 1, alínea a), incluem no seu relatório de gestão uma declaração sobre a governação da sociedade. Essa declaração constitui uma secção específica do relatório de gestão e contém, pelo menos, as seguintes informações:
+1.
+
+As empresas referidas no artigo 2.º, n.º 1, alínea a), incluem no seu relatório de gestão uma declaração sobre a governação da sociedade. Essa declaração constitui uma secção específica do relatório de gestão e contém, pelo menos, as seguintes informações:
 
 a) A menção dos seguintes elementos, se aplicável:
 
@@ -14,7 +16,7 @@ b) Se uma empresa, nos termos do direito nacional, divergir do código de govern
 
 c) Uma descrição dos principais elementos dos sistemas de controlo interno e de gestão de riscos da empresa relativamente ao processo de relato financeiro;
 
-d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^16^](http://publications.europa.eu/resource/cellar/3450da7c-4fa3-4e40-8f8b-199473825b4c.0015.02/DOC_1#E0016)), se a empresa estiver sujeita a essa diretiva;
+d) As informações exigidas no artigo 10.º, n.º 1, alíneas c), d), f), h) e i), da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição ([^5^](http://publications.europa.eu/resource/cellar/a8306c5e-6264-11ec-a033-01aa75ed71a1.0019.02/DOC_1#E0005)), se a empresa estiver sujeita a essa diretiva;
 
 e) A não ser que estas informações estejam já cabalmente previstas no direito nacional, uma descrição do funcionamento da assembleia de acionistas e dos seus principais poderes, bem como uma descrição dos direitos dos acionistas e do modo como podem ser exercidos; e
 
@@ -22,7 +24,9 @@ f) A composição e o funcionamento dos órgãos de administração, de direçã
 
 g) Uma descrição da política de diversificação aplicada pela empresa relativamente aos seus órgãos de administração, de direção e de supervisão, por exemplo, em termos de idade, sexo, habilitações e antecedentes profissionais, os objetivos dessa política de diversificação, a forma como foi aplicada e os resultados no período de referência. Caso essa política não seja aplicada, a demonstração deve conter uma explicação para esse facto.
 
-2. Os Estados-Membros podem autorizar que as informações exigidas no n.º 1 figurem:
+2.
+
+Os Estados-Membros podem autorizar que as informações exigidas no n.º 1 figurem:
 
 a) Num relatório separado, a publicar juntamente com o relatório de gestão, nos termos do artigo 30.º; ou
 
