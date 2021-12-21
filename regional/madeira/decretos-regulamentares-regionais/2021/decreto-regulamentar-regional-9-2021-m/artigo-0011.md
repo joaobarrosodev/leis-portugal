@@ -12,7 +12,7 @@ d) Viticultura;
 
 e) Desenvolvimento Rural;
 
-f) Desenvolvimento Local;
+f) Revogada;
 
 g) Assistência Técnica ao Agricultor;
 
@@ -35,3 +35,5 @@ a) CARAM - Centro de Abate da Região Autónoma da Madeira, E. P. E.;
 b) GESBA - Empresa de Gestão do Setor da Banana, Lda.
 
 4 - As competências e definição das orientações na ILMA - Indústria de Lacticínios da Madeira, Lda., empresa participada integrada no setor empresarial da Região Autónoma da Madeira, são cometidas à Secretaria Regional de Agricultura e Desenvolvimento Rural.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 16/2021/M - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-176147944), em vigor a partir de 2021-12-21

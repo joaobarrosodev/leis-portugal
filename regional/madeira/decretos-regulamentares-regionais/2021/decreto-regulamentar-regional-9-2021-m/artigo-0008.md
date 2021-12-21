@@ -28,6 +28,8 @@ l) Natalidade;
 
 m) Voluntariado.
 
+n) Desenvolvimento Local.
+
 2 - No âmbito das atribuições referidas no número anterior, funcionam sob a tutela e superintendência da Secretaria Regional de Inclusão Social e Cidadania os seguintes serviços da administração indireta da Região Autónoma da Madeira:
 
 a) Instituto de Emprego da Madeira, IP-RAM;
@@ -37,5 +39,7 @@ b) Instituto de Segurança Social da Madeira, IP-RAM.
 3 - (Revogado.)
 
 4 - A manutenção, gestão dos recursos humanos e encargos respeitantes ao funcionamento do Parque Desportivo dos Trabalhadores Dr. Sidónio Fernandes, compete à Secretaria Regional de Inclusão Social e Cidadania.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 16/2021/M - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2021-176147944), em vigor a partir de 2021-12-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2021/M - Diário da República n.º 213/2021, Série I de 2021-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2021-173732862), em vigor a partir de 2021-11-04, produz efeitos a partir de 2021-09-29
