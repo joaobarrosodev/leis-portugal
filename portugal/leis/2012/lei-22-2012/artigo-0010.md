@@ -19,3 +19,5 @@ e) Promoção do desenvolvimento local.
 4 - Sem prejuízo do disposto no número anterior, a participação no Fundo de Financiamento das Freguesias (FFF) da freguesia criada por agregação é aumentada em 15 % até ao final do mandato seguinte à agregação.
 
 5 - Excetua-se do disposto no número anterior a criação de freguesias por efeito da agregação que não resulte de pronúncia da assembleia municipal conforme com os princípios e parâmetros de agregação previstos na presente lei, não havendo, nesses casos, lugar a qualquer aumento na participação no FFF.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 39/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198), em vigor a partir de 2021-12-21

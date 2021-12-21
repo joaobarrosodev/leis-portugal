@@ -13,3 +13,5 @@ i) Nos municípios de nível 1, 20 000 habitantes por freguesia no lugar urbano 
 ii) Nos municípios de nível 2, 15 000 habitantes por freguesia no lugar urbano e de 3000 nas outras freguesias;
 
 iii) Nos municípios de nível 3, 2500 habitantes por freguesia no lugar urbano e de 500 habitantes nas outras freguesias.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 39/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198), em vigor a partir de 2021-12-21

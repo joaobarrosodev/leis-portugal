@@ -15,3 +15,5 @@ b) O grau de desenvolvimento das atividades geradoras de fluxos significativos d
 c) A dimensão e o grau de cobertura das infraestruturas urbanas e da prestação dos serviços associados, nomeadamente dos sistemas de transportes públicos, de abastecimento de água e saneamento, de distribuição de energia e de telecomunicações;
 
 d) O nível de aglomeração de edifícios.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 39/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198), em vigor a partir de 2021-12-21
