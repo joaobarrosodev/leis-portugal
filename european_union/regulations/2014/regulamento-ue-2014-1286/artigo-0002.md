@@ -2,7 +2,9 @@
 
 1. O presente regulamento é aplicável aos produtores de PRIIPs e às pessoas que prestam consultoria sobre PRIIPs ou que os vendem.
 
-2. O presente regulamento não é aplicável aos seguintes produtos:
+2.
+
+O presente regulamento não é aplicável aos seguintes produtos:
 
 a) Produtos de seguros não vida enumerados no Anexo I da Diretiva 2009/138/CE;
 
@@ -14,6 +16,6 @@ d) Valores mobiliários referidos no artigo 1.º, n.º 2, alíneas b) a g), i) e
 
 e) Produtos de pensões que, ao abrigo do direito nacional, são reconhecidos como tendo por principal objetivo proporcionar aos investidores um rendimento na reforma e que lhes conferem o direito de receber determinadas prestações;
 
-f) Planos de pensões profissionais oficialmente reconhecidos abrangidos pelo âmbito de aplicação da Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1730a276-dba9-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0001)) ou da Diretiva 2009/138/CE;
+f) Planos de pensões profissionais oficialmente reconhecidos abrangidos pelo âmbito de aplicação da Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/952ccdc3-7e44-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0001)) ou da Diretiva 2009/138/CE;
 
 g) Produtos de pensões individuais relativamente aos quais o direito nacional exija uma contribuição financeira da entidade patronal e em que a entidade patronal ou o empregado não possam escolher o produto nem o prestador.
