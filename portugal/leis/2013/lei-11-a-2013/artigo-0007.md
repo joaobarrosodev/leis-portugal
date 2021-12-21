@@ -11,3 +11,5 @@ a) Cidadãos eleitores da área da freguesia criada por alteração dos limites 
 b) Membros dos órgãos deliberativo e executivo quer do município quer da freguesia criada por alteração dos limites territoriais.
 
 4 - Na designação referida na alínea a) do número anterior, serão considerados os resultados das últimas eleições para as assembleias de freguesia de onde a freguesia criada por alteração dos limites territoriais é originária.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 39/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198), em vigor a partir de 2021-12-21

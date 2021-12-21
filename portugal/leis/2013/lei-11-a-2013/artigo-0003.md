@@ -11,3 +11,5 @@
 5 - Os limites territoriais dos municípios da Golegã e de Santarém são alterados pela transferência da freguesia de Pombalinho para o município da Golegã de acordo com o constante dos anexos i e ii da presente lei.
 
 6 - Na coluna D do anexo i são identificadas as freguesias que resultam da aplicação da presente lei.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 39/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198), em vigor a partir de 2021-12-21
