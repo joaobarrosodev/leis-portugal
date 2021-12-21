@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Capítulo II](capitulo-ii.md)
@@ -60,7 +62,11 @@
 
 #### Secção I — Unidades residenciais
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 ##### Subsecção I — Residência de treino de autonomia
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
 
 [Artigo 24.º — Caracterização](artigo-0024.md)
 
@@ -70,6 +76,8 @@
 
 ##### Subsecção II — Residência autónoma de saúde mental
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 27.º — Caracterização](artigo-0027.md)
 
 [Artigo 28.º — Serviços](artigo-0028.md)
@@ -77,6 +85,8 @@
 [Artigo 29.º — Critérios de admissão](artigo-0029.md)
 
 ##### Subsecção III — Residência de apoio moderado
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
 
 [Artigo 30.º — Caracterização](artigo-0030.md)
 
@@ -86,6 +96,8 @@
 
 ##### Subsecção IV — Residência de apoio máximo
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 33.º — Caracterização](artigo-0033.md)
 
 [Artigo 34.º — Serviços](artigo-0034.md)
@@ -94,6 +106,8 @@
 
 #### Secção II — Unidade sócio-ocupacional
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 36.º — Caracterização](artigo-0036.md)
 
 [Artigo 37.º — Serviços](artigo-0037.md)
@@ -101,6 +115,8 @@
 [Artigo 38.º — Critérios de admissão](artigo-0038.md)
 
 #### Secção III — Equipa de apoio domiciliário
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
 
 [Artigo 39.º — Caracterização](artigo-0039.md)
 
@@ -114,7 +130,11 @@
 
 #### Secção I — Unidades residenciais
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 ##### Subsecção I — Residência de treino de autonomia
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
 
 [Artigo 42.º — Caracterização](artigo-0042.md)
 
@@ -124,6 +144,8 @@
 
 ##### Subsecção II — Residência de apoio máximo
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 45.º — Caracterização](artigo-0045.md)
 
 [Artigo 46.º — Serviços](artigo-0046.md)
@@ -132,6 +154,8 @@
 
 #### Secção II — Unidade sócio-ocupacional
 
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
+
 [Artigo 48.º — Caracterização](artigo-0048.md)
 
 [Artigo 49.º — Serviços](artigo-0049.md)
@@ -139,6 +163,8 @@
 [Artigo 50.º — Critérios de admissão](artigo-0050.md)
 
 #### Secção III — Equipa de apoio domiciliário
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
 
 [Artigo 51.º — Caracterização](artigo-0051.md)
 

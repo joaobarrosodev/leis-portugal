@@ -17,3 +17,5 @@ a) Aceitação do programa de reabilitação, assinado pelo representante legal 
 b) Aceitação do termo de pagamento.
 
 3 - As crianças e adolescentes que se encontrem nas situações previstas no n.º 1 não podem ser admitidas na equipa de apoio domiciliário quando apresentem uma situação actual de abuso ou dependência de substâncias psicotrópicas.
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21

@@ -31,3 +31,5 @@ j) Motorista.
 5 - A capacidade da residência de treino de autonomia é de 6 a 12 crianças e ou adolescentes, até um máximo de 6 por estrutura modular.
 
 6 - A residência de treino de autonomia funciona vinte e quatro horas por dia, todos os dias do ano.
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21

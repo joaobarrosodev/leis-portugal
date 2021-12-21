@@ -17,3 +17,5 @@ f) Decidir sobre a admissão e mobilidade nas unidades e equipas, salvo nas situ
 g) Manter actualizado o sistema de informação que suporta a gestão dos CCISM;
 
 h) Assegurar, consoante os casos, a admissão do utente em outra unidade ou equipa ou a preparação do regresso ao domicílio.
+
+> Revogado pelo/a Artigo 51.º do/a [Portaria n.º 311/2021 - Diário da República n.º 244/2021, Série I de 2021-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/311-2021-176147941), em vigor a partir de 2021-12-21
