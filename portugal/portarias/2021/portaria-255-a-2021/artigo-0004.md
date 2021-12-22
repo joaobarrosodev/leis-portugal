@@ -2,8 +2,10 @@
 
 1 - O valor da comparticipação do Estado na realização dos TRAg é de 100 % do preço máximo fixado para efeitos de comparticipação, nos termos previstos na presente portaria.
 
-2 - A comparticipação é limitada ao máximo de quatro TRAg de uso profissional, por mês civil e por utente.
+2 - A comparticipação é limitada ao máximo de quatro TRAg de uso profissional, por mês civil e por utente, salvo no mês de dezembro de 2021, em que a comparticipação é limitada ao máximo de seis TRAg de uso profissional, por utente.
 
 3 - A realização dos TRAg de uso profissional abrangidos pela presente portaria apenas pode ter lugar nas farmácias de oficina e laboratórios de patologia clínica ou análises clínicas devidamente autorizadas para a realização de TRAg de uso profissional pela Entidade Reguladora da Saúde (ERS).
 
 4 - O resultado obtido no TRAg de uso profissional é comunicado ao utente e registado no sistema SINAVElab.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 312-A/2021 - Diário da República n.º 245/2021, 2º Suplemento, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/portaria/312-a-2021-176238466), em vigor a partir de 2021-12-22, produz efeitos a partir de 2021-12-01
