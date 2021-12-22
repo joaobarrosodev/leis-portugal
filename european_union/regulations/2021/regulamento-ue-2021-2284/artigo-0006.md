@@ -1,0 +1,3 @@
+###### Artigo 6.º — Formato e periodicidade da comunicação de informações por parte das empresas de investimento de pequena dimensão não interligadas
+
+1. As empresas de investimento de pequena dimensão e não interligadas devem comunicar com uma periodicidade anual as informações especificadas nos modelos constantes do anexo III do presente regulamento, em conformidade com as instruções do anexo IV. As empresas de investimento que beneficiam da isenção referida no artigo 43.º, n.º 1, segundo parágrafo, do Regulamento (UE) 2019/2033 ficam isentas da obrigação de apresentar as informações especificadas no modelo IF 09.01 do anexo III do presente regulamento.
