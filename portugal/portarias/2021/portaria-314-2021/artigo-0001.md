@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria procede à quinta alteração da Portaria n.º 82-C/2020, de 31 de março, alterada pelas Portarias n.º 162/2020, de 30 de junho, n.º 218/2020, de 16 de setembro, n.º 302/2020, de 24 de dezembro, e n.º 128/2021, de 24 de junho, que criou a medida de Apoio ao Reforço de Emergência de Equipamentos Sociais e de Saúde e um regime extraordinário de majoração das bolsas mensais dos «Contrato emprego-inserção» (CEI) e «Contrato emprego-inserção+» (CEI+), bem como um incentivo de emergência à substituição de trabalhadores ausentes ou temporariamente impedidos de trabalhar.
