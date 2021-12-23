@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Reforço das equipas de vacinação](artigo-0013.md)
 
+[Artigo 13.º-A — Reforço das equipas que realizam os inquéritos epidemiológicos](artigo-0013-a.md)
+
 [Artigo 14.º — Suspensão de atividades letivas e não letivas](artigo-0014.md)
 
 [Artigo 15.º — Trabalhadores mobilizados ou em prontidão](artigo-0015.md)
@@ -41,3 +43,7 @@
 [Artigo 19.º — Republicação](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

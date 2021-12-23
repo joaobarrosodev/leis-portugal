@@ -1,8 +1,8 @@
 ###### Artigo 14.º — Suspensão de atividades letivas e não letivas
 
-1 - Entre 2 e 9 de janeiro de 2022 ficam suspensas em regime presencial:
+1 - Entre 27 de dezembro de 2021 e 9 de janeiro de 2022 ficam suspensas em regime presencial:
 
-a) As atividades educativas e letivas dos estabelecimentos de ensino públicos, particulares e cooperativos e do setor e solidário, de educação pré-escolar e dos ensinos básico e secundário;
+a) As atividades educativas, letivas e não letivas, incluindo de animação e apoio à família, dos estabelecimentos de ensino públicos, particulares e cooperativos e do setor social e solidário de educação pré-escolar e dos ensinos básico e secundário;
 
 b) As atividades de apoio à primeira infância de creches, creche familiar e amas, as atividades de apoio social desenvolvidas em centro de atividades e capacitação para a inclusão, e centro de atividades de tempos livres;
 
@@ -19,3 +19,5 @@ c) As atividades letivas e não letivas presenciais das instituições de ensino
 6 - As Equipas Locais de Intervenção Precoce devem manter-se a funcionar presencialmente, salvaguardadas todas as medidas de higiene e segurança recomendadas pela Direção-Geral da Saúde, e, excecionalmente, e apenas em casos em que comprovadamente não se comprometa a qualidade e eficácia pedagógica do apoio, poderão prestar apoio com recurso a meios telemáticos.
 
 7 - Os Centros de Apoio à Vida Independente devem manter-se a funcionar, garantindo a prestação presencial dos apoios aos beneficiários por parte dos assistentes pessoais, podendo as equipas técnicas, excecionalmente, realizar com recurso a meios telemáticos, as atividades compatíveis com os mesmos.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
