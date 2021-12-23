@@ -88,6 +88,8 @@
 
 [Artigo 18.º-A — Prorrogação dos prazos para exercício de direitos do consumidor](artigo-0018-a.md)
 
+[Artigo 18.º-B — Prorrogação do prazo das obrigações de investimento dos distribuidores](artigo-0018-b.md)
+
 ### Capítulo VIII — Medidas de proteção social na doença e na parentalidade
 
 [Artigo 19.º — Isolamento profilático](artigo-0019.md)
@@ -197,6 +199,10 @@
 [Artigo 35.º-V — Revisão anual das declarações dos trabalhadores independentes](artigo-0035-v.md)
 
 [Artigo 35.º-W — Prorrogação de contratos de concessão](artigo-0035-w.md)
+
+[Artigo 35.º-X — Suspensão das obrigações de investimento dos exibidores](artigo-0035-x.md)
+
+[Artigo 35.º-Y — Regime excecional aplicável à atividade de cogeração](artigo-0035-y.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
