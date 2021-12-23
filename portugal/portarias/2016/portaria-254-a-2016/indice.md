@@ -36,6 +36,8 @@
 
 [Artigo 14.º — Execução das operações](artigo-0014.md)
 
+[Artigo 14.º-A — Pedidos de alteração](artigo-0014-a.md)
+
 [Artigo 15.º — Apresentação dos pedidos de pagamento](artigo-0015.md)
 
 [Artigo 16.º — Análise e decisão dos pedidos de pagamento](artigo-0016.md)

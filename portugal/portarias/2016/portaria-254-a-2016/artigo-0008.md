@@ -6,9 +6,9 @@ a) Cumprir os objetivos, as metas e os limites temporais estabelecidos para a re
 
 b) Proceder à publicitação dos apoios que lhes forem atribuídos, nos termos da legislação comunitária aplicável e das orientações técnicas do PDR 2020;
 
-c) Caso os beneficiários sejam organizações de produtores, manter o reconhecimento até ao pagamento da última fração do apoio;
+c) Manter o reconhecimento até ao pagamento da última fração do apoio;
 
-d) Casos os beneficiários sejam agrupamentos de produtores, obter o reconhecimento como organização de produtores nos termos do n.º 4 do artigo 7.º da Portaria n.º 169/2015, de 4 de junho, na sua redação atual;
+d) (Revogada.)
 
 e) Manter a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, a qual é aferida em cada pedido de pagamento;
 
@@ -19,3 +19,5 @@ g) Cumprir os normativos legais em matéria de contratação pública relativame
 h) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas;
 
 i) Apresentar à autoridade de gestão, nos termos a definir em OTE, os relatórios de progresso anual e um relatório final de execução do plano de ação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317/2021 - Diário da República n.º 247/2021, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/317-2021-176412613), em vigor a partir de 2021-12-23
