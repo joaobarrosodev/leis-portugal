@@ -14,4 +14,6 @@
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 2 do artigo 2.º)](anexo/anexo.md)
