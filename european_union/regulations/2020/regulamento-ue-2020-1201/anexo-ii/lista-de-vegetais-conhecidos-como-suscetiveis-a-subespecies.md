@@ -1,4 +1,74 @@
-### Vegetais especificados suscetíveis a Xylella fastidiosa, subespécie multiplex
+### Lista de vegetais conhecidos como suscetíveis a subespécies específicas da praga especificada (“vegetais especificados”)
+
+**Vegetais especificados suscetíveis a *Xylella fastidiosa*, subespécie *fastidiosa***
+
+*Acer*
+
+*Ambrosia artemisiifolia* L.
+
+*Calicotome spinosa* (L.) Link
+
+*Cercis occidentalis* Torr.
+
+*Cistus monspeliensis* L.
+
+*Citrus sinensis* (L.) Osbeck
+
+*Coffea*
+
+*Erysimum*
+
+*Genista lucida* L.
+
+*Juglans regia* L.
+
+*Lupinus aridorum*
+
+*Magnolia grandiflora* L.
+
+*Medicago sativa* L.
+
+*Metrosideros*
+
+*Morus*
+
+*Nerium oleander* L.
+
+*Pluchea odorata* (L.) Cass.
+
+*Polygala myrtifolia* L.
+
+*Prunus*
+
+*Psidium*
+
+*Rhamnus alaternus* L.
+
+*Rubus rigidus* Sm.
+
+*Rubus ursinus* Cham. & Schldl.
+
+*Ruta chalepensis*
+
+*Salvia rosmarinus*
+
+*Sambucus*
+
+*Spartium junceum* L.
+
+*Streptocarpus*
+
+*Teucrium capitatum* L.
+
+*Ulmus americana* L.
+
+*Vaccinium corymbosum*
+
+*Vinca*
+
+*Vitis*
+
+**Vegetais especificados suscetíveis a *Xylella fastidiosa*, subespécie *multiplex***
 
 *Acacia*
 
@@ -20,9 +90,9 @@
 
 *Artemisia*
 
-*Athyrium filix-femina*
-
 *Asparagus acutifolius* L.
+
+*Athyrium filix-femina*
 
 *Baccharis halimifolia* L.
 
@@ -64,7 +134,7 @@
 
 *Elaeagnus angustifolia* L.
 
-*Encelia farinosa* Gray ex Torr.
+*Encelia farinosa* Gray ex-Torr.
 
 *Erigeron*
 
@@ -154,9 +224,9 @@
 
 *Platanus*
 
-*Polygala myrtifolia* L.
-
 *Polygala grandiflora*
+
+*Polygala myrtifolia* L.
 
 *Prunus*
 
@@ -171,8 +241,6 @@
 *Robinia pseudoacacia* L.
 
 *Rosa*
-
-*Rosmarinus*
 
 *Rubus*
 
@@ -207,3 +275,79 @@
 *Westringia fruticosa* Guerin.
 
 *Xanthium strumarium* L.
+
+**Vegetais especificados suscetíveis a *Xylella fastidiosa*, subespécie *pauca***
+
+*Acacia*
+
+*Amaranthus retroflexus* L.
+
+*Asparagus acutifolius* L.
+
+*Catharanthus roseus* (L.) G. Don
+
+*Chenopodium album* L.
+
+*Cistus albidus* L.
+
+*Cistus creticus* L.
+
+*Citrus*
+
+*Coffea*
+
+*Dodonaea viscosa* (L.) Jacq.
+
+*Eremophila maculata* (Ker Gawler) F. von Müller.
+
+*Erigeron*
+
+*Euphorbia chamaesyce* L.
+
+*Euphorbia terracina* L.
+
+*Grevillea juniperina* Br.
+
+*Hebe*
+
+*Heliotropium europaeum* L.
+
+*Hibiscus*
+
+*Laurus nobilis* L.
+
+*Lavandula*
+
+*Myoporum insulare* Br.
+
+*Myrtus communis* L.
+
+*Nerium oleander* L.
+
+*Olea europaea* L.
+
+*Osteospermum fruticosum* (L.) Norl.
+
+*Pelargonium*
+
+*Phillyrea latifolia* L.
+
+*Pistacia vera*
+
+*Polygala myrtifolia* L.
+
+*Prunus*
+
+*Rhamnus alaternus* L.
+
+*Salvia rosmarinus*
+
+*Spartium junceum* L.
+
+*Ulex parviflorus*
+
+*Vinca minor* L.
+
+*Westringia fruticosa* (Willd.) Druce
+
+*Westringia glabra* Br.

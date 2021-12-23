@@ -1,4 +1,4 @@
-### Lista de vegetais conhecidos como suscetíveis a uma ou mais subespécies da praga especificada («vegetais hospedeiros»)
+### Lista de vegetais conhecidos como suscetíveis a uma ou mais subespécies da praga especificada (“vegetais hospedeiros”)
 
 *Acacia*
 
@@ -100,7 +100,7 @@
 
 *Erigeron*
 
-*Erodium moschatum* (L.) L'Hérit.
+*Erodium moschatum* (L.) L’Hérit.
 
 *Erysimum hybrids*
 
@@ -144,7 +144,7 @@
 
 *Hemerocallis*
 
-*Hevea brasiliensis* (Willd. ex A.Juss.) Müll.Arg.
+*Hevea brasiliensis* (Willd. ex-A.Juss.) Müll.Arg.
 
 *Hibiscus*
 
@@ -152,7 +152,7 @@
 
 *Ilex aquifolium* L.
 
-*Ilex vomitoria* Sol. ex Aiton
+*Ilex vomitoria* Sol. ex-Aiton
 
 *Iva annua* L.
 
@@ -270,11 +270,9 @@
 
 *Rosa*
 
-*Rosmarinus*
-
 *Rubus*
 
-*Ruta chalapensis*
+*Ruta chalepensis*
 
 *Salvia mellifera* Greene
 
