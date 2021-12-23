@@ -1,6 +1,6 @@
 ###### Artigo 5.º-A — Prémio emprego
 
-1 - À entidade promotora, de natureza privada, de projeto realizado ao abrigo da medida prevista no n.º 1 do artigo 1.º que celebre com o destinatário um contrato de trabalho sem termo, no prazo máximo de 20 dias úteis a contar da data de conclusão do projeto, e que alcance, por essa via, um número total de trabalhadores superior ao observado no mês civil anterior ao início da execução do projeto, é concedido um prémio ao emprego de valor equivalente a 12 vezes o valor do IAS.
+1 - À entidade promotora, de natureza privada, de projeto realizado ao abrigo da medida prevista no n.º 1 do artigo 1.º que celebre com o destinatário um contrato de trabalho sem termo, no prazo máximo de 20 dias úteis a contar da data de conclusão do projeto, e que alcance, por essa via, um número total de trabalhadores superior ao observado no mês civil anterior ao início da execução do projeto, é concedido um prémio ao emprego de valor equivalente a 16 vezes o valor do IAS.
 
 2 - O prémio ao emprego previsto no número anterior é majorado em 30 %, em conformidade com o princípio estabelecido na Portaria n.º 84/2015, de 20 de março, que regulamenta a medida de Promoção de Igualdade de Género no Mercado de Trabalho.
 
@@ -37,6 +37,8 @@ c) Despedimento com justa causa promovido pelo empregador.
 12 - Para efeitos da manutenção do nível de emprego, não são contabilizados os trabalhadores que tenham cessado os respetivos contratos de trabalhos por sua própria iniciativa, por motivo de invalidez, de falecimento, de reforma por velhice, de despedimento com justa causa promovido pela entidade promotora ou de caducidade de contratos a termo celebrados nos termos das alíneas a) a d) do n.º 2 do artigo 140.º do Código do Trabalho, a comprovar pela entidade promotora.
 
 13 - Sem prejuízo do disposto no número anterior, caso se verifique descida do nível de emprego aprovado num dos 12 meses de duração das obrigações, o mesmo deve ser reposto no mês seguinte àquele em que ocorra a descida, sob pena de restituição proporcional do apoio, tendo em conta a data da ocorrência do facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 314/2021 - Diário da República n.º 246/2021, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/314-2021-176317415), em vigor a partir de 2021-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 128/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/portaria/128-2021-165723204), em vigor a partir de 2021-06-25
 
