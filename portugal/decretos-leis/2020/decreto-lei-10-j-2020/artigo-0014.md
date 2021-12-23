@@ -4,7 +4,9 @@
 
 2 - Os capítulos i e ii vigoram até 30 de setembro de 2021, sem prejuízo do disposto nos artigos 5.º-B e 5.º-C.
 
-3 - Os capítulos iii, iv e v vigoram até 31 de dezembro de 2021.
+3 - Os capítulos iii, iv e v vigoram até 30 de junho de 2022.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619), em vigor a partir de 2021-12-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2021 - Diário da República n.º 145/2021, Série I de 2021-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2021-168475292), em vigor a partir de 2021-07-29
 
