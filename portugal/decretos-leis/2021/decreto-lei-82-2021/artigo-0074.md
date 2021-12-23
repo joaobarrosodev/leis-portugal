@@ -1,6 +1,6 @@
 ###### Artigo 74.º — Destino das coimas
 
-1 - A afetação do produto das coimas cobradas em resultado da aplicação da alínea a) do n.º 2 é feita da seguinte forma:
+1 - A afetação do produto das coimas cobradas em resultado da aplicação da alínea a) do n.º 2 do artigo 72.º é feita da seguinte forma:
 
 a) 60 % para o Estado;
 
@@ -19,3 +19,5 @@ b) 20 % para a entidade autuante;
 c) 20 % para o ICNF, I. P.
 
 3 - Nos casos em que é a câmara municipal a entidade autuante e a entidade instrutora do processo, o produto da coima previsto na alínea a) do n.º 1 constitui receita própria do respetivo município.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

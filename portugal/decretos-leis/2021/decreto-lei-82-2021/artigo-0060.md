@@ -1,6 +1,6 @@
 ###### Artigo 60.º — Condicionamento da edificação em áreas prioritárias de prevenção e segurança
 
-1 - Nas áreas das APPS correspondentes às classes de perigosidade de incêndio rural «elevada» e «muito elevada», delimitadas na carta de perigosidade de incêndio rural ou já inseridas na planta de condicionantes do plano territorial aplicável, nos termos do n.º 6 do artigo 41.º, em solo rústico, com exceção dos aglomerados rurais, são interditos os usos e as ações de iniciativa pública ou privada que se traduzam em operações de loteamento e obras de edificação.
+1 - Nas áreas das APPS correspondentes às classes de perigosidade de incêndio rural 'alta' e 'muito alta', delimitadas na carta de perigosidade de incêndio rural ou já inseridas na planta de condicionantes do plano territorial aplicável, nos termos do n.º 6 do artigo 41.º, em solo rústico, com exceção dos aglomerados rurais, são interditos os usos e as ações de iniciativa pública ou privada que se traduzam em operações de loteamento e obras de edificação.
 
 2 - Excetuam-se da interdição estabelecida no número anterior:
 
@@ -35,3 +35,5 @@ iv) Inadequação das edificações para uso habitacional ou turístico.
 4 - Os condicionamentos previstos no n.º 2 são inscritos no alvará que titula a operação urbanística, nos termos da alínea h) do n.º 4 do artigo 77.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, na sua redação atual.
 
 5 - Nos casos de infraestruturas de transporte de gás e de produtos petrolíferos, previstos na alínea c) do n.º 2, a largura da faixa de gestão de combustível estabelecida na subalínea iv) da alínea c) do n.º 4 do artigo 49.º é triplicada.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

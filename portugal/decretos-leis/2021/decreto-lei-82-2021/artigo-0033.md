@@ -10,4 +10,6 @@
 
 5 - As comissões regionais de gestão integrada de fogos rurais submetem os programas regionais de ação a parecer da comissão nacional de gestão integrada de fogos rurais antes da sua aprovação.
 
-6 - Após a sua aprovação, as comissões regionais de gestão integrada de fogos rurais remetem os planos regionais de gestão integrada de fogos rurais às respetivas comissões sub-regionais de gestão integrada de fogos rurais para adaptação à sua escala.
+6 - Após a sua aprovação, as comissões regionais de gestão integrada de fogos rurais remetem os programas regionais de gestão integrada de fogos rurais às respetivas comissões sub-regionais de gestão integrada de fogos rurais para adaptação à sua escala.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

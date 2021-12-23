@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Servidões administrativas
 
-1 - Nos terrenos abrangidos pela rede primária de faixas de gestão de combustível, pelas áreas estratégicas de mosaicos de gestão de combustível, pela rede secundária de faixas de gestão de combustível, pela rede de pontos de água e pela RNPV, previstas nas alíneas a), b), d), f) e g) do n.º 2 do artigo 46.º, são constituídas servidões administrativas, estabelecendo os seguintes deveres para os respetivos proprietários, usufrutuários, superficiários e para os arrendatários ou detentores a outro título:
+1 - Nos terrenos abrangidos pela rede primária de faixas de gestão de combustível, pelas áreas estratégicas de mosaicos de gestão de combustível, pela rede secundária de faixas de gestão de combustível, pela rede de pontos de água e pela RNPV, previstas nas alíneas a), b), d), f) e g) do n.º 2 do artigo 46.º são constituídas servidões administrativas, estabelecendo o seguinte para os respetivos proprietários, usufrutuários, superficiários e para os arrendatários ou detentores a outro título:
 
 a) Na rede primária de faixas de gestão de combustível e nas áreas estratégicas de mosaicos de gestão de combustível, a tomada de posse administrativa pela entidade responsável pela execução das faixas de gestão de combustível, para execução das faixas de gestão de combustível determinadas nos termos do n.º 4 do artigo 48.º ou dos mosaicos de gestão de combustível determinados nos termos dos n.os 3 e 4 do artigo 52.º, podendo aplicar-se, com as devidas adaptações, o regime das expropriações previsto no Decreto-Lei n.º 123/2010, de 12 de novembro, na sua redação atual;
 
@@ -29,3 +29,5 @@ iv) Obter autorização prévia da GNR relativamente à instalação de equipame
 a) No caso da alínea a) do número anterior, as entidades responsáveis pela execução dos deveres de gestão de combustível e os proprietários e detentores dos terrenos abrangidos;
 
 b) Nos casos das alíneas b) e c) do número anterior, a entidade detentora da infraestrutura e os proprietários ou detentores dos terrenos abrangidos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

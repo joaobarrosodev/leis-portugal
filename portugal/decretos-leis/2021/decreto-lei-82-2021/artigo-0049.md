@@ -20,7 +20,7 @@ f) Das infraestruturas de suporte ao Sistema Integrado de Redes de Emergência e
 
 4 - As entidades responsáveis pelas infraestruturas a que se referem as alíneas a), b) e f) do n.º 1 são obrigadas a executar:
 
-a) Na rede rodoviária, a gestão do combustível nas faixas laterais de terreno confinantes ao limite exterior da plataforma de rodagem, com uma largura padrão de 10 m;
+a) Na rede rodoviária, a gestão do combustível nas faixas laterais de terreno confinantes ao limite exterior da plataforma de estrada, com uma largura padrão de 10 m;
 
 b) Na rede ferroviária em exploração, a gestão do combustível nas faixas laterais de terreno confinantes, contadas a partir dos carris externos, com uma largura padrão de 10 m;
 
@@ -52,8 +52,10 @@ b) Largura de 10 m, medida a partir da alvenaria exterior do edifício, caso a f
 
 10 - Na inexistência de entidade gestora ou não cumprimento das obrigações definidas nos n.os 4 a 9, compete à câmara municipal proceder à execução coerciva dos respetivos trabalhos e desencadear os mecanismos necessários ao ressarcimento da despesa efetuada, nos termos estabelecidos no artigo 58.º
 
-11 - Em sede de programa sub-regional de ação, as entidades gestoras das redes referidas no n.º 6 participam com medidas e atividades que contribuam para a salvaguarda do território onde se inserem essas redes, com vantagens na proteção do território e seus utilizadores.
+11 - Em sede de programa sub-regional de ação, as entidades responsáveis pelas redes referidas no n.º 4 participam com medidas e atividades que contribuam para a salvaguarda do território onde se inserem essas redes, com vantagens na proteção do território e seus utilizadores.
 
 12 - O prazo de execução dos trabalhos definidos nos n.os 4 a 7 é definido por despacho dos membros do Governo responsáveis pelas áreas da proteção civil e das florestas, ouvidas a AGIF, I. P., e a IP, S. A., podendo ser diferenciado ao nível regional.
 
 13 - A execução coerciva a que se refere o n.º 10 deve ser realizada no prazo máximo de 30 dias, no caso de terrenos classificados na carta de perigosidade de incêndio rural com perigosidade de incêndio rural «alta» ou «muito alta», ou de 60 dias, no caso de terrenos com perigosidade de incêndio rural inferior àquelas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

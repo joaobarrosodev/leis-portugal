@@ -199,3 +199,5 @@
 [Artigo 80.º — Norma revogatória](artigo-0080.md)
 
 [Artigo 81.º — Entrada em vigor e produção de efeitos](artigo-0081.md)
+
+[Assinatura](assinatura.md)

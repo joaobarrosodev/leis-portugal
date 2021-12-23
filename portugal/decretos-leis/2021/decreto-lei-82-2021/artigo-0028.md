@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Comissões sub-regionais de gestão integrada de fogos rurais
 
-1 - A governança do SGIFR ao nível de cada sub-região NUT III é realizada por uma comissão sub-regional de gestão integrada de fogos rurais, sem prejuízo do disposto no n.º 8.
+1 - A governança do SGIFR ao nível de cada sub-região NUTS III é realizada por uma comissão sub-regional de gestão integrada de fogos rurais, sem prejuízo do disposto no n.º 8.
 
 2 - As comissões sub-regionais de gestão integrada de fogos rurais têm as seguintes competências:
 
@@ -52,7 +52,7 @@ b) IP, S. A.;
 
 c) IMT, I. P.;
 
-d) Organizações de produtores florestais com atividade na região NUT III que delimita a comissão sub-regional de gestão integrada de fogos rurais;
+d) Organizações de produtores florestais com atividade na região NUTS III que delimita a comissão sub-regional de gestão integrada de fogos rurais;
 
 e) Conselhos diretivos das unidades de baldios ou agrupamentos de baldios, quando existam;
 
@@ -70,4 +70,6 @@ b) A nível técnico, presidida pelo coordenador regional da AGIF, I. P., com re
 
 8 - O suporte técnico ao planeamento e a consequente operacionalização da gestão integrada à escala sub-regional é assegurada por uma equipa técnica especializada, designada pelo presidente da entidade intermunicipal em razão do território.
 
-9 - No caso de coincidência entre a NUT II e a NUT III, o nível sub-regional é assegurado pela comissão regional, integrando as entidades com assento na comissão sub-regional.
+9 - No caso de coincidência entre a NUTS II e a NUTS III, o nível sub-regional é assegurado pela comissão regional, integrando as entidades com assento na comissão sub-regional.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

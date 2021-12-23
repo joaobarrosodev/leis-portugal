@@ -16,7 +16,7 @@ f) O incumprimento dos deveres de gestão de combustível estabelecidos nos term
 
 g) O incumprimento do dever de manutenção das infraestruturas da rede de pontos de água, estabelecido na subalínea iii) da alínea c) do n.º 1 do artigo 56.º;
 
-h) O incumprimento dos deveres de permissão de acesso e utilização de infraestruturas da rede de pontos de água por parte das forças envolvidas nas fases de prevenção, pré-supressão ou supressão e socorro da cadeia de processos do SGIFR, ou de proceder ao corte de árvores ou à remoção de qualquer estrutura ou instalação que interfira com o acesso e visibilidade do ponto de água, em violação do disposto nas subalíneas i) e ii) da alínea c) do n.º 1 do artigo 56.º;
+h) O incumprimento dos deveres de permissão de acesso e utilização de infraestruturas da rede de pontos de água por parte das forças envolvidas nas fases de prevenção, pré-supressão ou supressão e socorro da cadeia de processos do SGIFR, ou de proceder ao corte de árvores ou à remoção de qualquer estrutura ou instalação que interfira com o acesso e visibilidade do ponto de água, em violação do disposto nas subalíneas ii) e iii) da alínea c) do n.º 1 do artigo 56.º;
 
 i) O incumprimento do dever de facultar o acesso aos postos de vigia à entidade responsável pela sua coordenação ou utilização, em violação do disposto na subalínea ii) da alínea d) do n.º 1 do artigo 56.º;
 
@@ -40,7 +40,7 @@ r) A realização de queimadas sem autorização do município, exigível nos te
 
 s) A realização de queimadas sem a comunicação prévia exigível nos termos do n.º 4 do artigo 65.º;
 
-t) A realização de fogueiras, a utilização de fogo ou a queima de amontoados quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», em incumprimento das condições estabelecidas nos n.os 2, 3 e 4 do artigo 66.º;
+t) A realização de fogueiras, a utilização de fogo ou a queima de amontoados quando se verifique um nível de perigo de incêndio rural 'muito elevado' ou 'máximo', em incumprimento das condições estabelecidas nos n.os 1 e 3 do artigo 66.º;
 
 u) O lançamento de balões com mecha acesa e de quaisquer tipos de foguetes quando se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», em violação do disposto na alínea a) do n.º 1 do artigo 67.º;
 
@@ -60,13 +60,13 @@ bb) A utilização nos territórios rurais, quando se verifique um nível de per
 
 2 - As contraordenações previstas no número anterior são puníveis com as seguintes coimas:
 
-a) No caso da contraordenação prevista nas alíneas f) e s) do número anterior, qualificada como «leve», coima de valor entre:
+a) No caso das contraordenações previstas nas alíneas f) e s) do número anterior, qualificadas como 'leves', coima de valor entre:
 
 i) (euro) 150 e (euro) 1500, no caso de pessoas singulares; e
 
 ii) (euro) 500 e (euro) 5000, no caso de pessoas coletivas;
 
-b) No caso das contraordenações previstas nas alíneas a) a e), g), j) a l), n), o), r), v) e x) a aa) do número anterior, qualificadas como «graves», coima de valor entre:
+b) No caso das contraordenações previstas nas alíneas a) a e), g), j) a l), n), o), r), v) e x) a bb) do número anterior, qualificadas como 'graves', coima de valor entre:
 
 i) (euro) 500 (euro) e (euro) 5000, no caso de pessoas singulares; e
 
@@ -94,4 +94,6 @@ d) Suspensão de autorizações, licenças ou alvarás.
 
 6 - As sanções referidas no número anterior têm a duração máxima de dois anos contados a partir da decisão condenatória definitiva.
 
-7 - Para efeitos do disposto na alínea a) do n.º 5, a entidade decisora comunica a decisão, no prazo de 10 dias, à comissão de coordenação e desenvolvimento regional competente, para efeitos de notificação das entidades públicas responsáveis pela concessão de subsídios ou benefícios, tendo em vista a aplicação da sanção.
+7 - Para efeitos do disposto na alínea c) do n.º 5, a entidade decisora comunica a decisão, no prazo de 10 dias, à comissão de coordenação e desenvolvimento regional competente, para efeitos de notificação das entidades públicas responsáveis pela concessão de subsídios ou benefícios, tendo em vista a aplicação da sanção.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

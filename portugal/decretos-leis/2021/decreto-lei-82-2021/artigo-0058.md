@@ -8,10 +8,12 @@
 
 4 - A câmara municipal pode proceder à apropriação e venda do material lenhoso com valor comercial resultante da operação exequenda, para ressarcimento das despesas suportadas com a execução coerciva, sem prejuízo do disposto no número seguinte.
 
-5 - O disposto no n.º 5 não prejudica o recurso aos demais meios de ressarcimento previstos na lei.
+5 - O disposto no número anterior não prejudica o recurso aos demais meios de ressarcimento previstos na lei.
 
 6 - O procedimento de execução coerciva previsto no presente artigo possui natureza urgente.
 
 7 - O disposto no presente artigo aplica-se, também, em caso de incumprimento do disposto na subalínea iii) da alínea c) e na subalínea iii) da alínea d) do n.º 1 do artigo 56.º
 
 8 - Os poderes conferidos à câmara municipal pelo presente artigo podem ser objeto de delegação na freguesia territorialmente competente ou em entidade do setor empresarial local em cujo capital social o município possua participação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

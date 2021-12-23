@@ -28,7 +28,7 @@ d) O coordenador municipal de proteção civil;
 
 e) Representantes das forças de segurança territorialmente competentes;
 
-f) Os elementos de comando dos corpos de bombeiros existentes no concelho;
+f) Um elemento de comando dos corpos de bombeiros existentes no concelho;
 
 g) Os representantes das organizações de produtores florestais com atividade no município;
 
@@ -39,3 +39,5 @@ i) Outras entidades e personalidades a convite do presidente da comissão, nomea
 4 - Cada comissão municipal de gestão integrada de fogos rurais funciona junto do respetivo município, que lhe presta o necessário apoio logístico.
 
 5 - As comissões municipais de gestão integrada de fogos rurais são apoiadas no desenvolvimento da sua atividade por um secretariado técnico assegurado pelos respetivos municípios, designadamente o gabinete técnico florestal e o serviço municipal de proteção civil.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01

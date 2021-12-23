@@ -10,10 +10,12 @@ c) Adoção de medidas de proteção relativas à resistência do edifício à p
 
 d) Adoção de medidas relativas à contenção de possíveis fontes de ignição de incêndios no edifício e respetivo logradouro.
 
-2 - Para efeitos do disposto na alínea a) do número anterior, quando a faixa de proteção integre rede secundária estabelecida no programa sub-regional ou territórios não florestais, a área destes pode ser contabilizada na distância mínima exigida.
+2 - Para efeitos do disposto na alínea a) do número anterior, quando a faixa de gestão de combustível integre rede secundária estabelecida no programa sub-regional ou territórios não florestais, a área destes pode ser contabilizada na distância mínima exigida.
 
 3 - Nas obras de ampliação de edifícios inseridos exclusivamente em empreendimentos de turismo de habitação e de turismo no espaço rural, e nas obras de construção ou ampliação de edifícios destinados exclusivamente às atividades agrícola, pecuária, aquícola, piscícola, florestal, incluindo atividades industriais conexas e exclusivamente dedicadas ao aproveitamento e valorização dos produtos e subprodutos da respetiva exploração, ou de edifícios integrados em infraestruturas de produção, armazenamento, transporte e distribuição de energia elétrica, ou ao transporte de gás, de biocombustíveis e de produtos petrolíferos, pode o município, a pedido do interessado e em função da análise de risco subscrita por técnico com qualificação de nível 6 ou superior em proteção civil ou ciências conexas, reduzir até um mínimo de 10 m a largura da faixa prevista nas alíneas a) e b) do n.º 1, desde que verificadas as restantes condições previstas no mesmo número e obtido parecer favorável da comissão municipal de gestão integrada de fogos rurais, aplicando-se o disposto nos n.os 3 e 4 do artigo anterior.
 
 4 - O disposto nas alíneas c) e d) do n.º 1 aplica-se também às obras de reconstrução de edifícios.
 
 5 - O disposto no presente artigo não obsta à reclassificação de solo rústico como solo urbano, nos termos da lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39-A/2021 - Diário da República n.º 238/2021, 3º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056), produz efeitos a partir de 2022-01-01
