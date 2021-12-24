@@ -2,7 +2,7 @@
 
 1 - Quem praticar os factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 10 anos, ou com a pena correspondente ao crime praticado, agravada de um terço nos seus limites mínimo e máximo, se for igual ou superior àquela, não podendo a pena aplicada exceder o limite referido no n.º 2 do artigo 41.º do Código Penal.
 
-2 - Quem praticar crime de furto qualificado, roubo, extorsão, burla informática e nas comunicações, falsidade informática, ou falsificação de documento com vista ao cometimento dos factos previstos no n.º 1 do artigo 2.º, é punido com a pena correspondente ao crime praticado, agravada de um terço nos seus limites mínimo e máximo.
+2 - Quem praticar crime de furto qualificado, roubo, extorsão, burla informática e nas comunicações, abuso de cartão de garantia ou de cartão, dispositivo ou dados de pagamento, falsidade informática, contrafação de cartões ou outros dispositivos de pagamento, uso de cartões ou outros dispositivos de pagamento contrafeitos, aquisição de cartões ou outros dispositivos de pagamento contrafeitos, atos preparatórios da contrafação ou falsificação de documento com vista ao cometimento dos factos previstos no n.º 1 do artigo 2.º, é punido com a pena correspondente ao crime praticado, agravada em um terço nos seus limites mínimo e máximo.
 
 3 - Quem, por qualquer meio, difundir mensagem ao público incitando à prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 1 a 5 anos.
 
@@ -25,6 +25,8 @@
 12 - Quem organizar ou facilitar a viagem ou tentativa de viagem previstas nos números anteriores, é punido com pena de prisão até 4 anos.
 
 13 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua actividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado, impedir que o resultado que a lei quer evitar se verifique, ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/16-2019-119556786), em vigor a partir de 2019-02-15
 
