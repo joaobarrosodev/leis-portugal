@@ -278,7 +278,7 @@
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
-[Artigo 90.º-A — Penas aplicáveis às pessoas colectivas](codigo-penal/artigo-0090-a.md)
+[Artigo 90.º-A — Penas aplicáveis e determinação da pena](codigo-penal/artigo-0090-a.md)
 
 [Artigo 90.º-B — Pena de multa](codigo-penal/artigo-0090-b.md)
 
@@ -652,7 +652,7 @@
 
 [Artigo 224.º — Infidelidade](codigo-penal/artigo-0224.md)
 
-[Artigo 225.º — Abuso de cartão de garantia ou de crédito](codigo-penal/artigo-0225.md)
+[Artigo 225.º — Abuso de cartão de garantia ou de cartão, dispositivo ou dados de pagamento](codigo-penal/artigo-0225.md)
 
 [Artigo 226.º — Usura](codigo-penal/artigo-0226.md)
 
@@ -666,9 +666,9 @@
 
 [Artigo 229.º — Favorecimento de credores](codigo-penal/artigo-0229.md)
 
-[Artigo 230.º — Perturbação de arrematações](codigo-penal/artigo-0230.md)
-
 [Artigo 229.º-A — Agravação](codigo-penal/artigo-0229-a.md)
+
+[Artigo 230.º — Perturbação de arrematações](codigo-penal/artigo-0230.md)
 
 [Artigo 231.º — Receptação](codigo-penal/artigo-0231.md)
 
@@ -1040,7 +1040,7 @@
 
 #### Secção I — Da corrupção
 
-[Artigo 372.º — Recebimento indevido de vantagem](codigo-penal/artigo-0372.md)
+[Artigo 372.º — Recebimento ou oferta indevidos de vantagem](codigo-penal/artigo-0372.md)
 
 [Artigo 373.º — Corrupção passiva](codigo-penal/artigo-0373.md)
 
@@ -1057,6 +1057,8 @@
 [Artigo 376.º — Peculato de uso](codigo-penal/artigo-0376.md)
 
 [Artigo 377.º — Participação económica em negócio](codigo-penal/artigo-0377.md)
+
+[Artigo 377.º-A — Atenuação especial da pena](codigo-penal/artigo-0377-a.md)
 
 #### Secção III — Do abuso de autoridade
 

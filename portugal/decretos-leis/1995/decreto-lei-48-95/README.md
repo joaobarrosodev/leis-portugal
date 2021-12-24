@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-09-07 | Lei n.º 102/2019 |
 | 2020-09-01 | Lei n.º 58/2020 e mais 1 ato |
 | 2021-08-17 | Lei n.º 57/2021 |
+| 2021-12-24 | Lei n.º 79/2021 |

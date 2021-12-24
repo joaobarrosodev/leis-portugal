@@ -8,6 +8,8 @@
 
 4 - Se a medida de internamento dever cessar, mas o delinquente não tiver sido colocado em liberdade condicional nos termos dos números anteriores, é-o uma vez atingido o tempo correspondente a dois terços da pena. A requerimento do condenado, o tempo de prisão que faltar para dois terços da pena pode ser substituído, até ao máximo de 1 ano, por prestação de trabalho a favor da comunidade, nos termos do artigo 58.º
 
-5 - É correspondentemente aplicável o disposto nos n.os 1 e 5 do artigo 61.º
+5 - É correspondentemente aplicável o disposto nos n.os 1 e 4 do artigo 61.º
 
 6 - Se a prestação de trabalho a favor da comunidade ou a liberdade condicional forem revogadas, nos termos do n.º 2 do artigo 59.º ou do artigo 64.º, o tribunal decide se o agente deve cumprir o resto da pena ou continuar o internamento pelo mesmo tempo.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24

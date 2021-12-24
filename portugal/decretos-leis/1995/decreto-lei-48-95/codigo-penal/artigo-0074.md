@@ -1,6 +1,6 @@
 ###### Artigo 74.º — Dispensa de pena
 
-1 - Quando o crime for punível com pena de prisão não superior a 6 meses, ou só com multa não superior a 120 dias, pode o tribunal declarar o réu culpado mas não aplicar qualquer pena se:
+1 - Quando o crime for punível com pena de prisão não superior a 6 meses, ou só com multa não superior a 120 dias, pode o tribunal declarar o arguido culpado mas não aplicar qualquer pena se:
 
 a) A ilicitude do facto e a culpa do agente forem diminutas;
 
@@ -11,3 +11,5 @@ c) À dispensa de pena se não opuserem razões de prevenção.
 2 - Se o juiz tiver razões para crer que a reparação do dano está em vias de se verificar, pode adiar a sentença para reapreciação do caso dentro de 1 ano, em dia que logo marcará.
 
 3 - Quando uma outra norma admitir, com carácter facultativo, a dispensa de pena, esta só tem lugar se no caso se verificarem os requisitos contidos nas alíneas do n.º 1.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24

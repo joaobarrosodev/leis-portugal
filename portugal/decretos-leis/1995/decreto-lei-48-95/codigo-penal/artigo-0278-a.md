@@ -4,8 +4,10 @@
 
 2 - Não são puníveis as obras de escassa relevância urbanística, assim classificadas por lei.
 
-3 - As pessoas colectivas e entidades equiparadas são responsáveis, nos termos gerais, pelo crime previsto no n.º 1 do presente artigo.
+3 - (Revogado.)
 
 4 - Pode o tribunal ordenar, na decisão de condenação, a demolição da obra ou a restituição do solo ao estado anterior, à custa do autor do facto.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 32/2010 - Diário da República n.º 171/2010, Série I de 2010-09-02](https://diariodarepublica.pt/dr/detalhe/lei/32-2010-344253), em vigor a partir de 2011-03-01

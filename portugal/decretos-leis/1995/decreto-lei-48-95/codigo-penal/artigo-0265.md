@@ -16,7 +16,9 @@ a) No caso de alínea a) do número anterior, com prisão até 1 ano ou multa at
 
 b) No caso da alínea b) do número anterior, com pena de multa até 90 dias.
 
-3 - No caso da alínea a) do n.º 1, a tentativa é punível.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 39/2016 - Diário da República n.º 241/2016, Série I de 2016-12-19](https://diariodarepublica.pt/dr/detalhe/lei/39-2016-105387217), em vigor a partir de 2016-12-24
 
