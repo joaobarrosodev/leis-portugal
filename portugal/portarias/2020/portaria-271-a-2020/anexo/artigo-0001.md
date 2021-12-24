@@ -14,7 +14,9 @@ c) 'APOIAR + SIMPLES';
 
 d) 'APOIAR RENDAS'.
 
-4 - No âmbito do Programa APOIAR, as decisões de concessão de incentivo por parte da Autoridade de Gestão (AG) do Programa Operacional Temático Competitividade e Internacionalização são adotadas até à data limite de 31 de dezembro de 2021.
+4 - No âmbito do Programa APOIAR, as decisões de concessão de incentivo por parte da autoridade de gestão (AG) do Programa Operacional Temático Competitividade e Internacionalização são adotadas até à data limite de 30 de junho de 2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317-B/2021 - Diário da República n.º 247/2021, 2º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/317-b-2021-176519579), em vigor a partir de 2021-12-24, produz efeitos a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 69-A/2021 - Diário da República n.º 58/2021, 2º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/portaria/69-a-2021-160195066), em vigor a partir de 2021-03-25
 

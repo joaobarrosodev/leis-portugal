@@ -26,9 +26,21 @@ a) No caso das empresas com uma diminuição da faturação comunicada à AT no 
 
 b) No caso das empresas com uma diminuição da faturação comunicada à AT no sistema e-Fatura superior a 50 %, em 7500 euros.
 
-6 - O disposto nos números anteriores aplica-se retroativamente às candidaturas já submetidas, cabendo à autoridade de gestão proceder ao ajustamento do apoio, nos termos a definir nos avisos para apresentação de candidatura.
+6 - No caso das empresas com atividade principal afetada pelas determinações legais ou administrativas decorrentes da situação de calamidade, decretada pela Resolução do Conselho de Ministros n.º 157/2021, de 27 de novembro, na sua redação atual, enquadrada nos CAE 56302, 56304, 56305, 59 e 90, é atribuído um apoio suplementar de valor equivalente ao apurado nos termos do n.º 4, sendo os limites máximos definidos nos anteriores n.os 4 e 5 alterados nos seguintes termos:
 
-7 - No caso dos ENI elegíveis à medida 'APOIAR RENDAS', o incentivo apurado nos termos dos números anteriores é acumulável com o incentivo que resultar da aplicação do disposto no artigo 13.º-C.
+a) No caso das empresas cuja atividade principal se enquadra nos CAE 56302, 56304 e 56305, com uma diminuição da faturação comunicada à AT no sistema e-Fatura entre 25 % e 50 %, o limite definido na alínea a) do n.º 5 é alargado para 10 000 euros;
+
+b) No caso das empresas cuja atividade principal se enquadra nos CAE 56302, 56304 e 56305, com uma diminuição da faturação comunicada à AT no sistema e-Fatura superior a 50 %, o limite definido na alínea b) do n.º 5 é alargado para 15 000 euros;
+
+c) No caso das empresas cuja atividade principal se enquadra nos CAE 59 e 90, com uma diminuição da faturação comunicada à AT no sistema e-Fatura entre 25 % e 50 %, o limite definido na alínea a) do n.º 4 é alargado para 2000 euros;
+
+d) No caso das empresas cuja atividade principal se enquadra nos CAE 59 e 90, com uma diminuição da faturação comunicada à AT no sistema e-Fatura superior a 50 %, o limite definido na alínea b) do n.º 4 é alargado para 3000 euros.
+
+7 - O disposto nos números anteriores aplica-se retroativamente às candidaturas já submetidas, cabendo à autoridade de gestão proceder ao ajustamento do apoio, nos termos a definir nos avisos para apresentação de candidatura.
+
+8 - No caso dos ENI elegíveis à medida 'APOIAR RENDAS', o incentivo apurado nos termos dos números anteriores é acumulável com o incentivo que resultar da aplicação do disposto no artigo 13.º-C.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 317-B/2021 - Diário da República n.º 247/2021, 2º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/portaria/317-b-2021-176519579), em vigor a partir de 2021-12-24, produz efeitos a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 168-B/2021 - Diário da República n.º 148/2021, 2º Suplemento, Série I de 2021-08-02](https://diariodarepublica.pt/dr/detalhe/portaria/168-b-2021-168903112), em vigor a partir de 2021-08-03
 
