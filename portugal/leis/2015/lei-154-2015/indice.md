@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ## Título I — Da Ordem dos Solicitadores e dos Agentes de Execução
@@ -106,13 +108,11 @@
 
 ##### Subsecção VI — Conselho fiscal
 
-##### Subsecção VII — Congresso
-
 [Artigo 35.º — Composição](anexo/artigo-0035.md)
 
 [Artigo 36.º — Competências](anexo/artigo-0036.md)
 
-##### Subsecção VIII — Assembleias de representantes dos colégios profissionais
+##### Subsecção VII — Congresso
 
 [Artigo 37.º — Composição](anexo/artigo-0037.md)
 
@@ -120,13 +120,15 @@
 
 [Artigo 39.º — Competências](anexo/artigo-0039.md)
 
-##### Subsecção IX — Conselhos profissionais
+##### Subsecção VIII — Assembleias de representantes dos colégios profissionais
 
 [Artigo 40.º — Composição](anexo/artigo-0040.md)
 
 [Artigo 41.º — Reuniões](anexo/artigo-0041.md)
 
 [Artigo 42.º — Competência](anexo/artigo-0042.md)
+
+##### Subsecção IX — Conselhos profissionais
 
 [Artigo 43.º — Composição](anexo/artigo-0043.md)
 
