@@ -1,7 +1,3 @@
-Resolução do Conselho de Ministros n.º 157/2021
-
-Sumário: Declara a situação de calamidade no âmbito da pandemia da doença COVID-19.
-
 A evolução da situação epidemiológica em Portugal e, sobretudo, nos restantes Estados-Membros da União Europeia, tem evidenciado uma trajetória ascendente no que concerne ao número de novos casos diários da doença COVID-19, estando a verificar-se, de igual modo, um crescimento acentuado da taxa de incidência e do índice de transmissibilidade do vírus SARS-CoV-2.
 
 Apesar de, fruto da elevada taxa de vacinação atingida em Portugal, os indicadores de pressão sobre o Serviço Nacional de Saúde e o impacto na mortalidade estarem abaixo dos níveis de referência propostos pelos peritos, a realidade referida exige a adoção imediata de medidas preventivas, de modo a tentar evitar o agravamento da situação epidemiológica.
@@ -36,11 +32,15 @@ b) A fixação de regras de funcionamento de estabelecimentos industriais, comer
 
 c) A fixação de regras aplicáveis ao tráfego aéreo e aos aeroportos.
 
-d) (Revogada.)
+d) Nos dias 24, 25, 30 e 31 de dezembro de 2021 e 1 de janeiro de 2022, a limitação ou condicionamento de acesso, circulação ou permanência de pessoas em espaços frequentados pelo público, bem como dispersão das concentrações superiores a 10 pessoas, salvo se todos forem pertencentes ao mesmo agregado familiar que coabite;
 
 e) A limitação ou condicionamento de certas atividades económicas.
 
-3 - Reforçar, sem prejuízo dos números anteriores, que compete às forças e serviços de segurança, às polícias municipais, à Autoridade de Segurança Alimentar e Económica e à Autoridade para as Condições do Trabalho fiscalizar o cumprimento do disposto na presente resolução e determinar o reforço das ações de fiscalização do cumprimento do disposto na presente resolução, seja na via pública, nos estabelecimentos comerciais e de restauração ou em locais de trabalho, mediante, designadamente, o encerramento dos estabelecimentos conforme previsto no regime anexo à presente resolução.
+3 - Reforçar, sem prejuízo dos números anteriores, que compete às forças e serviços de segurança, às polícias municipais, à Autoridade de Segurança Alimentar e Económica e à Autoridade para as Condições do Trabalho fiscalizar o cumprimento do disposto na presente resolução e determinar o reforço das ações de fiscalização do cumprimento do disposto na presente resolução, seja na via pública, nos estabelecimentos comerciais e de restauração ou em locais de trabalho, mediante:
+
+a) O encerramento dos estabelecimentos previsto no artigo 26.º do regime anexo à presente resolução e da qual faz parte integrante;
+
+b) No período a que se refere a alínea d) do número anterior, o aconselhamento da não concentração de pessoas na via pública e a dispersão das concentrações superiores a 10 pessoas, salvo se todos forem pertencentes ao mesmo agregado familiar que coabite.
 
 4 - Determinar, no âmbito da declaração da situação de calamidade, o acionamento das estruturas de coordenação política territorialmente competentes.
 
@@ -66,7 +66,7 @@ c) A utilização, quando necessário, do sistema de avisos à população pela 
 
 a) Para efeitos do disposto nos n.os 1 e 3 do artigo 2.º do Decreto-Lei n.º 79-A/2020, de 1 de outubro, na sua redação atual, e sem prejuízo do disposto na alínea seguinte, são considerados todos os concelhos do território nacional continental, sendo recomendável, em todo o mesmo território, a adoção do regime de teletrabalho sempre que as funções em causa o permitam;
 
-b) (Revogada.)
+b) Entre os dias 25 de dezembro de 2021 e 9 de janeiro de 2022, para efeitos do disposto no n.º 2 do artigo 2.º do Decreto-Lei n.º 79-A/2020, de 1 de outubro, na sua redação atual, são considerados todos os concelhos do território nacional continental, bem como a extensão da aplicação deste regime, com as necessárias adaptações, à administração direta e indireta do Estado e a recomendação da sua aplicação para as demais entidades públicas, sem prejuízo do disposto no Despacho n.º 8053-A/2021, de 13 de agosto.
 
 12 - Revogar a Resolução do Conselho de Ministros n.º 135-A/2021, de 29 de setembro.
 
@@ -77,3 +77,5 @@ Presidência do Conselho de Ministros, 25 de novembro de 2021. - O Primeiro-Mini
 ANEXO
 
 Regime da situação de calamidade a que se referem os n.os 2 e 10 da presente resolução
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24

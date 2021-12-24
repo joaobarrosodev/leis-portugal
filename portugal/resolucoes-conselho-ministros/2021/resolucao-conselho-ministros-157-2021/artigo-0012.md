@@ -8,4 +8,6 @@ b) De outro comprovativo de realização laboratorial de teste com resultado neg
 
 2 - O cumprimento do disposto no número anterior é dispensado para os trabalhadores dos espaços ou estabelecimentos bem como a eventuais fornecedores ou prestadores de serviços que habilitem o funcionamento dos mesmos, exceto, em ambos os casos, se tal for exigido ao abrigo de outras normas.
 
-3 - Entre os dias 2 e 9 de janeiro de 2022 são encerrados os bares, outros estabelecimentos de bebidas sem espetáculo e os estabelecimentos com espaço de dança.
+3 - (Revogado.)
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24

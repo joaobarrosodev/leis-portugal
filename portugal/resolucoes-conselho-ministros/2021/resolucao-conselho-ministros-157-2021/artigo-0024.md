@@ -1,0 +1,5 @@
+###### Artigo 24.º — Afetação de espaços acessíveis ao público entre 25 de dezembro de 2021 e 9 de janeiro de 2022
+
+Entre os dias 25 de dezembro de 2021 e 9 de janeiro de 2022 a afetação dos espaços acessíveis ao público deve observar regras de ocupação máxima indicativa de 0,20 pessoas por metro quadrado de área, com exceção dos estabelecimentos de prestação de serviços.
+
+> Aditado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24

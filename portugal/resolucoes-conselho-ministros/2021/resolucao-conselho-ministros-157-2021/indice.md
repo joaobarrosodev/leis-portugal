@@ -55,3 +55,17 @@
 [Artigo 22.º — Medidas aplicáveis em matéria de fronteiras terrestres, marítimas e fluviais](artigo-0022.md)
 
 [Artigo 23.º — Medidas especiais em matéria de testagem](artigo-0023.md)
+
+### Capítulo V — Disposições especiais aplicáveis no período do Natal, do Ano Novo e até 9 de janeiro de 2022
+
+> Aditado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24
+
+[Artigo 24.º — Afetação de espaços acessíveis ao público entre 25 de dezembro de 2021 e 9 de janeiro de 2022](artigo-0024.md)
+
+[Artigo 25.º — Acesso a estabelecimentos turísticos ou de alojamento local entre 25 de dezembro de 2021 e 9 de janeiro de 2022](artigo-0025.md)
+
+[Artigo 26.º — Bares e outros estabelecimentos de bebidas entre 25 de dezembro de 2021 e 9 de janeiro de 2022](artigo-0026.md)
+
+[Artigo 27.º — Eventos entre 25 de dezembro de 2021 e 9 de janeiro de 2022](artigo-0027.md)
+
+[Artigo 28.º — Medidas especiais aplicáveis no período do Natal e do Ano Novo](artigo-0028.md)
