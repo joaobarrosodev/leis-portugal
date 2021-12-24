@@ -13,3 +13,5 @@
 [Artigo 5.º — Alteração ao Decreto-Lei n.º 10-A/2020, de 13 de março](artigo-0005.md)
 
 [Artigo 6.º — Produção de efeitos](artigo-0006.md)
+
+[Assinatura](assinatura.md)

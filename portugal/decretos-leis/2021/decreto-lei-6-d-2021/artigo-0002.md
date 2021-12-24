@@ -6,4 +6,6 @@ a) O artigo 3.º-B é aplicável em 2021;
 
 b) A permissão prevista no n.º 1 do artigo 4.º é aplicável até 30 de junho de 2021;
 
-c) Os n.os 1 e 2 do artigo 6.º são aplicáveis até 31 de dezembro de 2021.
+c) (Revogada.)
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
