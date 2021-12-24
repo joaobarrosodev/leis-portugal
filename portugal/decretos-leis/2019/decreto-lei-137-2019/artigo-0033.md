@@ -20,7 +20,7 @@ ii) De devassa por meio da informática;
 
 iii) De burla informática e nas comunicações;
 
-iv) Relativos à interferência e manipulação ilegítima de meios de pagamento eletrónicos e virtuais;
+iv) Relativos à interferência, utilização ou manipulação ilegítima de meios de pagamento eletrónicos e virtuais;
 
 v) De espionagem, quando cometido na forma de um qualquer programa informático concebido para executar ações nocivas que constituam uma ameaça avançada e permanente;
 
@@ -59,3 +59,5 @@ e) Desenvolver ações de contrainformação criminal;
 f) Dar apoio em ações de caráter técnico para recolha de prova digital, nomeadamente, ações encobertas e interceção de dados;
 
 g) Apoiar investigações que exijam conhecimentos técnicos especializados relativos, nomeadamente, a redes de anonimização, mercados e moedas virtuais, análise de programas maliciosos.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
