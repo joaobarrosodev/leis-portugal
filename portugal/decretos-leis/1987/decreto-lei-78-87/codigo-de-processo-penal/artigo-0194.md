@@ -6,7 +6,7 @@
 
 3 - Durante o inquérito, o juiz não pode aplicar medida de coação mais grave, quanto à sua natureza, medida ou modalidade de execução, com fundamento na alínea b) do artigo 204.º nem medida de garantia patrimonial mais grave do que a requerida pelo Ministério Público, sob pena de nulidade.
 
-4 - A aplicação referida no n.º 1 é precedida de audição do arguido, ressalvados os casos de impossibilidade devidamente fundamentada, e pode ter lugar no acto de primeiro interrogatório judicial, aplicando-se sempre à audição o disposto no n.º 4 do artigo 141.º
+4 - A aplicação referida no n.º 1 é precedida da audição presencial do arguido, ressalvados os casos de impossibilidade devidamente fundamentada, e pode ter lugar no ato de primeiro interrogatório judicial, aplicando-se sempre à audição o disposto no n.º 4 do artigo 141.º
 
 5 - Durante o inquérito, e salvo impossibilidade devidamente fundamentada, o juiz decide a aplicação de medida de coacção ou de garantia patrimonial a arguido não detido, no prazo de cinco dias a contar do recebimento da promoção do Ministério Público.
 
@@ -20,7 +20,7 @@ c) A qualificação jurídica dos factos imputados;
 
 d) A referência aos factos concretos que preenchem os pressupostos de aplicação da medida, incluindo os previstos nos artigos 193.º e 204.º
 
-7 - Sem prejuízo do disposto na alínea b) do número anterior, não podem ser considerados para fundamentar a aplicação ao arguido de medida de coacção ou de garantia patrimonial, à excepção do termo de identidade e residência, quaisquer factos ou elementos do processo que lhe não tenham sido comunicados durante a audição a que se refere o n.º 3.
+7 - Sem prejuízo do disposto na alínea b) do número anterior, não podem ser considerados para fundamentar a aplicação ao arguido de medida de coação ou de garantia patrimonial, à exceção do termo de identidade e residência, quaisquer factos ou elementos do processo que lhe não tenham sido comunicados durante a audição a que se refere o n.º 4.
 
 8 - Sem prejuízo do disposto na alínea b) do n.º 6, o arguido e o seu defensor podem consultar os elementos do processo determinantes da aplicação da medida de coação ou de garantia patrimonial, à exceção do termo de identidade e residência, durante o interrogatório judicial e no prazo previsto para a interposição de recurso.
 
@@ -29,6 +29,8 @@ d) A referência aos factos concretos que preenchem os pressupostos de aplicaç�
 10 - No caso de prisão preventiva, o despacho é comunicado de imediato ao defensor e, sempre que o arguido o pretenda, a parente ou a pessoa da sua confiança.
 
 11 - Sendo o arguido menor, o despacho referido no n.º 1 é comunicado, de imediato, aos titulares das responsabilidades parentais, ao seu representante legal ou à pessoa que tiver a sua guarda de facto.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23
 

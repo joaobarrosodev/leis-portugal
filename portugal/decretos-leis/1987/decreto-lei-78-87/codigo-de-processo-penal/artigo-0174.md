@@ -16,7 +16,11 @@ b) Em que os visados consintam, desde que o consentimento prestado fique, por qu
 
 c) Aquando de detenção em flagrante por crime a que corresponda pena de prisão.
 
-6 - Nos casos referidos na alínea a) do número anterior, a realização da diligência é, sob pena de nulidade, imediatamente comunicada ao juiz de instrução e por este apreciada em ordem à sua validação.
+6 - Sendo a pessoa coletiva ou entidade equiparada a visada pela diligência, o consentimento para o efeito só pode ser colhido junto do representante.
+
+7 - Nos casos referidos na alínea a) do n.º 5, a realização da diligência é, sob pena de nulidade, imediatamente comunicada ao juiz de instrução e por este apreciada em ordem à sua validação.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 39/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/39-2020-140431165), em vigor a partir de 2020-10-01
 

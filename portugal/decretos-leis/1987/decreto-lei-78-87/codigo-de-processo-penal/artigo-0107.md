@@ -10,7 +10,9 @@
 
 5 - Independentemente do justo impedimento, pode o acto ser praticado, no prazo, nos termos e com as mesmas consequências que em processo civil, com as necessárias adaptações.
 
-6 - Quando o procedimento se revelar de excepcional complexidade, nos termos da parte final do n.º 3 do artigo 215.º, o juiz, a requerimento do Ministério Público, do assistente, do arguido ou das partes civis, pode prorrogar os prazos previstos nos artigos 78.º, 287.º e 315.º e nos n.os 1 e 3 do artigo 411.º, até ao limite máximo de 30 dias.
+6 - Quando o procedimento se revelar de excecional complexidade, nos termos da parte final do n.º 3 do artigo 215.º, os prazos previstos nos artigos 78.º, 284.º, n.º 1, 287.º, 311.º-A, 411.º, n.os 1 e 3, e 413.º, n.º 1, são aumentados em 30 dias, sendo que, quando a excecional complexidade o justifique, o juiz, a requerimento, pode fixar prazo superior.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

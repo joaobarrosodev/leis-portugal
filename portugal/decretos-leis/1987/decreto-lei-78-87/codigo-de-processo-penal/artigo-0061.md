@@ -40,6 +40,10 @@ c) Prestar termo de identidade e residência logo que assuma a qualidade de argu
 
 d) Sujeitar-se a diligências de prova e a medidas de coacção e garantia patrimonial especificadas na lei e ordenadas e efectuadas por entidade competente.
 
+7 - Os direitos e os deveres previstos nos números anteriores são exercidos e cumpridos pela pessoa coletiva ou entidade equiparada, através do seu representante.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23

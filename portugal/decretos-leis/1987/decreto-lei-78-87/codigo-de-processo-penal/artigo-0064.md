@@ -24,6 +24,10 @@ h) Nos demais casos que a lei determinar.
 
 4 - No caso previsto no número anterior, o arguido é informado, no despacho de acusação, de que fica obrigado, caso seja condenado, a pagar os honorários do defensor oficioso, salvo se lhe for concedido apoio judiciário, e que pode proceder à substituição desse defensor mediante a constituição de advogado.
 
+5 - Sendo arguida uma pessoa coletiva ou entidade equiparada é correspondentemente aplicável o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

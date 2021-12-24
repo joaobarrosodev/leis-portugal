@@ -2,7 +2,7 @@
 
 1 - Na conferência intervêm o presidente da secção, o relator e um juiz-adjunto.
 
-2 - A discussão é dirigida pelo presidente, que, porém, só vota, para desempatar, quando não puder formar-se maioria com os votos do relator e do juiz-adjunto.
+2 - (Revogado.)
 
 3 - O recurso é julgado em conferência quando:
 
@@ -11,6 +11,8 @@ a) Tenha sido apresentada reclamação da decisão sumária prevista no n.º 6 d
 b) A decisão recorrida não conheça, a final, do objecto do processo, nos termos da alínea a) do n.º 1 do artigo 97.º; ou
 
 c) Não tiver sido requerida a realização de audiência e não seja necessário proceder à renovação da prova nos termos do artigo 430.º
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

@@ -1,6 +1,6 @@
 ###### Artigo 335.º — Declaração de contumácia
 
-1 - Fora dos casos previstos nos n.os 1 e 2 do artigo anterior, se, depois de realizadas as diligências necessárias à notificação a que se refere o artigo o n.º 2 e a primeira parte do n.º 3 do artigo 313.º, não for possível notificar o arguido do despacho que designa o dia para a audiência, ou executar a detenção ou a prisão preventiva referidas nos artigos 116.º, n.º 2, e 254.º, ou consequentes a uma evasão, o arguido é notificado por editais para se apresentar em juízo, num prazo até 30 dias, sob pena de ser declarado contumaz.
+1 - Fora dos casos previstos nos n.os 1 e 2 do artigo anterior, se, depois de realizadas as diligências necessárias à notificação a que se refere o n.º 1 e primeira parte do n.º 4 do artigo 311.º-A, ou à notificação a que se refere o n.º 1 do artigo 313.º, não for possível notificar o arguido do despacho para apresentação de contestação ou do despacho que designa a data da audiência, ou executar a detenção ou a prisão preventiva referidas no n.º 2 do artigo 116.º e no artigo 254.º, ou consequentes a uma evasão, o arguido é notificado por editais para apresentar contestação ou apresentar-se em juízo, num prazo até 30 dias, sob pena de ser declarado contumaz.
 
 2 - Os editais contêm as indicações tendentes à identificação do arguido, do crime que lhe é imputado e das disposições legais que o punem e a comunicação de que, não se apresentando no prazo assinado, será declarado contumaz.
 
@@ -9,6 +9,10 @@
 4 - Em caso de conexão de processos, a declaração de contumácia implica a separação daqueles em que tiver sido proferida.
 
 5 - A declaração de contumácia não impede o prosseguimento do processo para efeitos da declaração da perda de instrumentos, produtos e vantagens a favor do Estado.
+
+6 - Os números anteriores são correspondentemente aplicáveis à pessoa coletiva ou entidade equiparada arguida, sendo a notificação edital feita nos termos do n.º 17 do artigo 113.º
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 

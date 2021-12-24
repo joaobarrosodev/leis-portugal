@@ -14,6 +14,10 @@ b) Da perda dos instrumentos, produtos e vantagens de facto ilícito típico ou 
 
 5 - A caução económica mantém-se distinta e autónoma relativamente à caução referida no artigo 197.º e subsiste até à decisão final absolutória ou até à extinção das obrigações. Em caso de condenação, são pagas pelo seu valor, sucessivamente, a multa, a taxa de justiça, as custas do processo, a indemnização e outras obrigações civis e, ainda, o valor correspondente aos instrumentos, produtos e vantagens do crime.
 
+6 - A caução económica é aplicável à pessoa coletiva ou entidade equiparada.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 30/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -10,7 +10,7 @@ c) No caso de o ofendido morrer sem ter renunciado à queixa, o cônjuge sobrevi
 
 d) No caso de o ofendido ser menor de 16 anos ou por outro motivo incapaz, o representante legal e, na sua falta, as pessoas indicadas na alínea anterior, segundo a ordem aí referida, ou, na ausência dos demais, a entidade ou instituição com responsabilidades de protecção, tutelares ou educativas, quando o mesmo tenha sido judicialmente confiado à sua responsabilidade ou guarda, salvo se alguma delas houver auxiliado ou comparticipado no crime;
 
-e) Qualquer pessoa nos crimes contra a paz e a humanidade, bem como nos crimes de tráfico de influência, favorecimento pessoal praticado por funcionário, denegação de justiça, prevaricação, corrupção, peculato, participação económica em negócio, abuso de poder e de fraude na obtenção ou desvio de subsídio ou subvenção.
+e) Qualquer pessoa nos crimes contra a paz e a humanidade, bem como nos crimes de tráfico de influência, favorecimento pessoal praticado por funcionário, denegação de justiça, prevaricação, recebimento ou oferta indevidos de vantagem, corrupção, peculato, participação económica em negócio, abuso de poder e de fraude na obtenção ou desvio de subsídio ou subvenção.
 
 2 - Tratando-se de procedimento dependente de acusação particular, o requerimento tem lugar no prazo de 10 dias a contar da advertência referida no n.º 4 do artigo 246.º
 
@@ -25,6 +25,10 @@ c) No prazo para interposição de recurso da sentença.
 4 - O juiz, depois de dar ao Ministério Público e ao arguido a possibilidade de se pronunciarem sobre o requerimento, decide por despacho, que é logo notificado àqueles.
 
 5 - Durante o inquérito, a constituição de assistente e os incidentes a ela respeitantes podem correr em separado, com junção dos elementos necessários à decisão.
+
+> Nota: [Acórdão do Supremo Tribunal de Justiça n.º 12/2016 - Diário da República n.º 191/2016, Série I de 2016-10-04](https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-justica/12-2016-75462709) Fixa jurisprudência no sentido de que "Após a publicação da sentença proferida em 1.ª Instância, que absolveu o arguido da prática de um crime semipúblico, o ofendido não pode constituir-se assistente, para efeitos de interpor recurso dessa decisão, tendo em vista o disposto no artigo 68.º, n.º 3, do Código de Processo Penal, na redacção vigente antes da entrada em vigor da Lei n.º 130/2015, de 04.09
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 130/2015 - Diário da República n.º 173/2015, Série I de 2015-09-04](https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239), em vigor a partir de 2015-10-04
 

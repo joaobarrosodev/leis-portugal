@@ -1,10 +1,10 @@
 ###### Artigo 40.º — (Impedimento por participação em processo)
 
-Nenhum juiz pode intervir em julgamento, recurso ou pedido de revisão relativos a processo em que tiver:
+1 - Nenhum juiz pode intervir em julgamento, recurso ou pedido de revisão relativos a processo em que tiver:
 
-a) Aplicado medida de coacção prevista nos artigos 200.º a 202.º;
+a) Praticado, ordenado ou autorizado ato previsto no n.º 1 do artigo 268.º ou no n.º 1 do artigo 269.º;
 
-b) Presidido a debate instrutório;
+b) Dirigido a instrução;
 
 c) Participado em julgamento anterior;
 
@@ -12,7 +12,13 @@ d) Proferido ou participado em decisão de recurso anterior que tenha conhecido,
 
 e) Recusado o arquivamento em caso de dispensa de pena, a suspensão provisória ou a forma sumaríssima por discordar da sanção proposta.
 
+2 - Nenhum juiz pode intervir em instrução relativa a processo em que tiver participado nos termos previstos nas alíneas a) ou e) do número anterior.
+
+3 - Nenhum juiz pode intervir em processo que tenha tido origem em certidão por si mandada extrair noutro processo pelos crimes previstos nos artigos 359.º ou 360.º do Código Penal.
+
 > Nota: [Acórdão n.º 186/98 - Diário da República n.º 67/1998, Série I-A de 1998-03-20](https://diariodarepublica.pt/dr/detalhe/acordao/186-1998-197157) Declarada, com força obrigatória geral, a inconstitucionalidade de parte do artigo 40.º
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

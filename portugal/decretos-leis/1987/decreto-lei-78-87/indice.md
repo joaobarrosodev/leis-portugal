@@ -714,6 +714,8 @@
 
 [Artigo 275.º — (Auto de inquérito)](codigo-de-processo-penal/artigo-0275.md)
 
+[Artigo 275.º-A — Residentes fora da comarca](codigo-de-processo-penal/artigo-0275-a.md)
+
 ### Capítulo III — Do encerramento do inquérito
 
 [Artigo 276.º — (Prazos de duração máxima do inquérito)](codigo-de-processo-penal/artigo-0276.md)
@@ -802,9 +804,13 @@
 
 [Artigo 311.º — (Saneamento do processo)](codigo-de-processo-penal/artigo-0311.md)
 
+[Artigo 311.º-A — Despacho para apresentação de contestação](codigo-de-processo-penal/artigo-0311-a.md)
+
+[Artigo 311.º-B — Contestação e rol de testemunhas](codigo-de-processo-penal/artigo-0311-b.md)
+
 [Artigo 312.º — (Data da audiência)](codigo-de-processo-penal/artigo-0312.md)
 
-[Artigo 313.º — (Despacho que designa dia para a audiência)](codigo-de-processo-penal/artigo-0313.md)
+[Artigo 313.º — Notificação do despacho que designa dia para a audiência](codigo-de-processo-penal/artigo-0313.md)
 
 [Artigo 314.º — (Comunicação aos restantes juízes)](codigo-de-processo-penal/artigo-0314.md)
 
@@ -1249,6 +1255,8 @@
 [Artigo 491.º — Não pagamento da multa](codigo-de-processo-penal/artigo-0491.md)
 
 [Artigo 491.º-A — Pagamento da multa a outras entidades](codigo-de-processo-penal/artigo-0491-a.md)
+
+[Artigo 491.º-B — Responsabilidade de terceiros](codigo-de-processo-penal/artigo-0491-b.md)
 
 ### Capítulo II — Da execução da pena suspensa
 

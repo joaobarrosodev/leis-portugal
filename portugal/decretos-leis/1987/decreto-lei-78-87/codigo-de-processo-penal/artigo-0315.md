@@ -8,6 +8,8 @@
 
 4 - Ao rol de testemunhas é aplicável o disposto na alínea d) do n.º 3 e nos n.os 7 e 8 do artigo 283.º
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/1-2018-114582930), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14

@@ -4,12 +4,16 @@
 
 2 - A decisão que decretar a proibição ou a suspensão de exercício de profissão ou actividade que dependa de título público ou de autorização ou homologação de autoridade pública é comunicada, conforme os casos, ao organismo profissional em que o condenado esteja inscrito ou à entidade competente para a autorização ou homologação.
 
-3 - O tribunal pode decretar a apreensão, pelo tempo que durar a proibição, dos documentos que titulem a profissão ou actividade.
+3 - A decisão que decretar a proibição do exercício das funções de gerente ou administrador de sociedade é comunicada ao registo comercial.
 
-4 - A incapacidade eleitoral é comunicada à comissão de recenseamento eleitoral em que o condenado se encontrar inscrito ou dever fazer a inscrição.
+4 - O tribunal pode decretar a apreensão, pelo tempo que durar a proibição, dos documentos que titulem a profissão ou actividade.
 
-5 - A incapacidade para exercer o poder paternal, a tutela, a curatela, a administração de bens ou para ser jurado é comunicada à conservatória do registo civil onde estiver lavrado o registo de nascimento do condenado.
+5 - A incapacidade eleitoral é comunicada à comissão de recenseamento eleitoral em que o condenado se encontrar inscrito ou dever fazer a inscrição, sendo a pena acessória decretada ao abrigo do artigo 27.º-A da Lei n.º 34/87, de 16 de julho, que determina os crimes de responsabilidade dos titulares de cargos políticos, comunicada ao Tribunal Constitucional e à Comissão Nacional de Eleições ou ao órgão ou entidade que nomeie o condenado.
 
-6 - Para além do disposto no números anteriores, o tribunal ordena as providências necessárias para a execução da pena acessória.
+6 - A incapacidade para exercer o poder paternal, a tutela, a curatela, a administração de bens ou para ser jurado é comunicada à conservatória do registo civil onde estiver lavrado o registo de nascimento do condenado.
+
+7 - Para além do disposto no números anteriores, o tribunal ordena as providências necessárias para a execução da pena acessória.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

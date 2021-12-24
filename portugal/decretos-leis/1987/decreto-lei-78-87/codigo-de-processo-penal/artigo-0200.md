@@ -24,6 +24,10 @@ f) Se sujeitar, mediante prévio consentimento, a tratamento de dependência de 
 
 6 - A aplicação de obrigação ou obrigações que impliquem a restrição de contacto entre progenitores são imediatamente comunicadas ao representante do Ministério Público que exerce funções no tribunal competente, para efeitos de instauração, com caráter de urgência, do respetivo processo de regulação ou alteração da regulação do exercício das responsabilidades parentais.
 
+7 - No caso de pessoa coletiva ou entidade equiparada arguida, o juiz pode impor a proibição de contactos, a proibição de adquirir ou usar certos objetos e a obrigação de entrega de certos objetos.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-09-07
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 24/2017 - Diário da República n.º 100/2017, Série I de 2017-05-24](https://diariodarepublica.pt/dr/detalhe/lei/24-2017-107061862), em vigor a partir de 2017-06-23

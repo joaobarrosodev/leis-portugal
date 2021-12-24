@@ -16,7 +16,7 @@ a) Previsto no artigo 299.º, no n.º 1 do artigo 318.º, nos artigos 319.º, 32
 
 b) De furto de veículos ou de falsificação de documentos a eles respeitantes ou de elementos identificadores de veículos;
 
-c) De falsificação de moeda, títulos de crédito, valores selados, selos e equiparados ou da respectiva passagem;
+c) De falsificação de moeda, títulos de crédito, valores selados, selos e equipamentos ou da respetiva passagem, e de contrafação de cartões ou outros dispositivos de pagamento e uso de cartões ou outros dispositivos de pagamento contrafeitos, previstos nos artigos 3.º-A e 3.º-B da Lei n.º 109/2009, de 15 de setembro;
 
 d) De burla, insolvência dolosa, administração danosa do sector público ou cooperativo, falsificação, corrupção, peculato ou de participação económica em negócio;
 
@@ -37,6 +37,8 @@ g) Abrangido por convenção sobre segurança da navegação aérea ou marítima
 7 - A existência de vários processos contra o arguido por crimes praticados antes de lhe ter sido aplicada a prisão preventiva não permite exceder os prazos previstos nos números anteriores.
 
 8 - Na contagem dos prazos de duração máxima da prisão preventiva são incluídos os períodos em que o arguido tiver estado sujeito a obrigação de permanência na habitação.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 
 > Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
