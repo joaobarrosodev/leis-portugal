@@ -12,6 +12,20 @@
 
 [Artigo 3.º — Falsidade informática](artigo-0003.md)
 
+[Artigo 3.º-A — Contrafação de cartões ou outros dispositivos de pagamento](artigo-0003-a.md)
+
+[Artigo 3.º-B — Uso de cartões ou outros dispositivos de pagamento contrafeitos](artigo-0003-b.md)
+
+[Artigo 3.º-C — Aquisição de cartões ou outros dispositivos de pagamento contrafeitos](artigo-0003-c.md)
+
+[Artigo 3.º-D — Atos preparatórios da contrafação](artigo-0003-d.md)
+
+[Artigo 3.º-E — Aquisição de cartões ou outros dispositivos de pagamento obtidos mediante crime informático](artigo-0003-e.md)
+
+[Artigo 3.º-F — Agravação](artigo-0003-f.md)
+
+[Artigo 3.º-G — Moeda virtual](artigo-0003-g.md)
+
 [Artigo 4.º — Dano relativo a programas ou outros dados informáticos](artigo-0004.md)
 
 [Artigo 5.º — Sabotagem informática](artigo-0005.md)
@@ -75,3 +89,5 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)

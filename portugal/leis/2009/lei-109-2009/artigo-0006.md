@@ -4,14 +4,22 @@
 
 2 - Na mesma pena incorre quem ilegitimamente produzir, vender, distribuir ou por qualquer outra forma disseminar ou introduzir num ou mais sistemas informáticos dispositivos, programas, um conjunto executável de instruções, um código ou outros dados informáticos destinados a produzir as acções não autorizadas descritas no número anterior.
 
-3 - A pena é de prisão até 3 anos ou multa se o acesso for conseguido através de violação de regras de segurança.
+3 - A pena é de prisão até 2 anos ou multa até 240 dias se as ações descritas no número anterior se destinarem ao acesso para obtenção de dados registados, incorporados ou respeitantes a cartão de pagamento ou a qualquer outro dispositivo, corpóreo ou incorpóreo, que permita o acesso a sistema ou meio de pagamento.
 
-4 - A pena é de prisão de 1 a 5 anos quando:
+4 - A pena é de prisão até 3 anos ou multa se:
+
+a) O acesso for conseguido através de violação de regras de segurança; ou
+
+b) Através do acesso, o agente obtiver dados registados, incorporados ou respeitantes a cartão de pagamento ou a qualquer outro dispositivo, corpóreo ou incorpóreo, que permita o acesso a sistema ou meio de pagamento.
+
+5 - A pena é de prisão de 1 a 5 anos quando:
 
 a) Através do acesso, o agente tiver tomado conhecimento de segredo comercial ou industrial ou de dados confidenciais, protegidos por lei; ou
 
 b) O benefício ou vantagem patrimonial obtidos forem de valor consideravelmente elevado.
 
-5 - A tentativa é punível, salvo nos casos previstos no n.º 2.
+6 - A tentativa é punível, salvo nos casos previstos nos n.os 2 e 3.
 
-6 - Nos casos previstos nos n.os 1, 3 e 5 o procedimento penal depende de queixa.
+7 - Nos casos previstos nos n.os 1, 4 e 6 o procedimento penal depende de queixa.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
