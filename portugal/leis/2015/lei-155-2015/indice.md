@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor e produção de efeitos](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTO DA ORDEM DOS NOTÁRIOS](anexo-i/anexo.md)
 
 ## Título I — Da Ordem
@@ -259,6 +261,8 @@
 [Artigo 95.º — Direito subsidiário](anexo-i/artigo-0095.md)
 
 [Artigo 96.º — Controlo jurisdicional](anexo-i/artigo-0096.md)
+
+[Anexo II — ESTATUTO DO NOTARIADO](anexo-ii/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
