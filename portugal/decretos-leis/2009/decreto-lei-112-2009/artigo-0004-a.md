@@ -12,7 +12,7 @@ d) Pós-pagamento nos termos legalmente estabelecidos.
 
 2 - A utilização do dispositivo temporário previsto na alínea c) do número anterior deve permitir o pagamento electrónico de portagem mediante formas de pré-pagamento, que garantam a possibilidade de protecção do anonimato.
 
-3 - O pagamento previsto na alínea d) do n.º 1 é efectuado no prazo máximo de cinco dias úteis, devendo o proprietário da viatura assegurar a efectivação do mesmo nas modalidades regulamentadas.
+3 - O pagamento previsto na alínea d) do n.º 1 é efetuado no prazo máximo definido na portaria a que se refere o n.º 2 do artigo 17.º do Regulamento, devendo o proprietário da viatura assegurar a efetivação do mesmo nas modalidades regulamentadas.
 
 4 - A forma de pagamento de portagem previsto na alínea d) do n.º 1 não é aplicável aos veículos de matrícula estrangeira.
 
@@ -31,5 +31,7 @@ d) Os meios e os locais onde pode ser efectuado o respectivo pagamento.
 7 - Nos casos em que as infra-estruturas incluam o sistema de cobrança manual, o pagamento de portagem pode ser feito através de dinheiro ou meio equivalente, no exacto momento da passagem.
 
 8 - Os modos complementares de utilização dos dispositivos electrónicos, incluindo os aspectos técnicos da respectiva interoperabilidade, bem como da regulação das formas de pagamento de portagens, são definidos por portaria do membro do Governo responsável pela área das obras públicas e transportes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2021-176492356), em vigor a partir de 2021-12-25
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 46/2010 - Diário da República n.º 174/2010, Série I de 2010-09-07](https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242), em vigor a partir de 2010-09-08
