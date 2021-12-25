@@ -252,7 +252,9 @@
 
 > Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2014-04-01
 
-[Secção C — Autorização especial de condução](anexo-iv/seccao-c.md)
+#### Secção C — Autorização especial de condução
+
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-04-01
 
 [Anexo V — Normas mínimas relativas à aptidão física e mental para a condução de um veículo a motor](anexo-v/anexo.md)
 
