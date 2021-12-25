@@ -8,4 +8,6 @@
 
 4 - As pessoas singulares referidas nas alíneas f) a i) do artigo 1.º, quando se verifique o preenchimento de pelo menos um dos critérios ali previstos, são notificadas de que passam a ser acompanhadas pela Unidade dos Grandes Contribuintes, mantendo-se nessa situação durante os quatro anos seguintes ao da notificação e ainda que deixem de preencher o critério que levou ao seu acompanhamento por aquela Unidade.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 318/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/318-2021-176492359), em vigor a partir de 2021-12-25
+
 > Retificado pelo/a [Declaração de Retificação n.º 11/2016 - Diário da República n.º 125/2016, Série I de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2016-74843510), em vigor a partir de 2016-05-11

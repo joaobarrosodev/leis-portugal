@@ -28,4 +28,6 @@ h) As pessoas singulares com manifestações de fortuna congruentes com os rendi
 
 i) As pessoas singulares, bem como as sociedades e outras entidades, que não sendo abrangidas por qualquer das alíneas anteriores sejam consideradas relevantes, atendendo à sua relação jurídica ou económica com os sujeitos passivos abrangidos por essas alíneas.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 318/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/318-2021-176492359), em vigor a partir de 2021-12-25
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 159/2018 - Diário da República n.º 105/2018, Série I de 2018-06-01](https://diariodarepublica.pt/dr/detalhe/portaria/159-2018-115414933), em vigor a partir de 2018-06-06, produz efeitos a partir de 2018-01-01
