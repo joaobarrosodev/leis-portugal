@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento do Sistema Tarifário dos Portos da Região Autónoma dos Açores
 
 ### Capítulo I — Disposições gerais
@@ -31,6 +33,8 @@
 [Artigo 8.º — Cobrança de taxas](anexo/artigo-0008.md)
 
 [Artigo 9.º — Competência das autoridades portuárias](anexo/artigo-0009.md)
+
+[Artigo 9.º-A — Fatura Única Portuária por Escala de Navio](anexo/artigo-0009-a.md)
 
 [Artigo 10.º — Actualização das taxas das autoridades portuárias](anexo/artigo-0010.md)
 
