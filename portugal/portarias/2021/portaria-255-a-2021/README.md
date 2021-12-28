@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-11-18 | Portaria n.º 255-A/2021 |
 | 2021-12-04 | Portaria n.º 281-A/2021 |
 | 2021-12-22 | Portaria n.º 312-A/2021 |
+| 2021-12-28 | Portaria n.º 319-A/2021 |
