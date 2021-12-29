@@ -34,6 +34,14 @@ o) Assegurar a realização de outras tarefas que, no âmbito da sua área de co
 
 2 - A DSCAFIE é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
-3 - A DSCAFIE integra a Divisão da Atividade Física Desportiva e Instalações.
+3 - A DSCAFIE integra os serviços seguintes:
+
+a) Divisão da Atividade Física Desportiva e Instalações;
+
+b) Secção de Pessoal, Expediente e Arquivo;
+
+c) Núcleo da Contabilidade, Informática e Gestão Financeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 32/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/32-2021-176631063), em vigor a partir de 2021-12-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 24/2021/A - Diário da República n.º 173/2021, Série I de 2021-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2021-170794630), em vigor a partir de 2021-09-07

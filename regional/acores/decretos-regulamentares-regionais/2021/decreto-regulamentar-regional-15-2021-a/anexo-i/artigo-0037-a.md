@@ -8,7 +8,7 @@ b) Organizar e manter atualizado o cadastro e o registo biográfico dos trabalha
 
 c) Assegurar a receção e expedição da correspondência e documentação;
 
-d) Organizar e manter o arquivo geral da SRSD;
+d) Organizar e manter o arquivo geral da DRD;
 
 e) Emitir certidões;
 
@@ -19,5 +19,7 @@ g) Efetuar as operações de controlo da assiduidade e pontualidade dos trabalha
 h) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A SPEA é dirigida por um coordenador técnico, da carreira de assistente técnico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 32/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/32-2021-176631063), em vigor a partir de 2021-12-29
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 24/2021/A - Diário da República n.º 173/2021, Série I de 2021-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2021-170794630), em vigor a partir de 2021-09-07

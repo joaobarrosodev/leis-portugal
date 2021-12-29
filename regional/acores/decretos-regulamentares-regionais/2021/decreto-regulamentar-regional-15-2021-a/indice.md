@@ -112,9 +112,9 @@
 
 [Artigo 37.º — Divisão da Atividade Física Desportiva e Instalações](anexo-i/artigo-0037.md)
 
-[Artigo 38.º — Núcleo da Contabilidade, Informática e Gestão Financeira](anexo-i/artigo-0038.md)
-
 [Artigo 37.º-A — Secção de Pessoal, Expediente e Arquivo](anexo-i/artigo-0037-a.md)
+
+[Artigo 38.º — Núcleo da Contabilidade, Informática e Gestão Financeira](anexo-i/artigo-0038.md)
 
 #### Secção III — Serviços Executivos Periféricos
 
