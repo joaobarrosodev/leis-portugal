@@ -1205,3 +1205,5 @@ As novas fontes de energia, amigas do ambiente, como a energia eólica, solar, o
 Esta mudança exige respostas adequadas de todos os atores e exige, sobretudo, a valorização do conhecimento nas universidades, nos centros de investigação, bem como a formação de pessoas preparadas para lidar com a mudança, com o progresso científico e com a inovação tecnológica.
 
 É pois nossa aspiração que os portos comerciais do continente desenvolvam a capacidade de se afirmarem como plataformas de aceleração tecnológica das novas indústrias do mar baseadas na área emergente da engenharia oceânica, capazes de gerar novos modelos de negócio de elevado valor acrescentado e emprego altamente qualificado.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 182/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/182-2021-176492358), em vigor a partir de 2021-12-29, produz efeitos a partir de 2021-11-18
