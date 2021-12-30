@@ -1,6 +1,6 @@
 #### Malhagem
 
-1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ou, pelo menos, 90 mm no Skagerrak e no Kattegat ([^8^](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0016)).
+1.1. Sem prejuízo da obrigação de desembarcar, os navios utilizam uma malhagem mínima de 120 mm ou, pelo menos, 90 mm no Skagerrak e no Kattegat ([^8^](http://publications.europa.eu/resource/cellar/b029dd5b-7de1-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0016)).
 
 1.2. Sem prejuízo da obrigação de desembarcar, e em derrogação do ponto 1.1, os navios podem utilizar malhagens mais pequenas, tal como enunciado no quadro seguidamente apresentado para o mar do Norte, o Skagerrak e o Kattegat, desde que:
 
@@ -16,12 +16,12 @@ ii) sejam utilizadas outras modificações da seletividade que tenham sido avali
 
 — tenha uma largura correspondente, no mínimo, à largura da grelha separadora.
 
-1.4. A utilização de SepNep ([^9^](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0017)) a que se refere o anexo I do presente regulamento é autorizada, como dispositivo de seletividade equivalente, na pesca dirigida ao lagostim (*Nephrops norvegicus*),
+1.4. A utilização de SepNep ([^9^](http://publications.europa.eu/resource/cellar/b029dd5b-7de1-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0017)) a que se refere o anexo I do presente regulamento é autorizada, como dispositivo de seletividade equivalente, na pesca dirigida ao lagostim (*Nephrops norvegicus*),
 
 | Malhagem | Zonas geográficas | Condições |
 | --- | --- | --- |
-| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0018) | Mar do Norte a sul de 57°30′N | Pesca dirigida à solha e ao linguado com redes de arrasto com portas, redes de arrasto de vara e redes de cerco. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 90 mm. |
-| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/ad64ec59-f477-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0018) | Divisão CIEM 4b e divisão CIEM 4c | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem de, pelo menos, 180 mm montada na metade superior da parte anterior da rede. Pesca dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas com redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm. |
+| No mínimo, 100 mm [(^1^)](http://publications.europa.eu/resource/cellar/b029dd5b-7de1-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0018) | Mar do Norte a sul de 57°30′N | Pesca dirigida à solha e ao linguado com redes de arrasto com portas, redes de arrasto de vara e redes de cerco. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 90 mm. |
+| No mínimo, 80 mm [(^1^)](http://publications.europa.eu/resource/cellar/b029dd5b-7de1-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0018) | Divisão CIEM 4b e divisão CIEM 4c | Pesca dirigida ao linguado com redes de arrasto de vara. A arte deve estar equipada com um pano com uma malhagem de, pelo menos, 180 mm montada na metade superior da parte anterior da rede. Pesca dirigida ao badejo, à sarda/cavala e a espécies não sujeitas a limites de capturas com redes de arrasto pelo fundo. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm. |
 | No mínimo, 80 mm | Mar do Norte | Pesca dirigida ao Lagostim da Noruega (*Nephrops norvegicus*). A arte deve estar equipada com um pano de malha quadrada de pelo menos 120 mm ou uma grelha separadora com uma distância máxima entre barras de 35 mm ou outro dispositivo de seletividade equivalente. Pesca dirigida a espécies não sujeitas a limites de captura e que não estão abrangidas por outras partes do quadro. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm. Pesca dirigida às raias. |
 | No mínimo, 80 mm | Divisão CIEM 4c | Pesca dirigida ao linguado com redes de arrasto com portas. A arte deve estar equipada com um pano de malha quadrada de, no mínimo, 80 mm. |
 | No mínimo, 70 mm (malha quadrada) ou 90 mm (malha em losango) | Skagerrak e Kattegat | Pesca dirigida ao Lagostim da Noruega (*Nephrops norvegicus*). A arte deve estar equipada com uma grelha separadora com uma distância máxima entre barras de 35 mm ou com outro dispositivo de seletividade equivalente. |

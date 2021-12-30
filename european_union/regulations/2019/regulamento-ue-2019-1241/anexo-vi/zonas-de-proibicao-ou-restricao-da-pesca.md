@@ -209,3 +209,19 @@ c) Não pode devolver maruca-azul ao mar.
 — redes de enredar de malhagem mínima de 250 mm e não mais de 15 malhas de altura utilizadas na pesca dirigida ao tamboril, se o comprimento total do conjunto das redes utilizadas não exceder 100 km e o tempo de imersão não exceder 72 horas.
 
 9.2. É proibida a pesca dirigida aos tubarões de profundidade indicados no anexo I do Regulamento (UE) 2016/2336 a uma profundidade indicada nas cartas inferior a 600 m. Quando capturados acidentalmente, os tubarões de profundidade cuja pesca é proibida por força do presente regulamento e de outros atos legislativos da União devem ser registados e ser imediatamente soltos, na medida do possível, incólumes. Os tubarões de profundidade sujeitos a limites de captura devem ser mantidos a bordo. Essas capturas devem ser desembarcadas e imputadas a quotas. Nos casos em que o Estado-Membro em causa não disponha de uma quota ou esta seja insuficiente, a Comissão pode aplicar o artigo 105.º, n.º 5, do Regulamento (CE) n.º 1224/2009. Quando as capturas acidentais de tubarões de profundidade pelos navios de qualquer Estado-Membro excedam 10 toneladas, tais navios deixam de poder recorrer às derrogações estabelecidas no ponto 9.1.
+
+10.1. É proibido aos navios pescar com redes de arrasto pelo fundo e redes envolventes-arrastantes nas seguintes zonas:
+
+a) Divisões CIEM 7f a 7k;
+
+b) Zona a oeste de 5° de longitude oeste na divisão CIEM 7e;
+
+c) Divisões CIEM 7b e 7c.
+
+i) que utilizam um saco de malhagem de, pelo menos, 100 mm ou
+
+ii) cujas capturas acessórias de bacalhau não excedam 1,5 %, como avaliado pelo CCTEP, quando pescam fora das zonas referidas na parte B, ponto 1.3.
+
+Em derrogação da subalínea i), quando operem nas zonas especificadas no ponto 10, n.º 1, alínea c), os navios podem utilizar uma arte de pesca alternativa com uma seletividade idêntica ou superior à do saco de malhagem de, pelo menos, 100 mm para as pescarias demersais mistas, de acordo com uma avaliação efetuada pelo CCTEP. Tal arte deve cumprir os requisitos do artigo 15.º, n.º 4, e deve ser aprovada pela Comissão.
+
+10.2. As medidas previstas no ponto 10.1 são aplicáveis até 31 de dezembro de 2022.
