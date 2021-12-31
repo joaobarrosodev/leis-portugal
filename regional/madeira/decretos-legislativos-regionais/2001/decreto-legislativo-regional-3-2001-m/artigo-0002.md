@@ -12,6 +12,8 @@
 
 > Nota: [Artigo 20.º, Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084) As alterações introduzidas pelo Decreto Legislativo Regional n.º 12/2020/M ao presente artigo, produzem efeitos desde 1 de janeiro de 2020, aplicando-se a taxa de Imposto sobre o Rendimento das Pessoas Coletivas aos períodos de tributação que se iniciem em ou após essa data.
 
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 28-A/2021/M - Diário da República n.º 252/2021, 1º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365), em vigor a partir de 2021-12-31, produz efeitos a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 18/2020/M - Diário da República n.º 253/2020, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2020-152639812), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11, produz efeitos a partir de 2020-01-01
