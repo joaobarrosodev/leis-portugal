@@ -39,3 +39,5 @@ o) Fornecer às autoridades competentes todas as informações obrigatórias ou 
 p) Elaborar os relatórios e contas da atividade do Fundo e fazer o reporte à IGF;
 
 q) Submeter ao membro do Governo responsável pela área do mar os relatórios e contas da atividade do Fundo acompanhados do parecer da IGF e do relatório do fiscal único.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

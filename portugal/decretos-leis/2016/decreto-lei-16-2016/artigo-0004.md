@@ -25,3 +25,5 @@ c) No âmbito da investigação científica e tecnológica e da monitorização 
 2 - O Fundo pode estabelecer mecanismos de articulação com outras entidades públicas ou privadas, designadamente com outros fundos públicos ou privados de direito nacional, europeu ou internacional, relacionados com o desenvolvimento da economia do mar desde que relacionados com a investigação científica e tecnológica e a proteção e monitorização do meio marinho.
 
 3 - O Fundo pode ter a qualidade de organismo intermédio, para efeitos do Decreto-Lei n.º 137/2014, de 12 de setembro.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

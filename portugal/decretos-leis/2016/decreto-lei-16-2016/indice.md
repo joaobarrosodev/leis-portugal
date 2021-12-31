@@ -10,7 +10,13 @@
 
 [Artigo 4.º — Mecanismos de financiamento](artigo-0004.md)
 
-[Artigo 5.º — Reembolso e remuneração de financiamentos](artigo-0005.md)
+[Artigo 4.º-A — Forma dos apoios](artigo-0004-a.md)
+
+[Artigo 4.º-B — Avisos](artigo-0004-b.md)
+
+[Artigo 4.º-C — Intervenções urgentes ou de excecional relevância](artigo-0004-c.md)
+
+[Artigo 5.º — Reembolso](artigo-0005.md)
 
 [Artigo 6.º — Regulamento de gestão](artigo-0006.md)
 
@@ -25,6 +31,10 @@
 [Artigo 11.º — Funcionamento e gestão do Fundo](artigo-0011.md)
 
 [Artigo 12.º — Conselho de gestão](artigo-0012.md)
+
+[Artigo 12.º-A — Entidade gestora](artigo-0012-a.md)
+
+[Artigo 12.º-B — Gestão do Fundo](artigo-0012-b.md)
 
 [Artigo 13.º — Conselho consultivo](artigo-0013.md)
 

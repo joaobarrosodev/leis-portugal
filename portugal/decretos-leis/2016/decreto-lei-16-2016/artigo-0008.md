@@ -8,9 +8,9 @@ b) Contribuições da União Europeia, sujeitas a orientações fixadas pelas es
 
 c) Percentagem das receitas resultantes da cobrança da taxa de utilização do espaço marítimo, prevista na alínea a) do n.º 1 do artigo 86.º do Decreto-Lei n.º 38/2015, de 12 de março, alterado pelo Decreto-Lei n.º 139/2015, de 30 de julho, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar;
 
-d) Percentagem dos dividendos de cada administração portuária, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar;
+d) Percentagem dos dividendos dos portos integrados em administrações portuárias, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, das infraestruturas e do mar;
 
-e) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pelas Capitanias dos Portos, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da defesa nacional e do mar;
+e) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pelas Capitanias dos Portos destinadas a despesas de funcionamento e investimento, excetuando-se as receitas próprias do Instituto de Socorros a Náufragos identificadas no Decreto-Lei n.º 68/2001, de 23 de fevereiro, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças, da defesa nacional e do mar;
 
 f) Percentagem das receitas destinadas aos cofres do Estado e de taxas cobradas por serviços prestados pela Direção-Geral dos Recursos Naturais, Segurança e Serviços Marítimos, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar;
 
@@ -24,18 +24,24 @@ j) Contribuições financeiras dos titulares da concessão, no domínio da Inves
 
 k) Nos termos a definir anualmente na Lei do Orçamento do Estado, é alocada parte da receita dos seguintes fundos:
 
-i) Fundo Português de Carbono, criado pelo Decreto-Lei n.º 71/2006, de 24 de março, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, pelo Decreto-Lei n.º 29-A/2011, de 1 de março, e pelas Leis n.os 66-B/2012, de 31 de dezembro, 83-C/2013, de 31 de dezembro, e 82-D/2014, de 31 de dezembro;
+i) Fundo Ambiental, criado pelo Decreto-Lei n.º 42-A/2016, de 12 de agosto, na sua redação atual;
 
-ii) Fundo para a Conservação da Natureza e da Biodiversidade, criado pelo Decreto-Lei n.º 171/2009, de 3 de agosto, alterado pelo Decreto-Lei n.º 74-A/2010, de 18 de junho;
+ii) (Revogada.)
 
-iii) Fundo Sanitário e de Segurança Alimentar Mais, criado pelo Decreto-Lei n.º 119/2012, de 15 de junho;
+iii) Fundo Sanitário e de Segurança Alimentar Mais, criado pelo Decreto-Lei n.º 119/2012, de 15 de junho, na sua redação atual;
 
-iv) Fundo para a Sustentabilidade Sistémica do Setor Energético, criado pelo Decreto-Lei n.º 55/2014, de 9 de abril;
+iv) (Revogada.)
 
 l) Quaisquer outros bens, rendimentos ou receitas que lhe sejam atribuídos, designadamente contribuições mecenáticas, doações, heranças ou legados.
 
-2 - As receitas previstas na alínea c) do número anterior são afetas à realização de despesas afetas a atividades próprias no âmbito do financiamento de investigação científica e tecnológica e do financiamento à monitorização e proteção do ambiente marinho.
+m) 5 % dos dividendos da Docapesca - Portos e Lotas, S. A.;
+
+n) Parcela do produto das coimas que lhe seja afeta nos termos da lei.
+
+2 - (Revogado.)
 
 3 - Os resultados líquidos do Fundo são, com a aprovação anual das respetivas contas, automaticamente transferidos para resultados transitados.
 
 4 - Os saldos que venham a ser apurados no fim de cada ano económico transitam para o ano seguinte nos termos do decreto de execução orçamental em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

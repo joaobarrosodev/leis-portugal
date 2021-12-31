@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Finalidade e objetivos
 
-1 - O Fundo tem por finalidade o desenvolvimento da economia do mar, a investigação científica e tecnológica, a proteção e monitorização do meio marinho e a segurança marítima, através da criação ou do reforço de mecanismos de financiamento de entidades, atividades ou projetos que cumpram os seguintes objetivos:
+1 - O Fundo tem por finalidade apoiar políticas do mar para a prossecução dos objetivos de desenvolvimento sustentável, contribuindo para o cumprimento de metas e compromissos nacionais e internacionais, incluindo o desenvolvimento da economia do mar, a literacia do oceano e a promoção do conhecimento do mar, a investigação científica e tecnológica, a proteção e monitorização do meio marinho e a segurança marítima, através da criação ou do reforço de mecanismos de financiamento de entidades, atividades ou projetos que cumpram os seguintes objetivos:
 
 a) No âmbito do financiamento ao desenvolvimento da economia do mar:
 
@@ -8,17 +8,29 @@ i) Apoio a start-ups tecnológicas da nova economia do mar;
 
 ii) Apoio às atividades económicas ligadas ao mar, designadamente no âmbito dos auxílios à formação, ao acesso das pequenas e médias empresas ao financiamento, à investigação, desenvolvimento, e inovação;
 
-iii) Dinamização de instrumentos de reforço ou de financiamento de capital próprio ou de capital alheio e de partilha de risco;
+iii) (Revogada.)
 
 iv) Ações para proteção e desenvolvimento da segurança alimentar e alimentação escolar;
 
-v) Apoio à promoção das energias renováveis;
+v) Apoio à promoção das energias renováveis de fonte ou localização oceânica, nomeadamente eólica offshore e energia das ondas e marés;
+
+vi) Criação, desenvolvimento e implementação de infraestruturas, novas ou reabilitadas, de apoio direto à economia do mar, à inovação e transferência de conhecimento e tecnologia no mar, no âmbito do Plano de Recuperação e Resiliência (PRR);
+
+vii) Promoção da bioeconomia azul e dos modelos de negócio circulares e sustentáveis;
+
+viii) Promoção da digitalização, robótica, sensores e inteligência artificial aplicada à economia azul;
+
+ix) Promoção de projetos e soluções tecnológicas que fomentem o papel do oceano no combate às alterações climáticas e sua mitigação;
+
+x) Cooperação no âmbito da economia do mar, nomeadamente para o cumprimento de compromissos e metas internacionais;
+
+xi) Apoio à formação profissional, capacitação e qualificação de pessoas para atividades e perfis profissionais relacionados com a economia do mar, no âmbito do PRR;
 
 b) No âmbito do financiamento à investigação científica e tecnológica do mar:
 
 i) Novas linhas de investigação científica e tecnológica aplicadas às prioridades das políticas públicas para o mar;
 
-ii) Desenvolvimento tecnológico para a economia do mar e da biotecnologia;
+ii) Desenvolvimento tecnológico, inovação e de infraestruturas de apoio para a economia do mar, no âmbito do PRR;
 
 iii) Transferência de conhecimento na área das políticas públicas e economia do mar;
 
@@ -36,6 +48,12 @@ iii) Proteção ou recuperação de ecossistemas e biodiversidade marinha;
 
 iv) Resposta a situações de emergência de salvaguarda dos interesses nacionais marítimos;
 
-v) Consciencialização social sobre a importância do mar;
+v) Consciencialização social sobre a importância do mar, nomeadamente a promoção da literacia do oceano;
+
+vi) Mapeamento e descrição geomorfológica e oceanográfica, no âmbito do PRR;
 
 d) No âmbito da segurança marítima, salvaguardar a vida humana no mar.
+
+2 - O Fundo pode ter a qualidade de organismo intermédio, para efeitos do Decreto-Lei n.º 137/2014, de 12 de setembro, na sua redação atual, e de beneficiário intermediário, para efeitos do Decreto-Lei n.º 29-B/2021, de 4 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31

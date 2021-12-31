@@ -1,7 +1,9 @@
 ###### Artigo 15.º — Apoio técnico, administrativo e logístico
 
-1 - O apoio técnico e administrativo ao Fundo é prestado por trabalhadores em regime de cedência de interesse público ou em regime de mobilidade, sendo a sua remuneração integralmente suportada pelo orçamento do Fundo.
+1 - O Fundo pode estabelecer mecanismos de articulação com outras entidades públicas ou privadas, designadamente com outros fundos públicos ou privados de direito nacional, europeu ou internacional, relacionados com o desenvolvimento da economia do mar desde que relacionados com a investigação científica e tecnológica e a proteção e monitorização do meio marinho.
 
-2 - O apoio logístico, administrativo e financeiro ao Fundo é prestado pela Direção-Geral de Política do Mar (DGPM).
+2 - Sempre que seja suscitada qualquer questão de conformidade dos apoios com as normas de direito europeu e nacional da concorrência, o acompanhamento da decisão e do procedimento de atribuição de financiamento é efetuado pela Direção-Geral dos Assuntos Europeus, nos termos da alínea g) do n.º 2 do artigo 2.º do Decreto Regulamentar n.º 12/2012, de 19 de janeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372), em vigor a partir de 2021-12-31
 
 > Alterado pelo/a Artigo 179.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
