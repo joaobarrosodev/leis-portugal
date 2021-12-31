@@ -9,3 +9,5 @@
 4 - Para efeitos do disposto nos n.os 2 e 3, podem ser solicitados aos candidatos os elementos complementares que se revelem necessários à adequação das candidaturas para efeitos de monitorização do programa.
 
 5 - A autoridade de gestão prevê uma dotação específica para as operações relativas às candidaturas referidas nos n.os 2 e 3.
+
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31

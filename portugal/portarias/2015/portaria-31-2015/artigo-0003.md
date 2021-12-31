@@ -20,6 +20,8 @@ h) «Valor produção padrão», o valor de um produto agrícola, vegetal ou ani
 
 i) «Instalação em regime de exclusividade», a situação em que o jovem agricultor não tem outra ocupação regular no período normal de trabalho, remunerada ou não, e obtém os seus rendimentos exclusivamente da atividade agrícola, sem prejuízo de auferir apoios públicos e outros rendimentos que não decorram de atividade profissional.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 6.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

@@ -20,4 +20,6 @@ c) A pessoa coletiva tenha beneficiado de quaisquer ajudas aos investimentos de 
 
 4 - Para os efeitos do disposto no presente artigo, entende-se que beneficiou de quaisquer ajudas ou prémio aquele que celebrou contrato de financiamento ou assinou termo de aceitação, no âmbito da ajuda em causa.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 49/2021 - Diário da República n.º 44/2021, Série I de 2021-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/49-2021-158772232), em vigor a partir de 2021-03-05, produz efeitos a partir de 2017-12-30

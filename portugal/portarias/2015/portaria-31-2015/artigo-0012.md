@@ -6,6 +6,8 @@
 
 > Nota: [Artigo 29.º, Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828) A revogação dos artigos referentes ao procedimento específico de transição de candidaturas a adotar em situações de insuficiência orçamental, prevista no artigo 28.º da presente portaria, apenas produz efeitos relativamente aos avisos para apresentação de candidaturas emitidos após a publicação da presente portaria.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Revogado pelo/a Artigo 28.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2017 - Diário da República n.º 1/2017, Série I de 2017-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2017-105669752), em vigor a partir de 2017-01-03

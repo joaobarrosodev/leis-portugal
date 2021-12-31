@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Objetivos](artigo-0002.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo II — Procedimento
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 [Artigo 9.º — Apresentação das candidaturas](artigo-0009.md)
 
 [Artigo 10.º — Anúncios](artigo-0010.md)
@@ -43,6 +47,8 @@
 [Artigo 17.º — Reduções e exclusões](artigo-0017.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
 
 [Artigo 18.º — Norma transitória](artigo-0018.md)
 
