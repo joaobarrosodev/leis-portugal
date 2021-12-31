@@ -21,3 +21,5 @@ e) De outras cominações, designadamente de natureza penal, que ao caso coubere
 3 - A medida concreta das reduções previstas no n.º 1 é determinada em função da gravidade, extensão, duração e recorrência do incumprimento, nos termos previstos no n.º 3 do artigo 35.º do Regulamento Delegado (UE) n.º 640/2014, da Comissão, de 11 de março de 2014, com base em grelha de ponderação, a divulgar no portal do PDR 2020, em www.pdr-2020.pt, e no portal do IFAP, em www.ifap.pt.
 
 111307676
+
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31

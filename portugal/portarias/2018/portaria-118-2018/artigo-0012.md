@@ -9,3 +9,5 @@
 4 - O apoio sob a forma de subvenção reembolsável tem um período de 2 anos de carência, sendo amortizado no prazo máximo de 5 anos, a contar de cada pagamento efetuado, de acordo com os procedimentos aprovados pelo IFAP, I. P., e divulgados no respetivo portal, em www.ifap.pt.
 
 5 - O prazo máximo de amortização referido no número anterior pode ser prorrogado por mais dois anos, mediante requerimento do beneficiário.
+
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31

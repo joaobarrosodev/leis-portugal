@@ -16,4 +16,6 @@
 
 8 - Nas operações relativas a instalações pecuárias, o último pagamento do apoio só pode ser efetuado quando o beneficiário demonstrar ser detentor de título de exploração atualizado, nos termos da legislação aplicável.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 22.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27

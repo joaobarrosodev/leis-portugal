@@ -9,3 +9,5 @@ b) Existência ou instalação, ao abrigo do investimento, de contadores de medi
 2 - Os projetos de investimento de melhoria de regadio devem ainda apresentar uma poupança potencial de consumo de água mínima de 5 %, baseada numa avaliação ex ante.
 
 3 - No caso de projetos de investimento em regadio que impliquem um aumento líquido da superfície irrigada, é exigido licenciamento relativo a captação de águas, superficiais ou subterrâneas, nos termos das disposições legais aplicáveis.
+
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31

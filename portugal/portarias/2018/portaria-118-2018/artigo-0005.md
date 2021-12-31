@@ -44,4 +44,6 @@ d) Até (euro) 2000 relativos a formação.
 
 4 - As condições previstas nas alíneas c) e d) do n.º 1 podem ser aferidas até à data de aceitação da concessão do apoio.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2018 - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/225-2018-115924018), em vigor a partir de 2018-08-07, produz efeitos a partir de 2018-05-01

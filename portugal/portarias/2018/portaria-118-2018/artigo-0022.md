@@ -14,4 +14,6 @@
 
 7 - A não comprovação do início da execução física da operação no prazo previsto na alínea m) do n.º 1 do artigo 11.º ou no n.º 2 do artigo 11.º, quando aplicável, constitui fundamento suscetível de determinar a revogação do apoio à operação.
 
+> Revogado pelo/a Artigo 30.º do/a [Portaria n.º 328-C/2021 - Diário da República n.º 252/2021, 2º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/328-c-2021-176807512), em vigor a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 22.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
