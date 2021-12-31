@@ -26,7 +26,7 @@ i) Programar e implementar ações destinadas à formação contínua dos trabal
 
 4 - No PUC-CPI operam ainda as seguintes unidades orgânicas:
 
-a) Gabinete Nacional SIRENE;
+a) Gabinete SIRENE (Gabinete Nacional SIRENE);
 
 b) Gabinete EUROPOL e INTERPOL (Unidade Nacional da EUROPOL e Gabinete Nacional INTERPOL);
 
@@ -39,3 +39,5 @@ e) Gabinete de Informações de Passageiros.
 5 - O funcionamento ininterrupto do PUC-CPI é assegurado, em regime de turnos, por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária, do Serviço de Estrangeiros e Fronteiras e, no âmbito do Gabinete de Informações de Passageiros, igualmente por elementos da Autoridade Tributária e Aduaneira, podendo ainda integrar um elemento de ligação da Polícia Marítima, nos termos do n.º 4 do artigo 3.º da Lei n.º 21/2019, de 25 de fevereiro.
 
 6 - Os procedimentos internos do PUC-CPI são fixados em regulamento a aprovar pelo Secretário-Geral do Sistema de Segurança Interna, sob proposta do coordenador-geral, ouvidos os demais coordenadores.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 122/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2021-176800371), em vigor a partir de 2021-12-31
