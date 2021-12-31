@@ -24,7 +24,7 @@ i) Programar e implementar ações destinadas à formação contínua dos trabal
 
 3 - O PUC-CPI funciona na dependência e sob coordenação da/o Secretária/o-Geral do Sistema de Segurança Interna.
 
-4 - O PUC-CPI tem um Gabinete de Gestão constituído por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública, da Polícia Judiciária e do Serviço de Estrangeiros e Fronteiras, designadas/os Coordenadoras/es de Gabinete.
+4 - O PUC-CPI tem um Gabinete de Gestão constituído por elementos da Guarda Nacional Republicana, da Polícia de Segurança Pública e da Polícia Judiciária, designadas/os coordenadoras/es de gabinete.
 
 5 - As/Os Coordenadoras/es de Gabinete, cargos de direção intermédia de 1.º grau, são nomeados por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da justiça, sob proposta da/o Secretária/o-Geral do Sistema de Segurança Interna, e exercem funções em comissão de serviço pelo período de três anos.
 
@@ -41,6 +41,10 @@ i) Programar e implementar ações destinadas à formação contínua dos trabal
 11 - A orgânica do PUC-CPI é estabelecida em diploma próprio.
 
 12 - Os lugares de direção intermédia de 1.º grau constam do anexo à presente lei, da qual faz parte integrante.
+
+> Nota: [Artigo 4.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela [Lei n.º 11/2022](https://data.dre.pt/eli/lei/11/2022/05/06/p/dre/pt/html).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808)
 
 > Alterado pelo/a Artigo 22.º do/a [Lei n.º 21/2019 - Diário da República n.º 39/2019, Série I de 2019-02-25](https://diariodarepublica.pt/dr/detalhe/lei/21-2019-120108010), em vigor a partir de 2019-02-26
 
