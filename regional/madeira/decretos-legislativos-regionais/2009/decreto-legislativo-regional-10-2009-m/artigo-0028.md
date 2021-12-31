@@ -8,4 +8,6 @@
 
 4 - Sempre que o excesso de carga se verifique no decurso de um transporte em regime de carga completa, a infracção é imputável ao expedidor e ao transportador, em comparticipação.
 
-5 - Nenhum condutor se pode escusar a levar o veículo à pesagem nas balanças ao serviço das entidades fiscalizadoras, que se encontrem num raio de 5 km do local onde se verifique a intervenção das mesmas, sendo punível tal conduta com a coima referida no n.º 2 deste artigo, sem prejuízo da responsabilidade criminal a que houver lugar.
+5 - Nenhum condutor se pode escusar a levar o veículo à pesagem nas balanças ao serviço das entidades fiscalizadoras, que se encontrem num raio de 1 km do local onde se verifique a intervenção das mesmas, sendo punível tal conduta com a coima referida no n.º 2 deste artigo, sem prejuízo da responsabilidade criminal a que houver lugar.
+
+> Alterado pelo/a Artigo 82.º do/a [Decreto Legislativo Regional n.º 28-A/2021/M - Diário da República n.º 252/2021, 1º Suplemento, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365), em vigor a partir de 2021-12-31, produz efeitos a partir de 2022-01-01
