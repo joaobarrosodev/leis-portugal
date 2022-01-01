@@ -4,7 +4,7 @@
 
 2 - O Provedor é eleito de entre pessoas que ofereçam garantias de idoneidade, independência, credibilidade e integridade pessoal, experiência e competência notórias para o desempenho das funções.
 
-3 - Não poderão ser eleitos como Provedor os dirigentes partidários, membros de órgãos diretivos de associações de proteção animal ou de empresas do setor público empresarial regional, membros do Governo Regional prestadores de serviços ou fornecedores da administração pública regional.
+3 - Não poderão ser eleitos como Provedor os dirigentes partidários, membros de órgãos diretivos de associações de proteção animal ou de empresas do setor público empresarial regional, membros do Governo Regional, prestadores de serviços ou fornecedores da administração pública regional.
 
 4 - O Provedor pode exercer, em acumulação, desde que de natureza não conflituante ou incompatível, sem necessidade de mais formalidades, atividades em instituições de ensino superior, designadamente as atividades de docência e de investigação, em regime de tempo integral ou tempo parcial, nos termos da legislação em vigor.
 
@@ -15,3 +15,5 @@
 7 - O Provedor beneficia do regime de segurança social aplicável aos trabalhadores da administração pública.
 
 8 - O tempo de serviço prestado como Provedor considera-se, para todos os efeitos, como prestado no lugar de origem, mantendo aquele todos os direitos, subsídios, regalias sociais e remuneratórias e quaisquer outras correspondentes ao seu lugar de origem, não podendo, igualmente, ser prejudicado nas promoções a que, entretanto, tenham adquirido direito, nem nos concursos públicos a que se submeta, pelo não exercício de atividade no lugar de origem.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2021/A - Diário da República n.º 143/2021, Série I de 2021-07-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2021-168296690), em vigor a partir de 2022-01-01
