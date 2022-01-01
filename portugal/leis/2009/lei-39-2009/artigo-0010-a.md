@@ -20,11 +20,13 @@ b) Nos recintos desportivos com lotação máxima inferior a 15 000 espetadores 
 
 8 - O gestor de segurança deve encontrar-se identificado através de sobreveste, cujo modelo é definido em portaria a aprovar pelo membro do Governo responsável pela área da administração interna.
 
-9 - A falta de designação do gestor de segurança implica, enquanto a situação se mantiver, a impossibilidade de serem realizados espetáculos desportivos no recinto desportivo.
+9 - A falta de designação do gestor de segurança ou a designação de gestor de segurança sem as habilitações previstas no n.º 2 implica, enquanto a situação se mantiver, a impossibilidade de serem realizados espetáculos desportivos no recinto desportivo.
 
 10 - A sanção prevista no número anterior é aplicada pela APCVD.
 
 > Nota: [Artigo 6.º, Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256) A formação específica prevista no n.º 2 do artigo 10.º-A da Lei n.º 39/2009, de 30 de julho, com a redação dada pela presente lei, deve ser obtida no prazo de um ano a contar da data da sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/92-2021-176075681), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), em vigor a partir de 2019-09-12
 

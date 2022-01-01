@@ -42,6 +42,10 @@ c) Ocorrência de distúrbios que provoquem, de forma injustificada, o atraso no
 
 7 - A reincidência na mesma época desportiva das infrações previstas nos n.os 2 a 4 é obrigatoriamente punida com as sanções previstas nas alíneas a) ou b) do n.º 1.
 
+8 - O Governo regulamenta, sob parecer da Comissão Nacional de Proteção de Dados, a partilha de dados pessoais relativos a indivíduos suspeitos de praticar atos violentos, entre as forças de segurança, o PNID, as autoridades judiciárias e administrativas e os organizadores e promotores, para efeitos de aplicação de sanções disciplinares por estes últimos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/92-2021-176075681), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), em vigor a partir de 2019-09-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/lei/52-2013-498756), em vigor a partir de 2013-07-30

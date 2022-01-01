@@ -22,6 +22,8 @@ g) Especificação sumária dos factos impeditivos do acesso dos espectadores ao
 
 h) (Revogada.)
 
+i) A identificação a que se refere o n.º 3 do artigo 16.º-A, nos casos nele previstos.
+
 4 - O organizador da competição desportiva pode acordar com o promotor do espectáculo desportivo a emissão dos títulos de ingresso.
 
 5 - O número de títulos de ingresso emitidos nos termos do presente artigo não pode ser superior à lotação do respectivo recinto desportivo.
@@ -29,6 +31,8 @@ h) (Revogada.)
 6 - A violação do disposto no presente artigo implica, enquanto a situação se mantiver, a suspensão da realização do espetáculo desportivo em causa, a aplicar pela APCVD.
 
 7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2021 - Diário da República n.º 243/2021, Série I de 2021-12-17](https://diariodarepublica.pt/dr/detalhe/lei/92-2021-176075681), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), em vigor a partir de 2019-09-12
 
