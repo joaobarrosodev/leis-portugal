@@ -60,4 +60,10 @@ c) Regulação baixa - as entidades que disponibilizem serviços de programas te
 
 10 - Na categoria de sítios informativos submetidos a tratamento editorial integram-se na subcategoria de regulação alta as entidades que forneçam conteúdos de comunicação social, referidas no n.º 7 do artigo 5.º
 
+11 - Na categoria de serviços audiovisuais a pedido integram-se na subcategoria de regulação baixa todos os operadores de serviços audiovisuais a pedido.
+
+12 - Na categoria de plataformas de partilha de vídeos integram-se na subcategoria de regulação baixa todos os fornecedores de plataformas de partilha de vídeos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2021-175397116), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01

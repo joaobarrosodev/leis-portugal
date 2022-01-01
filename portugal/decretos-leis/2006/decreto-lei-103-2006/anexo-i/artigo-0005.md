@@ -12,7 +12,11 @@ d) Distribuição de serviços de programas;
 
 e) Comunicações móveis;
 
-f) Sítios informativos submetidos a tratamento editorial.
+f) Sítios informativos submetidos a tratamento editorial;
+
+g) Serviços audiovisuais a pedido;
+
+h) Serviços de plataformas de partilha de vídeos.
 
 2 - Integram a categoria de imprensa as agências noticiosas e as publicações periódicas portuguesas independentemente da sua natureza.
 
@@ -27,5 +31,11 @@ f) Sítios informativos submetidos a tratamento editorial.
 7 - Integram a categoria de sítios informativos submetidos a tratamento editorial as entidades que disponibilizem ao público, através da Internet, serviços de programas radiofónicos ou televisivos, quando sejam responsáveis pela sua organização ou pela sua selecção e agregação, e ainda as entidades que, através do mesmo meio, disponibilizem regularmente ao público edições electrónicas de publicações periódicas ou quaisquer outros conteúdos submetidos a tratamento editorial e organizados como um todo coerente.
 
 8 - Não integra a categoria de sítios informativos submetidos a tratamento editorial, não estando sujeita a pagamento de taxa de regulação e de supervisão, a mera retransmissão, através da Internet, de serviços de programas radiofónicos ou televisivos, assim como a mera transposição, para o mesmo meio, da edição impressa de publicações periódicas.
+
+9 - Integram a categoria de serviços audiovisuais a pedido os operadores de serviços audiovisuais a pedido, na aceção prevista na alínea m) do n.º 1 do artigo 2.º da Lei n.º 27/2007, de 30 de julho, na sua redação atual (Lei da Televisão).
+
+10 - Integram a categoria de serviços de plataformas de partilha de vídeos os fornecedores de plataformas de partilha de vídeos, na aceção prevista na alínea ee) do n.º 1 do artigo 2.º da Lei da Televisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2021-175397116), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01
