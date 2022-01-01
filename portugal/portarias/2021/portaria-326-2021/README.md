@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-30 | Portaria n.º 326/2021 |
+| 2022-01-01 | Declaração de Retificação n.º 44-B/2021 |
