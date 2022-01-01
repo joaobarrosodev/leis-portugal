@@ -12,7 +12,7 @@ O primeiro parágrafo não é aplicável nos Estados-Membros que aplicarem o art
 
 Os Estados-Membros podem atribuir direitos ao pagamento aos agricultores que tiverem direito a receber pagamentos diretos nos termos do artigo 9.º do presente regulamento, que preencham a condição estabelecida no primeiro parágrafo, alínea a), e que:
 
-a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/0a49a02c-f46a-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0003)) para o exercício de 2013:
+a) Não receberam pagamentos para 2013 relacionados com um pedido de ajuda referido no primeiro parágrafo do presente número e que, à data fixada pelo Estado-Membro em questão nos termos do artigo 11.º, n.º 2, do Regulamento (CE) n.º 1122/2009 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/68bc3167-8922-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0003)) para o exercício de 2013:
 
 i) nos Estados-Membros que aplicam o regime de pagamento único:
 
