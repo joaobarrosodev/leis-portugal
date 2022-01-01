@@ -4,7 +4,9 @@
 
 2. Não obstante o n.º 1, os Estados-Membros podem decidir não conferir todos os poderes a todas as autoridades competentes, desde que cada um desses poderes possa ser exercido efetivamente e na medida do necessário em relação a qualquer infração abrangida pelo presente regulamento nos termos do artigo 10.º.
 
-3. As autoridades competentes dispõem, pelo menos, dos seguintes poderes de investigação:
+3.
+
+As autoridades competentes dispõem, pelo menos, dos seguintes poderes de investigação:
 
 a) O poder de aceder a quaisquer documentos, dados ou informações pertinentes relacionados com infrações abrangidas pelo presente regulamento, qualquer que seja a sua forma ou formato e independentemente do seu suporte de armazenagem ou do local onde se encontrem armazenados;
 
@@ -14,7 +16,9 @@ c) O poder de efetuar as inspeções necessárias no local, incluindo o poder de
 
 d) O poder de efetuar compras-teste de bens ou serviços, se necessário, sob identidade fictícia, a fim de detetar infrações abrangidas pelo presente regulamento e de obter elementos de prova, incluindo o poder de inspecionar, observar, estudar, desmontar ou testar os bens ou serviços.
 
-4. As autoridades competentes dispõem, pelo menos, dos seguintes poderes de aplicação da legislação:
+4.
+
+As autoridades competentes dispõem, pelo menos, dos seguintes poderes de aplicação da legislação:
 
 a) O poder de adotar medidas provisórias para evitar o risco de causar um prejuízo grave aos interesses coletivos dos consumidores;
 
@@ -28,7 +32,7 @@ e) O poder de ordenar por escrito a cessação das infrações abrangidas pelo p
 
 f) O poder de fazer cessar ou proibir infrações abrangidas pelo presente regulamento;
 
-g) Caso não estejam disponíveis outros meios eficazes para fazer cessar ou proibir a infração abrangida pelo presente regulamento e a fim de evitar o risco de causar um prejuízo grave aos interesses coletivos dos consumidores: i) o poder de retirar conteúdos ou de restringir o acesso a uma interface em linha, ou ordenar que seja explicitamente exibido um alerta destinado aos consumidores quando estes acedem à interface em linha, ii) o poder de ordenar a um prestador de serviços de alojamento que retire, impossibilite ou restrinja o acesso a uma interface em linha, ou iii) se for caso disso, o poder de ordenar a registos ou entidades gestoras de nomes de domínio que apaguem um nome de domínio plenamente qualificado e autorizar a autoridade competente em causa a registá-lo, inclusive solicitando a terceiros ou a outra autoridade pública que aplique as referidas medidas;
+g) Caso não estejam disponíveis outros meios eficazes para fazer cessar ou proibir a infração abrangida pelo presente regulamento e a fim de evitar o risco de causar um prejuízo grave aos interesses coletivos dos consumidores:
 
 i) o poder de retirar conteúdos ou de restringir o acesso a uma interface em linha, ou ordenar que seja explicitamente exibido um alerta destinado aos consumidores quando estes acedem à interface em linha,
 

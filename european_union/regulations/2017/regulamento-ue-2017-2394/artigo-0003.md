@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Legislação da União de proteção dos interesses dos consumidores», os regulamentos e as diretivas, transpostas para a ordem jurídica interna dos Estados-Membros, enumerados no anexo;
 
-2) «Infração intra-União», qualquer ação ou omissão, contrária à legislação da União de proteção dos interesses dos consumidores, que tenha prejudicado, prejudique ou seja suscetível de prejudicar os interesses coletivos dos consumidores residentes num Estado-Membro que não seja o Estado-Membro no qual: a) A ação ou omissão tenha tido origem ou sido cometida; b) Se encontre estabelecido o profissional responsável pela ação ou omissão; ou c) Sejam encontrados elementos de prova ou bens do profissional pertinentes à ação ou à omissão;
+2) «Infração intra-União», qualquer ação ou omissão, contrária à legislação da União de proteção dos interesses dos consumidores, que tenha prejudicado, prejudique ou seja suscetível de prejudicar os interesses coletivos dos consumidores residentes num Estado-Membro que não seja o Estado-Membro no qual:
 
 a) A ação ou omissão tenha tido origem ou sido cometida;
 
@@ -12,9 +12,9 @@ b) Se encontre estabelecido o profissional responsável pela ação ou omissão;
 
 c) Sejam encontrados elementos de prova ou bens do profissional pertinentes à ação ou à omissão;
 
-3) «Infração generalizada»: a) Qualquer ação ou omissão, contrária à legislação da União de proteção dos interesses dos consumidores, que tenha prejudicado, prejudique ou seja suscetível de prejudicar os interesses coletivos dos consumidores residentes em pelo menos dois Estados-Membros que não seja o Estado-Membro no qual: i) a ação ou omissão tenha tido origem ou sido cometida, ii) se encontre estabelecido o profissional responsável pela ação ou omissão, ou iii) sejam encontrados elementos de prova ou bens do profissional pertinentes à ação ou à omissão; ou b) Quaisquer ações ou omissões contrárias à legislação da União de proteção dos interesses dos consumidores que tenham prejudicado, prejudiquem ou sejam suscetíveis de prejudicar os interesses coletivos dos consumidores e que tenham características comuns, inclusive a configuração da mesma prática ilegal, o mesmo interesse infringido e que sejam praticadas simultaneamente pelo mesmo profissional em pelo menos três Estados-Membros;
+3) «Infração generalizada»:
 
-a) Qualquer ação ou omissão, contrária à legislação da União de proteção dos interesses dos consumidores, que tenha prejudicado, prejudique ou seja suscetível de prejudicar os interesses coletivos dos consumidores residentes em pelo menos dois Estados-Membros que não seja o Estado-Membro no qual: i) a ação ou omissão tenha tido origem ou sido cometida, ii) se encontre estabelecido o profissional responsável pela ação ou omissão, ou iii) sejam encontrados elementos de prova ou bens do profissional pertinentes à ação ou à omissão; ou
+a) Qualquer ação ou omissão, contrária à legislação da União de proteção dos interesses dos consumidores, que tenha prejudicado, prejudique ou seja suscetível de prejudicar os interesses coletivos dos consumidores residentes em pelo menos dois Estados-Membros que não seja o Estado-Membro no qual:
 
 i) a ação ou omissão tenha tido origem ou sido cometida,
 
