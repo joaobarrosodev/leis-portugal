@@ -10,7 +10,7 @@ Se a regra primária das posições 0201 a 0206 não for respeitada, as carnes (
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias e da ou das outras regras residuais de capítulo, o país de origem das mercadorias é o país de origem da maior parte das matérias, tal como determinado com base no peso das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 0201 | Carnes de animais da espécie bovina, frescas ou refrigeradas. | A origem das mercadorias da presente posição é o país onde foi efetuada a engorda do animal durante um período de, pelo menos, três meses antes do abate. |
 | 0202 | Carnes de animais da espécie bovina, congeladas | A origem das mercadorias da presente posição é o país onde foi efetuada a engorda do animal durante um período de, pelo menos, três meses antes do abate. |
@@ -29,6 +29,6 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias e da ou das outras regras residuais de capítulo, o país de origem das mercadorias é o país de origem da maior parte das matérias, tal como determinado com base no peso das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | ex 04 08 | - Ovos de aves, sem casca, secos, e gemas de ovos, secos | A origem das mercadorias é o país onde ocorreu a secagem (após quebra e separação, consoante o caso) de: — ovos de aves, com casca, frescos ou conservados, da posição SH ex 04 07 — ovos de aves, sem casca, exceto secos, da posição SH ex 04 08 — gemas de ovos, exceto secas, da posição SH ex 04 08 |

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-07-16 | REGULAMENTO DELEGADO (UE) 2016/341 e mais 6 atos |
 | 2021-01-01 | REGULAMENTO DELEGADO (UE) 2020/2191 |
 | 2021-03-15 | REGULAMENTO DELEGADO (UE) 2021/234 |
+| 2022-01-01 | REGULAMENTO DELEGADO (UE) 2021/1934 |

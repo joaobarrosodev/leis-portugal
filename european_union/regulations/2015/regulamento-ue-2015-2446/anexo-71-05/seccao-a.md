@@ -12,6 +12,8 @@ Elementos de dados comuns Observações
 
 [**►M7**](http://publications.europa.eu/resource/celex/32020R0877) Número de autorização/declaração (O)**◄**
 
+Pessoa que apresenta o pedido (O) Número EORI utilizado para efeitos de identifi-cação
+
 [**►M7**](http://publications.europa.eu/resource/celex/32020R0877) Declarante (F)**◄** [**►M7**](http://publications.europa.eu/resource/celex/32020R0877) Apenas se esta pessoa for diferente do titular da autorização**◄**
 
 Número INF (O) Número único atribuído pela estância aduaneira de controlo [p. ex., IP EX/IM/123456/GB + *autorização n.º* ]

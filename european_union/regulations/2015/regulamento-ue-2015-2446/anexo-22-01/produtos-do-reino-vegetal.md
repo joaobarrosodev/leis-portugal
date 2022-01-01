@@ -8,7 +8,7 @@
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias e da ou das outras regras residuais de capítulo, o país de origem das mercadorias é o país de origem da maior parte das matérias, tal como determinado com base no peso das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 |  | - Café não torrado: |  |
 | 0901 11 | - - Não descafeinado | A origem das mercadorias da presente subposição é o país onde foram obtidas no seu estado natural ou inalterado. |
@@ -29,7 +29,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias e da ou das outras regras residuais de capítulo, o país de origem das mercadorias é o país de origem da maior parte das matérias, tal como determinado com base no peso das matérias.
 
-| Código SH 2017 | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 1101 | Farinhas de trigo ou de mistura de trigo com centeio. | CC |
 | 1102 | Farinhas de cereais, exceto de trigo ou de mistura de trigo com centeio. | CC |
@@ -49,6 +49,6 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias e da ou das outras regras residuais de capítulo, o país de origem das mercadorias é o país de origem da maior parte das matérias, tal como determinado com base no peso das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | ex 14 04 | Linters de algodão, branqueados | A origem das mercadorias é o país onde o produto é fabricado a partir de algodão em rama cujo valor não exceda 50 % do preço à saída da fábrica do produto |

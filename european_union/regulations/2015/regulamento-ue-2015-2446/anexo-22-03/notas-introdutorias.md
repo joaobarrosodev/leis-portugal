@@ -12,7 +12,7 @@ c) Tem lugar um complemento de fabrico ou uma transformação específicos;
 
 d) O complemento de fabrico ou a transformação aplicam-se a matérias inteiramente obtidas.
 
-2.1. As colunas 1 e 2 descrevem o produto obtido. A coluna 1 indica o número do capítulo, da posição de quatro dígitos ou da subposição de seis dígitos, conforme o caso, utilizado no Sistema Harmonizado. A coluna 2 contém a descrição das mercadorias desse sistema para essa posição ou capítulo. Para cada entrada nas colunas 1 e 2, ressalvadas as disposições da nota 2.4, são definidas na coluna 3 uma ou mais regras («operações de qualificação»). Estas operações de qualificação dizem respeito exclusivamente a matérias não originárias. Quando, em alguns casos, o número da posição na coluna 1 é precedido por «ex», tal significa que a regra da coluna 3 se aplica unicamente à parte dessa posição designada na coluna 2.
+2.1. As colunas 1 e 2 descrevem o produto obtido. A coluna 1 indica o número do capítulo, da posição de quatro dígitos ou da subposição de seis dígitos, conforme o caso, utilizado no Sistema Harmonizado. A coluna 2 contém a descrição das mercadorias desse sistema para essa posição ou capítulo. Para cada entrada nas colunas 1 e 2, ressalvadas as disposições da nota 2.4, são definidas na coluna 3 uma ou mais regras («operações de qualificação»). Estas operações de qualificação dizem respeito exclusivamente a matérias não originárias. Quando, em alguns casos, o número da posição na coluna 1 é precedido por «ex», tal significa que a regra da coluna 3 se aplica unicamente à parte dessa posição designada na coluna 2. [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Por «Sistema Harmonizado» ou «SH», entende-se a nomenclatura das mercadorias estabelecida no âmbito da Convenção Internacional sobre o Sistema Harmonizado de Designação e Codificação de Mercadorias, com a alteração que lhe foi dada pela Recomendação de 28 de junho de 2019 do Conselho de Cooperação Aduaneira («SH 2022»).**◄**
 
 2.2. Quando várias posições ou subposições do Sistema Harmonizado são agrupadas na coluna 1 ou é dado um número de capítulo e a designação dos produtos na coluna 2 é feita em termos gerais, a regra adjacente na coluna 3 aplica-se a todos os produtos que, no âmbito do Sistema Harmonizado, são classificados nas diferentes posições do capítulo em causa ou em qualquer das posições ou subposições agrupadas na coluna 1.
 
@@ -72,7 +72,7 @@ Se uma regra da lista prevê que para um determinado artigo têxtil, como um par
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^20^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0026));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^20^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0026));
 
 c) Cracking;
 
@@ -92,7 +92,7 @@ i) Isomerização.
 
 a) Destilação no vácuo;
 
-b) Redestilação por um processo de fracionamento muito «apertado» ([^21^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0027));
+b) Redestilação por um processo de fracionamento muito «apertado» ([^21^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0027));
 
 c) Cracking;
 

@@ -14,7 +14,7 @@ Uma alteração de classificação que resulte da desmontagem de mercadorias nã
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | ex 84 43 | Aparelhos de fotocópia de sistema ótico ou por contacto | CTH |
 | ex 84 73 | Módulos de memórias | CTH ou Montagem de produtos semicondutores |
@@ -34,7 +34,7 @@ Uma alteração de classificação que resulte da desmontagem de mercadorias nã
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | ex 85 01 | Módulos ou painéis fotovoltaicos de silício cristalino | CTH, exceto da posição 8541 |
 | [▼M3](http://publications.europa.eu/resource/celex/32018R1063) |  |  |
@@ -47,7 +47,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 | ex 85 36 | [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Aparelhos elétricos semicondutores para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda (supressores de sobretensões), fichas e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1 000 V.**◄** | CTH, exceto da posição 8538; ou Montagem de produtos semicondutores |
 | [▼M3](http://publications.europa.eu/resource/celex/32018R1063) ————— |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |  |
-| 8541 | Díodos, transístores e dispositivos semelhantes semicondutores; dispositivos fotossensíveis semicondutores, incluindo as células fotovoltaicas, mesmo montadas em módulos ou em painéis; díodos emissores de luz; cristais piezoelétricos montados. | Como especificado para posições parciais |
+| 8541 | [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Dispositivos semicondutores (por exemplo, díodos, transístores e transdutores baseados em semicondutores); dispositivos fotossensíveis semicondutores, incluindo as células fotovoltaicas, mesmo montadas em módulos ou em painéis; díodos emissores de luz (LED), mesmo montados com outros díodos emissores de luz (LED); cristais piezoelétricos montados**◄** | Como especificado para posições parciais |
 | ex 85 41 (a) | Células, módulos ou painéis fotovoltaicos de silício cristalino | CTH |
 | ex 85 41 (b) | Outros | CTH ou Montagem de produtos semicondutores |
 | 8542 | Circuitos integrados eletrónicos | CTH ou Montagem de produtos semicondutores |

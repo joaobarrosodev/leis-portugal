@@ -6,7 +6,7 @@ Para efeitos do presente capítulo, uma alteração da classificação que resul
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 7201 | Ferro fundido bruto e ferro spiegel (especular), em lingotes, linguados ou outras formas primárias. | CTH |
 | 7202 | Ferro-ligas. | CTH |
@@ -92,7 +92,7 @@ No que respeita à posição 7318, a simples fixação de partes constitutivas s
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 7301 | Estacas-pranchas de ferro ou aço, mesmo perfuradas ou feitas com elementos montados; perfis obtidos por soldadura, de ferro ou aço. | CTH |
 | 7302 | Elementos de vias-férreas, de ferro fundido, ferro ou aço: carris, contracarris e cremalheiras, agulhas, cróssimas, alavancas para comando de agulhas e outros elementos de cruzamentos e desvios, dormentes, eclissas, coxins de carril, cantoneiras, placas de apoio ou assentamento, placas de aperto, placas e tirantes de separação e outras peças próprias para a fixação, articulação, apoio ou junção de carris. | CTH |
@@ -152,7 +152,7 @@ b) Se os critérios da alínea a) não estiverem preenchidos, o país de origem 
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 8201 | Pás, alviões, picaretas, enxadas, sachos, forcados, forquilhas, ancinhos e raspadeiras; machados, podões e ferramentas semelhantes com gume; tesouras de podar de todos os tipos; foices e foicinhas, facas para feno ou para palha, tesouras para sebes, cunhas e outras ferramentas manuais para agricultura, horticultura ou silvicultura. | CTH |
 | 8202 | Serras manuais; folhas de serras de todos os tipos (incluindo as fresas-serras e as folhas não dentadas para serrar). | Como especificado para subposições |

@@ -1,8 +1,8 @@
-### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0040) [()](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0041)
+### Matérias excluídas da [►C2](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) acumulação◄ regional [()](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0040) [()](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0041)
 
-|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0042) Argentina, Brasil, Paraguai e Uruguai |
+|  |  | Grupo I: Brunei, Camboja, Indonésia, Laos, Malásia, Mianmar (Birmânia), Filipinas, Tailândia e Vietname | Grupo III: Bangladeche, Butão, Índia, Nepal, Paquistão e Sri Lanca | Grupo IV [(^3^)](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0042) Argentina, Brasil, Paraguai e Uruguai |
 | --- | --- | --- | --- | --- |
-| Código do Sistema Harmonizado ou da Nomenclatura Combinada | Designação das matérias |  |  |  |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022 ou da Nomenclatura Combinada**◄** | Designação das matérias |  |  |  |
 | 0207 | Carnes e miudezas comestíveis, frescas, refrigeradas ou congeladas, das aves da posição 0105 | X |  |  |
 | ex 02 10 | Carnes e miudezas comestíveis de aves, salgadas ou em salmoura, secas ou fumadas | X |  |  |
 | Capítulo 03 | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |  |  | X |
@@ -27,7 +27,7 @@
 | ex 2007 10 | Preparações homogeneizadas de doces, geleias, *marmelades*, purés e pastas de frutas, de teor de açúcares superior a 13 %, em peso |  |  | X |
 | 2007 99 | Preparações não homogeneizadas de, geleias, *marmelades*, purés e pastas de frutas, exceto de citrinos |  |  | X |
 | 2008 20 2008 30 2008 40 2008 50 2008 60 2008 70 2008 80 2008 93 2008 97 2008 99 | Frutas e outras partes comestíveis de plantas, preparadas ou conservadas de outro modo |  |  | X |
-| 2009 | Sumos de frutas (incluindo os mostos de uvas) ou de produtos hortícolas, não fermentados, sem adição de álcool, com ou sem adição de açúcar ou de outros edulcorantes |  |  | X |
+| 2009 | [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Sumos (sucos) de fruta (incluindo os mostos de uvas e a água de coco) ou de produtos hortícolas, não fermentados, sem adição de álcool, com ou sem adição de açúcar ou de outros edulcorantes**◄** |  |  | X |
 | ex 2101 12 | Preparações à base de café | X | X | X |
 | ex 2101 20 | Preparações à base de chá ou de mate | X | X | X |
 | 2106 90 92 2106 90 98 | Preparações alimentícias não especificadas noutras posições, exceto concentrados de proteínas e substâncias proteicas texturizadas e exceto preparações alcoólicas compostas, dos tipos utilizados na fabricação de bebidas (exceto as preparações à base de substâncias odoríferas) e exceto os xaropes de açúcar, aromatizados ou adicionados de corantes | X | X | X |

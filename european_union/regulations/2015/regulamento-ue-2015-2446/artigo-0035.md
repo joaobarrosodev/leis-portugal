@@ -8,9 +8,11 @@ Acessórios, peças sobressalentes ou ferramentas
 
 2. As peças sobresselentes essenciais destinadas a qualquer das mercadorias enumeradas nas secções XVI, XVII e XVIII da Nomenclatura Combinada previamente introduzidas em livre prática na União são consideradas como tendo a mesma origem que as mercadorias se a incorporação das peças sobresselentes essenciais, na fase de produção, não tivesse alterado a sua origem.
 
-3. Para efeitos do presente artigo, entende-se por «peças sobresselentes essenciais», as peças que:
+3.
 
-a) Constituem elementos sem os quais não pode ser assegurado o bom funcionamento de uma parte de equipamento, de uma máquina, de um aparelho ou de um veículo introduzidos em livre prática ou anteriormente exportados,
+Para efeitos do presente artigo, entende-se por «peças sobresselentes essenciais», as peças que:
+
+a) constituem elementos sem os quais não pode ser assegurado o bom funcionamento de uma parte de equipamento, de uma máquina, de um aparelho ou de um veículo introduzidos em livre prática; e
 
 b) são próprias dessas mercadorias, e
 

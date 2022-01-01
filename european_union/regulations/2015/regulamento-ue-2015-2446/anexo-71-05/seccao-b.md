@@ -12,13 +12,13 @@
 | Autoridade aduaneira competente tal como referida no artigo 101.º, n.º 1, do Código (O) | O Código COL (lista de estâncias de aduaneiras) deve ser utilizado para fins de identificação |
 | Número da autorização (O) | — |
 | MPC (F) |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32020R0877) |  |
-| Data em que é constituída a dívida aduaneira ou em que são aplicáveis MPC (O) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | Estância aduaneira de controlo que recebe o pedido (O) | O Código COL (lista de estâncias de aduaneiras) deve ser utilizado para fins de identificação |
 | Designação das mercadorias ou dos produtos transformados para os quais é solicitado um INF (O) | — |
 | Código NC, quantidade líquida, valor (O) |  |
 | [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) MRN**◄** (F) |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32020R0877) |  |
+| Data em que é constituída a dívida aduaneira ou em que são aplicáveis MPC (O) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32015R2446) |  |
 | Observações (F) | Podem ser aditadas quaisquer informações adicionais |
 
 Elementos de dados específicos ao AA IM/EX Observações

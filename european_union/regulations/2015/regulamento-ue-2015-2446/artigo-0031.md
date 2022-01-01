@@ -8,7 +8,7 @@ As seguintes mercadorias consideram-se inteiramente obtidas num único país ou 
 
 a) Os produtos minerais extraídos nesse país ou território;
 
-b) Os produtos vegetais aí colhidos;
+b) os produtos hortícolas exclusivamente aí cultivados e colhidos;
 
 c) Os animais vivos aí nascidos e criados;
 

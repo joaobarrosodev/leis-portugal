@@ -6,7 +6,7 @@ A prova do estatuto aduaneiro dos produtos da pesca marítima e das mercadorias 
 
 1.
 
-Para efeitos de prova do estatuto aduaneiro em conformidade com o artigo 129.º, o diário de pesca, a declaração de desembarque, a declaração de transbordo e os dados do sistema de monitorização do navio, consoante o caso, conforme exigido no Regulamento (CE) n.º 1224/2009 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/24b8658d-9c6b-11eb-b85c-01aa75ed71a1.0019.02/DOC_1#E0012)), devem incluir as seguintes informações:
+Para efeitos de prova do estatuto aduaneiro em conformidade com o artigo 129.º, o diário de pesca, a declaração de desembarque, a declaração de transbordo e os dados do sistema de monitorização do navio, consoante o caso, conforme exigido no Regulamento (CE) n.º 1224/2009 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/bc4d10f5-5d1b-11ec-9c6c-01aa75ed71a1.0007.02/DOC_2#E0012)), devem incluir as seguintes informações:
 
 a) O local onde os produtos da pesca marítima foram capturados, que permita demonstrar que os produtos ou as mercadorias têm o estatuto aduaneiro de mercadorias UE nos termos do artigo 129.º;
 

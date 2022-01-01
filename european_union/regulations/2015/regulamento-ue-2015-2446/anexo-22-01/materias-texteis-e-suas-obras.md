@@ -4,7 +4,7 @@ A termoestampagem deve ser acompanhada pela impressão do papel de estampagem pa
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5001 | Casulos de bicho-da-seda próprios para dobar. | CTH |
 | 5002 | Seda crua (não fiada). | CTH |
@@ -20,7 +20,7 @@ A termoestampagem deve ser acompanhada pela impressão do papel de estampagem pa
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5101 | Lã não cardada nem penteada | Como especificado para posições parciais |
 | ex 51 01 (a) | - Lã suja, incluindo a lã lavada a dorso: | CTH |
@@ -43,7 +43,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5201 | Algodão não cardado nem penteado. | Como especificado para posições parciais |
 | ex 52 01 (a) | Branqueado | Fabrico a partir de algodão em rama cujo valor não exceda 50 % do preço à saída da fábrica do produto |
@@ -62,7 +62,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5301 | Linho em bruto ou trabalhado, mas não fiado; estopas e desperdícios de linho (incluindo os desperdícios de fios e os fiapos). | CTH |
 | 5302 | Cânhamo (Cannabis sativa L.), em bruto ou trabalhado, mas não fiado; estopas e desperdícios de cânhamo (incluindo os desperdícios de fios e os fiapos). | CTH |
@@ -82,7 +82,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5401 | Linhas para costurar de filamentos sintéticos ou artificiais, mesmo acondicionadas para a venda a retalho. | Fabrico a partir de: — fibras naturais, não cardadas nem penteadas ou preparadas de outro modo para a fiação, — seda crua ou desperdícios de seda, — matérias químicas ou pasta têxtil, ou — fibras sintéticas ou artificiais descontínuas, cabos de filamentos ou desperdícios de fibras não cardadas nem penteadas ou preparadas de outro modo para a fiação ou Estampagem ou tintura de fios ou de monofilamentos crus ou pré-branqueados, acompanhada de operações de preparação ou acabamento de que são excluídas a torção e a texturização, e em que o valor das matérias não originárias (incluindo o fio) não ultrapassa 48 % do preço à saída da fábrica do produto |
 | 5402 | Fios de filamentos sintéticos (exceto linhas para costurar), não acondicionados para venda a retalho, incluindo os monofilamentos sintéticos de título inferior a 67 decitex. | Fabrico a partir de: — fibras naturais, não cardadas nem penteadas ou preparadas de outro modo para a fiação, — seda crua ou desperdícios de seda, — matérias químicas ou pasta têxtil, ou — fibras sintéticas ou artificiais descontínuas, cabos de filamentos ou desperdícios de fibras não cardadas nem penteadas ou preparadas de outro modo para a fiação ou Estampagem ou tintura de fios ou de monofilamentos crus ou pré-branqueados, acompanhada de operações de preparação ou acabamento de que são excluídas a torção e a texturização, e em que o valor das matérias não originárias (incluindo o fio) não ultrapassa 48 % do preço à saída da fábrica do produto |
@@ -97,7 +97,7 @@ A termoestampagem deve ser acompanhada pela impressão do papel de estampagem pa
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5501 | Cabos de filamentos sintéticos. | Fabrico a partir de matérias químicas ou de pastas têxteis |
 | 5502 | Cabos de filamentos artificiais. | Fabrico a partir de matérias químicas ou de pastas têxteis |
@@ -120,7 +120,7 @@ A termoestampagem deve ser acompanhada pela impressão do papel de estampagem pa
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5601 | Pastas (ouates) de matérias têxteis e artigos destas pastas (ouates); fibras têxteis de comprimento não superior a 5 mm (tontisses), nós e borbotos de matérias têxteis. | Fabrico a partir de fibras |
 | 5602 | Feltros, mesmo impregnados, revestidos, recobertos ou estratificados. | Como especificado para posições parciais |
@@ -142,7 +142,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5701 | Tapetes de matérias têxteis, de pontos nodados ou enrolados, mesmo confecionados. | CTH |
 | 5702 | Tapetes e outros revestimentos para pavimentos (pisos), de matérias têxteis, tecidos, não tufados nem flocados, mesmo confecionados, incluindo os tapetes denominados Kelim ou Kilim, Schumacks ou Soumak, Karamanie e tapetes semelhantes tecidos à mão. | CTH |
@@ -152,7 +152,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5801 | Veludos e pelúcias tecidos e tecidos de froco (chenille), exceto os artefactos das posições 5802 ou 5806. | Como especificado para posições parciais |
 | ex 58 01 (a) | - Tecidos: estampados, tintos (incluindo os tintos de branco) | Fabrico a partir de fios ou Estampagem ou tintura de tecidos de feltros ou de falsos tecidos crus ou pré-branqueados, acompanhada de operações de preparação ou de acabamento |
@@ -198,7 +198,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 5901 | Tecidos revestidos de cola ou de matérias amiláceas, dos tipos utilizados na encadernação, cartonagem ou usos semelhantes; telas para decalque e telas transparentes para desenho; telas preparadas para pintura; entretelas e tecidos rígidos semelhantes, dos tipos utilizados em chapéus e artefactos de uso semelhante. | Fabrico a partir de tecidos crus |
 | 5902 | Telas para pneumáticos fabricadas com fios de alta tenacidade de náilon ou de outras poliamidas, de poliésteres ou de raiom viscose. | Fabrico a partir de fios |
@@ -216,7 +216,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 6001 | Veludos e pelúcias (incluindo os tecidos denominados de «felpa longa» ou «pelo comprido» e tecidos de anéis), de malha. | Como especificado para posições parciais |
 | ex 60 01 (a) | - Estampados, tintos (incluindo os tintos de branco) | Fabrico a partir de fios ou Estampagem ou tintura de tecidos, crus ou pré-branqueados, acompanhada de operações de preparação ou de acabamento |
@@ -239,7 +239,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 6101 | Sobretudos, japonas, gabões, capas, anoraques, blusões e semelhantes, de malha, de uso masculino, exceto os artefactos da posição 6103. | Como especificado para posições parciais |
 | ex 61 01 (a) | - Obtidos por costura ou outra forma de reunião de duas ou mais peças de tecidos de malha que foram cortados para molde ou obtidos com a forma própria | Confeção completa |
@@ -295,7 +295,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 6201 | Sobretudos, japonas, gabões, capas, anoraques, blusões e semelhantes, de uso masculino, exceto os artefactos da posição 6203. | Como especificado para posições parciais |
 | ex 62 01 (a) | - Acabados ou completos | Confeção completa |
@@ -351,7 +351,7 @@ Quando o país de origem não puder ser determinado por aplicação das regras p
 
 Quando o país de origem não puder ser determinado por aplicação das regras primárias, o país de origem das mercadorias é o país de origem da maior parte das matérias originárias, tal como determinado com base no valor das matérias.
 
-| [**►M3**](http://publications.europa.eu/resource/celex/32018R1063) Código SH 2017**◄** | Designação das mercadorias | Regras primárias |
+| [**►M10**](http://publications.europa.eu/resource/celex/32021R1934) Código SH 2022**◄** | Designação das mercadorias | Regras primárias |
 | --- | --- | --- |
 | 6301 | Cobertores e mantas. | Como especificado para posições parciais |
 |  | - De feltro ou falsos tecidos: |  |
