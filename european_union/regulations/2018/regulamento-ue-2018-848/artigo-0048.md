@@ -2,7 +2,7 @@
 
 1. Um país terceiro reconhecido, referido no artigo 45.º, n.º 1, alínea b), subalínea iii), é um país terceiro que tenha sido reconhecido para efeitos de equivalência ao abrigo do artigo 33.º, n.º 2, do Regulamento (CE) n.º 834/2007, incluindo os países reconhecidos ao abrigo da medida transitória prevista no artigo 58.º do presente regulamento.
 
-Esse reconhecimento caduca em [**►M1**](http://publications.europa.eu/resource/celex/32020R1693) 31 de dezembro de 2026**◄**.
+Esse reconhecimento caduca em [**►M3**](http://publications.europa.eu/resource/celex/32020R1693) 31 de dezembro de 2026**◄**.
 
 2. Com base em relatórios anuais a enviar à Comissão pelos países terceiros referidos no n.º 1, até 31 de março de cada ano, no que se refere à execução e aplicação das medidas de controlo por eles estabelecidas, e à luz de quaisquer outras informações recebidas, a Comissão assegura a supervisão adequada dos países terceiros reconhecidos, reexaminando regularmente o seu reconhecimento. Para o efeito, a Comissão pode solicitar a assistência dos Estados-Membros. A natureza da supervisão é determinada com base numa avaliação da probabilidade de incumprimento, tendo em conta, em especial, o volume das exportações para a União provenientes desse país terceiro, os resultados das atividades de monitorização e supervisão realizadas pela autoridade competente e os resultados dos controlos anteriores. A Comissão apresenta periodicamente ao Parlamento Europeu e ao Conselho um relatório sobre os resultados desse reexame.
 

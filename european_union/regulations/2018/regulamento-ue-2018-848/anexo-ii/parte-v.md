@@ -10,7 +10,7 @@ Além das regras de produção gerais estabelecidas nos artigos 9.º, 11.º e 17
 
 1.4. Os operadores devem cumprir e aplicar os procedimentos referidos no ponto 1.2, e, sem prejuízo do artigo 28.º, devem, em especial:
 
-a) Tomar medidas de precaução;
+a) Tomar medidas de precaução e manter registos dessas medidas;
 
 b) Aplicar medidas de limpeza adequadas, controlar a sua eficácia e manter registos dessas operações;
 
@@ -37,3 +37,5 @@ f) Efetuar as operações relativas a produtos biológicos ou em conversão apen
 2.3. Só podem ser utilizados na transformação de alimentos para animais matérias-primas não biológicas provenientes de plantas, de algas, de animais ou de leveduras, matérias-primas para a alimentação animal de origem mineral, e aditivos para a alimentação animal e auxiliares tecnológicos autorizados nos termos do artigo 24.º para utilização na produção biológica.
 
 2.4. Só os produtos de limpeza e desinfeção autorizados nos termos do artigo 24.º para utilização na transformação podem ser utilizados para esse fim.
+
+2.5. Os operadores devem manter registos de todos os fatores de produção utilizados na produção de alimentos para animais. No caso da produção de produtos compostos, devem ser mantidas à disposição da autoridade competente ou do organismo de controlo receitas/fórmulas completas que mostrem as quantidades entradas e saídas.
