@@ -86,6 +86,36 @@
 
 [Artigo 27.º — Obrigação de fornecer dados de referência dos instrumentos financeiros](artigo-0027.md)
 
+## TÍTULO IV-A
+
+### SERVIÇOS DE COMUNICAÇÃO DE DADOS
+
+## Capítulo 1
+
+### Autorização dos prestadores de serviços de comunicação de dados
+
+[Artigo 27.º-A](artigo-0027-a.md)
+
+[Artigo 27.º-B — Obrigatoriedade da autorização](artigo-0027-b.md)
+
+[Artigo 27.º-C — Autorização dos prestadores de serviços de comunicação de dados](artigo-0027-c.md)
+
+[Artigo 27.º-D — Procedimentos de concessão ou de recusa de pedidos de autorização](artigo-0027-d.md)
+
+[Artigo 27.º-E — Revogação de autorização](artigo-0027-e.md)
+
+[Artigo 27.º-F — Requisitos aplicáveis ao órgão de administração de um prestador de serviços de comunicação de dados](artigo-0027-f.md)
+
+## capítulo 2
+
+### Condições aplicáveis aos apa, atp e arm
+
+[Artigo 27.º-G — Requisitos em matéria de organização aplicáveis aos APA](artigo-0027-g.md)
+
+[Artigo 27.º-H — Requisitos em matéria de organização aplicáveis aos CTP](artigo-0027-h.md)
+
+[Artigo 27.º-I — Requisitos em matéria de organização aplicáveis aos ARM](artigo-0027-i.md)
+
 ## TÍTULO V
 
 ### DERIVADOS
@@ -115,6 +145,48 @@
 [Artigo 37.º — Acesso não discriminatório a índices de referência e obrigação de licenciamento de índices de referência](artigo-0037.md)
 
 [Artigo 38.º — Acesso por parte de CCP e plataformas de negociação de países terceiros](artigo-0038.md)
+
+## TÍTULO VI-A
+
+### PODERES E COMPETÊNCIAS DA ESMA
+
+## Capítulo 1
+
+### Competências e procedimentos
+
+[Artigo 38.º-A — Exercício dos poderes da ESMA](artigo-0038-a.md)
+
+[Artigo 38.º-B — Pedidos de informação](artigo-0038-b.md)
+
+[Artigo 38.º-C — Investigações de caráter geral](artigo-0038-c.md)
+
+[Artigo 38.º-D — Inspeções no local](artigo-0038-d.md)
+
+[Artigo 38.º-E — Troca de informações](artigo-0038-e.md)
+
+[Artigo 38.º-F — Sigilo profissional](artigo-0038-f.md)
+
+[Artigo 38.º-G — Medidas de supervisão por parte da ESMA](artigo-0038-g.md)
+
+## Capítulo 2
+
+### Sanções administrativas e outras medidas administrativas
+
+[Artigo 38.º-H — Coimas](artigo-0038-h.md)
+
+[Artigo 38.º-I — Sanções pecuniárias compulsórias](artigo-0038-i.md)
+
+[Artigo 38.º-J — Divulgação, natureza, execução e afetação das coimas e sanções pecuniárias compulsórias](artigo-0038-j.md)
+
+[Artigo 38.º-K — Regras processuais para a tomada de medidas de supervisão e a aplicação de coimas](artigo-0038-k.md)
+
+[Artigo 38.º-L — Audição das pessoas sujeitas ao processo](artigo-0038-l.md)
+
+[Artigo 38.º-M — Controlo da legalidade pelo Tribunal de Justiça](artigo-0038-m.md)
+
+[Artigo 38.º-N — Taxas de autorização e supervisão](artigo-0038-n.md)
+
+[Artigo 38.º-O — Delegação de funções da ESMA nas autoridades competentes](artigo-0038-o.md)
 
 ## TÍTULO VII
 
@@ -180,40 +252,52 @@
 
 [Artigo 54.º — Disposições transitórias](artigo-0054.md)
 
+[Artigo 54.º-A — Medidas transitórias relacionadas com a ESMA](artigo-0054-a.md)
+
+[Artigo 54.º-B — Relações com os revisores de contas](artigo-0054-b.md)
+
 [Artigo 55.º — Entrada em vigor e aplicação](artigo-0055.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^1^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0001)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012 (JO L 337 de 23.12.2015, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0002)) Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012 (JO L 337 de 23.12.2015, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0003)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0004)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^5^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0005)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
+> ([^6^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0006)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0007)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à integridade e à transparência nos mercados grossistas da energia (JO L 326 de 8.12.2011, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0008)) Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, relativo à integridade e à transparência nos mercados grossistas da energia (JO L 326 de 8.12.2011, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 103797/2001, (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^9^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0009)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 103797/2001, (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
+> ([^10^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0010)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Regulamento Delegado (UE) n.º 149/2013 da Comissão, de 19 de dezembro de 2012, que completa o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho no que respeita às normas técnicas de regulamentação sobre os acordos de compensação indireta, a obrigação de compensação, o registo público, o acesso a um espaço ou organização de negociação, as contrapartes não financeiras e as técnicas de atenuação dos riscos para os contratos de derivados OTC não compensados através de uma CCP (JO L 52 de 23.2.2013, p. 11).
+> ([^11^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0011)) Regulamento Delegado (UE) n.º 149/2013 da Comissão, de 19 de dezembro de 2012, que completa o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho no que respeita às normas técnicas de regulamentação sobre os acordos de compensação indireta, a obrigação de compensação, o registo público, o acesso a um espaço ou organização de negociação, as contrapartes não financeiras e as técnicas de atenuação dos riscos para os contratos de derivados OTC não compensados através de uma CCP (JO L 52 de 23.2.2013, p. 11).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0012)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo aos requisitos prudenciais aplicáveis às empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013, (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1)
+> ([^13^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0013)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, de relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/87/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE, 2014/59/UE e 2014/65/EU (JO L 314 de 5.12.2019, p. 64).
+> ([^14^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0014)) Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo aos requisitos prudenciais aplicáveis às empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013, (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1)
 
-> ([^15^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2011, p. 45).
+> ([^15^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0015)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, de relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/87/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE, 2014/59/UE e 2014/65/EU (JO L 314 de 5.12.2019, p. 64).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0016)) Diretiva 2014/65/EU do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiro e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/EU (JO L 173 de 12.6.2014, p. 349)»;
+> ([^16^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0016)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2011, p. 45).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#src.E0017)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
+> ([^17^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0017)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0018)) Diretiva 2014/65/EU do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiro e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/EU (JO L 173 de 12.6.2014, p. 349)»;
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0019)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0020)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#src.E0021)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).

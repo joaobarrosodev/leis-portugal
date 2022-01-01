@@ -4,9 +4,11 @@
 
 As autoridades competentes tomam, nos termos do artigo 85.º da Diretiva 2014/65/UE, as medidas necessárias para assegurar que a autoridade competente do mercado mais relevante em termos de liquidez para esses instrumentos financeiros recebe também essa informação.
 
-As autoridades competentes facultam à ESMA, a pedido, qualquer das informações reportadas por força do presente artigo.
+As autoridades competentes facultam, sem demora injustificada, à ESMA, qualquer das informações reportadas por força do presente artigo.
 
-2. A obrigação estabelecida no n.º 1 é aplicável:
+2.
+
+A obrigação estabelecida no n.º 1 é aplicável:
 
 a) Aos instrumentos financeiros admitidos à negociação ou negociados numa plataforma de negociação ou cuja admissão à negociação tenha sido solicitada;
 
@@ -44,7 +46,9 @@ Caso existam erros ou omissões nos reportes de transações, o ARM, a empresa d
 
 8. Quando, nos termos do artigo 35.º, n.º 8, da Diretiva 2014/65/UE, os reportes efetuados ao abrigo do presente artigo forem transmitidos à autoridade competente do Estado-Membro de acolhimento, este transmite essa informação às autoridades competentes do Estado-Membro de origem da empresa de investimento, salvo se as autoridades competentes do Estado-Membro de origem declararem não desejar recebê-la.
 
-9. A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar:
+9.
+
+A ESMA elabora projetos de normas técnicas de regulamentação a fim de especificar:
 
 a) As normas e os modelos relativos às informações a reportar, nos termos dos n.^os^ 1 e 3, incluindo os métodos e mecanismos de reporte de transações financeiras, e a forma e o conteúdo desses reportes;
 

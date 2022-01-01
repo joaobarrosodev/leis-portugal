@@ -45,3 +45,33 @@ Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato del
 Sob reserva das conclusões desse relatório, a Comissão pode adotar um ato delegado nos termos do artigo 50.º a fim de excluir os derivados negociados em mercado regulamentado do âmbito de aplicação dos artigos 35.º e 36.º durante um período máximo de trinta meses a partir de [**►M1**](http://publications.europa.eu/resource/celex/32016R1033) 3 de janeiro de 2018**◄**.
 
 13. Até 31 de dezembro de 2020, a ESMA avalia as suas necessidades em termos de pessoal e de recursos decorrentes da assunção das atribuições e competências que lhe são conferidas nos termos do artigo 64.º do Regulamento (UE) 2019/2033 e apresenta um relatório ao Parlamento Europeu, ao Conselho e à Comissão.
+
+14. A Comissão, após consulta à ESMA, apresenta ao Parlamento Europeu e ao Conselho relatórios sobre o funcionamento do sistema de prestação de informações consolidadas estabelecido nos termos do título IV-A. O relatório respeitante ao artigo 27.º-H, n.º 1, é apresentado até 3 de setembro de 2019. O relatório respeitante ao artigo 27.º-H, n.º 2, é apresentado até 3 de setembro de 2021.
+
+Os relatórios referidos no primeiro parágrafo avaliam o funcionamento do sistema de prestação de informações consolidadas em função dos seguintes critérios:
+
+a) Disponibilidade e atualidade das informações pós-negociação em formato consolidado que abranjam todas as transações, independentemente de estas serem ou não efetuadas em plataformas de negociação;
+
+b) Disponibilidade e atualidade das informações pós-negociação totais ou parciais de alta qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e numa base comercial razoável.
+
+Caso a Comissão conclua que os CTP não prestaram informações que respeitem os critérios estabelecidos no segundo parágrafo, faz acompanhar o seu relatório de um pedido à ESMA no sentido do lançamento de um procedimento negociado tendo em vista a nomeação, através de um processo de adjudicação de contratos públicos conduzido pela ESMA, de uma entidade comercial que explore um sistema de prestação de informações consolidadas. A ESMA lança o procedimento após receção do pedido da Comissão, nas condições especificadas no referido pedido e em conformidade com o Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0017)).
+
+15.
+
+Caso seja iniciado o procedimento referido no n.º 14 do presente artigo, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º a fim de completar o presente regulamento, especificando medidas destinadas a:
+
+a) Prever a duração do contrato com a entidade comercial que irá explorar um sistema de prestação de informações consolidadas e o processo e as condições para a renovação do contrato e para o lançamento de um novo concurso público;
+
+b) Prever que a entidade comercial que irá explorar um sistema de prestação de informações consolidadas o faça em regime de exclusividade e que nenhuma outra entidade seja autorizada como CTP nos termos do artigo 27.º-B;
+
+c) Conferir à ESMA poderes para assegurar o respeito do caderno de encargos por parte da entidade comercial que explore um sistema de prestação de informações consolidadas nomeada através de um concurso público;
+
+d) Assegurar que as informações pós-negociação prestadas pela entidade comercial que explore um sistema de prestação de informações consolidadas sejam de elevada qualidade, em formatos facilmente acessíveis e utilizáveis pelos participantes no mercado e num formato consolidado que abranja a totalidade do mercado;
+
+e) Assegurar que as informações pós-negociação sejam prestadas numa base comercial razoável, tanto em base consolidada como não consolidada, e respondem às necessidades dos utilizadores dessas informações em toda a União;
+
+f) Assegurar que as plataformas de negociação e os APA disponibilizam os seus dados de negociação à entidade comercial que explora um sistema de prestação de informações consolidadas nomeada através de um processo de concurso público conduzido pela ESMA com custos razoáveis;
+
+g) Especificar as disposições aplicáveis caso a entidade comercial que explora um sistema de prestação de informações consolidadas nomeada através de um processo de concurso público não respeite o caderno de encargos;
+
+h) Especificar as disposições de acordo com as quais os CTP autorizados ao abrigo do artigo 27.º-B poderão continuar a explorar um sistema de prestação de informações consolidadas quando os poderes previstos na alínea b) do presente número não são utilizados ou, caso não seja nomeada nenhuma entidade através de um concurso público, enquanto não for concluído um novo processo de concurso público e uma entidade comercial seja nomeada para explorar um sistema de prestação de informações consolidadas.

@@ -54,15 +54,17 @@ ii) número diário médio das transações nesses instrumentos financeiros;
 
 iii) volume de negócios diário médio desses instrumentos financeiros;
 
-18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 4.º, n.º 1, ponto 26, da Diretiva 2014/65/UE;
+18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 4.º, n.º 1, ponto 26, da Diretiva 2014/65/UE e, para a autorização e supervisão dos prestadores de serviços de comunicação de dados, a ESMA, com exceção dos sistemas de reporte autorizados (ARM) e dos sistemas de publicação autorizados (APA) que beneficiem de uma derrogação nos termos n.º 3 do presente artigo;
 
-19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0003));
+19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0003));
 
 20) «Sucursal»: uma sucursal tal como definida no artigo 4.º, n.º 1, ponto 30, da Diretiva 2014/65/UE;
 
 21) «Relação estreita»: uma relação estreita tal como definida no artigo 4.º, n.º 1, ponto 35, da Diretiva 2014/65/UE;
 
 22) «Órgão de administração»: um órgão de administração tal como definido no artigo 4.º, n.º 1, ponto 36, da Diretiva 2014/65/UE;
+
+22-A) «Direção de topo»: direção de topo na aceção do artigo 4.º, n.º 1, ponto 37, da Diretiva 2014/65/EU;
 
 23) «Depósito estruturado»: um depósito estruturado tal como definido no artigo 4.º, n.º 1, ponto 43, da Diretiva 2014/65/UE;
 
@@ -86,11 +88,13 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 33) «Indicação de interesse executável»: mensagem de um membro ou participante para outro num sistema de negociação sobre a existência de interesses de negociação, contendo todas as informações necessárias para a conclusão da negociação;
 
-34) «Sistema de publicação autorizado» ou «APA»: um sistema de publicação autorizado tal como definido no artigo 4.º, n.º 1, ponto 52, da Diretiva 2014/65/UE;
+34) «Sistema de publicação autorizado» ou «APA»: uma pessoa autorizada ao abrigo do presente regulamento para fornecer o serviço de publicação de informações sobre transações em nome de empresas de investimento nos termos dos artigos 20.º e 21.º;
 
-35) «Prestador de informação consolidada» ou «CTP»: um prestador de informação consolidada» tal como definido no artigo 4.º, n.º 1, ponto 53, da Diretiva 2014/65/UE.
+35) «Prestador de informação consolidada» ou «CTP»: uma pessoa autorizada ao abrigo do presente regulamento para prestar o serviço de recolha de informações sobre transações dos instrumentos financeiros enumerados nos artigos 6.º, 7.º, 10.º, 12.º e 13.º, 20.º e 21.º, junto de mercados regulamentados, MTF, OTF e APA, e de consolidação dessas informações num fluxo eletrónico contínuo de dados em tempo real sobre os preços e volumes relativos a cada instrumento financeiro;
 
-36) «Sistema de reporte autorizado» ou «ARM»: um sistema de reporte autorizado tal como definido no artigo 4.º, n.º 1, ponto 54, da Diretiva 2014/65/UE;
+36) «Sistema de reporte autorizado» ou «ARM»: uma pessoa autorizada ao abrigo do presente regulamento para prestar o serviço de comunicação de dados sobre as transações às autoridades competentes ou à ESMA em nome de empresas de investimento;
+
+36-A) «Prestador de serviços de comunicação de dados», uma pessoa referida nos pontos 34 a 36 e uma pessoa referida no artigo 27.º-B, n.º 2;
 
 37) «Estado-Membro de origem»: um Estado-Membro de origem tal como definido no artigo 4.º, n.º 1, ponto 55, da Diretiva 2014/65/UE;
 
@@ -100,13 +104,13 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 40) «Acordo de interoperabilidade»: um acordo de interoperabilidade tal como definido no artigo 2.º, n.º 12, do Regulamento (UE) n.º 648/2012;
 
-41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0007));
+41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0007));
 
 42) «Empresa de um país terceiro»: uma empresa de um país terceiro tal como definida no artigo 4.º, n.º 1, ponto 57, da Diretiva 2014/65/UE;
 
-43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0008));
+43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0008));
 
-44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0009));
+44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0009));
 
 45) «Fragmentação da liquidez»: uma situação em que:
 
@@ -139,3 +143,15 @@ ii) cada componente da transação tem um risco económico ou financeiro signifi
 iii) a execução de cada componente é simultânea e está subordinada à execução de todas as outras componentes.
 
 2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º destinados a especificar determinados elementos técnicos das definições estabelecidas no n.º 1, a fim de as ajustar à evolução do mercado.
+
+3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 50.º, especificando os critérios de identificação dos ARM e APA que, em derrogação do presente regulamento, devido à sua relevância limitada para o mercado interno, estão sujeitos à autorização e supervisão de uma autoridade competente de um Estado-Membro na aceção do artigo 4.º, n.º 1, ponto 26 da Diretiva 2014/65/EU.
+
+Ao adotar o ato delegado, a Comissão deve ter em conta um ou mais dos seguintes elementos:
+
+a) Em que medida os serviços são prestados a empresas de investimento autorizadas num único Estado-Membro;
+
+b) O número de reportes de transações ou de transações;
+
+c) Se o ARM ou o APA faz parte de um grupo de intervenientes nos mercados financeiros que operam a nível transfronteiriço.
+
+Caso uma entidade seja supervisionada pela ESMA para quaisquer serviços prestados na sua qualidade de prestador de serviços de comunicação de dados nos termos do presente regulamento, nenhuma das suas atividades como ARM ou APA deve ser excluída da supervisão da ESMA ao abrigo do ato delegado adotado nos termos do presente número.

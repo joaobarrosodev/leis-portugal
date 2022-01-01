@@ -4,7 +4,7 @@ O Regulamento (UE) n.º 648/2012 é alterado do seguinte modo:
 
 1) No artigo 5.º, n.º 2, é aditado o seguinte parágrafo:
 
-«Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^*1^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0016)).
+«Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^18^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0018)).
 
 2) O artigo 7.º é alterado do seguinte modo:
 
@@ -22,8 +22,8 @@ As CCP podem exigir que as plataformas de negociação cumpram os requisitos ope
 
 b) É aditado o seguinte número:
 
-«6. As condições previstas no n.º 1 relativas a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de requisitos de garantias e compensação de contratos economicamente equivalentes e de recurso a margens cruzadas com contratos correlacionados compensados pela mesma CCP são especificadas mais pormenorizadamente pelas normas técnicas adotadas por força do artigo 35.º, n.º 6, alínea e), do Regulamento (UE) n.º 600/2014 ([^*2^](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0017)).»;
+«6. As condições previstas no n.º 1 relativas a um tratamento não discriminatório quanto ao modo como os contratos negociados nessa plataforma de negociação são tratados em termos de requisitos de garantias e compensação de contratos economicamente equivalentes e de recurso a margens cruzadas com contratos correlacionados compensados pela mesma CCP são especificadas mais pormenorizadamente pelas normas técnicas adotadas por força do artigo 35.º, n.º 6, alínea e), do Regulamento (UE) n.º 600/2014 ([^*1^](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0019)).»;
 
 3) No artigo 81.º, n.º 3, é aditado o seguinte parágrafo:
 
-«Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 [(*2)](http://publications.europa.eu/resource/cellar/aa6ff040-e96a-11eb-93a8-01aa75ed71a1.0020.03/DOC_1#E0017) ».
+«Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 [(*1)](http://publications.europa.eu/resource/cellar/cb492ead-576f-11ec-91ac-01aa75ed71a1.0020.02/DOC_3#E0019) ».
