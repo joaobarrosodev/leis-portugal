@@ -370,7 +370,7 @@
 
 [Artigo 153.º — Transição para a tabela remuneratória](artigo-0153.md)
 
-[Artigo 154.º — Suplementos remuneratórios](artigo-0154.md)
+[Artigo 154.º — Suplemento por serviço e risco nas forças de segurança](artigo-0154.md)
 
 [Artigo 155.º — Promoção à categoria de chefe coordenador](artigo-0155.md)
 
