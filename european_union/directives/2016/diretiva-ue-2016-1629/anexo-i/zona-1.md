@@ -2,7 +2,7 @@
 
 A jusante do limite transversal do mar nos estuários do Sena, do Loire, do Gironde e do Rhône
 
-| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [()](http://publications.europa.eu/resource/cellar/a719cb5a-1621-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [()](http://publications.europa.eu/resource/cellar/e6677920-4c53-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0007) |
 | --- | --- |
 | (^1^) No caso das embarcações registadas noutro porto, deve ter-se em conta o artigo 32.º do Tratado Ems-Dollart, de 8 de abril de 1960, (BGBl. 1963 II, p. 602). |  |
 

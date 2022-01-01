@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-07-30 | DIRETIVA DELEGADA (UE) 2018/970 |
 | 2020-01-01 | REGULAMENTO DELEGADO (UE) 2019/1668 |
 | 2021-08-29 | REGULAMENTO DELEGADO (UE) 2021/1308 |
+| 2022-01-01 | leis-portugal (ato por identificar) |
