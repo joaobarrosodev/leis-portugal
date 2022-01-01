@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1986-08-25 | Decreto-Lei n.º 249/86 |
 | 1995-11-29 | Decreto-Lei n.º 312/95 |
 | 2021-07-01 | Lei n.º 36/2021 |
+| 2022-01-01 | Decreto-Lei n.º 126-B/2021 |
