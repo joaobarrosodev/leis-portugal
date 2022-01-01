@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-09-18 | Regulamento (CE) n. o 889/2008 da Comissão de 5 de Setembro de 2008 |
 | 2021-01-01 | REGULAMENTO (CE) N. o 1254/2008 e mais 21 atos |
+| 2022-01-01 | leis-portugal (ato por identificar) |

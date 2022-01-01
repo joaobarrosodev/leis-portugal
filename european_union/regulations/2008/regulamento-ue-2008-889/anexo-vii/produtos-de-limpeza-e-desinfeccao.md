@@ -38,7 +38,7 @@
 
 2. Produtos de limpeza e desinfeção para a produção de animais de aquicultura e de algas marinhas a que se refere o artigo 6.º-E, n.º 2, o artigo 25.º-S, n.º 2, e o artigo 29.º-A.
 
-2.1 Sem prejuízo do cumprimento das disposições nacionais e da União pertinentes a que se refere o artigo 16.º, n.º 1, do Regulamento (CE) n.º 834/2007 e, em especial, do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0040)), os produtos utilizados na limpeza e desinfeção de equipamentos e instalações na ausência de animais de aquicultura podem conter as seguintes substâncias ativas:
+2.1 Sem prejuízo do cumprimento das disposições nacionais e da União pertinentes a que se refere o artigo 16.º, n.º 1, do Regulamento (CE) n.º 834/2007 e, em especial, do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c88044c5-7dfd-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0040)), os produtos utilizados na limpeza e desinfeção de equipamentos e instalações na ausência de animais de aquicultura podem conter as seguintes substâncias ativas:
 
 — Ozono
 
@@ -62,7 +62,7 @@
 
 — Misturas de peroxomonosulfato de potássio e de cloreto de sódio que produzem ácido hipocloroso
 
-2.2 Sem prejuízo do cumprimento das disposições da União e nacionais pertinentes a que se refere o artigo 16.º, n.º 1, do Regulamento (CE) n.º 834/2007 e, em especial, do Regulamento (UE) n.º 528/2012 e da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/01c9c9dd-8115-11eb-9ac9-01aa75ed71a1.0019.02/DOC_1#E0041)), os produtos utilizados na limpeza e desinfeção de equipamentos e instalações na ausência de animais de aquicultura podem conter as seguintes substâncias ativas:
+2.2 Sem prejuízo do cumprimento das disposições da União e nacionais pertinentes a que se refere o artigo 16.º, n.º 1, do Regulamento (CE) n.º 834/2007 e, em especial, do Regulamento (UE) n.º 528/2012 e da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c88044c5-7dfd-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0041)), os produtos utilizados na limpeza e desinfeção de equipamentos e instalações na ausência de animais de aquicultura podem conter as seguintes substâncias ativas:
 
 — Calcário (carbonato de cálcio) para controlo do pH
 
