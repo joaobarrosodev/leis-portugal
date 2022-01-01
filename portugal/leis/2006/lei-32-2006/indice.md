@@ -32,6 +32,10 @@
 
 [Artigo 13.º — Deveres dos beneficiários](artigo-0013.md)
 
+[Artigo 13.º-A — Direitos da gestante de substituição](artigo-0013-a.md)
+
+[Artigo 13.º-B — Deveres da gestante de substituição](artigo-0013-b.md)
+
 [Artigo 14.º — Consentimento](artigo-0014.md)
 
 [Artigo 15.º — Confidencialidade](artigo-0015.md)
