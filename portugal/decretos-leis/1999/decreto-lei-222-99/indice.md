@@ -46,7 +46,7 @@
 
 [Artigo 19.º — Períodos de exercício](artigo-0019.md)
 
-[Artigo 20.º — Plano de contas](artigo-0020.md)
+[Artigo 20.º — Regime financeiro](artigo-0020.md)
 
 [Artigo 21.º — Fiscalização](artigo-0021.md)
 
