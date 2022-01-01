@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Redes de Referenciação Hospitalar do SNS
 
 [Parte I — Redes de Referenciação Hospitalar aprovadas:](anexo/parte-i.md)
