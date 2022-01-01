@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-12 | Regulamento (CE) n. o 1235/2008 da Comissão, de 8 de Dezembro de 2008 |
 | 2021-01-01 | M1 e mais 36 atos |
 | 2021-03-18 | REGULAMENTO DE EXECUÇÃO (UE) 2021/461 |
+| 2022-01-01 | leis-portugal (ato por identificar) |
