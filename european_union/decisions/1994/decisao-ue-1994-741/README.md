@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-11-17 | Decisão da Comissão, de 24 de Outubro de 1994 |
+| 2022-01-01 | DECISÃO DA COMISSÃO de 6 de Março de 2007 e mais 1 ato |
