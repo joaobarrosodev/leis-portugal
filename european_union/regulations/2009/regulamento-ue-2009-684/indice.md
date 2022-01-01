@@ -60,6 +60,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2faac03b-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/51972f2b-7e3d-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2faac03b-3eee-11eb-b27b-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento de Execução (UE) 2020/1470 da Comissão, de 12 de outubro de 2020, relativo à nomenclatura dos países e territórios para as estatísticas europeias sobre o comércio internacional de mercadorias e à discriminação geográfica de outras estatísticas das empresas (JO L 334 de 13.10.2020, p. 2).
+> ([^2^](http://publications.europa.eu/resource/cellar/51972f2b-7e3d-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento de Execução (UE) 2020/1470 da Comissão, de 12 de outubro de 2020, relativo à nomenclatura dos países e territórios para as estatísticas europeias sobre o comércio internacional de mercadorias e à discriminação geográfica de outras estatísticas das empresas (JO L 334 de 13.10.2020, p. 2).
