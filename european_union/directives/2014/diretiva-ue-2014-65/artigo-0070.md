@@ -8,7 +8,9 @@ Até [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de j
 
 2. Os Estados-Membros asseguram que, em caso de incumprimento das obrigações aplicáveis às empresas de investimento, aos operadores de mercado, aos prestadores de serviços de comunicação de dados, às instituições de crédito relativamente a serviços ou atividades de investimento e serviços auxiliares e às sucursais de empresas de países terceiros, podem ser aplicadas sanções e medidas, no respeito das condições definidas na legislação nacional nos domínios que não são harmonizados pela presente diretiva, aos membros dos órgãos de administração das empresas de investimento e dos operadores de mercado e a quaisquer outras pessoas singulares ou coletivas que, em conformidade com a legislação nacional, sejam responsáveis por uma infração.
 
-3. Os Estados-Membros asseguram que pelo menos a violação das disposições da presente diretiva ou do Regulamento (UE) n.º 600/2014 a seguir enunciadas é considerada uma infração aos requisitos da presente diretiva ou do Regulamento (UE) n.º 600/2014:
+3.
+
+Os Estados-Membros asseguram que pelo menos a violação das disposições da presente diretiva ou do Regulamento (UE) n.º 600/2014 a seguir enunciadas é considerada uma infração aos requisitos da presente diretiva ou do Regulamento (UE) n.º 600/2014:
 
 a) Em relação à presente diretiva:
 
@@ -84,14 +86,6 @@ xxxv) Artigo 57.º, n.^os^ 1, 2 e 8 e n.º 10, primeiro parágrafo
 
 xxxvi) Artigo 58.º, n.^os^ 1 a 4,
 
-xxxvii) Artigo 63.º, n.^os^ 1, 3 e 4,
-
-xxxviii) Artigo 64.º, n.^os^ 1 a 5,
-
-xxxix) Artigo 65.º, n.^os^ 1 a 5,
-
-xxxx) Artigo 66.º, n.^os^ 1 a 4; e
-
 b) Em relação ao Regulamento (UE) n.º 600/2014:
 
 i) Artigo 3.º, n.^os^ 1 e 3,
@@ -134,6 +128,8 @@ xix) Artigo 26.º, n.º 1, primeiro parágrafo, n.^os^ 2 a 5, n.º 6, primeiro p
 
 xx) Artigo 27.º, n.º 1,
 
+xxa) artigo 27.º-F, n.^os^ 1, 2 e 3, artigo 27.º-G, n.^os^ 1 a 5, e artigo 27.º-I, n.^os^ 1 a 4, sempre que um APA ou um ARM beneficie de uma derrogação em conformidade com o artigo 2.º, n.º 3;
+
 xxi) Artigo 28, n.º 1 e n.º 2, primeiro parágrafo,
 
 xxii) Artigo 29.º, n.^os^ 1 e 2,
@@ -150,21 +146,25 @@ xxvii) Artigo 37.º, n.^os^ 1 e 3,
 
 xxviii) Artigos 40.º, 41.º e 42.º.
 
-4. É também considerada infração às seguintes disposições da presente diretiva e do Regulamento (UE) n.º 600/2014 a prestação de serviços de investimento ou o exercício de atividades de investimento sem obtenção da autorização ou aprovação requeridas de acordo com a presente diretiva e o Regulamento (UE) n.º 600/2014:
+4.
 
-a) Artigo 5.º ou artigo 6.º, n.º 2, ou artigos 34.º, 35.º, 39.º, 44.º ou 59.º da presente diretiva; ou
+É também considerada infração às seguintes disposições da presente diretiva e do Regulamento (UE) n.º 600/2014 a prestação de serviços de investimento ou o exercício de atividades de investimento sem obtenção da autorização ou aprovação requeridas de acordo com a presente diretiva e o Regulamento (UE) n.º 600/2014:
 
-b) Artigo 7.º, n.º 1, terceiro período, ou artigo 11.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 600/2014.
+a) Artigo 5.º ou artigo 6.º, n.º 2, ou artigos 34.º, 35.º, 39.º ou 44.º da presente diretiva; ou;
+
+b) Artigo 7.º, n.º 1, terceira frase, do Regulamento (UE) n.º 600/2014 ou o artigo 11.º, n.º 1, desse regulamento, e, sempre que um APA ou um ARM beneficie de uma derrogação em conformidade com o artigo 2.º, n.º 3, desse regulamento, artigo 27.º-B desse regulamento.
 
 5. A falta de cooperação ou o incumprimento numa investigação, inspeção ou pedido abrangidos pelo artigo 69.º também é considerado uma violação da presente diretiva.
 
-6. No caso das infrações referidas nos n.^os^ 3, 4 e 5, os Estados-Membros dispõem, nos termos do direito nacional, que as autoridades competentes têm o poder para adotar e aplicar, pelo menos, as seguintes sanções e medidas administrativas:
+6.
+
+No caso das infrações referidas nos n.^os^ 3, 4 e 5, os Estados-Membros dispõem, nos termos do direito nacional, que as autoridades competentes têm o poder para adotar e aplicar, pelo menos, as seguintes sanções e medidas administrativas:
 
 a) Uma declaração pública que identifica a pessoa singular ou coletiva e a natureza da infração, nos termos do artigo 71.º;
 
 b) Uma ordem que exija que a pessoa singular ou coletiva cesse a conduta e se abstenha da repetição da mesma;
 
-c) No caso de uma empresa de investimento, dum operador de mercado autorizado a operar um MTF ou um OTF, dum mercado regulamentado, dos APA, CTP e ARM, a revogação ou suspensão da autorização das instituições nos termos dos artigos 8.º, 43.º e 65.º;
+c) No caso de uma empresa de investimento, de um operador de mercado autorizado a operar um MTF ou um OTF ou de um mercado regulamentado, a revogação ou suspensão da autorização das instituições nos termos dos artigos 8.º e 43.º da presenete diretiva, e, sempre que um APA ou um ARM beneficie de uma derrogação em conformidade com o artigo 2.º, n.º 3, do Regulamento (UE) n.º 600/2014, retirada ou suspensão dessa autorização em conformidade com o artigo 27.º-E desse regulamento;
 
 d) A aplicação de uma inibição temporária ou, no caso de repetidas violações graves, permanente de exercer funções de gestão em empresas de investimento a um ou mais membros do órgão de administração da empresa de investimento ou a qualquer outra pessoa singular que seja responsável pela violação;
 

@@ -1,20 +1,22 @@
 ###### Artigo 1.º — Âmbito de aplicação
 
-1. A presente diretiva aplica-se às empresas de investimento, aos operadores do mercado, aos prestadores de serviços de comunicação de dados e às empresas de países terceiros que prestam serviços de investimento ou exercem atividades de investimento através do estabelecimento de uma sucursal na União.
+1. A presente diretiva aplica-se às empresas de investimento, aos operadores do mercado e às empresas de países terceiros que prestam serviços de investimento ou exercem atividades de investimento através do estabelecimento de uma sucursal na União.
 
-2. A presente diretiva estabelece requisitos no que diz respeito ao seguinte:
+2.
+
+A presente diretiva estabelece requisitos no que diz respeito ao seguinte:
 
 a) Condições de autorização e de exercício de atividade aplicáveis às empresas de investimento;
 
 b) Prestação de serviços ou atividades de investimento por parte de empresas de países terceiros, através do estabelecimento de uma sucursal;
 
-c) Autorização e funcionamento dos mercados regulamentados;
-
-d) Autorização e exercício de atividade dos prestadores de serviços de comunicação de dados; e ainda
+c) Autorização e funcionamento dos mercados regulamentados; e ainda
 
 e) Supervisão, cooperação e aplicação da lei por parte das autoridades competentes.
 
-3. As disposições a seguir indicadas aplicam-se igualmente às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE, quando prestem um ou mais serviços de investimento e/ou exerçam atividades de investimento:
+3.
+
+As disposições a seguir indicadas aplicam-se igualmente às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE, quando prestem um ou mais serviços de investimento e/ou exerçam atividades de investimento:
 
 a) Artigo 2.º, n.º 2, artigo 9.º, n.º 3, e artigos 14.º e 16.º a 20.º;
 
@@ -24,7 +26,9 @@ c) Capítulo III do Título II, com exclusão do artigo 34.º, n.^os^ 2 e 3, e d
 
 d) Artigos 67.º a 75.º e artigos 80.º, 85.º e 86.º.
 
-4. As disposições a seguir indicadas aplicam-se igualmente às empresas de investimento e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE quando vendem ou prestam aconselhamento aos clientes sobre depósitos estruturados:
+4.
+
+As disposições a seguir indicadas aplicam-se igualmente às empresas de investimento e às instituições de crédito autorizadas nos termos da Diretiva 2013/36/UE quando vendem ou prestam aconselhamento aos clientes sobre depósitos estruturados:
 
 a) Artigo 9.º, n.º 3, artigo 14.º e artigo 16.º, n.^os^ 2, 3 e 6;
 

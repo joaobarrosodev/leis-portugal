@@ -82,15 +82,15 @@ c) Valor médio dos diferenciais, quando disponível;
 
 27) «Instituição de crédito»: uma instituição de crédito na aceção do artigo 4.º, n.º 1, ponto 1, do Regulamento (UE) n.º 575/2013;
 
-28) «Sociedade gestora de OICVM»: uma sociedade gestora, tal como definida no artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0004));
+28) «Sociedade gestora de OICVM»: uma sociedade gestora, tal como definida no artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 29) «Agente vinculado»: uma pessoa singular ou coletiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome atua, promove serviços de investimento e/ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
 30) «Sucursal»: um local de atividade distinto da sede que faz parte de uma empresa de investimento, desprovido de personalidade jurídica e que presta serviços e/ou exerce atividades de investimento e que pode também executar serviços auxiliares relativamente aos quais a empresa de investimento obteve uma autorização; todos os locais de atividade instalados no mesmo Estado-Membro por uma empresa de investimento com sede noutro Estado-Membro serão considerados como uma única sucursal;
 
-31) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação direta ou indireta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0005)), tendo em conta as condições relativas à sua agregação estabelecidas no artigo 12.º, n.^os^ 4 e 5, dessa diretiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objeto da participação;
+31) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação direta ou indireta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0005)), tendo em conta as condições relativas à sua agregação estabelecidas no artigo 12.º, n.^os^ 4 e 5, dessa diretiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objeto da participação;
 
-32) «Empresa-mãe»: uma empresa-mãe na aceção do artigo 2.º, ponto 9, e do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0006));
+32) «Empresa-mãe»: uma empresa-mãe na aceção do artigo 2.º, ponto 9, e do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 33) «Filial»: uma empresa filial na aceção do artigo 2.º, ponto 10, e do artigo 22.º da Diretiva 2013/34/UE, incluindo qualquer empresa filial de uma empresa filial da empresa-mãe de que essa empresa depende em última instância;
 
@@ -104,9 +104,9 @@ b) Uma relação de controlo, ou seja a relação entre uma empresa mãe e uma f
 
 c) Uma ligação permanente de duas ou mais pessoas através de uma relação de controlo;
 
-36) «Órgão de administração»: o órgão ou órgãos de uma empresa de investimento, operador de mercado ou prestador de serviços de comunicação de dados, nomeado de acordo com o direito nacional, com poderes para estabelecer a estratégia, os objetivos e a orientação geral da entidade e que supervisiona e acompanha a tomada de decisões em matéria de gestão e inclui as pessoas que dirigem efetivamente as atividades da entidade.
+36) «Órgão de administração»: o órgão ou órgãos de uma empresa de investimento, operador de mercado ou prestador de serviços de comunicação de dados na aceção do Regulamento (UE) n.º 600/2014, artigo 2.º, n.º 1, ponto 36-A, nomeado de acordo com o direito nacional, com poderes para estabelecer a estratégia, os objetivos e a orientação geral da entidade, e que supervisiona e acompanha a tomada de decisões em matéria de gestão e inclui as pessoas que dirigem efetivamente as atividades da entidade.
 
-37) «Direção de topo»: as pessoas singulares que exercem funções executivas numa empresa de investimento, num operador de mercado ou num prestador de serviços de comunicação de dados e que são responsáveis pela gestão corrente da entidade, de tal prestando contas perante o órgão de administração, incluindo pela execução das políticas relativas à distribuição de serviços e produtos aos clientes pela empresa e pelo seu pessoal;
+37) «Direção de topo»: as pessoas singulares que exercem funções executivas numa empresa de investimento, num operador de mercado ou num prestador de serviços de comunicação de dados na aceção do Regulamento (UE) n.º 600/2014, artigo 2.º, n.º 1, ponto 36-A, que são responsáveis pela gestão corrente da entidade, prestando contas para o efeito perante o órgão de administração, incluindo a execução das políticas relativas à distribuição de serviços e produtos aos clientes pela empresa e pelo seu pessoal;
 
 38) «Transações simultâneas por conta própria»: transações em que o intermediário se interpõe entre o comprador e o vendedor na transação de tal modo que nunca fica exposto ao risco de mercado durante toda a execução da transação, sendo ambas as operações executadas em simultâneo ou logo que tal seja tecnicamente possível e a transação é realizada a um preço que não envolve ganhos nem perdas para o intermediário, para além de uma comissão, remuneração ou encargo pela transação, previamente divulgado;
 
@@ -124,7 +124,7 @@ c) Elevadas taxas de mensagens intradiárias constituídas por ordens, ofertas d
 
 42) «Venda cruzada»: a oferta de um serviço de investimento juntamente com um outro serviço ou produto como parte de um pacote ou como condição para a obtenção do mesmo acordo ou pacote;
 
-►C1 43) «Depósito estruturado»: um depósito tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho**◄** ([^7^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0007)), que é totalmente reembolsável no vencimento, em condições tais que os juros ou prémios serão pagos, ou estão em risco, de acordo com uma fórmula que envolve fatores tais como:
+►C1 43) «Depósito estruturado»: um depósito tal como definido no artigo 2.º, n.º 1, ponto 3), da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho**◄** ([^7^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0007)), que é totalmente reembolsável no vencimento, em condições tais que os juros ou prémios serão pagos, ou estão em risco, de acordo com uma fórmula que envolve fatores tais como:
 
 a) Um índice ou uma combinação de índices, com exclusão de depósitos com taxa variável cujo retorno está diretamente ligado a um índice de taxa de juro tal como a Euribor ou a Libor;
 
@@ -156,12 +156,6 @@ c) Quaisquer outros valores que confiram o direito à compra ou venda desses val
 
 51) «CCP»: uma CCP tal como definida no artigo 2.º, n.º 1, do Regulamento (UE) n.º 648/2012;
 
-52) «Sistema de publicação autorizado» ou «APA» (approved publication arrangement): uma entidade que, de acordo com a presente diretiva, está autorizada a fornecer o serviço de prestação de informações sobre transações em nome de empresas de investimento, nos termos dos artigos 20.º e 21.º do Regulamento (UE) n.º 600/2014;
-
-53) «Prestador de informação consolidada» ou «CTP» (consolidated tape provider): uma entidade que, de acordo com a presente diretiva, está autorizada a prestar o serviço de recolha de informações sobre transações dos instrumentos financeiros enumerados nos artigos 6.º, 7.º, 10.º, 12.º e 13.º, 20.º e 21.º do Regulamento (UE) n.º 600/2014; junto dos mercados regulamentados, MTF, OTF e APA, e de consolidação num fluxo eletrónico contínuo de dados, que forneça dados em tempo real sobre preços e volumes relativamente a cada instrumento financeiro;
-
-54) «Sistema de reporte autorizado» ou «ARM» (approved reporting mechanism): uma entidade que, de acordo com a presente diretiva, está autorizada a prestar o serviço de informação de dados sobre transações às autoridades competentes ou à ESMA, em nome de empresas de investimento;
-
 55) «Estado-Membro de origem»:
 
 a) No caso das empresas de investimento:
@@ -174,21 +168,13 @@ iii) se a empresa de investimento, em conformidade com a sua lei nacional, não 
 
 b) No caso dos mercados regulamentados: o Estado-Membro onde se situa a sede estatutária do mercado regulamentado ou, se, em conformidade com a lei desse Estado-Membro, não tiver sede estatutária, o Estado-Membro em que se situa a sua sede;
 
-c) No caso dos APA, CTP ou ARM:
-
-i) se o APA, CTP ou ARM for uma pessoa singular, o Estado-Membro onde se situam os seus escritórios,
-
-ii) se o APA, CTP ou ARM for uma pessoa coletiva, o Estado-Membro onde está situada a sua sede estatutária,
-
-iii) se, nos termos do direito nacional, o APA, CTP ou ARM não tiver sede estatutária, o Estado-Membro onde está situada a sua sede;
-
 56) «Estado-Membro de acolhimento»: o Estado-Membro, com exceção do Estado-Membro de origem, em que uma empresa de investimento tem uma sucursal ou presta serviços e/ou atividades ou o Estado-Membro em que um mercado regulamentado fornece os dispositivos necessários que facilitem o acesso à negociação no seu sistema por membros à distância ou participantes estabelecidos no mesmo Estado-Membro;
 
 57) «Empresa de um país terceiro»: uma empresa que seria uma instituição de crédito que presta serviços de investimento ou exerce atividades de investimento ou uma empresa de investimento, se a sua sede ou sede estatutária estivesse situada na União;
 
 58) «Produto energético grossista»: produtos energéticos grossistas tal como definidos no artigo 2.º, ponto 4, do Regulamento (UE) n.º 1227/2011;
 
-59) «Derivados de mercadorias agrícolas»: contratos de derivados relativos aos produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#E0008));
+59) «Derivados de mercadorias agrícolas»: contratos de derivados relativos aos produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 60) «Emitente soberano», qualquer uma das seguintes entidades que emita instrumentos de dívida:
 
@@ -211,8 +197,6 @@ vi) o Banco Europeu de Investimento;
 a) Permita ao cliente armazenar informações que lhe sejam dirigidas pessoalmente, de tal forma que possam ser consultadas posteriormente durante um período adequado aos fins a que se destinam; e
 
 b) Permita uma reprodução exata das informações armazenadas;
-
-63) «Prestadores de serviços de comunicação de dados», um APA, um CTP ou um ARM;
 
 64) «Centrais de depósito de títulos» ou «CSDs», Centrais de Valores Mobiliários na aceção do artigo 2.º, n.º 1, ponto 1, do Regulamento (UE) n.º 909/2014.
 

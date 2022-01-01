@@ -174,42 +174,6 @@
 
 [Artigo 58.º — Comunicação das posições por categoria de detentores de posições](artigo-0058.md)
 
-## TÍTULO V
-
-### SERVIÇOS DE COMUNICAÇÃO DE DADOS
-
-## Secção 1
-
-### Procedimentos de autorização para os prestadores de serviços de comunicação de dados
-
-[Artigo 59.º — Obrigatoriedade da autorização](artigo-0059.md)
-
-[Artigo 60.º — Âmbito da autorização](artigo-0060.md)
-
-[Artigo 61.º — Procedimentos para a concessão e recusa de pedidos de autorização](artigo-0061.md)
-
-[Artigo 62.º — Revogação de autorizações](artigo-0062.md)
-
-[Artigo 63.º — Requisitos aplicáveis ao órgão de administração de um prestador de serviços de comunicação de dados](artigo-0063.md)
-
-## Secção 2
-
-### Condições relativas aos APA
-
-[Artigo 64.º — Requisitos em matéria de organização](artigo-0064.md)
-
-## Secção 3
-
-### Condições aplicáveis aos CTP
-
-[Artigo 65.º — Requisitos em matéria de organização](artigo-0065.md)
-
-## Secção 4
-
-### Condições relativas aos ARM
-
-[Artigo 66.º — Requisitos em matéria de organização](artigo-0066.md)
-
 ## TÍTULO VI
 
 ### AUTORIDADES COMPETENTES
@@ -312,10 +276,6 @@
 
 [Instrumentos financeiros](anexo-i/instrumentos-financeiros.md)
 
-#### SECÇÃO D
-
-[Lista de serviços de comunicação de dados](anexo-i/lista-de-servicos-de-comunicacao-de-dados.md)
-
 ## ANEXO II
 
 [CLIENTES PROFISSIONAIS PARA EFEITOS DA PRESENTE DIRECTIVA](anexo-ii/clientes-profissionais-para-efeitos-da-presente-directiva.md)
@@ -344,32 +304,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e às Centrais de Valores Mobiliários e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e às Centrais de Valores Mobiliários e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho, de 7 de outubro de 2020, relativo aos prestadores europeus de serviços de financiamento colaborativo às entidades, e que altera o Regulamento (UE) 2017/1129 e a Diretiva (UE) 2019/1937 (JO L 347 de 20.10.2020, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho, de 7 de outubro de 2020, relativo aos prestadores europeus de serviços de financiamento colaborativo às entidades, e que altera o Regulamento (UE) 2017/1129 e a Diretiva (UE) 2019/1937 (JO L 347 de 20.10.2020, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Diretiva 2012/30/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, tendente a coordenar as garantias que, para proteção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na aceção do segundo parágrafo do artigo 54.º do Tratado sobre o Funcionamento da União Europeia, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 315 de 14.11.2012, p. 74).
+> ([^3^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2012/30/UE do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, tendente a coordenar as garantias que, para proteção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na aceção do segundo parágrafo do artigo 54.º do Tratado sobre o Funcionamento da União Europeia, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 315 de 14.11.2012, p. 74).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^4^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
+> ([^5^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^6^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (ver página 149 do presente Jornal Oficial).
+> ([^7^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (ver página 149 do presente Jornal Oficial).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^8^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (UE) n.º 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (UE) n.º 2019/2033 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo às exigências prudenciais das empresas de investimento e que altera os Regulamentos (UE) n.º 1093/2010, (UE) n.º 575/2013 (UE) n.º 600/2014 e (UE) n.º 806/2014 (JO L 314 de 5.12.2019, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/87/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE, 2014/59/UE e 2014/65/ UE (JO L 314 de 5.12.2019, p. 64).
+> ([^10^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva (UE) 2019/2034 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à supervisão prudencial das empresas de investimento e que altera as Diretivas 2002/87/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE, 2014/59/UE e 2014/65/ UE (JO L 314 de 5.12.2019, p. 64).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Diretiva 2014/17/UE do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativa aos contratos de crédito aos consumidores para imóveis de habitação e que altera as Diretivas 2008/48/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010 (JO L 60 de 28.2.2014, p. 34).
+> ([^11^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Diretiva 2014/17/UE do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativa aos contratos de crédito aos consumidores para imóveis de habitação e que altera as Diretivas 2008/48/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010 (JO L 60 de 28.2.2014, p. 34).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
+> [**►M6**](http://publications.europa.eu/resource/celex/32019L2177) ([^12^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0013)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
+> ([^13^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Decisão 2001/528/CE da Comissão, de 6 de junho de 2001, que institui o Comité Europeu dos Valores Mobiliários (JO L 191 de 13.7.2001, p. 45).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/402b34ce-3813-11ec-8daf-01aa75ed71a1.0019.03/DOC_1#src.E0015)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0014)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

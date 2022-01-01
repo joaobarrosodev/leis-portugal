@@ -28,7 +28,7 @@ Se os Estados-Membros decidirem, nos termos do artigo 70.º, estabelecer sançõ
 
 5. Caso torne pública uma medida ou uma sanção administrativa ou penal, a autoridade competente comunica, simultaneamente, o facto à ESMA.
 
-6. Caso uma sanção administrativa ou penal divulgada diga respeito a uma empresa de investimento, operador de mercado, prestador de serviços de comunicação de dados, instituição de crédito relativamente a serviços e atividades de investimento ou serviços auxiliares ou às sucursais de empresas de países terceiros autorizados nos termos da presente diretiva, a ESMA adita uma referência a essa sanção no registo pertinente.
+6. Caso uma sanção administrativa ou penal divulgada diga respeito a uma empresa de investimento, operador de mercado, instituição de crédito relativamente a serviços e atividades de investimento ou serviços auxiliares ou às sucursais de empresas de países terceiros autorizados nos termos da presente diretiva, ou, sempre que um APA ou um ARM autorizado nos termos do Regulamento (UE) n.º 600/2014 beneficie de uma derrogação em conformidade com o artigo 2.º, n.º 3, desse regulamento, a ESMA adita uma referência a essa sanção no registo pertinente.
 
 7. A ESMA redige projetos de normas técnicas de execução relativas aos procedimentos e formulários para a apresentação de informações, tal como referido no presente artigo.
 
