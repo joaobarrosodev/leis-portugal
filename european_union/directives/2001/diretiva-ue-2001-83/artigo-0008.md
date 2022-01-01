@@ -4,6 +4,14 @@
 
 2. A autorização de introdução no mercado só pode ser concedida a requerente estabelecido na Comunidade.
 
+2-A. Em derrogação do n.º 2, podem ser concedidas autorizações de introdução no mercado pelas autoridades competentes do Reino Unido no que diz respeito à Irlanda do Norte a requerentes estabelecidos em partes do Reino Unido que não a Irlanda do Norte.
+
+2-B. Em derrogação do n.º 2, podem ser concedidas autorizações de introdução no mercado pelas autoridades competentes do Reino Unido no que diz respeito à Irlanda do Norte e, até 31 de dezembro de 2024, pelas autoridades competentes de Chipre, da Irlanda e de Malta, em conformidade com o procedimento de reconhecimento mútuo ou o procedimento descentralizado previstos no capítulo 4 do presente título, a titulares de autorizações de introdução no mercado estabelecidos em partes do Reino Unido que não a Irlanda do Norte.
+
+As autoridades competentes do Reino Unido no que diz respeito à Irlanda do Norte e, até 31 de dezembro de 2024, as autoridades competentes de Chipre, da Irlanda e de Malta, podem prorrogar as autorizações de introdução no mercado concedidas antes de 20 de abril de 2022 a titulares de autorizações de introdução no mercado estabelecidos em partes do Reino Unido que não a Irlanda do Norte.
+
+As autorizações de introdução no mercado concedidas ou prorrogadas pelas autoridades competentes de Chipre, da Irlanda ou de Malta em conformidade com o primeiro e segundo parágrafos caducam, o mais tardar, em 31 de dezembro de 2026.
+
 3.
 
 O pedido deve ser acompanhado das informações e documentos apresentados em conformidade com o anexo I:
@@ -64,7 +72,7 @@ l) Cópias dos seguintes documentos:
 
 — informações pormenorizadas sobre todas as decisões de recusa de autorização, quer na União quer num país terceiro, e a respectiva fundamentação;
 
-m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^8^](http://publications.europa.eu/resource/cellar/78d6fbc0-0653-11ec-b5d3-01aa75ed71a1.0017.02/DOC_1#E0008)), acompanhada de uma cópia do respectivo parecer da Agência;
+m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^8^](http://publications.europa.eu/resource/cellar/3bedfb6d-d65c-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0008)), acompanhada de uma cópia do respectivo parecer da Agência;
 
 Os documentos e as informações relativos aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos referidos na alínea i) do primeiro parágrafo devem ser acompanhados de resumos pormenorizados elaborados em conformidade com o disposto no artigo 12.º
 

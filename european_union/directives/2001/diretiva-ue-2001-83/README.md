@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-01-28 | DIRETIVA 2012/26/UE e mais 1 ato |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
 | 2021-05-26 | REGULAMENTO (UE) 2017/745 |
+| 2022-01-01 | DIRETIVA (UE) 2022/642 |
