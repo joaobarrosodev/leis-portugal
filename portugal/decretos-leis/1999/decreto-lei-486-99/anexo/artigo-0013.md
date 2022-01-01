@@ -13,3 +13,5 @@ d) A sociedade emitente de acções que tenham sido alienadas em oferta pública
 e) A sociedade resultante de cisão de uma sociedade aberta ou que incorpore, por fusão, a totalidade ou parte do seu património.
 
 2 - Os estatutos das sociedades podem fazer depender de deliberação da assembleia geral o lançamento de oferta pública de venda ou de troca de acções nominativas de que resulte a abertura do capital social nos termos da alínea d) do número anterior.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

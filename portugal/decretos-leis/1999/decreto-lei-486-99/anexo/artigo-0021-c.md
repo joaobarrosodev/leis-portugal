@@ -14,4 +14,6 @@ d) Outros documentos a apresentar à assembleia geral.
 
 3 - No caso de o sítio na Internet da sociedade não disponibilizar os formulários previstos na alínea c) do n.º 1 por motivos técnicos, a sociedade envia-os, gratuitamente, em tempo útil, aos accionistas que o requeiram.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 49/2010 - Diário da República n.º 97/2010, Série I de 2010-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2010-614975), em vigor a partir de 2010-05-24

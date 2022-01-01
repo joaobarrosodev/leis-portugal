@@ -4,11 +4,13 @@
 
 a) Estabelecer políticas relativas ao mercado de instrumentos financeiros e, em geral, às matérias reguladas no presente Código e em legislação complementar;
 
-b) Exercer, em relação à CMVM, os poderes de tutela conferidos pelo estatuto desta entidade;
+b) Solicitar à CMVM informações e esclarecimentos nos termos previstos pelos estatutos desta entidade;
 
-c) Coordenar a supervisão e a regulação relativas a instrumentos financeiros, quando a competência pertença a mais de uma entidade pública.
+c) (Revogada).
 
-2 - Quando no mercado de instrumentos financeiros se verifique perturbação que ponha em grave risco a economia nacional, pode o Governo, por portaria do Primeiro-Ministro e do membro do Governo responsável pela área das finanças, ordenar as medidas apropriadas, nomeadamente a suspensão temporária de mercados regulamentados ou sistemas de negociação multilateral ou organizado, de certas categorias de operações ou da atividade de entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado e de contrapartes centrais.
+2 - Sem prejuízo das competências da CMVM, quando no mercado de instrumentos financeiros se verifique perturbação que ponha em grave risco a economia nacional ou as finanças públicas, o Governo pode, por portaria conjunta do Primeiro-Ministro e do membro do Governo responsável pela área das finanças, ordenar as medidas apropriadas, nomeadamente a suspensão temporária de mercados regulamentados ou sistemas de negociação multilateral ou organizado, de certas categorias de operações ou da atividade de entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmaras de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, de contrapartes centrais ou de quaisquer operações ou atividades sujeitas à supervisão da CMVM.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

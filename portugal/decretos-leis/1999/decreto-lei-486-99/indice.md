@@ -80,11 +80,17 @@
 
 [Artigo 12.º-E — Divulgação através de remissão](anexo/artigo-0012-e.md)
 
-### Capítulo IV — Sociedades abertas
+### Capítulo IV — Emitentes de valores mobiliários admitidos à negociação
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 #### Secção I — Disposições gerais
 
 [Artigo 13.º — Critérios](anexo/artigo-0013.md)
+
+[Artigo 13.º-A — Estado-Membro competente](anexo/artigo-0013-a.md)
+
+[Artigo 13.º-B — Envio à CMVM e divulgação de informação](anexo/artigo-0013-b.md)
 
 [Artigo 14.º — Menção em actos externos](anexo/artigo-0014.md)
 
@@ -118,7 +124,29 @@
 
 [Artigo 21.º-C — Informação prévia à assembleia geral](anexo/artigo-0021-c.md)
 
+#### Secção II-A — Direito de voto em emitentes de ações admitidas à negociação
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+[Artigo 21.º-D — Voto plural](anexo/artigo-0021-d.md)
+
+#### Secção II-B — Identificação dos acionistas, transmissão de informações e facilitação do exercício dos direitos dos acionistas
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+[Artigo 21.º-E — Identificação dos acionistas e investidores finais](anexo/artigo-0021-e.md)
+
+[Artigo 21.º-F — Transmissão de informações](anexo/artigo-0021-f.md)
+
+[Artigo 21.º-G — Facilitação do exercício dos direitos dos acionistas](anexo/artigo-0021-g.md)
+
+[Artigo 21.º-H — Não discriminação, proporcionalidade e transparência dos custos](anexo/artigo-0021-h.md)
+
 #### Secção III — Deliberações sociais
+
+[Artigo 21.º-I — Convocatória](anexo/artigo-0021-i.md)
+
+[Artigo 21.º-J — Informação preparatória da assembleia geral](anexo/artigo-0021-j.md)
 
 [Artigo 22.º — Voto por correspondência](anexo/artigo-0022.md)
 
@@ -142,6 +170,10 @@
 
 [Artigo 26.º — Anulação da deliberação de aumento de capital social](anexo/artigo-0026.md)
 
+#### Secção III-A — Transparência dos intermediários financeiros que prestam o serviço de gestão de carteiras por conta de outrem, dos investidores institucionais e dos consultores em matéria de votaçã
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 [Artigo 26.º-A — Política de remuneração](anexo/artigo-0026-a.md)
 
 [Artigo 26.º-B — Aprovação da política de remuneração](anexo/artigo-0026-b.md)
@@ -154,7 +186,25 @@
 
 [Artigo 26.º-F — Vigência de práticas remuneratórias e de políticas de remuneração na pendência de aprovação pela assembleia geral](anexo/artigo-0026-f.md)
 
-#### Secção IV — Perda da qualidade de sociedade aberta
+[Artigo 26.º-G — Relatório sobre remunerações](anexo/artigo-0026-g.md)
+
+#### Secção III-B — Transparência dos intermediários financeiros que prestam o serviço de gestão de carteiras por conta de outrem, dos investidores institucionais e dos consultores em matéria de votação
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+[Artigo 26.º-H — Investidores Institucionais, Gestores de Ativos e Consultores em Matéria de Votação](anexo/artigo-0026-h.md)
+
+[Artigo 26.º-I — Política de envolvimento](anexo/artigo-0026-i.md)
+
+[Artigo 26.º-J — Estratégia de investimento dos investidores institucionais e acordos com os gestores de ativos](anexo/artigo-0026-j.md)
+
+[Artigo 26.º-K — Transparência dos gestores de carteiras](anexo/artigo-0026-k.md)
+
+[Artigo 26.º-L — Transparência dos consultores em matéria de votação](anexo/artigo-0026-l.md)
+
+#### Secção IV — Informação relativa a instrumentos financeiros admitidos à negociação
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 [Artigo 27.º — Requisitos](anexo/artigo-0027.md)
 
@@ -164,7 +214,51 @@
 
 [Artigo 29.º-A — Prazos](anexo/artigo-0029-a.md)
 
+[Artigo 29.º-B — Identificação dos acionistas](anexo/artigo-0029-b.md)
+
 [Artigo 29.º-C — Transmissão de informações](anexo/artigo-0029-c.md)
+
+[Artigo 29.º-D — Facilitação do exercício dos direitos dos acionistas](anexo/artigo-0029-d.md)
+
+[Artigo 29.º-E — Não discriminação, proporcionalidade e transparência dos custos](anexo/artigo-0029-e.md)
+
+[Artigo 29.º-F — Regime linguístico](anexo/artigo-0029-f.md)
+
+[Artigo 29.º-G — Relatório e contas anuais](anexo/artigo-0029-g.md)
+
+[Artigo 29.º-H — Relatório anual sobre governo das sociedades](anexo/artigo-0029-h.md)
+
+[Artigo 29.º-I — Relatório sobre os pagamentos efetuados a Administrações Públicas](anexo/artigo-0029-i.md)
+
+[Artigo 29.º-J — Informação semestral](anexo/artigo-0029-j.md)
+
+[Artigo 29.º-K — Outras informações](anexo/artigo-0029-k.md)
+
+[Artigo 29.º-L — Dispensa de divulgação da informação](anexo/artigo-0029-l.md)
+
+[Artigo 29.º-M — Âmbito](anexo/artigo-0029-m.md)
+
+[Artigo 29.º-N — Equivalência](anexo/artigo-0029-n.md)
+
+[Artigo 29.º-O — Regulamentação](anexo/artigo-0029-o.md)
+
+[Artigo 29.º-P — Responsabilidade civil](anexo/artigo-0029-p.md)
+
+[Artigo 29.º-Q — Informação privilegiada relativa a emitentes](anexo/artigo-0029-q.md)
+
+[Artigo 29.º-R — Operações de dirigentes](anexo/artigo-0029-r.md)
+
+#### Secção V — Transações com partes relacionadas
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+[Artigo 29.º-S — Transações com partes relacionadas](anexo/artigo-0029-s.md)
+
+[Artigo 29.º-T — Divulgação pública de transações com partes relacionadas](anexo/artigo-0029-t.md)
+
+[Artigo 29.º-U — Isenções](anexo/artigo-0029-u.md)
+
+[Artigo 29.º-V — Agregação de transações](anexo/artigo-0029-v.md)
 
 ### Capítulo V — Investidores
 
@@ -259,6 +353,8 @@
 [Artigo 63.º — Registo num único intermediário financeiro](anexo/artigo-0063.md)
 
 [Artigo 64.º — Registo no emitente](anexo/artigo-0064.md)
+
+[Artigo 64.º-A — Registo de valores mobiliários escriturais de emitentes em liquidação ou insolvência](anexo/artigo-0064-a.md)
 
 ##### Subsecção II — Processo de registo
 
@@ -426,7 +522,9 @@
 
 [Artigo 128.º — Alteração das circunstâncias](anexo/artigo-0128.md)
 
-[Artigo 129.º — Modificação da oferta](anexo/artigo-0129.md)
+[Artigo 128.º-A — Revisão da oferta](anexo/artigo-0128-a.md)
+
+[Artigo 129.º — Modificação e revisão da oferta](anexo/artigo-0129.md)
 
 [Artigo 130.º — Revogação da oferta](anexo/artigo-0130.md)
 
@@ -476,6 +574,8 @@
 
 ##### Subsecção II — Prospecto de oferta internacional
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 [Artigo 145.º — Autoridade competente](anexo/artigo-0145.md)
 
 [Artigo 145.º-A — Autoridade competente em ofertas públicas de aquisição](anexo/artigo-0145-a.md)
@@ -506,7 +606,9 @@
 
 [Artigo 155.º — Matérias a regulamentar](anexo/artigo-0155.md)
 
-### Capítulo II — Ofertas públicas de distribuição
+### Capítulo II — Ofertas de valores mobiliários ao público
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 #### Secção I — Disposições gerais
 
@@ -529,6 +631,8 @@
 [Artigo 163.º-A — Regime linguístico](anexo/artigo-0163-a.md)
 
 #### Secção II — Recolha de intenções de investimento
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 [Artigo 164.º — Admissibilidade](anexo/artigo-0164.md)
 
@@ -556,13 +660,21 @@
 
 #### Secção I — Disposições comuns
 
-[Artigo 173.º — Objecto da oferta](anexo/artigo-0173.md)
+[Artigo 173.º — Oferta pública de aquisição](anexo/artigo-0173.md)
 
 [Artigo 174.º — Segredo](anexo/artigo-0174.md)
 
 [Artigo 175.º — Publicação do anúncio preliminar](anexo/artigo-0175.md)
 
 [Artigo 176.º — Conteúdo do anúncio preliminar](anexo/artigo-0176.md)
+
+[Artigo 176.º-A — Conteúdo do prospeto de oferta pública de aquisição](anexo/artigo-0176-a.md)
+
+[Artigo 176.º-B — Adenda ao prospeto](anexo/artigo-0176-b.md)
+
+[Artigo 176.º-C — Autoridade competente em ofertas públicas de aquisição](anexo/artigo-0176-c.md)
+
+[Artigo 176.º-D — Reconhecimento Mútuo](anexo/artigo-0176-d.md)
 
 [Artigo 177.º — Contrapartida](anexo/artigo-0177.md)
 
@@ -618,8 +730,6 @@
 
 [Artigo 197.º — Igualdade de tratamento](anexo/artigo-0197.md)
 
-[Artigo 197.º-A — Proibição de manipulação de mercado](anexo/artigo-0197-a.md)
-
 ## Título IV — Negociação
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -627,6 +737,8 @@
 ### Capítulo I — Âmbito
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
+[Artigo 197.º-A — Proibição de manipulação de mercado](anexo/artigo-0197-a.md)
 
 [Artigo 198.º — Formas organizadas de negociação](anexo/artigo-0198.md)
 
@@ -786,6 +898,8 @@
 
 #### Secção III — Informação relativa a instrumentos financeiros admitidos à negociação
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 [Artigo 244.º — Regras gerais](anexo/artigo-0244.md)
@@ -840,6 +954,16 @@
 
 [Artigo 251.º-E — Transparência dos consultores em matéria de votação](anexo/artigo-0251-e.md)
 
+#### Secção III-B — Exclusão voluntária da negociação de ações em mercado regulamentado e em sistema de negociação multilateral
+
+> Aditado pelo/a Artigo 17.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+[Artigo 251.º-F — Exclusão voluntária de negociação](anexo/artigo-0251-f.md)
+
+[Artigo 251.º-G — Publicações](anexo/artigo-0251-g.md)
+
+[Artigo 251.º-H — Efeitos](anexo/artigo-0251-h.md)
+
 ### Capítulo III — Internalização sistemática
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -856,15 +980,15 @@
 
 [Artigo 257.º — Execução das ordens e alteração do preço oferecido](anexo/artigo-0257.md)
 
-### Capítulo IV — Negociação e informação relativa a licenças de emissão
-
-> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
-
 [Artigo 257.º-A — Proibição de uso e transmissão de informação privilegiada sobre licenças de emissão](anexo/artigo-0257-a.md)
 
 [Artigo 257.º-B — Informação privilegiada sobre licenças de emissão](anexo/artigo-0257-b.md)
 
 [Artigo 257.º-C — Operações de dirigentes relativas a licenças de emissão](anexo/artigo-0257-c.md)
+
+### Capítulo IV — Negociação e informação relativa a licenças de emissão
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 [Artigo 257.º-D — Difusão de informação](anexo/artigo-0257-d.md)
 
@@ -1030,7 +1154,7 @@
 
 [Artigo 300.º — Recusa de registo](anexo/artigo-0300.md)
 
-[Artigo 301.º — Registo de consultores para investimento autónomos e comunicação de colaboradores de intermediários financeiros](anexo/artigo-0301.md)
+[Artigo 301.º — Autorização de consultores para investimento autónomos e comunicação de colaboradores de intermediários financeiros](anexo/artigo-0301.md)
 
 [Artigo 302.º — Suspensão do registo](anexo/artigo-0302.md)
 
@@ -1156,6 +1280,8 @@
 
 [Artigo 309.º-N — Deveres de prestação e obtenção de informação pelos intermediários financeiros](anexo/artigo-0309-n.md)
 
+[Artigo 309.º-O — Isenção dos requisitos de produção e distribuição de instrumentos financeiros](anexo/artigo-0309-o.md)
+
 ##### Subsecção VII — Defesa do mercado
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -1205,6 +1331,8 @@
 [Artigo 313.º-B — Proibição de benefícios ilegítimos na prestação de serviços de consultoria para investimento independente ou de gestão de carteiras](anexo/artigo-0313-b.md)
 
 [Artigo 313.º-C — Benefícios permitidos relativamente a recomendações de investimento](anexo/artigo-0313-c.md)
+
+[Artigo 313.º-D — Recomendações de investimento sobre empresas de pequena e média capitalização](anexo/artigo-0313-d.md)
 
 ##### Subsecção X — Apreciação do carácter adequado da operação
 
@@ -1388,6 +1516,8 @@
 
 [Artigo 357.º — Boletim da CMVM](anexo/artigo-0357.md)
 
+[Artigo 357.º-A — Comunicações e notificações](anexo/artigo-0357-a.md)
+
 ### Capítulo II — Supervisão
 
 #### Secção I — Disposições gerais
@@ -1407,6 +1537,8 @@
 [Artigo 363.º — Supervisão prudencial](anexo/artigo-0363.md)
 
 [Artigo 364.º — Fiscalização](anexo/artigo-0364.md)
+
+[Artigo 364.º-A — Procedimentos administrativos](anexo/artigo-0364-a.md)
 
 [Artigo 365.º — Registos](anexo/artigo-0365.md)
 
@@ -1575,6 +1707,8 @@
 [Artigo 411.º — Notificações](anexo/artigo-0411.md)
 
 [Artigo 412.º — Medidas cautelares](anexo/artigo-0412.md)
+
+[Artigo 412.º-A — Recurso de decisões interlocutórias](anexo/artigo-0412-a.md)
 
 [Artigo 413.º — Procedimento de advertência](anexo/artigo-0413.md)
 

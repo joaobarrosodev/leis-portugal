@@ -10,21 +10,9 @@ c) As instituições com funções correspondentes às referidas na alínea a) q
 
 d) [Revogada].
 
-2 - São empresas de investimento em instrumentos financeiros:
+2 - Revogado.
 
-a) As sociedades corretoras;
-
-b) As sociedades financeiras de corretagem;
-
-c) As sociedades gestoras de patrimónios;
-
-d) As sociedades mediadoras dos mercados monetário e de câmbios;
-
-e) As sociedades de consultoria para investimento;
-
-f) As sociedades gestoras de sistemas de negociação multilateral ou organizado;
-
-g) Outras que como tal sejam qualificadas por lei, ou que, não sendo instituições de crédito, sejam pessoas cuja actividade, habitual e profissionalmente exercida, consista na prestação, a terceiros, de serviços de investimento, ou no exercício de actividades de investimento.
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 

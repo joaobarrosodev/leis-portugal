@@ -1,6 +1,6 @@
 ###### Artigo 214.º — Poderes da CMVM
 
-1 - A CMVM pode:
+1 - Sem prejuízo do disposto na legislação da União Europeia, a CMVM pode:
 
 a) Ordenar à entidade gestora de mercado regulamentado ou de sistemas de negociação multilateral ou organizado que proceda à suspensão de instrumentos financeiros da negociação, quando a situação do emitente implique que a negociação seja prejudicial para os interesses dos investidores ou a entidade gestora não o tenha feito em tempo oportuno;
 
@@ -14,7 +14,9 @@ c) Estender a suspensão ou a exclusão a todos os mercados regulamentados e sis
 
 4 - (Revogado).
 
-5 - A CMVM pode ordenar à entidade gestora de mercado regulamentado ou de sistema de negociação multilateral que proceda à suspensão ou exclusão de instrumentos financeiros da negociação quando tal seja solicitado pelo Banco de Portugal nos casos previstos na lei.
+5 - A CMVM pode ordenar à entidade gestora de mercado regulamentado ou de sistemas de negociação multilateral ou organizado que proceda à admissão, readmissão, suspensão ou exclusão de instrumentos financeiros da negociação quando tal seja solicitado pelo Banco de Portugal, nos casos previstos na lei.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

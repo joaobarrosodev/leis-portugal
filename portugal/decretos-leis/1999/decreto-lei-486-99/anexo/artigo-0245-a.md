@@ -48,6 +48,8 @@ r) Uma descrição da política de diversidade aplicada pela sociedade relativam
 
 7- O relatório detalhado sobre a estrutura e as práticas de governo societário não pode conter remissões, excepto para o relatório anual de gestão.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 89/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645), em vigor a partir de 2017-08-02
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31

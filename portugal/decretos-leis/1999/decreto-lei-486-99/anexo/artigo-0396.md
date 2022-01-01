@@ -4,7 +4,7 @@
 
 a) O exercício das funções de câmara de compensação, da atividade de contraparte central e das funções de sistema de liquidação fora dos casos e termos previstos em lei ou regulamento, em particular o exercício por entidade não autorizada para o efeito;
 
-b) O funcionamento de câmara de compensação, de contraparte central ou de sistema de liquidação sem registo das regras na CMVM, sem a divulgação ao público das regras ou com violação de regras registadas;
+b) O funcionamento de câmara de compensação, de contraparte central ou de sistema de liquidação sem comunicação das respetivas regras à CMVM, sem a divulgação ao público das regras ou com violação de regras comunicadas;
 
 c) A realização de operações sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º sem a interposição de contraparte central;
 
@@ -15,6 +15,8 @@ e) A violação, por entidade que exerça as funções de câmara de compensaç�
 f) A violação por contraparte central, entidades gestoras de plataforma de negociação ou pessoas com direitos de propriedade sobre um índice de referência, do dever de conceder acesso aos seus sistemas, informações, preços ou licenças nos termos legalmente exigidos.
 
 2 - [Revogado].
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

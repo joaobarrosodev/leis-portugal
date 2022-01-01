@@ -10,7 +10,7 @@ c) De adopção pelas entidades registadoras dos meios adequados à segurança d
 
 d) De realização de registo individualizado de valores mobiliários escriturais ou de valores mobiliários titulados integrados em sistema centralizado, de registo inicial ou de administração de sistema de registo centralizado, sem as menções devidas ou sem base documental bastante;
 
-e) De bloqueio exigido por lei ou pelo titular dos valores mobiliários;
+e) De bloqueio;
 
 f) De menção nos títulos da sua integração em sistema centralizado, de registo inicial ou de administração de sistema de registo centralizado, ou da sua exclusão sem a atualização devida.
 
@@ -33,6 +33,8 @@ b) A recusa de informação por entidade registadora ou depositária, por entida
 c) A violação do dever de não cobrar comissões proibidas, por parte de entidade gestora de sistema centralizado.
 
 5 - Constituem contra-ordenação menos grave os factos referidos nos número anteriores quando relativos a valores mobiliários emitidos por sociedades fechadas ou não admitidos à negociação em mercado regulamentado.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 

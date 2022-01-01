@@ -10,13 +10,15 @@ c) Informações a prestar à CMVM pelas entidades gestoras de mercados regulame
 
 d) Informações a prestar ao público pelas entidades gestoras de mercados regulamentados e de sistemas de negociação multilateral ou organizado e pelos emitentes de valores mobiliários admitidos à negociação, designadamente quanto ao conteúdo da informação, aos meios e aos prazos em que deve ser prestada ou publicada;
 
-e) Divulgações obrigatórias no boletim do mercado regulamentado e do sistema de negociação multilateral ou organizado.
+e) Informações relativas aos dados de negociação a incluir no boletim do mercado regulamentado e do sistema de negociação multilateral ou organizado.
 
 2 - (Revogado).
 
 3 - (Revogado).
 
 4 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

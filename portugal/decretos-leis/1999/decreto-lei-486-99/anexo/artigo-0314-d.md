@@ -10,7 +10,7 @@ ii) Obrigações ou outras formas de divida titularizada admitidas à negociaç�
 
 iii) Instrumentos do mercado monetário, excluindo os que incorporam derivados ou uma estrutura que dificulte a compreensão dos riscos envolvidos;
 
-iv) Unidades de participação e ações em organismos de investimento coletivo em valores mobiliários harmonizados, excluindo organismos de investimento coletivo em valores mobiliários harmonizados estruturados conforme definidos no segundo parágrafo do n.º 1 do artigo 36.º do Regulamento (UE) n.º 583/2010, da Comissão, de 1 de julho de 2010;
+iv) Unidades de participação e ações em organismos de investimento coletivo em valores mobiliários harmonizados, excluindo organismos de investimento coletivo em valores mobiliários harmonizados estruturados conforme definidos na legislação da União Europeia;
 
 v) Outros instrumentos financeiros não complexos;
 
@@ -22,11 +22,13 @@ d) O intermediário financeiro cumpra os deveres relativos a conflitos de intere
 
 e) O intermediário financeiro não conceda crédito, incluindo o empréstimo de valores mobiliários, para a realização de operações sobre instrumentos financeiros em que intervenha.
 
-2 - Para efeitos da subalínea v) da alínea a) do número anterior, um instrumento financeiro é considerado não complexo, desde que cumpra os requisitos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+2 - Para efeitos da subalínea v) da alínea a) do número anterior, um instrumento financeiro é considerado não complexo desde que cumpra os requisitos previstos na legislação da União Europeia.
 
-3 - Para efeitos do presente artigo, considera-se que o mercado de um país terceiro é equivalente a um mercado regulamentado caso a Comissão Europeia tenha adotado uma decisão de equivalência, nos termos previstos na Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+3 - Para efeitos do presente artigo, considera-se que o mercado de um país terceiro é equivalente a um mercado regulamentado caso a Comissão Europeia tenha adotado uma decisão de equivalência, nos termos da legislação da União Europeia.
 
 4 - Para efeitos da alínea e) do n.º 1, a exclusão do serviço previsto na alínea b) do artigo 291.º não abrange limites de crédito de empréstimos, contas correntes e descobertos de conta existentes, que sejam concedidos para outros fins que não a realização de operações sobre instrumentos financeiros.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

@@ -12,6 +12,8 @@ c) Emitentes que emitam apenas valores mobiliários representativos de dívida c
 
 3 - A presente subsecção não é aplicável a valores mobiliários representativos de dívida emitidos por prazo inferior a um ano, salvo o que diferentemente se estabeleça em legislação especial.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04

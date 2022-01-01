@@ -26,8 +26,10 @@ b) As deliberações da assembleia geral prevista na alínea b) do número anter
 
 5 - O oferente é responsável pelos danos causados por decisão de lançamento de oferta pública de aquisição tomada com o objectivo principal de colocar a sociedade visada na situação prevista neste artigo.
 
-6 - O regime previsto neste artigo não é aplicável a ofertas públicas de aquisição dirigidas por sociedades oferentes que não estejam sujeitas às mesmas regras ou que sejam dominadas por sociedade que não se sujeite às mesmas regras.
+6 - O regime previsto neste artigo não é aplicável a ofertas públicas de aquisição dirigidas por pessoas que não estejam sujeitas às mesmas regras ou que sejam dominadas por pessoa que não esteja sujeita às mesmas regras.
 
 7 - Nas sociedades que adoptem o modelo referido na alínea c) do n.º 1 do artigo 278.º do Código das Sociedades Comerciais, os n.os 1 a 6 aplicam-se, com as necessárias adaptações, ao conselho de administração executivo e ao conselho geral e de supervisão.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07

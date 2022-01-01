@@ -1,6 +1,6 @@
 ###### Artigo 305.º-E — Reclamações de investidores
 
-1 - O intermediário financeiro mantém um procedimento eficaz e transparente para o tratamento adequado e rápido de reclamações recebidas de investidores não profissionais, que cumpra os requisitos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e que preveja:
+1 - O intermediário financeiro mantém um procedimento eficaz e transparente para o tratamento adequado e rápido de reclamações recebidas de investidores não profissionais, que cumpra os requisitos previstos na legislação da União Europeia e que preveja:
 
 a) A recepção, encaminhamento e tratamento da reclamação por colaborador diferente do que praticou o acto de que se reclama;
 
@@ -19,6 +19,8 @@ c) A identificação do colaborador que praticou o acto reclamado;
 d) A apreciação efectuada pelo intermediário financeiro, as medidas tomadas para resolver a questão e a data da sua comunicação ao reclamante.
 
 3 - Os investidores podem apresentar reclamações de forma gratuita, sendo igualmente gratuito o acesso à resposta a reclamações apresentadas.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

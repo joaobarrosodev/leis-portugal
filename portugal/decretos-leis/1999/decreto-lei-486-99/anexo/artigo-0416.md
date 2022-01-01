@@ -16,7 +16,11 @@
 
 8 - A CMVM tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitem recurso, bem como para responder a recursos interpostos.
 
-9 - Não é aplicável aos processos de contra-ordenação instaurados e decididos nos termos deste Código a proibição de reformatio in pejus, devendo essa informação constar de todas as decisões finais que admitam impugnação ou recurso.
+9 - Sem prejuízo do disposto no artigo 73.º do Regime Geral das Contraordenações, a CMVM pode recorrer de decisões que revoguem, alterem ou declarem nula a decisão da CMVM.
+
+10 - Não é aplicável aos processos de contra-ordenação instaurados e decididos nos termos deste Código a proibição de reformatio in pejus, devendo essa informação constar de todas as decisões finais que admitam impugnação ou recurso.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 

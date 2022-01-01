@@ -12,11 +12,13 @@ c) Pelos emitentes, em relação a elementos constantes das contas de valores mo
 
 3 - Se os valores mobiliários estiverem integrados em sistema centralizado, os pedidos de informação pelos emitentes podem ser dirigidos à entidade gestora desse sistema, que os transmite a cada uma das entidades registadoras.
 
-4 - A entidade registadora deve tomar a iniciativa de enviar a cada um dos titulares de valores mobiliários registados:
+4 - A entidade registadora envia a cada um dos titulares de valores mobiliários registados:
 
-a) O extrato previsto na alínea b) do n.º 8 do artigo 323.º;
+a) O extrato periódico relativo aos bens pertencentes ao património do cliente;
 
 b) Os elementos necessários para o atempado cumprimento das obrigações fiscais.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-09-03
 

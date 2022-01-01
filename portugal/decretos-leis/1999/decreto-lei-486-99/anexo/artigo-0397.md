@@ -1,6 +1,6 @@
 ###### Artigo 397.º — Actividades de intermediação
 
-1 - Constitui contra-ordenação muito grave a realização de actos ou o exercício de actividades de intermediação sem a autorização ou sem o registo devidos ou fora do âmbito que resulta da autorização ou do registo.
+1 - Constitui contraordenação muito grave a realização de atos ou o exercício de atividades de intermediação sem a autorização, sem o registo ou outros factos permissivos devidos ou fora do âmbito que resulta da autorização, do registo ou desses factos.
 
 2 - Constitui contra-ordenação muito grave a violação por entidades autorizadas a exercer actividades de intermediação financeira de qualquer dos seguintes deveres:
 
@@ -59,6 +59,8 @@ f) De respeitar as regras sobre subcontratação;
 g) De manter o registo do cliente;
 
 h) De respeitar as regras sobre categorização de investidores.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 

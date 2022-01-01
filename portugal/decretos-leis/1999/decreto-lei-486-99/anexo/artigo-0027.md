@@ -17,3 +17,5 @@ a) A adquirir, no prazo de três meses após o deferimento pela CMVM, os valores
 b) A caucionar a obrigação referida na alínea anterior por garantia bancária ou depósito em dinheiro efectuado em instituição de crédito.
 
 4 - A contrapartida da aquisição referida no n.º 3 calcula-se nos termos do artigo 188.º
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

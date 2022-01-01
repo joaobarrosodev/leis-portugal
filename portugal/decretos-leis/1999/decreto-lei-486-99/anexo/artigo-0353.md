@@ -8,11 +8,13 @@ b) A regulação do mercado de instrumentos financeiros, das ofertas públicas r
 
 c) (Revogada.)
 
-d) A supervisão dos índices de referência de quaisquer instrumentos financeiros.
+d) (Revogada.)
 
 2 - No exercício e no âmbito das suas atribuições a CMVM coopera com outras autoridades nacionais e estrangeiras que exerçam funções de supervisão e de regulação do sistema financeiro e com organizações internacionais de que seja membro.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

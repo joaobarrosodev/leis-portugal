@@ -8,13 +8,13 @@ b) Quando distribui instrumentos financeiros produzidos por entidades que não s
 
 2 - O intermediário financeiro adota e aplica políticas e procedimentos internos adequados de aprovação da distribuição de instrumentos financeiros, antes do início da sua distribuição ou em caso de alterações relevantes dos mesmos, de modo a assegurar que:
 
-a) Os produtos e serviços que pretende distribuir são compatíveis com as necessidades, características e objetivos do mercado-alvo identificado; e
+a) Os produtos e serviços que pretende distribuir são compatíveis com as necessidades, características e objetivos, incluindo eventuais objetivos relacionados com a sustentabilidade, do mercado-alvo identificado;
 
 b) A estratégia de distribuição pretendida é adequada a esse mercado-alvo.
 
 3 - O intermediário financeiro deve:
 
-a) Identificar e avaliar adequadamente as circunstâncias e as necessidades dos clientes que pretende contactar, de forma a garantir que os interesses dos clientes não sejam comprometidos em resultado de pressões comerciais ou de financiamento, devendo no âmbito desse processo identificar os grupos de clientes a cujas necessidades, características e objetivos o instrumento ou o serviço não são adequados;
+a) Identificar e avaliar adequadamente as circunstâncias e as necessidades dos clientes que pretende contactar, de forma a garantir que os interesses dos clientes não sejam comprometidos em resultado de pressões comerciais ou de financiamento, bem como identificar os grupos de clientes a cujas necessidades, características e objetivos o instrumento ou o serviço não são adequados, exceto quando os instrumentos financeiros integrem fatores de sustentabilidade;
 
 b) Obter dos produtores de instrumentos financeiros as informações necessárias para compreender e conhecer os produtos que tenciona distribuir, a fim de garantir que estes produtos são distribuídos de acordo com as necessidades, características e objetivos do mercado-alvo identificado;
 
@@ -26,7 +26,7 @@ ii) Caso a informação relevante não esteja disponível publicamente, o interm
 
 iii) Utilizar as informações obtidas dos produtores e as informações sobre os seus próprios clientes para identificar o mercado-alvo e a estratégia de distribuição, sendo que quando o intermediário financeiro atuar também como produtor só é exigida uma avaliação do mercado-alvo.
 
-4 - A informação aceitável disponível publicamente consiste em informação clara, fiável e produzida de modo a satisfazer os requisitos legais e regulamentares, nomeadamente os requisitos de divulgação previstos na Diretiva 2003/71/CE, do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, ou na Diretiva 2004/109/CE, do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004.
+4 - A informação divulgada cumpre os requisitos legais e regulamentares, nomeadamente os requisitos de divulgação previstos na legislação da União Europeia sobre prospetos e sobre transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado.
 
 5 - O intermediário financeiro, ao decidir quanto ao conjunto de instrumentos financeiros e serviços que distribui e aos respetivos mercados-alvo:
 
@@ -41,5 +41,9 @@ a) Garantir que as informações relevantes relativas ao instrumento financeiro 
 b) Permitir que o produtor obtenha as informações solicitadas sobre a distribuição do instrumento financeiro de modo a poder cumprir as suas próprias obrigações; e
 
 c) Aplicar as obrigações previstas na presente subsecção aos produtores, caso tal seja aplicável em função do serviço que prestam.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-22
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

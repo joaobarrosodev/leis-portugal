@@ -6,7 +6,11 @@ a) Uma avaliação e revisão da adequação dos clientes que utilizam esse serv
 
 b) Que os clientes que utilizam esse serviço estão impedidos de ultrapassar limites de crédito e de negociação, que sejam adequados e previamente estabelecidos;
 
-c) Que a negociação efetuada por clientes que utilizam o serviço é devidamente supervisionada e que os controlos de risco adotados impedem que essa negociação seja suscetível de criar riscos para o próprio intermediário financeiro ou de criar ou contribuir para perturbações no mercado ou ser contrário ao disposto no Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, ou às regras da plataforma de negociação.
+c) Que a negociação efetuada por clientes que utilizam o serviço é devidamente supervisionada e que os controlos de risco adotados impedem que essa negociação seja suscetível de:
+
+i) Criar riscos para o próprio intermediário financeiro ou de criar ou contribuir para perturbações no mercado; ou
+
+ii) Ser contrária ao regime do abuso de mercado ou às regras da plataforma de negociação.
 
 2 - O intermediário financeiro que disponibilize o acesso eletrónico direto:
 
@@ -34,7 +38,7 @@ b) O intermediário financeiro com sede noutro Estado membro que disponibilize a
 
 a) Qualquer mecanismo ou acordo através do qual um membro, participante ou cliente numa plataforma de negociação permite que um terceiro utilize o seu código de negociação para que possa submeter por via eletrónica diretamente à plataforma de negociação ofertas relativas a um instrumento financeiro; e
 
-b) Mecanismos que envolvam a utilização, por um terceiro, da infraestrutura do membro, participante ou cliente ou de qualquer sistema de conexão por ele disponibilizado para transmitir ordens (acesso direto ao mercado), bem como os mecanismos ou acordos em que essa infraestrutura não seja utilizada por um terceiro (acesso patrocinado), nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+b) Mecanismos que envolvam a utilização, por um terceiro, da infraestrutura do membro, participante ou cliente ou de qualquer sistema de conexão por ele disponibilizado para transmitir ordens (acesso direto ao mercado), bem como os mecanismos ou acordos em que essa infraestrutura não seja utilizada por um terceiro (acesso patrocinado), nos termos previstos na legislação da União Europeia.
 
 8 - A entidade gestora da plataforma de negociação deve dispor de sistemas, procedimentos e mecanismos eficazes para garantir que:
 
@@ -47,5 +51,7 @@ c) Assegura que o membro ou participante é responsável pelas ofertas submetida
 d) Adota controlos de risco e fixa limites à negociação através de acesso eletrónico direto que permitam distinguir a negociação efetuada por pessoas que utilizam um acesso eletrónico direto face às ofertas e atividade de negociação do membro ou participante e, se necessário, impede o envio de ofertas ou suspende a negociação pelas pessoas com acesso eletrónico direto;
 
 e) Adota os mecanismos, sistemas e procedimentos necessários de modo a poder suspender ou impedir o acesso eletrónico direto disponibilizado por um membro ou participante a um cliente em caso de incumprimento do disposto no presente número.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

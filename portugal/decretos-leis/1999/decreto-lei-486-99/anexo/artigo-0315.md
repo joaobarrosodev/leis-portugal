@@ -1,12 +1,12 @@
 ###### Artigo 315.º — Informação à CMVM
 
-1 - Os intermediários financeiros e entidades gestoras de uma plataforma de negociação reportam à CMVM as operações realizadas, nos termos previstos no artigo 26.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetiva regulamentação e atos delegados.
+1 - Os intermediários financeiros e entidades gestoras de uma plataforma de negociação reportam à CMVM as operações realizadas, nos termos previstos na legislação da União Europeia.
 
 2 - (Revogado.)
 
 3 - (Revogado.)
 
-4 - As entidades gestoras de uma plataforma de negociação e os internalizadores sistemáticos comunicam à CMVM os dados de referência identificadores para efeitos do reporte previsto no n.º 1, nos termos previstos no artigo 27.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetiva regulamentação e atos delegados.
+4 - As entidades gestoras de uma plataforma de negociação e os internalizadores sistemáticos comunicam à CMVM os dados de referência identificadores para efeitos do reporte previsto no n.º 1, nos termos previstos na legislação da União Europeia.
 
 5 - (Revogado.)
 
@@ -15,6 +15,8 @@
 7 - (Revogado.)
 
 8 - A CMVM pode elaborar os regulamentos necessários à concretização do disposto no presente artigo.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

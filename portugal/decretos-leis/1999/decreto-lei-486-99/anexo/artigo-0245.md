@@ -22,6 +22,8 @@ b) Elementos correspondentes à certificação legal de contas efetuada nos term
 
 6 - Os documentos que integram o relatório e as contas anuais são enviados à CMVM logo que sejam colocados à disposição dos accionistas.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 148/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676), em vigor a partir de 2016-01-01

@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo das funções do órgão de fiscalização, os titulares do órgão de administração do intermediário financeiro são responsáveis por:
 
-a) Garantir o cumprimento dos deveres previstos no presente Código e respetiva legislação complementar, conforme previsto em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014;
+a) Garantir o cumprimento dos deveres previstos no presente Código, respetiva regulamentação e legislação complementares e na legislação da União Europeia;
 
 b) Definir, aprovar e controlar:
 
@@ -16,11 +16,13 @@ iii) A política de remuneração dos colaboradores envolvidos na prestação de
 
 a) A adequação e a execução dos objetivos estratégicos do intermediário financeiro na prestação de atividades de intermediação financeira, a eficácia dos mecanismos de governo e a adequação das políticas relacionadas com a prestação de serviços aos clientes, tomando as medidas apropriadas para corrigir eventuais deficiências;
 
-b) A eficácia das políticas, procedimentos e normas internas adotados para cumprimento dos deveres referidos nos artigos 305.º-A a 305.º-C e tomar as medidas adequadas para corrigir eventuais deficiências detetadas e prevenir a sua ocorrência futura, conforme previsto em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+b) A eficácia das políticas, procedimentos e normas internas adotados para cumprimento dos deveres referidos nos artigos 305.º-A a 305.º-C e tomar as medidas adequadas para corrigir eventuais deficiências detetadas e prevenir a sua ocorrência futura.
 
 3 - (Revogado.)
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

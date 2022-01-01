@@ -24,7 +24,7 @@ b) Não detenham fundos ou valores mobiliários pertencentes a clientes.
 
 7 - Na prestação de serviços de consultoria para investimento independente, o intermediário financeiro:
 
-a) Avalia uma gama suficientemente diversificada de instrumentos financeiros disponíveis no mercado quanto ao tipo e aos emitentes ou distribuidores, de modo a garantir que os objetivos de investimento do cliente são adequadamente satisfeitos, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014;
+a) Avalia uma gama suficientemente diversificada de instrumentos financeiros disponíveis no mercado quanto ao tipo e aos emitentes ou distribuidores, de modo a garantir que os objetivos de investimento do cliente são adequadamente satisfeitos, nos termos da legislação da União Europeia;
 
 b) Não pode limitar-se a instrumentos financeiros emitidos ou comercializados:
 
@@ -32,7 +32,9 @@ i) Pelo próprio intermediário ou por entidade com a qual esteja em relação d
 
 ii) Por outras entidades com as quais o intermediário financeiro tem estreitas relações jurídicas ou económicas, tais como relações contratuais, suscetíveis de colocar em risco a independência do serviço de consultoria prestado.
 
-8 - Os intermediários financeiros exercem a atividade de consultoria para investimento independente de forma segregada de outros serviços de consultoria prestados, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+8 - Os intermediários financeiros exercem a atividade de consultoria para investimento independente de forma segregada de outros serviços de consultoria prestados, nos termos da legislação da União Europeia.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 

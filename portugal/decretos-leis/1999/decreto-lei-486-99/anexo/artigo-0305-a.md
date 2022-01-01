@@ -2,7 +2,7 @@
 
 1 - (Revogado).
 
-2 - O intermediário financeiro adota políticas e procedimentos necessários para assegurar o cumprimento dos deveres a que se encontra sujeito, de acordo com os requisitos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, incluindo:
+2 - O intermediário financeiro adota políticas e procedimentos necessários para assegurar o cumprimento dos deveres a que se encontra sujeito incluindo:
 
 a) (Revogada).
 
@@ -10,7 +10,7 @@ b) (Revogada).
 
 c) A identificação das operações sobre instrumentos financeiros suspeitas de branqueamento de capitais, de financiamento de terrorismo e as analisadas nos termos do n.º 3 do artigo 311.º;
 
-d) A identificação e comunicação de ordens e operações suspeitas de constituírem abuso de mercado, nos termos do Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, e respetiva regulamentação e atos delegados;
+d) A identificação e comunicação de ordens e operações suspeitas de constituírem abuso de mercado;
 
 e) A prestação imediata ao órgão de administração de informação sobre quaisquer indícios de violação de deveres consagrados em norma referida no n.º 3 do artigo 388.º que possam fazer incorrer o intermediário financeiro ou as pessoas referidas no n.º 5 do artigo 304.º num ilícito de natureza contraordenacional grave ou muito grave;
 
@@ -21,6 +21,8 @@ g) (Revogada).
 3 - (Revogado).
 
 4 - (Revogado).
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

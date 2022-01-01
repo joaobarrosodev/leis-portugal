@@ -4,7 +4,7 @@
 
 a) O acompanhamento de posições abertas nesses instrumentos;
 
-b) O acesso a todas as informações relevantes sobre a dimensão e finalidade de uma posição detida em instrumentos financeiros derivados de mercadorias, incluindo sobre os respetivos beneficiários efetivos, quaisquer acordos de atuação concertada e ativos ou passivos relacionados com o mercado dos ativos subjacentes;
+b) O acesso a todas as informações relevantes sobre a dimensão e finalidade de uma posição detida em instrumentos financeiros derivados de mercadorias, incluindo sobre os respetivos beneficiários efetivos, quaisquer acordos de atuação concertada e ativos ou passivos relacionados com o mercado dos ativos subjacentes, nomeadamente, se for caso disso, informação sobre as posições detidas em derivados de mercadorias com o mesmo ativo subjacente e as mesmas características negociados noutras plataformas de negociação e em instrumentos financeiros derivados economicamente equivalentes negociados no mercado de balcão;
 
 c) Exigir que uma pessoa feche ou reduza uma posição em instrumentos financeiros derivados de mercadorias, de forma temporária ou permanente, e adotar medidas adequadas para assegurar o seu cumprimento;
 
@@ -21,5 +21,7 @@ d) Exigir que uma pessoa forneça liquidez ao mercado a preços e volumes acorda
 6 - A CMVM define, através de regulamento, o conteúdo e o modo como deve ser prestada a informação prevista no número anterior.
 
 7 - As regras relativas aos controlos de posições de instrumentos financeiros derivados de mercadorias são comunicadas pela CMVM à Autoridade Europeia dos Valores Mobiliários e dos Mercados, incluindo os dados pormenorizados dos limites aplicados às posições.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

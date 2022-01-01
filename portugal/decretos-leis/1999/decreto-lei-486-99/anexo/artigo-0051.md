@@ -10,4 +10,6 @@
 
 5 - Quando todos os títulos em depósito centralizado sejam destruídos, sem que os correspondentes registos tenham sido afectados, consideram-se os mesmos convertidos em valores mobiliários escriturais, salvo se o emitente, no prazo de 90 dias após a comunicação da entidade gestora do sistema de depósito centralizado, requerer a reforma judicial.
 
-6 - O processo de reforma de documentos regulado pelos artigos 1069.º e seguintes do Código de Processo Civil aplica-se à reforma de valores mobiliários escriturais, com as devidas adaptações.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

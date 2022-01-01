@@ -1,8 +1,10 @@
 ###### Artigo 12.º-A — Recomendações de investimento
 
-1 - As recomendações de investimento, designadamente, o respetivo conteúdo, modo de apresentação, requisitos e divulgação de interesses ou existência de conflitos de interesse, regem-se pelo Regulamento (UE) n.º 596/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, e respetiva regulamentação e atos delegados.
+1 - As recomendações de investimento, designadamente, o respetivo conteúdo, modo de apresentação, requisitos e divulgação de interesses ou existência de conflitos de interesse, regem-se pela legislação da União Europeia relativa ao abuso de mercado.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 

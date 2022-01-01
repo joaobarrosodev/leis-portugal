@@ -8,8 +8,10 @@
 
 4 - A entidade gestora dispõe dos sistemas e procedimentos necessários para:
 
-a) Proceder à notificação à CMVM, no caso de interrupção da negociação de um instrumento financeiro para o qual seja o mercado significativo em termos de liquidez, conforme definido em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014; e
+a) Proceder à notificação à CMVM, no caso de interrupção da negociação de um instrumento financeiro para o qual seja o mercado significativo em termos de liquidez, conforme definido na legislação da União Europeia; e
 
 b) Permitir à CMVM coordenar uma resposta à escala de todo o mercado e determinar se é adequado suspender a negociação noutras plataformas de negociação em que o instrumento financeiro seja negociado, até que a negociação seja retomada no mercado de origem.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

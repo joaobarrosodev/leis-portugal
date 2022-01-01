@@ -2,7 +2,7 @@
 
 1 - Estão sujeitas à supervisão prudencial da CMVM:
 
-a) As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, as contrapartes centrais e os prestadores de serviços de comunicação de dados de negociação;
+a) As entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, as contrapartes centrais, as empresas de investimento e os prestadores de serviços de comunicação de dados de negociação;
 
 b) As instituições de investimento colectivo;
 
@@ -24,7 +24,37 @@ d) [Revogada].
 
 3 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 1 são obrigadas a prestar à CMVM as informações que esta considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
 
-4 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+4 - A CMVM pode, no exercício dos poderes de supervisão prudencial, em relação às entidades a ela sujeitas:
+
+a) Exigir que as que não cumpram as normas que disciplinam a sua atividade, ou relativamente às quais disponha de informação evidenciando que não as cumprirão no prazo de um ano, adotem com caráter imediato, ou num prazo que considere adequado, as medidas necessárias para pôr termo ou evitar o incumprimento ou para resolver a situação;
+
+b) Adotar as medidas necessárias à salvaguarda da sua solidez financeira, dos interesses dos investidores, da estabilidade do sistema financeiro e do regular funcionamento do mercado.
+
+5 - No exercício dos poderes referidos na alínea b) do número anterior, a CMVM pode tomar, designadamente, as seguintes medidas em relação às entidades sujeitas à sua supervisão:
+
+a) Exigir que lhe apresentem programas de ação ou de reestruturação, devidamente calendarizados, tendo em vista assegurar o cumprimento ou eliminar o risco de incumprimento das normas que disciplinem a sua atividade;
+
+b) Exigir que reforcem os seus sistemas e procedimentos de organização e de controlo interno;
+
+c) Impor requisitos de informação ou de reporte adicionais ou mais frequentes e exigir a divulgação de informação;
+
+d) Sujeitar certas operações ou certos atos à sua aprovação prévia;
+
+e) Destituir e substituir membros dos órgãos de administração e fiscalização quando, por qualquer motivo, deixem de estar preenchidos os requisitos de adequação;
+
+f) Inibir o exercício de direitos de voto por parte de acionistas ou titulares de participações qualificadas;
+
+g) Limitar ou proibir a distribuição ou o pagamento de dividendos ou outros rendimentos;
+
+h) Exigir a convocação ou convocar assembleias gerais extraordinárias com determinada agenda ou propostas de deliberação;
+
+i) Exigir que limitem a remuneração variável em termos de percentagem dos lucros líquidos, quando essa remuneração não seja consentânea com a manutenção de uma base sólida de fundos próprios;
+
+j) Exigir que detenham fundos próprios superiores aos impostos pelas regras aplicáveis ou que adotem medidas que visem reforçar a base de fundos próprios.
+
+6 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 

@@ -1,8 +1,10 @@
 ###### Artigo 252.º — Internalização sistemática
 
-1 - Os intermediários financeiros que sejam internalizadores sistemáticos cumprem os deveres de divulgação de informação sobre ofertas, de execução de ordens de clientes e de acesso a preços de ofertas, nos termos previstos nos artigos 14.º, 15.º, 17.º e 18.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetiva regulamentação e atos delegados.
+1 - Os intermediários financeiros que sejam internalizadores sistemáticos cumprem os deveres de divulgação de informação sobre ofertas, de execução de ordens de clientes e de acesso a preços de ofertas, nos termos previstos na legislação da União Europeia.
 
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

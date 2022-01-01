@@ -6,7 +6,7 @@
 
 a) Por pessoas singulares, estabelecidas em Portugal, não integradas na estrutura organizativa do intermediário financeiro;
 
-b) Por sociedades comerciais, com sede estatutária em Portugal, que não se encontrem em relação de domínio ou de grupo com o intermediário financeiro.
+b) Por sociedades comerciais, com sede estatutária em Portugal.
 
 3 - O agente vinculado deve ser idóneo e possuir qualificação e aptidão profissional adequadas e, caso preste informações ou consultoria para investimento sobre instrumentos financeiros, deve cumprir com os requisitos previstos no artigo 305.º-G.
 
@@ -21,6 +21,8 @@ b) A adequação da formação e da experiência profissional é aferida relativ
 6 - O exercício da actividade de agente vinculado só pode iniciar-se após comunicação do intermediário à CMVM, para divulgação pública, da identidade daquele.
 
 7 - A cessação do contrato estabelecido entre o intermediário financeiro e o agente vinculado deve ser comunicada à CMVM no prazo de cinco dias.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

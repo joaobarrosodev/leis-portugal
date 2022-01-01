@@ -24,6 +24,26 @@ i) Avaliar e divulgar regularmente, após consulta aos interessados, as prática
 
 3 - Para efeito do disposto na alínea i) do n.º 1, a CMVM deve ter em conta, nomeadamente, os princípios constantes do artigo 358.º, os possíveis efeitos das práticas em causa sobre a liquidez e eficiência do mercado, a sua transparência e adequação à natureza dos mercados e aos processos de negociação adoptados, a interacção entre diferentes mercados, a nível nacional e internacional, e os diversos riscos que podem estar associados às mesmas.
 
+4 - A CMVM exerce igualmente os poderes e prerrogativas previstas na legislação da União Europeia relativamente às matérias integradas nas suas atribuições.
+
+5 - Sem prejuízo dos regimes especiais sobre a matéria e do exercício de poderes para pôr imediatamente fim a práticas ilícitas que identifique, a CMVM pode informar as entidades sujeitas à sua supervisão sobre a possibilidade de corrigirem irregularidades sanáveis de pequena gravidade concreta, em prazo e condições a fixar para o efeito, incluindo, se assim o entender, as medidas específicas a adotar pela entidade supervisionada.
+
+6 - A irregularidade considera-se sanável quando, cumulativamente:
+
+a) Os interesses legalmente tutelados não estejam lesados de forma significativa e irreversível;
+
+b) Não se identifique que subsiste a lesão de direitos ou de interesse tutelados, bem como que os danos eventualmente causados por essa lesão tenham sido reparados; e
+
+c) A sua correção ainda realizar de forma adequada os objetivos legais.
+
+7 - A entidade supervisionada informa a CMVM, no prazo estabelecido, sobre as concretas medidas adotadas para corrigir as irregularidades identificadas e a data de sanação das mesmas.
+
+8 - Caso sejam devidamente adotadas as medidas para corrigir irregularidades, a CMVM pode determinar a não aplicação de sanções.
+
+9 - A CMVM divulga no relatório anual uma síntese da tipologia de irregularidades e fundamentos das decisões de não promoção do processo referidas no número anterior.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723)

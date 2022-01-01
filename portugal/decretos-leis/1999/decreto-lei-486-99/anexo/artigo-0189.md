@@ -2,12 +2,20 @@
 
 1 - O disposto no artigo 187.º não se aplica quando a ultrapassagem do limite de direitos de voto relevantes nos termos dessa disposição resultar:
 
-a) Da aquisição de valores mobiliários por efeito de oferta pública de aquisição lançada sobre a totalidade dos valores mobiliários referidos no artigo 187.º emitidos pela sociedade visada, sem nenhuma restrição quanto à quantidade ou percentagem máximas de valores mobiliários a adquirir e com respeito dos requisitos estipulados no artigo anterior;
+a) Da aquisição de valores mobiliários por efeito de oferta pública de aquisição lançada sobre a totalidade dos valores mobiliários referidos no artigo 187.º emitidos pela sociedade visada, sem nenhuma restrição quanto à quantidade ou percentagem máximas de valores mobiliários a adquirir e com respeito dos requisitos estipulados no artigo anterior, aferidos por referência aos seis meses imediatamente anteriores à data da publicação do anúncio preliminar dessa oferta pública de aquisição;
 
-b) Da execução de plano de saneamento financeiro no âmbito de uma das modalidades de recuperação ou saneamento previstas na lei, incluindo da aplicação de medidas de resolução e do exercício de poderes de resolução ou de redução ou de conversão de instrumentos de fundos próprios a instituições de crédito ou sociedades financeiras nos termos da lei;
+b) Da execução de medidas que tenham em vista a recuperação de sociedade em situação económica difícil, no âmbito de alguma das modalidades de recuperação ou saneamento previstas na lei, incluindo medidas de resolução e do exercício de poderes de resolução ou de redução ou de conversão de instrumentos de fundos próprios a instituições de crédito ou sociedades financeiras nos termos da lei;
 
-c) Da fusão de sociedades, se da deliberação da assembleia geral da sociedade emitente dos valores mobiliários em relação aos quais a oferta seria dirigida constar expressamente que da operação resultaria o dever de lançamento de oferta pública de aquisição.
+c) Da fusão de sociedades, desde que da deliberação da assembleia geral conste expressamente que da fusão resultará uma nova posição de domínio;
 
-2 - A derrogação do dever de lançamento de oferta é objecto de declaração pela CMVM, requerida e imediatamente publicada pelo interessado.
+d) Da aquisição de valores mobiliários por herança ou legado, desde que os estatutos da sociedade prevejam as situações transmissivas relevantes para este efeito.
+
+2 - A derrogação do dever de lançamento de oferta é declarada pela CMVM mediante requerimento apresentado pelo interessado.
+
+3 - O requerimento e a declaração da CMVM são imediatamente comunicados pelo interessado à sociedade visada, a qual informa o público.
+
+4 - A derrogação referida na alínea a) do n.º 1 é requerida pelo interessado no momento da submissão do pedido de registo da oferta pública de aquisição nela prevista e declarada pela CMVM até ao momento do respetivo registo.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

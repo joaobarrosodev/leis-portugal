@@ -34,6 +34,8 @@ c) A forma como a remuneração com base em ações contribui para a estratégia
 
 5 - A política de remuneração inclui uma descrição do processo decisório seguido para a sua determinação, revisão e aplicação, nomeadamente as medidas para evitar ou gerir os conflitos de interesses e, se aplicável, o papel da comissão de remunerações ou de outras comissões envolvidas.
 
-6 - Sempre que a política de remuneração é revista, são descritas e explicadas todas as alterações relevantes introduzidas e de que forma essas alterações refletem as votações e as opiniões expressas pelos acionistas sobre a política de remuneração, bem como os relatórios previstos no artigo 245.º-C emitidos sobre a referida política, desde a última votação sobre a mesma na assembleia geral.
+6 - Sempre que a política de remuneração é revista, são descritas e explicadas todas as alterações relevantes introduzidas e de que forma essas alterações refletem as votações e as opiniões expressas pelos acionistas sobre a política de remuneração, bem como os relatórios previstos no artigo 26.º-G emitidos sobre a referida política, desde a última votação sobre a mesma.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-09-03

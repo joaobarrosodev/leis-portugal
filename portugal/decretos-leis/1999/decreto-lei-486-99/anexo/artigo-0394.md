@@ -4,7 +4,7 @@
 
 a) A criação, a manutenção em funcionamento ou a gestão de uma forma organizada de negociação, a suspensão ou o encerramento da sua actividade fora dos casos e termos previstos em lei ou regulamento;
 
-b) O funcionamento de mercado regulamentado ou de sistemas de negociação multilateral ou organizado de acordo com regras não registadas na CMVM ou não publicadas;
+b) O funcionamento de mercado regulamentado ou de sistemas de negociação multilateral ou organizado de acordo com regras não comunicadas previamente e com a antecedência devida à CMVM ou não publicadas;
 
 c) A falta de prestação ao público, pelas entidades gestoras de mercados regulamentados e de sistemas de negociação multilateral ou organizado, ou por internalizador sistemático, da informação a que estão obrigadas;
 
@@ -14,7 +14,7 @@ e) A falta de publicidade das sessões de mercados regulamentados;
 
 f) A admissão de instrumentos financeiros à negociação em mercado regulamentado ou em sistemas de negociação multilateral ou organizado com violação das regras legais e regulamentares;
 
-g) A falta de divulgação do prospecto de admissão, das respectivas adenda e rectificações, ou de informações necessárias à sua actualização, ou a sua divulgação sem aprovação prévia pela entidade competente;
+g) A falta de divulgação do prospeto de admissão, das respetivas adendas ou de informações necessárias à sua atualização, ou a sua divulgação sem aprovação prévia pela entidade competente;
 
 h) A falta de divulgação e comunicação da informação exigida pelos emitentes de valores mobiliários negociados em mercado regulamentado;
 
@@ -42,11 +42,19 @@ h) De manter informação à disposição do público por tempo determinado, qua
 
 i) De divulgação e comunicação da informação exigida aos acionistas que sejam investidores institucionais.
 
+j) De verificação da autenticidade do voto por correspondência, de garantia da sua confidencialidade e de envio da confirmação de receção dos votos expressos por via eletrónica a quem os exerceu;
+
+k) De submissão a votação, em assembleia geral de acionistas de sociedade emitente de valores mobiliários admitidos à negociação em mercado regulamentado, da proposta de política de remunerações;
+
+l) De submissão a apreciação, em assembleia geral de acionistas de sociedade emitente de valores mobiliários admitidos à negociação em mercado regulamentado, do relatório sobre as remunerações.
+
 3 - Constitui contra-ordenação menos grave a falta de nomeação:
 
 a) De representante para as relações com o mercado e com a CMVM, por entidade com valores admitidos à negociação em mercado regulamentado;
 
 b) De interlocutor perante a entidade gestora desse mercado e a CMVM, por membro do mercado regulamentado.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 

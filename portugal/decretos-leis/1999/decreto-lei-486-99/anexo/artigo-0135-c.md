@@ -20,6 +20,8 @@ ii) Em caso de falência da respectiva instituição de crédito, os referidos m
 
 6 - O conteúdo do prospecto de base e das respectivas condições finais e a divulgação destas obedecem ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07

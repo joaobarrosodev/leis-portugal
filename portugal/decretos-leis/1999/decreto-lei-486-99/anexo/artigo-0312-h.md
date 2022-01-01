@@ -1,6 +1,6 @@
 ###### Artigo 312.º-H — Informação específica a prestar no âmbito da consultoria para investimento
 
-1 - Na prestação do serviço de consultoria para investimento o investidor é informado com antecedência suficiente em relação à prestação do serviço nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, incluindo sobre se:
+1 - Na prestação do serviço de consultoria para investimento, o investidor é informado com antecedência suficiente em relação à prestação do serviço, nos termos da legislação da União Europeia, incluindo sobre se:
 
 a) O serviço é prestado a título de consultoria para investimento independente ou não;
 
@@ -29,5 +29,13 @@ d) Os instrumentos financeiros ou serviços de investimento objeto de aconselham
 a) O cliente dê autorização para receber o documento, sem atraso indevido, após a conclusão da operação; e
 
 b) O intermediário financeiro dê ao cliente a possibilidade de diferir a realização da operação de modo a receber antecipadamente o documento relativo à avaliação da adequação.
+
+5 - O cumprimento dos deveres previstos nos n.os 1 e 4 não é exigível quando o intermediário financeiro preste serviços a investidores profissionais, exceto quando estes o solicitem por escrito em suporte duradouro.
+
+6 - O intermediário financeiro conserva um registo das comunicações efetuadas nos termos do número anterior.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

@@ -16,6 +16,10 @@ c) Quaisquer limites impostos às posições que uma pessoa pode deter em qualqu
 
 3 - Sempre que a CMVM receba informação nos termos referidos nas alíneas a) ou b) do n.º 1, pode adotar medidas nos termos da alínea h) do n.º 2 do artigo 361.º, quando tal for necessário para atingir o objetivo da medida adotada por outra autoridade competente comunicante, devendo nesse caso proceder à comunicação prevista no n.º 2.
 
-4 - Quando for adotada uma medida nos termos da alínea a) ou b) do n.º 1 relativamente a produtos energéticos grossistas conforme definidos no ponto 4 do artigo 2.º do Regulamento (UE) n.º 1227/2011, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011, a CMVM comunica igualmente essa medida à autoridade competente nacional do mercado do ativo subjacente e à Agência de Cooperação dos Reguladores da Energia (ACER).
+4 - Quando for adotada uma medida nos termos da alínea a) ou b) do n.º 1 relativamente a produtos energéticos grossistas, conforme definidos na legislação da União Europeia, a CMVM comunica igualmente essa medida à autoridade competente nacional do mercado do ativo subjacente e à Agência de Cooperação dos Reguladores da Energia.
+
+Artigo 258.º
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

@@ -4,6 +4,12 @@
 
 2 - Os acordos que sejam celebrados ao abrigo do disposto no número anterior são publicados no boletim da CMVM.
 
-3 - A CMVM coopera ainda com as entidades públicas responsáveis pela supervisão e registo dos mercados à vista e de leilão no que diz respeito às licenças de emissão nos termos da Diretiva n.º 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, bem como com as entidades públicas responsáveis pela fiscalização, administração e regulação dos mercados físicos em relação aos derivados de mercadorias e outros ativos subjacentes.
+3 - A CMVM coopera ainda com as entidades públicas responsáveis pela:
+
+a) Supervisão e registo dos mercados à vista e de leilão no que diz respeito às licenças de emissão;
+
+b) Fiscalização, administração e regulação dos mercados físicos em relação aos derivados de mercadorias e outros ativos subjacentes.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

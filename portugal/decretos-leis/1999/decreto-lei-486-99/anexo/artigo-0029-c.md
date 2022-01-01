@@ -9,3 +9,5 @@
 4 - Os intermediários financeiros referidos no n.º 1 transmitem, imediatamente, aos acionistas, as informações ou o aviso recebidos da sociedade ao abrigo do mesmo número, e, à sociedade, as informações recebidas dos acionistas relacionadas com o exercício dos direitos inerentes às suas ações.
 
 5 - O presente artigo é igualmente aplicável aos intermediários financeiros que prestem os serviços previstos na alínea a) do artigo 291.º e que não tenham a sua sede social nem a sua administração central na União Europeia, quando prestem serviços em relação às ações de sociedades que tenham a sua sede social num Estado-Membro e que estejam admitidas à negociação em mercado regulamentado situado ou a funcionar num Estado-Membro.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01

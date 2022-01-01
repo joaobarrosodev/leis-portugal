@@ -14,14 +14,16 @@ c) Adotar sistemas, procedimentos e controlos eficazes de forma a garantir que c
 
 a) A celebração de contrato escrito com as entidades que prosseguem uma estratégia de criação de mercado;
 
-b) A existência de regimes que garantam a participação de um número suficiente de criadores de mercado, por força dos quais estes devam colocar ofertas de preços firmes a preços competitivos, de modo a fornecer liquidez ao mercado de forma regular e previsível, quando tal for adequado à natureza e à dimensão da negociação nesse mercado, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+b) A existência de regimes que garantam a participação de um número suficiente de criadores de mercado, por força dos quais estes devam colocar ofertas de preços firmes a preços competitivos, de modo a fornecer liquidez ao mercado de forma regular e previsível, quando tal for adequado à natureza e à dimensão da negociação nesse mercado, nos termos previstos na legislação da União Europeia.
 
-4 - O contrato referido no número anterior cumpre os requisitos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, incluindo:
+4 - O contrato referido no número anterior cumpre os requisitos previstos na legislação da União Europeia, incluindo:
 
 a) As obrigações das pessoas referidas no n.º 1 em relação ao incremento de liquidez e, se for caso disso, qualquer outra obrigação que advenha da participação no regime a que se refere a alínea b) do n.º 3;
 
 b) Quaisquer incentivos dados pela entidade gestora da plataforma de negociação, no intuito de fomentar a liquidez do mercado de uma forma regular e previsível, bem como quaisquer outros direitos conferidos ao membro ou participante em resultado da sua participação no regime a que se refere a alínea b) do n.º 3.
 
 5 - A entidade gestora da plataforma de negociação controla e assegura que as pessoas referidas no n.º 1 cumprem os requisitos a que se referem os números anteriores e informa a CMVM do conteúdo do contrato imediatamente após a sua celebração e fornece, mediante pedido, todas as informações necessárias à CMVM que lhe permitam verificar o cumprimento do disposto no número anterior.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

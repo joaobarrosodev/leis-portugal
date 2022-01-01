@@ -24,4 +24,6 @@ f) Se o acordo com o gestor de ativos não incluir um ou mais dos elementos prev
 
 4 - Os investidores institucionais que sejam empresas de seguros ou resseguros podem incluir as informações referidas no presente artigo no seu relatório sobre a solvência e a situação financeira, previsto no artigo 83.º do regime jurídico de acesso e exercício da atividade seguradora e resseguradora, aprovado em anexo à Lei n.º 147/2015, de 9 de setembro.
 
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26

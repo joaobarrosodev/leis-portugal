@@ -1,6 +1,6 @@
 ###### Artigo 307.º-B — Prazo e suporte de conservação
 
-1 - Sem prejuízo de exigências legais ou regulamentares mais rigorosas, os intermediários financeiros conservam em arquivo os documentos e registos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, incluindo os relativos a:
+1 - Sem prejuízo de exigências legais ou regulamentares mais rigorosas, os intermediários financeiros conservam em arquivo os documentos e registos previstos na legislação da União Europeia, incluindo os relativos a:
 
 a) Operações sobre instrumentos financeiros, incluindo ordens recebidas, pelo prazo de cinco anos após a realização da operação;
 
@@ -14,7 +14,7 @@ c) Quaisquer remunerações, comissões ou benefícios não monetários pagos ou
 
 4 - A pedido das autoridades competentes ou dos seus clientes, os intermediários financeiros devem emitir certificados dos registos respeitantes às operações em que intervieram.
 
-5 - Os registos devem cumprir os requisitos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e ser conservados num suporte que permita o armazenamento de informação de forma acessível para futura referência pela CMVM e de modo que:
+5 - Os registos são conservados num suporte que permita o armazenamento de informação de forma acessível para futura referência pela CMVM e de modo que:
 
 a) Seja possível reconstituir cada uma das fases essenciais do tratamento de todas as operações;
 
@@ -22,7 +22,7 @@ b) Quaisquer correcções ou outras alterações, bem como o conteúdo dos regis
 
 c) Não seja possível manipular ou alterar, por qualquer forma, os registos.
 
-6 - O intermediário financeiro deve fixar em suporte fonográfico as ordens recebidas, transmitidas ou executadas telefonicamente, por conta própria ou de terceiros e, no caso de as ordens serem comunicadas através de meios eletrónicos, proceder ao registo das mesmas, conforme previsto em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+6 - O intermediário financeiro fixa em suporte fonográfico as ordens recebidas, transmitidas ou executadas telefonicamente, por conta própria ou de terceiros, e, no caso de as ordens serem comunicadas através de meios eletrónicos, procede ao registo das mesmas, conforme previsto na legislação da União Europeia.
 
 7 - Para efeitos do disposto no número anterior:
 
@@ -37,6 +37,10 @@ d) No caso de serviços de receção, transmissão e execução de ordens de cli
 e) Os registos são fornecidos pelo intermediário financeiro aos respetivos clientes, mediante pedido destes junto das instalações do intermediário financeiro;
 
 f) Os registos devem ser mantidos por um período de cinco anos, podendo a CMVM estabelecer, através de regulamento, que estes sejam mantidos por um período superior e até sete anos.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

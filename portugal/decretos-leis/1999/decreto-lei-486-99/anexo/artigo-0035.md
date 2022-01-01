@@ -4,9 +4,13 @@
 
 2 - Os fundos de garantia visam ressarcir os investidores não profissionais pelos danos sofridos em consequência da atuação de qualquer intermediário financeiro membro do mercado ou sistema, ou autorizado a receber e transmitir ordens para execução, e dos participantes naqueles sistemas.
 
-3 - A participação no fundo de garantia é facultativa, sem prejuízo do disposto no número seguinte.
+3 - Sem prejuízo do disposto no número anterior, os fundos de garantia podem, a título acessório e complementar, prosseguir outros fins relacionados com o desenvolvimento do mercado de capitais, designadamente na área da literacia financeira e na área da mediação de conflitos.
 
-4 - As entidades gestoras referidas no n.º 1 podem deliberar que a participação no fundo por si constituído ou promovido seja obrigatória para os membros autorizados a executar ordens por conta de outrem e para os participantes nos sistemas.
+4 - A participação no fundo de garantia é facultativa, sem prejuízo do disposto no número seguinte.
+
+5 - As entidades gestoras referidas no n.º 1 podem deliberar que a participação no fundo por si constituído ou promovido seja obrigatória para os membros autorizados a executar ordens por conta de outrem e para os participantes nos sistemas.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

@@ -1,6 +1,6 @@
 ###### Artigo 305.º-B — Gestão de riscos
 
-1 - O intermediário financeiro deve adotar políticas e procedimentos para identificar e gerir os riscos relacionados com as suas atividades, procedimentos e sistemas, considerando o nível de risco tolerado, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+1 - O intermediário financeiro adota políticas e procedimentos para identificar e gerir os riscos relacionados com as suas atividades, procedimentos e sistemas, considerando o nível de risco tolerado.
 
 2 - (Revogado);
 
@@ -21,6 +21,8 @@
 10 - O serviço de gestão de riscos deve dispor dos meios e competências necessárias ao cabal desempenho das respetivas funções.
 
 11 - O intermediário financeiro deve notificar a CMVM de quaisquer alterações significativas efetuadas no procedimento de gestão de riscos.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

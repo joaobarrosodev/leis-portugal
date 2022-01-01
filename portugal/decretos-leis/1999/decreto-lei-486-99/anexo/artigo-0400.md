@@ -1,6 +1,6 @@
 ###### Artigo 400.º — Outras contra-ordenações
 
-A violação de deveres não referidos nos artigos anteriores mas consagrados neste Código ou noutros diplomas, a que se refere o n.º 3 do artigo 388.º, constitui:
+A violação de deveres não referidos nos artigos anteriores, mas consagrados neste Código ou noutros diplomas, a que se refere o n.º 3 do artigo 388.º, constitui:
 
 a) Contraordenação menos grave;
 
@@ -13,6 +13,12 @@ d) Contraordenação grave, quando se trate da violação de deveres consagrados
 e) Contraordenação muito grave, quando se trate de violação de deveres relativos à elaboração, e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos;
 
 f) Contraordenação grave, quando se trate de violação do regime de conflitos de interesses por investidores institucionais.
+
+g) Contraordenação muito grave, quando se trate de violação de deveres relativos a ofertas de valores mobiliários ao público ou à admissão à negociação;
+
+h) Contraordenação muito grave, quando se trate de violação de deveres relativos a matéria prudencial por entidades sujeitas à supervisão prudencial da CMVM.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 

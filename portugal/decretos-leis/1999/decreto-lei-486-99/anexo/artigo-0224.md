@@ -8,7 +8,9 @@
 
 4 - A pedido da autoridade competente referida no número anterior, a CMVM informa-a, em prazo razoável, da identidade dos membros remotos do mercado autorizado em Portugal estabelecidos nesse Estado membro.
 
-5 - Nas circunstâncias previstas em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, a CMVM estabelece com a autoridade competente do Estado membro em que o mecanismo foi disponibilizado acordo de cooperação visando a adequada supervisão do mercado regulamentado em causa.
+5 - Nas circunstâncias previstas na legislação da União Europeia, a CMVM estabelece acordo de cooperação com a autoridade competente do Estado-Membro em que o mecanismo foi disponibilizado, visando a adequada supervisão do mercado regulamentado em causa.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

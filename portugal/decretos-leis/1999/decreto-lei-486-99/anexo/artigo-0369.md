@@ -6,9 +6,13 @@
 
 3 - Os regulamentos da CMVM são publicados na 2.ª série do Diário da República, entrando em vigor na data neles referida ou cinco dias após a sua publicação.
 
-4 - Os regulamentos da CMVM que incluam matérias relativas a um determinado mercado regulamentado ou sistema de negociação multilateral ou organizado ou aos instrumentos financeiros nele negociados são também divulgados no boletim desse mercado ou sistema.
+4 - (Revogado.)
 
 5 - Os regulamentos da CMVM que apenas visem regular procedimentos de carácter interno de uma ou mais categorias de entidades denominam-se instruções, não são publicados nos termos dos números anteriores, são notificados aos respectivos destinatários e entram em vigor cinco dias após a notificação ou na data nelas referida.
+
+6 - Os regulamentos da CMVM são divulgados no sítio da Internet da CMVM.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

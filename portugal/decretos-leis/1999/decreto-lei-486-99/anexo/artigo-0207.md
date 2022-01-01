@@ -20,11 +20,13 @@ b) A CMVM não se opuser por considerar que as condições técnicas para a liqu
 
 6 - A CMVM pode exigir à entidade gestora os dados relativos ao livro de ofertas e o acesso ao mesmo, de modo a poder acompanhar a negociação.
 
-7 - Sem prejuízo dos títulos III, IV ou V do Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, e no artigo 267.º, os intermediários financeiros estabelecidos em Portugal ou noutro Estado membro têm o direito de acesso direto ou indireto aos sistemas de contraparte central, de compensação e de liquidação estabelecidos ou a funcionar em Portugal para efeitos da conclusão ou organização da conclusão de operações em instrumentos financeiros.
+7 - Sem prejuízo do disposto na legislação da União Europeia e no artigo 267.º, os intermediários financeiros estabelecidos em Portugal ou noutro Estado-Membro têm o direito de acesso direto ou indireto aos sistemas de contraparte central, de compensação e de liquidação estabelecidos ou a funcionar em Portugal para efeitos da conclusão ou organização da conclusão de operações em instrumentos financeiros.
 
 8 - O acesso direto ou indireto pelos intermediários financeiros a esses sistemas está sujeito aos critérios de não discriminação, transparência e objetividade aplicáveis aos membros ou participantes de plataformas de negociação nos termos do artigo 209.º
 
 9 - A CMVM pode, por regulamento, determinar que as entidades gestoras devem comunicar à CMVM informação relativamente às operações e ofertas realizadas através desses mercados ou sistemas.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

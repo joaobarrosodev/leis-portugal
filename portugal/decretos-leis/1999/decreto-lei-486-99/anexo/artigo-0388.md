@@ -20,9 +20,11 @@ c) Nas contraordenações por uso ou transmissão de informação privilegiada e
 
 a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, titularização de créditos, capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, notação de risco, elaboração, administração e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos e regime da informação e de publicidade relativa a qualquer destas matérias;
 
-b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades e prestadores de serviços de comunicação de dados;
+b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades, empresas de investimento e prestadores de serviços de comunicação de dados;
 
-c) Ao regime relativo ao abuso de mercado.
+c) Ao regime relativo ao abuso de mercado;
+
+d) Deveres dos particulares em relação à CMVM enquanto supervisor.
 
 4 - Se a lei ou o regulamento exigirem que dever seja cumprido num determinado prazo considera-se que existe incumprimento logo que o prazo fixado tenha sido ultrapassado.
 
@@ -30,7 +32,11 @@ c) Ao regime relativo ao abuso de mercado.
 
 6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
 
+7 - Quando norma diversa das previstas no n.º 3 determinar a competência contraordenacional da CMVM, é aplicável o regime substantivo e processual do presente Código.
+
 > Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
