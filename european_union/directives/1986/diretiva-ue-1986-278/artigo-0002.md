@@ -15,3 +15,7 @@ b) «Lamas tratadas»:
 c) «Agricultura»:
 
 d) «Utilização»:
+
+e) «Serviços de dados geográficos», serviços de dados geográficos na aceção do artigo 3.º, ponto 4, da Diretiva 2007/2/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0001));
+
+f) «Conjunto de dados geográficos», um conjunto de dados geográficos na aceção do artigo 3.º, ponto 3, da Diretiva 2007/2/CE.

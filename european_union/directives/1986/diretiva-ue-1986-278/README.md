@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-04-20 | leis-portugal (ato por identificar) |
 | 2018-07-04 | DECISÃO (UE) 2018/853 |
+| 2022-01-01 | REGULAMENTO (UE) 2019/1010 e mais 1 ato |

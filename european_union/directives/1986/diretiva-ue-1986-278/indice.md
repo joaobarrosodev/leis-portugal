@@ -76,8 +76,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0001)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de março de 2007, que estabelece uma infraestrutura de informação geográfica na Comunidade Europeia (INSPIRE) (JO L 108 de 25.4.2007, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^2^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão 94/741/CE da Comissão, de 24 de outubro de 1994, relativa aos questionários para os relatórios dos Estados-Membros sobre a aplicação de determinadas diretivas respeitantes aos resíduos (aplicação da Diretiva 91/692/CEE do Conselho) (JO L 296 de 17.11.1994, p. 42).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0003)) JO L 123 de 12.5.2016, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9f516003-4c69-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.
