@@ -18,11 +18,11 @@ g) O sistema de tratamento de reclamações dos consumidores pelo profissional, 
 
 h) O período de vigência do contrato, quando for o caso, ou, se o contrato for de duração indeterminada ou de renovação automática, as condições para a sua denúncia ou não renovação, bem como as respetivas consequências, incluindo, se for o caso, o regime de contrapartidas previstas para a cessação antecipada dos contratos que estabeleçam períodos contratuais mínimos;
 
-i) A existência de garantia de conformidade dos bens, com a indicação do respetivo prazo, e, quando for o caso, a existência de serviços pós-venda e de garantias comerciais, com descrição das suas condições;
+i) A existência de garantia de conformidade dos bens, dos conteúdos e serviços digitais, com a indicação do respetivo prazo, e, quando for o caso, a existência de serviços pós-venda e de garantias comerciais, com descrição das suas condições;
 
-j) A funcionalidade dos conteúdos digitais, nomeadamente o seu modo de utilização e a existência ou inexistência de restrições técnicas, incluindo as medidas de proteção técnica, quando for o caso;
+j) A funcionalidade dos bens com elementos digitais, conteúdos e serviços digitais, nomeadamente o seu modo de utilização e a existência ou inexistência de restrições técnicas, incluindo as medidas de proteção técnica, quando for o caso;
 
-k) Qualquer interoperabilidade relevante dos conteúdos digitais, quando for o caso, com equipamentos e programas informáticos de que o fornecedor ou prestador tenha ou possa razoavelmente ter conhecimento, nomeadamente quanto ao sistema operativo, a versão necessária e as características do equipamento;
+k) Qualquer compatibilidade e interoperabilidade relevante dos bens com elementos digitais, conteúdos e serviços digitais, quando for o caso, com equipamentos e programas informáticos de que o fornecedor ou prestador tenha ou possa razoavelmente ter conhecimento, nomeadamente quanto ao sistema operativo, a versão necessária e as características do equipamento;
 
 l) As consequências do não pagamento do preço do bem ou serviço.
 
@@ -39,6 +39,8 @@ l) As consequências do não pagamento do preço do bem ou serviço.
 7 - O incumprimento do dever de informação sobre as consequências do não pagamento do preço do bem ou serviço determina a responsabilidade do fornecedor de bens ou prestador de serviços pelo pagamento das custas processuais devidas pela cobrança do crédito.
 
 8 - O disposto no n.º 1 aplica-se também aos contratos de fornecimento de água, gás ou eletricidade, caso não sejam postos à venda em volume ou quantidade limitados, aos de aquecimento urbano ou aos de conteúdos digitais não fornecidos em suporte material.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2014 - Diário da República n.º 143/2014, Série I de 2014-07-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2014-55021031), em vigor a partir de 2014-07-29
 
