@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-10-31 | Directiva 92/83/CEE do Conselho, de 19 de Outubro de 1992 |
 | 2007-01-01 | Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia e mais 1 ato |
+| 2022-01-01 | DIRETIVA (UE) 2020/1151 DO CONSELHO de 29 de julho de 2020 e mais 1 ato |
