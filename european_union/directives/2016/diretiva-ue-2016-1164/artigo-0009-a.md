@@ -1,0 +1,5 @@
+###### Artigo 9.º-A — Assimetrias híbridas inversas
+
+1. Caso uma ou mais entidades associadas não residentes que detenham de forma agregada um interesse direto ou indireto em 50 % ou mais dos direitos de voto, participações no capital ou direitos a uma parte dos lucros de uma entidade híbrida constituída ou estabelecida num Estado-Membro estejam localizadas numa jurisdição ou jurisdições que tratem a entidade híbrida como sujeito passivo, a entidade híbrida é considerada residente desse Estado-Membro e tributada sobre o seu rendimento na medida em que esse rendimento não seja de outro modo tributado ao abrigo da legislação do Estado-Membro ou de qualquer outra jurisdição.
+
+2. O n.º 1 não é aplicável a um instrumento de investimento coletivo. Para efeitos do presente artigo, entende-se por «instrumento de investimento coletivo» um fundo ou veículo de investimento com múltiplos detentores, que detenha uma carteira diversificada de títulos e esteja sujeito à regulamentação de proteção dos investidores no país em que está estabelecido.

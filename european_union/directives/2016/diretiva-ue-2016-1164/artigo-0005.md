@@ -1,6 +1,8 @@
 ###### Artigo 5.º — Tributação à saída
 
-1. Um contribuinte deve estar sujeito a imposto por um montante igual ao valor de mercado dos ativos transferidos, no momento da saída dos ativos, deduzido do seu valor para efeitos fiscais, em qualquer das seguintes circunstâncias:
+1.
+
+Um contribuinte deve estar sujeito a imposto por um montante igual ao valor de mercado dos ativos transferidos, no momento da saída dos ativos, deduzido do seu valor para efeitos fiscais, em qualquer das seguintes circunstâncias:
 
 a) o contribuinte transfere ativos da sua sede para o seu estabelecimento estável situado noutro Estado-Membro ou num país terceiro, na medida em que o Estado-Membro da sede deixou de ter o direito de tributar os ativos transferidos devido à transferência;
 
@@ -10,7 +12,9 @@ c) o contribuinte transfere a sua residência fiscal para outro Estado-Membro ou
 
 d) o contribuinte transfere a atividade exercida pelo seu estabelecimento estável de um Estado-Membro para outro ou para um país terceiro, na medida em que o Estado-Membro do estabelecimento estável deixou de ter o direito de tributar os ativos transferidos devido à transferência.
 
-2. Ao contribuinte deve ser dado o direito a diferir o pagamento de um imposto à saída a que se refere o n.º 1 mediante o pagamento em prestações ao longo de cinco anos, em qualquer das seguintes circunstâncias:
+2.
+
+Ao contribuinte deve ser dado o direito a diferir o pagamento de um imposto à saída a que se refere o n.º 1 mediante o pagamento em prestações ao longo de cinco anos, em qualquer das seguintes circunstâncias:
 
 a) o contribuinte transfere ativos da sua sede para o seu estabelecimento estável situado noutro Estado-Membro ou num país terceiro que seja parte no Acordo sobre o Espaço Económico Europeu («Acordo EEE»);
 
@@ -20,7 +24,7 @@ c) o contribuinte transfere a sua residência fiscal para outro Estado-Membro ou
 
 d) o contribuinte transfere a atividade exercida pelo seu estabelecimento estável para outro Estado-Membro ou para um país terceiro que seja parte no Acordo EEE.
 
-O presente número é aplicável aos países terceiros que são partes no Acordo EEE se tiverem celebrado um acordo com o Estado-Membro do contribuinte ou com a União sobre assistência mútua em matéria de cobrança de créditos fiscais, equivalente à assistência mútua prevista na Diretiva 2010/24/UE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a0a99951-4377-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0010)).
+O presente número é aplicável aos países terceiros que são partes no Acordo EEE se tiverem celebrado um acordo com o Estado-Membro do contribuinte ou com a União sobre assistência mútua em matéria de cobrança de créditos fiscais, equivalente à assistência mútua prevista na Diretiva 2010/24/UE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/5b1ee753-4c71-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0010)).
 
 3. Se o contribuinte diferir o pagamento nos termos do disposto no n.º 2, podem ser cobrados juros nos termos da legislação do Estado-Membro do contribuinte ou do estabelecimento estável, consoante o caso.
 
@@ -28,7 +32,9 @@ Se existir um risco demonstrável e real de não cobrança, os contribuintes pod
 
 O segundo parágrafo não se aplica caso a legislação do Estado-Membro do contribuinte ou do estabelecimento estável preveja a possibilidade de cobrança da dívida fiscal através de um outro contribuinte que seja membro do mesmo grupo e seja residente para efeitos fiscais nesse Estado-Membro.
 
-4. Caso seja aplicável o n.º 2, o diferimento do pagamento é imediatamente interrompido e a dívida fiscal passa a ser cobrável nos seguintes casos:
+4.
+
+Caso seja aplicável o n.º 2, o diferimento do pagamento é imediatamente interrompido e a dívida fiscal passa a ser cobrável nos seguintes casos:
 
 a) os ativos transferidos ou a atividade exercida pelo estabelecimento estável do contribuinte são vendidos ou objeto de outra forma de alienação;
 
