@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Plano de Intervenção em Pedreiras em Situação Crítica](anexo-i/anexo.md)
 
 [Anexo — Lista de pedreiras em situação crítica](anexo/anexo.md)
