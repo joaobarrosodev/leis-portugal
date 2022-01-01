@@ -4,4 +4,6 @@
 
 2 - Nas situações previstas no número anterior, o trabalhador recrutado passa a estar sujeito, sendo o caso, às regras de faseamento previstas no n.º 2 do artigo anterior.
 
-3 - Durante o ano de 2019 é desenvolvido um levantamento de necessidades, tendo em vista a abertura de procedimentos concursais, neste mesmo ano, para preenchimento de postos de trabalho nas categorias de técnico superior das áreas de diagnóstico e terapêutica especialista e de técnico superior das áreas de diagnóstico e terapêutica especialista principal da carreira especial de técnico superior das áreas de diagnóstico e terapêutica.
+3 - Durante o ano de 2022 é desenvolvido um levantamento de necessidades, tendo em vista a abertura de procedimentos concursais, neste mesmo ano, para preenchimento de postos de trabalho nas categorias de técnico superior das áreas de diagnóstico e terapêutica especialista e especialista principal da carreira especial de técnico superior das áreas de diagnóstico e terapêutica.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2021 - Diário da República n.º 110/2021, Série I de 2021-06-08](https://diariodarepublica.pt/dr/detalhe/lei/34-2021-164798789), em vigor a partir de 2022-01-01
