@@ -28,7 +28,7 @@ k) Indicação dos endereços das delegações, se estiverem previstas;
 
 l) Indicação dos nomes das pessoas que integram ou vão integrar os órgãos da fundação.
 
-3 - Salvo no caso das fundações com o propósito de criação de estabelecimentos de ensino superior, às quais podem ser exigidas garantias patrimoniais reforçadas, presume-se que existe dotação patrimonial suficiente nos termos da alínea c) do número anterior quando o património da fundação seja igual ou superior ao valor fixado na portaria referida no n.º 2 do artigo 9.º
+3 - Salvo no caso das fundações com o propósito de criação de estabelecimentos de ensino superior, às quais podem ser exigidas garantias patrimoniais reforçadas, presume-se que existe dotação patrimonial suficiente nos termos da alínea c) do número anterior quando o património da fundação seja igual ou superior ao valor fixado por portaria dos membros do Governo responsáveis pelas áreas das finanças e do reconhecimento de fundações.
 
 4 - Se a dotação inicial da fundação incluir bens imóveis, devem ser apresentados, ainda, os seguintes documentos:
 
@@ -55,5 +55,7 @@ c) O texto dos estatutos obedeça a modelo previamente aprovado.
 8 - O modelo de estatutos referido na alínea c) do n.º 6 é aprovado por despacho do membro do Governo responsável pelo reconhecimento de fundações, ouvido o Conselho Consultivo das Fundações.
 
 9 - A decisão final é tomada no prazo máximo de 90 dias ou de 30 dias a contar da entrada do pedido de reconhecimento, consoante se trate, respetivamente, de procedimento normal ou simplificado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

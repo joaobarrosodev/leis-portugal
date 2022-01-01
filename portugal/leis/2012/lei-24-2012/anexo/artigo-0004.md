@@ -14,4 +14,8 @@ a) A afetação exclusiva ou maioritária dos bens que integram o património fi
 
 b) Direito de designar ou destituir a maioria dos titulares do órgão de administração da fundação.
 
-3 - Persistindo dúvidas sobre a natureza privada ou pública da fundação, prevalece a qualificação que resultar da pronúncia do Conselho Consultivo, nos termos da alínea c) do n.º 5 do artigo 13.º
+3 - Persistindo dúvidas sobre a natureza privada ou pública da fundação, prevalece a qualificação que resultar da pronúncia do Conselho Consultivo, nos termos da alínea c) do n.º 6 do artigo 13.º
+
+4 - Caso as pessoas coletivas públicas deixem, supervenientemente, de deter influência dominante sobre uma fundação pública de direito privado, a fundação pode ser requalificada na sequência de pronúncia nesse sentido, mediante parecer obrigatório e vinculativo, do Conselho Consultivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01

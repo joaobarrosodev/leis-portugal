@@ -14,7 +14,7 @@ e) A existência de omissões, de vícios ou de deficiências que afetem a forma
 
 f) A nulidade, anulabilidade ou ineficácia do ato de instituição;
 
-g) A existência de dúvidas ou litígios, ainda que potenciais, sobre os bens afetos à fundação.
+g) A existência de dúvidas ou litígios sobre os bens afetos à fundação.
 
 2 - A recusa de reconhecimento da fundação por insuficiência de meios prevista na alínea c) do número anterior determina:
 
@@ -27,5 +27,7 @@ i) Pelo instituidor no ato de instituição;
 ii) Pelos órgãos próprios da fundação;
 
 iii) Pela entidade competente para o reconhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 150/2015 - Diário da República n.º 177/2015, Série I de 2015-09-10](https://diariodarepublica.pt/dr/detalhe/lei/150-2015-70241301), em vigor a partir de 2015-10-10

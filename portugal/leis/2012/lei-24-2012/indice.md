@@ -40,13 +40,17 @@
 
 [Artigo 9.º — Transparência](anexo/artigo-0009.md)
 
-[Artigo 10.º — Limite de despesas próprias](anexo/artigo-0010.md)
+[Artigo 9.º-A — Transparência do financiamento público a fundações](anexo/artigo-0009-a.md)
+
+[Artigo 10.º — Limite de gastos com pessoal](anexo/artigo-0010.md)
 
 [Artigo 11.º — Alienação de bens que integrem o património inicial da fundação](anexo/artigo-0011.md)
 
 [Artigo 12.º — Destino dos bens em caso de extinção](anexo/artigo-0012.md)
 
 [Artigo 13.º — Conselho Consultivo](anexo/artigo-0013.md)
+
+[Artigo 13.º-A — Utilização indevida do termo fundação na denominação](anexo/artigo-0013-a.md)
 
 ## Título II — Fundações privadas
 
@@ -66,7 +70,9 @@
 
 [Artigo 19.º — Estatutos lavrados por pessoa diversa do instituidor](anexo/artigo-0019.md)
 
-#### Secção II — Reconhecimento e estatuto de utilidade pública
+#### Secção II — Reconhecimento
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01
 
 [Artigo 20.º — Reconhecimento](anexo/artigo-0020.md)
 
@@ -75,6 +81,8 @@
 [Artigo 22.º — Pedido de reconhecimento](anexo/artigo-0022.md)
 
 [Artigo 23.º — Recusa do reconhecimento](anexo/artigo-0023.md)
+
+[Artigo 23.º-A — Regiões autónomas](anexo/artigo-0023-a.md)
 
 [Artigo 24.º — Estatuto de utilidade pública](anexo/artigo-0024.md)
 

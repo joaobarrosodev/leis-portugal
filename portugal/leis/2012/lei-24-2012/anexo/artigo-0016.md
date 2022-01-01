@@ -14,4 +14,6 @@ e) Pelo conselho geral, assembleia geral ou órgão equivalente, no caso da part
 
 2 - Sob pena de nulidade dos atos pertinentes e de responsabilidade pessoal de quem os subscreveu ou autorizou, as entidades públicas estão impedidas de praticar ou aprovar, criar ou participar na criação de fundações privadas cujas receitas provenham exclusiva ou predominantemente de verbas do orçamento ordinário anual da entidade ou entidades públicas instituidoras ou cujo património inicial resulte exclusiva ou predominantemente de bens atribuídos por entidades públicas.
 
-3 - As fundações privadas que beneficiem de apoios financeiros estão sujeitas à fiscalização e controlo dos serviços competentes do Ministério das Finanças.
+3 - As fundações privadas que beneficiem de apoios financeiros públicos estão sujeitas à fiscalização e controlo dos serviços competentes do Ministério das Finanças e ao controlo do Tribunal de Contas relativamente à utilização desses apoios.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01

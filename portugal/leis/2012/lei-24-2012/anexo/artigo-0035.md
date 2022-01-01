@@ -8,7 +8,7 @@ b) Pela verificação de qualquer outra causa extintiva prevista no ato de insti
 
 c) Com o encerramento do processo de insolvência, se não for admissível a continuidade da fundação.
 
-2 - As fundações podem ser extintas pela entidade competente para o reconhecimento:
+2 - As fundações podem ser extintas pela entidade competente para o reconhecimento, ouvido o Conselho Consultivo:
 
 a) Quando o seu fim se tenha esgotado ou se haja tornado impossível;
 
@@ -21,3 +21,5 @@ c) Quando não tiverem desenvolvido qualquer atividade relevante nos três anos 
 a) Quando o seu fim seja sistematicamente prosseguido por meios ilícitos ou imorais;
 
 b) Quando a sua existência se torne contrária à ordem pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410), em vigor a partir de 2022-01-01
