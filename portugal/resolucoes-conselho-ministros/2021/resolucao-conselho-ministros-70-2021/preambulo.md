@@ -24,41 +24,21 @@ Nos termos do artigo 28.º da Lei n.º 4/2004, de 15 de janeiro, na sua redaçã
 
 1 - Determinar a realização das comemorações do quinquagésimo aniversário da Revolução de 25 de Abril de 1974, a terem lugar entre 24 de março de 2022 e 12 de dezembro de 2026, adiante designadas por «Comemorações».
 
-2 - Criar uma estrutura temporária de projeto designada por Estrutura de Missão para as Comemorações do quinquagésimo aniversário da Revolução de 25 de Abril de 1974 (Estrutura de Missão) com a missão de promover e organizar as Comemorações.
+2 - Estabelecer que as orientações gerais das comemorações são definidas por uma Comissão Nacional, que aprova o respetivo programa oficial e garante o caráter plural e participado das mesmas.
 
-3 - Determinar que a Estrutura de Missão fica na dependência do Primeiro-Ministro, com faculdade de delegação noutro membro do Governo.
+3 - Prever que a Comissão Nacional funciona junto da Presidência da República, sendo a sua composição e o seu funcionamento definidos pelo Presidente da República.
 
-4 - Estabelecer que a Estrutura de Missão é composta pelos seguintes órgãos:
+4 - Criar uma estrutura temporária de projeto designada por Estrutura de Missão para as Comemorações do quinquagésimo aniversário da Revolução de 25 de Abril de 1974 (Estrutura de Missão) com a missão de promover e organizar as Comemorações.
 
-a) Conselho Geral;
+5 - Determinar que a Estrutura de Missão fica na dependência do Primeiro-Ministro, com faculdade de delegação noutro membro do Governo.
 
-b) Comissão Executiva.
+6 - Estabelecer que a Estrutura de Missão é composta por uma Comissão Executiva.
 
-5 - Prever que, a par da Estrutura de Missão, funciona, junto da Presidência da República, uma Comissão Nacional, cuja composição é definida pelo Presidente da República, que designa o respetivo presidente e restantes membros.
+7 - (Revogado.)
 
-6 - Estabelecer que compete à Comissão Nacional:
+8 - (Revogado.)
 
-a) Garantir o caráter plural e participado das Comemorações;
-
-b) Aprovar o programa oficial das Comemorações, mediante proposta da Comissão Executiva e após parecer do Conselho Geral;
-
-c) Aprovar, após parecer do Conselho Geral, os relatórios semestrais apresentados pela Comissão Executiva relativos ao desenvolvimento dos trabalhos da Estrutura de Missão, bem como o relatório final da atividade desenvolvida e dos resultados alcançados.
-
-7 - Prever que o Conselho Geral é composto por um presidente e 6 a 10 outros elementos a designar por despacho do Primeiro-Ministro.
-
-8 - Estabelecer que compete ao Conselho Geral:
-
-a) Dar parecer sobre o programa oficial das Comemorações apresentado pela Comissão Executiva;
-
-b) Acompanhar e monitorizar a execução do programa oficial das Comemorações;
-
-c) Formular sugestões e recomendações quanto à concretização das principais iniciativas previstas no programa oficial das Comemorações;
-
-d) Atuar como júri, a pedido da Comissão Executiva, selecionando propostas submetidas a concursos de ideias;
-
-e) Apreciar os relatórios semestrais apresentados pela Comissão Executiva quanto ao desenvolvimento dos trabalhos da Estrutura de Missão, bem como o relatório final da atividade desenvolvida e dos resultados alcançados.
-
-9 - Determinar que os membros da Comissão Nacional e do Conselho Geral não auferem qualquer remuneração ou abono pelo exercício das suas funções.
+9 - (Revogado.)
 
 10 - Prever que a Comissão Executiva é composta por um comissário executivo e um comissário executivo adjunto, os quais, sem prejuízo do disposto no n.º 16, são equiparados, para efeitos remuneratórios e de competências, a dirigentes superiores de 1.º e de 2.º graus, respetivamente.
 
@@ -70,17 +50,17 @@ e) Apreciar os relatórios semestrais apresentados pela Comissão Executiva quan
 
 a) Elaborar, até ao final de 2021, uma proposta de programa oficial das Comemorações, acompanhada de uma previsão de encargos;
 
-b) Submeter o programa oficial das Comemorações a parecer do Conselho Geral e a aprovação pela Comissão Nacional;
+b) Submeter o programa oficial das comemorações à Comissão Nacional;
 
 c) Organizar e coordenar a realização das Comemorações, de acordo com o respetivo programa oficial;
 
-d) Envolver ativamente os membros da Comissão Nacional e do Conselho Geral nas Comemorações;
+d) Envolver ativamente os membros da Comissão Nacional nas comemorações;
 
 e) Colaborar com outras entidades, públicas e privadas, na promoção e realização de iniciativas que se enquadrem nos objetivos das Comemorações;
 
-f) Apresentar ao Conselho Geral e à Comissão Nacional relatórios semestrais quanto ao desenvolvimento dos trabalhos da Estrutura de Missão;
+f) Publicar relatórios semestrais quanto ao desenvolvimento dos trabalhos da Estrutura de Missão;
 
-g) Apresentar ao Conselho Geral e à Comissão Nacional um relatório final da atividade desenvolvida e dos resultados alcançados, no final do seu mandato.
+g) Publicar um relatório final da atividade desenvolvida e dos resultados alcançados, no final do seu mandato.
 
 14 - Estabelecer que compete ao comissário executivo:
 
@@ -117,3 +97,5 @@ d) Um motorista.
 22 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
 > Retificado pelo/a [Declaração de Retificação n.º 17-A/2021 - Diário da República n.º 108/2021, 1º Suplemento, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-a-2021-164712105), produz efeitos a partir de 2021-06-05
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 197/2021 - Diário da República n.º 253/2021, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/197-2021-176907484), em vigor a partir de 2022-01-01
