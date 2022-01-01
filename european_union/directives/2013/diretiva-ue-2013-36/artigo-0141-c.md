@@ -1,0 +1,3 @@
+###### Artigo 141.º-C — Incumprimento do requisito de reserva para rácio de alavancagem
+
+Considera-se que uma instituição não cumpre o requisito de reserva para rácio de alavancagem para efeitos do artigo 141.º-B da presente diretiva caso não disponha do montante de fundos próprios de nível 1 necessário para cumprir, em simultâneo, o requisito estabelecido no artigo 92.º, n.º 1-A, do Regulamento (UE) n.º 575/2013 e o requisito estabelecido no artigo 92.º, n.º 1, alínea d), desse regulamento e no artigo 104.º, n.º 1, alínea a), da presente diretiva, para fazer face ao risco de alavancagem excessiva insuficientemente coberto pelo artigo 92.º, n.º 1, alínea d), do Regulamento (UE) n.º 575/2013.

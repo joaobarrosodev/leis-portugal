@@ -1,6 +1,6 @@
 ###### Artigo 142.º — Plano de conservação de fundos próprios
 
-1. Se uma instituição não conseguir satisfazer o seu requisito combinado de reserva de fundos próprios, deve elaborar um plano de conservação de fundos próprios e apresentá-lo à autoridade competente no prazo de cinco dias úteis a contar da data em que verifique que não estava a cumprir esse requisito, salvo se a autoridade competente autorizar um prazo mais longo, não superior a dez dias.
+1. Caso uma instituição não cumpra o seu requisito combinado de reservas de fundos próprios ou, quando aplicável, o seu requisito de reserva para rácio de alavancagem, elabora um plano de conservação de fundos próprios e apresenta-o à autoridade competente no prazo de cinco dias úteis a contar da data em que verifique o incumprimento desse requisito, salvo se a autoridade competente autorizar um prazo mais longo, não superior a 10 dias.
 
 [**►C2**](http://publications.europa.eu/resource/celex/32013L0036R%2802%29) As autoridades competentes só concedem esta autorização com base na situação individual de uma instituição**◄** e tendo em conta a escala e a complexidade das suas atividades.
 

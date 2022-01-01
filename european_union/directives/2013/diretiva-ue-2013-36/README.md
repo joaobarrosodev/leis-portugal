@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-06-27 | Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013 |
 | 2020-12-29 | DIRETIVA 2014/17/UE e mais 5 atos |
 | 2021-06-28 | DIRETIVA (UE) 2019/2034 |
+| 2022-01-01 | leis-portugal (ato por identificar) |
