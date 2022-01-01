@@ -22,7 +22,7 @@ h) Os artigos do Capítulo 91;
 
 ij) As armas (Capítulo 93);
 
-k) Os aparelhos de iluminação e suas partes, da posição 9405;
+k) As luminárias e aparelhos de iluminação, e suas partes, da posição 9405;
 
 l) As escovas que constituam elementos de veículos (posição 9603 ).
 

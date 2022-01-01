@@ -18,11 +18,11 @@ f) O calçado com características de brinquedo e o calçado fixado em patins (p
 
 3. Na aceção do presente Capítulo:
 
-a) Os termos «borracha» e «plástico» compreendem os tecidos e outros suportes têxteis que apresentem uma camada exterior de borracha ou de plástico percetível à vista desarmada; para aplicação desta disposição, não se deve tomar em consideração as mudanças de cor provocadas pelas operações de obtenção desta camada exterior;
+a) Os termos «borracha» e «plástico» compreendem os tecidos e outros suportes têxteis que apresentem uma camada exterior de borracha ou de plástico percetível à vista desarmada; para aplicação desta disposição consideram-se irrelevantes as mudanças de cor provocadas pelas operações de obtenção desta camada exterior;
 
 b) A expressão «couro natural» refere-se aos produtos das posições 4107 e 4112 a 4114.
 
-4. Ressalvado o disposto na Nota 3 do presente Capítulo:
+4. Ressalvadas as disposições da Nota 3 do presente Capítulo:
 
 a) A matéria da parte superior do calçado é determinada pela que constitua a maior superfície do revestimento exterior, considerando-se irrelevantes os acessórios ou reforços, tais como orlas, protetores de tornozelos, adornos, fivelas, presilhas, ilhós ou dispositivos semelhantes;
 
@@ -41,25 +41,25 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| **6401** | **Calçado impermeável de sola exterior e parte superior de borracha ou plástico, em que a parte superior não tenha sido reunida à sola exterior por costura ou por meio de rebites, pregos, parafusos, espigões ou dispositivos semelhantes, nem formada por diferentes partes reunidas pelos mesmos processos:** |  |  |
+| **6401** | **Calçado impermeável de sola exterior e parte superior de borracha ou plástico, em que a parte superior não tenha sido reunida à sola exterior por costura ou por meio de rebites, pregos, parafusos, espigões ou dispositivos semelhantes, nem formada por diferentes partes reunidas pelos mesmos processos** **:** |  |  |
 | **6401 10 00** | **– Calçado com biqueira protetora de metal** | 17 | pa |
-|  | **– Outro calçado:** |  |  |
-| **6401 92** | **– – Cobrindo o tornozelo, mas não o joelho:** |  |  |
+|  | **– Outro calçado** **:** |  |  |
+| **6401 92** | **– – Cobrindo o tornozelo, mas não o joelho** **:** |  |  |
 | **6401 92 10** | – – – Com parte superior de borracha | 17 | pa |
 | **6401 92 90** | – – – Com parte superior de plástico | 17 | pa |
 | **6401 99 00** | **– – Outro** | 17 | pa |
-| **6402** | **Outro calçado com sola exterior e parte superior de borracha ou plástico:** |  |  |
-|  | **– Calçado para desporto:** |  |  |
-| **6402 12** | **– – Calçado para esqui e para surfe de neve:** |  |  |
+| **6402** | **Outro calçado com sola exterior e parte superior de borracha ou plástico** **:** |  |  |
+|  | **– Calçado para desporto** **:** |  |  |
+| **6402 12** | **– – Calçado para esqui e para surfe de neve** **:** |  |  |
 | **6402 12 10** | – – – Calçado para esqui | 17 | pa |
 | **6402 12 90** | – – – Calçado para surfe de neve | 17 | pa |
 | **6402 19 00** | **– – Outro** | 16,9 | pa |
 | **6402 20 00** | **– Calçado com parte superior em tiras ou correias, fixados à sola por pregos, tachas, pinos e semelhantes** | 17 | pa |
-|  | **– Outro calçado:** |  |  |
-| **6402 91** | **– – Cobrindo o tornozelo:** |  |  |
+|  | **– Outro calçado** **:** |  |  |
+| **6402 91** | **– – Cobrindo o tornozelo** **:** |  |  |
 | **6402 91 10** | – – – Com biqueira protetora de metal | 17 | pa |
 | **6402 91 90** | – – – Outro | 16,9 | pa |
-| **6402 99** | **– – Outro:** |  |  |
+| **6402 99** | **– – Outro** **:** |  |  |
 | **6402 99 05** | – – – Com biqueira protetora de metal | 17 | pa |
 |  | – – – Outro: |  |  |
 | **6402 99 10** | – – – – Com parte superior de borracha | 16,8 | pa |
@@ -75,14 +75,14 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 |  | – – – – – – – Outro: |  |  |
 | **6402 99 96** | – – – – – – – – Para homem | 16,8 | pa |
 | **6402 99 98** | – – – – – – – – Para senhora | 16,8 | pa |
-| **6403** | **Calçado com sola exterior de borracha, plástico, couro natural ou reconstituído e parte superior de couro natural:** |  |  |
-|  | **– Calçado para desporto:** |  |  |
+| **6403** | **Calçado com sola exterior de borracha, plástico, couro natural ou reconstituído e parte superior de couro natural** **:** |  |  |
+|  | **– Calçado para desporto** **:** |  |  |
 | **6403 12 00** | **– – Calçado para esqui e para surfe de neve** | 8 | pa |
 | **6403 19 00** | **– – Outro** | 8 | pa |
 | **6403 20 00** | **– Calçado com sola exterior de couro natural e parte superior constituída por tiras de couro natural passando pelo peito do pé e envolvendo o dedo grande** | 8 | pa |
 | **6403 40 00** | **– Outro calçado, com biqueira protetora de metal** | 8 | pa |
-|  | **– Outro calçado, com sola exterior de couro natural:** |  |  |
-| **6403 51** | **– – Cobrindo o tornozelo:** |  |  |
+|  | **– Outro calçado, com sola exterior de couro natural** **:** |  |  |
+| **6403 51** | **– – Cobrindo o tornozelo** **:** |  |  |
 | **6403 51 05** | – – – Com sola de madeira, sem palmilhas | 8 | pa |
 |  | – – – Outro: |  |  |
 |  | – – – – Cobrindo o tornozelo, mas não cobrindo a barriga da perna, com palmilhas de acabamento, de comprimento: |  |  |
@@ -95,7 +95,7 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 |  | – – – – – De 24 cm ou mais: |  |  |
 | **6403 51 95** | – – – – – – Para homem | 8 | pa |
 | **6403 51 99** | – – – – – – Para senhora | 8 | pa |
-| **6403 59** | **– – Outro:** |  |  |
+| **6403 59** | **– – Outro** **:** |  |  |
 | **6403 59 05** | – – – Com sola de madeira, sem palmilhas | 8 | pa |
 |  | – – – Outro: |  |  |
 |  | – – – – Calçado em que a parte anterior da gáspea é constituída por tiras ou compreende um ou mais cortes: |  |  |
@@ -111,8 +111,8 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 |  | – – – – – De 24 cm ou mais: |  |  |
 | **6403 59 95** | – – – – – – Para homem | 8 | pa |
 | **6403 59 99** | – – – – – – Para senhora | 8 | pa |
-|  | **– Outro calçado:** |  |  |
-| **6403 91** | **– – Cobrindo o tornozelo:** |  |  |
+|  | **– Outro calçado** **:** |  |  |
+| **6403 91** | **– – Cobrindo o tornozelo** **:** |  |  |
 | **6403 91 05** | – – – Com sola de madeira, sem palmilhas | 8 | pa |
 |  | – – – Outro: |  |  |
 |  | – – – – Cobrindo o tornozelo, mas não cobrindo a barriga da perna, com palmilhas de acabamento, de comprimento: |  |  |
@@ -129,7 +129,7 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 |  | – – – – – – Outro: |  |  |
 | **6403 91 96** | – – – – – – – Para homem | 8 | pa |
 | **6403 91 98** | – – – – – – – Para senhora | 5 | pa |
-| **6403 99** | **– – Outro:** |  |  |
+| **6403 99** | **– – Outro** **:** |  |  |
 | **6403 99 05** | – – – Com sola de madeira, sem palmilhas | 8 | pa |
 |  | – – – Outro: |  |  |
 |  | – – – – Calçado em que a parte anterior da gáspea é constituída por tiras ou compreende um ou mais cortes: |  |  |
@@ -149,33 +149,33 @@ b) O calçado para patinagem, esqui, surfe de neve, luta, boxe e ciclismo.
 |  | – – – – – – Outro: |  |  |
 | **6403 99 96** | – – – – – – – Para homem | 8 | pa |
 | **6403 99 98** | – – – – – – – Para senhora | 7 | pa |
-| **6404** | **Calçado com sola exterior de borracha, plástico, couro natural ou reconstituído e parte superior de matérias têxteis:** |  |  |
-|  | **– Calçado com sola exterior de borracha ou de plástico:** |  |  |
+| **6404** | **Calçado com sola exterior de borracha, plástico, couro natural ou reconstituído e parte superior de matérias têxteis** **:** |  |  |
+|  | **– Calçado com sola exterior de borracha ou de plástico** **:** |  |  |
 | **6404 11 00** | **– – Calçado para desporto; calçado para ténis, basquetebol, ginástica, treino e semelhantes** | 16,9 | pa |
-| **6404 19** | **– – Outro:** |  |  |
+| **6404 19** | **– – Outro** **:** |  |  |
 | **6404 19 10** | – – – Pantufas e outro calçado de interior | 16,9 | pa |
 | **6404 19 90** | – – – Outro | 16,9 | pa |
-| **6404 20** | **– Calçado com sola exterior de couro natural ou reconstituído:** |  |  |
+| **6404 20** | **– Calçado com sola exterior de couro natural ou reconstituído** **:** |  |  |
 | **6404 20 10** | – – Pantufas e outro calçado de interior | 17 | pa |
 | **6404 20 90** | – – Outro | 17 | pa |
-| **6405** | **Outro calçado:** |  |  |
+| **6405** | **Outro calçado** **:** |  |  |
 | **6405 10 00** | **– Com parte superior de couro natural ou reconstituído** | 3,5 | pa |
-| **6405 20** | **– Com parte superior de matérias têxteis:** |  |  |
+| **6405 20** | **– Com parte superior de matérias têxteis** **:** |  |  |
 | **6405 20 10** | – – Com sola exterior de madeira ou cortiça | 3,5 | pa |
 |  | – – Com sola exterior de outras matérias: |  |  |
 | **6405 20 91** | – – – Pantufas e outro calçado de interior | 4 | pa |
 | **6405 20 99** | – – – Outro | 4 | pa |
-| **6405 90** | **– Outro:** |  |  |
+| **6405 90** | **– Outro** **:** |  |  |
 | **6405 90 10** | – – Com sola exterior de borracha, plásticos, couro natural ou reconstituído | 17 | pa |
 | **6405 90 90** | – – Com sola exterior de outras matérias | 4 | pa |
-| **6406** | **Partes de calçado (incluindo as partes superiores, mesmo fixadas a solas que não sejam as solas exteriores); palmilhas, reforços interiores e artigos semelhantes, amovíveis; polainas, perneiras e artigos semelhantes, e suas partes:** |  |  |
-| **6406 10** | **– Partes superiores de calçado e seus componentes, exceto contrafortes e biqueiras rígidas:** |  |  |
+| **6406** | **Partes de calçado (incluindo as partes superiores, mesmo fixadas a solas que não sejam as solas exteriores); palmilhas, reforços interiores e artigos semelhantes, amovíveis; polainas, perneiras e artigos semelhantes, e suas partes** **:** |  |  |
+| **6406 10** | **– Partes superiores de calçado e seus componentes, exceto contrafortes e biqueiras rígidas** **:** |  |  |
 | **6406 10 10** | – – De couro natural | 3 | — |
 | **6406 10 90** | – – De outras matérias | 3 | — |
-| **6406 20** | **– Solas exteriores e saltos, de borracha ou plástico:** |  |  |
+| **6406 20** | **– Solas exteriores e saltos, de borracha ou plástico** **:** |  |  |
 | **6406 20 10** | – – De borracha | 3 | — |
 | **6406 20 90** | – – De plásticos | 3 | — |
-| **6406 90** | **– Outros:** |  |  |
+| **6406 90** | **– Outros** **:** |  |  |
 | **6406 90 30** | – – Conjuntos constituídos pela parte superior do calçado fixada à primeira sola ou a outra qualquer parte inferior e desprovidos de sola exterior | 3 | pa |
 | **6406 90 50** | – – Palmilhas e outros acessórios amovíveis | 3 | — |
 | **6406 90 60** | – – Solas exteriores de couro natural ou reconstituído | 3 | — |
@@ -198,18 +198,18 @@ c) Os chapéus com características de brinquedos, tais como os chapéus de bone
 | **6502 00 00** | **Esboços de chapéus, entrançados ou obtidos por reunião de tiras de qualquer matéria, sem copa nem aba enformadas e sem guarnições** | Isenção | p/st |
 | **[6503 ]** |  |  |  |
 | **6504 00 00** | **Chapéus e outros artigos de uso semelhante, entrançados ou obtidos por reunião de tiras, de qualquer matéria, mesmo guarnecidos** | Isenção | p/st |
-| **6505 00** | **Chapéus e outros artigos de uso semelhante, de malha ou confecionados com rendas, feltro ou outros produtos têxteis, em peça (mas não em tiras), mesmo guarnecidos; coifas e redes, para o cabelo, de qualquer matéria, mesmo guarnecidas:** |  |  |
+| **6505 00** | **Chapéus e outros artigos de uso semelhante, de malha ou confecionados com rendas, feltro ou outros produtos têxteis, em peça (mas não em tiras), mesmo guarnecidos; coifas e redes, para o cabelo, de qualquer matéria, mesmo guarnecidas** **:** |  |  |
 | **6505 00 10** | – De feltro de pelos ou de lã e pelos, obtidos a partir dos esboços ou discos da posição 6501 00 00 | 5,7 | p/st |
 |  | – Outros: |  |  |
 | **6505 00 30** | – – Capacetes, bonés militares e semelhantes, com pala | 2,7 | p/st |
 | **6505 00 90** | – – Outros | 2,7 | — |
-| **6506** | **Outros chapéus e artigos de uso semelhante, mesmo guarnecidos:** |  |  |
-| **6506 10** | **– Capacetes e artigos de uso semelhante, de proteção:** |  |  |
+| **6506** | **Outros chapéus e artigos de uso semelhante, mesmo guarnecidos** **:** |  |  |
+| **6506 10** | **– Capacetes e artigos de uso semelhante, de proteção** **:** |  |  |
 | **6506 10 10** | – – De plástico | 2,7 | p/st |
 | **6506 10 80** | – – De outras matérias | 2,7 | p/st |
-|  | **– Outros:** |  |  |
+|  | **– Outros** **:** |  |  |
 | **6506 91 00** | **– – De borracha ou de plástico** | 2,7 | p/st |
-| **6506 99** | **– – De outras matérias:** |  |  |
+| **6506 99** | **– – De outras matérias** **:** |  |  |
 | **6506 99 10** | – – – De feltro de pelos ou de lã e pelos, obtidos a partir dos esboços ou discos da posição 6501 00 00 | 5,7 | p/st |
 | **6506 99 90** | – – – Outros | 2,7 | p/st |
 | **6507 00 00** | **Carneiras, forros, capas, armações, palas e francaletes (barbicachos) para chapéus e artigos de uso semelhante** | 2,7 | — |
@@ -227,23 +227,23 @@ c) Os artigos do Capítulo 95 (por exemplo, guarda-chuvas e sombrinhas, com cara
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| **6601** | **Guarda-chuvas, sombrinhas e guarda-sóis (incluindo as bengalas-guarda-chuvas e os guarda-sóis de jardim e semelhantes):** |  |  |
+| **6601** | **Guarda-chuvas, sombrinhas e guarda-sóis (incluindo as bengalas-guarda-chuvas e os guarda-sóis de jardim e semelhantes)** **:** |  |  |
 | **6601 10 00** | **– Guarda-sóis de jardim e artigos semelhantes** | 4,7 | p/st |
-|  | **– Outros:** |  |  |
+|  | **– Outros** **:** |  |  |
 | **6601 91 00** | **– – De haste ou cabo telescópico** | 4,7 | p/st |
-| **6601 99** | **– – Outros:** |  |  |
+| **6601 99** | **– – Outros** **:** |  |  |
 | **6601 99 20** | – – – Com cobertura de tecidos de matérias têxteis | 4,7 | p/st |
 | **6601 99 90** | – – – Outros | 4,7 | p/st |
 | **6602 00 00** | **Bengalas, bengalas-assentos, chicotes, pingalins e artigos semelhantes** | 2,7 | — |
-| **6603** | **Partes, guarnições e acessórios, para os artigos das posições 6601 e 6602:** |  |  |
+| **6603** | **Partes, guarnições e acessórios, para os artigos das posições 6601 e 6602** **:** |  |  |
 | **6603 20 00** | **– Armações montadas, mesmo com hastes ou cabos, para guarda-chuvas, sombrinhas ou guarda-sóis** | 5,2 | — |
-| **6603 90** | **– Outros:** |  |  |
+| **6603 90** | **– Outros** **:** |  |  |
 | **6603 90 10** | – – Punhos, cabos e castões | 2,7 | — |
 | **6603 90 90** | – – Outros | 5 | — |
 
 1. O presente Capítulo não compreende:
 
-a) Os tecidos filtrantes, de cabelo (posição 5911 );
+a) Os tecidos filtrantes e os tecidos espessos, de cabelo (posição 5911 );
 
 b) Os motivos florais de rendas, de bordados ou de outros tecidos (Secção XI);
 
@@ -273,12 +273,12 @@ b) As imitações de flores, de folhagem ou de frutos, em cerâmica, pedra, meta
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **6701 00 00** | **Peles e outras partes de aves, com as suas penas ou penugem, penas, partes de penas, penugem e artigos destas matérias, exceto os produtos da posição 0505, bem como os cálamos e outros canos de penas, trabalhados** | 2,7 | — |
-| **6702** | **Flores, folhagem e frutos, artificiais, e suas partes; artigos confecionados com flores, folhagem e frutos, artificiais:** |  |  |
+| **6702** | **Flores, folhagem e frutos, artificiais, e suas partes; artigos confecionados com flores, folhagem e frutos, artificiais** **:** |  |  |
 | **6702 10 00** | **– De plástico** | 4,7 | — |
 | **6702 90 00** | **– De outras matérias** | 4,7 | — |
-| **6703 00 00** | **Cabelo disposto no mesmo sentido, adelgaçado, branqueado ou preparado de outro modo; lã, pelos e outras matérias têxteis, preparados para a fabricação de perucas ou de artigos semelhantes** | 1,7 | — |
-| **6704** | **Perucas, barbas, sobrancelhas, pestanas, madeixas e artigos semelhantes, de cabelo, pelos ou de matérias têxteis; outras obras de cabelo não especificadas nem compreendidas noutras posições:** |  |  |
-|  | **– De matérias têxteis sintéticas:** |  |  |
+| **6703 00 00** | **Cabelo disposto no mesmo sentido, adelgaçado, branqueado ou preparado de outro modo; lã, pelos e outras matérias têxteis, preparados para fabricação de perucas ou de artigos semelhantes** | 1,7 | — |
+| **6704** | **Perucas, barbas, sobrancelhas, pestanas, madeixas e artigos semelhantes, de cabelo, pelos ou de matérias têxteis; outras obras de cabelo não especificadas nem compreendidas noutras posições** **:** |  |  |
+|  | **– De matérias têxteis sintéticas** **:** |  |  |
 | **6704 11 00** | **– – Perucas completas** | 2,2 | — |
 | **6704 19 00** | **– – Outros** | 2,2 | — |
 | **6704 20 00** | **– De cabelo** | 2,2 | — |

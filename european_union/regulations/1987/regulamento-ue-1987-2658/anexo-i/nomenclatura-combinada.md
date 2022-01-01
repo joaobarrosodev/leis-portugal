@@ -3,174 +3,175 @@
 | SUMÁRIO |  |
 | --- | --- |
 | PRIMEIRA PARTE — DISPOSIÇÕES PRELIMINARES |  |
-| Título I — Regras Gerais |  |
-| A. | Regras Gerais para a interpretação da Nomenclatura Combinada |
-| B. | Regras Gerais relativas aos direitos |
-| C. | Regras Gerais comuns à Nomenclatura e aos direitos |
-| Título II — Disposições especiais |  |
-| A. | Produtos destinados a certas categorias de embarcações e de plataformas de perfuração ou de exploração |
-| B. | Aeronaves civis e produtos destinados a aeronaves civis |
-| C. | Produtos farmacêuticos |
-| D. | Tributação forfetária |
-| E. | Recetáculo e embalagens |
-| F. | Tratamento pautal favorável em função da natureza das mercadorias |
-|  | Lista dos sinais, abreviaturas e símbolos |
-|  | Lista das unidades suplementares |
+| TÍTULO I — REGRAS GERAIS |  |
+| A. | REGRAS GERAIS PARA A INTERPRETAÇÃO DA NOMENCLATURA COMBINADA |
+| B. | REGRAS GERAIS RELATIVAS AOS DIREITOS |
+| C. | REGRAS GERAIS COMUNS À NOMENCLATURA E AOS DIREITOS |
+| TÍTULO II — DISPOSIÇÕES ESPECIAIS |  |
+| A. | PRODUTOS DESTINADOS A CERTAS CATEGORIAS DE EMBARCAÇÕES E DE PLATAFORMAS DE PERFURAÇÃO OU DE EXPLORAÇÃO |
+| B. | AERONAVES CIVIS E PRODUTOS DESTINADOS A AERONAVES CIVIS |
+| C. | PRODUTOS FARMACÊUTICOS |
+| D. | TRIBUTAÇÃO FORFETÁRIA |
+| E. | RECETÁCULO E EMBALAGENS |
+| F. | TRATAMENTO PAUTAL FAVORÁVEL EM FUNÇÃO DA NATUREZA DAS MERCADORIAS |
+|  | LISTA DOS SINAIS, ABREVIATURAS E SÍMBOLOS |
+|  | LISTA DAS UNIDADES SUPLEMENTARES |
 | SEGUNDA PARTE — TABELA DE DIREITOS |  |
-| CapítuloPágina |  |
-| Secção I |  |
-| Animais vivos e produtos do reino animal |  |
-| 1 | Animais vivos |
-| 2 | Carnes e miudezas, comestíveis |
-| 3 | Peixes e crustáceos, moluscos e outros invertebrados aquáticos |
-| 4 | Leite e lacticínios; ovos de aves; mel natural; produtos comestíveis de origem animal, não especificados nem compreendidos noutros Capítulos |
-| 5 | Outros produtos de origem animal, não especificados nem compreendidos noutros Capítulos |
-| Secção II |  |
-| Produtos do reino vegetal |  |
-| 6 | Plantas vivas e produtos de floricultura |
-| 7 | Produtos hortícolas, plantas, raízes e tubérculos, comestíveis |
-| 8 | Frutas; cascas de citrinos e de melões |
-| 9 | Café, chá, mate e especiarias |
-| 10 | Cereais |
-| 11 | Produtos da indústria de moagem; malte; amidos e féculas; inulina; glúten de trigo |
-| 12 | Sementes e frutos oleaginosos; grãos, sementes e frutos diversos; plantas industriais ou medicinais; palhas e forragens |
-| 13 | Gomas, resinas e outros sucos e extratos vegetais |
-| 14 | Matérias para entrançar e outros produtos de origem vegetal, não especificados nem compreendidos noutros Capítulos |
-| Secção III |  |
-| Gorduras e óleos animais ou vegetais; produtos da sua dissociação; gorduras alimentícias elaboradas; ceras de origem animal ou vegetal |  |
-| 15 | Gorduras e óleos animais ou vegetais; produtos da sua dissociação; gorduras alimentícias elaboradas; ceras de origem animal ou vegetal |
-| Secção IV |  |
-| Produtos das indústrias alimentares; bebidas, líquidos alcoólicos e vinagres; tabaco e seus sucedâneos manufaturados |  |
-| 16 | Preparações de carne, de peixes ou de crustáceos, de moluscos ou de outros invertebrados aquáticos |
-| 17 | Açúcares e produtos de confeitaria |
-| 18 | Cacau e suas preparações |
-| 19 | Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria |
-| 20 | Preparações de produtos hortícolas, de frutas ou de outras partes de plantas |
-| 21 | Preparações alimentícias diversas |
-| 22 | Bebidas, líquidos alcoólicos e vinagres |
-| 23 | Resíduos e desperdícios das indústrias alimentares; alimentos preparados para animais |
-| 24 | Tabaco e seus sucedâneos manufaturados |
-| Secção V |  |
-| Produtos minerais |  |
-| 25 | Sal; enxofre; terras e pedras; gesso, cal e cimento |
-| 26 | Minérios, escórias e cinzas |
-| 27 | Combustíveis minerais, óleos minerais e produtos da sua destilação; matérias betuminosas; ceras minerais |
-| Secção VI |  |
-| Produtos das indústrias químicas ou das indústrias conexas |  |
-| 28 | Produtos químicos inorgânicos; compostos inorgânicos ou orgânicos de metais preciosos, de elementos radioativos, de metais das terras raras ou de isótopos |
-| 29 | Produtos químicos orgânicos |
-| 30 | Produtos farmacêuticos |
-| 31 | Adubos (fertilizantes) |
-| 32 | Extratos tanantes e tintoriais; taninos e seus derivados; pigmentos e outras matérias corantes; tintas e vernizes; mástiques; tintas de escrever |
-| 33 | Óleos essenciais e resinóides; produtos de perfumaria ou de toucador preparados e preparações cosméticas |
-| 34 | Sabões, agentes orgânicos de superfície, preparações para lavagem, preparações lubrificantes, ceras artificiais, ceras preparadas, produtos de conservação e limpeza, velas e artigos semelhantes, massas ou pastas para modelar, «ceras para dentistas» e composições para dentistas à base de gesso |
-| 35 | Matérias albuminoides; produtos à base de amidos ou de féculas modificados; colas; enzimas |
-| 36 | Pólvoras e explosivos; artigos de pirotecnia; fósforos; ligas pirofóricas; matérias inflamáveis |
-| 37 | Produtos para fotografia e cinematografia |
-| 38 | Produtos diversos das indústrias químicas |
-| Secção VII |  |
-| Plásticos e suas obras; borracha e suas obras |  |
-| 39 | Plásticos e suas obras |
-| 40 | Borracha e suas obras |
-| Secção VIII |  |
-| Peles, couros, peles com pelo e obras destas matérias; artigos de correeiro ou de seleiro; artigos de viagem, bolsas e artefactos semelhantes; obras de tripa |  |
-| 41 | Peles, exceto as peles com pelo, e couros |
-| 42 | Obras de couro; artigos de correeiro ou de seleiro; artigos de viagem, bolsas e artefactos semelhantes; obras de tripa |
-| 43 | Peles com pelo e suas obras; peles com pelo artificiais |
-| Secção IX |  |
-| Madeira, carvão vegetal e obras de madeira; cortiça e suas obras; obras de espartaria ou de cestaria |  |
-| 44 | Madeira, carvão vegetal e obras de madeira |
-| 45 | Cortiça e suas obras |
-| 46 | Obras de espartaria ou de cestaria |
-| Secção X |  |
-| Pastas de madeira ou de outras matérias fibrosas celulósicas; papel ou cartão para reciclar (desperdícios e aparas); papel ou cartão e suas obras |  |
-| 47 | Pastas de madeira ou de outras matérias fibrosas celulósicas; papel ou cartão para reciclar (desperdícios e aparas) |
-| 48 | Papel e cartão; obras de pasta de celulose, de papel ou de cartão |
-| 49 | Livros, jornais, gravuras e outros produtos das indústrias gráficas; textos manuscritos ou datilografados, planos e plantas |
-| Secção XI |  |
-| Matérias têxteis e suas obras |  |
-| 50 | Seda |
-| 51 | Lã, pelos finos ou grosseiros; fios e tecidos de crina |
-| 52 | Algodão |
-| 53 | Outras fibras têxteis vegetais; fios de papel e tecidos de fios de papel |
-| 54 | Filamentos sintéticos ou artificiais; lâminas e formas semelhantes de matérias têxteis sintéticas ou artificiais |
-| 55 | Fibras sintéticas ou artificiais, descontínuas |
-| 56 | Pastas (*ouates*), feltros e falsos tecidos; fios especiais, cordéis, cordas e cabos; artigos de cordoaria |
-| 57 | Tapetes e outros revestimentos para pavimentos (pisos), de matérias têxteis |
-| 58 | Tecidos especiais; tecidos tufados; rendas; tapeçarias; passamanarias; bordados |
-| 59 | Tecidos impregnados, revestidos, recobertos ou estratificados; artigos para usos técnicos de matérias têxteis |
-| 60 | Tecidos de malha |
-| 61 | Vestuário e seus acessórios, de malha |
-| 62 | Vestuário e seus acessórios, exceto de malha |
-| 63 | Outros artefactos têxteis confecionados; sortidos; artefactos de matérias têxteis, calçado, chapéus e artefactos de uso semelhante, usados; trapos |
-| Secção XII |  |
-| Calçado, chapéus e artefactos de uso semelhante, guarda-chuvas, guarda-sóis, bengalas, chicotes, e suas partes; penas preparadas e suas obras; flores artificiais; obras de cabelo |  |
-| 64 | Calçado, polainas e artefactos semelhantes, e suas partes |
-| 65 | Chapéus e artefactos de uso semelhante, e suas partes |
-| 66 | Guarda-chuvas, sombrinhas, guarda-sóis, bengalas, bengalas-assentos, chicotes, pingalins, suas partes |
-| 67 | Penas e penugem preparadas e suas obras; flores artificiais; obras de cabelo |
-| Secção XIII |  |
-| Obras de pedra, gesso, cimento, amianto, mica ou de matérias semelhantes; produtos cerâmicos; vidro e suas obras |  |
-| 68 | Obras de pedra, gesso, cimento, amianto, mica ou de matérias semelhantes |
-| 69 | Produtos cerâmicos |
-| 70 | Vidro e suas obras |
-| Secção XIV |  |
-| Pérolas naturais ou cultivadas, pedras preciosas ou semipreciosas e semelhantes, metais preciosos, metais folheados ou chapeados de metais preciosos, e suas obras; bijutarias; moedas |  |
-| 71 | Pérolas naturais ou cultivadas, pedras preciosas ou semipreciosas e semelhantes, metais preciosos, metais folheados ou chapeados de metais preciosos, e suas obras; bijutarias; moedas |
-| Secção XV |  |
-| Metais comuns e suas obras |  |
-| 72 | Ferro fundido, ferro e aço |
-| 73 | Obras de ferro fundido, ferro ou aço |
-| 74 | Cobre e suas obras |
-| 75 | Níquel e suas obras |
-| 76 | Alumínio e suas obras |
-| 77 | (*Reservado para uma eventual utilização futura no Sistema Harmonizado*) |
-| 78 | Chumbo e suas obras |
-| 79 | Zinco e suas obras |
-| 80 | Estanho e suas obras |
-| 81 | Outros metais comuns; ceramais (*cermets*); obras dessas matérias |
-| 82 | Ferramentas, artefactos de cutelaria e talheres, e suas partes, de metais comuns |
-| 83 | Obras diversas de metais comuns |
-| Secção XVI |  |
-| Máquinas e aparelhos, material elétrico, e suas partes; aparelhos de gravação ou de reprodução de som, aparelhos de gravação ou de reprodução de imagens e de som em televisão, e suas partes e acessórios |  |
-| 84 | Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos mecânicos, e suas partes |
-| 85 | Máquinas, aparelhos e materiais elétricos, e suas partes; aparelhos de gravação ou de reprodução de som, aparelhos de gravação ou de reprodução de imagens e de som em televisão, e suas partes e acessórios |
-| Secção XVII |  |
-| Material de transporte |  |
-| 86 | Veículos e material para vias-férreas ou semelhantes, e suas partes; aparelhos mecânicos (incluindo os eletromecânicos) de sinalização para vias de comunicação |
-| 87 | Veículos automóveis, tratores, ciclos e outros veículos terrestres, suas partes e acessórios |
-| 88 | Aeronaves e aparelhos espaciais, e suas partes |
-| 89 | Embarcações e estruturas flutuantes |
-| Secção XVIII |  |
-| Instrumentos e aparelhos de ótica, de fotografia, de cinematografia, de medida, de controlo ou de precisão; instrumentos e aparelhos médico-cirúrgicos; artigos de relojoaria; instrumentos musicais; suas partes e acessórios |  |
-| 90 | Instrumentos e aparelhos de ótica, de fotografia, de cinematografia, de medida, de controlo ou de precisão; instrumentos e aparelhos médico-cirúrgicos; suas partes e acessórios |
-| 91 | Artigos de relojoaria |
-| 92 | Instrumentos musicais; suas partes e acessórios |
-| Secção XIX |  |
-| Armas e munições; suas partes e acessórios |  |
-| 93 | Armas e munições; suas partes e acessórios |
-| Secção XX |  |
-| Mercadorias e produtos diversos |  |
-| 94 | Móveis; mobiliário médico-cirúrgico; colchões, almofadas e semelhantes; aparelhos de iluminação não especificados nem compreendidos noutros Capítulos; anúncios, cartazes ou tabuletas e placas indicadoras, luminosos e artigos semelhantes; construções prefabricadas |
-| 95 | Brinquedos, jogos, artigos para divertimento ou para desporto; suas partes e acessórios |
-| 96 | Obras diversas |
-| Secção XXI |  |
-| Objetos de arte, de coleção e antiguidades |  |
-| 97 | Objetos de arte, de coleção ou antiguidades |
-| 98 | Conjuntos industriais |
-| 99 | Códigos especiais da nomenclatura combinada |
+| Capítulo |  |
+| SECÇÃO I |  |
+| ANIMAIS VIVOS E PRODUTOS DO REINO ANIMAL |  |
+| 1 | ANIMAIS VIVOS |
+| 2 | CARNES E MIUDEZAS, COMESTÍVEIS |
+| 3 | PEIXES E CRUSTÁCEOS, MOLUSCOS E OUTROS INVERTEBRADOS AQUÁTICOS |
+| 4 | LEITE E LATICÍNIOS; OVOS DE AVES; MEL NATURAL; PRODUTOS COMESTÍVEIS DE ORIGEM ANIMAL, NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTROS CAPÍTULOS |
+| 5 | OUTROS PRODUTOS DE ORIGEM ANIMAL, NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTROS CAPÍTULOS |
+| SECÇÃO II |  |
+| PRODUTOS DO REINO VEGETAL |  |
+| 6 | PLANTAS VIVAS E PRODUTOS DE FLORICULTURA |
+| 7 | PRODUTOS HORTÍCOLAS, PLANTAS, RAÍZES E TUBÉRCULOS, COMESTÍVEIS |
+| 8 | FRUTAS; CASCAS DE CITRINOS E DE MELÕES |
+| 9 | CAFÉ, CHÁ, MATE E ESPECIARIAS |
+| 10 | CEREAIS |
+| 11 | PRODUTOS DA INDÚSTRIA DE MOAGEM; MALTE; AMIDOS E FÉCULAS; INULINA; GLÚTEN DE TRIGO |
+| 12 | SEMENTES E FRUTOS OLEAGINOSOS; GRÃOS, SEMENTES E FRUTOS DIVERSOS; PLANTAS INDUSTRIAIS OU MEDICINAIS; PALHAS E FORRAGENS |
+| 13 | GOMAS, RESINAS E OUTROS SUCOS E EXTRATOS VEGETAIS |
+| 14 | MATÉRIAS PARA ENTRANÇAR E OUTROS PRODUTOS DE ORIGEM VEGETAL, NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTROS CAPÍTULOS |
+| SECÇÃO III |  |
+| GORDURAS E ÓLEOS ANIMAIS, VEGETAIS OU DE ORIGEM MICROBIANA E PRODUTOS DA SUA DISSOCIAÇÃO; GORDURAS ALIMENTÍCIAS ELABORADAS; CERAS DE ORIGEM ANIMAL OU VEGETAL |  |
+| 15 | GORDURAS E ÓLEOS ANIMAIS, VEGETAIS OU DE ORIGEM MICROBIANA E PRODUTOS DA SUA DISSOCIAÇÃO; GORDURAS ALIMENTÍCIAS ELABORADAS; CERAS DE ORIGEM ANIMAL OU VEGETAL |
+| SECÇÃO IV |  |
+| PRODUTOS DAS INDÚSTRIAS ALIMENTARES; BEBIDAS, LÍQUIDOS ALCOÓLICOS E VINAGRES; TABACO E SEUS SUCEDÂNEOS MANUFATURADOS; PRODUTOS, MESMO COM NICOTINA, DESTINADOS À INALAÇÃO SEM COMBUSTÃO; OUTROS PRODUTOS QUE CONTENHAM NICOTINA DESTINADOS À ABSORÇÃO DA NICOTINA PELO CORPO HUMANO |  |
+| 16 | PREPARAÇÕES DE CARNE, PEIXES, CRUSTÁCEOS, MOLUSCOS, OUTROS INVERTEBRADOS AQUÁTICOS OU DE INSETOS |
+| 17 | AÇÚCARES E PRODUTOS DE CONFEITARIA |
+| 18 | CACAU E SUAS PREPARAÇÕES |
+| 19 | PREPARAÇÕES À BASE DE CEREAIS, FARINHAS, AMIDOS, FÉCULAS OU LEITE; PRODUTOS DE PASTELARIA |
+| 20 | PREPARAÇÕES DE PRODUTOS HORTÍCOLAS, DE FRUTAS OU DE OUTRAS PARTES DE PLANTAS |
+| 21 | PREPARAÇÕES ALIMENTÍCIAS DIVERSAS |
+| 22 | BEBIDAS, LÍQUIDOS ALCOÓLICOS E VINAGRES |
+| 23 | RESÍDUOS E DESPERDÍCIOS DAS INDÚSTRIAS ALIMENTARES; ALIMENTOS PREPARADOS PARA ANIMAIS |
+| 24 | TABACO E SEUS SUCEDÂNEOS MANUFATURADOS; PRODUTOS, MESMO COM NICOTINA, DESTINADOS À INALAÇÃO SEM COMBUSTÃO; OUTROS PRODUTOS QUE CONTENHAM NICOTINA DESTINADOS À ABSORÇÃO DA NICOTINA PELO CORPO HUMANO |
+| SECÇÃO V |  |
+| PRODUTOS MINERAIS |  |
+| 25 | SAL; ENXOFRE; TERRAS E PEDRAS; GESSO, CAL E CIMENTO |
+| 26 | MINÉRIOS, ESCÓRIAS E CINZAS |
+| 27 | COMBUSTÍVEIS MINERAIS, ÓLEOS MINERAIS E PRODUTOS DA SUA DESTILAÇÃO; MATÉRIAS BETUMINOSAS; CERAS MINERAIS |
+| SECÇÃO VI |  |
+| PRODUTOS DAS INDÚSTRIAS QUÍMICAS OU DAS INDÚSTRIAS CONEXAS |  |
+| 28 | PRODUTOS QUÍMICOS INORGÂNICOS; COMPOSTOS INORGÂNICOS OU ORGÂNICOS DE METAIS PRECIOSOS, DE ELEMENTOS RADIOATIVOS, DE METAIS DAS TERRAS RARAS OU DE ISÓTOPOS |
+| 29 | PRODUTOS QUÍMICOS ORGÂNICOS |
+| 30 | PRODUTOS FARMACÊUTICOS |
+| 31 | ADUBOS (FERTILIZANTES) |
+| 32 | EXTRATOS TANANTES E TINTORIAIS; TANINOS E SEUS DERIVADOS; PIGMENTOS E OUTRAS MATÉRIAS CORANTES; TINTAS E VERNIZES; MÁSTIQUES; TINTAS DE ESCREVER |
+| 33 | ÓLEOS ESSENCIAIS E RESINÓIDES; PRODUTOS DE PERFUMARIA OU DE TOUCADOR PREPARADOS E PREPARAÇÕES COSMÉTICAS |
+| 34 | SABÕES, AGENTES ORGÂNICOS DE SUPERFÍCIE, PREPARAÇÕES PARA LAVAGEM, PREPARAÇÕES LUBRIFICANTES, CERAS ARTIFICIAIS, CERAS PREPARADAS, PRODUTOS DE CONSERVAÇÃO E LIMPEZA, VELAS E ARTIGOS SEMELHANTES, MASSAS OU PASTAS PARA MODELAR, «CERAS PARA ODONTOLOGIA» E COMPOSIÇÕES PARA ODONTOLOGIA À BASE DE GESSO |
+| 35 | MATÉRIAS ALBUMINOIDES; PRODUTOS À BASE DE AMIDOS OU DE FÉCULAS MODIFICADOS; COLAS; ENZIMAS |
+| 36 | PÓLVORAS E EXPLOSIVOS; ARTIGOS DE PIROTECNIA; FÓSFOROS; LIGAS PIROFÓRICAS; MATÉRIAS INFLAMÁVEIS |
+| 37 | PRODUTOS PARA FOTOGRAFIA E CINEMATOGRAFIA |
+| 38 | PRODUTOS DIVERSOS DAS INDÚSTRIAS QUÍMICAS |
+| SECÇÃO VII |  |
+| PLÁSTICOS E SUAS OBRAS; BORRACHA E SUAS OBRAS |  |
+| 39 | PLÁSTICOS E SUAS OBRAS |
+| 40 | BORRACHA E SUAS OBRAS |
+| SECÇÃO VIII |  |
+| PELES, COUROS, PELES COM PELO E OBRAS DESTAS MATÉRIAS; ARTIGOS DE CORREEIRO OU DE SELEIRO; ARTIGOS DE VIAGEM, BOLSAS E ARTEFACTOS SEMELHANTES; OBRAS DE TRIPA |  |
+| 41 | PELES, EXCETO AS PELES COM PELO, E COUROS |
+| 42 | OBRAS DE COURO; ARTIGOS DE CORREEIRO OU DE SELEIRO; ARTIGOS DE VIAGEM, BOLSAS E ARTEFACTOS SEMELHANTES; OBRAS DE TRIPA |
+| 43 | PELES COM PELO E SUAS OBRAS; PELES COM PELO ARTIFICIAIS |
+| SECÇÃO IX |  |
+| MADEIRA, CARVÃO VEGETAL E OBRAS DE MADEIRA; CORTIÇA E SUAS OBRAS; OBRAS DE ESPARTARIA OU DE CESTARIA |  |
+| 44 | MADEIRA, CARVÃO VEGETAL E OBRAS DE MADEIRA |
+| 45 | CORTIÇA E SUAS OBRAS |
+| 46 | OBRAS DE ESPARTARIA OU DE CESTARIA |
+| SECÇÃO X |  |
+| PASTAS DE MADEIRA OU DE OUTRAS MATÉRIAS FIBROSAS CELULÓSICAS; PAPEL OU CARTÃO PARA RECICLAR (DESPERDÍCIOS E RESÍDUOS); PAPEL OU CARTÃO E SUAS OBRAS |  |
+| 47 | PASTAS DE MADEIRA OU DE OUTRAS MATÉRIAS FIBROSAS CELULÓSICAS; PAPEL OU CARTÃO PARA RECICLAR (DESPERDÍCIOS E RESÍDUOS) |
+| 48 | PAPEL E CARTÃO; OBRAS DE PASTA DE CELULOSE, PAPEL OU DE CARTÃO |
+| 49 | LIVROS, JORNAIS, GRAVURAS E OUTROS PRODUTOS DAS INDÚSTRIAS GRÁFICAS; TEXTOS MANUSCRITOS OU DATILOGRAFADOS, PLANOS E PLANTAS |
+| SECÇÃO XI |  |
+| MATÉRIAS TÊXTEIS E SUAS OBRAS |  |
+| 50 | SEDA |
+| 51 | LÃ, PELOS FINOS OU GROSSEIROS; FIOS E TECIDOS DE CRINA |
+| 52 | ALGODÃO |
+| 53 | OUTRAS FIBRAS TÊXTEIS VEGETAIS; FIOS DE PAPEL E TECIDOS DE FIOS DE PAPEL |
+| 54 | FILAMENTOS SINTÉTICOS OU ARTIFICIAIS; LÂMINAS E FORMAS SEMELHANTES DE MATÉRIAS TÊXTEIS SINTÉTICAS OU ARTIFICIAIS |
+| 55 | FIBRAS SINTÉTICAS OU ARTIFICIAIS, DESCONTÍNUAS |
+| 56 | PASTAS (*OUATES*), FELTROS E FALSOS TECIDOS; FIOS ESPECIAIS, CORDÉIS, CORDAS E CABOS; ARTIGOS DE CORDOARIA |
+| 57 | TAPETES E OUTROS REVESTIMENTOS PARA PAVIMENTOS (PISOS), DE MATÉRIAS TÊXTEIS |
+| 58 | TECIDOS ESPECIAIS; TECIDOS TUFADOS; RENDAS; TAPEÇARIAS; PASSAMANARIAS; BORDADOS |
+| 59 | TECIDOS IMPREGNADOS, REVESTIDOS, RECOBERTOS OU ESTRATIFICADOS; ARTIGOS PARA USOS TÉCNICOS DE MATÉRIAS TÊXTEIS |
+| 60 | TECIDOS DE MALHA |
+| 61 | VESTUÁRIO E SEUS ACESSÓRIOS, DE MALHA |
+| 62 | VESTUÁRIO E SEUS ACESSÓRIOS, EXCETO DE MALHA |
+| 63 | OUTROS ARTEFACTOS TÊXTEIS CONFECIONADOS; SORTIDOS; ARTEFACTOS DE MATÉRIAS TÊXTEIS, CALÇADO, CHAPÉUS E ARTEFACTOS DE USO SEMELHANTE, USADOS; TRAPOS |
+| SECÇÃO XII |  |
+| CALÇADO, CHAPÉUS E ARTEFACTOS DE USO SEMELHANTE, GUARDA-CHUVAS, GUARDA-SÓIS, BENGALAS, CHICOTES, E SUAS PARTES; PENAS PREPARADAS E SUAS OBRAS; FLORES ARTIFICIAIS; OBRAS DE CABELO |  |
+| 64 | CALÇADO, POLAINAS E ARTEFACTOS SEMELHANTES, E SUAS PARTES |
+| 65 | CHAPÉUS E ARTEFACTOS DE USO SEMELHANTE, E SUAS PARTES |
+| 66 | GUARDA-CHUVAS, SOMBRINHAS, GUARDA-SÓIS, BENGALAS, BENGALAS-ASSENTOS, CHICOTES, PINGALINS, SUAS PARTES |
+| 67 | PENAS E PENUGEM PREPARADAS E SUAS OBRAS; FLORES ARTIFICIAIS; OBRAS DE CABELO |
+| SECÇÃO XIII |  |
+| OBRAS DE PEDRA, GESSO, CIMENTO, AMIANTO, MICA OU DE MATÉRIAS SEMELHANTES; PRODUTOS CERÂMICOS; VIDRO E SUAS OBRAS |  |
+| 68 | OBRAS DE PEDRA, GESSO, CIMENTO, AMIANTO, MICA OU DE MATÉRIAS SEMELHANTES |
+| 69 | PRODUTOS CERÂMICOS |
+| 70 | VIDRO E SUAS OBRAS |
+| SECÇÃO XIV |  |
+| PÉROLAS NATURAIS OU CULTIVADAS, PEDRAS PRECIOSAS OU SEMIPRECIOSAS E SEMELHANTES, METAIS PRECIOSOS, METAIS FOLHEADOS OU CHAPEADOS DE METAIS PRECIOSOS, E SUAS OBRAS; BIJUTARIAS; MOEDAS |  |
+| 71 | PÉROLAS NATURAIS OU CULTIVADAS, PEDRAS PRECIOSAS OU SEMIPRECIOSAS E SEMELHANTES, METAIS PRECIOSOS, METAIS FOLHEADOS OU CHAPEADOS DE METAIS PRECIOSOS, E SUAS OBRAS; BIJUTARIAS; MOEDAS |
+| SECÇÃO XV |  |
+| METAIS COMUNS E SUAS OBRAS |  |
+| 72 | FERRO FUNDIDO, FERRO E AÇO |
+| 73 | OBRAS DE FERRO FUNDIDO, FERRO OU AÇO |
+| 74 | COBRE E SUAS OBRAS |
+| 75 | NÍQUEL E SUAS OBRAS |
+| 76 | ALUMÍNIO E SUAS OBRAS |
+| 77 | (*RESERVADO PARA UMA EVENTUAL UTILIZAÇÃO FUTURA*) |
+| 78 | CHUMBO E SUAS OBRAS |
+| 79 | ZINCO E SUAS OBRAS |
+| 80 | ESTANHO E SUAS OBRAS |
+| 81 | OUTROS METAIS COMUNS; CERAMAIS (*CERMETS*); OBRAS DESSAS MATÉRIAS |
+| 82 | FERRAMENTAS, ARTEFACTOS DE CUTELARIA E TALHERES, E SUAS PARTES, DE METAIS COMUNS |
+| 83 | OBRAS DIVERSAS DE METAIS COMUNS |
+| SECÇÃO XVI |  |
+| MÁQUINAS E APARELHOS, MATERIAL ELÉTRICO, E SUAS PARTES; APARELHOS DE GRAVAÇÃO OU DE REPRODUÇÃO DE SOM, APARELHOS DE GRAVAÇÃO OU DE REPRODUÇÃO DE IMAGENS E DE SOM EM TELEVISÃO, E SUAS PARTES E ACESSÓRIOS |  |
+| 84 | REATORES NUCLEARES, CALDEIRAS, MÁQUINAS, APARELHOS E INSTRUMENTOS MECÂNICOS, E SUAS PARTES |
+| 85 | MÁQUINAS, APARELHOS E MATERIAIS ELÉTRICOS, E SUAS PARTES; APARELHOS DE GRAVAÇÃO OU DE REPRODUÇÃO DE SOM, APARELHOS DE GRAVAÇÃO OU DE REPRODUÇÃO DE IMAGENS E DE SOM EM TELEVISÃO, E SUAS PARTES E ACESSÓRIOS |
+| SECÇÃO XVII |  |
+| MATERIAL DE TRANSPORTE |  |
+| 86 | VEÍCULOS E MATERIAL PARA VIAS-FÉRREAS OU SEMELHANTES, E SUAS PARTES; APARELHOS MECÂNICOS (INCLUINDO OS ELETROMECÂNICOS) DE SINALIZAÇÃO PARA VIAS DE COMUNICAÇÃO |
+| 87 | VEÍCULOS AUTOMÓVEIS, TRATORES, CICLOS E OUTROS VEÍCULOS TERRESTRES, SUAS PARTES E ACESSÓRIOS |
+| 88 | AERONAVES E APARELHOS ESPACIAIS, E SUAS PARTES |
+| 89 | EMBARCAÇÕES E ESTRUTURAS FLUTUANTES |
+| SECÇÃO XVIII |  |
+| INSTRUMENTOS E APARELHOS DE ÓTICA, DE FOTOGRAFIA, DE CINEMATOGRAFIA, DE MEDIDA, DE CONTROLO OU DE PRECISÃO; INSTRUMENTOS E APARELHOS MÉDICO-CIRÚRGICOS; ARTIGOS DE RELOJOARIA; INSTRUMENTOS MUSICAIS; SUAS PARTES E ACESSÓRIOS |  |
+| 90 | INSTRUMENTOS E APARELHOS DE ÓTICA, DE FOTOGRAFIA, DE CINEMATOGRAFIA, DE MEDIDA, DE CONTROLO OU DE PRECISÃO; INSTRUMENTOS E APARELHOS MÉDICO-CIRÚRGICOS; SUAS PARTES E ACESSÓRIOS |
+| 91 | ARTIGOS DE RELOJOARIA |
+| 92 | INSTRUMENTOS MUSICAIS; SUAS PARTES E ACESSÓRIOS |
+| SECÇÃO XIX |  |
+| ARMAS E MUNIÇÕES; SUAS PARTES E ACESSÓRIOS |  |
+| 93 | ARMAS E MUNIÇÕES; SUAS PARTES E ACESSÓRIOS |
+| SECÇÃO XX |  |
+| MERCADORIAS E PRODUTOS DIVERSOS |  |
+| 94 | MÓVEIS; MOBILIÁRIO MÉDICO-CIRÚRGICO; COLCHÕES, ALMOFADAS E SEMELHANTES; LUMINÁRIAS E APARELHOS DE ILUMINAÇÃO NÃO ESPECIFICADOS NEM COMPREENDIDOS NOUTROS CAPÍTULOS; ANÚNCIOS, CARTAZES OU TABULETAS E PLACAS INDICADORAS, LUMINOSOS E ARTIGOS SEMELHANTES; CONSTRUÇÕES PRÉ-FABRICADAS |
+| 95 | BRINQUEDOS, JOGOS, ARTIGOS PARA DIVERTIMENTO OU PARA DESPORTO; SUAS PARTES E ACESSÓRIOS |
+| 96 | OBRAS DIVERSAS |
+| SECÇÃO XXI |  |
+| OBJETOS DE ARTE, DE COLEÇÃO E ANTIGUIDADES |  |
+| 97 | OBJETOS DE ARTE, DE COLEÇÃO OU ANTIGUIDADES |
+| 98 | CONJUNTOS INDUSTRIAIS |
+| 99 | CÓDIGOS ESPECIAIS DA NOMENCLATURA COMBINADA |
 | TERCEIRA PARTE — ANEXOS |  |
-| Secção I — Anexos relativos à agricultura |  |
-| Anexo 1 | Elementos agrícolas (EA), direitos adicionais para o açúcar (AD S/Z) e direitos adicionais para a farinha (AD F/M) |
-| Anexo 2 | Produtos aos quais se aplica o preço de entrada |
-| Secção II — Lista de substâncias farmacêuticas elegíveis para beneficiarem da isenção de direitos |  |
-| Anexo 3 | Lista de denominações comuns internacionais (DCI) estabelecida pela Organização Mundial de Saúde para as substâncias farmacêuticas que estão isentas de direitos |
-| Anexo 4 | Lista de prefixos e sufixos que, articulada com a DCI do anexo 3, descreve os sais, ésteres ou hidratos da DCI; estes sais, ésteres e hidratos estão isentos de direitos sob condição de poderem ser classificados na mesma subposição SH de seis dígitos da DCI correspondente |
-| Anexo 5 | Sais, ésteres e hidratos da DCI que não estão classificados na mesma posição SH da DCI correspondente e que estão isentos de direitos |
-| Anexo 6 | Lista de produtos farmacêuticos intermédios, ou seja, compostos utilizados no fabrico de produtos farmacêuticos acabados, que estão isentos de direitos |
-| Secção III |  |
-| Anexo 7 | (*Reservado para uma eventual utilização futura no Sistema Harmonizado*) |
-| Secção IV — Tratamento pautal favorável em função da natureza das mercadorias |  |
-| Anexo 8 | Mercadorias impróprias para a alimentação (lista dos desnaturantes) |
-| Anexo 9 | Certificados |
-| Anexo 10 | Códigos estatísticos TARIC |
+| SECÇÃO I — ANEXOS RELATIVOS À AGRICULTURA |  |
+| ANEXO 1 | ELEMENTOS AGRÍCOLAS (EA), DIREITOS ADICIONAIS PARA O AÇÚCAR (AD S/Z) E DIREITOS ADICIONAIS PARA A FARINHA (AD F/M) |
+| ANEXO 2 | PRODUTOS AOS QUAIS SE APLICA O PREÇO DE ENTRADA |
+| SECÇÃO II — LISTA DE SUBSTÂNCIAS FARMACÊUTICAS ELEGÍVEIS PARA BENEFICIAREM DA ISENÇÃO DE DIREITOS |  |
+| ANEXO 3 | LISTA DE DENOMINAÇÕES COMUNS INTERNACIONAIS (DCI) ESTABELECIDA PELA ORGANIZAÇÃO MUNDIAL DE SAÚDE PARA AS SUBSTÂNCIAS FARMACÊUTICAS QUE ESTÃO ISENTAS DE DIREITOS |
+| ANEXO 4 | LISTA DE PREFIXOS E SUFIXOS QUE, ARTICULADA COM A DCI DO ANEXO 3, DESCREVE OS SAIS, ÉSTERES OU HIDRATOS DA DCI; ESTES SAIS, ÉSTERES E HIDRATOS ESTÃO ISENTOS DE DIREITOS SOB CONDIÇÃO DE PODEREM SER CLASSIFICADOS NA MESMA SUBPOSIÇÃO SH DE SEIS DÍGITOS DA DCI CORRESPONDENTE |
+| ANEXO 5 | SAIS, ÉSTERES E HIDRATOS DA DCI QUE NÃO ESTÃO CLASSIFICADOS NA MESMA POSIÇÃO SH DA DCI CORRESPONDENTE E QUE ESTÃO ISENTOS DE DIREITOS |
+| ANEXO 6 | LISTA DE PRODUTOS FARMACÊUTICOS INTERMÉDIOS, OU SEJA, COMPOSTOS UTILIZADOS NO FABRICO DE PRODUTOS FARMACÊUTICOS ACABADOS, QUE ESTÃO ISENTOS DE DIREITOS |
+| SECÇÃO III |  |
+| ANEXO 7 | (*RESERVADO PARA UMA EVENTUAL UTILIZAÇÃO FUTURA*) |
+| SECÇÃO IV — TRATAMENTO PAUTAL FAVORÁVEL EM FUNÇÃO DA NATUREZA DAS MERCADORIAS |  |
+| ANEXO 8 | MERCADORIAS IMPRÓPRIAS PARA A ALIMENTAÇÃO (LISTA DOS DESNATURANTES) |
+| ANEXO 9 | CERTIFICADOS |
+| SECÇÃO V |  |
+| ANEXO 10 | CÓDIGOS ESTATÍSTICOS TARIC |

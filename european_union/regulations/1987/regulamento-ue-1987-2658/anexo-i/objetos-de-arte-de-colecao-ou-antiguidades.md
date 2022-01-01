@@ -8,15 +8,17 @@ b) As telas pintadas para cenários teatrais, para fundos de estúdio ou para us
 
 c) As pérolas naturais ou cultivadas e as pedras preciosas ou semipreciosas (posições 7101 a 7103 ).
 
-2. Consideram-se «gravuras, estampas e litografias, originais», na aceção da posição 9702, as provas tiradas diretamente, a preto e branco ou a cores, de uma ou mais chapas executadas inteiramente à mão pelo artista, qualquer que seja a técnica ou matéria utilizada, exceto qualquer processo mecânico ou fotomecânico.
+2. Não se incluem na posição 9701 os mosaicos com carácter comercial (por exemplo, reproduções em série, moldagens e obras artesanais), mesmo quando estas obras tenham sido concebidas ou criadas por artistas.
 
-3. Não se incluem na posição 9703 as esculturas com caráter comercial (por exemplo, reproduções em série, moldagens e obras artesanais), mesmo quando estas obras tenham sido concebidas ou criadas por artistas.
+3. Consideram-se «gravuras, estampas e litografias, originais», na aceção da posição 9702, as provas tiradas diretamente, a preto e branco ou a cores, de uma ou mais chapas executadas inteiramente à mão pelo artista, qualquer que seja a técnica ou matéria utilizada, exceto qualquer processo mecânico ou fotomecânico.
 
-A) Ressalvadas as disposições das Notas 1, 2 e 3 anteriores, os artigos suscetíveis de se classificarem no presente Capítulo e noutros Capítulos da Nomenclatura, devem classificar-se no presente Capítulo.
+4. Não se incluem na posição 9703 as esculturas com carácter comercial (por exemplo, reproduções em série, moldagens e obras artesanais), mesmo quando estas obras tenham sido concebidas ou criadas por artistas.
+
+A) Ressalvadas as disposições das Notas 1 a 4 anteriores, os artigos suscetíveis de se classificarem no presente Capítulo e noutros Capítulos da Nomenclatura, devem classificar-se no presente Capítulo.
 
 B) Os artigos suscetíveis de se classificarem na posição 9706 e nas posições 9701 a 9705 devem classificar-se nas posições 9701 a 9705.
 
-5. As molduras de quadros, pinturas, desenhos, colagens e quadros decorativos semelhantes, gravuras, estampas e de litografias classificam-se com estes artigos quando as suas características e valor sejam compatíveis com os dos referidos artigos.
+6. As molduras de quadros, pinturas, desenhos, colagens e quadros decorativos semelhantes, gravuras, estampas e de litografias classificam-se com estes artigos quando as suas características e valor sejam compatíveis com os dos referidos artigos.
 
 *1.* *A posição 9705 inclui os veículos automóveis e aeronaves de coleção de interesse histórico ou etnográfico que:*
 
@@ -33,16 +35,36 @@ c) *Correspondam a um modelo ou a um tipo que tenha deixado de ser produzido.*
 | Código NC | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| **9701** | **Quadros, pinturas e desenhos, feitos inteiramente à mão, exceto os desenhos da posição 4906 e os artigos manufaturados decorados à mão; colagens e quadros decorativos semelhantes:** |  |  |
-| **9701 10 00** | **– Quadros, pinturas e desenhos** | Isenção | — |
-| **9701 90 00** | **– Outros** | Isenção | — |
-| **9702 00 00** | **Gravuras, estampas e litografias, originais** | Isenção | — |
-| **9703 00 00** | **Produções originais de arte estatuária ou de escultura, de quaisquer matérias** | Isenção | — |
+| **9701** | **Quadros, pinturas e desenhos, feitos inteiramente à mão, exceto os desenhos da posição 4906 e os artigos manufaturados decorados à mão; colagens, mosaicos e quadros decorativos semelhantes** **:** |  |  |
+|  | **– Com mais de 100 anos** **:** |  |  |
+| **★9701 21 00** | **– – Quadros, pinturas e desenhos** | Isenção | — |
+| **★9701 22 00** | **– – Mosaicos** | Isenção | — |
+| **★9701 29 00** | **– – Outros** | Isenção | — |
+|  | **– Outros** **:** |  |  |
+| **★9701 91 00** | **– – Quadros, pinturas e desenhos** | Isenção | — |
+| **★9701 92 00** | **– – Mosaicos** | Isenção | — |
+| **★9701 99 00** | **– – Outros** | Isenção | — |
+| **9702** | **Gravuras, estampas e litografias, originais** **:** |  |  |
+| **★9702 10 00** | **– Com mais de 100 anos** | Isenção | — |
+| **★9702 90 00** | **– Outras** | Isenção | — |
+| **9703** | **Produções originais de arte estatuária ou de escultura, de quaisquer matérias** **:** |  |  |
+| **★9703 10 00** | **– Com mais de 100 anos** | Isenção | — |
+| **★9703 90 00** | **– Outras** | Isenção | — |
 | **9704 00 00** | **Selos postais, selos fiscais, marcas postais, envelopes de primeiro dia (*first-day covers*), inteiros postais e semelhantes, obliterados, ou não obliterados, exceto os artigos da posição 4907** | Isenção | — |
-| **9705 00 00** | **Coleções e espécimes para coleções, de zoologia, botânica, mineralogia, anatomia, ou apresentando interesse histórico, arqueológico, paleontológico, etnográfico ou numismático** | Isenção | — |
-| **9706 00 00** | **Antiguidades com mais de 100 anos** | Isenção | — |
+| **9705** | **Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico, histórico, zoológico, botânico, mineralógico, anatómico, paleontológico ou numismático.** **:** |  |  |
+| **★9705 10 00** | **– Coleções e peças de coleção que apresentem um interesse arqueológico, etnográfico ou histórico** | Isenção | — |
+|  | **– Coleções e peças de coleção que apresentem um interesse zoológico, botânico, mineralógico, anatómico ou paleontológico** **:** |  |  |
+| **★9705 21 00** | **– – Espécimes humanos e suas partes** | Isenção | — |
+| **★9705 22 00** | **– – Espécies extintas ou ameaçadas de extinção, e suas partes** | Isenção | — |
+| **★9705 29 00** | **– – Outras** | Isenção | — |
+|  | **– Coleções e peças de coleção que apresentem um interesse numismático** **:** |  |  |
+| **★9705 31 00** | **– – Com mais de 100 anos** | Isenção | — |
+| **★9705 39 00** | **– – Outras** | Isenção | — |
+| **9706** | **Antiguidades com mais de 100 anos** **:** |  |  |
+| **★9706 10 00** | **– Com mais de 250 anos** | Isenção | — |
+| **★9706 90 00** | **– Outras** | Isenção | — |
 
-*Os Regulamentos (UE) n.* *º* *113/2010* ([^23^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0204))*de* *9 de fevereiro de 2010* *e (CE) n.* *º* *1982/2004* ([^24^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0205))*de* *18 de novembro de 2004* *da Comissão preveem a possibilidade de os Estados-Membros aplicarem um procedimento simplificado para registo das exportações e das chegadas ou expedições de conjuntos industriais nas estatísticas do comércio externo e intra-UE da União. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
+*O Regulamento de Execução (UE) 2020/1197* ([^24^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0203))*da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um procedimento de declaração simplificada para registar as exportações extra-União e as importações ou exportações intra-União de conjuntos industriais nas estatísticas europeias sobre o comércio internacional de mercadorias. Nos casos em que o Estado-Membro aplica a possibilidade de simplificação, há instruções nacionais que definem os critérios e o procedimento para esta simplificação (ver abaixo a lista dos serviços competentes).*
 
 Estado-Membro Nome e endereço do serviço competente
 
@@ -102,35 +124,35 @@ Estado-Membro Nome e endereço do serviço competente
 
 Código NC Designação das mercadorias
 
-Componentes dos conjuntos industriais no quadro do comércio externo (Regulamento (UE) n.º 113/2010 da Comissão, de 9 de fevereiro de 2010) e do comércio intra-UE (Regulamento (CE) n.º 1982/2004 da Comissão, de 18 de novembro de 2004):
+Componentes de conjuntos industriais no quadro do comércio internacional (Regulamento de Execução (UE) 2020/1197 da Comissão, de 30 de julho de 2020):
 
 **9880 XX 00** A codificação das mercadorias é a seguinte: — os quatro primeiros algarismos são 9880, — o quinto e o sexto algarismos correspondem ao Capítulo da NC a que pertencem as mercadorias da componente, — o sétimo e o oitavo algarismos são 0.
 
 *1.* *As disposições deste Subcapítulo apenas se aplicam à circulação de mercadorias nele previstas.*
 
-*2.* *As disposições do presente Subcapítulo não se aplicam ao comércio de mercadorias entre Estados-Membros.*
+*2.* *As disposições deste Subcapítulo não se aplicam ao comércio intra-União.*
 
 *3.* *As mercadorias importadas e exportadas previstas pelo Regulamento (CE) n.º 1186/2009 do Conselho que não beneficiem da isenção de direitos de importação ou de exportação são excluídas do presente Subcapítulo.*
 
 | Código NC | Designação | Nota |
 | --- | --- | --- |
 | 1 | 2 | 3 |
-|  | **Mercadorias, previstas no Regulamento (CE) n.º 1186/2009 do Conselho (importação e exportação):** |  |
-| **9905 00 00** | **– Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
-| **9919 00 00** | **– Mercadorias, com exceção das anteriormente mencionadas:** |  |
-|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
-|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
-|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
-|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0206) |
+|  | **Mercadorias, previstas no Regulamento (CE) n.º 1186/2009 do Conselho (importação e exportação)** **:** |  |
+| **9905 00 00** | **– Bens pessoais pertencentes a pessoas singulares que transferem a sua residência habitual** | [(^1^)](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0204) |
+| **9919 00 00** | **– Mercadorias, com exceção das anteriormente mencionadas** **:** |  |
+|  | – – Enxovais e coisas móveis pertencentes a uma pessoa que transfira a sua residência habitual por ocasião do seu casamento; bens pessoais adquiridos por sucessão | [(^1^)](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0204) |
+|  | – – Enxovais, materiais escolares e outras coisas móveis de alunos ou estudantes | [(^1^)](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0204) |
+|  | – – Caixões que contenham os corpos e as urnas que contenham as cinzas de defuntos e artigos de ornamentação funerária | [(^1^)](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0204) |
+|  | – – Mercadorias enviadas a organismos com fins caritativos e filantrópicos e mercadorias para as vítimas de catástrofes | [(^1^)](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0204) |
 | (^1^) Na importação, a admissão a esta subposição e a isenção dos direitos de importação estão sujeitas às condições estabelecidas no Regulamento (CE) n.º 1186/2009 do Conselho. |  |  |
 
-*1.* *O Regulamento (UE) n.º 113/2010 da Comissão, de 9 de fevereiro de 2010, que aplica o Regulamento (CE) n.º 471/2009 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias do comércio externo com países terceiros, no que diz respeito à cobertura do comércio, à definição dos dados, à compilação de estatísticas sobre o comércio segundo as características das empresas e a moeda de faturação, bem como a bens e movimentos especiais ([^25^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0207)) e o Regulamento (CE) n.º 1982/2004 da Comissão, de 18 de novembro de 2004, que aplica o Regulamento (CE) n.º 638/2004 do Parlamento Europeu e do Conselho relativo às estatísticas comunitárias sobre as trocas de bens entre Estados-Membros e que revoga os Regulamentos (CE) n.º 1901/2000 e (CEE) n.º 3590/92 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0208)) permitem aos Estados-Membros utilizar um sistema de codificação simplificado para determinados bens no âmbito das estatísticas do comércio extracomunitário e intracomunitário.*
+*1.* *O Regulamento de Execução (UE) 2020/1197 ([^25^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0205)) da Comissão, de 30 de julho de 2020, permite que os Estados-Membros utilizem um sistema de codificação simplificado para algumas mercadorias nas estatísticas europeias sobre o comércio internacional de mercadorias.*
 
-*2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento (UE) n.º 113/2010 e no Regulamento (CE) n.º 1982/2004.*
+*2.* *Os códigos estabelecidos neste Subcapítulo estão sujeitos às condições previstas no Regulamento de Execução (UE) 2020/1197 da Comissão.*
 
 Código NC Designação
 
-**9930** **Mercadorias destinadas a provisões de bordo e de paiol:**
+**9930** **Mercadorias destinadas a provisões de bordo e de paiol** **:**
 
 **9930 24 00** **– Mercadorias dos Capítulos 1 a 24 da NC**
 
@@ -138,7 +160,7 @@ Código NC Designação
 
 **9930 99 00** **– Outras**
 
-**9931** **Mercadorias destinadas às pessoas que exploram instalações de alto mar ou necessárias ao funcionamento dos motores, máquinas e outros aparelhos de tais instalações:**
+**9931** **Mercadorias destinadas às pessoas que exploram instalações de alto mar ou necessárias ao funcionamento dos motores, máquinas e outros aparelhos de tais instalações** **:**
 
 **9931 24 00** **– Mercadorias dos Capítulos 1 a 24**
 
@@ -146,4 +168,4 @@ Código NC Designação
 
 **9931 99 00** **– Outras**
 
-**9950 00 00** **Código utilizado apenas no comércio de mercadorias entre Estados-Membros para transações individuais cujo valor seja inferior a 200 € e para declarar produtos em alguns casos residuais**
+**9950 00 00** **Código utilizado apenas no comércio intra-União para transações cujo valor seja inferior a 1 000 € na mesma fatura durante um mês de referência**

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-06-01 | REGULAMENTO (CEE) N. o 3528/89 e mais 5 atos |
 | 2020-10-03 | M1 e mais 213 atos |
 | 2021-01-01 | M220 e mais 2 atos |
+| 2022-01-01 | M224 |

@@ -10,15 +10,15 @@ c) Os *linters* de algodão e outros produtos vegetais, do Capítulo 14;
 
 d) O amianto da posição 2524 e artigos de amianto e outros produtos das posições 6812 ou 6813;
 
-e) Os artigos das posições 3005 ou 3006; os fios utilizados para limpar os espaços interdentais (fios dentais), em embalagens individuais para venda a retalho, da posição 3306;
+e) Os artigos das posições 3005 ou 3006; os fios utilizados para limpar os espaços interdentais (fios dentários), em embalagens individuais para venda a retalho, da posição 3306;
 
 f) Os têxteis sensibilizados das posições 3701 a 3704;
 
 g) Os monofilamentos cuja maior dimensão da secção transversal seja superior a 1 mm e as lâminas e formas semelhantes (palha artificial, por exemplo) de largura aparente superior a 5 mm, de plástico (Capítulo 39), bem como as tranças, tecidos e outras obras de espartaria ou de cestaria, fabricados com estas matérias (Capítulo 46);
 
-h) Os tecidos, incluindo os de malha, feltros e falsos tecidos, impregnados, revestidos ou recobertos de plástico ou estratificados com esta matéria, e os artigos fabricados com estes produtos, do Capítulo 39;
+h) Os tecidos, incluindo os de malha, feltros e falsos tecidos (tecidos não tecidos), impregnados, revestidos ou recobertos de plástico ou estratificados com esta matéria, e os artigos fabricados com estes produtos, do Capítulo 39;
 
-ij) Os tecidos, incluindo os de malha, feltros e falsos tecidos, impregnados, revestidos ou recobertos de borracha ou estratificados com esta matéria, e os artigos fabricados com estes produtos, do Capítulo 40;
+ij) Os tecidos, incluindo os de malha, feltros e falsos tecidos (tecidos não tecidos), impregnados, revestidos ou recobertos de borracha ou estratificados com esta matéria, e os artigos fabricados com estes produtos, do Capítulo 40;
 
 k) As peles não depiladas (Capítulo 41 ou 43) e os artigos fabricados com peles com pelo, naturais ou artificiais, das posições 4303 ou 4304;
 
@@ -36,11 +36,11 @@ q) Os produtos têxteis recobertos de abrasivos (posição 6805 ), bem como as f
 
 r) As fibras de vidro, seus artigos e os bordados químicos ou sem fundo visível, cujo fio de bordar seja de fibra de vidro (Capítulo 70);
 
-s) Os artigos do Capítulo 94 (por exemplo, móveis, colchões, almofadas e semelhantes e aparelhos de iluminação);
+s) Os artigos do Capítulo 94 (por exemplo, móveis, colchões, almofadas e semelhantes e luminárias e aparelhos de iluminação);
 
 t) Os artigos do Capítulo 95 (por exemplo, brinquedos, jogos, material de desporto e redes para atividades desportivas);
 
-u) Os artigos do Capítulo 96 (por exemplo, escovas, conjuntos de costura para viagem, fechos de correr (ecler), fitas impressoras para máquinas de escrever, pensos (absorventes*) e tampões higiénicos e fraldas para bebés);
+u) Os artigos do Capítulo 96 (por exemplo, escovas, conjuntos de costura para viagem, fechos de correr (ecler), fitas impressoras para máquinas de escrever, pensos (absorventes) e tampões higiénicos e fraldas);
 
 v) Os artigos do Capítulo 97.
 
@@ -52,7 +52,7 @@ a) Os fios de crina revestidos por enrolamento (posição 5110 ) e os fios metá
 
 b) A classificação será determinada, em primeiro lugar, pelo Capítulo, e em seguida, no interior do Capítulo, pela posição aplicável, desprezando-se qualquer matéria têxtil não incluída no Capítulo;
 
-c) Quando os Capítulos 54 e 55 devam ambos ser comparados com outro Capítulo, devem aqueles dois Capítulos ser tomados como um único Capítulo;
+c) Quando os Capítulos 54 e 55 devam ambos ser levados em consideração comparados com outro Capítulo, devem aqueles dois Capítulos ser tomados como um único Capítulo;
 
 d) Quando um Capítulo ou uma posição se refira a diversas matérias têxteis, estas consideram-se como se fossem uma única matéria têxtil.
 
@@ -88,7 +88,7 @@ d) Aos fios metálicos da posição 5605; os fios têxteis reforçados com fios 
 
 e) Aos fios de froco (*chenille*), aos fios revestidos por enrolamento e aos fios denominados «de cadeia» (*chaînette*), da posição 5606.
 
-A) Ressalvadas as exceções previstas na Nota 4 B) abaixo, entende-se por «fios acondicionados para venda a retalho», nos Capítulos 50, 51, 52, 54 e 55, os fios (simples, retorcidos ou retorcidos múltiplos) que se apresentem:
+A) Ressalvadas as exceções previstas na Nota 4 B), abaixo, entende-se por «fios acondicionados para venda a retalho», nos Capítulos 50, 51, 52, 54 e 55, os fios (simples, retorcidos ou retorcidos múltiplos) que se apresentem:
 
 a) Em cartões, bobinas, tubos e suportes semelhantes, com o peso máximo (incluindo o suporte) de:
 
@@ -142,11 +142,11 @@ c) Apresentarem torção final em «Z».
 
 6. Na presente Secção, consideram-se «fios de alta tenacidade» os fios cuja tenacidade, expressa em cN/tex (centinewton por tex), exceda os seguintes limites:
 
-– Fios simples de náilon, de outras poliamidas ou de poliésteres 60 cN/tex
+Fios simples de náilon, de outras poliamidas ou de poliésteres 60 cN/tex
 
-– Fios retorcidos ou retorcidos múltiplos, de náilon, de outras poliamidas ou de poliésteres 53 cN/tex
+Fios retorcidos ou retorcidos múltiplos, de náilon, de outras poliamidas ou de poliésteres 53 cN/tex
 
-– Fios simples, retorcidos ou retorcidos múltiplos, de raiom viscose 27 cN/tex
+Fios simples, retorcidos ou retorcidos múltiplos, de raiom viscose 27 cN/tex
 
 7. Na presente Secção, consideram-se «confecionados»:
 
@@ -181,3 +181,5 @@ b) Não se incluem nos Capítulos 50 a 55 e 60 os artigos dos Capítulos 56 a 59
 13. Na presente Secção e, quando aplicável, na Nomenclatura, consideram-se «fios de elastómeros», os fios de filamentos (incluindo os monofilamentos) de matérias têxteis sintéticas, excluindo os fios texturizados, que possam, sem se partir, sofrer uma distensão de três vezes o seu comprimento primitivo e que, depois de terem sofrido uma distensão de duas vezes o seu comprimento primitivo, voltem, em menos de cinco minutos, a medir, no máximo, uma vez e meia o seu comprimento primitivo.
 
 14. Ressalvadas as disposições em contrário, o vestuário de matérias têxteis incluído em diferentes posições deve classificar-se nas respetivas posições, mesmo que se apresente em sortidos para venda a retalho. Para os fins da presente Nota, a expressão «vestuário de matérias têxteis» compreende o vestuário das posições 6101 a 6114 e das posições 6201 a 6211.
+
+15. Ressalvadas as disposições da Nota 1 da Secção XI, os têxteis, vestuário e outros artigos têxteis, que incorporem componentes químicos, mecânicos ou eletrónicos para acrescentar uma funcionalidade, quer sejam incorporados como componentes integrados ou no interior da fibra ou do tecido, classificam-se nas respetivas posições da Secção XI desde que conservem a característica essencial de artigos desta Secção.

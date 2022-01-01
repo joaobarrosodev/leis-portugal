@@ -12,9 +12,9 @@ b) Qualquer referência a uma matéria em determinada posição diz respeito a e
 
 3. Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
-a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
+a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria;
 
-b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
+b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação;
 
 c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração.
 
@@ -22,9 +22,9 @@ c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificaçã
 
 5. Além das disposições precedentes, as mercadorias abaixo mencionadas estão sujeitas às Regras seguintes:
 
-a) Os estojos para câmaras fotográficas, instrumentos musicais, armas, instrumentos de desenho, joias e artigos semelhantes, especialmente fabricados para conterem um artigo determinado ou um sortido, e suscetíveis de um uso prolongado, quando apresentados com os artigos a que se destinam, classificam-se com estes últimos, desde que sejam do tipo normalmente vendido com tais artigos. Esta Regra, todavia, não diz respeito aos artigos que confiram ao conjunto a sua característica essencial.
+a) Os estojos para câmaras fotográficas, instrumentos musicais, armas, instrumentos de desenho, joias e artigos semelhantes, especialmente fabricados para conterem um artigo determinado ou um sortido, e suscetíveis de um uso prolongado, quando apresentados com os artigos a que se destinam, classificam-se com estes últimos, desde que sejam do tipo normalmente vendido com tais artigos. Esta Regra, todavia, não diz respeito aos artigos que confiram ao conjunto a sua característica essencial;
 
-b) Sem prejuízo do disposto na Regra 5 a), as embalagens ([^3^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0003)) que contêm mercadorias classificam-se com estas últimas quando sejam do tipo normalmente utilizado para o seu acondicionamento. Todavia, esta disposição não é obrigatória quando as embalagens sejam claramente suscetíveis de utilização repetida.
+b) Sem prejuízo do disposto na Regra 5 a), as embalagens ([^3^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0003)) que contêm mercadorias classificam-se com estas últimas quando sejam do tipo normalmente utilizado para o seu acondicionamento. Todavia, esta disposição não é obrigatória quando as embalagens sejam claramente suscetíveis de utilização repetida.
 
 6. A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respetivas, assim como, *mutatis mutandis*, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Para os fins da presente Regra, as Notas de Secção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
@@ -56,6 +56,6 @@ a) Quanto ao «peso bruto», o peso da mercadoria adicionado do peso de todos os
 
 b) Quanto ao «peso líquido» ou «peso» simplesmente, o peso da mercadoria desprovida de todos os seus recetáculos e embalagens.
 
-3. O contravalor do euro em moedas nacionais, para os Estados-Membros não participantes tal como se encontra definido no Regulamento (CE) n.º 974/98 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0004)) (a seguir denominados «Estados-Membros não participantes») é fixado em conformidade com o artigo 53.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0005)).
+3. O contravalor do euro em moedas nacionais, para os Estados-Membros não participantes tal como se encontra definido no Regulamento (CE) n.º 974/98 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0004)) (a seguir denominados «Estados-Membros não participantes») é fixado em conformidade com o artigo 53.º do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0005)).
 
 4. Tratamento pautal favorável de que podem beneficiar determinadas mercadorias em função do seu destino especial:

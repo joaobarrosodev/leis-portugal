@@ -14,43 +14,51 @@ b) Tubos, cabos e suas peças de união, que ligam as plataformas de perfuraçã
 
 Código NC Designação das mercadorias
 
-1 2
+**8901** **Transatlânticos, barcos de excursão, ferryboats, cargueiros, chatas e embarcações semelhantes, para o transporte de pessoas ou de mercadorias** **:**
 
-**8901** **Transatlânticos, barcos de excursão, ferryboats, cargueiros, chatas e embarcações semelhantes, para o transporte de pessoas ou de mercadorias:**
-
-**8901 10** **– Transatlânticos, barcos de excursão e embarcações semelhantes principalmente concebidas para o transporte de pessoas; ferryboats:**
+**8901 10** **– Transatlânticos, barcos de excursão e embarcações semelhantes principalmente concebidas para o transporte de pessoas; ferryboats** **:**
 
 **8901 10 10** – – Para navegação marítima
 
-**8901 20** **– Navios-tanque:**
+**8901 20** **– Navios-tanque** **:**
 
 **8901 20 10** – – Para navegação marítima
 
-**8901 30** **– Barcos frigoríficos, exceto os da subposição 8901 20:**
+**8901 30** **– Barcos frigoríficos, exceto os da subposição 8901 20** **:**
 
 **8901 30 10** – – Para navegação marítima
 
-**8901 90** **– Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias:**
+**8901 90** **– Outras embarcações para o transporte de mercadorias ou para o transporte de pessoas e de mercadorias** **:**
 
 **8901 90 10** – – Para navegação marítima
 
-**8902 00** **Barcos de pesca; navios-fábricas e outras embarcações para o tratamento ou conservação de produtos da pesca:**
+**8902 00** **Barcos de pesca; navios-fábricas e outras embarcações para o tratamento ou conservação de produtos da pesca** **:**
 
 **8902 00 10** – Para navegação marítima
 
-**8903** **Iates e outros barcos e embarcações de recreio ou de desporto; barcos a remos e canoas:**
+**8903** **Iates e outros barcos e embarcações de recreio ou de desporto; barcos a remos e canoas** **:**
 
-**– Outros:**
+**– Barcos à vela, exceto os insufláveis, mesmo com motor auxiliar** **:**
 
-**8903 91** **– – Barcos à vela, mesmo com motor auxiliar:**
+**8903 22** **– – De comprimento superior a 7,5 m, mas não superior a 24 m** **:**
 
-**8903 91 10** – – – Para navegação marítima
+**8903 22 10** – – – Para navegação marítima
 
-**8903 92** **– – Barcos a motor, exceto com motor fora-de-borda:**
+**8903 23** **– – De comprimento superior a 24 m** **:**
 
-**8903 92 10** – – – Para navegação marítima
+**8903 23 10** – – – Para navegação marítima
 
-**8904 00** **Rebocadores e barcos concebidos para empurrar outras embarcações:**
+**– Barcos a motor, exceto os insufláveis, não equipados com motor fora de borda** **:**
+
+**8903 32** **– – De comprimento superior a 7,5 m, mas não superior a 24 m** **:**
+
+**8903 32 10** – – – Para navegação marítima
+
+**8903 33** **– – De comprimento superior a 24 m** **:**
+
+**8903 33 10** – – – Para navegação marítima
+
+**8904 00** **Rebocadores e barcos concebidos para empurrar outras embarcações** **:**
 
 **8904 00 10** – Rebocadores
 
@@ -58,21 +66,21 @@ Código NC Designação das mercadorias
 
 **8904 00 91** – – Para navegação marítima
 
-**8905** **Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis:**
+**8905** **Barcos-faróis, barcos-bombas, dragas, guindastes flutuantes e outras embarcações em que a navegação é acessória da função principal; docas flutuantes; plataformas de perfuração ou de exploração, flutuantes ou submersíveis** **:**
 
-**8905 10** **– Dragas:**
+**8905 10** **– Dragas** **:**
 
 **8905 10 10** – – Para navegação marítima
 
-**8905 90** **– Outros:**
+**8905 90** **– Outros** **:**
 
 **8905 90 10** – – Para navegação marítima
 
-**8906** **Outras embarcações, incluindo os navios de guerra e os barcos salva-vidas, exceto os barcos a remos:**
+**8906** **Outras embarcações, incluindo os navios de guerra e os barcos salva-vidas, exceto os barcos a remos** **:**
 
 **8906 10 00** **– Navios de guerra**
 
-**8906 90** **– Outras:**
+**8906 90** **– Outras** **:**
 
 **8906 90 10** – – Para navegação marítima
 
@@ -108,6 +116,8 @@ Código NC Designação das mercadorias
 
 6812 80 Exceto vestuário, acessórios de vestuário, calçado, chapéus, papéis, cartões e feltros, folhas de amianto e elastómeros comprimidos, para juntas, mesmo apresentadas em rolos
 
+6812 99 Exceto papéis, cartões e feltros; exceto folhas de amianto e elastómeros, comprimidos, para juntas, mesmo apresentadas em rolos
+
 6813 20, 6813 81, 6813 89 À base de amianto ou de outras substâncias minerais
 
 7007 21 Para-brisas, não emoldurados
@@ -138,6 +148,10 @@ Código NC Designação das mercadorias
 
 8501 53 De potência não superior a 150 kW
 
+8501 72 De potência superior a 735 W
+
+8501 80 De potência não superior a 750 kW
+
 8516 80 20 Montadas sobre um simples suporte de matéria isolante e ligadas a um circuito, para descongelação ou anticongelação
 
 8522 90 Montagens e submontagens, constituídas por duas ou mais partes ou peças montadas, para aparelhos referidos na subposição 8519 81
@@ -146,9 +160,7 @@ Código NC Designação das mercadorias
 
 8536 70 Conectores, de plástico, para fibras óticas, feixes ou cabos de fibras óticas
 
-8543 70 04, 8543 70 90 Registadores de voo, sincronizadores e transdutores elétricos, descongeladores e desembaciadores com resistência elétrica
-
-8803 90 90 Incluindo os planadores
+8543 70 90 Sincronizadores e transdutores elétricos, descongeladores e desembaciadores com resistência elétrica
 
 9020 00 Exceto partes
 
@@ -158,9 +170,9 @@ Código NC Designação das mercadorias
 
 9109 10, 9109 90 De largura ou de diâmetro não superior a 50 mm
 
-9405 10, 9405 60 De plástico ou de metais comuns
+9405 11, 9405 19, 9405 61, 9405 69 De plástico ou de metais comuns
 
-9405 92, 9405 99 Dos artigos das subposições 9405 10 ou 9405 60, de plástico ou de metais comuns
+9405 92, 9405 99 Dos artigos das subposições 9405 11, 9405 19, 9405 61 ou 9405 69, de plástico ou de metais comuns
 
 6. Os produtos enumerados no n.º 5 são integrados na TARIC em subposições com uma remissão para uma nota de pé-de-página com a seguinte redação: «A admissão nesta subposição está sujeita às condições previstas nas disposições da União Europeia em vigor na matéria [ver artigo 254.º do Regulamento (UE) n.º 952/2013]».
 
@@ -183,6 +195,8 @@ Código NC Designação das mercadorias
 3) Os derivados duplos (sais, ésteres e hidratos) de DCI, designados pela combinação de uma DCI do anexo 3 com prefixos ou sufixos do anexo 4, sob condição de poderem ser classificados nas mesmas subposições SH de seis algarismos da DCI correspondente, beneficiam da isenção;
 
 4) Quando uma DCI do anexo 3 for um sal (ou um éster), nenhum outro sal (ou éster) do ácido correspondente à DCI pode beneficiar da isenção;
+
+5) Se não for indicado o CAS RN para um produto do anexo 3 ou do anexo 6 (número 0-00-0), a denominação comum internacional (DCI) ou a denominação química enumerada é suficiente para beneficiar da isenção de direitos.
 
 1. Aplica-se um direito aduaneiro forfetário de 2,5 % *ad valorem* às mercadorias:
 
@@ -246,11 +260,11 @@ b) Beneficiam da isenção de direitos aduaneiros:
 
 3. As mercadorias a seguir enumeradas são classificadas nas subposições adequadas relativas a produtos destinados a sementeira desde que preencham as condições previstas pelas disposições da União Europeia em vigor na matéria:
 
-— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0008)),
+— o milho doce, a espelta, o milho híbrido de semente, o arroz e o sorgo destinados a sementeira: Diretiva 66/402/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0008)),
 
-— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0009)),
+— a batata destinada a sementeira: Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002 ([^9^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0009)),
 
-— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0010)).
+— as sementes e frutos oleaginosos destinados a sementeira: Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002 ([^10^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0010)).
 
 4. Será concedido um tratamento pautal favorável às gazes e telas para peneirar, não confecionadas, na condição de que estas mercadorias sejam marcadas de forma indelével de um modo que as identifique como tratando-se de gazes e telas para peneirar ou como destinando-se a uma utilização industrial idêntica.
 
@@ -306,7 +320,7 @@ c/k Número de quilates (1 quilate métrico = 2 × 10^–4^ kg)
 
 ce/el Número de elementos
 
-ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/bb80ee2e-2365-11eb-b57e-01aa75ed71a1.0019.02/DOC_3#E0011))
+ct/l Capacidade de carga útil em toneladas métricas ([^11^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0011))
 
 g Grama
 
@@ -355,5 +369,7 @@ p/st Número de unidades
 1 000 p/st 1 000 unidades
 
 TJ Terajoule (poder calorífico superior)
+
+t. CO2 Tonelada equivalente de CO2 (dióxido de carbon) ([^12^](http://publications.europa.eu/resource/cellar/24295599-ebfb-11ec-a534-01aa75ed71a1.0007.03/DOC_2#E0012))
 
 — Sem unidade suplementar

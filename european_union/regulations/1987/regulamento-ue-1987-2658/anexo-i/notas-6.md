@@ -38,7 +38,7 @@ q) As fitas impressoras para máquinas de escrever e fitas impressoras semelhant
 
 a) As partes que constituam artigos compreendidos em qualquer das posições dos Capítulos 84 ou 85 (exceto as posições 8409, 8431, 8448, 8466, 8473, 8487, 8503, 8522, 8529, 8538 e 8548 ) incluem-se nessas posições, qualquer que seja a máquina a que se destinem;
 
-b) Quando se possam identificar como exclusiva ou principalmente destinadas a uma máquina determinada ou a várias máquinas compreendidas numa mesma posição (mesmo nas posições 8479 ou 8543 ), as partes que não sejam as consideradas na alínea a) anterior, classificam-se na posição correspondente a esta ou a estas máquinas ou, conforme o caso, nas posições 8409, 8431, 8448, 8466, 8473, 8503, 8522, 8529 ou 8538; todavia, as partes destinadas principalmente tanto aos artigos da posição 8517 como aos das posições 8525 a 8528, classificam-se na posição 8517;
+b) Quando se possam identificar como exclusiva ou principalmente destinadas a uma máquina determinada ou a várias máquinas compreendidas numa mesma posição (mesmo nas posições 8479 ou 8543 ), as partes que não sejam as consideradas na alínea a) anterior classificam-se na posição correspondente a esta ou a estas máquinas ou, conforme o caso, nas posições 8409, 8431, 8448, 8466, 8473, 8503, 8522, 8529 ou 8538; todavia, as partes destinadas principalmente tanto aos artigos da posição 8517 como aos das posições 8525 a 8528, classificam-se na posição 8517, e as outras partes exclusiva ou principalmente destinadas aos artigos da posição 8524 classificam-se na posição 8529;
 
 c) As outras partes classificam-se nas posições 8409, 8431, 8448, 8466, 8473, 8503, 8522, 8529 ou 8538, conforme o caso, ou, não sendo possível tal classificação, nas posições 8487 ou 8548.
 
@@ -47,3 +47,13 @@ c) As outras partes classificam-se nas posições 8409, 8431, 8448, 8466, 8473, 
 4. Quando uma máquina ou combinação de máquinas seja constituída de elementos distintos (mesmo separados ou ligados entre si por condutas, dispositivos de transmissão, cabos elétricos ou outros dispositivos), de forma a desempenhar conjuntamente uma função bem determinada, compreendida em uma das posições do Capítulo 84 ou do Capítulo 85, o conjunto classifica-se na posição correspondente à função que desempenha.
 
 5. Para a aplicação destas Notas, a denominação «máquinas» compreende quaisquer máquinas, aparelhos, dispositivos, instrumentos e materiais diversos citados nas posições dos Capítulos 84 ou 85.
+
+A) Na Nomenclatura, a expressão «desperdícios e resíduos, e sucata, elétricos e eletrónicos» designa as montagens elétricas e eletrónicas, as placas de circuito impresso e os artigos elétricos ou eletrónicos que:
+
+a) Foram inutilizados para a sua função original como resultado de quebra, corte ou outros processos, ou para os quais a reparação, a restauração ou a renovação para restabelecer a função original seria economicamente inadequada;
+
+b) Sejam embalados ou expedidos de tal maneira que os artigos não estão protegidos separadamente de eventuais danos que possam ocorrer durante o transporte, carga ou descarga.
+
+B) As remessas que contenham uma mistura de «desperdícios e resíduos, e sucata, elétricos e eletrónicos» e outros desperdícios e resíduos, e sucata, classificam-se na posição 8549.
+
+C) A presente Secção não compreende os resíduos municipais tais como definidos na Nota 4 do Capítulo 38.
