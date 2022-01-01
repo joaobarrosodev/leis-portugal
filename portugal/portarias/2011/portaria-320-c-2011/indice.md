@@ -12,7 +12,11 @@
 
 ### Capítulo I — Atos consulares
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 #### Secção I — Proteção consular
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 [Artigo 1.º](anexo/artigo-0001.md)
 
@@ -38,6 +42,8 @@
 
 #### Secção II — Atos de registo civil
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 [Artigo 11.º](anexo/artigo-0011.md)
 
 [Artigo 12.º](anexo/artigo-0012.md)
@@ -58,6 +64,8 @@
 
 #### Secção III — Atos de identificação civil
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 [Artigo 19.º](anexo/artigo-0019.md)
 
 [Artigo 20.º](anexo/artigo-0020.md)
@@ -66,6 +74,8 @@
 
 #### Secção IV — Atos de nacionalidade
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 [Artigo 22.º](anexo/artigo-0022.md)
 
 [Artigo 23.º](anexo/artigo-0023.md)
@@ -73,6 +83,8 @@
 [Artigo 24.º](anexo/artigo-0024.md)
 
 #### Secção V — Atos de processo
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 [Artigo 25.º](anexo/artigo-0025.md)
 
@@ -93,6 +105,8 @@
 [Artigo 33.º](anexo/artigo-0033.md)
 
 #### Secção VI — Atos de notariado
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 [Artigo 34.º](anexo/artigo-0034.md)
 
@@ -126,6 +140,8 @@
 
 #### Secção VII — Atos de comércio e navegação
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 [Artigo 48.º](anexo/artigo-0048.md)
 
 [Artigo 49.º](anexo/artigo-0049.md)
@@ -156,9 +172,13 @@
 
 #### Secção VIII — Vistos
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 [Artigo 62.º](anexo/artigo-0062.md)
 
 #### Secção IX — Atos diversos
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 [Artigo 63.º](anexo/artigo-0063.md)
 
@@ -191,6 +211,8 @@
 [Artigo 77.º](anexo/artigo-0077.md)
 
 ### Capítulo II — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
 
 [Artigo 78.º](anexo/artigo-0078.md)
 

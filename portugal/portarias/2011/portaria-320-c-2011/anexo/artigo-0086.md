@@ -29,3 +29,5 @@ k) A inscrição no recenseamento eleitoral.
 3 - Por autorização do Ministro com a tutela dos Negócios Estrangeiros pode ser concedida a isenção ou a redução dos emolumentos previstos na tabela.
 
 4 - Excetuando a alínea a), as isenções previstas nos n.os 1 e 3 só se aplicam ao ato consular ou parte dele cujo emolumento reverte a favor do FRI.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01

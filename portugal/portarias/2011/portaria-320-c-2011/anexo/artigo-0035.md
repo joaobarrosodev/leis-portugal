@@ -29,3 +29,5 @@ f) As diversas garantias de terceiros a obrigações entre os mesmos sujeitos pr
 g) As diversas garantias a obrigações entre os mesmos sujeitos em título posterior àquele em que foram constituídas.
 
 5 - O disposto nos números anteriores é igualmente aplicável aos instrumentos avulsos que contenham mais de um ato.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01

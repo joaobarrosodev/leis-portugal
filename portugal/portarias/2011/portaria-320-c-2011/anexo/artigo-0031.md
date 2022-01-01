@@ -17,3 +17,5 @@ d) Inquérito - (euro) 90.
 4 - Os atos solicitados nos termos do n.º 1 são pagos com a apresentação do pedido.
 
 5 - Quando o ato solicitado não puder ser satisfeito por motivo alheio ao posto ou ao funcionário consular encarregue da sua prática, cobrar-se-ão os emolumentos como se ele tivesse sido efetuado.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01

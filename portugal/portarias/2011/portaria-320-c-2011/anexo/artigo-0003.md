@@ -34,4 +34,6 @@ b) As quantias previstas nos n.os 4 e 5 são em 80 % receita do SEF e em 20 % re
 
 c) A quantia prevista no n.º 6 reverte em 20 % para o FRI e em 80 % para o SEF.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 11/2014 - Diário da República n.º 13/2014, Série I de 2014-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/11-2014-571024), em vigor a partir de 2014-01-21, produz efeitos a partir de 2013-11-01

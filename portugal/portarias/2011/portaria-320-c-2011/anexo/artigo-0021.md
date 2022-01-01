@@ -33,3 +33,5 @@ e) Serviço de expedição para o estrangeiro - (euro) 5, a acrescer à taxa apl
 11 - Os emolumentos referidos nos n.os 6 e 7 são repartidos na proporção de 75 % para o IRN e 25 % para o FRI.
 
 12 - O emolumento referido no n.º 8 constitui receita do FRI.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01

@@ -33,3 +33,5 @@ a) Documento emitido pela competente autoridade administrativa;
 b) Declaração passada por instituição pública de assistência social onde o indivíduo se encontre internado.
 
 3 - Para efeitos do disposto no número anterior, nos atos, processos e procedimentos requeridos por mais de uma pessoa, em que apenas um requerente beneficie da gratuitidade, é devido pelo requerente não beneficiário o pagamento de metade do emolumento previsto para ato, processo e procedimento.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01

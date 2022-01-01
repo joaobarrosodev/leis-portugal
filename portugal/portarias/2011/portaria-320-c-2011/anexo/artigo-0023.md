@@ -15,3 +15,5 @@ e) Certidões, fotocópias e comunicações que decorram do cumprimento das obri
 2 - Beneficiam ainda de gratuitidade dos atos de nacionalidade, dos processos e declarações que lhes respeitem, dos documentos necessários e processos relativos ao suprimento destes, bem como das certidões requeridas para quaisquer fins, os indivíduos que provem a sua insuficiência económica pelos meios enumerados nas alíneas a) ou b) do n.º 2 do artigo 18.º da presente tabela.
 
 3 - Procedimento de aquisição de nacionalidade portuguesa a quem foi identificado como português por erro imputável à administração.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 229/2021 - Diário da República n.º 210/2021, Série I de 2021-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/229-2021-173509616), em vigor a partir de 2022-01-01
