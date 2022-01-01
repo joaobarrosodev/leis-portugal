@@ -1,12 +1,16 @@
 ###### Artigo 13.º — Serviços postais
 
-1. A presente diretiva aplica-se às atividades que tenham por objetivo as seguintes prestações:
+1.
+
+A presente diretiva aplica-se às atividades que tenham por objetivo as seguintes prestações:
 
 a) Serviços postais;
 
 b) Outros serviços diferentes dos serviços postais, desde que serviços sejam prestados por uma entidade que oferece igualmente serviços postais na aceção do n.o 2, alínea b), do presente artigo, e que as condições definidas no artigo 34.o, n.o 1, não estejam preenchidas relativamente aos serviços referidos no n.o 2, alínea b), do presente artigo.
 
-2. Para efeitos do presente artigo, e sem prejuízo da Diretiva 97/67/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/55edc85d-4376-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0002)), entende-se por:
+2.
+
+Para efeitos do presente artigo, e sem prejuízo da Diretiva 97/67/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6cb934f2-5279-11ec-91ac-01aa75ed71a1.0019.03/DOC_2#E0002)), entende-se por:
 
 a) «Envio postal», um envio endereçado sob a forma definitiva em que deve ser transportado, seja qual for o seu peso. Para além dos envios de correspondência, pode tratar-se, por exemplo, de livros, catálogos, jornais, publicações periódicas e encomendas postais que contenham mercadorias com ou sem valor comercial, independentemente do peso;
 

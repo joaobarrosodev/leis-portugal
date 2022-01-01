@@ -16,7 +16,9 @@ a) À adjudicação de um contrato ao abrigo de um sistema de aquisição dinâm
 
 b) Ao processo de reabertura de um concurso no âmbito de um acordo-quadro.
 
-4. Várias entidades adjudicantes de Estados-Membros diferentes podem juntar-se para adjudicar um contrato, celebrar um acordo-quadro ou gerir um sistema de aquisição dinâmico. Podem igualmente adjudicar contratos baseados no acordo-quadro ou no sistema de aquisição dinâmico. A menos que os elementos necessários estejam regulamentados por um acordo internacional celebrado entre os Estados-Membros em causa, as entidades adjudicantes participantes celebram um acordo que determina:
+4.
+
+Várias entidades adjudicantes de Estados-Membros diferentes podem juntar-se para adjudicar um contrato, celebrar um acordo-quadro ou gerir um sistema de aquisição dinâmico. Podem igualmente adjudicar contratos baseados no acordo-quadro ou no sistema de aquisição dinâmico. A menos que os elementos necessários estejam regulamentados por um acordo internacional celebrado entre os Estados-Membros em causa, as entidades adjudicantes participantes celebram um acordo que determina:
 
 a) As responsabilidades das partes e as disposições nacionais aplicáveis nessa conformidade;
 
@@ -24,7 +26,9 @@ b) A organização interna do procedimento de contratação, nomeadamente a sua 
 
 A entidade adjudicante participante cumpre as obrigações que lhe incumbem por força da presente diretiva ao adquirir obras, produtos ou serviços junto de uma entidade adjudicante responsável pelo procedimento de contratação. Ao determinarem as responsabilidades e a legislação nacional aplicável nos termos da alínea a), as entidades adjudicantes participantes podem atribuir responsabilidades específicas a uma ou mais entidades adjudicantes participantes e determinar as disposições aplicáveis das legislações nacionais de qualquer dos respetivos Estados-Membros. A atribuição de responsabilidades e o direito nacional aplicável daí resultante devem ser mencionados nos documentos do concurso para contratos públicos adjudicados conjuntamente.
 
-5. Quando várias entidades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.o 1082/2006 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/55edc85d-4376-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0012)) ou outras entidades instituídas ao abrigo do direito da União, as entidades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica comum, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
+5.
+
+Quando várias entidades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.o 1082/2006 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/6cb934f2-5279-11ec-91ac-01aa75ed71a1.0019.03/DOC_2#E0012)) ou outras entidades instituídas ao abrigo do direito da União, as entidades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica comum, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
 
 a) Disposições nacionais do Estado-Membro onde a entidade jurídica conjunta tem a sua sede social;
 

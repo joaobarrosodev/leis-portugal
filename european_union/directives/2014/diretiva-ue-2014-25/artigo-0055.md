@@ -1,6 +1,6 @@
 ###### Artigo 55.º — Atividades de compras centralizadas e centrais de compras
 
-1. Os Estados-Membros podem prever a possibilidade de as entidades adjudicantes adquirirem obras, bens e/ou serviços de uma central de compras que oferece a atividade de compras centralizadas referida no artigo 2.o, ponto 10), alínea a).
+1. Os Estados-Membros podem prever a possibilidade de as entidades adjudicantes adquirirem bens e/ou serviços de uma central de compras que oferece a atividade de compras centralizadas referida no artigo 2.º, ponto 10, alínea a).
 
 Os Estados-Membros podem igualmente prever a possibilidade de as entidades adjudicantes adquirirem obras, bens e serviços, utilizando contratos adjudicados por uma central de compras, recorrendo a sistemas de aquisição dinâmicos operados por uma central de compras ou, utilizando um acordo-quadro celebrado por uma central de compras que ofereça a atividade de compra centralizada referida no artigo 2.o, ponto 10), alínea b). Quando um sistema de aquisição dinâmico operado por uma central de compras possa ser utilizado por outras entidades adjudicantes, este facto deve ser mencionado no anúncio de lançamento para a criação do sistema de aquisição dinâmico.
 

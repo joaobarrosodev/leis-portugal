@@ -1,4 +1,4 @@
-### A. CONCURSOS ABERTOS
+#### A. CONCURSOS ABERTOS
 
 1. Nome, número de identificação (se previsto na legislação nacional), endereço postal, incluindo código NUTS, telefone, fax, correio eletrónico e endereço Internet da entidade adjudicante e, se for diferente, do serviço junto do qual podem ser obtidas informações complementares.
 
@@ -36,7 +36,7 @@ e) Indicar se os prestadores de serviços podem apresentar propostas para uma pa
 
 10. Correio eletrónico ou endereço Internet em que os documentos do concurso estarão disponíveis para acesso livre, direto e completo, a título gratuito.
 
-a) Data-limite de receção das propostas ou das propostas indicativas caso se trate da implementação de um sistema de aquisição dinâmico;
+a) Data-limite de receção das propostas caso se trate da implementação de um sistema de aquisição dinâmico;
 
 b) Endereço para onde devem ser enviados;
 
