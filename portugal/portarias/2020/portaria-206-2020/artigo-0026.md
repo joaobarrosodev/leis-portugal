@@ -30,10 +30,12 @@ d) Nas situações referidas no n.º 2 do artigo 15.º, o custo com a bolsa de e
 
 e) O prémio ao emprego previsto no artigo 17.º tem valor equivalente a três vezes a retribuição base mensal prevista no contrato de trabalho, até ao limite de sete vezes o valor do IAS;
 
-f) É aplicável, para efeitos de candidatura ao prémio ao emprego, o disposto no n.º 10 do Despacho n.º 1242-A/2021, de 29 de janeiro, na redação dada pelo Despacho n.º 4225-A/2021, de 26 de abril.
+f) (Revogada.)
 
 5 - Os projetos de estágio realizados ao abrigo da medida Estágios ATIVAR.PT, bem como os realizados ao abrigo das portarias referidas no n.º 1 que ainda não tenham sido objeto de prorrogação, e cuja duração total aprovada cesse até 31 de dezembro de 2021, podem ser prorrogados por três meses adicionais, mediante requerimento a apresentar junto do IEFP, I. P., pela entidade promotora.
 
 6 - Para efeitos do disposto no número anterior, aos projetos de estágio que sejam prorrogados, aplicam-se as regras aplicáveis aos termos da sua aprovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2021-06-15, produz efeitos a partir de 2021-06-15

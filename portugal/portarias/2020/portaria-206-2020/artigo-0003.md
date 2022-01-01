@@ -6,7 +6,7 @@ a) Pessoas com idade igual ou superior a 18 anos e menor ou igual a 30 anos, det
 
 b) Pessoas com idade superior a 30 e menor ou igual a 45 anos, que se encontrem desempregadas há mais de 12 meses, desde que tenham obtido há menos de três anos uma qualificação de nível 3, 4, 5, 6, 7 ou 8 do QNQ, ou se encontrem inscritas em Centro Qualifica, no caso de terem uma qualificação de nível 2 ou 3 do QNQ;
 
-c) Pessoas com idade superior a 45 anos, que se encontrem desempregadas há mais de 12 meses, detentoras de qualificação de nível 2 ou 3 do QNQ que se encontrem inscritas em Centro Qualifica, ou de nível 4, 5, 6, 7 ou 8 do QNQ;
+c) Pessoas com idade superior a 45 anos, que se encontrem desempregadas há mais de 12 meses, a quem não tenha sido deferida pensão de velhice, sendo detentores de qualificação de nível 2 ou 3 do QNQ que se encontrem inscritos em Centro Qualifica, ou de nível 4, 5, 6, 7 ou 8 do QNQ;
 
 d) Pessoas com deficiência e incapacidade;
 
@@ -51,5 +51,7 @@ b) Qualificação em área diferente, na qual o novo estágio se enquadra.
 9 - As condições de elegibilidade dos destinatários são aferidas à data da seleção realizada pelo IEFP, I. P.
 
 10 - Durante o desenvolvimento do estágio, os estagiários não podem exercer qualquer tipo de atividade profissional, por conta própria ou de outrem, salvo no caso de trabalho independente decorrente de regime de estágio para acesso a profissão regulada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 331-A/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-a-2021-176907549), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122-A/2021 - Diário da República n.º 113/2021, 1º Suplemento, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365), em vigor a partir de 2021-06-15

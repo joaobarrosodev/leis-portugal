@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-08-27 | Portaria n.º 206/2020 |
 | 2021-06-15 | Portaria n.º 122-A/2021 |
+| 2022-01-01 | Portaria n.º 331-A/2021 |
