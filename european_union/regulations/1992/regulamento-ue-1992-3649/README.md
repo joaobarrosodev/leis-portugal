@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-18 | Regulamento (CEE) nº 3649/92 da Comissão, de 17 de Dezembro de 1992 |
+| 2022-01-01 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2264 |
