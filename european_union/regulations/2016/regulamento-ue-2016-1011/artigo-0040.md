@@ -1,7 +1,15 @@
 ###### Artigo 40.º — Autoridades competentes
 
-1. Em relação aos administradores e às entidades supervisionadas, cada Estado-Membro designa a autoridade competente responsável pelo exercício das competências atribuídas ao abrigo do presente regulamento e informa a Comissão e a ESMA.
+1.
 
-2. Se um Estado-Membro designar mais do que uma autoridade competente, determina claramente as respetivas competências e designa uma única autoridade responsável por coordenar a cooperação e a troca de informações com a Comissão, a ESMA e as autoridades competentes dos outros Estados-Membros.
+Para efeitos do presente regulamento, a ESMA é a autoridade competente para:
 
-3. A ESMA publica no seu sítio *web* a lista das autoridades competentes designadas nos termos dos n.^os^ 1 e 2.
+a) os administradores dos índices de referência críticos a que se refere o artigo 20.º, n.º 1, alíneas a) e c);
+
+b) os administradores dos índices de referência a que se refere o artigo 32.º;
+
+2. Cada Estado-Membro designa a autoridade competente responsável pelo exercício das funções atribuídas ao abrigo do presente regulamento e informa desse facto a Comissão e a ESMA.
+
+3. Um Estado-Membro que designe mais do que uma autoridade competente em conformidade com o n.º 2 determina claramente os papéis respetivos dessas autoridades competentes e designa uma única autoridade responsável por coordenar a cooperação e a troca de informações com a Comissão, a ESMA e as autoridades competentes dos outros Estados-Membros.
+
+4. A ESMA publica no seu sítio Web a lista das autoridades competentes designadas nos termos dos n.^os^ 2 e 3.

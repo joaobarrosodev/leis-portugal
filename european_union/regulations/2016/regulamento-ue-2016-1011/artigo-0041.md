@@ -1,6 +1,8 @@
 ###### Artigo 41.º — Poderes das autoridades competentes
 
-1. Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, em conformidade com a legislação nacional, dos seguintes poderes mínimos de supervisão e de investigação:
+1.
+
+Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes a que se refere o artigo 40.º, n.º 2, dispõem, em conformidade com o direito nacional, pelo menos dos seguintes poderes de supervisão e de investigação:
 
 a) Aceder a documentos e a outros dados, sob qualquer forma, e receber ou fazer cópia dos mesmos;
 
@@ -22,7 +24,9 @@ i) Impor uma proibição temporária do exercício da atividade profissional;
 
 j) Tomar todas as medidas necessárias para assegurar que o público seja devidamente informado sobre a elaboração de um índice de referência, nomeadamente exigindo que o administrador pertinente ou a pessoa que publicou ou divulgou o índice de referência, ou ambos, publiquem uma declaração corretiva acerca das contribuições ou dos valores anteriores do índice de referência.
 
-2. As autoridades competentes exercem os poderes e as funções a que se refere o n.º 1 do presente artigo, bem como o poder de aplicar as sanções referidas no artigo 42.º, de acordo com os seus enquadramentos legais nacionais, de uma das seguintes maneiras:
+2.
+
+As autoridades competentes referidas no artigo 40.º, n.º 2, exercem as suas funções e os poderes a que se refere o n.º 1 do presente artigo, bem como o poder de aplicar as sanções referidas no artigo 42.º, de acordo com os seus enquadramentos legais nacionais, de uma das seguintes maneiras:
 
 a) Diretamente;
 

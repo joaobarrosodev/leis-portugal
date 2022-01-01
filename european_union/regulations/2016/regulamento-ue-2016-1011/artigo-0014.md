@@ -7,3 +7,9 @@
 Se for caso disso, a autoridade competente do administrador transmite essas informações à autoridade relevante, nos termos do Regulamento (UE) n.º 596/2014.
 
 3. Os administradores devem ter em vigor procedimentos que permitam que os seus gestores, os seus empregados e outras pessoas singulares cujos serviços estejam à sua disposição ou sob o seu controlo denunciem internamente infrações ao presente regulamento.
+
+4. A ESMA elabora projetos de normas técnicas de regulamentação que especifiquem as características dos sistemas e controlos a que se refere o n.º 1.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de outubro de 2020.
+
+É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

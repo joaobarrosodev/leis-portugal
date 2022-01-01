@@ -12,13 +12,17 @@ Os administradores devem tomar medidas adequadas para identificar e prevenir ou 
 
 5. Os administradores devem publicar ou divulgar todos os conflitos de interesses existentes ou potenciais aos utilizadores de um índice de referência, à autoridade competente relevante e, se adequado, aos fornecedores, incluindo os conflitos de interesses decorrentes da propriedade ou do controlo do administrador.
 
-6. Os administradores devem estabelecer e aplicar políticas e procedimentos adequados, bem como mecanismos organizativos eficazes, para a identificação, divulgação, prevenção, gestão e mitigação de conflitos de interesses, a fim de proteger a integridade e a independência da determinação dos índices de referência. Essas políticas e esses procedimentos devem ser revistos e atualizados com regularidade, devem ter em conta e gerir os conflitos de interesses, o grau de exercício dos poderes discricionários no processo de determinação do índice de referência e os riscos que este representa, e devem:
+6.
+
+Os administradores devem estabelecer e aplicar políticas e procedimentos adequados, bem como mecanismos organizativos eficazes, para a identificação, divulgação, prevenção, gestão e mitigação de conflitos de interesses, a fim de proteger a integridade e a independência da determinação dos índices de referência. Essas políticas e esses procedimentos devem ser revistos e atualizados com regularidade, devem ter em conta e gerir os conflitos de interesses, o grau de exercício dos poderes discricionários no processo de determinação do índice de referência e os riscos que este representa, e devem:
 
 a) Assegurar a confidencialidade das informações fornecidas ou produzidas pelo administrador, sem prejuízo das obrigações de divulgação e de transparência inerentes ao presente regulamento; e
 
 b) Atenuar especificamente os conflitos de interesses resultantes da propriedade ou do controlo do administrador, ou de outros interesses no grupo do administrador, ou decorrentes de outras pessoas que possam exercer influência ou controlo sobre o administrador em relação à determinação do índice de referência.
 
-7. Os administradores devem assegurar que os seus empregados e todas as pessoas singulares cujos serviços estejam à sua disposição ou sob o seu controlo, e que estejam diretamente envolvidos na elaboração de um índice de referência:
+7.
+
+Os administradores devem assegurar que os seus empregados e todas as pessoas singulares cujos serviços estejam à sua disposição ou sob o seu controlo, e que estejam diretamente envolvidos na elaboração de um índice de referência:
 
 a) Tenham as competências, os conhecimentos e a experiência necessários para exercer as funções que lhes são atribuídas, e estejam sujeitos a uma gestão e supervisão eficazes;
 
@@ -31,3 +35,9 @@ d) Estejam proibidos de contribuir para a determinação de um índice de refer�
 e) Estejam sujeitos a procedimentos eficazes de controlo das trocas de informações com outros empregados envolvidos em atividades que possam criar um risco de conflito de interesses, ou das trocas de informações com terceiros, caso essas informações possam afetar o índice de referência.
 
 8. Os administradores devem estabelecer procedimentos internos específicos de controlo destinados a assegurar a integridade e a fiabilidade dos empregados ou das pessoas que determinam os índices de referência, incluindo pelo menos uma aprovação interna pela direção antes de o índice de referência em causa ser divulgado.
+
+9. A ESMA elabora projetos de normas técnicas de regulamentação para especificar os requisitos destinados a garantir que os mecanismos de governação referidos no n.º 1 são suficientemente robustos.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de outubro de 2020.
+
+É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

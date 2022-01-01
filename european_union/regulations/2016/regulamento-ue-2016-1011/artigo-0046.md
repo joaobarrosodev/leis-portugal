@@ -1,8 +1,8 @@
 ###### Artigo 46.º — Colégios
 
-1. No prazo de 30 dias úteis, contados a partir da data da inclusão de um índice de referência referida no artigo 20.º, n.º 1, alíneas a) e c), na lista dos índices de referência críticos, com exceção dos índices de referência em que a maioria dos fornecedores não sejam entidades supervisionadas, a autoridade competente reúne um colégio.
+1. No prazo de 30 dias úteis, contados a partir da data da inclusão de um índice de referência referida no artigo 20.º, n.º 1, alíneas a) e c), na lista dos índices de referência críticos, com exceção dos índices de referência em que a maioria dos fornecedores não sejam entidades supervisionadas, a autoridade competente do administrador constitui um colégio e lidera as respetivas atividades.
 
-2. O colégio deve incluir a autoridade competente do administrador, a ESMA e as autoridades competentes dos fornecedores supervisionados.
+2. O colégio deve incluir os representantes da autoridade competente do administrador, a ESMA, exceto se esta for a autoridade competente do administrador, e as autoridades competentes dos fornecedores supervisionados.
 
 3. As autoridades competentes dos Estados-Membros têm o direito de ser membros do colégio se, caso o índice de referência crítico em causa deixasse de ser elaborado, tal pudesse ter um impacto adverso significativo na integridade do mercado, na estabilidade financeira, nos consumidores, na economia real ou no financiamento dos agregados familiares e das empresas desses Estados-Membros.
 
@@ -16,7 +16,9 @@ Caso a ESMA aja nos termos do artigo 17.º, n.º 6, do Regulamento (UE) n.º 109
 
 Caso um administrador elabore mais do que um índice de referência crítico, a autoridade competente desse administrador pode criar um único colégio relativamente a todos os índices de referência elaborados pelo administrador.
 
-6. A autoridade competente do administrador deve estabelecer disposições escritas no âmbito do colégio sobre as seguintes questões:
+6.
+
+A autoridade competente do administrador deve estabelecer disposições escritas no âmbito do colégio sobre as seguintes questões:
 
 a) As informações a trocar entre as autoridades competentes;
 
@@ -38,7 +40,9 @@ a) A alteração do código de conduta a que se refere o artigo 15.º, da metodo
 
 b) Um período transitório durante o qual sejam aplicáveis os procedimentos referidos no artigo 28.º, n.º 2.
 
-9. Na falta de acordo entre os membros do colégio, as autoridades competentes podem submeter à ESMA as seguintes situações:
+9.
+
+Na falta de acordo entre os membros do colégio, as autoridades competentes podem submeter à ESMA as seguintes situações:
 
 a) Uma autoridade competente não comunicou informações essenciais;
 

@@ -1,6 +1,8 @@
 ##### Exercício dos poderes de supervisão e imposição de sanções
 
-1. Os Estados-Membros devem assegurar que, ao determinarem o tipo e o nível das sanções administrativas e de outras medidas administrativas, as autoridades competentes tenham em conta todas as circunstâncias relevantes, incluindo, se for o caso:
+1.
+
+Os Estados-Membros devem assegurar que, ao determinar o tipo e o nível das sanções administrativas e de outras medidas administrativas, as autoridades competentes que designaram nos termos do artigo 40.º, n.º 2, tenham em conta todas as circunstâncias relevantes, incluindo, se for caso disso:
 
 a) A gravidade e a duração da infração;
 

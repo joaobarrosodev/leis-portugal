@@ -4,13 +4,17 @@
 
 2. Os administradores de um ou mais índices de referência críticos apresentam, de dois em dois anos, à sua autoridade competente uma avaliação da capacidade de cada um dos índices de referência críticos que elaboram para aferir a realidade de mercado ou a realidade económica subjacentes.
 
-3. Caso um fornecedor supervisionado de um índice de referência crítico tencione deixar de fornecer os dados de cálculo, notifica imediatamente por escrito o administrador do índice de referência, e este informa sem demora a sua autoridade competente. Caso o fornecedor supervisionado esteja localizado noutro Estado-Membro, a autoridade competente do administrador informa sem demora a autoridade competente desse fornecedor. O administrador do índice de referência apresenta o mais rapidamente possível à sua autoridade competente e, em qualquer caso, no prazo máximo de 14 dias após a notificação feita pelo fornecedor supervisionado, uma avaliação das implicações sobre a capacidade do índice de referência para aferir a realidade de mercado ou a realidade económica subjacentes.
+3. Os fornecedores supervisionados de um índice de referência crítico que tencionem deixar de fornecer os dados de cálculo notificam imediatamente por escrito o administrador desse índice de referência. Sem demora injustificada, o administrador informa desse facto a sua autoridade competente.
 
-4. Após ter recebido uma avaliação do administrador do índice de referência a que se referem os n.^os^ 2 e 3 do presente artigo, e com base nessa avaliação, a autoridade competente do administrador informa imediatamente a ESMA e, se aplicável, o colégio criado ao abrigo do artigo 46.º, e procede à sua própria avaliação da capacidade do índice de referência para aferir a realidade de mercado e a realidade económica subjacentes, tendo em conta o procedimento do administrador para cessar o fornecimento do índice de referência estabelecido nos termos do artigo 28.º, n.º 1.
+Sem demora injustificada, a autoridade competente do administrador do índice de referência crítico informa desse facto a autoridade competente desse fornecedor supervisionado e, se aplicável, a ESMA. O administrador apresenta o mais rapidamente possível à sua autoridade competente e, em qualquer caso, no prazo máximo de 14 dias após a notificação feita pelo fornecedor supervisionado, uma avaliação das implicações sobre a capacidade do índice de referência crítico para aferir a realidade de mercado ou a realidade económica subjacentes.
+
+4. Após ter recebido a avaliação a que se referem os n.^os^ 2 e 3 do presente artigo, a autoridade competente do administrador informa imediatamente, se aplicável, a ESMA ou o colégio criado ao abrigo do artigo 46.º e procede, com base nessa avaliação, à sua própria avaliação da capacidade do índice de referência para aferir a realidade de mercado e a realidade económica subjacentes, tendo em conta o procedimento do administrador para cessar o fornecimento do índice de referência estabelecido nos termos do artigo 28.º, n.º 1.
 
 5. A partir da data em que a autoridade competente do administrador é notificada por um fornecedor da sua intenção de deixar de fornecer os dados de cálculo, e até que a avaliação a que se refere o n.º 4 esteja concluída, essa autoridade tem poderes para obrigar os fornecedores que procederam à notificação nos termos do n.º 3 a continuarem a fornecer os dados de cálculo, durante um prazo nunca superior a quatro semanas, sem impor às entidades supervisionadas a obrigação de negociar ou de se comprometerem a negociar.
 
-6. Caso a autoridade competente, após o prazo especificado no n.º 5, e com base na sua própria avaliação referida no n.º 4, considere que a representatividade de um índice de referência crítico é posta em risco, tem poderes para:
+6.
+
+Caso a autoridade competente, após o prazo especificado no n.º 5, e com base na sua própria avaliação referida no n.º 4, considere que a representatividade de um índice de referência crítico é posta em risco, tem poderes para:
 
 a) Requerer que as entidades supervisionadas selecionadas nos termos do n.º 7 do presente artigo, incluindo as entidades que ainda não sejam fornecedores do índice de referência crítico relevante, forneçam dados de cálculo ao administrador em conformidade com a metodologia do administrador, com o código de conduta a que se refere o artigo 15.º e com outras regras. Este requisito é válido durante um prazo adequado, que não pode exceder 12 meses a contar da data em que a decisão inicial de exigir a contribuição obrigatória tenha sido tomada nos termos do n.º 5 ou, no caso das entidades que ainda não sejam fornecedores, a contar da data em que tenha sido tomada a decisão de exigir a contribuição obrigatória ao abrigo da presente alínea;
 
@@ -26,7 +30,9 @@ O prazo máximo para as contribuições obrigatórias nos termos do primeiro par
 
 8. A autoridade competente de um fornecedor supervisionado que tenha sido obrigado a contribuir para um índice de referência através de medidas tomadas nos termos do n.º 6, alíneas a), b) ou c), deve cooperar com a autoridade competente do administrador na aplicação dessas medidas.
 
-9. Até ao termo do prazo referido no n.º 6, primeiro parágrafo, alínea a), a autoridade competente do administrador procede à revisão das medidas tomadas nos termos do n.º 6. A autoridade competente do administrador revoga qualquer dessas medidas se considerar que:
+9.
+
+Até ao termo do prazo referido no n.º 6, primeiro parágrafo, alínea a), a autoridade competente do administrador procede à revisão das medidas tomadas nos termos do n.º 6. A autoridade competente do administrador revoga qualquer dessas medidas se considerar que:
 
 a) É provável que os fornecedores continuem a fornecer dados de cálculo durante pelo menos um ano em caso de revogação da medida, o que deve ser demonstrado, pelo menos, por:
 

@@ -4,7 +4,9 @@
 
 O primeiro parágrafo não se aplica a decisões que imponham medidas de natureza investigativa.
 
-2. Caso as autoridades competentes considerem que a publicação da identidade das pessoas coletivas, ou dos dados pessoais de pessoas singulares, seria desproporcionada, na sequência de uma avaliação caso a caso realizada a respeito da proporcionalidade da publicação desses dados, ou caso essa publicação possa ameaçar a estabilidade dos mercados financeiros ou de uma investigação em curso, devem optar por uma das seguintes soluções:
+2.
+
+Caso as autoridades competentes considerem que a publicação da identidade das pessoas coletivas, ou dos dados pessoais de pessoas singulares, seria desproporcionada, na sequência de uma avaliação caso a caso realizada a respeito da proporcionalidade da publicação desses dados, ou caso essa publicação possa ameaçar a estabilidade dos mercados financeiros ou de uma investigação em curso, devem optar por uma das seguintes soluções:
 
 a) Adiar a publicação da decisão até que os motivos para esse adiamento deixem de existir;
 
@@ -22,6 +24,6 @@ Caso as autoridades competentes decidam publicar uma decisão anonimamente, nos 
 
 4. As autoridades competentes devem assegurar que qualquer decisão publicada nos termos do presente artigo esteja acessível no seu sítio *web* oficial durante pelo menos cinco anos a contar da sua publicação. Os dados pessoais contidos na publicação só devem ser mantidos no sítio *web* oficial da autoridade competente em causa durante o período necessário em conformidade com as regras aplicáveis sobre a proteção dos dados.
 
-5. Os Estados-Membros transmitem anualmente à ESMA informações agregadas sobre todas as sanções administrativas e todas as outras medidas administrativas impostas nos termos do artigo 42.º. Esta obrigação não se aplica às medidas de investigação. A ESMA deve publicar essas informações num relatório anual.
+5. Os Estados-Membros transmitem anualmente à ESMA informações agregadas sobre todas as sanções administrativas e todas as outras medidas administrativas impostas nos termos do artigo 42.º. Esta obrigação não se aplica às medidas de investigação. A ESMA deve publicar essas informações num relatório anual, juntamente com informações agregadas sobre todas as sanções administrativas e outras medidas administrativas que tenha imposto nos termos do artigo 48.º-F.
 
 Caso os Estados-Membros decidam estabelecer, nos termos do artigo 42.º, sanções penais para as infrações às disposições referidas nesse artigo, as suas autoridades competentes facultam anualmente à ESMA dados agregados anonimizados relativos às investigações criminais iniciadas ou às sanções penais aplicadas. A ESMA publica os dados sobre as sanções penais aplicadas num relatório anual.

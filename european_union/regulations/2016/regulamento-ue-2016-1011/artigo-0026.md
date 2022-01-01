@@ -13,3 +13,9 @@
 A ESMA apresenta esses projetos de normas técnicas de execução à Comissão até 1 de abril de 2017.
 
 A Comissão fica habilitada a adotar as normas técnicas de execução a que se refere o primeiro parágrafo nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
+
+6. A ESMA elabora projetos de normas técnicas de regulamentação para especificar os critérios ao abrigo dos quais as autoridades competentes podem exigir alterações à declaração de conformidade referida no n.º 4.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de outubro de 2020.
+
+É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

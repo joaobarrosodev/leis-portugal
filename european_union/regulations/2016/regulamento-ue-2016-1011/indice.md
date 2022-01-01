@@ -186,7 +186,7 @@
 
 [Exercício dos poderes de supervisão e imposição de sanções](exercicio-dos-poderes-de-supervisao-e-imposicao-de-sancoes.md)
 
-[Artigo 44.º — Obrigação de cooperar](artigo-0044.md)
+[Artigo 44.º — Obrigação de cooperação](artigo-0044.md)
 
 [Artigo 45.º — Publicação de decisões](artigo-0045.md)
 
@@ -195,6 +195,54 @@
 [Artigo 47.º — Cooperação com a ESMA](artigo-0047.md)
 
 [Artigo 48.º — Sigilo profissional](artigo-0048.md)
+
+## CAPÍTULO 4
+
+### Poderes e competências da ESMA
+
+## Secção 1
+
+### Competências e procedimentos
+
+[Artigo 48.º-A — Exercício dos poderes da ESMA](artigo-0048-a.md)
+
+[Artigo 48.º-B — Pedidos de informação](artigo-0048-b.md)
+
+[Artigo 48.º-C — Investigações de caráter geral](artigo-0048-c.md)
+
+[Artigo 48.º-D — Inspeções no local](artigo-0048-d.md)
+
+## Secção 2
+
+### Sanções administrativas e outras medidas administrativas
+
+[Artigo 48.º-E — Medidas de supervisão por parte da ESMA](artigo-0048-e.md)
+
+[Artigo 48.º-F — Coimas](artigo-0048-f.md)
+
+[Artigo 48.º-G — Sanções pecuniárias compulsórias](artigo-0048-g.md)
+
+[Artigo 48.º-H — Divulgação, natureza, execução e afetação das coimas e sanções pecuniárias compulsórias](artigo-0048-h.md)
+
+## Secção 3
+
+### Procedimentos e revisão
+
+[Artigo 48.º-I — Regras processuais para a tomada de medidas de supervisão e a aplicação de coimas](artigo-0048-i.md)
+
+[Artigo 48.º-J — Audição das pessoas sujeitas à investigação](artigo-0048-j.md)
+
+[Artigo 48.º-K — Controlo da legalidade pelo Tribunal de Justiça](artigo-0048-k.md)
+
+## Secção 4
+
+### Taxas e delegação
+
+[Artigo 48.º-L — Taxas de supervisão](artigo-0048-l.md)
+
+[Artigo 48.º-M — Delegação de funções da ESMA nas autoridades competentes](artigo-0048-m.md)
+
+[Artigo 48.º-N — Medidas transitórias relacionadas com a ESMA](artigo-0048-n.md)
 
 ## TÍTULO VII
 
@@ -272,38 +320,42 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
+> ([^4^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de junho de 2003, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (JO L 235 de 23.9.2003, p. 10).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados do mercado de balcão, às contrapartes centrais e aos repositórios de transações (JO L 201 de 27.7.2012, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1287/2006 da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito às obrigações de manutenção de registos das empresas de investimento, à informação sobre transações, à transparência dos mercados, à admissão à negociação dos instrumentos financeiros e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1287/2006 da Comissão, de 10 de agosto de 2006, que aplica a Diretiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito às obrigações de manutenção de registos das empresas de investimento, à informação sobre transações, à transparência dos mercados, à admissão à negociação dos instrumentos financeiros e aos conceitos definidos para efeitos da referida diretiva (JO L 241 de 2.9.2006, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Decisão (UE) 2016/1841 do Conselho, de 5 de outubro de 2016, relativa à celebração, em nome da União Europeia, do Acordo de Paris adotado no âmbito da Convenção-Quadro das Nações Unidas sobre Alterações Climáticas (JO L 282 de 19.10.2016, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Decisão (UE) 2016/1841 do Conselho, de 5 de outubro de 2016, relativa à celebração, em nome da União Europeia, do Acordo de Paris adotado no âmbito da Convenção-Quadro das Nações Unidas sobre Alterações Climáticas (JO L 282 de 19.10.2016, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
+> ([^8^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173 de 12.6.2014, p. 84).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece regras comuns para o mercado interno da eletricidade e que revoga a Diretiva 2003/54/CE (JO L 211 de 14.8.2009, p. 55).
+> ([^9^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece regras comuns para o mercado interno da eletricidade e que revoga a Diretiva 2003/54/CE (JO L 211 de 14.8.2009, p. 55).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Diretiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece regras comuns para o mercado interno do gás natural e que revoga a Diretiva 2003/55/CE (JO L 211 de 14.8.2009, p. 94).
+> ([^10^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Diretiva 2009/73/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que estabelece regras comuns para o mercado interno do gás natural e que revoga a Diretiva 2003/55/CE (JO L 211 de 14.8.2009, p. 94).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1031/2010 da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade (JO L 302 de 18.11.2010, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) n.º 1031/2010 da Comissão, de 12 de novembro de 2010, relativo ao calendário, administração e outros aspetos dos leilões de licenças de emissão de gases com efeito de estufa, nos termos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade (JO L 302 de 18.11.2010, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^13^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Diretiva 91/674/CEE do Conselho, de 19 de dezembro de 1991, relativa às contas anuais e às contas consolidadas das empresas de seguros (JO L 374 de 31.12.1991, p. 7).
+> ([^15^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).».
+> ([^16^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Diretiva 91/674/CEE do Conselho, de 19 de dezembro de 1991, relativa às contas anuais e às contas consolidadas das empresas de seguros (JO L 374 de 31.12.1991, p. 7).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).»;
+> ([^17^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/96671b96-7b7d-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Diretiva (UE) 2016/943 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativa à proteção de *know-how* e de informações comerciais confidenciais (segredos comerciais) contra a sua aquisição, utilização e divulgação ilegais (JO L 157 de 15.6.2016, p. 1).
+> ([^*1^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).».
+
+> ([^18^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativo aos índices utilizados como índices de referência no quadro de instrumentos e contratos financeiros ou para aferir o desempenho de fundos de investimento e que altera as Diretivas 2008/48/CE e 2014/17/UE e o Regulamento (UE) n.º 596/2014 (JO L 171 de 29.6.2016, p. 1).»;
+
+> ([^19^](http://publications.europa.eu/resource/cellar/004b2f3e-5775-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#src.E0020)) Diretiva (UE) 2016/943 do Parlamento Europeu e do Conselho, de 8 de junho de 2016, relativa à proteção de *know-how* e de informações comerciais confidenciais (segredos comerciais) contra a sua aquisição, utilização e divulgação ilegais (JO L 157 de 15.6.2016, p. 1).

@@ -1,12 +1,16 @@
 ###### Artigo 34.º — Autorização e registo de um administrador
 
-1. Uma pessoa singular ou coletiva localizada na União que pretenda assumir as funções de administrador deve apresentar um pedido à autoridade competente designada ao abrigo do artigo 40.º do Estado-Membro onde essa pessoa está localizada, a fim de receber:
+1.
+
+Uma pessoa singular ou coletiva localizada na União que pretenda assumir as funções de administrador deve apresentar um pedido à autoridade competente designada ao abrigo do artigo 40.º do Estado-Membro onde essa pessoa está localizada, a fim de receber:
 
 a) Uma autorização, se fornecer ou pretender elaborar índices que sejam utilizados ou que pretendam ser utilizados como índices de referência na aceção do presente regulamento,
 
 b) Um registo, se for uma entidade supervisionada mas não um administrador, que elabore ou pretenda elaborar índices que sejam utilizados ou que pretendam ser utilizados como índices de referência na aceção do presente regulamento, com a condição de a atividade de elaboração de índices de referência não ser proibida pela disciplina setorial aplicável à entidade supervisionada e de nenhum dos índices elaborados ser passível de ser considerado um índice de referência crítico; ou
 
 c) Um registo, se elaborar ou pretender elaborar apenas índices de referência passíveis de ser considerados não significativos.
+
+1-A. Caso um ou mais dos índices elaborados pela pessoa a que se refere o n.º 1 possam ser considerados índices de referência críticos, como referido no artigo 20.º, n.º 1, alíneas a) e c), o pedido é dirigido à ESMA.
 
 2. Um administrador autorizado ou registado deve cumprir sempre as condições estabelecidas no presente regulamento e deve notificar a autoridade competente de qualquer alteração substancial das mesmas.
 
@@ -16,7 +20,9 @@ c) Um registo, se elaborar ou pretender elaborar apenas índices de referência 
 
 5. No prazo de 15 dias úteis a contar da receção do pedido, a autoridade competente relevante deve verificar se o pedido está completo e notificar esse facto ao requerente. Caso o pedido esteja incompleto, o requerente deve apresentar as informações adicionais exigidas pela autoridade competente relevante. O prazo a que se refere o presente número é aplicável a partir da data em que essas informações complementares sejam fornecidas pelo requerente.
 
-6. A autoridade competente relevante deve:
+6.
+
+A autoridade competente relevante deve:
 
 a) Examinar o pedido de autorização e adotar uma decisão de autorização ou de recusa de autorização ao requerente no prazo de quatro meses a contar da receção de um pedido completo;
 
