@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Competência](artigo-0003.md)
 
-[Artigo 4.º — Emissão](artigo-0004.md)
+[Artigo 4.º — Procedimentos](artigo-0004.md)
 
 [Artigo 5.º — Encargos](artigo-0005.md)
 

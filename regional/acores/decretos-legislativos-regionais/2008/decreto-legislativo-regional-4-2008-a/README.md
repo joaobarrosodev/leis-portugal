@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-01-01 | Decreto Legislativo Regional n.º 1/2016/A |
 | 2019-01-01 | Decreto Legislativo Regional n.º 1/2019/A |
 | 2020-01-01 | Decreto Legislativo Regional n.º 1/2020/A |
+| 2022-01-01 | Decreto Legislativo Regional n.º 35/2021/A |
