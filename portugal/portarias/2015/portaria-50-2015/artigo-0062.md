@@ -20,9 +20,21 @@ d) Manter, quando aplicável, o sistema de rega tradicional funcional.
 
 a) Não mobilizar o solo;
 
-b) Deter, durante o período de retenção para cada espécie, um efetivo pecuário em pastoreio, do próprio, de ovinos e caprinos com um encabeçamento mínimo de 0,2 CN por hectare de superfície forrageira.
+b) Deter, durante o período de retenção para cada espécie, um efetivo pecuário em pastoreio, do próprio, de ovinos, caprinos e bovinos com um encabeçamento mínimo de 0,2 CN por hectare de superfície forrageira.
 
-4 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento referido na alínea b) do número anterior passa para um mínimo de 0,1 CN/ha de superfície forrageira.
+4 - Os beneficiários do apoio previsto no presente capítulo, no caso do olival, da vinha e de culturas frutícolas, exceto pinheiro manso devem ainda, durante todo o período de compromisso:
+
+a) Garantir um bom estado vegetativo e sanitário das árvores e das espécies arbustivas, nomeadamente através de podas, procedendo regularmente à colheita;
+
+b) Controlar a vegetação lenhosa espontânea de altura superior a 50 cm, para que não ocupe mais de 10 % da superfície sob compromisso;
+
+c) Realizar as mobilizações do solo segundo as curvas de nível nas subparcelas inseridas em parcelas com IQFP superior a 2;
+
+d) Garantir a existência de vegetação de cobertura do solo no período entre 15 de novembro a 1 de março, com controlo do desenvolvimento vegetativo através de pastoreio, ou de cortes sem enterramento.
+
+5 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento referido na alínea b) do número anterior passa para um mínimo de 0,1 CN/ha de superfície forrageira.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 331/2021 - Diário da República n.º 253/2021, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/331-2021-176907500), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 144/2018 - Diário da República n.º 97/2018, Série I de 2018-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/144-2018-115360040), em vigor a partir de 2018-05-22, produz efeitos a partir de 2018-01-01
 
