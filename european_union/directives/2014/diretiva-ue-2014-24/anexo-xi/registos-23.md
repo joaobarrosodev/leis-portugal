@@ -1,4 +1,4 @@
-### REGISTOS ([^23^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0024))
+### REGISTOS ([^23^](http://publications.europa.eu/resource/cellar/e982c48b-5789-11ec-91ac-01aa75ed71a1.0019.02/DOC_2#E0024))
 
 São os seguintes os registos profissionais e as declarações e certificados correspondentes para cada Estado-Membro:
 
@@ -16,7 +16,7 @@ São os seguintes os registos profissionais e as declarações e certificados co
 
 — na Irlanda, o operador económico pode ser convidado a apresentar um certificado emitido pelo «Registrar of Companies» ou pelo «Registrar of Friendly Societies», ou, se dele não dispuser, um certificado em que se ateste ter o interessado declarado, sob compromisso de honra, que exerce a profissão em questão no país onde se encontra estabelecido, em lugar específico e sob firma determinada;
 
-— na Grécia, o «Μητρώο Εργοληπτικών Επιχειρήσεων — ΜΕΕΠ» do Ministério do Ambiente, Ordenamento do Território e Obras Públicas (Υ.ΠΕ.ΧΩ.Δ.Ε), no caso dos contratos de empreitada de obras públicas; o «Βιοτεχνικό ή Εμπορικό ή Βιομηχανικό Επιμελητήριο» e o «Μητρώο Κατασκευαστών Αμυντικού Υλικού», no caso dos contratos de fornecimentos; no caso dos contratos de serviços, o prestador de serviços pode ser convidado a apresentar uma declaração de exercício da profissão em causa, reconhecida em notário; nos casos previstos na legislação nacional em vigor, para a prestação de serviços de investigação conforme referidos no Anexo I, o registo profissional «Μητρώο Μελετητών» e o «Μητρώο Γραφείων Μελετών»;
+— na Grécia, o «Μητρώο Εργοληπτικών Επιχειρήσεων — ΜΕΕΠ» do Ministério do Ambiente, Ordenamento do Território e Obras Públicas (Υ.ΠΕ.ΧΩ.Δ.Ε), no caso dos contratos de empreitada de obras públicas; o «Βιοτεχνικό ή Εμπορικό ή Βιομηχανικό Επιμελητήριο» e o «Μητρώο Κατασκευαστών Αμυντικού Υλικού», no caso dos contratos de fornecimentos; no caso dos contratos de serviços, o prestador de serviços pode ser convidado a apresentar uma declaração de exercício da profissão em causa, reconhecida em notário; [**►C1**](http://publications.europa.eu/resource/celex/32014L0024R%2817%29) nos casos previstos na legislação nacional em vigor, para a prestação de serviços de investigação, o registo profissional**◄** «Μητρώο Μελετητών» e o «Μητρώο Γραφείων Μελετών»;
 
 — em Espanha, o «Registro Oficial de Licitadores y Empresas Clasificadas del Estado» no que respeita aos contratos de empreitada de obras e serviços, e, no caso de contratos de fornecimentos, o «Registro Mercantil» ou, caso não exista inscrição neste registo, um certificado em que se ateste ter o interessado declarado, sob compromisso de honra, que exerce a profissão em questão;
 

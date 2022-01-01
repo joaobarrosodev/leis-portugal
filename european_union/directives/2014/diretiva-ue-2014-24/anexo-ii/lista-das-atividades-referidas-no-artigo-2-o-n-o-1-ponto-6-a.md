@@ -2,7 +2,7 @@
 
 Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura CPV.
 
-| NACE Rev. 1 [(^1^)](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0022) | Código CPV |  |  |  |  |
+| NACE Rev. 1 [(^1^)](http://publications.europa.eu/resource/cellar/e982c48b-5789-11ec-91ac-01aa75ed71a1.0019.02/DOC_2#E0022) | Código CPV |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | SECÇÃO F | CONSTRUÇÃO |  |  |  |  |
 | Divisão | Grupo | Classe | Objeto | Notas |  |
@@ -29,4 +29,4 @@ Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável 
 |  |  | 45,45 | Atividades de acabamento, n.e. | Esta classe inclui: — instalação de piscinas privadas, — limpeza a vapor ou com jato de areia e outras atividades semelhantes em exteriores de edifícios, — outras obras de acabamento de edifícios n.e. Esta classe não inclui: — limpeza interior de edifícios e de outras estruturas, ver 74.70. | 45212212 e DA04 45450000 |
 |  | 45,5 |  | Aluguer de equipamento de construção e de demolição com operador |  | 45500000 |
 |  |  | 45,50 | Aluguer de equipamento de construção e de demolição com operador | Esta classe não inclui: — aluguer de maquinaria e equipamento de construção ou demolição sem operador, ver 71.32. | 45500000 |
-| (^1^)Regulamento (CEE) n.º 3037/90 do Conselho, de 9 de outubro de 1990, relativo à nomenclatura estatística das atividades económicas na Comunidade Europeia (JO L 293 de 24.10.1990, p. 1). |  |  |  |  |  |
+| (^1^) Regulamento (CEE) n.º 3037/90 do Conselho, de 9 de outubro de 1990, relativo à nomenclatura estatística das atividades económicas na Comunidade Europeia (JO L 293 de 24.10.1990, p. 1). |  |  |  |  |  |

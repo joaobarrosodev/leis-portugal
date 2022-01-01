@@ -18,7 +18,9 @@ b) Ao processo de abertura de um novo concurso no âmbito de um acordo-quadro;
 
 c) À determinação, em conformidade com o artigo 33.o, n.o 4, alíneas a) ou b), dos operadores económicos partes no acordo-quadro que devem executar determinada tarefa.
 
-4. Várias autoridades adjudicantes de Estados-Membros diferentes podem juntar-se para adjudicar um contrato público, celebrar um acordo-quadro ou gerir um sistema de aquisição dinâmico. Podem igualmente, na medida estabelecida no artigo 33.o, n.o 2, segundo parágrafo, adjudicar contratos baseados no acordo-quadro ou no sistema de aquisição dinâmico. A menos que os elementos necessários estejam regulamentados por um acordo internacional celebrado entre os Estados-Membros em causa, as autoridades adjudicantes participantes celebram um acordo que determina:
+4.
+
+Várias autoridades adjudicantes de Estados-Membros diferentes podem juntar-se para adjudicar um contrato público, celebrar um acordo-quadro ou gerir um sistema de aquisição dinâmico. Podem igualmente, na medida estabelecida no artigo 33.o, n.o 2, segundo parágrafo, adjudicar contratos baseados no acordo-quadro ou no sistema de aquisição dinâmico. A menos que os elementos necessários estejam regulamentados por um acordo internacional celebrado entre os Estados-Membros em causa, as autoridades adjudicantes participantes celebram um acordo que determina:
 
 a) As responsabilidades das partes e as disposições nacionais aplicáveis;
 
@@ -26,7 +28,9 @@ b) A organização interna do procedimento de contratação, nomeadamente a sua 
 
 A autoridade adjudicante participante cumpre as obrigações que lhe incumbem por força da presente diretiva ao adquirir obras, fornecimentos ou serviços junto de uma autoridade adjudicante responsável pelo procedimento de contratação. Ao determinarem as responsabilidades e a lei nacional aplicável em conformidade com a alínea a), as autoridades adjudicantes participantes podem optar por atribuir responsabilidades a uma ou mais das autoridades adjudicantes participantes e determinar as disposições nacionais aplicáveis do respetivo Estado-Membro. A atribuição de responsabilidades e o direito nacional aplicável daí resultante devem ser mencionados nos documentos do concurso para contratos públicos adjudicados conjuntamente.
 
-5. Quando várias autoridades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0009)) ou outras entidades instituídas ao abrigo do direito da União, as autoridades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica conjunta, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
+5.
+
+Quando várias autoridades adjudicantes de Estados-Membros diferentes tiverem criado uma entidade comum, nomeadamente agrupamentos europeus de cooperação territorial ao abrigo do Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e982c48b-5789-11ec-91ac-01aa75ed71a1.0019.02/DOC_2#E0009)) ou outras entidades instituídas ao abrigo do direito da União, as autoridades adjudicantes participantes devem definir, através de uma decisão do órgão competente da entidade jurídica conjunta, qual a regulamentação nacional em matéria de contratos públicos que será aplicável, de um dos seguintes Estados-Membros:
 
 a) Disposições nacionais do Estado-Membro onde a entidade jurídica conjunta tem a sua sede social;
 

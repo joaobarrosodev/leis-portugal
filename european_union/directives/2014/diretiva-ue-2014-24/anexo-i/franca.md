@@ -1,4 +1,154 @@
-### 3. Organismos nacionais de direito público
+#### FRANÇA
+
+Services du Premier ministre
+
+Ministère chargé de la santé, de la jeunesse et des sports
+
+Ministère chargé de l’intérieur, de l’outre-mer et des collectivités territoriales
+
+Ministère chargé de la justice
+
+Ministère chargé de la défense
+
+Ministère chargé des affaires étrangères et européennes
+
+Ministère chargé de l’éducation nationale
+
+Ministère chargé de l’économie, des finances et de l’emploi
+
+Secrétariat d’Etat aux transports
+
+Secrétariat d’Etat aux entreprises et au commerce extérieur
+
+Ministère chargé du travail, des relations sociales et de la solidarité
+
+Ministère chargé de la culture et de la communication
+
+Ministère chargé du budget, des comptes publics et de la fonction publique
+
+Ministère chargé de l’agriculture et de la pêche
+
+Ministère chargé de l’enseignement supérieur et de la recherche
+
+Ministère chargé de l’écologie, du développement et de l’aménagement durables
+
+Secrétariat d’Etat à la fonction publique
+
+Ministère chargé du logement et de la ville
+
+Secrétariat d’Etat à la coopération et à la francophonie
+
+Secrétariat d’Etat à l’outre-mer
+
+Secrétariat d’Etat à la jeunesse, des sports et de la vie associative
+
+Secrétariat d’Etat aux anciens combattants
+
+Ministère chargé de l’immigration, de l’intégration, de l’identité nationale et du co-développement
+
+Secrétariat d’Etat en charge de la prospective et de l’évaluation des politiques publiques
+
+Secrétariat d’Etat aux affaires européennes,
+
+Secrétariat d’Etat aux affaires étrangères et aux droits de l’homme
+
+Secrétariat d’Etat à la consommation et au tourisme
+
+Secrétariat d’Etat à la politique de la ville
+
+Secrétariat d’Etat à la solidarité
+
+Secrétariat d’Etat en charge de l’industrie et de la consommation
+
+Secrétariat d’Etat en charge de l’emploi
+
+Secrétariat d’Etat en charge du commerce, de l’artisanat, des PME, du tourisme et des services
+
+Secrétariat d’Etat en charge de l’écologie
+
+Secrétariat d’Etat en charge du développement de la région-capitale
+
+Secrétariat d’Etat en charge de l’aménagement du territoire
+
+Présidence de la République
+
+Assemblée Nationale
+
+Sénat
+
+Conseil constitutionnel
+
+Conseil économique et social
+
+Conseil supérieur de la magistrature
+
+Agence française contre le dopage
+
+Autorité de contrôle des assurances et des mutuelles
+
+Autorité de contrôle des nuisances sonores aéroportuaires
+
+Autorité de régulation des communications électroniques et des postes
+
+Autorité de sûreté nucléaire
+
+Autorité indépendante des marchés financiers
+
+Comité national d’évaluation des établissements publics à caractère scientifique, culturel et professionnel
+
+Commission d’accès aux documents administratifs
+
+Commission consultative du secret de la défense nationale
+
+Commission nationale des comptes de campagne et des financements politiques
+
+Commission nationale de contrôle des interceptions de sécurité
+
+Commission nationale de déontologie de la sécurité
+
+Commission nationale du débat public
+
+Commission nationale de l’informatique et des libertés
+
+Commission des participations et des transferts
+
+Commission de régulation de l’énergie
+
+Commission de la sécurité des consommateurs
+
+Commission des sondages
+
+Commission de la transparence financière de la vie politique
+
+Conseil de la concurrence
+
+Conseil des ventes volontaires de meubles aux enchères publiques
+
+Conseil supérieur de l’audiovisuel
+
+Défenseur des enfants
+
+Haute autorité de lutte contre les discriminations et pour l’égalité
+
+Haute autorité de santé
+
+Médiateur de la République
+
+Cour de justice de la République
+
+Tribunal des Conflits
+
+Conseil d’Etat
+
+Cours administratives d’appel
+
+Tribunaux administratifs
+
+Cour des Comptes
+
+Chambres régionales des Comptes
+
+Cours et tribunaux de l’ordre judiciaire (Cour de Cassation, Cours d’Appel, Tribunaux d’instance et Tribunaux de grande instance)
 
 Académie de France à Rome
 
@@ -299,3 +449,13 @@ Palais de la découverte
 Parcs nationaux
 
 Universités
+
+Union des groupements d’achats publics (UGAP)
+
+Agence Nationale pour l’emploi (A.N.P.E)
+
+Caisse Nationale des Allocations Familiales (CNAF)
+
+Caisse Nationale d’Assurance Maladie des Travailleurs Salariés (CNAMS)
+
+Caisse Nationale d’Assurance-Vieillesse des Travailleurs Salariés (CNAVTS)

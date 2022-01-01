@@ -12,11 +12,13 @@ Até 18 de abril de 2017 e em seguida de três em três anos, os Estados-Membros
 
 A Comissão pode, a intervalos não superiores a três anos, solicitar aos Estados-Membros que prestem informações sobre a aplicação prática das políticas estratégicas nacionais de contratação pública.
 
-Para efeitos do disposto no presente número e no n.o 4 do presente artigo, as PME são entendidas na aceção da Recomendação 2003/361/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0018)).
+Para efeitos do disposto no presente número e no n.o 4 do presente artigo, as PME são entendidas na aceção da Recomendação 2003/361/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/e982c48b-5789-11ec-91ac-01aa75ed71a1.0019.02/DOC_2#E0018)).
 
 Com base nas informações recebidas nos termos do presente número, a Comissão publica periodicamente um relatório sobre a execução e as melhores práticas das políticas nacionais em matéria de contratação pública no mercado interno.
 
-4. Os Estados-Membros devem assegurar:
+4.
+
+Os Estados-Membros devem assegurar:
 
 a) O acesso gratuito a informações e orientações sobre a interpretação e aplicação do direito de adjudicação de contratos públicos da União, com vista a auxiliar as autoridades adjudicantes e os operadores económicos, em particular as PME, na aplicação correta das regras de adjudicação de contratos públicos da União; e
 
@@ -24,7 +26,9 @@ b) A disponibilização de apoio às autoridades adjudicantes no que respeita à
 
 5. Sem prejuízo dos procedimentos gerais e dos métodos de trabalho estabelecidos pela Comissão para as suas comunicações e os seus contactos com os Estados-Membros, estes designam um ponto de referência para a cooperação com a Comissão no que diz respeito à aplicação da legislação relativa à contratação pública.
 
-6. As autoridades adjudicantes conservam, pelo menos durante o prazo de vigência do contrato, cópias de todos os contratos celebrados com um valor igual ou superior a:
+6.
+
+As autoridades adjudicantes conservam, pelo menos durante o prazo de vigência do contrato, cópias de todos os contratos celebrados com um valor igual ou superior a:
 
 a) 1 000 000 EUR para os contratos públicos de fornecimentos ou de serviços;
 
