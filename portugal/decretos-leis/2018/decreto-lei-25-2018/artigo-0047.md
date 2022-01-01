@@ -15,3 +15,5 @@ c) O valor investido na exibição das obras cinematográficas, discriminando o 
 4 - As entidades que não exerçam a atividade de exibição cinematográfica a título principal, nos termos da alínea e) do artigo 2.º da Lei n.º 55/2012, de 6 de setembro, na sua redação atual, não estão sujeitas às obrigações previstas no presente artigo.
 
 5 - Para efeitos do n.º 6 do artigo 17.º da Lei n.º 55/2012, de 6 de setembro, na sua redação atual, o ICA, I. P., verifica o cumprimento do disposto nos números anteriores.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 74/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411), em vigor a partir de 2022-01-01

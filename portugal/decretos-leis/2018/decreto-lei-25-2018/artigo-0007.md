@@ -49,3 +49,5 @@ i) 10 % para obras de animação ou obras destinadas a públicos infantojuvenis.
 6 - No programa de apoio à internacionalização, no âmbito do subprograma de apoio à divulgação e promoção internacional de obras nacionais, o apoio não pode exceder 80 % do custo suportado pelo beneficiário com a participação e promoção de obras selecionadas para festivais internacionais.
 
 7 - A aplicação das majorações previstas nas alíneas b), c), e), f) e g) do n.º 5 é feita contra verificação das condições de majoração, após a entrega de cópia da obra concluída e pronta para difusão, e contra certificação das contas finais do projeto e da contabilização final dos apoios públicos obtidos.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 74/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411), em vigor a partir de 2022-01-01

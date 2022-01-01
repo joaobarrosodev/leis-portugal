@@ -4,7 +4,7 @@ Para efeitos do disposto no presente decreto-lei, aplicam-se, para além das con
 
 a) «Associações do setor», entidades sem fins lucrativos que trabalhem em prol do desenvolvimento do cinema e do audiovisual português, nomeadamente na sua internacionalização, promoção e divulgação, não se confundindo com as atividades de distribuidor, exibidor ou produtor cinematográfico;
 
-b) «Coprodução internacional», a coprodução efetuada por, pelo menos, uma empresa produtora nacional, podendo a participação portuguesa ser minoritária, desde que a coprodução seja efetuada ao abrigo de acordos internacionais, bilaterais ou multilaterais em matéria de coprodução cinematográfica ou audiovisual de que Portugal seja parte;
+b) (Revogada.)
 
 c) «Curta-metragem», a obra cinematográfica que tenha uma duração inferior a 60 minutos;
 
@@ -28,7 +28,7 @@ l) «Obra de animação», a obra composta por uma percentagem mínima de 70 % d
 
 m) «Obra multimédia», a obra criativa cinematográfica ou audiovisual cuja exploração económica inclua a distribuição e acesso em rede, designadamente a Internet e outros meios de comunicação eletrónica, como canal de distribuição no primeiro ano de distribuição, através de qualquer serviço, plataforma ou tecnologia, podendo implicar variantes e adaptações de um conteúdo base;
 
-n) «Produção», a execução da obra, após as fases de escrita, pesquisa e desenvolvimento, até à obtenção da versão definitiva;
+n) (Revogada.)
 
 o) «Programas artísticos», as obras audiovisuais passíveis de proteção inicial pelo direito de autor em Portugal destinadas à promoção e divulgação das artes em geral, bem como à difusão em televisão ou qualquer outra forma de transmissão de representações artísticas;
 
@@ -40,6 +40,8 @@ r) «Programas musicais», as obras audiovisuais passíveis de proteção inicia
 
 s) «Promoção», a atividade de divulgação de obra cinematográfica ou audiovisual por qualquer meio, necessária à distribuição, exibição e divulgação da obra, podendo iniciar-se antes da conclusão da mesma, nomeadamente durante a fase de produção, incluindo a produção de spots e outros suportes publicitários e respetiva transmissão, difusão e exibição;
 
-t) «Série de televisão», a obra audiovisual constituída por um conjunto de episódios de ficção, animação ou documentário, com título genérico comum destinado a ser difundido de forma sucessiva e continuada, podendo cada episódio corresponder a uma unidade narrativa ou remeter para a sua continuação no episódio seguinte, até um limite máximo de 26 episódios por temporada, ou 1000 minutos no caso de séries de animação;
+t) (Revogada.)
 
 u) «Telefilme», a obra audiovisual unitária de ficção, de duração igual ou superior a sessenta minutos, destinada a ter uma difusão em televisão.
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 74/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411), em vigor a partir de 2022-01-01

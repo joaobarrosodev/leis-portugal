@@ -19,3 +19,5 @@ f) A importância total sobre que recaiu a taxa;
 g) O montante de contribuição liquidado.
 
 3 - Os responsáveis a que se refere o número anterior estão ainda obrigados a entregar ao ICA, I. P., as tabelas de preços aplicáveis aos serviços de comunicação comercial audiovisual, no prazo de 10 dias úteis após a respetiva elaboração ou após quaisquer alterações.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 74/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411), em vigor a partir de 2022-01-01

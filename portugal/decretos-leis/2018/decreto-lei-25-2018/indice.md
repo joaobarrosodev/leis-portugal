@@ -185,3 +185,5 @@
 [Artigo 64.º — Norma revogatória](artigo-0064.md)
 
 [Artigo 65.º — Entrada em vigor](artigo-0065.md)
+
+[Assinatura](assinatura.md)

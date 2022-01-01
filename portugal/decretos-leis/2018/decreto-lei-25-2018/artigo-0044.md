@@ -49,3 +49,5 @@ d) O valor do investimento efetuado, nomeadamente para efeitos de aplicação da
 12 - Para efeitos do cumprimento das obrigações de investimento, é tomado em consideração o momento da assunção do compromisso, no caso da concessionária de serviço público, e o momento da contratualização, para os operadores de televisão privados, exceto no caso da promoção, em que é considerado o momento da difusão.
 
 13 - Para efeitos do n.º 8 do artigo 14.º da Lei n.º 55/2012, de 6 de setembro, na sua redação atual, o ICA, I. P., verifica o cumprimento do disposto nos números anteriores.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 74/2021 - Diário da República n.º 165/2021, Série I de 2021-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411), em vigor a partir de 2022-01-01
