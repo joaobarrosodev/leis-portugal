@@ -94,7 +94,19 @@
 
 [Artigo 34.º — Comunicação das decisões judiciais para efeito de registo](artigo-0034.md)
 
-### Capítulo VII — Disposições finais e transitórias
+### Capítulo VII — Fiscalização e regime sancionatório
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
+
+[Artigo 34.º-A — Contraordenações](artigo-0034-a.md)
+
+[Artigo 34.º-B — Determinação da medida da coima](artigo-0034-b.md)
+
+[Artigo 34.º-C — Fiscalização, instrução e aplicação de coimas](artigo-0034-c.md)
+
+### Capítulo VIII — Disposições finais e transitórias
+
+> Aditado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 [Artigo 35.º — Serviço de registo](artigo-0035.md)
 

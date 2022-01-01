@@ -20,4 +20,8 @@ h) Consagrem, a favor de quem as predisponha, a faculdade de modificar as presta
 
 i) Limitem, sem justificação, a faculdade de interpelar.
 
+j) Estabeleçam, a favor de quem as predisponha, comissões remuneratórias excessivas ou que sejam discriminatórias em função da nacionalidade ou do local do estabelecimento da contraparte, sem prejuízo da legislação especificamente aplicável no âmbito dos serviços financeiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2021 - Diário da República n.º 236/2021, Série I de 2021-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2021-175506671), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15

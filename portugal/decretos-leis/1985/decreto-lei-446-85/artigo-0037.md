@@ -2,4 +2,6 @@
 
 Ficam ressalvadas todas as disposições legais que, em concreto, se mostrem mais favoráveis ao aderente que subscreva ou aceite propostas que contenham cláusulas não negociadas individualmente.
 
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
+
 > Aditado pelo/a [Decreto-Lei n.º 220/95 - Diário da República n.º 201/1995, Série I-A de 1995-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1995-548467), em vigor a partir de 1995-09-15
