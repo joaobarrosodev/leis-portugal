@@ -2,7 +2,7 @@
 
 1 - Constitui contraordenação económica muito grave:
 
-a) A violação do disposto no n.º 4 do artigo 4.º, no n.º 1 do artigo 5.º, nas alíneas a) a h) do n.º 1 e nos n.os 3, 4 e 5 do artigo 7.º e nas alíneas a) a e) do artigo 7.º-B;
+a) A violação do disposto no n.º 4 do artigo 4.º, no n.º 1 do artigo 5.º, no artigo 5.º-A, nas alíneas a) a h) do n.º 1 e nos n.os 3, 4 e 5 do artigo 7.º e nas alíneas a) a e) do artigo 7.º-B;
 
 b) (Revogada.)
 
@@ -19,6 +19,8 @@ a) A violação do disposto nos n.os 2 e 5 do artigo 4.º e no artigo 7.º-C;
 b) A não prestação ou a prestação de informações falsas, inexatas ou incompletas, em resposta a pedido da entidade fiscalizadora.
 
 3 - A tentativa e a negligência são puníveis nos termos do Regime Jurídico das Contraordenações Económicas (RJCE).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2021 - Diário da República n.º 236/2021, Série I de 2021-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2021-175506671), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76/2021 - Diário da República n.º 167/2021, Série I de 2021-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2021-170322928), em vigor a partir de 2021-11-01
 

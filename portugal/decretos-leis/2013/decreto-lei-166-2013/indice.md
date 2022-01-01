@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Venda com prejuízo](artigo-0005.md)
 
+[Artigo 5.º-A — Oferta de bens ou serviços de alojamento por prestador intermediário de serviços em plataforma eletrónica](artigo-0005-a.md)
+
 [Artigo 6.º — Recusa de venda de bens ou de prestação de serviços](artigo-0006.md)
 
 [Artigo 7.º — Práticas negociais abusivas](artigo-0007.md)
