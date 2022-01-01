@@ -6,4 +6,6 @@
 
 3 - O disposto no número anterior abrange todos os profissionais integrados na carreira de técnico de diagnóstico e terapêutica ora extinta, independentemente da profissão em que se integrem, desde que elencada no artigo 2.º do Decreto-Lei n.º 320/99, de 11 de agosto.
 
-4 - Na transição para a carreira especial de TSDT nos termos previstos nos números anteriores, os trabalhadores são reposicionados de acordo com o regime estabelecido no artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, mantido em vigor pela alínea c) do n.º 1 do artigo 42.º da Lei n.º 35/2014, de 20 de junho, alterada pelas Leis n.os 84/2015, de 7 de agosto, 18/2016, de 20 de junho, 42/2016, de 28 de dezembro, e 25/2017, de 30 de maio.
+4 - Na transição para a carreira especial de TSDT nos termos previstos nos números anteriores, os trabalhadores são reposicionados de acordo com o regime estabelecido no artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, mantido em vigor pela alínea c) do n.º 1 do artigo 42.º da Lei n.º 35/2014, de 20 de junho, com as adaptações constantes do Decreto-Lei n.º 25/2019, de 11 de fevereiro.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 34/2021 - Diário da República n.º 110/2021, Série I de 2021-06-08](https://diariodarepublica.pt/dr/detalhe/lei/34-2021-164798789), em vigor a partir de 2022-01-01
