@@ -1,17 +1,15 @@
-###### Artigo 20.º — Centros de interface tecnológicos
+###### Artigo 20.º — Centros de tecnologia e inovação
 
-1 - Os centros de interface tecnológicos são as entidades que atuam no espaço intermédio do sistema de inovação, desenvolvendo e fomentando processos de investigação e inovação, com o objetivo de acelerar a integração de novos processos, serviços ou produtos baseados em conhecimento científico e tecnológico e de elevado valor acrescentado, nas empresas e no tecido produtivo.
+1 - Os centros de tecnologia e inovação, adiante CTI, são as entidades que atuam no espaço intermédio do sistema de inovação e que se dedicam à produção, difusão e transmissão de conhecimento, orientado para as empresas e para a criação de valor económico, contribuindo para a prossecução de objetivos de política pública e para o incremento do valor acrescentado e a qualificação da oferta nacional.
 
-2 - Os centros de interface tecnológicos assumem as seguintes tipologias:
+2 - O regime jurídico aplicável aos CTI, regulamenta o seu processo de reconhecimento, os princípios gerais da sua atividade, os métodos de avaliação e o modelo de financiamento.
 
-a) Centros tecnológicos, que são entidades de apoio técnico e tecnológico a empresas de um mesmo setor industrial ou de setores afins ou complementares, dotadas de capacidade técnica e tecnológica própria; e
+3 - (Revogado.)
 
-b) Centros de valorização e transferência de tecnologia, que são entidades que favorecem o desenvolvimento de setores emergentes e a incorporação de tecnologias de uso geral em setores tradicionais para a diversificação e melhoria da competitividade do tecido empresarial.
+4 - (Revogado.)
 
-3 - O reconhecimento de uma entidade como centro de interface tecnológico é efetuado por despacho do membro do Governo responsável pela área da economia, sob proposta da ANI, S. A.
+5 - (Revogado.)
 
-4 - O regime de financiamento dos centros de interface tecnológicos é aprovado por portaria do membro do Governo responsável pela área da economia.
+6 - (Revogado.)
 
-5 - O acompanhamento da atividade dos centros de interface tecnológicos compete à ANI, S. A.
-
-6 - O disposto nos números anteriores não prejudica a aplicação da legislação e regulamentação especial aplicável aos centros tecnológicos, designadamente o Decreto-Lei n.º 249/86, de 25 de agosto, na sua redação atual, e aos centros de interface tecnológicos, designadamente o disposto no Decreto-Lei n.º 86-C/2016, de 29 de dezembro, na sua redação atual, e na Portaria n.º 258/2017, de 21 de agosto.
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 126-B/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2021-176907547), em vigor a partir de 2022-01-01

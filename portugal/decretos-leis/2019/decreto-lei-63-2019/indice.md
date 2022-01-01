@@ -48,7 +48,7 @@
 
 [Artigo 19.º — Laboratório colaborativo](artigo-0019.md)
 
-[Artigo 20.º — Centros de interface tecnológicos](artigo-0020.md)
+[Artigo 20.º — Centros de tecnologia e inovação](artigo-0020.md)
 
 [Artigo 21.º — Infraestruturas de ciência e tecnologia](artigo-0021.md)
 
@@ -125,3 +125,5 @@
 [Artigo 48.º — Norma revogatória](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)

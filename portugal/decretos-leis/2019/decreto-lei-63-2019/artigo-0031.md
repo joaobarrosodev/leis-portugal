@@ -20,7 +20,7 @@ c) O presidente da ANI, S. A.;
 
 d) O presidente do IAPMEI - Agência para a Competitividade e Inovação, I. P. (IAPMEI, I. P.);
 
-e) Até 20 individualidades de reconhecido mérito representantes das instituições de I&D, dos centos de interface tecnológicos, das instituições de ensino superior, dos centros académicos clínicos, de redes e consórcios de ciência e tecnologia, do meio empresarial e da comunidade científica internacional.
+e) Até 20 individualidades de reconhecido mérito representantes das instituições de I&D, dos centros de tecnologia e inovação, das instituições de ensino superior, dos centros académicos clínicos, de redes e consórcios de ciência e tecnologia, do meio empresarial e da comunidade científica internacional.
 
 4 - Os membros do CNCTI referidos nas alíneas a) e e) do número anterior são designados por despacho do Primeiro-Ministro, sob proposta dos membros do Governo responsáveis pelas áreas da economia, da ciência e tecnologia e do ensino superior.
 
@@ -34,7 +34,7 @@ b) Comissão dos laboratórios associados, integrando representantes de todos os
 
 c) Comissão dos laboratórios colaborativos, integrando representantes de todos os laboratórios colaborativos;
 
-d) Comissão dos centros de interface tecnológicos, integrando representantes de todos os centros de interface tecnológicos;
+d) Comissão dos CTI, integrando representantes de todos os CTI;
 
 e) Comissão dos centros académicos clínicos, integrando representantes de todos os centros académicos clínicos;
 
@@ -43,3 +43,5 @@ f) Comissões temáticas, em qualquer área do conhecimento, integrando investig
 7 - Compete ao presidente do CNCTI a articulação entre o plenário e as comissões autónomas.
 
 8 - O CNCTI aprova o seu regimento.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 126-B/2021 - Diário da República n.º 253/2021, 2º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2021-176907547), em vigor a partir de 2022-01-01
