@@ -58,6 +58,10 @@
 
 [Artigo 15.º — Proibição de práticas discriminatórias](anexo/artigo-0015.md)
 
+[Artigo 15.º-A — Acordo nacional de acesso ao crédito e a seguros](anexo/artigo-0015-a.md)
+
+[Artigo 15.º-B — Situações equiparadas](anexo/artigo-0015-b.md)
+
 ### Capítulo II — Formação do contrato
 
 #### Secção I — Sujeitos
