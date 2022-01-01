@@ -54,7 +54,7 @@
 
 [Artigo 19.º — Tipos de suplementos](artigo-0019.md)
 
-[Artigo 20.º — Suplemento por serviço nas forças de segurança](artigo-0020.md)
+[Artigo 20.º — Suplemento por serviço e risco nas forças de segurança](artigo-0020.md)
 
 [Artigo 21.º — Suplemento especial de serviço](artigo-0021.md)
 
