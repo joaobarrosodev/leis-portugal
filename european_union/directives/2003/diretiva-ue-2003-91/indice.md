@@ -28,6 +28,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d1346e18-9f77-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu).
+> ([^*1^](http://publications.europa.eu/resource/cellar/8835a6b2-53c6-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d1346e18-9f77-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV (www.upov.int).
+> ([^*2^](http://publications.europa.eu/resource/cellar/8835a6b2-53c6-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV (www.upov.int).
