@@ -56,7 +56,11 @@ b) Um representante da direção regional de agricultura territorialmente compet
 
 c) Um representante da ANPC.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356) Os pareceres vinculativos da Comissão de Defesa da Floresta, previstos neste artigo, ficam suspensos, Até 90 dias após a cessação do estado de emergência, decretado pelo Decreto do Presidente da República n.º 20-A/2020, de 17 de abril.
+
 > Nota: [Artigo 3.º, Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707) Enquanto a portaria referida no n.º 7 do artigo 16.º do Decreto-Lei n.º 124/2006, de 28 de junho, na redação dada pelo presente decreto-lei, não for publicada, o enquadramento das regras a que obedecem a análise de risco e as medidas excecionais cabe à Comissão Municipal de Defesa da Floresta.
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707), em vigor a partir de 2019-01-22
 

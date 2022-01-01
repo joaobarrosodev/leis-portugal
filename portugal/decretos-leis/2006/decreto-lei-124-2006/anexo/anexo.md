@@ -26,6 +26,8 @@ IV. No caso de faixas de gestão de combustível que abranjam arvoredo classific
 
 V. A aplicação dos critérios estabelecidos nos pontos anteriores pode ser excecionada mediante pedido apresentado pela entidade responsável pela gestão de combustível, quando da aplicação dos mesmos possa resultar um risco significativo e fundamentado para a estabilidade dos solos e taludes de vias rodo ou ferroviárias, através de despacho dos membros do Governo responsáveis pelas áreas da proteção civil e das infraestruturas.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2018 - Diário da República n.º 32/2018, Série I de 2018-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2018-114685734), em vigor a partir de 2018-02-15
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18

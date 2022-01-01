@@ -20,4 +20,6 @@ c) Quando se verifique o índice de risco de incêndio de níveis elevado e supe
 
 4 - Fora do período crítico, e desde que se verifique o índice de risco de incêndio de níveis elevado e superior, a circulação de pessoas no interior das áreas referidas no n.º 1 fica sujeita às medidas referidas na alínea c) do n.º 2.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18

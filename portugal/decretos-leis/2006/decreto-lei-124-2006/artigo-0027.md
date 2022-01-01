@@ -18,6 +18,8 @@ b) Receber os pedidos e comunicações prévias e instruir os procedimentos de a
 
 7 - A realização de queimadas sem autorização e sem o acompanhamento definido no presente artigo, deve ser considerada uso de fogo intencional.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707), em vigor a partir de 2019-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18

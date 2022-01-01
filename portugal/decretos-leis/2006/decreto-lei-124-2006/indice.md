@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Sistema de Defesa da Floresta contra Incêndios](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Planeamento de defesa da floresta contra incêndios
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 #### Secção I — Comissões de defesa da floresta
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
 
@@ -28,6 +34,8 @@
 
 #### Secção II — Elementos de planeamento
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 4.º — Índice de risco de incêndio rural](artigo-0004.md)
 
 [Artigo 5.º — Classificação do continente segundo a perigosidade de incêndio rural](artigo-0005.md)
@@ -35,6 +43,8 @@
 [Artigo 6.º — Zonas críticas](artigo-0006.md)
 
 #### Secção III — Planeamento da defesa da floresta contra incêndios
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 7.º — Planeamento da defesa da floresta contra incêndios](artigo-0007.md)
 
@@ -48,7 +58,11 @@
 
 ### Capítulo III — Medidas de organização do território, de silvicultura e de infra-estruturação
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 #### Secção I — Organização do território
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 12.º — Redes de defesa da floresta contra incêndios](artigo-0012.md)
 
@@ -58,11 +72,15 @@
 
 #### Secção II — Defesa de pessoas e bens
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 15.º — Redes secundárias de faixas de gestão de combustível](artigo-0015.md)
 
 [Artigo 16.º — Condicionalismos à edificação](artigo-0016.md)
 
 #### Secção III — Defesa da floresta
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 17.º — Silvicultura, arborização e rearborização](artigo-0017.md)
 
@@ -74,9 +92,13 @@
 
 #### Secção IV — Incumprimento
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 21.º — Incumprimento de medidas preventivas](artigo-0021.md)
 
 ### Capítulo IV — Condicionamento de acesso, de circulação e de permanência
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 22.º — Condicionamento](artigo-0022.md)
 
@@ -87,6 +109,8 @@
 [Artigo 25.º — Sensibilização e divulgação](artigo-0025.md)
 
 ### Capítulo V — Uso do fogo
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 26.º — Fogo técnico](artigo-0026.md)
 
@@ -104,7 +128,11 @@
 
 ### Capítulo VI — Vigilância, detecção e combate
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 #### Secção I — Vigilância e detecção de incêndios
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 31.º — Vigilância e detecção](artigo-0031.md)
 
@@ -116,17 +144,23 @@
 
 #### Secção II — Combate de incêndios florestais
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 35.º — Combate, rescaldo e vigilância ativa pós-rescaldo](artigo-0035.md)
 
 [Artigo 36.º — Recuperação de áreas ardidas](artigo-0036.md)
 
 ### Capítulo VII — Fiscalização
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 [Artigo 37.º — Competência para fiscalização](artigo-0037.md)
 
 [Artigo 37.º-A — Identificação de proprietários](artigo-0037-a.md)
 
 ### Capítulo VIII — Contra-ordenações, coimas e sanções acessórias
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 38.º — Contra-ordenações e coimas](artigo-0038.md)
 
@@ -137,6 +171,8 @@
 [Artigo 41.º — Destino das coimas](artigo-0041.md)
 
 ### Capítulo IX — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
 
 [Artigo 42.º — Elaboração e revisão dos planos de defesa da floresta contra incêndios](artigo-0042.md)
 

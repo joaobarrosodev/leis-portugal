@@ -14,4 +14,6 @@
 
 7 - A cartografia mencionada nos artigos anteriores serve de base para os atos administrativos estabelecidos no âmbito do Decreto-Lei n.º 327/90, de 22 de outubro, alterado pela Lei n.º 54/91, de 8 de agosto, e pelos Decretos-Leis n.os 34/99, de 5 de fevereiro, e 55/2007, de 12 de março.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18

@@ -14,6 +14,8 @@ c) A queima de matos cortados e amontoados e qualquer tipo de sobrantes de explo
 
 4 - Durante o período crítico ou quando o índice do risco de incêndio seja de níveis muito elevado ou máximo, a queima de matos cortados e amontoados e qualquer tipo de sobrantes de exploração, sem autorização e sem o acompanhamento definido pela autarquia local, deve ser considerada uso de fogo intencional.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 82/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163), em vigor a partir de 2022-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707), em vigor a partir de 2019-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
