@@ -6,19 +6,21 @@
 
 3. Nas mesmas condições, um agrupamento de operadores económicos, tal como referido no artigo 26.º, pode recorrer às capacidades dos participantes no agrupamento ou de outras entidades.
 
-4. As autoridades adjudicantes e as entidades adjudicantes a que se refere o artigo 7.º, n.º 1, alínea a), devem excluir um operador económico da participação nos procedimentos de adjudicação de concessões caso tenham comprovado que esse operador económico foi condenado por decisão transitada em julgado por um dos seguintes motivos:
+4.
 
-a) Participação numa organização criminosa, tal como definida no artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0009));
+As autoridades adjudicantes e as entidades adjudicantes a que se refere o artigo 7.º, n.º 1, alínea a), devem excluir um operador económico da participação nos procedimentos de adjudicação de concessões caso tenham comprovado que esse operador económico foi condenado por decisão transitada em julgado por um dos seguintes motivos:
 
-b) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia ([^10^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0010)) e no artigo 2.º, n.º 1, da Decisão-Quadro 2003/568/JAI do Conselho ([^11^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0011)), ou ainda na aceção da legislação nacional da autoridade adjudicante da ou entidade adjudicante ou do operador económico;
+a) Participação numa organização criminosa, tal como definida no artigo 2.º da Decisão-Quadro 2008/841/JAI do Conselho ([^9^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0009));
 
-c) Fraude, na aceção do artigo 1.º da Convenção relativa à Proteção dos Interesses Financeiros das Comunidades Europeias ([^12^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0012));
+b) Corrupção, tal como definida no artigo 3.º da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia ([^10^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0010)) e no artigo 2.º, n.º 1, da Decisão-Quadro 2003/568/JAI do Conselho ([^11^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0011)), ou ainda na aceção da legislação nacional da autoridade adjudicante da ou entidade adjudicante ou do operador económico;
 
-d) Infrações terroristas ou infrações relacionadas com atividades terroristas, tal como definidas, respetivamente, no artigo 1.º e no artigo 3.º da Decisão-Quadro 2002/475/JAI do Conselho ([^13^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0013)), ou ainda instigação, cumplicidade ou tentativa de infração nos termos do artigo 4.º da referida decisão-quadro;
+c) Fraude, na aceção do artigo 1.º da Convenção relativa à Proteção dos Interesses Financeiros das Comunidades Europeias ([^12^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0012));
 
-e) Branqueamento de capitais ou financiamento do terrorismo, tal como definidos no artigo 1.º da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0014));
+d) Infrações terroristas ou infrações relacionadas com atividades terroristas, tal como definidas, respetivamente, no artigo 1.º e no artigo 3.º da Decisão-Quadro 2002/475/JAI do Conselho ([^13^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0013)), ou ainda instigação, cumplicidade ou tentativa de infração nos termos do artigo 4.º da referida decisão-quadro;
 
-f) Trabalho infantil e outras formas de tráfico de seres humanos, tal como definidos no artigo 2.º da Diretiva 2011/36/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0015)).
+e) Branqueamento de capitais ou financiamento do terrorismo, tal como definidos no artigo 1.º da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0014));
+
+f) Trabalho infantil e outras formas de tráfico de seres humanos, tal como definidos no artigo 2.º da Diretiva 2011/36/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0015)).
 
 A obrigação de excluir um operador económico aplica-se também quando a pessoa condenada por decisão transitada em julgado seja membro dos órgãos administrativos, de direção ou de supervisão desse operador económico ou tenha poderes de representação, decisão ou controlo nesses órgãos.
 
@@ -34,7 +36,9 @@ O presente número deixa de ser aplicável quando o operador económico tiver cu
 
 Os Estados-Membros podem igualmente prever uma derrogação à exclusão obrigatória prevista no n.º 5, caso a exclusão se afigure manifestamente desproporcionada, nomeadamente quando se trate apenas de pequenos montantes de impostos ou contribuições para a segurança social que não foram pagos, ou caso o operador económico tenha sido informado do montante exato da sua dívida por incumprimento das suas obrigações de pagamento de impostos ou de contribuições para a segurança social num momento em que não podia tomar as medidas previstas no n.º 5, terceiro parágrafo, antes de expirado o prazo de apresentação da candidatura.
 
-7. As autoridades ou entidades adjudicantes podem excluir ou podem ser solicitadas pelo Estado-Membro a excluir qualquer operador económico da participação num procedimento de adjudicação de concessão, numa das seguintes situações:
+7.
+
+As autoridades ou entidades adjudicantes podem excluir ou podem ser solicitadas pelo Estado-Membro a excluir qualquer operador económico da participação num procedimento de adjudicação de concessão, numa das seguintes situações:
 
 a) Caso a autoridade adjudicante ou a entidade adjudicante possa demonstrar, por qualquer meio adequado, o incumprimento das obrigações aplicáveis a que se refere o artigo 30.º, n.º 3;
 

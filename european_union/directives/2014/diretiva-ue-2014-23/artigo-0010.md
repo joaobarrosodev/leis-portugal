@@ -8,9 +8,11 @@ A presente diretiva não se aplica às concessões de serviços adjudicadas a um
 
 Caso um Estado-Membro conceda um direito exclusivo a um operador económico para o exercício de uma das atividades referidas no Anexo II, deve informar a Comissão no prazo de um mês a contar da data de concessão do referido direito.
 
-3. A presente diretiva não se aplica às concessões de serviços de transporte aéreo baseados na atribuição de uma licença de exploração na aceção do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0003)) ou às concessões relativas aos serviços públicos de transporte de passageiros na aceção do Regulamento (CE) n.º 1370/2007.
+3. A presente diretiva não se aplica às concessões de serviços de transporte aéreo baseados na atribuição de uma licença de exploração na aceção do Regulamento (CE) n.º 1008/2008 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0003)) ou às concessões relativas aos serviços públicos de transporte de passageiros na aceção do Regulamento (CE) n.º 1370/2007.
 
-4. A presente diretiva não se aplica às concessões que a autoridade adjudicante ou a entidade adjudicante seja obrigada a adjudicar ou a organizar de acordo com procedimentos diferentes dos previstos na presente diretiva, estabelecidos por:
+4.
+
+A presente diretiva não se aplica às concessões que a autoridade adjudicante ou a entidade adjudicante seja obrigada a adjudicar ou a organizar de acordo com procedimentos diferentes dos previstos na presente diretiva, estabelecidos por:
 
 a) Um instrumento legal que crie obrigações de direito internacional, tais como um acordo internacional de acordo com o TFUE entre um Estado-Membro e um ou mais países terceiros ou respetivas subdivisões, respeitantes a obras, fornecimentos ou serviços destinados à realização ou exploração conjunta de um projeto pelos seus signatários;
 
@@ -22,7 +24,9 @@ Os Estados-Membros comunicam à Comissão todos os instrumentos legais referidos
 
 O presente número não se aplica às concessões no domínio da defesa e da segurança, tal como referido na Diretiva 2009/81/CE.
 
-5. A presente diretiva não se aplica a concessões no domínio da defesa e da segurança, tal como referido na Diretiva 2009/81/CE, e que se regem por:
+5.
+
+A presente diretiva não se aplica a concessões no domínio da defesa e da segurança, tal como referido na Diretiva 2009/81/CE, e que se regem por:
 
 a) Regras processuais específicas ao abrigo de um acordo ou de um convénio internacional celebrado entre um ou mais Estados-Membros e um ou mais países terceiros;
 
@@ -30,7 +34,9 @@ b) Regras processuais específicas ao abrigo de um acordo ou de um convénio int
 
 c) Regras processuais específicas de uma organização internacional que efetue aquisições para os seus próprios fins ou a concessões a adjudicar por um Estado-Membro em conformidade com essas regras.
 
-6. A presente diretiva aplica-se à adjudicação de concessões nos domínios da defesa e da segurança, tal como previsto na Diretiva 2009/81/CE, com exceção das seguintes:
+6.
+
+A presente diretiva aplica-se à adjudicação de concessões nos domínios da defesa e da segurança, tal como previsto na Diretiva 2009/81/CE, com exceção das seguintes:
 
 a) Concessões em relação às quais a aplicação da presente diretiva obrigaria um Estado-Membro a facultar informações, cuja divulgação considera contrária aos interesses essenciais da sua própria segurança, ou caso a adjudicação e execução da concessão seja declarada secreta ou que deva ser acompanhada de medidas especiais de segurança, nos termos das disposições legislativas, regulamentares e administrativas em vigor num Estado-Membro, desde que o Estado-Membro em causa tenha determinado que a proteção dos interesses essenciais em causa não pode ser garantida por medidas menos invasivas, como as referidas no n.º 7;
 
@@ -44,17 +50,19 @@ e) Concessões de outro modo excluídas do âmbito de aplicação da presente di
 
 7. A presente diretiva não se aplica a concessões que não estejam de outro modo isentas ao abrigo do n.º 6, na medida em que a proteção dos interesses essenciais de segurança de um Estado-Membro não possa ser garantida por medidas menos intrusivas, por exemplo mediante a imposição de requisitos destinados a proteger a confidencialidade das informações que a autoridade adjudicante ou a entidade adjudicante disponibiliza num procedimento de adjudicação da concessão previsto na presente diretiva.
 
-8. A presente diretiva não se aplica às concessões de serviços destinadas:
+8.
+
+A presente diretiva não se aplica às concessões de serviços destinadas:
 
 a) À aquisição ou locação, quaisquer que sejam as respetivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou relacionados com direitos sobre esses bens;
 
-b) À aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, adjudicados por fornecedores de serviços de comunicação social audiovisuais ou radiofónicos ou concessão de tempo de antena ou de fornecimento de programas adjudicados a fornecedores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos do presente número, os «serviços de comunicação social audiovisual» e os «prestadores de serviços de comunicação social» têm o mesmo significado que, respetivamente, no artigo 1.º, n.º 1, alíneas a) e d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0004)). O termo «programa» tem o mesmo significado que no artigo 1.º, n.º 1, alínea b), da mesma diretiva, mas inclui também programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente alínea, «conteúdos dos programas» e «programas» têm o mesmo significado;
+b) À aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, adjudicados por fornecedores de serviços de comunicação social audiovisuais ou radiofónicos ou concessão de tempo de antena ou de fornecimento de programas adjudicados a fornecedores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos do presente número, os «serviços de comunicação social audiovisual» e os «prestadores de serviços de comunicação social» têm o mesmo significado que, respetivamente, no artigo 1.º, n.º 1, alíneas a) e d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0004)). O termo «programa» tem o mesmo significado que no artigo 1.º, n.º 1, alínea b), da mesma diretiva, mas inclui também programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente alínea, «conteúdos dos programas» e «programas» têm o mesmo significado;
 
 c) A serviços de arbitragem e de conciliação;
 
 d) Aos seguintes serviços jurídicos:
 
-i) representação de um cliente por um advogado, na aceção do artigo 1.º da Diretiva 77/249/CEE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0005)):
+i) representação de um cliente por um advogado, na aceção do artigo 1.º da Diretiva 77/249/CEE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0005)):
 
 — uma arbitragem ou conciliação realizada num Estado-Membro ou num país terceiro ou perante uma instância internacional de arbitragem ou conciliação; ou
 
@@ -68,7 +76,7 @@ iv) serviços jurídicos prestados por mandatários ou tutores nomeados, ou outr
 
 v) outros serviços jurídicos que no Estado-Membro em causa estejam ligados, ainda que a título ocasional, ao exercício da autoridade pública;
 
-e) Aos serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0006)), bem como aos serviços prestados por bancos centrais e às operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade Financeira;
+e) Aos serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0006)), bem como aos serviços prestados por bancos centrais e às operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade Financeira;
 
 f) A empréstimos, relacionados ou não com a emissão, venda, compra ou transferência de valores mobiliários ou outros instrumentos financeiros;
 

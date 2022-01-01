@@ -4,9 +4,9 @@ A Diretiva 89/665/CEE é alterada do seguinte modo:
 
 1) No artigo 1.º, o n.º 1 passa a ter a seguinte redação:
 
-«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0016)), salvo se esses contratos se encontrarem excluídos nos termos dos artigos 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 15.º, 16.º, 17.º e 37.º dessa diretiva.
+«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0016)), salvo se esses contratos se encontrarem excluídos nos termos dos artigos 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 15.º, 16.º, 17.º e 37.º dessa diretiva.
 
-A presente diretiva aplica-se ainda às concessões adjudicadas por autoridades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0017)), salvo se essas concessões se encontrem excluídas nos termos os artigos 10.º, 11.º, 12.º, 17.º e 25.º dessa diretiva.
+A presente diretiva aplica-se ainda às concessões adjudicadas por autoridades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/55a79e6d-57dd-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0017)), salvo se essas concessões se encontrem excluídas nos termos os artigos 10.º, 11.º, 12.º, 17.º e 25.º dessa diretiva.
 
 Os contratos na aceção da presente diretiva incluem os contratos públicos, os acordos-quadro, as concessões de obras e de serviços e os sistemas de aquisição dinâmicos.
 
@@ -19,6 +19,8 @@ a) O primeiro parágrafo passa a ter a seguinte redação:
 «A celebração de um contrato na sequência da decisão de adjudicação de um contrato abrangido pela Diretiva 2014/24/UE ou pela Diretiva 2014/23/UE não pode ter lugar antes do termo de um prazo mínimo de 10 dias consecutivos, a contar do dia seguinte à data em que a decisão de adjudicação do contrato tiver sido enviada aos proponentes e candidatos interessados, em caso de utilização de telecópia ou de meios eletrónicos, ou, em caso de utilização de outros meios de comunicação, antes do termo de um prazo mínimo, alternativamente, de 15 dias consecutivos a contar do dia seguinte à data em que a decisão de adjudicação do contrato tiver sido comunicada aos proponentes e candidatos interessados ou de pelo menos 10 dias consecutivos a contar do dia seguinte à data de receção da decisão de adjudicação do contrato.»;
 
 b) No quarto parágrafo, o primeiro travessão passa a ter a seguinte redação:
+
+—
 
 «— de uma exposição sintética dos motivos relevantes estabelecidos no artigo 55.º, n.º 2, da Diretiva 2014/24/UE, sem prejuízo do disposto no artigo 55.º, n.º 3, dessa diretiva, ou no artigo 40.º, n.º 1, segundo parágrafo, da Diretiva 2014/23/UE, sem prejuízo do disposto no artigo 40.º, n.º 2, dessa diretiva, e».
 
@@ -36,7 +38,11 @@ ii) a alínea c) passa a ter a seguinte redação:
 
 b) No segundo parágrafo, o primeiro e segundo travessões passam a ter a seguinte redação:
 
+—
+
 «— existir violação do artigo 33.º, n.º 4, alínea c) ou do artigo 34.º, n.º 6 da Diretiva 2014/24/UE,
+
+—
 
 — o valor estimado do contrato for igual ou superior ao limiar previsto no artigo 4.º da Diretiva 2014/24/UE.».
 
@@ -54,9 +60,13 @@ ii) na alínea b) os termos «Diretiva 2004/18/CE» são substituídos por «Dir
 
 b) No n.º 4, o primeiro travessão passa a ter a seguinte redação:
 
+—
+
 «— a autoridade adjudicante considere que a adjudicação de um contrato sem publicação prévia de um anúncio de concurso no *Jornal Oficial da União Europeia* é permitida nos termos da Diretiva 2014/24/UE ou da Diretiva 2014/23/UE;»;
 
 c) No n.º 5, o primeiro travessão passa a ter a seguinte redação:
+
+—
 
 «— a autoridade adjudicante considera que a adjudicação do contrato está de acordo com o artigo 33.º, n.º 4, alínea c), ou com o artigo 34.º, n.º 6, da Diretiva 2014/24/UE,».
 
