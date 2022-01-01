@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-01-26 | leis-portugal (ato por identificar) |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2022-01-01 | DIRETIVA (UE) 2022/642 |

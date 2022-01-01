@@ -1,6 +1,8 @@
 ###### Artigo 11.º — Intercâmbio de informações
 
-1. Os Estados-Membros em cujo território o ensaio clínico se tenha efectuado devem introduzir numa base de dados europeia, acessível unicamente às autoridades competentes dos Estados-Membros, à Agência e à Comissão:
+1.
+
+Os Estados-Membros em cujo território o ensaio clínico se tenha efectuado devem introduzir numa base de dados europeia, acessível unicamente às autoridades competentes dos Estados-Membros, à Agência e à Comissão:
 
 a) Dados extraídos do pedido de autorização referido no n.º 2 do artigo 9.º;
 
@@ -18,4 +20,4 @@ f) A menção das inspecções realizadas sobre a conformidade com as boas prát
 
 3. A Comissão, em consulta com os Estados-Membros, deve formular e publicar directrizes pormenorizadas sobre os dados a incluir na base de dados europeia cujo funcionamento assegura, com o apoio da Agência, bem como sobre os métodos de intercâmbio desses dados a utilizar por via electrónica. Essas directrizes pormenorizadas devem ser elaboradas respeitando estritamente a confidencialidade dos dados.
 
-4. Em derrogação do n.º 1, a Agência deve tornar pública parte da informação relativa aos ensaios clínicos pediátricos registada na base de dados europeia nos termos do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^11^](http://publications.europa.eu/resource/cellar/46458d3c-c6b8-4822-862e-ccf55ebb471f.0018.03/DOC_1#E0011)).
+4. Em derrogação do n.º 1, a Agência deve tornar pública parte da informação relativa aos ensaios clínicos pediátricos registada na base de dados europeia nos termos do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^3^](http://publications.europa.eu/resource/cellar/989c81b2-d63f-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0003)).
