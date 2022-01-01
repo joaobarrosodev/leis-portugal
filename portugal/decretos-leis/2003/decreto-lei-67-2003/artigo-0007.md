@@ -7,3 +7,5 @@
 3 - O demandado pode afastar o direito de regresso provando que o defeito não existia quando entregou a coisa ou, se o defeito for posterior à entrega, que não foi causado por si.
 
 4 - Sem prejuízo do regime das cláusulas contratuais gerais, o acordo pelo qual se exclua ou limite antecipadamente o exercício do direito de regresso só produz efeitos se for atribuída ao seu titular uma compensação adequada.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 84/2021 - Diário da República n.º 202/2021, Série I de 2021-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2021-172938301), em vigor a partir de 2022-01-01
