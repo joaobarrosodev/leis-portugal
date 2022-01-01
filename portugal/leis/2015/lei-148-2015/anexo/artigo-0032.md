@@ -5,3 +5,5 @@
 2 - A CMVM desenvolve as suas atribuições relativas à supervisão de auditoria de forma a prevenir a existência de qualquer conflito de interesses com o desempenho das suas demais atribuições, nomeadamente em matéria de supervisão dos emitentes, dos produtos financeiros e do mercado financeiro.
 
 3 - A CMVM prevê em regulamento interno os mecanismos e instrumentos necessários à instrução e tramitação de processos e procedimentos internos em matéria de supervisão de auditoria, bem como à articulação entre os órgãos da CMVM e destes com o departamento de supervisão de auditoria e restrições à partilha de informação entre departamentos da CMVM.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

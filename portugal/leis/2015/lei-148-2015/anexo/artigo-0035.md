@@ -35,3 +35,5 @@ d) Aprovar o regimento interno.
 8 - O conselho geral delibera na presença da maioria dos membros, efetivos ou participando em substituição nos termos do número anterior.
 
 9 - De cada reunião do conselho geral de supervisão de auditoria é lavrada ata assinada pelos respetivos membros.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

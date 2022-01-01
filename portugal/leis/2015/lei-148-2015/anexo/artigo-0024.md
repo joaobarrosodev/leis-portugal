@@ -17,3 +17,5 @@ a) Confirmar anualmente por escrito ao órgão de fiscalização da entidade aud
 b) Comunicar anualmente ao órgão de fiscalização da entidade auditada todos os serviços distintos de auditoria prestados à mesma, sem prejuízo de tais serviços estarem sujeitos a aprovação prévia pelo mesmo; e
 
 c) Examinar com o órgão de fiscalização da entidade auditada as ameaças à sua independência e as salvaguardas aplicadas para atenuar essas ameaças, documentadas nos termos da alínea b) do artigo 73.º do Estatuto da Ordem dos Revisores Oficiais de Contas.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

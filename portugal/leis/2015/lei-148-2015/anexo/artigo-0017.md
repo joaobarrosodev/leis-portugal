@@ -14,7 +14,7 @@ e) Informação sobre o cumprimento de requisitos equivalentes aos estabelecidos
 
 f) Identificação das entidades do país terceiro que sejam suas clientes e que tenham valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal; e
 
-g) Informação que demonstre a aplicação das normas internacionais de auditoria e dos requisitos de independência, objetividade e fixação de honorários em vigor em Portugal, ou outros equivalentes, na prestação de serviços de auditoria a entidades com valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal.
+g) Informação que demonstre a aplicação das normas internacionais de auditoria, normas internacionais de controlo de qualidade e outras normas internacionais e dos requisitos de independência, objetividade e fixação de honorários em vigor em Portugal, ou outros equivalentes, na prestação de serviços de auditoria a entidades com valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal.
 
 2 - O pedido de registo de entidade de auditoria de país terceiro na CMVM deve incluir os seguintes elementos atualizados:
 
@@ -34,9 +34,9 @@ g) Identificação das entidades do país terceiro que sejam suas clientes e que
 
 h) Identificação dos sócios responsáveis pela prestação de serviços de auditoria a entidades com valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal, se aplicável; e
 
-i) Informação que demonstre a aplicação das normas internacionais de auditoria e dos requisitos de independência, objetividade e fixação de honorários em vigor em Portugal, ou outros equivalentes, na prestação de serviços de auditoria a entidades com valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal.
+i) Informação que demonstre a aplicação das normas internacionais de auditoria, normas internacionais de controlo de qualidade e outras normas internacionais e dos requisitos de independência, objetividade e fixação de honorários em vigor em Portugal, ou outros equivalentes, na prestação de serviços de auditoria a entidades com valores mobiliários admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal.
 
-3 - A CMVM pode dispensar a prestação de informações referidas na alínea g) do n.º 1 e na alínea i) do número anterior, na medida em que a equivalência das normas de auditoria e dos requisitos de independência, objetividade e fixação de honorários aplicados tenha sido confirmada pela Comissão Europeia ou por entidade competente de outro Estado membro.
+3 - A CMVM pode dispensar a prestação de informações referidas na alínea g) do n.º 1 e na alínea i) do número anterior, na medida em que a equivalência das normas relativas a auditores e dos requisitos de independência, objetividade e fixação de honorários aplicados tenha sido confirmada pela Comissão Europeia ou por entidade competente de outro Estado-Membro.
 
 4 - O requerimento de registo deve obedecer ao modelo disponibilizado pela CMVM e acompanhado dos documentos que suportem as informações nele contidas.
 
@@ -45,3 +45,5 @@ i) Informação que demonstre a aplicação das normas internacionais de auditor
 6 - Aplica-se, com as necessárias adaptações, o disposto nos artigos referentes ao registo de ROC e SROC.
 
 7 - A lista atualizada de auditores e entidades de auditoria de países terceiros registados na CMVM é disponibilizada no sítio na Internet da CMVM.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

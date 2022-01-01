@@ -100,6 +100,8 @@
 
 [Artigo 25.º — Exercício da supervisão](anexo/artigo-0025.md)
 
+[Artigo 25.º-A — Ordens em especial](anexo/artigo-0025-a.md)
+
 [Artigo 26.º — Cooperação geral](anexo/artigo-0026.md)
 
 [Artigo 27.º — Utilização e transmissão da informação](anexo/artigo-0027.md)
@@ -132,9 +134,9 @@
 
 ### Capítulo VI — Controlo de qualidade
 
-[Artigo 40.º — Exercício e supervisão do controlo de qualidade e inspeções](anexo/artigo-0040.md)
+[Artigo 40.º — Exercício e supervisão do controlo de qualidade](anexo/artigo-0040.md)
 
-[Artigo 41.º — Controlo de qualidade e inspeções](anexo/artigo-0041.md)
+[Artigo 41.º — Controlo de qualidade e ações de supervisão](anexo/artigo-0041.md)
 
 [Artigo 42.º — Recomendações e adoção de recomendações](anexo/artigo-0042.md)
 

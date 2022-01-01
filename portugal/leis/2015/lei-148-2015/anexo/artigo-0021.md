@@ -4,15 +4,17 @@
 
 2 - As informações do registo público são inscritas e mantidas sob forma eletrónica e são objeto de divulgação pública.
 
-3 - Para além dos factos e informações referidos nos números seguintes, o registo público contém a designação e o endereço das entidades responsáveis pela aprovação, pelo controlo de qualidade, pelas inspeções, regime sancionatório e supervisão pública das pessoas registadas.
+3 - Além dos factos e informações referidos nos números seguintes, o registo público contém a designação e o endereço das entidades responsáveis pela aprovação, controlo de qualidade, regime sancionatório e supervisão pública das pessoas registadas.
 
 4 - O registo público dos ROC contém as seguintes informações:
 
 a) Nome, domicílio profissional e número de registo;
 
-b) Caso aplicável, a firma, a sede, o endereço do sítio na Internet e o número de registo da SROC que emprega o ROC ou com a qual se encontra associado na qualidade de sócio ou a qualquer outro título;
+b) Endereço eletrónico profissional, caso o ROC exerça a sua atividade a título individual;
 
-c) Todos os demais registos junto das autoridades competentes de outros Estados membros e de países terceiros, incluindo os nomes das autoridades de registo e, se existirem, os números de registo.
+c) Caso aplicável, a firma, a sede, o endereço do sítio na Internet e o número de registo da SROC que emprega o ROC ou com a qual se encontra associado na qualidade de sócio ou a qualquer outro título;
+
+d) Todos os demais registos junto das autoridades competentes de outros Estados membros e de países terceiros, incluindo os nomes das autoridades de registo e, se existirem, os números de registo.
 
 5 - O registo público de SROC contém as seguintes informações:
 
@@ -34,8 +36,10 @@ h) Caso aplicável, a identificação da rede, nacional ou internacional, a que 
 
 i) Todos os demais registos junto das autoridades competentes de outros Estados membros e de países terceiros, incluindo os nomes das autoridades de registo e, se existirem, os números de registo;
 
-j) Caso aplicável, a indicação de que a SROC está inscrita nos termos previstos no artigo 185.º do Estatuto da Ordem dos Revisores Oficiais de Contas.
+j) Caso aplicável, a indicação de que a SROC está inscrita nos termos previstos no artigo 185.º do EOROC.
 
 6 - Os auditores e entidades de auditoria de países terceiros integram uma lista específica contendo os elementos atrás enumerados, respetivamente, para os ROC e SROC.
 
 7 - As entidades de auditoria de Estados membros integram uma lista específica contendo os elementos enumerados no n.º 5 para as SROC.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

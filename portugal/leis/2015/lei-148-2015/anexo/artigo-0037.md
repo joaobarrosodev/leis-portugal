@@ -12,6 +12,8 @@ c) Experiência relevante nos domínios da revisão legal das contas e da inform
 
 d) Formação específica em matéria de verificação do controlo de qualidade.
 
-3 - Os peritos não podem liderar em caso algum, constituir a maioria dos membros das equipas de controlo de qualidade ou de inspeção, nem participar em tomadas de decisão.
+3 - Os peritos não podem liderar ou constituir a maioria dos membros das equipas de controlo de qualidade ou de supervisão, nem participar em tomadas de decisão.
 
 4 - Os peritos e outros profissionais externos ficam vinculados aos deveres dos colaboradores da CMVM, nomeadamente em termos de preservação do dever de segredo relativamente a todos os factos e documentos de que tomem conhecimento no exercício das suas funções.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
