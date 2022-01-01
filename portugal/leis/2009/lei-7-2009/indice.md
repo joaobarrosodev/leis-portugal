@@ -454,19 +454,27 @@
 
 ##### Subsecção V — Teletrabalho
 
-[Artigo 165.º — Noção de teletrabalho](anexo/artigo-0165.md)
+[Artigo 165.º — Noção de teletrabalho e âmbito do regime](anexo/artigo-0165.md)
 
-[Artigo 166.º — Regime de contrato para prestação subordinada de teletrabalho](anexo/artigo-0166.md)
+[Artigo 166.º — Acordo para prestação de teletrabalho](anexo/artigo-0166.md)
 
-[Artigo 167.º — Regime no caso de trabalhador anteriormente vinculado ao empregador](anexo/artigo-0167.md)
+[Artigo 166.º-A — Direito ao regime de teletrabalho](anexo/artigo-0166-a.md)
 
-[Artigo 168.º — Instrumentos de trabalho em prestação subordinada de teletrabalho](anexo/artigo-0168.md)
+[Artigo 167.º — Duração e cessação do acordo de teletrabalho](anexo/artigo-0167.md)
 
-[Artigo 169.º — Igualdade de tratamento de trabalhador em regime de teletrabalho](anexo/artigo-0169.md)
+[Artigo 168.º — Equipamentos e sistemas](anexo/artigo-0168.md)
+
+[Artigo 169.º — Igualdade de direitos e deveres](anexo/artigo-0169.md)
+
+[Artigo 169.º-A — Organização, direção e controlo do trabalho](anexo/artigo-0169-a.md)
+
+[Artigo 169.º-B — Deveres especiais](anexo/artigo-0169-b.md)
 
 [Artigo 170.º — Privacidade de trabalhador em regime de teletrabalho](anexo/artigo-0170.md)
 
-[Artigo 171.º — Participação e representação colectivas de trabalhador em regime de teletrabalho](anexo/artigo-0171.md)
+[Artigo 170.º-A — Segurança e saúde no trabalho](anexo/artigo-0170-a.md)
+
+[Artigo 171.º — Fiscalização](anexo/artigo-0171.md)
 
 ##### Subsecção VI — Trabalho temporário
 
@@ -543,6 +551,8 @@
 [Artigo 198.º — Período normal de trabalho](anexo/artigo-0198.md)
 
 [Artigo 199.º — Período de descanso](anexo/artigo-0199.md)
+
+[Artigo 199.º-A — Dever de abstenção de contacto](anexo/artigo-0199-a.md)
 
 [Artigo 200.º — Horário de trabalho](anexo/artigo-0200.md)
 

@@ -36,8 +36,12 @@ g) A definição de serviços necessários à segurança e manutenção de equip
 
 h) Os efeitos decorrentes da convenção em caso de caducidade, relativamente aos trabalhadores abrangidos por aquela, até à entrada em vigor de outro instrumento de regulamentação colectiva de trabalho.
 
+i) As condições de prestação de trabalho em regime de teletrabalho.
+
 3 - A convenção colectiva deve prever a constituição e regular o funcionamento de comissão paritária com competência para interpretar e integrar as suas cláusulas.
 
 4 - A convenção colectiva pode prever que o trabalhador, para efeito da escolha prevista no artigo 497.º, pague um montante nela estabelecido às associações sindicais envolvidas, a título de comparticipação nos encargos da negociação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2021 - Diário da República n.º 235/2021, Série I de 2021-12-06](https://diariodarepublica.pt/dr/detalhe/lei/83-2021-175397114), em vigor a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01
