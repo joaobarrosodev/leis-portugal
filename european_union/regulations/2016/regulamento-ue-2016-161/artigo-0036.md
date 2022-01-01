@@ -30,4 +30,10 @@ m) a indicação de que um medicamento foi recolhido, retirado, roubado, exporta
 
 n) a ligação, por lotes de medicamentos, da informação sobre identificadores únicos removidos ou tapados, à informação sobre os identificadores únicos equivalentes colocados nesses medicamentos para efeitos de conformidade com o artigo 47.º-A da Diretiva 2001/83/CE;
 
-o) a sincronização do estado de um identificador único entre os repositórios nacionais ou supranacionais que servem o território dos Estados-Membros em que esse medicamento se destina a ser colocado no mercado.
+o) a sincronização do estado de um identificador único entre os repositórios nacionais ou supranacionais que servem o território dos Estados-Membros em que esse medicamento se destina a ser colocado no mercado;
+
+p) é acionado um alerta identificado como «embalagem extra-União» no sistema de repositórios e no terminal onde é efetuada a verificação da autenticidade de um identificador único em conformidade com o artigo 11.º se estiverem preenchidas ambas as seguintes condições:
+
+i) a verificação conclui que o medicamento com o identificador único é fabricado e rotulado para o mercado do Reino Unido, ou para o mercado do Reino Unido e os mercados de Chipre, Irlanda ou Malta,
+
+ii) a verificação não é efetuada na Irlanda do Norte, em Chipre, na Irlanda ou em Malta.

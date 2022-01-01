@@ -12,11 +12,11 @@ a) os elementos informativos do identificador único em conformidade com o artig
 
 b) o sistema de codificação do código do produto;
 
-c) o nome e a denominação comum do medicamento, a forma farmacêutica, a dosagem, o tipo de embalagem e o tamanho da embalagem do medicamento, em conformidade com a terminologia referida no artigo 25.º, n.º 1, alíneas b) e e) a g), do Regulamento de Execução (UE) n.º 520/2012 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/3c853113-2600-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0003));
+c) o nome e a denominação comum do medicamento, a forma farmacêutica, a dosagem, o tipo de embalagem e o tamanho da embalagem do medicamento, em conformidade com a terminologia referida no artigo 25.º, n.º 1, alíneas b) e e) a g), do Regulamento de Execução (UE) n.º 520/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/f81f868a-b51c-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 d) o Estado-Membro ou os Estados-Membros onde o medicamento se destina a ser colocado no mercado;
 
-e) se for caso disso, o código que identifica a entrada correspondente ao medicamento dotado do identificador único na base de dados referida no artigo 57.º, n.º 1, alínea l), do Regulamento (UE) n.º 726/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3c853113-2600-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0004));
+e) se for caso disso, o código que identifica a entrada correspondente ao medicamento dotado do identificador único na base de dados referida no artigo 57.º, n.º 1, alínea l), do Regulamento (UE) n.º 726/2004 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/f81f868a-b51c-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 f) nome e endereço do fabricante que coloca os dispositivos de segurança;
 

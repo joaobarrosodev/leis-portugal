@@ -15,3 +15,5 @@ b) a verificação e a desativação do identificador único são efetuadas pelo
 c) não se verifica qualquer transação comercial do medicamento entre o grossista que o fornece e o estabelecimento de cuidados de saúde;
 
 d) o medicamento é fornecido ao público nesse estabelecimento de cuidados de saúde.
+
+4. Até 31 de dezembro de 2024, as autoridades do Reino Unido no que diz respeito à Irlanda do Norte podem dispensar a obrigação de verificar os dispositivos de segurança e desativar o identificador único de um medicamento fornecido às pessoas ou instituições enumeradas no artigo 23.º para os produtos destinados ao mercado do Reino Unido no que diz respeito à Irlanda do Norte, fornecidos por grossistas localizados noutras partes do Reino Unido.
