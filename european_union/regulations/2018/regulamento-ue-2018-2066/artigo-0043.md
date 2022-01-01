@@ -28,6 +28,8 @@ c) Um método de estimativa publicado pela Comissão.
 
 Se o método proposto pelo operador envolver a recolha contínua de amostras do fluxo de gás de combustão, deve ser aplicada a norma EN 15259 (*Air quality — Measurement of stationary source emissions — Requirements for measurement sections and sites and for the measurement objective, plan and report*).
 
+Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5.
+
 5.
 
 O operador deve determinar o fluxo de gás de combustão para o cálculo, em conformidade com o n.º 1, por um dos métodos seguintes:

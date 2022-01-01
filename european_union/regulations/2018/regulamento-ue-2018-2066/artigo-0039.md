@@ -8,4 +8,16 @@ Se, tendo em conta o nível exigido, o operador tiver de realizar análises para
 
 A Comissão pode fornecer orientações sobre outros métodos de estimativa aplicáveis.
 
-3. Em derrogação do disposto nos n.^os^ 1 e 2 e no artigo 30.º, se tiver sido estabelecida a garantia de origem em conformidade com o artigo 2.º, alínea j), e com o artigo 15.º da Diretiva 2009/28/CE para o biogás injetado e subsequentemente removido de uma rede de gás, o operador não pode utilizar análises para determinar a fração de biomassa.
+3. Em derrogação dos n.^os^ 1 e 2 e do artigo 30.º, o operador não pode utilizar análises ou métodos de estimativa em conformidade com o n.º 2 para determinar a fração de biomassa do gás natural recebido de uma rede de gás a que é adicionado biogás.
+
+O operador pode determinar que uma certa quantidade de gás natural da rede de gás é biogás aplicando a metodologia indicada no n.º 4.
+
+4.
+
+O operador pode determinar a fração de biomassa utilizando registos de aquisição de biogás com um teor energético equivalente, desde que prove à autoridade competente que:
+
+a) não há uma dupla contagem da mesma quantidade de biogás, nomeadamente que a utilização do biogás adquirido não é reivindicada por outra pessoa, incluindo pela apresentação de uma garantia de origem, na aceção do artigo 2.º, ponto 12, da Diretiva (UE) 2018/2001;
+
+b) o operador e o produtor do biogás estão ligados à mesma rede de gás.
+
+Para efeitos de demonstração do cumprimento do disposto no presente número, o operador pode utilizar os dados registados numa base de dados criada por um ou vários Estados-Membros que permita rastrear as transferências de biogás.

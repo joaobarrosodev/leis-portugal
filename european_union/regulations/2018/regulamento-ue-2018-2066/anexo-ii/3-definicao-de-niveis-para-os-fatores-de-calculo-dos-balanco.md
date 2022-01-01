@@ -4,11 +4,9 @@ Se um operador utilizar um balanço de massas nos termos do artigo 25.º, deve u
 
 O operador deve aplicar um dos níveis a seguir enunciados. Para determinar o teor de carbono de um fator de emissão, o operador deve utilizar as seguintes equações:
 
-| Para fatores de emissão expressos em t CO2/TJ | : | C = (FE × PCI)/f |
-| --- | --- | --- |
+a) Para fatores de emissão expressos em t CO2/TJ: C = (FE × PCI)/f
 
-| Para fatores de emissão expressos em t CO2/t | : | C = FE/f |
-| --- | --- | --- |
+b) Para fatores de emissão expressos em t CO2/t: C = FE/f
 
 Nestas fórmulas, C é o teor de carbono expresso sob a forma de fração (tonelada de carbono por tonelada de produto), FE é o fator de emissão, PCI é o poder calorífico inferior, e f é o fator estabelecido no artigo 36.º, n.º 3.
 

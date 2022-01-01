@@ -14,7 +14,7 @@ O relatório anual sobre as emissões de uma instalação deve incluir, pelo men
 
 6) Informações relativas a todas as fontes de emissões e fluxos-fonte, incluindo, pelo menos:
 
-a) As emissões totais, expressas em t CO2(e);
+a) As emissões totais expressas em t CO2(e), incluindo o CO2 proveniente de fluxos-fonte de biomassa que não cumpram o disposto no artigo 38.º, n.º 5;
 
 b) Se foram emitidos outros gases com efeito de estufa para além do CO2, as emissões totais expressas em t;
 
@@ -42,7 +42,7 @@ b) Emissões de CO2 provenientes de biomassa, se determinadas por recurso a uma 
 
 c) Um valor de substituição do poder calorífico inferior dos fluxos-fonte de biomassa utilizados como combustível, quando pertinente;
 
-d) Quantidades e teor energético dos biolíquidos e biocombustíveis queimados, expressos em t e TJ;
+d) Emissões, quantidades e teor energético dos combustíveis de biomassa e biolíquidos queimados, expressos em t e TJ, e informações sobre se esses combustíveis de biomassa e biolíquidos cumprem o disposto no artigo 38.º, n.º 5;
 
 e) O CO2 ou N2O transferido para uma instalação ou recebido de uma instalação, se o artigo 49.º ou 50.º for aplicável, expresso em t CO2(e);
 

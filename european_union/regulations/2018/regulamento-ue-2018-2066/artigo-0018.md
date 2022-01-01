@@ -8,6 +8,8 @@ A autoridade competente deve considerar que os custos são excessivos se a estim
 
 Na ausência de dados sobre as emissões médias anuais causadas por esse fluxo-fonte durante os três anos mais recentes, o operador de instalação ou de aeronave deve fornecer uma estimativa prudente da média anual de emissões, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido. No caso dos instrumentos de medição sob controlo metrológico legal nacional, a incerteza atualmente obtida pode ser substituída pelo erro máximo admissível em serviço, permitido pela legislação nacional pertinente.
 
+Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5, desde que o operador disponha das informações pertinentes sobre os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa dos biocombustíveis, biolíquidos e combustíveis de biomassa utilizados para combustão.
+
 3.
 
 Ao apreciar a natureza excessiva dos custos no que respeita às medidas que aumentam a qualidade das emissões notificadas, mas que não têm impacto direto na exatidão dos dados da atividade, a autoridade competente deve utilizar um fator de melhoria que corresponda a 1 % das emissões médias anuais dos respetivos fluxos-fonte nos três períodos de informação mais recentes. Essas medidas podem incluir:
@@ -16,7 +18,7 @@ a) A substituição de valores por defeito por valores baseados em análises, pa
 
 b) Um aumento do número de análises por fluxo-fonte;
 
-c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^4^](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0004)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
+c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^4^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0004)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
 
 d) A redução dos intervalos de calibração e de manutenção dos instrumentos de medição;
 

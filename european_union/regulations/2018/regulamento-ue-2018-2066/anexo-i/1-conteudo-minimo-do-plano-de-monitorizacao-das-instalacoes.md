@@ -24,7 +24,7 @@ d) Uma descrição dos procedimentos escritos relativos às atividades de fluxo 
 
 e) Uma descrição dos procedimentos escritos relativos às atividades de controlo estabelecidas em conformidade com o artigo 59.º;
 
-f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0008)), de sistemas abrangidos pela norma harmonizada ISO 14001:2004 e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
+f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0008)), de sistemas abrangidos pela norma harmonizada ISO 14001:2004 e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
 
 g) O número de versão do plano de monitorização e a data a partir da qual essa versão é aplicável;
 
@@ -110,4 +110,8 @@ e) Quando aplicável, uma descrição dos sistemas de medição contínua utiliz
 
 f) Quando aplicável, uma descrição do método de estimativa prudente utilizado para determinar a fração de biomassa do CO2 transferido, em conformidade com os artigos 48.º ou 49.º;
 
-g) Quando aplicável, metodologias de quantificação das emissões ou da libertação de CO2 para a coluna de água resultantes de eventuais fugas, bem como as metodologias de quantificação, eventualmente adaptadas, aplicadas em caso de emissões efetivas ou de libertação efetiva de CO2 para a coluna de água resultantes de fugas, conforme indicado no anexo IV, ponto 23.
+g) Quando aplicável, metodologias de quantificação das emissões ou da libertação de CO2 para a coluna de água resultantes de eventuais fugas, bem como as metodologias de quantificação, eventualmente adaptadas, aplicadas em caso de emissões efetivas ou de libertação efetiva de CO2 para a coluna de água resultantes de fugas, conforme indicado no anexo IV, ponto 23;
+
+8) Quando aplicável, uma descrição do procedimento utilizado para avaliar se os fluxos-fonte de biomassa cumprem o disposto no artigo 38.º, n.º 5;
+
+9) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de biogás com base nos registos de aquisição, em conformidade com o artigo 39.º, n.º 4.

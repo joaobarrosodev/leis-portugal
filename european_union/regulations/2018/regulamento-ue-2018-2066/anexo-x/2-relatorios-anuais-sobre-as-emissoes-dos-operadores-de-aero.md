@@ -18,7 +18,7 @@ O relatório sobre as emissões de um operador de aeronave deve incluir, pelo me
 
 8) Massa de combustível (em toneladas) por tipo de combustível, por par de Estados;
 
-9) As emissões totais de CO2 em toneladas de CO2 desagregadas por Estado-Membro de partida e de chegada;
+9) As emissões totais de CO2 em toneladas de CO2 desagregadas por Estado-Membro de partida e de chegada, incluindo CO2 proveniente de biocombustíveis que não cumpram o disposto no artigo 38.º, n.º 5;
 
 10) Caso as emissões sejam calculadas por meio de um fator de emissão ou teor de carbono relacionado com a massa ou o volume, valores de substituição para o poder calorífico inferior do combustível;
 
@@ -32,8 +32,8 @@ c) As emissões calculadas com base em dados substitutos;
 
 12) Informações para memória:
 
-a) A quantidade de biomassa utilizada como combustível durante o ano de informação (em toneladas ou m^3^), especificada por tipo de combustível;
+a) a quantidade de biocombustíveis utilizada durante o ano de informação (em toneladas ou m^3^), especificada por tipo de combustível, e se os biocombustíveis cumprem o disposto no artigo 38.º, n.º 5;
 
-b) O poder calorífico inferior dos combustíveis alternativos;
+b) o poder calorífico inferior dos biocombustíveis e combustíveis alternativos;
 
 13) Em anexo do relatório anual sobre emissões, o operador deve incluir as emissões anuais e número anual de voos por par de aeródromos. A pedido do operador, a autoridade competente deve tratar estas informações como confidenciais.

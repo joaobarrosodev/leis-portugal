@@ -42,4 +42,8 @@ c) Uma lista de desvios da metodologia de monitorização geral descrita na alí
 
 d) Os fatores de emissão utilizados para cada tipo de combustível, ou, em caso de combustíveis alternativos, as metodologias utilizadas para determinar os fatores de emissão, incluindo a metodologia aplicada à amostragem, métodos de análise, uma descrição dos laboratórios usados e da sua acreditação e/ou dos respetivos procedimentos de garantia da qualidade;
 
-e) Uma descrição dos procedimentos e sistemas utilizados para identificar, avaliar e lidar com as lacunas de dados, em conformidade com o artigo 66.º, n.º 2.
+e) Uma descrição dos procedimentos e sistemas utilizados para identificar, avaliar e lidar com as lacunas de dados, em conformidade com o artigo 66.º, n.º 2;
+
+f) Quando aplicável, uma descrição do procedimento utilizado para avaliar se os biocombustíveis cumprem o disposto no artigo 38.º, n.º 5;
+
+g) Quando aplicável, uma descrição do procedimento utilizado para determinar as quantidades de biocombustível com base nos registos de aquisição, em conformidade com o artigo 54.º, n.º 3.

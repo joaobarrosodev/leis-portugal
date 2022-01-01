@@ -12,6 +12,8 @@ a) Se as emissões médias anuais dessa instalação comunicadas nos relatórios
 
 b) Se as emissões médias anuais referidas na alínea a) não estiverem disponíveis ou já não forem aplicáveis devido a alterações nas fronteiras das instalações ou a alterações nas condições de funcionamento da instalação, mas as emissões anuais dessa instalação para os próximos cinco anos, excluindo o CO2 proveniente da biomassa e antes da subtração do CO2 transferido, forem previsivelmente, com base num método de estimativa prudente, inferiores a 25 000 toneladas de CO2(e) por ano.
 
+Para efeitos do presente número, aplica-se o artigo 38.º, n.º 5.
+
 3. O operador de uma instalação com um baixo nível de emissões não é obrigado a apresentar os documentos comprovativos mencionados no artigo 12.º, n.º 1, terceiro parágrafo, e fica isento da obrigação de apresentar o relatório sobre melhorias mencionado no artigo 69.º, n.º 4, no seguimento de recomendações de melhoria apresentadas pelo verificador no relatório de verificação.
 
 4. Em derrogação do disposto no artigo 27.º, o operador de uma instalação com um baixo nível de emissões pode determinar a quantidade de combustível ou de matéria utilizando os registos de compra disponíveis e documentados e a estimativa das alterações das existências. O operador fica também isento do requisito de fornecer à autoridade competente a avaliação da incerteza referida no artigo 28.º, n.º 2.

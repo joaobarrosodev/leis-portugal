@@ -46,15 +46,25 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 20) «Prudente»: um conjunto de pressupostos definido de forma a evitar qualquer subestimação das emissões anuais ou sobrestimação das toneladas-quilómetro;
 
-21) «Biomassa»: a fração biodegradável de produtos, resíduos e detritos de origem biológica provenientes da agricultura (incluindo substâncias de origem vegetal e animal), da exploração florestal e de indústrias afins, incluindo da pesca e da aquicultura, bem como a fração biodegradável dos resíduos industriais e urbanos; inclui os biolíquidos e os biocombustíveis;
+21) «Biomassa»: a fração biodegradável de produtos, resíduos e detritos de origem biológica provenientes da agricultura, incluindo substâncias de origem vegetal e animal, da silvicultura e de indústrias afins, como a pesca e a aquicultura, bem como a fração biodegradável de resíduos, incluindo resíduos industriais e urbanos de origem biológica;
+
+21-a) «Combustíveis de biomassa»: combustíveis gasosos e sólidos produzidos a partir de biomassa;
+
+21-b) «Biogás»: combustíveis gasosos produzidos a partir de biomassa;
+
+21-c) «Resíduos»: os resíduos na aceção do artigo 3.º, ponto 1, da Diretiva 2008/98/CE; com exceção das substâncias que tenham sido intencionalmente modificadas ou contaminadas a fim de corresponder a essa definição;
+
+21-d) «Detrito»: uma substância que não é o produto ou produtos finais que se procura obter diretamente com um processo de produção; não é o objetivo primário do processo de produção e este não foi deliberadamente modificado para o produzir;
+
+21-e) «Detritos da agricultura, aquicultura, pescas e silvicultura»: detritos diretamente gerados pela atividade agrícola, aquícola, piscícola e silvícola e não incluem os detritos das indústrias conexas nem da transformação;
 
 22) «Biolíquidos»: combustíveis líquidos para fins energéticos, com exceção dos destinados aos transportes, incluindo eletricidade, aquecimento e arrefecimento, produzidos a partir de biomassa;
 
-23) «Biocombustíveis»: combustíveis líquidos ou gasosos para transportes, produzidos a partir de biomassa;
+23) «Biocombustíveis»: combustíveis líquidos para transportes, produzidos a partir de biomassa;
 
 24) «Controlo metrológico legal»: o controlo, por razões de interesse público, saúde, ordem e segurança públicas, proteção do ambiente, cobrança de impostos e taxas, defesa dos consumidores e práticas leais de comércio, das funções de medição que se presente que um instrumento de medição realize;
 
-25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
+25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
 
 26) «Atividades de fluxo de dados»: atividades de aquisição e tratamento de dados necessárias para elaborar um relatório sobre as emissões com base em dados de fontes primárias;
 
@@ -92,7 +102,7 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 43) «Ponto de medição»: a fonte de emissões na qual são utilizados sistemas de medição contínua de emissões (CEMS) para fins de medição das emissões, ou a secção de um sistema de condutas no qual o fluxo de CO2 é determinado utilizando sistemas de medição contínua;
 
-44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0002)), ou em regulamentação internacional equivalente;
+44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0002)), ou em regulamentação internacional equivalente;
 
 45) «Distância»: a distância ortodrómica entre o aeródromo de partida e o aeródromo de chegada, à qual se adiciona um fator fixo de 95 km;
 

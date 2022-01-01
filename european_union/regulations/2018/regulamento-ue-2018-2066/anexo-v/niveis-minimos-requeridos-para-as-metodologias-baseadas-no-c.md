@@ -1,6 +1,6 @@
 ### Níveis mínimos requeridos para as metodologias baseadas no cálculo envolvendo instalações da categoria A e fatores de cálculo para combustíveis comerciais normalizados utilizados nas instalações das categorias B e C (artigo 26.º, n.º 1)
 
-| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0012) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/4672cbc0-54c9-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0012) | Fator de oxidação | Fator de conversão |  |
+| Tipo de atividade/fluxo-fonte | Dados da atividade | Fator de emissão [(^*1^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0012) | Dados relativos à composição (teor de carbono) [(^*1^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0012) | Fator de oxidação | Fator de conversão |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Quantidade de combustível ou matéria | Poder calorífico inferior |  |  |  |  |  |
 | **Queima de combustíveis** |  |  |  |  |  |  |
