@@ -493,3 +493,5 @@
 [Artigo 187.º — Norma de aplicação no tempo](artigo-0187.md)
 
 [Artigo 188.º — Entrada em vigor](artigo-0188.md)
+
+[Assinatura](assinatura.md)
