@@ -4,10 +4,12 @@
 
 2 - O processo de autorização deve, pelo menos, ser instruído com os elementos comprovativos de que estão reunidos os requisitos legais da qualidade de accionista e com os referidos nas alíneas a) e f) do artigo 20.º
 
-3 - É fundamento adicional de recusa de autorização o membro do Governo responsável pela área das finanças não considerar demonstrado que o requerente satisfaz o disposto no artigo 103.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, com as devidas adaptações.
+3 - É fundamento adicional de recusa de autorização a circunstância de não se considerar demonstrado que o requerente satisfaz o disposto no artigo 10.º
 
 4 - É fundamento específico de caducidade que as deliberações a tomar ou outros actos a praticar na sequência da autorização não tenham lugar no prazo de seis meses, ou a sua execução não tenha lugar no prazo de 12 meses após a concessão de autorização.
 
 5 - À aquisição de participação nos termos do n.º 1, sem prévia autorização, aplica-se o disposto no n.º 2 do artigo 13.º, até que seja obtida a respectiva autorização ou até que seja reduzida a participação.
 
 6 - O mesmo regime aplica-se a quem se encontre involuntariamente nas situações previstas no n.º 1.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01

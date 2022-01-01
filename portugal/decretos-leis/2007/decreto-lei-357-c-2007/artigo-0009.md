@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Participações qualificadas
 
-1 - Quem, direta ou indiretamente, pretenda adquirir participação qualificada numa sociedade gestora de mercado regulamentado ou numa sociedade gestora de sistemas de negociação multilateral ou organizado deve comunicar previamente à CMVM o seu projeto de aquisição.
+1 - Quem, direta ou indiretamente, pretenda adquirir participação qualificada numa sociedade gestora de mercado regulamentado comunica previamente à CMVM o seu projeto de aquisição.
 
 2 - Considera-se participação qualificada:
 
@@ -23,6 +23,8 @@ d) As acções detidas por entidades de custódia, actuando nessa qualidade, des
 5 - Para efeitos das alíneas b) e c) do número anterior, aplica-se o disposto no artigo 16.º-A e no artigo 18.º do Código dos Valores Mobiliários.
 
 6 - O disposto no n.º 1 é igualmente aplicável aos casos em que se pretenda aumentar a participação qualificada que determinada pessoa já detenha, de tal modo que a percentagem dos seus direitos de voto ou do capital que detenha atinja ou ultrapasse 10 %, 20 %, um terço ou 50 %, ou em que, por outro motivo, se estabeleça uma relação de domínio com a sociedade gestora.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

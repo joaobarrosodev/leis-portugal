@@ -4,7 +4,7 @@
 
 2 - As comunicações efetuadas podem ser identificadas ou anónimas e os factos, provas ou informações podem dizer respeito a infrações já consumadas, que estejam a ser executadas ou que, à luz dos elementos disponíveis, se possa prever com probabilidade que venham a ser praticadas.
 
-3 - Os meios e procedimentos referidos no n.º 1 garantem a confidencialidade da informação recebida, o regime de anonimato, se o mesmo tiver sido adotado, e a proteção dos dados pessoais do denunciante e do denunciado pela prática da eventual infração, nos termos da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto.
+3 - Os meios e procedimentos referidos no n.º 1 garantem a confidencialidade da informação recebida, o regime de anonimato, se o mesmo tiver sido adotado, e a proteção dos dados pessoais do denunciante e do denunciado pela prática da eventual infração, nos termos da legislação nacional e da União Europeia relativa à proteção de dados pessoais.
 
 4 - As comunicações recebidas nos termos dos números anteriores são objeto de análise fundamentada com, pelo menos, o seguinte conteúdo:
 
@@ -25,5 +25,7 @@ e) A descrição das medidas internas adotadas ou as razões por que não foram 
 7 - As comunicações de factos, provas, informações ou denúncias efetuadas ao abrigo dos números anteriores não podem, por si só, servir de fundamento à instauração, pelas entidades gestoras ou pelas pessoas ou entidades denunciadas, de qualquer procedimento disciplinar, civil ou criminal relativamente ao autor das mesmas, exceto se forem falsas e tiverem sido apresentadas de má-fé.
 
 8 - A CMVM pode regulamentar o disposto no presente artigo, designadamente quanto aos tipos de canais específicos a adotar, aos procedimentos a seguir, às formas de apresentação das comunicações ou denúncias, aos mecanismos de confidencialidade, segurança e conservação da informação, e o envio à CMVM de informação sobre as comunicações ou denúncias recebidas e o respetivo processamento.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-06-29

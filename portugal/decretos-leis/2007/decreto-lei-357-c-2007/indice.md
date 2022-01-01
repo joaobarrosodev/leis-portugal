@@ -18,7 +18,7 @@
 
 [Artigo 4.º — Objecto e firma das sociedades gestoras de mercado regulamentado](artigo-0004.md)
 
-[Artigo 5.º — Objeto e firma das sociedades gestoras de sistemas de negociação multilateral ou organizado](artigo-0005.md)
+[Artigo 5.º — Objeto das empresas de investimento gestoras de sistemas de negociação multilateral ou organizado](artigo-0005.md)
 
 [Artigo 6.º — Participações permitidas](artigo-0006.md)
 
@@ -76,7 +76,7 @@
 
 [Artigo 28.º — Prazo](artigo-0028.md)
 
-[Artigo 29.º — Recusa e cancelamento](artigo-0029.md)
+[Artigo 29.º — Cancelamento](artigo-0029.md)
 
 [Artigo 30.º — Continuidade dos mercados regulamentados](artigo-0030.md)
 
@@ -134,7 +134,7 @@
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17
 
-[Artigo 42.º — Firma e regime jurídico](artigo-0042.md)
+[Artigo 42.º — Firma, capital social e regime jurídico](artigo-0042.md)
 
 [Artigo 43.º — Autorização](artigo-0043.md)
 
@@ -144,7 +144,7 @@
 
 > Alterado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
-[Artigo 45.º — Objecto social](artigo-0045.md)
+[Artigo 45.º — Objeto e capital social](artigo-0045.md)
 
 [Artigo 46.º — Regime jurídico](artigo-0046.md)
 

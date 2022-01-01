@@ -52,4 +52,6 @@ h) Se aplicável, uma indicação de que a transação estava sujeita a condiç�
 
 8 - As entidades gestoras devem cumprir, com as devidas adaptações, o disposto nas alíneas a) a c) do no n.º 5 do artigo 48.º-F.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 56/2021 - Diário da República n.º 125/2021, Série I de 2021-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2021-166099792), em vigor a partir de 2022-01-01
+
 > Aditado pelo/a Artigo 20.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01, produz efeitos a partir de 2019-09-03

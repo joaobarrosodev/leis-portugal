@@ -4,11 +4,11 @@
 
 a) Projecto do contrato de sociedade;
 
-b) Estrutura orgânica e meios humanos, técnicos e materiais que serão utilizados;
+b) Estrutura orgânica e descrição dos meios humanos, técnicos e materiais que serão utilizados, incluindo os afetos à gestão de cada mercado ou sistema;
 
-c) Estrutura dos mercados que a sociedade pretende gerir;
+c) Identificação e estrutura dos mercados e sistemas que a sociedade pretende gerir, incluindo um programa de operações, especificando designadamente os tipos de atividade comercial projetadas e a estrutura organizativa;
 
-d) Estudo comprovativo da viabilidade económica e financeira da sociedade a constituir;
+d) Estudo comprovativo da viabilidade económica e financeira da sociedade a constituir e do seu plano de negócios, bem como a demonstração de que a sociedade gestora tem condições para respeitar os requisitos prudenciais;
 
 e) Identificação dos accionistas fundadores, com especificação do montante de capital a subscrever por cada um;
 
@@ -16,4 +16,8 @@ f) Identificação das entidades detentoras de quaisquer participações na soci
 
 g) Declaração de compromisso de que no acto da constituição, e como condição dela, se encontra depositado numa instituição de crédito o montante do capital social.
 
-2 - A CMVM, por iniciativa própria ou a pedido do membro do Governo responsável pela área das finanças, pode solicitar aos requerentes elementos e informações complementares e realizar as averiguações que considere necessárias.
+h) Identificação dos titulares dos órgãos sociais.
+
+2 - A CMVM pode solicitar aos requerentes elementos e informações complementares e realizar as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
