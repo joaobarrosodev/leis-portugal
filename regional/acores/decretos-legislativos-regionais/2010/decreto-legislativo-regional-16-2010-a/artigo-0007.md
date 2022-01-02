@@ -10,4 +10,6 @@ c) Concessionar, nos termos da legislação aplicável à utilização do domín
 
 d) Exercer os poderes e prerrogativas da Região Autónoma dos Açores quanto à protecção, desocupação, demolição e defesa administrativa da posse de terrenos e ou instalações que lhe estejam ou venham a estar afectos e das obras por si contratadas.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 39/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2021-176631062), em vigor a partir de 2022-01-02, produz efeitos a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 7/2014/A - Diário da República n.º 106/2014, Série I de 2014-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-25345929), em vigor a partir de 2014-06-04

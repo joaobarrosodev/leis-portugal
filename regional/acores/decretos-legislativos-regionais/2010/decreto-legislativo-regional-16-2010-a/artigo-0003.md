@@ -14,4 +14,6 @@
 
 7 - O presente diploma constitui título de aquisição bastante, para todos os efeitos legais, incluindo os de registo, dos bens referidos nos números anteriores.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 39/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2021-176631062), em vigor a partir de 2022-01-02, produz efeitos a partir de 2021-12-31
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 7/2014/A - Diário da República n.º 106/2014, Série I de 2014-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2014-25345929), em vigor a partir de 2014-06-04
