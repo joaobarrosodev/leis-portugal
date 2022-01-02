@@ -5,3 +5,5 @@
 2. Sem prejuízo do disposto no Código das Sociedades Comerciais, o valor do capital social poderá ser alterado, mediante o simples registo da alteração, em função do resultado da avaliação que vier a ser feita.
 
 3. A Região poderá alienar parte do capital social, contanto que não perca a qualidade de empresa pública, nos termos do disposto no artigo 3.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 39/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2021-176631062), em vigor a partir de 2022-01-02, produz efeitos a partir de 2021-12-31

@@ -35,3 +35,5 @@ f) Candidatar-se e gerir fundos regionais, nacionais e comunitários necessário
 5. A Sociedade desenvolve as atividades referidas nos números anteriores mediante a celebração com a Região Autónoma dos Açores de contratos de concessão ou de contratos-programa.
 
 6. A AZORINA, S. A., poderá adquirir participações sociais em sociedades de responsabilidade limitada com objeto diferente do seu, em sociedades reguladas por leis especiais, em agrupamentos complementares de empresas e em agrupamentos europeus de interesse económico ou associar-se com outras entidades sob outras formas de associação.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 39/2021/A - Diário da República n.º 250/2021, Série I de 2021-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2021-176631062), em vigor a partir de 2022-01-02, produz efeitos a partir de 2021-12-31
