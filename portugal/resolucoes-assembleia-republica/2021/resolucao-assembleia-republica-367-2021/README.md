@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-28 | Resolução da Assembleia da República n.º 367/2021 |
+| 2022-01-02 | Declaração de Retificação n.º 44-A/2021 |
