@@ -15,3 +15,5 @@ b) Ter concluído a formação básica para cada uma das categorias previstas no
 c) Possuir capacidade e robustez física comprovada, através da prestação de provas de aptidão para o exercício da função, definidos pela Direcção Nacional de Bombeiros;
 
 d) Possuir carta de condução, preferencialmente que habilite a conduzir veículos pesados, e formação adequada para a condução de veículos de emergência.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 322/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/322-2021-176714556), em vigor a partir de 2022-01-03

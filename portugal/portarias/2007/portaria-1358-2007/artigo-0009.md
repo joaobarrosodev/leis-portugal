@@ -17,3 +17,5 @@ f) Disciplina na acção.
 2 - Para além das competências do comandante referidas no número anterior, cabem-lhe ainda as relativas à gestão do pessoal e as de natureza disciplinar.
 
 3 - As infracções disciplinares são participadas pelo comandante directamente à direcção da AHB, para o competente procedimento disciplinar, nos termos da legislação aplicável.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 322/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/322-2021-176714556), em vigor a partir de 2022-01-03
