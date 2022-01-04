@@ -10,7 +10,7 @@ c) 2.ª Secção cível, com sede em Almada;
 
 d) 2.ª Secção criminal, com sede em Almada;
 
-e) 1.ª Secção de instrução criminal, com sede em Lisboa;
+e) (Revogada);
 
 f) 2.ª Secção de instrução criminal, com sede em Almada;
 
@@ -47,3 +47,5 @@ c) Secção de competência genérica, desdobrada em matéria cível, em matéri
 d) Secção de competência genérica, desdobrada em matéria cível e criminal, com sede no Montijo;
 
 e) Secção de competência genérica, desdobrada em matéria cível e criminal, com sede no Seixal.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 77/2021 - Diário da República n.º 227/2021, Série I de 2021-11-23](https://diariodarepublica.pt/dr/detalhe/lei/77-2021-174783526), em vigor a partir de 2022-01-04

@@ -82,6 +82,8 @@ Tribunal da Relação competente: Lisboa.
 
 Juízes: 2.
 
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 77/2021 - Diário da República n.º 227/2021, Série I de 2021-11-23](https://diariodarepublica.pt/dr/detalhe/lei/77-2021-174783526), em vigor a partir de 2022-01-04
+
 > Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 38/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2019-121131616), em vigor a partir de 2019-04-23
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 19/2019 - Diário da República n.º 35/2019, Série I de 2019-02-19](https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701), em vigor a partir de 2019-02-20

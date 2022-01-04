@@ -342,7 +342,7 @@
 
 [MAPA II](anexos/mapa-ii.md)
 
-[MAPA III — Tribunais judiciais de primeira instância](anexos/parte-mapa-iii.md)
+[Parte MAPA III — Tribunais judiciais de primeira instância](anexos/parte-mapa-iii.md)
 
 [MAPA IV — Tribunais de competência territorial alargada](anexos/mapa-iv.md)
 

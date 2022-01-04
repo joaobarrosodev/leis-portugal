@@ -1,4 +1,4 @@
-## MAPA III — Tribunais judiciais de primeira instância
+## Parte MAPA III — Tribunais judiciais de primeira instância
 
 Tribunais de comarca
 
@@ -3741,6 +3741,8 @@ Juízo de proximidade de Tabuaço.
 Juízo de proximidade de Vouzela.
 
 Área de competência territorial: município de Vouzela (para efeitos do n.º 3 do artigo 82.º da Lei n.º 62/2013, de 26 de agosto).
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 77/2021 - Diário da República n.º 227/2021, Série I de 2021-11-23](https://diariodarepublica.pt/dr/detalhe/lei/77-2021-174783526), em vigor a partir de 2022-01-04
 
 > Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 38/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2019-121131616), em vigor a partir de 2019-04-23
 
