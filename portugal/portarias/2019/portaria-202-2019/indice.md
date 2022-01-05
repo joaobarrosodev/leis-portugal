@@ -36,4 +36,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Fórmula de cálculo da meta anual de recolha prevista no artigo 10.º](anexo/anexo.md)
