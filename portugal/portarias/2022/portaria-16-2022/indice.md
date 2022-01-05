@@ -1,0 +1,25 @@
+# Portaria n.º 16/2022
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Delimitação dos perímetros de proteção](artigo-0001.md)
+
+[Artigo 2.º — Zonas de proteção imediata](artigo-0002.md)
+
+[Artigo 3.º — Zona de proteção intermédia](artigo-0003.md)
+
+[Artigo 4.º — Zona de proteção alargada](artigo-0004.md)
+
+[Artigo 5.º — Representação das zonas de proteção](artigo-0005.md)
+
+[Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Anexo I — Coordenadas das captações](anexo-i/anexo.md)
+
+[Anexo II — Zonas de proteção imediata](anexo-ii/anexo.md)
+
+[Anexo III — Zona de proteção intermédia](anexo-iii/anexo.md)
+
+[Anexo IV — Zona de proteção alargada](anexo-iv/anexo.md)
+
+[Anexo V — Planta de localização das zonas de proteção](anexo-v/anexo.md)
