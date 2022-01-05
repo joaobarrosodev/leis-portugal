@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Recursos financeiros](artigo-0007.md)
 
-[Artigo 8.º — Recursos humanos e financeiros para os anos de 2019 e de 2020](artigo-0008.md)
+[Artigo 8.º — Recursos humanos e financeiros](artigo-0008.md)
 
 [Artigo 9.º — Harmonização de procedimentos](artigo-0009.md)
 
