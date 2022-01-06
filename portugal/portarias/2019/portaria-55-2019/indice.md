@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A — (a que se refere o artigo 1.º da portaria)](anexo-a/anexo.md)
 
 ### Capítulo I — Disposições gerais, natureza jurídica e âmbito
