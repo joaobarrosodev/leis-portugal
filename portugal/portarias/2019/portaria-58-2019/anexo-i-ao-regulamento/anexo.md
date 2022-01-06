@@ -41,3 +41,5 @@ Normas aplicáveis ao planeamento em espaços florestais não arborizados
 Normas a considerar no âmbito das Infraestruturas florestais, da prevenção de incêndios e da recuperação de áreas ardidas
 
 (ver documento original)
+
+> Retificado pelo/a [Declaração de Retificação n.º 14/2019 - Diário da República n.º 73/2019, Série I de 2019-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2019-122086332), em vigor a partir de 2019-02-12
