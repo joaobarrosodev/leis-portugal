@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Pedidos de autorização para atividade de cultivo da planta da canábis](artigo-0003.md)
 
+[Artigo 3.º-A — Requisitos técnicos aplicáveis ao cultivo da planta da canábis para fins industriais](artigo-0003-a.md)
+
 [Artigo 4.º — Fabrico de medicamentos, preparações e substâncias à base da planta da canábis para fins medicinais, médico-veterinários ou de investigação científica](artigo-0004.md)
 
 [Artigo 5.º — Comércio por grosso](artigo-0005.md)
@@ -29,5 +31,7 @@
 [Artigo 13.º — Norma transitória](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor e produção de efeitos](artigo-0014.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Projeto de cultivo, produção, extração, fabrico, comércio por grosso, importação, exportação, transporte e circulação da planta canábis](anexo/anexo.md)
