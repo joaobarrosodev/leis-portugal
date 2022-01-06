@@ -28,7 +28,7 @@ iv) Carvalho-português (Quercus faginea, preferencialmente Q. faginea subsp. br
 
 v) Carvalho-negral (Quercus pyrenaica);
 
-vi) Carvalho-roble (Quercus robur, preferencialmente q. Robur subsp. Broteroana);
+vi) Carvalho-roble (Quercus robur, preferencialmente Q. robur subsp. broteroana);
 
 vii) Castanheiro (Castanea sativa);
 
@@ -53,3 +53,5 @@ xvi) Pinheiro-de-alepo (Pinus halepensis);
 xvii) Pinheiro-manso (Pinus pinea);
 
 xviii) Sobreiro (Quercus suber).
+
+> Retificado pelo/a [Declaração de Retificação n.º 13/2019 - Diário da República n.º 73/2019, Série I de 2019-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2019-122086331), em vigor a partir de 2019-02-12

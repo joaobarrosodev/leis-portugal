@@ -42,7 +42,7 @@ i) Azinheira (Quercus rotundifolia);
 
 ii) Carvalho-americano (Quercus rubra);
 
-iii) Carvalho-roble (Quercus robur, preferencialmente q. Robur subsp. Broteroana);
+iii) Carvalho-roble (Quercus robur, preferencialmente Q. robur subsp. broteroana);
 
 iv) Cipreste-comum (Cupressus sempervirens);
 
@@ -51,3 +51,5 @@ v) Nogueira (Juglans spp.);
 vi) Pinheiro-de-alepo (Pinus halepensis);
 
 vii) Pinheiro-manso (Pinus pinea).
+
+> Retificado pelo/a [Declaração de Retificação n.º 13/2019 - Diário da República n.º 73/2019, Série I de 2019-04-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2019-122086331), em vigor a partir de 2019-02-12
