@@ -1,0 +1,7 @@
+###### Artigo 10.º
+
+1. É exigida uma autorização para a exportação de produtos de dupla utilização não listados no anexo I se outro Estado-Membro impuser a necessidade de uma autorização para a exportação desses produtos com base numa lista nacional de controlo de produtos por si adotada nos termos do artigo 9.º e publicada pela Comissão nos termos do artigo 9.º, n.º 4, e se o exportador tiver sido informado pela autoridade competente de que os produtos em causa se destinam ou se podem destinar, total ou parcialmente, a utilizações que suscitem preocupações em matéria de segurança pública, nomeadamente a prevenção de atos de terrorismo, ou considerações relacionadas com os direitos humanos.
+
+2. Os Estados-Membros que recusem uma autorização exigida nos termos do n.º 1 informam igualmente a Comissão e os outros Estados-Membros dessa decisão.
+
+3. Os Estados-Membros que exijam uma autorização para a exportação de um produto de dupla utilização não listado no anexo I, nos termos do n.º 1 do presente artigo, informam sem demora a sua autoridade aduaneira e as restantes autoridades nacionais competentes sobre o requisito de autorização e, se for caso disso, facultam aos outros Estados-Membros e à Comissão as informações pertinentes, em especial as referentes aos produtos e aos utilizadores finais em causa. Os outros Estados-Membros tomam devidamente em conta esta informação e disso informam a sua autoridade aduaneira e as restantes autoridades nacionais competentes.

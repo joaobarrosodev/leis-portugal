@@ -1,0 +1,9 @@
+###### Artigo 14.º
+
+1. Se os produtos de dupla utilização em relação aos quais tenha sido apresentado um pedido de autorização de exportação específica para um destino não enumerado no anexo II, secção A, parte 2, ou para qualquer destino, no caso de determinados produtos de dupla utilização listados no anexo IV, se encontrarem ou vierem a encontrar situados noutro ou noutros Estados-Membros, essa circunstância deve ser especificada no pedido. A autoridade competente do Estado-Membro ao qual a autorização tenha sido pedida consulta imediatamente as autoridades competentes do Estado-Membro ou Estados-Membros em questão, fornecendo-lhes todas as informações pertinentes. Essa consulta pode ser efetuada utilizando o sistema referido no artigo 23.º, n.º 6. Os Estados-Membros consultados devem comunicar, no prazo de 10 dias úteis, as suas eventuais objeções à concessão dessa autorização, que vincularão o Estado-Membro em que o pedido tenha sido apresentado.
+
+Na falta de objeções no referido prazo de 10 dias úteis, considera-se que os Estados-Membros consultados não têm objeções.
+
+Em casos excecionais, qualquer Estado-Membro consultado pode solicitar que o prazo de 10 dias seja prorrogado. A extensão não pode, contudo, exceder 30 dias úteis.
+
+2. Se uma exportação for suscetível de lesar os seus interesses fundamentais em matéria de segurança, qualquer Estado-Membro pode solicitar a outro Estado-Membro que não conceda a autorização de exportação ou, se a autorização já tiver sido concedida, que a mesma seja anulada, suspensa, alterada ou revogada. O Estado-Membro que receber esse pedido deve proceder imediatamente a consultas sem caráter vinculativo com o Estado-Membro requerente, as quais devem concluir-se no prazo de 10 dias úteis. No caso de o Estado-Membro requerido decidir conceder a autorização, esse Estado-Membro notifica a Comissão e os outros Estados-Membros através do sistema eletrónico a que se refere o artigo 23.º, n.º 6.
