@@ -1,107 +1,91 @@
 ## Anexo V — (a que se refere o n.º 14)
 
-Modelo de Financiamento Multifundo
+Modelo de financiamento Multifundo
 
 I - Enquadramento
 
-No quadro de definição e implementação de políticas de apoio ao investimento nos espaços rústicos dos territórios vulneráveis preconiza-se um reforço e restruturação dos apoios, nomeadamente na componente da remuneração dos serviços dos ecossistemas e da manutenção da biodiversidade da floresta.
+No quadro de definição e implementação de políticas de apoio ao investimento nos espaços rústicos dos territórios vulneráveis preconiza-se um reforço e restruturação dos apoios, nomeadamente na componente da remuneração dos serviços dos ecossistemas e da manutenção e reforço da biodiversidade nos territórios florestais.
 
-Sendo 98 % da floresta nacional privada, esta orientação traduzir-se-á em apoios aos produtores florestais e agrícolas mais equitativos e orientados para o ambiente, as alterações climáticas e o território. O objetivo prioritário é diminuir a área ardida média anual, através de melhorias na gestão e no ordenamento do território e de um maior investimento nos povoamentos através de práticas silvícolas mais eficientes no uso dos recursos e na gestão de riscos, em particular na prevenção e combate de incêndios e na valorização dos serviços dos ecossistemas.
+Sendo apenas 2 % da floresta nacional de natureza pública, esta orientação traduzir-se-á em apoios aos produtores florestais e agrícolas mais equitativos e orientados para o ambiente, as alterações climáticas e o território. O objetivo prioritário é diminuir a área ardida média anual, através de melhorias na gestão e no ordenamento do território e de um maior investimento nos povoamentos através de práticas silvícolas mais eficientes no uso dos recursos e na gestão de riscos, em particular na prevenção e combate de incêndios e na valorização dos serviços dos ecossistemas.
 
-Para além do reforço substancial do orçamento para as florestas e da sua orientação para os territórios mais vulneráveis, a introdução da modalidade Multifundos, que integra os instrumentos de financiamento do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) e do Fundo Ambiental, apresenta-se como o principal elemento inovador e diferenciador. As operações passam a poder beneficiar de apoios ao investimento, via Programa de Desenvolvimento Rural (PDR 2020) e de apoios à manutenção, via Fundo Ambiental (desde que enquadrados com as normas dos respetivos avisos). O objetivo é tornar mais atrativos os investimentos em espécies mais adaptadas aos territórios, compensando a perda de rendimento associada à promoção de serviços ambientais e à redução da vulnerabilidade da floresta.
+Para além do reforço substancial do orçamento na área das florestas e da sua orientação para os territórios mais vulneráveis, a introdução da modalidade Multifundos, que integra os instrumentos de financiamento do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), do Fundo Ambiental, do Plano de Recuperação e Resiliência, ou de outras fontes de financiamento com origem em fundos da União Europeia, apresenta-se como o principal elemento inovador e diferenciador. As operações passam a poder beneficiar de apoios ao investimento, por via do Programa de Desenvolvimento Rural (PDR 2020) ou dos programas que lhe venham a suceder, e de apoios à manutenção, por via do Fundo Ambiental, desde que enquadrados com as normas dos respetivos avisos.
 
-Os apoios têm por base o reconhecimento que os espaços florestais e agroflorestais fornecem, para além dos produtos lenhosos transacionados nos mercados (serviços de aprovisionamento), muitos outros contributos à sociedade. São designados de serviços dos ecossistemas (serviços de regulação, manutenção e culturais) e incluem o controlo da erosão, a regulação do ciclo hidrológico, a conservação da biodiversidade, a redução da suscetibilidade ao fogo, a qualidade da paisagem, as oportunidades de recreio e lazer ou a identidade cultural.
+Os apoios têm por base o reconhecimento de que os territórios florestais e agroflorestais fornecem, para além dos produtos lenhosos transacionados nos mercados (serviços de aprovisionamento), muitos outros contributos à sociedade. São designados de serviços dos ecossistemas (serviços de regulação, manutenção e culturais) e incluem o controlo da erosão, a regulação do ciclo hidrológico, a conservação da biodiversidade, a redução da suscetibilidade ao fogo, a qualidade da paisagem, as oportunidades de recreio e lazer ou a identidade cultural.
 
-Parte igualmente da constatação que existem sistemas florestais onde a ausência ou insuficiência de gestão, decorrente de problemas estruturais (e. g. usos do solo incoerentes com a aptidão produtiva), limita a geração dos serviços de aprovisionamento e contraria o fornecimento de serviços de regulação e manutenção, coincidindo largamente com a elevada vulnerabilidade aos incêndios rurais, a reduzida dimensão da propriedade, os rendimentos agrícolas muito baixos e a queda demográfica acentuada.
+Parte igualmente da constatação que existem territórios florestais onde a ausência ou insuficiência de gestão, decorrente de problemas estruturais (e. g. usos do solo desajustados à aptidão produtiva), limita a produção de serviços de aprovisionamento e contraria o fornecimento de serviços de regulação e manutenção, coincidindo largamente com a elevada vulnerabilidade aos incêndios rurais, a reduzida dimensão da propriedade, os rendimentos agrícolas muito baixos e a queda demográfica acentuada.
 
 Neste âmbito serão priorizados os investimentos que visem:
 
-a) O redesenho da paisagem através do estabelecimento de descontinuidades na estrutura das formações vegetais por via da reestruturação dos espaços florestais, da alteração da composição dos povoamentos ou do uso do solo e da constituição de redes de faixas e mosaicos de parcelas de gestão de combustíveis, estrategicamente localizadas, que permitam a compartimentação dos espaços rústicos;
+a) O redesenho da paisagem através do estabelecimento de descontinuidades na estrutura das formações vegetais por via da reestruturação dos territórios florestais, da alteração da composição dos povoamentos ou do uso do solo e da constituição de faixas de gestão de combustível e de áreas estratégicas de mosaicos de gestão de combustível, que permitam a compartimentação dos territórios rurais;
 
-b) A expansão de espécies autóctones e/ou de crescimento lento e projetos de reconversão, nomeadamente de áreas de eucalipto de baixa produtividade, para formações florestais de interesse do ponto de vista de conservação;
+b) A expansão de espécies autóctones e/ou de crescimento lento e de projetos de reconversão, nomeadamente de povoamentos de eucalipto de baixa produtividade, para formações florestais de interesse do ponto de vista da proteção e conservação;
 
-c) As áreas percorridas pelos incêndios nos últimos 10 anos, majorando os territórios de elevado risco de incêndio, que coincidam com as regiões de minifúndio e de montanha;
+c) As áreas percorridas pelos incêndios nos últimos 10 anos, majorando os territórios com perigosidade de incêndio alta e muita alta, que coincidam com as regiões de minifúndio e de montanha;
 
-d) A florestação ou reabilitação de áreas de matos e incultos (desde que não agrícolas);
+d) A arborização de áreas de matos e incultos e a recuperação de pastagens;
 
 e) As ações de controlo de invasoras lenhosas;
 
-f) A gestão coletiva dos espaços florestais;
+f) A gestão coletiva dos territórios florestais;
 
 g) Os investimentos que visem aumentar a produtividade dos povoamentos florestais;
 
-h) Os investimentos que prevejam a reconversão e manutenção das explorações agrícolas, silvopastoris (em particular em regime extensivo, de sequeiro, biológico ou associado à pluriatividade) com o objetivo de criar mosaicos;
+h) Os investimentos que prevejam a reconversão e manutenção das explorações agrícolas, silvopastoris (em particular em regime extensivo, de sequeiro, biológico ou associado à pluriatividade) com o objetivo de criar uma paisagem em mosaico;
 
-i) A manutenção das faixas de vegetação ripícola ou outras áreas de elevado interesse natural e cultural.
+i) A manutenção das faixas de vegetação ribeirinha ou outras áreas de elevado interesse natural e cultural.
 
 II - Tipologia dos apoios e dotação orçamental
 
-Os apoios dirigidos para os territórios vulneráveis, em particular no âmbito das operações a desenvolver nas áreas integradas de gestão da paisagem (AIGP), terão por base o lançamento de anúncios e enquadram-se nas seguintes tipologias:
+Os apoios dirigidos aos territórios vulneráveis, em particular no âmbito das operações a desenvolver nas áreas integradas de gestão da paisagem (AIGP), terão por base a publicação de avisos e enquadram-se nas seguintes tipologias:
 
-A - Apoios às ações de investimento;
+Apoios às ações de investimento;
 
-B - Apoios à manutenção e gestão, em complemento com as operações de investimento;
+Apoios à manutenção e gestão, em complemento com as operações de investimento;
 
-C - Apoios à gestão da paisagem e remuneração dos serviços dos ecossistemas.
+Apoios à gestão da paisagem e remuneração dos serviços dos ecossistemas.
 
-A - Apoios ao investimento
+A - Apoios às ações de investimento
 
-As ações de investimento a realizar nos espaços florestais (arborizações, reflorestações, beneficiações, aproveitamento da regeneração natural, entre outras), serão financiadas pelo FEADER no âmbito das operações previstas no PDR 2020, sendo que as condições de acesso, elegibilidades das intervenções e dos beneficiários e cronograma de execução física e financeira, bem como as formas e termos do sistema de monitorização e auditoria, encontram-se definidas nos regulamentos de enquadramento do PDR 2020.
+As ações de investimento a realizar nos territórios florestais (arborizações, rearborizações, beneficiações, aproveitamento da regeneração natural, entre outras) serão financiadas pelo FEADER no âmbito das operações previstas nos programas financiados por este fundo, sendo que as condições de acesso, elegibilidades das intervenções e dos beneficiários e cronograma de execução física e financeira, bem como as formas e termos do sistema de monitorização e auditoria, se encontram definidos nos regulamentos de enquadramento do respetivo programa.
 
 O nível de apoio varia de acordo com o tipo de operação, a tipologia dos beneficiários e a localização dos investimentos, sendo que o nível máximo de apoio se aplica a projetos submetidos por entidades de gestão coletiva para intervenções com escala territorial relevante, nos territórios vulneráveis e em regiões de montanha.
 
-Para os territórios vulneráveis, fica inscrita a possibilidade de avisos dedicados, com dotações específicas, desde que enquadrados em áreas alvo de Programa de Reordenamento e Gestão da Paisagem ou AIGP e prevejam intervenções estruturais do ponto de vista de reconversão da paisagem, como sendo, novas arborizações com espécies autóctones, gestão dos povoamentos existentes ou criação de mosaicos.
+Para os territórios vulneráveis, fica inscrita a possibilidade de avisos dedicados, com dotações específicas, desde que enquadrados em áreas alvo de Programa de Reordenamento e Gestão da Paisagem ou AIGP e prevejam intervenções estruturais do ponto de vista de reconversão da paisagem, tais como novas arborizações com espécies autóctones, gestão dos povoamentos existentes ou criação de mosaicos.
 
-Na tabela seguinte estão identificadas as operações do PDR 2020 que apoiam a concretização destas intervenções:
+Os apoios ao investimento também podem ser atribuídos por via do Plano de Recuperação e Resiliência (PRR), nos termos aprovados naquele plano, ou de outras fontes de financiamento com origem em fundos da União Europeia.
 
-(ver documento original)
+O Fundo Ambiental poderá complementar os apoios concedidos no âmbito dos programas financiados pelo FEADER ou de outros programas e fundos, para operações integradas de gestão da paisagem (OIGP) que não sejam apoiadas pelo PRR.
 
 B - Apoios à manutenção e gestão, em complemento com as operações de investimento
 
-Os apoios aqui enunciados têm por base o pagamento anual referente aos custos de manutenção e gestão para os projetos de investimento aprovados no âmbito das operações 8.1.1, 8.1.2, 8.1.4 e 8.1.6. O pagamento é efetuado através da modalidade Multifundos - FEADER e Fundo Ambiental - nos seguintes montantes, fontes de financiamento e horizontes temporais:
-
-8.1.1 - Florestação de terras não agrícolas: nos primeiros 10 anos, os projetos aprovados têm um apoio à manutenção, via PDR, no valor de 150 (euro)/ha/ano para as folhosas e 100 (euro)/ha/ano para resinosas. Nos 10 anos subsequentes, têm um apoio no valor de 100 (euro)/ha/ano para resinosas e folhosas, através do Fundo Ambiental.
-
-8.1.4 - Restabelecimento da floresta afetada por agentes abióticos:
-
-a) As áreas de reconversão de eucaliptais, com espécies folhosas autóctones que melhor se adaptam às condições locais, beneficiam de um apoio de 120 (euro)/ha/ano, financiado pelo PDR 2020 nos primeiros 5 anos e, nos 15 anos subsequentes, via Fundo Ambiental;
-
-b) Para as restantes espécies elegíveis, o prémio de 120 (euro) por ha durante 20 anos, será financiado pelo Fundo Ambiental.
-
-8.1.6 - Melhoria do valor económico das florestas: As áreas de reconversão de eucaliptais, com espécies folhosas autóctones que melhor se adaptam às condições locais, beneficiam de um apoio de 120 (euro)/ha/ano, durante um período de 20 anos, via Fundo Ambiental.
-
-8.1.2 - Instalação de sistemas agroflorestais: nos primeiros 5 anos, os projetos aprovados têm um apoio à manutenção, via PDR, no valor de 80 (euro)/ha/ano para folhosas e Pinus pinea e para outras espécies 150 (euro)/ha/ano. Nos 15 anos subsequentes, têm um apoio no valor de 100 (euro)/ha/ano para resinosas e folhosas, através do Fundo Ambiental.
-
-(ver documento original)
+Os apoios têm por base o pagamento anual referente aos custos de manutenção e gestão para os projetos de investimento aprovados no âmbito das operações florestais dos programas financiados pelo FEADER. O pagamento é efetuado através da modalidade Multifundos - FEADER e Fundo Ambiental.
 
 C - Apoios à gestão da paisagem e remuneração dos serviços dos ecossistemas
 
-Para as explorações integradas nas AIGP que não estejam a beneficiar diretamente de apoios à manutenção e gestão decorrentes das operações de investimento identificados no ponto acima, e que contribuem ativamente para a conservação da biodiversidade, a redução da suscetibilidade ao fogo, o controlo da erosão, o sequestro de carbono, a regulação do ciclo hidrológico e a melhoria da qualidade da paisagem, serão dirigidos apoios do Fundo Ambiental, no âmbito dos serviços dos ecossistemas e das ações de reordenamento e gestão da paisagem.
+Para as explorações integradas nas AIGP que não estejam a beneficiar diretamente de apoios à manutenção e gestão decorrentes das operações de investimento identificados no ponto B, e que contribuam ativamente para a conservação da biodiversidade, redução da perigosidade de incêndio rural, controlo da erosão, sequestro de carbono, regulação do ciclo hidrológico e melhoria da qualidade da paisagem, serão dirigidos apoios do Fundo Ambiental, no âmbito dos serviços dos ecossistemas e das ações de reordenamento e gestão da paisagem.
 
 Neste âmbito incluem-se duas tipologias:
 
-1) Apoio a investimentos de reabilitação e regeneração, incluído: a) a manutenção das faixas de vegetação ripícola; b) as ações transversais em linhas de água; c) as intervenções de reabilitação, fruição e suporte infraestrutural (socalcos, muros, sinalizações, levadas, açudes...); d) a instalação de redes de parqueamento, pontos de água para abeberamento e aquisição de animais, entre outros. O valor dos apoios decorre dos preços de mercado, sendo que as condições e taxas de financiamento serão definidas nos avisos a lançar;
+1) Apoio a investimentos de reabilitação e regeneração, incluindo: a) a manutenção das faixas de vegetação ribeirinha; b) as ações de regulação do ciclo hidrológico; c) as intervenções de reabilitação das construções tradicionais (socalcos, muros, levadas); d) a instalação de redes de aparcamento de gado, pontos de água para abeberamento de animais ou aquisição de animais. O valor dos apoios decorre dos preços de mercado, com as condições e taxas de financiamento a serem definidas nos avisos a publicar;
 
-2) Pagamento anual pelos serviços de ecossistemas, abrangendo os custos de oportunidade, que resultam de perdas de rendimento potencial pela manutenção ou reconversão da ocupação e gestão do solo, incluindo: a) as explorações agrícolas e silvopastoris, desde que em regime extensivo, de sequeiro, ou biológico; b) a criação de mosaicos; c) a manutenção e proteção de áreas ocupadas por espécies de elevado interesse natural e cultural, como seja: espécies endémicas, culturas importantes para preservação da fauna; rede natura 2000.
+2) Pagamento anual de serviços de ecossistemas, abrangendo os custos de oportunidade, que resultam de perdas de rendimento potencial pela manutenção ou reconversão da ocupação e gestão do solo, incluindo: a) as explorações agrícolas e silvopastoris, desde que em regime extensivo, de sequeiro, ou biológico; b) a criação de mosaicos; c) a manutenção e proteção de áreas ocupadas por espécies de elevado interesse natural e cultural, designadamente espécies endémicas, culturas importantes para preservação da fauna ou espécies e habitats protegidos no âmbito da Rede Natura 2000.
 
-Em termos de modalidade de apoios, esta política de provisão e remuneração dos serviços dos ecossistemas e de manutenção e gestão da paisagem, concretiza-se através da celebração de contratos de gestão de longa duração - 20 anos - com as entidades gestoras das AIGP, afetando-se para o efeito os seguintes montantes do Fundo Ambiental:
+Em termos de modalidade de apoios, esta política de provisão e remuneração dos serviços dos ecossistemas e de manutenção e gestão da paisagem concretiza-se através da celebração de contratos de gestão de longa duração - 20 anos - com as entidades gestoras das AIGP.
 
-(ver documento original)
+O Estado estabelece os objetivos, as condições e a forma de execução e financiamento da política para a provisão e remuneração de serviços dos ecossistemas através do lançamento de um processo concorrencial (concurso) para acesso a recursos financeiros do Fundo Ambiental, dirigido às entidades gestoras das AIGP. As entidades gestoras devem, no âmbito da candidatura, demonstrar que estabeleceram compromissos prévios (contratos-promessa ou, na forma mitigada, declarações de compromisso) com os proprietários ou as associações de proprietários da área de intervenção da AIGP.
 
-O Estado estabelece os objetivos, as condições e o modo de execução e financiamento da política para a provisão e remuneração de serviços dos ecossistemas através do lançamento de um processo concorrencial (concurso) para acesso a recursos financeiros do Fundo Ambiental, dirigido às entidades gestoras das AIGP. As entidades gestoras devem, no âmbito da candidatura, demonstrar que estabeleceram compromissos prévios (contratos-promessa ou, na forma mitigada, declarações de compromisso) com os proprietários ou as associações de proprietários da área de intervenção da AIGP.
-
-Uma vez aprovada a candidatura, o Fundo Ambiental estabelece relação contratual com a entidade gestora da AIGP, no qual devem ficar estabelecidas as condições e os montantes aprovados. A entidade gestora da AIGP estabelece, por sua vez, relação contratual com os proprietários detentores de prédios rústicos com direito a remuneração, de acordo com o tipo de vinculação destes à AIGP: proprietários aderentes com transmissão do direito de gestão ou proprietários aderentes com gestão própria.
+Uma vez aprovada a candidatura, o Fundo Ambiental estabelece relação contratual com a entidade gestora da AIGP, na qual devem ficar estabelecidas as condições e os montantes aprovados. A entidade gestora da AIGP estabelece, por sua vez, relação contratual com os proprietários detentores de prédios rústicos com direito a remuneração, de acordo com o tipo de vinculação destes à AIGP, designadamente proprietários aderentes com transmissão do direito de gestão ou proprietários aderentes com gestão própria.
 
 Nos contratos a celebrar deve ficar garantido que:
 
-a) Os direitos e obrigações decorrentes dos contratos não devem incidir apenas sobre os proprietários atuais dos terrenos, devendo estender-se para os sucessores ou adquirentes a quem venha ser transmitida a propriedade ou outros direitos, sejam reais ou obrigacionais, inter vivos ou mortis causa;
+a) Os direitos e obrigações decorrentes dos contratos não devem incidir apenas sobre os proprietários atuais dos terrenos, devendo estender-se aos sucessores ou adquirentes a quem venha a ser transmitida a propriedade ou outros direitos, sejam reais ou obrigacionais, inter vivos ou mortis causa;
 
-b) Os contratos a celebrar com os proprietários ou entidades gestoras devem ter efeitos reais, ou seja, efeitos erga omnes e não apenas inter partes, vinculando assim as partes e também terceiros, externos ao contrato. O que significa que, se durante o período de vigência de cada contrato, o próprio ou seus sucessores alienarem o terreno ou transmitirem contratualmente as responsabilidades de gestão, os adquirentes ou contratantes estão vinculados à mesma obrigação de manutenção e gestão em benefício do serviço dos ecossistemas.
+b) Os contratos a celebrar com os proprietários ou entidades gestoras devem ter efeitos reais, ou seja, efeitos erga omnes e não apenas inter partes, vinculando assim as partes e também terceiros, externos ao contrato. O que significa que, se durante o período de vigência de cada contrato, o próprio ou os seus sucessores alienarem o terreno ou transmitirem contratualmente as responsabilidades de gestão, os adquirentes ou contratantes estão vinculados à mesma obrigação de manutenção e gestão em benefício do serviço dos ecossistemas.
 
 O estabelecimento de contratos de longa duração tem implícito a implementação de um plano de monitorização que contemple:
 
-a) O acompanhamento da execução dos contratos, nomeadamente assegurando o apoio técnico, a verificação dos cumprimentos das condições previstas no contrato, a aplicação das sanções em caso de incumprimento;
+a) O acompanhamento da execução dos contratos, nomeadamente assegurando o apoio técnico, a verificação do cumprimento das condições previstas no contrato ou a aplicação das sanções em caso de incumprimento;
 
 b) A recolha de dados para o cálculo de indicadores adequados para avaliar os efeitos nos diversos serviços dos ecossistemas decorrente das intervenções e áreas apoiadas, bem como para corrigir e ajustar o que se mostrar necessário.
 
-113334896
+> Alterado pelo/a Anexo V do/a [Resolução do Conselho de Ministros n.º 2/2022 - Diário da República n.º 5/2022, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2022-177309294), em vigor a partir de 2022-01-08

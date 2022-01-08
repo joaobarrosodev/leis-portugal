@@ -84,18 +84,18 @@ f) Dar resposta à baixa adesão que os territórios florestais em minifúndio t
 
 11 - Prever que o enquadramento jurídico das medidas programáticas previstas nas alíneas a), b) e d) do n.º 6 é efetuado através de diplomas legais e regulamentares próprios, sendo o modelo de operacionalização dos condomínios de aldeia previstos na alínea c) do n.º 6 definido nos termos do anexo iii à presente resolução.
 
-12 - Estabelecer que, para tornar mais sustentável e integrado o investimento na floresta, serão dirigidas medidas de estímulo ao investimento privado, nomeadamente, o mercado voluntário de carbono, aprovado pelo Decreto-Lei n.º 4/2024, de 5 de janeiro.
+12 - Estabelecer que, para tornar mais eficazes e integrados os processos e incentivos ao investimento na floresta, são lançadas medidas de estímulo ao investimento privado, incluindo Plano de Poupança Florestal, os Vistos Green para a Floresta e a contribuição especial para a conservação dos recursos florestais.
 
 13 - Determinar que as áreas intervencionadas e apoiadas no quadro dos instrumentos previstos no PTP, que não estejam cobertas por cadastro, são alvo de operações de cadastro a realizar pelos municípios e entidades gestoras com responsabilidade de implementar as OIGP.
 
-14 - Definir que o financiamento das medidas programáticas de intervenção que integram o PTP, no atual período de programação comunitária, é efetuado na modalidade Multifundos, canalizando recursos financeiros provenientes do Plano de Recuperação e Resiliência, do Fundo Ambiental, do Fundo Europeu Agrícola de Desenvolvimento Rural, e de outras fontes de financiamento com origem em fundos da União Europeia, podendo evoluir para modelos de financiamento que se venham a revelar mais ajustados aos objetivos, nomeadamente de maior grau de territorialização e integração das políticas públicas.
+14 - Definir que o financiamento do PTP, no atual período de programação comunitária, é efetuado na modalidade Multifundos, canalizando recursos financeiros provenientes do Fundo Europeu Agrícola de Desenvolvimento Rural, do Fundo Ambiental, do Fundo Florestal Permanente, do Plano de Recuperação e Resiliência e de outras fontes de financiamento com origem em fundos da União Europeia, conforme o anexo v à presente resolução e da qual faz parte integrante, podendo evoluir para modelos de financiamento que se venham a revelar mais ajustados aos objetivos, nomeadamente de maior grau de territorialização e integração das políticas públicas.
 
 15 - Estabelecer que os modelos de gestão, as tipologias das operações e a dotação orçamental para os apoios aos investimentos, à manutenção e gestão e remuneração dos serviços dos ecossistemas são definidos no âmbito dos procedimentos de apoio financeiro previstos na lei.
 
 16 - (Revogado.)
 
-17 - (Revogado.)
+17 - Estabelecer que, nos territórios vulneráveis delimitados nos termos previstos na presente resolução, os apoios do Fundo Ambiental para a manutenção e gestão a que se refere o ponto B do capítulo ii do anexo v à presente resolução podem abranger medidas não incluídas no PTP, desde que orientadas para objetivos comuns aos da presente resolução.
 
-18 - Determinar que o modelo de financiamento das OIGP, nomeadamente tipologias de apoios e respetivas regras de elegibilidade, se encontra definido no anexo v à presente resolução e da qual faz parte integrante.
+18 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
 
-19 - Estabelecer que a presente resolução produz efeitos a partir da data da sua aprovação.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 2/2022 - Diário da República n.º 5/2022, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2022-177309294), em vigor a partir de 2022-01-08
