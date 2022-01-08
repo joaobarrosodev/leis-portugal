@@ -1,5 +1,7 @@
 #### 1.1. Utilização de dados já existentes
 
+Os dados gerados a partir de 1 de junho de 2008 não são considerados dados existentes e não estão sujeitos às regras gerais de adaptação estabelecidas no presente ponto (1.1).
+
 Os dados são considerados equivalentes a dados gerados pelos métodos de ensaio referidos no n.º 3 do artigo 13.º se as condições seguintes forem satisfeitas:
 
 1. Adequação aos fins de classificação e rotulagem e/ou de avaliação de riscos;
