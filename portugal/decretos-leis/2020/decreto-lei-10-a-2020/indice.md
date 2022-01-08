@@ -94,7 +94,7 @@
 
 [Artigo 19.º — Isolamento profilático](artigo-0019.md)
 
-[Artigo 19.º-A — Declaração provisória de isolamento profilático](artigo-0019-a.md)
+[Artigo 19.º-A — Declaração provisória de isolamento](artigo-0019-a.md)
 
 [Artigo 19.º-B — Emissão desmaterializada](artigo-0019-b.md)
 
