@@ -24,6 +24,8 @@
 
 [Artigo 7.º-A — Competência relativa ao contencioso da perda do mandato de Deputados](artigo-0007-a.md)
 
+[Artigo 7.º-B — Competência relativa à verificação de perda do mandato de Deputados ao Parlamento Europeu](artigo-0007-b.md)
+
 [Artigo 8.º — Competência relativa a processos eleitorais](artigo-0008.md)
 
 [Artigo 9.º — Competência relativa a partidos políticos, coligações e frentes](artigo-0009.md)
@@ -32,7 +34,7 @@
 
 [Artigo 11.º — Competência relativa a referendos nacionais, regionais e locais](artigo-0011.md)
 
-[Artigo 11.º-A — Competência relativa a declarações de titulares de cargos políticos](artigo-0011-a.md)
+[Artigo 11.º-A — Competência relativa a titulares de cargos públicos](artigo-0011-a.md)
 
 ### Capítulo II — Organização
 
@@ -266,7 +268,9 @@
 
 [Artigo 91.º — Destituição do cargo de Presidente da República](artigo-0091.md)
 
-### Subcapítulo I-A — Processos relativos ao contencioso da perda de mandato de Deputados
+### Subcapítulo I-A — Processos relativos à perda de mandato de Deputados
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2022-177088811), em vigor a partir de 2022-01-09
 
 > Alterado pelo/a Artigo 8.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846)
 
@@ -275,6 +279,8 @@
 [Artigo 91.º-A — Contencioso da perda de mandato de Deputados](artigo-0091-a.md)
 
 [Artigo 91.º-B — Contencioso da perda do mandato de deputado regional](artigo-0091-b.md)
+
+[Artigo 91.º-C — Verificação de perda do mandato de Deputados ao Parlamento Europeu](artigo-0091-c.md)
 
 ### Subcapítulo II — Processos eleitorais
 
@@ -352,29 +358,23 @@
 
 [Artigo 105.º — Remissão](artigo-0105.md)
 
-### Subcapítulo VI — Processos relativos a declarações de rendimentos e património dos titulares de cargos públicos
+### Subcapítulo VI — Processos relativos a titulares de cargos públicos
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 4/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2019-124680587)
 
 > Aditado pelo/a Artigo 1.º do/a [Lei n.º 88/95 - Diário da República n.º 202/1995, Série I-A de 1995-09-01](https://diariodarepublica.pt/dr/detalhe/lei/88-1995-546980), em vigor a partir de 1995-09-06
 
-[Artigo 106.º — Registo e arquivo das declarações](artigo-0106.md)
+[Artigo 106.º — Competências sancionatórias relativas a titulares de cargos públicos](artigo-0106.md)
 
-[Artigo 107.º — Oposição à divulgação das declarações](artigo-0107.md)
+[Artigo 107.º — Processo relativo ao incumprimento das obrigações declarativas de titulares de cargos políticos](artigo-0107.md)
 
-[Artigo 108.º — Modo de acesso](artigo-0108.md)
+[Artigo 108.º — Incumprimento de obrigações declarativas por antigos titulares de cargos políticos](artigo-0108.md)
 
-[Artigo 109.º — Não apresentação da declaração](artigo-0109.md)
+[Artigo 109.º — Processo relativo a outras violações do regime do exercício de funções por titulares de cargos políticos e altos cargos públicos](artigo-0109.md)
 
-[Artigo 110.º — Comunicação ao Tribunal Constitucional de decisões condenatórias](artigo-0110.md)
+[Artigo 110.º — Comunicação de decisões](artigo-0110.md)
 
-### Subcapítulo VII — Processo relativo a declarações de incompatibilidades e impedimentos de titulares de cargos políticos
-
-> Aditado pelo/a Artigo 1.º do/a [Lei n.º 88/95 - Diário da República n.º 202/1995, Série I-A de 1995-09-01](https://diariodarepublica.pt/dr/detalhe/lei/88-1995-546980), em vigor a partir de 1995-09-06
-
-[Artigo 111.º — Registo e arquivo das declarações](artigo-0111.md)
-
-[Artigo 112.º — Apreciação das declarações](artigo-0112.md)
-
-[Artigo 113.º — Não apresentação da declaração](artigo-0113.md)
+[Artigo 111.º — Recursos em matéria de acesso às declarações](artigo-0111.md)
 
 ## Título IV — Disposições finais e transitórias
 
