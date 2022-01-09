@@ -1,10 +1,10 @@
-#### ÖSTERREICH
+### ÖSTERREICH
 
 — Masseverwalter,
 
 — Sanierungsverwalter,
 
-— Ausgleichsverwalter,
+— Restrukturierungsbeauftragter,
 
 — Besonderer Verwalter,
 

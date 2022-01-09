@@ -1,9 +1,9 @@
-#### LIETUVA
+### LIETUVA
 
-— Įmonės restruktūrizavimo byla,
+— Juridinio asmens restruktūrizavimo byla,
 
-— Įmonės bankroto byla,
+— Juridinio asmens bankroto byla,
 
-— Įmonės bankroto procesas ne teismo tvarka,
+— Juridinio asmens bankroto procesas ne teismo tvarka,
 
 — Fizinio asmens bankroto procesas,

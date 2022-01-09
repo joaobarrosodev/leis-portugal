@@ -232,7 +232,7 @@
 
 ## ANEXO A
 
-### Processos de insolvência a que se refere o artigo 2.º, ponto 4
+### PROCESSOS DE INSOLVÊNCIA A QUE SE REFERE O ARTIGO 2.º, PONTO 4
 
 [BELGIQUE/BELGIË](anexo-a/belgique-belgie.md)
 
@@ -286,11 +286,9 @@
 
 [SVERIGE](anexo-a/sverige.md)
 
-[UNITED KINGDOM](anexo-a/united-kingdom.md)
-
 ## ANEXO B
 
-### Administradores da insolvência a que se refere o artigo 2.º, ponto 5
+### ADMINISTRADORES DA INSOLVÊNCIA A QUE SE REFERE O ARTIGO 2.º, PONTO 5
 
 [BELGIQUE/BELGIË](anexo-b/belgique-belgie.md)
 
@@ -344,22 +342,20 @@
 
 [SVERIGE](anexo-b/sverige.md)
 
-[UNITED KINGDOM](anexo-b/united-kingdom.md)
-
 ## ANEXO C
 
-[Regulamento revogado e suas sucessivas alterações](anexo-c/regulamento-revogado-e-suas-sucessivas-alteracoes.md)
+### Regulamento revogado e suas sucessivas alterações
 
 [ANEXO D](anexo-d/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#src.E0001)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/f0797d01-786b-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#src.E0002)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/f0797d01-786b-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/f0797d01-786b-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#src.E0004)) Diretiva 2008/94/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativa à proteção dos trabalhadores assalariados em caso de insolvência do empregador (JO L 283 de 28.10.2008, p. 36).
+> ([^4^](http://publications.europa.eu/resource/cellar/f0797d01-786b-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2008/94/CE do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, relativa à proteção dos trabalhadores assalariados em caso de insolvência do empregador (JO L 283 de 28.10.2008, p. 36).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#src.E0005)) Decisão 2001/470/CE do Conselho, de 28 de maio de 2001, que cria uma rede judiciária europeia em matéria civil e comercial (JO L 174 de 27.6.2001, p. 25).
+> ([^5^](http://publications.europa.eu/resource/cellar/f0797d01-786b-11ec-9136-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Decisão 2001/470/CE do Conselho, de 28 de maio de 2001, que cria uma rede judiciária europeia em matéria civil e comercial (JO L 174 de 27.6.2001, p. 25).

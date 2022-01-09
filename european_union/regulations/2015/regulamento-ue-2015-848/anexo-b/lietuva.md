@@ -1,5 +1,3 @@
-#### LIETUVA
+### LIETUVA
 
-— Bankroto administratorius,
-
-— Restruktūrizavimo administratorius,
+— Nemokumo administratorius,

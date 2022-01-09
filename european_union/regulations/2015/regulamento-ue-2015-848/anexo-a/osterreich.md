@@ -1,4 +1,4 @@
-#### ÖSTERREICH
+### ÖSTERREICH
 
 — Das Konkursverfahren (Insolvenzverfahren),
 
@@ -10,4 +10,4 @@
 
 — Das Abschöpfungsverfahren,
 
-— Das Ausgleichsverfahren,
+— Das Europäische Restrukturierungsverfahren,

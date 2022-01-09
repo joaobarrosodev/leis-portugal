@@ -1,4 +1,4 @@
-#### ITALIA
+### ITALIA
 
 — Curatore,
 
@@ -12,6 +12,8 @@
 
 — Professionista nominato dal Tribunale,
 
-— Organismo di composizione della crisi nella procedura di composizione della crisi da sovraindebitamento del consumatore,
+— Organismo di composizione della crisi nella procedura di composizione della crisi da sovraindebitamento del consumatore
+
+— Organismo di composizione della crisi da sovraindebitamento
 
 — Liquidatore,

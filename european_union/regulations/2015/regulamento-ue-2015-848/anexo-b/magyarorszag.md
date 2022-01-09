@@ -1,5 +1,7 @@
-#### MAGYARORSZÁG
+### MAGYARORSZÁG
 
 — Vagyonfelügyelő,
 
 — Felszámoló,
+
+— Szerkezetátalakítási szakértő
