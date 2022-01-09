@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-03-10 | Lei n.º 4/94 |
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
 | 2014-02-08 | Lei Orgânica n.º 1/2014 |
+| 2022-01-09 | Lei Orgânica n.º 1/2022 |

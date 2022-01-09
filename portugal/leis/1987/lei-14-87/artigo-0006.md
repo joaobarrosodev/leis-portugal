@@ -42,6 +42,20 @@ a) Com o exercício das funções de funcionário ou agente do Estado ou de outr
 
 b) Com o exercício do mandato de deputado à Assembleia da República.
 
+4 - Sem prejuízo das disposições decorrentes do direito da União Europeia, perdem o mandato os Deputados ao Parlamento Europeu que:
+
+a) Venham a ser feridos por alguma das incapacidades ou incompatibilidades previstas na lei;
+
+b) Se inscrevam em partido diverso daquele pelo qual foram apresentados a sufrágio;
+
+c) Sejam condenados, por decisão transitada em julgado, por crime de responsabilidade cometido no exercício da sua função.
+
+5 - Compete ao Tribunal Constitucional, nos termos da respetiva lei de organização, funcionamento e processo, verificar a perda de mandato referida no número anterior e comunicá-la ao Parlamento Europeu.
+
+> Nota: [Artigo 5.º, Lei Orgânica n.º 1/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2022-177088811) A presente lei produz efeitos no primeiro dia da legislatura do Parlamento Europeu subsequente à sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2022 - Diário da República n.º 2/2022, Série I de 2022-01-04](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2022-177088811), em vigor a partir de 2022-01-09
+
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2014 - Diário da República n.º 6/2014, Série I de 2014-01-09](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2014-606109), em vigor a partir de 2014-02-08
 
 > Alterado pelo/a Artigo 7.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
