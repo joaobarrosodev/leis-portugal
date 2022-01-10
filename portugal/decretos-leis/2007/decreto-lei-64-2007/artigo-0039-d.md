@@ -1,19 +1,21 @@
 ###### Artigo 39.º-D — Infrações leves
 
-Constitui infração leve a falta de afixação em local bem visível de qualquer dos seguintes elementos:
+Constitui infração leve:
 
-a) Licença ou autorização provisória de funcionamento;
+a) A não observância do disposto no artigo 27.º;
 
-b) Mapa de pessoal e respetivos horários, de harmonia com a legislação aplicável;
+b) O desrespeito pelas normas da regulamentação específica aplicável a cada tipologia de resposta social, nos termos do artigo 5.º, quando não se enquadrem nos artigos 39.º-B e 39.º-C;
 
-c) Nome do diretor técnico do estabelecimento;
+c) (Revogada.)
 
-d) Horário de funcionamento do estabelecimento;
+d) (Revogada.)
 
-e) Regulamento interno;
+e) (Revogada.)
 
-f) Mapa semanal das ementas;
+f) (Revogada.)
 
-g) Preçário, com indicação dos valores mínimos e máximos praticados.
+g) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2021-176907514), em vigor a partir de 2022-01-10
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13

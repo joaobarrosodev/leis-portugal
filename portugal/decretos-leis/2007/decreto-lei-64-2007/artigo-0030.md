@@ -4,10 +4,14 @@
 
 2 - Os proprietários ou titulares dos estabelecimentos são ainda obrigados a remeter ao Instituto da Segurança Social, I. P.:
 
-a) Anualmente, o preçário em vigor, os mapas estatísticos dos utentes e a relação do pessoal existente no estabelecimento, acompanhado de declaração em como não se verifica qualquer dos impedimentos referidos no artigo 13.º;
+a) Anualmente, o preçário em vigor, os mapas dos recursos humanos existentes no estabelecimento, acompanhados de declaração em como não se verifica qualquer dos impedimentos referidos no artigo 13.º;
 
 b) Até 30 dias antes da sua entrada em vigor, as alterações ao regulamento interno do estabelecimento;
 
 c) No prazo de 30 dias, informação de qualquer alteração dos elementos referidos no artigo 18.º e, bem assim, da interrupção ou cessação do funcionamento por iniciativa dos proprietários.
+
+d) Outra documentação prevista em legislação específica aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2021-176907514), em vigor a partir de 2022-01-10
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 33/2014 - Diário da República n.º 44/2014, Série I de 2014-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157), em vigor a partir de 2014-05-13
