@@ -32,6 +32,8 @@
 
 [Artigo 12.º — Bares e outros estabelecimentos de bebidas](artigo-0012.md)
 
+[Artigo 12.º-A — Consumo de bebidas alcoólicas](artigo-0012-a.md)
+
 [Artigo 13.º — Eventos](artigo-0013.md)
 
 [Artigo 14.º — Medidas no âmbito das estruturas residenciais](artigo-0014.md)
@@ -57,6 +59,8 @@
 [Artigo 23.º — Medidas especiais em matéria de testagem](artigo-0023.md)
 
 ### Capítulo V — Disposições especiais aplicáveis no período do Natal, do Ano Novo e até 9 de janeiro de 2022
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 2-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-a-2022-177363492), em vigor a partir de 2022-01-10
 
 > Aditado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24
 

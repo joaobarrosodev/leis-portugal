@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Medidas especiais em matéria de testagem
 
-1 - Até 9 de janeiro de 2022, para efeitos de voos internacionais, não se aplica o disposto no n.º 2 do artigo 19.º, sendo exigível a apresentação de teste nos termos do n.º 1 do mesmo artigo ou de Certificado Digital COVID da UE nas modalidades de certificado de teste ou de recuperação, previsto, respetivamente, nas alíneas b) e c) do n.º 1 do artigo 4.º do Decreto-Lei n.º 54-A/2021, de 25 de junho.
+1 - Até 9 de fevereiro de 2022, para efeitos de voos internacionais, não se aplica o disposto no n.º 2 do artigo 19.º, sendo exigível a apresentação de teste nos termos do n.º 1 do mesmo artigo ou de Certificado Digital COVID da UE nas modalidades de certificado de teste ou de recuperação, previsto, respetivamente, nas alíneas b) e c) do n.º 1 do artigo 4.º do Decreto-Lei n.º 54-A/2021, de 25 de junho, na sua redação atual.
 
 2 - Durante a vigência do regime previsto no número anterior, o disposto no artigo 19.º, com exceção do respetivo n.º 2, é aplicável, com as necessárias adaptações, às fronteiras terrestres, marítimas e fluviais, nos termos a definir por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da administração interna e da saúde.
 
@@ -19,3 +19,5 @@
 9 - O disposto no presente artigo é norma especial e prevalece sobre o disposto nos artigos anteriores.
 
 114775408
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 2-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-a-2022-177363492), em vigor a partir de 2022-01-10
