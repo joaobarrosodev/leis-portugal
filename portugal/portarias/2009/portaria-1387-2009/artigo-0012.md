@@ -13,3 +13,5 @@
 6 - Os bens culturais que beneficiem das obras ou intervenções previstas no presente artigo são escolhidos por acordo entre a comissão directiva e o doador, com a faculdade de, no caso de bens imóveis, serem indicados à comissão directiva por proposta do IGESPAR, I. P., ou de outros organismos ou serviços competentes do Ministério da Cultura.
 
 7 - As obras ou intervenções efectuadas em bens imóveis ao abrigo do Programa de Recuperação do Património Classificado são fiscalizadas por técnicos do IGESPAR, I. P., ou contratados para o efeito pela Secretaria-Geral do Ministério da Cultura.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 27/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/27-2022-177363478), em vigor a partir de 2022-01-11
