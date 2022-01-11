@@ -8,4 +8,6 @@
 
 4 - A não apresentação dos documentos referidos no número anterior determina o indeferimento liminar do pedido.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 256/2020 - Diário da República n.º 210/2020, Série I de 2020-10-28](https://diariodarepublica.pt/dr/detalhe/portaria/256-2020-146608649), em vigor a partir de 2020-10-29

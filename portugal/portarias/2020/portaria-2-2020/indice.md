@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Reconhecimento
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
 
 [Artigo 3.º — Condições do reconhecimento do estatuto de cuidador informal](artigo-0003.md)
 
@@ -35,6 +39,8 @@
 [Artigo 14.º — Estatuto do trabalhador-estudante](artigo-0014.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
 
 [Artigo 15.º — Entidades gestoras](artigo-0015.md)
 

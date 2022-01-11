@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-01-10 | Portaria n.º 2/2020 |
 | 2020-10-29 | Portaria n.º 256/2020 |
 | 2021-02-16 | Portaria n.º 37/2021 |
+| 2022-01-11 | Decreto Regulamentar n.º 1/2022 |

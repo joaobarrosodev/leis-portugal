@@ -20,4 +20,6 @@ c) Complemento por dependência de 1.º grau, desde que, transitoriamente, se en
 
 5 - A transitoriedade das condições referidas na alínea c) do n.º 2 pode ter natureza de longo prazo.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 37/2021 - Diário da República n.º 31/2021, Série I de 2021-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/37-2021-157362797), em vigor a partir de 2021-02-16, produz efeitos a partir de 2021-01-01
