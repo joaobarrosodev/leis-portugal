@@ -7,3 +7,5 @@
 3 - Para os efeitos previstos no número anterior, a Agência Nacional para a Gestão do Programa Erasmus + Educação e Formação transmitirá à DGTF, até 15 de setembro de cada ano, a previsão das necessidades de financiamento do ano seguinte.
 
 4 - Excecionalmente, a previsão das necessidades de financiamento relativas a 2022 serão transmitidas à DGTF até 15 de fevereiro desse ano.
+
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 29-A/2022 - Diário da República n.º 6/2022, 1º Suplemento, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-a-2022-177453864), em vigor a partir de 2022-01-11

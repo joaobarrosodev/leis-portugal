@@ -9,3 +9,5 @@
 4 - Para a execução dos contratos de financiamento previstos no número anterior, o beneficiário intermediário previsto no artigo 12.º remete à DGTF, todos os anos, a sua análise aos relatórios anuais previstos no artigo 8.º, de forma a que o valor do reembolso anual possa ser determinado com base na execução real dos objetivos previstos no artigo 5.º
 
 5 - A informação que deverá constar da análise efetuada pelo beneficiário intermediário prevista no número anterior deve constar dos contratos de financiamento previstos no n.º 1.
+
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 29-A/2022 - Diário da República n.º 6/2022, 1º Suplemento, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-a-2022-177453864), em vigor a partir de 2022-01-11

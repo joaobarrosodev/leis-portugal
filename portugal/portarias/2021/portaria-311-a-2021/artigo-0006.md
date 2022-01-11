@@ -17,3 +17,5 @@ b) 8500 (euro) para projetos enquadrados na alínea d) do artigo 3.º
 3 - Os montantes referidos no número anterior poderão ser atualizados de acordo com o índice de custos de construção de habitação nova publicado pelo Instituto Nacional de Estatística, quantificado à data de celebração do respetivo contrato de financiamento.
 
 4 - Os montantes referidos no n.º 2 não incluem o imposto sobre o valor acrescentado (IVA), nos termos do artigo 16.º do Decreto-Lei n.º 53-B/2021, de 23 de junho.
+
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 29-A/2022 - Diário da República n.º 6/2022, 1º Suplemento, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-a-2022-177453864), em vigor a partir de 2022-01-11

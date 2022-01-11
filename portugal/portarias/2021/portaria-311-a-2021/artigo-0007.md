@@ -23,3 +23,5 @@ a) Prestações para amortização do valor do financiamento reembolsável: anua
 b) Juros: fixados por aplicação ao valor do financiamento reembolsável da taxa de juro aplicável ao Estado no âmbito dos desembolsos realizados pela Comissão Europeia ao PRR, em caso algum superior ao valor correspondente à taxa das obrigações do Tesouro a 10 anos, pagos anualmente a partir do início do quarto ano subsequente à assinatura do contrato de financiamento.
 
 4 - O plano de reembolso incluirá uma estimativa do número de camas correspondentes às tipologias de destinatários identificados nas alíneas a), b) e c) do artigo 4.º, que suportará o cálculo dos montantes a reembolsar em cada ano, sendo a mesma objeto de revisão no início do quarto ano subsequente à assinatura do contrato de financiamento e, posteriormente, após o decurso de períodos de quatro anos.
+
+> Revogado pelo/a Artigo 15.º do/a [Portaria n.º 29-A/2022 - Diário da República n.º 6/2022, 1º Suplemento, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-a-2022-177453864), em vigor a partir de 2022-01-11
