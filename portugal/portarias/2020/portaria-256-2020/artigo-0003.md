@@ -8,6 +8,8 @@
 
 > Nota: [Artigo 3.º, Portaria n.º 202/2021 - Diário da República n.º 188/2021, Série I de 2021-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/202-2021-171942717) A presente portaria aplica-se aos processos que se encontram a aguardar a entrega dos documentos a que faz referência o artigo 3.º da Portaria n.º 256/2020, de 28 de outubro.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto Regulamentar n.º 1/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2022-177363476), em vigor a partir de 2022-01-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 286/2021 - Diário da República n.º 236/2021, Série I de 2021-12-07](https://diariodarepublica.pt/dr/detalhe/portaria/286-2021-175532475), em vigor a partir de 2021-12-08, produz efeitos a partir de 2021-12-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 202/2021 - Diário da República n.º 188/2021, Série I de 2021-09-27](https://diariodarepublica.pt/dr/detalhe/portaria/202-2021-171942717), em vigor a partir de 2021-09-28
