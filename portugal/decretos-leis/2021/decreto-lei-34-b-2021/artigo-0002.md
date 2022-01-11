@@ -8,4 +8,6 @@ Modelo institucional de desenvolvimento das tecnologias, comunicações e comuni
 
 3 - A gestão integrada é assegurada por uma entidade da administração indireta do Estado, a criar por transformação institucional, integrando as valências hoje existentes nos diversos serviços e organismos da área governativa da administração interna, no âmbito definido no número anterior.
 
-4 - A orgânica e os estatutos da entidade referida no número anterior são aprovados e entram em vigor no prazo de 180 dias.
+4 - Revogado.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 8/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2022-177363475), em vigor a partir de 2022-01-11
