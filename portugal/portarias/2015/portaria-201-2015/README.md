@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-07-12 | Portaria n.º 202/2018 |
 | 2018-11-27 | Portaria n.º 303/2018 |
 | 2020-02-22 | Portaria n.º 47/2020 |
+| 2022-01-11 | Portaria n.º 29/2022 |

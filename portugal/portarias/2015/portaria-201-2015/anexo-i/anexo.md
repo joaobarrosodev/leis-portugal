@@ -28,7 +28,7 @@ vii) As relacionadas com a segurança de barragens, açudes de derivação, açu
 
 viii) As relacionadas com o cumprimento dos caudais ecológicos e com a promoção do continuum fluvial.
 
-3 - Construções associadas ao funcionamento e gestão dos aproveitamentos hidroagrícolas, nomeadamente de edifícios para o funcionamento das respetivas entidades gestoras;
+3 - Construção e equipamento de edifícios sede de associações de regantes ou de beneficiários, de aproveitamentos hidroagrícolas já em exploração.
 
 4 - Ações de estruturação fundiária, incluindo indemnizações por perda de rendimento e demarcação de novos lotes;
 
@@ -63,6 +63,10 @@ Despesas não elegíveis
 18 - Aquisição de equipamentos em segunda mão;
 
 19 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
+
+> Nota: [Artigo 3.º, Portaria n.º 29/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-2022-177363480) As alterações operadas pela Portaria n.º 29/2022, de 10 de janeiro, aplicam-se às candidaturas e aos pedidos de alteração apresentados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 29/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-2022-177363480), em vigor a partir de 2022-01-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 47/2020 - Diário da República n.º 37/2020, Série I de 2020-02-21](https://diariodarepublica.pt/dr/detalhe/portaria/47-2020-129475783), em vigor a partir de 2020-02-22
 
