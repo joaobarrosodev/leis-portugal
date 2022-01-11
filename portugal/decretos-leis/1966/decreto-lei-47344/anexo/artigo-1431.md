@@ -5,3 +5,7 @@
 2. A assembleia também reunirá quando for convocada pelo administrador, ou por condóminos que representem, pelo menos, vinte e cinco por cento do capital investido.
 
 3. Os condóminos podem fazer-se representar por procurador.
+
+4 - A reunião prevista no n.º 1 deste artigo pode realizar-se, excecionalmente, no primeiro trimestre de cada ano se esta possibilidade estiver contemplada no regulamento de condomínio ou resultar de deliberação, aprovada por maioria, da assembleia de condóminos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 8/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/lei/8-2022-177350573), em vigor a partir de 2022-04-10.

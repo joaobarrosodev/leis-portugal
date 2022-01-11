@@ -3616,6 +3616,8 @@
 
 [Artigo 1424.º — (Encargos de conservação e fruição)](anexo/artigo-1424.md)
 
+[Artigo 1424.º-A — Responsabilidade por encargos do condomínio](anexo/artigo-1424-a.md)
+
 [Artigo 1425.º — (Inovações)](anexo/artigo-1425.md)
 
 [Artigo 1426.º — (Encargos com as inovações)](anexo/artigo-1426.md)
@@ -3646,7 +3648,7 @@
 
 [Artigo 1436.º — (Funções do administrador)](anexo/artigo-1436.md)
 
-[Artigo 1437.º — (Legitimidade do administrador)](anexo/artigo-1437.md)
+[Artigo 1437.º — Representação do condomínio em juízo](anexo/artigo-1437.md)
 
 [Artigo 1438.º — (Recurso dos actos do administrador)](anexo/artigo-1438.md)
 
