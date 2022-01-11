@@ -29,3 +29,5 @@ l) Exercer as demais competências que lhe sejam cometidas por lei, regulamento 
 3 - O diretor nacional pode delegar em qualquer dos diretores nacionais-adjuntos as competências previstas no número anterior.
 
 4 - A competência prevista na alínea h) do n.º 2 é própria reservada, cabendo, dos respetivos atos, recurso hierárquico facultativo, sem prejuízo dos atos poderem ser praticados em substituição nos termos do n.º 2 do artigo 14.º
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11

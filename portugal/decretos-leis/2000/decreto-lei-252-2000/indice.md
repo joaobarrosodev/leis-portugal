@@ -4,13 +4,19 @@
 
 ### Capítulo I — Natureza, atribuições e princípios de atuação
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 #### Secção I — Natureza e atribuições
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
 
 #### Secção II — Princípios de atuação
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 3.º — Autoridades de polícia criminal](artigo-0003.md)
 
@@ -30,11 +36,17 @@
 
 ### Capítulo II — Órgãos, serviços e suas competências
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 #### Secção I — Organização geral
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 11.º — Tipo de organização interna](artigo-0011.md)
 
 #### Secção II — Diretoria Nacional
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
@@ -64,13 +76,19 @@
 
 #### Secção III — Conselho administrativo
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 [Artigo 20.º — Natureza, composição e competência](artigo-0020.md)
 
 [Artigo 21.º — Periodicidade das reuniões](artigo-0021.md)
 
 #### Secção IV — Serviços Centrais
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 ##### Subsecção I — Direção Central de Investigação
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
@@ -84,6 +102,8 @@
 
 ##### Subsecção II — Direção Central de Imigração e Documentação
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 26.º — Direção Central de Imigração e Documentação](artigo-0026.md)
@@ -96,6 +116,8 @@
 
 ##### Subsecção III — Direcção Central de Fronteiras
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 30.º — Competência e estrutura](artigo-0030.md)
@@ -106,6 +128,8 @@
 
 ##### Subsecção IV — Direção Central de Gestão e Administração
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 [Artigo 33.º — Direção Central de Gestão e Administração](artigo-0033.md)
 
 [Artigo 34.º — Departamento de Gestão e Administração de Recursos Humanos](artigo-0034.md)
@@ -115,6 +139,8 @@
 [Artigo 36.º — Departamento de Instalações e Segurança](artigo-0036.md)
 
 ##### Subsecção V — Direcção Central de Informática
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
@@ -128,17 +154,23 @@
 
 ##### Subsecção VI — Departamento de Planeamento e Formação
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 41.º — Competência](artigo-0041.md)
 
 ##### Subsecção VII — Departamento de Nacionalidade
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 42.º — Competência](artigo-0042.md)
 
 ##### Subsecção VIII — Departamento de Operações
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
@@ -149,6 +181,8 @@
 [Artigo 44.º — Serviços descentralizados](artigo-0044.md)
 
 ##### Subsecção I — Direções regionais
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 45.º — Natureza e âmbito territorial](artigo-0045.md)
 
@@ -164,11 +198,15 @@
 
 ##### Subsecção II — Delegações regionais
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 50.º — Tipo de delegações regionais](artigo-0050.md)
 
 ##### Subsecção III — Postos de fronteira
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 51.º — Regime](artigo-0051.md)
 
@@ -178,6 +216,8 @@
 
 ##### Subsecção IV — Postos mistos de fronteira
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01
 
 [Artigo 54.º — Regime](artigo-0054.md)
@@ -186,11 +226,17 @@
 
 ##### Subsecção V — Aeródromos e postos de tráfego internacional eventual
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 [Artigo 56.º — Dependência](artigo-0056.md)
 
 ### Capítulo III — Regime de pessoal
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 57.º — Pessoal](artigo-0057.md)
 
@@ -210,7 +256,11 @@
 
 #### Secção II — Pessoal dirigente e de chefia
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 ##### Subsecção I — Pessoal dirigente
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 65.º — Mapa de cargos de direção e de chefia](artigo-0065.md)
 
@@ -228,11 +278,15 @@
 
 ##### Subsecção II — Pessoal de chefia
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 [Artigo 68.º — Cargos de chefia](artigo-0068.md)
 
 [Artigo 69.º — Recrutamento para os cargos de chefia](artigo-0069.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
 
 [Artigo 70.º — Objetos que revertem a favor do SEF](artigo-0070.md)
 

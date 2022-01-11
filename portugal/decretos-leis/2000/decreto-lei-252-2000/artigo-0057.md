@@ -26,4 +26,6 @@ c) Carreira de vigilância e segurança.
 
 3 - (Revogado).
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Alterado pelo/a MAPA I do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

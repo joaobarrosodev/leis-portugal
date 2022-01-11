@@ -13,3 +13,5 @@ b) Vencer a resistência violenta à execução de um serviço no exercício das
 4 - O uso de arma de fogo pelo pessoal a que se refere o n.º 1 obedece aos princípios e regras estabelecidos no Decreto-Lei n.º 457/99, de 5 de Novembro, em tudo o que este for aplicável.
 
 5 - A utilização de arma de fogo em instrução e em locais próprios não está abrangida pelo disposto no número anterior.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11

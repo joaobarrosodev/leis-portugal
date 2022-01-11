@@ -19,3 +19,5 @@ f) Os inspetores-adjuntos, quando exerçam funções de chefia de unidades orgâ
 3 - São considerados agentes de autoridade os inspetores-adjuntos.
 
 4 - Os trabalhadores mencionados nos n.os 1 e 3, podem ordenar a identificação de qualquer pessoa, nos termos da lei.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11

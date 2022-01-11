@@ -18,4 +18,6 @@ g) Realizar os estudos conducentes à racionalização de formulários e outros 
 
 h) Requisitar ao departamento de produção os trabalhos de compilação e ensaio de unidade de tratamento e das cadeias em que se inserem, mantendo ligação com o mesmo departamento no que respeita à implantação e exploração de sistemas informáticos, com vista a definir os meios técnicos a utilizar, superando os condicionalismos operacionais ou de segurança.
 
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
+
 > Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 240/2012 - Diário da República n.º 214/2012, Série I de 2012-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/240-2012-191526), em vigor a partir de 2012-12-01

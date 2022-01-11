@@ -21,3 +21,5 @@ g) O Decreto-Lei n.º 98/96, de 19 de Julho;
 h) O Decreto-Lei n.º 228/96, de 29 de Novembro;
 
 i) O Decreto-Lei n.º 108/97, de 8 de Maio.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11

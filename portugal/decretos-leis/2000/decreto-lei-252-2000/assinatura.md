@@ -9,3 +9,5 @@ O Presidente da República, JORGE SAMPAIO.
 Referendado em 4 de Outubro de 2000.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
+
+> Revogado pelo/a Artigo 14.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-01-11
