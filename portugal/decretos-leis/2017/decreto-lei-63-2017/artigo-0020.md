@@ -52,4 +52,6 @@ c) Fazer depender a remuneração dos seus quadros superiores e do seu pessoal e
 
 10 - Os organismos de avaliação da conformidade devem cumprir os requisitos da norma EN ISO/IEC 17065, na sua versão atualizada.
 
-11 - Os organismos de avaliação da conformidade devem assegurar que os laboratórios de ensaio utilizados para fins de avaliação da conformidade satisfaçam os requisitos da norma EN ISO/IEC 17025, na sua versão atualizada.
+11 - Os organismos de avaliação da conformidade devem assegurar que os laboratórios de ensaio utilizados para fins de avaliação da conformidade satisfazem os requisitos da norma EN ISO/IEC 17025:2017, na sua versão atualizada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2022-177455549), em vigor a partir de 2022-01-12, produz efeitos a partir de 2022-01-31
