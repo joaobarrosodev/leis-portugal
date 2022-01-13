@@ -34,7 +34,7 @@ b) O início do exercício das funções de diretor técnico sem a prévia aceit
 
 c) A não comunicação da cessação de funções ou substituição do diretor técnico, nos termos previstos no n.º 6 do artigo 42.º;
 
-d) O incumprimento da substituição do diretor técnico, por determinação da DGEG, nos termos previstos no n.º 8 do artigo 42.º;
+d) O incumprimento da substituição do diretor técnico, por determinação da DGEG, nos termos previstos no n.º 9 do artigo 42.º;
 
 e) A suspensão não autorizada da exploração, nos termos previstos nos artigos 43.º e 44.º;
 
@@ -57,3 +57,5 @@ b) O não envio, pelo concessionário, dos dados estatísticos e ou dos relatór
 6 - A condenação pela prática das contraordenações previstas nos números anteriores pode ser objeto de publicidade, a expensas do infrator.
 
 7 - A entidade competente para a aplicação da coima relativamente às contraordenações previstas nos n.os 1 a 3 pode ainda aplicar as sanções acessórias que se mostrem adequadas, nos termos do disposto no artigo 21.º do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual.
+
+> Retificado pelo/a [Declaração de Retificação n.º 21-A/2021 - Diário da República n.º 129/2021, 1º Suplemento, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-a-2021-166579340), em vigor a partir de 2021-05-08

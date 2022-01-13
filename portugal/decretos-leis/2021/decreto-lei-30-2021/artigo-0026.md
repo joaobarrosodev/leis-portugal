@@ -42,18 +42,26 @@ a) Condicionamento da eventual futura exploração do recurso à sua transforma�
 
 b) Obrigação de integração dos resíduos de exploração experimental em cadeias de valorização existentes;
 
-c) Condições de reversão de bens e direitos para o Estado ou municípios em cujo território se venha a localizar a área da exploração experimental;
+c) Plano de eficiência energética da exploração, visando a minimização de consumos, a integração de tecnologias de produção renovável de eletricidade e medidas de mitigação de emissões de gases com efeito de estufa;
 
-d) Condições mínimas a garantir no plano de encerramento da exploração experimental para minimização dos impactes ambientais, sociais e económicos;
+d) Condições de reversão de bens e direitos para o Estado ou municípios em cujo território se venha a localizar a área da exploração experimental;
 
-e) Obrigações mínimas no âmbito da responsabilidade social;
+e) Condições mínimas a garantir no plano de encerramento da exploração experimental para minimização dos impactes ambientais, sociais e económicos;
 
-f) Salvaguarda de direitos de outros titulares de explorações de recursos geológicos;
+f) Obrigações mínimas no âmbito da responsabilidade social;
 
-g) Medidas específicas para o conhecimento, conservação ou valorização de recursos geológicos ou património geológico;
+g) Salvaguarda de direitos de outros titulares de explorações de recursos geológicos;
 
-h) A obrigação de efetuar estudos complementares.
+h) Medidas específicas para o conhecimento, conservação ou valorização de recursos geológicos ou património geológico;
+
+i) A obrigação de efetuar estudos complementares.
+
+j) Avaliação de impacte social, para analisar perspetivas das comunidades locais, antecipar pontos de conflitos, clarificar benefícios públicos e identificar estratégias de envolvimento e de colaboração;
+
+k) Plano de comunicação que sistematize orientações de divulgação de informação e os instrumentos a utilizar.
 
 3 - O procedimento de aprovação e de execução do contrato de exploração experimental obedece ao previsto na secção i do capítulo iii.
 
 4 - À extinção e transmissão da posição contratual do contrato de atribuição de direitos de exploração experimental são aplicáveis, com as necessárias adaptações, os artigos 23.º e 24.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/lei/10-2022-177528431), em vigor a partir de 2022-01-13

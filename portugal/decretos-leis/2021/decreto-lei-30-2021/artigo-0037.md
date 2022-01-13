@@ -7,3 +7,7 @@
 3 - Na falta de acordo entre alguns dos concessionários envolvidos, podem os respetivos contratos ser extintos, por resgate das correspondentes concessões.
 
 4 - O encargo resultante das indemnizações devidas pelo resgate é transferido para o novo concessionário, sem prejuízo da responsabilidade assumida pelo Estado por força do mesmo resgate.
+
+5 - Definida a área da nova concessão, a DGEG promove a consulta da autoridade de avaliação de impacte ambiental para aferir da necessidade de realização do respetivo procedimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/lei/10-2022-177528431), em vigor a partir de 2022-01-13

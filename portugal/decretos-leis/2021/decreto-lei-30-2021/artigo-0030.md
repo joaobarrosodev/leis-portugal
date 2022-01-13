@@ -16,7 +16,7 @@ b) Se for decidida abertura de procedimento concursal, por iniciativa do membro 
 
 6 - No caso em que haja lugar ao procedimento de avaliação de impacte ambiental, a DGEG publicita no portal Participa.pt o pedido, acompanhado dos elementos instrutórios que o acompanham, pelo prazo de 10 dias, findo o qual a área deixa de estar disponível.
 
-7 - Não havendo lugar ao procedimento concursal previsto no número anterior, a DGEG promove os ulteriores termos do procedimento previstos no artigo anterior.
+7 -  Não havendo lugar ao procedimento concursal previsto no n.º 5, a DGEG promove os ulteriores termos do procedimento previstos no artigo anterior.
 
 8 - Nos casos em que o pedido de atribuição de concessão incida sobre área que já tenha sido objeto de exploração de depósitos minerais, entretanto desativada, o procedimento de atribuição de concessão segue o disposto nos artigos anteriores com as seguintes especialidades:
 
@@ -29,3 +29,5 @@ c) Os pareceres das entidades consultadas, no que se refere à localização, s�
 d) Nos casos em que a recuperação do passivo ambiental da exploração pré-existente esteja cometido à Empresa de Desenvolvimento Mineiro, S. A. (EDM), é estabelecido um acordo de parceria, entre esta e o concessionário, através do qual a EDM presta apoio técnico e contribui com o valor de 50 % do valor orçamentado no respetivo Plano de Atividades e Orçamento para a recuperação daquele passivo ou, não estando previsto, com o valor definido por despacho do membro do Governo responsável pela área da geologia.
 
 9 - O disposto no número anterior é aplicável, com as necessárias adaptações, à atribuição de concessão de exploração na sequência de direitos de revelação ou de procedimento concursal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 21-A/2021 - Diário da República n.º 129/2021, 1º Suplemento, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-a-2021-166579340), em vigor a partir de 2021-05-08

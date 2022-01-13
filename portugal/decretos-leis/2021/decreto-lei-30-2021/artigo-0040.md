@@ -14,6 +14,8 @@
 
 7 - A DGEG emite orientações e guias metodológicos e, sempre que possível, formulários, que disponibiliza no seu sítio na Internet.
 
-8 - À aprovação do programa de trabalhos é aplicável o disposto no n.º 13 do artigo anterior, sendo determinado um prazo de 45 dias para o efeito.
+8 -À aprovação do programa de trabalhos é aplicável o disposto no n.º 15 do artigo anterior, sendo determinado um prazo de 45 dias para o efeito.
 
 9 - O programa de trabalhos pode ser objeto de revisão a aprovar pela DGEG, seguindo-se os procedimentos previstos nos números anteriores.
+
+> Retificado pelo/a [Declaração de Retificação n.º 21-A/2021 - Diário da República n.º 129/2021, 1º Suplemento, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-a-2021-166579340), em vigor a partir de 2021-05-08

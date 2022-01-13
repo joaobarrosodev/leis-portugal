@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Instrução do procedimento concursal
 
-1 - A DGEG elabora uma proposta de áreas a submeter a procedimento concursal devendo, sempre que possível, excluir do seu âmbito as áreas protegidas de âmbito nacional, as áreas classificadas ao abrigo de instrumento de direito internacional e as áreas incluídas na Rede Natura 2000.
+1 - A DGEG elabora uma proposta de áreas a submeter a procedimento concursal, excluindo do seu âmbito as áreas que integrem a Rede Nacional de Áreas Protegidas, as áreas incluídas na Rede Natura 2000 e as áreas classificadas ao abrigo de instrumentos de direito internacional, tais como as reservas da biosfera, os sítios Ramsar, os sítios inscritos na Lista de Património Mundial da UNESCO e os sítios importantes do Património Agrícola Mundial da FAC.
 
 2 - A proposta de áreas a submeter a procedimento concursal e informação relevante são submetidas a consulta obrigatória das entidades previstas no n.º 2 do artigo 14.º, seguindo-se os procedimentos estabelecidos nos n.os 4 a 7 e 9 do mesmo artigo, com as necessárias adaptações.
 
@@ -15,3 +15,5 @@
 7 - O disposto nos n.os 2 e 6 não é aplicável nos casos em que tenha sido realizada avaliação ambiental nos termos do Decreto-Lei n.º 232/2007, de 15 de junho, na sua redação atual, sendo aproveitadas as pronúncias e participações públicas emitidas naquela sede.
 
 8 - No prazo de 20 dias após o fim do prazo da participação pública, ou da elaboração do relatório ambiental se houver lugar ao procedimento de avaliação ambiental nos termos do número anterior, a DGEG pondera os respetivos resultados e submete a abertura de procedimento concursal e respetivas peças do procedimento a decisão do membro do Governo responsável pela área da geologia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/lei/10-2022-177528431), em vigor a partir de 2022-01-13
