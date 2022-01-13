@@ -26,11 +26,15 @@
 
 [Artigo 12.º — Regulamentos](artigo-0012.md)
 
+[Artigo 12.º-A — Dever de reporte e sistema de informação](artigo-0012-a.md)
+
 [Artigo 13.º — Dever de cooperação e sigilo](artigo-0013.md)
 
 [Artigo 14.º — Regras de assistência](artigo-0014.md)
 
 [Artigo 15.º — Aplicação dos recursos](artigo-0015.md)
+
+[Artigo 15.º-A — Revisor oficial de contas](artigo-0015-a.md)
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 

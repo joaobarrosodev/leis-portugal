@@ -1,9 +1,17 @@
 ###### Artigo 7.º — Atribuições do conselho geral
 
-Compete ao conselho geral do Fundo:
+1 - Compete ao conselho geral do Fundo:
 
-a) Aprovar, sob proposta da sociedade gestora do Fundo, os factores de agravamento que, aplicados à taxa de base, permitam definir o quantitativo das comissões devidas ao Fundo pela contragarantia do saldo vivo da carteira das sociedades de garantia mútua, podendo estabelecer escalões da contribuição anual, atendendo, nomeadamente, ao montante, prazo e sinistralidade histórica da carteira;
+a) Pronunciar-se, sob proposta da sociedade gestora, sobre os fatores de agravamento que, aplicados à taxa de base, permitam definir o quantitativo das comissões devidas ao Fundo pela contragarantia do saldo vivo da carteira das sociedades de garantia mútua, podendo estabelecer escalões da contribuição anual, atendendo, nomeadamente, ao montante, prazo e sinistralidade histórica da carteira;
 
-b) Apreciar, para efeitos do disposto no artigo 12.º, quaisquer propostas de regulamentos relativos à actividade do Fundo, elaboradas pela sociedade gestora;
+b) Pronunciar-se, para efeitos do disposto no artigo 12.º, sobre quaisquer propostas de regulamentos relativos à atividade do Fundo, elaboradas pela sociedade gestora;
 
-c) Deliberar sobre a tomada pelo Fundo de participações sociais em sociedades de garantia mútua, quando as circunstâncias o justifiquem, no sentido de promover a liquidez das acções por aquelas emitidas, e em poder de accionistas beneficiários, fixando, em função da situação de cada sociedade de garantia mútua, o valor a atribuir às acções.
+c) Pronunciar-se sobre a tomada pelo Fundo de participações sociais em sociedades de garantia mútua, quando as circunstâncias o justifiquem, no sentido de promover a liquidez das ações por aquelas emitidas, fixando, em função da situação de cada sociedade de garantia mútua, o valor a atribuir às ações;
+
+d) Pronunciar-se sobre o relatório e contas da atividade do Fundo;
+
+e) Pronunciar-se sobre qualquer outra matéria relativa ao objeto e atividades do Fundo.
+
+2 - Os pareceres do conselho geral previstos no presente decreto-lei não têm caráter vinculativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2022-177528433), em vigor a partir de 2022-01-13
