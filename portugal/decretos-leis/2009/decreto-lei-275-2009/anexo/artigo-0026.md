@@ -1,3 +1,9 @@
-###### Artigo 26.º — Pessoal docente policial
+###### Artigo 26.º — Recrutamento de docentes policiais
 
-Os docentes policiais são recrutados de entre os oficiais de polícia detentores de grau académico superior, sendo determinante para a sua selecção a posse de reconhecido currículo científico, pedagógico ou profissional nas unidades curriculares de conhecimento que lhes compete ministrar.
+1 - Os docentes policiais são recrutados de entre os oficiais de polícia detentores de grau académico superior, sendo determinante para a sua selecção a posse de reconhecido currículo científico, pedagógico ou profissional nas unidades curriculares de conhecimento que lhes compete ministrar.
+
+2 - A seleção dos docentes policiais do ISCPSI é feita por convite formulado pelo diretor.
+
+3 - O convite formulado pelo diretor é fundamentado em parecer subscrito pela maioria dos membros do conselho científico, aos quais é previamente fornecido um exemplar do curriculum vitae, atribuindo-se a categoria de harmonia com as regras estabelecidas no ECDU ou no ECPDESP.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 13/2022 - Diário da República n.º 8/2022, Série I de 2022-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2022-177528434), em vigor a partir de 2022-01-13

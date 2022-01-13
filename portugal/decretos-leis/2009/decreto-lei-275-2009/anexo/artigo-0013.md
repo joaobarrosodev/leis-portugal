@@ -6,4 +6,6 @@
 
 3 - Os serviços de administração são dirigidos por um director, constituindo cargo de direcção intermédia de 2.º grau, sendo o seu recrutamento feito, por escolha, de entre os intendentes, e o exercício é efectuado em comissão de serviço por um período de três anos, renovável, mediante despacho do director nacional, sob proposta do director do ISCPSI.
 
-4 - É aplicável à comissão de serviço do director dos serviços de administração o regime previsto nos n.os 4 e 5 do artigo 6.º
+4 - É aplicável à comissão de serviço do director dos serviços de administração o regime previsto nos n.os 4 e 5 do artigo 7.º
+
+> Retificado pelo/a [Declaração de Rectificação n.º 93/2009 - Diário da República n.º 232/2009, Série I de 2009-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/93-2009-482621), produz efeitos a partir de 2009-10-03

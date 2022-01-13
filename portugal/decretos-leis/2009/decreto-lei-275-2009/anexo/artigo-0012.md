@@ -8,10 +8,12 @@
 
 4 - O recrutamento para o cargo previsto no número anterior é feito, por escolha, de entre intendentes, e o exercício é efectuado em comissão de serviço por um período de três anos, renovável, mediante despacho do director nacional, sob proposta do director do ISCPSI.
 
-5 - É aplicável à comissão de serviço do comandante do corpo de alunos o regime previsto nos n.os 4 e 5 do artigo 6.º
+5 - É aplicável à comissão de serviço do comandante do corpo de alunos o regime previsto nos n.os 4 e 5 do artigo 7.º
 
 6 - O adjunto do comandante do corpo de alunos é um oficial da carreira de oficial de polícia da PSP, com a categoria de subintendente.
 
 7 - Os comandantes de curso são oficiais da carreira de oficial de polícia da PSP, com a categoria de comissário ou subcomissário.
 
-8 - As competências e a organização dos órgãos referidos no número anterior são estabelecidas no RI.
+8 - As competências e a organização dos órgãos referidos no n.º 2 são estabelecidas no RI.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 93/2009 - Diário da República n.º 232/2009, Série I de 2009-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/93-2009-482621), produz efeitos a partir de 2009-10-03

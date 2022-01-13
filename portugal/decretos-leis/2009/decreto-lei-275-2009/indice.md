@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DO INSTITUTO SUPERIOR DE CIÊNCIAS POLICIAIS E SEGURANÇA INTERNA
 
 ### Capítulo I — Definição de competências
@@ -72,15 +74,15 @@
 
 ### Capítulo IV — Corpo docente
 
-[Artigo 25.º — Constituição](anexo/artigo-0025.md)
+[Artigo 25.º — Corpo docente](anexo/artigo-0025.md)
 
-[Artigo 26.º — Pessoal docente policial](anexo/artigo-0026.md)
+[Artigo 26.º — Recrutamento de docentes policiais](anexo/artigo-0026.md)
 
-[Artigo 27.º — Pessoal docente não policial](anexo/artigo-0027.md)
+[Artigo 27.º — Recrutamento de docentes não policiais](anexo/artigo-0027.md)
 
 [Artigo 28.º — Selecção](anexo/artigo-0028.md)
 
-[Artigo 29.º — Regime de contratação dos docentes](anexo/artigo-0029.md)
+[Artigo 29.º — Regime de contratação](anexo/artigo-0029.md)
 
 [Artigo 30.º — Vencimentos e remunerações](anexo/artigo-0030.md)
 
@@ -93,6 +95,14 @@
 [Artigo 33.º — Situação do aluno](anexo/artigo-0033.md)
 
 [Artigo 34.º — Direitos e deveres dos alunos](anexo/artigo-0034.md)
+
+[Artigo 35.º — Regime académico](anexo/artigo-0035.md)
+
+[Artigo 36.º — Sujeição a exames](anexo/artigo-0036.md)
+
+[Artigo 37.º — Abate ao corpo de alunos](anexo/artigo-0037.md)
+
+[Artigo 38.º — Ingresso no mapa de pessoal](anexo/artigo-0038.md)
 
 ### Capítulo VI — Outros ciclos de estudos e cursos
 

@@ -10,6 +10,8 @@
 
 5 - O recrutamento para o cargo previsto no número anterior é feito, por escolha, de entre intendentes, e o exercício é efectuado em comissão de serviço por um período de três anos, renovável, mediante despacho do director nacional, sob proposta do director do ISCPSI, ouvido o conselho científico.
 
-6 - É aplicável à comissão de serviço do director do centro de investigação o regime previsto nos n.os 4 e 5 do artigo 6.º
+6 - É aplicável à comissão de serviço do director do centro de investigação o regime previsto nos n.os 4 e 5 do artigo 7.º
 
 7 - O centro de documentação e informação é coordenado por um técnico superior em matéria de biblioteconomia, arquivística e documentalística.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 93/2009 - Diário da República n.º 232/2009, Série I de 2009-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/93-2009-482621), produz efeitos a partir de 2009-10-03

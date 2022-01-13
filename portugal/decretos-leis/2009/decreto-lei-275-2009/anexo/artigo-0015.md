@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Conselho científico
 
-1 - O conselho científico é um órgão de consulta do director em matérias relacionadas com a orientação e organização do ensino superior universitário ministrado no ISCPSI, com os projectos de investigação levados a efeito ou a empreender, competindo-lhe:
+1 - O conselho científico é um órgão de consulta do director em matérias relacionadas com a orientação e organização do ensino superior universitário ministrado no ISCPSI e com os projectos de investigação levados a efeito ou a empreender, competindo-lhe:
 
 a) Elaborar o seu regimento;
 
@@ -43,3 +43,5 @@ h) O director do estágio; e
 i) O chefe do gabinete do director, que secretaria.
 
 3 - Podem participar no conselho científico, a convite do director e sem direito a voto, outras personalidades de reconhecido mérito e conhecimento técnico da matéria em debate.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 93/2009 - Diário da República n.º 232/2009, Série I de 2009-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/93-2009-482621), produz efeitos a partir de 2009-10-03
