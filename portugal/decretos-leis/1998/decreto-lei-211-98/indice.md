@@ -48,6 +48,8 @@
 
 [Artigo 19.º — Início de funcionamento do sistema de caucionamento mútuo](artigo-0019.md)
 
+[Artigo 19.º-A — Conversão das ações com valor nominal](artigo-0019-a.md)
+
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
 [Assinatura](assinatura.md)

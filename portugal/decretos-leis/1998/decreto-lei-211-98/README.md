@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-09-08 | Decreto-Lei n.º 309-A/2007 |
 | 2014-11-23 | Decreto-Lei n.º 157/2014 |
 | 2015-06-07 | Decreto-Lei n.º 100/2015 |
+| 2022-01-13 | Declaração de Retificação n.º 8/2022 e mais 1 ato |
