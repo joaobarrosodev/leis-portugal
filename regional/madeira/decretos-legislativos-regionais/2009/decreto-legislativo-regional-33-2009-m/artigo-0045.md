@@ -11,3 +11,5 @@
 5 - A cada CAO é afecta uma equipa multidisciplinar, de acordo com as necessidades do Centro e os recursos humanos disponíveis.
 
 6 - As normas de funcionamento dos CAO são objecto de regulamento interno.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 3/2022/M - Diário da República n.º 9/2022, Série I de 2022-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2022-177583959), em vigor a partir de 2022-01-14

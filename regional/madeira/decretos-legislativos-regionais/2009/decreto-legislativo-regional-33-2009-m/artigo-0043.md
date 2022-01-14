@@ -21,3 +21,5 @@ a) A necessidade de integração noutra estrutura mais adequada à sua nova situ
 b) Agravamento das condições psíquicas e físicas do utente que aconselhe o internamento em estruturas mais adequadas a responder à situação clínica.
 
 5 - A verificação das condições previstas nas alíneas a), b) e c) do n.º 1, e das situações de cessação a que alude o n.º 4, será realizada por equipas técnicas pluridisciplinares, no âmbito da equipa do CAO, com a colaboração, quando necessária, do Serviço de Saúde da Região Autónoma da Madeira, SESARAM, E. P. E.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 3/2022/M - Diário da República n.º 9/2022, Série I de 2022-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2022-177583959), em vigor a partir de 2022-01-14

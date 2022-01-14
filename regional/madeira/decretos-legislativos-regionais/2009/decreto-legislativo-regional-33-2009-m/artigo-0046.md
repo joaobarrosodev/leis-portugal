@@ -7,3 +7,5 @@
 3 - Em sede de apreciação das candidaturas, a efectuar conjuntamente pelo respectivo director de serviços e director técnico, são excluídos da selecção os candidatos que, fundamentadamente, evidenciem não reunir os requisitos e o perfil exigidos.
 
 4 - Após a análise curricular, o respectivo director de serviços e director técnico elaboram a proposta de nomeação pelo director regional, com a indicação das razões por que a escolha recaiu no candidato proposto, abstendo-se de ordenar os restantes.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 3/2022/M - Diário da República n.º 9/2022, Série I de 2022-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2022-177583959), em vigor a partir de 2022-01-14

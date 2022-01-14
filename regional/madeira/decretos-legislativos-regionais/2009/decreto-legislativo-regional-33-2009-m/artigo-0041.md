@@ -15,3 +15,5 @@ c) Garantir os apoios adequados e necessários às famílias envolvidas.
 4 - Os CAO são equipados com mobiliário cujas características se adeqúem às dificuldades dos utentes, permitindo, nomeadamente, a utilização de carreiras de rodas e outros dispositivos de compensação.
 
 5 - O CAO, por si ou através da instituição gestora, deve celebrar contratos de seguros de acidentes pessoais para cobertura dos riscos a que estão sujeitos os utentes.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 3/2022/M - Diário da República n.º 9/2022, Série I de 2022-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2022-177583959), em vigor a partir de 2022-01-14
