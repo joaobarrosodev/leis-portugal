@@ -11,3 +11,5 @@ c) A colheita de exemplares vegetais e animais, excepto para fins científicos, 
 d) O acesso de pessoas e embarcações, salvo as que hajam sido autorizadas e credenciadas pelo Parque Natural da Madeira.
 
 2 - Exceptuam-se do disposto nas alíneas a) e d) do número anterior as pessoas e embarcações que se encontrem no exercício exclusivo da pesca comercial de tunídeos e espécies afins, bem como do respectivo isco.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 27/2021/M - Diário da República n.º 241/2021, Série I de 2021-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2021-175923966), em vigor a partir de 2022-01-14
