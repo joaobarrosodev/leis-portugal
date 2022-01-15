@@ -16,4 +16,6 @@
 
 8 - Às tarifas aplicáveis pelos comercializadores de último recurso aos clientes finais economicamente vulneráveis não é adicionado o montante resultante da aplicação do fator de agravamento referido no n.º 2.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 15/2015 - Diário da República n.º 21/2015, Série I de 2015-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753), em vigor a partir de 2015-01-31, produz efeitos a partir de 2015-01-01
