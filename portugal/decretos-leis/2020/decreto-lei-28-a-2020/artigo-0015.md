@@ -1,5 +1,13 @@
 ###### Artigo 15.º — Modelo de gestão
 
-1 - A entidade responsável pela elaboração e execução da OIGP assume a qualidade de entidade gestora, podendo revestir a natureza jurídica de unidade de gestão florestal ou entidade gestora de zona de intervenção florestal, reconhecidas nos termos da lei.
+1 - A entidade responsável pela elaboração e execução da OIGP assume a qualidade de entidade gestora, podendo revestir as modalidades de unidade de gestão florestal, de entidade de gestão florestal, de entidade gestora de zona de intervenção florestal, de entidade gestora de baldio ou, nos termos do disposto no artigo seguinte, de empresa local de promoção do desenvolvimento local e regional constituída ao abrigo do disposto no artigo 48.º da Lei n.º 50/2012, de 31 de agosto, na sua redação atual.
 
-2 - Na sequência da constituição da AIGP é celebrado um contrato-programa entre a entidade gestora, a DGT e o ICNF, I. P., com vista ao apoio à sua instalação e funcionamento, garantindo a capacitação técnica adequada e os meios materiais necessários para assegurar a mobilização e apoio aos proprietários dos prédios rústicos, bem como a operacionalização das ações no terreno, nos termos previstos no anexo II ao presente decreto-lei e do qual faz parte integrante.
+2 - (Revogado.)
+
+3 - As autarquias locais da área abrangida pela AIGP podem, mediante contrato celebrado com a entidade gestora, assumir a qualidade de entidades corresponsáveis pela execução da OIGP.
+
+4 - Quando não seja indicada no momento de submissão da proposta de AIGP, a entidade gestora da OIGP deve ser designada pela entidade promotora no prazo máximo de 12 meses após a assinatura do contrato previsto n.º 3 do artigo 18.º, ouvidos o ICNF, I. P., e a DGT.
+
+5 - A entidade promotora da AIGP pode assumir a função de entidade gestora, caso preencha os requisitos exigíveis para o efeito, nos termos do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2022-177634017), em vigor a partir de 2022-01-15

@@ -36,13 +36,17 @@
 
 [Artigo 14.º — Constituição da área integrada de gestão da paisagem](artigo-0014.md)
 
+[Artigo 14.º-A — Deveres da entidade promotora](artigo-0014-a.md)
+
 [Artigo 15.º — Modelo de gestão](artigo-0015.md)
+
+[Artigo 15.º-A — Empresa local de promoção do desenvolvimento local e regional](artigo-0015-a.md)
 
 [Artigo 16.º — Deveres da entidade gestora](artigo-0016.md)
 
 [Artigo 17.º — Operação integrada de gestão da paisagem](artigo-0017.md)
 
-[Artigo 18.º — Programas de apoio público](artigo-0018.md)
+[Artigo 18.º — Apoio público](artigo-0018.md)
 
 [Artigo 19.º — Conteúdo da operação integrada de gestão da paisagem](artigo-0019.md)
 
@@ -56,12 +60,18 @@
 
 [Artigo 24.º — Procedimento de notificação](artigo-0024.md)
 
+[Artigo 24.º-A — Adesão](artigo-0024-a.md)
+
 [Artigo 25.º — Vigência da operação integrada de gestão da paisagem](artigo-0025.md)
 
 ### Capítulo IV — Disposição final
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 8.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 15.º)](anexo-ii/anexo.md)
+
+[Anexo III](anexo-iii/anexo.md)

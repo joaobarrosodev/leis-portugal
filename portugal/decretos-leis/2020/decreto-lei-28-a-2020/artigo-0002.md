@@ -10,6 +10,10 @@ b) As freguesias do continente que sejam totalmente circundadas por freguesias q
 
 3 - A delimitação dos territórios vulneráveis, com base nos critérios dos números anteriores, é aprovada por portaria dos membros do Governo responsáveis pelas áreas da proteção civil, das autarquias locais, das florestas, do ordenamento do território, da agricultura e do desenvolvimento rural.
 
-4 - As AIGP devem ser constituídas, preferencialmente, no âmbito dos PRPG, atento o disposto nos números anteriores.
+4 - A portaria a que se refere o número anterior pode estabelecer orientações gerais ou diretrizes relativas ao ordenamento e gestão dos recursos florestais nos territórios por ela abrangidos, sem prejuízo do disposto nos PRGP e nos planos regionais de ordenamento florestal.
 
-5 - As AIGP podem, ainda, ser constituídas para as áreas percorridas por incêndios de grandes dimensões, com área igual ou superior a 500 hectares.
+5 - As AIGP devem ser constituídas, preferencialmente, no âmbito dos PRPG, atento o disposto nos números anteriores.
+
+6 - Podem, ainda, ser constituídas AIGP em áreas percorridas por incêndios de grandes dimensões, com área igual ou superior a 500 hectares, às quais não é aplicável o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2022-177634017), em vigor a partir de 2022-01-15

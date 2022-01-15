@@ -15,3 +15,5 @@ e) A extensão e calendário das intervenções a realizar;
 f) Fontes de financiamento e respetiva programação plurianual;
 
 g) O programa de monitorização, com identificação dos indicadores de execução financeira, física e de impacto.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 16/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2022-177634017), em vigor a partir de 2022-01-15
