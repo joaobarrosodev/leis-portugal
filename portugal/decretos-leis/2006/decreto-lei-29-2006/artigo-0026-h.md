@@ -20,4 +20,6 @@ g) Submeter à ERSE as propostas de decisão sobre o plano de investimentos ou a
 
 3 - Compete ainda ao responsável pela conformidade fiscalizar o cumprimento pelo OTI dos deveres de confidencialidade previstos na alínea j) do n.º 2 do artigo 24.º e nos n.os 6 e 7 do artigo 26.º-B.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09

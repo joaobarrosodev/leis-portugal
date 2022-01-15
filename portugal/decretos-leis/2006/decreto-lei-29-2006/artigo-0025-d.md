@@ -18,4 +18,6 @@ c) Outros factos e circunstâncias específicos do caso e do país ou países te
 
 4 - Para efeitos de realização da avaliação prevista na alínea b) do n.º 1, a ERSE deve notificar de imediato o membro do Governo responsável pela área da energia ou a entidade por este designada do pedido de certificação apresentado, do parecer emitido pela Comissão ou da respetiva omissão de pronúncia, bem como de todas as demais informações e elementos relevantes.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09

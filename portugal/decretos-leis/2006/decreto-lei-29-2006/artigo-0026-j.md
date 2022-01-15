@@ -24,4 +24,6 @@ c) A exploração dos novos ativos pelo OTI.
 
 6 - Quando a ERSE fizer uso dos poderes previstos no n.º 2, os custos dos investimentos realizados no desenvolvimento da RNT são repercutidos na tarifa de uso global do sistema ou noutra tarifa aplicável à globalidade dos consumidores de energia elétrica nos termos a definir no Regulamento Tarifário.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09

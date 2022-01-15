@@ -35,15 +35,3 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
-
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
-
-> Alterado pelo/a [Decreto-Lei n.º 75/2012 - Diário da República n.º 61/2012, Série I de 2012-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927), em vigor a partir de 2012-03-27
-
-> Alterado pelo/a [Decreto-Lei n.º 112/2012 - Diário da República n.º 100/2012, Série I de 2012-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2012-177864), em vigor a partir de 2012-05-24
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
-
-> Alterado pelo/a [Declaração de Retificação n.º 74/2012 - Diário da República n.º 237/2012, Série I de 2012-12-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/74-2012-190642), em vigor a partir de 2012-10-09

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -24,6 +26,8 @@
 
 ### Capítulo II — Organização, regime de actividades e funcionamento
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 10.º — Sistema eléctrico nacional](artigo-0010.md)
 
 [Artigo 11.º — Rede Eléctrica de Serviço Público](artigo-0011.md)
@@ -36,7 +40,11 @@
 
 #### Secção I — Produção de electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 ##### Subsecção I — Regime de exercício e classificação
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 15.º — Regime de exercício](artigo-0015.md)
 
@@ -48,13 +56,19 @@
 
 ##### Subsecção II — Relacionamento comercial
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 19.º — Relacionamento dos produtores de electricidade em regime ordinário](artigo-0019.md)
 
 [Artigo 20.º — Relacionamento dos produtores de electricidade em regime especial](artigo-0020.md)
 
 #### Secção II — Exploração das redes de transporte de electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 ##### Subsecção I — Regime de exercício, constituição e operação
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 21.º — Regime de exercício](artigo-0021.md)
 
@@ -84,6 +98,8 @@
 
 ##### Subsecção II — «Operador de transporte independente»
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 [Artigo 26.º-A — Ativos, equipamento, pessoal e identidade](artigo-0026-a.md)
@@ -110,21 +126,31 @@
 
 ##### Subsecção III — Ligação e acesso às redes de transporte
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 27.º — Ligação às redes](artigo-0027.md)
 
 [Artigo 28.º — Acesso à rede nacional de transporte](artigo-0028.md)
 
 ##### Subsecção IV — Relacionamento comercial
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 29.º — Relacionamento da concessionária da RNT](artigo-0029.md)
 
 ##### Subsecção V — Planeamento
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 30.º — Planeamento da RNT](artigo-0030.md)
 
 #### Secção III — Exploração das redes de distribuição de electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 ##### Subsecção I — Regime de exercício, instalações e operação
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 31.º — Regime de exercício](artigo-0031.md)
 
@@ -144,19 +170,27 @@
 
 ##### Subsecção II — Ligação e acesso às redes de distribuição
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 38.º — Ligação às redes de distribuição MT, AT e BT](artigo-0038.md)
 
 [Artigo 39.º — Acesso às redes de distribuição](artigo-0039.md)
 
 ##### Subsecção III — Relacionamento comercial
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 40.º — Relacionamento das concessionárias das redes de distribuição](artigo-0040.md)
 
 ##### Subsecção IV — Planeamento das redes de distribuição
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 41.º — Planeamento das redes de distribuição](artigo-0041.md)
 
 ##### Subsecção V — Redes de distribuição fechadas
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
 
@@ -164,7 +198,11 @@
 
 #### Secção IV — Comercialização de electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 ##### Subsecção I — Regime do exercício
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 42.º — Regime de exercício](artigo-0042.md)
 
@@ -176,6 +214,8 @@
 
 ##### Subsecção II — Relacionamento comercial
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 44.º — Relacionamento dos comercializadores de electricidade](artigo-0044.md)
 
 [Artigo 45.º — Rotulagem da electricidade](artigo-0045.md)
@@ -185,6 +225,8 @@
 [Artigo 45.º-B — Informação sobre preços](artigo-0045-b.md)
 
 ##### Subsecção III — Comercializador de último recurso
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 46.º — Exercício da atividade de comercialização de último recurso](artigo-0046.md)
 
@@ -196,11 +238,15 @@
 
 ##### Subsecção IV — «Facilitador de mercado»
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 [Artigo 49.º-A — Exercício da atividade de facilitador de mercado](artigo-0049-a.md)
 
 #### Secção V — Gestão de mercados organizados
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 50.º — Regime de exercício](artigo-0050.md)
 
@@ -210,6 +256,8 @@
 
 ### Capítulo III — Consumidores
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 53.º — Direitos](artigo-0053.md)
 
 [Artigo 54.º — Direitos de informação](artigo-0054.md)
@@ -218,7 +266,11 @@
 
 ### Capítulo IV — Regulação
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 #### Secção I — Disposições e atribuições gerais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 56.º — Finalidade da regulação do sistema eléctrico nacional](artigo-0056.md)
 
@@ -236,11 +288,15 @@
 
 #### Secção II — Sistema tarifário
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 61.º — Princípios aplicáveis ao cálculo e à fixação das tarifas](artigo-0061.md)
 
 [Artigo 62.º — Regulamento tarifário](artigo-0062.md)
 
 ### Capítulo V — Segurança do abastecimento
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 63.º — Monitorização da segurança do abastecimento](artigo-0063.md)
 
@@ -248,11 +304,15 @@
 
 ### Capítulo VI — Prestação de informação
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 65.º — Deveres](artigo-0065.md)
 
 [Artigo 65.º-A — Manutenção de dados e informações relevantes](artigo-0065-a.md)
 
 ### Capítulo VII — Regiões Autónomas
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 66.º — Âmbito de aplicação e órgãos competentes](artigo-0066.md)
 
@@ -261,6 +321,8 @@
 [Artigo 68.º — Aplicação da regulamentação](artigo-0068.md)
 
 ### Capítulo VIII — Regime transitório
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 69.º — Contrato de concessão da RNT](artigo-0069.md)
 
@@ -275,6 +337,8 @@
 [Artigo 73.º-A — Repercussão dos sobrecustos com a aquisição de energia a produtores em regime especial](artigo-0073-a.md)
 
 ### Capítulo IX — Disposições finais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 74.º — Arbitragem](artigo-0074.md)
 

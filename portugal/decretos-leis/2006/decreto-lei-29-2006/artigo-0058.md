@@ -28,6 +28,8 @@ m) Conduzir inquéritos, realizar auditorias, efectuar inspecções nas instala�
 
 2 - Quando, no âmbito do processo de certificação do operador da RNT, este for sujeito às obrigações previstas na subsecção ii da secção ii do capítulo ii, a regulação da ERSE tem ainda como objetivo, para além do disposto no número anterior, monitorizar o cumprimento das obrigações do operador da RNT e da empresa verticalmente integrada e a relação entre ambos, no âmbito das competências que lhe são atribuídas por lei.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-A/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860), em vigor a partir de 2012-10-09
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026), em vigor a partir de 2011-06-21
