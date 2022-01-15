@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Modelo de anúncio do concurso público](anexo-i/anexo.md)
 
 [Anexo II — Modelo de anúncio do concurso público urgente](anexo-ii/anexo.md)
@@ -45,3 +47,9 @@
 [Anexo XIII — Modelo de anúncio de hasta pública de alienação de bens móveis](anexo-xiii/anexo.md)
 
 [Anexo XIV — Modelo de anúncio da intenção de celebração de contratos de empreitadas de obras públicas por parte de concessionários de obras públicas que não sejam entidades adjudicantes](anexo-xiv/anexo.md)
+
+[Anexo XV — Modelo de anúncio do concurso público simplificado](anexo-xv/anexo.md)
+
+[Anexo XVI — Modelo de anúncio do concurso limitado por prévia qualificação simplificado](anexo-xvi/anexo.md)
+
+[Anexo XVII — Modelo de anúncio de anulação](anexo-xvii/anexo.md)

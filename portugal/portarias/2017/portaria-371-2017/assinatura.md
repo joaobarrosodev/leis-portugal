@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 11 de dezembro de 2017. - O Ministro do Planeamento e das Infraestruturas, Pedro Manuel Dias de Jesus Marques, em 6 de dezembro de 2017. - O Secretário de Estado da Presidência do Conselho de Ministros, Tiago Barreto Caldeira Antunes, em 11 de dezembro de 2017.

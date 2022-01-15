@@ -4,4 +4,6 @@
 
 2 - O sistema de preenchimento de anúncios preserva o formulário preenchido correspondente a cada anúncio publicado durante o período máximo de um ano.
 
-3 - A anulação de um anúncio apenas pode ocorrer nas situações em que tenham sido publicados dois ou mais anúncios referentes ao mesmo procedimento, não podendo, em caso algum, ser anulado o anúncio cujo envio tenha ocorrido em primeiro lugar.
+3 - A anulação de um anúncio apenas pode ocorrer nas situações em que tenham sido publicados dois ou mais anúncios referentes ao mesmo procedimento, não podendo, em caso algum, ser anulado o anúncio cujo envio tenha ocorrido em primeiro lugar, e nos casos de não adjudicação previstos no CCP.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

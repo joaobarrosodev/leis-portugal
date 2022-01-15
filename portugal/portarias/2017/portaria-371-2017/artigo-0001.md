@@ -30,4 +30,12 @@ m) O modelo de anúncio de hasta pública de alienação de bens móveis, nos te
 
 n) O modelo de anúncio da intenção de celebração de contratos de empreitadas de obras públicas por parte de concessionários de obras públicas que não sejam entidades adjudicantes, nos termos do n.º 1 do artigo 276.º do CCP, constante do anexo XIV à presente portaria e da qual faz parte integrante.
 
+o) O modelo de anúncio do concurso público simplificado, previsto na alínea a) do artigo 2.º da Lei n.º 30/2021, de 21 de maio, constante do anexo xv à presente portaria e da qual faz parte integrante;
+
+p) O modelo de anúncio do concurso limitado por prévia qualificação simplificado, previsto na alínea a) do artigo 2.º da Lei n.º 30/2021, de 21 de maio, constante do anexo xvi à presente portaria e da qual faz parte integrante;
+
+q) O modelo de anúncio para anulação de anúncio de procedimento, constante do anexo xvii à presente portaria e da qual faz parte integrante.
+
 2 - A presente portaria estabelece, ainda, as condições de preenchimento dos formulários dos anúncios referidos no número anterior, bem como os mecanismos do respetivo envio para publicação no Diário da República e no Jornal Oficial da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15

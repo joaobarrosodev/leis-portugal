@@ -227,3 +227,5 @@ Nota. - As normas do programa do concurso e do convite prevalecem sobre quaisque
 (1) Vocabulário Comum para os Contratos Públicos (Common Procurement Vocabulary - CPV) instituído pelo Regulamento (CE) n.º 2195/2002, do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, alterado pelo Regulamento (CE) n.º 2151/2003, da Comissão, de 16 de dezembro de 2003, e pelo Regulamento (CE) n.º 213/2008, da Comissão, de 28 de novembro de 2007.
 
 (2) A participação no concurso está reservada a organizações que prossigam uma missão de serviço público e que satisfaçam as condições estabelecidas no n.º 2 do artigo 77.º da Diretiva n.º 2014/24/UE.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/30-2022-177634021), em vigor a partir de 2022-01-15
