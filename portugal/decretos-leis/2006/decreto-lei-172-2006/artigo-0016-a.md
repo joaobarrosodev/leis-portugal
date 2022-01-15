@@ -28,4 +28,6 @@ b) 120 dias, no caso do ponto de receção atribuído implicar a realização de
 
 10 - Nos casos em que não exista capacidade de receção na RESP e que para tal seja necessária a realização de estudos específicos para determinar novos reforços ou desenvolvimento de rede que não se encontrem previstos nos planos de desenvolvimento e investimento das redes, o operador da rede deve enviar ao produtor e a pedido deste, no prazo de 60 dias, um calendário razoável para o tratamento do pedido, onde se incluirão as condições e as etapas em que serão disponibilizadas as informações previstas nas alíneas a) e b) do n.º 7, bem como um orçamento para a realização dos estudos específicos necessários.
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04

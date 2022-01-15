@@ -3,3 +3,5 @@
 1 - A concessão é exercida em regime de serviço público, sendo as suas actividades consideradas, para todos os efeitos, de utilidade pública.
 
 2 - No âmbito da concessão, a concessionária deve desempenhar as actividades de acordo com as exigências de um regular, contínuo e eficiente funcionamento do serviço, devendo adoptar, para o efeito, os melhores meios e tecnologias geralmente utilizados no sector eléctrico.
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15

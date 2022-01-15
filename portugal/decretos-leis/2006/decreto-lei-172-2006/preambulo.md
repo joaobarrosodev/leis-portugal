@@ -29,15 +29,3 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861) As referências feitas no Decreto-Lei n.º 172/2006, de 23 de agosto, a «Direção-Geral de Geologia e Energia», a «DGGE», a «diretor-geral de geologia e energia», a «portaria conjunta», a «ministro responsável por», a «Ministro da Economia e da Inovação» e a «rescisão» são substituídas, respetivamente, por «Direção-Geral de Energia e Geologia», por «DGEG», por «diretor-geral de energia e eologia», por «portaria», por «membro do Governo responsável pela área», por «membro do Governo responsável pela área da energia» e por «resolução».
-
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 104/2010 - Diário da República n.º 190/2010, Série I de 2010-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644), em vigor a partir de 2010-09-30
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 23/2009 - Diário da República n.º 13/2009, Série I de 2009-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2009-602570), em vigor a partir de 2009-01-21
-
-> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 264/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2007-636739), em vigor a partir de 2007-07-25
-
-> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 199/2007 - Diário da República n.º 96/2007, Série I de 2007-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2007-520784), em vigor a partir de 2007-05-19
-
-> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 237-B/2006 - Diário da República n.º 241/2006, Suplemento n.º 1, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-b-2006-499179), em vigor a partir de 2006-12-19

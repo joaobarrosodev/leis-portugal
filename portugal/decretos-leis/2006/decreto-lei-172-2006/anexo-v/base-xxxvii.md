@@ -15,3 +15,5 @@
 7 - Na determinação da indemnização apenas devem ser considerados os bens que tenham sido aprovados pela ERSE para os efeitos de fixação das tarifas de electricidade.
 
 8 - Para os efeitos do cálculo da indemnização prevista na presente base, o valor dos bens que se encontrem anormalmente depreciados ou deteriorados devido a deficiências da concessionária na sua manutenção ou reparação é determinado de acordo com o seu estado de funcionamento efectivo.
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15

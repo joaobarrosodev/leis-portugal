@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -12,9 +14,13 @@
 
 ### Capítulo II — Produção de eletricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 #### Secção I — Disposição geral
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 4.º — Condição de exercício](artigo-0004.md)
 
@@ -28,6 +34,8 @@
 
 #### Secção II — Critérios de atribuição de licença de produção
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 6.º — Critérios gerais de atribuição de licença](artigo-0006.md)
 
 [Artigo 7.º — Quota de capacidade de produção de electricidade no âmbito do mercado ibérico](artigo-0007.md)
@@ -35,6 +43,8 @@
 [Artigo 7.º-A — Competência](artigo-0007-a.md)
 
 #### Secção III — Procedimento de atribuição de licença de produção
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 8.º — Instrução do pedido de atribuição de licença de produção](artigo-0008.md)
 
@@ -68,6 +78,8 @@
 
 #### Secção IV — Regime da licença de produção de eletricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 [Artigo 18.º — Duração da licença de produção](artigo-0018.md)
@@ -98,6 +110,8 @@
 
 #### Secção V — Registo prévio
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 [Artigo 27.º-B — Registo prévio](artigo-0027-b.md)
@@ -108,6 +122,8 @@
 
 #### Secção VI — Responsabilidade e fiscalização
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 28.º — Responsabilidade civil e criminal](artigo-0028.md)
 
 [Artigo 29.º — Seguro](artigo-0029.md)
@@ -117,6 +133,8 @@
 [Artigo 31.º — Fiscalização técnica](artigo-0031.md)
 
 #### Secção VII — Garantia do abastecimento e situações especiais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 32.º — Segurança do abastecimento](artigo-0032.md)
 
@@ -134,9 +152,13 @@
 
 ### Capítulo III — Produção de eletricidade em regime especial
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-01
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
@@ -147,6 +169,8 @@
 [Artigo 33.º-G — Regimes remuneratórios](artigo-0033-g.md)
 
 #### Secção II — Procedimentos de controlo prévio
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
@@ -164,6 +188,8 @@
 
 #### Secção III — Regime da licença
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
 [Artigo 33.º-N — Regime aplicável](artigo-0033-n.md)
@@ -175,6 +201,8 @@
 [Artigo 33.º-Q — Licença e certificado de exploração](artigo-0033-q.md)
 
 #### Secção IV — Procedimento de avaliação de incidências ambientais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
@@ -190,6 +218,8 @@
 
 #### Secção V — Acesso às redes
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
 [Artigo 33.º-W — Acesso e funcionamento das redes](artigo-0033-w.md)
@@ -202,7 +232,11 @@
 
 ### Capítulo IV — Exploração da RNT
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 #### Secção I — Regime de exercício
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 34.º — Regime de exercício da RNT](artigo-0034.md)
 
@@ -211,6 +245,8 @@
 [Artigo 35.º-A — Gestão técnica global do SEN](artigo-0035-a.md)
 
 #### Secção II — Atividade de comercialização sujeita a registo
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
@@ -221,6 +257,8 @@
 [Artigo 37.º — Informação a disponibilizar nos PDIRT e na caracterização da RNT](artigo-0037.md)
 
 #### Secção III — Exploração das redes de distribuição
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 38.º — Regime de exercício da RND](artigo-0038.md)
 
@@ -240,11 +278,17 @@
 
 ### Capítulo V — Comercialização de electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 #### Secção I — Disposição geral
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 45.º — Condição de exercício](artigo-0045.md)
 
 #### Secção II — Procedimentos para a atribuição da licença de comercialização
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 46.º — Conteúdo do registo de comercialização](artigo-0046.md)
 
@@ -272,6 +316,8 @@
 
 #### Secção III — Comercializador de último recurso
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 52.º — Atribuição de licença de comercialização de último recurso](artigo-0052.md)
 
 [Artigo 53.º — Direitos e deveres do comercializador de último recurso](artigo-0053.md)
@@ -281,6 +327,8 @@
 [Artigo 55.º — Aquisição de electricidade pelo comercializador de último recurso](artigo-0055.md)
 
 #### Secção IV — Facilitador de mercado
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 
@@ -294,11 +342,15 @@
 
 #### Secção V — Mercado organizado
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Artigo 56.º — Regime](artigo-0056.md)
 
 [Artigo 57.º — Operadores de mercado](artigo-0057.md)
 
 #### Secção VI — Gestão de riscos e garantias no SEN
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
@@ -315,6 +367,8 @@
 [Artigo 58.º-E — Regulação da atividade e sujeição ao regime sancionatório](artigo-0058-e.md)
 
 ### Capítulo VI — Regulamentação
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 59.º — Regulamentos](artigo-0059.md)
 
@@ -339,6 +393,8 @@
 [Artigo 67.º — Competência para a aprovação e a aplicação dos regulamentos](artigo-0067.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Artigo 68.º — Taxas administrativas](artigo-0068.md)
 
@@ -384,9 +440,13 @@
 
 ## Anexo III — (a que se refere o n.º 6 do artigo 34.º) Bases da concessão da Rede Nacional de Transporte de Electricidade
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base I — Objecto da concessão](anexo-iii/base-i.md)
 
@@ -401,6 +461,8 @@
 [Base VI — Princípios aplicáveis às relações com os produtores, distribuidores, comercializadores e outros utilizadores das redes](anexo-iii/base-vi.md)
 
 ### Capítulo II — Bens e meios afectos à concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base VII — Bens da concessão](anexo-iii/base-vii.md)
 
@@ -423,6 +485,8 @@
 [Base XIII-C — Financiamento](anexo-iii/base-xiii-c.md)
 
 ### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XIV — Obrigações da concessionária](anexo-iii/base-xiv.md)
 
@@ -452,6 +516,8 @@
 
 ### Capítulo IV — Direitos da concessionária
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base XXVII — Utilização do domínio público](anexo-iii/base-xxvii.md)
 
 [Base XXVIII — Expropriações e servidões](anexo-iii/base-xxviii.md)
@@ -459,6 +525,8 @@
 [Base XXIX — Remuneração](anexo-iii/base-xxix.md)
 
 ### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXX — Caução](anexo-iii/base-xxx.md)
 
@@ -469,6 +537,8 @@
 [Base XXXIII — Sequestro](anexo-iii/base-xxxiii.md)
 
 ### Capítulo VI — Alteração e extinção do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXXIV — Alteração do contrato de concessão](anexo-iii/base-xxxiv.md)
 
@@ -486,6 +556,8 @@
 
 ### Capítulo VII — Composição de litígios
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base XLI — Litígios entre o concedente e a concessionária](anexo-iii/base-xli.md)
 
 [Base XLII — Litígios entre a concessionária e os utilizadores da rede de transporte](anexo-iii/base-xlii.md)
@@ -494,9 +566,13 @@
 
 ## Anexo IV — (a que se refere o n.º 6 do artigo 38.º) Bases da concessão da Rede Nacional de Distribuição de Electricidade em Média e Alta Tensão
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base I — Objecto da concessão](anexo-iv/base-i.md)
 
@@ -509,6 +585,8 @@
 [Base V — Princípios aplicáveis às relações com a concessionária da RNT, produtores, distribuidores em BT, comercializadores e outros utilizadores das redes](anexo-iv/base-v.md)
 
 ### Capítulo II — Bens e meios afectos à concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base VI — Bens da concessão](anexo-iv/base-vi.md)
 
@@ -523,6 +601,8 @@
 [Base XI — Propriedade ou posse dos bens](anexo-iv/base-xi.md)
 
 ### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XII — Obrigações da concessionária](anexo-iv/base-xii.md)
 
@@ -552,6 +632,8 @@
 
 ### Capítulo IV — Direitos da concessionária
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base XXV — Utilização do domínio público](anexo-iv/base-xxv.md)
 
 [Base XXVI — Expropriações e servidões](anexo-iv/base-xxvi.md)
@@ -559,6 +641,8 @@
 [Base XXVII — Remuneração](anexo-iv/base-xxvii.md)
 
 ### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXVIII — Caução](anexo-iv/base-xxviii.md)
 
@@ -569,6 +653,8 @@
 [Base XXXI — Sequestro](anexo-iv/base-xxxi.md)
 
 ### Capítulo VI — Alteração e extinção do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXXII — Alteração do contrato de concessão](anexo-iv/base-xxxii.md)
 
@@ -586,15 +672,21 @@
 
 ### Capítulo VII — Composição de litígios
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base XXXIX — Litígios entre o concedente e a concessionária](anexo-iv/base-xxxix.md)
 
 [Base XL — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-iv/base-xl.md)
 
 ## Anexo V — (a que se refere o n.º 5 do artigo 42.º) Bases das concessões da rede de distribuição de electricidade em baixa tensão
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861)
 
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base I — Objecto da concessão](anexo-v/base-i.md)
 
@@ -612,6 +704,8 @@
 
 ### Capítulo II — Bens e meios afectos à concessão
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base VIII — Bens da concessão](anexo-v/base-viii.md)
 
 [Base IX — Instalações da rede de baixa tensão](anexo-v/base-ix.md)
@@ -623,6 +717,8 @@
 [Base XII — Propriedade ou posse dos bens](anexo-v/base-xii.md)
 
 ### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XIII — Obrigações da concessionária](anexo-v/base-xiii.md)
 
@@ -654,6 +750,8 @@
 
 ### Capítulo IV — Direitos da concessionária
 
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
+
 [Base XXVII — Utilização do domínio público](anexo-v/base-xxvii.md)
 
 [Base XXVIII — Expropriações e servidões](anexo-v/base-xxviii.md)
@@ -661,6 +759,8 @@
 [Base XXIX — Remuneração](anexo-v/base-xxix.md)
 
 ### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXX — Caução](anexo-v/base-xxx.md)
 
@@ -671,6 +771,8 @@
 [Base XXXIII — Sequestro](anexo-v/base-xxxiii.md)
 
 ### Capítulo VI — Alteração e extinção do contrato de concessão
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XXXIV — Alteração do contrato de concessão](anexo-v/base-xxxiv.md)
 
@@ -687,6 +789,8 @@
 [Base XL — Transmissão e oneração de concessão](anexo-v/base-xl.md)
 
 ### Capítulo VII — Composição de litígios
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
 
 [Base XLI — Litígios entre o concedente e a concessionária](anexo-v/base-xli.md)
 

@@ -5,3 +5,5 @@
 2 - Os actos da concessionária praticados por via administrativa, nos casos em que a lei, os regulamentos ou o contrato de concessão lhe confiram essa prerrogativa, são sempre imputáveis, para o efeito de recurso contencioso, ao respectivo conselho de administração.
 
 3 - A responsabilidade contratual ou extracontratual da concessionária por actos de gestão privada ou de gestão pública efectiva-se nos termos e pelos meios previstos na lei.
+
+> Revogado pelo/a Artigo 305.º do/a [Decreto-Lei n.º 15/2022 - Diário da República n.º 10/2022, Série I de 2022-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016), em vigor a partir de 2022-01-15
