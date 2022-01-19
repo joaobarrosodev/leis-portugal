@@ -1,14 +1,16 @@
 ###### Artigo 69.º
 
-Relatórios sobre as importações, exportações e reexportações
+Relatórios sobre as importações, exportações e reexportações e sobre a execução
 
-1. Os Estados-Membros recolherão dados sobre as importações para a Comunidade e as exportações e reexportações da Comunidade efectuadas com base nas licenças e certificados emitidos pelas suas autoridades administrativas, independentemente do local de introdução ou (re)exportação.
+1.
+
+Os Estados-Membros recolherão dados sobre as importações para a Comunidade e as exportações e reexportações da Comunidade efectuadas com base nas licenças e certificados emitidos pelas suas autoridades administrativas, independentemente do local de introdução ou (re)exportação.
 
 Em conformidade com o disposto na alínea a) do n.º 4 do artigo 15.º do Regulamento (CE) n.º 338/97, os Estados-Membros comunicarão à Comissão, em suporte informático, de acordo com o calendário estabelecido no n.º 4 do presente artigo, todos os dados relativos ao ano civil anterior respeitantes às espécies dos anexos A, B e C do citado regulamento, tendo em conta as «Directrizes para a preparação e apresentação dos relatórios anuais CITES» publicadas pelo secretariado da convenção.
 
-Os relatórios incluirão informações sobre as remessas apreendidas e confiscadas.
+2.
 
-2. Os dados referidos no n.º 1 serão apresentados em duas partes distintas:
+Os dados referidos no n.º 1 serão apresentados em duas partes distintas:
 
 a) Uma parte sobre a importação, a exportação e a reexportação de espécimes das espécies incluídas nos anexos da convenção;
 
@@ -18,7 +20,9 @@ b) Uma parte sobre a importação, a exportação e a reexportação de espécim
 
 4. As informações referidas nos n.^os^ 1, 2 e 3 serão comunicados à Comissão por espécie e por país de (re)exportação, relativamente a cada ano civil, antes de 15 de Junho do ano seguinte.
 
-5. As informações referidas na alínea c) do n.º 4 do artigo 15.º do Regulamento (CE) n.º 338/97 incluirão pormenores sobre as medidas legislativas, regulamentares e administrativas adoptadas para aplicar e executar as disposições desse regulamento e as do presente regulamento.
+5.
+
+As informações referidas na alínea c) do n.º 4 do artigo 15.º do Regulamento (CE) n.º 338/97 incluirão pormenores sobre as medidas legislativas, regulamentares e administrativas adoptadas para aplicar e executar as disposições desse regulamento e as do presente regulamento.
 
 Além disso, os Estados-Membros devem comunicar os seguintes dados:
 
@@ -34,4 +38,6 @@ e) A utilização de certificados fitossanitários em conformidade com o artigo 
 
 f) Casos de emissão de licenças de exportação e certificados de reexportação com efeitos retroactivos, em conformidade com o artigo 15.º do regulamento.
 
-6. As informações referidas no n.º 5 serão apresentadas, em modelo informatizado e de acordo com o «modelo de relatório bienal» publicado pelo Secretariado da Convenção, com a redacção que lhe foi dada pela Comissão, antes de 15 de Junho, de dois em dois anos, e corresponderão ao período de dois anos que termina em 31 de Dezembro do ano anterior.
+6. As informações referidas na primeira frase do n.º 5 serão apresentadas, em modelo informatizado e de acordo com o «modelo de relatório de execução» publicado pelo Secretariado da convenção, com a redação que lhe foi dada pela Comissão, um ano antes de cada reunião da Conferência das Partes na convenção, e corresponderão ao período de três anos que termina em 31 de dezembro do ano anterior.
+
+As informações referidas no segundo parágrafo do n.º 5, caso não estejam incluídas na comunicação nos termos do artigo 15.º, n.º 4, alínea a), do Regulamento (CE) n.º 338/97 ou na notificação nos termos do artigo 66.º, n.º 7, devem ser apresentadas em modelo informatizado juntamente com a comunicação nos termos do artigo 15.º, n.º 4, alínea c).

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-27 | REGULAMENTO (CE) N. o 100/2008 e mais 2 atos |
 | 2013-12-12 | M4 |
 | 2015-02-05 | M5 e mais 1 ato |
+| 2022-01-19 | REGULAMENTO (UE) 2019/220 e mais 1 ato |

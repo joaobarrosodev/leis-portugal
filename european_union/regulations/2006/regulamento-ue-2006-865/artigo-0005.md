@@ -1,4 +1,6 @@
-###### Artigo 5.º — Teor das licenças, dos certificados e dos pedidos de emissão destes documentos
+###### Artigo 5.º
+
+Teor das licenças, dos certificados e dos pedidos de emissão destes documentos
 
 A informação e referências constantes das licenças e dos certificados, bem como dos pedidos de emissão destes documentos, devem respeitar os seguintes requisitos:
 
@@ -10,7 +12,7 @@ A informação e referências constantes das licenças e dos certificados, bem c
 
 4) Serão utilizadas as referências-padrão da nomenclatura constantes do anexo VIII do presente regulamento para indicação dos nomes científicos dos *taxa*;
 
-5) Se necessário, a finalidade da transacção será indicada através de um dos códigos constantes do ponto 1 do anexo IX do presente regulamento;
+5) Se necessário, a finalidade da transação será determinada pela aplicação dos critérios estabelecidos no artigo 5.º-C e indicada na licença ou certificado em causa, utilizando um dos códigos constantes do anexo IX, ponto 1, do presente regulamento;
 
 6) A proveniência dos espécimes será indicada através de um dos códigos constantes do ponto 2 do anexo IX do presente regulamento.
 

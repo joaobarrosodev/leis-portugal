@@ -18,6 +18,10 @@
 
 [Artigo 5.º-A — Teor específico das licenças, certificados e pedidos relativos a espécimes de flora](artigo-0005-a.md)
 
+[Artigo 5.º-B — Teor específico das licenças e certificados relativos a elefantes e a rinocerontes vivos](artigo-0005-b.md)
+
+[Artigo 5.º-C — Finalidade da transação](artigo-0005-c.md)
+
 [Artigo 6.º — Anexos dos formulários](artigo-0006.md)
 
 [Artigo 7.º](artigo-0007.md)
@@ -270,29 +274,13 @@
 
 [ANEXO VII](anexo-vii/anexo.md)
 
+[Unidades utilizadas](anexo-vii/unidades-utilizadas.md)
+
 ## ANEXO VIII
 
 ### Referências-padrão da nomenclatura a utilizar nos termos do artigo 5.º, n.º 4, para a indicação dos nomes científicos das espécies nas licenças e nos certificados
 
-#### FAUNA
-
-[a) MAMMALIA](anexo-viii/a-mammalia.md)
-
-[b) AVES](anexo-viii/b-aves.md)
-
-[c) REPTILIA](anexo-viii/c-reptilia.md)
-
-[d) AMPHIBIA](anexo-viii/d-amphibia.md)
-
-[e) ELASMOBRANCHII, ACTINOPTERYGII E SARCOPTERYGII](anexo-viii/e-elasmobranchii-actinopterygii-e-sarcopterygii.md)
-
-[f) ARACHNIDA](anexo-viii/f-arachnida.md)
-
-[g) INSECTA](anexo-viii/g-insecta.md)
-
-[h) HIRUDINOIDEA](anexo-viii/h-hirudinoidea.md)
-
-[i) ANTHOZOA AND HYDROZOA](anexo-viii/i-anthozoa-and-hydrozoa.md)
+[FAUNA](anexo-viii/fauna.md)
 
 [FLORA](anexo-viii/flora.md)
 
@@ -328,16 +316,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0001)) JO L 61 de 3.3.1997, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 242 de 7.9.2012, p. 13.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0002)) JO L 384 de 31.12.1982, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2727/95 da Comissão (JO L 284 de 28.11.1995, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 344 de 7.12.1983, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0003)) JO L 250 de 19.9.2001, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento de Execução (UE) 2015/57 da Comissão, de 15 de janeiro de 2015, que altera o Regulamento de Execução (UE) n.º 792/2012 no que respeita às regras para a conceção de licenças, certificados e outros documentos previstos no Regulamento (CE) n.º 338/97 relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio e no Regulamento (CE) n.º 865/2006 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho (JO L 10 de 16.1.2015, p. 19)
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0004)) JO L 242 de 7.9.2012, p. 13.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0005)) JO L 344 de 7.12.1983, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0006)) Regulamento de Execução (UE) 2015/57 da Comissão, de 15 de janeiro de 2015, que altera o Regulamento de Execução (UE) n.º 792/2012 no que respeita às regras para a conceção de licenças, certificados e outros documentos previstos no Regulamento (CE) n.º 338/97 relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio e no Regulamento (CE) n.º 865/2006 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho (JO L 10 de 16.1.2015, p. 19)
-
-> ([^7^](http://publications.europa.eu/resource/cellar/0d2d3900-c8c4-11e4-bbe1-01aa75ed71a1.0015.02/DOC_2#src.E0013)) Utilizar apenas em conjunto com outro código.
+> ([^2^](http://publications.europa.eu/resource/cellar/84160552-7882-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Utilizar apenas em conjunto com outro código.

@@ -1,0 +1,3 @@
+###### Artigo 5.º-B — Teor específico das licenças e certificados relativos a elefantes e a rinocerontes vivos
+
+As licenças e os certificados emitidos nos termos do artigo 4.º ou do artigo 5.º do Regulamento (CE) n.º 338/97 para efeitos de importação ou reexportação de rinocerontes ou elefantes vivos de populações incluídas no anexo B do mesmo regulamento devem incluir uma condição que explicite que o marfim ou os cornos provenientes desses animais ou da sua descendência não podem ser objeto de trocas comerciais ou de atividades comerciais na União. Além disso, os rinocerontes ou elefantes vivos dessas populações não devem ser sujeitos a caça aos troféus fora da sua área de distribuição histórica.

@@ -16,6 +16,8 @@ No que respeita ao caviar de espécies de esturjão (*Acipenseriformes* spp.), o
 
 2-A. Para efeitos do disposto no n.º 1, segundo parágrafo, e no n.º 2, segundo parágrafo, a quota anual será a acordada pela Conferência das Partes na Convenção.
 
+2-B. Quando uma espécie tiver sido transferida para o apêndice I da convenção numa reunião da Conferência das Partes e a União não tiver formulado uma reserva sobre essa transferência, a validade de qualquer licença de importação ou de exportação ou de um certificado de reexportação para espécimes dessa espécie não pode exceder a data de entrada em vigor da transferência para o apêndice I.
+
 3. O prazo de validade dos certificados de exposição itinerante, dos certificados de propriedade pessoal e dos certificados de instrumento musical emitidos, respetivamente, em conformidade com os artigos 30.º, 37.º e 44.º-H não será superior a três anos.
 
 3-A. O prazo de validade dos certificados de colecção de amostras emitidos em conformidade com o artigo 44.º-A não será superior a seis meses. O termo do prazo de validade de um certificado de colecção de amostras não será posterior ao do livrete ATA que o acompanha.

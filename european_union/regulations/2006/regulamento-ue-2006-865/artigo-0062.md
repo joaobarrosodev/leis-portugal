@@ -8,7 +8,7 @@ A disposição do n.º 3 do artigo 8.º do Regulamento (CE) n.º 338/97, segundo
 
 2) Espécimes de espécies vegetais reproduzidos artificialmente;
 
-3) Espécimes trabalhados adquiridos há mais de 50 anos, tal como definidos na alínea w) do artigo 2.º do Regulamento (CE) n.º 338/97;
+3) Espécimes trabalhados adquiridos há mais de 50 anos, tal como definidos no artigo 2.º, alínea w), do Regulamento (CE) n.º 338/97, exceto os espécimes que contenham marfim de elefante;
 
 4) Espécimes mortos da espécie *Crocodylia* incluídos no anexo A com um código de origem D, desde que estejam marcados ou identificados por outros meios em conformidade com o presente regulamento;
 
