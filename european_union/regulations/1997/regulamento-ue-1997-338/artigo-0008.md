@@ -4,7 +4,9 @@
 
 2. Os Estados-membros podem proibir a detenção de espécimes, nomeadamente de animais vivos que pertençam às espécies incluídas no anexo A.
 
-3. De acordo com os requisitos da restante legislação comunitária sobre a conservação da fauna e da flora selvagens, podem ser concedidas isenções das proibições referidas no n.º 1 mediante a emissão de um certificado para esse efeito por uma autoridade administrativa do Estado-membro onde se encontram os espécimes, que agirá caso a caso, quando os espécimes:
+3.
+
+De acordo com os requisitos da restante legislação comunitária sobre a conservação da fauna e da flora selvagens, podem ser concedidas isenções das proibições referidas no n.º 1 mediante a emissão de um certificado para esse efeito por uma autoridade administrativa do Estado-membro onde se encontram os espécimes, que agirá caso a caso, quando os espécimes:
 
 a) Tenham sido adquiridos ou introduzidos na Comunidade antes de lhes serem aplicáveis as disposições relativas às espécies inscritas no anexo I da Convenção ou no anexo C1 do Regulamento (CEE) n.º 3626/82 ou no anexo A do presente regulamento; ou
 
@@ -14,7 +16,7 @@ c) Tenham sido introduzidos na Comunidade nos termos do presente regulamento e s
 
 d) Sejam espécimes nascidos e criados em cativeiro pertencentes a uma espécie animal ou espécimes reproduzidos artificialmente pertencentes a uma espécie vegetal ou constituam partes ou produtos desses espécimes; ou
 
-e) Sejam necessários, em circunstâncias excepcionais, para o avanço da ciência ou para fins biomédicos essenciais, nos termos da Directiva 86/609/CEE do Conselho, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à protecção dos animais utilizados para fins experimentais e outros fins científicos ([^1^](http://publications.europa.eu/resource/cellar/74bb1bbf-4377-11ea-b81b-01aa75ed71a1.0019.03/DOC_4#E0001)), quando se demonstre que a espécie em questão é a única adequada à prossecução dos objectivos em questão e que não se dispõe de espécimes dessa espécie nascidos e criados em cativeiro; ou
+e) Sejam necessários, em circunstâncias excepcionais, para o avanço da ciência ou para fins biomédicos essenciais, nos termos da Directiva 86/609/CEE do Conselho, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à protecção dos animais utilizados para fins experimentais e outros fins científicos ([^1^](http://publications.europa.eu/resource/cellar/8a1204a0-7861-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0001)), quando se demonstre que a espécie em questão é a única adequada à prossecução dos objectivos em questão e que não se dispõe de espécimes dessa espécie nascidos e criados em cativeiro; ou
 
 f) Se destinem a processos de criação ou reprodução benéficos para a conservação da espécie em questão;
 

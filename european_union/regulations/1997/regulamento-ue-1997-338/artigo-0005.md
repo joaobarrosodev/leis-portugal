@@ -2,7 +2,9 @@
 
 1. A exportação e reexportação da Comunidade de espécimes das espécies incluídas no anexo A do presente regulamento dependerão da realização das verificações necessárias e da apresentação prévia, na estância aduaneira onde são cumpridas as formalidades de exportação, de uma licença de exportação ou de um certificado de reexportação emitidos por uma autoridade administrativa do Estado-membro em cujo território se encontrem os espécimes.
 
-2. A licença de exportação de espécimes das espécies incluídas no anexo A apenas poderá ser emitida depois de satisfeitas as seguintes condições:
+2.
+
+A licença de exportação de espécimes das espécies incluídas no anexo A apenas poderá ser emitida depois de satisfeitas as seguintes condições:
 
 a) A autoridade científica competente ter comunicado por escrito que a captura ou colheita dos espécimes no seu meio natural ou a sua exportação não terão efeitos negativos no estado de conservação da espécie ou na extensão do território ocupado pela população da espécie em causa;
 
@@ -20,7 +22,9 @@ ii)
 
 d) A autoridade administrativa do Estado-membro se ter certificado, após consulta da autoridade científica competente, de que não existem outros factores relacionados com a conservação da espécie que obstem à emissão da licença de exportação.
 
-3. O certificado de reexportação apenas poderá ser emitido depois de satisfeitas as condições do n.º 2, alíneas c) e d), e de o requerente ter apresentado prova documental de que os espécimes:
+3.
+
+O certificado de reexportação apenas poderá ser emitido depois de satisfeitas as condições do n.º 2, alíneas c) e d), e de o requerente ter apresentado prova documental de que os espécimes:
 
 a) Foram introduzidos na Comunidade nos termos do presente regulamento; ou
 
@@ -38,11 +42,15 @@ O certificado de reexportação apenas poderá ser emitido depois de satisfeitas
 
 5. No caso de um pedido de certificado de reexportação dizer respeito a espécimes introduzidos na Comunidade ao abrigo de uma licença de importação emitida por outro Estado-Membro, a autoridade administrativa deve previamente consultar a autoridade administrativa que emitiu a licença de importação. Os processos de consulta e os casos em que esta é necessária são definidos pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
-6. As condições para a emissão de uma licença de exportação ou de um certificado de reexportação referidos no n.º 2, alíneas a) e c), subalínea ii), não são aplicáveis:
+6.
+
+As condições para a emissão de uma licença de exportação ou de um certificado de reexportação referidos no n.º 2, alíneas a) e c), subalínea ii), não são aplicáveis:
 
 i) aos espécimes trabalhados, adquiridos há mais de cinquenta anos; ou
 
 ii) aos espécimes mortos e partes e produtos destes relativamente aos quais o requerente fornecer prova documental de que foram legalmente adquiridos antes de lhes serem aplicáveis as disposições do presente regulamento, do Regulamento (CEE) n.º 3626/82 ou da Convenção.
+
+7.
 
 a) A autoridade científica competente de cada Estado-membro controlará a emissão de licenças de exportação pelo Estado-membro em causa para espécimes de espécies que constam do anexo B e as exportações efectivas de tais espécimes. Sempre que essa autoridade científica considerar que a exportação de espécimes de qualquer uma dessas espécies deve ser limitada de modo a conservar essa espécie em toda a sua área de repartição a um nível compatível com o seu papel no ecossistema em que se encontra presente e bastante superior ao nível que acarretaria a sua inclusão no anexo A nos termos do n.º 1, alínea a) ou alínea b), subalínea i), do artigo 3.º, a autoridade científica informará por escrito a autoridade administrativa competente sobre as medidas apropriadas a tomar no sentido de restringir a concessão de licenças de exportação dos espécimes pertencentes a tal espécie.
 

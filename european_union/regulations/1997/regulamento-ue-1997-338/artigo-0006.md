@@ -6,6 +6,8 @@
 
 3. Quando for apresentado um pedido de licença ou de certificado relacionado com espécimes relativamente aos quais já foi anteriormente indeferido um pedido, o requerente deve informar a autoridade competente a quem apresenta o pedido, desse indeferimento anterior.
 
+4.
+
 a) Os Estados-membros reconhecerão a validade dos indeferimentos de pedidos pelas autoridades competentes dos outros Estados-membros, quando esses indeferimentos se fundamentarem no disposto no presente regulamento.
 
 b) Todavia, esta disposição não se aplica quando as circunstâncias se tenham alterado significativamente ou surgirem novos elementos de prova a apoiar um pedido. Nesses casos, se a autoridade administrativa emitir uma licença ou um certificado, deve informar a Comissão das razões da sua decisão.
