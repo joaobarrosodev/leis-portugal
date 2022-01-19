@@ -4,6 +4,8 @@
 
 2. Os formulários em que são redigidas as comunicações de importação devem ser conformes com o modelo apresentado no anexo II, exceto no que se refere aos espaços reservados às autoridades nacionais. Podem incluir um número de série.
 
+Até 19 de janeiro de 2023, as comunicações de importação podem, em vez disso, ser elaboradas utilizando os formulários constantes do anexo II na versão em vigor a 18 de janeiro de 2022.
+
 3. Os formulários em que são redigidos os certificados de exposição itinerante e os pedidos relativos aos referidos documentos devem ser conformes com o modelo apresentado no anexo III, exceto no que se refere aos espaços reservados às autoridades nacionais.
 
 4. Os formulários em que são redigidas as folhas complementares que acompanham os certificados de propriedade pessoal e os certificados de exposição itinerante devem ser conformes com o modelo apresentado no anexo IV.

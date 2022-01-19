@@ -22,11 +22,7 @@
 
 [Instruções e explicações](anexo-i/instrucoes-e-explicacoes-4.md)
 
-## ANEXO II
-
-[Instruções e explicações](anexo-ii/instrucoes-e-explicacoes.md)
-
-[Instruções e explicações](anexo-ii/instrucoes-e-explicacoes-2.md)
+[ANEXO II](anexo-ii/anexo.md)
 
 ## ANEXO III
 
@@ -46,20 +42,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0001)) JO L 61 de 3.3.1997, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0001)) Utilizar apenas em conjunto com outro código.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0002)) JO L 166 de 19.6.2006, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0002)) Regulamento (CE) n.º 865/2006 da Comissão, de 4 de maio de 2006, que estabelece normas de execução do Regulamento (CE) n.º 338/97 do Conselho relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio (JO L 166 de 19.6.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0003)) JO L 55 de 28.2.2011, p. 13.
+> ([^3^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0003)) Utilizar apenas em conjunto com outro código.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0004)) Utilizar apenas em conjunto com outro código.
+> ([^4^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0004)) Utilizar apenas em conjunto com outro código.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0005)) Utilizar apenas em conjunto com outro código.
+> ([^5^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0005)) Utilizar apenas em conjunto com outro código.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0006)) Utilizar apenas em conjunto com outro código.
+> ([^6^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0008)) Utilizar apenas em conjunto com outro código.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0007)) Utilizar apenas em conjunto com outro código.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0008)) Utilizar apenas em conjunto com outro código.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/3871f530-4999-4ab3-95fc-92386517bdf9.0015.02/DOC_5#src.E0009)) Utilizar apenas em conjunto com outro código.
+> ([^7^](http://publications.europa.eu/resource/cellar/90889995-7879-11ec-9136-01aa75ed71a1.0017.02/DOC_1#src.E0009)) Utilizar apenas em conjunto com outro código.

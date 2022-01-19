@@ -44,6 +44,8 @@ O Pré-Convenção (pode ser utilizado juntamente com outro código).
 
 X Espécimes capturados no meio marinho fora da jurisdição de qualquer Estado
 
+Y Espécimes de plantas obtidos a partir de produção assistida, não considerados «reproduzidos artificialmente», na aceção do artigo 56.º do Regulamento (CE) n.º 865/2006, nem considerados retirados do seu meio natural, por serem reproduzidos ou plantados num ambiente com algum grau de intervenção humana para efeitos de produção vegetal
+
 15/16. O país de origem é o país onde os espécimes foram retirados do seu meio natural, ou onde nasceram e foram criados em cativeiro ou reproduzidos artificialmente. Se se tratar de um país terceiro, a casa 16 deve incluir os dados sobre a licença em causa. No caso de espécimes originários de um Estado-Membro da União serem exportados de outro, indicar na casa 15 apenas o nome do Estado-Membro de origem.
 
 17. Esta casa deve conter o número de registo da exposição.
