@@ -15,3 +15,5 @@ e) Elaborar os pareceres que o Governo e outros serviços nacionais lhe solicita
 f) Participar no intercâmbio cultural com os países estrangeiros em espírito de aberta cooperação;
 
 g) Contribuir, através da investigação, da extensão cultural e da discussão de ideias, para a valorização do povo português em todos os aspectos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2022-177847668), em vigor a partir de 2022-01-20

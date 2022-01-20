@@ -18,6 +18,8 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Artigo 7.º-A](artigo-0007-a.md)
+
 ### Capítulo II — Composição da Academia
 
 [Artigo 8.º](artigo-0008.md)
@@ -63,6 +65,8 @@
 [Artigo 26.º](artigo-0026.md)
 
 [Artigo 27.º](artigo-0027.md)
+
+[Artigo 27.º-A](artigo-0027-a.md)
 
 [Artigo 28.º](artigo-0028.md)
 
@@ -132,6 +136,8 @@
 
 [Artigo 60.º](artigo-0060.md)
 
+[Artigo 60.º-A](artigo-0060-a.md)
+
 [Artigo 61.º](artigo-0061.md)
 
 [Artigo 62.º](artigo-0062.md)
@@ -165,6 +171,8 @@
 [Artigo 74.º](artigo-0074.md)
 
 [Artigo 75.º](artigo-0075.md)
+
+[Artigo 75.º-A](artigo-0075-a.md)
 
 [Artigo 76.º](artigo-0076.md)
 
