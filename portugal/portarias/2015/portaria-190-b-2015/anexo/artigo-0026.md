@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Modalidade de apresentação de candidaturas
 
-1 - A apresentação de candidaturas a apoio no âmbito do FEAC é feita, por regra, através de procedimento concursal, só sendo admitida a apresentação por convite em casos excecionais devidamente justificados, nos termos dos artigos 52.º e 60.º-A, do regulamento específico.
+1 - A apresentação de candidaturas a apoio no âmbito do FEAC é feita, por regra, através de procedimento concursal, sendo admitida a apresentação por convite no caso dos artigos 52.º, n.º 5 do artigo 61.º, 85.º-D e n.º 5 do artigo 85.º-I e em casos excecionais, devidamente justificados, nos termos dos artigos 60.º-A e n.º 3 do artigo 85.º-K do regulamento específico.
 
 2 - O regulamento específico do POAPMC define as situações de apresentação obrigatória de candidaturas em parceria.
 
@@ -13,6 +13,8 @@
 6 - As candidaturas podem ser anuais ou plurianuais, podendo, neste último caso, o seu limite máximo ser definido em regulamento específico.
 
 7 - Em casos excecionais, devidamente fundamentados e expressamente aprovados pela autoridade de gestão, a execução da candidatura pode ter um prazo superior ao que resulta do estabelecido no número anterior.
+
+> Alterado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
 
 > Alterado pelo/a [Portaria n.º 27/2021 - Diário da República n.º 25/2021, Série I de 2021-02-05](https://diariodarepublica.pt/dr/detalhe/portaria/27-2021-156547110)
 

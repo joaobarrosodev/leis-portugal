@@ -220,6 +220,60 @@
 
 [Artigo 85.º — Adiantamentos e pedidos de reembolso](anexo/artigo-0085.md)
 
+### Capítulo IV — Medida 3 - Fornecimento de géneros alimentares às pessoas mais carenciadas, mediante utilização de cartões eletrónicos, nos estabelecimentos comerciais aderentes
+
+> Aditado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
+
+#### Secção I — Disposições específicas
+
+> Aditado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
+
+[Artigo 85.º-A — Operações elegíveis](anexo/artigo-0085-a.md)
+
+[Artigo 85.º-B — Duração das operações](anexo/artigo-0085-b.md)
+
+#### Secção II — Atribuição de um montante financeiro associado ao cartão eletrónico para a aquisição de géneros alimentares e definição das condições para a sua utilização
+
+> Aditado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
+
+[Artigo 85.º-C — Beneficiários](anexo/artigo-0085-c.md)
+
+[Artigo 85.º-D — Modalidades de acesso e requisitos específicos das operações](anexo/artigo-0085-d.md)
+
+[Artigo 85.º-E — Obrigações dos beneficiários](anexo/artigo-0085-e.md)
+
+[Artigo 85.º-F — Processo técnico e contabilístico da operação](anexo/artigo-0085-f.md)
+
+[Artigo 85.º-G — Elegibilidade das despesas, adiantamentos e pedidos de reembolso](anexo/artigo-0085-g.md)
+
+#### Secção III — Distribuição indireta de géneros alimentares através da atribuição de cartões eletrónicos para a sua aquisição nos estabelecimentos comerciais aderentes
+
+> Aditado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
+
+[Artigo 85.º-H — Operações elegíveis](anexo/artigo-0085-h.md)
+
+[Artigo 85.º-I — Beneficiários](anexo/artigo-0085-i.md)
+
+[Artigo 85.º-J — Requisitos dos beneficiários](anexo/artigo-0085-j.md)
+
+[Artigo 85.º-K — Modalidade de acesso e candidaturas em parceria](anexo/artigo-0085-k.md)
+
+[Artigo 85.º-L — Critérios de seleção das operações e modalidades de avaliação de candidaturas](anexo/artigo-0085-l.md)
+
+[Artigo 85.º-M — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0085-m.md)
+
+[Artigo 85.º-N — Obrigações das entidades beneficiárias](anexo/artigo-0085-n.md)
+
+[Artigo 85.º-O — Processo técnico da operação](anexo/artigo-0085-o.md)
+
+[Artigo 85.º-P — Processo contabilístico da operação](anexo/artigo-0085-p.md)
+
+[Artigo 85.º-Q — Elegibilidade das despesas](anexo/artigo-0085-q.md)
+
+[Artigo 85.º-R — Adiantamentos e pedidos de reembolso](anexo/artigo-0085-r.md)
+
+[Artigo 85.º-S — Simultaneidade na distribuição das Medidas 1 e 3](anexo/artigo-0085-s.md)
+
 ## Parte III — Disposições finais e transitórias
 
 ### Capítulo I — Disposições finais

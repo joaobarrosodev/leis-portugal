@@ -34,8 +34,10 @@ i) Elaborar um auto, devidamente assinado pelos responsáveis da entidade, para 
 
 j) Desenvolver medidas de acompanhamento com vista à inclusão social dos destinatários finais;
 
-k) Indicar a medida mais adequada a cada um dos destinatários finais registados na sua lista, de acordo com as respetivas caraterísticas, nos termos definidos no n.º 6 do artigo 45.º
+k) Indicar a medida mais adequada a cada um dos destinatários finais registados na sua lista, de acordo com as respetivas caraterísticas, nos termos definidos no n.º 7 do artigo 45.º
 
 2 - A distribuição prevista na alínea g) do número anterior pode ser efetuada de forma a corresponder às necessidades de consumo e capacidade de armazenamento dos destinatários finais.
+
+> Alterado pelo/a [Portaria n.º 42/2022 - Diário da República n.º 13/2022, Série I de 2022-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670), em vigor a partir de 2022-01-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03
