@@ -62,7 +62,7 @@ c) Obras provisórias não diretamente ligadas à execução das operações;
 
 d) Aquisição de sistemas, equipamentos e materiais em segunda mão;
 
-e) Trabalhos e equipamentos de embelezamento e de manutenção, nomeadamente arranjo de espaços verdes, com exceção do previsto na alínea q) do n.º 1, instalação de campos desportivos, adequação de espaços para espetáculos, instalação de bares, aquisição de vídeos e televisões, com exceção do previsto na alínea m) do n.º 1, instalação de imagens de marca e logótipos e de equipamentos de recreio;
+e) Trabalhos e equipamentos de embelezamento e de manutenção, nomeadamente arranjo de espaços verdes, com exceção do previsto na alínea q) do n.º 1 e dos casos em que tais intervenções sejam exigidas por autoridade pública, instalação de campos desportivos, adequação de espaços para espetáculos, instalação de bares, aquisição de vídeos e televisões, com exceção do previsto na alínea m) do n.º 1, instalação de imagens de marca e logótipos e de equipamentos de recreio;
 
 f) Equipamentos e sistemas informáticos exclusivamente destinados ao apoio administrativo e contabilístico;
 
@@ -73,6 +73,10 @@ h) Encargos financeiros, à exceção dos previstos na alínea v) do n.º 1, ban
 i) Relacionadas com o comércio retalhista.
 
 6 - Sem prejuízo do disposto nos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Nota: [Artigo 3.º, Portaria n.º 50/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/50-2022-177875733) As alterações introduzidas pela portaria n.º 50/2022, de 20 de janeiro, produzem efeitos relativamente às operações aprovadas e em curso, desde que ainda não tenha ocorrido o pagamento integral do apoio público atribuído.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 50/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/50-2022-177875733), em vigor a partir de 2022-01-21
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 6/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/6-2020-128071724), em vigor a partir de 2020-01-15, produz efeitos a partir de 2016-03-29
 
