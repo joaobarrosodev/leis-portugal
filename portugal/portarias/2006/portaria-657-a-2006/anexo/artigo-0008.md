@@ -34,6 +34,10 @@ i) Outros elementos identificadores da entidade sujeita a registo cuja menção 
 
 8 - O EUID é composto pelo código PTIRNMJ, seguido do NIPC das pessoas coletivas identificadas no número anterior.
 
+9 - A matrícula deve conter ainda os endereços de correio eletrónico indicados pelos interessados, quando sejam facultados para que constem do registo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 47/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/47-2022-177875730), em vigor a partir de 2022-01-21, produz efeitos a partir de 2022-09-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 80/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/80-2019-121131617), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 12.º do/a [Portaria n.º 233/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/portaria/233-2018-116130016), em vigor a partir de 2018-10-01
