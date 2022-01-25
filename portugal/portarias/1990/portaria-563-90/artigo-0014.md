@@ -7,3 +7,5 @@
 3 - A pesca desportiva deverá obedecer às disposições do presente Regulamento que lhe sejam aplicáveis, nomeadamente quanto ao número e abertura dos anzóis (anexo I) e aos tamanhos mínimos das espécies capturadas (anexo II).
 
 4 - A Capitania do Porto poderá autorizar concursos de pesca desportiva, desde que verificadas as necessárias condições de segurança, salubridade e protecção dos recursos vivos.
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25

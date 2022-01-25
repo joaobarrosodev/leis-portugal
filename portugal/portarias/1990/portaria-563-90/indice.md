@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Zona de aplicação](artigo-0002.md)
@@ -12,11 +14,17 @@
 
 ### Capítulo II — Pesca comercial
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
+
 #### Secção I — Artes de pesca
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
 
 [Artigo 4.º — Artes de pesca autorizadas](artigo-0004.md)
 
 #### Secção II — Exercício da pesca
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
 
 [Artigo 5.º — Quem pode exercer a pesca](artigo-0005.md)
 
@@ -34,17 +42,23 @@
 
 #### Secção III — Sinalização e identificação de artes
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
+
 [Artigo 12.º — Sinalização das artes](artigo-0012.md)
 
 [Artigo 13.º — Identificação das artes](artigo-0013.md)
 
 ### Capítulo III — Pesca desportiva
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
+
 [Artigo 14.º — Exercício da pesca](artigo-0014.md)
 
 [Artigo 15.º — Caça submarina](artigo-0015.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
 
 [Artigo 16.º — Regime contra-ordenacional](artigo-0016.md)
 

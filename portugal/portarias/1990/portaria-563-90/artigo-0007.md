@@ -45,3 +45,5 @@ a) É proibida a pesca nos seguintes locais:
 5) Em zonas balneares, durante a respectiva época, a menos de 100 m da linha da praia ou de local como tal demarcado.
 
 3 - No caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea i) do n.º 1, bem como no caso de abandono de artes na água, deverá, desses factos, ser dado conhecimento imediato à Capitania do Porto.
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 51/2022 - Diário da República n.º 14/2022, Série I de 2022-01-20](https://diariodarepublica.pt/dr/detalhe/portaria/51-2022-177875734), em vigor a partir de 2022-01-25
