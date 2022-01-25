@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-10-20 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1028/2014 |
 | 2017-03-27 | REGULAMENTO DE EXECUÇÃO (UE) 2017/386 |
 | 2020-05-20 | REGULAMENTO DE EXECUÇÃO (UE) 2020/587 |
+| 2022-01-25 | M4 |
