@@ -6,17 +6,29 @@ a) determinar, documentar e manter os dados pertinentes sobre o aeródromo e os 
 
 b) facultar os dados pertinentes sobre o aeródromo e os serviços disponíveis aos utilizadores e aos prestadores de serviços de tráfego aéreo e de serviços de informação aeronáutica pertinentes.
 
-O operador do aeródromo deve estabelecer acordos formais com as organizações com as quais troca dados aeronáuticos e/ou informações aeronáuticas.
+O operador do aeródromo deve estabelecer acordos formais com as organizações com as quais troca dados aeronáuticos ou informações aeronáuticas e assegurar o seguinte:
 
-a) O operador do aeródromo deve facultar os dados pertinentes sobre o aeródromo e os serviços disponíveis com a qualidade e a integridade exigidas.
+a) todos os dados pertinentes sobre o aeródromo e os serviços disponíveis são facultados com a qualidade exigida; os requisitos de qualidade dos dados (RQD) são respeitados aquando da originação de dados e da sua transmissão;
 
-b) Sempre que forem publicados dados pertinentes sobre o aeródromo e os serviços disponíveis, o operador do aeródromo deve:
+b) a precisão dos dados aeronáuticos encontra-se especificada no catálogo relativo aos dados aeronáuticos;
 
-1) monitorizar os dados relevantes sobre o aeródromo e os serviços disponíveis provenientes do operador do aeródromo e publicados pelos prestadores de serviços de tráfego aéreo e de serviços de informação aeronáutica pertinentes;
+c) a integridade dos dados aeronáuticos é preservada durante todo o processamento dos dados, desde a originação à transmissão, com base na classificação de integridade especificada no catálogo de dados aeronáuticos. Além disso, serão implementados procedimentos para assegurar o seguinte:
 
-2) notificar os prestadores de serviços de informação aeronáutica pertinentes de quaisquer alterações necessárias para garantir que os dados relevantes sobre o aeródromo e os serviços disponíveis, provenientes do operador do aeródromo, estão corretos e completos;
+1) relativamente aos dados de rotina, a corrupção seja evitada ao longo de todo o tratamento dos dados;
 
-3) notificar os prestadores de serviços de tráfego aéreo e de serviços de informação aeronáutica quando os dados publicados provenientes do operador do aeródromo estiverem incorretos ou forem inadequados.
+2) no que se refere aos dados essenciais, a corrupção não ocorra em nenhuma fase do processo, sendo previstos procedimentos adicionais, em função das necessidades, para fazer face a riscos potenciais na arquitetura global do sistema de forma a assegurar a integridade dos dados a esse nível;
+
+3) quanto aos dados críticos, a corrupção não ocorra em nenhuma das fases do processo, sendo previstos procedimentos adicionais de garantia da integridade para atenuar plenamente os efeitos das falhas identificadas através da análise aprofundada da arquitetura global do sistema como riscos potenciais para a integridade dos dados;
+
+d) a resolução dos dados aeronáuticos seja proporcional à precisão dos dados aeronáuticos;
+
+e) a rastreabilidade dos dados aeronáuticos;
+
+f) a atualidade dos dados aeronáuticos, incluindo eventuais limites do período efetivo;
+
+g) a integralidade dos dados aeronáuticos;
+
+h) o formato dos dados fornecidos cumpra os requisitos especificados.
 
 a) Para garantir que os prestadores de serviços de informação aeronáutica obtêm informações que lhes permitam fornecer e dispor de informações atualizadas antes e durante o voo, o operador do aeródromo deve tomar providências para lhes comunicar, logo que possível, os seguintes elementos:
 
@@ -27,6 +39,48 @@ a) Para garantir que os prestadores de serviços de informação aeronáutica ob
 3) qualquer outra informação considerada de importância operacional.
 
 b) Antes de introduzir alterações no sistema de navegação aérea, o operador do aeródromo deve ter em devida conta o tempo necessário para os serviços de informação aeronáutica pertinentes prepararem, produzirem e emitirem material relevante para publicação.
+
+Para efeitos de navegação aérea, o operador de aeródromo deve utilizar:
+
+a) o *World Geodetic System* — 1984 (WGS-84-Sistema Geodésico Mundial 84) enquanto sistema de referência horizontal;
+
+b) o nível médio do mar (MSL) enquanto sistema de referência vertical;
+
+c) o calendário gregoriano e o tempo universal coordenado (UTC) como sistemas de referência temporal.
+
+Ao originar, processar ou transmitir dados ao prestador de serviços de informação aeronáutica (AIS), o operador do aeródromo deve:
+
+a) utilizar técnicas de deteção de erros nos dados digitais durante a transmissão e o armazenamento dos dados aeronáuticos, a fim de apoiar os níveis de integridade dos dados aplicáveis;
+
+b) assegurar que a transferência de dados aeronáuticos obedece a um processo de autenticação adequado, de molde a que os destinatários possam confirmar que as informações ou os dados foram transmitidos por uma fonte autorizada.
+
+Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os dados aeronáuticos referidos no apêndice 1 do anexo III (Parte ATM/ANS.ºR) do Regulamento de Execução (UE) 2017/373 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/3e4b2660-6d56-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0006)) cumprem as especificações do catálogo de dados.
+
+Ao originar, processar ou transmitir dados ao prestador do serviços de informação aeronáutica (AIS), o operador do aeródromo deve assegurar que são utilizadas técnicas de validação e verificação de modo a que os dados aeronáuticos satisfaçam os requisitos de qualidade de dados (RQD) relevantes. Além disso:
+
+a) a verificação deve assegurar que os dados aeronáuticos são recebidos isentos de corrupção e que o seu processamento não permite a corrupção;
+
+b) os dados aeronáuticos e a informação aeronáutica inseridos manualmente devem ser objeto de uma verificação independente, de modo a detetar os erros eventualmente introduzidos;
+
+c) ao utilizar os dados aeronáuticos para obter ou calcular novos dados aeronáuticos, os dados iniciais devem ser verificados e validados, exceto quando fornecidos por uma fonte detentora de autoridade.
+
+O operador do aeródromo deve assegurar que:
+
+a) os erros detetados durante a originação dos dados ou após a sua transmissão são detetados, corrigidos ou resolvidos;
+
+b) a gestão de erros em dados aeronáuticos críticos e essenciais é considerada prioritária.
+
+O operador do aeródromo deve assegurar que os metadados incluem, no mínimo:
+
+a) a identificação das organizações ou entidades que executam eventuais tarefas de origem, transmissão ou manipulação dos dados aeronáuticos;
+
+b) a ação executada;
+
+c) a data e hora em que a ação foi executada.
+
+O operador do aeródromo deve assegurar que os dados aeronáuticos são transmitidos por via eletrónica.
+
+Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os instrumentos e o suporte lógico utilizados para apoiar ou automatizar o processamento de dados aeronáuticos não têm um efeito adverso sobre a qualidade dos dados aeronáuticos.
 
 a) O operador do aeródromo deve:
 

@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-04-04 | REGULAMENTO (UE) 2018/401 DA COMISSÃO de 14 de março de 2018 |
 | 2021-01-07 | REGULAMENTO DELEGADO (UE) 2020/2148 |
 | 2021-08-12 | leis-portugal (ato por identificar) |
+| 2022-01-27 | REGULAMENTO DE EXECUÇÃO (UE) 2020/469 |

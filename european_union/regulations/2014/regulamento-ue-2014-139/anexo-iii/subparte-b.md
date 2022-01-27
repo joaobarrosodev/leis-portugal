@@ -12,7 +12,7 @@ b) Para tal, o requerente deve fornecer à autoridade competente as seguintes in
 
 i) a localização do aeródromo;
 
-ii) o tipo de operações no aeródromo; e
+ii) o tipo de operações no aeródromo e do espaço aéreo associado; e
 
 iii) a conceção e as instalações do aeródromo, em conformidade com especificações de certificação aplicáveis emitidas pela Agência;
 
@@ -38,7 +38,7 @@ i) cumpre as disposições da base de certificação notificada, as especificaç
 
 ii) o aeródromo, bem como as suas superfícies delimitadoras de obstáculos e de proteção e outras superfícies a ele associadas, não apresenta aspetos e características que tornem o seu funcionamento inseguro; e
 
-iii) os procedimentos de voo do aeródromo foram aprovados.
+iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^2^](http://publications.europa.eu/resource/cellar/3e4b2660-6d56-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 2) fornecer à autoridade competente os meios utilizados para a demonstração desse cumprimento; e
 
