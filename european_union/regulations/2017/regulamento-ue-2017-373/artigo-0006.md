@@ -8,7 +8,7 @@ b) Para os prestadores de serviços que não os prestadores de serviços de trá
 
 c) Para os prestadores de serviços de navegação aérea, para os prestadores de serviços de gestão do fluxo de tráfego aéreo e para o gestor da rede, além dos requisitos da alínea a), os requisitos estabelecidos no anexo III (parte-ATM/ANS.OR), subparte D;
 
-d) Para os prestadores de serviços de tráfego aéreo, além dos requisitos das alíneas a) e c), os requisitos estabelecidos no anexo IV (parte-ATS);
+d) Para os prestadores de serviços de tráfego aéreo, além dos requisitos das alíneas a) e c), os requisitos estabelecidos no anexo IV (parte ATS) e os requisitos estabelecidos no Regulamento (UE) n.º 923/2012;
 
 e) Para os prestadores de serviços meteorológicos, além dos requisitos das alíneas a), b) e c), os requisitos estabelecidos no anexo V (parte-MET);
 
@@ -22,6 +22,6 @@ i) Para os prestadores de serviços de gestão do fluxo de tráfego aéreo, alé
 
 j) Para os prestadores de serviços de gestão do espaço aéreo, além dos requisitos das alíneas a) e b), os requisitos estabelecidos no anexo X (parte-ASM);
 
-k) Para os prestadores de serviços de conceção de procedimentos do espaço aéreo, além dos requisitos das alíneas a) e b), os requisitos estabelecidos no anexo XI (parte-ASD), sempre que esses requisitos sejam adotados pela Comissão;
+k) Para os prestadores de serviços de conceção de procedimentos de voo, além dos requisitos das alíneas a) e b), os requisitos estabelecidos no anexo XI (parte FPD);
 
 l) Para o gestor da rede, além dos requisitos das alíneas a), b) e c), os requisitos estabelecidos no anexo XII (parte-NM).

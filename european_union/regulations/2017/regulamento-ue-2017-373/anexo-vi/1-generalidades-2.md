@@ -1,0 +1,9 @@
+#### 1. Generalidades
+
+1.1 O ASHTAM presta informações sobre o estado de atividade de um vulcão quando uma alteração na sua atividade é, ou se estima que seja, de importância operacional. Estas informações são prestadas através do código de cor nível de alerta do vulcão fornecido no ponto 3.5 seguinte.
+
+1.2 Na eventualidade de uma erupção vulcânica que produza uma nuvem de cinzas de importância operacional, o ASHTAM também presta informações sobre a localização, a extensão e o movimento da nuvem de cinzas e sobre as rotas aéreas e níveis de voo afetados.
+
+1.3 A emissão de um ASHTAM com informações sobre uma erupção vulcânica, em conformidade com o ponto 3 *infra*, **não deve** ser adiada até estarem disponíveis todas as informações de A a K, devendo o ASHTAM ser emitido imediatamente após a receção da notificação da ocorrência de uma erupção ou da sua previsão, ou por ocorrência ou previsão de alteração no estado de atividade de um vulcão de importância operacional ou se for reportada uma nuvem de cinzas. No caso de uma erupção prevista e, como tal, sem a evidência de uma nuvem de cinzas no momento, os itens A a E devem ser preenchidos e os itens F a I indicados como «não aplicável». Do mesmo modo, se uma nuvem de cinzas vulcânicas for reportada, por ex., por reporte aéreo especial, mas o vulcão de origem não for conhecido nessa altura, o ASHTAM deve ser emitido inicialmente com os itens A a E indicados como «desconhecido» e os itens F a K completados, conforme necessário, com base no reporte aéreo especial, na pendência da receção de mais informações. Noutras circunstâncias, se as informações relativas a um determinado domínio em A a K não estiverem disponíveis, indicar «NIL».
+
+1.4 A validade máxima do ASHTAM é de 24 horas ao dia. Deve ser emitido um novo ASHTAM sempre que se verifique uma alteração no nível de alerta.

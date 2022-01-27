@@ -10,6 +10,56 @@ b) O prestador de serviços de tráfego aéreo deve tomar todas as medidas neces
 
 Além do disposto no ponto ATM/ANS.OR.A.075 do anexo III, o prestador de serviços de tráfego aéreo não deve participar em atividades que tenham por objeto ou efeito a prevenção, restrição ou distorção da concorrência, nem adotar comportamentos que resultem num abuso de posição dominante, em conformidade com a legislação aplicável, nacional e da União.
 
+Os prestadores de serviços de tráfego aéreo devem celebrar acordos com os operadores dos aeródromos em que prestem serviços de tráfego aéreo para assegurar a coordenação adequada das atividades e dos serviços prestados, bem como o intercâmbio de dados e informações pertinentes.
+
+Sem prejuízo do disposto no artigo 6.º do Regulamento (CE) n.º 2150/2005, os prestadores de serviços de tráfego aéreo devem assegurar que os seus órgãos dos serviços de tráfego aéreo fornecem às unidades militares competentes, sistematicamente ou a pedido, e em conformidade com procedimentos localmente acordados, planos de voo e outros dados pertinentes relativos aos voos de aeronaves civis, para facilitar a identificação destas últimas.
+
+a) Para assegurar que as aeronaves recebem informações meteorológicas o mais atualizadas possível com vista à operação de aeronaves, os prestadores de serviços de tráfego aéreo devem celebrar acordos com os serviços meteorológicos associados para que o pessoal dos serviços de tráfego aéreo:
+
+(1) Além de utilizar aparelhos de medição, reporte, se observado pelo pessoal dos serviços de tráfego aéreo ou comunicado pelas aeronaves, outros elementos meteorológicos que possam ser acordados;
+
+(2) Reporte, com a maior brevidade possível, fenómenos meteorológicos de relevância operacional se observados pelo pessoal dos serviços de tráfego aéreo ou comunicados por aeronaves, que não tenham sido incluídos no reporte meteorológico de aeródromo;
+
+(3) Reporte, com a maior brevidade possível, informações pertinentes sobre a atividade vulcânica de pré-erupção, erupções vulcânicas e informações sobre nuvens de cinza vulcânica. Além disso, os centros de controlo de área e os centros de informação de voo devem transmitir as informações aos centros de observação meteorológica e aos centros de aviso de cinzas vulcânicas (VAAC).
+
+b) Os prestadores de serviços de tráfego aéreo devem assegurar uma coordenação estreita entre os centros de controlo de área, os centros de informação de voo e os centros de observação meteorológica que lhe estão associados, de modo a que as informações sobre as cinzas vulcânicas incluídas nos avisos NOTAM e SIGMET sejam coerentes.
+
+a) Os prestadores de serviços de tráfego aéreo devem fornecer aos prestadores de serviços de informação aeronáutica competentes informações aeronáuticas a publicar em função das necessidades para permitir a utilização desses serviços de tráfego aéreo.
+
+b) A fim de assegurar que os prestadores de serviços de informação aeronáutica possam obter informações que lhes permitam fornecer informações atualizadas antes do voo e dar resposta às necessidades de informação durante o voo, os prestadores de serviços de tráfego aéreo e os prestadores de serviços de informação aeronáutica devem tomar as medidas necessárias para enviar relatórios aos prestadores de serviços de informação aeronáutica competentes, com a maior brevidade possível:
+
+(1) Informações sobre as condições do aeródromo;
+
+(2) O estado operacional das instalações, dos serviços e das ajudas à navegação na sua área de competência;
+
+(3) A ocorrência de atividade vulcânica observada pelo pessoal dos serviços de tráfego aéreo ou reportada por aeronaves;
+
+(4) Qualquer outra informação considerada de importância operacional.
+
+c) Antes de introduzirem alterações nos sistemas de navegação aérea sob a sua responsabilidade, os prestadores de serviços de tráfego aéreo devem:
+
+(1) Assegurar uma coordenação estreita com o(s) prestador(es) de serviços de informação aeronáutica em causa;
+
+(2) Ter em devida conta o tempo de que os prestadores de serviços de informação aeronáutica necessitam para a preparação, a produção e a emissão do material relevante para promulgação;
+
+(3) Fornecer as informações em tempo oportuno aos prestadores de serviços de informação aeronáutica em causa.
+
+d) Os prestadores de serviços de tráfego aéreo devem respeitar as datas efetivas de controlo e regulação da informação aeronáutica acordada internacionalmente (AIRAC), além do prazo de 14 dias para os serviços postais, para a transmissão aos prestadores de serviços de informação aeronáutica de informações ou dados em bruto, ou ambos, em conformidade com o ciclo AIRAC.
+
+a) Os prestadores de serviços de tráfego aéreo devem assegurar que os órgãos dos serviços de tráfego aéreo dispõem de relógios que indicam o tempo, em horas, minutos e segundos, claramente visíveis em cada posição operacional do órgão em causa.
+
+b) Os prestadores de serviços de tráfego aéreo devem assegurar que os relógios ou outros dispositivos de registo da hora utilizados pelos serviços de tráfego aéreo são verificados conforme necessário, a fim de assegurar que a hora correta está contida em mais ou menos 30 segundos do UTC. Sempre que as comunicações por ligações de dados sejam utilizadas por um órgão de serviços de tráfego aéreo, os relógios e outros dispositivos de registo da hora devem ser verificados conforme necessário, a fim de garantir a correção da hora, dentro de 1 segundo do UTC.
+
+c) A hora correta deve ser obtida a partir de uma estação horária normal ou, se tal não for possível, a partir de outro órgão que tenha obtido a hora correta a partir dessa estação.
+
+Os prestadores de serviços de tráfego aéreo devem prever medidas de contingência, tal como previsto na secção ATM/ANS.OR.A.070 do anexo III, em estreita coordenação com os prestadores de serviços de tráfego aéreo responsáveis pela prestação de serviços em partes adjacentes do espaço aéreo e, se for caso disso, com os utilizadores do espaço aéreo em causa.
+
+Os prestadores de serviços de tráfego aéreo devem estabelecer disposições adequadas para que os órgãos dos serviços de tráfego aéreo comuniquem imediatamente qualquer falha ou irregularidade dos sistemas de comunicação, navegação e vigilância ou de quaisquer outros sistemas ou equipamentos de segurança relevantes do ponto de vista da segurança que possam afetar negativamente a segurança ou a eficiência das operações de voo ou da prestação de serviços de tráfego aéreo, ou de ambas.
+
+Os prestadores de serviços de tráfego aéreo devem assegurar que as informações sobre os movimentos de aeronaves, juntamente com o registo da autorização ATC emitidas para essas aeronaves, sejam exibidas para permitir uma análise imediata, a fim de manter um fluxo eficiente de tráfego aéreo com uma separação adequada entre as aeronaves.
+
+Os prestadores de serviços de tráfego aéreo devem estabelecer procedimentos de coordenação aplicáveis para a transferência da responsabilidade pelo controlo dos voos, incluindo a transferência de comunicações e a transferência de pontos de controlo, conforme adequado, por meio de acordos sob a forma de cartas e manuais de operação.
+
 O prestador de serviços de tráfego aéreo deve dispor de um sistema de gestão da segurança (SMS), que pode ser parte integrante do sistema de gestão requerido no ponto ATM/ANS.OR.B.005, que inclua os seguintes componentes:
 
 1) *Política e objetivos de segurança*
@@ -110,7 +160,7 @@ c) Prevenir e atenuar os efeitos negativos da fadiga sobre os controladores de t
 
 a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar uma política e procedimentos conexos, a fim de garantir que a utilização problemática de substâncias psicoativas não afeta a prestação do serviço de controlo de tráfego aéreo.
 
-b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#E0007)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
+b) Sem prejuízo das disposições estabelecidas na Diretiva 95/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#E0008)), e da legislação nacional aplicável em matéria de controlos de pessoas, o prestador de serviços de controlo de tráfego aéreo deve desenvolver e aplicar um procedimento objetivo, transparente e não discriminatório para deteção de casos de utilização problemática de substâncias psicoativas pelos controladores de tráfego aéreo. Este procedimento deve ter em conta as disposições estabelecidas na secção ATCO.A.015, do Regulamento (UE) 2015/340.
 
 c) O procedimento a que se refere a alínea b) deve ser aprovado pela autoridade competente.
 
@@ -145,3 +195,229 @@ a) O prestador de serviços de controlo de tráfego aéreo deve desenvolver, imp
 8) Número mínimo de períodos de repouso num ciclo de escalas de serviço.
 
 b) O prestador de serviços de controlo de tráfego aéreo deve consultar os controladores de tráfego aéreo que estarão sujeitos ao sistema de escalas de serviço, ou, se for caso disso, os seus representantes, durante a sua elaboração e aplicação, a fim de identificar e reduzir os riscos de fadiga que possam advir do próprio sistema de escalas.
+
+a) Os prestadores de serviços de tráfego aéreo devem utilizar a comunicação vocal ou de dados, ou ambas, nas suas comunicações ar-terra no quadro da prestação de serviços de tráfego aéreo.
+
+b) Se, no quadro da prestação de serviços de controlo de tráfego aéreo, forem utilizados meios de comunicação bidirecional vocal ou por ligação de dados entre o piloto e o controlador, o prestador de serviços de tráfego aéreo deverá fornecer aos prestadores de serviços de tráfego aéreo meios de gravação relativamente a todos os canais de comunicação ar-terra.
+
+c) Se, no quadro da prestação de serviços de informação de voo, incluindo serviços de informação de voo de aeródromo (AFIS), forem utilizadas comunicações bidirecionais diretas ar-terra, vocais ou por ligação de dados, o prestador de serviços de tráfego aéreo deverá disponibilizar meios de gravação para todos esses canais de comunicação ar-terra, salvo disposição em contrário da autoridade competente.
+
+a) Tal como previsto no artigo 3.º-D, a frequência VHF de emergência (121,500 MHz) deve ser utilizada para efeitos de emergência genuínos, incluindo os seguintes:
+
+(1) Com o objetivo de assegurar um canal claro entre aeronaves em perigo ou situação de emergência e uma estação no solo enquanto os canais normais são utilizados para outras aeronaves;
+
+(2) Com o objetivo de assegurar um canal de comunicação VHF entre as aeronaves e os aeródromos, normalmente não utilizado pelos serviços aéreos internacionais, na eventualidade de uma situação de emergência;
+
+(3) Com o objetivo de assegurar um canal de comunicação VHF comum entre as aeronaves, civis ou militares, e entre as aeronaves e os serviços no solo, envolvidos em operações comuns de busca e salvamento, antes da mudança para a frequência adequada, se tal for necessário;
+
+(4) Com o objetivo de assegurar as comunicações ar-terra com as aeronaves na eventualidade de uma falha no equipamento de bordo que impeça a utilização dos canais regulares;
+
+(5) Com o objetivo de assegurar um canal para o funcionamento dos transmissores de localização de emergência (ELT), e para a comunicação entre embarcações de sobrevivência e aeronaves envolvidas em operações de busca e salvamento;
+
+(6) Com o objetivo de assegurar um canal VHF de comunicação entre as aeronaves civis e as aeronaves intercetoras ou os órgãos de controlo de interceção e entre as aeronaves civis ou as aeronaves de interceção e os órgãos dos serviços de tráfego aéreo na eventualidade de interceção das aeronaves civis.
+
+b) Os prestadores de serviços de tráfego aéreo devem disponibilizar a frequência 121,500 MHz para:
+
+(1) Todos os centros de controlo de área e os centros de informação de voo;
+
+(2) As torres de controlo de aeródromo e os órgãos de controlo de aproximação que servem aeródromos internacionais e aeródromos alternativos internacionais;
+
+(3) Qualquer local adicional designado pela autoridade competente, caso a disponibilização dessa frequência seja considerada necessária para assegurar a receção imediata de chamadas de emergência ou para servir os fins especificados na alínea a).
+
+a) Os prestadores de serviços de tráfego aéreo devem assegurar, na medida do possível e mediante aprovação da autoridade competente, que os meios de comunicação ar-terra permitem comunicações bidirecionais entre os centros de informação de voo e as aeronaves devidamente equipadas que efetuam voos em qualquer ponto da região de informação de voo.
+
+b) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais diretas, rápidas, contínuas e livres de estática entre os órgãos AFIS e as aeronaves adequadamente equipadas que operam no espaço aéreo a que se refere a secção ATS.TR.110, alínea a), ponto 3.
+
+Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais entre os serviços de controlo de área que prestam serviços e as aeronaves com o equipamento adequado que efetuam voos em qualquer ponto da área ou das áreas de controlo.
+
+a) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações bidirecionais diretas, rápidas, contínuas e livres de estática entre o serviço de controlo de aproximação e as aeronaves adequadamente equipadas sob o seu controlo.
+
+b) Sempre que o órgão que presta o serviço de controlo de aproximação funciona de forma autónoma, as comunicações ar-terra devem ser efetuadas através dos canais de comunicação previstos para o seu uso exclusivo.
+
+a) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação ar-terra permitem comunicações diretas, rápidas, contínuas e livres de estática entre a torre de controlo do aeródromo e as aeronaves com equipamento adequado que operam a qualquer distância num raio de 45 km (25 milhas náuticas) em relação ao aeródromo em causa.
+
+b) Quando as condições o justificam, o prestador de serviços de tráfego aéreo deve disponibilizar canais de comunicação separados para o controlo do tráfego na área de manobra.
+
+a) Os prestadores de serviços de tráfego aéreo devem utilizar a comunicação vocal ou a ligação de dados, ou ambas, nas suas comunicações terra-terra no quadro da prestação de serviços de tráfego aéreo.
+
+b) Se a comunicação para efeitos de coordenação do ATC for apoiada por automatização, o prestador de serviços de tráfego aéreo deve assegurar que qualquer falha dessa coordenação automatizada seja claramente notificada ao controlador ou aos controladores de tráfego aéreo responsáveis pela coordenação dos voos numa unidade de transferência.
+
+a) Comunicações entre os órgãos dos serviços de tráfego aéreo
+
+(1) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo dispõem de meios de comunicação com os seguintes órgãos que prestam um serviço na sua área de competência:
+
+i) centro de controlo de área;
+
+ii) unidades de controlo de aproximação;
+
+iii) torre de controlo do aeródromo;
+
+iv) unidades AFIS.
+
+(2) Os prestadores de serviços de tráfego aéreo devem assegurar que, para além de estarem ligados aos centros de informação de voo referidos no ponto 1), os centros de controlo de área dispõem de meios de comunicação com as seguintes unidades que prestam serviços na sua área de competência:
+
+i) unidades de controlo de aproximação;
+
+ii) torre de controlo do aeródromo;
+
+iii) unidades AFIS;
+
+iv) gabinetes de despacho dos serviços de tráfego aéreo, se estabelecidos separadamente.
+
+(3) Os prestadores de serviços de tráfego aéreo devem assegurar que as unidades de controlo de aproximação, além de estarem ligadas ao centros de informação de voo e aos centros de controlo de zona, referidos nos pontos 1) e 2), dispõem de meios de comunicação com:
+
+i) a torre ou as torres de controlo do aeródromo;
+
+ii) a unidade ou as unidades AFIS relevantes;
+
+iii) o(s) serviço(s) de controlo do tráfego aéreo que lhe estão associados, se estabelecidos separadamente.
+
+(4) Os prestadores de serviços de tráfego aéreo devem assegurar que a torre de controlo de aeródromo ou a unidade AFIS, além de estarem ligadas ao centro de informação de voo, ao centro de controlo de área e à unidade de controlo de aproximação, tal como referido nos pontos 1), 2) e 3), dispõem de meios de comunicação com os gabinetes de despacho dos serviços de tráfego aéreo, se estabelecidos separadamente.
+
+(b) Comunicações entre os órgãos dos serviços de tráfego aéreo e outros órgãos
+
+(1) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo e os centros de controlo de área dispõem de meios de comunicação com as seguintes unidades que prestam serviços na sua área de responsabilidade:
+
+i) unidades militares adequadas;
+
+ii) os prestadores de serviços meteorológicos ou os prestadores que prestam serviços ao centro;
+
+iii) a estação de telecomunicações aeronáuticas que presta serviços ao centro;
+
+iv) os serviços adequados dos operadores de aeronaves;
+
+v) o centro de coordenação de emergência ou, na falta desse centro, qualquer outro serviço de emergência adequado;
+
+vi) o gabinete internacional NOTAM que presta serviços ao centro.
+
+(2) Os prestadores de serviços de tráfego aéreo devem assegurar que a unidade de controlo de aproximação, a torre de controlo do aeródromo e a unidade AFIS dispõem de meios de comunicação com as seguintes unidades que prestam serviços na sua área de responsabilidade:
+
+i) as unidades militares adequadas;
+
+ii) os serviços de salvamento e de emergência (incluindo ambulâncias, combate de incêndios, etc.);
+
+iii) os prestadores de serviços meteorológicos que prestam serviços à unidade em causa;
+
+iv) as estações de telecomunicações aeronáuticas que prestam serviços à unidade em causa;
+
+v) as unidades que prestam serviços de gestão da placa, se estabelecidas separadamente.
+
+(3) Os meios de comunicação exigidos nos termos da alínea b), ponto 1, subalínea i) e ponto 2), subalínea i) devem incluir disposições relativas a comunicações rápidas e fiáveis entre os órgãos dos serviços de tráfego aéreo em causa e as unidades militares ou as unidades responsáveis pelo controlo das operações de interceção na área de responsabilidade do órgão dos serviços de tráfego aéreo, a fim de cumprirem as obrigações estabelecidas na secção 11 do anexo do Regulamento de Execução (UE) n.º 923/2012.
+
+(c) Descrição dos meios de comunicação
+
+(1) Os meios de comunicação exigidos nos termos da alínea a) e da alínea b), ponto 1, subalínea i) e do ponto 2, subalíneas i), ii) e iii) devem incluir disposições sobre:
+
+i) comunicações de voz direta, ou em combinação com comunicações por ligações de dados, em que, para efeitos de transferência de controlo por radar ou ADS-B, as comunicações são estabelecidas instantaneamente, sendo as comunicações para outros fins normalmente estabelecidas em 15 segundos;
+
+ii) comunicações impressas, quando for necessário um registo escrito; o tempo de trânsito da mensagem para essas comunicações não deve ultrapassar 5 minutos.
+
+(2) Em todos os casos não abrangidos pela alínea c), ponto 1, os meios de comunicação devem incluir disposições relativas:
+
+i) às comunicações de voz direta, ou em combinação com comunicações com ligações de dados, sendo as comunicações normalmente estabelecidas em 15 segundos;
+
+ii) comunicações impressas, quando for necessário um registo escrito; o tempo de trânsito da mensagem para essas comunicações não deve ultrapassar 5 minutos.
+
+(3) Em todos os casos em que seja necessária a transferência automática de dados para ou de computadores de serviços de tráfego aéreo, ou em ambos os sentidos, são necessários meios adequados para o registo automático.
+
+(4) Os meios de comunicação exigidos nos termos da alínea b), ponto 1, subalíneas i), ii) e iii) devem incluir disposições relativas às comunicações por voz direta previstas para comunicações em conferência, em que as comunicações são normalmente estabelecidas no prazo de 15 segundos.
+
+(5) As instalações para comunicações de voz direta ou ligações de dados entre órgãos de serviços de tráfego aéreo e entre órgãos de serviços de tráfego aéreo e os outras órgãos descritas na alínea b), pontos 1 e 2 devem ser equipadas com um registo automático.
+
+(a) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo e os centros de controlo de área dispõem de meios para as comunicações com todos os centros de informação de voo e os centros de controlo de área adjacentes. Esses meios de comunicação devem incluir, em todos os casos, disposições relativas à conservação das mensagens em forma adequada como registo permanente e à sua emissão em conformidade com os prazos de trânsito especificados nos acordos regionais de navegação aérea da ICAO.
+
+(b) Os prestadores de serviços de tráfego aéreo devem assegurar que os meios de comunicação entre os centros de controlo de zona que servem áreas de controlo contíguas incluem disposições para comunicações diretas e, se for caso disso, ligações de dados, com registo automático, em que, para efeitos de transferência do controlo utilizando dados de vigilância ATS, as comunicações são estabelecidas instantaneamente, sendo as comunicações para outros fins outros fins normalmente estabelecidas em 15 segundos.
+
+(c) Quando tal for exigido por acordo entre os Estados em causa, a fim de eliminar ou reduzir a necessidade de interceções em caso de desvios em relação à rota atribuída, o prestador de serviços de tráfego aéreo deve assegurar que, para as comunicações entre os centros de informação de voo adjacentes ou os centros de controlo da zona que não os mencionados na alínea b):
+
+(1) Estão previstas disposições específicas para as comunicações vocais, ou em combinação com comunicações de ligações de dados;
+
+(2) É possível o estabelecimento de comunicações normalmente em 15 segundos;
+
+(3) Existe um registo automático.
+
+(d) Os prestadores de serviços de tráfego aéreo em causa devem assegurar que os serviços de tráfego aéreo adjacentes estão ligados em todos os casos em que se verifiquem circunstâncias especiais.
+
+(e) Sempre que as condições locais sejam tais que seja necessário autorizar aeronaves num espaço aéreo controlado antes da partida, o prestador de serviços de tráfego aéreo ou os prestadores em causa devem assegurar que os órgãos dos serviços de tráfego aéreo que emitem a autorização de tráfego estão ligados ao órgão de controlo de tráfego aéreo que serve o espaço aéreo controlado adjacente.
+
+(f) As instalações de comunicação que apoiam as ligações a estabelecer em conformidade com as alíneas d) e e) devem incluir disposições relativas a comunicações exclusivamente por intervenção direta, ou em combinação com comunicações de ligações de dados, com registo automático, em que, para efeitos de transferência do controlo através de vigilância ATS, as comunicações são estabelecidas instantaneamente, sendo as comunicações para outros fins normalmente estabelecidas no prazo de 15 segundos.
+
+g) Os prestadores de serviços de tráfego aéreo devem disponibilizar meios adequados para o registo automático em todos os casos em que seja necessário o intercâmbio automático de dados entre os computadores dos serviços de tráfego aéreo.
+
+(a) Exceto nos casos em que a comunicação por um sistema de sinais visuais seja considerada adequada, o prestador de serviços de tráfego aéreo deve assegurar instalações de comunicações radiotelefónicas bidirecionais para qualquer dos seguintes serviços:
+
+(1) Serviço de controlo de aeródromo para o controlo de veículos na área de manobra;
+
+(2) AFIS para a gestão de veículos na área de manobra em que esse serviço é prestado em conformidade com a secção ATS.TR.305, alínea f).
+
+(b) A necessidade de canais de comunicação separados para o controlo ou para a gestão dos veículos na área de manobra deve ser determinada sujeita a uma avaliação da segurança.
+
+(c) Devem ser fornecidas instalações de registo automático em todos os canais referidos na alínea b).
+
+Os prestadores de serviços de tráfego aéreo devem assegurar que os dados de vigilância do equipamento de radar primário e secundário ou de outros sistemas (por exemplo, ADS-B, ADS-C) utilizados como ajuda aos serviços de tráfego aéreo sejam automaticamente registados para utilização em investigações de acidentes e incidentes, busca e salvamento, serviços de tráfego aéreo e avaliação e formação dos sistemas de vigilância.
+
+(a) Os prestadores de serviços de tráfego aéreo devem manter, por um período de pelo menos 30 dias, os seguintes elementos:
+
+(1) Gravações dos canais de comunicação, tal como especificado na secção ATS.OR.400, alíneas b) e c);
+
+(2) Registos de dados e comunicações, conforme especificado na secção ATS.OR.435, alínea c), pontos 3 e 5;
+
+(3) Registos automáticos, conforme especificado na secção ATS.OR.440;
+
+(4) Gravações de comunicações, conforme especificado na secção ATS.OR.445;
+
+(5) Registos de dados, conforme especificado na secção ATS.OR.450;
+
+(6) Fichas de progressão de voo em papel, dados eletrónicos relativos à progressão de voo e à coordenação.
+
+(b) Quando os registos enumerados na alínea a) forem pertinentes para a investigação de acidentes e incidentes, devem ser conservados durante períodos mais longos até que seja evidente que deixarão de ser necessários.
+
+(a) Salvo disposição em contrário da autoridade competente, os órgãos dos serviços de tráfego aéreo devem estar equipados com dispositivos de gravação da comunicação de fundo e o ambiente sonoro dos serviços de controlo de tráfego aéreo ou dos serviços de informação de voo, ou dos postos de trabalho do funcionário do AFIS, consoante o caso, capazes de conservar as informações registadas durante, pelo menos, as últimas 24 horas de operação.
+
+(b) Estas gravações só podem ser utilizadas para a investigação de acidentes e incidentes sujeitos a comunicação obrigatória.
+
+(a) Os prestadores de serviços de tráfego aéreo devem assegurar que sejam disponibilizadas aos órgãos dos serviços de tráfego aéreo competentes informações atualizadas sobre as condições meteorológicas existentes e previstas para o desempenho das respetivas funções.
+
+(b) Os prestadores de serviços de tráfego aéreo devem assegurar que sejam fornecidas aos serviços de tráfego aéreo competentes informações pormenorizadas sobre a localização, a extensão vertical, a direção e a razão de movimento dos fenómenos meteorológicos nas proximidades do aeródromo e, em especial, nas zonas de subida ascendente e de aproximação, que possam constituir um fator de perigo para as operações de aeronaves.
+
+(c) As informações referidas nas alíneas a) e b) devem ser fornecidas de forma a exigir um mínimo de interpretação por parte do pessoal dos serviços de tráfego aéreo e com uma frequência que satisfaça os requisitos dos serviços de tráfego aéreo em causa.
+
+(a) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo e os centros de controlo de área recebem as informações meteorológicas previstas na secção MET.OR.245, alínea f), do anexo V, consagrando especial atenção à ocorrência ou à ocorrência prevista de deterioração de um elemento meteorológico, logo que tal possa ser determinado. Esses reportes e previsões devem abranger a região ou a área de controlo de voo e outras áreas, se tal for previsto pela autoridade competente.
+
+(b) Os prestadores de serviços de tráfego aéreo devem assegurar que os centros de informação de voo e os centros de controlo da área recebem, com uma periodicidade adequada, dados correntes da pressão para o acerto dos altímetros, para os locais especificados pelo centro de informação de voo ou pelo centro de controlo de área em causa.
+
+(a) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação dispõem de informações meteorológicas para o espaço aéreo e os aeródromos em causa, tal como estipulado no anexo V, secção MET.OR.242, alínea b), do anexo V.
+
+(b) O prestador e serviços de tráfego aéreo deve assegurar que, se forem utilizados múltiplos anemómetros, os visores a que estão ligados permitem identificar claramente a pista e a secção da pista controlada por cada anemómetro.
+
+(c) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação dispõem de dados correntes sobre pressão para proceder a acertos altimétricos, para os locais especificados pelo órgão que presta serviços de controlo de aproximação.
+
+(d) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação para a aproximação final, aterragem e descolagem estejam equipados com um visor ou visores de vento de superfície. Os visores devem estar relacionados com o mesmo local, ou os mesmos locais, de observação e ser alimentado pelo mesmo sensor ou sensores que os visores correspondentes na torre de controlo ou no órgão AFIS do aeródromo, ou em ambos, e na estação meteorológica aeronáutica, caso essa estação exista.
+
+(e) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação para aproximação final, aterragem e descolagem nos aeródromos em que os valores do alcance visual da pista são avaliados por meios instrumentais estão equipados com um visor ou visores que permitem a leitura dos valores correntes do alcance visual da pista. Os visores devem estar relacionados com o mesmo local, ou os mesmos locais, de observação e ser alimentado pelo mesmo sensor ou sensores que os visores correspondentes na torre de controlo ou no órgão AFIS do aeródromo, ou em ambos, e na estação meteorológica aeronáutica, caso essa estação exista.
+
+(f) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação na aproximação final, aterragem e descolagem em aeródromos em que a altura da base das nuvens seja avaliada por meio de instrumentos, estejam equipados com um visor ou visores que permitam a leitura dos valores correntes da base das nuvens. Os visores devem estar relacionados com o mesmo local ou com os mesmos locais de observação e ser alimentados pelo mesmo sensor ou pelos mesmos sensores que os visores correspondentes na torre de controlo ou no órgão AFIS do aeródromo, ou em ambos, e na estação meteorológica aeronáutica, caso essa estação exista.
+
+(g) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos que prestam serviços de controlo de aproximação, na aproximação final, aterragem e descolagem recebem as informações disponíveis sobre o cisalhamento do vento suscetível de afetar negativamente as aeronaves nas trajetórias de aproximação ou de descolagem ou durante a aproximação circular.
+
+(a) O prestador de serviços de tráfego aéreo deve assegurar que as torres de controlo de aeródromo e, salvo disposição em contrário da autoridade competente, os órgãos AFIS dispõem de informações meteorológicas relevantes para o aeródromo da sua responsabilidade, tal como estipulado no anexo V, secção MET.OR.242, alínea a), do anexo V.
+
+(b) O prestador de serviços de tráfego aéreo deve assegurar que as torres de controlo e os órgãos AFIS dispõem de dados correntes sobre pressão para proceder a acertos altimétricos no aeródromo em causa.
+
+(c) O prestador de serviços de tráfego aéreo deve assegurar que as torres de controlo e os órgãos AFIS estão equipados com um visor ou visores de vento à superfície. Os visores devem estar relacionados com os mesmos locais de observação e ser alimentados pelos mesmos sensores que os visores correspondentes na estação meteorológica aeronáutica, se esta estação existir. Caso sejam utilizados sensores múltiplos, os visores com que estão relacionados devem permitir a identificação clara da pista e a secção da pista monitorizada por cada sensor.
+
+(d) O prestador de serviços de tráfego aéreo deve assegurar que as torres de controlo e os órgãos AFIS do aeródromo em que os valores de alcance visual da pista são medidos por meios instrumentais estão equipados com um visor ou visores que permitem a leitura dos valores correntes do alcance visual da pista. Os visores devem estar relacionados com os mesmos locais de observação e ser alimentados pelos mesmos sensores que os visores correspondentes na estação meteorológica aeronáutica, se esta estação existir.
+
+(e) O prestador de serviços de tráfego aéreo deve assegurar que as torres de controlo e os órgãos AFIS dos aeródromos em que a altura da base das nuvens seja medida por meio de instrumentos, estejam equipados com um visor ou visores que permitam a leitura dos valores correntes da base das nuvens. Os visores devem estar relacionados com os mesmos locais de observação e ser alimentados pelos mesmos sensores que os visores correspondentes na torre de controlo ou no órgão AFIS do aeródromo e na estação meteorológica aeronáutica, se esta existir.
+
+(f) O prestador de serviços de tráfego aéreo deve assegurar que a torre de controlo e os órgãos AFIS do aeródromo recebem as informações disponíveis sobre cisalhamento de vento suscetíveis de afetar negativamente as aeronaves durante a trajetória de aproximação ou de descolagem, ou durante a aproximação circular, bem como as aeronaves na pista durante a corrida de aterragem ou de descolagem.
+
+(g) O prestador de serviços de tráfego aéreo deve assegurar que a torres de controlo do aeródromo e os órgãos AFIS e/ou outros órgãos relevantes recebam alertas de aeródromo, em conformidade com a secção MET.OR.215, alínea b), do Anexo V.
+
+Os prestadores de serviços de tráfego aéreo devem assegurar que as torres de controlo dos aeródromos, os órgãos AFIS e os órgãos que prestam serviços de controlo de aproximação recebem informações atualizadas sobre as condições operacionais significativas sobre a área de movimento, incluindo a existência de perigos temporários, e o estado operacional de quaisquer instalações conexas no aeródromo ou nos aeródromos em causa, comunicadas pelo operador do aeródromo.
+
+(a) O prestador de serviços de tráfego aéreo deve assegurar que os órgãos dos serviços de tráfego aéreo sejam atual e atempadamente informados do estado operacional dos serviços de radionavegação e das ajudas visuais essenciais para os procedimentos de descolagem, saída, aproximação e aterragem do seu domínio de competência, bem como dos serviços de radionavegação e das ajudas visuais essenciais para o movimento à superfície.
+
+(b) O prestador de serviços de tráfego aéreo deve estabelecer disposições adequadas, em conformidade com a secção ATM/ANS.OR.B.005, alínea f), do anexo III, para assegurar que a prestação das informações constantes da alínea a) da presente secção no que diz respeito aos serviços de GNSS.
+
+Se um prestador de serviços de tráfego aéreo receber mediante uma comunicação voz um reporte aéreo especial sobre a ação de travagem que não corresponda ao que foi reportado, deve informar imediatamente o operador de aeródromo adequado.

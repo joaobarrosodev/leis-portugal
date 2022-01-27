@@ -195,3 +195,97 @@ O prestador de serviços deve implantar planos de contingência para todos os se
 a) O prestador de serviços deve prestar os seus serviços de forma aberta e transparente. Deve publicar as condições de acesso aos seus serviços e respetivas alterações e estabelecer um processo de consulta com os utilizadores dos seus serviços, a intervalos regulares ou quando necessário para alterações específicas na prestação de serviços, individual ou coletivamente.
 
 b) O prestador de serviços não deve fazer discriminações com base na nacionalidade ou outras características do utilizador ou categoria de utilizadores dos seus serviços de forma contrária ao direito da União.
+
+a) O prestador de serviços deve assegurar que os dados aeronáuticos relacionados com os seus serviços são fornecidos em tempo útil ao prestador de AIS.
+
+b) Quando forem publicados dados aeronáuticos relacionados com os seus serviços, o prestador de serviços deve:
+
+(1) Monitorizar os dados;
+
+(2) Notificar o prestador de AIS de quaisquer alterações necessárias para garantir que os dados são corretos e completos;
+
+(3) Notificar o prestador de AIS se os dados estiverem incorretos ou forem inadequados.
+
+Ao originar, processar ou transmitir dados ao prestador dos serviços de informação aeronáutica (AIS), o operador de aeródromo deve:
+
+a) Assegurar que os dados aeronáuticos referidos no apêndice 1 estão em conformidade com as especificações do catálogo de dados aeronáuticos;
+
+b) Assegurar o cumprimento dos seguintes requisitos em matéria de qualidade dos dados:
+
+(1) A precisão dos dados aeronáuticos encontra-se especificada no catálogo relativo aos dados aeronáuticos;
+
+(2) A integridade dos dados aeronáuticos é preservada;
+
+(3) Com base na classificação de integridade especificada no catálogo de dados aeronáuticos, são adotados procedimentos tendo em vista os seguintes objetivos:
+
+i) relativamente aos dados de rotina, é evitada a corrupção ao longo do respetivo processamento;
+
+ii) no que se refere aos dados essenciais, evitar a corrupção em todas as fases do processo, prevendo-se procedimentos adicionais, em função das necessidades, para fazer face a riscos potenciais na arquitetura global do sistema de forma a assegurar a integridade dos dados a esse nível;
+
+iii) quanto aos dados críticos, evitar a corrupção em todas as fases do processo, prevendo-se procedimentos adicionais de garantia da integridade para atenuar plenamente os efeitos das falhas identificadas como riscos potenciais para a integridade dos dados através da análise aprofundada da arquitetura global do sistema;
+
+(4) A resolução dos dados aeronáuticos é proporcional à precisão dos dados aeronáuticos;
+
+(5) Assegurar a rastreabilidade dos dados aeronáuticos;
+
+(6) Assegurar a atualidade dos dados aeronáuticos, incluindo eventuais limites do período efetivo de validade dos dados;
+
+(7) Assegurar a integridade dos dados aeronáuticos;
+
+(8) Assegurar que o formato dos dados fornecidos cumpre os requisitos especificados;
+
+c) No que respeita à originação de dados, estabelecer acordos formais específicos com as entidades que os originam que contenham instruções para a criação, alteração ou supressão de dados, que incluam, no mínimo:
+
+(1) Uma descrição inequívoca dos dados a originar, alterar ou suprimir;
+
+(2) Especificar a entidade à qual devem ser prestados os dados aeronáuticos;
+
+(3) Especificar a data e a hora em que os dados aeronáuticos devem ser prestados;
+
+(4) Especificar o formato do relatório de originação de dados a utilizar;
+
+(5) Especificar o formato dos dados aeronáuticos a transmitir;
+
+(6) Identificar eventuais restrições à utilização dos dados;
+
+d) Assegurar que são utilizadas técnicas de validação e verificação de dados para assegurar que os dados aeronáuticos cumprem requisitos de qualidade. Além disso:
+
+(1) A verificação deve assegurar que os dados aeronáuticos são recebidos sem corrupção e que a corrupção não ocorre em nenhuma fase do processamento de dados aeronáuticos;
+
+(2) Os dados aeronáuticos e a informação aeronáutica inseridos manualmente devem ser objeto de uma verificação independente, de modo a detetar os erros eventualmente introduzidos;
+
+(3) Ao utilizar os dados aeronáuticos para obter ou calcular novos dados aeronáuticos, os dados iniciais devem ser verificados e validados, exceto quando fornecidos por uma fonte autorizada.
+
+e) Transmitir dados aeronáuticos por meios eletrónicos;
+
+f) Estabelecer acordos formais com:
+
+(1) Todas as partes que transmitam dados;
+
+(2) Outros prestadores de serviços ou operadores de aeródromos ao procederem ao intercâmbio de dados aeronáuticos e de informações aeronáuticas;
+
+g) Assegurar que as informações enumeradas na secção AIS.TR.505, alínea a), sejam fornecidas em tempo útil ao prestador de AIS;
+
+h) Recolher e transmitir metadados que incluam, no mínimo:
+
+(1) A identificação das organizações ou entidades que executam ações de originação, transmissão ou manipulação dos dados aeronáuticos;
+
+(2) As ações executadas;
+
+(3) A data e hora das ações executadas.
+
+i) Assegurar que as ferramentas e o *software* utilizados para apoiar ou automatizar os dados aeronáuticos e os processos de informação aeronáutica desempenhem as suas funções e não tenham um efeito adverso sobre qualidade dos dados aeronáuticos e da informação aeronáutica;
+
+j) Utilizar técnicas de deteção de erros nos dados durante a transmissão e o armazenamento dos dados aeronáuticos, a fim de apoiar os níveis de integridade dos dados;
+
+k) Assegurar que a transferência de dados aeronáuticos obedece a um processo de autenticação adequado, de molde a que os destinatários possam confirmar que os dados ou as informações foram transmitidos por uma fonte autorizada.
+
+l) Assegurar que os erros detetados durante a originação dos dados e após a sua transmissão são detetados, corrigidos ou resolvidos, e que é dada prioridade à gestão de erros nos dados aeronáuticos críticos e essenciais.
+
+Para efeitos de navegação aérea, o operador de aeródromo deve utilizar:
+
+a) O World Geodetic System 84 (WGS-84-Sistema Geodésico Mundial 84) enquanto sistema de referência horizontal;
+
+b) O nível médio do mar (MSL) enquanto sistema de referência vertical;
+
+c) O calendário gregoriano e o tempo universal coordenado (UTC) enquanto sistemas de referência temporal.

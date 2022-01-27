@@ -6,7 +6,17 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Desempenho das funções de ATM/ANS e da rede de gestão do tráfego aéreo](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
+
+[Prestação de serviços ATM/ANS e conceção das estruturas do espaço aéreo](prestacao-de-servicos-atm-ans-e-concecao-das-estruturas-do-e.md)
+
+[Artigo 3.º-A — Determinação da necessidade de prestação de serviços de tráfego aéreo](artigo-0003-a.md)
+
+[Artigo 3.º-B — Coordenação entre unidades militares e prestadores de serviços de tráfego aéreo](artigo-0003-b.md)
+
+[Artigo 3.º-C — Coordenação das operações aéreas potencialmente perigosas para a aviação civil](artigo-0003-c.md)
+
+[Artigo 3.º-D — Frequência de emergência de frequência muito alta (VHF)](artigo-0003-d.md)
 
 [Artigo 4.º — Autoridade competente de certificação, supervisão e repressão](artigo-0004.md)
 
@@ -22,7 +32,7 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
-## ANEXO I
+[ANEXO I](anexo-i/anexo.md)
 
 ### DEFINIÇÕES DOS TERMOS UTILIZADOS NOS ANEXOS II A XIII
 
@@ -79,6 +89,28 @@
 [SUBPARTE C — REQUISITOS ESPECÍFICOS EM MATÉRIA DE ORGANIZAÇÃO APLICÁVEIS AOS PRESTADORES DE SERVIÇOS QUE NÃO OS PRESTADORES DE SERVIÇOS ATS (ATM/ANS.OR.C)](anexo-iii/subparte-c.md)
 
 [SUBPARTE D — REQUISITOS ESPECÍFICOS EM MATÉRIA DE ORGANIZAÇÃO APLICÁVEIS AOS PRESTADORES DE ANS E DE ATFM E AO GESTOR DA REDE (ATM/ANS.OR.D)](anexo-iii/subparte-d.md)
+
+## Apêndice 1
+
+### CATÁLOGO DE DADOS AERONÁUTICOS
+
+[Introdução](anexo-iii/introducao.md)
+
+[1. Dados relativos ao aeródromo](anexo-iii/1-dados-relativos-ao-aerodromo.md)
+
+[2. Dados relativos ao espaço aéreo](anexo-iii/2-dados-relativos-ao-espaco-aereo.md)
+
+[3. Dados ATS e outros dados relativos a rotas](anexo-iii/3-dados-ats-e-outros-dados-relativos-a-rotas.md)
+
+[4. Dados relativos ao procedimento de voo por instrumentos](anexo-iii/4-dados-relativos-ao-procedimento-de-voo-por-instrumentos.md)
+
+[5. Dados relativos às ajudas/aos sistemas rádio de navegação](anexo-iii/5-dados-relativos-as-ajudas-aos-sistemas-radio-de-navegacao.md)
+
+[6. Dados sobre obstáculos](anexo-iii/6-dados-sobre-obstaculos.md)
+
+[7. Dados geográficos](anexo-iii/7-dados-geograficos.md)
+
+[Tipologia dos dados referidos na coluna 4 «Tipo»](anexo-iii/tipologia-dos-dados-referidos-na-coluna-4-tipo.md)
 
 ## ANEXO IV
 
@@ -138,19 +170,125 @@
 
 ## ANEXO VI
 
-### REQUISITOS ESPECÍFICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA
+[REQUISITOS ESPECÍFICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA](anexo-vi/requisitos-especificos-aplicaveis-aos-prestadores-de-servico.md)
 
-### (Parte-AIS)
+### SUBPARTE A — REQUISITOS DE ORGANIZAÇÃO ADICIONAIS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.OR)
 
-[SUBPARTE A — REQUISITOS DE ORGANIZAÇÃO ADICIONAIS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.OR)](anexo-vi/subparte-a.md)
+[SECÇÃO 1 — REQUISITOS GERAIS](anexo-vi/seccao-1.md)
 
-[SUBPARTE B — REQUISITOS TÉCNICOS APLICÁVEIS AOS SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.TR)](anexo-vi/subparte-b.md)
+[SECÇÃO 2 — GESTÃO DA QUALIDADE DOS DADOS](anexo-vi/seccao-2.md)
+
+[SECÇÃO 3 — PRODUTOS DE INFORMAÇÃO AERONÁUTICA](anexo-vi/seccao-3.md)
+
+[SECÇÃO 4 — SERVIÇOS DE DISTRIBUIÇÃO E DE INFORMAÇÕES ANTES DO VOO](anexo-vi/seccao-4.md)
+
+[SECÇÃO 5 — ATUALIZAÇÕES DOS PRODUTOS DE INFORMAÇÃO AERONÁUTICA](anexo-vi/seccao-5.md)
+
+[SECÇÃO 6 — REQUISITOS DE PESSOAL](anexo-vi/seccao-6.md)
+
+### SUBPARTE B — REQUISITOS TÉCNICOS ADICIONAIS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE INFORMAÇÃO AERONÁUTICA (AIS.TR)
+
+[SECÇÃO 2 — GESTÃO DA QUALIDADE DOS DADOS](anexo-vi/seccao-2-2.md)
+
+[SECÇÃO 3 — PRODUTOS DE INFORMAÇÃO AERONÁUTICA](anexo-vi/seccao-3-2.md)
+
+[SECÇÃO 4 — SERVIÇOS DE DISTRIBUIÇÃO E DE INFORMAÇÕES ANTES DO VOO](anexo-vi/seccao-4-2.md)
+
+[SECÇÃO 5 — ATUALIZAÇÕES DOS PRODUTOS DE INFORMAÇÃO AERONÁUTICA](anexo-vi/seccao-5-2.md)
+
+## Apêndice 1
+
+### TEOR DA PUBLICAÇÃO DE INFORMAÇÃO AERONÁUTICA (AIP)
+
+[PARTE 1 — GENERALIDADES (GEN)](anexo-vi/parte-1.md)
+
+[GEN 0.1 Prefácio](anexo-vi/gen-0-1-prefacio.md)
+
+[GEN 0.2 Registo das Alterações da AIP](anexo-vi/gen-0-2-registo-das-alteracoes-da-aip.md)
+
+[GEN 0.3 Registo dos Suplementos AIP](anexo-vi/gen-0-3-registo-dos-suplementos-aip.md)
+
+[GEN 0.4 Lista de verificação das páginas AIP](anexo-vi/gen-0-4-lista-de-verificacao-das-paginas-aip.md)
+
+[GEN 0.5 Lista de alterações manuais das AIP](anexo-vi/gen-0-5-lista-de-alteracoes-manuais-das-aip.md)
+
+[GEN 0.6 Índice da Parte 1](anexo-vi/gen-0-6-indice-da-parte-1.md)
+
+[GEN 1. REGULAMENTAÇÃO E REQUISITOS NACIONAIS](anexo-vi/gen-1-regulamentacao-e-requisitos-nacionais.md)
+
+[GEN 2. QUADROS E CÓDIGOS](anexo-vi/gen-2-quadros-e-codigos.md)
+
+[GEN 3. SERVIÇOS](anexo-vi/gen-3-servicos.md)
+
+[GEN 4. TAXAS PARA AERÓDROMOS/HELIPORTOS E SERVIÇOS DE NAVEGAÇÃO AÉREA (ANS)](anexo-vi/gen-4-taxas-para-aerodromos-heliportos-e-servicos-de-navegac.md)
+
+[PARTE 2 — EM ROTA (ENR)](anexo-vi/parte-2.md)
+
+[ENR 0.6 Índice da Parte 2](anexo-vi/enr-0-6-indice-da-parte-2.md)
+
+[ENR 1. REGRAS E PROCEDIMENTOS GERAIS](anexo-vi/enr-1-regras-e-procedimentos-gerais.md)
+
+[ENR 2. ESPAÇO AÉREO DOS SERVIÇOS DE TRÁFEGO AÉREO](anexo-vi/enr-2-espaco-aereo-dos-servicos-de-trafego-aereo.md)
+
+[ENR 3. ROTAS ATS](anexo-vi/enr-3-rotas-ats.md)
+
+[ENR 4. AJUDAS RÁDIO À NAVEGAÇÃO/SISTEMAS](anexo-vi/enr-4-ajudas-radio-a-navegacao-sistemas.md)
+
+[ENR 5. AVISOS À NAVEGAÇÃO](anexo-vi/enr-5-avisos-a-navegacao.md)
+
+[ENR 6. CARTAS DE ROTA](anexo-vi/enr-6-cartas-de-rota.md)
+
+[PART 3 — AERÓDROMOS (AD)](anexo-vi/part-3.md)
+
+[AD 0.6 Índice da Parte 3](anexo-vi/ad-0-6-indice-da-parte-3.md)
+
+[AD 1. AERÓDROMOS/HELIPORTOS — INTRODUÇÃO](anexo-vi/ad-1-aerodromos-heliportos.md)
+
+[AD 2. AERÓDROMOS](anexo-vi/ad-2-aerodromos.md)
+
+[AD 3. HELIPORTOS](anexo-vi/ad-3-heliportos.md)
+
+## Apêndice 2
+
+### FORMATO NOTAM
+
+### INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO NOTAM
+
+[1. Generalidades](anexo-vi/1-generalidades.md)
+
+[2. Numeração NOTAM](anexo-vi/2-numeracao-notam.md)
+
+[3. Qualificadores (rubrica Q)](anexo-vi/3-qualificadores-rubrica-q.md)
+
+[4. Item A](anexo-vi/4-item-a.md)
+
+[5. Item B](anexo-vi/5-item-b.md)
+
+[6. Item C](anexo-vi/6-item-c.md)
+
+[7. Item D](anexo-vi/7-item-d.md)
+
+[8. Item E](anexo-vi/8-item-e.md)
+
+[9. Items F e G](anexo-vi/9-items-f-e-g.md)
 
 ## Apêndice 3
 
 ### FORMATO SNOWTAM
 
 [INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO SNOWTAM](anexo-vi/instrucoes-para-o-preenchimento-do-formato-snowtam.md)
+
+## Apêndice 4
+
+### FORMATO ASHTAM
+
+### INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO ASHTAM
+
+[1. Generalidades](anexo-vi/1-generalidades-2.md)
+
+[2. Cabeçalho abreviado](anexo-vi/2-cabecalho-abreviado.md)
+
+[3. Teor do ASHTAM](anexo-vi/3-teor-do-ashtam.md)
 
 ## ANEXO VII
 
@@ -190,9 +328,43 @@
 
 ## ANEXO XI
 
-### REQUISITOS ESPECÍFICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE CONCEÇÃO DE PROCEDIMENTOS
+[REQUISITOS ESPECÍFICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE CONCEÇÃO DE PROCEDIMENTOS DE VOO](anexo-xi/requisitos-especificos-aplicaveis-aos-prestadores-de-servico.md)
 
-### (Parte-ASD)
+### SUBPARTE A — REQUISITOS DE ORGANIZAÇÃO ADICIONAIS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE CONCEÇÃO DE PROCEDIMENTOS DE VOO (FPD.OR)
+
+[SECÇÃO 1 — REQUISITOS GERAIS](anexo-xi/seccao-1.md)
+
+### SUBPARTE B — REQUISITOS TÉCNICOS APLICÁVEIS AOS PRESTADORES DE SERVIÇOS DE CONCEÇÃO DE PROCEDIMENTOS DE VOO (FPD.TR)
+
+[SECÇÃO 1 — REQUISITOS GERAIS](anexo-xi/seccao-1-2.md)
+
+## Apêndice 1
+
+### REQUISITOS APLICÁVEIS ÀS ESTRUTURAS DO ESPAÇO AÉREO E AOS PROCEDIMENTOS DE VOO NELAS CONTIDOS
+
+### SECÇÃO I
+
+[Especificações relativas às regiões de informação de voo, às áreas de controlo, às zonas de controlo e às zonas de informação de voo](anexo-xi/especificacoes-relativas-as-regioes-de-informacao-de-voo-as.md)
+
+### SECÇÃO II
+
+[Identificação das rotas ATS que não as rotas de partida-padrão e de chegada-padrão](anexo-xi/identificacao-das-rotas-ats-que-nao-as-rotas-de-partida-padr.md)
+
+### SECÇÃO III
+
+[Identificação das rotas de partida-padrão e de chegada-padrão e procedimentos associados](anexo-xi/identificacao-das-rotas-de-partida-padrao-e-de-chegada-padra.md)
+
+### SECÇÃO IV
+
+[Estabelecimento e identificação de pontos significativos](anexo-xi/estabelecimento-e-identificacao-de-pontos-significativos.md)
+
+### SECÇÃO V
+
+[Altitudes mínimas de voo](anexo-xi/altitudes-minimas-de-voo.md)
+
+### SECÇÃO VI
+
+[Identificação e delimitação de áreas proibidas, restritas e perigosas](anexo-xi/identificacao-e-delimitacao-de-areas-proibidas-restritas-e-p.md)
 
 ## ANEXO XII
 
@@ -270,14 +442,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^1^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0007)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0045)) Regulamento (UE) n.º 73/2010 da Comissão, de 26 de janeiro de 2010, que estabelece os requisitos aplicáveis à qualidade dos dados aeronáuticos e da informação aeronáutica no Céu Único Europeu (JO L 23 de 27.1.2010, p. 6).
+> ([^4^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0046)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0046)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/8170fa97-1b3e-11ec-b4fe-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).
+> ([^5^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0047)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).

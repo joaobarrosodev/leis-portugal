@@ -1,0 +1,3 @@
+#### 6. Item C
+
+À exceção dos NOTAMC, deve ser usado um grupo data-hora (um grupo de dez algarismos com ano, mês, dia, horas e minutos em UTC) que indique a duração da informação, exceto se esta for permanente, sendo que, nesse caso, deve ser inserida a abreviatura «PERM». O final do dia deve ser indicado por «2359», «2400» não deve ser utilizado. Se a informação relativa aos tempos for incerta, deve ser indicada a duração aproximada através de um grupo data-hora, seguido da abreviatura «EST». Qualquer NOTAM que inclua um «EST» deve ser cancelado ou substituído antes da data-hora especificada no Item C.
