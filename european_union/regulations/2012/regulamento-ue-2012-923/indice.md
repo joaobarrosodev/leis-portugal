@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Isenções para operações especiais](artigo-0004.md)
 
+[Artigo 4.º-A — Frequência de emergência de frequência muito alta (VHF)](artigo-0004-a.md)
+
 [Artigo 5.º — Diferenças](artigo-0005.md)
 
 [Artigo 6.º — Monitorização das alterações](artigo-0006.md)
@@ -142,8 +144,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 965/2012 da Comissão, de 5 de outubro de 2012, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 965/2012 da Comissão, de 5 de outubro de 2012, que estabelece os requisitos técnicos e os procedimentos administrativos para as operações aéreas, em conformidade com o Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho (JO L 296 de 25.10.2012, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 281 de 13.10.2012, p. 1.».
+> ([^2^](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 281 de 13.10.2012, p. 1.».
 
-> ([^2^](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Estes elementos são substituídos pelo termo «CAVOK» quando se observam em simultâneo as condições seguintes: a) visibilidade de 10 km ou superior e visibilidade mais reduzida não reportada; b) céu sem nuvens com importância operacional; e c) condições de tempo sem significado para a aviação.
+> [**►M4**](http://publications.europa.eu/resource/celex/32020R0469) ([^3^](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento de Execução (UE) 2017/373 da Comissão, de 1 de março de 2017, que estabelece requisitos comuns para os prestadores de serviços de gestão do tráfego aéreo/de navegação aérea e de outras funções de rede da gestão do tráfego aéreo e respetiva supervisão, que revoga o Regulamento (CE) n.º 482/2008, os Regulamentos de Execução (UE) n.º 1034/2011, (UE) n.º 1035/2011 e (UE) 2016/1377 e que altera o Regulamento (UE) n.º 677/2011 (JO L 62 de 8.3.2017, p. 1).**◄**
+
+> ([^4^](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Estes elementos são substituídos pelo termo «CAVOK» quando se observam em simultâneo as condições seguintes: a) visibilidade de 10 km ou superior e visibilidade mais reduzida não reportada; b) céu sem nuvens com importância operacional; e c) condições de tempo sem significado para a aviação.

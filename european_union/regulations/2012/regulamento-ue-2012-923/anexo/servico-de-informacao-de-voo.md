@@ -24,15 +24,27 @@ a) O serviço de informação de voo deve incluir informações pertinentes nos 
 
 6) Balões livres não tripulados;
 
+7) Informações sobre configurações ou condições anormais da aeronave;
+
+8) Quaisquer outras informações que possam afetar a segurança.
+
 b) Para além do disposto na alínea a), o serviço de informação de voo prestado às aeronaves deve incluir informações sobre:
 
 1) As condições meteorológicas comunicadas ou previstas nos aeródromos de partida, de destino e alternantes;
 
 2) O risco de colisão, no caso das aeronaves que realizam operações nos espaços aéreos das classes C, D, E, F e G;
 
-3) No caso dos voos sobre a água, na medida do possível e sempre que solicitado pelo piloto, todas as informações disponíveis relativas aos navios que se encontrem na zona, nomeadamente o indicativo de chamada rádio, a posição, a rota verdadeira e a velocidade, etc;
+3) No caso dos voos sobre a água, na medida do possível e sempre que solicitado pelo piloto, todas as informações disponíveis relativas aos navios que se encontrem na zona, nomeadamente o indicativo de chamada rádio, a posição, a rota verdadeira e a velocidade, etc
+
+4) Mensagens, incluindo autorizações, recebidas de outras unidades de serviços de tráfego aéreo para reencaminhar às aeronaves.
 
 c) Além das informações previstas na alínea a), no caso dos voos VFR, os serviços de informação de voo prestados devem incluir o fornecimento de todas as informações disponíveis sobre o tráfego e as condições meteorológicas ao longo da rota de voo que possam impedir a operação segundo as regras de voo visual.
+
+d) Para além dos itens relevantes incluídos nas alíneas a) e b), os AFIS (serviço de informação de voo de aeródromo) prestado às aeronaves deve incluir as informações sobre:
+
+(1) O risco de colisão com aeronaves, veículos e pessoas que operem na área de manobra;
+
+(2) A pista em uso.
 
 1) A pedido do piloto, as mensagens ATIS aplicáveis devem ser transmitidas pelo órgão de serviços de tráfego aéreo competente.
 
@@ -44,7 +56,11 @@ ii) o órgão dos serviços de tráfego aéreo competente deve, ao responder a u
 
 3) A informação contida numa mensagem ATIS corrente, cuja receção tenha sido acusada pela aeronave em causa, não necessita de ser incluída numa transmissão direta para a aeronave, com exceção do acerto altimétrico, que deve ser comunicado em conformidade com o ponto 2).
 
-4) Se uma aeronave acusar a receção de uma mensagem ATIS que deixou de ter atualidade, os elementos de informação que necessitem de atualização devem ser transmitidos sem demora à aeronave;
+4) Se uma aeronave acusar a receção de uma mensagem ATIS que deixou de ter atualidade, o órgão ATS toma de imediato uma das seguintes medidas:
+
+i) transmite sem demora à aeronave os elementos de informação que necessitem de ser atualizados;
+
+ii) transmite instruções à aeronave para obter as informações ATIS atualizadas.
 
 As mensagens ATIS que contenham informações sobre chegadas ou partidas de aeronaves devem incluir os seguintes elementos de informação, pela ordem indicada:
 
@@ -72,11 +88,11 @@ As mensagens ATIS que contenham informações sobre chegadas ou partidas de aero
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR ([^2^](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR ([^4^](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007)) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+14) Condições meteorológicas atuais [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
 16) Temperatura do ar;
 
@@ -116,11 +132,11 @@ As mensagens ATIS que apenas contenham informações de chegada devem incluir os
 
 12) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Visibilidade e, quando aplicável, RVR [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
+13) Visibilidade e, quando aplicável, RVR [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007) e, caso existam sensores de visibilidade/RVR associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, a indicação da pista e da secção de pista a que a informação diz respeito;
 
-14) Condições meteorológicas atuais [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+14) Condições meteorológicas atuais [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
-15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+15) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, quando disponível [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
 16) Temperatura do ar;
 
@@ -158,11 +174,11 @@ As mensagens ATIS que contenham apenas informações de partida devem incluir os
 
 11) Direção (em graus magnéticos) e velocidade do vento à superfície, incluindo variações significativas e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores das aeronaves, indicação da pista e da secção de pista a que a informação diz respeito;
 
-12) Visibilidade e, quando aplicável, RVR [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
+12) Visibilidade e, quando aplicável, RVR [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007) e, caso existam sensores de vento à superfície associados especificamente a secções da(s) pista(s) em serviço e essa informação seja solicitada pelos operadores, indicação da pista e da secção de pista a que a informação diz respeito;
 
-13) Condições meteorológicas atuais [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+13) Condições meteorológicas atuais [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
-14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(2)](http://publications.europa.eu/resource/cellar/540e4be1-eee0-11eb-a71c-01aa75ed71a1.0019.02/DOC_1#E0006);
+14) Nuvens abaixo dos 1 500 metros (5 000 pés) ou abaixo da altitude mínima de setor mais elevada, conforme a que for superior; cumulonimbos e, se o céu estiver obscurecido, visibilidade vertical, se disponível [(4)](http://publications.europa.eu/resource/cellar/e50f7f7e-72e8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007);
 
 15) Temperatura do ar;
 

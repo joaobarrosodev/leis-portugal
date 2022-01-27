@@ -30,7 +30,7 @@ c) Quando se observa que o código exibido no visor de situação é diferente d
 
 a) Quando a aeronave tiver instalado equipamento operacional em modo C, o piloto deve operar continuamente este modo, salvo indicação em contrário do ATC.
 
-b) Salvo disposição em contrário da autoridade competente, a informação sobre o nível derivado da altitude de pressão apresentada ao controlador deve ser verificada pelo menos uma vez por cada órgão ATC adequadamente equipado quando do contacto inicial com a aeronave em causa ou, se tal não for exequível, no mais curto prazo possível.
+b) Salvo disposição em contrário da autoridade competente, a informação sobre o nível derivado da altitude de pressão apresentada deve ser verificada pelo menos uma vez por cada órgão ATS devidamente equipado aquando do contacto inicial com a aeronave em causa ou, se tal não for exequível, no mais curto prazo possível.
 
 a) As aeronaves equipadas com o modo S que dispõem de uma funcionalidade de identificação de aeronave devem transmitir a identificação da aeronave conforme especificado na casa 7 do plano de voo da OACI ou, caso não tenha sido preenchido qualquer plano de voo, a matrícula da aeronave.
 

@@ -134,7 +134,7 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 56. «Área de controlo», espaço aéreo controlado que se prolonga no sentido ascendente até um limite especificado, a partir do solo;
 
-57. «Aeródromo controlado», aeródromo em que são prestados serviços de controlo de tráfego aéreo, independentemente de existir uma zona de controlo ou não;
+57. «Aeródromo controlado», aeródromo em que são prestados serviços de controlo de tráfego aéreo ao tráfego de aeródromo;
 
 58. «Espaço aéreo controlado», espaço aéreo de dimensões definidas no qual são prestados serviços de controlo de tráfego aéreo de acordo com a classificação do espaço aéreo;
 
@@ -350,4 +350,8 @@ b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas
 
 142. «Condições meteorológicas de voo visual», condições meteorológicas expressas em termos de visibilidade, distância das nuvens e teto de nuvens, iguais ou melhores do que determinados mínimos;
 
-143. «VMC», sigla usada para designar as condições meteorológicas de voo visual.
+143. «VMC», sigla usada para designar as condições meteorológicas de voo visual;
+
+144. «Área crítica», área de dimensões definidas que se estende em torno do equipamento de terra de uma aproximação por instrumentos de precisão no âmbito da qual a presença de veículos ou aeronaves causará perturbações inaceitáveis dos sinais de orientação;
+
+145. «Área sensível», área situada além da área crítica onde o estacionamento ou a circulação, ou ambos, de aeronaves ou de veículos afetará o sinal de orientação ao ponto de poder causar perturbações inaceitáveis às aeronaves que utilizam o sinal.

@@ -370,9 +370,9 @@ a) Disposições gerais
 
 1) A condição de tráfego na situação de perigo ou urgência deve incluir todas as mensagens radiotelefónicas relativas às condições de perigo e de urgência, respetivamente. As condições de perigo e de urgência são definidas do seguinte modo:
 
-i) *Perigo*: condição de estar sob ameaça de um perigo grave e/ou iminente e de necessitar de assistência imediata.
+i) Perigo: condição de estar sob ameaça de um perigo grave e/ou iminente e de necessitar de assistência imediata.
 
-ii) *Urgência*: condição que afeta a segurança de uma aeronave ou outro veículo, ou de alguma pessoa a bordo ou que esteja ao alcance da vista, mas que não necessite de assistência imediata.
+ii) Urgência: condição que afeta a segurança de uma aeronave ou outro veículo, ou de alguma pessoa a bordo ou que esteja ao alcance da vista, mas que não necessite de assistência imediata.
 
 2) O sinal radiotelefónico de perigo «MAYDAY» e o sinal radiotelefónico de urgência «PAN PAN» devem ser utilizados no início da primeira comunicação de perigo e de urgência, respetivamente. No início de qualquer comunicação ulterior no âmbito do tráfego em situação de perigo e urgência, deve ser permitido utilizar os sinais radiotelefónicos de perigo e de urgência.
 
@@ -505,3 +505,17 @@ E) o tempo em rota e a hora de partida e de chegada estimados, conforme o caso; 
 F) outras informações, como a altitude de voo, as radiofrequências de escuta, as línguas utilizadas e os modos e códigos do radar secundário de vigilância.
 
 5) Medidas a tomar pelos órgãos ATS contactados ou por outras estações que recebem uma mensagem de transportes médicos
+
+d) Tal como previsto no artigo 4.º-A, a frequência de emergência VHF (121,500 MHz) deve ser utilizada para efeitos de emergência genuínos, nomeadamente:
+
+(1) Com o objetivo de assegurar um canal claro entre aeronaves em perigo ou situação de emergência e uma estação no solo enquanto os canais normais são utilizados para outras aeronaves;
+
+(2) Com o objetivo de assegurar um canal de comunicação VHF entre as aeronaves e os aeródromos, normalmente não utilizado pelos serviços aéreos internacionais, na eventualidade de uma situação de emergência;
+
+(3) Com o objetivo de assegurar um canal de comunicação VHF comum entre as aeronaves, civis ou militares, e entre as aeronaves e os serviços no solo, envolvidos em operações comuns de busca e salvamento, antes da mudança para a frequência adequada, se tal for necessário;
+
+(4) Com o objetivo de assegurar as comunicações ar-solo com as aeronaves na eventualidade de uma falha no equipamento de bordo que impeça a utilização dos canais regulares;
+
+(5) Com o objetivo de assegurar um canal para o funcionamento dos transmissores de localização de emergência e para a comunicação entre embarcações de sobrevivência e aeronaves envolvidas em operações de busca e salvamento;
+
+(6) Com o objetivo de assegurar um canal VHF de comunicação entre as aeronaves civis e as aeronaves intercetoras ou entre os órgãos de controlo de interceção e as aeronaves civis ou de interceção e os órgãos dos serviços de tráfego aéreo na eventualidade de interceção da aeronave civil.

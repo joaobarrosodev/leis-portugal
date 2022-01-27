@@ -102,9 +102,9 @@ i) O movimento de pessoas e veículos na área de manobra de um aeródromo, incl
 
 ii) Em condições que exigem a aplicação de procedimentos de baixa visibilidade:
 
-A) O número de pessoas e veículos a operar na área de manobra de um aeródromo deve ser reduzido ao mínimo indispensável, e deve ser dada particular atenção aos requisitos de proteção da área ou áreas sensíveis do ILS/MLS caso estejam em curso operações de precisão por instrumentos das categorias II ou III;
+A) O número de pessoas e veículos a operar na área de manobra de um aeródromo deve ser reduzido ao mínimo indispensável, e deve ser dada particular atenção aos requisitos de proteção da área ou áreas críticas e sensíveis das ajudas rádio à navegação;
 
-B) Sob reserva do disposto na subalínea iii), a separação mínima entre veículos e aeronaves em rolagem deve ser a especificada pelo prestador de serviços de navegação aérea (ANSP) e aprovada pela autoridade competente, tendo em conta as ajudas disponíveis;
+B) Sob reserva do disposto na subalínea iii), o método - ou os métodos - de separação entre veículos e aeronaves em rolagem deve ser o especificado pelo prestador de serviços de navegação aérea («ANSP») e aprovado pela autoridade competente, tendo em conta as ajudas disponíveis;
 
 C) Quando estiverem a decorrer operações mistas de precisão por instrumentos com sistemas ILS e MLS das categorias II ou III para a mesma pista e de forma contínua, as áreas críticas e sensíveis mais restritivas do ILS ou MLS devem ser protegidas.
 
@@ -112,7 +112,7 @@ iii) Os veículos de emergência que estejam a deslocar-se na direção de uma a
 
 iv) Sob reserva do disposto na subalínea iii), os veículos na área de manobra devem cumprir as seguintes regras:
 
-A) Os veículos e rebocadores de aeronaves devem ceder a passagem às aeronaves em fase de aterragem, descolagem, rolagem ou a ser rebocadas;
+A) Os veículos e rebocadores de aeronaves devem ceder a passagem às aeronaves em fase de aterragem, descolagem ou rolagem
 
 B) Os veículos devem ceder a passagem a outros veículos rebocadores de aeronaves;
 
