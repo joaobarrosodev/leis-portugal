@@ -1,0 +1,3 @@
+###### Artigo 23.º — Nomenclatura dos dispositivos médicos
+
+A fim de facilitar o funcionamento da base de dados europeia sobre dispositivos médicos («Eudamed») a que se refere o artigo 33.º do Regulamento (UE) 2017/745, a Comissão assegura a disponibilização gratuita de uma nomenclatura dos dispositivos médicos internacionalmente reconhecida aos fabricantes e a outras pessoas singulares ou coletivas que, nos termos do presente regulamento, tenham de utilizar essa nomenclatura. A Comissão procura também assegurar que essa nomenclatura seja disponibilizada gratuitamente a outras partes interessadas, sempre que tal seja razoavelmente exequível.

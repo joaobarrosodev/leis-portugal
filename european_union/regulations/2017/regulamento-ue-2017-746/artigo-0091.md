@@ -1,0 +1,9 @@
+###### Artigo 91.º — Procedimento de avaliação das medidas nacionais a nível da União
+
+1. Se, no prazo de dois meses a contar da receção da notificação a que se refere o artigo 90.º, n.º 4, um Estado-Membro levantar objeções a uma medida tomada por outro Estado-Membro, ou a Comissão considerar que a medida é contrária ao direito da União, a Comissão avalia essa medida nacional, depois de consultar as autoridades competentes em causa e, se necessário, os operadores económicos envolvidos. Com base nos resultados dessa avaliação, a Comissão pode decidir, por meio de atos de execução, se a medida nacional é ou não justificada. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 107.º, n.º 3.
+
+2. Se a Comissão considerar a medida nacional justificada tal como referido no n.º 1 do presente artigo, aplica-se o artigo 90.º, n.º 7, segundo parágrafo. Se a Comissão considerar a medida nacional injustificada, o Estado-Membro em causa retira-a.
+
+Quando a Comissão não adotar uma decisão nos termos do n.º 1 do presente artigo no prazo de oito meses a contar da receção da notificação a que se refere o artigo 90.º, n.º 4, a medida nacional é considerada justificada.
+
+3. Se um Estado-Membro ou a Comissão considerar que o risco que um dado dispositivo apresenta para a saúde e a segurança não pode ser mitigado de modo satisfatório através de medidas tomadas pelo Estado-Membro ou Estados-Membros em causa, a Comissão, a pedido de um Estado-Membro ou por iniciativa própria, pode adotar, por meio de atos de execução, as medidas necessárias e devidamente justificadas para garantir a proteção da saúde e da segurança, incluindo medidas que restrinjam ou proíbam a colocação no mercado e a entrada em serviço do dispositivo em causa. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 107.º, n.º 3.

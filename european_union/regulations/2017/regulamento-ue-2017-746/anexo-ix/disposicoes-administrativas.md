@@ -1,0 +1,5 @@
+#### DISPOSIÇÕES ADMINISTRATIVAS
+
+6. Durante pelo menos dez anos após a colocação do último dispositivo no mercado, o fabricante ou, caso este não disponha de sede ou domicílio profissional em nenhum Estado-Membro, o seu mandatário deve manter à disposição das autoridades competentes: — a declaração UE de conformidade, — a documentação referida na secção 2.1, quinto travessão, e, em especial, os dados e os registos decorrentes dos procedimentos referidos na secção 2.2, segundo parágrafo, alínea c), — informações sobre as alterações referidas na secção 2.4, — a documentação referida na secção 4.2 e na secção 5.1, alínea b), e — as decisões e relatórios do organismo notificado referidos no presente anexo.
+
+7. Cada Estado-Membro deve exigir que a documentação referida na secção 6 seja mantida à disposição das autoridades competentes durante o período indicado na referida secção caso um fabricante, ou o seu mandatário, estabelecido no seu território, declare falência ou cesse a sua atividade comercial antes do termo desse período.

@@ -1,0 +1,7 @@
+###### Artigo 50.º — Mecanismo de escrutínio das avaliações da conformidade de dispositivos da classe D
+
+1. Os organismos notificados notificam as autoridades competentes dos certificados que emitiram a dispositivos da classe D, à exceção dos requerimentos relativos ao aditamento ou à renovação de certificados existentes. Essa notificação, que é feita através do sistema eletrónico referido no artigo 52.º, inclui as instruções de utilização referidas no anexo I, secção 20.4, o resumo da segurança e do desempenho referido no artigo 29.º, o relatório de avaliação elaborado pelo organismo notificado, e, se for caso disso, os ensaios laboratoriais efetuados pelo laboratório de referência da UE bem como o seu parecer científico nos termos do artigo 48.º, n.º 3, segundo parágrafo, e, se for caso disso, as opiniões expressas, nos termos do artigo 48.º, n.º 4, pelos peritos referidos no artigo 106.º do Regulamento (UE) 2017/745. Em caso de divergência de opiniões entre o organismo notificado e os peritos, também deve ser incluída uma justificação cabal.
+
+2. Uma autoridade competente e, se for caso disso, a Comissão pode, com base em preocupações razoáveis, aplicar outros procedimentos nos termos do artigo 40.º, 41.º, 42.º, 43.º ou 89.º e, se considerado necessário, tomar medidas adequadas, nos termos dos artigos 90.º e 92.º.
+
+3. O MDCG e, se for caso disso, a Comissão pode, com base em preocupações razoáveis, solicitar aos painéis de peritos um parecer científico relativamente à segurança e ao desempenho de qualquer dispositivo.
