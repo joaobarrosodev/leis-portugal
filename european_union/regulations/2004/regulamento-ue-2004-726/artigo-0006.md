@@ -4,9 +4,11 @@
 
 O pedido é acompanhado da taxa a pagar à Agência pela sua análise.
 
-2. Quando se trate de medicamentos para uso humano que contenham ou sejam compostos por organismos geneticamente modificados na acepção do artigo 2.º da Directiva 2001/18/CE, o pedido deve ser acompanhado do seguinte:
+2.
 
-a) Cópia da autorização escrita das autoridades competentes para a libertação deliberada no ambiente de organismos geneticamente modificados, para fins de investigação e desenvolvimento, como previsto na Parte B da Directiva 2001/18/CE ou na Parte B da Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^1^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0001)).
+Quando se trate de medicamentos para uso humano que contenham ou sejam compostos por organismos geneticamente modificados na acepção do artigo 2.º da Directiva 2001/18/CE, o pedido deve ser acompanhado do seguinte:
+
+a) Cópia da autorização escrita das autoridades competentes para a libertação deliberada no ambiente de organismos geneticamente modificados, para fins de investigação e desenvolvimento, como previsto na Parte B da Directiva 2001/18/CE ou na Parte B da Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^2^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 b) Documentação técnica completa com as informações requeridas nos Anexos III e IV da Directiva 2001/18/CE;
 

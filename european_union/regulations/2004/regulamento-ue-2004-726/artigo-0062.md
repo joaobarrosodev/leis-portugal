@@ -4,15 +4,15 @@
 
 O relator nomeado para este efeito pelo Comité de Avaliação do Risco de Farmacovigilância trabalha em estreita colaboração com o relator nomeado pelo Comité dos Medicamentos para Uso Humano ou pelo Estado-Membro de referência para o medicamento para uso humano em causa.**◄**
 
-Aquando da consulta aos grupos de aconselhamento científico a que se refere o n.º 2 do artigo 56.º, o comité dá-lhes conhecimento do projecto de relatório ou relatórios de avaliação elaborados pelo relator ou pelo co-relator. O parecer do grupo de aconselhamento científico é transmitido ao presidente do comité competente por forma a assegurar o respeito dos prazos fixados no n.º 3 do artigo 6.º e no n.º 3 do artigo 28.º
+Aquando da consulta dos grupos de aconselhamento científico a que se refere o artigo 56.º, n.º 2, o comité dá-lhes conhecimento do projeto de relatório ou relatórios de avaliação elaborados pelo relator ou pelo correlator. O parecer do grupo de aconselhamento científico é transmitido ao presidente do comité competente por forma a assegurar o cumprimento dos prazos fixados no artigo 6.º, n.º 3.
 
-O conteúdo do referido parecer é incluído no relatório de avaliação publicado nos termos do n.º 3 do artigo 13.º e do n.º 3 do artigo 38.º
+O conteúdo do referido parecer é incluído no relatório de avaliação publicado nos termos do artigo 13.º, n.º 3.
 
 Se for requerida a revisão de um dos seus pareceres, caso tal possibilidade esteja prevista na legislação da União, o comité em causa nomeia um relator e, se for caso disso, um co-relator, diferentes dos nomeados para o parecer inicial. A revisão só pode ter por objecto os pontos do parecer inicial previamente identificados pelo requerente e só pode basear-se nos dados científicos disponíveis aquando da adopção do parecer inicial pelo comité. O requerente pode pedir que o Comité consulte um grupo de aconselhamento científico para efeitos da revisão.
 
-2. [**►M5**](http://publications.europa.eu/resource/celex/32010R1235) Os Estados-Membros enviam à Agência o nome dos peritos nacionais com experiência comprovada na avaliação de medicamentos para uso humano que, tendo em conta o disposto no n.º 2 do artigo 63.º, possam integrar os grupos de trabalho ou os grupos de aconselhamento científico de qualquer um dos comités referidos no n.º 1 do artigo 56.º, acompanhado da indicação das suas qualificações e áreas de competência específica.**◄**
+2. Os Estados-Membros enviam à Agência os nomes dos peritos nacionais com experiência comprovada na avaliação de medicamentos para uso humano e de medicamentos veterinários que, tendo em conta o disposto no artigo 63.º, n.º 2, possam integrar os grupos de trabalho ou os grupos de aconselhamento científico de qualquer um dos comités referidos no artigo 56.º, n.º 1, acompanhados da indicação das suas qualificações e áreas de competência específica.
 
-A Agência deve manter uma lista actualizada de peritos acreditados. Essa lista deve incluir os peritos acima referidos, bem como outros peritos designados directamente pela Agência. Essa lista deve ser actualizada sempre que necessário.
+A Agência elabora e mantém uma lista de peritos acreditados. Essa lista inclui os peritos nacionais acima referidos, bem como quaisquer outros peritos designados pela Agência ou pela Comissão e é atualizada.
 
 3. A prestação de serviços por parte dos relatores e peritos rege-se por um contrato escrito entre a Agência e a pessoa em questão ou, se for caso disso, entre a Agência e a entidade patronal dessa pessoa.
 

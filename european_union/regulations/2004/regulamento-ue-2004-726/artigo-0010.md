@@ -10,7 +10,7 @@ No caso de o projecto de decisão divergir do parecer da Agência, a Comissão f
 
 O projecto de decisão é enviado aos Estados-Membros e ao requerente.
 
-2. A Comissão aprova uma decisão final nos termos do n.º 3 do artigo 87.º, no prazo de 15 dias a contar da conclusão do procedimento aí estabelecido.
+2. A Comissão toma uma decisão final, sob a forma de atos de execução, no prazo de 15 dias após a obtenção do parecer do Comité Permanente dos Medicamentos para Uso Humano. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 87.º, n.º 2.
 
 3. O Comité Permanente dos Medicamentos para Uso Humano a que se refere o n.º 1 do artigo 87.º adapta o seu regulamento interno de forma a ter em conta as atribuições que lhe incumbem nos termos do presente regulamento.
 
@@ -24,6 +24,6 @@ c) Os Estados-Membros podem solicitar por escrito que o projecto de decisão ref
 
 4. Se a Comissão considerar que as observações escritas apresentadas por um Estado-Membro levantam novas questões importantes de carácter científico ou técnico que não tenham sido abordadas no parecer da Agência, o presidente interromperá o processo, remetendo de novo o pedido à Agência, para uma análise mais aprofundada.
 
-5. A Comissão toma as disposições necessárias à execução do n.º 4 nos termos do n.º 2 do artigo 87.º
+5. A Comissão adota, sob a forma de atos de execução, regras pormenorizadas para a aplicação do n.º 4, fixando os prazos e estabelecendo os procedimentos aplicáveis. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 87.º, n.º 2.
 
 6. A Agência assegura a difusão dos documentos referidos nas alíneas a) a d) do n.º 4 do artigo 9.º, juntamente com os prazos fixados nos termos do terceiro parágrafo do n.º 1 do presente artigo.

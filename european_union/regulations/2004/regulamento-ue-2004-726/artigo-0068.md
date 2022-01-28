@@ -1,6 +1,6 @@
 ###### Artigo 68.º
 
-1. O diretor executivo executa o orçamento da Agência em conformidade com o Regulamento (UE) 2018/1046 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0006)) (o “Regulamento Financeiro”).
+1. O diretor executivo executa o orçamento da Agência em conformidade com o Regulamento (UE) 2018/1046 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007)) (o «Regulamento Financeiro»).
 
 2. Até 1 de março do exercício n+1, o contabilista da Agência envia as contas provisórias do exercício n ao contabilista da Comissão e ao Tribunal de Contas.
 
@@ -22,4 +22,4 @@ Após receção das observações formuladas pelo Tribunal de Contas relativamen
 
 10. Sob recomendação do Conselho, antes de 15 de maio do exercício n+2, o Parlamento Europeu dá quitação ao diretor executivo pela execução do orçamento do exercício n.
 
-11. Após consulta à Comissão, o Conselho de Administração aprova a regulamentação financeira aplicável à Agência. Esta regulamentação só pode divergir do Regulamento Delegado (UE) n.º 1271/2013 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0007)) se as exigências específicas do funcionamento da agência o impuserem e desde que a Comissão dê previamente o seu acordo.
+11. Após consulta à Comissão, o Conselho de Administração aprova a regulamentação financeira aplicável à Agência. Esta regulamentação só pode divergir do Regulamento Delegado (UE) n.º 1271/2013 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0008)) se as exigências específicas do funcionamento da agência o impuserem e desde que a Comissão dê previamente o seu acordo.

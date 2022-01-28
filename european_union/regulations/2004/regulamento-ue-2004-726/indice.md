@@ -118,64 +118,6 @@
 
 ### Apresentação e análise dos pedidos — autorizações
 
-[Artigo 30.º](artigo-0030.md)
-
-[Artigo 31.º](artigo-0031.md)
-
-[Artigo 32.º](artigo-0032.md)
-
-[Artigo 33.º](artigo-0033.md)
-
-[Artigo 34.º](artigo-0034.md)
-
-[Artigo 35.º](artigo-0035.md)
-
-[Artigo 36.º](artigo-0036.md)
-
-[Artigo 37.º](artigo-0037.md)
-
-[Artigo 38.º](artigo-0038.md)
-
-[Artigo 39.º](artigo-0039.md)
-
-[Artigo 40.º](artigo-0040.md)
-
-## Capítulo 2
-
-### Fiscalização e sanções
-
-[Artigo 41.º](artigo-0041.md)
-
-[Artigo 42.º](artigo-0042.md)
-
-[Artigo 43.º](artigo-0043.md)
-
-[Artigo 44.º](artigo-0044.md)
-
-[Artigo 45.º](artigo-0045.md)
-
-## Capítulo 3
-
-### Farmacovigilância
-
-[Artigo 46.º](artigo-0046.md)
-
-[Artigo 47.º](artigo-0047.md)
-
-[Artigo 48.º](artigo-0048.md)
-
-[Artigo 49.º](artigo-0049.md)
-
-[Artigo 50.º](artigo-0050.md)
-
-[Artigo 51.º](artigo-0051.md)
-
-[Artigo 52.º](artigo-0052.md)
-
-[Artigo 53.º](artigo-0053.md)
-
-[Artigo 54.º](artigo-0054.md)
-
 ## TÍTULO IV
 
 ### AGÊNCIA EUROPEIA DE MEDICAMENTOS — RESPONSABILIDADES E ESTRUTURA ADMINISTRATIVA
@@ -220,8 +162,6 @@
 
 [Artigo 69.º](artigo-0069.md)
 
-[Artigo 70.º](artigo-0070.md)
-
 ## Capítulo 3
 
 ### Disposições gerais que regem a Agência
@@ -245,8 +185,6 @@
 [Artigo 77.º](artigo-0077.md)
 
 [Artigo 78.º](artigo-0078.md)
-
-[Artigo 79.º](artigo-0079.md)
 
 [Artigo 80.º](artigo-0080.md)
 
@@ -292,26 +230,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE, embora continue a produzir alguns efeitos jurídicos.
+> ([^1^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2019/6 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo aos medicamentos veterinários e que revoga a Diretiva 2001/82/CE (JO L 4 de 7.1.2019, p. 43).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo [**►M8**](http://publications.europa.eu/resource/celex/32019R0005) da União**◄** para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1029/2003 da Comissão (JO L 149 de 17.6.2003, p. 15).
+> ([^2^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE, embora continue a produzir alguns efeitos jurídicos.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 125 de 23.5.1996, p. 10. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativo a medicamentos para uso pediátrico e que altera o Regulamento (CEE) n.º 1768/92, a Diretiva 2001/20/CE, a Diretiva 2001/83/CE e o Regulamento (CE) n.º 726/2004 (JO L 378 de 27.12.2006, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 152 de 16.6.2009, p. 11.
+> ([^4^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014, (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE e que revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 378 de 27.12.2006, p. 1
+> ([^5^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento Delegado (UE) n.º 1271/2013 da Comissão, de 30 de setembro de 2013, que institui o regulamento financeiro quadro dos organismos referidos no artigo 208.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho (JO L 328 de 7.12.2013, p. 42).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014, (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE e que revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 136 de 31.5.1999, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento Delegado (UE) n.º 1271/2013 da Comissão, de 30 de setembro de 2013, que institui o regulamento financeiro quadro dos organismos referidos no artigo 208.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho (JO L 328 de 7.12.2013, p. 42).
+> ([^7^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 136 de 31.5.1999, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 145 de 31.5.2001, p. 43.
+> ([^9^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0013)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 123 de 12.5.2016, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 324 de 10.12.2007, p. 121.
+> ([^11^](http://publications.europa.eu/resource/cellar/94cafb70-72f4-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0014)) JO L 324 de 10.12.2007, p. 121.

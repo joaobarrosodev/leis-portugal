@@ -6,11 +6,11 @@ O mesmo se aplica quando um Estado-Membro ou a Comissão considerarem que deve s
 
 2. A Comissão solicita o parecer da Agência num prazo por ela determinado em função da urgência da questão, para analisar as razões invocadas. Sempre que possível, o titular da autorização de introdução no mercado do medicamento para uso humano é convidado a apresentar explicações orais ou escritas.
 
-3. Com base no parecer da Agência, a Comissão deve adoptar as medidas provisórias necessárias, que devem ser aplicadas imediatamente.
+3. Em qualquer fase do procedimento estabelecido no presente artigo, após consulta adequada à Agência, a Comissão pode tomar medidas provisórias. Estas medidas provisórias devem ser aplicadas imediatamente.
 
-A decisão final relativa ao medicamento em questão é aprovada no prazo de seis meses, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 87.º.
+Sem demora injustificada, a Comissão, sob a forma de atos de execução, adota uma decisão final sobre as medidas a tomar relativamente ao medicamento em questão. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 87.º, n.º 2, do presente regulamento.
 
-A Comissão pode adoptar também uma decisão dirigida aos Estados-Membros, nos termos do artigo 127.º-A da Directiva 2001/83/CE.
+A Comissão pode também, nos termos do artigo 127.º-A da Diretiva 2001/83/CE, adotar uma decisão dirigida aos Estados-Membros.
 
 4. Sempre que seja indispensável tomar medidas urgentes para a protecção da saúde humana ou do ambiente, qualquer Estado-Membro pode suspender, por sua própria iniciativa ou a pedido da Comissão, a utilização no seu território de um medicamento para uso humano autorizado nos termos do presente regulamento.
 
@@ -18,7 +18,7 @@ Quando agir por sua própria iniciativa, o Estado-Membro informa a Comissão e a
 
 5. Nesse caso, o Estado-Membro garante que os profissionais de saúde sejam rapidamente informados acerca da medida e das razões que a motivaram. Podem para tanto ser utilizadas as redes organizadas pelas associações profissionais. Os Estados-Membros informam a Comissão e a Agência das acções tomadas para o efeito.
 
-6. As medidas suspensivas referidas no n.º 4 podem manter-se em vigor até à aprovação de uma decisão definitiva, nos termos do n.º 3 do artigo 87.º
+6. As medidas suspensivas referidas no n.º 4 podem manter-se em vigor até ser adotada uma decisão final, nos termos do n.º 3.
 
 7. A Agência informa da decisão definitiva todos os interessados que o solicitem e tornará pública a decisão imediatamente após a respectiva adopção.
 
