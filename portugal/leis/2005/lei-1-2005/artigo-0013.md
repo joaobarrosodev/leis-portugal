@@ -20,4 +20,6 @@ b) Tipifique os procedimentos a adoptar para o tratamento da informação recolh
 
 c) Estabeleça o regime de transição para a utilização dos sistemas existentes e as formas de coordenação das forças de segurança.
 
+> Revogado pelo/a Artigo 28.º do/a [Lei n.º 95/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/lei/95-2021-176714548), em vigor a partir de 2022-01-28
+
 > Alterado pelo/a Artigo 23.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03

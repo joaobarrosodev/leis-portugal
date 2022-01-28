@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-08-03 | Lei n.º 39-A/2005 |
 | 2007-01-01 | Lei n.º 53-A/2006 |
 | 2012-03-22 | Lei n.º 9/2012 |
+| 2022-01-28 | Lei n.º 95/2021 |
