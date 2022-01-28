@@ -1,18 +1,22 @@
 ###### Artigo 5.º — Obrigações específicas
 
-1. Em operações que se situem a nível da produção primária de alimentos para animais e no âmbito das seguintes operações associadas:
+1.
+
+Em operações que se situem a nível da produção primária de alimentos para animais e no âmbito das seguintes operações associadas:
 
 a) Transporte, armazenamento e manuseamento de produtos primários no local de produção;
 
 b) Operações de transporte para entrega de produtos primários desde o local de produção até um estabelecimento;
 
-c) Mistura de alimentos para animais, para a exclusiva satisfação das necessidades da sua própria exploração, sem uso de aditivos ou pré-misturas de aditivos, com excepção dos aditivos de silagem,
+c) Mistura de alimentos para animais, para a exclusiva satisfação das necessidades da sua própria exploração, sem uso de medicamentos veterinários ou produtos intermédios, tal como definidos no Regulamento (UE) 2019/4 ([^3^](http://publications.europa.eu/resource/cellar/483ffeba-6818-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0003)), nem de aditivos ou pré-misturas de aditivos, com exceção dos aditivos de silagem,
 
 os operadores de empresas do sector dos alimentos para animais devem cumprir o disposto no anexo I, sempre que tal for pertinente no âmbito das operações realizadas.
 
-2. Em operações não referidas no n.º 1, incluindo a mistura de alimentos para animais para a satisfação exclusiva das necessidades da sua própria exploração e quando utilizem aditivos ou pré-misturas de aditivos, com excepção de aditivos de silagem, os operadores das empresas do sector dos alimentos para animais devem cumprir o disposto no anexo II, sempre que tal for pertinente no âmbito das operações realizadas.
+2. Em operações não referidas no n.º 1, incluindo a mistura de alimentos para animais para a satisfação exclusiva das necessidades da sua própria exploração e quando utilizem medicamentos veterinários ou produtos intermédios, tal como definidos no Regulamento (UE) 2019/4, ou aditivos ou pré-misturas de aditivos, com exceção dos aditivos de silagem, os operadores das empresas do setor dos alimentos para animais devem cumprir o anexo II, sempre que tal for pertinente no âmbito das operações realizadas.
 
-3. Os operadores das empresas do sector dos alimentos para animais devem:
+3.
+
+Os operadores das empresas do sector dos alimentos para animais devem:
 
 a) Cumprir critérios microbiológicos específicos;
 

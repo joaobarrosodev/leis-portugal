@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-09-16 | REGULAMENTO (UE) N. o 225/2012 |
 | 2015-11-12 | REGULAMENTO (UE) 2015/1905 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2022-01-28 | REGULAMENTO (UE) 2019/4 |
