@@ -6,7 +6,7 @@ O Regulamento (UE) 2016/2031 é alterado do seguinte modo:
 
 1) O artigo 2.º, n.º 6, passa a ter a seguinte redação:
 
-«6) “Autoridades competentes” as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*12^](http://publications.europa.eu/resource/cellar/36b43d24-362e-11ec-bd8e-01aa75ed71a1.0020.02/DOC_1#E0029)).
+«6) “Autoridades competentes” as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*12^](http://publications.europa.eu/resource/cellar/a3b54f78-83cf-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0029)).
 
 2) O artigo 10.º passa a ter a seguinte redação:
 
