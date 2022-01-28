@@ -16,8 +16,10 @@ e) F24 do polo de captação de Pegões;
 
 f) F11 e F25 do polo de captação de Afonsos;
 
-g) F12 e F17 do polo de captação de Santo Isidro de Pegões;
+g) F12 e F33 do polo de captação de Santo Isidro de Pegões;
 
 h) F28 do polo de captação de Taipadas;
 
 i) F29 do polo de captação de Faias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 58/2022 - Diário da República n.º 19/2022, Série I de 2022-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/58-2022-178264016), em vigor a partir de 2022-01-28
