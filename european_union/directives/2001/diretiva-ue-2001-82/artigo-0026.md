@@ -1,5 +1,0 @@
-###### Artigo 26.º
-
-1. A autorização de introdução no mercado pode ser acompanhada da obrigação, para o titular de uma autorização de introdução no mercado, de mencionar no acondicionamento primário e/ou na embalagem exterior e no folheto informativo, quando este é exigido, outras referências essenciais para a segurança ou para a protecção da saúde, incluindo as precauções especiais de utilização e outras advertências que resultem dos ensaios referidos na alínea j) do n.º 3 do artigo 12.º e nos artigos 13.º a 13.º-D ou que, após a comercialização, resultem da experiência adquirida através da utilização do medicamento veterinário.
-
-3. Em circunstâncias excepcionais e após consulta ao requerente, pode ser concedida uma autorização, sujeita à obrigação de o requerente instaurar mecanismos específicos, designadamente relativos à segurança do medicamento veterinário, à informação das autoridades competentes sobre qualquer incidente associado à sua utilização e às medidas a tomar. Esta autorização só pode ser concedida por razões objectivas e verificáveis. A manutenção da autorização fica subordinada à reavaliação anual dessas condições.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-03-06 | DIRECTIVA 2004/28/CE e mais 1 ato |
 | 2009-07-20 | REGULAMENTO (CE) N. o 470/2009 e mais 1 ato |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2022-01-28 | leis-portugal (ato por identificar) |
