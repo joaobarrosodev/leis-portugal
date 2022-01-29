@@ -12,11 +12,15 @@
 
 [Artigo 5.º — Requisitos de elegibilidade de trabalhadores altamente qualificados](artigo-0005.md)
 
+[Artigo 5.º-A — Requisitos de elegibilidade de trabalhadores altamente qualificados transferidos dentro da empresa](artigo-0005-a.md)
+
 [Artigo 6.º — Entidade responsável](artigo-0006.md)
 
 [Artigo 7.º — Procedimento](artigo-0007.md)
 
 [Artigo 8.º — Duração](artigo-0008.md)
+
+[Artigo 8.º-A — Renovação da certificação](artigo-0008-a.md)
 
 [Artigo 9.º — Cessação](artigo-0009.md)
 
