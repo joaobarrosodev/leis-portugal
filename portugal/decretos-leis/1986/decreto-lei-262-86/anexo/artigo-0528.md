@@ -14,9 +14,11 @@
 
 7 - Na graduação da pena serão tidos em conta os valores do capital e do volume de negócios das sociedades, os valores das acções a que diga respeito a infracção e a condição económica pessoal dos infractores.
 
-8 - A organização do processo e a decisão sobre aplicação da coima competem ao conservador do registo comercial da conservatória situada no concelho da área da sede da sociedade, bem como ao director-geral dos Registos e do Notariado, com possibilidade de delegação.
+8 - A organização do processo e a decisão sobre aplicação da coima competem ao conservador do registo comercial da conservatória situada no concelho da área da sede da sociedade, bem como ao presidente do conselho diretivo do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.), com a possibilidade de delegação.
 
-9 - O produto das coimas reverte para a Direcção-Geral dos Registos e do Notariado.
+9 - O produto das coimas reverte para o IRN, I. P.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645), em vigor a partir de 2017-08-02, produz efeitos a partir de 2017-01-01
 

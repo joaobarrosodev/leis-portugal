@@ -12,7 +12,9 @@
 
 6 - Na falta da oferta ou sendo esta considerada insatisfatória, o sócio livre pode requerer ao tribunal que declare as acções ou quotas como adquiridas pela sociedade dominante desde a proposição da acção, fixe o seu valor em dinheiro e condene a sociedade dominante a pagar-lho. A acção deve ser proposta nos 30 dias seguintes ao termo do prazo referido no número anterior ou à recepção da oferta, conforme for o caso.
 
-7 - A aquisição tendente ao domínio total de sociedade com o capital aberto ao investimento do público rege-se pelo disposto no Código dos Valores Mobiliários.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

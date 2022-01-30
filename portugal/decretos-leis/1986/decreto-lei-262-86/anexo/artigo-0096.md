@@ -6,4 +6,8 @@
 
 3 - Antes de decorrido o prazo concedido aos credores sociais nos números anteriores, não pode a sociedade efectuar as distribuições nele mencionadas, valendo a mesma proibição a partir do conhecimento pela sociedade do requerimento de algum credor.
 
+4 - O disposto nos números anteriores não é aplicável durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11.
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18

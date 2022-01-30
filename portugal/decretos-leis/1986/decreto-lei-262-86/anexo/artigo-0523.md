@@ -1,6 +1,8 @@
-###### Artigo 523.º — Violação do dever de propor dissolução da sociedade ou redução do capital
+###### Artigo 523.º — Violação do dever de convocar ou requerer a convocação da assembleia geral em caso de perda grave do capital social
 
-O gerente ou administrador de sociedade que, verificando pelas contas de exercício estar perdida metade do capital, não der cumprimento ao disposto nos n.os 1 e 2 do artigo 35.º é punido com prisão até 3 meses e multa até 90 dias.
+O gerente ou administrador de sociedade que, verificando pelas contas de exercício estar perdida metade do capital, não der cumprimento ao disposto no artigo 35.º é punido com pena de prisão até 1 ano ou com pena de multa.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

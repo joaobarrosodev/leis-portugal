@@ -13,3 +13,7 @@ a) A modalidade do aumento do capital;
 b) O montante do aumento do capital;
 
 c) As reservas que serão incorporadas no capital.
+
+5 - O disposto nos números anteriores não é aplicável durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11.

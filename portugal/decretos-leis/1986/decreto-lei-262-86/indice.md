@@ -1442,13 +1442,15 @@
 
 [Artigo 519.º — Informações falsas](anexo/artigo-0519.md)
 
+[Artigo 519.º-A — Apresentação de contas adulteradas ou fraudulentas](anexo/artigo-0519-a.md)
+
 [Artigo 520.º — Convocatória enganosa](anexo/artigo-0520.md)
 
 [Artigo 521.º — Recusa ilícita de lavrar acta](anexo/artigo-0521.md)
 
 [Artigo 522.º — Impedimento de fiscalização](anexo/artigo-0522.md)
 
-[Artigo 523.º — Violação do dever de propor dissolução da sociedade ou redução do capital](anexo/artigo-0523.md)
+[Artigo 523.º — Violação do dever de convocar ou requerer a convocação da assembleia geral em caso de perda grave do capital social](anexo/artigo-0523.md)
 
 [Artigo 524.º — Abuso de informações](anexo/artigo-0524.md)
 

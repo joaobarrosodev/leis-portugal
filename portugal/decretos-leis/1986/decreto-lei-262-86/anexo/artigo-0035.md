@@ -12,6 +12,10 @@ b) A redução do capital social para montante não inferior ao capital próprio
 
 c) A realização pelos sócios de entradas para reforço da cobertura do capital.
 
+4 - O disposto nos números anteriores não é aplicável durante a pendência de qualquer processo de reestruturação de empresas previsto no Código da Insolvência e da Recuperação de Empresas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11.
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 19/2005 - Diário da República n.º 12/2005, Série I-A de 2005-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2005-624874), em vigor a partir de 2005-01-23, produz efeitos a partir de 2004-12-31
