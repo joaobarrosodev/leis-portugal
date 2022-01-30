@@ -1,6 +1,8 @@
 ###### Artigo 4.º — Utilização experimental de novas práticas enológicas
 
-1. Para os fins de experimentação a que se refere o artigo 83.º, n.º 3, do Regulamento (UE) n.º 1308/2013, cada Estado-Membro pode autorizar certas práticas ou tratamentos enológicos não previstos nesse ou no presente regulamento, por um período máximo de cinco anos, desde que:
+1.
+
+Para os fins de experimentação a que se refere o artigo 83.º, n.º 3, do Regulamento (UE) n.º 1308/2013, cada Estado-Membro pode autorizar certas práticas ou tratamentos enológicos não previstos nesse ou no presente regulamento, por um período máximo de cinco anos, desde que:
 
 a) essas práticas ou tratamentos satisfaçam as condições estabelecidas no artigo 80.º, n.º 1, terceiro parágrafo, bem como os critérios enunciados no artigo 80.º, n.º 3, alíneas b) a e). do Regulamento (UE) n.º 1308/2013;
 
@@ -18,4 +20,4 @@ Entende-se por «experimentação» a operação ou operações efetuadas no âm
 
 4. O Estado-Membro em causa pode, se for caso disso, e em função desses resultados, solicitar à Comissão que autorize o prosseguimento da referida experimentação, desta vez, eventualmente, para um maior quantidade de produtos, por um período máximo de três anos. O Estado-Membro deve apresentar um dossiê com informação pertinente em apoio do seu pedido. A Comissão deve adotar uma decisão em conformidade com o procedimento previsto no artigo 229.º, n.º 2, do Regulamento (UE) n.º 1308/2013.
 
-5. A comunicação de informações ou documentos à Comissão, prevista no n.º 1, alínea c), e nos n.^os^ 3 e 4 deve efetuar-se conforme o Regulamento Delegado (UE) 2017/1183 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ca0ee8a2-9a05-11ea-aac4-01aa75ed71a1.0019.02/DOC_1#E0001)).
+5. A comunicação de informações ou documentos à Comissão, prevista no n.º 1, alínea c), e nos n.^os^ 3 e 4 deve efetuar-se conforme o Regulamento Delegado (UE) 2017/1183 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/cbf23524-7e34-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0001)).
