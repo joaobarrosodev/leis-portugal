@@ -14,6 +14,8 @@
 
 7 - As comunicações e medidas adotadas pelo Banco de Portugal ou pela Comissão do Mercado de Valores Mobiliários ao abrigo do presente artigo são comunicadas pela Comissão do Mercado de Valores Mobiliários à Autoridade Europeia dos Valores Mobiliários e dos Mercados.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

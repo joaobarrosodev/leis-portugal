@@ -1,12 +1,12 @@
 ###### Artigo 22.º — Revogação da autorização
 
-1 - A autorização da instituição pode ser revogada com os seguintes fundamentos, além de outros legalmente previstos:
+1 - A autorização da instituição de crédito pode ser revogada com os seguintes fundamentos, além de outros legalmente previstos:
 
 a) Se tiver sido obtida por meio de falsas declarações ou outros expedientes ilícitos, independentemente das sanções que ao caso couberem;
 
 b) Se deixar de se verificar alguma das condições de autorização exigidas para a respetiva constituição;
 
-c) Se a atividade da instituição de crédito não corresponder ao objeto estatutário autorizado;
+c) Se a actividade da instituição de crédito não corresponder ao objecto estatutário autorizado;
 
 d) Se, por período superior a seis meses, a instituição de crédito cessar atividade ou a reduzir para nível insignificante;
 

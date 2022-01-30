@@ -40,7 +40,7 @@ q) Em que medida a estrutura jurídica do grupo limita a aplicação de medidas 
 
 r) O montante e o tipo de créditos elegíveis da instituição de crédito;
 
-s) Caso a avaliação envolva uma companhia financeira mista, em que medida a resolução de entidades do grupo que sejam instituições de crédito ou instituições financeiras estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, poderá ter impacto negativo na parte não financeira do grupo;
+s) Caso a avaliação envolva uma companhia financeira mista, em que medida a resolução de entidades do grupo que sejam instituições de crédito ou instituições financeiras estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme, colocação de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, possa ter impacto negativo na parte não financeira do grupo;
 
 t) A existência e solidez dos acordos de nível de serviço;
 
@@ -65,6 +65,8 @@ cc) Em que medida a resolução da instituição de crédito pode provocar um ef
 3 - À avaliação da resolubilidade dos grupos aplica-se, com as necessárias adaptações, o disposto no número anterior, devendo essa avaliação ser sempre ponderada pelos colégios de resolução a que se refere o artigo 145.º-AG.
 
 4 - Caso uma instituição de crédito ou um grupo não sejam considerados passíveis de resolução, o Banco de Portugal notifica a Autoridade Bancária Europeia desse facto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

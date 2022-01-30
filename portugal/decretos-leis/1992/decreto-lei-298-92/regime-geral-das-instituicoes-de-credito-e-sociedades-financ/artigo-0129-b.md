@@ -8,7 +8,9 @@
 
 4 - As obrigações previstas nos artigos 116.º, 116.º-A a 116.º-C e 116.º-AC a 116.º-AI são cumpridas, em base individual ou consolidada, nos termos do disposto nos artigos 6.º a 24.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho.
 
-5 - Quando o Banco de Portugal renuncie à aplicação dos requisitos de fundos próprios em base consolidada previstos para grupos de empresas de investimento no artigo 15.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, as obrigações previstas no artigo 116.º-A aplicam-se às empresas de investimento em base individual.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

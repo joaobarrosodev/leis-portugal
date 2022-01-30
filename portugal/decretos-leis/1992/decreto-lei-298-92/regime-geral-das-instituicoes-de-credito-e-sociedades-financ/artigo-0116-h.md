@@ -18,7 +18,7 @@ c) Às autoridades de resolução das filiais.
 
 a) Os elementos especificados no artigo 116.º-D;
 
-b) Os mecanismos que assegurem a coordenação e a coerência das medidas a tomar a nível da empresa-mãe na União Europeia, das entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, das instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, bem como as medidas a tomar ao nível das filiais e, se aplicável, ao nível das sucursais significativas;
+b) Os mecanismos que assegurem a coordenação e a coerência das medidas a tomar a nível da empresa-mãe na União Europeia, das entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, das instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe, bem como as medidas a tomar ao nível das filiais e, se aplicável, ao nível das sucursais significativas;
 
 c) Quando aplicável, as medidas adotadas para apoio financeiro intragrupo nos termos de um contrato de apoio financeiro intragrupo celebrado ao abrigo do disposto no artigo 116.º-R e seguintes;
 
@@ -27,6 +27,8 @@ d) As diversas opções de recuperação que estabeleçam as medidas a adotar no
 6 - O plano de recuperação de grupo deve ser aprovado pelo órgão de administração da empresa-mãe do grupo sujeito a supervisão em base consolidada antes de ser apresentado ao Banco de Portugal.
 
 7 - É aplicável ao plano de recuperação de grupo, com as devidas adaptações, o disposto nos n.os 2 a 7 e 11 do artigo 116.º-D, no artigo 116.º-E e no artigo anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

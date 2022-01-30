@@ -1,10 +1,12 @@
 ###### Artigo 132.º-C — Acordo sobre o âmbito de competência
 
-1 - As autoridades de supervisão referidas no artigo 132.º podem, de comum acordo, derrogar as regras referidas no mesmo artigo sempre que a sua aplicação for considerada inadequada, tomando em consideração as instituições de crédito e a importância relativa das suas actividades nos diferentes países e nomear uma autoridade competente diferente para exercer a supervisão numa base consolidada.
+1 - Nos casos previstos na alínea b) do n.º 1 e nos n.os 3 e 4 do artigo 131.º, as autoridades de supervisão competentes podem, de comum acordo, nomear uma autoridade competente distinta para exercer a supervisão em base consolidada, se a aplicação dos referidos critérios for inadequada atendendo às instituições crédito ou às empresas de investimento em causa e à importância relativa das suas atividades nos Estados-Membros em questão.
 
-2 - Antes de tomar a decisão referida no número anterior, as autoridades competentes devem dar à instituição de crédito-mãe na União Europeia, à companhia financeira-mãe na União Europeia, à companhia financeira mista-mãe na União Europeia ou à instituição de crédito cujo total de balanço apresente o valor mais elevado a oportunidade de se pronunciarem relativamente a essa decisão.
+2 - No caso previsto no número anterior, as autoridades competentes ouvem previamente a instituição de crédito mãe na União Europeia, a companhia financeira-mãe na União Europeia, a companhia financeira mista-mãe na União Europeia, a instituição de crédito ou a empresa de investimento cujo total do balanço tenha o valor mais elevado, consoante o caso.
 
-3 - O Banco de Portugal deve notificar a Comissão Europeia e a Autoridade Bancária Europeia dos acordos celebrados ao abrigo do disposto no n.º 1, quando for nomeado como autoridade competente.
+3 - As autoridades competentes notificam a Comissão Europeia e a Autoridade Bancária Europeia de um eventual acordo nos termos do n.º 1.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

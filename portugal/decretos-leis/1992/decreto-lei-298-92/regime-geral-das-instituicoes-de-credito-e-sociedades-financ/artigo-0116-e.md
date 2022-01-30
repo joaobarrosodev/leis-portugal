@@ -8,7 +8,7 @@ a) Natureza jurídica;
 
 b) Estrutura acionista;
 
-c) Prestação dos serviços e exercício das atividades de investimento a que se refere o artigo 199.º-A;
+c) Prestação de serviços e exercício de atividades de investimento, previstos nos artigos 290.º e 291.º do Código dos Valores Mobiliários;
 
 d) Participação num sistema de proteção institucional ou noutros sistemas de solidariedade mutualizados;
 
@@ -27,6 +27,8 @@ h) Grau de interligação com outras instituições ou com o sistema financeiro 
 5 - O Banco de Portugal pode a qualquer momento revogar a decisão de aplicação de obrigações simplificadas relativas a certos aspetos do plano de recuperação nos termos do disposto nos n.os 1 e 3.
 
 6 - Sempre que o Banco de Portugal adote uma decisão nos termos do disposto nos n.os 1 ou 3, informa a Autoridade Bancária Europeia desse facto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

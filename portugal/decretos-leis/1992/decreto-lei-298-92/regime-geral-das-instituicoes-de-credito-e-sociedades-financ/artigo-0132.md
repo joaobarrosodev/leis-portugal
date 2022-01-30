@@ -10,6 +10,8 @@
 
 5 - [Revogado].
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 140-A/2010 - Diário da República n.º 252/2010, 2º Suplemento, Série I de 2010-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-a-2010-617129), em vigor a partir de 2010-12-31, produz efeitos a partir de 2010-12-31

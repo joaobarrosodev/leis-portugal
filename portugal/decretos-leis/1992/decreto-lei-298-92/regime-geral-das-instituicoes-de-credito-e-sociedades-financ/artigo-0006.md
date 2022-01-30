@@ -2,7 +2,7 @@
 
 1 - São sociedades financeiras:
 
-a) As empresas de investimento referidas nas alíneas a) a d) e g) do n.º 1 do artigo 4.º-A;
+a) [Revogada.]
 
 b) As instituições financeiras referidas nas subalíneas ii) e iv) da alínea z) do artigo 2.º-A, nas quais se incluem:
 
@@ -34,8 +34,6 @@ e) [Revogada.]
 
 f) [Revogada.]
 
-g) [Revogada.]
-
 h) [Revogada.]
 
 i) [Revogada.]
@@ -53,6 +51,8 @@ l) Outras empresas que, correspondendo à definição de sociedade financeira, s
 5 - Não são sociedades financeiras as entidades reguladas no Regime Jurídico da Titularização de Créditos, aprovado pelo Decreto-Lei n.º 453/99, de 5 de novembro, na sua redação atual, no Regime Geral dos Organismos de Investimento Coletivo, aprovado em anexo à Lei n.º 16/2015, de 24 de fevereiro, na sua redação atual, e no Regime Jurídico do Capital de Risco, Empreendedorismo Social e Investimento Especializado, aprovado em anexo à Lei n.º 18/2015, de 4 de março, na sua redação atual.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941) A revogação do n.º 2 do presente artigo produz efeitos na data do registo definitivo dos novos estatutos da Finangeste.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

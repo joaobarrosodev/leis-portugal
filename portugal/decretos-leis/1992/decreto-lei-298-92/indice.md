@@ -22,13 +22,15 @@
 
 [Artigo 1.º — Objeto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001.md)
 
+[Artigo 1.º-A — Instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0001-a.md)
+
 [Artigo 2.º — Instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0002.md)
 
 [Artigo 2.º-A — Definições](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0002-a.md)
 
 [Artigo 3.º — Tipos de instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0003.md)
 
-[Artigo 4.º — Actividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
+[Artigo 4.º — Atividade das instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004.md)
 
 [Artigo 4.º-A — Tipos de empresas de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0004-a.md)
 
@@ -54,7 +56,7 @@
 
 [Artigo 13.º-A — Imputação de direitos de voto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-a.md)
 
-[Artigo 13.º-B — Imputação de direitos de voto relativos a acções integrantes de organismos de investimento colectivo, de fundos de pensões ou de carteiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-b.md)
+[Artigo 13.º-B — Imputação de direitos de voto relativos a ações integrantes de organismos de investimento coletivo, de fundos de pensões ou de carteiras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-b.md)
 
 [Artigo 13.º-C — Limites estatutários à detenção ou ao exercício de direitos de voto em instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0013-c.md)
 
@@ -84,11 +86,17 @@
 
 [Artigo 21.º — Caducidade da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0021.md)
 
+[Artigo 21.º-A — Regime especial de autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0021-a.md)
+
+[Artigo 21.º-B — Alteração do objeto](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0021-b.md)
+
 [Artigo 22.º — Revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0022.md)
 
 [Artigo 23.º — Competência e forma da revogação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0023.md)
 
 [Artigo 23.º-A — Instrução do processo e revogação da autorização em casos especiais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0023-a.md)
+
+[Artigo 23.º-B — Regime especial de revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0023-b.md)
 
 [Artigo 24.º](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0024.md)
 
@@ -176,6 +184,18 @@
 
 [Artigo 43.º-A — Participações qualificadas em empresas com sede no estrangeiro](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-a.md)
 
+### Capítulo IV — Prestação de serviços e atividades de investimento
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
+[Artigo 43.º-B — Prestação de serviços e atividades de investimento na União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-b.md)
+
+[Artigo 43.º-C — Prestação de serviços e atividades de investimento através de agentes vinculados](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-c.md)
+
+[Artigo 43.º-D — Cooperação com outras entidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-d.md)
+
+[Artigo 43.º-E — Limites à cooperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0043-e.md)
+
 ## Título IV — Actividade em Portugal de instituições de crédito com sede no estrangeiro
 
 ### Capítulo I — Princípios gerais
@@ -229,6 +249,18 @@
 [Artigo 60.º — Liberdade de prestação de serviços em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0060.md)
 
 [Artigo 61.º — Requisitos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061.md)
+
+### Capítulo III-A — Prestação de serviços e atividades de investimento
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
+[Artigo 61.º-A — Prestação de serviços e atividades de investimento em Portugal por instituições de crédito com sede na União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061-a.md)
+
+[Artigo 61.º-B — Prestação de serviços e atividades de investimento em Portugal através de agente vinculado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061-b.md)
+
+[Artigo 61.º-C — Medidas relativas à prestação de serviços de investimento em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061-c.md)
+
+[Artigo 61.º-D — Cooperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0061-d.md)
 
 ### Capítulo IV — Escritórios de representação
 
@@ -588,7 +620,7 @@
 
 [Artigo 130.º — Competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0130.md)
 
-[Artigo 131.º — Âmbito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0131.md)
+[Artigo 131.º — Âmbito e competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0131.md)
 
 [Artigo 132.º — Regras especiais de competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132.md)
 
@@ -597,6 +629,12 @@
 [Artigo 132.º-B — Operações intragrupo com as companhias mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-b.md)
 
 [Artigo 132.º-C — Acordo sobre o âmbito de competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-c.md)
+
+[Artigo 132.º-D — Estabelecimento de empresa-mãe intermédia na União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-d.md)
+
+[Artigo 132.º-E — Valor dos ativos do grupo de um país terceiro](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-e.md)
+
+[Artigo 132.º-F — Notificação à Autoridade Bancária Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-f.md)
 
 [Artigo 133.º — Outras regras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0133.md)
 
@@ -1072,6 +1110,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
@@ -1082,11 +1122,15 @@
 
 ### Capítulo II — Autorização de empresas de investimento com sede em Portugal
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
 [Artigo 199.º-C — Autorização de empresas de investimento com sede em Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-c.md)
 
 ### Capítulo III — Atividade na União Europeia de empresas de investimento com sede em Portugal
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07
 
@@ -1096,6 +1140,8 @@
 
 ### Capítulo IV — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
 [Artigo 199.º-E — Atividade, em Portugal, de empresas de investimento com sede em outros Estados-Membros da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-e.md)
@@ -1103,6 +1149,8 @@
 [Artigo 199.º-F — Irregularidades quando esteja em causa a prestação de serviços e actividades de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
 
 ### Capítulo IV-A — Atividade, em Portugal, de empresas de investimento com sede em países terceiros
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Aditado pelo/a Artigo 16.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
@@ -1116,6 +1164,8 @@
 
 ### Capítulo V — Cooperação com outras entidades
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
@@ -1128,7 +1178,7 @@
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 199.º-I — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-i.md)
+[Artigo 199.º-I — Disposições aplicáveis a empresas de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-i.md)
 
 [Artigo 199.º-IA — Prestação de serviços de investimento na União Europeia por instituições de crédito através de agente vinculado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-ia.md)
 

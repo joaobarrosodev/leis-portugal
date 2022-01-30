@@ -8,6 +8,8 @@ b) Estiver em curso acção judicial ou existir uma decisão transitada em julga
 
 2 - Em caso de recusa, o Banco de Portugal notifica desse facto a autoridade competente requerente, fornecendo-lhe informação tão pormenorizada quanto possível.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 4-E/97 - Diário da República n.º 26/1997, 2º Suplemento, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-1997-261287), em vigor a partir de 1997-01-31

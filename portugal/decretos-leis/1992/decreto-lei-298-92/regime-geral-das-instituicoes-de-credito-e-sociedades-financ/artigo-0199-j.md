@@ -10,4 +10,6 @@
 
 5 - Nos termos do disposto no número anterior, o Banco de Portugal pode solicitar a entidades prestadoras de serviços de telecomunicações, de rede fixa ou de rede móvel, ou a operadores de serviços de Internet registos de contactos telefónicos e de transmissão de dados existentes, que necessite para o exercício das suas funções, não podendo a entidade em causa invocar qualquer regime de segredo.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

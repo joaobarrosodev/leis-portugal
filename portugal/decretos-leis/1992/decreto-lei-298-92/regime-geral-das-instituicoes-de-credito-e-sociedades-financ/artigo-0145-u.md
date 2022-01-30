@@ -24,7 +24,7 @@ a) Depósitos garantidos pelo Fundo de Garantia de Depósitos, dentro do limite 
 
 b) Créditos que beneficiem de garantias reais;
 
-c) Créditos de instituições de crédito e de empresas de investimento que exerçam as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, com um prazo de vencimento inicial inferior a sete dias, com exceção das entidades que façam parte do mesmo grupo;
+c) Créditos de instituições de crédito e de empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia, com um prazo de vencimento inicial inferior a sete dias, com exceção das entidades que façam parte do mesmo grupo;
 
 d) Créditos cujo vencimento ocorrerá em menos de sete dias, sobre sistemas de pagamentos e de liquidação de valores mobiliários, aos seus operadores ou aos seus participantes, decorrentes da participação nesses sistemas;
 
@@ -71,5 +71,7 @@ c) O montante dos ativos da instituição de crédito seja inferior a (euro) 900
 14 - Excecionalmente, o Banco de Portugal pode procurar obter recursos financeiros alternativos caso o apoio financeiro prestado pelo Fundo de Resolução tenha atingido o limite de 5 % do total de passivos previsto na alínea b) do n.º 12 e todos os créditos comuns, com exceção dos depósitos garantidos pelo Fundo de Garantia de Depósitos que não beneficiem do privilégio creditório previsto no artigo 166.º-A, tenham sido objeto na totalidade da aplicação dos poderes previstos nos n.os 1 e 2.
 
 15 - Antes de excluir um crédito elegível ou uma classe de créditos elegíveis da aplicação dos poderes previstos no n.º 1 e 2 nos termos do disposto no n.º 9, o Banco de Portugal notifica a Comissão Europeia desse facto.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

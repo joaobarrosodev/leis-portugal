@@ -4,7 +4,7 @@ Para efeitos do disposto presente Regime Geral, entende-se por:
 
 a) «Agência», a sucursal, no país, de uma instituição de crédito ou sociedade financeira com sede em Portugal ou sucursal suplementar de uma instituição de crédito ou instituição financeira com sede no estrangeiro;
 
-b) «Apoio financeiro público extraordinário», um auxílio de Estado na aceção do n.º 1 do artigo 107.º do Tratado sobre o Funcionamento da União Europeia, ou qualquer outro apoio financeiro público a nível supranacional, que, se concedido a nível nacional, constituiria um auxílio de Estado, concedido para preservar ou restabelecer a viabilidade, a liquidez ou a solvabilidade de uma instituição de crédito, de uma empresa de investimento que exerça as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, de uma das entidades referidas no n.º 1 do artigo 152.º ou de um grupo do qual essa instituição faça parte;
+b) «Apoio financeiro público extraordinário», auxílio de Estado na aceção do n.º 1 do artigo 107.º do Tratado sobre o Funcionamento da União Europeia, ou qualquer outro apoio financeiro público a nível supranacional que, se atribuído a nível nacional, constituiria um auxílio de Estado, concedido para preservar ou restabelecer a viabilidade, a liquidez ou a solvabilidade de instituições de crédito, de empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos financeiros e/ou colocação de instrumentos financeiros com garantia, de uma das entidades referidas no n.º 1 do artigo 152.º ou de um grupo do qual essas entidades façam parte;
 
 c) «Ativos de baixo risco», ativos que se inserem na primeira ou na segunda categorias referidas no quadro 1 do artigo 336.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho, ou os ativos considerados pelo Banco de Portugal como tendo liquidez e segurança semelhantes;
 
@@ -62,11 +62,11 @@ v) Contratos de empréstimo interbancário quando o prazo do empréstimo for igu
 
 vi) Acordos-quadro respeitantes a todos os tipos de contratos referidos nas subalíneas i) a v);
 
-p) «Direção de topo», as pessoas singulares que exercem funções executivas numa instituição de crédito ou empresa de investimento e que são diretamente responsáveis perante o órgão de administração pela gestão corrente da mesma;
+p) «Direção de topo», as pessoas singulares que exercem funções executivas numa instituição de crédito ou sociedade financeira e que são diretamente responsáveis perante o órgão de administração pela gestão corrente da mesma;
 
 q) «Empresa-mãe», a empresa que exerça controlo sobre outra empresa;
 
-r) «Empresas de investimento», as empresas em cuja atividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros ou o exercício de uma ou mais atividades de investimento e que estejam sujeitas aos requisitos previstos na Diretiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004, com exceção das instituições de crédito e das pessoas ou entidades previstas no n.º 1 do artigo 2.º da mesma diretiva;
+r) «Empresa de investimento», uma empresa que exerça e preste serviços e atividades de investimento, nos termos da legislação aplicável, e não seja uma instituição de crédito;
 
 s) «Estado-Membro de acolhimento» ou «país de acolhimento», o Estado-Membro da União Europeia no qual a instituição de crédito, a sociedade financeira ou a instituição financeira tenham uma sucursal ou prestem serviços;
 
@@ -76,21 +76,13 @@ u) «Filial», a pessoa coletiva relativamente à qual outra pessoa coletiva, de
 
 v) «Funções críticas», atividades, serviços ou operações cuja interrupção pode dar origem, num ou em vários Estados-Membros da União Europeia, à perturbação de serviços essenciais para a economia ou à perturbação da estabilidade financeira devido à dimensão ou à quota de mercado de uma instituição de crédito ou de um grupo, ao seu grau de interligação externa e interna, à sua complexidade ou às suas atividades transfronteiriças, com especial destaque para a substituibilidade dessas atividades, serviços ou operações;
 
-w) «Instituição de crédito», a empresa cuja atividade consiste em receber do público depósitos ou outros fundos reembolsáveis e em conceder crédito por conta própria;
+w) [Revogada];
 
 x) «Instituição de crédito-mãe em Portugal», uma instituição de crédito que tenha como filial uma instituição de crédito, uma empresa de investimento ou instituição financeira ou que detenha uma participação numa entidade dessa natureza e que não seja filial de outra instituição de crédito ou empresa de investimento, ou de uma companhia financeira ou companhia financeira mista, respetivamente autorizada ou estabelecida em Portugal;
 
 y) «Instituição de crédito-mãe na União Europeia», uma instituição de crédito-mãe sediada em Portugal ou noutro Estado-Membro da União Europeia que não seja filial de uma instituição de crédito ou empresa de investimento, ou de uma companhia financeira ou companhia financeira mista, respetivamente autorizada ou estabelecida em qualquer Estado-Membro da União Europeia;
 
-z) «Instituições financeiras», com exceção das instituições de crédito e das empresas de investimento:
-
-i) As sociedades gestoras de participações sociais sujeitas à supervisão do Banco de Portugal, incluindo as companhias financeiras e as companhias financeiras mistas;
-
-ii) As sociedades cuja atividade principal consista no exercício de uma ou mais das atividades enumeradas nos pontos 2 a 12 e 15 da lista constante do anexo I à Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
-
-iii) As instituições de pagamento;
-
-iv) [Revogada];
+z) «Instituições financeiras», com exceção das instituições de crédito, sociedades gestoras de participações no setor dos seguros, das sociedades gestoras de participações de seguros mistas e das sociedades gestoras de participações no setor puramente industrial, as empresas que tenham como atividade principal adquirir ou gerir participações sociais ou exercer uma ou mais das atividades enumeradas nas alíneas b) a h), j) e r) do n.º 1 do artigo 4.º, incluindo instituições de pagamento, empresas de investimento, sociedades de gestão de ativos, companhias financeiras, companhias financeiras mistas e companhias financeiras de investimento;
 
 aa) «Linhas de negócio estratégicas», as linhas de negócio e os serviços associados que representam o valor de uma instituição de crédito, ou do grupo do qual faça parte, nomeadamente em termos de resultados e de valor da marca;
 
@@ -142,9 +134,11 @@ ii) «Sociedade de serviços auxiliares», a sociedade cujo objeto principal ten
 
 jj) «Sociedades em relação de grupo», sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respetivas sedes se situarem em Portugal ou no estrangeiro;
 
-kk) «Sociedades financeiras», as empresas, com exceção das instituições de crédito, cuja atividade principal consista em exercer pelo menos uma das atividades permitidas aos bancos, com exceção da receção de depósitos ou outros fundos reembolsáveis do público, incluindo as empresas de investimento e as instituições financeiras referidas na subalínea ii) da alínea z);
+kk) «Sociedades financeiras», as empresas, com exceção das instituições de crédito e das empresas de investimento, tenham como atividade principal exercer, pelo menos, uma das atividades permitidas aos bancos, com exceção da receção de depósitos ou outros fundos reembolsáveis do público;
 
 ll) «Sucursal», o estabelecimento de uma empresa desprovido de personalidade jurídica e que efetue diretamente, no todo ou em parte, operações inerentes à atividade da empresa de que faz parte.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

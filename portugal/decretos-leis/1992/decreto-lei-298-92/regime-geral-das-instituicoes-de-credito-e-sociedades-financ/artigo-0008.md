@@ -16,15 +16,15 @@ d) Empresas de seguros, no respeitante a operações de capitalização.
 
 4 - O disposto no n.º 2 não obsta ao exercício, a título profissional:
 
-a) Da receção e transmissão de ordens e da consultoria para investimento em valores mobiliários, por consultores para investimento;
+a) Da recepção e transmissão de ordens e da consultoria para investimento em valores mobiliários, por consultores para investimento;
 
-b) Da receção e transmissão de ordens e da consultoria para investimento em instrumentos financeiros, por sociedades de consultoria para investimento;
+b) Da recepção e transmissão de ordens e da consultoria para investimento em instrumentos financeiros, por sociedades de consultoria para investimento;
 
-c) Da gestão de sistemas de negociação multilateral, por sociedades gestoras de sistema de negociação multilateral, bem como por sociedades gestoras de mercado regulamentado;
+c) Da gestão de sistemas de negociação multilateral, por sociedades gestoras de sistema de negociação multilateral, bem como por sociedades gestoras de mercado regulamentado.
 
 d) Da prestação de serviços de pagamento, por instituições de pagamento e instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 
-e) Da prestação de serviços incluídos no objeto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
+e) Da prestação de serviços incluídos no objecto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respectiva actividade.
 
 f) Da emissão de moeda eletrónica, por instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 

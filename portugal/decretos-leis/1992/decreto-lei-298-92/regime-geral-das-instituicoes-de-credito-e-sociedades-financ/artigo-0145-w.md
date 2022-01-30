@@ -22,7 +22,7 @@ c) O calendário de execução dessas medidas.
 
 3 - Quando forem aplicáveis os princípios, regras e orientações da União Europeia em matéria de auxílios de Estado, o plano de reorganização do negócio deve ser compatível com o plano de reestruturação que deve ser apresentado à Comissão Europeia nos termos daqueles princípios, regras e orientações.
 
-4 - Quando os poderes previstos no n.º 1 do artigo 145.º-U forem aplicados a entidades pertencentes a grupos cuja empresa-mãe tenha sede em Portugal e esteja sujeita a supervisão em base consolidada pelo Banco de Portugal, o plano de reorganização do negócio é elaborado por essa entidade e abrange todas as instituições de crédito e empresas de investimento que exerçam as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, do grupo, sendo apresentado ao Banco de Portugal, que o comunica às autoridades de resolução relevantes e à Autoridade Bancária Europeia.
+4 - Quando os poderes previstos no n.º 1 do artigo 145.º-U forem aplicados a entidades pertencentes a grupos cuja empresa-mãe tenha sede em Portugal e esteja sujeita a supervisão em base consolidada pelo Banco de Portugal, o plano de reorganização do negócio é elaborado por essa entidade e abrange todas as instituições de crédito e empresas de investimento que exerçam a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, do grupo, sendo apresentado ao Banco de Portugal, que o comunica às autoridades de resolução relevantes e à Autoridade Bancária Europeia.
 
 5 - Se tal for necessário para alcançar as finalidades previstas no n.º 1 do artigo 145.º-C, o prazo previsto no n.º 1 pode ser excecionalmente prorrogado até ao máximo de 60 dias a contar da aplicação dos poderes previstos no n.º 1 do artigo 145.º-U ou, caso seja necessário notificar o plano de reorganização do negócio às autoridades europeias competentes em matéria de auxílios de Estado, até ao prazo fixado nos respetivos princípios, regras e orientações, consoante o que ocorra primeiro.
 
@@ -37,5 +37,7 @@ c) O calendário de execução dessas medidas.
 10 - O órgão de administração da instituição de crédito revê o plano de reorganização sempre que o Banco de Portugal, em acordo com o Banco Central Europeu nos casos em que este seja, nos termos da legislação aplicável, a autoridade de supervisão da instituição de crédito, entenda que tal é necessário para atingir a viabilidade a longo prazo da instituição de crédito, seguindo-se o disposto nos n.os 8 e 9.
 
 11 - Tratando-se de instituições de crédito que exerçam atividades de intermediação financeira, o Banco de Portugal comunica à Comissão do Mercado de Valores Mobiliários os elementos do plano de reorganização do negócio que possam ter impacto no desenvolvimento dessa atividade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

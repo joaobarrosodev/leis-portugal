@@ -4,7 +4,7 @@
 
 2 - Os planos de resolução de grupo devem:
 
-a) Definir possíveis medidas de resolução a aplicar à empresa-mãe na União Europeia, às filiais da empresa-mãe na União Europeia e às filiais estabelecidas em países terceiros, às entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, às instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe;
+a) Definir possíveis medidas de resolução a aplicar à empresa-mãe na União Europeia, às filiais da empresa-mãe na União Europeia e às filiais estabelecidas em países terceiros, às entidades referidas nas alíneas g) a m) do artigo 2.º-A estabelecidas na União Europeia, às instituições financeiras do grupo estabelecidas na União Europeia e que sejam filiais de uma instituição de crédito, de uma empresa de investimento que exerça a atividade de negociação por conta própria ou as atividades de tomada firme de instrumentos e/ou colocação de instrumentos financeiros com garantia, ou de uma das entidades previstas nas alíneas g) a m) do artigo 2.º-A, e que estejam abrangidas pela supervisão em base consolidada a que está sujeita a respetiva empresa-mãe;
 
 b) Conter a análise da medida em que os poderes e as medidas de resolução podem ser aplicados e exercidos de forma coordenada a entidades do grupo estabelecidas na União Europeia, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de linhas de negócio ou atividades separadas desenvolvidas por uma ou várias entidades do grupo;
 
@@ -45,6 +45,8 @@ e) Às autoridades de resolução dos Estados membros da União Europeia onde se
 6 - Relativamente às informações relativas a filiais do grupo estabelecidas em países terceiros, o Banco de Portugal, como autoridade de resolução a nível do grupo, apenas transmite essas informações com o consentimento da autoridade de supervisão ou da autoridade de resolução do país terceiro em causa.
 
 7 - O plano de resolução de um grupo não deve prever um impacto desproporcional em nenhum Estado membro da União Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

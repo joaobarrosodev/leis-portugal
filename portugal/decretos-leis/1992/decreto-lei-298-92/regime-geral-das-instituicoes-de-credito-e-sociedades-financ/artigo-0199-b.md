@@ -4,6 +4,8 @@
 
 2 - No âmbito da prestação de serviços de investimento, o disposto nas alíneas f) e h) do n.º 1 e no n.º 5 do artigo 199.º-D, na alínea h) do n.º 1 e nos n.os 2 e 3 do artigo 199.º-E, no artigo 199.º-F e nos n.os 2 a 4 do artigo 199.º-J é também aplicável às instituições de crédito.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
+
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2014-11-23
