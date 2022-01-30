@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto nos n.os 3 e 4, a CMVM é financiada exclusivamente por receitas próprias.
 
-2 - Constituem receitas próprias da CMVM, para além de outras que a lei preveja:
+2 - Constituem receitas próprias da CMVM:
 
 a) O produto das taxas e de outros montantes devidos à CMVM nos termos do artigo anterior;
 
@@ -18,8 +18,12 @@ f) As receitas decorrentes de aplicações financeiras dos seus recursos;
 
 g) As comparticipações, os subsídios e os donativos.
 
+h) Quaisquer outras que lhe sejam atribuídas por lei.
+
 3 - Os saldos de gerência de cada exercício transitam para o ano seguinte, salvo quando sejam provenientes da utilização de bens de domínio público ou tenham origem em transferências do Orçamento do Estado, casos em que podem reverter para este.
 
 4 - Às verbas provenientes da utilização de bens de domínio público ou que dependam de dotações do Orçamento do Estado é aplicável o regime orçamental e financeiro dos serviços e fundos autónomos, designadamente em matéria de autorização de despesas, transição e utilização dos resultados líquidos e cativações de verbas.
 
 5 - A CMVM não pode recorrer ao crédito, salvo em circunstâncias excecionais e mediante autorização prévia do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

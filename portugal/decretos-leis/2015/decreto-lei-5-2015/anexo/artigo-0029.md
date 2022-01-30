@@ -8,7 +8,7 @@ b) Ao exercício da atividade de docência do ensino superior e de investigaçã
 
 c) À realização de quaisquer operações sobre instrumentos financeiros ou à celebração, modificação ou extinção de qualquer contrato de intermediação financeira;
 
-d) Ao estabelecimento por prestadores de serviços de qualquer vínculo ou relação contratual com outras entidades, designadamente quando se trate da prestação de serviços na área jurídica ou económico-financeira;
+d) (Revogada).
 
 e) Ao estabelecimento de qualquer vínculo ou relação contratual, remunerado ou não, com outras entidades cuja atividade possa colidir com as atribuições e competências após cessação de mandato ou de funções.
 
@@ -21,3 +21,5 @@ e) Ao estabelecimento de qualquer vínculo ou relação contratual, remunerado o
 5 - De cada reunião da comissão de deontologia é lavrada ata assinada por todos os seus membros.
 
 6 - Os membros da comissão de deontologia não são remunerados.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

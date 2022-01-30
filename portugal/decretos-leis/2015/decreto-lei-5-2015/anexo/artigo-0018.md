@@ -6,7 +6,7 @@ a) Pelo decurso do prazo por que foram designados;
 
 b) Por incapacidade permanente ou com uma duração que se preveja ultrapassar a data do termo da comissão de serviço ou do período para o qual foram designados,
 
-c) Por incompatibilidade superveniente do titular;
+c) Por incompatibilidade originária, detetada após a designação, ou superveniente do titular;
 
 d) Por renúncia, através de declaração escrita apresentada ao membro do Governo responsável pela área das finanças;
 
@@ -17,6 +17,8 @@ f) Por cumprimento de pena de prisão;
 g) Por dissolução do conselho de administração ou destituição dos seus membros nos termos dos n.os 2 e 3;
 
 h) Pela extinção da CMVM.
+
+i) Por prestação de falsas declarações no processo de designação ou na proposta de designação.
 
 2 - A dissolução do conselho de administração e a destituição de qualquer dos seus membros só pode ocorrer mediante resolução do Conselho de Ministros fundamentada em motivo justificado.
 
@@ -31,3 +33,5 @@ c) Incumprimento substancial e injustificado do plano de atividades ou do orçam
 4 - Nas situações de cessação do mandato pelo decurso do respetivo prazo e renúncia, os membros do conselho de administração mantêm-se no exercício das suas funções até à sua efetiva substituição.
 
 5 - O termo do mandato de cada um dos membros do conselho de administração é independente do termo do mandato dos restantes membros.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

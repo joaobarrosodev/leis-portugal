@@ -27,3 +27,7 @@ b) No investimento em sistemas de informação que aumentem a eficiência da CMV
 c) No financiamento de sistemas de resolução extrajudicial de conflitos entre investidores e entidades supervisionadas;
 
 d) Na constituição ou reforço de reservas de equilíbrio financeiro e de riscos de atividade da CMVM.
+
+e) Na promoção e desenvolvimento do mercado, nomeadamente em função dos planos de supervisão da CMVM e da respetiva necessidade de financiamento.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

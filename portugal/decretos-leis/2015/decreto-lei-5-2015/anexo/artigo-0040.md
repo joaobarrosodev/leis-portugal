@@ -6,4 +6,6 @@
 
 3 - Sempre que tal lhes seja solicitado, os membros dos órgãos da CMVM devem apresentar-se perante a comissão parlamentar competente, para prestar informações ou esclarecimentos sobre a respetiva atividade.
 
-4 - Sem prejuízo das obrigações anuais inscritas na lei que aprova o Orçamento do Estado, a CMVM deve observar o disposto no artigo 67.º da lei de enquadramento orçamental, aprovada pela Lei n.º 91/2001, de 20 de agosto.
+4 - Revogado.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

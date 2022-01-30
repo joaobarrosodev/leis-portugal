@@ -4,23 +4,23 @@
 
 a) Um membro do conselho de administração do Banco de Portugal;
 
-b) Um membro do conselho de administração do Instituto de Seguros de Portugal;
+b) Um membro do conselho de administração da Autoridade de Supervisão de Seguros e Fundos de Pensões;
 
 c) Um membro do conselho de administração da Agência de Gestão da Tesouraria e da Dívida Pública;
 
-d) Um administrador de sociedades gestoras de mercados situadas ou a funcionar em Portugal;
+d) Dois administradores de sociedades gestoras de mercados de negociação de instrumentos financeiros autorizados situadas ou a funcionar em Portugal;
 
 e) Um administrador de sociedade gestora de sistema de liquidação ou de sistema centralizado de valores mobiliários;
 
 f) Um administrador de contraparte central situada ou a funcionar em Portugal;
 
-g) Dois representantes de emitentes de valores mobiliários admitidos à negociação em mercado regulamentado;
+g) Dois administradores de emitentes de valores mobiliários negociados em mercado autorizado situado ou a funcionar em Portugal;
 
-h) Três representantes de investidores, sendo, pelo menos, um em representação de investidores não qualificados;
+h) Três representantes de investidores não profissionais;
 
-i) Dois representantes das diversas categorias de intermediários financeiros;
+i) Dois administradores das diversas categorias de entidades sujeitas à supervisão da CMVM não representadas através das demais alíneas;
 
-j) Um representante de entidade que efetue a gestão de sistema de negociação multilateral;
+j) (Revogada.)
 
 k) Um representante da Ordem dos Revisores Oficiais de Contas.
 
@@ -33,3 +33,5 @@ k) Um representante da Ordem dos Revisores Oficiais de Contas.
 5 - O conselho consultivo considera-se constituído quando tiverem sido designados pelo menos dois terços das pessoas referidas nos n.os 1 e 2.
 
 6 - Os membros do conselho de administração podem participar nas reuniões do conselho consultivo, sem direito de voto.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

@@ -30,4 +30,8 @@ c) As práticas habituais de mercado no sector financeiro, nomeadamente para os 
 
 d) A conjuntura económica, a necessidade de ajustamento e de contenção remuneratória em que o País se encontre e o vencimento mensal do Primeiro-Ministro como valor de referência.
 
+e) As remunerações auferidas pelos trabalhadores da CMVM.
+
 8 - Os membros do conselho de administração ficam sujeitos ao regime geral da segurança social, salvo se tiverem sido designados em comissão de serviço, caso em que se lhes aplica o regime de proteção social inerente ao seu lugar de origem.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
