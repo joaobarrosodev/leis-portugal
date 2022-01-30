@@ -52,6 +52,8 @@ b) À Agência de Gestão da Tesouraria e da Dívida Pública, E. P. E. (IGCP, E
 
 4 - Para efeitos de aplicabilidade das disposições constantes da presente lei, consideram-se incluídas nas instituições de pagamento as entidades a estas equiparadas nos termos do Regime Jurídico dos Serviços de Pagamento e da Moeda Eletrónica, aprovado em anexo ao Decreto-Lei n.º 91/2018, de 12 de novembro.
 
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

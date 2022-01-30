@@ -88,4 +88,14 @@ b) São objeto de um acompanhamento regular e baseado no risco, através da ado�
 
 c) São objeto de imediata revogação, sempre que se verifique um agravamento do risco de branqueamento de capitais e de financiamento de terrorismo que esteve na base da concessão da isenção.
 
+6 - Para efeitos da alínea o) do n.º 1, considera-se que exercem atividade em território nacional as seguintes pessoas ou entidades:
+
+a) As pessoas coletivas ou entidades equiparadas a pessoas coletivas constituídas em Portugal para o exercício de atividades com ativos virtuais;
+
+b) As pessoas singulares, as pessoas coletivas e outras entidades com domicílio em Portugal que exerçam atividades com ativos virtuais ou que disponham de estabelecimento situado em território português através do qual exerçam atividades com ativos virtuais;
+
+c) As demais pessoas singulares ou entidades que, em razão do exercício de atividades com ativos virtuais, devam apresentar declaração de início de atividade junto da Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
