@@ -8,7 +8,7 @@ a) Tratando-se de fundo de investimento, do pedido da entidade gestora para geri
 
 b) Tratando-se de sociedade de investimento coletivo heterogerida, da entidade gestora designada para a respetiva gestão.
 
-3 - A aprovação dos documentos constitutivos rege-se pelo disposto nos n.os 5 e 7 do artigo 118.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+3 - A aprovação dos documentos constitutivos rege-se pelo disposto nos n.os 8 e 11 do artigo 118.º do Código dos Valores Mobiliários.
 
 4 - Concedida a autorização referida no n.º 1, o organismo de investimento coletivo considera-se constituído na data:
 
@@ -23,6 +23,8 @@ ii) Do conjunto de subscrições efetuadas no período inicial de subscrição, 
 5 - A liquidação financeira das subscrições relativas a fundo de investimento fechado ocorre até ao dia útil seguinte ao termo do período de subscrição.
 
 6 - A data referida no n.º 4 é comunicada imediatamente à CMVM.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

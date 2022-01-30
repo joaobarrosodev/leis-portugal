@@ -54,7 +54,7 @@ ii) Do regime de responsabilidade aplicável ao depositário.
 
 3 - A alteração referida na subalínea i) da alínea b) do número anterior deve ainda ser identificada no relatório e contas anuais do organismo de investimento alternativo dirigido exclusivamente a investidores qualificados.
 
-4 - Tratando-se de organismo de investimento alternativo, em que exista obtenção de capitais exclusivamente junto de investidores qualificados, obrigado a publicar um prospeto por força do disposto nos artigos 134.º ou 236.º ambos do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, apenas terão de ser divulgadas aos investidores as informações referidas nos números anteriores que sejam complementares às informações constantes do prospeto, quer separadamente, quer como anexo ao prospeto.
+4 - Tratando-se de OIA que obtenha capitais exclusivamente junto de investidores profissionais e que seja obrigado a publicar um prospeto nos termos do Código dos Valores Mobiliários, apenas têm de ser divulgadas aos investidores as informações referidas nos números anteriores que sejam complementares às informações constantes do prospeto, quer separadamente, quer como anexo ao prospeto.
 
 5 - As entidades responsáveis pela gestão devem divulgar periodicamente aos investidores, em relação a cada um dos organismos de investimento alternativo sob gestão e a cada um dos organismos de investimento alternativo de país terceiro que comercializam:
 
@@ -73,6 +73,8 @@ b) O valor total do efeito de alavancagem a que o organismo de investimento alte
 7 - A prestação de informação aos investidores ao abrigo dos n.os 5 e 6 obedece ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
 
 8 - A informação a divulgar nos termos dos n.os 1 e 4 anteriores inclui ainda os elementos previstos no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

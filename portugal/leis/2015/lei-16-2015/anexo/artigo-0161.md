@@ -26,7 +26,7 @@ e) (Revogada.)
 
 5 - Nos documentos periódicos de prestação de contas de organismo de investimento alternativo, sempre que tal seja aplicável, é ainda destacado o comportamento global deste e dos ativos que o compõem, tendo em conta a prossecução dos seus objetivos e a sua orientação estratégica.
 
-6 - Caso o organismo de investimento alternativo deva publicar o relatório e contas anual previsto no artigo 245.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, só têm de ser prestadas aos investidores que o solicitem as informações referidas nos n.os 1 e 2 que sejam complementares às informações constantes daquele relatório e contas anual, quer separadamente, quer como anexo ao referido relatório e contas.
+6 - Caso o OIA deva publicar o relatório e contas anual previsto no artigo 29.º-G do Código dos Valores Mobiliários, só têm de ser prestadas aos investidores que o solicitem as informações referidas nos n.os 1 e 2 que sejam complementares às informações constantes daquele relatório e contas anual, quer separadamente, quer como anexo ao referido relatório e contas.
 
 7 - Em nota anexa ao relatório e contas anual dos organismos de investimento coletivo, as entidades responsáveis pela gestão dão publicidade aos erros de valorização das unidades de participação do organismo de investimento coletivo e aos montantes pagos aos organismos de investimento coletivo e aos participantes com caráter compensatório deles decorrentes.
 
@@ -49,6 +49,8 @@ g) O cumprimento dos deveres de registo relativos aos ativos não financeiros, q
 9 - O conteúdo e o formato do relatório e contas anual de organismo de investimento alternativo obedecem ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
 
 10 - O conteúdo dos relatórios e contas anuais e semestrais dos organismos de investimento coletivo obedece ainda ao disposto no artigo 13.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 

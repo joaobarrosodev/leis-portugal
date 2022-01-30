@@ -14,7 +14,7 @@ e) Contratos de intermediação;
 
 f) Receção de ordens.
 
-2 - No exercício das funções previstas nos n.os 4 e 5 do artigo 71.º-B, as SGOIC estão sujeitas à regulamentação e atos delegados da Diretiva n.º 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e ainda às normas do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, na medida em que sejam aplicáveis às funções concretamente exercidas, quanto às matérias de:
+2 - No exercício das funções previstas nos n.os 4 e 5 do artigo 71.º-B, as SGOIC estão sujeitas à regulamentação da legislação da União Europeia relativa aos mercados de instrumentos financeiros, e ainda às normas do Código dos Valores Mobiliários, na medida em que sejam aplicáveis às funções concretamente exercidas, quanto às matérias de:
 
 a) Disposições gerais, ao disposto nos n.os 1, 2 e 5 do artigo 304.º e no artigo 304.º-C;
 
@@ -30,10 +30,12 @@ f) Conflitos de interesses, ao disposto nos artigos 309.º e 309.º-A;
 
 g) Aprovação de produção e distribuição de instrumentos financeiros, ao disposto nos artigos 309.º-J, 309.º-K, 309.º-L, 309.º-M e 309.º-N;
 
-h) Informação a investidores, ao disposto nas alíneas a), d), e) e h) do n.º 1 e nos n.os 3, 4, 8 e 9 do artigo 312.º, no artigo 312.º-H e nos n.os 1, 8 e 9 do artigo 323.º;
+h) Informação a investidores, ao disposto nas alíneas a), d), e) e h) do n.º 1 e nos n.os 3, 4, 8 e 9 do artigo 312.º, no artigo 312.º-H e nos n.os 1 e 9 do artigo 323.º;
 
 i) Benefícios ilegítimos, ao disposto nos artigos 313.º e 313.º-A, nos n.os 2 a 5 do artigo 313.º-B e no artigo 313.º-C;
 
 j) Avaliação do caráter adequado da operação, ao disposto nos n.os 1 a 5 do artigo 314.º, no artigo 314.º-A e nas alíneas a) a d) do n.º 1 e nos n.os 2 e 3 do artigo 314.º-D.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
