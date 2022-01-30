@@ -1,3 +1,11 @@
 ###### Artigo 47.º — Relatórios
 
-Na sequência da realização de auditoria às contas, bem como de outras funções que por lei exijam a intervenção própria e autónoma do revisor oficial de contas sobre determinados atos ou factos patrimoniais das empresas ou de outras entidades, deve ser emitido relatório descrevendo a natureza e a extensão do trabalho conduzido e a respetiva conclusão, redigido numa linguagem clara e inequívoca e de acordo com as normas de auditoria em vigor.
+Na sequência do exercício de funções de interesse público é emitido relatório que:
+
+a) Descreva a natureza e a extensão do trabalho realizado, bem como a respetiva conclusão;
+
+b) Seja redigido numa linguagem clara e inequívoca; e
+
+c) Seja elaborado de acordo com as normas relativas a auditores em vigor.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

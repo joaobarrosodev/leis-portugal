@@ -6,9 +6,9 @@
 
 a) Identificar a entidade cujas contas foram objeto de revisão legal das contas, especificando as contas e a data e o período a que dizem respeito, e identificando a estrutura de relato financeiro utilizada na sua elaboração;
 
-b) Incluir uma descrição do âmbito da revisão legal das contas que deve identificar, no mínimo, as normas de auditoria segundo as quais foi realizada;
+b) Incluir uma descrição do âmbito da revisão legal de contas que identifique, no mínimo, as normas relativas a auditores segundo as quais foi realizada;
 
-c) Incluir uma opinião de auditoria, que pode ser emitida com ou sem reservas, ou constituir uma opinião adversa, e apresentar claramente a opinião do revisor oficial de contas ou da sociedade de revisores oficiais de contas sobre:
+c) Incluir uma opinião de auditoria, que pode ser emitida com ou sem reservas, ou constituir uma opinião adversa ou uma escusa de opinião, e apresentar claramente a opinião do revisor oficial de contas sobre:
 
 i) Se as contas dão uma imagem verdadeira e apropriada, de acordo com a estrutura de relato financeiro aplicável;
 
@@ -28,20 +28,24 @@ g) Identificar o local onde está estabelecido o revisor oficial de contas ou so
 
 h) Se aplicável, incluir parecer sobre o conteúdo do relatório de governo societário.
 
-3 - A certificação legal de contas de entidades de interesse público inclui ainda os elementos previstos no artigo 10.º do Regulamento (UE) n.º 537/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014.
+3 - A certificação legal de contas de entidades de interesse público inclui ainda os elementos adicionais previstos na legislação da União Europeia respeitante à revisão legal de contas.
 
-4 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas deve escusar-se, de forma fundamentada, a emitir opinião de auditoria e declarar a impossibilidade de certificação legal de contas quando conclua ser inexistente, ser significativamente insuficiente ou ter sido ocultada matéria de apreciação, só podendo emitir certificação legal de contas em data posterior caso as contas sejam entretanto disponibilizadas e supridas as insuficiências identificadas aquando da escusa.
+4 - O revisor oficial de contas não deve emitir opinião de auditoria e deve declarar, de forma fundamentada, a impossibilidade de emissão de certificação legal de contas quando conclua ser inexistente, ser significativamente insuficiente ou ter sido ocultada matéria de apreciação, só podendo emitir certificação legal de contas em data posterior caso as contas sejam, entretanto, disponibilizadas e supridas as insuficiências identificadas aquando da emissão da declaração de impossibilidade.
 
-5 - No parecer sobre a coerência entre o relatório de gestão e as contas exigido pela alínea e) do n.º 2, o revisor oficial de contas ou a sociedade de revisores oficiais de contas deve ter em conta as contas consolidadas e o relatório de gestão consolidado e, quando as contas anuais da empresa-mãe sejam anexadas às contas consolidadas, podem ser apresentadas conjuntamente as certificações legais de contas exigidas pelo presente artigo.
+5 - A certificação legal de contas não inclui uma garantia quanto à viabilidade futura da entidade auditada, nem quanto à eficiência ou eficácia com que o órgão de administração conduziu as atividades da entidade auditada.
 
-6 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas realizam as revisões, legal ou voluntária, das contas de acordo com as normas internacionais de auditoria adotadas pela Comissão Europeia, exceto quando:
+6 - No parecer sobre a coerência entre o relatório de gestão e as contas exigido pela alínea e) do n.º 2, o revisor oficial de contas ou a sociedade de revisores oficiais de contas deve ter em conta as contas consolidadas e o relatório de gestão consolidado e, quando as contas anuais da empresa-mãe sejam anexadas às contas consolidadas, podem ser apresentadas conjuntamente as certificações legais de contas exigidas pelo presente artigo.
+
+7 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas realizam as revisões, legal ou voluntária, das contas de acordo com as normas internacionais de auditoria adotadas pela Comissão Europeia, exceto quando:
 
 a) A revisão tiver por objeto matéria que não seja regulada por norma internacional de auditoria;
 
 b) A imposição de procedimentos ou requisitos de auditoria adicionais decorra de exigências legais específicas ou na medida do necessário para reforçar a credibilidade e a qualidade das contas.
 
-7 - Nas situações referidas no número anterior pode ser emitida regulamentação nacional em matéria de auditoria.
+8 - Nas situações referidas no número anterior pode ser emitida regulamentação nacional em matéria de auditoria.
 
-8 - Enquanto não forem adotadas pela Comissão Europeia, as normas internacionais de auditoria são diretamente aplicáveis.
+9 - Enquanto não forem adotadas pela Comissão Europeia, as normas internacionais de auditoria são diretamente aplicáveis.
 
-9 - Na sequência do exercício da revisão voluntária é emitido relatório de auditoria, aplicando-se para o efeito o disposto nos n.os 2 e 4.
+10 - Na sequência do exercício da revisão voluntária é emitido relatório de auditoria, aplicando-se para o efeito o disposto nos n.os 2 e 4.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

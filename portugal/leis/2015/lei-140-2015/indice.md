@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DA ORDEM DOS REVISORES OFICIAIS DE CONTAS](anexo/anexo.md)
 
 ## Título I — Organização e âmbito profissional
@@ -31,6 +33,8 @@
 [Artigo 5.º — Representação](anexo/artigo-0005.md)
 
 [Artigo 6.º — Atribuições](anexo/artigo-0006.md)
+
+[Artigo 6.º-A — Emissão e adoção de recomendações](anexo/artigo-0006-a.md)
 
 [Artigo 7.º — Insígnias](anexo/artigo-0007.md)
 
@@ -72,7 +76,7 @@
 
 [Artigo 21.º — Competências](anexo/artigo-0021.md)
 
-[Artigo 22.º — Eleição dos titulares dos órgãos](anexo/artigo-0022.md)
+[Artigo 22.º — Eleições dos membros dos órgãos](anexo/artigo-0022.md)
 
 [Artigo 23.º — Continuação do desempenho dos cargos sociais](anexo/artigo-0023.md)
 
@@ -128,7 +132,7 @@
 
 ##### Subsecção I — Funções de interesse público
 
-[Artigo 41.º](anexo/artigo-0041.md)
+[Artigo 41.º — Atos próprios dos revisores oficiais de contas e sociedade de revisores oficiais de contas no exercício de funções de interesse público](anexo/artigo-0041.md)
 
 [Artigo 42.º — Auditoria às contas](anexo/artigo-0042.md)
 
@@ -194,6 +198,8 @@
 
 [Artigo 64.º — Domicílio profissional](anexo/artigo-0064.md)
 
+[Artigo 64.º-A — Balcão único](anexo/artigo-0064-a.md)
+
 [Artigo 65.º — Observância das normas, avisos e determinações da Ordem](anexo/artigo-0065.md)
 
 [Artigo 66.º — Desempenho de cargos por eleição ou designação da Ordem](anexo/artigo-0066.md)
@@ -212,7 +218,7 @@
 
 [Artigo 73.º — Avaliação das condições para a revisão legal das contas](anexo/artigo-0073.md)
 
-[Artigo 74.º — Organização interna dos revisores oficiais de contas e sociedades de revisores oficiais de contas](anexo/artigo-0074.md)
+[Artigo 74.º — Organização interna dos revisores oficiais de contas](anexo/artigo-0074.md)
 
 [Artigo 75.º — Organização do trabalho](anexo/artigo-0075.md)
 
@@ -220,7 +226,7 @@
 
 [Artigo 77.º — Condições para a realização de revisão legal das contas de entidades de interesse público](anexo/artigo-0077.md)
 
-[Artigo 78.º](anexo/artigo-0078.md)
+[Artigo 78.º — Preparação para a revisão legal das contas de entidades de interesse público e avaliação das ameaças à independência](anexo/artigo-0078.md)
 
 [Artigo 79.º — Comunicação de irregularidades nas entidades de interesse público](anexo/artigo-0079.md)
 
@@ -392,7 +398,7 @@
 
 [Artigo 148.º — Requisitos gerais de inscrição](anexo/artigo-0148.md)
 
-[Artigo 149.º — Inscrição de estrangeiros](anexo/artigo-0149.md)
+[Artigo 149.º — Inscrição de auditores de países terceiros](anexo/artigo-0149.md)
 
 [Artigo 150.º — Comissão de inscrição](anexo/artigo-0150.md)
 
@@ -404,7 +410,7 @@
 
 [Artigo 153.º — Regime do exame](anexo/artigo-0153.md)
 
-[Artigo 154.º — Regulamento de inscrição e de exame](anexo/artigo-0154.md)
+[Artigo 154.º — Regulamento de exame e de inscrição](anexo/artigo-0154.md)
 
 #### Secção III — Estágio
 
@@ -458,7 +464,7 @@
 
 [Artigo 173.º — Inscrição e atualização das informações de registo](anexo/artigo-0173.md)
 
-[Artigo 174.º](anexo/artigo-0174.md)
+[Artigo 174.º — Registo de pessoas singulares ou coletivas autorizadas a exercer a atividade de revisão de contas em país terceiro](anexo/artigo-0174.md)
 
 ## Título VI — Revisores oficiais de contas e sociedades de revisores oficiais de contas da União Europeia ou do Espaço Económico Europeu e de países de língua portuguesa.
 
@@ -498,10 +504,14 @@
 
 [Artigo 187.º — Sociedades](anexo/artigo-0187.md)
 
-[Artigo 188.º — Sociedades de estrangeiros](anexo/artigo-0188.md)
+[Artigo 188.º — Sociedades de auditores de países terceiros](anexo/artigo-0188.md)
 
 [Artigo 189.º — Colaboração de entidades](anexo/artigo-0189.md)
+
+[Artigo 189.º-A — Colaboração com as entidades competentes](anexo/artigo-0189-a.md)
 
 [Artigo 190.º — Participação de crimes públicos](anexo/artigo-0190.md)
 
 [Artigo 191.º — Cooperação administrativa](anexo/artigo-0191.md)
+
+[Artigo 191.º-A — Definições](anexo/artigo-0191-a.md)

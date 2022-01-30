@@ -5,3 +5,5 @@
 2 - Se a entidade auditada não investigar a situação identificada, o revisor oficial de contas ou a sociedade de revisores oficiais de contas informa a CMVM na sua qualidade de entidade responsável pela supervisão de auditoria.
 
 3 - A divulgação de boa-fé à CMVM, pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas, de quaisquer irregularidades referidas no n.º 1 não constitui uma violação de qualquer restrição contratual ou juridicamente estabelecida quanto à divulgação de informações.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

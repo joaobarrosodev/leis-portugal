@@ -6,7 +6,7 @@ a) O nome do revisor oficial de contas ou a firma da sociedade de revisores ofic
 
 b) A natureza e a duração do serviço.
 
-2 - A resolução do contrato pela entidade à qual o revisor oficial de contas preste serviços é comunicada por aquele à Ordem no prazo de 30 dias a contar da mesma, com indicação dos motivos que a fundamentam.
+2 - A resolução do contrato pela entidade à qual o revisor oficial de contas preste serviços é comunicada por ambos à Ordem e à CMVM no prazo de 30 dias a contar da mesma, com indicação dos motivos que a fundamentam.
 
 3 - Se a resolução referida no número anterior se basear em facto imputável aos revisores oficiais de contas, deve a Ordem, concluindo pela falta de fundamento para tal, obter judicialmente a declaração de falta de fundamento da resolução do contrato.
 
@@ -17,3 +17,5 @@ a) O acionista, ou conjunto de acionistas que representem 5 % ou mais dos direit
 b) O órgão de fiscalização da entidade auditada;
 
 c) A CMVM.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

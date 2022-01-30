@@ -4,4 +4,8 @@
 
 2 - A regularidade do requerimento e dos documentos juntos, bem como do preenchimento dos requisitos previstos no artigo 148.º é verificada no prazo de 30 dias.
 
-3 - A comissão de inscrição comunica ao requerente a sua inscrição na lista, com o respetivo número de inscrição, ou a sua recusa, acompanhada dos motivos que a justifiquem.
+3 - O prazo para decisão da comissão de inscrição suspende-se sempre que o requerimento não se encontre instruído de forma completa e enquanto estejam em falta as informações ou elementos adicionais solicitados.
+
+4 - A comissão de inscrição comunica ao requerente a sua inscrição na lista, com o respetivo número de inscrição, ou a sua recusa, acompanhada dos motivos que a justifiquem.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

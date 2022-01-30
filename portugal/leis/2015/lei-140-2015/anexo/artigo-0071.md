@@ -1,6 +1,6 @@
 ###### Artigo 71.º — Dever de independência
 
-1 - No exercício das suas funções, os revisores oficiais de contas e as sociedades de revisores oficiais de contas, bem como quaisquer pessoas singulares em posição de influenciar direta ou indiretamente o resultado da revisão legal ou voluntária de contas, devem ser independentes relativamente à entidade auditada e não devem participar na tomada de decisões dessa entidade.
+1 - No exercício das suas funções, e pelo menos durante o período abrangido pelas demonstrações financeiras a auditar e o período durante o qual é realizada a revisão legal de contas, os revisores oficiais de contas, bem como quaisquer pessoas singulares em posição de influenciar direta ou indiretamente o resultado da revisão legal ou voluntária de contas, asseguram a sua independência relativamente à entidade auditada e não participam na tomada de decisões dessa entidade.
 
 2 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas tomam todas as medidas adequadas para garantir que, no exercício das suas funções, a sua independência não é afetada por conflitos de interesses existentes ou potenciais nem por relações comerciais ou outras relações diretas ou indiretas que os envolvam e, se aplicável, que envolvam a sua rede, os seus gestores, auditores, empregados, qualquer outra pessoa singular cujos serviços estejam à disposição ou sob o controlo do revisor oficial de contas ou da sociedades de revisores oficiais de contas ou qualquer pessoa ligada direta ou indiretamente ao revisor oficial de contas ou às sociedades de revisores oficiais de contas por uma relação de domínio.
 
@@ -22,7 +22,7 @@ a) Detenham instrumentos financeiros da entidade auditada, com exceção de inte
 
 b) Detenham instrumentos financeiros de qualquer entidade associada a uma entidade auditada, cuja propriedade possa causar ou ser geralmente considerada como causadora de um conflito de interesses, com exceção de interesses que indiretamente detenham através de organismos de investimento coletivo harmonizados;
 
-c) Tenham tido, durante o período referido no n.º 2, relação de trabalho, comercial ou de outro tipo com a entidade auditada, que possa causar ou ser geralmente considerada como causadora de um conflito de interesses.
+c) Tenham tido, durante o período referido no n.º 1, relação de trabalho, comercial ou de outro tipo com a entidade auditada, suscetível de causar um conflito de interesses.
 
 8 - As pessoas referidas no n.º 4 não podem solicitar nem aceitar ofertas pecuniárias ou não pecuniárias, nem favores da entidade auditada ou de qualquer entidade associada a uma entidade auditada, exceto se uma parte terceira objetiva, razoável e informada pudesse considerar o seu valor insignificante ou inconsequente.
 
@@ -35,3 +35,5 @@ c) Tenham tido, durante o período referido no n.º 2, relação de trabalho, co
 a) «Risco de auto-revisão», quando um revisor oficial de contas, uma sociedade de revisores oficiais de contas, uma entidade da sua rede ou um seu sócio, gestor ou trabalhador participa na elaboração dos registos contabilísticos ou das contas do cliente da revisão legal das contas;
 
 b) «Risco de interesse pessoal», quando a independência do revisor oficial de contas ou da sociedade de revisores oficiais de contas possa ser ameaçada por um interesse financeiro próprio ou por um conflito de interesses pessoais de outra natureza, designadamente, em virtude de uma participação financeira direta ou indireta no cliente ou de uma dependência excessiva dos honorários a pagar pelo cliente pela revisão legal das contas ou por outros serviços.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

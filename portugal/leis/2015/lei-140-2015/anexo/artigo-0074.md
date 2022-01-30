@@ -1,4 +1,4 @@
-###### Artigo 74.º — Organização interna dos revisores oficiais de contas e sociedades de revisores oficiais de contas
+###### Artigo 74.º — Organização interna dos revisores oficiais de contas
 
 1 - As sociedades de revisores oficiais de contas estabelecem políticas e procedimentos adequados para garantir que os seus sócios, bem como os membros dos órgãos de administração e de fiscalização dessa sociedade ou de uma sociedade afiliada, não intervêm na execução de uma revisão legal das contas de maneira suscetível a comprometer a independência e a objetividade do revisor oficial de contas e dos demais colaboradores envolvidos nesta.
 
@@ -20,7 +20,11 @@ c) Procedimentos eficazes para a avaliação do risco e dispositivos eficazes de
 
 7 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas estabelecem sistemas de controlo de qualidade interno destinados a assegurar a qualidade da revisão ou auditoria, incluindo, em particular, o cumprimento do disposto no número anterior, devendo a responsabilidade pelo sistema de controlo de qualidade interno da sociedade de revisores oficiais de contas ser confiada a uma pessoa qualificada como revisor oficial de contas.
 
-8 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas utilizam sistemas, recursos e procedimentos adequados para garantir a continuidade e a regularidade do exercício das suas atividades de revisão legal das contas.
+8 - Os revisores oficiais de contas utilizam sistemas, recursos e procedimentos adequados para garantir:
+
+a) A continuidade e a regularidade do exercício das suas atividades de revisão legal de contas; e
+
+b) O cumprimento das leis e regulamentos que lhes são aplicáveis.
 
 9 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas criam mecanismos de organização e administrativos adequados e eficientes para gerir e registar os incidentes que tenham ou possam ter consequências graves para a integridade das revisões por si realizadas.
 
@@ -30,6 +34,10 @@ c) Procedimentos eficazes para a avaliação do risco e dispositivos eficazes de
 
 12 - As políticas e os procedimentos referidos neste artigo são documentadas e comunicadas aos colaboradores do revisor oficial de contas ou da sociedade de revisores oficiais de contas.
 
-13 - Os revisores oficiais de contas e as sociedades de revisores oficiais de contas têm em conta a escala e a complexidade das suas atividades para efeitos do cumprimento dos requisitos previstos neste artigo, demonstrando perante a CMVM, mediante solicitação desta, que as políticas e os procedimentos concebidos para garantir esse cumprimento são adequados à referida dimensão e complexidade.
+13 - Os revisores oficiais de contas têm em conta a escala e a complexidade das suas atividades para efeitos do cumprimento dos requisitos previstos neste artigo, demonstrando perante a Ordem ou a CMVM, consoante aplicável em função de quem o solicite, que as políticas e os procedimentos concebidos para garantir esse cumprimento são adequados à referida dimensão e complexidade.
 
-14 - Na revisão legal e voluntária de contas de pequenas empresas que não sejam entidades de interesse público o revisor oficial de contas ou a sociedade de revisores oficiais de contas pode definir procedimentos internos específicos simplificados, designadamente ao nível dos processos que têm como objetivo o cumprimento dos deveres prescritos nos números anteriores, a serem validados pela CMVM a requerimento do revisor oficial de contas ou da sociedade de revisores oficiais de contas.
+14 - Na revisão legal e voluntária de contas de pequenas empresas que não sejam entidades de interesse público, o revisor oficial de contas pode definir procedimentos internos específicos simplificados, designadamente ao nível dos processos que têm como objetivo o cumprimento dos deveres prescritos nos números anteriores, a serem verificados pela Ordem, a requerimento do revisor oficial de contas.
+
+15 - O revisor oficial de contas estabelece procedimentos adequados para os seus colaboradores comunicarem infrações a nível interno através de um canal específico.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

@@ -4,7 +4,7 @@ Sem prejuízo das competências de supervisão pública legalmente atribuídas �
 
 a) Regular o acesso e o exercício da profissão em todo o território nacional;
 
-b) Supervisionar a atividade de auditoria às contas e serviços relacionados, de empresas ou de outras entidades, de acordo com as normas de auditoria em vigor e nos termos previstos no artigo 4.º do Regime Jurídico da Supervisão de Auditoria, incluindo em matéria de controlo de qualidade e de inspeções de auditores que não realizem revisão legal das contas de entidades de interesse público, desde que estas últimas não decorram de denúncia de outra autoridade nacional ou estrangeira;
+b) Supervisionar a atividade de auditoria às contas de empresas ou de outras entidades, de acordo com as normas relativas a auditores em vigor e nos termos previstos no artigo 4.º do Regime Jurídico da Supervisão de Auditoria, bem como o exercício de outras funções de interesse público, incluindo em matéria de controlo de qualidade e de ações de supervisão de auditores que não realizem revisão legal de contas de entidades de interesse público, desde que estas últimas não decorram de denúncia de outra autoridade nacional ou estrangeira;
 
 c) Conceder, em exclusivo, o título profissional de revisor oficial de contas;
 
@@ -26,15 +26,15 @@ k) Promover e apoiar a criação de esquemas complementares de segurança social
 
 l) Propor às entidades legalmente competentes medidas relativas à defesa da profissão e da função dos revisores oficiais de contas e dos seus interesses profissionais e morais;
 
-m) Criar, filiar-se, associar-se ou participar no capital de entidades, nacionais ou estrangeiras, e com elas colaborar, com vista à realização e fomento de estudos, investigação, ações de formação e outros trabalhos que promovam o aperfeiçoamento e a divulgação dos princípios, conceitos e normas contabilísticas e de revisão/auditoria às contas;
+m) Criar, filiar-se, associar-se ou participar no capital de entidades, nacionais ou estrangeiras, e com elas colaborar, exclusivamente para efeitos da realização e fomento de estudos, investigação, ações de formação e outros trabalhos que promovam o aperfeiçoamento e a divulgação dos princípios, conceitos e normas contabilísticas e de auditoria às contas;
 
-n) Propor ao Governo, em articulação com as entidades normalizadoras, a regulamentação de aspetos contabilísticos suscetíveis de permitirem uma mais eficiente revisão/auditoria às contas;
+n) Propor ao Governo, em articulação com as entidades normalizadoras, a regulamentação de aspetos contabilísticos suscetíveis de permitirem uma mais eficiente auditoria às contas;
 
 o) Assegurar a inscrição dos revisores oficiais de contas, das sociedades de revisores oficiais de contas e de outras formas de organização profissional dos revisores em registo público e promover as condições que permitam a respetiva divulgação pública;
 
 p) Assegurar todos os procedimentos e definir regulamentação específica que respeitem aos exames, aos estágios e à inscrição, nos termos do presente Estatuto;
 
-q) Colaborar com o Governo no aperfeiçoamento da revisão/auditoria às contas de empresas e outras entidades do setor público empresarial e administrativo;
+q) Colaborar com o Governo no aperfeiçoamento da auditoria às contas de empresas e outras entidades do setor público empresarial e administrativo;
 
 r) Definir normas e esquemas técnicos de atuação profissional, tendo em consideração os padrões internacionalmente exigidos;
 
@@ -45,3 +45,5 @@ t) Promover a publicação de uma revista com objetivos de informação científ
 u) Certificar, sempre que lhe seja pedido, que os revisores oficiais de contas se encontram em pleno exercício da sua capacidade profissional nos termos do presente Estatuto;
 
 v) Exercer as demais funções que lhe são atribuídas pelo presente Estatuto ou por outras disposições legais.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

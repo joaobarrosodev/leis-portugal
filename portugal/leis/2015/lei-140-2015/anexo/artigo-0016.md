@@ -16,10 +16,12 @@ f) Aprovar, por maioria absoluta, o montante das quotas e as taxas e emolumentos
 
 g) Aprovar recomendações e emitir moções sobre matéria associativa, profissional ou técnica;
 
-h) Deliberar sobre as propostas de regulamento de inscrição e de exame e de regulamento de estágio e respetivas alterações, a serem homologados pelo membro do Governo responsável pela área das finanças;
+h) Deliberar sobre as propostas de regulamento de exame e de inscrição;
 
 i) Aprovar o regulamento eleitoral, o regulamento dos serviços regionais do Norte, o regulamento disciplinar e demais regulamentos, com exceção do regulamento do congresso dos revisores oficiais de contas, bem assim como as respetivas alterações;
 
 j) Deliberar sobre propostas de alteração ao presente Estatuto;
 
 k) Deliberar sobre todos os assuntos que não estejam compreendidos nas competências específicas dos restantes órgãos da Ordem.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

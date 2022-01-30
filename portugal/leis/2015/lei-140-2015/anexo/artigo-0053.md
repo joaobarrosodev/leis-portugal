@@ -1,7 +1,11 @@
 ###### Artigo 53.º — Vínculo contratual
 
-1 - O revisor oficial de contas exerce as suas funções de revisão/auditoria às contas por força de disposições legais, estatutárias ou contratuais, mediante contrato de prestação de serviços, reduzido a escrito, a celebrar no prazo de 45 dias a contar da data da designação.
+1 - O revisor oficial de contas só pode exercer auditoria às contas após a celebração, no prazo máximo para aceitação da designação previsto no n.º 5 do artigo 50.º, de contrato escrito de prestação de serviços, que pode seguir o modelo fixado pela Ordem.
 
-2 - Os contratos referidos no número anterior têm como referência o modelo fixado pela Ordem, especificando, pelo menos, a natureza do serviço, a sua duração e os honorários correspondentes.
+2 - O revisor oficial de contas só pode exercer outras funções de interesse público após a celebração de contrato escrito de prestação de serviços, que deve ocorrer no prazo máximo de 15 dias a contar da data da aceitação da proposta de prestação de serviços.
 
-3 - A nulidade do contrato por inobservância de forma escrita não é oponível a terceiros de boa-fé.
+3 - No caso da auditoria às contas, o contrato é celebrado, pelo menos, aquando da designação inicial do revisor oficial de contas, da renovação do mandato e sempre que uma alteração das circunstâncias justifique a alteração dos termos do trabalho.
+
+4 - A nulidade do contrato por inobservância de forma escrita não é oponível a terceiros de boa-fé.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

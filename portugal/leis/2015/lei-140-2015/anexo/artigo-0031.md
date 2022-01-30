@@ -2,7 +2,7 @@
 
 1 - Ao conselho diretivo compete exercer os poderes da Ordem e as tarefas que lhe sejam expressamente fixadas no presente Estatuto, incumbindo-lhe especialmente:
 
-a) Elaborar propostas de alteração do código de ética, a submeter à aprovação da assembleia representativa, para posterior submissão ao órgão legislativo competente;
+a) (Revogada.)
 
 b) Elaborar e apresentar as propostas de regulamentos, bem como as respetivas propostas de alteração, a submeter à aprovação da assembleia representativa;
 
@@ -24,7 +24,7 @@ j) Aprovar a criação de comissões técnicas, a definição das suas funções
 
 k) Desenvolver as ações necessárias à realização do exame, do estágio e da inscrição, através de um júri de exame, de uma comissão de estágio e de uma comissão de inscrição;
 
-l) Aprovar as diretrizes de revisão/auditoria suplementares das normas técnicas;
+l) Aprovar normas técnicas;
 
 m) Assegurar as funções de consultoria jurídica na Ordem, nomeadamente em questões emergentes do exercício pelos revisores oficiais de contas das suas funções;
 
@@ -39,3 +39,9 @@ q) Elaborar relatório de desempenho das atribuições da Ordem, incluindo as co
 2 - Ao conselho diretivo compete, em geral, praticar os demais atos conducentes à realização das atribuições da Ordem e tomar deliberações em todas as matérias que não sejam da competência exclusiva dos outros órgãos.
 
 3 - O conselho diretivo deve elaborar e aprovar o seu regimento.
+
+4 - O conselho diretivo pode delegar no bastonário as competências para autorizar despesas, efetuar pagamentos e celebrar e alterar contratos, com faculdade de subdelegação nos demais membros do conselho diretivo.
+
+5 - O conselho diretivo pode ainda delegar em qualquer dos seus membros competências para tratar de assuntos específicos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

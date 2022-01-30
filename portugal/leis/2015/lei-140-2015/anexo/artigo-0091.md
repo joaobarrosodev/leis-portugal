@@ -14,7 +14,7 @@ ii) Em empresas ou entidades que, no seu conjunto, apresentem indicadores que ul
 
 3 - Os vínculos estabelecidos pelos revisores oficiais de contas ou pelos sócios de sociedades de revisores oficiais de contas com vista ao exercício das funções previstas no artigo 48.º não prejudicam o exercício da atividade em regime de dedicação exclusiva.
 
-4 - Os revisores oficiais de contas, incluindo os sócios de sociedade de revisores oficiais de contas seus representantes no exercício dessas funções, que nos últimos três anos tenham exercido funções de revisão legal das contas em empresa ou outra entidade, estão impedidos de nela, ou em qualquer sociedade nela participante ou em que ela participe, exercer funções de membros dos seus órgãos de administração ou gerência.
+4 - Os revisores oficiais de contas, incluindo os sócios de sociedade de revisores oficiais de contas seus representantes no exercício dessas funções, que nos últimos dois anos tenham exercido funções de revisão legal das contas em empresa ou outra entidade, estão impedidos de nela, ou em qualquer sociedade nela participante ou em que ela participe, exercer funções de membros dos seus órgãos de administração ou gerência.
 
 5 - Os revisores oficiais de contas ou as sociedades de revisores oficiais de contas que exerçam funções de revisão legal das contas numa entidade de interesse público estão impedidos de afetar ao exercício de tais funções quaisquer revisores oficiais de contas ou sócios da sociedade de revisores oficiais de contas que tenham sido, nos últimos quatro anos, administradores ou quadros diretivos com influência significativa sobre a preparação das contas dessa entidade de interesse público.
 
@@ -23,3 +23,5 @@ ii) Em empresas ou entidades que, no seu conjunto, apresentem indicadores que ul
 7 - Sem prejuízo dos direitos adquiridos por terceiros de boa-fé, a inobservância do disposto no n.º 4 implica a nulidade da eleição ou designação para o correspondente cargo e a punição com pena não inferior à de multa.
 
 8 - A inobservância do disposto nos n.os 2, 5 e 6 implica a punição com pena não inferior à de multa.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

@@ -2,6 +2,10 @@
 
 1 - As sociedades de revisores oficiais de contas podem ser sócias de outras sociedades de revisores oficiais de contas e podem associar-se entre si, constituindo consórcios, agrupamentos complementares de empresas, agrupamentos europeus de interesse económico ou outras formas de associação, com vista ao exercício em comum de atividades que se integrem no seu objeto, ficando tais associações sujeitas ao presente Estatuto e demais normas legais e regulamentares aplicáveis.
 
-2 - A revisão legal das contas é efetuada e a competente certificação legal de contas é emitida sempre pela sociedade de revisores oficiais de contas participante na forma de associação.
+2 - No exercício das atividades referidas no número anterior, as entidades ou outras formas de associação são obrigatoriamente representadas por representante, revisor oficial de contas, de sociedades de revisores oficiais de contas suas agrupadas ou associadas.
 
-3 - As sociedades de revisores oficiais de contas podem ainda participar em sociedades de direito nacional que tenham por objeto exclusivo a prestação dos serviços a que se refere a alínea c) do artigo 48.º
+3 - A revisão legal das contas é efetuada e a competente certificação legal de contas é emitida sempre pela sociedade de revisores oficiais de contas participante na forma de associação.
+
+4 - As sociedades de revisores oficiais de contas podem ainda participar em sociedades de direito nacional que tenham por objeto exclusivo a prestação dos serviços a que se refere a alínea c) do artigo 48.º
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

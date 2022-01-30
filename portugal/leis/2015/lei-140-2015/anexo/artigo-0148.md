@@ -6,7 +6,7 @@ a) Apresentar idoneidade e qualificação profissional adequadas para o exercíc
 
 b) Estar no pleno gozo dos direitos civis e políticos;
 
-c) Ser titular de um grau académico de licenciado pré-Bolonha, mestre ou doutor, ou de um grau académico superior estrangeiro que tenha sido declarado equivalente a um daqueles graus ou reconhecido como produzindo os efeitos de um daqueles graus;
+c) Ser titular de um grau académico de licenciado, mestre ou doutor, ou de um grau académico superior estrangeiro que tenha sido declarado equivalente a um daqueles graus ou reconhecido como produzindo os efeitos de um daqueles graus;
 
 d) Realizar com aproveitamento o exame de admissão à Ordem;
 
@@ -16,9 +16,9 @@ e) Realizar com aproveitamento o estágio a que se referem os artigos 155.º e s
 
 a) Não ter sido condenado, nos últimos 10 anos, por sentença transitada em julgado, pela prática de crime doloso contra a vida, a integridade física, a liberdade das pessoas ou que seja gravemente lesivo da honra ou do património alheios ou de valores equivalentes, ou por crime de falsificação e falsidade, de usurpação de funções, contra a realização da justiça, crime cometido no exercício de funções públicas, crime fiscal, crime especificamente relacionado com o exercício de atividades de supervisão de auditoria, seguradoras, financeiras, bancárias, crime previsto no Código das Sociedades Comerciais, ou crime de natureza económico-financeira, tal como definido no artigo 1.º da Lei n.º 36/94, de 29 de setembro, alterada pelo Decreto-Lei n.º 325/95, de 2 de dezembro, e pelas Leis n.os 90/99, de 10 de julho, 101/2001, de 25 de agosto, 5/2002, de 11 de janeiro, e 32/2010, de 2 de setembro;
 
-b) Não ter sido objeto de condenação definitiva em processo contraordenacional pela prática de infrações a normas que regem a atividade da supervisão de auditoria, das instituições de crédito, das sociedades financeiras e das sociedades gestoras de fundos de pensões, bem como das normas que regem o mercado de valores mobiliários e a atividade seguradora ou resseguradora, incluindo a mediação de seguros ou resseguros;
+b) Não ter sido objeto de condenação definitiva em processo contraordenacional, nos últimos 10 anos, pela prática de infrações das normas relativas a auditores ou que regem a atividade das instituições de crédito, das sociedades financeiras e das sociedades gestoras de fundos de pensões, bem como das normas que regem o mercado de valores mobiliários e a atividade seguradora ou resseguradora, incluindo a mediação de seguros ou resseguros;
 
-c) Não existirem registos de violação, nos últimos cinco anos, das normas ou dos princípios éticos que regem o exercício da profissão, estabelecidos na lei ou no Código de Ética da Ordem, e em especial dos princípios de integridade, objetividade, competência profissional e independência;
+c) Não existirem registos de violação, nos últimos cinco anos, das normas legais ou dos princípios éticos que regem o exercício da profissão;
 
 d) Não existir registo de infrações de regras disciplinares, deontológicas ou de conduta profissional, no âmbito de atividades profissionais reguladas;
 
@@ -45,3 +45,5 @@ f) Demonstrar, nos últimos cinco anos, incapacidade para decidir de forma ponde
 g) Revelar, por qualquer modo, tendência para a adoção de comportamentos suscetíveis de pôr em causa a confiança das entidades destinatárias da auditoria.
 
 4 - A apreciação dos requisitos referidos no n.º 1 pode ser objeto de regulamentação pela CMVM, ouvida a Ordem dos Revisores Oficiais de Contas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

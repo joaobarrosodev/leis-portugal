@@ -2,7 +2,7 @@
 
 1 - O exame de admissão à Ordem consta de provas escritas e orais, a efetuar perante um júri.
 
-2 - A composição e nomeação do júri, bem como as matérias, os trâmites e, em geral, a regulamentação do exame, são fixados no regulamento de inscrição e de exame.
+2 - A composição e nomeação do júri, bem como as matérias, os trâmites e, em geral, a regulamentação do exame, são fixados no regulamento de exame e de inscrição.
 
 3 - A prova de conhecimentos teóricos incluída no exame deve abranger, pelo menos, as seguintes matérias:
 
@@ -22,7 +22,7 @@ g) Auditoria e qualificações profissionais;
 
 h) Requisitos legais e normas profissionais relativos à revisão legal das contas e aos revisores oficiais de contas;
 
-i) Normas internacionais de auditoria, tal como definidas na alínea k) do artigo 2.º do Regime Jurídico de Supervisão de Auditoria;
+i) Normas internacionais de auditoria, normas internacionais de controlo de qualidade e outras normas internacionais;
 
 j) Ética e deontologia profissional e independência.
 
@@ -45,3 +45,5 @@ g) Economia empresarial, geral e financeira;
 h) Matemática e estatística;
 
 i) Princípios básicos da gestão financeira das empresas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

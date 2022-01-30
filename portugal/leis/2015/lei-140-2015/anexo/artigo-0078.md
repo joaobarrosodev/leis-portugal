@@ -1,6 +1,4 @@
-###### Artigo 78.º
-
-Preparação para a revisão legal das contas de entidades de interesse público e avaliação das ameaças à independência
+###### Artigo 78.º — Preparação para a revisão legal das contas de entidades de interesse público e avaliação das ameaças à independência
 
 1 - Antes de aceitar ou continuar um trabalho de revisão legal das contas de uma entidade de interesse público, o revisor oficial de contas ou a sociedade de revisores oficiais de contas avalia e documenta, para além do disposto no artigo 73.º, os seguintes elementos:
 
@@ -12,6 +10,12 @@ c) Sem prejuízo das regras legais relativas a branqueamento de capitais e finan
 
 2 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas:
 
-a) Pronunciam-se anualmente por escrito ao órgão de fiscalização, através de parecer cujo conteúdo acautele o previsto no número seguinte sobre a independência do revisor oficial de contas, da sociedade de revisores oficiais de contas e dos seus sócios, diretores de primeira linha e diretores que executam a revisão legal das contas relativamente à entidade auditada;
+a) Confirma anualmente, por escrito, ao órgão de fiscalização a sua independência relativamente à entidade auditada, bem como a dos seus sócios, dirigentes de topo e outros dirigentes que executem a revisão legal de contas;
 
-b) Debatem com o órgão de fiscalização as ameaças à sua independência e as salvaguardas aplicadas para mitigar essas ameaças, conforme documentadas nos termos do n.º 1.
+b) Debate com o órgão de fiscalização as ameaças à sua independência e as salvaguardas aplicadas para mitigar essas ameaças, conforme documentadas nos termos do n.º 1;
+
+c) Comunica anualmente ao órgão de fiscalização todos os serviços distintos de auditoria prestados à entidade auditada, à sua empresa-mãe ou às entidades sob o seu controlo.
+
+3 - As comunicações a que se referem as alíneas a) e c) do número anterior são efetuadas antes da emissão da certificação legal de contas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

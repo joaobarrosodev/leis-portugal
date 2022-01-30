@@ -2,9 +2,9 @@
 
 1 - Apenas podem ser registadas como sociedades de revisores oficiais de contas as entidades que satisfaçam os seguintes requisitos:
 
-a) A maioria do capital social e dos direitos de voto deve pertencer sempre a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados membros, podendo o demais ser detido por qualquer pessoa singular ou coletiva;
+a) A maioria do capital e dos direitos de voto deve pertencer sempre a revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados-Membros, com a inscrição ativa na respetiva lista, podendo as demais participações de capital e demais direitos de voto ser detidos por qualquer pessoa singular ou coletiva;
 
-b) A maioria dos membros dos órgãos de gestão devem ser revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados membros;
+b) A maioria dos membros dos órgãos de gestão devem ser revisores oficiais de contas, sociedades de revisores oficiais de contas, auditores ou entidades de auditoria de Estados-Membros, com a inscrição ativa na respetiva lista;
 
 c) A sociedade de revisores oficiais de contas deve cumprir o requisito de idoneidade fixado para os revisores oficiais de contas.
 
@@ -18,10 +18,12 @@ c) A sociedade de revisores oficiais de contas deve cumprir o requisito de idone
 
 6 - Aos sócios não revisores oficiais de contas aplica-se o regime legal e regulamentar da Ordem, exceto as disposições que impliquem o efetivo exercício de funções de interesse público.
 
-7 - As sociedades de revisores oficiais de contas podem associar-se entre si constituindo consórcios, agrupamentos complementares de empresas, agrupamentos europeus de interesse económico ou outras formas de associação, com vista ao exercício em comum de atividades que se integrem no seu objeto, ficando tais associações sujeitas ao presente Estatuto e demais normas legais e regulamentares aplicáveis.
+7 - (Revogado.)
 
-8 - No exercício das atividades referidas no número anterior as entidades ou outras formas de associação são obrigatoriamente representadas por representante, revisor oficial de contas, de sociedades de revisores oficiais de contas suas agrupadas ou associadas.
+8 - (Revogado.)
 
-9 - Exclui-se o exercício de revisão legal de contas e a emissão da competente certificação legal, a qual é sempre exercida pela sociedade participante na forma de associação.
+9 - (Revogado.)
 
-10 - As sociedades de revisores oficiais de contas podem ainda participar em sociedades de direito nacional que tenham por objeto exclusivo a prestação dos serviços a que se refere a alínea c) do artigo 48.º
+10 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

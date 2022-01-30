@@ -39,3 +39,5 @@ h) Se os documentos e as informações do arquivo de auditoria selecionados para
 6 - O revisor oficial de contas responsável pelo controlo interno debate os resultados da sua revisão com o revisor oficial de contas ou com o sócio principal da sociedade de revisores oficiais de contas, devendo esta estabelecer procedimentos para resolver qualquer divergência entre o sócio principal e o revisor oficial de contas que realizou o controlo de qualidade interno.
 
 7 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas e o revisor oficial de contas responsável pelo controlo mantêm um registo dos resultados do controlo de qualidade interno, juntamente com as considerações subjacentes a esses resultados.
+
+> Revogado pelo/a Artigo 21.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30

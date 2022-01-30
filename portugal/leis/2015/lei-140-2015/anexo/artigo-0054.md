@@ -4,18 +4,28 @@
 
 2 - Nas entidades de interesse público, o período máximo de exercício de funções de revisão legal das contas pelo sócio responsável pela orientação ou execução direta da revisão legal das contas é de sete anos, a contar da sua primeira designação, podendo vir a ser novamente designado depois de decorrido um período mínimo de três anos.
 
-3 - Nas entidades de interesse público, o período mínimo inicial do exercício de funções de revisão legal das contas pelo revisor oficial de contas ou pela sociedade de revisores oficiais de contas é de dois anos e o período máximo é de dois ou três mandatos, consoante sejam, respetivamente, de quatro ou três anos.
+3 - Nas entidades de interesse público, o mandato inicial para o exercício de funções de revisão legal de contas pelo revisor oficial de contas não pode ser inferior a dois anos, sendo a sua duração máxima de 10 anos.
 
-4 - O período máximo de exercício de funções do revisor oficial de contas ou das sociedades de revisores oficiais de contas na mesma entidade de interesse público pode ser excecionalmente prorrogado até um máximo de 10 anos, desde que tal prorrogação seja aprovada pelo órgão competente, sob proposta fundamentada do órgão de fiscalização.
+4 - (Revogado.)
 
-5 - Na proposta do órgão de fiscalização referida no número anterior são ponderadas expressamente as condições de independência do revisor oficial de contas ou das sociedades de revisores oficiais de contas e as vantagens e custos da sua substituição.
+5 - (Revogado.)
 
-6 - Após o exercício de funções pelo período máximo a que se refere o n.º 3, o revisor oficial de contas ou a sociedade de revisores oficiais de contas só podem ser novamente designados após decurso de um período mínimo de quatro anos.
+6 - (Revogado.)
 
-7 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas que exerça funções de revisão legal das contas numa entidade de interesse público cria um mecanismo adequado de rotação gradual dos quadros superiores envolvidos na revisão legal das contas que inclua, pelo menos, as pessoas registadas como revisor oficial de contas, nos termos previstos no Regulamento (UE) n.º 537/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014.
+7 - O revisor oficial de contas que exerça funções de revisão legal de contas numa entidade de interesse público cria um mecanismo adequado de rotação gradual dos quadros superiores envolvidos na revisão legal de contas que inclua, pelo menos:
+
+a) As pessoas registadas como revisor oficial de contas;
+
+b) As pessoas que desempenhem funções na coordenação do plano de trabalhos, de revisão do trabalho desenvolvido e de gestão da relação com o cliente;
+
+c) O revisor de controlo de qualidade do trabalho; e
+
+d) Os especialistas ou peritos do revisor oficial de contas que desempenhem funções equivalentes às descritas na alínea b).
 
 8 - Para efeitos do disposto nos n.os 2 e 3, a contagem dos prazos é calculada a partir do primeiro exercício financeiro abrangido pelo vínculo contratual pelo qual o revisor oficial de contas ou a sociedade de revisores oficiais de contas foi designado pela primeira vez para a realização das revisões legais de contas consecutivas da mesma entidade de interesse público.
 
 9 - Quando o revisor oficial de contas ou a sociedade de revisores oficiais de contas exerça funções de auditoria desde data anterior ao ano de reconhecimento da entidade auditada como entidade de interesse público, a contagem da duração da prestação de funções de auditoria, para efeitos do disposto nos n.os 2 e 3, tem início a partir da data de reconhecimento da entidade como entidade de interesse público.
 
 10 - Para efeitos do disposto nos n.os 2 e 3, em caso de incerteza quanto à data em que o revisor oficial de contas ou a sociedade de revisores oficiais de contas iniciou o exercício das suas funções de revisão legal das contas de uma dada entidade de interesse público, o revisor oficial de contas ou a sociedade de revisores oficiais de contas comunica imediatamente tais incertezas à CMVM, à qual compete determinar a data relevante.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
