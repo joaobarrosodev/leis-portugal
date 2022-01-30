@@ -6,9 +6,11 @@
 
 3 - Em caso de negligência, o montante máximo da coima é reduzido a metade.
 
-4 - A instrução dos processos de contra-ordenações previstas nos números anteriores é da competência, relativamente a cada entidade, da autoridade encarregue da supervisão do respectivo sector.
+4 - A instrução dos processos e a aplicação de sanções pelas contraordenações previstas nos números anteriores é da competência, relativamente a cada entidade, da autoridade encarregue da supervisão do respetivo setor.
 
-5 - Compete ao Ministro das Finanças a aplicação das sanções previstas nos n.os 1 a 3.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-30
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
