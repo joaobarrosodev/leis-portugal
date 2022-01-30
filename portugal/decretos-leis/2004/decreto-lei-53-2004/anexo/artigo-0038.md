@@ -10,7 +10,7 @@ b) Na conservatória do registo comercial, se houver quaisquer factos relativos 
 
 c) Na entidade encarregada de outro registo público a que o devedor esteja eventualmente sujeito.
 
-3 - Sem prejuízo do disposto no n.º 5 do artigo 43.º do Código de Registo Predial, a declaração de insolvência é ainda inscrita no registo predial, relativamente aos bens que integrem a massa insolvente, com base em certidão judicial da declaração de insolvência transitada em julgado, se o serviço de registo não conseguir aceder à informação necessária por meios electrónicos, e em declaração do administrador da insolvência que identifique os bens.
+3 - A declaração de insolvência é ainda inscrita no registo predial, comercial e automóvel relativamente aos bens ou direitos que integrem a massa insolvente, com base em certidão judicial da declaração de insolvência transitada em julgado, se o serviço de registo não conseguir aceder à informação necessária por meios eletrónicos, e em declaração do administrador da insolvência que identifique os bens ou direitos.
 
 4 - O registo previsto no número anterior, quando efectuado provisoriamente por natureza, é feito com base nas informações incluídas na página informática do tribunal, nos termos da alínea b) do n.º 6, e na declaração do administrador da insolvência que identifique os bens.
 
@@ -35,6 +35,8 @@ c) Comunica a declaração de insolvência ao Banco de Portugal para que este pr
 11 - Sem prejuízo do disposto no n.º 9, a publicação regulada no n.º1 do artigo 28.º do Regulamento (UE) n.º 2015/848 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, é determinada oficiosamente pelos competentes serviços de registo se o devedor for titular de estabelecimento situado em Portugal.
 
 12 - O registo previsto no n.º 2 deve ainda conter os factos referidos no n.º 2 do artigo 24.º do Regulamento (UE) 2015/848, do Parlamento Europeu e do Conselho, de 20 de maio de 2015.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 169.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 

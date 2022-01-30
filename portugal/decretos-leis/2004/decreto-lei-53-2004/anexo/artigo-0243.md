@@ -8,8 +8,10 @@ b) Se apure a existência de alguma das circunstâncias referidas nas alíneas b
 
 c) A decisão do incidente de qualificação da insolvência tiver concluído pela existência de culpa do devedor na criação ou agravamento da situação de insolvência.
 
-2 - O requerimento apenas pode ser apresentado dentro do ano seguinte à data em que o requerente teve ou poderia ter tido conhecimento dos fundamentos invocados, devendo ser oferecida logo a respectiva prova.
+2 - O requerimento apenas pode ser apresentado dentro dos seis meses seguintes à data em que o requerente teve ou poderia ter tido conhecimento dos fundamentos invocados, devendo ser oferecida logo a respetiva prova.
 
 3 - Quando o requerimento se baseie nas alíneas a) e b) do n.º 1, o juiz deve ouvir o devedor, o fiduciário e os credores da insolvência antes de decidir a questão; a exoneração é sempre recusada se o devedor, sem motivo razoável, não fornecer no prazo que lhe seja fixado informações que comprovem o cumprimento das suas obrigações, ou, devidamente convocado, faltar injustificadamente à audiência em que deveria prestá-las.
 
 4 - O juiz, oficiosamente ou a requerimento do devedor ou do fiduciário, declara também encerrado o incidente logo que se mostrem integralmente satisfeitos todos os créditos sobre a insolvência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11

@@ -1,3 +1,9 @@
 ###### Artigo 169.º — Prazo para a liquidação
 
-A requerimento de qualquer interessado, o juiz decretará a destituição, com justa causa, do administrador da insolvência, caso o processo de insolvência não seja encerrado no prazo de um ano contado da data da assembleia de apreciação do relatório, ou no final de cada período de seis meses subsequente, salvo havendo razões que justifiquem o prolongamento.
+A requerimento de qualquer interessado, o juiz decreta a destituição, com justa causa, do administrador da insolvência:
+
+a) Caso o processo de insolvência não seja encerrado no prazo de um ano contado da data da assembleia de apreciação do relatório, ou no final de cada período de seis meses subsequente, salvo havendo razões que justifiquem o prolongamento;
+
+b) Caso o administrador da insolvência não apresente o plano de liquidação previsto na parte final do n.º 1 do artigo 158.º ou o incumpra com culpa grave.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11

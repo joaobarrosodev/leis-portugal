@@ -12,13 +12,17 @@ c) Declarar essas pessoas inibidas para o exercício do comércio durante um per
 
 d) Determinar a perda de quaisquer créditos sobre a insolvência ou sobre a massa insolvente detidos pelas pessoas afectadas pela qualificação e a sua condenação na restituição dos bens ou direitos já recebidos em pagamento desses créditos.
 
-e) Condenar as pessoas afetadas a indemnizarem os credores do devedor declarado insolvente no montante dos créditos não satisfeitos, até às forças dos respetivos patrimónios, sendo solidária tal responsabilidade entre todos os afetados.
+e) Condenar as pessoas afetadas a indemnizarem os credores do devedor declarado insolvente até ao montante máximo dos créditos não satisfeitos, considerando as forças dos respetivos patrimónios, sendo tal responsabilidade solidária entre todos os afetados.
 
 3 - A inibição para o exercício do comércio tal como a inibição para a administração de patrimónios alheios são oficiosamente registadas na conservatória do registo civil, e bem assim, quando a pessoa afetada for comerciante em nome individual, na conservatória do registo comercial, com base em comunicação eletrónica ou telemática da secretaria, acompanhada de extrato da sentença.
 
 4 - Ao aplicar o disposto na alínea e) do n.º 2, o juiz deve fixar o valor das indemnizações devidas ou, caso tal não seja possível em virtude de o tribunal não dispor dos elementos necessários para calcular o montante dos prejuízos sofridos, os critérios a utilizar para a sua quantificação, a efetuar em liquidação de sentença.
 
+> Nota: [Artigo 2.º, Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547) A presente redação da alínea b) do n.º 2, é posterior à Declaração de Inconstitucionalidade proferida pelo Acórdão do Tribunal Constitucional n.º 173/2009, de 4 de maio.
+
 > Nota: [Acórdão do Tribunal Constitucional n.º 173/2009 - Diário da República n.º 85/2009, Série I de 2009-05-04](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/173-2009-608002) Declarada, com força obrigatória geral, a inconstitucionalidade da al. b) do n.º 2 do art. 189.º do Código da Insolvência e da Recuperação de Empresas, na medida em que impõe que o juiz, na sentença que qualifique a insolvência como culposa, decrete a inabilitação do administrador da sociedade comercial declarada insolvente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 

@@ -84,7 +84,7 @@
 
 [Artigo 17.º-D — Tramitação subsequente](anexo/artigo-0017-d.md)
 
-[Artigo 17.º-E — Efeitos](anexo/artigo-0017-e.md)
+[Artigo 17.º-E — Suspensão das medidas de execução](anexo/artigo-0017-e.md)
 
 [Artigo 17.º-F — Conclusão das negociações com a aprovação de plano de recuperação conducente à revitalização da empresa](anexo/artigo-0017-f.md)
 
@@ -177,6 +177,8 @@
 [Artigo 46.º — Conceito de massa insolvente](anexo/artigo-0046.md)
 
 [Artigo 47.º — Conceito de credores da insolvência e classes de créditos sobre a insolvência](anexo/artigo-0047.md)
+
+[Artigo 47.º-A — Créditos compensatórios](anexo/artigo-0047-a.md)
 
 [Artigo 48.º — Créditos subordinados](anexo/artigo-0048.md)
 
@@ -594,7 +596,7 @@
 
 [Artigo 222.º-D — Tramitação subsequente](anexo/artigo-0222-d.md)
 
-[Artigo 222.º-E — Efeitos](anexo/artigo-0222-e.md)
+[Artigo 222.º-E — Suspensão das medidas de execução](anexo/artigo-0222-e.md)
 
 [Artigo 222.º-F — Conclusão das negociações com a aprovação de acordo de pagamento](anexo/artigo-0222-f.md)
 
@@ -652,7 +654,11 @@
 
 [Artigo 241.º — Funções](anexo/artigo-0241.md)
 
+[Artigo 241.º-A — Liquidação superveniente](anexo/artigo-0241-a.md)
+
 [Artigo 242.º — Igualdade dos credores](anexo/artigo-0242.md)
+
+[Artigo 242.º-A — Prorrogação do período de cessão](anexo/artigo-0242-a.md)
 
 [Artigo 243.º — Cessação antecipada do procedimento de exoneração](anexo/artigo-0243.md)
 
@@ -664,7 +670,9 @@
 
 [Artigo 247.º — Publicação e registo](anexo/artigo-0247.md)
 
-[Artigo 248.º — Apoio judiciário](anexo/artigo-0248.md)
+[Artigo 248.º — Custas](anexo/artigo-0248.md)
+
+[Artigo 248.º-A — Valor da causa](anexo/artigo-0248-a.md)
 
 ### Capítulo II — Insolvência de não empresários e titulares de pequenas empresas
 

@@ -20,9 +20,9 @@ g) Prosseguido, no seu interesse pessoal ou de terceiro, uma exploração defici
 
 h) Incumprido em termos substanciais a obrigação de manter contabilidade organizada, mantido uma contabilidade fictícia ou uma dupla contabilidade ou praticado irregularidade com prejuízo relevante para a compreensão da situação patrimonial e financeira do devedor;
 
-i) Incumprido, de forma reiterada, os seus deveres de apresentação e de colaboração até à data da elaboração do parecer referido no n.º 2 do artigo 188.º
+i) Incumprido, de forma reiterada, os seus deveres de apresentação e de colaboração previstos no artigo 83.º até à data da elaboração do parecer referido no n.º 6 do artigo 188.º
 
-3 - Presume-se a existência de culpa grave quando os administradores, de direito ou de facto, do devedor que não seja uma pessoa singular tenham incumprido:
+3 - Presume-se unicamente a existência de culpa grave quando os administradores, de direito ou de facto, do devedor que não seja uma pessoa singular tenham incumprido:
 
 a) O dever de requerer a declaração de insolvência;
 
@@ -31,3 +31,5 @@ b) A obrigação de elaborar as contas anuais, no prazo legal, de submetê-las �
 4 - O disposto nos n.os 2 e 3 é aplicável, com as necessárias adaptações, à actuação de pessoa singular insolvente e seus administradores, onde a isso não se opuser a diversidade das situações.
 
 5 - Se a pessoa singular insolvente não estiver obrigada a apresentar-se à insolvência, esta não será considerada culposa em virtude da mera omissão ou retardamento na apresentação, ainda que determinante de um agravamento da situação económica do insolvente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11

@@ -2,7 +2,7 @@
 
 1 - Não havendo motivo para indeferimento liminar, é proferido o despacho inicial, na assembleia de apreciação do relatório, ou nos 10 dias subsequentes a esta ou ao decurso dos prazos previstos no n.º 4 do artigo 236.º
 
-2 - O despacho inicial determina que, durante os cinco anos subsequentes ao encerramento do processo de insolvência, neste capítulo designado período da cessão, o rendimento disponível que o devedor venha a auferir se considera cedido a entidade, neste capítulo designada fiduciário, escolhida pelo tribunal de entre as inscritas na lista oficial de administradores da insolvência, nos termos e para os efeitos do artigo seguinte.
+2 - O despacho inicial determina que, durante os três anos subsequentes ao encerramento do processo de insolvência, neste capítulo designado por período da cessão, o rendimento disponível que o devedor venha a auferir se considera cedido a entidade, neste capítulo designada por fiduciário, escolhida pelo tribunal de entre as inscritas na lista oficial de administradores da insolvência, nos termos e para os efeitos do artigo seguinte.
 
 3 - Integram o rendimento disponível todos os rendimentos que advenham a qualquer título ao devedor, com exclusão:
 
@@ -31,5 +31,7 @@ e) Não fazer quaisquer pagamentos aos credores da insolvência a não ser atrav
 5 - A cessão prevista no n.º 2 prevalece sobre quaisquer acordos que excluam, condicionem ou por qualquer forma limitem a cessão de bens ou rendimentos do devedor.
 
 6 - Sendo interposto recurso do despacho inicial, a realização do rateio final só determina o encerramento do processo depois de transitada em julgado a decisão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

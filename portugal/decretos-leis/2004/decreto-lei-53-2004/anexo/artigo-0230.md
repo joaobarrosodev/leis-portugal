@@ -12,7 +12,11 @@ d) Quando o administrador da insolvência constate a insuficiência da massa ins
 
 e) Quando este ainda não haja sido declarado, no despacho inicial do incidente de exoneração do passivo restante referido na alínea b) do artigo 237.º
 
+f) Após o encerramento da liquidação, quando não haja lugar à realização do rateio final, por a massa insolvente ter sido consumida pelas respetivas dívidas.
+
 2 - A decisão de encerramento do processo é notificada aos credores e objecto da publicidade e do registo previstos nos artigos 37.º e 38.º, com indicação da razão determinante.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 

@@ -22,6 +22,8 @@ f) O auto é assinado por quem presenciou a diligência e pelo possuidor ou dete
 
 5 - À desocupação de casa de habitação onde resida habitualmente o insolvente é aplicável o disposto no artigo 862.º do Código de Processo Civil.
 
-6 - As somas recebidas em dinheiro pelo administrador da insolvência, ressalvadas as estritamente indispensáveis às despesas correntes de administração, devem ser imediatamente depositadas em instituição de crédito escolhida pelo administrador da insolvência.
+6 - As somas recebidas em dinheiro pelo administrador da insolvência devem ser imediatamente depositadas em conta bancária titulada pela massa insolvente, em instituição de crédito escolhida pelo administrador da insolvência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01

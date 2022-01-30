@@ -12,9 +12,11 @@
 
 6 - O despacho saneador tem, quanto aos créditos reconhecidos, a forma e o valor de sentença, que os declara verificados e os gradua em harmonia com as disposições legais.
 
-7 - Se a verificação de alguns créditos necessitar de produção de prova, a graduação de todos os créditos tem lugar na sentença final, a menos que o juiz considere que as impugnações sob apreciação, dado o seu montante ou natureza, não impedem a prolação imediata, observando-se o disposto no n.º 1 do artigo 180.º
+7 - Os créditos cuja verificação ou graduação necessite de produção de prova são provisoriamente verificados e graduados nos termos do número anterior, observando-se o disposto no n.º 1 do artigo 180.º
 
 8 - Caso o juiz entenda que não se mostra adequado realizar a tentativa de conciliação, profere de imediato o despacho previsto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 

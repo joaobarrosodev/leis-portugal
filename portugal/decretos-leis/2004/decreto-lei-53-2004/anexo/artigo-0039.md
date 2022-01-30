@@ -22,7 +22,7 @@ a) O devedor não fica privado dos poderes de administração e disposição do 
 
 b) O processo de insolvência é declarado findo logo que a sentença transite em julgado, sem prejuízo da tramitação até final do incidente limitado de qualificação da insolvência;
 
-c) O administrador da insolvência limita a sua actividade à elaboração do parecer a que se refere o n.º 2 do artigo 188.º;
+c) O administrador da insolvência limita a sua atividade à elaboração do parecer a que se refere o n.º 6 do artigo 188.º;
 
 d) Após o respectivo trânsito em julgado, qualquer legitimado pode instaurar a todo o tempo novo processo de insolvência, mas o prosseguimento dos autos depende de que seja depositado à ordem do tribunal o montante que o juiz razoavelmente entenda necessário para garantir o pagamento das custas e das dívidas previsíveis da massa insolvente, aplicando-se o disposto nos n.os 4 e 5.
 
@@ -31,6 +31,8 @@ d) Após o respectivo trânsito em julgado, qualquer legitimado pode instaurar a
 9 - Para os efeitos previstos no n.º 1, presume-se a insuficiência da massa quando o património do devedor seja inferior a (euro) 5000.
 
 10 - Sendo o devedor uma sociedade comercial, aplica-se-lhe, com as necessárias adaptações, o disposto no n.º 4 do artigo 234.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2012 - Diário da República n.º 79/2012, Série I de 2012-04-20](https://diariodarepublica.pt/dr/detalhe/lei/16-2012-552804), em vigor a partir de 2012-05-20
 

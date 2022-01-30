@@ -18,7 +18,9 @@ g) Tratando-se de sociedade compreendida em consolidação de contas, relatório
 
 h) Relatórios e contas especiais e informações trimestrais e semestrais, em base individual e consolidada, reportados a datas posteriores à do termo do último exercício a cuja elaboração a sociedade devedora esteja obrigada nos termos do Código dos Valores Mobiliários e dos regulamentos da Comissão do Mercado de Valores Mobiliários;
 
-i) Mapa de pessoal que o devedor tenha ao serviço.
+i) Documento em que se identificam as sociedades comerciais com as quais o devedor se encontre em relação de domínio ou de grupo nos termos do Código das Sociedades Comerciais ou que sejam consideradas empresas associadas nos termos do disposto no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, e, se for o caso, identificando os processos em que seja requerida ou tenha sido declarada a sua insolvência;
+
+j) Mapa de pessoal que o devedor tenha ao serviço.
 
 2 - O devedor deve ainda:
 
@@ -29,5 +31,7 @@ b) Justificar a não apresentação ou a não conformidade de algum dos document
 c) (Revogada).
 
 3 - Sem prejuízo de apresentação posterior, nos termos do disposto nos artigos 223.º e seguintes, a petição apresentada pelo devedor pode ser acompanhada de um plano de insolvência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15
