@@ -1,0 +1,7 @@
+###### Artigo 8.º — Atraso na adoção do orçamento da União
+
+1. Se o orçamento da União não tiver sido adotado no início do exercício orçamental, os pagamentos mensais a que se refere o artigo 21.º do Regulamento (UE) 2021/2116 e os pagamentos intercalares a que se refere o artigo 32.º desse regulamento serão realizados proporcionalmente às dotações autorizadas enquanto percentagem das declarações de despesas recebidas de cada Estado-Membro, para o FEAGA e para o FEADER, respetivamente, e no respeito dos limites fixados no artigo 16.º do Regulamento (UE, Euratom) 2018/1046.
+
+A Comissão tem em conta os saldos ainda não reembolsados aos Estados-Membros nas decisões relativas a reembolsos ulteriores.
+
+2. Quanto ao FEADER, se o orçamento da União não tiver sido adotado até ao início do exercício orçamental, no caso das autorizações orçamentais a que se refere o artigo 29.º do Regulamento (UE) 2021/2116, as primeiras prestações anuais após a adoção dos planos estratégicos da PAC apresentados pelos Estados-Membros devem respeitar a ordem de adoção desses planos. As autorizações orçamentais para as prestações anuais ulteriores devem seguir a ordem dos planos estratégicos da PAC apresentados pelos Estados-Membros que tenham esgotado as autorizações respetivas. Se as dotações de autorização disponíveis forem limitadas, a Comissão pode atribuir autorizações anuais parciais para os planos estratégicos da PAC dos Estados-Membros. O saldo restante desses planos apenas pode ser coberto quando estiverem disponíveis dotações de autorização adicionais.
