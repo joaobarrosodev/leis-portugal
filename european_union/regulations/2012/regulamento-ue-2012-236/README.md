@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-03-24 | Regulamento (UE) n. ° 236/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012 |
 | 2014-09-17 | REGULAMENTO (UE) N. o 909/2014 |
+| 2022-01-31 | REGULAMENTO DELEGADO (UE) 2022/27 |
