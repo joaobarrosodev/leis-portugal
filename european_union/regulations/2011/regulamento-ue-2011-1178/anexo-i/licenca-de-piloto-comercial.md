@@ -6,33 +6,33 @@ a) Privilégios. Os privilégios de um titular de uma CPL, na categoria de aeron
 
 b) Condições. Um requerente de uma CPL deve ter cumprido os requisitos para a qualificação de classe ou de tipo da aeronave utilizada na prova de perícia.
 
-Um requerente de uma CPL deve demonstrar um nível de conhecimentos adequado aos privilégios concedidos nas seguintes matérias:
+Os requerentes da emissão de uma CPL devem demonstrar um nível de conhecimentos adequado aos privilégios concedidos nas seguintes matérias:
 
-— direito aéreo,
+a) Direito aéreo;
 
-— conhecimentos gerais sobre a aeronave — estrutura/sistemas/grupo motopropulsor,
+b) Conhecimentos gerais sobre a aeronave — célula/sistemas/motores;
 
-— conhecimentos gerais sobre a aeronave — instrumentação,
+c) Conhecimentos gerais sobre a aeronave — instrumentação;
 
-— massa e centragem,
+d) Massa e centragem;
 
-— performance,
+e) Performance;
 
-— planeamento e monitorização de voo,
+f) Planeamento e monitorização de voo;
 
-— performance humana,
+g) Performance humana;
 
-— meteorologia,
+h) Meteorologia;
 
-— navegação geral,
+i) Navegação geral;
 
-— radionavegação,
+j) Radionavegação;
 
-— procedimentos operacionais,
+k) Procedimentos operacionais;
 
-— princípios de voo,
+l) Princípios de voo; bem como
 
-— comunicações de acordo com as Regras de Voo à Vista (VFR).
+m) Comunicações.
 
 Um requerente de uma CPL deve ter realizado instrução de conhecimentos teóricos e instrução de voo numa ATO, em conformidade com o Apêndice 3 da presente parte.
 

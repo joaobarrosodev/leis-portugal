@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-12-21 | REGULAMENTO (UE) N. o 290/2012 e mais 10 atos |
 | 2021-01-12 | REGULAMENTO DE EXECUÇÃO (UE) 2020/359 e mais 2 atos |
 | 2021-09-08 | M15 |
+| 2022-01-31 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2227 |

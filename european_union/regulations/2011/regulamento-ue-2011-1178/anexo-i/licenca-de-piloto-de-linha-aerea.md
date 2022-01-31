@@ -6,9 +6,35 @@ a) Os privilégios de um titular de uma ATPL, na categoria de aeronaves adequada
 
 b) Os requerentes de uma ATPL devem ter cumprido os requisitos para a qualificação de tipo da aeronave utilizada na prova de perícia.
 
-a) Curso. Os requerentes de uma ATPL devem ter realizado um curso de formação numa ATO. O curso será um curso de formação integrado ou um curso modular, em conformidade com o Apêndice 3 da presente parte;
+Os requerentes de uma ATPL devem ter realizado um curso de formação numa ATO. O curso será um curso de formação integrada ou um curso modular, em conformidade com o apêndice 3 do presente anexo (Parte FCL);
 
-b) Exame. Os requerentes de uma ATPL devem demonstrar um nível de conhecimentos adequado aos privilégios concedidos nas seguintes matérias: — direito aéreo, — conhecimentos gerais sobre a aeronave – estrutura/sistemas/grupo motopropulsor, — conhecimentos gerais sobre a aeronave – instrumentação, — massa e centragem, — performance, — planeamento e monitorização de voo, — performance humana, — qeteorologia, — navegação geral; — radionavegação, — procedimentos operacionais, — princípios de voo, — qomunicações VFR, — comunicações IFR.
+Os requerentes da emissão de uma ATPL devem demonstrar um nível de conhecimentos adequado aos privilégios concedidos nas seguintes matérias:
+
+1) Direito aéreo;
+
+2) Conhecimentos gerais sobre a aeronave — célula/sistemas/motores;
+
+3) Conhecimentos gerais sobre a aeronave — instrumentação;
+
+4) Massa e centragem;
+
+5) Performance;
+
+6) Planeamento e monitorização de voo;
+
+7) Performance humana;
+
+8) Meteorologia;
+
+9) Navegação geral;
+
+10) Radionavegação;
+
+11) Procedimentos operacionais;
+
+12) Princípios de voo; bem como
+
+13) Comunicações.
 
 Quando o titular de uma ATPL(A) tenha anteriormente sido titular de uma MPL, os privilégios da licença estão limitados a operações multipiloto, excepto se o titular tiver cumprido o previsto em FCL.405.A, pontos b)2 e c), para operações monopiloto.
 

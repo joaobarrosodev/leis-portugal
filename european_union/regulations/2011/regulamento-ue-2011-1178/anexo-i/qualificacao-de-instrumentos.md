@@ -26,9 +26,27 @@ b) Ter realizado pelo menos 50 horas de tempo de voo de navegação como PIC em 
 
 c) Apenas helicópteros. Os requerentes que tenham realizado um curso de formação integrado ATP(H)/IR, ATP(H), CPL(H)/IR ou CPL(H) estão isentos dos requisitos da alínea b).
 
-a) Curso. Os requerentes de uma IR devem ter recebido um curso de conhecimentos teóricos e instrução de voo numa ATO. O curso será: 1. Um curso de formação integrado que inclui formação para a IR, em conformidade com o Apêndice 3 da presente parte; ou 2. Um curso modular, em conformidade com o Apêndice 6 da presente parte;
+Os requerentes da emissão de uma IR devem ter concluído um curso de conhecimentos teóricos e instrução de voo numa ATO. O curso será:
 
-b) Exame. Os requerentes devem demonstrar um nível de conhecimentos teóricos adequado aos privilégios concedidos nas seguintes matérias: — direito aéreo, — conhecimentos gerais sobre a aeronave – instrumentação, — planeamento e monitorização de voo, — *performance* humana, — meteorologia, — radionavegação, — comunicações IFR.
+1) Um curso de formação integrada que inclui formação para a IR, em conformidade com o apêndice 3 do presente anexo (Parte FCL); ou
+
+2) Um curso modular, em conformidade com o apêndice 6 do presente anexo (Parte FCL).
+
+Os requerentes devem demonstrar um nível de conhecimentos teóricos adequado aos privilégios concedidos nas seguintes matérias:
+
+1) Direito aéreo;
+
+2) Conhecimentos gerais sobre a aeronave — instrumentação;
+
+3) Planeamento e monitorização de voo;
+
+4) Performance humana;
+
+5) Meteorologia;
+
+6) Radionavegação; bem como
+
+7) Comunicações.
 
 a) Os requerentes de uma IR devem passar uma prova de perícia, em conformidade com o Apêndice 7 da presente parte, para demonstrar a sua aptidão para executarem os procedimentos e manobras pertinentes com um grau de competência adequado aos privilégios concedidos;
 
