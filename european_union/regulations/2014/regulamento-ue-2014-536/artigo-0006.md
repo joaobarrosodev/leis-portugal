@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Relatório de avaliação — Aspetos abrangidos pela parte I
 
-1. O Estado-Membro relator avalia o pedido tendo em conta os seguintes aspetos:
+1.
+
+O Estado-Membro relator avalia o pedido tendo em conta os seguintes aspetos:
 
 a) Se se trata efetivamente de um ensaio clínico com mínima intervenção, caso tal seja alegado pelo promotor;
 
@@ -10,7 +12,7 @@ i) benefícios esperados, tanto terapêuticos como em matéria de saúde públic
 
 — características dos medicamentos experimentais e conhecimentos sobre estes medicamentos,
 
-— pertinência do ensaio clínico, incluindo se os grupos de sujeitos que participam no ensaio representam a população a ser tratada ou, em caso negativo, a explicação e justificação prestada de acordo com o Anexo I, ponto 17, alínea y), do presente regulamento; o estado atual dos conhecimentos científicos; o facto de o ensaio clínico ter ou não sido recomendado ou imposto pelas autoridades reguladoras responsáveis pela avaliação e a autorização da introdução no mercado dos medicamentos; e, se for caso disso, eventuais pareceres formulados pelo Comité Pediátrico sobre um plano de investigação pediátrica nos termos do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/278d7ae0-0380-4df8-8eab-a9be14af845b.0018.02/DOC_1#E0002)),
+— pertinência do ensaio clínico, incluindo se os grupos de sujeitos que participam no ensaio representam a população a ser tratada ou, em caso negativo, a explicação e justificação prestada de acordo com o Anexo I, ponto 17, alínea y), do presente regulamento; o estado atual dos conhecimentos científicos; o facto de o ensaio clínico ter ou não sido recomendado ou imposto pelas autoridades reguladoras responsáveis pela avaliação e a autorização da introdução no mercado dos medicamentos; e, se for caso disso, eventuais pareceres formulados pelo Comité Pediátrico sobre um plano de investigação pediátrica nos termos do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5738ff88-db5c-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0002)),
 
 — fiabilidade e robustez dos dados produzidos no ensaio clínico, tendo em conta as abordagens estatísticas, a conceção do ensaio clínico e a metodologia, incluindo dimensão da amostra e aleatorização, comparador e parâmetros de avaliação final,
 
@@ -32,7 +34,9 @@ e) Exaustividade e adequação da brochura do investigador.
 
 2. O Estado-Membro relator deve elaborar um relatório de avaliação. A avaliação dos aspetos referidos no n.º 1 constitui a parte I do relatório de avaliação.
 
-3. O relatório de avaliação deve conter uma das seguintes conclusões relativamente aos aspetos abordados na sua parte I:
+3.
+
+O relatório de avaliação deve conter uma das seguintes conclusões relativamente aos aspetos abordados na sua parte I:
 
 a) A realização do ensaio clínico é aceitável tendo em conta os requisitos estabelecidos no presente regulamento;
 
@@ -42,7 +46,9 @@ c) A realização do ensaio clínico não é aceitável tendo em conta os requis
 
 4. O Estado-Membro relator deve apresentar através do portal da UE a parte I final do relatório de avaliação, incluindo a sua conclusão, ao promotor e aos outros Estados-Membros em causa no prazo de 45 dias a contar da data de validação.
 
-5. Para os ensaios clínicos que envolvem mais do que um Estado-Membro, o processo de avaliação inclui três fases:
+5.
+
+Para os ensaios clínicos que envolvem mais do que um Estado-Membro, o processo de avaliação inclui três fases:
 
 a) Uma fase de avaliação inicial levada a cabo pelo Estado-Membro relator no prazo de 26 dias a contar da data de validação;
 

@@ -2,7 +2,9 @@
 
 1. Para efeitos do presente regulamento, aplicam-se as definições de «medicamento», «medicamento radiofarmacêutico», «reação adversa», «reação adversa grave», «acondicionamento primário» e «embalagem externa» constantes respetivamente do artigo 1.º, pontos 2, 6, 11, 12, 23 e 24, da Diretiva 2001/83/CE.
 
-2. Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes definições:
+2.
+
+Para efeitos do presente regulamento, são igualmente aplicáveis as seguintes definições:
 
 1) «Estudo clínico»: qualquer investigação relacionada com seres humanos destinada: a) A descobrir ou verificar os efeitos clínicos, farmacológicos ou outros efeitos farmacodinâmicos de um ou mais medicamentos; b) A identificar quaisquer reações adversas a um ou mais medicamentos; ou c) A estudar a absorção, a distribuição, o metabolismo e a excreção de um ou mais medicamentos; com o objetivo de apurar a segurança e/ou eficácia desses medicamentos;
 
@@ -16,7 +18,7 @@
 
 6) «Prática clínica normal»: o regime de tratamento normalmente seguido para tratar, prevenir ou diagnosticar uma doença ou afeção;
 
-7) «Medicamento experimental de terapia avançada»: um medicamento experimental que constitui um medicamento de terapia avançada tal como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/278d7ae0-0380-4df8-8eab-a9be14af845b.0018.02/DOC_1#E0001));
+7) «Medicamento experimental de terapia avançada»: um medicamento experimental que constitui um medicamento de terapia avançada tal como definido no artigo 2.º, n.º 1, alínea a), do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/5738ff88-db5c-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 8) «Medicamento auxiliar»: um medicamento utilizado para as necessidades de um ensaio clínico tal como descritas no protocolo, mas não como medicamento experimental;
 
