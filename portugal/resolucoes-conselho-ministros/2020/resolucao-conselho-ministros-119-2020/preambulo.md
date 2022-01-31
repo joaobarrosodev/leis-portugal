@@ -32,13 +32,13 @@ Nos termos da alínea e) do n.º 1 do artigo 17.º do Decreto-Lei n.º 197/99, d
 
 1 - Autorizar, para o ano de 2021, a realização de despesa associada aos procedimentos aquisitivos, no âmbito dos Acordos Prévios de Aquisição celebrados nos termos da Decisão da Comissão Europeia de 18 de junho de 2020 [C(2020) 4192 final], até ao montante máximo de (euro) 174 000 000,00.
 
-2 - Autorizar a realização da despesa associada aos procedimentos aquisitivos referentes ao processo de vacinação, designadamente os relacionados com o armazenamento e a aquisição de vacinas, bem como com os artigos indispensáveis à sua administração, até ao montante máximo de (euro) 10 288 813,00.
+2 - Autorizar a realização da despesa associada aos procedimentos aquisitivos referentes ao processo de vacinação, designadamente os relacionados com o armazenamento e a aquisição de vacinas, bem como com os artigos indispensáveis à sua administração, até ao montante máximo de (euro) 21 500 000,00.
 
 3 - Determinar que os encargos referidos no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
 a) 2021 - (euro) 6 227 130,00;
 
-b) 2022 - (euro) 4 061 683,00.
+b) 2022 - (euro) 15 272 870,00.
 
 4 - Estabelecer que o montante fixado para o ano de 2022 pode ser acrescido do saldo apurado no ano que lhe antecede.
 
@@ -51,3 +51,5 @@ b) 2022 - (euro) 4 061 683,00.
 8 - Ratificar os atos praticados no âmbito da adesão do Estado Português ao procedimento europeu centralizado de aquisição de vacinas contra a doença COVID-19, bem como no âmbito dos procedimentos de aquisição relacionados com o processo de vacinação, e restantes atos inerentes à sua operacionalização.
 
 9 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 11/2022 - Diário da República n.º 18/2022, Série I de 2022-01-26](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-2022-178210554), em vigor a partir de 2022-01-31
