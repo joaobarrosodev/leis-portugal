@@ -1,6 +1,32 @@
 ###### Artigo 3.º
 
-1. Os Estados-membros determinarão que as sementes de:
+1.
+
+Os Estados-membros determinarão que as sementes de:
+
+*Brassica napus L. var. napobrassica (L.) Rchb.* *Brassica oleracea L. convar. acephala (DC.) Alef. var. medullosa Thell. + var. viridis L.*
+
+*Dactylis glomerata L.*
+
+*Festuca arundinacea Schreber* *Festuca pratensis Hudson*
+
+*Festuca rubra L. [**►M25**](http://publications.europa.eu/resource/celex/31992L0019) × Festulolium**◄***
+
+*Galega orientalis* Lam.*Galega oriental*
+
+*Lolium multiflorum Lam.* *Lolium perenne L.*
+
+*Lolium × hybridum* Hausskn
+
+*Phleum pratense L.* *Medicago sativa L.*
+
+*Medicago × varia T. Martyn*
+
+*Pisum arvense L.*
+
+*Raphanus sativus L. var. oleiformis Pers.*
+
+*Trifolium repens L.*
 
 e, a partir de 1 de Julho de 1971, de *Trifolium pratense L.*
 

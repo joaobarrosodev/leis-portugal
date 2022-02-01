@@ -1,4 +1,4 @@
-### II. SEMENTES DE BASE
+#### II. SEMENTES DE BASE
 
 Sem prejuízo das disposições abaixo indicadas, aplicam-se às sementes de base as condições da secção I do presente anexo.
 
@@ -11,7 +11,7 @@ A. Quadro:
 | Espécies | Teor máximo de sementes de outras espécies de plantas | Outras normas ou condições |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total (% em peso) | Teor em número numa amostra do peso previsto na coluna 4 do anexo III (total por coluna) |  |  |  |  |  |  |
-| Uma única espécie | *Rumex* spp. excepto *Rumex acetosella* e *Rumex maritimus* | *Elytrigia repens* | *Alopecurus myosuroides* | *Melilotus* spp. |  |  |  |
+| Uma única espécie | *Rumex* spp. excepto *Rumex acetosella* e *Rumex maritimus* | [**►M41**](http://publications.europa.eu/resource/celex/32021L0415) *Elymus repens* **◄** | *Alopecurus myosuroides* | *Melilotus* spp. |  |  |  |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | ***Poaceae (Gramineae)*** |  |  |  |  |  |  |  |
 | *Agrostis canina* | 0,3 | 20 | 1 | 1 | 1 |  | (j) |

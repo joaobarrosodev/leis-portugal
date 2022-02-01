@@ -1,6 +1,8 @@
 ###### Artigo 2.º
 
-[**►M1**](http://publications.europa.eu/resource/celex/31969L0063) 1.**◄** Na acepção da presente directiva deve entender-se por:
+[**►M1**](http://publications.europa.eu/resource/celex/31969L0063) 1.**◄**
+
+Na acepção da presente directiva deve entender-se por:
 
 A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 
@@ -30,8 +32,8 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 |  | *Festuca ovina L.* | Festuca Ovina |
 |  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Festuca pratensis* Huds.**◄** | Festuca dos prados |
 |  | *Festuca rubra L.* | Festuca vermelha |
-| [▼M35](http://publications.europa.eu/resource/celex/32009L0074) |  |  |
-|  | *Festuca trachyphylla* (Hack.) Krajina | Festuca-de-casca-dura |
+| [▼M41](http://publications.europa.eu/resource/celex/32021L0415) |  |  |
+|  | *Festuca trachyphylla* (Hack.) Hack. | Festuca-de-casca-dura |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
 |  | *Lolium multiflorum Lam.* | Azevém da Itália (incluindo o azevém Westerwold) |
 |  | *Lolium perenne L.* | Azevém inglês |
@@ -191,7 +193,9 @@ G. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex
 
 2. Os Estados-membros podem, durante um período transitório máximo de quatro anos após a entrada em vigor das disposições legislativas, regulamentares e administrativas necessárias para darem cumprimentos às disposiões da presente directiva e em derrogação da letra C do n.º 1, certificar como sementes certificadas as sementes directamente provenientes de sementes oficialmente controladas num Estado-membro de acordo com o sistema actual e que ofeream as mesmas garantias que as sementes certificadas como sementes de base ou sementes certificadas de acordo com os princípios da presente directiva.
 
-3. Sempre que seja realizado o exame sob supervisão oficial previsto nas alíneas d) do ponto 1 da parte B do n.º 1; d) do ponto 2 da parte B do n.º 1; d) da parte C do n.º 1; d) da parte C.A. do n.º 1; d) da parte C.B. do n.º 1 e na alínea d) da parte D do n.º 1, devem ser observados os seguintes requisitos:
+3.
+
+Sempre que seja realizado o exame sob supervisão oficial previsto nas alíneas d) do ponto 1 da parte B do n.º 1; d) do ponto 2 da parte B do n.º 1; d) da parte C do n.º 1; d) da parte C.A. do n.º 1; d) da parte C.B. do n.º 1 e na alínea d) da parte D do n.º 1, devem ser observados os seguintes requisitos:
 
 A. Inspecções de campo
 
