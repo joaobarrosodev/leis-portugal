@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-10-01 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1191 e mais 1 ato |
 | 2021-11-01 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1446 e mais 5 atos |
 | 2021-12-19 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2068 e mais 1 ato |
+| 2022-02-01 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2049 e mais 1 ato |
