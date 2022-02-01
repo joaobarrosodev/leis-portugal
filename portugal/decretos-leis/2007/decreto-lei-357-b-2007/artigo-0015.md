@@ -1,3 +1,5 @@
 ###### Artigo 15.º — Actividade transfronteiriça
 
 Às sociedades de consultoria para investimento sedeadas em Portugal que pretendam exercer a sua actividade em outro Estado membro da União Europeia, bem como àquelas que sediadas em Estado membro da União Europeia pretendam exercer a sua actividade em Portugal, aplicam-se, respectivamente, com as necessárias adaptações, as disposições constantes dos artigos 199.º-D e 199.º-E do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, sendo que as notificações, comunicações e demais procedimentos que se mostrem exigíveis para a satisfação da pretensão das requerentes correm os seus termos junto da Comissão do Mercado de Valores Mobiliários.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
