@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-02-04 | Resolução do Conselho de Ministros n.º 25/2019 |
+| 2022-02-01 | Resolução do Conselho de Ministros n.º 14/2022 |
