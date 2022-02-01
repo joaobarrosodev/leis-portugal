@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-01-26 | Decreto-Lei n.º 17/97 |
 | 1998-04-26 | Decreto-Lei n.º 99/98 |
 | 2018-08-01 | Lei n.º 35/2018 |
+| 2022-02-01 | Decreto-Lei n.º 109-H/2021 |

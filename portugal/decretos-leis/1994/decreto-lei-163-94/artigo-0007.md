@@ -23,3 +23,5 @@ a) Valores emitidos ou detidos por entidades que pertençam aos órgãos sociais
 b) Valores emitidos ou detidos por entidades em cujo capital social participem em percentagem superior a 10%, ou de cujos órgãos sociais façam parte um ou vários membros dos órgãos de administração das sociedades gestoras, em nome próprio ou em representação de outrem, e os seus cônjuges e parentes ou afins do 1.º grau.
 
 3 - Os valores mencionados no número anterior poderão ser adquiridos pelas sociedades gestoras para os seus clientes desde que autorizados por escrito por estes últimos.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
