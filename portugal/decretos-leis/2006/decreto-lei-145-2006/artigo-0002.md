@@ -12,15 +12,11 @@ ii) Empresa de seguros detida por uma instituição financeira que não seja uma
 
 iii) Empresa que seria obrigada a dispor de uma autorização administrativa enquanto empresa de seguros se a sua sede estivesse situada na União Europeia (empresa de seguros de um país terceiro);
 
-c) «Empresa de investimento», as empresas em cuja atividade habitual se inclua a prestação de um ou mais serviços de investimento a terceiros ou o exercício de uma ou mais atividades de investimento e que estejam sujeitas aos requisitos previstos na Diretiva n.º
-
-2004/39/CE
-
-, do Parlamento Europeu e do Conselho, de 21 de abril de 2004, com exceção das instituições de crédito e das pessoas ou entidades previstas no n.º 1 do artigo 2.º da mesma diretiva, ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização, ao abrigo da referida definição, caso a sua sede estatutária se situasse em Portugal;
+c) «Empresa de investimento», uma empresa de investimento tal como definida no Regime das Empresas de Investimento, ou uma sociedade cuja sede estatutária se situe num país terceiro e que necessitaria de autorização, ao abrigo daquele Regime, caso a sua sede estatutária se situasse em Portugal;
 
 d) «Entidade regulamentada», uma instituição de crédito, uma empresa de seguros ou de resseguros, uma empresa de investimento, uma sociedade gestora autorizada a gerir organismos de investimento coletivo em valores mobiliários ou uma sociedade autorizada a gerir organismos de investimento alternativo;
 
-e) «Regras setoriais», a legislação e regulamentação relativa à supervisão prudencial das entidades regulamentadas prevista, nomeadamente, no Regime Jurídico do Acesso e Exercício da Atividade Seguradora e Resseguradora e no Regime Geral das Instituições de Crédito e Sociedades Financeiras;
+e) «Regras setoriais», a legislação e regulamentação relativa à supervisão prudencial das entidades regulamentadas;
 
 f) «Sector financeiro» o sector composto por uma ou mais das seguintes entidades:
 
@@ -103,6 +99,8 @@ x) «Controlo», a relação entre uma empresa mãe e uma empresa filial ou uma 
 y) «Sociedade gestora de participações no setor dos seguros», uma empresa mãe que não seja uma companhia financeira mista e cuja atividade principal consista na aquisição e detenção de participações em empresas filiais, quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros ou de resseguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros ou uma empresa de resseguros.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934) Os critérios previstos na subalínea iii) da alínea n) do presente artigo, são aplicáveis até à entrada em vigor das normas técnicas de regulamentação adotadas nos termos da alínea c) do n.º 1 do artigo 21.º-A da Diretiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2002.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01.
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2014 - Diário da República n.º 117/2014, Série I de 2014-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2014-25676934), em vigor a partir de 2014-06-25.
 
