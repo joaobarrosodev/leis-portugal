@@ -71,3 +71,7 @@ n) Custos suportados pelas empresas que participem em projetos de cooperação t
 2 - Para as categorias de auxílio «polos de inovação» e «investimento a favor da reciclagem e reutilização de resíduos», que incluem a possibilidade de aplicar majorações para investimentos localizados em zonas assistidas conforme mapa de auxílios com finalidade regional, aplicarão até 31 de dezembro de 2021 as taxas de majoração previstas no mapa aprovado pela Comissão Europeia em 11 de junho de 2014 (SA.38571), conforme alterado. Após aprovação do mapa de auxílios estatais com finalidade regional para o período 2022-2027, as majorações das taxas de financiamento daqueles auxílios deverão respeitar o que resultar do novo mapa de auxílios com finalidade regional.
 
 3 - Para as mesmas despesas elegíveis, os apoios concedidos ao abrigo do presente Regulamento não são cumuláveis com outros auxílios de Estado.
+
+4 - Para as entidades não empresariais não abrangidas pelas regras de auxílios de Estado, os apoios podem ir até 100 % da despesa elegível.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 63/2022 - Diário da República n.º 21/2022, Série I de 2022-01-31](https://diariodarepublica.pt/dr/detalhe/portaria/63-2022-178394357), em vigor a partir de 2022-02-01
