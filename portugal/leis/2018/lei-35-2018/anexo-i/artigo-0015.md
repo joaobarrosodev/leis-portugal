@@ -10,9 +10,9 @@ c) A não comercialização de depósitos estruturados cujas características de
 
 d) A identificação e a avaliação adequada dos interesses, necessidades, características e objetivos do público-alvo que pretendem abordar, de forma a garantir que os mesmos não são comprometidos em resultado de pressões comerciais ou de financiamento;
 
-e) A avaliação da compatibilidade dos depósitos estruturados que comercializam com as necessidades dos clientes que pretendem abordar, tendo igualmente em conta o público-alvo identificado para os referidos depósitos;
+e) A avaliação da compatibilidade dos depósitos estruturados que comercializam com as necessidades, características e objetivos, incluindo eventuais objetivos relacionados com sustentabilidade, dos clientes que pretendem abordar, tendo igualmente em conta o público-alvo identificado para os referidos depósitos;
 
-f) A identificação dos grupos de clientes com cujas necessidades, características e objetivos os depósitos estruturados que pretendem comercializar não são compatíveis;
+f) A identificação dos grupos de clientes com cujas necessidades, características e objetivos os depósitos estruturados que pretendem comercializar não são compatíveis, exceto quando esses depósitos integrem fatores de sustentabilidade;
 
 g) A definição de uma estratégia de comercialização compatível com o público-alvo identificado para os depósitos estruturados;
 
@@ -24,7 +24,7 @@ j) A apresentação, oferta ou proposta aos clientes de depósitos estruturados 
 
 k) Sem prejuízo do disposto nas normas legais e regulamentares aplicáveis, a prestação de informação aos clientes sobre as principais características dos depósitos estruturados, incluindo a respeito dos respetivos riscos e eventuais limitações e das comissões e despesas que lhes estejam associadas, disponibilizando ainda aos clientes eventual material adicional que tenha sido fornecido pelas instituições de crédito que criaram, desenvolveram, conceberam, combinaram ou alteraram significativamente os depósitos estruturados em causa para ser utilizado pelo público-alvo;
 
-l) A análise periódica aos depósitos estruturados que comercializam, devendo avaliar, nomeadamente, se os mesmos continuam a ser compatíveis com as necessidades, objetivos e características do público-alvo identificado e se a estratégia de comercialização continua a ser adequada, procedendo às atualizações necessárias;
+l) A análise periódica aos depósitos estruturados que comercializam, devendo avaliar, designadamente, se os mesmos continuam a ser compatíveis com as necessidades, objetivos, nomeadamente eventuais objetivos de sustentabilidade, e características do público-alvo identificado e se a estratégia de comercialização continua a ser adequada, procedendo às atualizações necessárias;
 
 m) A pronta transmissão às instituições de crédito que criaram, desenvolveram, conceberam, combinaram ou alteraram significativamente os depósitos estruturados de problemas detetados no decurso da análise referida na alínea anterior a respeito das características dos referidos depósitos, do seu público-alvo ou das informações prestadas por essas instituições;
 
@@ -43,3 +43,5 @@ c) Cumprir as obrigações previstas no artigo 14.º, na medida em que essas obr
 4 - As entidades habilitadas a prestar serviços de consultoria relativamente a depósitos estruturados estão obrigadas a observar, com as necessárias adaptações, o disposto no presente artigo no que respeita à prestação desses serviços.
 
 5 - O Banco de Portugal pode estabelecer, por aviso, as regras que se mostrem necessárias à execução do presente artigo.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-11-22

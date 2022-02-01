@@ -63,3 +63,21 @@ a) Estabelecer por escrito todos os elementos necessários e facultá-los aos se
 b) Explicar em que medida os estudos adquiridos através da conta de pagamento a eles destinada podem beneficiar o cliente, tendo em conta, designadamente, as estratégias de investimento aplicáveis aos diferentes clientes e a abordagem que a instituição de crédito adota na afetação desses custos de forma equitativa aos diferentes clientes.
 
 13 - As instituições de crédito que comercializam depósitos estruturados ou as entidades habilitadas a prestar serviços de consultoria relativamente a depósitos estruturados não devem utilizar o orçamento consagrado a estudos e a conta de pagamento destinada à aquisição desses estudos para financiar estudos internos.
+
+14 - A realização, por terceiros, de estudos para as instituições de crédito que comercializam depósitos estruturados ou para as entidades habilitadas a prestar serviços de consultoria relativamente a depósitos estruturados também não é considerada um benefício proibido se:
+
+a) As referidas instituições ou entidades celebraram previamente um acordo com os terceiros, identificando a parte de eventuais custos combinados ou pagamentos conjuntos referentes à comercialização dos depósitos estruturados, à prestação dos serviços de consultoria relativamente a depósitos estruturados ou à realização dos estudos que podem ser atribuídos aos estudos;
+
+b) As referidas instituições ou entidades informarem os clientes sobre os pagamentos conjuntos efetuados ou a efetuar aos terceiros que realizam os estudos; e
+
+c) A recomendação respeite a emitentes cuja capitalização bolsista não tenha excedido mil milhões de euros nos 36 meses anteriores à recomendação de investimento, com base em cotações de fim de exercício no que respeita aos anos em que estão ou estiveram cotados, ou nos capitais próprios para os anos em que não estão ou não estiveram cotados.
+
+15 - Os estudos abrangem os materiais ou os serviços de estudos:
+
+a) Relativos a um ou vários depósitos estruturados, instituições depositárias, serviços de consultoria relativamente a depósitos estruturados ou entidades que os prestam;
+
+b) Estreitamente relacionados com um determinado setor ou mercado, de tal modo que contribuam para formar opiniões sobre depósitos estruturados, instituições depositárias, serviços de consultoria relativamente a depósitos estruturados ou entidades que os prestam num determinado setor ou mercado;
+
+c) Que contêm, explícita ou implicitamente, recomendações ou sugestões gerais sobre uma estratégia de investimento e que oferecem um parecer fundamentado sobre as características e eventuais encargos associados aos depósitos estruturados ou aos serviços de consultoria relativamente a depósitos estruturados, ou que de outro modo contêm análises, opiniões originais e conclusões alcançadas com base em informações novas ou já existentes que podem ser utilizadas para elaborar uma estratégia de investimento, sendo relevantes e capazes de acrescentar valor às decisões tomadas pelos clientes que pagam os estudos em causa.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28

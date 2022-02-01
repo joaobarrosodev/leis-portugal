@@ -22,4 +22,6 @@ c) Contraparte elegível: qualquer uma das entidades qualificadas como tal no C�
 
 8 - No relacionamento com contrapartes elegíveis aplica-se o disposto nos n.os 2 a 5 do artigo 317.º-D do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
 
-9 - Na comercialização de depósitos estruturados com contrapartes elegíveis, as instituições de crédito estão isentas do cumprimento do disposto nos n.os 1 a 4 do artigo 3.º, no n.º 3 do artigo 5.º, nos artigos 6.º e 18.º do presente regime, bem como do disposto no n.º 2 do artigo 90.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro.
+9 - Na comercialização de depósitos estruturados com contrapartes elegíveis, as instituições de crédito não estão sujeitas ao disposto nos artigos 3.º, 5.º, 6.º e 18.º do presente regime, bem como ao disposto no n.º 2 do artigo 90.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28

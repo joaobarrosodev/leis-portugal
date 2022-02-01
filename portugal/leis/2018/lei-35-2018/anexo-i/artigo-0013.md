@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, as instituições de crédito autorizadas a receber depósitos do público podem nomear agentes vinculados para efeitos da promoção de depósitos estruturados, bem como para a prestação de serviços de consultoria relativamente a estes.
 
-2 - Sem prejuízo do disposto no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, as entidades referidas nas alíneas b) a f) e h) do n.º 1 no artigo 8.º podem nomear agentes vinculados para efeitos da promoção de depósitos estruturados, bem como para a prestação de serviços de consultoria relativamente a estes.
+2 - Sem prejuízo do disposto no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, as entidades referidas nas alíneas b), c) e h) do n.º 1 no artigo 8.º podem nomear agentes vinculados para efeitos da promoção de depósitos estruturados, bem como para a prestação de serviços de consultoria relativamente a estes.
 
 3 - As entidades que nomeiem agentes vinculados para os efeitos previstos nos números anteriores:
 
@@ -21,3 +21,5 @@ d) Tomam as medidas adequadas para evitar qualquer impacto negativo que outras a
 6 - A atividade dos agentes vinculados deve, em tudo o que não esteja previsto no presente regime, observar o disposto no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
 
 7 - A CMVM presta informação ao Banco de Portugal sobre os agentes vinculados habilitados a promover depósitos estruturados ou a prestar serviços de consultoria relativamente a estes.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01

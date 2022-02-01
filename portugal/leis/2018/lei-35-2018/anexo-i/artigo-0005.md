@@ -24,8 +24,18 @@ a) Informar o cliente acerca da possibilidade de adquirir os produtos ou serviç
 
 b) Caso os riscos decorrentes desse pacote sejam suscetíveis de ser diferentes dos riscos de cada produto ou serviço individualmente considerado, fornecer ao cliente uma descrição adequada dos diferentes produtos ou serviços e do modo como a sua interação modifica os riscos.
 
-4 - Durante a vigência do contrato de depósito estruturado, as instituições de crédito ficam obrigadas a prestar informação periódica ao cliente, tendo em consideração a complexidade do depósito estruturado em causa, e especificam, entre outros aspetos, os movimentos, comissões e despesas registados no período a que a informação se reporta.
+4 - Caso o contrato de depósito estruturado seja celebrado através de um meio de comunicação à distância que não permita a prévia prestação das informações sobre as comissões e despesas associadas ao depósito estruturado, as instituições de crédito podem prestá-las em formato eletrónico ou, quando o cliente não profissional o solicite, em papel, sem atraso indevido após a celebração do contrato, desde que:
 
-5 - Sem prejuízo do disposto no número anterior, as instituições de crédito devem, pelo menos uma vez por ano, prestar ao cliente que seja titular de depósito estruturado a informação prevista na alínea f) do n.º 2.
+a) O cliente o consinta; e
 
-6 - O Banco de Portugal pode estabelecer, por aviso, as disposições necessárias à concretização dos deveres de informação previstos no presente artigo.
+b) O cliente possa diferir a celebração do contrato até receber as informações.
+
+5 - O cliente pode, ainda, optar pela receção por telefone das informações sobre comissões e despesas associadas ao depósito estruturado, antes da conclusão do contrato de depósito estruturado.
+
+6 - Durante a vigência do contrato de depósito estruturado, as instituições de crédito ficam obrigadas a prestar informação periódica ao cliente, tendo em consideração a complexidade do depósito estruturado em causa, e especificam, entre outros aspetos, os movimentos, comissões e despesas registados no período a que a informação se reporta.
+
+7 - Sem prejuízo do disposto no número anterior, as instituições de crédito devem, pelo menos uma vez por ano, prestar ao cliente que seja titular de depósito estruturado a informação prevista na alínea f) do n.º 2.
+
+8 - O Banco de Portugal pode estabelecer, por aviso, as disposições necessárias à concretização dos deveres de informação previstos no presente artigo.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-28

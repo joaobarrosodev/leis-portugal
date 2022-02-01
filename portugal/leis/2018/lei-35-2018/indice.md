@@ -64,6 +64,8 @@
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regime jurídico da conceção, comercialização e prestação de serviços de consultoria relativamente a depósitos estruturados](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -71,6 +73,8 @@
 [Artigo 1.º — Objeto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo-i/artigo-0002.md)
+
+[Artigo 2.º-A — Modo de prestar informação aos clientes](anexo-i/artigo-0002-a.md)
 
 ### Capítulo II — Comercialização de depósitos estruturados
 
