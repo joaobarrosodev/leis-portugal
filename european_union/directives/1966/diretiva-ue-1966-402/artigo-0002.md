@@ -19,22 +19,21 @@ Cereais: As plantas das espécies seguintes destinadas à produção agrícola o
 | Phalaris canariensis L. | Alpiste |
 | [▼B](http://publications.europa.eu/resource/celex/31966L0402) |  |
 | Secale cereale L. | Centeio |
-| [▼M16](http://publications.europa.eu/resource/celex/31986L0155) |  |
-| Sorgbum bicolor (L.) Moench | Sorgo |
-| [**►M36**](http://publications.europa.eu/resource/celex/32009L0074) *Sorghum sudanense* (Piper) Stapf**◄** | Sorgo do Sudão |
+| [▼M43](http://publications.europa.eu/resource/celex/32021L0415) |  |
+| *Sorghum bicolor* (L.) Moench subsp. *bicolor* | Sorgo |
+| *Sorghum bicolor* (L.) Moench subsp. *drummondii* (Steud.) de Wet ex Davidse | Erva-do-sudão |
 | [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
 | *xTriticosecale* Wittm. ex A. Camus | Híbridos resultantes do cruzamento de uma espécie do género *Triticum* com uma espécie do género *Secale* |
-| [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |
-| [**►M36**](http://publications.europa.eu/resource/celex/32009L0074) *Triticum aestivum* L.**◄** | Trigo mole |
-| Triticum durum Desf. | Trigo duro |
-| [▼B](http://publications.europa.eu/resource/celex/31966L0402) |  |
-| Triticum spelta L. | Espelta |
+| [▼M43](http://publications.europa.eu/resource/celex/32021L0415) |  |
+| *Triticum aestivum* L. subsp. *aestivum* | Trigo mole |
+| *Triticum turgidum* L. subsp. *durum* (Desf.) van Slageren | Trigo duro |
+| *Triticum aestivum* L. subsp. *spelta* (L.) Thell. | Trigo espelta |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |
 | Zea maïs L. [**►M18**](http://publications.europa.eu/resource/celex/31987L0120) (partim)**◄** | Milho com excepção do popcorn e do milho doce |
 
-| [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
+| [▼M43](http://publications.europa.eu/resource/celex/32021L0415) |  |
 | --- | --- |
-| *Sorghum bicolor* (L) Moench × *Sorghum sudanense* (Piper) Stapf. | Híbridos resultantes do cruzamento entre o sorgo e a erva-do-sudão |
+| *Sorghum bicolor* (L.) Moench subsp. *bicolor* x *Sorghum bicolor* (L.) Moench subsp. *drummondii* (Steud.) de Wet ex Davidse | Os híbridos resultantes do cruzamento entre *Sorghum bicolor* (L.) Moench subsp. *bicolor* and *Sorghum bicolor* (L.) Moench subsp. *drummondii* (Steud.) de Wet ex Davidse |
 | [▼M17](http://publications.europa.eu/resource/celex/31986L0320) |  |
 
 B. Variedades, híbridos e linhas puras do milho e [**►M16**](http://publications.europa.eu/resource/celex/31986L0155) *Sorghum* spp.**◄**:
@@ -169,7 +168,9 @@ d) Ser autorizados, a pedido, segundo o processo previsto no artigo 21.º, a cer
 
 — contanto que, além das sementes-base, pelo menos as sementes pré-base das duas gerações que antecederam imediatamente esta categoria, tenham satisfeito, quando do exame oficial efectuado no Estado-membro em causa, às condições previstas nos Anexos I e II para as sementes base no que diz respeito identidade e pureza varietais.
 
-3. Sempre que seja realizado o exame sob supervisão oficial previsto nas alíneas d) da parte C do n.º 1; c) da parte C.A. do n.º 1; d) do ponto 1 da parte D do n.º 1; b) do ponto 2 da parte D do n.º 1; c) do ponto 3 da parte D do n.º 1; d) da parte E do n.º 1; d) da parte F do n.º 1 e na alínea d) da parte G do n.º 1, devem ser observados os seguintes requisitos:
+3.
+
+Sempre que seja realizado o exame sob supervisão oficial previsto nas alíneas d) da parte C do n.º 1; c) da parte C.A. do n.º 1; d) do ponto 1 da parte D do n.º 1; b) do ponto 2 da parte D do n.º 1; c) do ponto 3 da parte D do n.º 1; d) da parte E do n.º 1; d) da parte F do n.º 1 e na alínea d) da parte G do n.º 1, devem ser observados os seguintes requisitos:
 
 A. Inspecções de campo
 
