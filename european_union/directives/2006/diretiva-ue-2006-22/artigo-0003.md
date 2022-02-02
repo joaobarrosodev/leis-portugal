@@ -22,4 +22,4 @@ As autoridades competentes dos Estados-Membros inscreverão num registo os dados
 
 As empresas responsáveis pelos condutores devem conservar, por um ano, os documentos, registos dos resultados e outros dados relevantes cedidos pelas autoridades responsáveis pela aplicação da lei relativamente aos controlos efectuados nas suas instalações e/ou aos controlos efectuados na estrada aos seus condutores.
 
-Qualquer outra necessária clarificação das definições das categorias referidas nas alíneas a) e b) será efectuada pela Comissão nos termos do n.º 2 do artigo 12.º
+A Comissão deve, se necessário, esclarecer melhor, por meio de atos de execução, as definições das categorias mencionadas no primeiro parágrafo, alíneas a) e b). Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 12.º, n.º 2.

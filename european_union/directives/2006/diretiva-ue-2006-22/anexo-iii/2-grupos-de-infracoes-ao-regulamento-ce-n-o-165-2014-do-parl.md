@@ -1,4 +1,4 @@
-### 2. Grupos de infrações ao Regulamento (CE) n.º 165/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6d411be1-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0003))(Tacógrafo)
+### 2. Grupos de infrações ao Regulamento (CE) n.º 165/2014 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/3d2b4118-6d62-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0010))(Tacógrafo)
 
 | N.º | BASE JURÍDICA | TIPO DE INFRAÇÃO | GRAU DE GRAVIDADE |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |

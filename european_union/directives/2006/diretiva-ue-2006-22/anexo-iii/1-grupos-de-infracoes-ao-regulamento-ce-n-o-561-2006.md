@@ -1,6 +1,6 @@
 ### 1. Grupos de infrações ao Regulamento (CE) n.º 561/2006
 
-| N.º | BASE JURÍDICA | TIPO DE INFRAÇÃO | GRAU DE GRAVIDADE [(^1^)](http://publications.europa.eu/resource/cellar/6d411be1-d1c3-11e6-ad7c-01aa75ed71a1.0015.02/DOC_1#E0002) |  |  |  |  |
+| N.º | BASE JURÍDICA | TIPO DE INFRAÇÃO | GRAU DE GRAVIDADE [(^1^)](http://publications.europa.eu/resource/cellar/3d2b4118-6d62-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0009) |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MSI | VSI | SI | MI |  |  |  |  |
 | **A** | **Tripulação** |  |  |  |  |  |  |
@@ -59,4 +59,4 @@
 | **F** | **Organização do trabalho** |  |  |  |  |  |  |
 | F1 | Artigo 10.º, n.º 1 | Associação da remuneração à distância percorrida ou ao volume de mercadorias transportadas |  | X |  |  |  |
 | F2 | Artigo 10.º, n.º 2 | Falta de organização ou organização inadequada do trabalho do condutor, instruções inadequadas ou ausência de instruções que permitam ao condutor cumprir a regulamentação |  | X |  |  |  |
-| (^1^)MSI = Infração de máxima gravidade/VSI = Infração muito grave/SI = Infração grave/MI = Infração menor |  |  |  |  |  |  |  |
+| (^1^) MSI = Infração de máxima gravidade/VSI = Infração muito grave/SI = Infração grave/MI = Infração menor |  |  |  |  |  |  |  |

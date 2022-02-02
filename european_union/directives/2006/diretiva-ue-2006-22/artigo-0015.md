@@ -1,3 +1,3 @@
-###### Artigo 15.º — Actualização dos anexos
+###### Artigo 15.º — Atualização dos anexos
 
-As alterações dos anexos necessárias para a sua adaptação à evolução das melhores práticas serão aprovadas nos termos do n.º 2 do artigo 12.º
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 15.º-A para alterar os anexos I e II a fim de efetuar as adaptações necessárias para refletir a evolução das boas práticas.

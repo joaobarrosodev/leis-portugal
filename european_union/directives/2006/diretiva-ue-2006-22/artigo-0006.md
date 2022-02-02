@@ -1,10 +1,12 @@
 ###### Artigo 6.º — Controlos nas instalações das empresas
 
-1. Os controlos nas instalações devem ser planeados à luz da experiência adquirida no passado com os diferentes tipos de transporte e de empresas. Serão igualmente efectuados quando se detectarem na estrada infracções graves ao Regulamento (CEE) n.º 3820/85 ou ao Regulamento (CEE) n.º 3821/85.
+1. Os controlos nas instalações são planeados à luz da experiência adquirida no passado com os diferentes tipos de transporte e de empresas. São igualmente efetuados quando se detetarem na estrada infrações graves aos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014 ou à Diretiva 2002/15/CE.
 
 2. Os controlos nas instalações abrangerão os elementos constantes das partes A e B do anexo I.
 
-3. Os agentes responsáveis pela aplicação da lei devem dispor:
+3.
+
+Os agentes responsáveis pela aplicação da lei devem dispor:
 
 a) De uma lista dos principais elementos a controlar, de acordo com as partes A e B do anexo I;
 

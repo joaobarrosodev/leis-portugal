@@ -1,3 +1,3 @@
-###### Artigo 1.º — Objecto
+###### Artigo 1.º — Objeto
 
-A presente directiva estabelece as condições mínimas para a aplicação do Regulamento (CEE) n.º 3820/85 e do Regulamento (CEE) n.º 3821/85.
+A presente diretiva estabelece as exigências mínimas para a execução dos Regulamentos (CE) n.º 561/2006 ([^1^](http://publications.europa.eu/resource/cellar/3d2b4118-6d62-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0001)) e (UE) n.º 165/2014 ([^2^](http://publications.europa.eu/resource/cellar/3d2b4118-6d62-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0002)) do Parlamento Europeu e do Conselho e da Diretiva 2002/15/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/3d2b4118-6d62-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0003)).
