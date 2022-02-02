@@ -28,8 +28,10 @@ d) Despachos normativos:
 
 2 - Após o texto das resoluções mencionadas na alínea b) do número anterior seguem-se, sucessivamente, a data da aprovação em Conselho do Governo e a assinatura do presidente do Governo Regional.
 
-3 - Após o texto dos diplomas mencionados nas alíneas c) e d) do n.º 1 segue-se a assinatura do membro ou membros do Governo Regional que os emitem, com a indicação da respectiva data.
+3 - Após o texto dos atos normativos mencionados nas alíneas c) e d) do n.º 1, segue-se a assinatura do membro ou membros do Governo Regional que os emitem, com a indicação da respetiva data.
 
-4 - Sendo vários os membros do Governo Regional a assinar os diplomas aludidos no número anterior, a data que releva é a da última assinatura.
+4 - Sendo vários os membros do Governo Regional a assinar os atos normativos referidos no número anterior, a data que releva é a da última assinatura.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2022/A - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2022-178478637), em vigor a partir de 2022-02-02
 
 > Republicado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

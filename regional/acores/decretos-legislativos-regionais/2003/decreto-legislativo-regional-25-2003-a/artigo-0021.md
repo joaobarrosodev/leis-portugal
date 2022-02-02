@@ -18,9 +18,9 @@ f) As portarias;
 
 g) Os despachos normativos;
 
-h) As portarias, os despachos e os alvarás que, não contendo disposições genéricas nem respeitando a entidades particulares, careçam de publicidade por motivo de interesse público;
+h) As portarias e os alvarás que, não contendo disposições genéricas nem respeitando a entidades particulares, careçam de publicidade por motivo de interesse público;
 
-i) As declarações de rectificação.
+i) As declarações de retificação dos atos publicados na 1.ª série do Jornal Oficial.
 
 3 - São publicados na 2.ª série:
 
@@ -32,6 +32,16 @@ c) Os documentos referentes a actos jurídicos entre particulares, cuja publicid
 
 d) Os instrumentos de natureza laboral, que por lei, regulamento ou convenção colectiva de trabalho devam ser publicados;
 
-e) Outros actos a que a lei imponha a publicação.
+e) Os anúncios relativos a procedimentos de contratação pública;
+
+f) As declarações de retificação de anúncios relativos a procedimentos de contratação pública;
+
+g) As declarações de retificação dos atos publicados na 2.ª série do Jornal Oficial;
+
+h) Outros actos a que a lei imponha a publicação.
+
+4 - As declarações de retificação são objeto de publicação na mesma série onde foi publicado o texto inicial do ato normativo objeto de retificação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2022/A - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2022-178478637), em vigor a partir de 2022-02-02
 
 > Aditado pelo/a Artigo 21.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

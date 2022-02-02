@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Envio dos textos para publicação](artigo-0004.md)
 
+[Artigo 4.º-A — Aceitação formal dos atos para publicação](artigo-0004-a.md)
+
 [Artigo 5.º — Rectificações](artigo-0005.md)
 
 [Artigo 6.º — Alterações e republicação](artigo-0006.md)
@@ -28,9 +30,11 @@
 
 [Artigo 11.º — Diplomas da Assembleia Legislativa](artigo-0011.md)
 
-[Artigo 12.º — Propostas de decreto legislativo regional](artigo-0012.md)
+[Artigo 12.º — Outros atos normativos do Governo Regional](artigo-0012.md)
 
 [Artigo 13.º — Outros diplomas do Governo Regional](artigo-0013.md)
+
+[Artigo 13.º-A — Anúncios de procedimentos relativos a contratação pública](artigo-0013-a.md)
 
 [Artigo 14.º — Membros do Governo Regional](artigo-0014.md)
 
