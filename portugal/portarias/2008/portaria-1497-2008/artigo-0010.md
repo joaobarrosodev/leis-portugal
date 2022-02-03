@@ -23,3 +23,5 @@ b) Lesão culposa de interesses patrimoniais sérios da entidade formadora ou da
 c) Faltas injustificadas pelo período definido em regulamentação específica;
 
 d) Falta de aproveitamento no final de cada período de formação que impeça a progressão.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

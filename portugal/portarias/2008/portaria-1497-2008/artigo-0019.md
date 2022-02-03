@@ -43,3 +43,5 @@ b) Obtenção na avaliação sumativa do último período de formação, de clas
 c) Classificação mínima de 10 valores na PAF.
 
 7 - As classificações são lançadas em pautas de avaliação que devem estar disponíveis para consulta durante 10 dias úteis nas instalações da entidade formadora.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

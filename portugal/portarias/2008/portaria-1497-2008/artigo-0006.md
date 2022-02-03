@@ -11,3 +11,5 @@
 5 - O desenvolvimento das acções de formação deve respeitar as cargas horárias definidas na respectiva estrutura curricular.
 
 6 - Considerando o disposto no número anterior, a utilização dos referenciais de formação constantes no Catálogo Nacional de Qualificações deve fazer-se num quadro de flexibilidade adequado às especificidades de organização de cada curso de aprendizagem.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

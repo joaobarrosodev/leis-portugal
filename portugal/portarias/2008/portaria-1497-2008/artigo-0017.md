@@ -15,3 +15,5 @@
 7 - Quando o IEFP, I. P., confirme a impossibilidade de proporcionar a realização da prova no âmbito de outra entidade formadora, cabe à própria entidade formadora do curso criar as condições adequadas para a sua realização, no estrito cumprimento do disposto nos n.os 1 a 5 deste artigo.
 
 8 - A entidade formadora logo que conheça a data de realização da PAF deve comunicá-la ao formando.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

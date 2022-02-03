@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Conceito](artigo-0002.md)
@@ -12,9 +14,13 @@
 
 ### Capítulo II — Autorização dos cursos
 
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
+
 [Artigo 4.º — Candidaturas](artigo-0004.md)
 
 ### Capítulo III — Organização, gestão e funcionamento da formação
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
 
 [Artigo 5.º — Estrutura curricular](artigo-0005.md)
 
@@ -30,6 +36,8 @@
 
 ### Capítulo IV — Intervenientes na formação
 
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
+
 [Artigo 11.º — Formandos](artigo-0011.md)
 
 [Artigo 12.º — Entidade formadora](artigo-0012.md)
@@ -37,6 +45,8 @@
 [Artigo 13.º — Equipa pedagógica](artigo-0013.md)
 
 ### Capítulo V — Avaliação e certificação das aprendizagens
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
 
 [Artigo 14.º — Princípios e critérios de avaliação](artigo-0014.md)
 
@@ -53,6 +63,8 @@
 [Artigo 20.º — Certificação](artigo-0020.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
 
 [Artigo 21.º — Regulamento](artigo-0021.md)
 

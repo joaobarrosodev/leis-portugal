@@ -17,3 +17,5 @@ f) Respeitar e fazer respeitar as condições de higiene, saúde e segurança no
 2 - A entidade formadora deve notificar o IEFP, I. P., por escrito, sempre que ocorram problemas que perturbem, de forma grave e continuada, o normal funcionamento das acções de formação, bem como prestar aquele Instituto, a qualquer momento, toda a informação que lhe seja solicitada sobre a execução das acções, no que se refere aos aspectos pedagógicos, administrativos e financeiros.
 
 3 - A entidade formadora deve informar periodicamente o IEFP, I. P., sobre o desenvolvimento da acção, de acordo com o previsto no regulamento específico referido no artigo 21.º
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

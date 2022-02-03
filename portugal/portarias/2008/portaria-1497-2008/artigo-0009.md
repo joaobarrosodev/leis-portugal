@@ -17,3 +17,5 @@
 8 - A formação prática pode ser realizada em dias de descanso semanal nas situações em que tal se revele vantajoso para a aprendizagem do formando, desde que se verifique a prestação de trabalho, nesses dias, por parte de trabalhadores da entidade de apoio à alternância e com a concordância do formando ou do seu representante legal.
 
 9 - No caso do formando ser menor, o número de horas de formação e a sua realização em período nocturno regem-se pelas normas previstas na legislação de trabalho de menores.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

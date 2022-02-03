@@ -17,3 +17,5 @@ d) A racionalização da oferta de formação de dupla certificação de acordo 
 4 - Na aprovação das candidaturas, o IEFP, I. P., deve privilegiar as candidaturas das entidades que assumam, em simultâneo, a qualidade de entidade formadora e de entidade de apoio à alternância.
 
 5 - As entidades formadoras apresentam as candidaturas, em formulário próprio, ao IEFP, I. P.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03

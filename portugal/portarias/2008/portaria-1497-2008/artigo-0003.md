@@ -7,3 +7,5 @@
 3 - Podem ser dispensados da frequência de uma ou mais unidades de formação os jovens detentores do nível 2 de formação obtido em percurso de dupla certificação que integre unidades de formação iguais ou equivalentes às do curso de aprendizagem que pretendem frequentar.
 
 4 - Podem, ainda, ter acesso aos cursos de aprendizagem os jovens que tenham frequentado, um ou mais anos de qualquer curso de nível secundário, devendo, nestes casos, ser estabelecido um percurso de formação a realizar em função dos conhecimentos e competências certificados.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 70/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525), em vigor a partir de 2022-02-03
