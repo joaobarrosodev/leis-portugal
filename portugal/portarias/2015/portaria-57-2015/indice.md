@@ -30,6 +30,8 @@
 
 [Artigo 5.º-A — Valor dos direitos ao pagamento base e convergência](anexo/artigo-0005-a.md)
 
+[Artigo 5.º-B — Valor dos direitos ao pagamento base e convergência 2022](anexo/artigo-0005-b.md)
+
 ### Capítulo III — Regime de pagamento base
 
 [Artigo 6.º — Condição geral de acesso ao regime de pagamento de base](anexo/artigo-0006.md)

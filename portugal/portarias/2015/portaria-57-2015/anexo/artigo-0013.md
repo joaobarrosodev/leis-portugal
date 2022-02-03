@@ -20,7 +20,11 @@ f) Ao menor número entre o número de hectares elegíveis que foram declarados 
 
 g) Ao menor número entre o número de hectares elegíveis constantes da escritura de venda de terras e o número de hectares elegíveis declarados no PU de 2015 descontados dos direitos atribuídos através do n.º 3 do artigo 7.º do Despacho normativo n.º 3/2015, de 21 de janeiro, para os beneficiários referidos na alínea e) do n.º 5 do artigo anterior.
 
-4 - A reserva nacional cobre as candidaturas previstas nas alíneas a) e b) do n.º 1, nas alíneas a), b), d) e e) do n.º 5 e no n.º 10 do artigo anterior.
+h) Ao número de hectares elegíveis declarados pelo agricultor no pedido único de 2022, a título de propriedade ou de arrendamento, descontados dos direitos ao pagamento já detidos, localizados em zona vulnerável, para os agricultores referidos na alínea a) do n.º 12 do artigo anterior;
+
+i) Ao número de hectares elegíveis declarados pelo agricultor no pedido único de 2022, a título de propriedade ou de arrendamento para os agricultores referidos na alínea b) do n.º 12 do artigo anterior.
+
+4 - A reserva nacional abrange as candidaturas previstas nas alíneas a), b) e c) do n.º 1, no n.º 10 e no n.º 12 do artigo anterior.
 
 5 - No caso dos montantes disponíveis na reserva nacional não serem suficientes para as atribuições referidas no número anterior deve proceder-se a uma redução linear do valor aos direitos ao pagamento existentes para cobrir estas necessidades.
 
@@ -45,6 +49,8 @@ b) Nas áreas de baldio, exploradas por compartes titulares do baldio, ao númer
 a) 1 de janeiro e 30 de abril, para os bovinos, ovinos e caprinos;
 
 b) 1 de janeiro e 31 de dezembro, para os equídeos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 74/2022 - Diário da República n.º 23/2022, Série I de 2022-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/74-2022-178532529), em vigor a partir de 2022-02-03, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 33/2021 - Diário da República n.º 29/2021, Série I de 2021-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/33-2021-157116188), em vigor a partir de 2021-02-12, produz efeitos a partir de 2021-01-01
 
