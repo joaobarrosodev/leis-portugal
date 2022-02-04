@@ -58,7 +58,7 @@
 
 [Anexo II — TABELA I](anexo-ii/anexo.md)
 
-[Anexo III — Pontuação das Candidaturas](anexo-iii/anexo.md)
+[Anexo III — Pontuação das candidaturas](anexo-iii/anexo.md)
 
 [Anexo IV — Escalões e percentagens](anexo-iv/anexo.md)
 
