@@ -13,3 +13,5 @@ d) A estimativa das quantidades de efluentes pecuários a serem produzidos pela 
 e) A estimativa do futuro encaminhamento ou destino dos efluentes pecuários, incluindo as quantidades a encaminhar e ou a enviar para cada destino;
 
 f) A estimativa da quantidade de efluentes pecuários a serem valorizados na exploração agrícola, em função das opções culturais previstas nos solos considerados no PGEP.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

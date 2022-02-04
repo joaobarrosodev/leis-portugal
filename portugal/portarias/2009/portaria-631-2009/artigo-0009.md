@@ -21,3 +21,5 @@
 10 - O valorizador deve assegurar, no âmbito da utilização de efluentes pecuários ou de outras matérias fertilizantes provenientes de explorações pecuárias, que tais fertilizantes sejam obtidos em explorações pecuárias, unidades técnicas de efluentes pecuários, de fertilizantes orgânicos, de compostagem ou de biogás, licenciadas nos termos da legislação aplicável.
 
 11 - As explorações pecuárias e as explorações agrícolas gestoras de efluentes pecuários que procedam a valorização agrícola de efluentes pecuários, de SPOAT ou de fertilizantes que contenham estes produtos devem arquivar os registos de fertilização realizados na sua exploração durante três anos, nos termos do anexo v da presente portaria, que dela faz parte integrante.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

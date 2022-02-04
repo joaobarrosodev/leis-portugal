@@ -51,3 +51,5 @@ c) No armazenamento em depósitos amovíveis deve ser observado o seguinte:
 i) As infra-estruturas podem ser construídas em fibra ou ser metálicas com revestimentos de PVC;
 
 ii) Os depósitos devem possuir certificado de conformidade para armazenamento destes produtos.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

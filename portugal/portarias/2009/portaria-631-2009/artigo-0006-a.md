@@ -14,4 +14,6 @@
 
 7 - O incumprimento do cronograma referido nos n.os 4 e 5 determina a caducidade do TURH e da licença emitidos.
 
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04
+
 > Aditado pelo/a Artigo 2.º do/a [Portaria n.º 114-A/2011 - Diário da República n.º 58/2011, 1º Suplemento, Série I de 2011-03-23](https://diariodarepublica.pt/dr/detalhe/portaria/114-a-2011-403303), em vigor a partir de 2011-03-24

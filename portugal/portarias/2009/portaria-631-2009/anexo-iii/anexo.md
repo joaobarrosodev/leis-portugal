@@ -67,3 +67,5 @@ b) Os registos referidos na alínea anterior são dispensados caso as GTEP e os 
 c) Sem prejuízo do disposto nas alíneas anteriores, o responsável pela exploração agrícola que utilize SPOAT ou fertilizantes que contenham estes produtos deve registar também a data, as quantidades e as parcelas em que foi realizado o espalhamento, bem como as datas a partir da qual os solos foram disponibilizados para utilização em pastoreio ou foi efectuada a recolha de alimentos para animais;
 
 d) Os registos referidos na alínea a) ou os documentos referidos na alínea b) do n.º 4 do presente anexo devem ser conservados por um período mínimo de três anos para apresentação às autoridades competentes, quando solicitados.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

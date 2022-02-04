@@ -15,3 +15,5 @@ Autorização para a valorização agrícola de efluentes pecuários e de fertil
 6 - As ARH, após receberem o parecer da DRAP, referido no número anterior, ou no caso de ausência de pronúncia da DRAP dentro do referido prazo, se entenderem que subsistem motivos que aconselham a revisão do PGEP, notificam o titular da actividade da decisão de revisão do PGEP, bem como dos termos em que a mesma deve ser realizada, concedendo-lhe um prazo para o efeito.
 
 7 - As ARH devem enviar cópia da notificação feita ao titular da actividade, referida no número anterior, à DRAP territorialmente competente.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

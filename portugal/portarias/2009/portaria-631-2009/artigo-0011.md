@@ -19,3 +19,5 @@ f) A aplicação no solo deve respeitar as normas de valorização agrícola, be
 3 - É interdito o acesso dos animais de criação aos solos onde tenham sido espalhados SPOAT ou fertilizantes orgânicos que os contenham, bem como o fornecimento de alimentos para animais produzidos nestes solos (pastagens ou forragens), sem que tenham decorrido 21 dias a contar da data da última aplicação, conforme determinado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R0181" title="Link para Regulamento da Comunidade Europeia">181/2006</a>, da Comissão, de 1 de Fevereiro.
 
 4 - As DRAP territorialmente competentes devem assegurar o controlo do destino para onde tenham sido encaminhados SPOAT ou fertilizantes orgânicos que os contenham, para verificação do cumprimento do disposto nos números anteriores.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

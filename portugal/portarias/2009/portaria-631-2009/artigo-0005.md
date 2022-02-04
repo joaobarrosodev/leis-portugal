@@ -25,3 +25,5 @@ d) O estabelecimento de destino, ou a exploração agrícola e a respectiva unid
 8 - As explorações pecuárias e agrícolas não abrangidas pelo disposto na alínea m) do artigo 2.º que procedam a valorização agrícola de efluentes pecuários não estão obrigadas ao cumprimento do disposto nos n.os 4 a 7 do presente artigo.
 
 9 - O disposto no número anterior não é aplicável à utilização de efluentes pecuários, de SPOAT ou de fertilizantes que contenham estes produtos, nem nos casos em que seja requerida a certificação sanitária dos efluentes pecuários.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

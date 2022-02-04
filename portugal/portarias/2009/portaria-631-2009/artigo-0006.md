@@ -23,3 +23,5 @@
 11 - A partir de 31 de Dezembro de 2011 os VLE constantes dos TURH referidos nos n.os 7 a 10 são obrigatoriamente revistos pelas ARH, nos termos da legislação em vigor.
 
 12 - O disposto nos n.os 7 a 10 não prejudica o disposto no Decreto-Lei n.º 226-A/2007, de 31 de Maio, nomeadamente no seu artigo 28.º, e no Decreto-Lei n.º 173/2008, de 26 de Agosto.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

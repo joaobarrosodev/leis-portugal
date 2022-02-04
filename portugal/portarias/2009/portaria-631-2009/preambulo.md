@@ -17,3 +17,5 @@ A presente portaria, para além de garantir a necessária compatibilização e a
 Assim:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, ao abrigo do n.º 3 do artigo 4.º do Decreto-Lei n.º 214/2008, de 10 de Novembro, o seguinte:
+
+> Nota: [Artigo 28.º, Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023) Os processos em curso no âmbito da aplicação da Portaria n.º 631/2009, de 9 de junho, devem ser adaptados às normas regulamentares estabelecidas pela presente portaria, no prazo de 90 dias.

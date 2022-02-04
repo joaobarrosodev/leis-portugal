@@ -91,3 +91,5 @@ Métodos de referência para a análise de correctivos orgânicos
 Caso não se proceda à análise individual de várias subamostras do mesmo material, as determinações microbiológicas deverão incidir sobre amostras compósitas, preparadas a partir de subamostras representativas do material em questão. Os pontos de amostragem deverão estar localizados no interior das pilhas ou contentores do material a analisar, evitando-se a colheita de amostras superficiais ou com fracções de material à superfície. Cada amostra fornecida para análise deverá ser constituída por pelo menos 100 g do produto a analisar (matéria fresca).
 
 Recomenda-se para a amostragem e manuseamento a norma ISO 5667-13:1997 - «Guidance on sampling of sludges from sewage and water treatment works».
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

@@ -23,3 +23,5 @@
 11 - Para efeitos do disposto no número anterior, em casos devidamente justificados e previamente autorizados pela entidade coordenadora, o armazenamento dos efluentes pecuários pode ser realizado por um período máximo de 24 meses.
 
 12 - As condicionantes para o armazenamento de efluentes pecuários nas actividades pecuárias, bem como nas explorações agrícolas e nos estabelecimentos que sejam considerados gestores de efluentes pecuários, constam do anexo i da presente portaria, devendo ser cumpridas as normas técnicas aí estabelecidas.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

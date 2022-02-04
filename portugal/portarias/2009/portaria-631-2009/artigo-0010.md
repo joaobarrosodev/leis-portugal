@@ -57,3 +57,5 @@ a) O local de deposição do estrume esteja localizado a uma distância mínima 
 b) A deposição temporária do estrume no solo, sem que haja distribuição e incorporação no solo, não exceda um período superior a 30 dias;
 
 c) Seja assegurada a protecção das águas superficiais e das águas subterrâneas face a eventuais escorrências ou arrastamentos, nos casos em que ocorra pluviosidade.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

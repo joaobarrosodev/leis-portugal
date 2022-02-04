@@ -37,3 +37,5 @@ j) Aplicação de aditivos para redução de odores;
 l) Outros que sejam reconhecidos como adequados.
 
 4 - O processamento dos efluentes pecuários numa exploração pecuária pode ser considerado como uma melhor técnica disponível (MTD), nos termos do documento de referência [BREF - Best Available Tecnhiques (BAT) REFerence] relativo a «criação intensiva de aves de capoeira e suínos», desde que sejam asseguradas a disponibilidade de terreno, a necessidade local de nutrientes, o apoio técnico na sua utilização, as possibilidades de comercialização da energia ecológica e as demais normas regulamentares aplicáveis.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04

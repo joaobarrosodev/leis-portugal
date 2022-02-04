@@ -27,3 +27,5 @@ d) Os registos de calibração dos equipamentos de aplicação dos efluentes pec
 e) Os boletins com os resultados analíticos das determinações efectuadas nas amostras de terra colhidas nas parcelas beneficiadas ou a beneficiar com a aplicação dos efluentes pecuários e, se for esse o caso, no material vegetal, usualmente designada por análise foliar, bem como nos efluentes pecuários.
 
 3 - Sem prejuízo do disposto nos n.os 1 e 2, as DRAP devem, a nível regional, adaptar a composição do caderno de campo em função das diferentes opções culturais e estruturas produtivas dominantes na região.
+
+> Revogado pelo/a Artigo 26.º do/a [Portaria n.º 79/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/79-2022-178602023), em vigor a partir de 2022-02-04
