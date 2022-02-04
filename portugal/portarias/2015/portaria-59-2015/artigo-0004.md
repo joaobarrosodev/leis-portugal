@@ -12,4 +12,6 @@ d) Facilitar a integração em outras estruturas, serviços ou estabelecimentos 
 
 e) Promover a interação com a família e com a comunidade.
 
-2 - A residência autónoma tem como objetivo proporcionar ao residente igualdade de oportunidades facilitando a sua participação social e o desenvolvimento de percursos profissionais.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 29.º do/a [Portaria n.º 77/2022 - Diário da República n.º 24/2022, Série I de 2022-02-03](https://diariodarepublica.pt/dr/detalhe/portaria/77-2022-178602021), em vigor a partir de 2022-02-04
