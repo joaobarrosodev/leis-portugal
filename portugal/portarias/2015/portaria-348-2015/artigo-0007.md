@@ -18,6 +18,8 @@ e) Destinadas a vinhas de uva de mesa ou passa;
 
 f) Destinadas à cultura de vinhas-mãe de porta-enxertos.
 
+g) Para a criação de coleções de castas destinadas à conservação dos recursos genéticos.
+
 2 - As plantações ou replantações referidas no número anterior ficam sujeitas a notificação prévia, a submeter no SIvv, devendo, quando aplicável, o viticultor ter o seu património vitícola previamente atualizado no SIvv.
 
 3 - A notificação a que se refere o número anterior deve incluir todas as informações pertinentes para essas superfícies e o período de duração da experimentação, no caso da alínea b) do n.º 1, ou o período de produção de vinhas-mãe de garfos, no caso da alínea c) do n.º 1.
@@ -31,3 +33,5 @@ a) Solicitar uma prorrogação do período de duração da experimentação ou d
 b) Obter uma autorização nos termos dos artigos 4.º e 5.º da presente portaria; ou
 
 c) Arrancar, a expensas suas, as vinhas dessas superfícies.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05

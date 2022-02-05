@@ -21,3 +21,7 @@ h) «Variedade de uva para vinificação», a variedade autorizada para a produ�
 i) «Variedade de porta-enxerto», as variedades de videira destinadas à produção de estacas para enraizar e de estacas para enxertar;
 
 j) «Exploração», o conjunto das unidades utilizadas para atividades agrícolas submetidas a uma gestão única, situadas no território do mesmo Estado-membro.
+
+k) 'Superfície vitivinícola abandonada' uma superfície plantada com vinha que, há mais de cinco campanhas vitivinícolas, não é cultivada regularmente com vista à obtenção de produtos comercializáveis e cujo arranque já não confere ao produtor o direito de lhe ser concedida uma autorização de replantação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 87/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/87-2022-178660788), em vigor a partir de 2022-02-05
