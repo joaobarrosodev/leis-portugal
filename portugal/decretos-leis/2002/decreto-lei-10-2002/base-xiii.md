@@ -1,9 +1,11 @@
 ###### Base XIII — Obrigações de segurança, de acesso e de informação
 
-1 - Sem prejuízo das obrigações do Estado em matéria de segurança pública, a concessionária deve velar pela segurança dos clientes e dos bens que estes transportem, nomeadamente assegurando a cobertura dos riscos inerentes mediante seguro.
+1 - A concessionária deve cumprir as obrigações de segurança, de acesso e de informação determinadas pelas autoridades competentes e decorrentes da lei aplicável.
 
-2 - A concessionária deve cobrir ou assegurar a cobertura, mediante seguro, da responsabilidade civil extracontratual por danos causados a terceiros emergentes da sua actividade relacionada, directa ou indirectamente, com a concessão.
+2 - (Revogado.)
 
-3 - A concessionária deve assegurar a implantação, nos locais adequados, de painéis de informação visual e de sistemas de informação sonora indicando o horário e destino das composições, bem como de diagramas da rede com identificação das estações e paragens e outras especificações necessárias para o pronto esclarecimento dos clientes.
+3 - (Revogado.)
 
-4 - A concessionária assegura também a efectiva acessibilidade e o conforto das pessoas de mobilidade reduzida.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2022-178660780), em vigor a partir de 2022-02-05

@@ -4,19 +4,19 @@
 
 #### Secção I — Disposições e princípios gerais
 
-[Base I — Objecto](base-i.md)
+[Base I — Objeto](base-i.md)
 
 [Base II — Actividades da concessionária](base-ii.md)
 
 [Base III — Regime da concessão](base-iii.md)
 
-[Base IV — Prazos da concessão e subconcessão](base-iv.md)
+[Base IV — Prazos da concessão](base-iv.md)
 
 [Base V — Características gerais do sistema](base-v.md)
 
 #### Secção II — Dos bens e meios afectos à concessão
 
-[Base VI — Estabelecimento e bens afectos à concessão](base-vi.md)
+[Base VI — Estabelecimento e bens afetos à concessão](base-vi.md)
 
 [Base VII — Servidões e expropriações](base-vii.md)
 

@@ -1,6 +1,6 @@
 ###### Base XXVII — Extinção da concessão
 
-1 - O Estado, através de despacho conjunto dos ministros da tutela financeira e da tutela sectorial, pode dar a concessão por extinta quando tenha ocorrido qualquer dos factos seguintes:
+1 - Sem prejuízo do previsto nos respetivos instrumentos contratuais, o Estado, através de despacho dos membros do Governo responsáveis pelas áreas das finanças e dos transportes, pode dar a concessão por extinta quando tenha ocorrido qualquer dos factos seguintes:
 
 a) Desvio do objecto da concessão;
 
@@ -23,5 +23,7 @@ h) Violação grave das obrigações da concessionária previstas nas presentes 
 3 - Quando as faltas forem causadas por mera negligência e susceptíveis de correcção, o Estado não deve extinguir a concessão sem previamente avisar a concessionária para, em determinado prazo, cumprir integralmente as suas obrigações e corrigir ou reparar as consequências da sua negligência.
 
 4 - A extinção da concessão deve ser notificada à concessionária e produz imediatamente os seus efeitos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2022-178660780), em vigor a partir de 2022-02-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07

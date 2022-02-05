@@ -1,15 +1,45 @@
 ###### Base X — Compensações pela obrigação da prestação de serviço público
 
-1 - No caso de, comprovadamente, se demonstrar que a prestação de serviço público de transporte de passageiros é susceptível de contribuir acentuadamente para o desequilíbrio económico-financeiro da entidade que tenha a seu cargo a exploração do sistema, a concessionária pode, exclusivamente no período relativo à atribuição da primeira subconcessão, atribuir compensações financeiras pela obrigação da prestação daquele serviço público.
+1 - O Estado, nos termos do RJSPTP e do Regulamento (CE) 1370/2007, celebra um contrato de serviço público que preveja as compensações por obrigações de serviço público prestado no âmbito da operação do sistema objeto da concessão.
 
-2 - Terminado o prazo relativo à primeira subconcessão, a concessionária não pode, directa ou indirectamente, atribuir compensações financeiras pela prestação do serviço público a que se refere o número anterior, sem prejuízo de tais compensações poderem ser atribuídas pelos municípios servidos pelo sistema objecto da concessão.
+2 - As disposições contratuais relativas à prestação de serviços públicos incluídas no contrato referido no número anterior devem ser compatíveis com os objetivos estratégicos da política de transportes públicos, delas devendo constar, designadamente:
 
-3 - Se, depois de terminado o prazo relativo à primeira subconcessão, a concessionária assumir a exploração do sistema e se verificar que aquela apresenta resultados negativos, o Estado, ainda que na qualidade de accionista, não pode contribuir para o financiamento do respectivo défice, sem prejuízo de os referidos municípios atribuírem compensações financeiras pela obrigação da prestação do serviço público de transporte de passageiros.
+a) A identificação dos serviços de interesse económico geral prestados e quais os que estão sujeitos a obrigações de serviço público, compensações e exclusividade;
 
-4 - Para efeitos do disposto nos números anteriores, não podem ser consideradas eventuais prorrogações do prazo da primeira subconcessão.
+b) A especificação clara, objetiva e transparente das obrigações de serviço público, bem como a respetiva compensação e direitos exclusivos, tendo em conta os objetivos da sustentabilidade económica, ambiental, social e territorial;
 
-5 - Nos critérios a utilizar para efeitos de se determinar o valor das compensações financeiras a atribuir pela obrigação do serviço público de transporte de passageiros deve, necessariamente, considerar-se que o aumento do volume de tráfego de passageiros face às projecções consideradas no âmbito da adjudicação conduz à diminuição ou eliminação do valor daquela compensação.
+c) O critério de cálculo das compensações das obrigações de serviço público;
 
-6 - O disposto nos números anteriores não prejudica a adopção pela concessionária de disposições contratuais com vista à protecção do interesse público subjacente à concessão e à optimização das condições de exploração do serviço de transporte.
+d) As modalidades de repartição de custos ligados à prestação de serviço;
+
+e) A separação de contas da empresa relativas à prossecução de atividades sujeitas e não sujeitas a obrigações de serviço público;
+
+f) As modalidades de repartição de receitas ligadas à venda de títulos de transporte;
+
+g) A zona geográfica abrangida pelo serviço;
+
+h) O dimensionamento da oferta pretendida expressa em veículos por quilómetro (veículos.quilómetro) e lugares por quilómetro (lugares.quilómetro);
+
+i) As linhas utilizadas no serviço;
+
+j) Os itinerários, frequências e paragens do serviço, bem como o sistema de bilhética e o tarifário;
+
+k) Os requisitos operacionais, de qualidade e níveis de desempenho, e respetivos mecanismos de monitorização e fiscalização por parte da empresa e das autoridades competentes;
+
+l) As medidas de promoção da intermodalidade e dos direitos dos passageiros, designadamente nos termos do Decreto-Lei n.º 9/2015, de 15 de janeiro;
+
+m) Os incentivos à manutenção ou desenvolvimento de uma gestão eficaz por parte do operador de serviço público;
+
+n) As sanções e penalidades aplicáveis em caso de incumprimento ou de cumprimento defeituoso do contrato ou de falhas de desempenho.
+
+3 - A concessionária deve dispor de sistema contabilístico que separe as diferentes atividades, nos termos do Regulamento (CE) 1370/2007.
+
+4 - (Revogado.)
+
+5 - (Revogado.)
+
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2022-178660780), em vigor a partir de 2022-02-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 226/2004 - Diário da República n.º 285/2004, Série I-A de 2004-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2004-213615), em vigor a partir de 2004-12-07
