@@ -12,6 +12,8 @@
 
 ## Anexo — REGULAMENTO DE FUNCIONAMENTO DO SISTEMA INTEGRADO DE REGISTO ELETRÓNICO DE RESÍDUOS
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 20/2022 - Diário da República n.º 3/2022, Série I de 2022-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/20-2022-177160281), em vigor a partir de 2022-02-05
+
 [Artigo 1.º — Inscrição](anexo/artigo-0001.md)
 
 [Artigo 2.º — Mapas de registo](anexo/artigo-0002.md)

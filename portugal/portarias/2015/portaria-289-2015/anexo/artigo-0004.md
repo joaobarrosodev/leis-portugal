@@ -14,4 +14,6 @@ b) Os Mapas de Registo de Resíduos Urbanos (MRRU) que são preenchidos mensalme
 
 5 - A obrigação legal de preenchimento dos mapas de registo referidos no n.º 2 apenas se considera cumprida se os mesmos forem submetidos até à data de fecho do registo.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 20/2022 - Diário da República n.º 3/2022, Série I de 2022-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/20-2022-177160281), em vigor a partir de 2022-02-05
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 28/2019 - Diário da República n.º 13/2019, Série I de 2019-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/28-2019-117919464), em vigor a partir de 2019-01-19
