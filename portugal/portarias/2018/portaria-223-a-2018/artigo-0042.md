@@ -14,10 +14,12 @@ b) Certificado que discrimine as disciplinas e as respetivas classificações fi
 
 5 - Para os alunos, em regime integrado ou articulado, a certificação da conclusão do ensino básico pode ser feita independentemente da conclusão das disciplinas da componente de formação artística especializada.
 
-6 - A conclusão de um Curso Básico de Dança, de Música ou de Canto Gregoriano implica a obtenção de nível igual ou superior a 3 em todas as disciplinas da componente de formação artística especializada.
+6 - A conclusão de um Curso Básico de Dança, de Música, de Canto Gregoriano ou de Teatro implica a obtenção de nível igual ou superior a 3 em todas as disciplinas da componente de formação artística especializada.
 
 7 - A pedido dos interessados podem ainda ser emitidas, em qualquer momento do percurso escolar do aluno, certidões das habilitações adquiridas, as quais devem discriminar as disciplinas concluídas e os respetivos resultados de avaliação.
 
 8 - A emissão de diplomas, certificados, bem como de certidões, é da competência da escola responsável pela componente de formação artística especializada.
 
 9 - Para efeitos do disposto no número anterior, deve a escola ser detentora de toda a informação relativa ao percurso escolar do aluno.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06

@@ -46,10 +46,12 @@ c) Prática (P), que implica a realização de tarefas objeto de avaliação per
 
 10 - A classificação da prova de equivalência à frequência corresponde à classificação final de disciplina.
 
-11 - Aos alunos dos Cursos Básicos de Dança, de Música e de Canto Gregoriano é facultada a apresentação a provas de equivalência à frequência em qualquer ano terminal de uma disciplina da componente de formação artística especializada.
+11 - Aos alunos dos Cursos Básicos de Dança, de Música, de Canto Gregoriano e de Teatro é facultada a apresentação a provas de equivalência à frequência em qualquer ano terminal de uma disciplina da componente de formação artística especializada.
 
 12 - A definição das componentes e sua ponderação, bem como a duração das provas referidas no número anterior é da competência da escola responsável pela componente de formação artística especializada.
 
 13 - As normas e os procedimentos relativos à realização das provas de equivalência à frequência são objeto de despacho do membro do Governo responsável pela área da educação.
 
 14 - As provas de equivalência à frequência realizam-se no período de tempo fixado no calendário de provas e exames.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06

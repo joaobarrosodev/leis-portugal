@@ -12,7 +12,7 @@
 
 6 - O uso da faculdade prevista nos n.os 2 e 3 não pode prejudicar a existência das disciplinas inscritas nas matrizes curriculares-base.
 
-7 - Exceciona-se do disposto no n.º 3 a carga horária de formação artística especializada nos Cursos Básicos de Dança, de Música e de Canto Gregoriano.
+7 - Exceciona-se do disposto no n.º 3 a carga horária de formação artística especializada nos Cursos Básicos de Dança, de Música, de Canto Gregoriano e de Teatro.
 
 8 - Sem prejuízo do disposto no número seguinte, as escolas devem garantir, por ano de escolaridade, o cumprimento do tempo total anual por componente de currículo, sendo este igual ao produto resultante da multiplicação do total da carga horária semanal da componente de currículo e o número de semanas letivas do calendário escolar.
 
@@ -23,3 +23,5 @@
 11 - A gestão prevista no número anterior é da responsabilidade da escola que oferece o ensino básico geral quando o curso é frequentado em regime articulado.
 
 12 - As decisões tomadas no âmbito da gestão da carga horária, bem como as previstas no artigo seguinte, devem ser divulgadas aos pais e encarregados de educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06

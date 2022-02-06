@@ -10,6 +10,8 @@ b) A matriz curricular-base do Curso Básico de Música, constante dos anexo iii
 
 c) A matriz curricular-base do Curso Básico de Canto Gregoriano, constante dos anexos v e vi à presente portaria, e da qual fazem parte integrante.
 
+d) A matriz curricular-base do Curso Básico de Teatro, constante dos anexos vi-a e vi-b à presente portaria, e da qual fazem parte integrante.
+
 3 - Na disciplina de Instrumento do Curso Básico de Música são ministrados os instrumentos que constam do anexo vii da presente portaria, e da qual faz parte integrante.
 
 4 - Sem prejuízo do disposto no número anterior, podem ser lecionados outros instrumentos, na sequência de proposta devidamente fundamentada formulada pelas escolas e aprovada pelo membro do Governo responsável pela área da educação.
@@ -17,3 +19,5 @@ c) A matriz curricular-base do Curso Básico de Canto Gregoriano, constante dos 
 5 - No âmbito da disciplina de Instrumento pode igualmente ser lecionado Canto, nos termos da alínea b) do n.º 6 do artigo 46.º
 
 6 - As matrizes curriculares-base inscrevem a Educação Moral e Religiosa como componente de oferta obrigatória e de frequência facultativa, cujo tempo acresce ao total da matriz.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06

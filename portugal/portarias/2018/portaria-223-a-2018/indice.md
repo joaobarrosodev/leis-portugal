@@ -122,6 +122,8 @@
 
 [Artigo 51.º — Produção de efeitos](artigo-0051.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Curso Básico de Dança - 2.º Ciclo](anexo-i/anexo.md)
 
 [Anexo II — Curso Básico de Dança - 3.º Ciclo](anexo-ii/anexo.md)
@@ -133,6 +135,10 @@
 [Anexo V — Curso Básico de Canto Gregoriano - 2.º Ciclo](anexo-v/anexo.md)
 
 [Anexo VI — Curso Básico de Canto Gregoriano - 3.º Ciclo](anexo-vi/anexo.md)
+
+[Anexo VI-A — Curso Básico de Teatro - 2.º Ciclo](anexo-vi-a/anexo.md)
+
+[Anexo VI-B — Curso Básico de Teatro - 3.º Ciclo](anexo-vi-b/anexo.md)
 
 [Anexo VII — Instrumentos que podem ser ministrados](anexo-vii/anexo.md)
 

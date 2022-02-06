@@ -24,10 +24,12 @@ b) Nos 5.º e 8.º anos de escolaridade, anualmente, Português ou Matemática e
 
 10 - Cabe igualmente ao diretor, mediante parecer do conselho pedagógico e ouvidos os encarregados de educação, decidir sobre a realização das provas de aferição pelos alunos abrangidos por medidas adicionais, com adaptações curriculares significativas, aplicadas no âmbito do Decreto-Lei n.º 54/2018, de 6 de julho.
 
-11 - A realização das provas de aferição pelos alunos dos Cursos Básicos de Dança, de Música e de Canto Gregoriano restringe-se às disciplinas frequentadas e constantes das respetivas matrizes curriculares.
+11 - A realização das provas de aferição pelos alunos dos Cursos Básicos de Dança, de Música, de Canto Gregoriano e de Teatro restringe-se às disciplinas frequentadas e constantes das respetivas matrizes curriculares.
 
 12 - As provas têm como referencial base as Aprendizagens Essenciais relativas aos ciclos em que se inscrevem, contemplando ainda a avaliação da capacidade de mobilização e integração dos saberes disciplinares, com especial enfoque nas áreas de competências inscritas no Perfil dos Alunos à Saída da Escolaridade Obrigatória.
 
 13 - As provas de aferição são objeto de classificação por códigos, gerando uma descrição detalhada da proficiência dos alunos nos diversos domínios, a partir de uma matriz qualitativa.
 
 14 - As normas e os procedimentos relativos à realização das provas são objeto de regulamento a aprovar por despacho do membro do Governo responsável pela área da educação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2022 - Diário da República n.º 22/2022, Série I de 2022-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/65-2022-178478635), em vigor a partir de 2022-02-06
