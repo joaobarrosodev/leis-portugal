@@ -23,3 +23,5 @@ f) Tecnologias de informação e comunicação (sensibilização).
 5 - Em situações devidamente fundamentadas, o programa pode ser acrescido de mais 50 horas de formação para reforço de aprendizagens numa das áreas de formação ou de competências nas diferentes áreas.
 
 6 - Quando a duração da acção for inferior a 300 horas, o percurso do adulto pode incluir apenas as unidades de formação de aprofundamento e ou de consolidação, ou excluir integralmente uma das áreas, por se tratar de competências que os formandos já possuem.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

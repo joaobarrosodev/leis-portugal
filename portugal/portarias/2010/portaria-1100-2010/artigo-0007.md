@@ -15,3 +15,5 @@ b) A titularidade de certificado de competências TIC, emitido nos termos da Por
 3 - As acções desenvolvidas ao abrigo do programa devem ser realizadas por formadores em regime de monodocência.
 
 4 - Quando não for possível seleccionar um único formador para orientar todas as unidades de formação, poderá haver lugar à afectação de outro(s) que complemente(m) a actividade formativa, mediante autorização da direcção regional de Educação ou da delegação regional do IEFP, I. P., territorialmente competente.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
