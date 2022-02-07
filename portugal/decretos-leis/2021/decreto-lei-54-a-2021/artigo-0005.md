@@ -2,4 +2,6 @@
 
 1 - É permitida a realização de viagens, por qualquer motivo, com destino a Portugal por viajantes providos de um Certificado Digital COVID da UE.
 
-2 - Os membros do Governo responsáveis pelas áreas dos negócios estrangeiros, da administração interna, da saúde e da aviação civil, podem, para os efeitos previstos na presente secção, reconhecer, mediante despacho, a validade de certificados de vacinação ou recuperação emitidos por países terceiros, em condições de reciprocidade.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22/2022 - Diário da República n.º 25-A/2022, Série I de 2022-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2022-178716209), em vigor a partir de 2022-02-07

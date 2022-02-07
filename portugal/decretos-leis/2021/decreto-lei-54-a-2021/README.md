@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-06-25 | Decreto-Lei n.º 54-A/2021 |
 | 2021-11-28 | Decreto-Lei n.º 104/2021 |
+| 2022-02-07 | Decreto-Lei n.º 22/2022 |
