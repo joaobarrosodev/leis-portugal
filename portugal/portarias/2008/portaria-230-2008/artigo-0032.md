@@ -15,3 +15,5 @@ b) Validação das sete unidades de competência (UC), em cada uma das áreas de
 5 - Nos percursos constantes no anexo n.º 3 a certificação está dependente da validação de todas as competências em cada UC.
 
 6 - Nos percursos em que seja apenas desenvolvida a componente de formação tecnológica de um curso EFA, nos termos do previsto no n.º 4 do artigo 1.º, é exigido aproveitamento em todas as unidades desta componente para efeitos de certificação.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

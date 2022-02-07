@@ -20,4 +20,6 @@ e) Manter uma estreita cooperação com os demais elementos da equipa pedagógic
 
 5 - Os formadores da componente tecnológica devem satisfazer os requisitos do regime de acesso e exercício da respectiva função, nos termos da legislação em vigor.
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 711/2010 - Diário da República n.º 159/2010, Série I de 2010-08-17](https://diariodarepublica.pt/dr/detalhe/portaria/711-2010-342840), em vigor a partir de 2010-08-18

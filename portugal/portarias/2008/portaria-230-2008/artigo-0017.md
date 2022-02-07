@@ -15,3 +15,5 @@ a) A capacidade de resposta e organização da entidade formadora, no que respei
 b) Os níveis de procura pelos destinatários;
 
 c) As necessidades reais de formação identificadas na região, em articulação designadamente com os centros novas oportunidades, os estabelecimentos de ensino, os centros de emprego, os centros de formação profissional de gestão directa ou protocolares e os parceiros locais.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

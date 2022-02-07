@@ -21,3 +21,5 @@ e) A organização e disponibilização de toda a informação necessária para 
 5 - Nas entidades com estruturas formativas certificadas que não sejam estabelecimentos de ensino públicos ou privados ou cooperativos com paralelismo pedagógico, incluindo as escolas profissionais, ou centros de formação profissional de gestão directa ou protocolares, a formação de base não pode ultrapassar um terço do volume total anual da formação modular realizada.
 
 6 - A entidade formadora que pretenda ministrar uma formação modular deve registar-se previamente junto da Agência Nacional para a Qualificação, I. P.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

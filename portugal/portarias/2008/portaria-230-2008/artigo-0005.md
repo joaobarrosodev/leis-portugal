@@ -11,3 +11,5 @@ c) Em percursos formativos desenvolvidos de forma articulada, integrando uma for
 d) Num modelo de formação modular estruturado a partir dos referenciais de formação que integram o Catálogo Nacional de Qualificações, privilegiando a diferenciação de percursos formativos e a sua contextualização no meio social, económico e profissional dos formandos;
 
 e) No desenvolvimento de formação centrada em processos reflexivos e de aquisição de saberes e competências que facilitem e promovam as aprendizagens, através do módulo Aprender com Autonomia para os cursos de nível básico e do Portefólio Reflexivo de Aprendizagens para os cursos de nível secundário.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

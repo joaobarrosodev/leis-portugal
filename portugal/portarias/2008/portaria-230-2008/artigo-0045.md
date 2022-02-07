@@ -11,3 +11,5 @@ b) Centros de formação profissional de gestão directa ou participada.
 3 - A constituição e o funcionamento da comissão é da responsabilidade do Centro Novas Oportunidades, cabendo à Agência Nacional para a Qualificação, I. P., regular a composição e condições de funcionamento dessas comissões, através de despacho a publicar no Diário da República.
 
 4 - À comissão técnica compete avaliar o percurso efectuado nas várias entidades em que tenha realizado a sua formação modular, designadamente verificando a conformidade do respectivo processo, e emitir parecer para emissão do certificado final de qualificações e do diploma.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

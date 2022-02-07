@@ -17,3 +17,5 @@ d) Assegurar a articulação entre a equipa técnico-pedagógica e o grupo de fo
 4 - O mediador é responsável pela orientação e desenvolvimento do diagnóstico dos formandos, em articulação com os formadores da equipa técnico-pedagógica, nos termos do n.º 3 do artigo 6.º
 
 5 - A função do mediador é desempenhada por formadores e outros profissionais, designadamente os de orientação, detentores de habilitação de nível superior e possuidores de formação específica para o desempenho daquela função ou de experiência relevante em matéria de educação e formação de adultos.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07

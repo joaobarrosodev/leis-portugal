@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Destinatários](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Organização curricular dos Cursos EFA
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
 
 [Artigo 5.º — Modelo de formação](artigo-0005.md)
 
@@ -26,6 +32,8 @@
 
 #### Secção II — Cursos EFA de nível básico
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 9.º — Plano curricular e referencial de formação](artigo-0009.md)
 
 [Artigo 10.º — Formação de base](artigo-0010.md)
@@ -36,6 +44,8 @@
 
 #### Secção III — Cursos EFA de nível secundário
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 13.º — Plano curricular e referencial de formação](artigo-0013.md)
 
 [Artigo 14.º — Formação de base](artigo-0014.md)
@@ -45,6 +55,8 @@
 [Artigo 16.º — Área de portefólio reflexivo de aprendizagens](artigo-0016.md)
 
 ### Capítulo III — Organização e desenvolvimento dos Cursos EFA
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
 
 [Artigo 17.º — Autorização de funcionamento](artigo-0017.md)
 
@@ -68,6 +80,8 @@
 
 ### Capítulo IV — Avaliação dos Cursos EFA
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 27.º — Objecto e finalidades](artigo-0027.md)
 
 [Artigo 28.º — Princípios](artigo-0028.md)
@@ -80,6 +94,8 @@
 
 ### Capítulo V — Certificação nos Cursos EFA
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 32.º — Condições de certificação final](artigo-0032.md)
 
 [Artigo 33.º — Certificados](artigo-0033.md)
@@ -89,6 +105,8 @@
 [Artigo 35.º — Prosseguimento de estudos](artigo-0035.md)
 
 ### Capítulo VI — Organização e desenvolvimento das formações modulares
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
 
 [Artigo 36.º — Acesso](artigo-0036.md)
 
@@ -102,11 +120,15 @@
 
 ### Capítulo VII — Avaliação das formações modulares
 
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
+
 [Artigo 41.º — Modalidades de avaliação](artigo-0041.md)
 
 [Artigo 42.º — Critérios e resultados da avaliação](artigo-0042.md)
 
 ### Capítulo VIII — Certificação das formações modulares
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
 
 [Artigo 43.º — Condições de certificação](artigo-0043.md)
 
@@ -117,6 +139,8 @@
 [Artigo 46.º — Prosseguimento de estudos](artigo-0046.md)
 
 ### Capítulo IX — Disposições complementares e transitórias
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
 
 [Artigo 47.º — Arquivo técnico-pedagógico](artigo-0047.md)
 
@@ -134,14 +158,14 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo N.º 1 — Cursos de educação e formação de adultos de nível básico e nível 1 e 2 de formação](anexo-n-o-1/anexo.md)
+[Anexo N.º 1 — Planos curriculares dos cursos de educação e formação de adultos - Percursos formativos B1, B2, B1+B2, B3 e B2+B3](anexo-n-o-1/anexo.md)
 
-[Anexo N.º 2 — Cursos de educação e formação de adultos de nível básico e nível 1 e 2 de formação](anexo-n-o-2/anexo.md)
+[Anexo N.º 2 — Referencial de formação dos cursos de educação e formação de adultos - Percursos formativos B1, B2, B1+B2, B3 e B2+B3s](anexo-n-o-2/anexo.md)
 
-[Anexo N.º 3 — Cursos de educação e formação de adultos de nível secundário e nível 3 de formação](anexo-n-o-3/anexo.md)
+[Anexo N.º 3 — Planos curriculares dos cursos de educação e formação de adultos - Percursos formativos S3, tipos A, B ou C](anexo-n-o-3/anexo.md)
 
-[Anexo N.º 4 — Cursos de educação e formação de adultos de nível secundário e de habilitação escolar](anexo-n-o-4/anexo.md)
+[Anexo N.º 4 — Planos curriculares dos cursos de educação e formação de adultos - Percursos formativos S, tipos A, B ou C](anexo-n-o-4/anexo.md)
 
-[Anexo N.º 5 — Cursos de educação e formação de adultos de nível secundário](anexo-n-o-5/anexo.md)
+[Anexo N.º 5 — Referencial de formação dos cursos de educação e formação de adultos - Percursos formativos S e S3, tipos A, B ou C](anexo-n-o-5/anexo.md)
 
 [Anexo N.º 6 — Modelo de certificado de qualificações e diploma](anexo-n-o-6/anexo.md)

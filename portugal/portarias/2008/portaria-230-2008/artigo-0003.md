@@ -15,3 +15,5 @@ d) A identificação e selecção dos candidatos à formação;
 e) A organização e disponibilização de toda a informação necessária para os processos de acompanhamento e controlo por parte das entidades competentes.
 
 3 - As entidades promotoras podem desenvolver Cursos EFA e formações modulares desde que integrem a rede de entidades formadoras no âmbito do sistema nacional de qualificações.
+
+> Revogado pelo/a Artigo 23.º do/a [Portaria n.º 86/2022 - Diário da República n.º 25/2022, Série I de 2022-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/86-2022-178660787), em vigor a partir de 2022-02-07
