@@ -6,13 +6,13 @@ a) Desconto imediato superior a 10 % do preço fixado pelo editor ou importador;
 
 b) Promoção multiproduto com oferta ao consumidor de vantagem decorrente da compra simultânea de dois ou mais livros, ao abrigo da qual, independentemente do número de livros integrado na promoção ou do número mínimo de livros que o consumidor é convidado a adquirir, é possível a sua aquisição por preço inferior a 90 % do fixado pelo editor ou importador, nomeadamente, nas seguintes situações:
 
-i) Livro comercializado em conjuntos promocionais com um ou mais livros não editados ou importados há mais de 18 meses com um preço de comercialização global e único inferior a 90 % da soma dos preços fixados pelo editor ou importador para cada um dos livros do conjunto;
+i) Livro comercializado em conjuntos promocionais com um ou mais livros não editados ou importados há mais de 24 meses com um preço de comercialização global e único inferior a 90 % da soma dos preços fixados pelo editor ou importador para cada um dos livros do conjunto;
 
-ii) «Pague um e leve dois» ou «pague dois e leve três» ou quaisquer outras combinações das quais resulte uma oferta igual ou superior às referidas, sempre que exista a possibilidade da oferta recair sobre livros não editados ou importados há mais de 18 meses;
+ii) 'Pague um e leve dois' ou 'pague dois e leve três' ou quaisquer outras combinações das quais resulte uma oferta igual ou superior às referidas, sempre que exista a possibilidade de a oferta recair sobre livros não editados ou importados há mais de 24 meses;
 
-iii) Desconto em todos os livros adquiridos de valor determinado ou determinável, designadamente de valor equivalente ao preço fixado pelo editor ou importador para o livro de mais baixo preço, sempre que exista a possibilidade de aquisição de livro não editado ou importado há mais de 18 meses por preço inferior a 90 % do preço fixado pelo editor ou importador;
+iii) Desconto em todos os livros adquiridos de valor determinado ou determinável, designadamente de valor equivalente ao preço fixado pelo editor ou importador para o livro de mais baixo preço, sempre que exista a possibilidade de aquisição de livro não editado ou importado há mais de 24 meses por preço inferior a 90 % do preço fixado pelo editor ou importador;
 
-iv) Descontos progressivos em função da quantidade de livros adquiridos, sempre que exista a possibilidade de aquisição de livro não editado ou importado há mais de 18 meses por preço inferior a 90 % do preço fixado pelo editor ou importador.
+iv) Descontos progressivos em função da quantidade de livros adquiridos, sempre que exista a possibilidade de aquisição de livro não editado ou importado há mais de 24 meses por preço inferior a 90 % do preço fixado pelo editor ou importador;
 
 c) A comercialização do livro com a respetiva aquisição, conferindo um crédito, vantagem ou compensação de valor superior a 10 % do preço fixado pelo editor ou importador, para utilização em aquisição posterior de outros bens, de natureza equivalente ou de qualquer outra natureza, independentemente das regras de que dependa a sua conversão em moeda, exigibilidade e liquidação ou a que fique sujeita a sua utilização e qualquer que seja o meio de pagamento que o materialize, nomeadamente:
 
@@ -20,7 +20,7 @@ i) Quando o crédito, vantagem ou compensação é atribuído em cartão ou inst
 
 ii) Quando o crédito, vantagem ou compensação é atribuído através da emissão de um ou mais vales para utilização em compras posteriores.
 
-2 - É ainda vedada a oferta de bens de outra natureza, prémios ou outras vantagens não pecuniárias, na compra de livro editado ou importado há menos de 18 meses, salvo nas seguintes situações:
+2 - É ainda vedada a oferta de bens de outra natureza, prémios ou outras vantagens não pecuniárias, na compra de livro editado ou importado há menos de 24 meses, salvo nas seguintes situações:
 
 a) A oferta estiver agregada ao livro como oferta editorial, nos termos do n.º 2 do artigo 2.º, estando já refletida no preço fixado pelo editor ou importador;
 
@@ -30,8 +30,10 @@ b) Constituir um brinde ou material de promoção da obra, do autor, do editor o
 
 4 - Sem prejuízo das regras vigentes em matéria de práticas individuais restritivas do comércio, nomeadamente no âmbito da venda com prejuízo, não são proibidas, para efeitos do disposto no presente diploma, as seguintes condições promocionais:
 
-a) Oferta de um livro editado ou importado há mais de 18 meses, na compra de livro editado ou importado há menos de 18 meses e cumular essa oferta com um desconto no livro comprado, imediato ou diferido, igual ou inferior a 10 % do preço fixado pelo editor ou importador;
+a) Oferta de um livro editado ou importado há mais de 24 meses, na compra de livro editado ou importado há menos de 24 meses e cumular essa oferta com um desconto no livro comprado, imediato ou diferido, igual ou inferior a 10 % do preço fixado pelo editor ou importador;
 
-b) Oferta do serviço de transporte na venda à distância ou na venda em estabelecimento comercial, com entrega em local convencionado, de livro editado ou importado há menos de 18 meses e cumulação dessa oferta com um desconto imediato ou diferido igual ou inferior a 10 % do preço fixado pelo editor ou importador.
+b) Oferta do serviço de transporte na venda à distância ou na venda em estabelecimento comercial, com entrega em local convencionado, de livro editado ou importado há menos de 24 meses e cumulação dessa oferta com um desconto imediato ou diferido igual ou inferior a 10 % do preço fixado pelo editor ou importador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94/2021 - Diário da República n.º 217/2021, Série I de 2021-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2021-173956472), em vigor a partir de 2022-02-07
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 196/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2015-70309897), em vigor a partir de 2015-10-16

@@ -16,15 +16,15 @@ f) «Livro», toda a obra literária, científica e artística que constitui uma
 
 g) Livro auxiliar: o instrumento de trabalho individual ou colectivo, constituído por um livro em um ou mais volumes, que, propondo um conjunto de informação, vise a aplicação e a avaliação da aprendizagem efectuada, destinado exclusivamente a um determinado ano de escolaridade.
 
-h) «Livro de bibliófilo», o livro de edição limitada, cujos exemplares são numerados, de elevada qualidade material e formal, desde que tenham decorrido 18 meses sobre a data de edição ou importação;
+h) 'Livro de bibliófilo', o livro de edição limitada, cujos exemplares são numerados, de elevada qualidade material e formal, desde que tenham decorrido 24 meses sobre a data de edição ou importação;
 
-i) «Livro esgotado e descatalogado», o livro que não se encontra disponível na rede de venda e não consta do último catálogo divulgado pelo editor ou importador exclusivo à rede de vendas ou cuja descatalogação foi comunicada por escrito à referida rede, desde que tenham decorrido 18 meses sobre a data de edição ou importação;
+i) 'Livro esgotado e descatalogado', o livro que não se encontra disponível na rede de venda e não consta do último catálogo divulgado pelo editor ou importador exclusivo à rede de vendas ou cuja descatalogação foi comunicada por escrito à referida rede, desde que tenham decorrido 24 meses sobre a data de edição ou importação;
 
 j) «Livro reeditado», o livro publicado contendo alterações em relação à sua edição original e que obrigue ao seu depósito legal, nos termos do Decreto-Lei n.º 74/82, de 3 de março;
 
 k) «Livro republicado», o livro publicado novamente sem que a alteração de forma ou de conteúdo relativamente à sua edição original ou reedição obrigue a novo International Standard Book Number (ISBN);
 
-l) «Livro usado», todo o livro já manuseado, desde que tenham decorrido 18 meses sobre a data de edição ou importação;
+l) 'Livro usado', todo o livro já manuseado, desde que tenham decorridos 24 meses sobre a data de edição ou importação;
 
 m) «Manual escolar», o instrumento de trabalho individual, constituído por um livro em um ou mais volumes, que contribua para a aquisição de conhecimentos e para o desenvolvimento da capacidade e das atitudes definidas pelos objetivos dos programas curriculares em vigor para cada disciplina, contendo a informação básica necessária às exigências das rubricas programáticas. Supletivamente, o manual pode conter elementos para o desenvolvimento de atividades de aplicação e avaliação da aprendizagem efetuada;
 
@@ -35,6 +35,8 @@ o) Rede de venda: conjunto de retalhistas com quem o editor ou distribuidor tem 
 p) «Retalhista», a pessoa singular ou pessoa coletiva, seja a sua natureza jurídica pública ou privada, que pratique com regularidade atos de comércio de venda ao público, independentemente de essa ser ou não a sua atividade principal ou exclusiva, de estar ou não sedeada em território nacional, de a venda ser feita dentro ou fora do estabelecimento físico, em sítio eletrónico ou através de outra modalidade de venda à distância, ou por qualquer forma de comércio a retalho não sedentário ou ocasional;
 
 q) «Subscrições em fase de pré-publicação», as subscrições de coleções que ainda não foram publicadas até ao momento da sua colocação na rede de venda.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94/2021 - Diário da República n.º 217/2021, Série I de 2021-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2021-173956472), em vigor a partir de 2022-02-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 196/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2015-70309897), em vigor a partir de 2015-10-16
 

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1996-09-21 | Decreto-Lei n.º 176/96 |
 | 2000-09-07 | Decreto-Lei n.º 216/2000 |
 | 2015-10-16 | Decreto-Lei n.º 196/2015 |
+| 2022-02-07 | Decreto-Lei n.º 94/2021 |

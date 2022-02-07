@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Ocasiões especiais
 
-1 - É permitida a comercialização de livros editados ou importados há menos de 18 meses, com um preço de venda ao público compreendido entre 80 % e 100 % do preço fixado pelo editor ou importador exclusivo, no decurso de feiras do livro ou de festas do livro e de mercados do livro, desde que tais iniciativas decorram em períodos de tempo previamente determinados e respeitem as regras definidas no número seguinte.
+1 - É permitida a comercialização de livros editados ou importados há menos de 24 meses, com um preço de venda ao público compreendido entre 80 % e 100 % do preço fixado pelo editor ou importador exclusivo, no decurso de feiras do livro ou de festas do livro e de mercados do livro, desde que tais iniciativas decorram em períodos de tempo previamente determinados e respeitem as regras definidas no número seguinte.
 
 2 - Para efeitos do disposto no número anterior, deve observar-se o seguinte:
 
@@ -10,7 +10,7 @@ b) A menção expressa nos materiais publicitários que anunciem as condições 
 
 3 - Nas situações em que a entidade promotora do mercado do livro seja um retalhista com mais de um estabelecimento comercial ou sucursal, a observância do prazo de 25 dias para o conjunto das iniciativas deve ser considerada por cada estabelecimento ou sucursal.
 
-4 - O preço de venda ao público de livros editados ou importados há menos de 18 meses deve, porém, situar-se entre 90 % e 100 % do preço fixado pelo editor ou importador, se forem comercializados por uma entidade de comércio a retalho não sedentário ou ocasional, nomeadamente:
+4 - O preço de venda ao público de livros editados ou importados há menos de 24 meses deve, porém, situar-se entre 90 % e 100 % do preço fixado pelo editor ou importador, se forem comercializados por uma entidade de comércio a retalho não sedentário ou ocasional, nomeadamente:
 
 a) Em unidades móveis ou amovíveis localizadas em feiras ou em espaços públicos autorizados para o exercício da venda ambulante;
 
@@ -23,5 +23,7 @@ c) Em instalações fixas nas quais não seja exercida uma atividade permanente.
 6 - As datas e os períodos das iniciativas previstas no presente artigo devem ser comunicados à IGAC através de meio eletrónico ou outro legalmente admissível, com uma antecedência mínima de 48 horas em relação ao seu início.
 
 7 - A IGAC mantém atualizada e disponível para consulta por qualquer interessado a lista das iniciativas realizadas nos termos do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94/2021 - Diário da República n.º 217/2021, Série I de 2021-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2021-173956472), em vigor a partir de 2022-02-07
 
 > Republicado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 196/2015 - Diário da República n.º 181/2015, Série I de 2015-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2015-70309897), em vigor a partir de 2015-10-16
