@@ -1,3 +1,7 @@
+Resolução do Conselho de Ministros n.º 157/2021
+
+Sumário: Declara a situação de calamidade no âmbito da pandemia da doença COVID-19.
+
 A evolução da situação epidemiológica em Portugal e, sobretudo, nos restantes Estados-Membros da União Europeia, tem evidenciado uma trajetória ascendente no que concerne ao número de novos casos diários da doença COVID-19, estando a verificar-se, de igual modo, um crescimento acentuado da taxa de incidência e do índice de transmissibilidade do vírus SARS-CoV-2.
 
 Apesar de, fruto da elevada taxa de vacinação atingida em Portugal, os indicadores de pressão sobre o Serviço Nacional de Saúde e o impacto na mortalidade estarem abaixo dos níveis de referência propostos pelos peritos, a realidade referida exige a adoção imediata de medidas preventivas, de modo a tentar evitar o agravamento da situação epidemiológica.
@@ -62,7 +66,9 @@ c) A utilização, quando necessário, do sistema de avisos à população pela 
 
 a) Para efeitos do disposto nos n.os 1 e 3 do artigo 2.º do Decreto-Lei n.º 79-A/2020, de 1 de outubro, na sua redação atual, e sem prejuízo do disposto na alínea seguinte, são considerados todos os concelhos do território nacional continental, sendo recomendável, em todo o mesmo território, a adoção do regime de teletrabalho sempre que as funções em causa o permitam;
 
-b) Até ao dia 14 de janeiro de 2022, para efeitos do disposto no n.º 2 do artigo 2.º do Decreto-Lei n.º 79-A/2020, de 1 de outubro, na sua redação atual, são considerados todos os concelhos do território nacional continental, bem como a extensão da aplicação deste regime, com as necessárias adaptações, à administração direta e indireta do Estado e a recomendação da sua aplicação para as demais entidades públicas, sem prejuízo do disposto no Despacho n.º 8053-A/2021, de 13 de agosto.12 - Revogar a Resolução do Conselho de Ministros n.º 135-A/2021, de 29 de setembro.
+b) (Revogada.)
+
+12 - Revogar a Resolução do Conselho de Ministros n.º 135-A/2021, de 29 de setembro.
 
 13 - Determinar que a presente resolução entra em vigor no dia 1 de dezembro de 2021.
 
@@ -72,6 +78,8 @@ ANEXO
 
 Regime da situação de calamidade a que se referem os n.os 2 e 10 da presente resolução
 
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 2-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-a-2022-177363492), em vigor a partir de 2022-01-10
 
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 17/2022 - Diário da República n.º 25-A/2022, Série I de 2022-02-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2022-178716210), em vigor a partir de 2022-02-07

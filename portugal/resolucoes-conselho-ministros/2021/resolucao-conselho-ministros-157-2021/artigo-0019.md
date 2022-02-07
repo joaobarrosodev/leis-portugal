@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Regras aplicáveis à entrada em território nacional por via aérea em matéria de testagem e controlo de temperatura
 
-1 - As companhias aéreas só devem permitir o embarque dos passageiros de voos com destino ou escala em Portugal continental mediante a apresentação, no momento da partida, de comprovativo de realização de teste de amplificação de ácidos nucleicos (TAAN) ou de teste rápido de antigénio (TRAg) de uso profissional para despiste da infeção por SARS-CoV-2 com resultado negativo, realizado nas 72 ou 48 horas anteriores à hora do embarque, respetivamente, competindo às companhias aéreas a verificação da existência do referido comprovativo de teste no momento da partida, sem prejuízo do disposto no n.º 16.
+1 - As companhias aéreas só devem permitir o embarque dos passageiros de voos com destino ou escala em Portugal continental mediante a apresentação, no momento da partida, de comprovativo de realização de teste de amplificação de ácidos nucleicos (TAAN) ou de teste rápido de antigénio (TRAg) de uso profissional para despiste da infeção por SARS-CoV-2 com resultado negativo, realizado nas 72 ou 24 horas anteriores à hora do embarque, respetivamente, competindo às companhias aéreas a verificação da existência do referido comprovativo de teste no momento da partida, sem prejuízo do disposto no n.º 16.
 
 2 - Para efeitos do número anterior, a apresentação de um dos comprovativos a que se referem as alíneas b) e c) do n.º 1 do artigo anterior dispensa a apresentação de comprovativo de realização de teste com resultado negativo, nos termos do n.º 1 do artigo 6.º do Decreto-Lei n.º 54-A/2021, de 25 de junho.
 
@@ -33,5 +33,7 @@
 16 - A ANA, S. A., deve implementar um sistema de verificação do cumprimento do disposto na alínea q) do artigo 2.º do Decreto-Lei n.º 28-B/2020, de 20 de junho, na sua redação atual, pelos passageiros através, designadamente, de profissionais da área da segurança privada alocados para o efeito, sem prejuízo da verificação, à chegada a território nacional continental, por parte da Polícia de Segurança Pública ou do SEF.
 
 17 - Compete ao membro do Governo responsável pela área da administração interna a definição dos termos e requisitos do sistema referido no número anterior, bem como a supervisão do funcionamento do mesmo.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 17/2022 - Diário da República n.º 25-A/2022, Série I de 2022-02-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2022-178716210), em vigor a partir de 2022-02-07
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 2-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-a-2022-177363492), em vigor a partir de 2022-01-10
