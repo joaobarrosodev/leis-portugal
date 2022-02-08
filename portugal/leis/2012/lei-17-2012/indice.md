@@ -150,7 +150,7 @@
 
 [Artigo 52.º — Sanções pecuniárias compulsórias](artigo-0052.md)
 
-#### Secção III — Disponibilização de informação pelo ICP-ANACOM
+#### Secção III — Disponibilização de informação pela ANACOM
 
 [Artigo 53.º — Publicação de informações](artigo-0053.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Prestação do serviço universal
 
-1 - Decorrido o prazo indicado no n.º 1 do artigo 57.º, a prestação do serviço universal pode ser assegurada através dos seguintes mecanismos:
+1 - A prestação do serviço universal pode ser assegurada através dos seguintes mecanismos:
 
 a) Funcionamento eficiente do mercado, sob o regime de licença individual;
 
@@ -15,3 +15,5 @@ b) Designação de um ou mais prestadores de serviços postais para a prestaçã
 5 - Caso seja designado mais do que um prestador de serviço universal, deve ser garantido que não há sobreposição de obrigações de serviço universal.
 
 6 - A designação a que alude a alínea b) do n.º 1 reveste a forma de contrato de concessão, aplicando-se os procedimentos previstos no Código dos Contratos Públicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22-A/2022 - Diário da República n.º 26/2022, 1º Suplemento, Série I de 2022-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-a-2022-178716215), em vigor a partir de 2022-02-08
