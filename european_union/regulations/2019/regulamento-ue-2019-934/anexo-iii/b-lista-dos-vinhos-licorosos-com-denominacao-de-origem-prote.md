@@ -24,9 +24,15 @@ Pineau des Charentes ou Pineau charentais, Floc de Gascogne, Macvin du Jura.
 
 *[Anexo VII, parte II, ponto 3, alínea f), subalínea iii), primeiro travessão, do Regulamento (UE) n.º 1308/2013]*
 
-Vinhos licorosos com denominação de origem protegida Designação do produto estabelecida pela legislação da União ou do Estado-Membro
+**Vinhos licorosos com denominação de origem protegida** **Designação do produto estabelecida pela legislação da União ou do Estado-Membro**
 
-Jerez-Xérès-Sherry Malaga Montilla-Moriles Vino generoso de licor Vino dulce Vino generoso de licor
+**Condado de Huelva**
+
+**Jerez-Xérès-Sherry** Vino generoso de licor
+
+**Málaga** Vino dulce
+
+**Montilla-Moriles** Vino generoso de licor
 
 Aleatico di Gradoli, Giró di Cagliari, Malvasia delle Lipari, passito di Pantelleria.
 
@@ -41,6 +47,8 @@ Alicante
 Condado de Huelva Empordà Jerez-Xérès-Sherry Malaga Montilla-Moriles Navarra Vino generoso de licor Garnacha/Garnatxa Vino generoso de licor Vino dulce Vino generoso de licor Moscatel
 
 Marsala.
+
+Κουμανδαρία (Commandaria).
 
 *[Anexo VII, parte II, ponto 3, alínea f), subalínea iii), terceiro travessão, do Regulamento (UE) n.º 1308/2013]*
 
@@ -57,3 +65,5 @@ Jerez-Xerès-Sherry Vino generoso de licor
 Condado de Huelva Vino generoso de licor
 
 Oltrepó Pavese Moscato, Marsala, Moscato di Trani.
+
+Κουμανδαρία (Commandaria).

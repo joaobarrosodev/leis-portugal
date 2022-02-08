@@ -1,22 +1,6 @@
 ### Ácido L-(+) -tartárico e produtos derivados
 
-1. A utilização de ácido tartárico para desacidificação, prevista no quadro II, ponto 1.1, do presente anexo, só é admitida no caso dos produtos:
-
-— Ahr,
-
-— Rheingau,
-
-— Mittelrhein,
-
-— Mosela,
-
-— Nahe,
-
-— Rheinhessen,
-
-— Pfalz,
-
-— Mosela luxemburguesa.
+1. A utilização de ácido tartárico para desacidificação, prevista no quadro 2, linha 1.1, do presente anexo, só é admitida no caso dos produtos que:
 
 2. O ácido tartárico, também designado por ácido L-(+)-tartárico, [**►C1**](http://publications.europa.eu/resource/celex/32019R0934R%2801%29) cuja utilização está prevista no quadro 2,**◄** ponto 1.1, do presente anexo, deve ser de origem agrícola e extrair-se especificamente de produtos vitivinícolas. Deve igualmente satisfazer os critérios de pureza estabelecidos no Regulamento (UE) n.º 231/2012.
 

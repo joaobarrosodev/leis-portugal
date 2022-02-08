@@ -1,4 +1,4 @@
-### A. Vinhos licorosos
+#### A. Vinhos licorosos
 
 1. Os produtos referidos no anexo VII, parte II, ponto 3, alínea c), do Regulamento (UE) n.º 1308/2013, utilizados na elaboração de vinhos licorosos e de vinhos licorosos com denominação de origem protegida ou indicação geográfica protegida, só podem ter sido objeto, se for caso disso, das práticas e tratamentos enológicos referidos no Regulamento (UE) n.º 1308/2013 e no presente regulamento.
 
@@ -16,7 +16,7 @@ a) A edulcoração, sujeita a declaração e registo, desde que os produtos util
 
 — mosto de uvas concentrado ou mosto de uvas concentrado retificado, desde que o aumento do título alcoométrico volúmico total do vinho em questão não exceda 3 % vol,
 
-— mosto de uvas concentrado, mosto de uvas concentrado retificado ou mosto de uvas passas, ao qual tenha sido acrescentado álcool neutro de origem vitícola para impedir a fermentação, no caso do vinho espanhol designado pela menção tradicional «vino generoso de licor», desde que o aumento do título alcoométrico volúmico total do vinho em questão não exceda 8 % vol,
+— mosto de uvas concentrado, mosto de uvas concentrado obtido pela ação direta do calor que corresponda, com exceção desta operação, à definição de mosto de uvas concentrado, mosto de uvas concentrado retificado ou mosto de uvas passas, ao qual tenha sido acrescentado álcool neutro de origem vitícola para impedir a fermentação, no caso do vinho espanhol designado pela menção tradicional «vino generoso de licor», desde que o aumento do título alcoométrico volúmico total do vinho em questão não exceda 8% vol.,
 
 — mosto de uvas concentrado ou mosto de uvas concentrado retificado, no caso dos vinhos licorosos com a denominação de origem protegida «Madeira», desde que o aumento do título alcoométrico volúmico total do vinho em questão não exceda 8 % vol;
 

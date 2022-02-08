@@ -1,4 +1,4 @@
-### 2. REQUISITOS APLICÁVEIS À UTILIZAÇÃO DAS MEMBRANAS
+#### 2. REQUISITOS APLICÁVEIS À UTILIZAÇÃO DAS MEMBRANAS
 
 O par de membranas é concebido de modo a satisfazer as seguintes condições:
 
@@ -17,5 +17,3 @@ O par de membranas é concebido de modo a satisfazer as seguintes condições:
 — o equipamento utilizado é gerido por um sistema de controlo e comando que tem em conta a instabilidade própria de cada vinho, de modo a eliminar apenas a sobressaturação em hidrogenotartarato de potássio e em sais de cálcio;
 
 — o tratamento é efetuado sob a responsabilidade de um enólogo ou de um técnico qualificado.
-
-O tratamento é inscrito no registo a que se refere o artigo 147.º, n.º 2, do Regulamento (UE) n.º 1308/2013.

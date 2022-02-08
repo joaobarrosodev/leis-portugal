@@ -14,6 +14,6 @@ Requisitos:
 
 5) O tratamento é efetuado sob a responsabilidade de um enólogo ou de um técnico qualificado.
 
-6) O tratamento é inscrito no registo a que se refere o artigo 147.º, n.º 2, do Regulamento (UE) n.º 1308/2013.
+6) [**►M3**](http://publications.europa.eu/resource/celex/32022R0068) —————**◄**
 
 7) Os Estados-Membros podem exigir que o tratamento seja previamente declarado às autoridades competentes.

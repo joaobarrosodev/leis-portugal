@@ -1,4 +1,4 @@
-### A. TEOR DE DIÓXIDO DE ENXOFRE DOS VINHOS
+#### A. TEOR DE DIÓXIDO DE ENXOFRE DOS VINHOS
 
 1. O teor total de dióxido de enxofre dos vinhos, com exceção dos vinhos espumantes e dos vinhos licorosos, não pode exceder, no momento da sua colocação no mercado para consumo humano direto:
 
@@ -38,7 +38,53 @@ c) 300 mg/l nos seguintes casos:
 
 — vinhos provenientes da Eslováquia com direito a denominação de origem protegida e à menção «neskorý zber» e vinhos eslovacos Tokaj com direito à denominação de origem protegida «Tokajské samorodné suché» ou «Tokajské samorodné sladké»;
 
-— vinhos provenientes da Eslovénia com direito a denominação de origem protegida e à menção «vrhunsko vino ZGP — pozna trgatev»;
+— vinhos brancos com direito a uma das seguintes indicações geográficas protegidas, se o título alcoométrico volúmico total for superior a 15% vol. e o teor de açúcares exceder 45 g/l:
+
+— Franche-Comté,
+
+— Coteaux de l’Auxois,
+
+— Saône-et-Loire,
+
+— Ardèche,
+
+— Collines rhodaniennes,
+
+— Comté Tolosan,
+
+— Côtes de Gascogne,
+
+— Gers,
+
+— Côtes du Lot,
+
+— Côtes du Tarn,
+
+— Vins de la Corrèze,
+
+— Ile de Beauté,
+
+— Pays d’Oc,
+
+— Côtes de Thau,
+
+— Val de Loire,
+
+— Méditerranée,
+
+— Comtés rhodaniens,
+
+— Côtes de Thongue,
+
+— Côte Vermeille,
+
+— Agenais,
+
+— Landes,
+
+— Vins des Allobroges,
+
+— Var,
 
 — vinhos brancos com direito a uma das seguintes indicações geográficas protegidas, se o título alcoométrico volúmico total for superior a 15 % vol. e o teor de açúcares exceder 45 g/l:
 
@@ -220,7 +266,7 @@ e) 400 mg por litro nos seguintes casos:
 
 — vinhos provenientes de Portugal com direito a denominação de origem protegida ou a indicação geográfica protegida, assim como à menção «colheita tardia»;
 
-— vinhos provenientes da Eslovénia com direito a denominação de origem protegida e às menções «vrhunsko vino ZGP — jagodni izbor», «vrhunsko vino ZGP — ledeno vino» ou «vrhunsko vino ZGP — suhi jagodni izbor»;
+— vinhos provenientes da Eslovénia com direito a denominação de origem protegida e às menções «vrhunsko vino ZGP – jagodni izbor», «vrhunsko vino ZGP – ledeno vino», «vrhunsko vino ZGP – suhi jagodni izbor» ou «vrhunsko vino ZGP - slamno vino (vino iz sušenega grozdja)»;
 
 — vinhos originários do Canadá com direito à menção «Icewine» (vinho de gelo),
 
