@@ -12,6 +12,18 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+## Anexo — REGULAMENTO DO CONCURSO LOCAL PARA A CANDIDATURA À MATRÍCULA E INSCRIÇÃO NO CICLO DE ESTUDOS CONDUCENTE AO GRAU DE LICENCIADO EM ESTUDOS MUSICAIS APLICADOS, MINISTRADO NA ESCOLA SUPERIOR DE EDUCAÇÃO DE COIMBRA DO INSTITUTO POLITÉCNICO DE COIMBRA.
+
+[Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
+
+[Artigo 2.º — Avaliação da capacidade para a frequência](anexo/artigo-0002.md)
+
+[Artigo 3.º — Classificação final da prova de aptidão vocacional específica](anexo/artigo-0003.md)
+
+[Artigo 4.º — Validade das provas](anexo/artigo-0004.md)
+
+[Artigo 5.º — Condições para a candidatura](anexo/artigo-0005.md)
+
 [Artigo 6.º — Vagas](anexo/artigo-0006.md)
 
 [Artigo 7.º — Local e prazo de apresentação da candidatura](anexo/artigo-0007.md)
