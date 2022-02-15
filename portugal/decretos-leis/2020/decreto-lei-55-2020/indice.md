@@ -65,3 +65,5 @@
 [Artigo 23.º — Disposições transitórias](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor e produção de efeitos](artigo-0024.md)
+
+[Assinatura](assinatura.md)
