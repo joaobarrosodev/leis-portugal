@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-05-16 | Despacho Conjunto n.º 530/2000 |
+| 2022-02-18 | Despacho Conjunto n.º 624/2005 e mais 2 atos |
