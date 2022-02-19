@@ -27,3 +27,5 @@ iii) Os prestadores de serviços e utentes de instalações afetas à atividade 
 6 - A realização de testes a que se refere o presente artigo é determinada de acordo com as orientações específicas da DGS.
 
 7 - O disposto no presente artigo não prejudica o direito à proteção de dados pessoais, sendo expressamente proibido o registo ou a conservação de dados pessoais associados ao Certificado Digital COVID da UE ou a resultados de testes, incluindo comprovativos da sua realização, associados à identidade da pessoa, salvo com expressa autorização da mesma, devendo a consulta de dados pessoais para efeitos de verificação do cumprimento do disposto no presente artigo limitar-se ao estritamente necessário.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 25-A/2022 - Diário da República n.º 35/2022, 2º Suplemento, Série I de 2022-02-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/25-a-2022-179327570), em vigor a partir de 2022-02-19

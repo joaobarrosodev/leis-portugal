@@ -5,3 +5,5 @@
 2 - O despacho previsto no número anterior pode ainda determinar situações de dispensa de obrigatoriedade de isolamento profilático caso seja garantido, pelos passageiros, o cumprimento de um conjunto de medidas de saúde pública definidas pela DGS.
 
 3 - As companhias aéreas remetem, no mais curto espaço de tempo, sem exceder 24 horas após a chegada a Portugal continental, às autoridades de saúde a listagem dos passageiros provenientes de voos, diretos ou com escala, com origem nos países que integram a lista prevista no número anterior, com vista a dar cumprimento ao disposto no n.º 1 do presente artigo e na alínea b) do n.º 1 do artigo 3.º
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 25-A/2022 - Diário da República n.º 35/2022, 2º Suplemento, Série I de 2022-02-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/25-a-2022-179327570), em vigor a partir de 2022-02-19

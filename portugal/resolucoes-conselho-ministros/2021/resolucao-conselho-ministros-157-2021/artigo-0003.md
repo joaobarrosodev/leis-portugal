@@ -12,6 +12,8 @@ b) Os cidadãos relativamente a quem a autoridade de saúde ou outros profission
 
 4 - (Revogado.)
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 25-A/2022 - Diário da República n.º 35/2022, 2º Suplemento, Série I de 2022-02-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/25-a-2022-179327570), em vigor a partir de 2022-02-19
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 17/2022 - Diário da República n.º 25-A/2022, Série I de 2022-02-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2022-178716210), em vigor a partir de 2022-02-07
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 5-A/2022 - Diário da República n.º 15/2022, 1º Suplemento, Série I de 2022-01-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/5-a-2022-178046948), em vigor a partir de 2022-01-22

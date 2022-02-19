@@ -77,9 +77,3 @@ Presidência do Conselho de Ministros, 25 de novembro de 2021. - O Primeiro-Mini
 ANEXO
 
 Regime da situação de calamidade a que se referem os n.os 2 e 10 da presente resolução
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 181-A/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/181-a-2021-176492317), em vigor a partir de 2021-12-24
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 2-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-a-2022-177363492), em vigor a partir de 2022-01-10
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 17/2022 - Diário da República n.º 25-A/2022, Série I de 2022-02-06](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/17-2022-178716210), em vigor a partir de 2022-02-07
