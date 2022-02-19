@@ -14,9 +14,11 @@
 
 7 - A validade das cartas de condução é determinada nos termos do Regulamento (UE) 2021/267 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2021.
 
-8 - Os documentos e vistos relativos à permanência em território nacional, cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores, são aceites, nos mesmos termos, até 31 de março de 2022.
+8 - Os documentos e vistos relativos à permanência em território nacional, cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores, são aceites, nos mesmos termos, até 30 de junho de 2022.
 
-9 - Os documentos referidos no número anterior continuam a ser aceites nos mesmos termos após 31 de março de 2022, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+9 - Os documentos referidos no número anterior continuam a ser aceites nos mesmos termos após 30 de junho de 2022, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2022 - Diário da República n.º 35/2022, 2º Suplemento, Série I de 2022-02-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2022-179327569), em vigor a partir de 2022-02-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619), em vigor a partir de 2021-12-23, produz efeitos a partir de 2022-01-01
 
