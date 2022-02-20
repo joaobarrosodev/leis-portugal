@@ -1,3 +1,3 @@
-### 1.1. Produtos energéticos aplicáveis
+#### 1.1. Produtos energéticos aplicáveis
 
-O presente capítulo abrange a comunicação de gás natural.
+O presente capítulo abrange a comunicação de petróleo bruto.

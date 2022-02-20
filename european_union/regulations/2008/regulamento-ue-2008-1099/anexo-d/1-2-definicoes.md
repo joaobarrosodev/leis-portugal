@@ -1,8 +1,8 @@
-#### 2.2. Definições
+#### 1.2. Definições
 
 As importações abrangem todas as quantidades de petróleo bruto que entram no território aduaneiro do Estado-Membro ou que provêm de outro Estado-Membro para fins diferentes do trânsito. O petróleo bruto utilizado para a constituição de *stocks* deve ser incluído.
 
-São excluídos das importações os hidrocarbonetos extraídos do fundo marinho sobre os quais um Estado-Membro exerce, para fins de exploração, direitos exclusivos e que entram no território aduaneiro da Comunidade.
+Devem ser excluídos das importações os hidrocarbonetos extraídos do fundo marinho sobre os quais um Estado-Membro exerce, para fins de exploração, direitos exclusivos e que entram no território aduaneiro da Comunidade.
 
 O abastecimento abrange o petróleo bruto importado e o petróleo bruto produzido no Estado-Membro durante o período de referência. Exclui-se o fornecimento de petróleo bruto a partir de *stocks* anteriormente constituídos.
 

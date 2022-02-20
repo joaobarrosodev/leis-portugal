@@ -4,7 +4,7 @@ Avaliação de qualidade e relatórios
 
 1. Os Estados-Membros asseguram a qualidade dos dados transmitidos.
 
-2. Devem ser empreendidos todos os esforços razoáveis para assegurar a coerência entre os dados da energia declarados em aplicação do anexo B e os dados declarados em aplicação da Decisão 2005/166/CE da Comissão, de 10 de Fevereiro de 2005, que estabelece as regras de aplicação da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto ([^1^](http://publications.europa.eu/resource/cellar/563537f6-53d1-11ea-aece-01aa75ed71a1.0018.03/DOC_2#E0001)).
+2. Devem ser empreendidos todos os esforços razoáveis para assegurar a coerência entre os dados da energia declarados em aplicação do anexo B e os dados declarados em aplicação da Decisão 2005/166/CE da Comissão, de 10 de Fevereiro de 2005, que estabelece as regras de aplicação da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto ([^1^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 3.
 

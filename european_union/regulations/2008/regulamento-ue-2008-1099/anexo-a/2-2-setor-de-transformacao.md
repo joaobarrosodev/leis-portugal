@@ -1,10 +1,10 @@
 #### 2.2. Setor de transformação
 
-No setor de transformação, apenas as quantidades de combustível que foram transformadas em outros combustíveis devem ser comunicadas. As quantidades de combustível utilizadas para aquecimento, operação de equipamento e, em geral, para apoio à transformação, não devem ser declaradas em transformação, mas no sim no setor da energia.
+No setor de transformação, apenas as quantidades de combustível que foram transformadas em outros combustíveis devem ser comunicadas. As quantidades de combustível utilizadas para aquecimento, operação de equipamento e, em geral, para apoio à transformação devem ser declaradas no setor da energia.
 
-Quantidades de combustível utilizadas para produzir eletricidade em unidades/centrais apenas de produção de eletricidade por autoprodutores.
+Quantidades de combustível utilizadas por produtores que têm nisso a sua atividade principal para produzir eletricidade em unidades/centrais apenas de produção de eletricidade.
 
-Quantidades de combustível utilizadas por produtores que têm nisso a sua atividade principal para produzir eletricidade e/ou calor em unidades PCCE.
+Quantidades de combustível utilizadas por produtores que têm nisso a sua atividade principal para produzir eletricidade e/ou calor em unidades de PCCE.
 
 Quantidades de combustível utilizadas por produtores que têm nisso a sua atividade principal para produzir calor em unidades/centrais apenas de produção de calor.
 

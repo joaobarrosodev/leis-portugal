@@ -2,20 +2,20 @@
 
 Apenas para efeitos de comunicação estatística, são aplicáveis as seguintes definições geográficas:
 
-— A Austrália exclui os territórios ultramarinos.
+— A Austrália exclui os territórios ultramarinos,
 
-— A Dinamarca exclui as ilhas Faroé e a Gronelândia.
+— A Dinamarca exclui as ilhas Faroé e a Gronelândia,
 
-— A França inclui o Mónaco e exclui os territórios ultramarinos franceses de Guadalupe, Martinica, Guiana, Reunião e Maiote.
+— A França inclui o Mónaco e os territórios ultramarinos franceses de Guadalupe, Martinica, Guiana, Reunião e Maiote,
 
-— A Itália inclui São Marino e o Vaticano (Santa Sé).
+— A Itália inclui São Marino e o Vaticano (Santa Sé),
 
-— O Japão inclui Oquinava.
+— O Japão inclui Oquinava,
 
-— Portugal inclui os Açores e a Madeira.
+— Portugal inclui os Açores e a Madeira,
 
-— A Espanha inclui as ilhas Canárias, as ilhas Baleares, Ceuta e Melilha.
+— A Espanha inclui as ilhas Canárias, as ilhas Baleares, Ceuta e Melilha,
 
-— A Suíça não inclui o Listenstaine.
+— A Suíça não inclui o Listenstaine,
 
 — Os Estados Unidos incluem os 50 Estados, o distrito de Colúmbia, as ilhas Virgens Americanas, Porto Rico e Guam.

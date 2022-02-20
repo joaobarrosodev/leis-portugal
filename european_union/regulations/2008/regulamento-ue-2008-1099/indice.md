@@ -28,7 +28,7 @@
 
 ## ANEXO A
 
-[Esclarecimentos sobre a terminologia](anexo-a/esclarecimentos-sobre-a-terminologia.md)
+[ESCLARECIMENTOS SOBRE A TERMINOLOGIA](anexo-a/esclarecimentos-sobre-a-terminologia.md)
 
 [1. NOTAS GEOGRÁFICAS](anexo-a/1-notas-geograficas.md)
 
@@ -40,7 +40,7 @@
 
 [2.3. Setor da energia](anexo-a/2-3-setor-da-energia.md)
 
-[2.4. Perdas na distribuição](anexo-a/2-4-perdas-na-distribuicao.md)
+[2.4. Perdas no transporte e na distribuição](anexo-a/2-4-perdas-no-transporte-e-na-distribuicao.md)
 
 [2.5. Consumo não energético final](anexo-a/2-5-consumo-nao-energetico-final.md)
 
@@ -48,15 +48,17 @@
 
 ### 3. PRODUTOS
 
-[3.1. Carvão (combustíveis fósseis sólidos e gases manufaturados)](anexo-a/3-1-carvao-combustiveis-fosseis-solidos-e-gases-manufaturado.md)
+[3.1. CARVÃO (combustíveis fósseis sólidos e gases manufaturados)](anexo-a/3-1-carvao-combustiveis-fosseis-solidos-e-gases-manufaturado.md)
 
-[3.2. Gás natural](anexo-a/3-2-gas-natural.md)
+[3.2. GÁS NATURAL](anexo-a/3-2-gas-natural.md)
 
-[3.3. Eletricidade e calor](anexo-a/3-3-eletricidade-e-calor.md)
+[3.3. ELETRICIDADE E CALOR](anexo-a/3-3-eletricidade-e-calor.md)
 
-[3.4. Petróleo (petróleo bruto e produtos petrolíferos)](anexo-a/3-4-petroleo-petroleo-bruto-e-produtos-petroliferos.md)
+[3.4. PETRÓLEO (petróleo bruto e produtos petrolíferos)](anexo-a/3-4-petroleo-petroleo-bruto-e-produtos-petroliferos.md)
 
 [3.5. Fontes de energia renováveis e resíduos](anexo-a/3-5-fontes-de-energia-renovaveis-e-residuos.md)
+
+[3.6. Hidrogénio](anexo-a/3-6-hidrogenio.md)
 
 ## ANEXO B
 
@@ -110,19 +112,37 @@
 
 [6.1. Lista dos agregados](anexo-b/6-1-lista-dos-agregados.md)
 
-[6.2. Unidades de medida](anexo-b/6-2-unidades-de-medida.md)
+[6.2 Unidades de medida](anexo-b/6-2-unidades-de-medida.md)
 
-[7. ESTATÍSTICAS PORMENORIZADAS SOBRE O CONSUMO DE ENERGIA FINAL](anexo-b/7-estatisticas-pormenorizadas-sobre-o-consumo-de-energia-fin.md)
+[7. HIDROGÉNIO](anexo-b/7-hidrogenio.md)
 
 [7.1. Lista dos agregados](anexo-b/7-1-lista-dos-agregados.md)
 
-[7.2. Produtos energéticos aplicáveis](anexo-b/7-2-produtos-energeticos-aplicaveis.md)
+[7.2. Capacidade de produção](anexo-b/7-2-capacidade-de-producao.md)
 
 [7.3. Unidades de medida](anexo-b/7-3-unidades-de-medida.md)
 
-[7.4. Prazo para a transmissão dos dados](anexo-b/7-4-prazo-para-a-transmissao-dos-dados.md)
+[8. ESTATÍSTICAS PORMENORIZADAS SOBRE O CONSUMO DE ENERGIA FINAL](anexo-b/8-estatisticas-pormenorizadas-sobre-o-consumo-de-energia-fin.md)
 
-[7.5. Isenções](anexo-b/7-5-isencoes.md)
+[8.1. Lista dos agregados](anexo-b/8-1-lista-dos-agregados.md)
+
+[8.2. Produtos energéticos aplicáveis](anexo-b/8-2-produtos-energeticos-aplicaveis.md)
+
+[8.3. Unidades de medida](anexo-b/8-3-unidades-de-medida.md)
+
+[8.4. Prazo para a transmissão dos dados:](anexo-b/8-4-prazo-para-a-transmissao-dos-dados.md)
+
+[8.5. Isenções](anexo-b/8-5-isencoes.md)
+
+### 9. DADOS ANUAIS PRELIMINARES
+
+[9.1. Produtos energéticos aplicáveis](anexo-b/9-1-produtos-energeticos-aplicaveis.md)
+
+[9.2. Lista dos agregados](anexo-b/9-2-lista-dos-agregados.md)
+
+[9.3. Unidades de medida](anexo-b/9-3-unidades-de-medida.md)
+
+[9.4. Prazo para a transmissão dos dados](anexo-b/9-4-prazo-para-a-transmissao-dos-dados.md)
 
 ## ANEXO C
 
@@ -138,7 +158,7 @@
 
 [1.4. Prazo para a transmissão dos dados](anexo-c/1-4-prazo-para-a-transmissao-dos-dados.md)
 
-### 2. ELECTRICIDADE
+### 2. ELETRICIDADE
 
 [2.1. Produtos energéticos aplicáveis](anexo-c/2-1-produtos-energeticos-aplicaveis.md)
 
@@ -174,42 +194,24 @@
 
 [ESTATÍSTICAS MENSAIS DE CURTO PRAZO](anexo-d/estatisticas-mensais-de-curto-prazo.md)
 
-### 1. GÁS NATURAL
+### 1. Importações e aprovisionamento em petróleo bruto
 
 [1.1. Produtos energéticos aplicáveis](anexo-d/1-1-produtos-energeticos-aplicaveis.md)
 
-[1.2. Lista dos agregados](anexo-d/1-2-lista-dos-agregados.md)
+[1.2. Definições](anexo-d/1-2-definicoes.md)
 
-[1.3. Unidades de medida](anexo-d/1-3-unidades-de-medida.md)
+[1.3. Lista dos agregados](anexo-d/1-3-lista-dos-agregados.md)
 
-[1.4. Prazo para a transmissão dos dados](anexo-d/1-4-prazo-para-a-transmissao-dos-dados.md)
+[1.4. Unidades de medida](anexo-d/1-4-unidades-de-medida.md)
 
-### 2. IMPORTAÇÕES E APROVISIONAMENTO EM PETRÓLEO BRUTO
-
-[2.1. Produtos energéticos aplicáveis](anexo-d/2-1-produtos-energeticos-aplicaveis.md)
-
-[2.2. Definições](anexo-d/2-2-definicoes.md)
-
-#### 2.3. Lista dos agregados
-
-[2.4. Unidades de medida](anexo-d/2-4-unidades-de-medida.md)
-
-[2.5. Disposições aplicáveis](anexo-d/2-5-disposicoes-aplicaveis.md)
-
-### 3. PETRÓLEO E PRODUTOS PETROLÍFEROS
-
-[3.1. Produtos energéticos aplicáveis](anexo-d/3-1-produtos-energeticos-aplicaveis.md)
-
-[3.2. Lista dos agregados](anexo-d/3-2-lista-dos-agregados.md)
-
-[3.3. Unidades de medida](anexo-d/3-3-unidades-de-medida.md)
-
-[3.4. Prazo para a transmissão dos dados](anexo-d/3-4-prazo-para-a-transmissao-dos-dados.md)
+[1.5. Disposições aplicáveis](anexo-d/1-5-disposicoes-aplicaveis.md)
 
 ## Notas
 
 > () JO L 55 de 1.3.2005, p. 57.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/563537f6-53d1-11ea-aece-01aa75ed71a1.0018.03/DOC_2#src.E0002)) NACE Rev. 2 — Nomenclatura Estatística das Atividades Económicas na Comunidade Europeia, Rev. 2 (2008)
+> ([^1^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0002)) NACE Rev. 2 — Nomenclatura Estatística das Atividades Económicas na Comunidade Europeia, Rev. 2 (2008).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/563537f6-53d1-11ea-aece-01aa75ed71a1.0018.03/DOC_2#src.E0003)) Líquidos de gás natural.
+> ([^2^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Líquidos de gás natural.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/155aadc1-9f5a-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva (UE) 2018/2001 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativa à promoção da utilização de energia de fontes renováveis (JO L 328 de 21.12.2018, p. 82).
