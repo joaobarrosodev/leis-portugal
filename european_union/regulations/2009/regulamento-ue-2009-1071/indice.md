@@ -72,11 +72,13 @@
 
 [Artigo 23.º — Disposições transitórias](artigo-0023.md)
 
-[Artigo 24.º — Assistência mútua](artigo-0024.md)
+[Artigo 24.º-A — Exercício da delegação](artigo-0024-a.md)
 
 [Artigo 25.º — Procedimento de comité](artigo-0025.md)
 
-[Artigo 26.º — Relatórios](artigo-0026.md)
+[Artigo 26.º](artigo-0026.md)
+
+[Apresentação de relatórios e revisão](apresentacao-de-relatorios-e-revisao.md)
 
 [Artigo 27.º — Lista das autoridades competentes](artigo-0027.md)
 
@@ -122,54 +124,48 @@
 
 [(Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite o certificado)](anexo-iii/texto-redigido-na-nas-ou-numa-das-linguas-oficiais-do-estado.md)
 
-[CERTIFICADO DE CAPACIDADE PROFISSIONAL PARA O TRANSPORTE RODOVIÁRIO DE MERCADORIAS/TRANSPORTE DE PASSAGEIROS (^18^)](anexo-iii/certificado-de-capacidade-profissional-para-o-transporte-rod.md)
+[CERTIFICADO DE CAPACIDADE PROFISSIONAL PARA O TRANSPORTE RODOVIÁRIO DE MERCADORIAS/TRANSPORTE DE PASSAGEIROS (^15^)](anexo-iii/certificado-de-capacidade-profissional-para-o-transporte-rod.md)
 
 ## ANEXO IV
 
-[Infracções muito graves na acepção da alínea a) do n.º 2 do artigo 6.º](anexo-iv/infraccoes-muito-graves-na-acepcao-da-alinea-a-do-n-o-2-do-a.md)
+[Infrações muito graves para efeitos do artigo 6.º, n.º 2](anexo-iv/infracoes-muito-graves-para-efeitos-do-artigo-6-o-n-o-2.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0001)) JO C 151 de 17.6.2008, p. 16.
+> ([^1^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0002)) JO C 14 de 19.1.2008, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014 e da Diretiva 2002/15/CE no que diz respeito às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho (JO L 102 de 11.4.2006, p. 35).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 21 de Maio de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 62 E de 17.3.2009, p. 1), posição do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 24 de Setembro de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1213/2010 da Comissão, de 16 de dezembro de 2010, que estabelece regras comuns respeitantes à interligação dos registos eletrónicos nacionais das empresas de transporte rodoviário (JO L 335 de 18.12.2010, p. 21).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0004)) JO L 124 de 23.5.1996, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1024/2012 do Parlamento Europeu e do Conselho no que diz respeito à cooperação administrativa através do Sistema de Informação do Mercado Interno e que revoga a Decisão 2008/49/CE da Comissão («o Regulamento IMI») (JO L 316 de 14.11.2012, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0005)) Ver página 72 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0006)) Ver página 88 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0007)) JO L 281 de 23.11.1995, p. 31.
+> ([^7^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0007)) JO L 370 de 31.12.1985, p. 8.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
+> ([^9^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0009)) JO L 102 de 11.4.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0010)) JO L 102 de 11.4.2006, p. 35.
+> ([^10^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Decisão 85/368/CEE do Conselho, de 16 de Julho de 1985, relativa à correspondência de qualificações de formação profissional entre Estados-Membros das Comunidades Europeias (JO L 199 de 31.7.1985, p. 56).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0011)) JO L 370 de 31.12.1985, p. 8.
+> ([^11^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário (JO L 80 de 23.3.2002, p. 35).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0012)) JO L 102 de 11.4.2006, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Directiva 2003/59/CE do Parlamento Europeu e do Conselho, de 15 de Julho de 2003, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros (JO L 226 de 10.9.2003, p. 4).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0013)) Decisão 85/368/CEE do Conselho, de 16 de Julho de 1985, relativa à correspondência de qualificações de formação profissional entre Estados-Membros das Comunidades Europeias (JO L 199 de 31.7.1985, p. 56).
+> ([^13^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Directiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0014)) Directiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de Março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem actividades móveis de transporte rodoviário (JO L 80 de 23.3.2002, p. 35).
+> ([^14^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0015)) Directiva 2003/59/CE do Parlamento Europeu e do Conselho, de 15 de Julho de 2003, relativa à qualificação inicial e à formação contínua dos motoristas de determinados veículos rodoviários afectos ao transporte de mercadorias e de passageiros (JO L 226 de 10.9.2003, p. 4).
+> ([^15^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Riscar o que não interessa.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0016)) Directiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13).
+> ([^16^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Nome e apelido; local e data de nascimento.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0017)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0019)) Identificação do exame.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0020)) Riscar o que não interessa.
+> ([^18^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0020)) JO L 300 de 14.11.2009, p. 51.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0021)) Nome e apelido; local e data de nascimento.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0022)) Identificação do exame.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0023)) JO L 300 de 14.11.2009, p. 51.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/6482d82c-0e8e-4750-abea-030b2b40daa9.0018.04/DOC_1#src.E0024)) Carimbo e assinatura da autoridade ou organismo que emite o certificado.
+> ([^19^](http://publications.europa.eu/resource/cellar/2ea89e17-83e3-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0021)) Carimbo e assinatura da autoridade ou organismo que emite o certificado.

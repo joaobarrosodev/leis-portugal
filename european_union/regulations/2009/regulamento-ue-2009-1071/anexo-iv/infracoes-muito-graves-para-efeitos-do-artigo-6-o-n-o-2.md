@@ -1,10 +1,12 @@
-### Infracções muito graves na acepção da alínea a) do n.º 2 do artigo 6.º
+### Infrações muito graves para efeitos do artigo 6.º, n.º 2
+
+1.
 
 a) Exceder, em 25 % ou mais, os tempos máximos de condução num período de seis dias ou num período de duas semanas;
 
-b) Exceder, em 50 % ou mais, dos tempos máximos de condução diária durante um período de trabalho diário, sem fazer uma pausa ou sem gozar um período de repouso ininterrupto de pelo menos quatro horas e meia.
+b) Exceder, em 50% ou mais, os tempos máximos de condução diária durante um período de trabalho diário.
 
-2. Falta de tacógrafo e/ou de dispositivo de limitação de velocidade, ou utilização de um dispositivo fraudulento capaz de modificar os registos do aparelho de controlo e/ou do dispositivo de limitação de velocidade ou falsificação das folhas de registo ou dos dados transferidos do tacógrafo e/ou do cartão do motorista.
+2. Falta de tacógrafo e/ou de dispositivo de limitação de velocidade, ou instalação no veículo e/ou utilização de um dispositivo fraudulento capaz de modificar os registos do aparelho de controlo e/ou do dispositivo de limitação de velocidade ou falsificação das folhas de registo ou dos dados transferidos do tacógrafo e/ou do cartão do motorista.
 
 3. Condução de veículos sem ter realizada uma inspecção técnica válida, sempre que esse documento seja exigido por força do direito comunitário, e/ou condução de veículo com graves deficiências, nomeadamente no sistema de travagem, no sistema de direcção, nas rodas/pneus, na suspensão ou no chassis, que criem um risco tão imediato para a segurança rodoviária que obrigue à decisão de imobilizar o veículo.
 
