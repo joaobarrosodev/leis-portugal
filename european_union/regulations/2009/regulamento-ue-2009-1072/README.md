@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-11-14 | Regulamento (CE) n. o 1072/2009 do Parlamento Europeu e do Conselho, de 21 de Outubro de 2009 |
+| 2022-02-21 | REGULAMENTO (UE) N. o 612/2012 e mais 2 atos |

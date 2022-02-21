@@ -34,6 +34,8 @@
 
 [Artigo 10.o — Procedimento de salvaguarda](artigo-0010.md)
 
+[Artigo 10.º-A — Controlos](artigo-0010-a.md)
+
 ## CAPÍTULO IV
 
 ### ASSISTÊNCIA MÚTUA E SANÇÕES
@@ -46,15 +48,17 @@
 
 [Artigo 14.o — Inscrição nos registos electrónicos nacionais](artigo-0014.md)
 
+[Artigo 14.º-A — Responsabilidade](artigo-0014-a.md)
+
+[Artigo 14.º-B — Exercício da delegação](artigo-0014-b.md)
+
 ## CAPÍTULO V
 
 ### EXECUÇÃO
 
-[Artigo 15.o — Procedimento de comité](artigo-0015.md)
-
 [Artigo 16.o — Sanções](artigo-0016.md)
 
-[Artigo 17.o — Apresentação de relatórios](artigo-0017.md)
+[Artigo 17.º — Apresentação de relatórios e revisão](artigo-0017.md)
 
 ## CAPÍTULO VI
 
@@ -64,32 +68,70 @@
 
 [Artigo 19.o — Entrada em vigor](artigo-0019.md)
 
+## ANEXO I
+
+[Elementos de segurança da licença comunitária e do certificado de motorista](anexo-i/elementos-de-seguranca-da-licenca-comunitaria-e-do-certifica.md)
+
+## ANEXO II
+
+### Modelo da licença comunitária
+
+### COMUNIDADE EUROPEIA
+
+#### (a)
+
+#### (Papel de cor Pantone azul clara 290, ou o mais próximo possível desta cor, formato DIN A4 celulósico ≥ 100 g/m^2^)
+
+#### (Primeira página da licença)
+
+[(Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite a licença)](anexo-ii/texto-redigido-na-nas-ou-numa-das-linguas-oficiais-do-estado.md)
+
+#### (b)
+
+#### (Segunda página da licença)
+
+[(Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite a licença)](anexo-ii/texto-redigido-na-nas-ou-numa-das-linguas-oficiais-do-estado-2.md)
+
+## ANEXO III
+
+### Modelo do certificado de motorista
+
+### COMUNIDADE EUROPEIA
+
+#### (a)
+
+#### (Papel de cor Pantone rosa 182, ou o mais próximo possível desta cor, formato DIN A4 celulósico ≥ 100 g/m^2^)
+
+#### (Primeira página do certificado)
+
+[(Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite o certificado)](anexo-iii/texto-redigido-na-nas-ou-numa-das-linguas-oficiais-do-estado.md)
+
+#### (b)
+
+#### (Segunda página do certificado)
+
+[(Texto redigido na, nas ou numa das línguas oficiais do Estado-Membro que emite o certificado)](anexo-iii/texto-redigido-na-nas-ou-numa-das-linguas-oficiais-do-estado-2.md)
+
+## ANEXO IV
+
+[Tabela de correspondência](anexo-iv/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc1-L_2009300PT.01007201-E0001) [JO C 204 de 9.8.2008, p. 31](http://publications.europa.eu/resource/oj/JOC_2008_204_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 33 de 4.2.2006, p. 82.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc2-L_2009300PT.01007201-E0002) Parecer do Parlamento Europeu de 21 de Maio de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 ([JO C 62 E de 17.3.2009, p. 46](http://publications.europa.eu/resource/oj/JOC_2009_062_E_TOC)), posição do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 24 de Setembro de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 16 de 23.1.2004, p. 44.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc3-L_2009300PT.01007201-E0003) [JO L 95 de 9.4.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_095_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 235 de 17.9.1996, p. 59.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc4-L_2009300PT.01007201-E0004) [JO L 279 de 12.11.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_279_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativo à utilização de tacógrafos nos transportes rodoviários, que revoga o Regulamento (CEE) n.º 3821/85 do Conselho relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários e que altera o Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários (JO L 60 de 28.2.2014, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc5-L_2009300PT.01007201-E0005) [JO L 374 de 27.12.2006, p. 5](http://publications.europa.eu/resource/oj/JOL_2006_374_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CE) n.º 561/2006 e (UE) n.º 165/2014 e da Diretiva 2002/15/CE no que diz respeito às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho (JO L 102 de 11.4.2006, p. 35).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc6-L_2009300PT.01007201-E0006) [JO L 102 de 11.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_102_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc7-L_2009300PT.01007201-E0007) [JO L 368 de 17.12.1992, p. 38](http://publications.europa.eu/resource/oj/JOL_1992_368_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) 2020/1055 do Parlamento Europeu e do Conselho, de 15 de julho de 2020, que altera os Regulamentos (CE) n.º 1071/2009, (CE) n.º 1072/2009 e (UE) n.º 1024/2012 com vista à sua adaptação à evolução no setor dos transportes rodoviários (JO L 249 de 31.7.2020, p. 17).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc8-L_2009300PT.01007201-E0008) [JO L 18 de 21.1.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_018_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Por «veículo», entende-se um veículo a motor matriculado num Estado-Membro ou um conjunto de veículos acoplados em que pelo menos o veículo tractor esteja matriculado num Estado-Membro, destinados exclusivamente ao transporte de mercadorias.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc9-L_2009300PT.01007201-E0009) [JO L 370 de 31.12.1985, p. 8](http://publications.europa.eu/resource/oj/JOL_1985_370_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc10-L_2009300PT.01007201-E0010) Ver página 51 do presente Jornal Oficial.
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc11-L_2009300PT.01007201-E0011) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc12-L_2009300PT.01007201-E0012) [JO L 33 de 4.2.2006, p. 82](http://publications.europa.eu/resource/oj/JOL_2006_033_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc13-L_2009300PT.01007201-E0013) [JO L 16 de 23.1.2004, p. 44](http://publications.europa.eu/resource/oj/JOL_2004_016_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntc14-L_2009300PT.01007201-E0014) [JO L 235 de 17.9.1996, p. 59](http://publications.europa.eu/resource/oj/JOL_1996_235_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Por «veículo», entende-se um veículo a motor matriculado num Estado-Membro ou um conjunto de veículos acoplados em que pelo menos o veículo tractor está matriculado num Estado-Membro, destinados exclusivamente ao transporte de mercadorias.

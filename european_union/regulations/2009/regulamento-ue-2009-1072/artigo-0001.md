@@ -4,7 +4,9 @@
 
 2. No caso de transportes com origem num Estado-Membro e com destino a um país terceiro, e vice-versa, o presente regulamento é aplicável ao trajecto efectuado no território dos Estados-Membros atravessados em trânsito. Não é aplicável ao trajecto efectuado no território do Estado-Membro de carga ou de descarga, enquanto não tiver sido celebrado o necessário acordo entre a Comunidade e o país terceiro em causa.
 
-3. Enquanto se aguarda a celebração dos acordos a que se refere o n.º 2, o presente regulamento não afecta:
+3.
+
+Enquanto se aguarda a celebração dos acordos a que se refere o n.º 2, o presente regulamento não afecta:
 
 a) As disposições aplicáveis aos transportes com origem num Estado-Membro e com destino a um país terceiro, e vice-versa, abrangidos por acordos bilaterais celebrados entre os Estados-Membros e esses países terceiros;
 
@@ -12,15 +14,19 @@ b) As disposições aplicáveis aos transportes com origem num Estado-Membro e c
 
 4. O presente regulamento é aplicável aos transportes nacionais rodoviários de mercadorias efectuados a título temporário por transportadores não residentes, conforme previsto no capítulo III.
 
-5. Os seguintes tipos de transportes e de deslocações sem carga relacionadas com esses transportes não necessitam de licença comunitária e estão dispensados de autorização de transporte:
+5.
+
+Os seguintes tipos de transportes e de deslocações sem carga relacionadas com esses transportes não necessitam de licença comunitária e estão dispensados de autorização de transporte:
 
 a) Transportes postais efectuados em regime de serviço universal;
 
 b) Transportes de veículos danificados ou avariados;
 
-c) Transportes de mercadorias em veículos cujo peso total em carga autorizada, incluindo a dos reboques, não exceda 3,5 toneladas;
+c) Até 20 de maio de 2022: transportes de mercadorias em veículos cujo peso total em carga autorizado não exceda 3,5 toneladas;
 
-d) Transportes de mercadorias em veículos, desde que sejam preenchidas as seguintes condições: i) as mercadorias transportadas pertencerem à empresa ou por ela terem sido vendidas, compradas, dadas ou tomadas de aluguer, produzidas, extraídas, transformadas ou reparadas, ii) o transporte servir para encaminhar as mercadorias da ou para a empresa ou para as deslocar, quer no interior da empresa, quer no seu exterior, para satisfazer necessidades próprias desta, iii) os veículos a motor utilizados nestes transportes serem conduzidos por pessoal próprio da empresa ou por pessoal ao serviço da empresa nos termos de uma obrigação contratual, iv) os veículos que transportem as mercadorias pertencerem à empresa ou terem sido por ela comprados a crédito ou alugados, desde que, neste último caso, preencham as condições previstas na Directiva 2006/1/CE do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, relativa à utilização de veículos de aluguer sem condutor no transporte rodoviário de mercadorias [([^12])](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntr12-L_2009300PT.01007201-E0012), e v) o transporte constituir meramente uma actividade acessória do conjunto das actividades da empresa;
+c-A) A partir de 21 de maio de 2022: transportes de mercadorias em veículos cujo peso total em carga autorizado não exceda 2,5 toneladas;
+
+d) Transportes de mercadorias em veículos, desde que sejam preenchidas as seguintes condições:
 
 i) as mercadorias transportadas pertencerem à empresa ou por ela terem sido vendidas, compradas, dadas ou tomadas de aluguer, produzidas, extraídas, transformadas ou reparadas,
 
@@ -28,7 +34,7 @@ ii) o transporte servir para encaminhar as mercadorias da ou para a empresa ou p
 
 iii) os veículos a motor utilizados nestes transportes serem conduzidos por pessoal próprio da empresa ou por pessoal ao serviço da empresa nos termos de uma obrigação contratual,
 
-iv) os veículos que transportem as mercadorias pertencerem à empresa ou terem sido por ela comprados a crédito ou alugados, desde que, neste último caso, preencham as condições previstas na Directiva 2006/1/CE do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, relativa à utilização de veículos de aluguer sem condutor no transporte rodoviário de mercadorias [([^12])](http://publications.europa.eu/resource/cellar/f53478aa-c52c-4a5f-be4a-c593b6c96f92.0019.02/DOC_1#ntr12-L_2009300PT.01007201-E0012), e
+iv) os veículos que transportem as mercadorias pertencerem à empresa ou terem sido por ela comprados a crédito ou alugados, desde que, neste último caso, preencham as condições previstas na Directiva 2006/1/CE do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006, relativa à utilização de veículos de aluguer sem condutor no transporte rodoviário de mercadorias ([^1^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0001)), e
 
 v) o transporte constituir meramente uma actividade acessória do conjunto das actividades da empresa;
 

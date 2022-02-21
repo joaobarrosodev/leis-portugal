@@ -4,7 +4,7 @@ Para os efeitos do presente regulamento, entende-se por:
 
 1. «Veículo»: um veículo a motor matriculado num Estado-Membro ou um conjunto de veículos acoplados, dos quais pelo menos o veículo a motor está matriculado num Estado-Membro, destinados exclusivamente ao transporte de mercadorias;
 
-2. «Transportes internacionais»: a) As deslocações em carga de um veículo cujos pontos de partida e de chegada se situam em dois Estados-Membros diferentes, com ou sem trânsito por um ou vários Estados-Membros ou países terceiros; b) As deslocações em carga de um veículo com origem num Estado-Membro com destino a um país terceiro, e vice-versa, com ou sem trânsito por um ou vários Estados-Membros ou países terceiros; c) As deslocações em carga de um veículo entre países terceiros, atravessando em trânsito o território de um ou mais Estados-Membros; d) As deslocações sem carga relacionadas com os transportes a que se referem as alíneas a), b) e c);
+2. «Transportes internacionais»:
 
 a) As deslocações em carga de um veículo cujos pontos de partida e de chegada se situam em dois Estados-Membros diferentes, com ou sem trânsito por um ou vários Estados-Membros ou países terceiros;
 

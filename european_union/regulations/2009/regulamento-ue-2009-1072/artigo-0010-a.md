@@ -1,0 +1,7 @@
+###### Artigo 10.º-A — Controlos
+
+1. A fim de reforçar o cumprimento das obrigações estabelecidas no presente capítulo, os Estados-Membros asseguram que seja aplicada nos respetivos territórios uma estratégia nacional coerente de execução. Tal estratégia deve incidir principalmente sobre as empresas com classificação de risco elevado, como se refere no artigo 9.º da Diretiva 2006/22/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/98e91c5c-83d1-11ec-8c40-01aa75ed71a1.0020.02/DOC_1#E0005)).
+
+2. Cada Estado-Membro assegura que os controlos previstos no artigo 2.º da Diretiva 2006/22/CE compreendam um controlo das operações de cabotagem, se necessário.
+
+3. Pelo menos duas vezes por ano, os Estados-Membros efetuam ações concertadas de controlo na estrada visando os transportes de cabotagem. Esses controlos são efetuados simultaneamente pelas autoridades nacionais responsáveis pelo controlo do cumprimento da legislação no domínio do transporte rodoviário de dois ou mais Estados-Membros, atuando cada uma no respetivo território. Os Estados-Membros podem combinar esses controlos com os previstos no artigo 5.º da Diretiva 2006/22/CE. Após a realização dos controlos concertados na estrada, os pontos de contacto nacionais designados nos termos do artigo 18.º, n.º 1, do Regulamento (CE) n.º 1071/2009 procedem ao intercâmbio de informações sobre o número e o tipo de infrações detetadas.
