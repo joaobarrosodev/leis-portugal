@@ -1,6 +1,6 @@
 #### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção por Brucella abortus, B. melitensis e B. suis em populações de bovinos
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0002) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
@@ -8,7 +8,9 @@
 | Alemanha | Todo o território |
 | Estónia | Todo o território |
 | Irlanda | Todo o território |
-| Espanha | Comunidad Autónoma de Andalucía Comunidad Autónoma de Aragón Comunidad Autónoma de Asturias Comunidad Autónoma de Islas Baleares Comunidad Autónoma de Canarias Comunidad Autónoma de Cantabria Comunidad Autónoma de Castilla-La Mancha Comunidad Autónoma de Castilla y León Comunidad Autónoma de Cataluña Comunidad Autónoma de Extremadura: provincia de Badajoz Comunidad Autónoma de Galicia Comunidad Autónoma de La Rioja Comunidad Autónoma de Madrid Comunidad Autónoma de Murcia Comunidad Autónoma de Navarra Comunidad Autónoma de País Vasco Comunidad Autónoma de Valencia |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |
+| Espanha | Todo o território |
+| [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | França | Todo o território |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1008) |  |
 | Croácia | Todo o território |

@@ -1,6 +1,6 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de infeção por Bonamia ostreae em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0012) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0013) | Território |
 | --- | --- |
 | Estónia | Todo o território |
 | Irlanda | Toda a costa da Irlanda, exceto: Cork Harbour; Galway Bay; Ballinakill Harbour; Clew Bay; Achill Sound; Loughmore, Blacksod Bay; Lough Foyle; Lough Swilly; e Kilkieran Bay. |

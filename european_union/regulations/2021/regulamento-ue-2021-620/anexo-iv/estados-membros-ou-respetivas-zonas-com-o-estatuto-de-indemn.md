@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de LEB
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0005) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0006) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |

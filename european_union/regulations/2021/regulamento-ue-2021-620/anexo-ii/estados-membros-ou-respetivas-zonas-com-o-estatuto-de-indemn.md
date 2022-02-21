@@ -7,8 +7,8 @@
 | Dinamarca | Todo o território |
 | Alemanha | Todo o território |
 | Estónia | Todo o território |
-| [▼M2](http://publications.europa.eu/resource/celex/32021R1911) |  |
-| Espanha | Comunidad Autónoma de Canarias Comunidad Autónoma de Galicia Comunidad Autónoma del Principado de Asturias |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |
+| Espanha | Comunidad Autónoma de Canarias Comunidad Autónoma de Galicia Comunidad Autónoma del País Vasco Comunidad Autónoma del Principado de Asturias |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | França | Todo o território |
 | Itália | Regione Abruzzo: Provincia di Pescara Regione Basilicata: Provincia di Matera Regione Emilia-Romagna Regione Friuli Venezia Giulia Regione Lazio: Province di Frosinone, Rieti, Viterbo Regione Liguria Regione Lombardia Regione Marche: Province di Ancona, Ascoli Piceno, Fermo, Pesaro-Urbino Regione Molise Regione Piemonte Regione Sardegna: Citta metropolitana di Cagliari, Provincia di Oristano, Provincia del Sud Sardegna Regione Toscana Regione Trentino – Alto Adige Regione Umbria Regione Valle d’Aosta Regione Veneto |

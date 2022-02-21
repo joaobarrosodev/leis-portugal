@@ -1,14 +1,13 @@
 ### zonas ou compartimentos de Estados-Membros com o estatuto de indemnidade de NHI em que a bacia hidrográfica que abastece essas zonas ou compartimentos do Estado-Membro é partilhada com outro Estado-Membro ou com um país terceiro
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/b6a6dbbf-4c6c-11ec-91ac-01aa75ed71a1.0020.02/DOC_1#E0009) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0010) | Território |
 | --- | --- |
-| [▼M2](http://publications.europa.eu/resource/celex/32021R1911) |  |
-| Dinamarca | Todo o território, exceto a área em redor de Hove Kalkgrav até uma distância de 1 km do centro dos lagos e das bacias hidrográficas de Rohden Å, Sneum Å, Vidå, Lindenborg Å, Århus Å, Varde Å, Kolding Å |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R0214) ————— |  |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Irlanda | Todo o território |
 | Chipre | Todo o território continental |
-| [▼M2](http://publications.europa.eu/resource/celex/32021R1911) |  |
-| Finlândia | Todo o território, exceto o compartimento costeiro constituído pelas partes dos municípios de Föglö, Lumparland, Lemland e Vårdö situadas num círculo com um raio de 11,466 quilómetros, centrado nas coordenadas WGS84 lat. 60,013565060°, long. 20,317617393° |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R0214) |  |
+| Finlândia | Todo o território, exceto o compartimento costeiro constituído pelas partes dos municípios de Föglö, Lumparland, Lemland e Vårdö situadas num círculo com um raio de 19,331 quilómetros, centrado nas coordenadas WGS84 lat. 59,975253701°, long. 20,454027317° |
 | [▼B](http://publications.europa.eu/resource/celex/32021R0620) |  |
 | Suécia | Todo o território |
 | Reino Unido (Irlanda do Norte) | Irlanda do Norte |

@@ -1,3 +1,7 @@
 ### Estados-Membros ou respetivas zonas com um programa de erradicação aprovado para a infeção pelo VRAI
 
-Atualmente, nenhum.
+Estado-Membro Território
+
+Polónia Voivodato Lubelskie, os seguintes powiaty: Bialski, m. Biała Podlaska, Biłgorajski, Chełmski, m. Chełm, Hrubieszowski, Janowski, Krasnostawski, Kraśnicki, Lubartowski, Lubelski, Łukowski, Opolski, Puławski, Rycki, Tomaszowski, Włodawski, Zamojski, m. Zamość Voivodato Łódzkie, os seguintes powiaty Opoczyński Voivodato Mazowieckie, os seguintes powiaty: Białobrzeski, Garwoliński, Grodziski, Grójecki, Kozienicki, Legionowski, Lipski, Łosicki, Miński, Nowodworski, Ostrowski, Otwocki, Piaseczyński, Płoński, Pruszkowski, Przysuski, Pułtuski, Radomski, m. Radom, Siedlecki, m. Siedlce, Sochaczewski, Sokołowski, Szydłowiecki, m.st. Warszawa, Warszawski Zachodni, Węgrowski, Wołomiński, Wyszkowski, Zwoleński, Żyrardowski Voivodato Podkarpackie Voivodato Świętokrzyskie, os seguintes powiaty: Jędrzejowski, Kielecki, m. Kielce, Konecki, Opatowski, Ostrowiecki, Sandomierski, Skarżyski, Starachowicki, Staszowski
+
+Roménia Todo o território
