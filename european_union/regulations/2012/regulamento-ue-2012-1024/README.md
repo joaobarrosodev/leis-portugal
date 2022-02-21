@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-01-01 | REGULAMENTO (UE) 2016/1628 |
 | 2019-02-16 | REGULAMENTO (UE) 2016/1191 e mais 1 ato |
 | 2022-02-02 | Diretiva (UE) 2020/1057 |
+| 2022-02-21 | REGULAMENTO (UE) 2020/1055 |
