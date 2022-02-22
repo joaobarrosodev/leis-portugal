@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -867,7 +867,8 @@
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | [▼M27](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
-| E 171 | Dióxido de titânio | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M98](http://publications.europa.eu/resource/celex/32022R0063) ————— |  |  |  |  |  |
+| [▼M27](http://publications.europa.eu/resource/celex/32013R0738) |  |  |  |  |  |
 | E 172 | Óxidos e hidróxidos de ferro | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente preparações de frutas e produtos hortícolas, incluindo preparações à base de algas, molhos à base de frutas, *aspic* e exceto purés, mousses, compotas, saladas e produtos similares, em lata ou em frasco |  |
@@ -2368,6 +2369,9 @@
 | E 333 | Citratos de cálcio | *quantum satis* |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente crustáceos e moluscos congelados e ultracongelados |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente crustáceos congelados e ultracongelados |  |
+| [▼M99](http://publications.europa.eu/resource/celex/32022R0141) |  |  |  |  |  |
+| E 500 | Carbonatos de sódio | *quantum satis* | (95) | Unicamente cefalópodes congelados e ultracongelados |  |
+| E 501 | Carbonatos de potássio | *quantum satis* | (95) | Unicamente cefalópodes congelados e ultracongelados |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 586 | 4-Hexilresorcinol | 2 | (90) | Unicamente crustáceos frescos, congelados ou ultracongelados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2377,6 +2381,8 @@
 | (10): Teores máximos nas partes comestíveis |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (90): Como resíduo na carne |  |  |  |  |  |
+| [▼M99](http://publications.europa.eu/resource/celex/32022R0141) |  |  |  |  |  |
+| (95): Não pode ser utilizado em combinação com ácido fosfórico — fosfatos — di-, tri- e polifosfatos (E 338-452) |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.2** | **Peixe e produtos da pesca transformados, incluindo moluscos e crustáceos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -2420,7 +2426,8 @@
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
-| E 171 | Dióxido de titânio | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M98](http://publications.europa.eu/resource/celex/32022R0063) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 172 | Óxidos e hidróxidos de ferro | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 100 | Curcumina | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
@@ -2447,7 +2454,7 @@
 | E 161b | Luteína | 250 | (36) | Unicamente crustáceos pré-cozidos |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
-| E 171 | Dióxido de titânio | *quantum satis* |  | Unicamente crustáceos pré-cozidos |  |
+| [▼M98](http://publications.europa.eu/resource/celex/32022R0063) ————— |  |  |  |  |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 100 | Curcumina | 100 | (37) | Unicamente peixe fumado |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2467,8 +2474,8 @@
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente peixe fumado |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente peixe fumado |  |
 | E 160e | Beta-apo-8′-carotenal (C 30) | 100 | (37) | Unicamente peixe fumado |  |
+| [▼M98](http://publications.europa.eu/resource/celex/32022R0063) ————— |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
-| E 171 | Dióxido de titânio | quantum satis |  | Unicamente peixe fumado |  |
 | E 172 | Óxidos e hidróxidos de ferro | quantum satis |  | Unicamente peixe fumado |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* | (37) | Unicamente peixe fumado |  |

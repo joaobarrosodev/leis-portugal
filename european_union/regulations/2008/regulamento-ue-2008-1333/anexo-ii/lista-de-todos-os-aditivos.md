@@ -21,7 +21,7 @@
 | E 140 | Clorofilas e clorofilinas |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas |
 | E 142 | Verde S |
-| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0019) |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0019) |
 | E 150b | Caramelo sulfítico cáustico |
 | E 150c | Caramelo de amónia |
 | E 150d | Caramelo sulfítico de amónia |
@@ -39,17 +39,19 @@
 | E 160d | Licopeno |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
-| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0020) |
+| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | E 162 | Vermelho de beterraba, betanina |
 | E 163 | Antocianinas |
 | E 170 | Carbonato de cálcio |
-| E 171 | Dióxido de titânio |
+| [▼M98](http://publications.europa.eu/resource/celex/32022R0063) |  |
+| E 171 | Dióxido de titânio [(^*2^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 172 | Óxidos e hidróxidos de ferro |
 | E 173 | Alumínio |
 | E 174 | Prata |
 | E 175 | Ouro |
 | E 180 | Litol-rubina BK |
-| (^1^) O termo caramelo está relacionado com produtos de cor castanha mais ou menos intensa usados como corantes. Não corresponde ao produto açucarado aromático obtido pelo aquecimento dos açúcares e usado como aroma (por exemplo, em produtos de confeitaria e pastelaria ou em bebidas alcoólicas). (^*1^) A cantaxantina não está autorizada nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Directiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). |  |
+| (^1^) O termo caramelo está relacionado com produtos de cor castanha mais ou menos intensa usados como corantes. Não corresponde ao produto açucarado aromático obtido pelo aquecimento dos açúcares e usado como aroma (por exemplo, em produtos de confeitaria e pastelaria ou em bebidas alcoólicas). (^*1^) A cantaxantina não está autorizada nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Directiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). [**►M98**](http://publications.europa.eu/resource/celex/32022R0063) (^*2^) O dióxido de titânio não está autorizado nas categorias de alimentos enumeradas nas partes D e E. Esta substância encontra-se nesta lista porque é utilizada em medicamentos ao abrigo da Diretiva 2009/35/CE do Parlamento Europeu e do Conselho (JO L 109 de 30.4.2009, p. 10). **◄** |  |
 
 | Número E | Designação |
 | --- | --- |
@@ -91,10 +93,10 @@
 | E 202 | Sorbato de potássio |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
-| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0021) |
+| E 210 | Ácido benzóico [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 211 | Benzoato de sódio [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 212 | Benzoato de potássio [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0022) |
+| E 213 | Benzoato de cálcio [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0022) |
 | E 214 | *p*-Hidroxibenzoato de etilo |
 | E 215 | *p*-Hidroxibenzoato de etilo sódico |
 | E 218 | *p*-Hidroxibenzoato de metilo |
@@ -120,7 +122,7 @@
 | E 252 | Nitrato de potássio |
 | E 260 | Ácido acético |
 | [▼M20](http://publications.europa.eu/resource/celex/32013R0025) |  |
-| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0024) |
+| E 261 | Acetatos de potássio [(^4^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0025) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 262 | Acetatos de sódio |
 | E 263 | Acetato de cálcio |
@@ -299,9 +301,9 @@
 | E 554 | Silicato de alumínio e sódio |
 | E 555 | Silicato de alumínio e potássio |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |
-| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0022) |
-| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0023) |
-| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/6e701d80-160d-11ec-b4fe-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| E 556 | Silicato de alumínio e cálcio [(^2^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0023) |
+| E 558 | Bentonite [(^3^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0024) |
+| E 559 | Silicato de alumínio (caulino) [(^3^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0024) |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 570 | Ácidos gordos |
 | E 574 | Ácido glucónico |
