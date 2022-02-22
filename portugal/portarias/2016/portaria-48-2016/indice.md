@@ -8,6 +8,10 @@
 
 [Artigo 3.º — Prescrição](artigo-0003.md)
 
+[Artigo 3.º-A — Critérios de utilização dos medicamentos](artigo-0003-a.md)
+
+[Artigo 3.º-B — Monitorização](artigo-0003-b.md)
+
 [Artigo 4.º — Obrigatoriedade de registo](artigo-0004.md)
 
 [Artigo 5.º — Dispensa dos medicamentos](artigo-0005.md)
