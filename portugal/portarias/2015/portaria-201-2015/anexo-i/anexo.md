@@ -56,15 +56,19 @@ viii) As relacionadas com o cumprimento dos caudais ecológicos e com a promoç�
 
 16 - IVA não recuperável nos termos da legislação fiscal.
 
+17 - Equipamentos que visem a produção de energia renovável.
+
 Despesas não elegíveis
 
-17 - Contribuições em espécie;
+18 - Contribuições em espécie;
 
-18 - Aquisição de equipamentos em segunda mão;
+19 - Aquisição de equipamentos em segunda mão;
 
-19 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
+20 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
 
 > Nota: [Artigo 3.º, Portaria n.º 29/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-2022-177363480) As alterações operadas pela Portaria n.º 29/2022, de 10 de janeiro, aplicam-se às candidaturas e aos pedidos de alteração apresentados após a sua entrada em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2022 - Diário da República n.º 38/2022, Série I de 2022-02-23](https://diariodarepublica.pt/dr/detalhe/portaria/102-2022-179552240), em vigor a partir de 2022-02-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 29/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/portaria/29-2022-177363480), em vigor a partir de 2022-01-11
 
