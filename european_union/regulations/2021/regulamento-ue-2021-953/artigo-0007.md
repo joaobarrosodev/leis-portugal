@@ -1,10 +1,14 @@
 ###### Artigo 7.º — Certificado de recuperação
 
-1. Cada Estado-Membro emite, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c).
+1. Cada Estado-Membro emite, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c), na sequência de um resultado positivo num teste TAAN realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes.
 
-Os certificados de recuperação não podem ser emitidos antes de decorridos 11 dias após a data em que a pessoa foi submetida pela primeira vez a um teste TAAN que tenha obtido resultado positivo.
+Um Estado-Membro pode também emitir, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c), na sequência de um resultado positivo num teste rápido de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes.
 
-A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º, para alterar o número de dias decorridos os quais deve ser emitido um certificado de recuperação, com base nas orientações recebidas do Comité de Segurança da Saúde nos termos do artigo 3.º, n.º 11, ou em dados científicos revistos pelo ECDC.
+Os Estados-Membros podem emitir certificados de recuperação com base em testes rápidos de antigénio realizados em ou após 1 de outubro de 2021 por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, desde que o teste rápido de antigénio utilizado tenha sido incluído na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde no momento em que o resultado positivo do teste foi produzido.
+
+Os certificados de recuperação não podem ser emitidos antes de decorridos 11 dias após a data em que a pessoa foi submetida pela primeira vez a um teste TAAN ou a um teste rápido de antigénio que tenha produzido um resultado positivo.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º, para alterar o número de dias decorridos a partir dos quais deve ser emitido um certificado de recuperação, com base nas orientações recebidas do Comité de Segurança da Saúde nos termos do artigo 3.º, n.º 11, ou em dados científicos revistos pelo ECDC.
 
 2.
 

@@ -8,7 +8,7 @@ a) Um certificado que confirme que foi administrada ao titular uma vacina contra
 
 b) Um certificado que confirme que o titular foi sujeito a um teste TAAN ou a um teste rápido de antigénio enumerado na lista comum e atualizada de testes rápidos de antigénio para a COVID-19 estabelecida com base na Recomendação do Conselho de 21 de janeiro de 2021, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes no Estado-Membro que emite o certificado, e que indique o tipo de teste, a data em que o teste foi realizado e o resultado do teste (certificado de teste);
 
-c) Um certificado que confirme que, na sequência de um resultado positivo num teste TAAN realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, o titular recuperou de uma infeção por SARS-CoV2 (certificado de recuperação).
+c) Um certificado que confirme que, na sequência de um resultado positivo num teste TAAN ou num teste rápido de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, o titular recuperou de uma infeção por SARS-CoV-2 (certificado de recuperação).
 
 A Comissão publica a lista de testes rápidos de antigénio para a COVID-19 estabelecida com base na Recomendação do Conselho de 21 de janeiro de 2021, incluindo atualizações.
 

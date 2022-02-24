@@ -52,20 +52,20 @@ l) Identificador único do certificado.
 
 3. Campos de dados a incluir no certificado de recuperação:
 
-a) Nome: apelido(s) e nome(s) próprio(s), segundo esta ordem;
+a) nome: apelido(s) e nome(s) próprio(s), segundo esta ordem;
 
-b) Data de nascimento;
+b) data de nascimento;
 
-c) Doença ou agente de que o titular recuperou: COVID-19 (SARS-CoV-2 ou uma das suas variantes);
+c) doença ou agente de que o titular recuperou: COVID-19 (SARS-CoV-2 ou uma das suas variantes);
 
-d) Data do primeiro resultado positivo do teste TAAN;
+d) data do primeiro resultado positivo;
 
 e) Estado-Membro ou país terceiro no qual o teste foi realizado;
 
-f) Entidade emitente do certificado;
+f) entidade emitente do certificado;
 
-g) Certificado válido desde;
+g) certificado válido desde;
 
-h) Certificado válido até (não mais de 180 dias após a data do primeiro resultado positivo);
+h) certificado válido até (não mais de 180 dias a contar da data do primeiro resultado positivo);
 
-i) Identificador único do certificado.
+i) identificador único do certificado.
