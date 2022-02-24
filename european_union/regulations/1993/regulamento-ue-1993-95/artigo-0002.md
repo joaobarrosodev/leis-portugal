@@ -22,7 +22,7 @@ c) «Serviço aéreo directo», um serviço entre dois aeroportos, incluindo esc
 
 d) «Período de programação de horários», tanto a estação de Verão como a de Inverno, tal como constam dos horários das transportadoras aéreas;
 
-e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/4e646923-4728-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0001));
+e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 f)
 
