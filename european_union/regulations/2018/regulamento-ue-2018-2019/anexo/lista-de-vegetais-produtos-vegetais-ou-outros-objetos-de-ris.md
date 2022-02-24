@@ -28,7 +28,7 @@ ex 06 02 *Castanea* Mill.
 
 ex 06 02 *Cornus* L.
 
-ex 06 02 *Corylus* L.
+ex 06 02 [**►M6**](http://publications.europa.eu/resource/celex/32022R0230) *Corylus* L., com exceção de vegetais para plantação de *Corylus avellana* L. ou *Corylus colurna* L. originários da Sérvia**◄**
 
 ex 06 02 *Crataegus* L.
 
