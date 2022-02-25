@@ -1,10 +1,16 @@
 ###### Artigo 10.º — Controlos no local
 
-1. No caso das ajudas ao fornecimento e à distribuição de produtos, os controlos no local devem incluir, em particular, a verificação dos seguintes elementos:
+1.
 
-a) os registos previstos no artigo 6.º do Regulamento Delegado (UE) 2017/40, incluindo documentos financeiros como faturas de compra e de venda, notas de entrega, extratos bancários e respetivos registos contabilísticos;
+Os controlos no local devem incluir, em particular, a verificação dos seguintes elementos:
 
-b) A utilização dos produtos em conformidade com o presente regulamento.
+a) Os registos previstos no artigo 6.º do Regulamento Delegado (UE) 2017/40, corroborando e complementando os controlos administrativos com documentação pertinente, incluindo documentos financeiros como faturas de compra e de venda, notas de entrega, extratos bancários e outras provas de pagamento e respetivos registos contabilísticos;
+
+b) A utilização dos produtos em conformidade com o Regulamento (UE) n.º 1308/2013, o Regulamento Delegado (UE) 2017/40 e o presente regulamento;
+
+c) A aplicação de medidas educativas de acompanhamento para apoiar a distribuição de produtos, sempre que o controlo no local seja efetuado nas instalações do estabelecimento de ensino ou diga respeito a ajuda pedida a título de medidas educativas de acompanhamento;
+
+d) A utilização de instrumentos de publicidade adequados, sempre que o controlo no local seja efetuado nas instalações do estabelecimento de ensino.
 
 2. [**►M2**](http://publications.europa.eu/resource/celex/32020R1239) Os controlos no local devem ser efetuados durante o ano letivo a que se referem (período N) e/ou nos nove meses seguintes (período N + 1).**◄**
 

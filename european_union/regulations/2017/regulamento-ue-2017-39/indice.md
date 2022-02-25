@@ -54,4 +54,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8bb565b0-f8c8-11ea-991b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
+> ([^1^](http://publications.europa.eu/resource/cellar/e28bbead-afa0-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).

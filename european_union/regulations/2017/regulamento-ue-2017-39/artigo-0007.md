@@ -12,6 +12,10 @@ Não serão concedidos aos Estados-Membros montantes suplementares para o grupo 
 
 A redistribuição deve ser feita dentro dos limites da dotação para o regime de distribuição de fruta e produtos hortícolas e para o regime de distribuição de leite nas escolas, com base nas dotações indicativas dos Estados-Membros requerentes. Se for caso disso, os montantes não pedidos pelos Estados-Membros no âmbito da mesma dotação podem ser distribuídos pelos Estados-Membros que pediram montantes suplementares para a outra dotação.
 
+3.
+
+O montante da dotação indicativa que pode ser reafetada a outro Estado-Membro nos termos do n.º 1 deve basear-se no nível de utilização, por esse Estado-Membro, da dotação definitiva da ajuda concedida pela União no ano letivo anterior no âmbito do regime de distribuição de fruta e de produtos hortícolas e do regime de distribuição de leite nas escolas, respetivamente. Tendo em conta as declarações enviadas à Comissão, relativas às despesas efetuadas até 31 de dezembro do ano anterior à apresentação do pedido de ajuda da União, em conformidade com o artigo 10.º do Regulamento de Execução (UE) n.º 908/2014 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e28bbead-afa0-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0001)), o montante da dotação definitiva é calculado do seguinte modo:
+
 a) Se a utilização da dotação definitiva for igual ou inferior a 50 %, não será concedida qualquer dotação adicional;
 
 b) Se a utilização da dotação definitiva for superior a 50 %, mas igual ou inferior a 75 %, a dotação adicional máxima é limitada a 50 % da dotação indicativa;
