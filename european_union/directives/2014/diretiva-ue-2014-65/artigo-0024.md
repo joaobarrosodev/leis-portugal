@@ -8,7 +8,9 @@ Uma empresa de investimento compreende os instrumentos financeiros que oferece o
 
 3. Todas as informações, incluindo as comunicações comerciais, enviadas pelas empresas de investimento aos seus clientes ou clientes potenciais devem ser corretas e claras e não induzir em erro. As comunicações comerciais devem ser claramente identificadas como tal.
 
-4. Devem ser prestadas atempadamente informações adequadas aos clientes ou clientes potenciais relativas à empresa de investimento e aos seus serviços, aos instrumentos financeiros e às estratégias de investimento propostas, aos locais de execução e a todos os custos e despesas relacionadas. Essas informações devem incluir os seguintes elementos:
+4.
+
+Devem ser prestadas atempadamente informações adequadas aos clientes ou clientes potenciais relativas à empresa de investimento e aos seus serviços, aos instrumentos financeiros e às estratégias de investimento propostas, aos locais de execução e a todos os custos e despesas relacionadas. Essas informações devem incluir os seguintes elementos:
 
 a) Quando for prestada consultoria para investimento, a empresa de investimento informa o cliente, com antecedência suficiente em relação à prestação da consultoria para investimento:
 
@@ -24,11 +26,27 @@ c) A informação sobre todos os custos e encargos associados incluem informaç�
 
 As informações sobre todos os custos e encargos, incluindo os custos e encargos associados ao serviço de investimento e ao instrumento financeiro, que não sejam devidos à ocorrência de um risco de mercado subjacente, devem ser agregadas de modo a permitir ao cliente conhecer o custo global, bem como o efeito cumulativo sobre o retorno do investimento, e, se o cliente o solicitar, devem ser prestadas repartidas por categoria. Se for caso disso, essas informações devem ser transmitidas regularmente ao cliente, pelo menos uma vez por ano, durante o período do investimento.
 
+Caso o contrato de compra ou venda de um instrumento financeiro seja celebrado utilizando um meio de comunicação à distância que impeça o fornecimento prévio das informações sobre os custos e encargos, a empresa de investimento pode fornecer essas informações sobre os custos e encargos em formato eletrónico ou em papel, se o cliente não profissional o solicitar, sem atrasos indevidos, após a conclusão da transação, desde que estejam cumulativamente reunidas as seguintes condições:
+
+i) o cliente deve ter consentido receber as informações, sem atrasos indevidos, depois da conclusão da transação;
+
+ii) a empresa de investimento deve ter dado ao cliente a possibilidade de atrasar a conclusão da transação até que o cliente receba as informações.
+
+Para além dos requisitos do terceiro parágrafo, a empresa de investimento é obrigada a dar ao cliente a opção de receber informações sobre custos e encargos, por telefone, antes da conclusão da transação.
+
 5. As informações referidas nos n.^os^ 4 e 9 devem ser fornecidas de modo compreensível de molde a que permitam razoavelmente aos clientes ou aos clientes potenciais compreender a natureza e os riscos inerentes ao serviço de investimento e ao tipo específico de instrumento financeiro que é oferecido e, por conseguinte, tomar decisões de investimento de forma informada. Os Estados-Membros podem autorizar que essas informações sejam fornecidas em formato normalizado.
+
+5-A. As empresas de investimento fornecem todas as informações exigidas pela presente diretiva aos clientes ou clientes potenciais em formato eletrónico, salvo se o cliente ou cliente potencial for um cliente ou cliente potencial não profissional que tenha solicitado a entrega das informações em papel, devendo, nesse caso, estas informações ser fornecidas gratuitamente em papel.
+
+As empresas de investimento informam os clientes ou clientes potenciais não profissionais da opção de receber as informações em papel.
+
+As empresas de investimento informam os atuais clientes não profissionais que recebem as informações exigidas pela presente diretiva em papel sobre o facto de que passarão a receber essas informações em formato eletrónico, pelo menos, oito semanas antes de enviarem essas informações em formato eletrónico. As empresas de investimento informam os atuais clientes não profissionais de que podem continuar a receber as informações em papel ou podem passar a receber as informações em formato eletrónico. As empresas de investimento informam ainda os clientes não profissionais de que o fornecimento das informações passará automaticamente a ser efetuado em formato eletrónico se não solicitarem a continuação deste fornecimento em papel no prazo de oito semanas. Os atuais clientes não profissionais que já recebem a informação cuja prestação em formato eletrónico é prevista pela presente diretiva não têm de ser informados.
 
 6. No caso de um serviço de investimento ser proposto no quadro de um produto financeiro que já esteja sujeito a outras disposições do direito da União relativas às instituições de crédito e aos créditos ao consumidor no que respeita aos requisitos de informação, esse serviço não é adicionalmente sujeito às obrigações estabelecidas nos n.^os^ 3, 4 e 5.
 
-7. Caso uma empresa de investimento informe o cliente de que a consultoria para investimento é prestada numa base independente, essa empresa de investimento:
+7.
+
+Caso uma empresa de investimento informe o cliente de que a consultoria para investimento é prestada numa base independente, essa empresa de investimento:
 
 a) Avalia uma gama suficiente de instrumentos financeiros disponíveis no mercado, que devem ser suficientemente diversificados quanto ao seu tipo e emitentes ou fornecedores de produtos para garantir que os objetivos de investimento do cliente possam ser adequadamente satisfeitos e não devem estar limitados aos instrumentos financeiros emitidos ou fornecidos:
 
@@ -40,7 +58,9 @@ b) Não aceita nem aufere remunerações, comissões ou quaisquer prestações m
 
 8. Quando presta serviços de gestão de carteiras, a empresa de investimento não aceita nem aufere remunerações, comissões ou quaisquer prestações monetárias ou não monetárias pagas ou concedidas por qualquer terceiro ou por uma pessoa que atue em nome de um terceiro em relação à prestação do serviço aos clientes. As prestações não monetárias não significativas que possam melhorar a qualidade do serviço prestado a um cliente e de dimensão e natureza tais que não se possa considerar que prejudicam a obrigação da empresa de investimento de agir no melhor interesse do cliente devem ser claramente comunicadas e estão excluídas do âmbito do presente número.
 
-9. Os Estados-Membros asseguram que as empresas de investimento são consideradas como incumprindo as suas obrigações nos termos do artigo 23.º ou do n.º 1 do presente artigo caso paguem ou recebam remunerações ou comissões, proporcionem ou sejam destinatárias de prestações não monetárias associadas à prestação de um serviço de investimento ou um serviço auxiliar, a ou por outros, exceto o cliente ou uma pessoa em nome do cliente, a menos que o pagamento ou a prestação:
+9.
+
+Os Estados-Membros asseguram que as empresas de investimento são consideradas como incumprindo as suas obrigações nos termos do artigo 23.º ou do n.º 1 do presente artigo caso paguem ou recebam remunerações ou comissões, proporcionem ou sejam destinatárias de prestações não monetárias associadas à prestação de um serviço de investimento ou um serviço auxiliar, a ou por outros, exceto o cliente ou uma pessoa em nome do cliente, a menos que o pagamento ou a prestação:
 
 a) Se destine a melhorar a qualidade do serviço prestado ao cliente; e ainda
 
@@ -49,6 +69,20 @@ b) Não interfira na obrigação da empresa de investimento de agir de forma hon
 A existência, a natureza e o montante do pagamento ou da prestação a que se refere o primeiro parágrafo, ou, se o montante não puder ser determinado, o método de cálculo desse montante, devem ser claramente divulgados ao cliente de modo completo, exato e compreensível, antes da prestação do serviço de investimento ou auxiliar relevante. Se for caso disso, a empresa de investimento deve igualmente informar o cliente sobre os mecanismos para a transferência para o cliente das remunerações, comissões ou quaisquer prestações monetárias ou não monetárias recebidos em relação à prestação do serviço de investimento ou auxiliar.
 
 O pagamento ou a prestação que possibilite ou seja necessário para a prestação de serviços de investimento, tais como custos de custódia, comissões de compensação e troca, taxas obrigatórias ou despesas de contencioso, e que, devido à sua natureza, não seja suscetível de dar origem a conflitos com o dever de a empresa de investimento atuar de forma honesta, equitativa e profissional, com vista a melhor servir o interesse dos seus clientes, não está sujeito aos requisitos estabelecidos no primeiro parágrafo.
+
+9-A)
+
+Os Estados-Membros asseguram que a prestação de serviços de estudos por terceiros a empresas de investimento que prestam serviços de gestão de carteiras ou outros serviços de investimento ou auxiliares a clientes seja considerada como cumprindo as obrigações previstas no n.º 1, se:
+
+a) Antes da prestação de serviços de execução ou de estudos, tiver sido celebrado um acordo entre a empresa de investimento e o prestador de serviços de estudos, identificando a parte de eventuais custos combinados ou pagamentos conjuntos que diz respeito a serviços de execução e de estudo que pode ser atribuída à investigação;
+
+b) A empresa de investimento informar os seus clientes sobre os pagamentos conjuntos a terceiros prestadores de serviços de estudos relativos a serviços de execução e estudos efetuados; e
+
+c) O estudo para o qual existem custos combinados ou o pagamento conjunto é efetuado disserem respeito a emitentes cuja capitalização bolsista nos 36 meses anteriores à realização do estudo não tenha excedido mil milhões de EUR, com base em cotações de fim de exercício no que respeita aos anos em que estão ou estiveram cotadas, ou nos capitais próprios para os exercícios em que não estão ou não estiveram cotadas.
+
+Para efeitos do presente artigo, entende-se que o estudo abrange os materiais ou os serviços de estudos relativos a um ou vários instrumentos financeiros ou a outros ativos, ou os emitentes ou potenciais emitentes de instrumentos financeiros, ou que abrange conteúdos ou serviços que estão estreitamente relacionados com um determinado setor ou mercado, de tal modo que contribuam para formar opiniões sobre instrumentos financeiros, ativos ou emitentes nesse setor ou mercado.
+
+O estudo compreende igualmente conteúdos ou serviços que recomendam ou sugerem, explícita ou implicitamente, uma estratégia de investimento e oferecem um parecer fundamentado sobre o valor ou preço presente ou futuro dos instrumentos financeiros ou ativos, ou de outro modo contêm uma análise e pontos de vista originais e elaboram conclusões com base em informações novas ou existentes, que podem ser utilizadas para formular uma estratégia de investimento e ser pertinentes e capazes de acrescentar valor às decisões tomadas pela empresa de investimento em nome dos clientes que pagam os estudos em causa.
 
 10. Uma empresa de investimento que preste serviços de investimento a clientes deve assegurar que o seu pessoal não é remunerado nem o seu desempenho avaliado de forma a entrar em conflito com a sua obrigação de atuar no interesse dos seus clientes. Em particular, não deve tomar medidas relativas a remuneração, objetivos de vendas ou de outro tipo suscetíveis de criar um incentivo ao seu pessoal a recomendar um determinado instrumento financeiro a um cliente não profissional, quando a empresa de investimento poderia propor um instrumento financeiro diferente que melhor correspondesse às necessidades desse cliente.
 
@@ -68,7 +102,9 @@ A Comissão comunica aos Estados-Membros e tornar públicas no seu sítio *web* 
 
 Os Estados-Membros podem manter obrigações adicionais que tenham sido notificadas à Comissão, nos termos do artigo 4.º da Diretiva 2006/73/CE, antes de 2 de julho de 2014, desde que estejam satisfeitas as condições estabelecidas nesse artigo.
 
-13. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, para assegurar que as empresas de investimento satisfazem os princípios estabelecidos no presente artigo aquando da prestação de serviços de investimento ou auxiliares aos seus clientes, incluindo:
+13.
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, para assegurar que as empresas de investimento satisfazem os princípios estabelecidos no presente artigo aquando da prestação de serviços de investimento ou auxiliares aos seus clientes, incluindo:
 
 a) As condições que as informações devem respeitar para serem ser corretas e claras e não induzirem em erro;
 
@@ -80,7 +116,9 @@ d) Os critérios para avaliar a conformidade das empresas que recebem benefício
 
 Na formulação das obrigações de informação sobre instrumentos financeiros nos termos do n.º 4, alínea b), são incluídas informações sobre a estrutura do produto, se for caso disso, tendo em conta quaisquer informações normalizadas pertinentes exigidas ao abrigo do direito da União.
 
-14. Os atos delegados a que se refere o n.º 13 têm em conta:
+14.
+
+Os atos delegados a que se refere o n.º 13 têm em conta:
 
 a) A natureza do serviço ou serviços oferecidos ou prestados ao cliente ou cliente potencial, tendo em conta o tipo, objeto, volume e frequência das transações;
 

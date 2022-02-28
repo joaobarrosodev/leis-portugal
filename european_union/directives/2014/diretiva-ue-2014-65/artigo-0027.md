@@ -10,6 +10,8 @@ Para efeitos de se obter o melhor resultado possível nos termos do primeiro par
 
 3. Os Estados-Membros exigem que, no caso dos instrumentos financeiros sujeitos à obrigação de negociação nos termos dos artigos 23.º e 28.º do Regulamento (UE) n.º 600/2014, cada plataforma de negociação e internalizador sistemático e, no caso de outros instrumentos financeiros, cada local de execução coloque à disposição do público, sem quaisquer encargos, os dados relativos à qualidade da execução das transações nessa plataforma, pelo menos numa base anual, e que, na sequência da execução de uma transação em nome de um cliente, a empresa de investimento comunique ao cliente o local onde a ordem foi executada. Os relatórios periódicos incluem informações sobre preços, custos, rapidez e probabilidade de execução para instrumentos financeiros específicos.
 
+O requisito de apresentação periódica ao público de relatórios estabelecido no presente número não é aplicável até 28 de fevereiro de 2023. A Comissão procede a uma reapreciação exaustiva da adequação dos requisitos de apresentação de relatórios estabelecidos no presente número e apresenta um relatório ao Parlamento Europeu e ao Conselho até 28 de fevereiro de 2022.
+
 4. Os Estados-Membros exigem que as empresas de investimento estabeleçam e apliquem mecanismos eficazes para o cumprimento do n.º 1. Em particular, os Estados-Membros exigem que as empresas de investimento estabeleçam e apliquem uma política de execução de ordens que lhes permita obter, para as ordens dos seus clientes, o melhor resultado possível de acordo com o n.º 1.
 
 5. A política de execução de ordens deve incluir, no que respeita a cada classe de instrumentos financeiros, informações sobre as diferentes plataformas em que a empresa de investimento executa as ordens dos seus clientes e os fatores que afetam a escolha da plataforma de negociação. Deve incluir, no mínimo, as plataformas de negociação que possibilitam à empresa de investimento obter consistentemente o melhor resultado possível para a execução das ordens dos clientes.
@@ -20,11 +22,15 @@ Os Estados-Membros exigem que, caso a política de execução de ordens preveja 
 
 6. Os Estados-Membros exigem que as empresas de investimento que executam ordens de clientes sintetizem e tornem público, numa base anual e para cada categoria de instrumentos financeiros, os cinco melhores locais de execução em termos de volume de transações onde executaram ordens dos clientes no ano anterior e informações sobre a qualidade da execução obtida.
 
+A Comissão procede a uma reapreciação exaustiva da adequação dos requisitos de apresentação periódica de relatórios estabelecidos no presente número e apresenta um relatório ao Parlamento Europeu e ao Conselho até 28 de fevereiro de 2022.
+
 7. Os Estados-Membros exigem que as empresas de investimento que executem ordens de clientes controlem a eficácia dos seus mecanismos de execução de ordens e da sua política de execução de ordens, por forma a identificar e, se necessário, corrigir eventuais deficiências. Em particular, avaliam periodicamente se os locais de execução incluídos na política de execução de ordens proporcionam o melhor resultado possível para o cliente ou se devem fazer alterações aos seus mecanismos de execução, tendo em conta, nomeadamente, as informações publicadas nos termos dos n.^os^ 3 e 6. Os Estados-Membros exigem que as empresas de investimento notifiquem os clientes com quem já tenham uma relação de cliente de quaisquer alterações de fundo dos seus mecanismos de execução de ordens ou da sua política de execução de ordens.
 
 8. Os Estados-Membros exigem das empresas de investimento que possam demonstrar aos seus clientes, a pedido destes, que executaram as suas ordens em conformidade com a política de execução da empresa de investimento e demonstrar à autoridade competente, a pedido desta, que cumprem o disposto no presente artigo.
 
-9. A Comissão fica habilitada a adotar, com base em atos delegados, nos termos do artigo 89.º, relativamente:
+9.
+
+A Comissão fica habilitada a adotar, com base em atos delegados, nos termos do artigo 89.º, relativamente:
 
 a) Aos critérios para determinar a importância relativa dos diferentes fatores que, nos termos do n.º 1, podem ser tidos em conta para determinar o melhor resultado possível tendo em conta o volume e o tipo de ordem e a natureza do cliente (cliente não profissional ou cliente profissional);
 
@@ -32,7 +38,9 @@ b) Aos fatores que podem ser tidos em consideração por uma empresa de investim
 
 c) À natureza e ao âmbito das informações a fornecer aos clientes quanto às suas políticas de execução, nos termos do n.º 5.
 
-10. A ESMA elabora projetos de normas técnicas de regulamentação com vista a determinar:
+10.
+
+A ESMA elabora projetos de normas técnicas de regulamentação com vista a determinar:
 
 a) O conteúdo específico, o formato e a periodicidade dos dados relacionados com a qualidade da execução a publicar em conformidade com o n.º 3, tendo em conta o tipo de plataformas de negociação e o tipo de instrumento financeiro em causa;
 

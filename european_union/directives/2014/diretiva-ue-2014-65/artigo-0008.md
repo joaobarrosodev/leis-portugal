@@ -6,7 +6,7 @@ a) Não fizer uso da autorização num prazo de 12 meses, renunciar expressament
 
 b) Tiver obtido a autorização mediante a prestação de falsas declarações ou por quaisquer outros meios irregulares;
 
-c) Deixar de satisfazer as condições em que foi concedida a autorização, tais como a conformidade com as condições previstas no Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0009));
+c) Deixar de satisfazer as condições em que foi concedida a autorização, tais como a conformidade com as condições previstas no Regulamento (UE) 2019/2033 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/921b33ff-8e65-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0010));
 
 d) Tiver infringido de maneira grave e reiterada as disposições adotadas em aplicação da presente diretiva ou do Regulamento (UE) n.º 600/2014 no que diz respeito às condições de exercício da atividade das empresas de investimento;
 

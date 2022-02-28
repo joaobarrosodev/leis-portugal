@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Transações efetuadas com contrapartes elegíveis
 
-1. Os Estados-Membros asseguram que as empresas de investimento autorizadas a executar ordens em nome de clientes e/ou a negociar por conta própria e/ou a receber e transmitir ordens possam suscitar ou efetuar transações com contrapartes elegíveis sem serem obrigadas a cumprir, no que diz respeito a essas transações ou a serviços auxiliares diretamente relacionados com essas transações, as obrigações previstas no artigo 24.º, com exceção dos n.^os^ 4 e 5, no artigo 25.º, com exceção do n.º 6, no artigo 27.º e no artigo 28.º, n.º 1.
+1. Os Estados-Membros asseguram que as empresas de investimento autorizadas a executar ordens em nome de clientes, e/ou a negociar por conta própria e/ou a receber e transmitir ordens têm a possibilidade de suscitar ou efetuar transações com contrapartes elegíveis sem serem obrigadas a cumprir, no que diz respeito a essas transações ou a serviços auxiliares diretamente relacionados com essas transações, o disposto no artigo 24.º, com exceção do n.º 5-A, nos artigos 25.º e 27.° e no artigo 28.º, n.º 1.
 
 Os Estados-Membros asseguram que, no quadro da sua relação com as contrapartes elegíveis, as empresas de investimento atuam de modo honesto, equitativo e profissional e comunicam de forma correta, clara e sem induzir em erro, tendo em conta a natureza da contraparte elegível e das suas atividades.
 
@@ -16,7 +16,9 @@ Os Estados-Membros asseguram que a empresa de investimento, quando efetua transa
 
 Os Estados-Membros podem também reconhecer como contrapartes elegíveis empresas de países terceiros tais como as referidas no n.º 3, nas mesmas condições e sujeitas aos mesmos requisitos que os estabelecidos no n.º 3.
 
-5. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, a fim de especificar:
+5.
+
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 89.º, a fim de especificar:
 
 a) Os procedimentos para requerer tratamento como clientes nos termos do n.º 2;
 

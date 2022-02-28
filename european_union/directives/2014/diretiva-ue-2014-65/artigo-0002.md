@@ -36,11 +36,13 @@ i) que negoceiam por conta própria, incluindo criadores de mercado, em derivado
 
 ii) prestam serviços de investimento, com exceção da negociação por conta própria, em derivados de mercadorias ou licenças de emissão ou seus derivados, aos clientes ou fornecedores da sua atividade principal,
 
-— em cada um desses casos, individualmente e numa base agregada, o façam enquanto atividade auxiliar da sua atividade principal, quando considerada no contexto de um grupo, e essa atividade principal não consista na prestação de serviços de investimento, na aceção da presente diretiva, ou de atividades bancárias ao abrigo da Diretiva 2013/36/UE, ou atuem como criadores de mercado relativamente aos derivados em mercadorias,
+— em cada um desses casos, individualmente e numa base agregada, o façam enquanto atividade auxiliar da sua atividade principal, quando considerada no contexto de um grupo,
 
-— essas pessoas não apliquem uma técnica de negociação algorítmica de alta frequência, e
+— essas pessoas não façam parte de um grupo cuja atividade principal consista na prestação de serviços de investimento, na aceção da presente diretiva, na realização de qualquer atividade enumerada no anexo I da Diretiva 2013/36/UE, ou na função de criador de mercado de derivados de mercadorias,
 
-— essas pessoas comuniquem anualmente à autoridade competente relevante que utilizam esta isenção e, mediante pedido, informem a autoridade competente em que se baseiam para considerar que a sua atividade nos termos das subalíneas i) e ii) é auxiliar da sua atividade principal;
+— essas pessoas não apliquem uma técnica de negociação algorítmica de alta frequência, bem como
+
+— essas pessoas comuniquem à autoridade competente, mediante pedido, o fundamento para considerar que a sua atividade nos termos das subalíneas i) e ii) é auxiliar da sua atividade principal.
 
 k) Às pessoas que prestam consultoria para investimento no contexto do exercício de outra atividade profissional não abrangida pela presente diretiva, desde que a prestação desse aconselhamento não seja especificamente remunerada;
 
@@ -50,34 +52,32 @@ m) Aos *agenti di cambio* cujas atividades e funções são reguladas pelo artig
 
 n) Aos operadores de redes de transporte definidos no artigo 2.º, ponto 4, da Diretiva 2009/72/CE ou no artigo 2.º, ponto 4, da Diretiva 2009/73/CE, quando realizam as suas tarefas ao abrigo dessas diretivas, ao abrigo do Regulamento (CE) n.º 714/2009, ao abrigo do Regulamento (CE) n.º 715/2009 ou ao abrigo de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, a pessoas que atuem como prestadores de serviços em seu nome para desempenharem as suas funções ao abrigo desses atos legislativos ou de códigos ou orientações relativos às redes adotados em aplicação desses regulamentos, e a qualquer operador ou administrador de um mecanismo de ajustamento dos fluxos de energia ou uma rede ou sistema de oleodutos para manter o equilíbrio entre a oferta e a procura de energia no desempenho dessas tarefas.
 
-o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0001));
+o) As CSDs, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/921b33ff-8e65-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0001));
 
-p) Aos prestadores de serviços de financiamento colaborativo na aceção do artigo 2.º, n.º 1, alínea e), do Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f2c80955-4c60-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0002)).
+p) Aos prestadores de serviços de financiamento colaborativo na aceção do artigo 2.º, n.º 1, alínea e), do Regulamento (UE) 2020/1503 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/921b33ff-8e65-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 2. Os direitos conferidos pela presente diretiva não se aplicam à prestação de serviços, na qualidade de contraparte, no âmbito de transações efetuadas por organismos públicos que negoceiam dívida pública ou por membros do SEBC no exercício das suas funções, tal como previstas pelo TFUE e pelo Protocolo n.º 4 sobre os Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu, ou que exercem funções equivalentes ao abrigo de disposições nacionais.
 
 3. A Comissão adota atos delegados, nos termos do artigo 89.º, a fim de clarificar para efeitos do n.º 1, alínea c), quando uma atividade é prestada de forma esporádica.
 
-4. A ESMA redige projetos de normas técnicas de regulamentação a fim de definir, para efeitos do n.º 1, alínea j), os critérios para determinar quando uma atividade deve ser considerada auxiliar da atividade principal no contexto do grupo.
+4.
 
-Esses critérios têm em conta pelo menos os seguintes elementos:
+Até 31 de julho de 2021, a Comissão adota um ato delegado, em conformidade com o artigo 89.º, a fim de complementar a presente diretiva, definindo, para efeitos do n.º 1, alínea j), do presente artigo, os critérios para determinar quando uma atividade deve ser considerada auxiliar da atividade principal a nível do grupo.
 
-a) A necessidade de as atividades auxiliares constituírem uma minoria de atividades ao nível do grupo;
+Esses critérios têm em conta os seguintes elementos:
 
-b) A dimensão da atividade de negociação em comparação com a dimensão total do mercado nessa categoria de ativos;
+a) Se o valor nominal líquido das posições em risco em derivados de mercadorias ou licenças de emissão ou seus derivados para liquidação em dinheiro negociados na União, excluindo derivados de mercadorias ou licenças de emissão ou seus derivados negociados numa plataforma de negociação, é inferior a um limiar anual de 3 mil milhões de EUR; ou
 
-Ao determinar em que medida as atividades auxiliares constituem uma minoria de atividades ao nível do grupo, a ESMA pode determinar que seja tido em conta o capital utilizado para realizar a atividade auxiliar relativamente ao capital utilizado para realizar a atividade principal. Contudo, esse fator não é em caso algum suficiente para demonstrar que a atividade é auxiliar da atividade principal do grupo.
+b) Se o capital utilizado pelo grupo ao qual a pessoa pertence está predominantemente afetado à atividade principal do grupo; ou
+
+c) Se a dimensão das atividades a que se refere o n.º 1, alínea j), excede, ou não, a dimensão total das outras atividades de negociação a nível do grupo.
 
 As atividades referidas no presente número são consideradas ao nível do grupo.
 
-Os elementos referidos no segundo e no terceiro parágrafos não incluem:
+Os elementos referidos no segundo parágrafo do presente número não incluem:
 
 a) As transações intragrupo a que se refere o artigo 3.º do Regulamento (UE) n.º 648/2012 para efeitos de liquidez ou gestão de riscos a nível do grupo;
 
-b) As transações de derivados que sejam objetivamente mensuráveis relativamente à capacidade de reduzir riscos diretamente relacionados com a atividade comercial ou a atividade de financiamento de tesouraria;
+b) As transações de derivados de mercadorias ou licenças de emissão ou seus derivados que sejam objetivamente mensuráveis relativamente à capacidade de reduzir riscos diretamente relacionados com a atividade comercial ou a atividade de financiamento de tesouraria;
 
-c) As transações de derivados de mercadorias e licenças de emissão concluídas para cumprir obrigações de assegurar a liquidez numa plataforma de negociação, quando tais obrigações sejam requeridas pelas autoridades reguladoras em conformidade com o direito da União ou as disposições legislativas, regulamentares e administrativas nacionais, ou por espaços ou organizações de negociação.
-
-A ESMA apresenta à Comissão esses projetos de normas técnicas regulamentares até 3 de julho de 2015.
-
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+c) As transações de derivados de mercadorias ou licenças de emissão ou seus derivados concluídas para cumprir obrigações de assegurar a liquidez numa plataforma de negociação, quando tais obrigações sejam requeridas pelas autoridades reguladoras em conformidade com o direito da União ou as disposições legislativas, regulamentares e administrativas nacionais, ou por espaços ou organizações de negociação.

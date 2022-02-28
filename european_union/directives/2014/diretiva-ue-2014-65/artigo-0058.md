@@ -1,6 +1,8 @@
 ###### Artigo 58.º — Comunicação das posições por categoria de detentores de posições
 
-1. Os Estados-Membros asseguram que uma empresa de investimento ou um operador de mercado que opere numa plataforma de negociação que negoceie derivados de mercadorias ou licenças de emissão ou seus derivados:
+1.
+
+Os Estados-Membros asseguram que uma empresa de investimento ou um operador de mercado que opere numa plataforma de negociação que negoceie derivados de mercadorias ou licenças de emissão ou seus derivados:
 
 a) Tornem público um relatório semanal com as posições agregadas detidas pelas diferentes categorias de pessoas relativamente aos diferentes derivados de mercadorias ou licenças de emissão ou seus derivados negociados nas suas plataformas de negociação, especificando o número de posições longas e curtas por essas categorias, as respetivas alterações desde o relatório anterior, a percentagem do total das posições abertas representada por cada categoria, bem como o número de pessoas detentoras de uma posição em cada categoria, em conformidade com o n.º 4, e transmitam esse relatório à autoridade competente e à ESMA; a ESMA procede à publicação centralizada das informações incluídas nesses relatórios;
 
@@ -8,11 +10,15 @@ b) Forneçam à autoridade competente, a seu pedido, uma repartição completa d
 
 A obrigação prevista na alínea a) só é aplicável quando o número de pessoas e as suas posições em aberto excedem os limiares mínimos.
 
-2. Os Estados-Membros asseguram que as empresas de investimento que negoceiem derivados de mercadorias ou licenças de emissão ou seus derivados fora de uma plataforma de negociação forneçam à autoridade competente da plataforma de negociação onde o derivado de mercadorias ou as licenças de emissão ou seus derivados sejam negociados ou à autoridade competente central onde o derivado de mercadorias ou as licenças de emissão ou seus derivados sejam negociados em volumes significativos em plataformas de negociação em mais do que uma jurisdição, pelo menos diariamente uma repartição completa das suas posições em derivados de mercadorias ou licenças de emissão ou seus derivados negociados numa plataforma de negociação e contratos de derivados OTC economicamente equivalentes, bem como as dos seus clientes, dos clientes desses clientes e assim sucessivamente até se chegar ao cliente final, nos termos do artigo 26.º do Regulamento (UE) n.º 600/2014 e, quando aplicável, do artigo 8.º da Regulamento (UE) n.º 1227/2011.
+A comunicação das posições não se aplica a quaisquer outros valores a que se refere o artigo 4.º, n.º 1, ponto 44, alínea c), que estejam relacionados com uma mercadoria ou um elemento subjacente a que se refere o anexo I, secção C, ponto 10.
+
+2. Os Estados Membros asseguram que as empresas de investimento que negoceiem em derivados de mercadorias ou licenças de emissão ou seus derivados fora de uma plataforma de negociação forneçam, pelo menos diariamente, à autoridade competente central a que se refere o artigo 57.º, n.º 6, ou — caso não haja uma autoridade competente central — à autoridade competente da plataforma de negociação onde o derivado de mercadorias ou as licenças de emissão ou seus derivados sejam negociados, uma repartição completa das suas posições em contratos de derivados OTC economicamente equivalentes e, quando relevante, em derivados de mercadorias ou licenças de emissão ou seus derivados negociados numa plataforma de negociação e, bem como as dos seus clientes, dos clientes desses clientes e assim sucessivamente até se chegar ao cliente final, nos termos do artigo 26.º do Regulamento (UE) n.º 600/2014 e, se for caso disso, do artigo 8.º do Regulamento (UE) n.º 1227/2011.
 
 3. A fim de permitir a verificação referida no artigo 57.º, n.º 1, os Estados-Membros exigem que os membros ou participantes dos mercados regulamentados, MTF e OTF comuniquem à empresa de investimento ou ao operador de mercado dessa plataforma de negociação informações pormenorizadas sobre as suas posições detidas em resultado dos contratos negociados nessa plataforma de negociação pelo menos diariamente, incluindo as posições dos seus clientes, dos clientes desses clientes até se chegar ao cliente final.
 
-4. As pessoas detentoras de uma posição num derivado de mercadorias ou licença de emissão ou seu derivado são classificadas pela empresa de investimento ou operador de mercado que opera nessa plataforma de negociação de acordo com a natureza das suas principais empresas, tendo em conta as eventuais autorizações aplicáveis, numa das categorias seguintes:
+4.
+
+As pessoas detentoras de uma posição num derivado de mercadorias ou licença de emissão ou seu derivado são classificadas pela empresa de investimento ou operador de mercado que opera nessa plataforma de negociação de acordo com a natureza das suas principais empresas, tendo em conta as eventuais autorizações aplicáveis, numa das categorias seguintes:
 
 a) Empresas de investimento, ou instituições de crédito;
 
