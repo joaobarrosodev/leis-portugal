@@ -16,6 +16,8 @@
 
 [Artigo 6.º-A](artigo-0006-a.md)
 
+[Artigo 6.º-B](artigo-0006-b.md)
+
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)

@@ -4,15 +4,21 @@
 
 O anexo I enumera:
 
-a) As pessoas singulares responsáveis por ações ou políticas que comprometem ou ameaçam a integridade territorial, a soberania e a independência da Ucrânia, ou a estabilidade ou segurança do país, que apoiam ativamente ou aplicam tais ações ou políticas ou que impedem o trabalho das organizações internacionais na Ucrânia, e as pessoas singulares ou coletivas, entidades ou organismos a elas associados;
+a) As pessoas singulares responsáveis por ações ou políticas que comprometem ou ameaçam a integridade territorial, a soberania e a independência da Ucrânia, ou a estabilidade ou segurança do país, que apoiam ou aplicam tais ações ou políticas ou que impedem o trabalho das organizações internacionais na Ucrânia;
 
 b) As pessoas coletivas, entidades ou organismos que apoiam, material ou financeiramente, ações que comprometam ou ameacem a integridade territorial, a soberania e a independência da Ucrânia;
 
 c) As pessoas coletivas, entidades ou organismos presentes na Crimeia ou em Sebastopol cujo direito de propriedade tenha sido transferido ao arrepio da legislação ucraniana, ou as pessoas coletivas, entidades ou organismos que tenham beneficiado dessa transferência;
 
-d) As pessoas singulares ou coletivas, entidades ou organismos que prestem um apoio ativo, material ou financeiro aos decisores russos responsáveis pela anexação da Crimeia e de Sebastopol ou pela desestabilização do leste da Ucrânia, ou que obtenham benefícios destes últimos, ou
+d) As pessoas singulares ou coletivas, entidades ou organismos que prestem apoio, material ou financeiro, aos decisores russos responsáveis pela anexação da Crimeia ou pela desestabilização da Ucrânia, ou que obtenham benefícios desses decisores;
 
-e) As pessoas singulares ou coletivas, entidades ou organismos que realizam transações com os grupos separatistas na região de Donbass, na Ucrânia.
+e) As pessoas singulares ou coletivas, entidades ou organismos que realizam transações com os grupos separatistas na região de Donbass, na Ucrânia;
+
+f) As pessoas singulares ou coletivas, entidades ou organismos que prestem apoio, material ou financeiro, ao Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia, ou que obtenham benefícios desse Governo; ou
+
+g) Os proeminentes homens de negócios ou pessoas coletivas, entidades ou organismos envolvidos em setores económicos que representam uma fonte substancial de receitas para o Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia,
+
+e as pessoas singulares ou coletivas, entidades ou organismos a eles associados.
 
 2. O Anexo I indica os motivos que justificam a inclusão na lista das pessoas singulares ou coletivas, entidades e organismos em causa.
 

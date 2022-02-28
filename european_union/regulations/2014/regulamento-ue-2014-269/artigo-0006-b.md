@@ -1,0 +1,3 @@
+###### Artigo 6.º-B
+
+1. Em derrogação dos n.ºs 1 e 2, as autoridades competentes de um Estado-Membro podem autorizar o desbloqueamento de determinados fundos ou recursos económicos congelados pertencentes às entidades enumeradas nas entradas 53, 54 e 55 no anexo I, ou a disponibilização de determinados fundos ou recursos económicos àquelas entidades, nas condições que as autoridades competentes considerem adequadas e após terem determinado que esses fundos ou recursos económicos são necessários para pôr termo, até 24 de agosto de 2022, a operações, contratos ou outros acordos, incluindo relações na qualidade de banco correspondente, celebrados com aquelas entidades antes de 23 de fevereiro de 2022.
