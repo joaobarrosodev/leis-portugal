@@ -12,6 +12,8 @@
 
 [Artigo 4.º-A — Norma interpretativa](artigo-0004-a.md)
 
+[Artigo 4.º-B — Agilização de procedimentos na emissão do atestado médico de incapacidade multiúso](artigo-0004-b.md)
+
 [Artigo 5.º — Recursos](artigo-0005.md)
 
 [Artigo 6.º — Comissão de normalização](artigo-0006.md)
