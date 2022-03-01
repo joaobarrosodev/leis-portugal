@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-03-15 | REGULAMENTO DE EXECUÇÃO (UE) 2019/413 e mais 1 ato |
 | 2021-07-01 | leis-portugal (ato por identificar) |
 | 2021-12-31 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1583 |
+| 2022-03-01 | leis-portugal (ato por identificar) |
