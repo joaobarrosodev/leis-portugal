@@ -38,6 +38,8 @@
 | Óxido de etileno; oxirano | 603-013-00-X | 200-849-9 | 75-21-8 |  |
 | Óxido de propileno; 1,2-epoxipropano; Metiloxirano | 603-055-00-4 | 200-879-2 | 75-56-9 | [**►M21**](http://publications.europa.eu/resource/celex/32013R0126) —**◄** |
 | 2,2'-Bioxirano; 1,2:3,4-diepoxibutano | 603-060-00-1 | 215-979-1 | 1464-53-5 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 2,2-bis(bromometil)propano-1,3-diol | 603-240-00-X | 221-967-7 | 3296-90-0 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | 2-Cloro-6-fluorofenol | 604-082-00-4 | 433-890-8 | 2040-90-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -62,6 +64,9 @@
 | 1,3,5-Tris-[(2S e 2R)-2,3-epoxipropil]-1,3,5-triazina-2,4,6-(1H,3H,5H)-triona | 616-091-00-0 | 423-400-0 | 59653-74-6 | [**►M21**](http://publications.europa.eu/resource/celex/32013R0126) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | *N*-[6,9-di-hidro-9-[[2-hidroxi-1-(hidroximetil)etoxi]metil]-6-oxo-1*H*-purin-2-il]acetamida | 616-148-00-X | 424-550-1 | 84245-12-5 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| *N*-(hidroximetil)acrilamida; metilolacrilamida; [NMA] | 616-230-00-5 | 213-103-2 | 924-42-5 |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Óleos de alcatrão, lenhite; Óleo leve; [Destilado de alcatrão de lenhite com intervalo de destilação aproximado de 80 °C a 250 °C (176 °F a 482 °F). É constituído principalmente por hidrocarbonetos alifáticos e aromáticos e fenóis monobásicos.] | 648-002-00-6 | 302-674-4 | 94114-40-6 | J |
 | Frações pré-benzénicas (carvão); Redestilado de óleo leve, baixo ponto de ebulição; [Destilado do óleo leve de forno de coque com um intervalo de destilação aproximado inferior a 100 °C (212 °F). É constituído principalmente por hidrocarbonetos alifáticos C4 a C6.] | 648-003-00-1 | 266-023-5 | 65996-88-5 | J |
 | Destilados (alcatrão de carvão), fração do benzole, rica em benzeno-tolueno-xilenos; Redestilado de óleo leve, baixo ponto de ebulição; [Resíduo da destilação de benzole bruto para remoção dos produtos de cabeça. É constituído principalmente por benzeno, tolueno e xilenos com destilação no intervalo aproximado de 75 °C a 200 °C (167 °F a 392 °F).] | 648-004-00-7 | 309-984-9 | 101896-26-8 | J |

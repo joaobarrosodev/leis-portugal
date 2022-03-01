@@ -21,6 +21,8 @@
 | Bis(3-carboxi-4-hidroxibenzenossulfonato) de hidrazina | 007-022-00-X | 405-030-1 |  |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Microfibras de vidro-E de composição representativa; [fibras de cálcio-alumínio-silicato com orientação aleatória e com a seguinte composição representativa (% ponderal): SiO2 50,0-56,0 %, Al2O3 13,0-16,0 %, B2O3 5,8-10,0 %, Na2O < 0,6 %, K2O < 0,4 %, CaO 15,0-24,0 %, MgO < 5,5 %, Fe2O3 < 0,5 %, F2 < 1,0 %. Processo: normalmente produzidas por atenuação de chama e processo rotativo. (Podem estar presentes outros elementos em níveis residuais; a lista de operações não exclui a possibilidade de inovações).] | 014-046-00-4 | — | — |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Fibras de carboneto de silício (diâmetro < 3 μm, comprimento > 5 μm e fator de forma ≥ 3:1) | 014-048-00-5 | 206-991-8 | 409-21-2 308076-74-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Triamida hexametilfosfórica | 015-106-00-2 | 211-653-8 | 680-31-9 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -85,6 +87,8 @@
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | Benzo[*rst]*pentafeno | 601-090-00-X | 205-877-5 | 189-55-9 |  |
 | Dibenzo[*b,def*]criseno; dibenzo[*a,h*]pireno | 601-091-00-5 | 205-878-0 | 189-64-0 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Dibenzo[*def*,*p*]criseno; dibenzo[*a*,*l*]pireno | 601-092-00-0 | 205-886-4 | 191-30-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 1,2-Dibromoetano; dibrometo de etileno | 602-010-00-6 | 203-444-5 | 106-93-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 1,2-Dicloroetano; cloreto de etileno | 602-012-00-7 | 203-458-1 | 107-06-2 |  |
@@ -108,6 +112,9 @@
 | Óxido de propileno; 1,2-epoxipropano; metiloxirano | 603-055-00-4 | 200-879-2 | 75-56-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2,2'-Bioxirano; 1,2:3,4-diepoxibutano | 603-060-00-1 | 215-979-1 | 1464-53-5 |  |
 | 2,3-Epoxipropano-1-ol; glicidol | 603-063-00-8 | 209-128-3 | 556-52-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| *M*-bis(2,3-epoxipropoxi)benzeno; éter diglicidílico de resorcinol | 603-065-00-9 | 202-987-5 | 101-90-6 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Éter fenil glicídico; Éter 2,3-epoxipropil fenílico; 1,2-Époxi-3-fenoxipropano | 603-067-00-X | 204-557-2 | 122-60-1 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | Óxido de estireno; (epoxietil)benzeno; feniloxirano | 603-084-00-2 | 202-476-7 | 96-09-3 |  |
 | Furano | 603-105-00-5 | 203-727-3 | 110-00-9 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -116,6 +123,8 @@
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Cloreto de 2,3-epoxipropiltrimetilamónio a … %; Cloreto de glicidiltrimetilamónio a … % | 603-211-00-1 | 221-221-0 | 3033-77-0 | B |
 | Cloridrato de 1-(2-amino-5-clorofenil)-2,2,2-trifluoro-1,1-etanodiol; [contendo < 0,1 % de 4-cloroanilina (n.º CE 203-401-0)] | 603-221-01-3 | 433-580-2 | 214353-17-0 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 2,2-bis(bromometil)propano-1,3-diol | 603-240-00-X | 221-967-7 | 3296-90-0 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | 1,2-di-hidroxibenzeno; pirocatecol | 604-016-00-4 | 204-427-5 | 120-80-9 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -144,6 +153,8 @@
 | N,N′-metilenodimorfolina; N,N′-metilenobismorfolina; [formaldeído libertado por N,N′-metilenobismorfolina]; [MBM] | 607-721-00-5 | 227-062-3 | 5625-90-1 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | espirodiclofena (ISO); 2,2-dimetilbutirato de 3-(2,4-diclorofenil)-2-oxo-1-oxaespiro[4.5]dec-3-en-4-ilo | 607-730-00-4 | — | 148477-71-8 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| *N*-(hidroximetil)glicinato de sódio; [formaldeído libertado pelo *N*-(hidroximetil)glicinato de sódio] | 607-746-00-1 | 274-357-8 | 70161-44-3 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Acrilonitrilo | 608-003-00-4 | 203-466-5 | 107-13-1 | D [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | 2-Nitropropano | 609-002-00-1 | 201-209-1 | 79-46-9 |  |
@@ -236,10 +247,15 @@
 | Quinolina | 613-281-00-5 | 202-051-6 | 91-22-5 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Acrilamida | 616-003-00-0 | 201-173-7 | 79-06-1 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Oxima de butanona; cetoxima etílica e metílica; oxima de cetona etílica e metílica | 616-014-00-0 | 202-496-6 | 96-29-7 |  |
+| [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Tioacetamida | 616-026-00-6 | 200-541-4 | 62-55-5 |  |
 | Mistura de: N-[3-hidroxi-2-(2-metil-acriloilamino-metoxi)-propoximetil]-2-metilacrilamida; N-[2,3bis-(2-metilacriloilamino-metoxi)propoximetil]-2-metilacrilamida; metacrilamida; 2-Metil-N-(2-metil-acriloilaminometoximetil)-Acrilamida; N-(2,3-dihidroxipropoximetil)-metilacrilamida | 616-057-00-5 | 412-790-8 | — |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | *N*-[6,9-di-hidro-9-[[2-hidroxi-1-(hidroximetil)etoxi]metil]-6-oxo-1*H*-purin-2-il]acetamida | 616-148-00-X | 424-550-1 | 84245-12-5 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| *N*-(hidroximetil)acrilamida; metilolacrilamida; [NMA] | 616-230-00-5 | 213-103-2 | 924-42-5 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | Destilados (alcatrão de carvão), fracção de benzole; óleos leves [Uma combinação complexa de hidrocarbonetos obtida pela destilação do alcatrão de carvão. É constituída por hidrocarbonetos com números de átomos de carbono principalmente na gama de C4 até C10 e destilando no intervalo de aproximadamente 80 °C a 160 °C.] | 648-001-00-0 | 283-482-7 | 84650-02-2 |  |
 | Óleos de alcatrão, lenhite; óleos leves [O destilado de alcatrão de lenhite que destila no intervalo de aproximadamente 80 °C a 250 °C. É constituído principalmente por hidrocarbonetos alifáticos e aromáticos e fenóis monobásicos.] | 648-002-00-6 | 302-674-4 | 94114-40-6 | J |

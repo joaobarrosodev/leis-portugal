@@ -44,6 +44,9 @@
 | Mistura de: 4-[[bis-(4-fluorofenil)metilsilil]-metil]-4H-1,2,4-triazole; 1-[[bis-(4-fluorofenil)metilsilil]metil]-1H-1,2,4-triazole | 014-019-00-7 | 403-250-2 | — | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | (4-Etoxifenil)(3-(4-fluoro-3-fenoxifenil)propil)dimetilsilano | 014-036-00-X | 405-020-7 | 105024-66-6 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Tris(2-metoxietoxi)vinilsilano; 6-(2-metoxietoxi)-6-vinil-2,5,7,10-tetraoxa-6-silaundecano | 014-050-00-6 | 213-934-0 | 1067-53-4 |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Fosfato de tris(2-cloroetilo) | 015-102-00-0 | 204-118-5 | 115-96-8 |  |
 | Glufosinato-amónio (ISO); 2-amino-4-(hidroximetilfosfinil)butirato de amónio | 015-155-00-X | 278-636-5 | 77182-82-2 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
@@ -145,12 +148,16 @@
 | Sulfato de cádmio | 048-009-00-9 | 233-331-6 | 10124-36-4 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Compostos de tributilestanho, com exceção dos expressamente referidos no presente anexo | 050-008-00-3 | — | — |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Diclorodioctilestanano | 050-021-00-4 | 222-583-2 | 3542-36-7 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Dicloreto de dibutilestanho; (DBTC) | 050-022-00-X | 211-670-0 | 683-18-1 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | 10-Etil-4,4-dioctil-7-oxo-8-oxa-3,5-ditia-4-estanatetradecanoato de 2-etil-hexilo | 050-027-00-7 | 239-622-4 | 15571-58-1 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Dilaurato de dibutilestanho; dibutil[bis(dodecanoíloxi)]estanano | 050-030-00-3 | 201-039-8 | 77-58-7 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Dilaurato de dioctilestanho; [1] estanano, dioctil-, derivados bis(aciloxílicos, de coco) [2] | 050-031-00-9 | 222-883-3 [1] 293-901-5 [2] | 3648-18-8 [1] 91648-39-4 [2] |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | Mercúrio | 080-001-00-0 | 231-106-7 | 7439-97-6 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
@@ -177,6 +184,9 @@
 | 1,2-Dietoxietano | 603-208-00-5 | 211-076-1 | 629-14-1 |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | Derivados 2,2’-iminobis-, *N*-(alquílicos C13-15 lineares ou ramificados) do etanol | 603-236-00-8 | 308-208-6 | 97925-95-6 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Ipconazol (ISO); (1*RS*,2*SR*,5*RS*;1*RS*,2*SR*,5*SR*)-2-(4-clorobenzil)-5-isopropil-1-(1*H*-1,2,4-triazol-1-ilmetil)ciclopentanol | 603-237-00-3 | - | 125225-28-7 115850-69-6 115937-89-8 |  |
+| Éter bis(2-(2-metoxietoxi)etílico); tetraglime | 603-238-00-9 | 205-594-7 | 143-24-8 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | 4,4'-Isobutiletilidenodifenol; 2,2-bis (4'-hidroxifenil)-4-metilpentano | 604-024-00-8 | 401-720-1 | 6807-17-6 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
@@ -185,6 +195,9 @@
 | (E)-3-[1-[4-[2-(Dimetilamino)etoxi]fenil]-2-fenilbut-1-enil]fenol | 604-073-00-5 | 428-010-4 | 82413-20-5 |  |
 | [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Fenol, dodecil-, ramificado; [1] Fenol, 2-dodecil-, ramificado; [2] Fenol, 3-dodecil-, ramificado; [3] Fenol, 4-dodecil-, ramificado; [4] Fenol, derivados tetrapropenílicos [5] | 604-092-00-9 | 310-154-3 [1] - [2] - [3] - [4] - [5] | 121158-58-5 [1] - [2] - [3] 210555-94-5 [4] 74499-35-7 [5] |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| 2-(4-*terc*-butilbenzil)propionaldeído | 605-041-00-3 | 201-289-8 | 80-54-6 |  |
+| [▼M45](http://publications.europa.eu/resource/celex/32017R1510) |  |  |  |  |
 | Clorfacinona (ISO); 2-[(4-clorofenil)(fenil)acetil]-1H-inden-1,3(2H)-diona | 606-014-00-9 | 223-003-0 | 3691-35-8 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
 | *N*-Metil-2-pirrolidona; 1-Metil-2-pirrolidona | 606-021-00-7 | 212-828-1 | 872-50-4 |  |
@@ -258,6 +271,9 @@
 | Ácido nonadecafluorodecanoico; [1] nonadecafluorodecanoato de amónio; [2] nonadecafluorodecanoato de sódio [3] | 607-720-00-X | 206-400-3 [1] 221-470-5 [2] [3] | 335-76-2 [1] 3108-42-7 [2] 3830-45-3 [3] |  |
 | [▼M61](http://publications.europa.eu/resource/celex/32020R2096) |  |  |  |  |
 | Ftalato de di-iso-hexilo | 607-737-00-2 | 276-090-2 | 71850-09-4 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Ftalato de di-isooctilo | 607-740-00-9 | 248-523-5 | 27554-26-3 |  |
+| Acrilato de 2-metoxietilo | 607-744-00-0 | 221-499-3 | 3121-61-7 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Nitrobenzeno | 609-003-00-7 | 202-716-0 | 98-95-3 |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R0109) |  |  |  |  |
@@ -307,6 +323,9 @@
 | 1-vinilimidazole | 613-328-00-X | 214-012-0 | 1072-63-5 |  |
 | Halossulfurão-metilo (ISO); 3-cloro-5-{[(4,6-dimetoxipirimidin-2-il)carbamoil]sulfamoil}-1-metil-1H-pirazolo-4-carboxilato de metilo | 613-329-00-5 | — | 100784-20-1 |  |
 | 2-metilimidazole | 613-330-00-0 | 211-765-7 | 693-98-1 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Piritiona-zinco; (*T*-4)-bis[1-(hidroxi-.kappa.*O*)piridina-2(1*H*)-tionato-.kappa.*S*]zinco | 613-333-00-7 | 236-671-3 | 13463-41-7 |  |
+| Flurocloridona (ISO); 3-cloro-4-(clorometil)-1-[3-(trifluorometil)fenil]pirrolidin-2-ona | 613-334-00-2 | 262-661-3 | 61213-25-0 |  |
 | [▼C1](http://publications.europa.eu/resource/celex/32006R1907R%2801%29) |  |  |  |  |
 | N, N-dimetilformamida | 616-001-00-X | 200-679-5 | 68-12-2 |  |
 | N, N-dimetilacetamida | 616-011-00-4 | 204-826-4 | 127-19-5 | [**►M5**](http://publications.europa.eu/resource/celex/32009R0552) —**◄** |
@@ -320,6 +339,8 @@
 | N-etil-2-pirrolidona; 1-etilpirrolidin-2-ona | 616-208-00-5 | 220-250-6 | 2687-91-4 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
 | Carbetamida (ISO); carbanilato de (R)-1-(etilcarbamoíl)etilo; fenilcarbamato de (2R)-1-(etilamino)-1-oxopropan- 2-ilo | 616-223-00-7 | 240-286-6 | 16118-49-3 |  |
+| [▼M69](http://publications.europa.eu/resource/celex/32021R2204) |  |  |  |  |
+| Peróxido de bis(α,α-dimetilbenzilo) | 617-006-00-X | 201-279-3 | 80-43-3 |  |
 | [▼M26](http://publications.europa.eu/resource/celex/32014R0317) |  |  |  |  |
 | Breu, alcatrão de carvão, de temperatura elevada; [Resíduo proveniente da destilação de alcatrão de hulha de temperatura elevada. Sólido negro com um ponto de amolecimento aproximado de 30 °C a 180 °C (86 °F a 356 °F). Constituído principalmente por uma mistura complexa de hidrocarbonetos aromáticos com três ou mais anéis condensados] | 648-055-00-5 | 266-028-2 | 65996-93-2 |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32018R0675) |  |  |  |  |
