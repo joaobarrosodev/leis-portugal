@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-22 | Portaria n.º 312-A/2021 |
 | 2021-12-28 | Portaria n.º 319-A/2021 |
 | 2022-01-28 | Portaria n.º 57/2022 |
+| 2022-03-01 | Portaria n.º 105/2022 |

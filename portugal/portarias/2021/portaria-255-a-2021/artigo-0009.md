@@ -1,6 +1,8 @@
 ###### Artigo 9.º — Entrada em vigor e vigência
 
-A presente portaria entra em vigor no dia 19 de novembro e vigora até ao dia 28 de fevereiro de 2022, sem prejuízo da sua eventual prorrogação.
+A presente portaria entra em vigor no dia 19 de novembro e vigora até ao dia 31 de março de 2022, sem prejuízo da sua eventual prorrogação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 105/2022 - Diário da República n.º 41/2022, Série I de 2022-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/105-2022-179719790), em vigor a partir de 2022-03-01, produz efeitos a partir de 2022-03-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 57/2022 - Diário da República n.º 19/2022, Série I de 2022-01-27](https://diariodarepublica.pt/dr/detalhe/portaria/57-2022-178264015), em vigor a partir de 2022-01-28, produz efeitos a partir de 2022-02-01
 
