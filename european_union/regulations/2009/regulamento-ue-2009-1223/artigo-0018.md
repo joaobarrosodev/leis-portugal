@@ -10,7 +10,7 @@ b) A colocação no mercado de produtos cosméticos que contenham ingredientes o
 
 c) A realização, na Comunidade, de ensaios de produtos cosméticos acabados em animais, para cumprir os requisitos do presente regulamento;
 
-d) A realização, na Comunidade, de ensaios de ingredientes ou combinações de ingredientes em animais, para cumprir os requisitos do presente regulamento, após a data em que seja exigida a substituição desses ensaios por um ou mais métodos alternativos validados enumerados no Regulamento (CE) n.º 440/2008 da Comissão, de 30 de Maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) ([^3^](http://publications.europa.eu/resource/cellar/14293a4b-3c02-11ec-89db-01aa75ed71a1.0020.02/DOC_1#E0003)), ou no anexo VIII do presente regulamento.
+d) A realização, na Comunidade, de ensaios de ingredientes ou combinações de ingredientes em animais, para cumprir os requisitos do presente regulamento, após a data em que seja exigida a substituição desses ensaios por um ou mais métodos alternativos validados enumerados no Regulamento (CE) n.º 440/2008 da Comissão, de 30 de Maio de 2008, que estabelece métodos de ensaio nos termos do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH) ([^3^](http://publications.europa.eu/resource/cellar/26a0a576-88d0-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0003)), ou no anexo VIII do presente regulamento.
 
 2.
 

@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-17 | REGULAMENTO (UE) 2021/850 DA COMISSÃO de 26 de maio de 2021 |
 | 2021-08-23 | REGULAMENTO (UE) 2021/1099 DA COMISSÃO de 5 de julho de 2021 |
 | 2021-10-01 | leis-portugal (ato por identificar) |
+| 2022-03-01 | REGULAMENTO (UE) 2021/1902 e mais 1 ato |
