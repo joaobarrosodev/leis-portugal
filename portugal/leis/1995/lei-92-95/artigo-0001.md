@@ -18,4 +18,8 @@ e) Utilizar animais para fins didácticos, de treino, filmagens, exibições, pu
 
 f) Utilizar animais em treinos particularmente difíceis ou em experiências ou divertimentos consistentes em confrontar mortalmente animais uns contra os outros, salvo na prática da caça.
 
+g) Utilizar pombos como alvo na prática desportiva do tiro ao voo, incluindo treinos e provas.
+
 4 - As espécies de animais em perigo de extinção serão objecto de medidas de protecção, nomeadamente para preservação dos ecossistemas em que se enquadram.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 6/2022 - Diário da República n.º 5/2022, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/lei/6-2022-177309291), em vigor a partir de 2022-03-01
