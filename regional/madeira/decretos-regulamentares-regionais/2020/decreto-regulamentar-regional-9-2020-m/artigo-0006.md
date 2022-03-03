@@ -2,14 +2,20 @@
 
 1 - A SREI exerce a tutela sobre as seguintes entidades:
 
-a) PATRIRAM - Titularidade e Gestão do Património Público Regional, S. A.;
+a) (Revogada.)
 
-b) Sociedade de Desenvolvimento do Norte da Madeira, S. A.;
+b) EEM - Empresa de Eletricidade da Madeira, S. A.;
 
-c) Sociedade de Desenvolvimento do Porto Santo, S. A.;
+c) IHM - Investimentos Habitacionais da Madeira, EPERAM;
 
-d) Sociedade Metropolitana de Desenvolvimento, S. A.;
+d) Sociedade de Desenvolvimento do Norte da Madeira, S. A.;
 
-e) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, S. A.
+e) Sociedade de Desenvolvimento do Porto Santo, S. A.;
+
+f) Sociedade Metropolitana de Desenvolvimento, S. A.;
+
+g) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da Madeira, S. A.
 
 2 - As competências e definição das orientações na Concessionária de Estradas - VIAEXPRESSO da Madeira, S. A., e na VIALITORAL - Concessões Rodoviárias da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira, são cometidas à SREI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2022/M - Diário da República n.º 43/2022, Série I de 2022-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2022-179804278), em vigor a partir de 2022-03-03

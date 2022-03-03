@@ -20,10 +20,12 @@ h) Praticar todos os atos concernentes ao provimento, movimento e disciplina dos
 
 i) Exercer as demais competências que lhe sejam cometidas por lei ou que lhe sejam delegadas pelo Presidente ou pelo Conselho do Governo Regional.
 
-2 - Compete ao Secretário Regional exercer a tutela sobre as entidades previstas no n.º 2 do artigo 12.º do Decreto Regulamentar Regional n.º 8-A/2019/M, de 19 de novembro.
+2 - Compete ao Secretário Regional exercer a tutela sobre as entidades previstas no n.º 2 do artigo 12.º do Decreto Regulamentar Regional n.º 9/2021/M, de 27 de agosto.
 
-3 - São ainda cometidas ao Secretário Regional as competências e definição das orientações nas empresas participadas mencionadas no n.º 3 do artigo 12.º do Decreto Regulamentar Regional n.º 8-A/2019/M, de 19 de novembro.
+3 - São ainda cometidas ao Secretário Regional as competências e definição das orientações nas empresas participadas mencionadas no n.º 3 do artigo 12.º do Decreto Regulamentar Regional n.º 9/2021/M, de 27 de agosto.
 
 4 - O Secretário Regional poderá delegar, com faculdade de subdelegação, nos termos da lei, no Chefe do Gabinete, no pessoal afeto ao seu gabinete ou nos responsáveis pelos diversos departamentos, as competências que julgar convenientes.
 
 5 - O Secretário Regional poderá, igualmente, avocar as competências dos responsáveis pelos organismos e serviços da SREI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2022/M - Diário da República n.º 43/2022, Série I de 2022-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2022-179804278), em vigor a partir de 2022-03-03
