@@ -20,7 +20,7 @@ O marinheiro deve estar apto a:
 
 — prestar assistência ao comando do veículo aquático na prestação de serviços aos passageiros,
 
-— prestar assistência direta a pessoas com deficiência e a pessoas com mobilidade reduzida, em conformidade com os requisitos de formação e instruções do anexo IV do Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/7fdd28a4-0104-11ec-8f47-01aa75ed71a1.0016.02/DOC_1#E0005)).
+— prestar assistência direta a pessoas com deficiência e a pessoas com mobilidade reduzida, em conformidade com os requisitos de formação e instruções do anexo IV do Regulamento (UE) n.º 1177/2010 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/67126e5e-997f-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0005)).
 
 O marinheiro deve estar apto a:
 

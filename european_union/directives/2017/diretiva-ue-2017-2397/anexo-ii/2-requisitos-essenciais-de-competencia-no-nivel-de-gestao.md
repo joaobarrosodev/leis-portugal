@@ -16,7 +16,7 @@ O comandante de embarcação deve estar apto a:
 
 O comandante de embarcação deve estar apto a:
 
-— aplicar os conhecimentos de construção naval e de métodos de construção de embarcações de navegação interior às operações de diferentes tipos de veículo aquático e possuir conhecimentos básicos dos requisitos técnicos aplicáveis às embarcações de navegação interior, tal como referido na Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/7fdd28a4-0104-11ec-8f47-01aa75ed71a1.0016.02/DOC_1#E0006)),
+— aplicar os conhecimentos de construção naval e de métodos de construção de embarcações de navegação interior às operações de diferentes tipos de veículo aquático e possuir conhecimentos básicos dos requisitos técnicos aplicáveis às embarcações de navegação interior, tal como referido na Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/67126e5e-997f-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0006)),
 
 — controlar e monitorizar o equipamento obrigatório mencionado no certificado de veículo aquático correspondente.
 

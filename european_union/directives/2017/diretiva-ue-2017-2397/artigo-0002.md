@@ -18,7 +18,7 @@ iii) pilotar a par as embarcações a que se referem as alíneas a) e b) ou estr
 
 d) Embarcações de passageiros;
 
-e) Embarcações às quais é exigido um certificado de aprovação nos termos da Diretiva 2008/68/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7fdd28a4-0104-11ec-8f47-01aa75ed71a1.0016.02/DOC_1#E0001));
+e) Embarcações às quais é exigido um certificado de aprovação nos termos da Diretiva 2008/68/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/67126e5e-997f-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 f) Estruturas flutuantes.
 

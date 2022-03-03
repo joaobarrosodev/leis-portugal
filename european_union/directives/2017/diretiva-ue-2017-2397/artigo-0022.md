@@ -12,7 +12,7 @@ Em derrogação do primeiro parágrafo, quando os Estados-Membros aplicarem o ar
 
 4. A Comissão adota atos de execução que estabelecem os modelos de cédulas e de diários de bordo, tendo em conta as informações necessárias para a aplicação da presente diretiva, no que se refere à identificação da pessoa, ao seu tempo de embarque e às viagens efetuadas. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 33.º, n.º 2.
 
-Ao adotar esses atos de execução, a Comissão tem em conta o facto de o diário de bordo ser igualmente utilizado para a aplicação da Diretiva 2014/112/UE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/7fdd28a4-0104-11ec-8f47-01aa75ed71a1.0016.02/DOC_1#E0004)), no respeitante à verificação dos requisitos em matéria de tripulação e de registo das viagens do veículo aquático.
+Ao adotar esses atos de execução, a Comissão tem em conta o facto de o diário de bordo ser igualmente utilizado para a aplicação da Diretiva 2014/112/UE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/67126e5e-997f-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0004)), no respeitante à verificação dos requisitos em matéria de tripulação e de registo das viagens do veículo aquático.
 
 5. A Comissão apresenta ao Parlamento Europeu e ao Conselho uma avaliação das cédulas e diários de bordo eletrónicos à prova de manipulação, bem como dos cartões profissionais eletrónicos que integrem os certificados de qualificação da União no setor da navegação interior, até 17 de janeiro de 2026.
 

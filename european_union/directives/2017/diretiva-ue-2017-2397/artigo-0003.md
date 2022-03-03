@@ -16,7 +16,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 7) «Certificado de qualificação da União», um certificado, emitido por uma autoridade competente, comprovativo de que o seu titular satisfaz os requisitos da presente diretiva;
 
-8) «Convenção NFCSQ», a «Convenção NFCSQ» definida no artigo 1.º, n.º 21, da Diretiva 2008/106/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/7fdd28a4-0104-11ec-8f47-01aa75ed71a1.0016.02/DOC_1#E0002));
+8) «Convenção NFCSQ», a «Convenção NFCSQ» definida no artigo 1.º, n.º 21, da Diretiva 2008/106/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/67126e5e-997f-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 9) «Tripulantes de convés», as pessoas que intervêm na operação geral de veículos aquáticos que navegam nas vias navegáveis interiores da União e que desempenham várias funções, como as funções relacionadas com a navegação, o controlo do funcionamento do veículo aquático, a movimentação e estiva da carga, o transporte de passageiros, a mecânica naval, a manutenção e reparação, a comunicação, a segurança e saúde, e a proteção do ambiente, com exceção das pessoas afetas unicamente à operação das máquinas, das gruas ou das instalações elétricas e eletrónicas;
 
