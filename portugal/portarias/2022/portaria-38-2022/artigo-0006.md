@@ -42,8 +42,10 @@ n) Pessoa a quem tenha sido reconhecido o estatuto do cuidador informal e que te
 
 o) Pessoa que tenha concluído há menos de 12 meses estágio financiado pelo IEFP, I. P., no âmbito de projetos reconhecidos como de interesse estratégico, incluindo os projetos apresentados conjuntamente por entidades promotoras e centros de interface tecnológico.
 
+p) Pessoa que seja beneficiária da Medida Emprego Interior Mais.
+
 5 - Sem prejuízo do disposto nos números anteriores, é equiparada a desempregado a pessoa inscrita no IEFP, I. P., na qualidade de trabalhador com contrato de trabalho suspenso com fundamento no não pagamento pontual da retribuição.
 
 6 - Para efeitos da presente portaria, o tempo de inscrição não é prejudicado pela frequência de estágio profissional, formação profissional ou outra medida ativa de emprego, com exceção das medidas de apoio direto à contratação e das que visem a criação do próprio emprego.
 
-> Nota: [Artigo 5.º, Portaria n.º 109/2023 - Diário da República n.º 77/2023, Série I de 2023-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/109-2023-211996392) As alterações ao n.º 2 e às alíneas a) e b) do n.º 4 do presente artigo aplicam-se às candidaturas decididas após a respetiva entrada em vigor (20-04-2023), bem como às candidaturas em execução nessa data.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 106/2022 - Diário da República n.º 44/2022, Série I de 2022-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/106-2022-179899186), em vigor a partir de 2022-03-04, produz efeitos a partir de 2022-01-18
