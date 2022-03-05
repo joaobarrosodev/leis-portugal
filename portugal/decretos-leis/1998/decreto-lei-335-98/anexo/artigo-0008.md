@@ -1,23 +1,25 @@
-###### Artigo 8.º — Competência da assembleia geral
+###### Artigo 8.º — Competências da assembleia geral
 
-1 - A assembleia geral delibera sobre todos os assuntos para os quais a lei ou os presentes Estatutos lhe atribuam competência.
+1 - A assembleia geral delibera sobre todos os assuntos para os quais a lei ou os presentes estatutos lhe atribuam competência.
 
 2 - Compete, em especial, à assembleia geral:
 
-a) Apreciar o relatório do conselho de administração, discutir e votar o balanço, as contas e o relatório e parecer do fiscal único e deliberar sobre a aplicação dos resultados do exercício;
+a) Deliberar sobre o relatório de gestão e as contas do exercício, bem como sobre a proposta de aplicação de resultados, e proceder à apreciação geral da administração e fiscalização da sociedade;
 
-b) Aprovar os planos anuais e plurianuais de obras marítimas e terrestres e de equipamento dos portos;
+b) Aprovar os planos anuais e plurianuais de obras marítimas, fluviais e terrestres e de equipamento dos portos sob jurisdição da APDL, S. A., e da via navegável do rio Douro;
 
 c) Aprovar o orçamento de exploração e de investimentos anual;
 
-d) Eleger e exonerar os membros da mesa da assembleia geral, do conselho de administração e o fiscal único;
+d) Eleger e destituir os membros da mesa da assembleia geral, do conselho de administração e do conselho fiscal, o revisor oficial de contas ou a sociedade de revisores oficiais de contas;
 
-e) Deliberar sobre quaisquer alterações dos Estatutos e aumentos de capital;
+e) Deliberar sobre quaisquer alterações dos estatutos e aumentos de capital;
 
-f) Deliberar sobre as remunerações dos membros dos órgãos sociais, podendo, para o efeito, designar uma comissão de vencimentos;
+f) Deliberar sobre as remunerações dos membros dos órgãos sociais, podendo, para o efeito, designar uma comissão de fixação de remunerações;
 
-g) Autorizar a aquisição e alienação de imóveis e a realização de investimentos, quando o respectivo valor exceda o correspondente a 10% do capital social;
+g) Autorizar a aquisição e alienação de imóveis e a realização de investimentos, quando o respetivo valor exceda o correspondente a 10 % do capital social;
 
 h) Deliberar sobre a emissão de obrigações ou outros títulos de dívida;
 
-i) Deliberar sobre a emissão ou conversão de acções ou outros títulos em forma meramente escritural.
+i) Deliberar sobre a emissão ou conversão de ações ou outros títulos em forma meramente escritural.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01

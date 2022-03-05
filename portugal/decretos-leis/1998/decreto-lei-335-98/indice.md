@@ -54,7 +54,9 @@
 
 [Assinatura](assinatura.md)
 
-## Anexo — ESTATUTOS DA APDL - ADMINISTRAÇÃO DOS PORTOS DO DOURO E LEIXÕES, S. A.
+## Anexo — ESTATUTOS DA APDL - ADMINISTRAÇÃO DOS PORTOS DO DOURO, LEIXÕES E VIANA DO CASTELO, S. A.
+
+> Alterado pelo/a Anexo V do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01
 
 ### Capítulo I — Denominação, duração, sede e objecto
 
@@ -62,9 +64,11 @@
 
 [Artigo 2.º — Sede](anexo/artigo-0002.md)
 
-[Artigo 3.º — Objecto](anexo/artigo-0003.md)
+[Artigo 3.º — Objeto](anexo/artigo-0003.md)
 
-### Capítulo II — Capital social, acções e obrigações
+### Capítulo II — Capital social, ações e obrigações
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01
 
 [Artigo 4.º — Capital social](anexo/artigo-0004.md)
 
@@ -80,7 +84,7 @@
 
 [Artigo 7.º — Reuniões e deliberações da assembleia geral](anexo/artigo-0007.md)
 
-[Artigo 8.º — Competência da assembleia geral](anexo/artigo-0008.md)
+[Artigo 8.º — Competências da assembleia geral](anexo/artigo-0008.md)
 
 #### Secção III — Conselho de administração
 
@@ -96,14 +100,28 @@
 
 [Artigo 14.º — Funcionamento do conselho de administração](anexo/artigo-0014.md)
 
-#### Secção IV — Fiscal único
+#### Secção IV — Conselho fiscal
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01
 
 [Artigo 15.º — Fiscalização](anexo/artigo-0015.md)
 
-[Artigo 16.º — Competência do fiscal único](anexo/artigo-0016.md)
+[Artigo 16.º — Competência](anexo/artigo-0016.md)
 
-### Capítulo IV — Disposições finais
+### Capítulo IV — Regime financeiro e patrimonial
 
-[Artigo 17.º — Aplicação de resultados](anexo/artigo-0017.md)
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01
 
-[Artigo 18.º — Dissolução e liquidação](anexo/artigo-0018.md)
+[Artigo 17.º — Gestão financeira e patrimonial](anexo/artigo-0017.md)
+
+[Artigo 18.º — Receitas](anexo/artigo-0018.md)
+
+[Artigo 19.º — Despesas](anexo/artigo-0019.md)
+
+### Capítulo V — Disposições finais
+
+> Aditado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 83/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2015-67250267), em vigor a partir de 2015-01-01
+
+[Artigo 20.º — Aplicação de resultados](anexo/artigo-0020.md)
+
+[Artigo 21.º — Dissolução e liquidação](anexo/artigo-0021.md)
