@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Entrada em vigor e produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo V — ESTATUTOS DA APDL - ADMINISTRAÇÃO DOS PORTOS DO DOURO, LEIXÕES E VIANA DO CASTELO, S. A.
 
 ### Capítulo I — Denominação, duração, sede e objeto
