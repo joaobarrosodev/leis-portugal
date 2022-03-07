@@ -392,13 +392,13 @@ a) Se considerar que foram cumpridos os requisitos do ponto 21.B.326 e os requis
 
 b) Se considerar que foram cumpridos os requisitos do ponto 21.B.327 e os requisitos aplicáveis da secção A, subparte H, do presente anexo, a autoridade competente do Estado-Membro de registo deve, num prazo razoável, emitir ou alterar o certificado de aeronavegabilidade restrito (formulário 24 da AESA, ver apêndice V).
 
-c) No caso das aeronaves provenientes de Estados não membros, além do certificado de aeronavegabilidade adequado, referido na alínea a) ou b), a autoridade competente do Estado-Membro de registo deve emitir:
+c) no caso das aeronaves novas e usadas provenientes de Estados não membros, além do certificado de aeronavegabilidade adequado, referido na alínea a) ou b), a autoridade competente do Estado-Membro de registo deve emitir:
 
-1. para as aeronaves novas ou usadas abrangidas pelo anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15a da AESA, apêndice II);
+1. No caso das aeronaves abrangidas pelo anexo I (parte M) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15a da EASA, apêndice II);
 
-2. para as aeronaves novas abrangidas pelo anexo I (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II);
+2. No caso das aeronaves novas abrangidas pelo anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II);
 
-3. para as aeronaves usadas abrangidas pelo anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II), quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade.
+3. No caso das aeronaves usadas provenientes de Estados não membros, abrangidas pelo anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão, um certificado de avaliação da aeronavegabilidade inicial (Formulário 15c da AESA, apêndice II), quando a autoridade competente tiver realizado a avaliação da aeronavegabilidade.
 
 A autoridade competente do Estado-Membro de registo deve emitir um certificado de aeronavegabilidade para:
 
