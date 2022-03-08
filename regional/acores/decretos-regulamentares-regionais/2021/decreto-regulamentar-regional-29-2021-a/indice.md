@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor e vigência](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
