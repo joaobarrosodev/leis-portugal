@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-01-03 | Portaria n.º 1/96 |
 | 1996-06-03 | Portaria n.º 180/96 |
+| 2022-03-11 | Portaria n.º 91/2022 |
