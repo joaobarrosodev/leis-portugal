@@ -2,10 +2,12 @@
 
 1 - A receita resultante da aplicação da taxa é distribuída da seguinte forma:
 
-a) 50 % do valor para o Fundo Ambiental, constituindo sua receita própria, nos termos da alínea l) do n.º 1 do artigo 4.º do disposto no Decreto-Lei n.º 42-A/2016, de 12 de agosto, na sua redação atual;
+a) (Revogada.)
 
-b) 25 % do valor para a autoridade portuária com competência para a cobrança da taxa;
+b) 75 % do valor para a autoridade portuária com competência para a cobrança da taxa;
 
 c) 25 % do valor para o município onde esteja localizado o terminal.
 
-2 - A autoridade portuária transfere a percentagem da receita resultante da aplicação da taxa devida nos termos do número anterior para o Fundo Ambiental e para município até ao dia 8 do mês seguinte ao do pagamento referido no artigo 6.º, não podendo estas ser sujeitas a cativação, retenção ou compensação.
+2 - A autoridade portuária transfere a percentagem da receita resultante da aplicação da taxa devida nos termos do número anterior para município até ao dia 8 do mês seguinte ao do pagamento referido no artigo 6.º, não podendo esta ser sujeita a cativação, retenção ou compensação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110/2022 - Diário da República n.º 49/2022, Série I de 2022-03-10](https://diariodarepublica.pt/dr/detalhe/portaria/110-2022-180121060), em vigor a partir de 2022-03-11
