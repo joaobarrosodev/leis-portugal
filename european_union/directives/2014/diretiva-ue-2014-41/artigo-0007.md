@@ -6,7 +6,7 @@
 
 3. Sem prejuízo do artigo 2.º, alínea d), os Estados-Membros podem designar uma autoridade central ou, quando tal se encontrar previsto no seu ordenamento jurídico, várias autoridades centrais, para coadjuvar as autoridades judiciárias competentes. Os Estados-Membros podem, se a organização do seu sistema judiciário interno o exigir, confiar à sua autoridade ou autoridades centrais a transmissão administrativa e a receção da DEI, bem como qualquer outra correspondência oficial que lhe diga respeito.
 
-4. A autoridade de emissão pode transmitir a DEI através do sistema de telecomunicações da Rede Judiciária Europeia (RJE), criada pela Ação Comum 98/428/JAI do Conselho ([^16^](http://publications.europa.eu/resource/cellar/ae635f5b-e1be-43cf-b843-62a1ee7a919f.0015.02/DOC_1#E0016)).
+4. A autoridade de emissão pode transmitir a DEI através do sistema de telecomunicações da Rede Judiciária Europeia (RJE), criada pela Ação Comum 98/428/JAI do Conselho ([^3^](http://publications.europa.eu/resource/cellar/36f0556b-a9fe-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 5. Se a identidade da autoridade de execução não for conhecida da autoridade de emissão, esta procura por todos os meios, inclusive através dos pontos de contacto da RJE, obter essa informação junto do Estado de execução.
 

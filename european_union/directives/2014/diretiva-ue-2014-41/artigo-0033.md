@@ -14,4 +14,4 @@ c) As informações respeitantes à autoridade ou autoridades centrais designada
 
 3. Os Estados-Membros informam a Comissão de eventuais alterações às informações referidas nos n.ºs 1 e 2.
 
-4. A Comissão disponibiliza a todos os Estados-Membros e à RJE as informações recebidas em aplicação do presente artigo. A RJE disponibiliza as informações no sítio web referido no artigo 9.º da Decisão 2008/976/JAI do Conselho ([^18^](http://publications.europa.eu/resource/cellar/ae635f5b-e1be-43cf-b843-62a1ee7a919f.0015.02/DOC_1#E0018)).
+4. A Comissão disponibiliza a todos os Estados-Membros e à RJE as informações recebidas em aplicação do presente artigo. A RJE disponibiliza as informações no sítio web referido no artigo 9.º da Decisão 2008/976/JAI do Conselho ([^4^](http://publications.europa.eu/resource/cellar/36f0556b-a9fe-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0005)).
