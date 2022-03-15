@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-10-11 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1791 |
 | 2021-12-13 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2193 |
 | 2022-02-28 | REGULAMENTO DE EXECUÇÃO (UE) 2022/236 e mais 6 atos |
+| 2022-03-15 | REGULAMENTO DE EXECUÇÃO (UE) 2022/353 e mais 3 atos |
