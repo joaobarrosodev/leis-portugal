@@ -1,5 +1,5 @@
 ###### Artigo 63.º-D
 
-A aplicação do pagamento mensal do IVA à importação em conformidade com o regime especial para a declaração e pagamento o IVA na importação previsto no título XII, capítulo 7, da Diretiva 2006/112/CE pode estar sujeita às condições aplicáveis ao diferimento do pagamento das taxas aduaneiras em conformidade com o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/7b630c19-de84-11eb-895a-01aa75ed71a1.0019.02/DOC_1#E0006)).
+A aplicação do pagamento mensal do IVA à importação em conformidade com o regime especial para a declaração e pagamento o IVA na importação previsto no título XII, capítulo 7, da Diretiva 2006/112/CE pode estar sujeita às condições aplicáveis ao diferimento do pagamento das taxas aduaneiras em conformidade com o Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/bcad9661-ba9c-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 Para efeitos da aplicação do regime especial, os Estados-Membros podem considerar que a condição “apresentar os bens na alfândega por conta do destinatário dos bens” está satisfeita se a pessoa que apresenta os bens à alfândega declarar a sua intenção de recorrer ao regime especial e de cobrar o IVA das pessoas a quem os bens são destinados.

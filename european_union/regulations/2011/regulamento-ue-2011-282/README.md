@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-03-23 | Regulamento de Execução (UE) n. ° 282/2011 do Conselho, de 15 de Março de 2011 |
 | 2021-07-01 | M1 e mais 5 atos |
+| 2022-03-16 | REGULAMENTO DE EXECUÇÃO (UE) 2022/432 |
