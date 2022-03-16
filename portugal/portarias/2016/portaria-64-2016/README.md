@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-05-05 | Portaria n.º 123/2018 |
 | 2020-04-01 | Portaria n.º 82-B/2020 |
 | 2021-08-21 | Portaria n.º 176/2021 |
+| 2022-03-16 | Portaria n.º 114/2022 |
