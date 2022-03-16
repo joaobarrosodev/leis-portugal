@@ -20,6 +20,8 @@ h) Formação e equipamentos de proteção e segurança para pessoal que efetua 
 
 i) Encargos relacionados com a locação e utilização de veículos, incluindo o aluguer operacional;
 
+j) Custos relativos à organização de reuniões de trabalho e outros eventos no âmbito da recolha de dados, incluindo inerentes despesas com refeições.
+
 2 - Não são elegíveis as seguintes despesas:
 
 a) Custos indiretos;
@@ -37,5 +39,7 @@ e) Despesas com artigos de luxo.
 4 - Dos custos com navios para a realização de campanhas de investigação no mar efetuados com navios fretados, apenas serão elegíveis os custos de locação e outros custos de funcionamento do navio.
 
 5 - Nos casos em que um determinado navio é propriedade do beneficiário, ou lhe esteja cedido, deve ser apresentada, juntamente com a declaração de despesas, uma discriminação dos custos que permita verificar o modo de cálculo dos custos de funcionamento cobrados.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-02-03, produz efeitos a partir de 2016-04-10
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 47/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/47-2018-114682829), em vigor a partir de 2018-02-13
