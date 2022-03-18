@@ -6,7 +6,7 @@ a) Serem desenvolvidas por um grupo operacional constituído por três ou mais e
 
 b) Resultem de uma iniciativa registada na Bolsa de Iniciativas até 10 dias úteis antes do termo do período de apresentação de candidaturas;
 
-c) Apresentem um plano de ação de duração não superior a 5 anos, que desenvolva de forma fundamentada, nomeadamente, os seguintes elementos:
+c) Apresentem um plano de ação cuja duração não pode ultrapassar a data de 30 de junho de 2023, que desenvolva de forma fundamentada, nomeadamente, os seguintes elementos:
 
 i) Enquadramento dos objetivos da ação face à prioridade e respetivos domínios temáticos em que se insere, previstos no anexo I à presente portaria, da qual faz parte integrante, em conformidade com a iniciativa publicitada na Bolsa de Iniciativas;
 
@@ -31,5 +31,7 @@ x) Plano de acompanhamento e avaliação;
 xi) Orçamento total do projeto e afeto a cada entidade parceira;
 
 xii) Demonstração de estarem asseguradas as fontes de financiamento complementares.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 116/2022 - Diário da República n.º 54/2022, Série I de 2022-03-17](https://diariodarepublica.pt/dr/detalhe/portaria/116-2022-180602167), em vigor a partir de 2022-03-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 123/2016 - Diário da República n.º 86/2016, Série I de 2016-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/123-2016-74334114), em vigor a partir de 2016-05-05
