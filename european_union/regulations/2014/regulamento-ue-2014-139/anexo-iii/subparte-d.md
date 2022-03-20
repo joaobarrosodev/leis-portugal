@@ -1,4 +1,4 @@
-#### SUBPARTE D — GESTÃO (ADR.OR.D)
+#### SUBPARTE D — GESTÃO — OPERADORES DE AERÓDROMOS (ADR.OR.D)
 
 a) O operador do aeródromo deve aplicar e manter um sistema de gestão que integre um sistema de gestão da segurança.
 

@@ -4,7 +4,7 @@ a) A autoridade competente deve verificar:
 
 1) o cumprimento das condições da base de certificação e de todos os requisitos aplicáveis aos aeródromos e operadores de aeródromos, previamente à emissão de um certificado ou de uma aprovação;
 
-2) o cumprimento permanente das condições da base de certificação e dos requisitos aplicáveis aos aeródromos e operadores de aeródromos ou prestadores de serviços de gestão da placa de estacionamento sujeitos à obrigação de declaração; e
+2) o cumprimento permanente das condições da base de certificação e dos requisitos aplicáveis aos aeródromos e operadores de aeródromos ou organizações responsáveis pela prestação de AMS; e
 
 3) a aplicação das medidas de segurança operacional adequadas previstas na secção ADR.AR.A.030, alíneas c) e d).
 
@@ -24,7 +24,7 @@ d) A autoridade competente deve recolher e tratar todas as informações que con
 
 e) No âmbito dos seus poderes de supervisão, a autoridade competente pode decidir exigir a aprovação prévia de quaisquer obstáculos, desenvolvimentos e outras atividades no interior das áreas monitorizadas pelo operador do aeródromo nos termos do disposto na secção ADR.OPS.B.075, que possam pôr em perigo a segurança operacional e interferir nas operações de um aeródromo.
 
-a) A autoridade competente deve, para cada operador de aeródromo e cada prestador de serviços de gestão da placa de estacionamento que declare a sua atividade à autoridade competente:
+a) A autoridade competente deve, para cada operador de aeródromo e cada organização responsável pela prestação de AMS
 
 1) estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas na secção ADR.AR.C.005;
 
@@ -32,7 +32,7 @@ a) A autoridade competente deve, para cada operador de aeródromo e cada prestad
 
 b) O programa de supervisão deve incluir, dentro de cada ciclo de planeamento da supervisão, auditorias e inspeções, incluindo inspeções sem aviso prévio, conforme adequado.
 
-c) O programa de supervisão e o ciclo de planeamento da supervisão devem refletir o desempenho de segurança operacional do operador do aeródromo e o risco de exposição do aeródromo.
+c) O programa de supervisão e o ciclo de planeamento da supervisão devem refletir o desempenho de segurança operacional do operador do aeródromo ou da organização responsável pela prestação de AMS, e o risco de exposição do aeródromo.
 
 d) O programa de supervisão deve incluir registos das datas previstas para a realização das auditorias e inspeções, bem como das datas em que as mesmas foram realizadas.
 
@@ -112,11 +112,11 @@ f) No que respeita às alterações que não exigem aprovação prévia, a autor
 
 2) em caso de constatações de nível 1 ou 2, adotar medidas nos termos da secção ADR.AR.C.055.
 
-a) Ao receber uma declaração de um prestador de serviços de gestão da placa de estacionamento que pretenda prestar esses serviços num aeródromo, a autoridade competente deve verificar se a declaração contém todas as informações exigidas na Parte-ADR.OR e confirmar a receção da declaração a essa organização.
+a) Ao receber uma declaração de uma organização responsável pela prestação de AMS que pretenda prestar esses serviços num aeródromo ou ao receber uma notificação de uma alteração das informações contidas na declaração, a autoridade competente deve acusar a receção da declaração ou da notificação de uma alteração e verificar se a declaração ou a notificação contém todas as informações exigidas no anexo III (parte ADR.OR).
 
-b) Se a declaração não contiver toda a informação exigida, ou contiver informação que indicie a não-conformidade com os requisitos aplicáveis, a autoridade competente deve notificar o prestador de serviços de gestão da placa de estacionamento e o operador do aeródromo sobre a não-conformidade e solicitar-lhes informações adicionais. Se necessário, a autoridade competente levará a cabo uma inspeção ao prestador de serviços de gestão da placa de estacionamento e ao operador do aeródromo. Se a não-conformidade for confirmada, a autoridade competente tomará as medidas previstas na secção ADR.AR.C.055.
+b) Se a declaração ou a notificação de uma alteração não contiver toda a informação exigida nos termos da secção ADR.OR.F.005 do anexo III, ou contiver informação que indicie a não-conformidade com os requisitos aplicáveis, a autoridade competente deve notificar a organização responsável pela prestação de AMS e o operador do aeródromo no qual esse serviço é prestado sobre a não-conformidade e solicitar-lhes informações adicionais. Se necessário, a autoridade competente levará a cabo uma inspeção à organização. Se a não conformidade for confirmada, a autoridade competente tomará as medidas previstas na secção ADR.AR.C.055 do presente anexo.
 
-c) A autoridade competente deve manter um registo das declarações de prestadores de serviços de gestão da placa de estacionamento sob a sua supervisão.
+c) A autoridade competente deve manter um registo das declarações e das notificações de alteração da organização responsável pela prestação de AMS sob a sua supervisão.
 
 a) A autoridade competente responsável pela supervisão, nos termos da secção ADR.AR.C.005, alínea a), deve dispor de um sistema para analisar as constatações do ponto de vista da segurança.
 
@@ -147,3 +147,5 @@ b) avaliar a medida corretiva e o plano de execução proposto pelo operador do 
 4) A autoridade competente deve manter um registo de todas as constatações que tenha emitido e, conforme aplicável, das medidas sancionatórias que tenha aplicado, bem como de todas as medidas corretivas e das respetivas datas de conclusão.
 
 e) Nos casos em que não tenham sido emitidas constatações de nível 1 ou 2, a autoridade competente poderá emitir observações.
+
+f) Quaisquer conclusões emitidas relativamente a uma organização responsável pela prestação de AMS ou quaisquer observações feitas à organização responsável pela prestação de AMS, devem ser notificadas pela autoridade competente ao operador do aeródromo no qual esse serviço é prestado.

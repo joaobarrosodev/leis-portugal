@@ -8,6 +8,4 @@
 
 4. Os aeródromos cuja certificação tenha sido iniciada antes de 31 de dezembro de 2014, mas que não tenha sido emitida até esta data, só receberão um certificado quando cumprirem as disposições do presente regulamento.
 
-5. A secção ADR.AR.C.050 do anexo II e a secção ADR.OR.B.060 do anexo III do presente regulamento são aplicáveis a partir da data de entrada em vigor das regras de execução relativas à prestação de serviços de gestão da placa de estacionamento. A secção ADR.AR.A.015 do anexo II e a secção ADR.OR.A.015 do anexo III são aplicáveis aos prestadores de serviços de gestão da placa de estacionamento a partir da data de entrada em vigor das regras de execução relativas à prestação desses serviços.
-
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-07 | REGULAMENTO DELEGADO (UE) 2020/2148 |
 | 2021-08-12 | leis-portugal (ato por identificar) |
 | 2022-01-27 | REGULAMENTO DE EXECUÇÃO (UE) 2020/469 |
+| 2022-03-20 | REGULAMENTO DELEGADO (UE) 2020/1234 |

@@ -1,4 +1,4 @@
-#### SUBPARTE B — CERTIFICAÇÃO (ADR.OR.B)
+#### SUBPARTE B — CERTIFICAÇÃO — AERÓDROMOS E OPERADORES DE AERÓDROMOS (ADR.OR.B)
 
 Antes de iniciar a operação de um aeródromo ou sempre que uma isenção concedida nos termos do artigo 5.º for revogada, o operador do aeródromo deve obter o(s) certificado(s) aplicável(eis) emitido(s) pela autoridade competente.
 
@@ -38,7 +38,7 @@ i) cumpre as disposições da base de certificação notificada, as especificaç
 
 ii) o aeródromo, bem como as suas superfícies delimitadoras de obstáculos e de proteção e outras superfícies a ele associadas, não apresenta aspetos e características que tornem o seu funcionamento inseguro; e
 
-iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^2^](http://publications.europa.eu/resource/cellar/3e4b2660-6d56-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0002)).
+iii) os procedimentos de voo do aeródromo e as alterações associadas foram aprovados em conformidade com o Regulamento de Execução (UE) da Comissão 2017/373 ([^3^](http://publications.europa.eu/resource/cellar/bf29585c-aa31-11ec-83e1-01aa75ed71a1.0019.02/DOC_2#E0003)).
 
 2) fornecer à autoridade competente os meios utilizados para a demonstração desse cumprimento; e
 
@@ -57,14 +57,6 @@ a) Um certificado permanece válido, desde que:
 3) o certificado não tenha sido objeto de renúncia ou revogação.
 
 b) Em caso de revogação ou de renúncia, o certificado deve ser imediatamente devolvido à autoridade competente.
-
-Uma declaração apresentada pelo prestador de serviços da gestão da placa de estacionamento, nos termos da secção ADR.OR.B.060, permanece válida, desde que:
-
-a) O prestador de serviços de gestão da placa de estacionamento e as respetivas instalações continuem a cumprir os requisitos pertinentes do Regulamento (CE) n.º 216/2008 e das suas regras de execução, tendo em conta as disposições relativas ao tratamento das constatações especificadas na secção ADR.OR.C.020;
-
-b) A autoridade competente continue a ter acesso à organização do prestador de serviços da gestão da placa de estacionamento, conforme estabelecido na secção ADR.OR.C.015, com vista a determinar a continuidade do cumprimento dos requisitos do Regulamento (CE) n.º 216/2008 e das suas regras de execução; e
-
-c) A declaração não tenha sido retirada pelo prestador desses serviços ou cancelada pela autoridade competente.
 
 a) Qualquer alteração que afete:
 
@@ -96,20 +88,6 @@ a) proceder a uma análise destinada a identificar quaisquer especificações de
 
 b) se pertinente, iniciar um processo de alteração nos termos da secção ADR.OR.B.040 e realizar as alterações necessárias no aeródromo.
 
-a) Os prestadores de serviços de gestão da placa de estacionamento que tenham sido autorizados a declarar a sua capacidade e os meios para assumirem as responsabilidades associadas aos serviços prestados, na sequência de um acordo com um operador de aeródromo tendo em vista a sua prestação, devem:
-
-1) fornecer à autoridade competente todas as informações pertinentes e declarar que cumprem os requisitos aplicáveis do Regulamento (CE) n.º 216/2008 e das suas regras de execução, utilizando um formulário estabelecido pela autoridade competente;
-
-2) fornecer à autoridade competente uma lista dos meios de conformidade alternativos utilizados, nos termos da secção ADR.OR.A.015, alínea b);
-
-3) manter a conformidade com os requisitos aplicáveis e com as informações prestadas na declaração;
-
-4) notificar a autoridade competente de quaisquer alterações nas suas declarações ou meios de conformidade utilizados, através da apresentação de declarações alteradas; e
-
-5) prestar esses serviços em conformidade com o manual do aeródromo e cumprir todas as disposições pertinentes nele contidas.
-
-b) Antes de cessar a prestação desses serviços, o prestador de serviços de gestão da placa de estacionamento deve notificar a autoridade competente e o operador do aeródromo.
-
 Um operador que tencione cessar a operação de um aeródromo deve:
 
 a) notificar a autoridade competente o mais rapidamente possível;
@@ -119,3 +97,9 @@ b) facultar essa informação ao prestador do serviço de informação aeronáut
 c) devolver o certificado à autoridade competente na data da cessação da operação; e
 
 d) assegurar que foram adotadas medidas adequadas para evitar as utilizações não previstas do aeródromo pelas aeronaves, a menos que a autoridade competente tenha aprovado a utilização do aeródromo para outros fins.
+
+O operador de aeródromo deve:
+
+a) Tomar as medidas adequadas a fim de garantir que os riscos de segurança resultantes da cessação da operação são avaliados e atenuados;
+
+b) Fornecer informações sobre as medidas referidas na alínea a) ao prestador de serviços de informação aeronáutica competente.

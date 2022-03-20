@@ -12,7 +12,7 @@ a) A autoridade competente deve estabelecer e manter um sistema de gestão que, 
 
 b) A autoridade competente deve, para cada domínio de atividade incluído no sistema de gestão, nomear uma ou mais pessoas com a responsabilidade geral da gestão das tarefas em causa.
 
-c) A autoridade competente deve estabelecer procedimentos em matéria de intercâmbio de informações e de assistência com outras autoridades competentes interessadas.
+c) A autoridade competente deve estabelecer procedimentos em matéria de intercâmbio de informações e de assistência com outras autoridades competentes interessadas, incluindo informações sobre todas as constatações detetadas, as medidas corretivas adotadas em resposta a essas constatações e as medidas de execução tomadas na sequência da supervisão da organização responsável pela prestação de AMS registada em mais do que um Estado-Membro.
 
 a) Os Estados-Membros apenas devem atribuir as funções relacionadas com a certificação inicial ou a supervisão contínua das pessoas ou organizações abrangidas pelo disposto no Regulamento (CE) n.º 216/2008 e pelas suas regras de execução a entidades qualificadas. Aquando da atribuição de funções, a autoridade competente deve certificar-se de que:
 
@@ -60,7 +60,7 @@ a) A autoridade competente deve instituir um sistema de arquivo que garanta um a
 
 10) das informações sobre segurança operacional e as medidas de acompanhamento;
 
-11) da utilização das disposições relativas à flexibilidade, em conformidade com o artigo 14.º do Regulamento (CE) n.º 216/2008.
+11) da utilização das disposições relativas à flexibilidade, em conformidade com o artigo 71.º do Regulamento (UE) 2018/1139.
 
 b) A autoridade competente deve manter uma lista de todos os certificados que emitiu e das declarações que recebeu.
 

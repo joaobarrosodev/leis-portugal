@@ -54,7 +54,7 @@ a) utilizar técnicas de deteção de erros nos dados digitais durante a transmi
 
 b) assegurar que a transferência de dados aeronáuticos obedece a um processo de autenticação adequado, de molde a que os destinatários possam confirmar que as informações ou os dados foram transmitidos por uma fonte autorizada.
 
-Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os dados aeronáuticos referidos no apêndice 1 do anexo III (Parte ATM/ANS.ºR) do Regulamento de Execução (UE) 2017/373 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/3e4b2660-6d56-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0006)) cumprem as especificações do catálogo de dados.
+Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os dados aeronáuticos referidos no apêndice 1 do anexo III (Parte ATM/ANS.ºR) do Regulamento de Execução (UE) 2017/373 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/bf29585c-aa31-11ec-83e1-01aa75ed71a1.0019.02/DOC_2#E0007)) cumprem as especificações do catálogo de dados.
 
 Ao originar, processar ou transmitir dados ao prestador do serviços de informação aeronáutica (AIS), o operador do aeródromo deve assegurar que são utilizadas técnicas de validação e verificação de modo a que os dados aeronáuticos satisfaçam os requisitos de qualidade de dados (RQD) relevantes. Além disso:
 
