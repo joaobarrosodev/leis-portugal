@@ -36,7 +36,7 @@
 
 [Artigo 12.º — Agravação](artigo-0012.md)
 
-[Artigo 13.º — Atenuação especial e dispensa de pena](artigo-0013.md)
+[Artigo 13.º — Dispensa ou atenuação da pena](artigo-0013.md)
 
 [Artigo 13.º-A — Apreensão e perda a favor do Estado](artigo-0013-a.md)
 

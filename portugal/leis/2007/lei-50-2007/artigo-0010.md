@@ -4,4 +4,8 @@
 
 2 - Quem, por si ou por interposta pessoa, com o seu consentimento ou ratificação, der ou prometer a outra pessoa vantagem patrimonial ou não patrimonial, para o fim referido no número anterior, é punido com pena de prisão até 3 anos ou com pena de multa, se pena mais grave lhe não couber por força de outra disposição legal.
 
+3 - É correspondentemente aplicável o disposto no artigo 13.º
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei/13-2017-106955050), em vigor a partir de 2017-05-03
