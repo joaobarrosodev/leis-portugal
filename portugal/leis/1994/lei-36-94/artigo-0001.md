@@ -1,8 +1,8 @@
 ###### Artigo 1.º — Acções de prevenção
 
-1 - Compete ao Ministério Público e à Polícia Judiciária, através da Direcção Central para o Combate à Corrupção, Fraudes e Infracções Económicas e Financeiras, realizar, sem prejuízo da competência de outras autoridades, acções de prevenção relativas aos seguintes crimes:
+1 - Compete ao Ministério Público e à Polícia Judiciária, através da Unidade Nacional de Combate à Corrupção, realizar, sem prejuízo da competência de outras autoridades, ações de prevenção relativas aos seguintes crimes:
 
-a) Corrupção, peculato e participação económica em negócio;
+a) Recebimento ou oferta indevidos de vantagem, corrupção, peculato e participação económica em negócio;
 
 b) Administração danosa em unidade económica do sector público;
 
@@ -21,3 +21,5 @@ a) A recolha de informação relativamente a notícias de factos susceptíveis d
 b) A solicitação de inquéritos, sindicâncias, inspecções e outras diligências que se revelem necessárias e adequadas à averiguação da conformidade de determinados actos ou procedimentos administrativos, no âmbito das relações entre a Administração Pública e as entidades privadas;
 
 c) A proposta de medidas susceptíveis de conduzirem à diminuição da corrupção e da criminalidade económica e financeira.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
