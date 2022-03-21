@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-03-02 | Lei n.º 4/2011 e mais 1 ato |
 | 2013-01-15 | Lei n.º 4/2013 |
 | 2015-04-27 | Lei n.º 30/2015 |
+| 2022-03-21 | Lei n.º 94/2021 |

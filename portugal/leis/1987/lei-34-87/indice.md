@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Atenuação especial](artigo-0006.md)
 
+[Artigo 6.º-A — Responsabilidade penal das pessoas coletivas e entidades equiparadas](artigo-0006-a.md)
+
 ### Capítulo II — Dos crimes de responsabilidade de titular de cargo político em especial
 
 [Artigo 7.º — Traição à Pátria](artigo-0007.md)
@@ -38,7 +40,7 @@
 
 [Artigo 15.º — Suspensão ou restrição ilícitas de direitos, liberdades e garantias](artigo-0015.md)
 
-[Artigo 16.º — Recebimento indevido de vantagem](artigo-0016.md)
+[Artigo 16.º — Recebimento ou oferta indevidos de vantagem](artigo-0016.md)
 
 [Artigo 17.º — Corrupção passiva](artigo-0017.md)
 
@@ -66,7 +68,11 @@
 
 [Artigo 27.º — Violação de segredo](artigo-0027.md)
 
-### Capítulo III — Dos efeitos das penas
+### Capítulo III — Das penas acessórias e dos efeitos das penas
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
+
+[Artigo 27.º-A — Penas acessórias](artigo-0027-a.md)
 
 [Artigo 28.º — Efeito das penas aplicadas ao Presidente da República](artigo-0028.md)
 
@@ -88,7 +94,7 @@
 
 [Artigo 36.º — Regras especiais aplicáveis a deputado ao Parlamento Europeu](artigo-0036.md)
 
-[Artigo 37.º — Regras especiais aplicáveis a deputado a assembleia regional](artigo-0037.md)
+[Artigo 37.º — Regras especiais aplicáveis a deputados à Assembleia Legislativa](artigo-0037.md)
 
 [Artigo 38.º — Regras especiais aplicáveis a deputado à Assembleia Legislativa de Macau](artigo-0038.md)
 
