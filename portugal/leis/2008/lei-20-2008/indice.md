@@ -26,7 +26,7 @@
 
 ### Capítulo III — Disposições finais
 
-[Artigo 10.º — Branqueamento e combate à corrupção e criminalidade económico-financeira](artigo-0010.md)
+[Artigo 10.º — Combate à corrupção e criminalidade económico-financeira](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 

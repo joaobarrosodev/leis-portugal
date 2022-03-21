@@ -1,9 +1,21 @@
 ###### Artigo 5.º — Atenuação especial e dispensa de pena
 
-Nos crimes previstos na presente lei:
+1 - O agente é dispensado de pena sempre que tiver denunciado o crime antes da instauração de procedimento criminal e, nas situações previstas:
 
-a) A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis ou de algum modo contribuir decisivamente para a descoberta da verdade;
+a) No artigo 7.º, tenha retirado a promessa de vantagem ou solicitado a sua restituição ou repúdio ao funcionário ou titular de cargo político;
 
-b) O agente pode ser dispensado de pena se, voluntariamente, antes da prática do facto, repudiar o oferecimento ou a promessa que aceitara, restituir a vantagem ou, tratando-se de coisa fungível, o seu valor.
+b) No artigo 8.º, não tenha praticado o ato ou omissão contrário aos seus deveres funcionais para o qual solicitou ou aceitou a vantagem e restitua ou repudie voluntariamente a vantagem ou, tratando-se de coisa ou animal fungíveis, restitua o seu valor;
+
+c) No artigo 9.º, tenha retirado a promessa de vantagem ou solicitado a sua restituição ou repúdio ao trabalhador do setor privado, antes da prática do ato ou da omissão contrários aos seus deveres funcionais.
+
+2 - O agente pode ser dispensado de pena sempre que, durante o inquérito ou a instrução, e verificando-se o disposto nas alíneas do n.º 1, conforme aplicável, tiver contribuído decisivamente para a descoberta da verdade.
+
+3 - A dispensa de pena abrange os crimes que sejam efeito dos crimes previstos nos artigos 7.º a 9.º, ou que se hajam destinado a continuar ou a ocultar estes crimes ou as vantagens dos mesmos provenientes, desde que o agente os tenha denunciado ou tenha contribuído decisivamente para a sua descoberta.
+
+4 - Ressalva-se do disposto no número anterior os crimes praticados contra bens eminentemente pessoais.
+
+5 - A pena é especialmente atenuada se, até ao encerramento da audiência de julgamento em primeira instância, o agente colaborar ativamente na descoberta da verdade, contribuindo de forma relevante para a prova dos factos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-21 | Lei n.º 20/2008 |
 | 2015-04-27 | Lei n.º 30/2015 |
 | 2020-09-01 | Lei n.º 58/2020 |
+| 2022-03-21 | Lei n.º 94/2021 |
