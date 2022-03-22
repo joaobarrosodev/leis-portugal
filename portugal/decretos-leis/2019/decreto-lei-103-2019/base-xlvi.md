@@ -12,6 +12,8 @@
 
 6 - As obrigações assumidas pela Concessionária após a notificação referida no n.º 2 apenas vinculam a Concedente quando esta haja autorizado, prévia e expressamente, a sua assunção.
 
-7 - Efetuado o resgate, a Concessionária tem direito a uma indemnização correspondente aos danos emergentes e lucros cessantes, devendo, quanto a estes, deduzir-se o benefício que resulte da antecipação dos ganhos previstos.
+7 - Efetuado o resgate, a Concessionária tem direito a uma indemnização correspondente ao valor contabilístico atualizado, líquido de amortizações, referente às obras e bens por ela incorporados no estabelecimento.
 
 8 - Qualquer das partes pode recorrer ao processo de resolução de litígios previsto na base LIII caso as partes não cheguem a acordo sobre o valor da indemnização a que se refere o n.º 7, decorridos 90 dias sobre a receção da notificação referida no n.º 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2022 - Diário da República n.º 56/2022, Série I de 2022-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2022-180720357), em vigor a partir de 2022-03-22

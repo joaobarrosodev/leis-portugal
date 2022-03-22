@@ -2,11 +2,11 @@
 
 1 - A Concessionária obriga-se a projetar e construir o Novo Terminal, assegurando o financiamento respetivo, de acordo com o anteprojeto apresentado com a sua proposta e respeitando o teor de eventuais condicionantes ambientais, bem como a delimitação geográfica constante do anexo às presentes bases.
 
-2 - O Novo Terminal deve, pelo menos, integrar as seguintes instalações portuárias:
+2 - O Novo Terminal, preliminarmente dimensionado para atingir 1375 metros de comprimento de cais acostável, deve integrar, pelo menos, as seguintes instalações portuárias:
 
-a) Estrutura acostável (cais) com o comprimento de 1375 metros;
+a) Estrutura acostável (cais) com o comprimento mínimo de 940 metros;
 
-b) Terraplenos e zonas de armazenagem e movimentação de carga com a área mínima de 30 hectares;
+b) Uma área de parque para armazenagem de contentores com um mínimo de 30 hectares;
 
 c) Plataforma ferroviária para carga, descarga e manobra de composições constituída por um mínimo de 2 linhas de carga/descarga e linha de manobra adequada, que pode ser construída parcialmente fora do estabelecimento da Concessão, em área adjacente do domínio público afeto à jurisdição da APS, S. A., mediante autorização prévia da Concedente;
 
@@ -32,16 +32,18 @@ e) Equipamento de movimentação de cargas, com um mínimo de 10 pórticos de ca
 
 11 - O faseamento previsto no número anterior prevê obrigatoriamente que a Concessionária construa e coloque em operação:
 
-a) Até ao final do 48.º mês subsequente à data da aprovação do projeto pela Concedente, as seguintes instalações:
+a) Até ao final do 60.º mês subsequente à data da aprovação do projeto pela Concedente, as seguintes instalações e equipamentos:
 
-i) Cais com o comprimento mínimo de 940 metros;
+i) Cais com o comprimento mínimo de 500 metros;
 
-ii) Uma área de terrapleno com a área mínima de 25 hectares;
+ii) Uma área de parque para armazenagem de contentores com um mínimo de 11 hectares;
 
-iii) 10 pórticos de cais;
+iii) Equipamento de movimentação de cargas, com um mínimo de três pórticos de cais;
 
-b) Até ao final do 14.º ano da concessão as instalações e infraestruturas previstas nas alíneas a) e b) do n.º 2.
+b) Até ao final do 14.º ano da concessão, as demais instalações e equipamentos para que o Novo Terminal atinja a configuração prevista no n.º 2.
 
 12 - O atraso no cumprimento das obrigações previstas na presente base sujeita a Concessionária à aplicação pela Concedente das sanções previstas na base XXXVIII, por cada dia em que o atraso se verifique.
 
 13 - Se o incumprimento previsto no número anterior persistir por um período superior a um ano, a Concedente pode proceder à resolução sancionatória do Contrato de Concessão, nos termos previstos na base XLVIII.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2022 - Diário da República n.º 56/2022, Série I de 2022-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2022-180720357), em vigor a partir de 2022-03-22
