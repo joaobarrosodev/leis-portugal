@@ -16,7 +16,7 @@
 
 [Artigo 4.º — Inscrição](artigo-0004.md)
 
-[Artigo 5.º — Avaliação](artigo-0005.md)
+[Artigo 5.º — Autorização de funcionamento do núcleo infantil](artigo-0005.md)
 
 [Artigo 6.º — Candidatura e requisitos](artigo-0006.md)
 
@@ -26,11 +26,11 @@
 
 [Artigo 9.º — Licença](artigo-0009.md)
 
-[Artigo 10.º — Suspensão e cancelamento da licença](artigo-0010.md)
+[Artigo 10.º — Suspensão e cancelamento da licença de titular e encerramento do núcleo](artigo-0010.md)
 
 #### Secção II — Dos direitos e obrigações
 
-[Artigo 11.º — Contrato de cooperação](artigo-0011.md)
+[Artigo 11.º — Contratos de apoio aos titulares de núcleo infantil](artigo-0011.md)
 
 [Artigo 12.º — Dotação global de crianças](artigo-0012.md)
 
@@ -71,3 +71,5 @@
 [Artigo 26.º — Disposição transitória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
