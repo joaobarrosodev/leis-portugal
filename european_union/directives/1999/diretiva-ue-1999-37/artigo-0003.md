@@ -8,14 +8,16 @@ Os Estados-Membros podem autorizar os serviços que considerem competentes para 
 
 3. Os dados indicados no certificado de matrícula, em conformidade com os anexos I e II, são representados pelos códigos comunitários harmonizados que constam desses anexos.
 
-4. Os Estados-Membros devem registar eletronicamente os dados respeitantes a todos os veículos matriculados no seu território. Esses dados devem compreender:
+4.
+
+Os Estados-Membros devem registar eletronicamente os dados respeitantes a todos os veículos matriculados no seu território. Esses dados devem compreender:
 
 a) todos os elementos obrigatórios especificados no anexo I, ponto II.5, bem como os elementos especificados nos pontos II.6(J) e II.6(V.7) e (V.9) desse anexo, caso esses dados estejam disponíveis;
 
-b) outros dados não obrigatórios enumerados no anexo I ou dados constantes do certificado de conformidade, tal como previsto na Diretiva 2007/46/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/da7e1165-db2a-4055-8ce2-f0a66dcdb447.0015.03/DOC_1#E0007)), sempre que possível;
+b) outros dados não obrigatórios enumerados no anexo I ou dados constantes do certificado de conformidade, tal como previsto na Diretiva 2007/46/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/53ccd1ed-ba98-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0003)), sempre que possível;
 
-c) os resultados das inspeções técnicas periódicas obrigatórias previstas na Diretiva 2014/45/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/da7e1165-db2a-4055-8ce2-f0a66dcdb447.0015.03/DOC_1#E0008)) e o prazo de validade do certificado de inspeção técnica.
+c) os resultados das inspeções técnicas periódicas obrigatórias previstas na Diretiva 2014/45/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/53ccd1ed-ba98-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0004)) e o prazo de validade do certificado de inspeção técnica.
 
-O tratamento de dados pessoais no contexto da presente diretiva deve ser realizado nos termos das Diretivas 95/46/CE ([^9^](http://publications.europa.eu/resource/cellar/da7e1165-db2a-4055-8ce2-f0a66dcdb447.0015.03/DOC_1#E0009)) e 2002/58/CE ([^10^](http://publications.europa.eu/resource/cellar/da7e1165-db2a-4055-8ce2-f0a66dcdb447.0015.03/DOC_1#E0010)) do Parlamento Europeu e do Conselho.
+O tratamento de dados pessoais no contexto da presente diretiva deve ser realizado nos termos das Diretivas 95/46/CE ([^5^](http://publications.europa.eu/resource/cellar/53ccd1ed-ba98-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0005)) e 2002/58/CE ([^6^](http://publications.europa.eu/resource/cellar/53ccd1ed-ba98-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0006)) do Parlamento Europeu e do Conselho.
 
 5. Os dados técnicos dos veículos devem ser disponibilizados às autoridades competentes ou aos centros de inspeção para efeitos da inspeção técnica periódica. Os Estados-Membros podem limitar a utilização e a divulgação desses dados pelos centros de inspeção para evitar o seu uso incorreto.
