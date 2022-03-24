@@ -1,0 +1,3 @@
+###### Artigo 17.º — Transparência das avaliações
+
+As decisões adotadas por um Estado-Membro ou uma portageira relativas à avaliação de componentes de interoperabilidade quanto à sua conformidade com as especificações ou a sua aptidão para utilização e as decisões adotadas nos termos do artigo 16.º são detalhadamente fundamentadas. As referidas decisões são notificadas, o mais rapidamente possível, ao fabricante, ao fornecedor do SEEP ou aos seus representantes autorizados em causa, com a indicação das vias de recurso previstas na legislação em vigor no Estado-Membro em causa e dos prazos dentro dos quais estes recursos devem ser interpostos.

@@ -1,0 +1,3 @@
+###### Artigo 18.º — Serviço de contacto único
+
+Cada Estado-Membro com, no mínimo, dois setores do SEEP no seu território designa um serviço de contacto único para os fornecedores do SEEP. O Estado-Membro em causa publica os dados de contacto desse serviço e fornece-os, mediante pedido, aos fornecedores do SEEP interessados. O Estado-Membro toma as medidas necessárias para assegurar que, mediante pedido do fornecedor do SEEP, o serviço de contacto facilite e coordene os primeiros contactos entre o fornecedor do SEEP e as portageiras responsáveis pelos setores do SEEP no território do Estado-Membro. O serviço de contacto pode ser uma pessoa singular, uma entidade pública ou uma entidade privada.

@@ -1,0 +1,3 @@
+###### Artigo 9.º — Contabilidade
+
+Os Estados-Membros tomam as medidas necessárias para assegurar que as entidades jurídicas que prestam serviços de portagem mantenham registos contabilísticos que permitam uma distinção clara possível entre os custos e receitas relacionados com a prestação do serviço de portagem e os custos e receitas relacionados com outras atividades. As informações sobre os custos e receitas relacionados com a prestação do serviço de portagem são comunicadas, mediante pedido, ao órgão de conciliação ou órgão jurisdicional competente. Os Estados-Membros tomam também as medidas necessárias para assegurar que não sejam permitidas as subvenções cruzadas entre as atividades realizadas no âmbito da prestação do serviço de portagem e outras atividades.

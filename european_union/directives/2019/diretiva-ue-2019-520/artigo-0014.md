@@ -1,0 +1,7 @@
+###### Artigo 14.º — Elementos adicionais relativos ao SEEP
+
+1. Os Estados-Membros tomam as medidas necessárias para assegurar que a interação dos utilizadores do SEEP com as portageiras no âmbito do SEEP seja limitada, se aplicável, ao processo de faturação, nos termos do artigo 6.º, n.º 4, e aos processos de execução. As interações dos utilizadores do SEEP com os fornecedores do SEEP, ou o seu equipamento de bordo, podem ser específicas para cada fornecedor do SEEP, sem, todavia, comprometer a interoperabilidade do SEEP.
+
+2. Os Estados-Membros podem exigir que os prestadores de serviços de portagem, incluindo os fornecedores do SEEP, a pedido das autoridades dos Estados-Membros, forneçam dados relativos ao tráfego dos seus clientes, no cumprimento das regras aplicáveis em matéria de proteção de dados. Esses dados só podem ser utilizados pelos Estados-Membros para fins das políticas de trânsito e para melhorar a gestão do tráfego e não podem ser utilizados para identificar os clientes.
+
+3. A Comissão adota, até 19 de outubro de 2019, atos de execução que estabeleçam as especificações das interfaces eletrónicas entre os componentes de interoperabilidade das portageiras, dos fornecedores do SEEP e dos utilizadores do SEEP, incluindo, se for caso disso, o conteúdo das mensagens trocadas entre os intervenientes através dessas interfaces. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 31.º, n.º 2.
