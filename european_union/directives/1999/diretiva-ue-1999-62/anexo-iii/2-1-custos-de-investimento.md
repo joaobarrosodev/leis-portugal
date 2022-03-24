@@ -1,4 +1,4 @@
-### 2.1. Custos de investimento
+#### 2.1. Custos de investimento
 
 — Os custos de investimento abrangem os custos de construção (incluindo os custos de financiamento) e os custos de desenvolvimento da infra-estrutura, eventualmente acrescidos de uma remuneração do capital investido ou de uma margem de lucro. Devem igualmente ser incluídos os custos de aquisição de terrenos, planeamento, concepção, supervisão dos contratos de construção e gestão de projectos e investigações arqueológicas e geológicas, bem como outros custos acessórios relevantes.
 
@@ -14,6 +14,6 @@
 
 — Os investimentos públicos podem assumir a forma de empréstimos financiados. A taxa de juro a aplicar aos custos históricos será a taxa aplicada aos empréstimos contraídos pelo Estado durante esse período.
 
-— A repartição dos custos pelos veículos pesados de mercadorias faz-se numa base objectiva e transparente, tendo em conta a proporção do tráfego desta categoria de veículos na rede e os custos associados. Para o efeito, o número de quilómetros percorridos pelos veículos pesados de mercadorias pode ser ajustado por «coeficientes de equivalência» objectivamente justificados, como os estabelecidos no ponto 4 ([^10^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0015)).
+— A repartição dos custos pelos veículos pesados faz-se numa base objetiva e transparente, tendo em conta a proporção do tráfego de veículos pesados na rede e os custos associados. Para o efeito, o número de quilómetros percorridos pelos veículos pesados pode ser ajustado por «coeficientes de equivalência» objetivamente justificados, como os estabelecidos no ponto 4 ([^19^](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0024)).
 
 — A provisão de remuneração de capital ou margem de lucro esperados deve ser razoável tendo em conta as condições de mercado, podendo variar de molde a estimular o desempenho dos terceiros contratados no tocante aos requisitos de qualidade do serviço. A remuneração do capital pode ser avaliada com base em indicadores económicos como a TIR (taxa interna de rendibilidade dos investimentos) ou a WACC (média ponderada dos custos de capital).

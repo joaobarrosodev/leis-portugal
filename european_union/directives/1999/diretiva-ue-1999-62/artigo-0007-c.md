@@ -1,11 +1,9 @@
 ###### Artigo 7.º-C
 
-1. A taxa de externalidade deve ter por referência o custo da poluição atmosférica originada pelo tráfego. Nos troços que atravessem zonas em que a população é exposta à poluição sonora originada pelo tráfego, a taxa de externalidade pode incluir o custo dessa poluição sonora.
+1. Os Estados-Membros podem manter ou introduzir uma taxa de externalidade relacionada com o custo da poluição atmosférica, da poluição sonora ou das emissões de CO2 originadas pelo tráfego, ou qualquer combinação entre estas.
 
-A taxa de externalidade deve variar e ser fixada de acordo com os requisitos mínimos e com os métodos especificados no anexo III-A, respeitando os valores máximos previstos no anexo III-B.
+Quando for aplicada uma taxa de externalidade aos veículos pesados, os Estados-Membros aplicam-lhe variações e fixam-na de acordo com os requisitos mínimos e com os métodos especificados no anexo III-A, respeitando os valores máximos previstos nos anexos III-B e III-C. Os Estados-Membros podem decidir recuperar apenas uma percentagem desses custos.
 
-2. Os custos tidos em conta devem ter por referência a rede ou parte da rede em que taxas de externalidade são cobradas e os veículos a elas sujeitos. Os Estados-Membros podem decidir recuperar só uma percentagem desses custos.
+2. O montante da taxa de externalidade é fixado pelo Estado-Membro interessado. Se um Estado-Membro designar uma autoridade para esse efeito, essa autoridade deve ser jurídica e financeiramente independente da entidade encarregada de administrar ou cobrar a taxa ou parte dela.
 
-3. A taxa de externalidade relativa à poluição atmosférica originada pelo tráfego só se aplica aos veículos que cumpram as normas de emissão EURO mais rigorosas quatro anos após as datas de aplicação estabelecidas nas regras que introduziram essas normas.
-
-4. O montante da taxa de externalidade é fixado pelo Estado-Membro interessado. Se um Estado-Membro designar uma autoridade para esse efeito, essa autoridade deve ser jurídica e financeiramente independente da entidade encarregada de administrar ou cobrar a taxa ou parte dela.
+3. Os Estados-Membros podem aplicar isenções que permitam modular a tarifa da taxa de externalidade aplicável aos veículos de interesse histórico.

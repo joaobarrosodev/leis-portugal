@@ -1,23 +1,23 @@
 ###### Artigo 7.º-F
 
-1. Em casos excepcionais de infra-estruturas rodoviárias localizadas em regiões montanhosas, e depois de informada a Comissão, pode ser aplicada uma majoração à taxa de utilização da infra-estrutura cobrada em troços específicos susceptíveis de forte congestionamento ou cuja utilização por veículos cause danos ambientais importantes, desde que:
+1.
 
-a) As receitas geradas pela majoração sejam investidas no financiamento da construção de projectos prioritários de interesse europeu identificados no anexo III da Decisão n.º 661/2010/UE do Parlamento Europeu e do Conselho, de 7 de Julho de 2010, sobre as orientações da União para o desenvolvimento da rede transeuropeia de transportes ([^5^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0005)), que contribuam directamente para reduzir o congestionamento ou os danos ambientais e se localizem no mesmo corredor que o troço rodoviário a que é aplicada a majoração;
+Depois de informada a Comissão, os Estados-Membros podem aplicar uma majoração à taxa de utilização da infraestrutura cobrada em troços específicos suscetíveis de congestionamento frequente ou cuja utilização por veículos cause danos ambientais importantes, se estiverem reunidas as seguintes condições:
 
-b) A majoração não exceda 15 % da taxa média ponderada de utilização da infra-estrutura calculada nos termos do n.º 1 do artigo 7.º-B e do artigo 7.º-E, a não ser que as receitas geradas sejam investidas em troços transfronteiriços de projectos prioritários de interesse europeu que abranjam infra-estruturas localizadas em regiões montanhosas, caso em que a majoração não pode exceder 25 %;
+a) As receitas geradas pela majoração sejam investidas no financiamento do desenvolvimento de serviços de transporte ou na construção ou manutenção da infraestrutura de transporte da rede transeuropeia de transportes principal identificada nos termos do capítulo III do Regulamento (UE) n.º 1315/2013, que contribuam diretamente para reduzir o congestionamento ou os danos ambientais e se localizem no mesmo corredor que o troço rodoviário a que é aplicada a majoração;
 
-c) A aplicação da majoração não dê origem a que o tráfego comercial sofra um tratamento desigual em relação aos demais utentes da infra-estrutura rodoviária;
+b) A majoração não exceda 15 % da taxa média ponderada de utilização da infraestrutura calculada nos termos do artigo 7.º-B, n.º 1, e do artigo 7.º-E da presente diretiva, exceto no caso em que as receitas geradas sejam investidas em troços transfronteiriços de um corredor da rede principal, identificado nos termos do capítulo IV do Regulamento (UE) n.º 1315/2013, caso em que a majoração não pode exceder 25 % dessa taxa média ponderada de utilização da infraestrutura ou no caso em que dois ou mais Estados-Membros apliquem uma majoração no mesmo corredor, caso em que, com o acordo de todos os Estados-Membros que fazem parte desse corredor e que são adjacentes aos Estados-Membros em cujo território se situa o troço do corredor a que é aplicada uma majoração, a majoração pode ser superior a 25 %, mas não pode exceder 50 % dessa taxa média ponderada de utilização da infraestrutura;
 
-d) Seja fornecida à Comissão, antes de aplicada a majoração, uma descrição do local exacto em que esta vai ser aplicada e prova da decisão de financiar a construção dos projectos prioritários referidos na alínea a); e
+c) A aplicação da majoração não dê origem a que o tráfego comercial sofra um tratamento desigual em relação aos demais utentes da infraestrutura;
 
-e) O período em que a majoração é aplicável seja previamente definido e delimitado e seja coerente, em termos de receita prevista, com os planos financeiros e com a análise de custo/benefício dos projectos a co-financiar com as receitas da majoração.
+d) Seja fornecida à Comissão, antes de aplicada a majoração, uma descrição do local exato em que esta vai ser aplicada e prova da decisão de financiar a infraestrutura ou os serviços de transporte referidos na alínea a);
 
-A aplicação do disposto no primeiro parágrafo a novos projectos transfronteiriços fica dependente do acordo de todos os Estados-Membros envolvidos no projecto.
+e) O período em que a majoração é aplicável seja previamente definido e delimitado e seja coerente, em termos de receita prevista, com os planos financeiros e com a análise de custo/benefício dos projetos a cofinanciar com as receitas da majoração.
 
-2. A uma taxa de utilização diferenciada nos termos do artigo 7.º-G pode ser aplicada uma majoração.
+2. No caso de novos projetos transfronteiriços, as majorações só podem ser aplicadas se todos os Estados-Membros envolvidos no projeto estiverem de acordo.
 
-3. Após receber de um Estado-Membro que pretenda aplicar uma majoração a informação correspondente, a Comissão deve comunicá-la aos membros do Comité referido no artigo 9.º-C. Se a Comissão considerar que a majoração prevista não satisfaz as condições estabelecidas no n.º 1 ou terá efeitos adversos significativos no desenvolvimento económico das regiões periféricas, pode rejeitar ou exigir a alteração dos planos de aplicação de taxas apresentados por esse Estado-Membro. Os actos de execução correspondentes devem ser adoptados pelo procedimento consultivo a que se refere o n.º 2 do artigo 9.º-C.
+3. A uma taxa de utilização que tenha variado nos termos do artigo 7.º-G, 7.°-GA ou 7.°-GB pode ser aplicada uma majoração.
 
-4. Nos troços rodoviários que preencham os critérios exigidos para a aplicação de uma majoração nos termos do n.º 1, os Estados-Membros só podem cobrar uma taxa de externalidade se a majoração for aplicada.
+4. Após receber a informação correspondente de um Estado-Membro que pretenda aplicar uma majoração, a Comissão disponibiliza-a aos membros do Comité referido no artigo 9.º-C. Se a Comissão considerar que a majoração prevista não satisfaz as condições estabelecidas no n.º 1 do presente artigo ou que terá efeitos adversos significativos no desenvolvimento económico das regiões periféricas, pode adotar atos de execução, para rejeitar ou exigir a alteração dos planos de aplicação de taxas apresentados por esse Estado-Membro. Os atos de execução correspondentes são adotados pelo procedimento de exame a que se refere o artigo 9.º-C, n.º 3.
 
-5. O montante da majoração é deduzido do montante da taxa de externalidade calculada nos termos do artigo 7.º-C, excepto no caso dos veículos das classes de emissão EURO 0, I e II, a partir de 15 de Outubro de 2011, e III, a partir de 2015. Todas as receitas geradas pela aplicação simultânea da majoração e das taxas de externalidade devem ser investidas no financiamento da construção de projectos prioritários de interesse europeu identificados no anexo III à Decisão n.º 661/2010/UE.
+5. Não pode ser aplicada majoração a troços rodoviários em que é imposta uma taxa de congestionamento.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-06-10 | DIRECTIVA 2006/38/CE e mais 1 ato |
 | 2007-01-01 | DIRECTIVA 2006/103/CE DO CONSELHO de 20 de Novembro de 2006 |
 | 2020-08-01 | DIRECTIVA 2011/76/UE e mais 6 atos |
+| 2022-03-24 | DIRETIVA (UE) 2022/362 |

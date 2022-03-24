@@ -4,7 +4,7 @@ TAXAS MÍNIMAS DOS IMPOSTOS SOBRE VEÍCULOS
 
 | Número de eixos e peso bruto máximo autorizado (em toneladas) | Taxa mínima do imposto (em euros/ano) |  |  |
 | --- | --- | --- | --- |
-| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0013) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
+| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0022) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
 | 2 eixos |  |  |  |
 | 12 | 13 | 0 | 31 |
 | 13 | 14 | 31 | 86 |
@@ -23,11 +23,11 @@ TAXAS MÍNIMAS DOS IMPOSTOS SOBRE VEÍCULOS
 | 27 | 29 | 228 | 362 |
 | 29 | 31 | 362 | 537 |
 | 31 | 32 | 362 | 537 |
-| (^1^)Suspensão considerada equivalente segundo a definição do anexo III da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59). |  |  |  |
+| (^1^) Suspensão considerada equivalente segundo a definição do anexo III da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59). |  |  |  |
 
 | Número de eixos e peso bruto máximo autorizado (em toneladas) | Taxa mínima do imposto (em euros/ano) |  |  |
 | --- | --- | --- | --- |
-| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0014) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
+| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0023) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
 | 2 + 1 eixos |  |  |  |
 | 12 | 14 | 0 | 0 |
 | 14 | 16 | 0 | 0 |
@@ -57,4 +57,4 @@ TAXAS MÍNIMAS DOS IMPOSTOS SOBRE VEÍCULOS
 | 36 | 38 | 186 | 225 |
 | 38 | 40 | 225 | 336 |
 | 40 | 44 | 336 | 535 |
-| (^1^)Suspensão considerada equivalente segundo a definição do anexo III da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximos autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (Jo L 235 de 17.9.1996, p. 59). |  |  |  |
+| (^1^) Suspensão considerada equivalente segundo a definição do anexo III da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximos autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (Jo L 235 de 17.9.1996, p. 59). |  |  |  |

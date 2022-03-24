@@ -1,6 +1,6 @@
 ### Veículos a motor
 
-| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0021) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
+| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/853c3e29-c561-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0033) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
 | --- | --- | --- | --- | --- |
 | Número de eixos e peso bruto máximo autorizado (toneladas) | Número de eixos e peso bruto máximo autorizado (toneladas) |  |  |  |
 | Igual ou superior a | Inferior a | Igual ou superior a | Inferior a |  |
@@ -13,4 +13,4 @@
 | 23 25 27 | 25 27 29 | 23 25 | 25 27 | I |
 |  |  | 27 29 31 | 29 31 32 | II |
 | 29 31 | 31 32 |  |  |  |
-| (^1^)Suspensões consideradas equivalentes, de acordo com a definição constante do anexo II da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59). Directiva com a última redacção que lhe foi dada pela Directiva 2002/7/CE do Parlamento Europeu e do Conselho (JO L 67 de 9.3.2002, p. 47). |  |  |  |  |
+| (^1^) Suspensões consideradas equivalentes, de acordo com a definição constante do anexo II da Directiva 96/53/CE do Conselho, de 25 de Julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59). Directiva com a última redacção que lhe foi dada pela Directiva 2002/7/CE do Parlamento Europeu e do Conselho (JO L 67 de 9.3.2002, p. 47). |  |  |  |  |
