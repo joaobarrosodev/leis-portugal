@@ -14,17 +14,17 @@ b) Em três ou seis prestações mensais, de valor igual ou superior a (euro) 25
 
 3 - O regime previsto no n.º 1 é aplicável aos sujeitos passivos singulares ou coletivos que:
 
-a) Tenham obtido em 2020 um volume de negócios até ao limite máximo da classificação como micro, pequena e média empresa, nos termos do disposto no artigo 2.º do anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na sua redação atual, e que cumulativamente declarem e demonstrem uma diminuição da faturação comunicada através do E-Fatura de, pelo menos, 10 % da média mensal do ano civil completo de 2021 face à média mensal do ano anterior; ou
+a) Tenham obtido em 2020 um volume de negócios até ao limite máximo da classificação como micro, pequena e média empresa, nos termos do disposto no artigo 2.º do anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na sua redação atual; ou
 
-b) Tenham atividade principal enquadrada na classificação de atividade económica de alojamento, restauração e similares, ou da cultura; ou
+b) Tenham atividade principal enquadrada na classificação de atividade económica de alojamento, restauração e similares, dos transportes ou da cultura; ou
 
 c) Tenham iniciado ou reiniciado a atividade em ou após 1 de janeiro de 2021.
 
-4 - A demonstração da diminuição da faturação a que se refere o número anterior deve ser efetuada por certificação de contabilista certificado até três dias úteis após a data limite de pagamento voluntário.
+4 - (Revogado.)
 
-5 - Quando os sujeitos passivos previstos no n.º 1 não disponham nem devam dispor de contabilidade organizada, a certificação de contabilista certificado pode ser substituída, mediante declaração do requerente, sob compromisso de honra.
+5 - (Revogado.)
 
-6 - Para efeitos do disposto no n.º 3, quando a comunicação dos elementos das faturas através do E-Fatura não reflita a totalidade das operações praticadas sujeitas a IVA, ainda que isentas, relativas a transmissão de bens e prestações de serviços referentes aos períodos em análise, a aferição da quebra de faturação deve ser efetuada com referência ao volume de negócios, sendo igualmente exigível, neste caso, a respetiva certificação de contabilista certificado.
+6 - (Revogado.)
 
 7 - No cumprimento das obrigações de acordo com o disposto nos números anteriores deve observar-se o seguinte:
 
@@ -43,3 +43,5 @@ d) O sujeito passivo deve ter a sua situação tributária e contributiva regula
 e) Em tudo o que não seja regulado no presente decreto-lei são aplicáveis as regras relativas a pagamentos em prestações previstas no Decreto-Lei n.º 492/88, de 30 de dezembro, na sua redação atual, com as necessárias adaptações;
 
 f) Para efeitos do presente artigo, o conceito de volume de negócios corresponde ao previsto no artigo 143.º do Código do IRC, quando aplicável.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 28-A/2022 - Diário da República n.º 60/2022, 1º Suplemento, Série I de 2022-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-2022-181066898), em vigor a partir de 2022-03-26
