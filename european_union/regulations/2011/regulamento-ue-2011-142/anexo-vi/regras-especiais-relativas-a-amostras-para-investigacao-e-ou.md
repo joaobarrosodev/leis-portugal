@@ -22,7 +22,7 @@ f) O nome e endereço do destinatário e/ou do utilizador.
 
 a) Como resíduos, por incineração ou co-incineração;
 
-b) No caso dos subprodutos animais ou produtos derivados referidos no artigo 8.º, alínea a), subalínea iv), no artigo 8.º, alínea c) e alínea d), no artigo 9.º e no artigo 10.º do Regulamento (CE) n.º 1069/2009 que fazem parte de culturas de células, *kits* de laboratório ou amostras de laboratório, através de um tratamento em condições que são pelo menos equivalentes ao método validado para autoclaves a vapor ([^7^](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0007)) e subsequente eliminação como resíduos ou águas residuais, em conformidade com a legislação pertinente da União.
+b) No caso dos subprodutos animais ou produtos derivados referidos no artigo 8.º, alínea a), subalínea iv), no artigo 8.º, alínea c) e alínea d), no artigo 9.º e no artigo 10.º do Regulamento (CE) n.º 1069/2009 que fazem parte de culturas de células, *kits* de laboratório ou amostras de laboratório, através de um tratamento em condições que são pelo menos equivalentes ao método validado para autoclaves a vapor ([^7^](http://publications.europa.eu/resource/cellar/168f48e8-af7b-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0007)) e subsequente eliminação como resíduos ou águas residuais, em conformidade com a legislação pertinente da União.
 
 c) Por esterilização sob pressão e subsequente eliminação ou utilização, em conformidade com os artigos 12.º, 13.º e 14.º do Regulamento (CE) n.º 1069/2009.
 

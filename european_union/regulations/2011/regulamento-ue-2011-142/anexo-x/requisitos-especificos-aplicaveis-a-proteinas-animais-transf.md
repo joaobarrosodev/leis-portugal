@@ -74,9 +74,9 @@ O colostro só pode ser utilizado desde que seja proveniente de animais vivos qu
 
 1. O leite deve ser submetido a um dos seguintes tratamentos:
 
-1.1. Esterilização a um valor F0 ([^*1^](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0015)) igual ou superior a três;
+1.1. Esterilização a um valor F0 ([^*1^](http://publications.europa.eu/resource/cellar/168f48e8-af7b-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0015)) igual ou superior a três;
 
-1.2. UHT ([^*2^](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0016)) em combinação com:
+1.2. UHT ([^*2^](http://publications.europa.eu/resource/cellar/168f48e8-af7b-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0016)) em combinação com:
 
 a) Quer um tratamento físico subsequente, mediante:
 
@@ -86,7 +86,7 @@ ii) a redução do pH para menos de 6,0 durante pelo menos uma hora;
 
 b) Quer a condição de que o leite, o produto à base de leite ou o produto derivado do leite tenha sido produzido pelo menos 21 dias antes da expedição e que, durante esse período, não se tenha detectado qualquer caso de febre aftosa no Estado-Membro de origem.
 
-1.3. Tratamento HTST ([^*3^](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0017)) aplicado duas vezes;
+1.3. Tratamento HTST ([^*3^](http://publications.europa.eu/resource/cellar/168f48e8-af7b-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0017)) aplicado duas vezes;
 
 1.4. Tratamento HTST em combinação com:
 
@@ -124,7 +124,7 @@ b) Transportado a granel em contentores ou outros meios de transporte cuidadosam
 
 6.2. Ter sido produzido pelo menos 21 dias antes da expedição e não ter sido detectado, durante esse período, nenhum caso de febre aftosa no Estado-Membro de origem;
 
-6.3. Ter sido submetidos a um único tratamento HTST [(*3)](http://publications.europa.eu/resource/cellar/bf497f2d-5395-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0017);
+6.3. Ter sido submetidos a um único tratamento HTST [(*3)](http://publications.europa.eu/resource/cellar/168f48e8-af7b-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0017);
 
 6.4. Cumprir os requisitos estabelecidos no ponto 4 da presente parte.
 
