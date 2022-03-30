@@ -30,7 +30,7 @@ b) Da aquisição e construção dos postos de carregamento;
 
 c) Da manutenção dos navios e dos postos de carregamento para o período de 2022 a 2036.
 
-2 - Autorizar a Transtejo, S. A., a assumir os encargos plurianuais e a realizar a despesa necessária à concretização do Plano referido no número anterior, até ao montante global de (euro) 61 145 497,00 referentes à componente de investimento, e de até (euro) 28 800 505,00 referentes à componente de manutenção, valores aos quais acresce o IVA à taxa legal em vigor.
+2 - Autorizar a Transtejo, S. A., a assumir os encargos plurianuais e a realizar a despesa necessária à concretização do Plano referido no número anterior, até ao montante global de (euro) 70 545 497, referentes à componente de investimento, e de até (euro) 28 800 505, referentes à componente de manutenção, valores aos quais acresce o IVA à taxa legal em vigor.
 
 3 - Determinar que os encargos orçamentais decorrentes da execução do Plano, não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce o IVA à taxa legal em vigor:
 
@@ -44,9 +44,9 @@ iii) Em 2021: (euro) 13 158 170,00;
 
 iv) Em 2022: (euro) 30 650 998,00;
 
-v) Em 2023: (euro) 11 893 078,00;
+v) Em 2023: (euro) 20 244 277;
 
-vi) Em 2024: (euro) 5 407 000,00.
+vi) Em 2024: (euro) 6 455 801;
 
 b) Encargos com a componente manutenção de navios, postos de carregamento e infraestruturas flutuantes:
 
@@ -56,23 +56,23 @@ ii) Entre 2023 e 2036: (euro) 1 967 607,50 em cada ano.
 
 4 - Determinar que o investimento resultante da execução da componente de aquisição do Plano é financiado exclusivamente pelo Fundo Ambiental, por fundos europeus no âmbito do Programa Operacional Sustentabilidade e Eficiência no Uso de Recursos (POSEUR), por receitas decorrentes do abate e desmantelamento da frota a substituir e pelo orçamento da Transtejo, S. A., nos seguintes termos:
 
-a) Transferências orçamentais provenientes do Fundo Ambiental, reconhecendo-se, nos termos da lei, estar em causa uma intervenção de especial relevância, até ao montante global de (euro) 49 043 571,00, repartidas da seguinte forma:
+a) Transferências orçamentais provenientes do Fundo Ambiental, reconhecendo-se, nos termos da lei, estar em causa uma intervenção de especial relevância, até ao montante global de (euro) 55 954 856, repartidas da seguinte forma:
 
 i) Em 2021: (euro) 9 178 000,00;
 
 ii) Em 2022: (euro) 25 567 678,00;
 
-iii) Em 2023: (euro) 8 996 434,00;
+iii) Em 2023: (euro) 14 858 918;
 
-iv) Em 2024: (euro) 5 301 459,00.
+iv) Em 2024: (euro) 6 350 260;
 
-b) Verbas financiadas por fundos europeus no âmbito do POSEUR, no montante global mínimo de (euro) 9 721 861,00, repartidas da seguinte forma:
+b) Verbas financiadas por fundos europeus no âmbito do POSEUR, no montante global mínimo de (euro) 12 210 576, repartidas da seguinte forma:
 
 i) Em 2021: (euro) 3 862 320,00;
 
 ii) Em 2022: (euro) 4 009 708,00;
 
-iii) Em 2023: (euro) 1 849 833,00.
+iii) Em 2023: (euro) 4 338 548;
 
 c) Receita obtida com o abate e desmantelamento de navios da Transtejo S. A., a substituir, no montante global de (euro) 1 950 000,00, repartida da seguinte forma:
 
@@ -111,3 +111,5 @@ vi) Em 2024: (euro) 105 541,00.
 12 - Determinar que a presente resolução produz efeitos à data da sua aprovação.
 
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 45-A/2021 - Diário da República n.º 82/2021, 1º Suplemento, Série I de 2021-04-28](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/45-a-2021-162325937), em vigor a partir de 2021-05-03
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 33/2022 - Diário da República n.º 60/2022, Série I de 2022-03-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/33-2022-180994142), em vigor a partir de 2022-03-30
