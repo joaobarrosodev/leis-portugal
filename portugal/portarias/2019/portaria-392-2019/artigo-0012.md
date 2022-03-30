@@ -30,8 +30,10 @@ e) Projeto atualizado de arquitetura e das especialidades das instalações em q
 
 a) Requerimento, devidamente fundamentado, com identificação da entidade requerente;
 
-b) Memória descritiva e levantamento de arquitetura e projetos na especialidade, atualizados;
+b) Memória descritiva e levantamento de arquitetura atualizados;
 
 c) Listagem discriminativa do pessoal afeto a cada posto de colheitas, incluindo a identificação dos técnicos e especialistas responsáveis;
 
 d) Indicação do meio e condições de transporte, armazenamento e acondicionamento de amostras utilizados para o laboratório central ou outros laboratórios.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2022 - Diário da República n.º 62/2022, Série I de 2022-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/130-2022-181256579), em vigor a partir de 2022-03-30
