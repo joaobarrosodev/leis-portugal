@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-02-26 | REGULAMENTO (UE) 2015/1088 DA COMISSÃO de 3 de julho de 2015 e mais 8 atos |
 | 2021-05-18 | M10 e mais 1 ato |
 | 2021-12-02 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1963 |
+| 2022-03-31 | REGULAMENTO DE EXECUÇÃO (UE) 2022/410 |

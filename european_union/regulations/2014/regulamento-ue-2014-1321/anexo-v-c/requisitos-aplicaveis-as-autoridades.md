@@ -26,7 +26,7 @@ a) Em caso de deficiências graves na aplicação do Regulamento (UE) 2018/1139 
 
 b) A autoridade competente deve fornecer à Agência as informações de segurança pertinentes que constem dos relatórios de ocorrências que tenha recebido em conformidade com o ponto CAMO.A.160.
 
-a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0022)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
+a) Sem prejuízo do disposto no Regulamento (UE) n.º 376/2014 e do Regulamento de Execução (UE) 2015/1018 ([^17^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0022)), a autoridade competente deve criar um sistema que assegure a recolha, a análise e a divulgação adequadas das informações relativas à segurança.
 
 b) A Agência deve implementar um sistema para analisar adequadamente todas as informações pertinentes que tenha recebido em matéria de segurança e fornecer sem demora aos Estados-Membros e à Comissão todas as informações, incluindo recomendações ou medidas corretivas a adotar, que se revelem necessárias para dar resposta atempada a um problema de segurança relacionado com produtos, peças, dispositivos, pessoas ou entidades abrangidos pelo Regulamento (UE) 2018/1139 e seus atos delegados e de execução.
 
@@ -143,6 +143,8 @@ d) Sempre que as instalações da entidade estiverem localizadas em vários Esta
 e) Para a supervisão realizada em instalações localizadas noutro Estado, a autoridade competente definida no ponto CAMO.A.105 deve informar a autoridade competente desse Estado, ou a Agência, no caso de instalações de entidades que tenham o seu estabelecimento principal num país terceiro, antes de efetuar qualquer auditoria no local ou inspeção dessas instalações.
 
 f) A autoridade competente deve recolher e processar todas as informações que considerar úteis para a atividade de supervisão, incluindo para inspeções sem aviso prévio.
+
+g) Quando for celebrado um contrato em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), a autoridade competente responsável pela supervisão da CAMO e as autoridades competentes responsáveis pela supervisão dos operadores em causa devem cooperar para assegurar o intercâmbio de informações relevantes para o desempenho das suas funções. Esta cooperação inclui o intercâmbio de informações sobre os resultados das atividades de supervisão realizadas por essas autoridades competentes e pode incluir o exercício de atividades de supervisão da CAMO pelas autoridades competentes responsáveis pelos operadores.
 
 a) A autoridade competente deve estabelecer e manter um programa de supervisão que inclua as atividades de supervisão previstas no ponto CAMO.B.300.
 

@@ -22,7 +22,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção são res
 
 d) O piloto-comandante — ou, no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o operador — é responsável pela devida execução da inspeção antes do voo. Esta inspeção tem de ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
+e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
 
 1) Assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -30,7 +30,21 @@ e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em co
 
 3) Ser certificado em conformidade com o anexo II (parte 145) ou celebrar um contrato escrito, em conformidade com o ponto CAMO.A.315, alínea c), do anexo V-C (parte CAMO) ou com o ponto M.A.708, alínea c), do presente anexo (parte M), com uma entidade que tenha sido certificada nos termos do anexo II (parte 145).
 
-f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador deve assegurar que:
+e-A) Em derrogação da alínea e), ponto 2, pelo menos dois operadores que façam parte de um único grupo empresarial de transportadoras aéreas podem utilizar a mesma CAMO para assumir a responsabilidade de gestão da aeronavegabilidade permanente de todas as aeronaves que operam, desde que sejam cumpridos todos os seguintes requisitos:
+
+1) a CAMO é certificada em conformidade com o anexo V-C (parte CAMO) para a aeronave a gerir;
+
+2) a CAMO faz parte do mesmo grupo empresarial de transportadoras aéreas que os operadores em causa;
+
+3) é celebrado um contrato em conformidade com o apêndice I do presente anexo entre a CAMO e o titular do COA não certificado como CAMO;
+
+4) a CAMO tem o seu estabelecimento principal no território a que se aplicam os Tratados;
+
+5) os sistemas de gestão individuais das entidades que celebram um contrato são harmonizados entre si.
+
+e-B) Em derrogação da alínea e), ponto 2, se a denúncia ou a revogação de um certificado de operador aéreo resultar numa situação em que uma transportadora aérea certificada em conformidade com o Regulamento (CE) n.º 1008/2008, transportadora aérea essa que faz parte de um grupo empresarial de transportadoras aéreas, deixou de cumprir o disposto no ponto M.A.201, alínea e-A), essa transportadora aérea certificada deverá definir e aplicar um plano de ação que satisfaça a autoridade competente para dar cumprimento ao disposto no ponto M.A.201, alínea e), ponto 2, o mais rapidamente possível.
+
+f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador deve assegurar que:
 
 1) Não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 

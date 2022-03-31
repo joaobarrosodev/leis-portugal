@@ -4,11 +4,17 @@ A presente secção estabelece os requisitos que uma entidade deve satisfazer pa
 
 Para efeitos do presente anexo, entende-se por «autoridade competente»:
 
-(a) a autoridade designada pelo Estado-Membro onde está localizado o estabelecimento principal da entidade, se a certificação não estiver averbada num certificado de operador aéreo;
+a) para as entidades cujo estabelecimento principal esteja situado fora de um território pelo qual um Estado-Membro seja responsável ao abrigo da Convenção de Chicago, uma das seguintes entidades:
 
-(b) A autoridade designada pelo Estado-Membro do operador, se a certificação estiver averbada num certificado de operador aéreo;
+i) a autoridade designada pelo Estado-Membro onde está localizado o estabelecimento principal da entidade, se a certificação não estiver averbada num certificado de operador aéreo ou se a CAMO for contratada em conformidade com o ponto M.A.201, alínea e-A),
 
-(c) A Agência, se o estabelecimento principal da entidade estiver localizada num país terceiro.
+ii) a autoridade designada pelo Estado-Membro do operador, se a certificação estiver averbada num certificado de operador aéreo,
+
+iii) a autoridade designada por um Estado-Membro que não seja i) ou ii), se a responsabilidade tiver sido reatribuída a esse Estado-Membro em conformidade com o artigo 64.º do Regulamento (UE) 2018/1139,
+
+iv) a Agência, se a responsabilidade lhe tiver sido reatribuída em conformidade com os artigos 64.º ou 65.º do Regulamento (UE) 2018/1139;
+
+b) se o estabelecimento principal da entidade estiver situado fora de um território pelo qual um Estado-Membro seja responsável ao abrigo da Convenção de Chicago, a Agência.
 
 a) O pedido de certificado ou de alteração de um certificado existente, em conformidade com o presente anexo, deve ser apresentado na forma e do modo estabelecidos pela autoridade competente, tendo em conta os requisitos aplicáveis do anexo I (parte M), anexo V-B (parte ML) e do presente anexo.
 
@@ -24,7 +30,7 @@ b) Se pretender utilizar um meio de conformidade alternativo, a entidade deve, a
 
 a) A certificação é indicada no certificado, que consta do apêndice I, e é concedida pela autoridade competente.
 
-b) Sem prejuízo do disposto na alínea a), para as transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, a certificação deve constar do certificado de operador aéreo emitido pela autoridade competente para a aeronave operada.
+b) Não obstante o disposto na alínea a), no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, a certificação deve fazer parte do certificado de operador aéreo emitido pela autoridade competente para a aeronave operada, exceto quando, em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), a CAMO for contratada por operadores que façam parte de um único grupo empresarial de transportadoras aéreas.
 
 c) O âmbito dos trabalhos deve ser especificado no manual de gestão da aeronavegabilidade permanente, em conformidade com o ponto CAMO.A.300.
 
@@ -32,7 +38,7 @@ d) Qualquer entidade certificada em conformidade com o presente anexo pode:
 
 1. Gerir a aeronavegabilidade permanente das aeronaves, com exceção das utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, enumeradas no certificado;
 
-2. Gerir a aeronavegabilidade permanente das aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, enumeradas simultaneamente no certificado da entidade e no certificado do operador aéreo (COA);
+2. Gerir a aeronavegabilidade permanente das aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, enumeradas simultaneamente no certificado da entidade e no certificado do operador aéreo ou se o ponto M.A.201, alínea e-A), for de aplicação;
 
 3. Assegurar a execução de determinadas tarefas relacionadas com a aeronavegabilidade permanente por parte de qualquer entidade subcontratada, que trabalhe sob o seu sistema de gestão, enumerada no certificado;
 
@@ -72,7 +78,9 @@ a) O certificado da entidade permanece válido se estiverem preenchidas todas as
 
 b) Para as transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, a cessação, suspensão ou revogação do certificado do operador aéreo invalida automaticamente o certificado da entidade em relação aos registos das aeronaves enumeradas no certificado do operador aéreo, salvo indicação expressa em contrário da autoridade competente.
 
-c) Em caso de revogação ou de renúncia, o certificado deve ser imediatamente devolvido à autoridade competente.
+c) Não obstante o disposto na alínea b), quando a CAMO for contratada por operadores que façam parte de um único grupo empresarial de transportadoras aéreas, em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), a cessação, suspensão ou revogação do certificado de operador aéreo não invalida automaticamente o certificado da CAMO. Neste caso, o contrato em conformidade com o apêndice I do anexo I (parte M) do presente regulamento torna-se nulo.
+
+d) em caso de revogação ou de renúncia, o certificado da entidade deve ser imediatamente devolvido à autoridade competente.
 
 Para efeitos de determinação da conformidade com os requisitos pertinentes do Regulamento (UE) 2018/1139 e seus atos delegados e de execução, a entidade deve permitir o acesso, em qualquer momento, às suas instalações, aeronaves, aos documentos, registos, dados, procedimentos ou qualquer outro material pertinente para as respetivas atividades sujeitas a certificação, independentemente de ser contratada ou subcontratada, por parte de qualquer pessoa autorizada pela:
 
@@ -96,7 +104,7 @@ a) Qualquer medida de segurança exigida pela autoridade competente em conformid
 
 b) Qualquer informação de segurança obrigatória pertinente emitida pela Agência.
 
-a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/3121b290-539f-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0021)).
+a) No âmbito do seu sistema de gestão, a entidade deve implementar um sistema de comunicação de ocorrências que satisfaça os requisitos definidos no Regulamento (UE) n.º 376/2014 e no Regulamento de Execução (UE) 2015/1018 ([^16^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0021)).
 
 b) Sem prejuízo do disposto na alínea a), a entidade deve assegurar que qualquer incidente, avaria, defeito técnico, ultrapassagem dos limites técnicos ou ocorrência que possa sugerir uma informação imprecisa, incompleta ou ambígua contida nos dados estabelecidos de acordo com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012, ou outra situação irregular que tenha ou possa ter colocado em risco a operação segura da aeronave e que não tenha dado origem a um acidente ou incidente grave, é comunicado à autoridade competente e à entidade responsável pela conceção da aeronave.
 
@@ -127,6 +135,8 @@ b) O sistema de gestão deve ser adequado à dimensão da entidade e à natureza
 c) Sempre que a entidade seja titular de um ou vários certificados de entidade adicionais no âmbito do Regulamento (UE) 2018/1139 e dos respetivos atos delegados e de execução, o sistema de gestão pode ser integrado no sistema exigido por esse(s) certificado(s).
 
 d) Sem prejuízo do disposto na alínea c), no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o sistema de gestão previsto no presente anexo faz parte integrante do sistema de gestão do operador.
+
+e) Quando, em conformidade com o ponto M.A.201, alínea e-A), do anexo I (parte M), for celebrado um contrato entre uma CAMO e operadores que façam parte de um único grupo empresarial de transportadoras aéreas, a CAMO deve assegurar a harmonização do seu sistema de gestão com os sistemas de gestão dos operadores que fazem parte desse grupo empresarial.
 
 a) No âmbito do seu sistema de gestão, a entidade deve estabelecer um sistema interno de informação em matéria de segurança que permita a recolha e a avaliação de dados sobre ocorrências nesta matéria nos termos do ponto CAMO.A.160.
 
@@ -259,6 +269,8 @@ b) No caso de entidades também certificadas como transportadoras aéreas licenc
 1. Ser a pessoa nomeada para administrador responsável da transportadora aérea em causa, nos termos do ponto ORO.GEN.210, alínea a), do anexo III (parte ORO) do Regulamento (UE) n.º 965/2012;
 
 2. Nomear uma pessoa responsável pela gestão e supervisão da aeronavegabilidade permanente, que não tenha sido recrutada por nenhuma entidade certificada em conformidade com o anexo II (parte 145) mediante contrato com o operador, salvo acordo específico da autoridade competente.
+
+b-A) Caso estejam envolvidas em atividades de gestão da aeronavegabilidade permanente relacionadas com um contrato estabelecido em conformidade com o ponto M.A.201, alínea e-A), as pessoas nomeadas em conformidade com a alínea a), ponto 3, do ponto CAMO.A.305, não devem ser empregadas por uma entidade certificada em conformidade com o anexo II (parte 145) ao abrigo do contrato com a CAMO, salvo acordo específico com a autoridade competente.
 
 c) A pessoa ou as pessoas nomeadas em conformidade com o ponto CAMO.A.305, alínea a), números (3) a (5), e alínea b), número (2), devem demonstrar que possuem conhecimentos relevantes, formação e uma experiência satisfatória no domínio da gestão da aeronavegabilidade permanente de aeronaves, bem como um conhecimento prático do presente regulamento. Essa(s) pessoa(s) depende(m), em última instância, do administrador responsável.
 
