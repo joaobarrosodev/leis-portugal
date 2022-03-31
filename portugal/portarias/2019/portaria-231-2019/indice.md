@@ -24,9 +24,9 @@
 
 [Artigo 9.º — Prioridade de inscrição](artigo-0009.md)
 
-[Artigo 10.º — Organização, duração e funcionamento](artigo-0010.md)
+[Artigo 10.º — Percursos formativos](artigo-0010.md)
 
-[Artigo 11.º — Avaliação](artigo-0011.md)
+[Artigo 11.º — Avaliação e certificação](artigo-0011.md)
 
 ### Capítulo III — CAT - Futuros Líderes
 
@@ -42,11 +42,13 @@
 
 ### Capítulo IV — Disposições finais
 
-[Artigo 17.º — Regulamento de frequência](artigo-0017.md)
+[Artigo 17.º — Regulamentos de frequência](artigo-0017.md)
 
 [Artigo 18.º — Sistema Europeu de Transferência e Acumulação de Créditos](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 2 do artigo 10.º)](anexo-i/anexo.md)
 
