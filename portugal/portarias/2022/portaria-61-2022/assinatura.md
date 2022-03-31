@@ -1,0 +1,1 @@
+O Secretário de Estado Adjunto e da Educação, João Miguel Marques da Costa, em 18 de janeiro de 2022. - O Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, Miguel Filipe Pardal Cabrita, em 27 de janeiro de 2022.
