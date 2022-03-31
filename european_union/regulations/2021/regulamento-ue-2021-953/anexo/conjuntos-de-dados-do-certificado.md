@@ -16,7 +16,7 @@ f) Titular da autorização de introdução no mercado ou fabricante da vacina c
 
 g) Número numa série de doses, bem como o número total de doses na série;
 
-h) Data de vacinação, indicando a data da última dose recebida (os certificados que indiquem a conclusão da série de vacinação primária só serão aceites se não tiverem passado mais de 270 dias desde a data da última dose dessa série);
+h) Data de vacinação, indicando a data da última dose recebida (os certificados das pessoas com idade igual ou superior a 18 anos que indiquem a conclusão da série de vacinação primária só serão aceites se não tiverem passado mais de 270 dias desde a data da última dose dessa série);
 
 i) Estado-Membro ou país terceiro em que a vacina foi administrada;
 
