@@ -44,7 +44,7 @@ ex 06 02 *Hamamelis* L.
 
 ex 06 02 [**►M4**](http://publications.europa.eu/resource/celex/32021R0419) *Jasminum* L., exceto estacas não enraizadas de vegetais para plantação de *Jasminum polyanthum* Franchet originárias de Israel;**◄**
 
-ex 06 02 *Juglans* L.
+ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Juglans* L., com exceção de vegetais para plantação com um máximo de dois anos, com a raiz nua, sem folhas e com um diâmetro máximo de 2 cm na base do caule, de *Juglans regia* L. originários da Turquia**◄**
 
 ex 06 02 *Ligustrum* L.
 
@@ -52,7 +52,7 @@ ex 06 02 *Lonicera* L.
 
 ex 06 02 [**►M3**](http://publications.europa.eu/resource/celex/32020R1361) *Malus* Mill., com exceção de vegetais para plantação com um a dois anos, com a raiz nua, em dormência, enxertados, de *Malus domestica* originários da Sérvia**◄**
 
-ex 06 02 *Nerium* L.
+ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Nerium* L., com exceção de vegetais para plantação com um máximo de quatro anos de *Nerium oleander* L. originários da Turquia**◄**
 
 ex 06 02 [**►M5**](http://publications.europa.eu/resource/celex/32021R1936) *Persea* Mill., com exceção de vegetais para plantação enxertados, com folhas, enraizados, com meio de cultura e um diâmetro máximo de 1 cm na base do caule, de *Persea americana* Mill. e estacas não enraizadas de vegetais para plantação, com um diâmetro máximo de 2 cm, de *Persea americana* Mill., originários de Israel**◄**
 
@@ -62,7 +62,7 @@ ex 06 02 *Prunus* L.
 
 ex 06 02 *Quercus* L.
 
-ex 06 02 [**►M2**](http://publications.europa.eu/resource/celex/32020R1214) *Robinia* L., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Robinia pseudoacacia* L. originários de Israel**◄**
+ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Robinia* L., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Robinia pseudoacacia* L. originários de Israel e de vegetais para plantação com um máximo de sete anos, com um diâmetro máximo de 25 cm, de *Robinia pseudoacacia* L. originários da Turquia**◄**
 
 ex 06 02 *Salix* L.
 
