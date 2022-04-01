@@ -1,0 +1,3 @@
+###### Artigo 36.º — Contribuições financeiras
+
+Sempre que, em conformidade com o artigo 165.º do Regulamento (UE) n.º 1308/2013, um Estado-Membro decidir que os operadores que não pertençam a organizações de produtores, associações de organizações de produtores ou organizações interprofissionais, mas em relação aos quais as regras sejam tornadas obrigatórias, devem pagar uma contribuição financeira, tal Estado-Membro deve comunicar à Comissão todas as informações necessárias para que se possa apreciar o cumprimento das condições previstas no referido artigo. Essas informações devem incluir a base de cálculo da contribuição, o montante unitário, as atividades abrangidas e os custos conexos.

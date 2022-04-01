@@ -1,0 +1,5 @@
+###### Artigo 6.º — Prazo de apresentação
+
+1. Os programas operacionais devem ser apresentados pela organização de produtores, para aprovação, à autoridade competente do Estado-Membro em que a organização de produtores tem a sua sede, até 15 de setembro do ano anterior ao da sua execução. No entanto, os Estados-Membros podem fixar uma data posterior a 15 de setembro.
+
+2. Quando uma pessoa coletiva, ou uma parte claramente definida de uma pessoa coletiva, incluindo um agrupamento de produtores, em conformidade com o artigo 125.º-E do Regulamento (CE) n.º 1234/2007, ou um agrupamento de produtores referido no artigo 27.º do Regulamento (UE) n.º 1305/2013 apresentar um pedido de reconhecimento na qualidade de organização de produtores, pode apresentar simultaneamente, para aprovação, o programa operacional referido no n.º 1. A aprovação do programa operacional está condicionada à obtenção do reconhecimento o mais tardar na data-limite fixada no artigo 33.º, n.º 2, do Regulamento Delegado (UE) 2017/891.
