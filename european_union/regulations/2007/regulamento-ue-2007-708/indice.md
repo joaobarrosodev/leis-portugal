@@ -174,40 +174,26 @@
 
 ## ANEXO IV
 
-### Lista das espécies a que se refere o n.º 5 do artigo 2.º
+### Lista das espécies a que se refere o n.º 5 do artigo 2.º ([^7^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0021))
 
-[PARTE A: Geral](anexo-iv/parte-a-geral.md)
+#### PARTE A: Geral
 
 [PARTE B: departamentos franceses ultramarinos](anexo-iv/parte-b-departamentos-franceses-ultramarinos.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0001)) JO C 324 de 30.12.2006, p. 15.
+> ([^1^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 271 de 30.9.2006, p. 71.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0002)) JO L 175 de 5.7.1985, p. 40. Directiva com a última redacção que lhe foi dada pela Directiva 2003/35/CE do Parlamento Europeu e do Conselho (JO L 156 de 25.6.2003, p. 17).
+> ([^2^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 156 de 14.6.2008, p. 6.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0003)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 2006/105/CE (JO L 363 de 20.12.2006, p. 368).
+> ([^3^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 223 de 15.8.2006, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0004)) JO L 327 de 22.12.2000, p. 1. Directiva alterada pela Decisão n.º 2455/2001/CE do Parlamento Europeu e do Conselho (JO L 331 de 15.12.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 169 de 10.7.2000, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0005)) JO L 328 de 24.11.2006, p. 14.
+> ([^5^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 41 de 14.2.2003, p. 26.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0006)) JO L 358 de 31.12.2002, p. 59.
+> ([^6^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0020)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pela Regulamento (CE) n.º 2007/2006 da Comissão (JO L 379 de 28.12.2006, p. 98).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0007)) JO L 187 de 20.7.1999, p. 70. Decisão alterada pela Decisão 2004/864/CE (JO L 370 de 17.12.2004, p. 91).
+> ([^7^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0021)) [**►M3**](http://publications.europa.eu/resource/celex/32022R0516) Os híbridos das espécies incluídas neste anexo não devem ser considerados como pertencentes a esta lista.**◄**
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0009)) JO L 271 de 30.9.2006, p. 71.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0010)) JO L 156 de 14.6.2008, p. 6.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0011)) JO L 223 de 15.8.2006, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0012)) JO L 169 de 10.7.2000, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0013)) JO L 41 de 14.2.2003, p. 26.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0028)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pela Regulamento (CE) n.º 2007/2006 da Comissão (JO L 379 de 28.12.2006, p. 98).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#src.E0029)) Híbridos de esturjões
+> ([^8^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0022)) Híbridos de esturjões

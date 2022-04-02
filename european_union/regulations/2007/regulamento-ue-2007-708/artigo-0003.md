@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^11^](http://publications.europa.eu/resource/cellar/a9c989da-fae4-4bb5-a6f1-ca0918abf545.0018.03/DOC_1#E0011)).
+1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^3^](http://publications.europa.eu/resource/cellar/6d48beca-d0b3-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0003)).
 
 2. «Instalação aquícola aberta», uma instalação em que a aquicultura é praticada num meio aquático não separado do meio aquático selvagem por barreiras que impedem a fuga de espécimes cultivados ou de material biológico susceptível de sobreviver e, subsequentemente, de se reproduzir.
 
