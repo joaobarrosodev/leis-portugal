@@ -25,3 +25,5 @@ c) Se um praticante desportivo que antes de se retirar da prática desportiva es
 4 - Compete à ADoP notificar os praticantes desportivos relativamente aos deveres previstos no artigo 7.º da Lei n.º 38/2012, de 28 de agosto, bem como o responsável pelo poder paternal, no caso de praticantes desportivos menores de idade.
 
 5 - Compete às federações desportivas colaborar com a ADoP na divulgação de informação relativa aos deveres referidos no número anterior.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

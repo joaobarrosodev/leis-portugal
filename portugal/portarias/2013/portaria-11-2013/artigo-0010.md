@@ -7,3 +7,5 @@
 3 - A delegação prevista no presente artigo é solicitada pelo praticante desportivo nos termos definidos pela ADoP.
 
 4 - A delegação prevista no n.º 1 não afasta a responsabilidade do praticante desportivo em relação às obrigações descritas no artigo 7.º da Lei n.º 38/2012, de 28 de agosto.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

@@ -19,3 +19,5 @@ b) Os praticantes desportivos portadores de deficiência visual ou mental.
 7 - No início da operação de recolha, o MRCD explica ao praticante desportivo e ao seu acompanhante o procedimento do controlo e informa sobre os seus direitos e deveres.
 
 8 - Durante a sessão de colheita das amostras, o praticante desportivo deve observar o que lhe seja determinado pelo MRCD.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

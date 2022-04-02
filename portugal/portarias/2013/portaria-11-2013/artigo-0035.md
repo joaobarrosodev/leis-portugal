@@ -7,3 +7,5 @@
 3 - Requerido o parecer prévio, o CNAD pronuncia-se no prazo de 10 dias úteis.
 
 4 - Não pode ser proferida decisão antes de ser emitido o parecer prévio ou decorrido o prazo referido no número anterior.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

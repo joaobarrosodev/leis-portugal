@@ -20,4 +20,6 @@ b) Unidades móveis especialmente concebidas para o efeito.
 
 5 - O RCD, caso não estejam garantidas as condições previstas nos n.os 1 e 2, determina a realização do controlo em instalações por si escolhidas, sendo os respetivos custos imputados ao promotor da competição ou do evento desportivo pela ADoP.
 
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 232/2014 - Diário da República n.º 220/2014, Série I de 2014-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/232-2014-58851817), em vigor a partir de 2014-11-14

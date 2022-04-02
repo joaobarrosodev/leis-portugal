@@ -15,3 +15,5 @@
 7 - Caso o praticante desportivo informe a federação desportiva que prescinde da realização da segunda análise, a ADoP, ao ser notificada dessa decisão, informará a federação desportiva sobre a necessidade de abertura de procedimento disciplinar.
 
 8 - Caso o praticante desportivo não responda à notificação da federação desportiva no prazo estipulado no n.º 4, o LAD ou o laboratório antidopagem acreditado pela AMA responsável pela realização da primeira análise, procede à realização da segunda análise na data previamente definida, na presença de uma testemunha independente.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

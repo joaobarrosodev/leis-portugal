@@ -27,3 +27,5 @@ d) Plataforma electrónica.
 5 - Em caso de dois incumprimentos da obrigação referida no n.º 1, a ADoP notifica esse facto à federação desportiva respetiva e convoca o praticante desportivo para comparecer nas suas instalações.
 
 6 - A notificação referida no n.º 4 é realizada através de carta registada e considera-se efetuada depois de decorridos cinco dias úteis da data do seu envio.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

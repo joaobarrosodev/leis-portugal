@@ -13,3 +13,5 @@
 6 - Se um praticante desportivo não se apresentar no local de controlo dentro do prazo determinado, este facto deve ser registado pelo MRCD no relatório da ação de controlo e corresponde a uma recusa ao controlo de dopagem, de acordo com o disposto na alínea d) do n.º 2 do artigo 3.º da Lei n.º 38/2012, de 28 de agosto.
 
 7 - O MRCD regista ainda no relatório da ação de controlo de dopagem todos os esforços realizados para que o praticante desportivo se apresente no local do controlo.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

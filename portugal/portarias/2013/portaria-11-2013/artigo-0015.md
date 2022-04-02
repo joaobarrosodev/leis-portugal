@@ -7,3 +7,5 @@
 3 - A solicitação de controlos de dopagem referida no número anterior é dirigida ao presidente da ADoP, acompanhada da informação descrita no n.º 1.
 
 4 - A informação referida nos n.os 1 e 3 é realizada através do preenchimento de um modelo disponibilizado pela ADoP.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02

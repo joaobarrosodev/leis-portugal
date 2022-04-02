@@ -7,3 +7,5 @@
 3 - Os exames laboratoriais são realizados de acordo com os princípios definidos na norma internacional de laboratórios da AMA.
 
 4 - As amostras recolhidas no controlo podem ser reanalisadas dentro de um período de oito anos, contados da data da respectiva colheita, de acordo com o previsto no n.º 3 do artigo 43.º da Lei n.º 38/2012, de 28 de agosto, e com os princípios constantes da norma internacional de laboratórios da AMA.
+
+> Revogado pelo/a Artigo 36.º do/a [Portaria n.º 436/2022 - Diário da República n.º 65/2022, Série II de 2022-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/436-2022-181527360), em vigor a partir de 2022-04-02
