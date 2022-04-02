@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
 | 2014-07-18 | REGULAMENTO (UE) N. o 733/2014 |
 | 2021-11-10 | REGULAMENTO (UE) 2021/1840 |
+| 2022-04-02 | REGULAMENTO (UE) 2022/520 DA COMISSÃO de 31 de março de 2022 |

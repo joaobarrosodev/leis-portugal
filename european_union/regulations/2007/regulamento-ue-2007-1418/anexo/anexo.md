@@ -51,7 +51,6 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | B1250 — B2020 |  |  |  |
 | da rubrica B2030: — Fibras com base cerâmica não especificadas ou incluídas noutro ponto da presente lista |  |  | da rubrica B2030: — Resíduos e escórias de «cermet» (compósito cerâmica/metal) |
 | B2040 — B2130 |  |  |  |
-| da rubrica B3010: — Sucatas plásticas de polímeros e copolímeros não halogenados, incluindo, numa lista não restritiva, os seguintes: — — etileno — estireno — polipropileno — tereftalato de polietileno — acrilonitrilo — butadieno — poliacetais — poliamidas — tereftalato de polibutileno — policarbonatos — poliéteres — sulfuretos de polifenileno — polímeros acrílicos — alcanos C10-C13 (plastificante) — polisiloxanos — polimetacrilato de metilo — Resíduos curados de resinas ou produtos de condensação — Os seguintes resíduos de polímeros fluoretados: — — Perfluoroetileno/propileno (FEP) — Perfluoroalcoxialcanos — Tetrafluoroetileno/éter perfluorovinílico (PFA) — Tetrafluoroetileno/éter perfluorometilvinílico (MFA) — Polifluoreto de vinilo (PVF) — Polifluoreto de vinilideno (PVDF) |  |  | da rubrica B3010: — Sucatas plásticas de poliuretano (isento de CFC) |
 | B3020 |  |  |  |
 |  |  |  | B3030 — B3035 |
 | B3040 — B3065 |  |  |  |
@@ -61,7 +60,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  |  |  | GF010 |
 | GG030 |  |  |  |
 |  |  |  | GG040 |
-| GH013 — GN010 |  |  |  |
+| GN010 |  |  |  |
 | GN030 |  |  |  |
 | Misturas de resíduos |  |  |  |
 | Todas as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |  |
@@ -312,10 +311,6 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | a | b | c | d |
 | --- | --- | --- | --- |
 |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |
-
-| a | b | c | d |
-| --- | --- | --- | --- |
-|  |  |  | Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |
 
 | a | b | c | d |
 | --- | --- | --- | --- |
@@ -602,21 +597,22 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  |  |  | B1070 |
 |  |  |  | B1080 |
 |  |  |  | B1090 |
-|  |  |  | Da rubrica B1100: Resíduos que contenham metais, provenientes da fusão, fundição ou refinação de metais: — Mates de galvanização — Escórias que contenham zinco: — Mates de superfície de galvanização (> 90% Zn) — Mates de fundo de galvanização (> 92% Zn) — Escórias de fundição sob pressão (> 85% Zn) — Escórias de galvanização a quente (processo descontínuo) (> 92% Zn) — Resíduos da escumação de zinco — Alumínio escumado (ou espumas), com exclusão das escórias salinas |
+|  |  |  | Da rubrica B1100: Resíduos que contenham metais, provenientes da fusão, fundição ou refinação de metais: — Mates de galvanização — Escórias que contenham zinco: — — Mates de superfície de galvanização (> 90 % Zn) — Mates de fundo de galvanização (> 92 % Zn) — Escórias de fundição sob pressão (> 85 % Zn) — Escórias de galvanização a quente (processo descontínuo) (> 92 % Zn) — Resíduos da escumação de zinco — Alumínio escumado (ou espumas) com exclusão das escórias salinas |
 | B1115 |  |  |  |
 |  |  |  | B1120 — B1240 |
 | B1250 |  |  |  |
 |  |  |  | B2010 — B2100 |
 | B2110 — B2130 |  |  |  |
-| B3020; B3026 |  |  |  |
+|  |  |  | B3020 |
+| B3026 |  |  |  |
 |  |  |  | B3027 |
-|  |  |  | Da rubrica B3030: — Resíduos têxteis. Os seguintes materiais, desde que não estejam misturados com outros resíduos e que sejam conformes a especificações: — Resíduos de lã ou de pelos finos ou grosseiros de animais, incluindo resíduos de fios mas com exclusão de farrapos — — estopa fina de lã ou de pelo de outros animais — outros resíduos finos de lã — ou de pelos de outros animais — resíduos grosseiros de pelo de outros animais — Resíduos de algodão (incluindo resíduos de fios e farrapos) — — resíduos de fios (incluindo resíduos de cordas) — farrapos — outros — Estopa e resíduos de linho — Estopa e resíduos (incluindo resíduos de fios e farrapos) de cânhamo (*Cannabis sativa L.*) — Estopa e resíduos (incluindo resíduos de fios e farrapos) de juta e de outras fibras vegetais em filaça (excluindo o linho, o cânhamo e o rami) — Estopa e resíduos (incluindo resíduos de fios e farrapos) de sisal e de outras fibras têxteis do género Agave — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de coco — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de abacá (cânhamo de Manila ou *Musa textilis Nee*) — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de rami e de outras fibras têxteis vegetais, não especificadas nem incluídas noutros pontos da presente lista — Resíduos (incluindo cabo, estopa e farrapos) de fibras fabricadas pelo homem — — de fibras sintéticas — de fibras artificiais — Roupas e outros artigos têxteis usados — Trapos, resíduos de cordel, cordagens, corda e cabos usados e artigos fabricados com cordel, cordagens, corda e cabos têxteis já gastos — — triados — outros |
+|  |  |  | Da rubrica B3030: — Resíduos têxteis. Os seguintes materiais, desde que não estejam misturados com outros resíduos e que sejam conformes a especificações: — Resíduos de lã ou de pelos finos ou grosseiros de animais, incluindo resíduos de fios mas com exclusão de farrapos: — — estopa fina de lã ou de pelo de outros animais — outros resíduos finos de lã — ou de pelos de outros animais — resíduos grosseiros de pelo de outros animais — Resíduos de algodão (incluindo resíduos de fios e farrapos) — — resíduos de fios (incluindo resíduos de cordas) — farrapos — outros — Estopas e resíduos de linho — Estopa e resíduos (incluindo resíduos de fios e farrapos) de cânhamo (*Cannabis sativa L*.) — Estopa e resíduos (incluindo resíduos de fios e farrapos) de juta e de outras fibras vegetais em filaça (excluindo o linho, o cânhamo e o rami) — Estopa e resíduos (incluindo resíduos de fios e farrapos) de sisal e de outras fibras têxteis do género Agave — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de coco — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de abacá (cânhamo de Manila ou *Musa textilis Nee*) — Estopa, cabo e resíduos (incluindo resíduos de fios e farrapos) de rami e de outras fibras têxteis vegetais, não especificadas nem incluídas noutros pontos da presente lista — Resíduos (incluindo cabo, estopa e farrapos) de fibras fabricadas pelo homem — — de fibras sintéticas — de fibras artificiais — Artefactos de matérias têxteis, calçado, chapéus e artefactos de uso semelhante, usados — Trapos, resíduos de cordel, cordagens, corda e cabos usados e artigos fabricados com cordel, cordagens, corda e cabos têxteis já gastos — — triados — outros |
 |  |  |  | B3035 — B3060 |
 | B3065 |  |  |  |
 |  |  |  | B3070 — B3130 |
 |  |  |  | B3140: Resíduos de pneumáticos, com exclusão dos que não conduzam a recuperação de recursos, reciclagem, recuperação mas não para utilização direta B3140: Pneumáticos de aeronaves exportados para fabricantes de equipamento original para recauchutagem e reimportados após recauchutagem por companhias aéreas para manutenção de aeronaves e que permaneçam a bordo ou sob a custódia dos armazéns das respetivas companhias aéreas localizados no lado ar da zona franca aduaneira |
 |  |  |  | B4010 — B4030 |
-|  |  |  | GB040 Escórias provenientes do tratamento de metais preciosos e do cobre, destinadas a uma valorização ulterior 262030 262090 — Resíduos de revestimentos refratários, incluindo cadinhos, provenientes da fundição de cobre — Escórias do processamento de metais preciosos para refinação — Escórias de estanho contendo tântalo com menos de 0,5% de estanho |
+|  |  |  | GB040 Escórias provenientes do tratamento de metais preciosos e do cobre, destinadas a uma valorização ulterior 262030 262090 — Resíduos de revestimentos refratários, incluindo cadinhos, provenientes da fundição de cobre — Escórias do processamento de metais preciosos para refinação — Escórias de estanho contendo tântalo com menos de 0,5 % de estanho |
 |  |  |  | GC010 Circuitos elétricos constituídos apenas por metais ou ligas |
 |  |  |  | GC020 Sucata eletrónica (por exemplo, circuitos impressos, componentes para eletrónica, fios de cablagem, etc.) e componentes eletrónicos recuperados dos quais é possível extrair metais comuns e preciosos |
 |  |  |  | GG040 |
@@ -716,7 +712,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 
 | a | b | c | d |
 | --- | --- | --- | --- |
-| Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006, exceto — B1010 — B1250 — B3011 |  |  |  |
+| Todos os resíduos enumerados no anexo III e as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006, exceto [**►M10**](http://publications.europa.eu/resource/celex/32022R0520) B1010 — B1250 B3011 **◄** |  |  |  |
 |  | B1010 — B1250 |  |  |
 
 | a | b | c | d |
@@ -802,9 +798,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 
 | a | b | c | d |
 | --- | --- | --- | --- |
-| Entradas de resíduos individuais |  |  |  |
-|  |  |  | GE020 |
-| Todos os outros resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006 |  |  |  |
+| Todos os resíduos enumerados no anexo III do Regulamento (CE) n.º 1013/2006, exceto: Da rubrica B1010: Desperdícios e resíduos, de ferro fundido, ferro ou aço Da rubrica B1200: Escória granulada de alto-forno moída (areia de escória) proveniente da fabricação de ferro fundido, ferro ou aço Das rubricas B2020 e GE020: Cacos, fragmentos e outros desperdícios e resíduos de vidro; vidro em blocos ou massas: — Cacos, fragmentos e outros desperdícios e resíduos de vidro (que não contenham matérias perigosas) Da rubrica B2110: Lamas vermelhas (matérias residuais de bauxite) Da rubrica B3011: Polietileno com uma densidade inferior a 0,94 Polímeros de etileno Da rubrica B3020: Papel ou cartão recicláveis (desperdícios e aparas): — Papéis ou cartões Kraft, crus, ou papéis ou cartões canelados — Outros papéis ou painéis de cartão, fundamentalmente compostos de pasta quimicamente branqueada, não corada na massa — Papéis ou cartões, obtidos principalmente a partir de pasta mecânica (por exemplo, jornais, periódicos e impressos semelhantes): — Exemplares antigos e sobras, de jornais e revistas, listas telefónicas, brochuras e folhetos publicitários — Outros, incluindo os desperdícios e aparas não selecionados: — Não triados (ou seja, resíduos de produção e resíduos domésticos, vários tipos de cartão, papel branco e colorido) — Triados (ou seja, pedaços de papel) Da rubrica B3030: Resíduos de algodão (incluindo resíduos de fios e farrapos) Da rubrica B3060: Desperdícios de tabaco (nervuras de tabaco) Borras de vinho Tártaro em bruto |  |  | Da rubrica B1010: Desperdícios e resíduos, de ferro fundido, ferro ou aço Da rubrica B1200: Escória granulada de alto-forno moída (areia de escória) proveniente da fabricação de ferro fundido, ferro ou aço Das rubricas B2020 e GE020: Cacos, fragmentos e outros desperdícios e resíduos de vidro; vidro em blocos ou massas: — Cacos, fragmentos e outros desperdícios e resíduos de vidro (que não contenham matérias perigosas) Da rubrica B2110: Lamas vermelhas (matérias residuais de bauxite) Da rubrica B3011: Polietileno com uma densidade inferior a 0,94 Polímeros de etileno Da rubrica B3020: Papel ou cartão recicláveis (desperdícios e aparas): — Papéis ou cartões Kraft, crus, ou papéis ou cartões canelados — Outros papéis ou painéis de cartão, fundamentalmente compostos de pasta quimicamente branqueada, não corada na massa — Papéis ou cartões, obtidos principalmente a partir de pasta mecânica (por exemplo, jornais, periódicos e impressos semelhantes): — Exemplares antigos e sobras, de jornais e revistas, listas telefónicas, brochuras e folhetos publicitários — Outros, incluindo os desperdícios e aparas não selecionados: — Não triados (ou seja, resíduos de produção e resíduos domésticos, vários tipos de cartão, papel branco e colorido) — Triados (ou seja, pedaços de papel) Da rubrica B3030: Resíduos de algodão (incluindo resíduos de fios e farrapos) Da rubrica B3060: Desperdícios de tabaco (nervuras de tabaco) Borras de vinho Tártaro em bruto |
 | Misturas de resíduos |  |  |  |
 | Todas as misturas de resíduos enumeradas no anexo III-A do Regulamento (CE) n.º 1013/2006 |  |  |  |
 
@@ -1149,7 +1143,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 |  |  | B4010 — B4020 |  |
 |  |  |  | B4030 |
 |  |  | GB040 |  |
-|  | GC010 — GC040 |  |  |
+|  | [**►M10**](http://publications.europa.eu/resource/celex/32022R0520) GC010 — GC030**◄** |  |  |
 |  |  | GC050 — GF010 |  |
 |  | GG030; GG040 |  |  |
 |  |  |  | GN010 — GN030 |
@@ -1173,7 +1167,7 @@ Nos casos em que um resíduo específico ou uma determinada mistura de resíduos
 | --- | --- | --- | --- |
 |  | Da rubrica B1010: — Metais preciosos (ouro, prata, grupo das platinas, com exclusão do mercúrio) — Sucata de molibdénio — Sucata de tântalo — Sucata de cobalto — Sucata de bismuto — Sucata de zircónio — Sucata de manganês — Sucata de vanádio — Sucata de háfnio, índio, nióbio, rénio e gálio — Sucata de tório — Sucata de terras raras — Sucata de crómio |  | Da rubrica B1010: — Sucata de ferro e de aço — Sucata de cobre — Sucata de níquel — Sucata de alumínio — Sucata de zinco — Sucata de estanho — Sucata de tungsténio — Sucata de magnésio — Sucata de titânio — Sucata de germânio |
 | Da rubrica B1020: — Sucata de cádmio — Sucata de chumbo (à exceção de baterias de chumbo/ácido) — Sucata de selénio | Da rubrica B1020: — Sucata de antimónio — Sucata de berílio — Sucata de telúrio |  |  |
-|  | B1030 — B1031 |  |  |
+|  | [**►M10**](http://publications.europa.eu/resource/celex/32022R0520) B1030; B1031**◄** |  |  |
 | B1040 |  |  |  |
 |  | B1050 |  |  |
 | B1060 |  |  |  |
