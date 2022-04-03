@@ -24,6 +24,6 @@ b) O operador deve incluir no manual de operações o método para determinar os
 
 | Tipo de aproximação | Mínimos de planeamento |
 | --- | --- |
-| Aproximação de precisão | DA/H + 200 pés RVR/VIS + 800 m [(^*1^)](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0096) |
-| Aproximação de não precisão ou Aproximação em circuito | MDA/H + 400 pés [(^*1^)](http://publications.europa.eu/resource/cellar/1482fb61-30fd-11ec-bd8e-01aa75ed71a1.0019.02/DOC_1#E0096) RVR/VIS + 1 500 m |
+| Aproximação de precisão | DA/H + 200 pés RVR/VIS + 800 m [(^*1^)](http://publications.europa.eu/resource/cellar/87f45090-c08d-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0096) |
+| Aproximação de não precisão ou Aproximação em circuito | MDA/H + 400 pés [(^*1^)](http://publications.europa.eu/resource/cellar/87f45090-c08d-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0096) RVR/VIS + 1 500 m |
 | (^*1^) VIS: visibilidade; MDA/H: altitude/altura mínima de descida |  |

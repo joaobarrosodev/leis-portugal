@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-08-14 | REGULAMENTO (UE) N. o 800/2013 e mais 14 atos |
 | 2020-12-31 | REGULAMENTO DE EXECUÇÃO (UE) 2020/2036 |
 | 2021-08-12 | M13 e mais 3 atos |
+| 2022-04-03 | M21 |
