@@ -76,7 +76,7 @@ iii) impacto no restante tráfego aéreo e na gestão do tráfego aéreo (ATM) e
 
 A identificação das medidas de [**►C1**](http://publications.europa.eu/resource/celex/32019R0947R%2803%29) mitigação**◄** possíveis necessárias para cumprir o objetivo de segurança operacional proposto devem ter em conta as seguintes possibilidades:
 
-a) medidas de confinamento para as pessoas no solo;
+a) medidas de confinamento da operação relativamente às pessoas no solo;
 
 b) limitações operacionais estratégicas da operação de UAS, a saber:
 

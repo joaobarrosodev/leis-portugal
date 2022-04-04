@@ -4,13 +4,13 @@
 
 O presente regulamento é aplicável a partir de 31 de dezembro de 2020.
 
-2. O artigo 5.º, n.º 5, é aplicável a partir de 3 de dezembro de 2023.
+2. O artigo 5.º, n.º 5, é aplicável a partir de 1 de janeiro de 2024.
 
-3. O ponto 2, alínea g), da rubrica UAS.OPEN.060 do anexo e o ponto 1, alínea l), da rubrica UAS.SPEC.050 do anexo são aplicáveis a partir de 1 de julho de 2022.
+3. A rubrica UAS.OPEN.060, ponto 2, alínea g), e a rubrica UAS.SPEC.050, ponto 1, alínea l), subalínea i), do anexo, são aplicáveis a partir de 1 de julho de 2022, e a rubrica UAS.SPEC.050, ponto 1, alínea l), subalínea ii), do anexo, é aplicável a partir de 1 de janeiro de 2024.
 
-4. Sem prejuízo do artigo 21.º, n.º 1, até 2 de dezembro de 2023, os Estados-Membros podem aceitar as declarações emitidas por operadores de UAS em conformidade com o artigo 5.º, n.º 5, com base em [**►C3**](http://publications.europa.eu/resource/celex/32021R1166R%2801%29) cenários de operação padrão**◄** nacionais ou equivalentes, se esses cenários nacionais satisfizerem os requisitos da rubrica UAS.SPEC.020 do anexo.
+4. Sem prejuízo do artigo 21.º, n.º 1, até 31 de dezembro de 2023, os Estados-Membros podem aceitar as declarações feitas por operadores de UAS em conformidade com o artigo 5.º, n.º 5, com base em cenários de referência nacionais ou equivalentes, se esses cenários nacionais satisfizerem os requisitos da rubrica UAS.SPEC.020 do anexo.
 
-Essas declarações deixam de ser válidas a partir de 2 de dezembro de 2025.
+Tais declarações deixam de ser válidas a partir de 1 de janeiro de 2026.
 
 5. O artigo 15.º, n.º 3, aplica-se a partir de 1 de janeiro de 2022.
 

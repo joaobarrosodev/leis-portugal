@@ -38,7 +38,7 @@ vi) meteorologia;
 
 vii) Desempenho do voo do UAS; e
 
-viii) Medidas de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) mitigação**◄** técnica e operacional do risco no solo.
+viii) Medidas de mitigação técnica e operacional do risco no ar.
 
 b) Se o [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄** já for titular de um certificado de competência de [**►C2**](http://publications.europa.eu/resource/celex/32020R0639R%2803%29) piloto remoto**◄**, como referido no ponto 2 da rubrica UAS.OPEN.030, o exame incluirá, no mínimo, 30 perguntas de escolha múltipla, repartindo de forma equilibrada os domínios indicados no ponto 1, alínea a), subalíneas i) a v).
 

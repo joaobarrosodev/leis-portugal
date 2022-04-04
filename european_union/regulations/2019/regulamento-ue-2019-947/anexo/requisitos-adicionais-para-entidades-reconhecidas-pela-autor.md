@@ -18,7 +18,7 @@ Caso uma entidade reconhecida pela autoridade competente tencione realizar uma f
 
 a) Ter competência para realizar essas atividades;
 
-b) Ser imparcial e estar impedido de participar em avaliações, caso a sua objetividade possa ser comprometida;
+b) Ser imparcial e não participar em avaliações, caso sinta que a sua objetividade pode ser comprometida;
 
 c) Possuir sólidos conhecimentos teóricos e experiência em matéria de formação prática, um conhecimento satisfatório dos requisitos aplicáveis às atividades de avaliação prática que tenha de realizar e uma experiência adequada destes processos;
 

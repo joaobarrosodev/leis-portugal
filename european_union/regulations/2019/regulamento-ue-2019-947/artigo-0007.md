@@ -6,6 +6,6 @@
 
 O presente número não se aplica se o operador de UAS for titular de um LUC com privilégios adequados.
 
-As operações de UAS na categoria «específica» devem obedecer aos requisitos operacionais aplicáveis estabelecidos no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/9725b81e-f5d6-11eb-9037-01aa75ed71a1.0019.02/DOC_2#E0002)).
+As operações de UAS na categoria «específica» devem obedecer aos requisitos operacionais aplicáveis estabelecidos no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0002)).
 
-3. As operações de UAS na categoria «certificada» devem obedecer aos requisitos operacionais aplicáveis estabelecidos no Regulamento de Execução (UE) n.º 923/2012, nos Regulamentos (UE) n.º 965/2012 ([^3^](http://publications.europa.eu/resource/cellar/9725b81e-f5d6-11eb-9037-01aa75ed71a1.0019.02/DOC_2#E0003)) e (UE) n.º 1332/2011 ([^4^](http://publications.europa.eu/resource/cellar/9725b81e-f5d6-11eb-9037-01aa75ed71a1.0019.02/DOC_2#E0004)) da Comissão.
+3. As operações de UAS na categoria «certificada» devem obedecer aos requisitos operacionais aplicáveis estabelecidos no Regulamento de Execução (UE) n.º 923/2012, nos Regulamentos (UE) n.º 965/2012 ([^3^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0003)) e (UE) n.º 1332/2011 ([^4^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0004)) da Comissão.

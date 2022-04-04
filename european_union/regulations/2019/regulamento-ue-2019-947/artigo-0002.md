@@ -70,4 +70,4 @@ As seguintes definições são igualmente aplicáveis:
 
 33) «Perímetro de segurança em relação ao solo»: uma área sobre a superfície terrestre, em torno do volume operacional, que é especificada para minimizar o risco para terceiros na superfície terrestre, no caso de a aeronave não tripulada sair do volume operacional;
 
-34) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, como definido no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9725b81e-f5d6-11eb-9037-01aa75ed71a1.0019.02/DOC_2#E0001)).
+34) «Noite»: as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino, como definido no Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0001)).

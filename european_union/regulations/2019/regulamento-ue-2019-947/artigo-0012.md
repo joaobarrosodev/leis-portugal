@@ -40,7 +40,7 @@ iv) medidas de [**►C1**](http://publications.europa.eu/resource/celex/32019R09
 
 v) locais em que a operação está autorizada a ter lugar e quaisquer outros locais de um Estado-Membro em conformidade com o artigo 13.º;
 
-vi) todos os documentos e registos relevantes para o tipo de operação e o tipo de eventos que devem ser comunicados além dos definidos no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9725b81e-f5d6-11eb-9037-01aa75ed71a1.0019.02/DOC_2#E0005)).
+vi) todos os documentos e registos relevantes para o tipo de operação e o tipo de eventos que devem ser comunicados além dos definidos no Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/fbab304b-b564-11ec-b6f4-01aa75ed71a1.0019.02/DOC_2#E0005)).
 
 5.
 
