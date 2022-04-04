@@ -144,11 +144,11 @@ d) Calcular o número de alarmes em percentagem do número de pessoas rastreadas
 
 O equipamento de raios X deve cumprir os requisitos específicos estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.3.1. Todos os equipamentos instalados a partir de 1 de janeiro de 2023, o mais tardar, a utilizar no rastreio da carga e do correio, bem como o correio e o material da transportadora aérea sujeitos a controlos de segurança em conformidade com o capítulo 6, devem ser equipamentos multivisão.
+12.3.1. Todos os equipamentos instalados a partir de 1 de janeiro de 2023, o mais tardar, a utilizar na União para o rastreio da carga e do correio, bem como do correio e do material da transportadora aérea sujeitos a controlos de segurança em conformidade com o capítulo 6, devem ser equipamentos multivisão.
 
-a) Equipamentos de raios-X de visão única instalados antes de 1 de janeiro de 2016, até 31 de dezembro de 2025, o mais tardar;
+a) equipamentos de raios-X de visão única instalados antes de 1 de janeiro de 2016, até 31 de dezembro de 2025, o mais tardar;
 
-b) Equipamentos de raios-X de visão única instalados a partir de 1 de janeiro de 2016, por um período máximo de dez anos a contar da data da respetiva instalação ou, o mais tardar, até 31 de dezembro de 2027, consoante o que ocorrer primeiro.
+b) equipamentos de raios-X de visão única instalados a partir de 1 de janeiro de 2016, por um período máximo de dez anos a contar da data da respetiva instalação ou, o mais tardar, até 31 de dezembro de 2027, consoante o que ocorrer primeiro.
 
 12.4.1.1. Os sistemas de deteção de explosivos (SDE) devem ser capazes de detetar e assinalar, por meio de um alarme, quantidades individuais especificadas e maiores de materiais explosivos contidos na bagagem ou noutras remessas.
 
@@ -348,7 +348,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/65a827b1-8e66-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/65a827b1-8e66-11ec-8c40-01aa75ed71a1.0019.02/DOC_1#E0030)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/c97a9d80-b506-11ec-b6f4-01aa75ed71a1.0021.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/c97a9d80-b506-11ec-b6f4-01aa75ed71a1.0021.02/DOC_1#E0030)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
