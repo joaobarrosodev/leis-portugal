@@ -1,8 +1,10 @@
 ###### Artigo 10.º — Medidas de higiene e de protecção individual
 
-1. As entidades patronais devem, em relação a todas as actividades quanto às quais existam riscos de contaminação por agentes cancerígenos ou mutagénicos, tomar medidas apropriadas com os seguintes objectivos:
+1.
 
-a) Impedir que os trabalhadores comam, bebam e fumem nas zonas de trabalho onde se verifique risco de contaminação por agentes cancerígenos ou mutagénicos;
+As entidades patronais devem, em relação a todas as atividades quanto às quais existam riscos de contaminação por agentes cancerígenos, mutagénicos ou por substâncias tóxicas para a reprodução, tomar medidas apropriadas com os seguintes objetivos:
+
+a) Impedir que os trabalhadores comam, bebam e fumem nas zonas de trabalho onde se verifique risco de contaminação por agentes cancerígenos, mutagénicos ou por substâncias tóxicas para a reprodução;
 
 b) Fornecer aos trabalhadores vestuário de protecção adequado ou qualquer outro vestuário especial adequado;
 

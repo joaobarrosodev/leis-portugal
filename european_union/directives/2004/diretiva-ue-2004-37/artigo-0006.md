@@ -2,9 +2,9 @@
 
 Se os resultados da avaliação referida no n.º 2 do artigo 3.º revelarem um risco para a segurança ou a saúde dos trabalhadores, as entidades patronais devem colocar à disposição das autoridades responsáveis, a seu pedido, informações adequadas sobre:
 
-a) As actividades e/ou processos industriais realizados, incluindo os motivos de utilização de agentes cancerígenos ou mutagénicos;
+a) As atividades e/ou processos industriais realizados, incluindo os motivos de utilização de agentes cancerígenos, mutagénicos ou de substâncias tóxicas para a reprodução;
 
-b) As quantidades fabricadas ou utilizadas de substâncias ou [**►M1**](http://publications.europa.eu/resource/celex/32014L0027) misturas**◄** que contenham agentes cancerígenos ou mutagénicos;
+b) As quantidades fabricadas ou utilizadas de substâncias ou misturas que contenham agentes cancerígenos, mutagénicos ou substâncias tóxicas para a reprodução;
 
 c) O número de trabalhadores expostos;
 

@@ -8,7 +8,7 @@
 
 4. Processo do ácido forte durante o fabrico do álcool isopropílico.
 
-5. Trabalhos susceptíveis de provocar a exposição a pó de madeira de folhosas ([^4^](http://publications.europa.eu/resource/cellar/9f817d4d-eb82-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0004)).
+5. Trabalhos susceptíveis de provocar a exposição a pó de madeira de folhosas ([^4^](http://publications.europa.eu/resource/cellar/ea141693-bab3-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0004)).
 
 6. Trabalhos que impliquem a [**►C2**](http://publications.europa.eu/resource/celex/32017L2398R%2802%29) exposição a poeira de sílica cristalina respirável resultante**◄** de um processo de trabalho.
 
