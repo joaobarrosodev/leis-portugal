@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-30 | Portaria n.º 128/2009 |
 | 2011-04-19 | Portaria n.º 164/2011 |
 | 2014-01-30 | Portaria n.º 378-H/2013 |
+| 2022-04-05 | Portaria n.º 136/2022 |

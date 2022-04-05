@@ -14,6 +14,10 @@ c) Cujos cônjuges ou pessoas com quem vivam em união de facto se encontrem igu
 
 d) Vítimas de violência doméstica.
 
+e) Beneficiários de proteção temporária ou refugiados;
+
+f) Abrangidos pela medida Apoio ao Reforço de Emergência de Equipamentos Sociais e de Saúde.
+
 4 - São equiparados a desempregados, para efeitos da aplicação da presente medida, os trabalhadores com contrato de trabalho suspenso com fundamento no não pagamento pontual da retribuição, inscritos no IEFP, I. P..
 
 5 - Considera-se que o tempo de inscrição no IEFP, I. P., não é prejudicado:
@@ -21,6 +25,8 @@ d) Vítimas de violência doméstica.
 a) Pela frequência de estágio profissional, formação profissional ou outra medida ativa de emprego, com exceção das medidas de apoio direto à contratação ou que visem a criação do próprio emprego;
 
 b) Pela existência de registos de remunerações na segurança social por períodos não superiores a 15 dias, desde que no total não excedam 70 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 136/2022 - Diário da República n.º 66/2022, Série I de 2022-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/136-2022-181532140), em vigor a partir de 2022-04-05, produz efeitos a partir de 2022-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 20-B/2014 - Diário da República n.º 21/2014, 1º Suplemento, Série I de 2014-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/20-b-2014-398490), em vigor a partir de 2014-01-31
 

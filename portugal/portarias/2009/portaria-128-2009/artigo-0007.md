@@ -6,13 +6,17 @@
 
 3 - O beneficiário que tenha prestado trabalho a qualquer título, com exceção do trabalho voluntário, à entidade promotora nos doze meses anteriores à apresentação da candidatura não pode ser afeto a projeto de trabalho socialmente necessário organizado por esta.
 
-4 - O mesmo beneficiário não pode ser afeto a projetos sucessivos promovidos pela mesma entidade no âmbito de novos contratos celebrados na sequência de novas candidaturas.
+4 - Excecionam-se do disposto no número anterior os destinatários que tenham estado integrados nos projetos abrangidos pela medida Apoio ao Reforço de Emergência de Equipamentos Sociais e de Saúde, ao abrigo da Portaria n.º 82-C/2020, de 31 de março, na sua atual redação.
 
-5 - Consideram-se projetos sucessivos, para efeitos do disposto do número anterior, aqueles em que o novo contrato com o mesmo beneficiário é celebrado no prazo de 90 dias consecutivos contados a partir do termo do contrato anterior.
+5 - O mesmo beneficiário não pode ser afeto a projetos sucessivos promovidos pela mesma entidade no âmbito de novos contratos celebrados na sequência de novas candidaturas.
 
-6 - A possibilidade de celebração de novo contrato entre o mesmo beneficiário e a mesma entidade, nos termos dos n.os 4 e 5, apenas é admitida quando não exista outra alternativa em termos de processo de inserção, na perspetiva da entidade e do beneficiário.
+6 - Consideram-se projetos sucessivos, para efeitos do disposto do número anterior, aqueles em que o novo contrato com o mesmo beneficiário é celebrado no prazo de 90 dias consecutivos contados a partir do termo do contrato anterior.
 
-7- A existência de oferta de emprego conveniente ou de formação profissional adequada tem prioridade sobre o exercício de trabalho socialmente necessário.
+7 - A possibilidade de celebração de novo contrato entre o mesmo beneficiário e a mesma entidade, nos termos dos n.os 4 e 5, apenas é admitida quando não exista outra alternativa em termos de processo de inserção, na perspetiva da entidade e do beneficiário.
+
+8- A existência de oferta de emprego conveniente ou de formação profissional adequada tem prioridade sobre o exercício de trabalho socialmente necessário.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 136/2022 - Diário da República n.º 66/2022, Série I de 2022-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/136-2022-181532140), em vigor a partir de 2022-04-05, produz efeitos a partir de 2022-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 378-H/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/378-h-2013-164429), em vigor a partir de 2014-01-30
 
