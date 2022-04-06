@@ -52,8 +52,8 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 2 - | Estrutura e níveis das taxas |
 | Secção 1 - | Taxa normal |
 | Secção 2 - | Taxas reduzidas |
+| Secção 2-A - | Situações excecionais |
 | Secção 3 - | Disposições específicas |
-| Capítulo 4 - | Disposições específicas aplicáveis até à introdução do regime definitivo |
 | Capítulo 5 - | Disposições temporárias |
 | TÍTULO - | IX ISENÇÕES |
 | Capítulo 1 - | Disposições gerais |
@@ -148,7 +148,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 3 - | Transposição e entrada em vigor |
 | ANEXO I - | LISTA DAS ACTIVIDADES A QUE SE REFERE O TERCEIRO PARÁGRAFO DO N.º 1 DO ARTIGO 13.º |
 | ANEXO II - | LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE A ALÍNEA C) DO PRIMEIRO PARÁGRAFO DO ARTIGO 58.º |
-| ANEXO III - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE PODEM APLICAR AS TAXAS REDUZIDAS PREVISTAS NO ARTIGO 98.º |
+| ANEXO III - | LISTA DAS ENTREGAS DE BENS E PRESTAÇÕES DE SERVIÇOS A QUE SE PODEM APLICAR AS TAXAS REDUZIDAS E A ISENÇÃO COM DIREITO À DEDUÇÃO DO IVA PREVISTAS NO ARTIGO 98.º |
 | ANEXO IV - | LISTA DOS SERVIÇOS A QUE SE REFERE O ARTIGO 106.º |
 | ANEXO V - | CATEGORIAS DE BENS ABRANGIDAS PELOS REGIMES DE ENTREPOSTOS NÃO ADUANEIROS PREVISTOS NO N.º 2 DO ARTIGO 160.º |
 | ANEXO VI - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE REFERE A ALÍNEA D) DO N.º 1 DO ARTIGO 199.º |

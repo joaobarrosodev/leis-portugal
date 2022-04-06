@@ -35,3 +35,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-11-26 | DIRETIVA (UE) 2020/1756 |
 | 2020-12-12 | DIRETIVA (UE) 2020/2020 DO CONSELHO de 7 de dezembro de 2020 |
 | 2021-07-01 | M17 e mais 2 atos |
+| 2022-04-06 | DIRETIVA (UE) 2022/542 DO CONSELHO de 5 de abril de 2022 |

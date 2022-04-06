@@ -6,7 +6,7 @@ Os Estados-Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^3^](http://publications.europa.eu/resource/cellar/f1224182-d8e0-11eb-895a-01aa75ed71a1.0019.02/DOC_2#E0004)), 83/181/CEE ([^4^](http://publications.europa.eu/resource/cellar/f1224182-d8e0-11eb-895a-01aa75ed71a1.0019.02/DOC_2#E0005)) e 2006/79/CE ([^5^](http://publications.europa.eu/resource/cellar/f1224182-d8e0-11eb-895a-01aa75ed71a1.0019.02/DOC_2#E0006)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^4^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0005)), 83/181/CEE ([^5^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0006)) e 2006/79/CE ([^6^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
