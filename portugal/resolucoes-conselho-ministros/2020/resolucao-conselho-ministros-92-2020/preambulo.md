@@ -16,15 +16,13 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, dos artigos 44.º e 46.º do Código do Procedimento Administrativo, aprovado em anexo ao Decreto-Lei n.º 4/2015, de 7 de janeiro, do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa relativa à aquisição de doses de tratamento do medicamento Veklury, com a denominação comum internacional Remdesivir, para os anos de 2021, 2022 e 2023, até ao montante global máximo de (euro) 19 458 000.
+1 - Autorizar a realização da despesa relativa à aquisição de doses de tratamento do medicamento Veklury, com a denominação comum internacional Remdesivir, para os anos de 2021 e 2022, até ao montante máximo de (euro) 19 458 000,00.
 
 2 - Determinar que os encargos com a despesa referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes:
 
 a) 2021 - (euro) 17 825 460,00;
 
-b) 2022 - (euro) 0;
-
-c) 2023 - (euro) 1 632 540.
+b) 2022 - (euro) 1 632 540,00.
 
 3 - Estabelecer que o montante fixado no número anterior em cada ano económico pode ser acrescido do saldo apurado no ano que lhe antecede.
 
@@ -35,3 +33,5 @@ c) 2023 - (euro) 1 632 540.
 6 - Delegar, com faculdade de subdelegação, no membro do Governo responsável pela área da saúde a competência para a prática de todos os atos a realizar no âmbito da presente resolução, incluindo a celebração de contrato específico, em representação do Estado Português, ao abrigo do contrato-quadro de aquisições conjuntas firmado entre a Comissão Europeia e o grupo farmacêutico Gilead Sciences, no dia 7 de outubro de 2020.
 
 7 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 37/2022 - Diário da República n.º 66/2022, Série I de 2022-04-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/37-2022-181532138), em vigor a partir de 2022-04-09
