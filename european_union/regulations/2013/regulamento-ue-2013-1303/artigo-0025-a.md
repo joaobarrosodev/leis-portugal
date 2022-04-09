@@ -6,6 +6,16 @@ Os pedidos de alteração da taxa de cofinanciamento devem ser apresentados de a
 
 Antes de apresentar o primeiro pedido de pagamento do exercício contabilístico com início em 1 de julho de 2021, os Estados-Membros notificam o quadro a que se refere o artigo 96.º, n.º 2, alínea d), subalínea ii), confirmando a taxa de cofinanciamento aplicável durante o exercício contabilístico que encerra em 30 de junho de 2020 no que respeita às prioridades abrangidas pelo aumento temporário para 100 %.
 
+1.-A Em derrogação do disposto no artigo 60.º, n.º 1, e no artigo 120.º, n.º 3, primeiro e quarto parágrafos, pode ser aplicada uma taxa de cofinanciamento de 100 % às despesas declaradas nos pedidos de pagamento para o exercício contabilístico com início a 1 de julho de 2021 e termo a 30 de junho de 2022 no que diz respeito a um ou mais eixos prioritários de um programa apoiado pelo FEDER, pelo FSE ou pelo Fundo de Coesão.
+
+Em derrogação do disposto no artigo 30.º, n.^os^ 1 e 2, e do artigo 96.º, n.º 10, a aplicação da taxa de cofinanciamento de 100 % não requer uma decisão da Comissão que aprove uma alteração do programa. O Estado-Membro notifica os quadros financeiros revistos à Comissão, após aprovação pelo comité de acompanhamento. A taxa de cofinanciamento de 100 % só é aplicável se os quadros financeiros forem notificados à Comissão antes da apresentação do último pedido de pagamento intercalar para o exercício contabilístico com início em 1 de julho de 2021 e termo em 30 de junho de 2022, nos termos do artigo 135.º, n.º 2.
+
+O total dos pagamentos adicionais resultantes da aplicação da taxa de cofinanciamento de 100 % não pode exceder cinco mil milhões de EUR em 2022 e mil milhões de EUR em 2023.
+
+A Comissão efetua pagamentos intercalares aplicando a taxa de cofinanciamento aplicável aos eixos prioritários em causa antes da notificação a que se refere o segundo parágrafo. Em derrogação do disposto no artigo 135.º, n.º 5, a Comissão efetua os pagamentos adicionais resultantes da aplicação da taxa de cofinanciamento de 100 % após a receção de todos os pedidos finais de pagamento intercalar para o exercício contabilístico de 2021-2022, se necessário numa base proporcional para respeitar os limites máximos fixados no terceiro parágrafo.
+
+Em derrogação do disposto no artigo 139.º, n.º 7, os montantes remanescentes resultantes da aplicação da taxa de cofinanciamento de 100 % que, para respeitar os limites máximos fixados no terceiro parágrafo, não possam ser pagos na sequência da aprovação das contas, são pagos em 2024 ou posteriormente.
+
 2. Em resposta ao surto de COVID-19, os recursos disponíveis para a programação do objetivo de Investimento no Crescimento e no Emprego de 2020 podem, a pedido de um Estado-Membro, ser transferidos entre o FEDER, o FSE e o Fundo de Coesão, independentemente das percentagens referidas no artigo 92.º, n.º 1, alíneas a) a d).
 
 Para efeitos dessas transferências, não são aplicáveis os requisitos estabelecidos no artigo 92.º, n.º 4.
@@ -40,4 +50,4 @@ Em derrogação do disposto no Regulamento (UE) n.º 1305/2013, esse apoio pode 
 
 12. Para efeitos do artigo 127.º, n.º 1, segundo parágrafo, o surto de COVI-19 constitui um caso devidamente justificado, que as autoridades de auditoria podem invocar com base no seu juízo profissional para utilizar um método de amostragem não estatística para o exercício contabilístico com início a 1 de julho de 2019 e termo a 30 de junho de 2020.
 
-13. Para efeitos da aplicação do artigo 30.º, n.º 1, alínea f), do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/b8adcea7-5ff0-11eb-8146-01aa75ed71a1.0020.02/DOC_1#E0020)), a condição de essas dotações serem destinadas ao mesmo objetivo não é aplicável às transferências referidas nos n.^os^ 2 e 3 do presente artigo.
+13. Para efeitos da aplicação do artigo 30.º, n.º 1, alínea f), do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/1c2da1fa-c554-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0020)), a condição de essas dotações serem destinadas ao mesmo objetivo não é aplicável às transferências referidas nos n.^os^ 2 e 3 do presente artigo.
