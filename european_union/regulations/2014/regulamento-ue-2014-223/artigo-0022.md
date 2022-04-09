@@ -9,3 +9,5 @@
 4. No caso de alteração de um programa operacional, a despesa que se tornou elegível em virtude dessa alteração só é elegível a partir da data de apresentação do pedido de alteração pelo Estado-Membro à Comissão.
 
 Em derrogação do disposto no primeiro parágrafo, as despesas relativas a operações destinadas a promover o reforço da capacidade de resposta a situações de crise para fazer face ao surto de COVID-19 são elegíveis a partir de 1 de fevereiro de 2020.
+
+Em derrogação do disposto no primeiro parágrafo, as despesas relativas a operações destinadas a fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia são elegíveis a partir de 24 de fevereiro de 2022.
