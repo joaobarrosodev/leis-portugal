@@ -32,11 +32,11 @@ g) (Regovada).
 
 2 - No caso dos projetos promovidos por PME com investimento elegível inferior a 15 milhões de euros, o montante do incentivo calculado nos termos do n.º 1, é dividido em duas componentes iguais, 50 % não reembolsável e 50 % reembolsável.
 
-3 - Em qualquer situação a taxa de incentivo não pode ser superior a 75 %, nem exceder as taxas máximas expressas em equivalente de subvenção bruta (ESB) conforme mapa de auxílios com finalidade regional 2014-2020 aprovado pela Comissão Europeia (Auxilio Estatal n.º SA 38571), sendo que o ajustamento, quando necessário, é efetuado na componente não reembolsável.
+3 - Em qualquer situação a taxa de incentivo não pode ser superior a 75 % nem exceder as taxas máximas expressas em equivalente de subvenção bruta (ESB) conforme mapa de auxílios com finalidade regional 2022-2027 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752), sendo que o ajustamento, quando necessário, é efetuado na componente não reembolsável.
 
 4- São concedidos ao abrigo do regime de auxílios de minimis:
 
-a) Os incentivos a projetos localizados nos concelhos da região da NUTS II de Lisboa que não estão previstos no mapa de auxílios com finalidade regional 2014-2020 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 38571);
+a) Os incentivos a projetos localizados nas partes da região NUTS III do Algarve e da Área Metropolitana de Lisboa que não estão previstos no mapa de auxílios com finalidade regional 2022-2027 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 100752);
 
 b) Nos projetos promovidos por Não PME, os incentivos relativos às despesas elegíveis previstas na alínea c) do n.º 1 do artigo seguinte.
 
@@ -47,6 +47,8 @@ a) Em 10 p.p. se a formação for dada a trabalhadores com deficiência ou desfa
 b) Em 10 p.p. se o incentivo for concedido a médias empresas e em 20 p.p. se for concedido a micro e pequenas empresas.
 
 6- O incentivo a conceder, nos projetos no âmbito do vale empreendedorismo, é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 75%.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 137/2022 - Diário da República n.º 70/2022, Série I de 2022-04-08](https://diariodarepublica.pt/dr/detalhe/portaria/137-2022-181830001), em vigor a partir de 2022-04-09, produz efeitos a partir de 2022-04-09
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
