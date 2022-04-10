@@ -1,3 +1,3 @@
-###### Artigo 7.º — Falta ou impedimento do administrador
+###### Artigo 7.º — Republicação
 
-O regulamento deve prever e regular o exercício das funções de administração na falta ou impedimento do administrador ou de quem a título provisório desempenhe as funções deste.
+É republicado em anexo à presente lei, da qual faz parte integrante, o Decreto-Lei n.º 268/94, de 25 de outubro, na sua redação atual.

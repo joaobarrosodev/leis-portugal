@@ -14,31 +14,11 @@
 
 [Artigo 6.º — Alteração ao Código do Notariado](artigo-0006.md)
 
-[Artigo 1.º — Deliberações da assembleia de condóminos](artigo-0001-2.md)
+[Artigo 7.º — Republicação](artigo-0007.md)
 
-[Artigo 1.º-A — Assembleia de condóminos por meios de comunicação à distância](artigo-0001-a.md)
+[Artigo 8.º — Produção de efeitos](artigo-0008.md)
 
-[Artigo 2.º — Documentos e notificações relativos ao condomínio](artigo-0002-2.md)
-
-[Artigo 3.º — Informação](artigo-0003-2.md)
-
-[Artigo 4.º — Fundo comum de reserva](artigo-0004-2.md)
-
-[Artigo 5.º — Atualização do seguro](artigo-0005-2.md)
-
-[Artigo 6.º — Dívidas por encargos de condomínio](artigo-0006-2.md)
-
-[Artigo 7.º — Falta ou impedimento do administrador](artigo-0007.md)
-
-[Artigo 8.º — Publicitação das regras de segurança](artigo-0008.md)
-
-[Artigo 9.º — Dever de informação a terceiros](artigo-0009.md)
-
-[Artigo 7.º — Republicação](artigo-0007-2.md)
-
-[Artigo 8.º — Produção de efeitos](artigo-0008-2.md)
-
-[Artigo 9.º — Entrada em vigor](artigo-0009-2.md)
+[Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
 [Artigo 10.º — Obrigação de constituição da propriedade horizontal e de obtenção da licença de utilização](artigo-0010.md)
 

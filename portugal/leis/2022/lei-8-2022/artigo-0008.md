@@ -1,3 +1,3 @@
-###### Artigo 8.º — Publicitação das regras de segurança
+###### Artigo 8.º — Produção de efeitos
 
-O administrador deve assegurar a publicitação das regras respeitantes à segurança do edifício ou conjunto de edifícios, designadamente à dos equipamentos de uso comum.
+A alteração ao artigo 1437.º do Código Civil é imediatamente aplicável aos processos judiciais em que seja discutida a regularidade da representação do condomínio, devendo ser encetados os procedimentos necessários para que esta seja assegurada pelo respetivo administrador.

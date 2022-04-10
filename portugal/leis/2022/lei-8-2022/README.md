@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2022-01-10 | Lei n.º 8/2022 |
+| 2022-04-10 | Declaração de Retificação n.º 5/2022 |
