@@ -4,4 +4,8 @@
 
 2 - Cada condómino contribui para esse fundo com uma quantia correspondente a, pelo menos, 10% da sua quota-parte nas restantes despesas do condomínio.
 
-3 - O fundo comum de reserva deve ser depositado em instituição bancária, competindo à assembleia de condóminos a respectiva administração.
+3 - No caso de, por deliberação da assembleia, o fundo comum de reserva ser utilizado para fim diverso do indicado no n.º 1, os condóminos devem assegurar o pagamento, no prazo máximo de 12 meses a contar da deliberação, da quotização extraordinária necessária à reposição do montante utilizado, aplicando-se o disposto no artigo 6.º no caso de não cumprimento dessa obrigação.
+
+4 - O fundo comum de reserva deve ser depositado em instituição bancária, competindo à assembleia de condóminos a respectiva administração.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 8/2022 - Diário da República n.º 6/2022, Série I de 2022-01-10](https://diariodarepublica.pt/dr/detalhe/lei/8-2022-177350573), em vigor a partir de 2022-04-10

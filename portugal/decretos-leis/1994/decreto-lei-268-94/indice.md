@@ -4,6 +4,8 @@
 
 [Artigo 1.º — Deliberações da assembleia de condóminos](artigo-0001.md)
 
+[Artigo 1.º-A — Assembleia de condóminos por meios de comunicação à distância](artigo-0001-a.md)
+
 [Artigo 2.º — Documentos e notificações relativos ao condomínio](artigo-0002.md)
 
 [Artigo 3.º — Informação](artigo-0003.md)
