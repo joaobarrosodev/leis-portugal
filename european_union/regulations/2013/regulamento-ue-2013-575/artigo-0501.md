@@ -18,6 +18,6 @@ Para efeitos do presente artigo, entende-se por:
 
 a) A posição em risco sobre uma PME é incluída na categoria «carteira de retalho», ou «empresas», ou «posições garantidas por hipotecas sobre bens imóveis»;
 
-b) Uma PME é definida nos termos da Recomendação 2003/361/CE da Comissão ([^29^](http://publications.europa.eu/resource/cellar/8b511bae-327a-11ec-bd8e-01aa75ed71a1.0020.02/DOC_2#E0030)), de entre os critérios enumerados no artigo 2.º do anexo dessa recomendação, só é tido em conta o volume de negócios anual;
+b) Uma PME é definida nos termos da Recomendação 2003/361/CE da Comissão ([^29^](http://publications.europa.eu/resource/cellar/5afd2f84-e8cb-11ec-a534-01aa75ed71a1.0008.03/DOC_1#E0030)), de entre os critérios enumerados no artigo 2.º do anexo dessa recomendação, só é tido em conta o volume de negócios anual;
 
 c) As instituições tomam medidas razoáveis para determinar de forma correta E* e obter as informações exigidas na alínea b).

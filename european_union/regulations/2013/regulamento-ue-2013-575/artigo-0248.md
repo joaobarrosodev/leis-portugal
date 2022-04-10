@@ -10,7 +10,17 @@ b) O valor da posição em risco de uma posição de titularização extrapatrim
 
 c) O valor da posição em risco para o risco de crédito de contraparte de uma posição de titularização que resulte de um instrumento derivado enumerado no anexo II é determinado nos termos do capítulo 6;
 
-d) As instituições cedentes podem deduzir do valor da posição em risco de uma posição de titularização a que seja atribuído um ponderador de risco de 1 250 %, nos termos da subsecção 3, ou que seja deduzido aos fundos próprios principais de nível 1, nos termos do artigo 36.º, n.º 1, alínea k), o montante dos ajustamentos para risco de crédito específico sobre as posições em risco subjacentes nos termos do artigo 110.º, e quaisquer descontos não reembolsáveis no preço de compra associados a essas posições em risco subjacentes na medida em que tais descontos tenham causado a redução dos fundos próprios.
+d) As instituições cedentes podem deduzir do valor da posição em risco de uma posição de titularização a que seja atribuído um ponderador de risco de 1 250 %, nos termos da subsecção 3, ou que seja deduzido aos fundos próprios principais de nível 1, nos termos do artigo 36.º, n.º 1, alínea k), o montante dos ajustamentos para risco de crédito específico sobre as posições em risco subjacentes nos termos do artigo 110.º, e quaisquer descontos não reembolsáveis no preço de compra associados a essas posições em risco subjacentes na medida em que tais descontos tenham causado a redução dos fundos próprios;
+
+e) o valor da posição em risco do spread em excesso sintético deve incluir os seguintes elementos, conforme aplicável:
+
+i) quaisquer rendimentos das posições em risco titularizadas já reconhecidas pela instituição cedente na sua demonstração de resultados ao abrigo das normas contabilísticas aplicáveis que a instituição cedente tenha contratualmente designado para a transação como spread em excesso sintético e que ainda esteja disponível para absorver perdas,
+
+ii) qualquer spread em excesso sintético que tenha sido contratualmente designado pela instituição cedente em qualquer período anterior e que ainda esteja disponível para absorver perdas,
+
+iii) qualquer spread em excesso sintético que tenha sido contratualmente designado pela instituição cedente para o período em curso e que ainda esteja disponível para absorver perdas,
+
+iv) qualquer spread em excesso sintético contratualmente designado pela instituição cedente para períodos futuros.
 
 A EBA elabora projetos de normas técnicas de regulamentação para especificar em que consiste um método adequadamente prudente para medir o montante da parte não utilizada, a que se refere o primeiro parágrafo, alínea b).
 
@@ -27,3 +37,9 @@ A instituição pode também reconhecer uma sobreposição entre os requisitos d
 Para efeitos do presente número, considera-se que duas posições são sobrepostas quando se compensam entre si, de tal forma que a instituição pode evitar as perdas resultantes de uma posição cumprindo as obrigações exigidas na outra posição.
 
 3. Caso o artigo 270.º-C, alínea d), seja aplicável a posições num ABCP, a instituição pode utilizar o ponderador de risco atribuído a uma facilidade de liquidez a fim de calcular o montante da posição ponderada pelo risco para o ABCP, desde que a facilidade de liquidez cubra 100 % do ABCP emitido pelo programa ABCP e que a facilidade de liquidez tenha o mesmo grau de prioridade que o ABCP, de tal forma que constituam uma posição sobreposta. A instituição notifica as autoridades competentes se tiver aplicado o disposto no presente número. Para efeitos da determinação da cobertura de 100 % estabelecida no presente número, a instituição pode ter em conta outras facilidades de liquidez no programa ABCP, desde que constituam uma posição sobreposta relativamente ao ABCP.
+
+4. A EBA elabora projetos de normas técnicas de regulamentação para especificar a forma como as instituições cedentes determinam o valor da posição em risco a que se refere o n.º 1, alínea e), tendo em conta as perdas relevantes que se prevê virem a ser cobertas pelo spread em excesso sintético.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 10 de outubro de 2021.
+
+É delegado na Comissão o poder de completar o presente regulamento através da adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

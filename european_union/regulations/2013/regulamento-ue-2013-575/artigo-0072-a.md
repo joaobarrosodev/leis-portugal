@@ -16,7 +16,7 @@ a) Depósitos cobertos;
 
 b) Depósitos à ordem e depósitos a curto prazo com prazo de vencimento inicial inferior a um ano;
 
-c) A parte dos depósitos elegíveis das pessoas singulares e das micro, pequenas e médias empresas que exceda o nível de cobertura a que se refere o artigo 6.º da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8b511bae-327a-11ec-bd8e-01aa75ed71a1.0020.02/DOC_2#E0018));
+c) A parte dos depósitos elegíveis das pessoas singulares e das micro, pequenas e médias empresas que exceda o nível de cobertura a que se refere o artigo 6.º da Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/5afd2f84-e8cb-11ec-a534-01aa75ed71a1.0008.03/DOC_1#E0018));
 
 d) Os depósitos que seriam depósitos elegíveis das pessoas singulares e das micro, pequenas e médias empresas não fora o facto de terem sido efetuados através de sucursais situadas fora da União de instituições estabelecidas na União;
 
@@ -30,7 +30,7 @@ h) Passivos perante instituições, excluindo passivos perante entidades que fa�
 
 i) Passivos com prazo de vencimento residual inferior a sete dias, devidos:
 
-i) a sistemas ou a operadores de sistemas designados nos termos da Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8b511bae-327a-11ec-bd8e-01aa75ed71a1.0020.02/DOC_2#E0019));
+i) a sistemas ou a operadores de sistemas designados nos termos da Diretiva 98/26/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/5afd2f84-e8cb-11ec-a534-01aa75ed71a1.0008.03/DOC_1#E0019));
 
 ii) a participantes num sistema designado nos termos da Diretiva 98/26/CE, e decorrentes da participação num sistema desse tipo; ou
 
