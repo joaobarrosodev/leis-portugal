@@ -21,3 +21,5 @@
 [Artigo 9.º — Alteração ao Decreto-Lei n.º 266/2012, de 28 de dezembro](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)

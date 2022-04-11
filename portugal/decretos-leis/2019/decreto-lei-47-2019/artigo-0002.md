@@ -1,10 +1,10 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - Os destinatários da informação económica e financeira gerada pelo MAP são os membros dos órgãos de administração de sociedades não financeiras com sede em Portugal, sujeitas à apresentação do Anexo A no âmbito da informação empresarial simplificada (IES), e que sejam micro, pequenas e médias empresas ou empresas de pequena-média capitalização, sem prejuízo do disposto no número seguinte.
+1 - Os destinatários da informação económica e financeira gerada pelo MAP são os membros dos órgãos de administração de sociedades não financeiras com sede em Portugal, sujeitas à apresentação do anexo A no âmbito da informação empresarial simplificada (IES), sem prejuízo do disposto no número seguinte.
 
 2 - Excluem-se do âmbito de aplicação do presente decreto-lei:
 
-a) Sociedades abertas;
+a) (Revogada.)
 
 b) Empresas que integram a secção K da classificação portuguesa de atividades económicas (CAE);
 
@@ -12,4 +12,6 @@ c) Empresas incluídas na CAE 70100;
 
 d) Entidades do setor público;
 
-e) Empresas que não evidenciem sinais de atividade relevante no período em análise.
+e) (Revogada.)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547), em vigor a partir de 2022-04-11
