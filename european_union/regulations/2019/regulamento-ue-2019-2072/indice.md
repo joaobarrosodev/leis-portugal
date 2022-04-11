@@ -50,15 +50,13 @@
 
 [Lista de diretivas e anexos](anexo-i/lista-de-diretivas-e-anexos.md)
 
-[ANEXO II](anexo-ii/anexo.md)
+## ANEXO II
 
-#### PARTE A
+[Lista de pragas de quarentena da União e respetivos códigos atribuídos pela OEPP](anexo-ii/lista-de-pragas-de-quarentena-da-uniao-e-respetivos-codigos.md)
 
-[PRAGAS CUJA OCORRÊNCIA NO TERRITÓRIO DA UNIÃO NÃO É CONHECIDA](anexo-ii/pragas-cuja-ocorrencia-no-territorio-da-uniao-nao-e-conhecid.md)
+[PARTE A](anexo-ii/parte-a.md)
 
-#### PARTE B
-
-[PRAGAS CUJA OCORRÊNCIA NO TERRITÓRIO DA UNIÃO É CONHECIDA](anexo-ii/pragas-cuja-ocorrencia-no-territorio-da-uniao-e-conhecida.md)
+[PARTE B](anexo-ii/parte-b.md)
 
 ## ANEXO III
 
@@ -116,6 +114,10 @@
 
 [RNQP relativas a vegetais destinados à plantação de Humulus lupulus, com exceção de sementes](anexo-iv/rnqp-relativas-a-vegetais-destinados-a-plantacao-de-humulus.md)
 
+#### PARTE M
+
+[RNQP relativas a material de propagação de fruteiras e a fruteiras destinadas à produção de frutos de Actinidia Lindl., com exceção de sementes](anexo-iv/rnqp-relativas-a-material-de-propagacao-de-fruteiras-e-a-fru.md)
+
 ## ANEXO V
 
 [Medidas para impedir a presença de RNQP em vegetais específicos para plantação](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-especifi.md)
@@ -160,6 +162,10 @@
 
 [Medidas para impedir a presença de RNQP em vegetais para plantação de Humulus lupulus L., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-para-pla.md)
 
+#### PARTE K
+
+[Medidas para impedir a presença de RNQP em material de propagação de fruteiras e em fruteiras destinadas à produção de frutos de Actinidia Lindl., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa-3.md)
+
 ## ANEXO VI
 
 [Lista de vegetais, produtos vegetais e outros objetos cuja introdução na União a partir de determinados países terceiros é proibida](anexo-vi/lista-de-vegetais-produtos-vegetais-e-outros-objetos-cuja-in.md)
@@ -190,7 +196,7 @@
 
 #### PARTE B
 
-[Lista dos códigos NC dos vegetais, bem como dos respetivos países terceiros de origem ou de expedição, para os quais, nos termos do n.º 73 do Regulamento (UE) 2016/2031, são exigidos certificados fitossanitários para a sua introdução no território da União](anexo-xi/lista-dos-codigos-nc-dos-vegetais-bem-como-dos-respetivos-pa.md)
+[Lista dos vegetais, bem como dos respetivos países terceiros de origem ou de expedição, para os quais, nos termos do artigo 73.º do Regulamento (UE) 2016/2031, são exigidos certificados fitossanitários para a sua introdução no território da União](anexo-xi/lista-dos-vegetais-bem-como-dos-respetivos-paises-terceiros.md)
 
 #### PARTE C
 
@@ -210,6 +216,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4b179d79-67f5-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/5f1ecedb-d0c2-11ec-a95f-01aa75ed71a1.0016.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4b179d79-67f5-11ec-9136-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Estado-Membro incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^2^](http://publications.europa.eu/resource/cellar/5f1ecedb-d0c2-11ec-a95f-01aa75ed71a1.0016.02/DOC_1#src.E0005)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente anexo, as referências ao Estado-Membro incluem o Reino Unido no que diz respeito à Irlanda do Norte.

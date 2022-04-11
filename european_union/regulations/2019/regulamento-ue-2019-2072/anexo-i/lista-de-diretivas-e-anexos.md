@@ -22,8 +22,8 @@ ANEXO IV, parte I RNQP relativas a material de propagação e de plantação de 
 
 ANEXO IV, parte J (RNQP relativas a material de propagação de fruteiras e de fruteiras destinadas à produção de frutos) Diretiva 2008/90/CE
 
-ANEXO XIII, ponto 4 Sementes de cereais Diretiva 66/402/CEE
+[**►M9**](http://publications.europa.eu/resource/celex/32021R2285) ANEXO XIII, ponto 5 Sementes de cereais **◄** Diretiva 66/402/CEE
 
-Anexo XIII, ponto 5 Sementes de espécies hortícolas Diretiva 2002/55/CE
+[**►M9**](http://publications.europa.eu/resource/celex/32021R2285) ANEXO XIII, ponto 6 Sementes de espécies hortícolas **◄** Diretiva 2002/55/CE
 
-ANEXO XIII, ponto 6 Sementes de espécies oleaginosas e fibrosas Diretiva 2002/57/CE
+[**►M9**](http://publications.europa.eu/resource/celex/32021R2285) ANEXO XIII, ponto 9 Sementes de espécies oleaginosas e fibrosas **◄** Diretiva 2002/57/CE

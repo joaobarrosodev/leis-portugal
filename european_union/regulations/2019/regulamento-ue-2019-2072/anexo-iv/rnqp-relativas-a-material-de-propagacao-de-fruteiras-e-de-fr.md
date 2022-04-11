@@ -44,6 +44,9 @@
 | *Phytophthora cryptogea* Pethybridge & Lafferty [PHYTCR] | *Pistacia vera* L. | 0 % |
 | *Phytophthora fragariae* C.J. Hickman [PHYTFR] | Vegetais para plantação, com exceção de sementes *Fragaria* L. | 0 % |
 | *Phytophthora nicotianae* var. *parasitica* (Dastur) Waterhouse [PHYTNP] | *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. | 0 % |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |  |
+| *Phytophthora ramorum* (isolados UE) Werres, De Cock & Man in 't Veld [PHYTRA] | Vegetais para plantação, com exceção de pólen e de sementes *Castanea sativa* Mill., *Vaccinium* L. | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Phytophthora* spp. de Bary [1PHYTG] | *Rubus* L. | 0 % |
 | *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley [DEUTTR] | Vegetais para plantação, com exceção de sementes *Citrus* L., *Fortunella* Swingle, *Poncirus* Raf. e seus híbridos | 0 % |
 | *Podosphaera aphanis* (Wallroth) Braun & Takamatsu [PODOAP] | *Fragaria* L. | 0 % |
@@ -112,7 +115,8 @@
 | *Blueberry shock virus* [BLSHV0] | *Vaccinium* L. | 0 % |
 | *Blueberry shoestring virus* [BSSV00] | *Vaccinium* L. | 0 % |
 | *Candidatus* Phytoplasma asteris Lee *et al.* [PHYPAS] | *Fragaria* L., *Vaccinium* L. | 0 % |
-| *Candidatus* Phytoplasma australiense Davis *et al.* [PHYPAU] | *Fragaria* L. | 0 % |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Candidatus* Phytoplasma fragariae Valiunas, Staniulis & Davis [PHYPFG] | *Fragaria* L. | 0 % |
 | *Candidatus* Phytoplasma mali Seemüller & Schneider [PHYPMA] | Vegetais para plantação, com exceção de sementes *Malus* Mill. | 0 % |
 | *Candidatus* Phytoplasma pruni [PHYPPN] | *Fragaria* L., *Vaccinium* L. | 0 % |

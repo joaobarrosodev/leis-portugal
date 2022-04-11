@@ -16,7 +16,9 @@ A autoridade competente ou, se for caso disso, o operador profissional sob a sup
 
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação | Requisitos |
 | --- | --- | --- |
-| *Candidatus* Liberibacter solanacearum Liefting *et al*. | *Solanum tuberosum L.* | A autoridade competente submeteu os lotes a uma inspeção oficial e confirma a sua conformidade com as respetivas disposições do anexo IV. |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |  |
+| *Candidatus* Liberibacter *solanacearum* Liefting *et al*. | *Solanum tuberosum* L. | A autoridade competente submeteu os lotes a uma inspeção oficial e confirma que cumprem as respetivas disposições do anexo IV, a menos que o lote tenha sido produzido a partir de vegetais que cumprem o disposto na alínea b), subalínea i), da terceira coluna da segunda linha do primeiro quadro da parte F do anexo V. |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | *Ditylenchus destructor* Thorne | *Solanum tuberosum* L. | A autoridade competente submeteu os lotes a uma inspeção oficial e confirma a sua conformidade com as respetivas disposições do anexo IV. |
 | Rizoctónia que afeta os tubérculos em mais de 10 % da sua superfície, causada por *Thanatephorus cucumeris* (A.B. Frank) Donk | *Solanum tuberosum* L | A autoridade competente submeteu os lotes a uma inspeção oficial e confirma a sua conformidade com as respetivas disposições do anexo IV. |
 | Sarna pulverulenta que afeta os tubérculos em mais de 10 % da sua superfície, causada por *Spongospora subterranea* (Wallr.) Lagerh. | *Solanum tuberosum* L | A autoridade competente submeteu os lotes a uma inspeção oficial e confirma a sua conformidade com as respetivas disposições do anexo IV. |

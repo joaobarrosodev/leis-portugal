@@ -1,10 +1,10 @@
 ### Lista de vegetais, produtos vegetais e outros objetos para cuja introdução e circulação em determinadas zonas protegidas é exigido um passaporte fitossanitário com a menção «PZ»
 
-1. Vegetais de *Abies* Mill., *Larix* Mill., *Picea* A. Dietr., *Pinus* L. e *Pseudotsuga* Carr.
+1. [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) Vegetais de *Abies* Mill., *Larix* Mill., *Picea* A. Dietr., *Pinus* L. e *Pseudotsuga* Carr., com exceção das sementes.**◄**
 
-2. Vegetais para plantação, com exceção de sementes, de *Ajuga* L., *Beta vulgaris* L., *Cedrus* Trew, *Crossandra* Salisb., *Dipladenia* A.DC., *Euphorbia pulcherrima* Willd., *Ficus* L., *Hibiscus* L., *Mandevilla* Lindl., *Nerium oleander* L., *Platanus* L., *Populus* L., *Prunus* L., *Quercus* spp., exceto *Quercus suber*, *Ulmus* L. e vegetais para plantação de *Begonia* L., exceto cormos, sementes e tubérculos.
+2. Vegetais para plantação, com exceção de sementes, de *Ajuga* L., *Beta vulgaris* L., *Cedrus* Trew, *Crossandra* Salisb., *Dipladenia* A.DC., *Euphorbia pulcherrima* Willd., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) —————**◄**, *Hibiscus* L., *Mandevilla* Lindl., *Nerium oleander* L., [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) —————**◄**, *Populus* L., *Prunus* L., *Quercus* spp., exceto *Quercus suber*, *Ulmus* L. e vegetais para plantação de *Begonia* L., exceto cormos, sementes e tubérculos.
 
-3. Vegetais, com exceção dos frutos e das sementes, de *Aesculus hippocastanum* L., *Amelanchier* Med., *Arbutus unedo* L., *Camellia* L., *Castanea* Mill., *Chaenomeles* Lindl., *Cotoneaster* Ehrh., *Crataegus* L., *Cydonia* Mill., *Eriobotrya* Lindl., *Eucalyptus* L’Herit., *Lithocarpus densiflorus* (Hook. *&* Arn.) Rehd., *Malus* Mill., *Mespilus* L., *Photinia davidiana* (Dcne.) Cardot, *Pyracantha* Roem., *Pyrus* L., *Rhododendron* L., exceto *Rhododendron simsii* Planch., *Sorbus* L., *Syringa vulgaris* L., *Taxus* L., *Umbellularia californica* (Hook. *&* Arn.) Nutt., *Vaccinium* L., *Viburnum* L. e *Vitis* L.
+3. Vegetais, com exceção dos frutos e das sementes, de *Amelanchier* Med., *Castanea* Mill., *Chaenomeles* Lindl., *Cotoneaster* Ehrh., *Crataegus* L., *Cydonia* Mill., *Eriobotrya* Lindl., *Eucalyptus* L'Herit., *Malus* Mill., *Mespilus* L., *Photinia davidiana* (Dcne.) Cardot, *Pyracantha* Roem., *Pyrus* L., *Sorbus* L. e *Vitis* L.
 
 4. Vegetais de *Palmae*, destinados à plantação, com um diâmetro da base do caule superior a 5 cm e pertencentes aos seguintes taxa: *Areca catechu* L., *Arenga pinnata* (Wurmb) Merr., *Bismarckia* Hildebr. & H. Wendl., *Borassus flabellifer* L., *Brahea* Mart., *Butia* Becc., *Calamus merrillii* Becc., *Caryota cumingii* Lodd. ex Mart., *Caryota maxima* Blume, *Chamaerops* L., *Cocos nucifera* L., *Copernicia* Mart., *Corypha utan* Lam., *Elaeis guineensis* Jacq., *Howea forsteriana* Becc., *Jubaea* Kunth, *Livistona* R. Br., *Metroxylon sagu* Rottb., *Phoenix* L., *Pritchardia* Seem. & H. Wendl., *Ravenea rivularis* Jum. & H. Perrier, *Roystonea regia* (Kunth) O. F. Cook, *Sabal* Adans., *Syagrus* Mart., *Trachycarpus* H. Wendl., *Trithrinax* Mart., *Washingtonia* Raf.
 
@@ -16,7 +16,7 @@
 
 8. Solo de beterraba e resíduos não esterilizados de beterraba (*Beta vulgaris* L.)
 
-9. Sementes de *Beta vulgaris* L., *Castanea* Mill., *Dolichos* Jacq. e *Gossypium* spp.
+9. Sementes de *Beta vulgaris* L., *Castanea* Mill., *Gossypium* L. e *Mangifera* L.
 
 10. Frutos (cápsulas) de *Gossypium* spp. e algodão não descaroçado.
 
@@ -26,7 +26,7 @@ a) É considerada um produto vegetal na aceção do artigo 2.º, ponto 2, do Reg
 
 b) Tenha sido obtida, na totalidade ou em parte, de
 
-— coníferas (Pinales), com exceção da madeira desprovida de casca,
+— [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) Coníferas (*Pinopsida*)**◄**, com exceção da madeira desprovida de casca,
 
 — *Castanea* Mill., com exceção da madeira desprovida de casca,
 
@@ -72,4 +72,6 @@ ex 44 07 Madeira de coníferas, serrada ou fendida longitudinalmente, cortada tr
 
 ex 4407 99 Madeira de não coníferas [com exceção de madeiras tropicais, de carvalho (*Quercus* spp.), faia (*Fagus* spp.), bordo (ácer) (*Acer* spp.), prunóidea (*Prunus* spp.), freixo (*Fraxinus* spp.), bétula (vidoeiro) (*Betula* spp.) ou choupo (álamo) (*Populus* spp.)], serrada ou fendida longitudinalmente, cortada transversalmente ou desenrolada, mesmo aplainada, lixada ou unida pelas extremidades, de espessura superior a 6 mm
 
-12. Casca isolada de *Castanea* Mill. e de coníferas (Pinales).
+12. Casca isolada de *Castanea* Mill. e de [**►M9**](http://publications.europa.eu/resource/celex/32021R2285) coníferas (*Pinopsida*)**◄**.
+
+---

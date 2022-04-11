@@ -14,3 +14,6 @@
 | Parte J: | RNQP relativas a material de propagação de fruteiras e de fruteiras destinadas à produção de frutos |
 | Parte K: | RNQP relativas a sementes de *Solanum tuberosum* |
 | Parte L: | RNQP relativas a vegetais destinados à plantação de *Humulus lupulus*, com exceção de sementes |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |
+| Parte M: | RNQP relativas a material de propagação de fruteiras e a fruteiras destinadas à produção de frutos de *Actinidia* Lindl., com exceção de sementes |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |

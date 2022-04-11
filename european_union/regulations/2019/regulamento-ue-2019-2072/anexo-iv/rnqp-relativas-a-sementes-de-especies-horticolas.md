@@ -13,8 +13,10 @@
 | **Insetos e ácaros** |  |  |
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a sementes de espécies hortícolas |
 | *Acanthoscelides obtectus* (Say) [ACANOB] | *Phaseolus coccineus* L., *Phaseolus vulgaris* L. | 0 % |
-| *Bruchus pisorum* (Linnaeus) [BRCHPI] | *Pisum sativum* L., | 0 % |
-| *Bruchus rufimanus* Boheman [BRCHRU] | *Vicia faba* L | 0 % |
+| [▼M9](http://publications.europa.eu/resource/celex/32021R2285) |  |  |
+| *Bruchus pisorum* (Linnaeus ) [BRCHPI] | *Pisum sativum* L. | 0 % |
+| *Bruchus rufimanus* Boheman [BRCHRU] | *Vicia faba* L. | 0 % |
+| [▼B](http://publications.europa.eu/resource/celex/32019R2072) |  |  |
 | **Nemátodes** |  |  |
 | RNQP ou sintomas causados por RNQP | Vegetais para plantação (género ou espécie) | Limiares relativos a sementes de espécies hortícolas |
 | *Ditylenchus dipsaci* (Kuehn) Filipjev [DITYDI] | *Allium cepa* L., *Allium porrum* L | 0 % |
