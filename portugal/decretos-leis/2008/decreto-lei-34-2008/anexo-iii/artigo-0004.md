@@ -50,6 +50,8 @@ z) As pessoas a quem tenha sido atribuído o estatuto de vítimas de crime de vi
 
 aa) As vítimas dos crimes de mutilação genital feminina, escravidão, tráfico de pessoas, coação sexual e violação, previstos e puníveis, respetivamente, nos termos do disposto nos artigos 144.º-A, 159.º, 160.º, 163.º e 164.º, todos do Código Penal, quando intervenham no respetivo processo penal em qualquer das qualidades referidas nos artigos 67.º-A a 84.º do Código de Processo Penal.
 
+bb) Os casos em que a Autoridade Tributária e Aduaneira revogue ou anule atos administrativos em matéria tributária ou reveja os atos tributários, ou outros, que sejam objeto de processos tributários pendentes nos tribunais administrativos e fiscais, ao abrigo do disposto no artigo 68.º-A da Lei Geral Tributária.
+
 2 - Ficam também isentos:
 
 a) Os processos que devam correr no Tribunal Constitucional, salvo as excepções previstas no artigo 84.º da lei do Tribunal Constitucional, bem como os incidentes nestes suscitados;
@@ -81,6 +83,8 @@ h) Os maiores acompanhados ou respetivos acompanhantes nos processos de instaura
 > Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2026-02-27.
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10.
 
