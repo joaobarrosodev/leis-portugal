@@ -10,4 +10,4 @@ c) Formação para reforçar a empregabilidade num Estado-Membro;
 
 d) Organização de cursos gerais de orientação cívica e de formação linguística;
 
-e) Assistência no contexto dos pedidos de reagrupamento familiar na aceção da Diretiva 2003/86/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/de42855a-83d7-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#E0002)).
+e) Assistência no contexto dos pedidos de reagrupamento familiar na aceção da Diretiva 2003/86/CE do Conselho ([^2^](http://publications.europa.eu/resource/cellar/9fa4b5e3-ec3b-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0002)).

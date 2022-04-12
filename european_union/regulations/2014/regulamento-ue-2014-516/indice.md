@@ -108,10 +108,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/de42855a-83d7-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 604/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de proteção internacional apresentado num dos Estados-Membros por um nacional de um país terceiro ou por um apátrida (JO L 180 de 29.6.2013, p. 31).
+> ([^1^](http://publications.europa.eu/resource/cellar/9fa4b5e3-ec3b-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 604/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de proteção internacional apresentado num dos Estados-Membros por um nacional de um país terceiro ou por um apátrida (JO L 180 de 29.6.2013, p. 31).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/de42855a-83d7-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2003/86/CE do Conselho, de 22 de setembro de 2003, relativa ao direito ao reagrupamento familiar (JO L 251 de 3.10.2003, p. 12).
+> ([^2^](http://publications.europa.eu/resource/cellar/9fa4b5e3-ec3b-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2003/86/CE do Conselho, de 22 de setembro de 2003, relativa ao direito ao reagrupamento familiar (JO L 251 de 3.10.2003, p. 12).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/de42855a-83d7-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Decisão (UE) 2015/1523 do Conselho, de 14 de setembro de 2015, que estabelece medidas provisórias a favor da Itália e da Grécia no domínio da proteção internacional (JO L 239 de 15.9.2015, p. 146).
+> ([^3^](http://publications.europa.eu/resource/cellar/9fa4b5e3-ec3b-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Decisão (UE) 2015/1523 do Conselho, de 14 de setembro de 2015, que estabelece medidas provisórias a favor da Itália e da Grécia no domínio da proteção internacional (JO L 239 de 15.9.2015, p. 146).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/de42855a-83d7-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Decisão (UE) 2015/1601 do Conselho, de 22 de setembro de 2015, que estabelece medidas provisórias no domínio da proteção internacional a favor da Itália e da Grécia (JO L 248 de 24.9.2015, p. 80).
+> ([^4^](http://publications.europa.eu/resource/cellar/9fa4b5e3-ec3b-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Decisão (UE) 2015/1601 do Conselho, de 22 de setembro de 2015, que estabelece medidas provisórias no domínio da proteção internacional a favor da Itália e da Grécia (JO L 248 de 24.9.2015, p. 80).
