@@ -46,7 +46,7 @@ As disposições específicas relativas à proteção das provisões do aeroport
 
 9.3.3. As disposições específicas relativas às disposições adicionais de segurança para as provisões de líquidos, aerossóis e géis e de sacos invioláveis são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/c97a9d80-b506-11ec-b6f4-01aa75ed71a1.0021.02/DOC_1#E0024)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0024)) e com os respetivos atos de execução,
 
 Declaro que,
 

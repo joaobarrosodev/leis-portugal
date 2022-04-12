@@ -6,4 +6,4 @@
 
 6.0.3. As referências a países terceiros no presente capítulo e, quando aplicável, na Decisão de Execução C(2015) 8005 da Comissão, incluem os outros países e territórios aos quais, de acordo com o artigo 355.º do Tratado sobre o Funcionamento da União Europeia, não é aplicável o título VI da parte III do Tratado.
 
-6.0.4. Para efeitos do presente anexo, entende-se por «informações antecipadas relativas à carga antes do carregamento» ou «PLACI» o processo de primeira análise de risco, para efeitos de segurança no domínio da aviação, das mercadorias a introduzir no território aduaneiro da União ([^4^](http://publications.europa.eu/resource/cellar/c97a9d80-b506-11ec-b6f4-01aa75ed71a1.0021.02/DOC_1#E0004)) por via aérea.
+6.0.4. Para efeitos do presente anexo, entende-se por «informações antecipadas relativas à carga antes do carregamento» ou «PLACI» o processo de primeira análise de risco, para efeitos de segurança no domínio da aviação, das mercadorias a introduzir no território aduaneiro da União ([^4^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0004)) por via aérea.
