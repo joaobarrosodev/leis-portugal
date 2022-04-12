@@ -8,6 +8,6 @@ No que diz respeito aos montantes correspondentes às dotações suplementares a
 
 3. Se a primeira autorização orçamental anual disser respeito à contribuição anual total para 2015, em derrogação do disposto no n.º 1, os prazos previstos para efeitos de anulação não são aplicáveis à autorização orçamental anual relativa à contribuição anual total para 2015. Nesses casos, a Comissão calcula o montante a título do n.º 1 adicionando um quinto da autorização orçamental anual relativa ao montante total da contribuição para 2015 a cada uma das autorizações orçamentais para os exercícios de 2016 a 2020.
 
-4. As autorizações relativas ao último ano do período são anuladas conforme as regras aplicáveis ao encerramento dos programas.
+4. As autorizações relativas aos dois últimos anos do período são anuladas conforme as regras aplicáveis ao encerramento dos programas.
 
 5. A autorização ainda aberta no último dia de elegibilidade da despesa, na aceção do artigo 17.º, n.º 3, para a qual a autoridade responsável não tenha apresentado um pedido de pagamento no prazo de seis meses após essa data, é automaticamente anulada.

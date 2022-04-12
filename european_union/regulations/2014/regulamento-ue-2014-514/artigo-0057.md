@@ -6,7 +6,7 @@ Em conformidade com o quadro comum de avaliação e de acompanhamento, os Estado
 
 a) Um relatório de avaliação intercalar sobre a execução das ações e os progressos registados no sentido de alcançar os objetivos dos programas nacionais, até 31 de dezembro de 2017;
 
-b) Um relatório de avaliação *a posteriori* sobre os efeitos de ações no quadro dos programas nacionais, até 31 de dezembro de 2023.
+b) Um relatório de avaliação ex post sobre os efeitos de ações no quadro dos programas nacionais, até 31 de dezembro de 2024.
 
 2.
 
@@ -14,7 +14,7 @@ Com base nos relatórios referidos no n.º 1, a Comissão apresenta ao Parlament
 
 a) Um relatório de avaliação intercalar sobre a execução do presente regulamento e dos regulamentos específicos a nível da União, até 30 de junho de 2018. Do relatório de avaliação intercalar deve igualmente constar uma avaliação da revisão intercalar efetuada em conformidade com as disposições do presente regulamento e dos regulamentos específicos;
 
-b) Um relatório de avaliação a posteriori sobre os efeitos do presente regulamento e dos regulamentos específicos, após o encerramento dos programas nacionais, até 30 de junho de 2024.
+b) Um relatório de avaliação ex post sobre os efeitos do presente regulamento e dos regulamentos específicos, após o encerramento dos programas nacionais, até 30 de junho de 2025.
 
 3.
 

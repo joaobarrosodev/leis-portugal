@@ -1,6 +1,6 @@
 ###### Artigo 54.º — Relatórios de execução
 
-1. Até 31 de março de 2016 e até 31 de março de cada ano seguinte, até 2022 inclusive, a autoridade responsável apresenta à Comissão um relatório anual sobre a execução de cada programa nacional no exercício financeiro anterior, podendo a mesma autoridade publicar essas informações ao nível adequado. O relatório apresentado em 2016 abrange os exercícios financeiros de 2014 e 2015. Os Estados-Membros apresentam um relatório final sobre a execução dos programas nacionais até 31 de dezembro de 2023.
+1. Até 31 de março de 2016 e até 31 de março de cada ano seguinte, até 2023 inclusive, a autoridade responsável apresenta à Comissão um relatório anual sobre a execução de cada programa nacional no exercício financeiro anterior, podendo a mesma autoridade publicar essas informações ao nível adequado. O relatório apresentado em 2016 abrange os exercícios financeiros de 2014 e 2015. Os Estados-Membros apresentam um relatório final sobre a execução dos programas nacionais até 31 de dezembro de 2024.
 
 2.
 
