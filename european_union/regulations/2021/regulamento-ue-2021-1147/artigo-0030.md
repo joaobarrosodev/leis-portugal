@@ -1,0 +1,9 @@
+###### Artigo 30.º — Informação, comunicação e publicidade
+
+1. Os destinatários do financiamento da União evidenciam a origem e asseguram a notoriedade do financiamento da União, em especial ao promoverem as ações e os respetivos resultados, mediante a prestação de informação coerente, eficaz, relevante e proporcionada a diversos públicos, incluindo meios de comunicação social e público em geral. A notoriedade do financiamento da União deve ser assegurada e a informação ser prestada, exceto em casos devidamente justificados em que não seja possível ou adequado divulgar tal informação publicamente ou em que a divulgação de tal informação seja limitada por lei, nomeadamente por razões de segurança, ordem pública, investigações criminais ou proteção de dados pessoais. A fim de assegurar a notoriedade do financiamento da União, os seus destinatários fazem referência à origem desse financiamento e ostentam o emblema da União quando divulgam publicamente a ação em causa.
+
+2. Para alcançar um público tão vasto quanto possível, a Comissão realiza ações de informação e de comunicação sobre o Fundo, sobre as ações levadas a cabo ao abrigo do Fundo e sobre os resultados obtidos.
+
+Os recursos financeiros atribuídos ao Fundo contribuem igualmente para a comunicação institucional das prioridades estratégicas da União, na medida em que estejam relacionadas com os objetivos do Fundo.
+
+3. A Comissão publica os programas de trabalho do instrumento temático referido no artigo 11.º. No que respeita ao apoio prestado em regime de gestão direta ou indireta, a Comissão publica as informações referidas no artigo 38.º, n.º 2, do Regulamento Financeiro num sítio Web acessível ao público e atualiza periodicamente essas informações. Essas informações são publicadas utilizando um formato aberto e legível por máquina, que permita que os dados sejam classificados, pesquisados, extraídos e comparados.
