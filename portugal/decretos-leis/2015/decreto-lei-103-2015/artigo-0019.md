@@ -23,3 +23,5 @@
 11 - O INIAV, I. P., disponibiliza, obrigatoriamente, no seu sítio na Internet e no balcão único eletrónico, as orientações sobre os métodos de ensaio destinados à avaliação dos parâmetros referidos no n.º 1, fornecendo, designadamente, informações gerais em relação ao seu delineamento, condução, análise e apresentação de resultados.
 
 12 - As comunicações interadministrativas mencionadas no presente artigo devem ser efetuadas através da iAP.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

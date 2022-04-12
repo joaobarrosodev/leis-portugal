@@ -141,3 +141,5 @@ b) Se as condições de temperatura e tempo de permanência dos resíduos nos di
 i) O digerido ser submetido a posterior compostagem onde se mantenha, pelo menos, duas semanas a temperaturas superiores a 55ºC, efetuando-se, no mínimo, duas revolvimentos, no caso da pilha revolvida, ou uma semana a temperaturas superiores de 60ºC, no caso da pilha estática com arejamento forçado;
 
 ii) Os resíduos serem sujeitos à temperatura de 70ºC durante uma hora, antes de serem introduzidos nos reatores anaeróbios.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

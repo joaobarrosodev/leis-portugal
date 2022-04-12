@@ -9,3 +9,5 @@ a) Notificar à Comissão Europeia, de acordo com o artigo 30.º do Regulamento 
 b) Informar a Comissão Europeia, na sequência de comunicação do IPAC, I. P., sempre que se considere que um laboratório referido na alínea anterior não cumpre os requisitos com base nos quais foi acreditado;
 
 c) Informar a Comissão Europeia e os Estados-Membros das alterações decorrentes de adaptações ao progresso técnico do presente diploma.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

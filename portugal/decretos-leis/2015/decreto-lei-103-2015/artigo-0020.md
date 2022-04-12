@@ -21,3 +21,5 @@ b) Um laboratório para efetuar as determinações analíticas previstas no anex
 c) Um plano de controlo de qualidade que preveja procedimentos, periodicidade e frequência da colheita de amostras e análises dos constituintes e do produto final.
 
 6 - As determinações analíticas constantes do anexo V ao presente diploma são realizadas, nos termos do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho de 2008, por laboratórios acreditados para o efeito pelo Instituto Português de Acreditação, I. P. (IPAC, I. P.), ou por um organismo nacional de acreditação signatário dos acordos de reconhecimento mútuo relevantes.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

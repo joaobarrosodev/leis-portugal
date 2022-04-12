@@ -23,3 +23,5 @@ g) Proceder ao registo, nos termos do artigo 24.º
 2 - Quando sejam utilizadas matérias-primas de origem animal no fabrico da matéria fertilizante, o respetivo operador económico deve dispor de um certificado do qual conste expressamente que cumpre os requisitos constantes do Regulamento (CE) n.º 1069/2009, do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que define regras sanitárias relativas a subprodutos animais e produtos derivados não destinados ao consumo humano.
 
 3 - Os produtos não podem ser colocados no mercado nos casos em que o operador económico não cumpra ou não possa demonstrar o cumprimento do estabelecido nos números anteriores.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

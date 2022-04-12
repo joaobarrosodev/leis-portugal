@@ -63,3 +63,5 @@ Nos «Adubos CE» e nos adubos do grupo 1 do anexo I a que se adicionam os produ
 As tolerâncias em relação aos teores declarados de micronutrientes (boro, cobalto, cobre, ferro, manganês, molibdénio e zinco) são de 0,4 % em valor absoluto para teores superiores a 2 %, e de 1/5 do valor declarado para teores iguais ou inferiores a 2 %.
 
 Nota: Em relação aos teores declarados para as diferentes formas de azoto e as diferentes solubilidades de fósforo (expresso em P(índice 2)O(índice 5), as tolerâncias admitidas são de 1/10 do teor global do nutriente em questão com um máximo de 2 % em massa desde que o teor do nutriente se mantenha dentro dos limites especificados no anexo I e das tolerâncias especificadas no ponto 1 do presente anexo.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

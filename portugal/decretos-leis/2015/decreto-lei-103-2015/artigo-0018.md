@@ -15,3 +15,5 @@ d) Nas embalagens, rótulos e documentos de acompanhamento, devem constar a indi
 3 - A informação incluída nas embalagens, rótulos, documentos de acompanhamento, publicidade e apresentação do produto não pode conter afirmações contrárias aos princípios básicos da nutrição das plantas ou da fertilização das culturas agrícolas e florestais, nem induzir o utilizador em erro.
 
 4 - O disposto no presente artigo não prejudica as disposições relativas à classificação, rotulagem e embalagem de misturas perigosas previstas no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas (CLP).
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

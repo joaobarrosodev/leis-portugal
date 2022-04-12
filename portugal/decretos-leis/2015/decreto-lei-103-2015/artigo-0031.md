@@ -16,4 +16,6 @@
 
 8 - O produto das coimas aplicadas no âmbito de processos cuja competência caiba aos serviços e organismos das respetivas administrações regionais autónomas, na extensão do presente diploma, constituem receita própria destas.
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
+
 > Alterado pelo/a Artigo 140.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

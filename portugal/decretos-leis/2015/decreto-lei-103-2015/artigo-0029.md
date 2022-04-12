@@ -21,3 +21,5 @@ e) Instruir os processos de contraordenação que sejam instaurados no âmbito d
 5 - No âmbito do processo de fiscalização, os ensaios realizados aos adubos CE que tenham em vista a avaliação da conformidade, devem ser efetuados, nos termos do Regulamento (CE) n.º 765/2008, do Parlamento Europeu e do Conselho, de 9 de julho de 2008, por laboratórios acreditados para o efeito pelo IPAC, I. P., ou por um Organismo Nacional de Acreditação signatário dos acordos de reconhecimento mútuo relevantes, em conformidade com o disposto no artigo 30.º do Regulamento (CE) n.º 2003/2003, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, e devem ser seguidas as metodologias constantes dos anexos III e IV deste regulamento.
 
 6 - As comunicações interadministrativas mencionadas no presente artigo devem ser efetuadas através da iAP.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

@@ -17,3 +17,5 @@
 8 - O operador económico deve igualmente informar a DGAE, imediatamente, no caso de cessar o fabrico de uma matéria fertilizante registada, requerendo o cancelamento do respetivo registo.
 
 9 - A DGAE comunica, através da iAP, à ASAE e, no caso de matérias fertilizantes importadas, à AT, bem como, no caso de matérias fertilizantes obtidas a partir de resíduos, à Agência Portuguesa do Ambiente, I. P., e à Comissão de Coordenação e Desenvolvimento Regional competente, os registos efetuados ao abrigo do presente diploma, bem como as suas alterações, averbamentos ou cancelamentos.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12

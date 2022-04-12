@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -16,11 +18,15 @@
 
 ### Capítulo II — Colocação no mercado de matérias fertilizantes
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
+
 [Artigo 6.º — Requisitos de colocação no mercado](artigo-0006.md)
 
 [Artigo 7.º — Obrigações do operador económico de matérias fertilizantes não harmonizadas](artigo-0007.md)
 
 ### Capítulo III — Matérias-primas de matérias fertilizantes não harmonizadas
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
 
 [Artigo 8.º — Componentes autorizados](artigo-0008.md)
 
@@ -42,11 +48,15 @@
 
 ### Capítulo IV — Embalagem e identificação das matérias fertilizantes não harmonizadas
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
+
 [Artigo 17.º — Embalagem](artigo-0017.md)
 
 [Artigo 18.º — Rotulagem](artigo-0018.md)
 
 ### Capítulo V — Medidas de controlo
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
 
 [Artigo 19.º — Eficácia agronómica e adequação aos solos](artigo-0019.md)
 
@@ -57,6 +67,8 @@
 [Artigo 22.º — Medidas de salvaguarda](artigo-0022.md)
 
 ### Capítulo VI — Registo de matérias fertilizantes não harmonizadas
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
 
 [Artigo 23.º — Sistema de registo](artigo-0023.md)
 
@@ -72,6 +84,8 @@
 
 ### Capítulo VII — Fiscalização e contraordenações
 
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
+
 [Artigo 29.º — Fiscalização](artigo-0029.md)
 
 [Artigo 30.º — Importação](artigo-0030.md)
@@ -81,6 +95,8 @@
 [Artigo 32.º — Acompanhamento da aplicação do diploma](artigo-0032.md)
 
 ### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
 
 [Artigo 33.º — Procedimento para modificar a relação de «adubos CE»](artigo-0033.md)
 

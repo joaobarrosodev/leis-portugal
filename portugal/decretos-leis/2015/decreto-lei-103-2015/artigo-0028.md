@@ -19,3 +19,5 @@ f) Denominação do operador económico.
 3 - A informação e os dados referidos nos números anteriores são acessíveis através do sistema de pesquisa online de informação, previsto no artigo 49.º do Decreto-Lei n.º 135/99, de 22 de abril, alterado pelos Decretos-Leis n.os 29/2000, de 13 de março, 72-A/2010, de 18 de junho, e 73/2014, de 13 de maio.
 
 4 - A informação e os dados referidos no número anterior são disponibilizados em formatos abertos, que permitam a leitura por máquina, nos termos da Lei n.º 36/2011, de 21 de junho.
+
+> Revogado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 30/2022 - Diário da República n.º 71/2022, Série I de 2022-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2022-181886178), em vigor a partir de 2022-04-12
