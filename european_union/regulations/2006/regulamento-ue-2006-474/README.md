@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-08 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1992 |
 | 2021-06-03 | REGULAMENTO DE EXECUÇÃO (UE) 2021/883 |
 | 2021-11-27 | REGULAMENTO DE EXECUÇÃO (UE) 2021/2070 |
+| 2022-04-13 | REGULAMENTO DE EXECUÇÃO (UE) 2022/594 |
