@@ -1,6 +1,6 @@
 ###### Artigo 92.º-A — Recursos da REACT-EU
 
-As medidas referidas no artigo 1.º, n.º 2, do Regulamento (UE) 2020/2094 do Conselho devem ser executadas no âmbito dos Fundos Estruturais com um montante de até 47 500 000 000 de euros, a preços de 2018, como referido no artigo 2.º, n.º 2, alínea a), subalínea i), do referido regulamento, sob reserva do artigo 3.º, n.º ([^25^](http://publications.europa.eu/resource/cellar/1c2da1fa-c554-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0025)) 3, 4, 7 e 9.
+As medidas referidas no artigo 1.º, n.º 2, do Regulamento (UE) 2020/2094 do Conselho devem ser executadas no âmbito dos Fundos Estruturais com um montante de até 47 500 000 000 de euros, a preços de 2018, como referido no artigo 2.º, n.º 2, alínea a), subalínea i), do referido regulamento, sob reserva do artigo 3.º, n.º ([^27^](http://publications.europa.eu/resource/cellar/9f6ab950-d052-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0027)) 3, 4, 7 e 9.
 
 Estes recursos adicionais para 2021 e 2022, provenientes do Instrumento de Recuperação da União Europeia, prestam assistência à promoção da recuperação da crise no contexto da pandemia de COVID-19, e respetivas consequências sociais, e à preparação de uma recuperação ecológica, digital e resiliente da economia («recursos da REACT-EU»).
 

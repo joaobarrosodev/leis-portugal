@@ -52,9 +52,15 @@ Até 6% dos recursos adicionais do FEDER atribuídos a um programa de cooperaç�
 
 7. Em derrogação do disposto no artigo 81.º, n.º 1, e no artigo 134.º, n.º 1, o pré-financiamento inicial a pagar na sequência da decisão da Comissão que adota um programa operacional ou que aprova a alteração de um programa operacional para a afetação dos recursos da REACT-EU é de 11% dos recursos da REACT-EU afetados aos programas para o exercício de 2021.
 
+Para além do pré-financiamento inicial previsto no primeiro parágrafo, a Comissão paga 4% dos recursos da REACT-EU afetados aos programas para o ano de 2021 a título de pré-financiamento inicial adicional em 2022. No caso dos programas dos Estados-Membros que, entre 24 de fevereiro de 2022 e 23 de março de 2022, tenham registado um número de chegadas de pessoas provenientes da Ucrânia superior a 1% da sua população nacional, aquela percentagem é aumentada para 34%.
+
+Ao apresentarem o relatório final de execução previsto no artigo 50.º, n.º 1, e no artigo 111.º, os Estados-Membros devem indicar qual a utilização do pré-financiamento inicial adicional previsto no segundo parágrafo do presente número para fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia e da contribuição desse pré-financiamento inicial adicional para a recuperação da economia.
+
 Para efeitos da aplicação do artigo 134.º, n.º 2, ao pré-financiamento anual nos exercícios de 2021, 2022 e 2023, o montante do apoio dos Fundos para todo o período de programação do programa operacional inclui os recursos da REACT-EU.
 
-O montante pago como pré-financiamento inicial adicional referido no primeiro parágrafo é integralmente apurado nas contas da Comissão até à data de encerramento do programa.
+Se a decisão da Comissão que aprova o programa operacional ou a alteração do programa operacional que atribui os recursos da REACT-EU para 2021 tiver sido adotada após 31 de dezembro de 2021 e o respetivo pré-financiamento não tiver sido pago, o montante do pré-financiamento inicial referido no primeiro e segundo parágrafos é pago em 2022.
+
+O montante pago como pré-financiamento inicial referido no primeiro e segundo parágrafos é integralmente apurado nas contas da Comissão até à data de encerramento do programa.
 
 8. Os recursos da REACT-EU não afetados à assistência técnica devem ser usados no âmbito do objetivo temático referido no n.º 9, primeiro parágrafo, para apoiar as operações de promoção da recuperação da crise no contexto da pandemia de COVID-19, e respetivas consequências sociais, e de preparação de uma recuperação ecológica, digital e resiliente da economia.
 

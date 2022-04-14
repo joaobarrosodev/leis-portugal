@@ -1,6 +1,8 @@
 ###### Artigo 131.º — Pedidos de pagamento
 
-1. Os pedidos de pagamento incluem, para cada eixo prioritário:
+1.
+
+Os pedidos de pagamento incluem, para cada eixo prioritário:
 
 a) O montante total das despesas elegíveis incorridas pelos beneficiários e pagas no âmbito da execução das operações, como inscrito no sistema contabilístico da autoridade de certificação;
 
@@ -8,11 +10,13 @@ b) O montante total da despesa pública incorrida no âmbito da execução das o
 
 No que diz respeito aos montantes a incluir nos pedidos de pagamento para a forma de apoio referida no artigo 67.º, n.º 1, primeiro parágrafo, alínea e), os pedidos de pagamento incluem os elementos estabelecidos nos atos delegados adotados nos termos do artigo 67.º, n.º 5-A, e seguem o modelo dos pedidos de pagamento estabelecido nos atos de execução adotados nos termos do n.º 6 do presente artigo.
 
-2. As despesas elegíveis indicadas no pedido de pagamento são justificadas através de faturas pagas ou de outros documentos contabilísticos de valor probatório equivalente, exceto para as formas de apoio referidas no artigo 67.º, n.º 1, primeiro parágrafo, alíneas b) a e), do presente regulamento, nos artigos 68.º, 68.º-A e 68.º-B do presente regulamento, no artigo 69.º, n.º 1, do presente regulamento e no artigo 109.º do presente regulamento, e no artigo 14.º do Regulamento FSE. Para essas formas de apoio, os montantes incluídos num pedido de pagamento correspondem aos custos calculados na base aplicável.
+2. A despesa elegível indicada no pedido de pagamento tem de ser justificada através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para a forma de apoio a que se referem as alíneas b) a e), do artigo 67.º, n.º 1, primeiro parágrafo, os artigos 68.º, 68.º-A, 68.º-B e 68.º-C, o artigo 69.º, n.º 1, e o artigo 109.º do presente regulamento, e o artigo 14.º do Regulamento FSE. Para essas formas de apoio, os montantes incluídos num pedido de pagamento correspondem aos custos calculados na base aplicável.
 
 3. No caso de auxílios estatais, a contrapartida pública correspondente às despesas indicadas no pedido de pagamento deve ter sido paga aos beneficiários pelo organismo que concede o auxílio ou, caso os Estados-Membros tenham decidido que o beneficiário é o organismo que concede o auxílio, nos termos do artigo 2.º, ponto 10, alínea a), deve ter sido paga pelo beneficiário ao organismo que recebe o auxílio.
 
-4. Em derrogação do n.º 1 do presente artigo, no caso de auxílios estatais, o pedido de pagamento pode incluir os adiantamentos pagos ao beneficiário pelo organismo que concede o auxílio ou, caso os Estados-Membros tenham decidido que o beneficiário é o organismo que concede o auxílio, nos termos do artigo 2.º, ponto 10, alínea a), pagos pelo beneficiário ao organismo que recebe o auxílio, desde que sejam respeitadas as seguintes condições cumulativas:
+4.
+
+Em derrogação do n.º 1 do presente artigo, no caso de auxílios estatais, o pedido de pagamento pode incluir os adiantamentos pagos ao beneficiário pelo organismo que concede o auxílio ou, caso os Estados-Membros tenham decidido que o beneficiário é o organismo que concede o auxílio, nos termos do artigo 2.º, ponto 10, alínea a), pagos pelo beneficiário ao organismo que recebe o auxílio, desde que sejam respeitadas as seguintes condições cumulativas:
 
 a) Os adiantamentos estão sujeitos a uma garantia concedida por um banco ou outra instituição financeira estabelecida no Estado-Membro, ou estão cobertos por um instrumento apresentado como garantia por uma entidade pública ou pelo Estado-Membro;
 
@@ -22,7 +26,9 @@ c) Os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários ou
 
 Caso as condições estabelecidas no primeiro parágrafo, alínea c), não estejam reunidas, o pedido de pagamento seguinte é corrigido.
 
-5. Cada pedido de pagamento que inclua os adiantamentos referidos no n.º 4 do presente artigo deve indicar separadamente:
+5.
+
+Cada pedido de pagamento que inclua os adiantamentos referidos no n.º 4 do presente artigo deve indicar separadamente:
 
 a) O montante total pago a partir do programa operacional a título de adiantamentos;
 
