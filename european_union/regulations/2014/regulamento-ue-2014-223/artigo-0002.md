@@ -24,7 +24,7 @@ Aplicam-se as seguintes definições:
 
 11) "Medidas de acompanhamento", as atividades previstas, para além da distribuição de alimentos e/ou da assistência material de base, com o objetivo de mitigar a exclusão social e/ou fazer face a emergências sociais de forma mais enérgica e sustentável, como por exemplo, orientações sobre uma dieta equilibrada e aconselhamento em matéria de gestão do orçamento;
 
-12) "Despesa pública", uma contribuição pública para o financiamento de operações, cuja fonte seja o orçamento das autoridades públicas nacionais, regionais ou locais, o orçamento da União afeto ao Fundo, o orçamento de organismos de direito público ou o orçamento de associações de autoridades públicas ou qualquer organismo de direito público, na aceção do artigo 1.º, n.º 9, da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0c0cba6d-c557-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0001)).
+12) "Despesa pública", uma contribuição pública para o financiamento de operações, cuja fonte seja o orçamento das autoridades públicas nacionais, regionais ou locais, o orçamento da União afeto ao Fundo, o orçamento de organismos de direito público ou o orçamento de associações de autoridades públicas ou qualquer organismo de direito público, na aceção do artigo 1.º, n.º 9, da Diretiva 2004/18/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ff3d31c3-db5b-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 13) "Organismo intermediário", qualquer organismo público ou privado que atue sob a responsabilidade de uma autoridade de gestão ou de certificação ou que desempenhe funções em nome desta autoridade em relação aos beneficiários que executam as operações;
 
