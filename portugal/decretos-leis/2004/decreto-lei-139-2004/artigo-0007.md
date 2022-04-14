@@ -5,3 +5,5 @@
 2 - O programa referido no número anterior deve prever que os serviços e meios adequados de protecção e prevenção em matéria de segurança e saúde estejam à disposição dos trabalhadores.
 
 3 - O programa de segurança e de protecção da saúde estabelecido pelo operador deve ser aprovado pelo INAC.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

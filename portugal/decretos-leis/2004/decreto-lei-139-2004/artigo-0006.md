@@ -7,3 +7,5 @@
 3 - O exame médico gratuito referido no n.º 1 do presente artigo deve respeitar o sigilo médico, não podendo o operador utilizar os resultados médicos para qualquer outra finalidade que não seja a referida.
 
 4 - Os encargos decorrentes da realização dos exames médicos referidos no n.º 1 do presente artigo são suportados pelo operador.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

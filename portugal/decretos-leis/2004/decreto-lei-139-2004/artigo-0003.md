@@ -7,3 +7,5 @@
 3 - Sempre que o operador tome conhecimento de violações decorrentes da aplicação do número anterior, deve comunicá-las ao INAC.
 
 4 - Os voos de lazer efectuados em aeronaves de massa máxima à descolagem até 2750 kg não são considerados para efeitos do número anterior, à excepção dos voos efectuados com o propósito de ministrar instrução a qualquer título.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

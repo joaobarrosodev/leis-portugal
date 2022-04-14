@@ -77,3 +77,5 @@ c) A excedência dos limites de período de serviço de assistência, em violaç
 4 - Compete ao INAC a instauração e instrução dos processos de contra-ordenação relativos às infracções previstas no presente diploma.
 
 5 - O montante das coimas cobradas pelo INAC em execução do presente diploma reverte para o Estado e para esse Instituto, nas percentagens de 60% e 40%, respectivamente.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

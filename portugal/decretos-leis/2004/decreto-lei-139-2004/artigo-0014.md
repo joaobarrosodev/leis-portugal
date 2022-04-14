@@ -7,3 +7,5 @@
 3 - O operador deve enviar ao INAC o relatório previsto no número anterior, no prazo máximo de 15 dias.
 
 4 - O período de repouso subsequente deve ser acrescido do dobro do tempo em que o período de serviço de voo exceder os limites constantes dos quadros anexos ao presente diploma.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

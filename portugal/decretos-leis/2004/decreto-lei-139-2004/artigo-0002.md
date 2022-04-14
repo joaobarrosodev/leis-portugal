@@ -71,3 +71,5 @@ jj) «Tripulante» - indivíduo que desempenha funções específicas a bordo de
 ll) «Tripulante em funções» - tripulante actuando de acordo com as suas competências numa aeronave durante um voo ou parte de um voo;
 
 mm) «Zona horária» - extensão do globo terrestre, geralmente coincidente com um fuso horário, que corresponde a 1/24 do globo terrestre e com uma extensão de 15º de longitude, ou seja, uma hora de tempo.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

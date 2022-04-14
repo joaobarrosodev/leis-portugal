@@ -60,4 +60,6 @@
 
 [Artigo 23.º — Produção de efeitos](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)

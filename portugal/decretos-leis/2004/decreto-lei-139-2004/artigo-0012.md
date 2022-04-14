@@ -11,3 +11,5 @@
 5 - Em caso de alteração operacional imprevista que ocorra fora da base e implique um atraso no voo, abrangendo o período de serviço nocturno, não se aplicam as limitações previstas no número anterior.
 
 6 - As situações excepcionais previstas nos n.os 3 e 5 não podem ser cumuladas.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14

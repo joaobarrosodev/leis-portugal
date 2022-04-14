@@ -7,3 +7,5 @@
 3 - O operador que apresente qualquer pedido de derrogação às normas operacionais previstas no presente diploma deve demonstrar, junto do INAC, que o pedido garante um nível de segurança adequado, experiência operacional e conhecimentos científicos actuais.
 
 4 - As condições de operação excepcionais a que se referem os números anteriores constam das especificações operacionais constantes do manual de operações de voo e só são eficazes para os tripulantes quando publicadas nesse manual.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 25/2022 - Diário da República n.º 52/2022, Série I de 2022-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163), em vigor a partir de 2022-04-14
