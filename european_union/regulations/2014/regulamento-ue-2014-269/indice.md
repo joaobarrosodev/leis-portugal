@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Artigo 2.º-A](artigo-0002-a.md)
+
 [Artigo 3.º](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
@@ -52,60 +54,4 @@
 
 ## ANEXO II
 
-### Sítios Internet para a informação sobre as autoridades competentes e endereço da Comissão Europeia para o envio das notificações
-
-[BÉLGICA](anexo-ii/belgica.md)
-
-[BULGÁRIA](anexo-ii/bulgaria.md)
-
-[REPÚBLICA CHECA](anexo-ii/republica-checa.md)
-
-[DINAMARCA](anexo-ii/dinamarca.md)
-
-[ALEMANHA](anexo-ii/alemanha.md)
-
-[ESTÓNIA](anexo-ii/estonia.md)
-
-[IRLANDA](anexo-ii/irlanda.md)
-
-[GRÉCIA](anexo-ii/grecia.md)
-
-[ESPANHA](anexo-ii/espanha.md)
-
-[FRANÇA](anexo-ii/franca.md)
-
-[CROÁCIA](anexo-ii/croacia.md)
-
-[ITÁLIA](anexo-ii/italia.md)
-
-[CHIPRE](anexo-ii/chipre.md)
-
-[LETÓNIA](anexo-ii/letonia.md)
-
-[LITUÂNIA](anexo-ii/lituania.md)
-
-[LUXEMBURGO](anexo-ii/luxemburgo.md)
-
-[HUNGRIA](anexo-ii/hungria.md)
-
-[MALTA](anexo-ii/malta.md)
-
-[PAÍSES BAIXOS](anexo-ii/paises-baixos.md)
-
-[ÁUSTRIA](anexo-ii/austria.md)
-
-[POLÓNIA](anexo-ii/polonia.md)
-
-[PORTUGAL](anexo-ii/portugal.md)
-
-[ROMÉNIA](anexo-ii/romenia.md)
-
-[ESLOVÉNIA](anexo-ii/eslovenia.md)
-
-[ESLOVÁQUIA](anexo-ii/eslovaquia.md)
-
-[FINLÂNDIA](anexo-ii/finlandia.md)
-
-[SUÉCIA](anexo-ii/suecia.md)
-
-[REINO UNIDO](anexo-ii/reino-unido.md)
+[Sítios Internet para a informação sobre as autoridades competentes e endereço da Comissão Europeia para o envio das notificações](anexo-ii/sitios-internet-para-a-informacao-sobre-as-autoridades-compe.md)
