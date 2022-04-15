@@ -12,4 +12,4 @@ b) O período aplicável de proteção de dados tiver caducado.
 
 3. O requerente deve informar sem demora a autoridade competente ou a Agência de quaisquer modificações relativas à propriedade dos dados.
 
-4. Os comités científicos consultivos criados ao abrigo da Decisão 2004/210/CE da Comissão, de 3 de março de 2004, que institui comités científicos no domínio da segurança dos consumidores, da saúde pública e do ambiente ([^34^](http://publications.europa.eu/resource/cellar/52b2a77a-c854-11eb-a925-01aa75ed71a1.0020.02/DOC_1#E0034)) também têm acesso aos dados referidos no n.º 1 do presente artigo.
+4. Os comités científicos consultivos criados ao abrigo da Decisão 2004/210/CE da Comissão, de 3 de março de 2004, que institui comités científicos no domínio da segurança dos consumidores, da saúde pública e do ambiente ([^34^](http://publications.europa.eu/resource/cellar/b7f00113-c062-11ec-b6f4-01aa75ed71a1.0020.03/DOC_1#E0034)) também têm acesso aos dados referidos no n.º 1 do presente artigo.

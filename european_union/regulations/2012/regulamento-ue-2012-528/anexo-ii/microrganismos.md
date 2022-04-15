@@ -4,7 +4,7 @@ As informações necessárias para fundamentar a aprovação de uma substância 
 
 São também aplicáveis as condições relativas à não-exigência de determinados ensaios estabelecidas nos métodos de ensaio pertinentes previstos no Regulamento (CE) n.º 440/2008, que não se encontram repetidas na coluna 3.
 
-| Coluna 1 Informações necessárias | Coluna 2 Todos os dados são CDS salvo se indicados como ADS | Coluna 3 Regras específicas para a adaptação das informações normalizadas para alguns dos requisitos de informação que podem exigir o recurso a ensaios com vertebrados |
+| Coluna 1 Informações necessárias | Coluna 2 Todos os dados são CDS salvo se indicados como ADS | [**►M12**](http://publications.europa.eu/resource/celex/32021R0525) Coluna 3 Regras específicas para a adaptação da coluna 1 **◄** |
 | --- | --- | --- |
 | 1. REQUERENTE |  |  |
 | 1.1. Nome e endereço |  |  |
@@ -14,12 +14,16 @@ São também aplicáveis as condições relativas à não-exigência de determin
 | 2.1. Denominação comum do microrganismo (incluindo denominações alternativas ou desatualizadas) |  |  |
 | 2.2. Denominação taxonómica e estirpe |  |  |
 | 2.3. Número de referência da colheita e da cultura em que a mesma foi depositada |  |  |
-| 2.4. Métodos, procedimentos e critérios utilizados para determinar a presença e identidade do microrganismo |  |  |
-| 2.5. Especificação do grau técnico do ingrediente ativo |  |  |
-| 2.6. Método de produção e controlo da qualidade |  |  |
-| 2.7. Teor do microrganismo |  |  |
-| 2.8. Identidade e teor das impurezas, aditivos e microrganismos contaminantes |  |  |
-| 2.9. Perfil analítico dos lotes |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 2.4. Especificação do ingrediente ativo de grau técnico |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 2.4.1. Teor do microrganismo ativo e identidade e teor dos metabolitos ou toxinas relevantes |  |  |
+| 2.4.2. Identidade e teor das impurezas, aditivos e microrganismos contaminantes |  |  |
+| 2.4.3. Perfil analítico dos lotes |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 2.5. Método de produção e controlo da qualidade |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 3. PROPRIEDADES BIOLÓGICAS DO MICRORGANISMO |  |  |
 | 3.1. Informações gerais sobre o microrganismo |  |  |
 | 3.1.1. Historial |  |  |
@@ -28,13 +32,19 @@ São também aplicáveis as condições relativas à não-exigência de determin
 | 3.2. Fases de desenvolvimento ou ciclo de vida do microrganismo |  |  |
 | 3.3. Relações com agentes patogénicos conhecidos das plantas, dos animais ou dos seres humanos |  |  |
 | 3.4. Estabilidade genética e fatores que a afetam |  |  |
-| 3.5. Informação sobre a produção de metabolitos (especialmente toxinas) |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 3.5. Informação sobre a produção de metabolitos e toxinas relevantes |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 3.6. Produção e resistência a antibióticos e outros agentes antimicrobianos |  |  |
 | 3.7. Capacidade de resistência aos fatores ambientais |  |  |
 | 3.8. Outras informações sobre o microrganismo |  |  |
 | 4. MÉTODOS DE DETEÇÃO E IDENTIFICAÇÃO |  |  |
-| 4.1. Métodos analíticos para a análise do microrganismo, na forma em que é produzido |  |  |
-| 4.2. Métodos utilizados para fins de controlo para a determinação e quantificação dos resíduos (viáveis ou não) |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 4.1. Métodos, procedimentos e critérios utilizados para determinar a presença e identidade do microrganismo |  |  |
+| 4.2. Métodos analíticos para a análise do microrganismo, na forma em que é produzido |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 4.3. Métodos utilizados para fins de controlo para a determinação e quantificação dos resíduos (viáveis ou não) |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 5. EFICÁCIA CONTRA OS ORGANISMOS VISADOS |  |  |
 | 5.1. Função e modo de controlo, por exemplo atraindo, matando, inibindo |  |  |
 | 5.2. Infecciosidade e capacidade de dispersão e colonização |  |  |

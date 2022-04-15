@@ -4,7 +4,7 @@ As informações necessárias para fundamentar um pedido de autorização de um 
 
 Para cada requisito de informação estabelecido no presente anexo aplicam-se igualmente as indicações dadas nas colunas 1 e 3 do Anexo II para o mesmo requisito de informação.
 
-| Coluna 1 Informações necessárias | Coluna 2 Todos os dados são CDS salvo se indicados como ADS | Coluna 3 Regras específicas para a adaptação das informações normalizadas para alguns dos requisitos de informação que podem exigir o recurso a ensaios com vertebrados |
+| Coluna 1 Informações necessárias | Coluna 2 Todos os dados são CDS salvo se indicados como ADS | [**►M12**](http://publications.europa.eu/resource/celex/32021R0525) Coluna 3 Regras específicas para a adaptação da coluna 1 **◄** |
 | --- | --- | --- |
 | 1. REQUERENTE |  |  |
 | 1.1. Nome e endereço |  |  |
@@ -13,7 +13,9 @@ Para cada requisito de informação estabelecido no presente anexo aplicam-se ig
 | 2. IDENTIDADE DOS PRODUTOS BIOCIDAS |  |  |
 | 2.1. Nome comercial ou nome comercial proposto |  |  |
 | 2.2. Código de desenvolvimento do fabricante e número do produto biocida, se for caso disso |  |  |
-| 2.3. Informação quantitativa [g/kg, g/l ou % p/e (v/v)] e qualitativa pormenorizada sobre a constituição, composição e função do produto biocida, por ex microrganismo, substância(s) e produtos ativo(s) e substâncias não ativas e outros componentes pertinentes. Serão prestadas todas as informações pertinentes sobre os ingredientes individuais e a composição final do produto biocida |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 2.3. Informação quantitativa [g/kg, g/l, % p/p (v/v), ufc/g, ufc/l ou UI/mg ou qualquer outra unidade adequada] e qualitativa pormenorizada sobre a constituição, composição e função do produto biocida, por ex. microrganismo, substância(s) ativa(s) e substâncias não ativas e quaisquer outros componentes pertinentes Devem ser prestadas todas as informações pertinentes sobre os ingredientes individuais e a composição final do produto biocida |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 2.4. Tipo de formulação e natureza do produto biocida |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R0837) |  |  |
 | 2.5. Caso o produto biocida contenha uma substância ativa que foi fabricada em locais ou por processos ou a partir de matérias-primas diferentes dos da substância ativa avaliada para fins da aprovação nos termos do artigo 9.º do presente regulamento, devem ser fornecidas provas de que a equivalência técnica foi estabelecida em conformidade com o artigo 54.º do presente regulamento, ou de que foi estabelecida, na sequência de uma avaliação iniciada antes de 1 de setembro de 2013, por uma autoridade competente designada em conformidade com o artigo 26.º da Diretiva 98/8/CE |  |  |
@@ -38,33 +40,31 @@ Para cada requisito de informação estabelecido no presente anexo aplicam-se ig
 | 3.6.5. Distribuição granulométrica, teor de pó, partículas finas, atrito e friabilidade |  |  |
 | 3.6.6. Persistência de espuma |  |  |
 | 3.6.7. Escoabilidade/Fluidez/Capacidade de redução a pó |  |  |
-| 3.6.8. Velocidade de combustão – geradores de fumo |  |  |
-| 3.6.9. Combustão completa – geradores de fumo |  |  |
-| 3.6.10. Composição do fumo – geradores de fumo |  |  |
-| 3.6.11. Padrões de pulverização – aerossóis |  |  |
-| 3.6.12. Outras características técnicas |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) ————— |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 3.6.8. Padrões de pulverização – aerossóis |  |  |
+| 3.6.9. Outras características técnicas |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 3.7. Compatibilidade física, química e biológica com outros produtos, incluindo outros produtos biocidas com os quais se pretende autorizar ou registar a sua utilização |  |  |
 | 3.7.1. Compatibilidade física |  |  |
 | 3.7.2. Compatibilidade química |  |  |
 | 3.7.3. Compatibilidade biológica |  |  |
 | 3.8. Tensão superficial |  |  |
 | 3.9. Viscosidade |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
 | 4. PERIGOS FÍSICOS E RESPETIVAS CARACTERÍSTICAS |  |  |
 | 4.1. Explosivos |  |  |
-| 4.2. Gases inflamáveis |  |  |
-| 4.3. Aerossóis inflamáveis |  |  |
-| 4.4. Gases comburentes |  |  |
-| 4.5. Gases sob pressão |  |  |
-| 4.6. Líquidos inflamáveis |  |  |
-| 4.7. Sólidos inflamáveis |  |  |
-| 4.8. Líquidos comburentes |  |  |
-| 4.9. Sólidos comburentes |  |  |
-| 4.10. Peróxidos orgânicos |  |  |
-| 4.11. Corrosivos para os metais |  |  |
-| 4.12. Outras indicações físicas de perigo |  |  |
-| 4.12.1. Temperatura de autoignição de produtos (líquidos e gases) |  |  |
-| 4.12.2. Temperatura de autoignição relativa para os sólidos |  |  |
-| 4.12.3. Perigo de explosão de poeiras |  |  |
+| 4.2. Aerossóis inflamáveis |  |  |
+| 4.3. Líquidos inflamáveis |  |  |
+| 4.4. Sólidos inflamáveis |  |  |
+| 4.5. Líquidos comburentes |  |  |
+| 4.6. Sólidos comburentes |  |  |
+| 4.7. Corrosivos para os metais |  |  |
+| 4.8. Outras indicações físicas de perigo |  |  |
+| 4.8.1. Temperatura de autoignição de produtos (líquidos e gases) |  |  |
+| 4.8.2. Temperatura de autoignição relativa para os sólidos |  |  |
+| 4.8.3. Perigo de explosão de poeiras |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 5. MÉTODOS DE DETEÇÃO E IDENTIFICAÇÃO |  |  |
 | 5.1. Método analítico de determinação da concentração do(s) microrganismo(s) e substâncias potencialmente perigosas contidas no produto biocida |  |  |
 | 5.2. Métodos analíticos para fins de monitorização, incluindo as taxas de recuperação e o limite de quantificação e deteção da substância ativa e respetivos resíduos, nos ou sobre os géneros alimentícios de origem vegetal e animal ou em alimentos para animais e outros produtos, se for o caso (não é necessário se nem a substância ativa nem os artigos com ela tratados entrarem em contacto com animais produtores de géneros alimentícios, géneros alimentícios de origem vegetal ou animal ou alimentos para animais) | ADS |  |
@@ -116,7 +116,9 @@ Para cada requisito de informação estabelecido no presente anexo aplicam-se ig
 | 10. DESTINO E COMPORTAMENTO NO AMBIENTE |  |  |
 | 10.1. Previsíveis vias de penetração no ambiente decorrentes da utilização prevista |  |  |
 | 10.2. Outros estudos sobre o destino e o comportamento no ambiente Se pertinente, todas as informações requeridas na secção 9 do anexo II «Microrganismos» poderão ser exigidas para o produto. Para produtos usados no exterior, com emissão direta para o solo, a água ou superfícies, os componentes do produto podem influenciar o destino e comportamento (e ecotoxicidade) da substância ativa. São necessários dados a menos que seja cientificamente provado que o destino dos componentes do produto está coberto pelos dados fornecidos para a substância ativa e outras substâncias potencialmente perigosas identificadas | ADS |  |
-| 10.3. Comportamento de lixiviação | ADS |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32021R0525) |  |  |
+| 10.3. Comportamento de lixiviação e/ou mobilidade | ADS |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |
 | 10.4. Se o produto biocida for pulverizado no exterior ou se for suscetível de formar poeiras em larga escala, poderão ser necessários dados sobre o comportamento de sobre pulverização para avaliar os riscos para as abelhas em condições de campo | ADS |  |
 | 11. MEDIDAS A ADOTAR PARA A PROTEÇÃO DOS SERES HUMANOS, DOS ANIMAIS E DO AMBIENTE |  |  |
 | 11.1. Métodos e precauções recomendados no que respeita: ao manuseamento, à armazenagem, ao transporte ou em caso de incêndio |  |  |
