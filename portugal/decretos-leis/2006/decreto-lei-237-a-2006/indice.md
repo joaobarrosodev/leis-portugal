@@ -16,7 +16,9 @@
 
 ## Título I — Da nacionalidade portuguesa
 
-### Capítulo I — Atribuição, aquisição e perda da nacionalidade
+### Capítulo I — Atribuição, aquisição, perda, nulidade e consolidação da nacionalidade
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 
 [Artigo 1.º — Atribuição, aquisição e perda da nacionalidade](anexo/artigo-0001.md)
 
@@ -46,7 +48,7 @@
 
 [Artigo 10.º — Atribuição da nacionalidade por efeito da vontade a nascidos no território português](anexo/artigo-0010.md)
 
-[Artigo 10.º-A — Atribuição da nacionalidade por efeito da vontade a netos de nacional português](anexo/artigo-0010-a.md)
+[Artigo 10.º-A — Atribuição da nacionalidade por efeito da vontade a netos de português](anexo/artigo-0010-a.md)
 
 [Artigo 11.º — Composição do nome](anexo/artigo-0011.md)
 
@@ -58,15 +60,17 @@
 
 ##### Subsecção II — Aquisição da nacionalidade por efeito da vontade
 
-[Artigo 13.º — Aquisição por filhos incapazes mediante declaração de vontade](anexo/artigo-0013.md)
+[Artigo 13.º — Aquisição por filhos menores ou maiores acompanhados mediante declaração de vontade](anexo/artigo-0013.md)
 
 [Artigo 14.º — Aquisição em caso de casamento ou união de facto mediante declaração de vontade](anexo/artigo-0014.md)
 
-[Artigo 15.º — Aquisição mediante declaração de vontade após perda da nacionalidade durante a incapacidade](anexo/artigo-0015.md)
+[Artigo 15.º — Aquisição mediante declaração de vontade após perda da nacionalidade durante a menoridade ou sujeição ao regime do maior acompanhado](anexo/artigo-0015.md)
 
-##### Subsecção III — Aquisição da nacionalidade por efeito da adopção plena
+##### Subsecção III — Aquisição da nacionalidade por efeito da adoção
 
-[Artigo 16.º — Aquisição por adopção plena](anexo/artigo-0016.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
+
+[Artigo 16.º — Aquisição por adoção](anexo/artigo-0016.md)
 
 [Artigo 17.º — Prova da nacionalidade portuguesa do adoptante](anexo/artigo-0017.md)
 
@@ -78,6 +82,8 @@
 
 [Artigo 20.º — Naturalização de menores nascidos no território português](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Naturalização de crianças e jovens acolhidos em instituições do Estado ou equiparadas](anexo/artigo-0020-a.md)
+
 [Artigo 21.º — Naturalização de indivíduos que tenham tido a nacionalidade portuguesa](anexo/artigo-0021.md)
 
 [Artigo 22.º — Naturalização de estrangeiros que sejam descendentes de nacional português](anexo/artigo-0022.md)
@@ -87,6 +93,10 @@
 [Artigo 24.º — Casos especiais em que pode ser concedida a naturalização](anexo/artigo-0024.md)
 
 [Artigo 24.º-A — Naturalização de estrangeiros que sejam descendentes de judeus sefarditas portugueses](anexo/artigo-0024-a.md)
+
+[Artigo 24.º-B — Naturalização de estrangeiros ascendentes de cidadãos portugueses originários](anexo/artigo-0024-b.md)
+
+[Artigo 24.º-C — Naturalização de estrangeiros que não conservaram a nacionalidade portuguesa e dos seus filhos nascidos em território português](anexo/artigo-0024-c.md)
 
 [Artigo 25.º — Prova da residência e do conhecimento da língua portuguesa](anexo/artigo-0025.md)
 
@@ -102,6 +112,16 @@
 
 [Artigo 30.º — Declaração de perda da nacionalidade](anexo/artigo-0030.md)
 
+#### Secção IV — Nulidade e consolidação da nacionalidade
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
+
+[Artigo 30.º-A — Nulidade](anexo/artigo-0030-a.md)
+
+[Artigo 30.º-B — Consolidação da nacionalidade](anexo/artigo-0030-b.md)
+
+[Artigo 30.º-C — Forma dos registos de nulidade e de consolidação](anexo/artigo-0030-c.md)
+
 ## Título II — Disposições procedimentais comuns
 
 ### Capítulo I — Procedimentos comuns à atribuição, aquisição e perda da nacionalidade
@@ -116,7 +136,7 @@
 
 [Artigo 34.º — Verificação da identidade nos autos de declarações](anexo/artigo-0034.md)
 
-[Artigo 35.º — Conteúdo das declarações constantes de impresso de modelo aprovado](anexo/artigo-0035.md)
+[Artigo 35.º — Conteúdo das declarações apresentadas por via eletrónica ou constantes de impresso de modelo aprovado](anexo/artigo-0035.md)
 
 [Artigo 36.º — Prova da apatridia](anexo/artigo-0036.md)
 
@@ -130,11 +150,17 @@
 
 #### Secção II — Tramitação dos procedimentos
 
+[Artigo 40.º-A — Apensação de processos](anexo/artigo-0040-a.md)
+
 [Artigo 41.º — Tramitação e decisão dos pedidos](anexo/artigo-0041.md)
 
 [Artigo 42.º — Diligências oficiosas](anexo/artigo-0042.md)
 
 [Artigo 43.º — Comunicações](anexo/artigo-0043.md)
+
+[Artigo 43.º-A — Tramitação eletrónica e consulta eletrónica](anexo/artigo-0043-a.md)
+
+[Artigo 43.º-B — Tratamento de dados pessoais](anexo/artigo-0043-b.md)
 
 #### Secção III — Encargos dos actos e certificados de nacionalidade
 
@@ -150,13 +176,15 @@
 
 [Artigo 48.º — Forma de lavrar os registos](anexo/artigo-0048.md)
 
+[Artigo 48.º-A — Declaração direta de nascimento em pedidos de nacionalidade](anexo/artigo-0048-a.md)
+
 [Artigo 49.º — Assentos de nacionalidade](anexo/artigo-0049.md)
 
 [Artigo 50.º — Transcrição e inscrição do registo de nascimento](anexo/artigo-0050.md)
 
 [Artigo 51.º — Requisitos dos assentos](anexo/artigo-0051.md)
 
-[Artigo 52.º — Requisitos dos averbamentos](anexo/artigo-0052.md)
+[Artigo 52.º — Requisitos do registo da nacionalidade](anexo/artigo-0052.md)
 
 [Artigo 53.º — Menções dos registos em caso de naturalização](anexo/artigo-0053.md)
 
@@ -164,7 +192,9 @@
 
 [Artigo 55.º — Rectificação, declaração de inexistência ou de nulidade e cancelamento dos registos](anexo/artigo-0055.md)
 
-## Título III — Oposição à aquisição da nacionalidade por efeito da vontade ou da adopção e contencioso da nacionalidade
+## Título III — Oposição à aquisição da nacionalidade por efeito da vontade e contencioso da nacionalidade
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
 
 ### Capítulo I — Oposição à aquisição da nacionalidade
 
@@ -200,4 +230,4 @@
 
 [Artigo 69.º — Alteração de nacionalidade por efeito da lei anterior](anexo/artigo-0069.md)
 
-[Artigo 70.º — Eliminação da menção da nacionalidade estrangeira dos progenitores ou sua omissão no registo de nascimento](anexo/artigo-0070.md)
+[Artigo 70.º — Eliminação ou atualização da menção da nacionalidade estrangeira dos progenitores no registo de nascimento](anexo/artigo-0070.md)

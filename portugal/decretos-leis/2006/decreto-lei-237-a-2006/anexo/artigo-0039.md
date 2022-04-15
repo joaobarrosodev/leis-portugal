@@ -8,6 +8,8 @@
 
 4 - Se quem pretender adquirir a nacionalidade portuguesa usar vários nomes completos deve optar por um deles.
 
-5 - Sempre que o nome seja alterado, a nova composição é averbada ao assento de nascimento, se já lavrado ou a lavrar por transcrição e, tratando-se de assento a lavrar por inscrição ou de assento de nacionalidade, menciona-se no texto o novo nome e averba-se a forma originária.
+5 - Sempre que o nome seja alterado, a nova composição é averbada ao assento de nascimento, se já lavrado.
 
-6 - Quando o registo de nacionalidade seja lavrado por averbamento, deve constar deste a nova composição do nome.
+6 - Tratando-se de assento a lavrar por transcrição ou por inscrição, menciona-se no texto o novo nome e averba-se a forma originária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2022 - Diário da República n.º 55/2022, Série I de 2022-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814), em vigor a partir de 2022-04-15
