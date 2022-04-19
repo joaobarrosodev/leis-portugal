@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Âmbito subjetivo do apoio](artigo-0005.md)
 
-[Artigo 6.º — Pagamento do apoio](artigo-0006.md)
+[Artigo 6.º — Pagamento](artigo-0006.md)
 
 [Artigo 7.º — Procedimento](artigo-0007.md)
 
@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Apoio ao setor do transporte individual e remunerado de passageiros em veículos descaracterizados a partir de plataforma eletrónica](artigo-0010.md)
 
+[Artigo 10.º-A — Apoio à aquisição de combustível aos transportes do setor social e solidário](artigo-0010-a.md)
+
 ### Capítulo V — Disposições complementares, transitórias e finais
 
 [Artigo 11.º — Alteração ao Decreto-Lei n.º 125/2021, de 30 de dezembro](artigo-0011.md)
@@ -39,3 +41,5 @@
 [Artigo 13.º — Produção de efeitos](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
