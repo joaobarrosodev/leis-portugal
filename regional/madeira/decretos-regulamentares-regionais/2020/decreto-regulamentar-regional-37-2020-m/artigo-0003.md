@@ -6,7 +6,7 @@ a) Propor medidas de apoio ao desenvolvimento dos setores agrícola, pecuário e
 
 b) Desenvolver programas de apoio à minimização de custos com a aquisição de fatores de produção, e com os consumos energéticos das explorações agrícolas;
 
-c) Apoiar o funcionamento e o exercício das atividades das casas do povo, das suas associações e de outras entidades sem fins lucrativos com intervenção no meio rural, bem como das associações de agricultores, de criadores de gado e de proteção de animais de companhia;
+c) Apoiar financeiramente o funcionamento e atividades, entre outras, de associações de agricultores, de criadores de gado e de proteção de animais de companhia, a realização de eventos de promoção dos produtos agrícolas, agroalimentares e das tradições rurais iniciativa de instituições privadas sem fins lucrativos e de outras entidades, bem como a execução de projetos patrocinados pela Universidade da Madeira considerados de elevado interesse para a agricultura regional;
 
 d) Concorrer para a melhoria das acessibilidades às explorações agrícolas, através da construção, beneficiação e ou requalificação de caminhos agrícolas, bem como de veredas, caminhos reais e sistemas de transporte adaptados a zonas montanhosas;
 
@@ -74,9 +74,9 @@ ii) Assegurar o funcionamento da Câmara de Provadores dos Produtos Agrícolas e
 
 jj) Realizar ações de promoção e divulgação dos produtos agrícolas, pecuários e agroalimentares regionais, nomeadamente sob a égide das marcas coletivas «Produto da Madeira», «Produto do Porto Santo» e «Carne Regional»;
 
-kk) Cooperar com as casas do povo e outras organizações que operem em território rural, na qualificação e valorização das populações abrangidas;
+kk) Cooperar com instituições privadas sem fins lucrativos que operam em território rural, na qualificação e valorização de agentes rurais, apoiando financeiramente projetos formativos considerados de interesse relevante para o desenvolvimento rural;
 
-ll) Incentivar, em articulação com as casas do povo e outras organizações com intervenção no meio rural, projetos inovadores que visem a revitalização das atividades primárias de matriz agrorrural;
+ll) Incentivar, em articulação com instituições privadas sem fins lucrativos que operam em território rural e outras entidades, projetos inovadores que visem a revitalização das atividades primárias de matriz agrorrural;
 
 mm) Produzir e difundir informação útil sobre os setores agrícola e agroalimentar regionais, para diferentes públicos;
 
@@ -89,3 +89,5 @@ pp) Representar a Região Autónoma da Madeira em organizações nacionais e int
 qq) Exercer na Região Autónoma da Madeira as competências atribuídas às entidades nacionais com funções homólogas previstas na lei em vigor;
 
 rr) Exercer as demais competências previstas na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2022/M - Diário da República n.º 77/2022, Série I de 2022-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2022-182291600), em vigor a partir de 2022-04-21, produz efeitos a partir de 2021-12-21
