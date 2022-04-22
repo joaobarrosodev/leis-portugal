@@ -19,3 +19,5 @@ d) No âmbito dos serviços prisionais, os trabalhadores do Corpo da Guarda Pris
 5 - A realização de testes a que se refere o presente artigo é determinada de acordo com as orientações específicas da DGS.
 
 6 - O disposto no presente artigo não prejudica o direito à proteção de dados pessoais, sendo expressamente proibido o registo ou a conservação de dados pessoais associados ao Certificado Digital COVID da UE ou a resultados de testes, incluindo comprovativos da sua realização, associados à identidade da pessoa, salvo com expressa autorização da mesma, devendo a consulta de dados pessoais para efeitos de verificação do cumprimento do disposto no presente artigo limitar-se ao estritamente necessário.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 41-A/2022 - Diário da República n.º 78/2022, 1º Suplemento, Série I de 2022-04-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-a-2022-182432342), em vigor a partir de 2022-04-22

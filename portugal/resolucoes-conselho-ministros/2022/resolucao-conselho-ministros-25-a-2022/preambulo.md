@@ -65,11 +65,3 @@ Presidência do Conselho de Ministros, 17 de fevereiro de 2022. - Pelo Primeiro-
 ANEXO
 
 (a que se referem os n.os 2 e 10)
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 29-C/2022 - Diário da República n.º 46/2022, 1º Suplemento, Série I de 2022-03-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-c-2022-180122126), em vigor a partir de 2022-03-08
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 29-F/2022 - Diário da República n.º 56/2022, 2º Suplemento, Série I de 2022-03-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/29-f-2022-180830510), em vigor a partir de 2022-03-23
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 34-A/2022 - Diário da República n.º 61/2022, 2º Suplemento, Série I de 2022-03-28](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/34-a-2022-181256599), em vigor a partir de 2022-03-29
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 41/2022 - Diário da República n.º 74/2022, Série I de 2022-04-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-2022-182067751), em vigor a partir de 2022-04-15

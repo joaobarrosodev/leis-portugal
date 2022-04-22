@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-03-23 | Resolução do Conselho de Ministros n.º 29-F/2022 |
 | 2022-03-29 | Resolução do Conselho de Ministros n.º 34-A/2022 |
 | 2022-04-15 | Resolução do Conselho de Ministros n.º 41/2022 |
+| 2022-04-22 | Resolução do Conselho de Ministros n.º 41-A/2022 |
