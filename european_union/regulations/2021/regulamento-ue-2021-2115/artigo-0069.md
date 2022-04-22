@@ -1,0 +1,19 @@
+###### Artigo 69.º — Tipos de intervenção de desenvolvimento rural
+
+Os tipos de intervenção previstos no presente capítulo consistem em pagamentos ou apoio nos seguintes domínios:
+
+a) Compromissos em matéria de ambiente e de clima e outros compromissos de gestão;
+
+b) Condicionalismos naturais ou outros condicionalismos locais específicos;
+
+c) Desvantagens locais específicas decorrentes de determinados requisitos obrigatórios;
+
+d) Investimentos, incluindo investimentos em sistemas de irrigação;
+
+e) Instalação de jovens agricultores e de novos agricultores e lançamento de empresas rurais;
+
+f) Instrumentos de gestão dos riscos;
+
+g) Cooperação;
+
+h) Intercâmbio de conhecimentos e divulgação de informação.

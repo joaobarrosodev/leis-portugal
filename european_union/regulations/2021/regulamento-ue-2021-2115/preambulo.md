@@ -1,0 +1,3 @@
+de 2 de dezembro de 2021
+
+que estabelece regras para apoiar os planos estratégicos a elaborar pelos Estados-Membros no âmbito da política agrícola comum (planos estratégicos da PAC) e financiados pelo Fundo Europeu Agrícola de Garantia (FEAGA) e pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), e que revoga os Regulamentos (UE) n.º 1305/2013 e (UE) n.º 1307/2013

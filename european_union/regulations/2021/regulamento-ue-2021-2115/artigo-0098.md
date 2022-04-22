@@ -1,0 +1,5 @@
+###### Artigo 98.º — Dotações financeiras mínimas para o apoio redistributivo ao rendimento
+
+1. No mínimo 10 % das dotações estabelecidas no anexo IX são reservados anualmente para o apoio redistributivo ao rendimento a que se refere o artigo 29.º.
+
+2. Para cada ano civil, o total das despesas para os tipos de intervenção sob a forma de pagamentos diretos que não o apoio redistributivo ao rendimento não pode exceder a dotação financeira para os pagamentos diretos concedida no ano civil em causa prevista no anexo V, descontado um montante correspondente a 10 % da dotação financeira para os pagamentos diretos concedida no ano civil em causa prevista no anexo IX, corrigido, se for caso disso, na sequência da aplicação do artigo 29.º, n.º 1, segundo parágrafo, conforme estabelecido pelos Estados-Membros nos respetivos planos financeiros, nos termos do artigo 112.º, n.º 2, alínea a), e aprovado pela Comissão, nos termos do artigo 118.º ou do artigo 119.º. Esse limite máximo financeiro constitui um limite máximo financeiro fixado pelo direito da União.

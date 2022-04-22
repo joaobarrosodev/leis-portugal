@@ -1,0 +1,7 @@
+###### Artigo 135.º — Análise bienal do desempenho
+
+1. A Comissão procede a uma análise bienal do desempenho com base nas informações fornecidas nos relatórios anuais de desempenho.
+
+2. Se o valor de um ou mais indicadores de resultados comunicados nos termos do artigo 134.º que tenham sido utilizados pelo Estado-Membro em causa para análise do desempenho no plano estratégico da PAC, em conformidade com o anexo I, revelar um défice – em relação ao respetivo objetivo intermédio – superior a 35 % para o exercício de 2024 e a 25 % para o exercício de 2026, o Estado-Membro em causa apresenta uma justificação para este desvio. Após a avaliação dessa justificação, a Comissão pode, caso necessário, solicitar ao Estado-Membro em causa que apresente um plano de ação, nos termos do artigo 41.º, n.º 1, do Regulamento (UE) 2021/2116, que descreva as medidas corretivas programadas e o calendário previsto.
+
+3. Em 2026, a Comissão analisa as informações fornecidas nos relatórios de desempenho relativos ao exercício de 2025. Se o valor de um ou mais indicadores de resultados comunicados nos termos do artigo 134.º que tenham sido utilizados pelo Estado-Membro em causa para análise do desempenho no plano estratégico da PAC, em conformidade com o anexo I, revelar um défice superior a 35 % em relação ao objetivo intermédio em causa para o exercício de 2025, a Comissão pode solicitar medidas corretivas ao Estado-Membro em causa.

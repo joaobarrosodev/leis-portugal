@@ -1,0 +1,9 @@
+###### Artigo 143.º — Disposições gerais
+
+1. Os Estados-Membros prestam à Comissão as informações disponíveis necessárias para que possa realizar o acompanhamento e a avaliação da PAC a que se refere o artigo 141.º.
+
+2. Os dados necessários relativos aos indicadores de contexto e de impacto devem provir principalmente de fontes de dados reconhecidas, tais como a Rede de Informação Contabilística Agrícola e o Eurostat. Caso os dados relativos a estes indicadores não estejam disponíveis ou estejam incompletos, as lacunas devem ser colmatadas no contexto do Programa Estatístico Europeu criado nos termos do Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/b3f187ca-ebd3-11ec-a534-01aa75ed71a1.0021.02/DOC_3#E0018)), da Rede de Informação Contabilística Agrícola criada pelo Regulamento (CE) n.º 1217/2009 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/b3f187ca-ebd3-11ec-a534-01aa75ed71a1.0021.02/DOC_3#E0019)) ou de acordos formais com outros fornecedores de dados, como o Centro Comum de Investigação e a Agência Europeia do Ambiente.
+
+3. Os dados provenientes de registos administrativos, como o sistema integrado referido no artigo 65.º, n.º 2, do Regulamento (UE) 2021/2116, o sistema de identificação das parcelas agrícolas a que se refere o artigo 68.º do mesmo regulamento, os registos de animais e os cadastros vitícolas, devem também ser utilizados para fins estatísticos, em cooperação com as autoridades estatísticas dos Estados-Membros e com o Eurostat.
+
+4. A Comissão pode adotar atos de execução que estabeleçam regras sobre as informações a enviar pelos Estados-Membros, atendendo à necessidade de evitar encargos administrativos indevidos, assim como sobre as necessidades em termos de dados e as sinergias entre potenciais fontes de dados. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 153.º, n.º 2.

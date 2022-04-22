@@ -1,0 +1,17 @@
+###### Artigo 95.º — Dotações financeiras mínimas para apoio a jovens agricultores
+
+1.
+
+Para cada Estado-Membro, o montante mínimo estabelecido no anexo XII é reservado para a contribuição para o cumprimento do objetivo específico estabelecido no artigo 6.º, n.º 1, alínea g). Partindo da análise da situação em termos de pontos fortes e fracos e de oportunidades e ameaças («análise SWOT») e da identificação das necessidades a que deve ser dada resposta, o montante é utilizado para um dos seguintes tipos de intervenção, ou para ambos:
+
+a) O apoio complementar ao rendimento dos jovens agricultores previsto no artigo 30.º;
+
+b) A instalação de jovens agricultores a que se refere o artigo 75.º, n.º 2, alínea a).
+
+2. Além dos tipos de intervenção referidos no n.º 1 do presente artigo, os Estados-Membros podem utilizar o montante mínimo previsto nesse número para as intervenções de investimento destinadas aos jovens agricultores referidas no artigo 73.º, desde que seja aplicada uma taxa de apoio mais elevada nos termos do artigo 73.º, n.º 4, segundo parágrafo, alínea a), subalínea ii). Quando utilizada esta possibilidade, é imputado ao montante mínimo a reservar um máximo de 50 % das despesas relativas aos investimentos referidos no primeiro período.
+
+3. Para cada ano civil, o total das despesas para os tipos de intervenção sob a forma de pagamentos diretos que não o apoio complementar ao rendimento dos jovens agricultores previsto no artigo 30.º não pode exceder a dotação financeira para os pagamentos diretos concedida no ano civil em causa prevista no anexo V, descontada a parte do montante constante do anexo XII reservada para o apoio complementar ao rendimento dos jovens agricultores para o ano civil em causa, conforme estabelecido pelos Estados-Membros nos respetivos planos financeiros, nos termos do artigo 112.º, n.º 2, alínea a), e aprovado pela Comissão, nos termos do artigo 118.º ou do artigo 119.º. Esse limite máximo financeiro constitui um limite máximo financeiro fixado pelo direito da União.
+
+4. Ao longo de todo o período de vigência do plano estratégico da PAC, as despesas totais do FEADER previstas para o desenvolvimento rural, excetuando as previstas para a instalação de jovens agricultores a que se refere o artigo 75.º, n.º 2, alínea a), não podem exceder a contribuição total do FEADER para o plano estratégico da PAC estabelecida no anexo XI, descontada a parte do montante constante do anexo XII reservada para a instalação de jovens agricultores a que se refere o artigo 75.º, n.º 2, alínea a), para todo o período de vigência do plano estratégico da PAC, conforme estabelecido pelos Estados-Membros nos respetivos planos financeiros, nos termos do artigo 112.º, n.º 2, alínea a), e aprovado pela Comissão, nos termos do artigo 118.º ou do artigo 119.º. Esse limite máximo financeiro constitui um limite máximo financeiro fixado pelo direito da União.
+
+5. Sempre que um Estado-Membro decida recorrer à possibilidade prevista no n.º 2 do presente artigo, a parte das despesas para intervenções de investimento destinadas aos jovens agricultores que beneficiem de uma taxa de apoio mais elevada nos termos do artigo 73.º, n.º 4, segundo parágrafo, alínea a), subalínea ii), não superior a 50 %, conforme estabelecido pelos Estados-Membros nos respetivos planos financeiros, nos termos do artigo 112.º, n.º 2, alínea a), e aprovado pela Comissão, nos termos do artigo 118.º ou do artigo 119.º, é contabilizada para o estabelecimento do limite máximo financeiro referido no n.º 4 do presente artigo.

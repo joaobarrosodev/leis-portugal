@@ -1,0 +1,7 @@
+###### Artigo 53.º — Assistência financeira nacional
+
+1. Nas regiões dos Estados-Membros em que o grau de organização dos produtores do sector das frutas e dos produtos hortícolas seja significativamente inferior à média da União, os Estados-Membros podem conceder às organizações de produtores reconhecidas ao abrigo do Regulamento (UE) n.º 1308/2013 assistência financeira nacional, num montante não superior a 80 % das contribuições financeiras referidas no artigo 51.º, n.º 1, alínea a), do presente regulamento, e até 10 % do valor da produção comercializada de qualquer dessas organizações de produtores. A assistência financeira nacional acresce ao fundo operacional.
+
+2. O grau de organização dos produtores numa região de um Estado-Membro é considerado significativamente inferior à média da União quando o grau médio de organização tiver sido inferior a 20 % durante os três anos consecutivos anteriores à execução do programa operacional. O grau de organização é calculado como o valor da produção de frutas e de produtos hortícolas obtida na região em causa e comercializada por organizações de produtores e associações de organizações de produtores reconhecidas ao abrigo do Regulamento (UE) n.º 1308/2013, dividido pelo valor total da produção de frutas e de produtos hortícolas obtida nessa região.
+
+3. Os Estados-Membros que concedem assistência financeira nacional nos termos do n.º 1 informam a Comissão das regiões que cumprem os critérios a que se refere o n.º 2 e da assistência financeira nacional concedida às organizações de produtores dessas regiões.

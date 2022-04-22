@@ -1,0 +1,5 @@
+###### Artigo 105.º — Maior ambição nos objetivos em matéria de ambiente e de clima
+
+1. Os Estados-Membros procuram, através dos seus planos estratégicos da PAC, nomeadamente dos elementos da estratégia de intervenção previstos no artigo 109.º, n.º 2, alínea a), realizar uma maior contribuição global para o cumprimento dos objetivos específicos estabelecidos no artigo 6.º, n.º 1, alíneas d), e) e f), em comparação com a contribuição global realizada para o cumprimento do objetivo estabelecido no artigo 110.º, n.º 2, primeiro parágrafo, alínea b), do Regulamento (UE) n.º 1306/2013, através do apoio concedido a título do FEAGA e do FEADER no período de 2014 a 2020.
+
+2. Os Estados-Membros explicam, nos seus planos estratégicos da PAC, com base nas informações disponíveis, de que forma tencionam alcançar a maior contribuição global prevista no n.º 1. Essa explicação deve assentar em informações pertinentes, designadamente nos elementos previstos no artigo 107.º, n.º 1, alíneas a) a f), e artigo 107.º, n.º 2, alínea b), bem como nas melhorias esperadas em relação aos indicadores de impacto pertinentes estabelecidos no anexo I.

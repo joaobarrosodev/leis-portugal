@@ -1,0 +1,3 @@
+###### Artigo 35.º — Poderes delegados no caso de desequilíbrios estruturais de mercado num sector
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 152.º que completem o presente regulamento com medidas destinadas a evitar que os beneficiários de apoio associado ao rendimento sejam afetados por desequilíbrios estruturais do mercado num determinado sector. Esses atos delegados podem permitir que os Estados-Membros decidam que o apoio associado ao rendimento pode continuar a ser pago até 2027 com base nas unidades de produção para as quais esse apoio tenha sido concedido num período de referência anterior.

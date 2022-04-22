@@ -1,0 +1,3 @@
+###### Artigo 133.º — Competências de execução no que respeita ao quadro de desempenho
+
+A Comissão adota atos de execução sobre o conteúdo do quadro de desempenho. Esses atos incluem: outros indicadores, diferentes dos do anexo I, que sejam necessários para o adequado acompanhamento e avaliação das políticas; os métodos de cálculo dos indicadores estabelecidos no anexo I e além deste; e as disposições necessárias para garantir a exatidão e a fiabilidade dos dados recolhidos pelos Estados-Membros. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 153.º, n.º 2.

@@ -1,0 +1,3 @@
+###### Artigo 156.º — Transição para dotações financeiras para tipos de intervenção em determinados sectores
+
+A partir da data em que o plano estratégico da PAC produz efeitos jurídicos, nos termos do artigo 118.º, n.º 7, do presente regulamento, a soma dos pagamentos efetuados durante um exercício no âmbito de cada um dos regimes de ajuda referidos nos artigos 29.º a 31.º e nos artigos 39.º a 60.º do Regulamento (UE) n.º 1308/2013 e no âmbito de cada um dos tipos de intervenção em determinados sectores referidos no artigo 42.º, alíneas b) a e), do presente regulamento não pode exceder as dotações financeiras estabelecidas no artigo 88.º do presente regulamento em cada exercício para cada um desses tipos de intervenção.

@@ -1,0 +1,35 @@
+### DOTAÇÕES DOS ESTADOS-MEMBROS (POR EXERCÍCIO) PARA OS TIPOS DE INTERVENÇÃO NO SECTOR VITIVINÍCOLA CONFORME REFERIDO NO ARTIGO 88.º, N.º 1
+
+EUR (preços correntes)
+
+Bulgária 25 721 000
+
+Chéquia 4 954 000
+
+Alemanha 37 381 000
+
+Grécia 23 030 000
+
+Espanha 202 147 000
+
+França 269 628 000
+
+Croácia 10 410 000
+
+Itália 323 883 000
+
+Chipre 4 465 000
+
+Lituânia 43 000
+
+Hungria 27 970 000
+
+Áustria 13 155 000
+
+Portugal 62 670 000
+
+Roménia 45 844 000
+
+Eslovénia 4 849 000
+
+Eslováquia 4 887 000

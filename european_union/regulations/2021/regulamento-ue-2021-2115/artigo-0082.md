@@ -1,0 +1,3 @@
+###### Artigo 82.º — Adequação e exatidão do cálculo dos pagamentos
+
+Se os pagamentos forem concedidos com base nos custos adicionais e na perda de rendimentos nos termos dos artigos70.º, 71.º e 72.º, os Estados-Membros asseguram que os cálculos pertinentes são adequados e exatos e que foram previamente estabelecidos com base num método de cálculo justo, equitativo e verificável. Para o efeito, os cálculos são efetuados ou a sua adequação e exatidão confirmadas por organismos funcionalmente independentes das autoridades responsáveis pela execução do plano estratégico da PAC e dotados das competências adequadas.

@@ -1,0 +1,3 @@
+###### Artigo 157.º — Elegibilidade das despesas com desenvolvimento local de base comunitária multifundos
+
+Em derrogação do artigo 86.º, n.º 1, e do artigo 118.º, n.º 7, do presente regulamento, as despesas incorridas ao abrigo do artigo 31.º, n.º 2, alínea c), e do artigo 31.º, n.º 3 do Regulamento (UE) 2021/1060, em conjugação com o artigo 77.º, n.º 1, alínea b), e o artigo 2.º, n.º 2, do presente regulamento, são elegíveis para uma contribuição do FEADER a partir da data de apresentação do plano estratégico da PAC, desde que o apoio seja pago pelo organismo pagador a partir de 1 de janeiro de 2023. O Regulamento (UE) n.º 1306/2013 aplica-se a essas despesas a partir da data de apresentação do plano estratégico da PAC e até 31 de dezembro de 2022.
