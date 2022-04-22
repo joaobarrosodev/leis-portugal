@@ -10,7 +10,7 @@ c) Planear, conceber, gerir e monitorizar os programas e os projetos da sua resp
 
 d) Promover a correta adaptação às especificidades regionais das políticas comunitárias, designadamente das políticas comuns nos domínios sob a sua tutela;
 
-e) Promover uma política adequada de intervenção local, em articulação com as associações de desenvolvimento local, nomeadamente Casas do Povo, promovendo a execução de medidas e atividades em favor das comunidades locais, numa perspetiva integrada de desenvolvimento local e coesão social;
+e) (Revogada.)
 
 f) Apoiar as atividades económicas de cada setor, valorizando de forma sustentável as atividades produtivas tradicionais da Região;
 
@@ -25,3 +25,5 @@ j) Emitir os pareceres técnicos necessários sobre pedidos que lhe sejam solici
 k) Propor medidas legislativas e implementar ações no âmbito das atividades de cada setor;
 
 l) Fazer cumprir a legislação regional, nacional e da União Europeia para cada setor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2022/M - Diário da República n.º 78/2022, Série I de 2022-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2022-182339807), em vigor a partir de 2022-04-22, produz efeitos a partir de 2021-12-21
