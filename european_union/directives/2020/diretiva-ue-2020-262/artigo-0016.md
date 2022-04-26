@@ -24,7 +24,7 @@ Para efeitos do presente artigo, entende‐se por «local de importação» o lo
 
 Exceto nos casos em que a importação ocorra no interior de um entreposto fiscal, os produtos sujeitos a impostos especiais de consumo apenas podem ser retirados do local de importação em regime de suspensão do imposto se o declarante ou qualquer pessoa direta ou indiretamente envolvida no cumprimento de formalidades aduaneiras, nos termos do artigo 15.º do Regulamento (UE) n.º 952/2013, apresentar às autoridades competentes do Estado‐Membro de importação os seguintes dados:
 
-a) O número único de imposto especial de consumo em conformidade com o artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/105ddf7b-1ddc-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0002)) que identifica o expedidor registado para o movimento;
+a) O número único de imposto especial de consumo em conformidade com o artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f995633b-d674-11ec-a95f-01aa75ed71a1.0020.02/DOC_2#E0002)) que identifica o expedidor registado para o movimento;
 
 b) O número único de imposto especial de consumo em conformidade com o artigo 19.º, n.º 2, alínea a), do Regulamento (UE) n.º 389/2012 que identifica o destinatário dos produtos expedidos;
 

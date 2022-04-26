@@ -6,4 +6,4 @@
 
 3. Em derrogação do disposto nos n.^os^ 1 e 2, a Finlândia fica autorizada, relativamente à circulação de produtos sujeitos a impostos especiais de consumo entre o território desse Estado‐Membro e os territórios referidos no artigo 4.º, n.º 2, alínea c), a aplicar procedimentos idênticos aos aplicados à circulação dentro do território desse Estado‐Membro.
 
-4. Os artigos 14.º a 46.º não são aplicáveis aos produtos sujeitos a impostos especiais de consumo que tenham o estatuto aduaneiro de mercadorias não‐UE, na aceção do artigo 5.º, ponto 24, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/105ddf7b-1ddc-11eb-b57e-01aa75ed71a1.0020.02/DOC_1#E0001)).
+4. Os artigos 14.º a 46.º não são aplicáveis aos produtos sujeitos a impostos especiais de consumo que tenham o estatuto aduaneiro de mercadorias não‐UE, na aceção do artigo 5.º, ponto 24, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f995633b-d674-11ec-a95f-01aa75ed71a1.0020.02/DOC_2#E0001)).
