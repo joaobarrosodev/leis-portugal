@@ -196,6 +196,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9096c91b-32e2-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 253 de 11.10.1993, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/347dce2d-d5f0-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 253 de 11.10.1993, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9096c91b-32e2-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 128 de 10.5.2001, p. 32.
+> ([^2^](http://publications.europa.eu/resource/cellar/347dce2d-d5f0-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 128 de 10.5.2001, p. 32.

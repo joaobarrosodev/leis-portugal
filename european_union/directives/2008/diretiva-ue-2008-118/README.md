@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | ►A1 |
 | 2014-01-01 | DIRETIVA 2013/61/UE DO CONSELHO de 17 de dezembro de 2013 |
 | 2020-01-01 | DIRETIVA (UE) 2019/475 e mais 1 ato |
+| 2022-04-26 | DIRETIVA (UE) 2022/543 DO CONSELHO de 5 de abril de 2022 |
