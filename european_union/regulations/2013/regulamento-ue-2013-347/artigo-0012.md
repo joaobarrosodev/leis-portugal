@@ -64,12 +64,14 @@ A decisão de imputação dos custos deve ser publicada. Aplicam-se os artigos 1
 
 8. Esta decisão de imputação dos custos não afeta o direito que assiste aos ORT de aplicar taxas de acesso à rede, nem o das entidades reguladoras nacionais de as aprovar, nos termos do artigo 32.º da Diretiva 2009/72/CE e da Diretiva 2009/73/CE, do artigo 14.º do Regulamento (CE) n.º 714/2009 e do artigo 13.º do Regulamento (CE) n.º 715/2009.
 
-9. O presente artigo não se aplica aos projetos de interesse comum que beneficiem de:
+9.
+
+O presente artigo não se aplica aos projetos de interesse comum que beneficiem de:
 
 a) uma isenção do disposto nos artigos 32.º, 33.º, 34.º e 41.º, n.^os^ 6, 8 e 10, da Diretiva 2009/73/CE, nos termos no artigo 36.º da Diretiva 2009/73/CE;
 
 b) uma isenção do disposto no artigo 16.º, n.º 6, do Regulamento (CE) n.º 714/2009 ou uma isenção do disposto nos artigos 32.º e 37.º, n.^os^ 6 e 10, da Diretiva 2009/72/CE, nos termos do artigo 17.º do Regulamento (CE) n.º 714/2009;
 
-c) uma isenção nos termos do artigo 22.º da Diretiva 2003/55/CE ([^1^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#E0001)); ou
+c) uma isenção nos termos do artigo 22.º da Diretiva 2003/55/CE ([^1^](http://publications.europa.eu/resource/cellar/caa5767c-ca18-11ec-b6f4-01aa75ed71a1.0020.02/DOC_1#E0001)); ou
 
-d) uma isenção nos termos do artigo 7.º do Regulamento (CE) n.º 1228/2003 ([^2^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#E0002)).
+d) uma isenção nos termos do artigo 7.º do Regulamento (CE) n.º 1228/2003 ([^2^](http://publications.europa.eu/resource/cellar/caa5767c-ca18-11ec-b6f4-01aa75ed71a1.0020.02/DOC_1#E0002)).
