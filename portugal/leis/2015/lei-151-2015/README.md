@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-30 | Lei n.º 2/2018 |
 | 2018-08-08 | Lei n.º 37/2018 |
 | 2020-08-23 | Lei n.º 41/2020 |
+| 2022-04-29 | Lei n.º 10-B/2022 |
