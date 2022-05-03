@@ -8,7 +8,7 @@
 
 Os direitos apurados e não inscritos na contabilidade referida no primeiro parágrafo, por ainda não terem sido cobrados nem ter sido fornecida qualquer caução, são lançados numa contabilidade separada, no prazo previsto no primeiro parágrafo. Os Estados-Membros podem proceder do mesmo modo nos casos em que os direitos apurados e cobertos por garantias sejam objeto de contestação e possam vir a sofrer variações na sequência de eventuais diferendos.
 
-Todavia, o recurso próprio IVA e o recurso próprio RNB, tendo em conta o efeito nesses recursos da correção concedida ao Reino Unido em virtude dos desequilíbrios orçamentais e da redução bruta concedida à Dinamarca, Países Baixos, Áustria e Suécia, são lançados na contabilidade referida no primeiro parágrafo do seguinte modo:
+Todavia, o recurso próprio IVA e o recurso próprio RNB, tendo em conta o efeito nesses recursos da redução bruta concedida à Dinamarca, Alemanha, Países Baixos, Áustria e Suécia, são lançados na contabilidade referida no primeiro parágrafo do seguinte modo:
 
 — no primeiro dia útil de cada mês, à razão do duodécimo a que se refere o [**►M1**](http://publications.europa.eu/resource/celex/32016R0804) artigo 10.º-A, n.º 1**◄**,
 
@@ -16,7 +16,9 @@ Todavia, o recurso próprio IVA e o recurso próprio RNB, tendo em conta o efeit
 
 Os direitos apurados relativos às quotizações e outros direitos previstos no âmbito da organização comum de mercado no setor do açúcar são inscritos na contabilidade referida no primeiro parágrafo. Se, posteriormente, esses direitos não forem cobrados nos prazos fixados, os Estados-Membros podem efetuar retificações nos lançamentos iniciais e proceder, a título excecional, à inscrição dos direitos na contabilidade separada.
 
-4. Os Estados-Membros transmitem à Comissão, no prazo previsto no n.º 3:
+4.
+
+Os Estados-Membros transmitem à Comissão, no prazo previsto no n.º 3:
 
 a) Um extrato mensal da sua contabilidade relativa aos direitos a que se refere o n.º 3, primeiro parágrafo;
 
