@@ -38,3 +38,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-08-31 | REGULAMENTO (UE) 2021/1317 e mais 1 ato |
 | 2021-09-19 | REGULAMENTO (UE) 2021/1408 |
 | 2022-01-01 | REGULAMENTO (UE) 2021/1399 |
+| 2022-05-03 | REGULAMENTO (UE) 2022/617 DA COMISSÃO de 12 de abril de 2022 |
