@@ -143,3 +143,5 @@ c) Laboratório Regional de Engenharia Civil;
 13) Para efeitos do disposto no n.º 1, a Secretaria-Geral é dirigida por um secretário-geral e o Centro de Consulta e Estudos Jurídicos do Governo Regional por um diretor, ambos equiparados, para todos os efeitos legais, a cargo de direção superior de 1.º grau, nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional;
 
 14) Os diretores regionais e demais cargos equiparados aos cargos de direção superior de 1.º ou 2.º grau são nomeados nos termos do Estatuto do Pessoal Dirigente dos Organismos da Administração Regional.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 6/2022/A - Diário da República n.º 83/2022, Série I de 2022-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2022-182727778), em vigor a partir de 2022-05-04, produz efeitos a partir de 2022-05-01

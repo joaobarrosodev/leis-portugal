@@ -9,3 +9,5 @@
 4 - As referências feitas em diplomas legais aos departamentos do Governo Regional alterados ou extintos consideram-se, para todos os efeitos legais, reportadas aos departamentos do Governo Regional que lhes sucederam nas suas atribuições e competências, nos termos do presente diploma.
 
 5 - Nos termos da alínea a) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, os departamentos do Governo Regional procedem às reestruturações orgânicas decorrentes do presente diploma, devendo, no prazo de 90 dias, a contar da data de entrada em vigor deste diploma, submeter, ao Conselho do Governo Regional, as suas propostas de decreto regulamentar regional, que consagrem as alterações orgânicas que se revelem necessárias.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 6/2022/A - Diário da República n.º 83/2022, Série I de 2022-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2022-182727778), em vigor a partir de 2022-05-04, produz efeitos a partir de 2022-05-01

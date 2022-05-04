@@ -37,3 +37,5 @@ k) Jornal Oficial da Região Autónoma dos Açores.
 7 - Sem prejuízo da coordenação que incumbe ao Presidente do Governo Regional, são, desde já, genericamente delegadas no Vice-Presidente do Governo Regional as competências relativas ao acompanhamento do Acordo de Cooperação e Defesa celebrado entre Portugal e os Estados Unidos da América.
 
 8 - Sem prejuízo da coordenação que incumbe ao Presidente do Governo Regional, são, desde já, genericamente delegadas no Subsecretário Regional da Presidência as competências previstas nas alíneas d), e) e h) do n.º 6.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto Regulamentar Regional n.º 6/2022/A - Diário da República n.º 83/2022, Série I de 2022-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2022-182727778), em vigor a partir de 2022-05-04, produz efeitos a partir de 2022-05-01
