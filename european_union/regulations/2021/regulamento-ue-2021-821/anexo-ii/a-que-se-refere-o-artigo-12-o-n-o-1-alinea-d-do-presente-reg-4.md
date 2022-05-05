@@ -92,8 +92,6 @@ A presente autorização é válida em todo o território aduaneiro da União pa
 
 — Montenegro,
 
-— Rússia,
-
 — Sérvia,
 
 — Singapura,

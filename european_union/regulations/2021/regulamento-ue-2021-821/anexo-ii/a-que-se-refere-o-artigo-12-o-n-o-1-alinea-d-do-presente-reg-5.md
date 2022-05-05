@@ -24,8 +24,6 @@ A presente autorização é válida em todo o território aduaneiro da União pa
 
 — Turquia,
 
-— Rússia,
-
 — Ucrânia.
 
 1. A presente autorização não autoriza a exportação de produtos:

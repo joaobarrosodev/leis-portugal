@@ -6,9 +6,9 @@
 | LICENÇA | 4. Dados sobre o ponto de contacto |  |  |  |
 | 5. Exportador no país terceiro de origem (se aplicável) | 6. Autoridade emissora |  |  |  |
 | 7. Destinatário | N.º |  |  |  |
-| 8. Estado-Membro de residência ou estabelecimento do corretor / prestador de assistência técnica | Código [(^1^)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0013) |  |  |  |
-| 9. País de origem/País onde se encontram os produtos objeto de serviços de corretagem | Código [(^1^)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0013) |  |  |  |
-| 10. Utilizador final no país terceiro de destino (se for diferente do destinatário) | 11. País de destino | Código [(^1^)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0013) |  |  |
+| 8. Estado-Membro de residência ou estabelecimento do corretor / prestador de assistência técnica | Código [(^1^)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0013) |  |  |  |
+| 9. País de origem/País onde se encontram os produtos objeto de serviços de corretagem | Código [(^1^)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0013) |  |  |  |
+| 10. Utilizador final no país terceiro de destino (se for diferente do destinatário) | 11. País de destino | Código [(^1^)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0013) |  |  |
 | 12. Terceiros envolvidos, p. ex., agentes (se aplicável) |  |  |  |  |
 | 1 |  |  |  |  |
 | 13. Descrição dos produtos / assistência técnica | 14. Código do Sistema Harmonizado ou Nomenclatura Combinada (se aplicável) | 15. Lista de controlo n.º (se aplicável) |  |  |

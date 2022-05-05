@@ -506,23 +506,23 @@ b. "Precisão" de posicionamento igual ou inferior a (melhor que) 5 arc/s.
 
 2B201Máquinas-ferramentas ou qualquer combinação das mesmas diferentes das especificadas em 2B001 para remoção ou corte de metais ou de materiais cerâmicos ou "compósitos" que, de acordo com as especificações técnicas do fabricante, possam ser equipadas com dispositivos eletrónicos para "controlo de contorno" simultâneo em dois ou mais eixos:
 
-*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^9^](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009))*ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
+*Os níveis de precisão de posicionamento declarada derivados de medições efetuadas de acordo com a norma ISO 230-2:1988* ([^9^](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009))*ou com equivalentes nacionais podem ser utilizados para cada modelo de máquina-ferramenta, se disponibilizados às autoridades nacionais e por elas aceites, em alternativa aos ensaios individuais. Determinação da precisão de posicionamento declarada:*
 
 a. *Selecionam-se cinco máquinas de um modelo a avaliar;*
 
-b. *Procede-se à medição da precisão do eixo linear de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009);*
+b. *Procede-se à medição da precisão do eixo linear de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009);*
 
-c. *Determinam-se os valores de precisão (A) de cada eixo de cada máquina. O método para calcular o valor da precisão é descrito na norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009);*
+c. *Determinam-se os valores de precisão (A) de cada eixo de cada máquina. O método para calcular o valor da precisão é descrito na norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009);*
 
 d. *Determinar o valor da precisão média de cada eixo. Este valor médio passa a ser o valor declarado de precisão de posicionamento de cada eixo do modelo (Âx Ây. etc.);*
 
 e. *Dado que 2B201 se refere a cada eixo linear, haverá tantos valores declarados de precisão de posicionamento quantos os eixos lineares;*
 
-f. *Se qualquer eixo de uma máquina-ferramenta não especificada em 2B201.a., 2B201.b. ou 2B201.c. tiver uma precisão de posicionamento declarada de 6 μm ou melhor (menor) para as retificadoras e de 8 μm, ou melhor (menor), para as fresadoras e os tornos, em ambos casos em conformidade com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009), deverá ser solicitado ao fabricante que reitere o nível de precisão de dezoito em dezoito meses.*
+f. *Se qualquer eixo de uma máquina-ferramenta não especificada em 2B201.a., 2B201.b. ou 2B201.c. tiver uma precisão de posicionamento declarada de 6 μm ou melhor (menor) para as retificadoras e de 8 μm, ou melhor (menor), para as fresadoras e os tornos, em ambos casos em conformidade com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009), deverá ser solicitado ao fabricante que reitere o nível de precisão de dezoito em dezoito meses.*
 
 a. Máquinas-ferramentas para fresar, com qualquer das seguintes características:
 
-1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 6 μm de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009) ou com equivalentes nacionais;
+1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 6 μm de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009) ou com equivalentes nacionais;
 
 2. Dois ou mais eixos de rotação de contorno; ou
 
@@ -536,7 +536,7 @@ b. *Precisão de posicionamento global no eixo X superior a (pior que) 30 μm.*
 
 b. Máquinas-ferramentas para retificar, com qualquer das seguintes características:
 
-1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 4 μm de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009) ou com equivalentes nacionais;
+1. Precisão de posicionamento em qualquer eixo linear, com "todas as compensações disponíveis", igual ou inferior a (melhor que) 4 μm de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009) ou com equivalentes nacionais;
 
 2. Dois ou mais eixos de rotação de contorno; ou
 
@@ -550,9 +550,9 @@ a. *Retificadoras cilíndricas de exteriores, de interiores ou de exteriores e i
 
 2. *Eixos limitados a x, z e c;*
 
-b. *Retificadoras por coordenadas sem eixos z ou w, com uma precisão de posicionamento global inferior a (melhor que) 4 μm, de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009) ou com equivalentes nacionais.*
+b. *Retificadoras por coordenadas sem eixos z ou w, com uma precisão de posicionamento global inferior a (melhor que) 4 μm, de acordo com a norma ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009) ou com equivalentes nacionais.*
 
-c. Máquinas-ferramentas para tornear, que tenham uma precisão de posicionamento com "todas as compensações disponíveis" inferiores a (melhores que) 6 mm de acordo com a ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0009) ao longo de qualquer eixo linear (posicionamento global), para máquinas com capacidade para produzir diâmetros superiores a 35 mm;
+c. Máquinas-ferramentas para tornear, que tenham uma precisão de posicionamento com "todas as compensações disponíveis" inferiores a (melhores que) 6 mm de acordo com a ISO 230-2:1988 [(9)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0009) ao longo de qualquer eixo linear (posicionamento global), para máquinas com capacidade para produzir diâmetros superiores a 35 mm;
 
 *Nota:* *2B201.c. não abrange tornos para barras (Swissturn) limitados ao torneamento exclusivo de barras de alimentação automática, se o diâmetro das barras não exceder 42 mm e não houver a possibilidade de montar dispositivos de fixação. Os tornos podem ter a possibilidade de furar e fresar peças de diâmetro inferior a 42 mm.*
 
@@ -1242,7 +1242,7 @@ f. "Tecnologia" para a aplicação de revestimentos inorgânicos por cobertura o
 
 2E301"Tecnologia", na aceção da Nota Geral sobre Tecnologia, para a "utilização" dos produtos especificados em 2B350 a 2B352.
 
-| 1. Processo de revestimento (1) [(^*1^)](http://publications.europa.eu/resource/cellar/49827812-7de6-11ec-8c40-01aa75ed71a1.0020.02/DOC_2#E0010) | 2. Substrato | 3. Revestimento resultante |
+| 1. Processo de revestimento (1) [(^*1^)](http://publications.europa.eu/resource/cellar/517ba936-cd27-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0010) | 2. Substrato | 3. Revestimento resultante |
 | --- | --- | --- |
 | A. Deposição química em fase vapor (CVD) | "Superligas" | Aluminetos para tubulações internas |
 |  | Materiais cerâmicos (19) e vidros de pequena dilatação (14) | Silicietos Carbonetos Camadas dielétricas (15) Diamante Carbono diamante (17) |
