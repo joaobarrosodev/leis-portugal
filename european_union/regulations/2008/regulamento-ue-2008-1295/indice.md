@@ -28,13 +28,13 @@
 
 ## ANEXO I
 
-### ORGANISMOS HABILITADOS A EMITIR ATESTADOS PARA:
+### ORGANISMOS HABILITADOS A EMITIR ATESTADOS PARA
 
-### Lúpulo em cones do código NC ex 12 10
+### Lúpulo em cones Código NC: ex 12 10
 
-### Pós de lúpulo do código NC ex 12 10
+### Pós de lúpulo Código NC: ex 12 10
 
-[Sucos e extratos de lúpulo do código NC 1302 13 00](anexo-i/sucos-e-extratos-de-lupulo-do-codigo-nc-1302-13-00.md)
+[Sucos e extratos de lúpulo Código NC: 1302 13 00](anexo-i/sucos-e-extratos-de-lupulo-codigo-nc-1302-13-00.md)
 
 ## ANEX0 II
 
@@ -62,4 +62,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/89bb1bdf-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/e1685f07-e274-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).

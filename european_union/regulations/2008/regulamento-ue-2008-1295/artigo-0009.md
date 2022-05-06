@@ -10,4 +10,4 @@
 
 De acordo com o processo referido no n.º 2 do artigo 195.º do Regulamento (CE) n.º 1234/2007, pode ser decidido retirar o organismo emissor do atestado de equivalência que acompanha o produto em causa da lista constante do Anexo I do presente regulamento.
 
-5. As comunicações referidas nos n.^os^ 2 e 4 devem ser efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/89bb1bdf-5a4b-11eb-b59f-01aa75ed71a1.0019.02/DOC_1#E0001)).
+5. As comunicações referidas nos n.^os^ 2 e 4 devem ser efetuadas em conformidade com o Regulamento (CE) n.º 792/2009 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e1685f07-e274-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0001)).
