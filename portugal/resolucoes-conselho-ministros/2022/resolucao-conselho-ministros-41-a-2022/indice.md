@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo — ANEXO](anexo/anexo.md)
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação territorial](anexo/artigo-0002.md)
