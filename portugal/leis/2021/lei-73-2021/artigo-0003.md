@@ -2,7 +2,7 @@
 
 1 - As atuais atribuições em matéria administrativa do SEF relativamente a cidadãos estrangeiros passam a ser exercidas:
 
-a) Pela Agência Portuguesa para as Migrações e Asilo (APMA), serviço de natureza administrativa com atribuições específicas, a criar por decreto-lei, no prazo de 180 dias a contar da data de publicação da presente lei;
+a) Pela Agência Portuguesa para as Migrações e Asilo (APMA), serviço de natureza administrativa com atribuições específicas, a criar por decreto-lei;
 
 b) Pelo Instituto dos Registos e do Notariado, I. P. (IRN), no que respeita aos cidadãos estrangeiros titulares de autorização de residência, nos termos a definir em diploma próprio a aprovar pelo Governo, bem como no que se refere à emissão de passaportes, aplicando-se, com as devidas adaptações, as normas em vigor.
 
@@ -11,5 +11,7 @@ b) Pelo Instituto dos Registos e do Notariado, I. P. (IRN), no que respeita aos 
 3 - Até à entrada em vigor do diploma referido na alínea a) do n.º 1, são mantidas em vigor as normas que regulam os sistemas informáticos e de comunicações do SEF, incluindo as relativas à parte nacional do Sistema de Informação Schengen e outros existentes no âmbito do controlo da circulação de pessoas, passando a sua gestão a ser assegurada por uma unidade de tecnologias de informação de segurança, nos termos fixados por decreto-lei.
 
 4 - Junto da APMA funciona um órgão consultivo em matéria migratória e de asilo, assegurando a representação de departamentos governamentais e de organizações não-governamentais, como tal reconhecidas nos termos da lei, cujo objeto estatutário se destine primordialmente à defesa dos direitos das pessoas migrantes, refugiadas e requerentes de asilo, à defesa dos direitos humanos ou ao combate ao racismo e xenofobia, competindo-lhe, designadamente, emitir pareceres, recomendações e sugestões.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/lei/11-2022-183079160), em vigor a partir de 2022-05-07
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 89/2021 - Diário da República n.º 242/2021, Série I de 2021-12-16](https://diariodarepublica.pt/dr/detalhe/lei/89-2021-175983727), em vigor a partir de 2021-12-17

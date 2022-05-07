@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
+[Artigo 14.º-A — Produção de efeitos](artigo-0014-a.md)
+
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
 [Assinatura](assinatura.md)
