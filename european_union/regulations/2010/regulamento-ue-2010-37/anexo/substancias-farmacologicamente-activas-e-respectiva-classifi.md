@@ -118,8 +118,12 @@
 | Coelhos | 150 μg/kg 150 μg/kg 150 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | NÃO SE APLICA | Bovinos | LMR não exigido em nenhum tecido à excepção do leite | NÃO SE APLICA | Exclusivamente para uso intramamário em vacas em lactação |  |  |
 | *Balsamum peruvianum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
-| [▼M81](http://publications.europa.eu/resource/celex/32020R0042) |  |  |  |  |  |  |
-| Bambermicina | NÃO SE APLICA | Coelhos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização oral | Agentes anti-infeciosos/antibióticos |
+| [▼M86](http://publications.europa.eu/resource/celex/32022R0634) |  |  |  |  |  |  |
+| Bambermicina | NÃO SE APLICA | Coelhos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização oral | Agentes anti-infecciosos/antibióticos |
+| Flavofosfolipol A | Aves de capoeira | 100 μg/kg | Músculo | Não utilizar em animais produtores de ovos para consumo humano |  |  |
+| 100 μg/kg | Pele e tecido adiposo em proporções naturais |  |  |  |  |  |
+| 3 000 μg/kg | Fígado |  |  |  |  |  |
+| 20 000 μg/kg | Rim |  |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Baquiloprim | Baquiloprim | Bovinos | 10 μg/kg 300 μg/kg 150 μg/kg 30 μg/kg | Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/Agentes quimioterapêuticos |
 | Suínos | 40 μg/kg 50 μg/kg 50 μg/kg | Pele e tecido adiposo Fígado Rim |  |  |  |  |
