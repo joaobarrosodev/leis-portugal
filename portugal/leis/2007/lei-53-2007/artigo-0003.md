@@ -34,7 +34,21 @@ o) Participar, nos termos da lei e dos compromissos decorrentes de acordos, trat
 
 p) Contribuir para a formação e informação em matéria de segurança dos cidadãos;
 
-q) Prosseguir as demais atribuições que lhe forem cometidas por lei.
+q) Vigiar, fiscalizar e controlar as fronteiras aeroportuárias, assim como a circulação de pessoas nestes postos de fronteira;
+
+r) Vigiar, fiscalizar e controlar os terminais de cruzeiro, nas suas áreas de jurisdição, assim como a circulação de pessoas nestes postos de fronteira;
+
+s) Atribuir vistos na fronteira, nos termos da lei, nas suas áreas de jurisdição;
+
+t) A execução do cumprimento das decisões prévias da entidade competente de afastamento coercivo e das decisões judiciais de expulsão de cidadãos estrangeiros nas suas áreas de jurisdição;
+
+u) Assegurar a execução dos processos de readmissão e assegurar a sua execução, nas suas áreas da jurisdição;
+
+v) Assegurar a realização de controlos móveis e de operações conjuntas com serviços ou forças de segurança congéneres, nacionais ou estrangeiros, nas suas áreas de jurisdição;
+
+x) Gerir os espaços equiparados de instalação temporária nas suas áreas de jurisdição;
+
+z) Prosseguir as demais atribuições que lhe forem cometidas por lei.
 
 3 - Constituem ainda atribuições da PSP:
 
@@ -47,3 +61,5 @@ c) Garantir a segurança pessoal dos membros dos órgãos de soberania e de alta
 d) Assegurar o ponto de contacto permanente para intercâmbio internacional de informações relativas aos fenómenos de violência associada ao desporto.
 
 > Nota: [Artigo 5.º, Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808) As alterações introduzidas no presente artigo produzem efeitos apenas a partir da entrada em vigor do decreto-lei a que se refere a alínea a) do n.º 1 do art.º 3.º, da Lei n.º 73/2021, nos termos do art.º 14.º-A do mesmo diploma, aditado pela Lei n.º 11/2022.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 73/2021 - Diário da República n.º 220/2021, Série I de 2021-11-12](https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808), em vigor a partir de 2022-05-11

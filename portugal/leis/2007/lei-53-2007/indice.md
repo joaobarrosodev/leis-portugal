@@ -80,6 +80,8 @@
 
 [Artigo 29.º — Operações e segurança](artigo-0029.md)
 
+[Artigo 29.º-A — Segurança aeroportuária e controlo fronteiriço](artigo-0029-a.md)
+
 [Artigo 30.º — Recursos humanos](artigo-0030.md)
 
 [Artigo 31.º — Logística e finanças](artigo-0031.md)
@@ -175,3 +177,5 @@
 [Artigo 67.º — Norma revogatória](artigo-0067.md)
 
 [Artigo 68.º — Entrada em vigor](artigo-0068.md)
+
+[Assinatura](assinatura.md)
