@@ -1,25 +1,9 @@
-de 27 de Fevereiro de 1998
+> 01998R0494 — PT — 15.05.2022 — 002.001
 
-que estabelece normas de execução do Regulamento (CE) n.º 820/97 do Conselho no que respeita à aplicação de sanções administrativas mínimas no âmbito do regime de identificação e registo dos bovinos
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31998R0494) [REGULAMENTO (CE) N.º 494/98 DA COMISSÃO](http://publications.europa.eu/resource/celex/31998R0494) [de 27 de Fevereiro de 1998](http://publications.europa.eu/resource/celex/31998R0494) [que estabelece normas de execução do Regulamento (CE) n.º 820/97 do Conselho no que respeita à aplicação de sanções administrativas mínimas no âmbito do regime de identificação e registo dos bovinos](http://publications.europa.eu/resource/celex/31998R0494) (JO L 060, 28.2.1998, p.78)
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
+**Revogado por:**
 
-Tendo em conta o Regulamento (CE) n.º 820/97 do Conselho, de 21 de Abril de 1997, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino ([^1^](http://publications.europa.eu/resource/cellar/9f34dfd9-8cee-4933-bb87-993f5fffbcec.0018.03/DOC_1#E0001)), e, nomeadamente, a alínea e) do seu artigo 10.º,
-
-Considerando que, de acordo com o artigo 21.º do Regulamento (CE) n.º 820/97, as sanções aplicadas pelos Estados-membros devem ser proporcionais à gravidade das infracções; que, quando se justifique, as sanções podem implicar uma limitação dos movimentos de animais para ou a partir da exploração do detentor em causa;
-
-Considerando que as sanções previstas no presente regulamento devem ser aplicadas nos casos em que o incumprimento das condições de identificação e registo dos bovinos conduza à presunção, nomeadamente, de uma infracção à legislação veterinária comunitária susceptível de fazer perigar a saúde humana ou a sanidade animal; que as sanções também são necessárias para assegurar o correcto financiamento e funcionamento do regime;
-
-Considerando que, tendo em conta o segundo parágrafo do artigo 21.º do Regulamento (CE) n.º 820/97, o presente regulamento deve prever sanções administrativas mínimas, permitindo simultaneamente aos Estados-membros estabelecer a nível nacional outras sanções administrativas, ou mesmo penais, dependendo da gravidade da infracção;
-
-Considerando que é necessário estabelecer as sanções a aplicar em determinadas situações de incumprimento das disposições do Regulamento (CE) n.º 820/97; que as situações em causa incluem a inobservância da totalidade ou de alguns dos requisitos relativos a identificações e registos, pagamento de custos e notificações; que, se, numa dada exploração, o número de animais relativamente aos quais os requisitos de identificação e registo previstos no Regulamento (CE) 820/97 não sejam plenamente satisfeitos exceder 20 %, as medidas a aplicar devem afectar todos os animais presentes na exploração;
-
-Considerando que, se não for possível comprovar a identificação de um animal no prazo de dois dias úteis, deve proceder-se imediatamente à sua destruição sob a supervisão das autoridades veterinárias, sem que haja lugar à atribuição de qualquer compensação por parte da autoridade competente;
-
-Considerando que, atendendo aos prazos previstos para a aplicação do Regulamento (CE) n.º 820/97, o presente regulamento deve entrar em vigor com carácter de urgência;
-
-Considerando que as medidas previstas no presente regulamento estão em conformidade com o parecer do Comité do Fundo Europeu de Orientação e de Garantia Agrícola,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento Delegado (UE) 2022/671 da Comissão de 4 de fevereiro de 2022](http://publications.europa.eu/resource/celex/32022R0671) — L 122 — 17 — 25.4.2022

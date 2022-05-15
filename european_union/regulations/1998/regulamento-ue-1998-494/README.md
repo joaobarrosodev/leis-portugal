@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-02-28 | Regulamento (CE) nº 494/98 da Comissão de 27 de Fevereiro de 1998 |
 | 2010-12-09 | REGULAMENTO (UE) N. o 1053/2010 |
+| 2022-05-15 | leis-portugal (ato por identificar) |
