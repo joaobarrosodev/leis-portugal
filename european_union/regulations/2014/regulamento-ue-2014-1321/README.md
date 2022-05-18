@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-05-18 | M10 e mais 1 ato |
 | 2021-12-02 | REGULAMENTO DE EXECUÇÃO (UE) 2021/1963 |
 | 2022-03-31 | REGULAMENTO DE EXECUÇÃO (UE) 2022/410 |
+| 2022-05-18 | leis-portugal (ato por identificar) |

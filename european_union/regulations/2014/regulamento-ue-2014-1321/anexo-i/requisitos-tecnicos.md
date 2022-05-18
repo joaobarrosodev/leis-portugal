@@ -22,7 +22,7 @@ c) Todas as pessoas ou entidades que executam trabalhos de manutenção são res
 
 d) O piloto-comandante — ou, no caso das transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008, o operador — é responsável pela devida execução da inspeção antes do voo. Esta inspeção tem de ser realizada pelo piloto ou por outra pessoa qualificada, mas não necessariamente por uma entidade de manutenção certificada ou pelo pessoal de certificação.
 
-e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
+e) No caso de aeronaves utilizadas por transportadoras aéreas licenciadas em conformidade com o Regulamento (CE) n.º 1008/2008 ([^7^](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0007)), o operador é responsável pela aeronavegabilidade permanente da aeronave e deve:
 
 1) Assegurar que não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -44,7 +44,7 @@ e-A) Em derrogação da alínea e), ponto 2, pelo menos dois operadores que faç
 
 e-B) Em derrogação da alínea e), ponto 2, se a denúncia ou a revogação de um certificado de operador aéreo resultar numa situação em que uma transportadora aérea certificada em conformidade com o Regulamento (CE) n.º 1008/2008, transportadora aérea essa que faz parte de um grupo empresarial de transportadoras aéreas, deixou de cumprir o disposto no ponto M.A.201, alínea e-A), essa transportadora aérea certificada deverá definir e aplicar um plano de ação que satisfaça a autoridade competente para dar cumprimento ao disposto no ponto M.A.201, alínea e), ponto 2, o mais rapidamente possível.
 
-f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/aa7861ed-af85-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador deve assegurar que:
+f) No caso de aeronaves a motor complexas utilizadas para operações comerciais especializadas ou CAT, com exceção das operações a cargo de transportadoras aéreas às quais tenha sido concedida uma licença de exploração em conformidade com o Regulamento (CE) n.º 1008/2008, ou de organizações de formação certificadas para fins comerciais («ATO») e de organizações de formação declaradas («DTO») a que se refere o artigo 10.º-A do Regulamento (UE) n.º 1178/2011 ([^8^](http://publications.europa.eu/resource/cellar/fde11a88-e27d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0008)), o operador deve assegurar que:
 
 1) Não é efetuado qualquer voo sem estarem satisfeitas as condições referidas na alínea a);
 
@@ -202,7 +202,7 @@ i) o registo do tempo em serviço de cada um dos componentes com vida útil limi
 
 ii) o CRS e os registos de manutenção pormenorizados relativos à última manutenção de rotina e a qualquer operação subsequente de manutenção não programada de todos os componentes com vida útil limitada sujeitos a controlo do tempo, até que a manutenção de rotina tenha sido substituída por outra manutenção de rotina de âmbito e especificações equivalentes, mas cobrindo um período não inferior a 36 meses;
 
-iii) o CRS e a declaração de aceitação por parte do proprietário de qualquer componente instalado numa aeronave ELA2 sem um formulário 1 da AESA em conformidade com o ponto 21.A.307, alínea c), do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, mas cobrindo um período não inferior a 36 meses.
+iii) o CRS e a declaração de aceitação por parte do proprietário de qualquer componente instalado numa aeronave ELA2 sem um formulário 1 da AESA em conformidade com o ponto 21.A.307, alínea b), n.º 2, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, mas cobrindo um período não inferior a 36 meses.
 
 4. os períodos de registo em que a aeronave foi permanentemente retirada de serviço:
 
@@ -238,15 +238,17 @@ c) O novo proprietário, operador, CAMO ou CAO deve continuar a cumprir os requi
 
 a) A pessoa ou entidade que executa trabalhos de manutenção numa aeronave deve ter acesso e utilizar apenas os dados de manutenção atualizados aplicáveis durante as operações de manutenção, incluindo as operações de modificação e reparação.
 
-b) Para efeitos da presente parte, entende-se por dados de manutenção aplicáveis:
+b) Para efeitos das disposições do presente anexo, entende-se por dados de manutenção aplicáveis qualquer uma das seguintes definições:
 
-1. quaisquer requisitos, procedimentos, normas ou informações aplicáveis, emitidos pela autoridade competente ou pela Agência;
+1. Quaisquer requisitos, procedimentos, normas ou informações aplicáveis, emitidos pela autoridade competente ou pela Agência;
 
-2. qualquer diretiva de aeronavegabilidade aplicável;
+2. Qualquer diretiva de aeronavegabilidade aplicável;
 
-3. as instruções de aeronavegabilidade permanente aplicáveis, emitidas pelos titulares de um certificado-tipo ou de um certificado-tipo suplementar e por qualquer entidade que publique tais dados, em conformidade com as disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
+3. As instruções de aeronavegabilidade permanente aplicáveis e outras instruções de manutenção, emitidas pelo titular de um certificado-tipo ou de um certificado-tipo suplementar e por qualquer entidade que publique tais dados, em conformidade com as disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012;
 
-4. qualquer dado aplicável, emitido em conformidade com o ponto 145.A.45, alínea d).
+4. Para os componentes aprovados para instalação pelo titular da aprovação do projeto, as instruções de manutenção aplicáveis publicadas pelos fabricantes de componentes e aceitáveis para o titular da aprovação do projeto;
+
+5. Qualquer dado aplicável, emitido em conformidade com o ponto 145.A.45, alínea d).
 
 c) A pessoa ou entidade que executa trabalhos de manutenção numa aeronave deve assegurar que todos os dados de manutenção aplicáveis estão atualizados e facilmente disponíveis para utilização quando necessários. A pessoa ou entidade devem criar um sistema de planos ou fichas de trabalho. Devem transcrever de forma precisa nesses planos ou fichas de trabalho os dados de manutenção ou fazer uma referência precisa aos trabalhos de manutenção específicos incluídos nesses dados de manutenção.
 
@@ -280,7 +282,7 @@ d) Todas as deficiências detetadas antes da realização dos voos que não seja
 
 a) Todos os componentes devem ser classificados de acordo com as seguintes categorias:
 
-(1) Componentes que estejam em condições satisfatórias e que tenham sido considerados aptos para serviço através do Formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no referido anexo (parte 21) do mesmo regulamento, no presente anexo (parte M) ou no anexo V-D (parte CAO).
+(1) Componentes que estejam em condições satisfatórias e que tenham sido considerados aptos para serviço através do Formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) do mesmo regulamento, no presente anexo (parte M) ou no anexo V-D (parte CAO).
 
 (2) Componentes fora de serviço, que devem ser mantidos em conformidade com o presente regulamento.
 
@@ -292,15 +294,15 @@ a) Todos os componentes devem ser classificados de acordo com as seguintes categ
 
 b) Os componentes, peças normalizadas e materiais só devem ser instalados numa aeronave ou componente se estiverem em estado de conservação satisfatório, pertencerem a uma das categorias enumeradas na alínea a) e se a ficha de manutenção aplicável especificar o componente, peça normalizada ou material específico.
 
-a) A manutenção de componentes deve ser executada por entidades de manutenção devidamente certificadas nos termos da subparte F do presente anexo, do anexo II (parte 145) ou do anexo V-D (parte CAO), conforme aplicável.
+a) A manutenção de componentes que não os referidos na alínea b), pontos 2 a 6 do ponto 21.A.307 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012 deve ser efetuada por entidades de manutenção certificadas em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO), consoante aplicável.
 
-b) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) Em derrogação às disposições da alínea a), quando um componente é instalado na aeronave, a manutenção desse componente pode ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), bem como pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1).**◄** A manutenção deve ser efetuada em conformidade com os dados de manutenção da aeronave ou com os dados de manutenção do componente, sob reserva de aprovação pela autoridade competente. Essa entidade ou esse pessoal de certificação pode desmontar temporariamente o componente para manutenção, a fim de facilitar o acesso ao componente, salvo se da desmontagem decorrer a necessidade de manutenção adicional. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801.
+b) Em derrogação às disposições da alínea a), quando um componente é instalado na aeronave, a manutenção desse componente pode ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), bem como pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1. A manutenção deve ser efetuada em conformidade com os dados de manutenção da aeronave ou, mediante autorização da autoridade competente, em conformidade com os dados de manutenção do componente. Essa entidade de manutenção da aeronave ou esse pessoal de certificação pode desmontar temporariamente o componente para manutenção, a fim de facilitar o acesso ao componente, salvo se da desmontagem decorrer a necessidade de manutenção adicional. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801.
 
-c) Em derrogação às disposições da alínea a), quando um componente é instalado num motor ou numa unidade auxiliar de potência («APU»), a sua manutenção pode ser efetuada por uma entidade de manutenção de motores certificada em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO). A manutenção deve ser efetuada em conformidade com os dados de manutenção do motor ou da APU ou, mediante autorização da autoridade competente, em conformidade com os dados de manutenção do componente. [**►M12**](http://publications.europa.eu/resource/celex/32021R1963) Essa entidade de manutenção do motor pode desmontar temporariamente o componente para manutenção, se tal for necessário para melhorar o acesso ao componente, exceto nos casos em que seja necessária uma manutenção adicional devido à remoção.**◄**
+c) Em derrogação às disposições da alínea a), quando um componente é instalado num motor ou numa unidade auxiliar de potência («APU»), a sua manutenção pode ser efetuada por uma entidade de manutenção de motores certificada em conformidade com a subparte F do presente anexo, com o anexo II (parte 145) ou com o anexo V-D (parte CAO). A manutenção deve ser efetuada em conformidade com os dados de manutenção do motor ou da APU ou, mediante autorização da autoridade competente, em conformidade com os dados de manutenção do componente. Essa entidade com a categoria B pode desmontar temporariamente o componente para manutenção, se tal for necessário para melhorar o acesso ao componente, exceto nos casos em que seja necessária uma manutenção adicional devido à remoção.
 
-As alíneas a) a c) *supra* não são aplicáveis aos componentes referidos no ponto 21.A.307, alínea c), do anexo I (parte 21) do Regulamento (UE) n.º 748/2012.
+d) A manutenção de componentes a que se refere o ponto 21.A.307, alínea b), ponto 2, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, instalados ou temporariamente desmontados de uma aeronave para melhorar o acesso, deve ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), conforme aplicável, pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1, ou pelo piloto-proprietário a que se refere o ponto M.A.801, alínea b), ponto 2. A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801.
 
-d) [**►M8**](http://publications.europa.eu/resource/celex/32020R0270) A manutenção de componentes a que se refere o ponto 21.A 307, alínea c), do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, instalados ou temporariamente desmontados de uma aeronave para melhorar o acesso, deve ser efetuada por uma entidade de manutenção aeronáutica certificada em conformidade com a subparte F do presente anexo ou com o anexo II (parte 145) ou com o anexo V-D (parte CAO), conforme aplicável, pelo pessoal de certificação a que se refere o ponto M.A.801, alínea b), ponto 1), ou pelo piloto-proprietário a que se refere o ponto M.A.801, alínea b), ponto 2).**◄** A manutenção de componentes efetuada em conformidade com o presente ponto não é elegível para a emissão de um Formulário 1 da AESA e está sujeita aos requisitos de aptidão da aeronave para serviço previstos no ponto M.A.801.
+e) A manutenção dos componentes referidos na alínea b), pontos 3 a 6, do ponto 21.A.307 do anexo I (parte 21) do Regulamento (UE) n.º 748/2012 deve ser efetuada pela entidade referida na alínea a) ou por qualquer pessoa ou entidade. Devem ser considerados aptos para o serviço mediante uma «declaração de realização da manutenção» emitida pela pessoa ou entidade que efetuou essa manutenção. A «declaração de realização da manutenção» deve conter, pelo menos, informações básicas sobre a manutenção efetuada, a data em que a manutenção foi concluída e a identificação da entidade ou pessoa que a emite. Será considerada como um registo de manutenção e equivalente a um formulário 1 da AESA relativamente ao componente mantido.
 
 a) Os componentes com vida útil limitada e sujeitos a controlo do tempo não devem ultrapassar o limite aprovado tal como especificado no PMA e nas DA, exceto nos casos previstos no ponto M.A.504. alínea b).
 
@@ -742,7 +744,7 @@ f) Em derrogação à alínea b) e sem prejuízo do disposto na alínea g), quan
 
 g) O CRS não deve ser emitido caso tenha sido detetada uma não-conformidade que coloque em risco a segurança de voo.
 
-a) Exceto no caso das aeronaves consideradas aptas para serviço por uma entidade de manutenção certificada em conformidade com o anexo II (parte 145), deve ser emitido um CRS após a conclusão de qualquer manutenção efetuada numa aeronave em conformidade com o ponto M.A.502 do presente anexo (parte M).
+a) Exceto no caso de componentes considerados aptos para serviço por uma entidade de manutenção certificada em conformidade com o anexo II (parte 145), e para os casos contemplados na alínea e) do ponto M.A.502, deve ser emitido um certificado de aptidão para serviço após a conclusão de qualquer manutenção efetuada numa aeronave em conformidade com o ponto M.A.502.
 
 b) A certificação de aptidão dos componentes de aeronave para serviço será concedida mediante emissão do CRS (Formulário 1 da AESA), exceto quando a manutenção dos componentes de aeronave tenha sido efetuada em conformidade com o ponto M.A.502, alíneas b) ou d), devendo neste caso a manutenção ser sujeita aos procedimentos de certificação da aeronave para serviço previstos no ponto M.A.801.
 

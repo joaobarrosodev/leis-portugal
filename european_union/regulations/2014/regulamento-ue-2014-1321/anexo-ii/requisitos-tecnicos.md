@@ -172,11 +172,11 @@ b) A entidade deve assegurar que, sempre que necessário, os equipamentos e, em 
 
 a) Classificação dos componentes. Todos os componentes devem ser classificados de acordo com as seguintes categorias:
 
-i) Componentes em estado de conservação satisfatório, considerados aptos para serviço através de um Formulário 1 da AESA ou outro documento equivalente e marcados em conformidade com os requisitos da subparte Q do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no referido anexo (parte 21) do mesmo regulamento ou no presente anexo II (parte 145).
+i) Componentes que estejam em condições satisfatórias e que tenham sido considerados aptos para serviço através do formulário 1 da AESA ou de outro documento equivalente e marcados em conformidade com o anexo I, subparte Q (parte 21), do Regulamento (UE) n.º 748/2012, salvo indicação em contrário no ponto 21.A.307 do anexo I (parte 21) do mesmo regulamento, no ponto M.A.502 do anexo I (parte M), no ponto M.A.502 do anexo III (parte ML), ou no presente anexo (parte 145).
 
 ii) Componentes fora de serviço, que devem ser mantidos em conformidade com o presente regulamento.
 
-iii. Componentes classificados como irrecuperáveis por terem atingido o fim obrigatório da sua vida útil ou que apresentam defeitos irreparáveis.
+iii) Componentes classificados como irrecuperáveis por terem atingido o fim obrigatório da sua vida útil ou que apresentam defeitos irreparáveis.
 
 iv) Peças normalizadas utilizadas numa aeronave, motor, hélice ou outro componente de aeronave, quando especificadas na ficha de manutenção e acompanhadas de uma prova de conformidade com a norma aplicável suscetível de ser confirmada.
 
@@ -190,7 +190,7 @@ ii) A entidade deve estabelecer procedimentos para assegurar que os componentes,
 
 iii) A entidade pode fabricar uma gama restrita de peças, destinada a ser utilizada durante os trabalhos de manutenção dentro das suas próprias instalações, desde que os procedimentos sejam identificados no manual da entidade.
 
-iv) Os componentes a que se refere o ponto 21.A.307, alínea c), do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, só devem ser instalados numa aeronave se forem considerados elegíveis para instalação pelo proprietário da aeronave.
+iv) Os componentes a que se refere a alínea b), ponto 2, do ponto 21.A.307, do anexo I (parte 21) do Regulamento (UE) n.º 748/2012, só devem ser instalados numa aeronave se forem considerados elegíveis para instalação pelo proprietário da aeronave.
 
 c) Separação dos componentes
 
@@ -200,17 +200,7 @@ ii) Os componentes irrecuperáveis não podem ser reintegrados na cadeia de dist
 
 a) A entidade deve dispor de e utilizar dados de manutenção atualizados aplicáveis durante as operações de manutenção, incluindo as operações de modificação e reparação. Por «aplicáveis» entende-se relevantes para qualquer aeronave, componente ou processo especificados na lista de categorias de classes de certificação da entidade e em qualquer lista de competências associada.
 
-b) Para efeitos das disposições da presente parte, entende-se por dados de manutenção aplicáveis qualquer uma das seguintes definições:
-
-1. Qualquer requisito, procedimento, diretiva operacional aplicáveis ou informação publicada pela autoridade responsável pela supervisão da aeronave ou componente de aeronave;
-
-2. Qualquer diretiva de aeronavegabilidade aplicável publicada pela autoridade responsável pela supervisão da aeronave ou componente de aeronave;
-
-3. Instruções relativas à aeronavegabilidade permanente, emitidas pelos titulares de um certificado-tipo ou de um certificado-tipo suplementar e por qualquer entidade a quem seja solicitada a publicação de tais dados, por força das disposições do anexo I (parte 21) do Regulamento (UE) n.º 748/2012 e, no caso de aeronaves ou componentes de aeronaves provenientes de países terceiros, os dados definidos pela autoridade responsável pela supervisão da aeronave ou componente de aeronave;
-
-4. Qualquer norma aplicável como, por exemplo, uma norma prática de manutenção (mas não se limitando a esta) reconhecida pela Agência como sendo uma boa norma de manutenção;
-
-5. Qualquer dado aplicável publicado em conformidade com a alínea d).
+b) Os dados de manutenção aplicáveis são os dados especificados no ponto M.A.401, alínea b), do anexo I (parte M) ou no ponto ML.A.401, alínea b), do anexo V-B (parte ML), consoante aplicável.
 
 c) A entidade deve estabelecer procedimentos para assegurar que, caso sejam detetados, todos os procedimentos, práticas, informações ou instruções de manutenção imprecisos, incompletos ou ambíguos contidos em dados de manutenção utilizados por pessoal de manutenção são registados e notificados ao autor dos dados de manutenção.
 
