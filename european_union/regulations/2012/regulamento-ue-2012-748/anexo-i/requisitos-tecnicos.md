@@ -50,6 +50,24 @@ a) a coordenação satisfatória entre o projeto e a produção, nos termos do d
 
 b) o apoio adequado à aeronavegabilidade permanente do produto, peça ou equipamento.
 
+O titular do certificado-tipo, do certificado-tipo restrito, do certificado-tipo suplementar, da alteração de projeto, da aprovação de projeto de reparação ou de uma autorização ETSO deve guardar em arquivo, e facultar à Agência, todas as informações de projeto, desenhos e relatórios de ensaio relevantes, incluindo registos da inspeção do produto ou artigo ensaiado para efeitos de certificação, de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente, a continuidade da validade dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis do produto ou do artigo.
+
+O titular de um certificado-tipo, de um certificado-tipo restrito ou de um certificado-tipo suplementar deve elaborar, conservar e atualizar os originais de todos os manuais ou das variantes incluídas nos manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto ou artigo, bem como facultar cópias à Agência, sempre que esta o solicite.
+
+a) O titular de um certificado-tipo, de um certificado-tipo restrito, de um certificado-tipo suplementar, de uma alteração de projeto ou aprovação de projeto de reparação deve desenvolver ou referenciar as instruções necessárias para garantir que a norma de aeronavegabilidade relacionada com o tipo de aeronave e com qualquer peça associada se mantém durante ao longo de todo o ciclo de vida útil da aeronave, aquando da demonstração da conformidade com a fundamentação da certificação de tipo estabelecida e notificada pela Agência em conformidade com o ponto 21.B.80.
+
+b) Pelo menos um conjunto de instruções completas de aeronavegabilidade permanente deverá ser fornecido pelo titular de:
+
+1. um certificado-tipo ou certificado-tipo restrito a cada proprietário conhecido de um ou mais produtos aquando da sua entrega ou da emissão do primeiro certificado de aeronavegabilidade ou do certificado de aeronavegabilidade restrito para as aeronaves afetadas, consoante o que ocorrer mais tarde;
+
+2. um certificado-tipo suplementar ou uma aprovação de projeto para todos os operadores conhecidos do produto afetado pela alteração aquando da autorização de colocação em serviço do produto modificado;
+
+3. uma aprovação de projeto de reparação a todos os operadores conhecidos do produto afetado pela reparação após a autorização de colocação em serviço do produto em que o projeto de reparação é incorporado. O produto, peça ou equipamento reparado pode ser certificado como apto para serviço antes de as instruções de aeronavegabilidade permanente serem concluídas, desde que o período de serviço seja limitado e mediante acordo prévio da Agência.
+
+c) Em derrogação do disposto na alínea b), o titular do certificado-tipo ou do certificado-tipo restrito pode prorrogar disponibilidade de uma parte das instruções relativas à aeronavegabilidade permanente, de acordo com instruções de execução minuciosas de natureza programada, até depois da entrada em serviço do produto ou do produto modificado, devendo, porém, disponibilizar essas instruções antes de a utilização desses dados ser necessária para o produto ou produto modificado.
+
+d) O titular da certificação de projeto, vinculado à prestação de instruções para a aeronavegabilidade permanente em conformidade com a alínea b), deve também introduzir alterações nessas instruções a todos os operadores conhecidos do produto afetado pela alteração e, a pedido, a qualquer outra pessoa responsável pelo cumprimento dessas alterações. O titular da certificação de projeto deve demonstrar à Agência, a pedido, a adequação do processo de alteração das instruções de aeronavegabilidade permanente, disponível em conformidade com o presente ponto.
+
 A presente subparte estabelece os procedimentos para a emissão de certificados-tipo para produtos e certificados-tipo restritos para aeronaves, e define os direitos e obrigações dos requerentes e titulares desses certificados.
 
 Toda e qualquer pessoa singular ou coletiva que tenha demonstrado, ou venha a demonstrar, que reúne os requisitos previstos no ponto 21.A.14 pode requerer um certificado-tipo ou um certificado-tipo restrito, nos termos das condições estabelecidas na presente subparte.
@@ -198,7 +216,7 @@ f) Os ensaios de voo referidos na alínea b), subalínea 2), devem incluir:
 
 2. para todas as outras aeronaves, um mínimo de 150 horas de serviço.
 
-O certificado-tipo e o certificado-tipo restrito incluem o projeto de tipo, as limitações operacionais, a ficha técnica do certificado-tipo respeitante à aeronavegabilidade e às emissões, a fundamentação da certificação de tipo aplicável e os requisitos de proteção ambiental que servem de base à Agência para registar a conformidade, bem como quaisquer outras condições ou limitações previstas para o produto nas especificações de certificação e nos requisitos de proteção ambiental aplicáveis. Além disso, o certificado-tipo e o certificado-tipo restrito da aeronave incluem a fundamentação da certificação dos dados de adequação operacional aplicável, os dados de adequação operacional e a ficha técnica do certificado-tipo respeitante ao ruído. A ficha técnica do certificado-tipo e do certificado-tipo restrito da aeronave inclui o registo da conformidade das emissões de CO2 e a ficha técnica do certificado-tipo do motor inclui o registo da conformidade das emissões de gases de escape.
+O certificado-tipo e o certificado-tipo restrito incluem o projeto de tipo, as limitações operacionais, as instruções de aeronavegabilidade permanente, a ficha técnica do certificado-tipo respeitante à aeronavegabilidade e às emissões, a fundamentação da certificação de tipo aplicável e os requisitos de proteção ambiental que servem de base à Agência para registar a conformidade, bem como quaisquer outras condições ou limitações previstas para o produto nas especificações de certificação e nos requisitos de proteção ambiental aplicáveis. Além disso, o certificado-tipo e o certificado-tipo restrito da aeronave incluem a fundamentação da certificação dos dados de adequação operacional aplicável, os dados de adequação operacional e a ficha técnica do certificado-tipo respeitante ao ruído. A ficha técnica do certificado-tipo e do certificado-tipo restrito da aeronave inclui o registo da conformidade das emissões de CO2 e a ficha técnica do certificado-tipo do motor inclui o registo da conformidade das emissões de gases de escape.
 
 Todo e qualquer titular de um certificado-tipo ou certificado-tipo restrito deve:
 
@@ -217,14 +235,6 @@ a) O certificado-tipo e o certificado-tipo restrito emitidos têm um prazo de va
 2. o certificado não tenha sido objeto de renúncia nem de revogação, de acordo com os procedimentos administrativos aplicáveis estipulados pela Agência.
 
 b) No caso de uma renúncia ou revogação, o certificado-tipo e o certificado-tipo restrito devem ser devolvidos à Agência.
-
-O titular do certificado-tipo ou certificado-tipo restrito deve guardar em arquivo, e facultar à Agência, todas as informações de projeto, desenhos e relatórios de ensaio relevantes, incluindo registos da inspeção do produto ensaiado, de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente, a continuidade da validade dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis do produto.
-
-O titular de um certificado-tipo ou certificado-tipo restrito deve elaborar, conservar e atualizar os originais de todos os manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto, bem como facultar cópias à Agência, sempre que esta o solicite.
-
-a) O titular de um certificado-tipo ou de um certificado-tipo restrito deve facultar, pelo menos, um conjunto completo de instruções para a aeronavegabilidade permanente, contendo dados descritivos e instruções de execução preparadas de acordo com a fundamentação da certificação de tipo aplicável, a todo e qualquer proprietário conhecido de uma ou mais aeronaves, motores ou hélices, à data da sua entrega ou aquando da emissão do primeiro certificado-tipo para a aeronave em causa, conforme o que ocorrer mais tarde, e posteriormente disponibilizar estas instruções, sempre que solicitado, a toda e qualquer outra pessoa que seja obrigada a satisfazer qualquer cláusula das referidas instruções. Alguns manuais, ou partes das instruções de aeronavegabilidade permanente, relacionados com a revisão ou outros procedimentos de manutenção profunda, podem ser disponibilizados depois da entrada em serviço do produto, devendo, no entanto, estar disponíveis antes de qualquer produto atingir a idade-limite ou o período de horas de voo/ciclos aplicável.
-
-b) Além disso, as alterações às instruções de aeronavegabilidade permanente devem ser disponibilizadas a todos os operadores conhecidos do produto e facultadas, mediante pedido, a toda e qualquer pessoa que seja obrigada a cumprir qualquer das instruções supramencionadas. Deve ser apresentado à Agência um programa que especifique a forma como são distribuídas as alterações às instruções para a aeronavegabilidade permanente.
 
 O titular do certificado-tipo ou certificado-tipo restrito deve disponibilizar:
 
@@ -257,6 +267,18 @@ iii) planadores com e sem motor, balões e dirigíveis na aceção de ELA1 ou EL
 3. que não entram em conflito com os dados dos titulares de certificados-tipo (TC).
 
 b) Os pontos 21A.91 a 21A.109 não são aplicáveis às alterações normalizadas.
+
+a) As alterações autónomas às instruções relativas à aeronavegabilidade permanente são alterações que não são diretamente preparadas em resultado de uma alteração no projeto de tipo ou no projeto de reparação.
+
+b) As alterações autónomas às instruções relativas à aeronavegabilidade permanente só podem ser efetuadas pelo titular da aprovação de projeto para o qual essas instruções foram estabelecidas.
+
+c) Os pontos 21.A.91 a 21.A.109 não se aplicam às alterações autónomas das instruções relativas à aeronavegabilidade permanente que:
+
+1. não afetam a secção relativa às limitações de aeronavegabilidade das instruções relativas à aeronavegabilidade permanente, e
+
+2. não requerem que o titular da certificação de projeto efetue qualquer demonstração adicional do cumprimento da fundamentação da certificação.
+
+d) As alterações autónomas nas instruções relativas à aeronavegabilidade permanente referidas na alínea c) devem ser aprovadas pelo titular da certificação de projeto, de acordo com os procedimentos acordados com a Agência.
 
 As alterações do certificado-tipo classificam-se como pequenas e grandes. Uma «pequena alteração» é aquela que não tem um efeito significativo sobre a massa, a centragem, a resistência estrutural, a fiabilidade, as características operacionais, os dados de adequação operacional ou outras características que afetem a aeronavegabilidade do produto ou as suas características ambientais. Sem prejuízo do disposto no ponto 21.A.19, todas as restantes alterações são consideradas «grandes alterações» ao abrigo da presente subparte. As pequenas e grandes alterações são aprovadas em conformidade com o disposto nos pontos 21.A.95 ou 21.A.97, conforme aplicável, e devem ser devidamente identificadas.
 
@@ -370,13 +392,7 @@ f) Se o requerente optar por cumprir uma especificação de certificação defin
 
 g) Quando o requerimento de alteração de um certificado-tipo para uma aeronave incluir alterações dos dados de adequação operacional, ou for completado após o requerimento inicial de modo a incluí-las, a fundamentação da certificação dos dados de adequação operacional deve ser estabelecida em conformidade com as alíneas a) a f).
 
-h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1a70d407-bff4-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0002)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
-
-Para cada alteração, o requerente deve guardar em arquivo, e facultar à Agência, todas as informações de projeto, desenhos e relatórios de ensaio relevantes, incluindo registos da inspeção do produto alterado ensaiado, de modo a fornecer as informações necessárias para garantir a aeronavegabilidade permanente, a continuidade da validade dos dados de adequação operacional e a conformidade com os requisitos de proteção ambiental aplicáveis do produto alterado.
-
-a) O titular da aprovação de uma pequena alteração de um certificado-tipo deve facultar a cada proprietário conhecido de uma ou mais aeronaves, motores ou hélices que incorporam essa pequena alteração, no mínimo um conjunto de variantes associadas, caso existam, das instruções para a aeronavegabilidade permanente do produto em que deve ser efetuada a pequena alteração, elaborado em conformidade com a fundamentação da certificação de tipo aplicável, à data da sua entrega ou aquando da emissão do primeiro certificado de aeronavegabilidade para a aeronave em causa, se esta data for posterior, e ulteriormente disponibilizar essas variantes das instruções, sempre que solicitado, a qualquer outra pessoa que seja obrigada a cumprir o disposto em qualquer ponto das referidas instruções.
-
-b) Além disso, as alterações às variantes das instruções para a aeronavegabilidade permanente devem ser facultadas a todos os operadores conhecidos de um produto que incorpore a pequena alteração e, sempre que solicitado, a qualquer outra pessoa que seja obrigada a cumprir quaisquer das referidas instruções.
+h) No caso dos aviões de grande porte abrangidos pelo ponto 26.300 do anexo I do Regulamento (UE) 2015/640 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0002)), o requerente deve cumprir especificações de certificação que forneçam um nível de segurança equivalente ao dos pontos 26.300 e 26.330 do anexo I do Regulamento (UE) 2015/640, exceto para os requerentes de certificados de tipo suplementares que não são obrigados a ter em conta o ponto 26.303.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular da aprovação da pequena alteração deve disponibilizar:
 
@@ -392,7 +408,7 @@ c) a pedido, as partes pertinentes das alterações referidas nas alíneas a) e 
 
 O titular da aprovação de uma pequena alteração de um certificado-tipo deve:
 
-a) cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.105, 21.A.107 e 21.A.108; e
+a) cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5, 21.A.7 e 21.A.108; e
 
 b) especificar as marcas apostas, incluindo os carateres EPA (Aprovação Europeia de Componentes), em conformidade com o ponto 21.A.804, alínea a).
 
@@ -454,7 +470,7 @@ Todo e qualquer titular de um certificado-tipo suplementar deve:
 
 a) cumprir as obrigações:
 
-1. especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.105, 21.A.119, 21.A.120A e 21.A.120B;
+1. especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.6, 21.A.7 e 21.A.120B;
 
 2. implícitas na colaboração com o titular do certificado-tipo, de acordo com o ponto 21.A.115, alínea d), subalínea 2);
 
@@ -467,12 +483,6 @@ a) Os certificados-tipo suplementares emitidos têm um prazo de validade ilimita
 2. o certificado não tenha sido objeto de renúncia nem de revogação, de acordo com os procedimentos administrativos aplicáveis estipulados pela Agência.
 
 b) Em caso de renúncia ou revogação, o certificado-tipo suplementar deve ser devolvido à Agência.
-
-O titular de um certificado-tipo suplementar deve elaborar, conservar e atualizar os originais das variantes incluídas nos manuais exigidos pela fundamentação da certificação de tipo, pela fundamentação da certificação dos dados de adequação operacional e pelos requisitos de proteção ambiental aplicáveis referentes ao produto, indispensáveis para contemplar as alterações introduzidas ao abrigo do certificado-tipo suplementar, bem como facultar cópias dos referidos manuais à Agência, sempre que esta o solicite.
-
-a) O titular de um certificado-tipo suplementar emitido para uma aeronave, motor ou hélice deve facultar a todo e qualquer proprietário conhecido de uma ou mais aeronaves, de um motor ou de uma hélice que incorpora as particularidades especificadas no certificado-tipo suplementar, pelo menos, um conjunto de variantes associadas às instruções para a aeronavegabilidade permanente do produto, elaborado em conformidade com a fundamentação da certificação de tipo aplicável e fornecido à data da sua entrega ou aquando da emissão do primeiro certificado de aeronavegabilidade para a aeronave em causa, conforme o que ocorrer mais tarde, e posteriormente disponibilizar essas variantes às instruções, sempre que solicitado, a toda e qualquer outra pessoa que seja obrigada a satisfazer qualquer cláusula das referidas instruções. Alguns manuais ou partes das variantes às instruções para a aeronavegabilidade permanente, relacionados com a revisão ou outros procedimentos de manutenção profunda, podem ser disponibilizados depois da entrada em serviço do produto, devendo, no entanto, estar disponíveis antes de qualquer produto atingir a idade-limite ou o período de horas de voo/ciclos aplicável.
-
-b) Além disso, as alterações às variantes das instruções para a aeronavegabilidade permanente devem ser facultadas a todos os operadores conhecidos de um produto que incorpore o certificado-tipo suplementar e, sempre que solicitado, a qualquer outra pessoa que seja obrigada a cumprir quaisquer das referidas instruções. Deve ser apresentado à Agência um programa que especifique a forma como são distribuídas as alterações às variantes das instruções para a aeronavegabilidade permanente.
 
 Em caso de alteração que afete os dados de adequação operacional, o titular do certificado-tipo suplementar deve disponibilizar:
 
@@ -910,7 +920,7 @@ iii) o manual de voo, sempre que seja exigido pelas especificações de certific
 
 3. no caso de uma aeronave usada, oriunda de:
 
-i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/1a70d407-bff4-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0003));
+i) um Estado-Membro, um certificado de avaliação da aeronavegabilidade emitido em conformidade com o anexo I (parte M) ou o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 ii) um país terceiro:
 
@@ -922,7 +932,7 @@ ii) um país terceiro:
 
 — registos históricos da aeronave respeitantes ao seu fabrico, às alterações e às operações de manutenção realizadas, incluindo todas as limitações associadas ao certificado de aeronavegabilidade emitido em conformidade com o ponto 21.B.327;
 
-— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^3^](http://publications.europa.eu/resource/cellar/1a70d407-bff4-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0004)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
+— uma recomendação para a emissão de um certificado de aeronavegabilidade ou certificado de aeronavegabilidade restrito e para um certificado de avaliação da navegabilidade, após a realização da avaliação da aeronavegabilidade prevista no anexo I (parte M) do Regulamento (UE) n.º 1321/2014 ([^3^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0004)) ou um certificado de aeronavegabilidade permanente em conformidade com o anexo V-B (parte ML) do Regulamento (UE) n.º 1321/2014;
 
 — a data de emissão do primeiro certificado de aeronavegabilidade e, se se aplicarem as normas do anexo 16, volume III, da Convenção de Chicago, os dados do valor métrico de CO2.
 
@@ -1164,23 +1174,29 @@ c) no caso de peças normalizadas, em conformidade com normas oficialmente recon
 
 Sempre que a homologação de uma peça ou equipamento for expressamente exigida pela legislação da União ou por medidas da Agência, a peça ou equipamento em questão deve satisfazer os requisitos da autorização ETSO aplicável ou as especificações reconhecidas pela Agência como sendo equivalentes no caso específico em questão.
 
-Uma peça ou equipamento pode ser instalado num produto detentor de um certificado-tipo, se apresentar condições de funcionamento seguro e:
+a) Uma peça ou equipamento é elegível para instalação num produto com certificação de tipo em condições de segurança operacional, marcado em conformidade com a subparte Q e acompanhado de um certificado de aptidão para serviço (formulário 1 da AESA), que certifique que o produto foi fabricado em conformidade com os dados do projeto aprovados.
 
-a) estiver acompanhado de um certificado de aptidão para voo (formulário 1 da AESA) atestando que o elemento foi produzido em conformidade com os dados de projeto aprovados e estiver identificado em conformidade com o disposto na subparte Q; ou
+b) Em derrogação do disposto na alínea a), e desde que estejam preenchidas as condições previstas na alínea c), as seguintes peças ou equipamentos não exigem um formulário 1 da AESA para serem elegíveis para instalação num produto com certificação de tipo:
 
-b) uma peça normalizada; ou
+1. uma peça normalizada;
 
-c) no caso das aeronaves ELA1 ou ELA2, as peças ou equipamentos que:
+2. no caso de ELA1 ou ELA2, as peças ou equipamentos que:
 
-1. não tenham um período de vida útil limitado, nem sejam uma peça da estrutura primária, nem uma peça dos comandos de voo;
+i) não tenham um período de vida útil limitado, nem sejam uma peça da estrutura primária, nem uma peça dos comandos de voo;
 
-2. tenham sido fabricados em conformidade com o correspondente projeto;
+ii) estejam identificados para instalação numa aeronave específica;
 
-3. estejam identificados em conformidade com o disposto na subparte Q;
+iii) se destinem a instalação numa aeronave cujo proprietário tenha verificado o cumprimento das condições previstas nas subalíneas i) e ii) e se tenha responsabilizado pelo seu cumprimento;
 
-4. estejam identificados para instalação numa aeronave específica;
+3. peças ou equipamentos cujas consequências de não conformidade com os dados do projeto aprovados tenham um efeito de segurança negligenciável no produto e que sejam identificados como tal pelo titular da aprovação do projeto nas instruções relativas à aeronavegabilidade permanente. A fim de determinar os efeitos de peças ou de equipamentos não conformes, o titular da aprovação de projeto pode estabelecer, nas instruções relativas à aeronavegabilidade permanente, atividades de verificação específicas a realizar pelo responsável pela instalação das peças ou dos equipamentos no produto;
 
-5. se destinem a instalação numa aeronave relativamente à qual o proprietário verificou o cumprimento das condições previstas nas subalíneas 1 a 4 e se responsabilizou pelo seu cumprimento.
+4. em caso de incorporação de uma alteração normalizada nos termos do ponto 21.A.90B ou de uma reparação normalizada em conformidade com o ponto 21.A.431B, peças ou equipamentos, cujas consequências de não conformidade com os dados do projeto tenham um efeito de segurança negligenciável no produto, que estejam identificados como tal nas especificações de certificação para as alterações normalizadas e reparações normalizadas em conformidade com a alínea a), ponto 2, do ponto 21.A.90B e a alínea a), ponto 2, do ponto 21.A.431B. A fim de determinar os efeitos de peças ou equipamentos não conforme, as atividades de verificação específicas a realizar pela pessoa que instala a peça ou equipamento podem ser estabelecidas nas especificações de certificação acima referidas;
+
+5. peças ou equipamentos isentos de uma aprovação de aeronavegabilidade em conformidade com o Regulamento (UE) n.º 965/2012 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/035b1339-fc7b-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0005)); e
+
+6. peças ou equipamentos que constituam parte de um conjunto superior identificado na alínea b), pontos 1 a 5.
+
+c) As peças e equipamentos enumerados na alínea b) são elegíveis para instalação num produto com certificação de tipo sem serem acompanhados de um formulário 1 da AESA, desde que o instalador seja titular de um documento emitido pela pessoa ou organização que fabricou a peça ou equipamento declarando o nome da peça ou do equipamento, o número da peça e a conformidade da peça ou do equipamento com os seus dados de projeto e que ostente a data de emissão.
 
 a) A presente subparte define o procedimento relativo à aprovação de projetos de reparação de qualquer produto, peça ou equipamento e estabelece os direitos e as obrigações dos requerentes e titulares das certificações visadas.
 
@@ -1288,21 +1304,11 @@ a) Sempre que um produto, peça ou equipamento danificado não seja reparado, ou
 
 b) Quando o dano a que se refere a alínea a) anterior não for avaliado pela Agência nem pelo titular de um certificado-tipo, de um certificado-tipo suplementar ou de uma autorização ETSO para unidades de potência auxiliares (APU), a entidade que procede à avaliação deve comprovar que as informações que servem de base à avaliação são apropriadas e foram obtidas através dos seus próprios recursos ou através de um acordo com o titular, ou fabricante, do certificado-tipo, do certificado-tipo suplementar ou da autorização ETSO para unidades de potência auxiliares (APU), conforme o caso.
 
-Para cada reparação, todas as informações, desenhos e relatórios de ensaios de projeto relevantes, assim como todas as eventuais instruções e limitações emitidas nos termos do ponto 21.A.443, comprovativos para efeitos de classificação e provas da aprovação do projeto devem:
-
-a) estar na posse do titular da aprovação de projeto de reparação e à disposição da Agência; e
-
-b) ser conservadas pelo titular da aprovação de projeto de reparação, por forma a dispor das informações necessárias que assegurem a aeronavegabilidade permanente dos produtos, peças e equipamentos.
-
-a) O titular de uma aprovação de projeto de reparação deve fornecer, no mínimo, a cada operador da aeronave sujeita à reparação o conjunto completo das alterações às instruções de aeronavegabilidade permanente, decorrentes do projeto de reparação em causa, incluindo dados descritivos e instruções de execução elaborados em conformidade com os requisitos aplicáveis. O produto, peça ou equipamento reparado pode ser certificado como apto para serviço antes das alterações às instruções serem concluídas, desde que o período de serviço seja limitado e mediante acordo prévio da Agência. As alterações às instruções devem ser apresentadas, mediante solicitação, a todas as pessoas visadas pelas instruções alteradas em causa. Alguns manuais ou partes das alterações às instruções para a aeronavegabilidade permanente, relacionados com a revisão ou outros procedimentos de manutenção profunda, podem ser disponibilizados depois da entrada em serviço do produto, devendo, no entanto, estar disponíveis antes de qualquer produto atingir a idade-limite ou o período de horas/ciclos de voo limite aplicável.
-
-b) Se o titular de uma aprovação de projeto de reparação emitir atualizações às alterações das instruções para a aeronavegabilidade permanente após a aprovação inicial da reparação, as atualizações devem ser fornecidas a cada operador e, mediante solicitação, a todas as pessoas visadas pelas instruções alteradas. Deve ser apresentado à Agência um programa que especifique a forma como serão distribuídas as atualizações das alterações às instruções para a aeronavegabilidade permanente.
-
 a) Os titulares de uma aprovação de projeto de grande reparação devem:
 
 1. cumprir as obrigações:
 
-i) especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.439, 21.A.441, 21.A.443, 21.A.447 e 21.A.449;
+i) especificadas nos pontos 21.A.3A, 21.A.3B, 21.A.4, 21.A.5, 21.A.7, 21.A.439, 21.A.441 e 21.A.443;
 
 ii) implícitas na colaboração com o titular de um certificado-tipo, de um certificado-tipo suplementar e de uma autorização ETSO para unidades de potência auxiliares (APU), de acordo com o ponto 21.A.433, alínea b), conforme aplicável;
 
@@ -1310,7 +1316,7 @@ ii) implícitas na colaboração com o titular de um certificado-tipo, de um cer
 
 b) À exceção dos titulares de um certificado-tipo ou de uma autorização APU abrangidos pelas disposições do ponto 21.A.44, os titulares de uma aprovação de projeto de pequena reparação devem:
 
-1. cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.447 e 21.A.449; e
+1. cumprir as obrigações especificadas nos pontos 21.A.4, 21.A.5 e 21.A.7; e
 
 2. especificar as marcas apostas, incluindo os carateres EPA, em conformidade com o ponto 21.A.804, alínea a).
 
@@ -1392,7 +1398,7 @@ Os titulares de uma autorização ETSO emitida em conformidade com a presente su
 
 a) fabricar cada artigo em conformidade com o disposto na subparte G ou F, de modo a assegurar que cada artigo final cumpra as especificações de projeto e esteja em condições de ser instalado com segurança;
 
-b) elaborar e conservar, para cada modelo de artigo objeto de uma autorização ETSO, um arquivo atualizado de todos os registos e dados técnicos, em conformidade com os requisitos do ponto 21.A.613;
+b) elaborar e conservar, para cada modelo de artigo objeto de uma autorização ETSO, um arquivo atualizado de todos os registos e dados técnicos, em conformidade com os requisitos do ponto 21.A.5;
 
 c) elaborar, conservar e atualizar os originais de todos os manuais exigidos pela certificação aplicável;
 
@@ -1413,8 +1419,6 @@ a) O titular de uma autorização ETSO pode efetuar pequenas alterações ao pro
 b) Qualquer alteração ao projeto efetuada pelo titular de uma autorização ETSO cuja amplitude exija uma avaliação completa para determinar a sua conformidade com uma ETSO é considerada uma grande alteração. Antes de proceder a tal alteração, o titular deve atribuir uma nova designação de tipo ou de modelo ao artigo e requerer uma nova autorização nos termos previstos pelo ponto 21.A.603.
 
 c) Nenhuma alteração ao projeto efetuada por outra pessoa singular ou coletiva que não o titular de uma autorização ETSO que apresentou a declaração de conformidade para o artigo pode ser aprovada ao abrigo da presente subparte O, salvo se o requerente da aprovação solicitar, nos termos do ponto 21.A.603, uma autorização ETSO individual.
-
-Além dos requisitos respeitantes à manutenção de registos apropriados ou associados ao sistema da qualidade, todas as informações, desenhos e relatórios de ensaios respeitantes ao projeto, incluindo os registos de inspeção do artigo ensaiado, devem ser colocados à disposição da Agência e conservados, por forma a dispor das informações necessárias que assegurem que o artigo e o produto objeto de um certificado-tipo que incorpora esse artigo continuam a cumprir os requisitos de aeronavegabilidade permanente.
 
 Quando solicitados pela Agência, todos os requerentes ou titulares de uma autorização ETSO devem permitir que a Agência:
 
@@ -1616,13 +1620,13 @@ c) Em derrogação das disposições das alíneas a) e b), toda e qualquer pesso
 
 d) As chapas de identificação que tenham sido retiradas de qualquer aeronave, motor, hélice, pá de hélice ou cubo de hélice, nos termos do disposto na alínea c), subalínea 2), não podem ser substituídas por outras chapas.
 
-a) Todas as peças ou equipamentos devem ostentar de forma indelével e legível:
+a) As peças ou equipamentos elegíveis para instalação num produto com certificação de tipo devem ostentar, de forma indelével e legível:
 
-1. o nome, marca comercial ou símbolo que identifica o fabricante, conforme especificado nos dados de projeto aplicáveis; e
+1. o nome, marca comercial ou símbolo que identifica o fabricante, conforme especificado nos dados de projeto aplicáveis;
 
 2. o número da peça, tal como definido nos dados de projeto aplicáveis; e
 
-3. a sigla EPA (*European Part Approval*), se as peças ou equipamentos tiverem sido produzidos em conformidade com dados de projeto aprovados que não pertençam ao titular do certificado-tipo do respetivo produto, exceto no caso dos artigos ETSO.
+3. as letras EPA para as peças ou equipamentos produzidos em conformidade com dados de projeto aprovados que não pertençam ao titular do certificado-tipo do respetivo produto, exceto no caso dos artigos ETSO e das peças e equipamentos abrangidos pelo ponto 21.A.307, alínea b).
 
 b) Em derrogação das disposições da alínea a), se a Agência confirmar que a peça ou equipamento são demasiado pequenos ou que não é possível, por outro motivo, marcar a peça ou equipamento com os dados mencionados na alínea a), o documento de aptidão para serviço que acompanha a peça ou o equipamento em causa ou a sua embalagem devem incluir os dados que não puderam ser marcados na peça.
 

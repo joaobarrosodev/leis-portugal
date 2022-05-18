@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Entidades de produção
 
-1. Qualquer entidade responsável pelo fabrico de produtos, peças e equipamentos deve demonstrar a sua capacidade em conformidade com o disposto no anexo I (parte 21).
+1. Qualquer entidade responsável pelo fabrico de produtos, peças e equipamentos deve demonstrar a sua capacidade em conformidade com o disposto no anexo I (parte 21). Não é exigida a demonstração de capacidade para as peças ou equipamentos fabricados por uma entidade que, em conformidade com o disposto no anexo I (parte 21), sejam elegíveis para instalação num produto com certificação de tipo sem um certificado autorizado de aptidão para serviço (ou seja, o formulário 1 da AESA).
 
 2.
 

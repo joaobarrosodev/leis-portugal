@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-05-18 | REGULAMENTO (UE) N. o 7/2013 DA COMISSÃO de 8 de janeiro de 2013 e mais 6 atos |
 | 2021-07-25 | REGULAMENTO DELEGADO (UE) 2021/1088 |
 | 2022-03-07 | REGULAMENTO DELEGADO (UE) 2022/201 e mais 1 ato |
+| 2022-05-18 | leis-portugal (ato por identificar) |
