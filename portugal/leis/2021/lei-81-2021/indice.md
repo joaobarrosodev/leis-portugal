@@ -38,6 +38,8 @@
 
 ### Capítulo II — Entidades nacionais antidopagem
 
+[Artigo 17.º — Entidades nacionais antidopagem](artigo-0017.md)
+
 #### Secção I — Autoridade Antidopagem de Portugal
 
 [Artigo 18.º — Natureza e missão](artigo-0018.md)
@@ -236,16 +238,72 @@
 
 [Artigo 102.º — Entrada em vigor](artigo-0102.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de cargos de dirigentes](anexo-i/anexo.md)
 
 [Anexo II — CÓDIGO MUNDIAL ANTIDOPAGEM 2021](anexo-ii/anexo.md)
 
 [Parte 1 — Controlo de dopagem](anexo-ii/parte-1.md)
 
+[Artigo 1.º — Definição de dopagem](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Violação de normas antidopagem](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Prova de dopagem](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — A lista de substâncias e métodos proibidos](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Testes e investigações](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Análise de amostras](anexo-ii/artigo-0006.md)
+
+[Artigo 7.º — Gestão de resultados: Responsabilidade, análise inicial, notificação e suspensões provisórias (45)](anexo-ii/artigo-0007.md)
+
+[Artigo 8.º — Gestão de resultados: Direito a uma audiência justa e notificação de decisão](anexo-ii/artigo-0008.md)
+
+[Artigo 9.º — Desqualificação automática de resultados individuais](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Sanções aplicáveis a praticantes desportivos individuais (56)](anexo-ii/artigo-0010.md)
+
+[Artigo 11.º — Consequências para equipas](anexo-ii/artigo-0011.md)
+
+[Artigo 12.º — Sanções por signatários contra outras entidades desportivas](anexo-ii/artigo-0012.md)
+
+[Artigo 13.º — Gestão de resultados - Recursos (82)](anexo-ii/artigo-0013.md)
+
+[Artigo 14.º — Confidencialidade e reporte](anexo-ii/artigo-0014.md)
+
+[Artigo 15.º — Implementação de decisões](anexo-ii/artigo-0015.md)
+
+[Artigo 16.º — Controlo de dopagem para animais que competem em modalidades desportivas](anexo-ii/artigo-0016.md)
+
+[Artigo 17.º — Prazo de prescrição](anexo-ii/artigo-0017.md)
+
 ## Parte 2 — Educação e investigação
+
+[Artigo 18.º — Educação](anexo-ii/artigo-0018.md)
+
+[Artigo 19.º — Investigação](anexo-ii/artigo-0019.md)
 
 [Parte 3 — Atribuições e responsabilidades](anexo-ii/parte-3.md)
 
+[Artigo 20.º — Atribuições e responsabilidades adicionais dos signatários e da AMA](anexo-ii/artigo-0020.md)
+
+[Artigo 21.º — Atribuições e responsabilidades adicionais dos praticantes desportivos e de outras pessoas](anexo-ii/artigo-0021.md)
+
+[Artigo 22.º — Envolvimento dos governos (112)](anexo-ii/artigo-0022.md)
+
 ## Parte 4 — Aceitação, conformidade, modificação e interpretação
+
+[Artigo 23.º — Aceitação e implementação](anexo-ii/artigo-0023.md)
+
+[Artigo 24.º — Monitorização e garantia de conformidade com o Código e com a Convenção da UNESCO](anexo-ii/artigo-0024.md)
+
+[Artigo 25.º — Alterações e desistência](anexo-ii/artigo-0025.md)
+
+[Artigo 26.º — Interpretação do Código](anexo-ii/artigo-0026.md)
+
+[Artigo 27.º — Disposições transitórias](anexo-ii/artigo-0027.md)
 
 [Anexo — Definições (121)](anexo/anexo.md)
