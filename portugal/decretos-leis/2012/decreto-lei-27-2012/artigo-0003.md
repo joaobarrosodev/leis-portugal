@@ -24,7 +24,7 @@ i) Assegurar a resposta laboratorial em caso de emergência biológica, de orige
 
 j) Proceder à monitorização do consumo de aditivos e da exposição da população a contaminantes e outras substâncias potencialmente nocivas presentes nos alimentos, incluindo os ingredientes alimentares cujo nível de ingestão possa colocar em risco a saúde dos consumidores;
 
-l) Assegurar a recolha, compilação e transmissão à Direcção-Geral de Agricultura e Veterinária para efeitos de comunicação à Autoridade Europeia de Segurança Alimentar dos dados analíticos relativos à composição, incluindo contaminantes e outras substâncias químicas, dos géneros alimentícios e alimentos para animais;
+l) Assegurar a recolha, compilação e transmissão à Direcção-Geral de Alimentação e Veterinária para efeitos de comunicação à Autoridade Europeia de Segurança Alimentar dos dados analíticos relativos à composição, incluindo contaminantes e outras substâncias químicas, dos géneros alimentícios e alimentos para animais;
 
 m) Avaliar a execução e resultados das políticas, do Plano Nacional de Saúde e programas de saúde do Ministério da Saúde;
 
@@ -36,6 +36,8 @@ p) Instituir prémios científicos e bolsas para a execução de actividades de 
 
 q) Assegurar a gestão e promoção do Museu da Saúde.
 
+r) Assegurar a resposta laboratorial de controlo e combate à dopagem no desporto, na qualidade de Laboratório de Análises de Dopagem.
+
 3 - O INSA, I. P., prossegue, ainda, as seguintes atribuições:
 
 a) Colaborar, em matéria de investigação científica e laboratorial, com a Direcção-Geral da Saúde na definição e desenvolvimento de programas de saúde;
@@ -43,3 +45,7 @@ a) Colaborar, em matéria de investigação científica e laboratorial, com a Di
 b) Garantir a articulação com o Instituto Português do Sangue e da Transplantação, I. P., na promoção e apoio à investigação nos domínios da ciência e tecnologia das áreas da medicina transfusional, transplantação e medicina regenerativa.
 
 4 - Devem cooperar com o INSA, I. P., todas as entidades, públicas e privadas, detentoras de informação, amostras ou outros elementos considerados pertinentes para aprofundar o conhecimento sobre o estado de saúde da população e os factores que o determinam, proporcionando-lhe a sua utilização, com salvaguarda do cumprimento da legislação em vigor.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35/2022 - Diário da República n.º 98/2022, Série I de 2022-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2022-183691730), em vigor a partir de 2022-05-21, produz efeitos a partir de 2022-06-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 18/2012 - Diário da República n.º 69/2012, Série I de 2012-04-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2012-554379), em vigor a partir de 2012-03-01
