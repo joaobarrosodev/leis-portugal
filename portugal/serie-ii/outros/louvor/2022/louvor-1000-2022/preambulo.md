@@ -1,0 +1,1 @@
+Ao cessar funções como Presidente da Assembleia da República, é-me grato louvar a Dr.ª Raquel Maria Teixeira da Silva, secretária do meu Gabinete, desde a XIII Legislatura, pela lealdade, solicitude, disponibilidade e dedicação com que sempre desempenhou as suas funções, contribuindo, assim, para o excelente trabalho realizado.
