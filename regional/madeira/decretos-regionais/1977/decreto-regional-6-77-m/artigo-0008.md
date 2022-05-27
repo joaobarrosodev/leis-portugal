@@ -16,4 +16,6 @@ f) Os actos constitutivos das associações, fundações e sociedades civis e co
 
 g) Os demais actos determinados por portaria do Governo Regional.
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 11/2022/M - Diário da República n.º 102/2022, Série I de 2022-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2022-184002943), em vigor a partir de 2022-05-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/86/M - Diário da República n.º 145/1986, Série I de 1986-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-1986-228596), em vigor a partir de 1986-06-28
