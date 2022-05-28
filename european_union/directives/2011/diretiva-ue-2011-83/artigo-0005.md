@@ -10,13 +10,13 @@ c) Preço total dos bens ou serviços, incluindo impostos e taxas ou, quando dev
 
 d) Se aplicável, as modalidades de pagamento, de entrega ou de execução, a data-limite em que o profissional se compromete a entregar o bem ou a prestar o serviço, bem como o sistema de tratamento de reclamações do profissional;
 
-e) Para além de um aviso da existência de uma garantia legal de conformidade dos bens, a existência de serviços pós-venda e de garantias comerciais, assim como as suas condições, se aplicável;
+e) Para além de um aviso da existência da garantia legal de conformidade dos bens, dos conteúdos digitais e dos serviços digitais, a existência de serviços pós-venda e de garantias comerciais, assim como as suas condições, se aplicável;
 
 f) Duração do contrato, se aplicável, ou, se o contrato for de duração indeterminada ou de renovação automática, as condições para a sua resolução;
 
-g) Se aplicável, a funcionalidade dos conteúdos digitais, incluindo as medidas de protecção técnica;
+g) Se aplicável, funcionalidade dos bens com elementos digitais**,** conteúdos e serviços digitais, incluindo medidas de proteção técnica;
 
-h) Qualquer interoperabilidade relevante dos conteúdos digitais com equipamentos e programas informáticos de que o profissional tenha ou possa razoavelmente ter conhecimento, se aplicável.
+h) Qualquer compatibilidade e interoperabilidade relevante dos bens com elementos digitais, conteúdos e serviços digitais de que o profissional tenha ou possa razoavelmente ter conhecimento, se for caso disso.
 
 2. O n.º 1 aplica-se igualmente aos contratos de fornecimento de água, gás ou electricidade, caso não sejam postos à venda em volume ou quantidade limitados, e ao aquecimento urbano ou aos conteúdos digitais que não sejam fornecidos num suporte material.
 

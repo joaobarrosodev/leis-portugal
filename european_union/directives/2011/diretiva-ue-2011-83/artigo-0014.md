@@ -8,6 +8,8 @@ No caso dos contratos celebrados fora do estabelecimento comercial em que os ben
 
 2. O consumidor só é responsável pela depreciação dos bens que decorra de uma manipulação dos bens que exceda o necessário para verificar a natureza, as características e o funcionamento dos bens. O consumidor não é, em caso algum, responsável pela depreciação dos bens quando o profissional não o tiver informado do seu direito de retractação, nos termos do artigo 6.º, n.º 1, alínea h).
 
+2-A. Em caso de retratação do contrato, o consumidor deve abster-se de utilizar os conteúdos digitais ou serviços digitais e de os colocar à disposição de terceiros.
+
 3. Sempre que exercer o seu direito de retractação após ter apresentado um pedido nos termos do artigo 7.º, n.º 3, ou do artigo 8.º, n.º 8, o consumidor paga ao profissional um montante proporcional ao que foi fornecido até ao momento em que o consumidor comunicou ao profissional o exercício do direito de retractação, em relação ao conjunto das prestações previstas no contrato. O montante proporcional a pagar pelo consumidor ao profissional é calculado com base no preço total acordado no contrato. Se o preço total for excessivo, o montante proporcional é calculado com base no valor de mercado do que foi fornecido.
 
 4. O consumidor não suporta quaisquer custos:
@@ -20,7 +22,7 @@ ii) o consumidor não tiver solicitado expressamente o início do serviço duran
 
 b) Relativos ao fornecimento, na totalidade ou em parte, de conteúdos digitais que não sejam fornecidos num suporte material, se:
 
-i) o consumidor não tiver dado o seu consentimento prévio para que a execução tenha início antes do fim do prazo de 14 dias referido no artigo 9.º,
+i) o consumidor não tiver dado o seu consentimento prévio para que a execução tenha início antes do fim do prazo de 14 ou de 30 dias referido no artigo 9.º,
 
 ii) o consumidor não tiver reconhecido que perde o seu direito de retractação ao dar o seu consentimento, ou
 

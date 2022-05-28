@@ -2,7 +2,9 @@
 
 1. Ressalvando os casos em que se aplicam as excepções previstas no artigo 16.º, o consumidor dispõe de um prazo de 14 dias para exercer o direito de retractação do contrato celebrado à distância ou fora do estabelecimento comercial, sem necessidade de indicar qualquer motivo, e sem incorrer em quaisquer custos para além dos estabelecidos no artigo 13.º, n.º 2, e no artigo 14.º.
 
-2. Sem prejuízo do disposto no artigo 10.º, o prazo de retractação referido no n.º 1 do presente artigo expira 14 dias a contar do:
+1-A. Os Estados-Membros podem dispor que o prazo de 14 dias referido no n.º 1 para o exercício do direito de retratação é aumentado para 30 dias no caso de contratos celebrados no quadro de visitas não solicitadas de um profissional a casa de um consumidor ou de excursões organizadas por um profissional tendo por objetivo ou efeito promover ou vender produtos aos consumidores, a fim de proteger os interesses legítimos dos consumidores quanto a práticas comerciais ou de *marketing* agressivas ou enganosas. Essas regras devem ser proporcionadas, não discriminatórias e justificadas por motivos de defesa do consumidor.
+
+2. Sem prejuízo do disposto no artigo 10.º, o prazo de retratação referido no n.º 1 do presente artigo expira após 14 dias ou, nos casos em que os Estados-Membros tiverem adotado regras nos termos do n.º 1-A do presente artigo, 30 dias a contar do:
 
 a) Dia da celebração do contrato, no caso dos contratos de prestação de serviços;
 

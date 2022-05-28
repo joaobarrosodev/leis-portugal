@@ -26,6 +26,8 @@
 
 [Artigo 6.º — Requisitos de informação dos contratos celebrados à distância e dos contratos celebrados fora do estabelecimento comercial](artigo-0006.md)
 
+[Artigo 6.º-A — Requisitos adicionais específicos de informação dos contratos celebrados em mercados em linha](artigo-0006-a.md)
+
 [Artigo 7.º — Requisitos formais aplicáveis aos contratos celebrados fora do estabelecimento comercial](artigo-0007.md)
 
 [Artigo 8.º — Requisitos formais aplicáveis aos contratos à distância](artigo-0008.md)
@@ -108,12 +110,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0001)) Diretiva (UE) 2015/2302 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa às viagens organizadas e aos serviços de viagem conexos, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2011/83/UE do Parlamento Europeu e do Conselho e revoga a Diretiva 90/314/CEE do Conselho (JO L 326 de 11.12.2015, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva (UE) 2019/771 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativa a certos aspetos dos contratos de compra e venda de bens que altera o Regulamento (UE) 2017/2394 e a Diretiva 2009/22/CE e que revoga a Diretiva 1999/44/CE (JO L 136 de 22.5.2019, p. 28).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0002)) JO L 33 de 3.2.2009, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0003)) JO L 133 de 22.5.2008, p. 66.
+> ([^3^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Diretiva (UE) 2019/770 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, sobre certos aspetos relativos aos contratos de fornecimento de conteúdos e serviços digitais (JO L 136 de 22.5.2019, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0004)) JO L 271 de 9.10.2002, p. 16.
+> ([^4^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva (UE) 2015/2302 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa às viagens organizadas e aos serviços de viagem conexos, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2011/83/UE do Parlamento Europeu e do Conselho e revoga a Diretiva 90/314/CEE do Conselho (JO L 326 de 11.12.2015, p. 1).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0005)) Riscar o que não interessa.
+> ([^5^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 33 de 3.2.2009, p. 10.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 133 de 22.5.2008, p. 66.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação de proteção dos consumidores e que revoga o Regulamento (CE) n.º 2006/2004 (JO L 345 de 27.12.2017, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 271 de 9.10.2002, p. 16.
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Riscar o que não interessa.

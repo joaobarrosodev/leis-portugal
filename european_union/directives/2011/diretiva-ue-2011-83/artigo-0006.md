@@ -6,11 +6,13 @@ a) Características principais dos bens ou serviços, na medida adequada ao supo
 
 b) Identidade do profissional, como o seu nome, firma ou denominação social;
 
-c) Endereço geográfico no qual o profissional está estabelecido, o seu número de telefone e de fax, bem como o seu endereço de correio electrónico, se existirem, para permitir ao consumidor contactá-lo rapidamente e comunicar com ele de modo eficaz e, se for o caso, o endereço geográfico e a identidade do profissional por conta de quem actua;
+c) Endereço geográfico no qual o profissional está estabelecido, bem como o seu número de telefone e endereço de correio eletrónico. Além disso, se o profissional fornecer outro meio de comunicação em linha que permita aos consumidores conservar toda a correspondência escrita mantida, inclusive a data e a hora da correspondência, com o profissional num suporte duradouro, a informação deve também incluir dados pormenorizados sobre esse outro meio; todos esses meios de comunicação fornecidos pelo profissional devem permitir ao consumidor contactá-lo rapidamente e com ele comunicar de modo eficaz. Se for caso disso, o profissional deve fornecer igualmente o endereço geográfico e a identidade do profissional por conta de quem atua;
 
 d) No caso de ser diferente do endereço comunicado no termos da alínea c), o endereço geográfico do estabelecimento comercial do profissional e, se aplicável, o do profissional por conta de quem actua, onde o consumidor possa apresentar uma reclamação;
 
 e) Preço total dos bens ou serviços, incluindo impostos e taxas ou, quando devido à natureza dos bens ou serviços o preço não puder ser calculado de forma antecipada, a forma como o preço é calculado, bem como, se for caso disso, todos os encargos suplementares de transporte, de entrega e postais, e quaisquer outros custos ou, quando tais encargos não puderem ser razoavelmente calculados de forma antecipada, indicação de que podem ser exigíveis. No caso de um contrato de duração indeterminada ou que inclua uma assinatura, o preço total inclui os custos totais por período de facturação. No caso de se tratar de contratos com uma tarifa fixa, o preço total equivale igualmente aos custos mensais totais. Sempre que os custos totais não puderem ser razoavelmente calculados de forma antecipada, deve ser apresentada a forma de calcular o preço;
+
+e-A) Se aplicável, que o preço foi personalizado com base numa decisão automatizada;
 
 f) Custo da utilização do meio de comunicação à distância para a celebração do contrato, sempre que esse custo for calculado numa base diferente da tarifa de base;
 
@@ -24,7 +26,7 @@ j) Sempre que o consumidor exercer o direito de retractação após ter apresent
 
 k) Sempre que não se aplique o direito de retractação nos termos do artigo 16.º, a informação de que o consumidor não beneficia de um direito de retractação ou, se for caso disso, as circunstâncias em que o consumidor perde o seu direito de retractação;
 
-l) Aviso da existência de uma garantia legal de conformidade dos bens;
+l) Aviso da existência de uma garantia legal de conformidade dos bens, conteúdos digitais e serviços digitais;
 
 m) Se aplicável, a existência e condições de assistência pós-venda, de serviços pós-venda e de garantias comerciais;
 
@@ -36,9 +38,9 @@ p) Se aplicável, duração mínima das obrigações dos consumidores decorrente
 
 q) Se aplicável, existência de depósitos ou outras garantias financeiras, e respectivas condições, a pagar ou prestar pelo consumidor a pedido do profissional;
 
-r) Se aplicável, funcionalidade dos conteúdos digitais, incluindo as medidas de protecção técnica;
+r) Se aplicável, funcionalidade dos bens com elementos digitais, conteúdos digitais e serviços digitais, incluindo medidas de proteção técnica aplicáveis;
 
-s) Se aplicável, qualquer interoperabilidade relevante dos conteúdos digitais com equipamentos e programas informáticos de que o profissional tenha ou possa razoavelmente ter conhecimento;
+s) Se aplicável, qualquer compatibilidade e interoperabilidade relevante dos bens com elementos digitais, dos conteúdos digitais e serviços digitais de que o profissional tenha ou possa razoavelmente ter conhecimento, se for caso disso;
 
 t) Se aplicável, possibilidade de acesso a um mecanismo extrajudicial de reclamação e recurso a que o profissional esteja submetido e o modo de acesso ao mesmo.
 
@@ -46,7 +48,7 @@ t) Se aplicável, possibilidade de acesso a um mecanismo extrajudicial de reclam
 
 3. No caso das hastas públicas, a informação referida no n.º 1, alíneas b), c) e d), pode ser substituída pelos elementos equivalentes relativos ao leiloeiro.
 
-4. As informações a que se refere o n.º 1, alíneas h), i) e j), podem ser prestadas mediante o modelo de instruções de retractação apresentado no anexo I, Parte A. Considera-se que o profissional cumpriu os requisitos de informação estabelecidos no n.º 1, alíneas h), i) e j), se tiver entregue essas instruções ao consumidor correctamente preenchidas.
+4. As informações a que se refere o n.º 1, alíneas h), i) e j), do presente artigo, podem ser facultadas mediante o modelo de instruções de retratação previsto no anexo I, Parte A. Considera-se que o profissional cumpriu os requisitos de informação estabelecidos no n.º 1, alíneas h), i) e j), do presente artigo, se o profissional tiver entregue essas instruções ao consumidor corretamente preenchidas. As referências ao prazo de retratação de 14 dias no modelo de instruções de retratação apresentado no anexo I, parte A, são substituídas por referências a um prazo de retratação de 30 dias nos casos em que os Estados-Membros tenham adotado regras nos termos do artigo 9.º, n.º 1-A.
 
 5. As informações referidas no n.º 1 são parte integrante do contrato celebrado à distância ou fora do estabelecimento comercial e não podem ser alteradas, salvo acordo expresso das partes contratantes em contrário.
 

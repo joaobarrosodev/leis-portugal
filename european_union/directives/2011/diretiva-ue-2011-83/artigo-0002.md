@@ -6,13 +6,15 @@ Para efeitos da presente directiva, entende-se por:
 
 2) «Profissional»: qualquer pessoa singular ou colectiva, pública ou privada, que, nos contratos abrangidos pela presente directiva, actue, incluindo através de outra pessoa que actue em seu nome ou por sua conta, no âmbito da sua actividade comercial, industrial, artesanal ou profissional;
 
-3) «Bem»: qualquer objecto móvel corpóreo, com excepção dos objectos vendidos através de penhora ou qualquer outra forma de execução judicial; a água, o gás e a electricidade são considerados «bens» na acepção da presente directiva quando forem postos à venda em volume delimitado ou em quantidade determinada;
+3) «Bem»: um bem na aceção do artigo 2.º, ponto 5, da Diretiva (UE) 2019/771 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 4) «Bem produzido segundo as especificações do consumidor»: qualquer bem que não seja pré-fabricado e para o qual seja indispensável uma escolha ou decisão individual por parte do consumidor;
 
-5) «Contrato de compra e venda»: qualquer contrato ao abrigo do qual o profissional transfere ou se compromete a transferir a propriedade dos bens para o consumidor e o consumidor paga ou se compromete a pagar o respectivo preço, incluindo qualquer contrato que tenha por objecto simultaneamente bens e serviços;
+4-A) «Dados pessoais»: os dados pessoais na aceção do artigo 4.º, ponto 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0002));
 
-6) «Contrato de prestação de serviços»: qualquer contrato, com excepção de um contrato de compra e venda, ao abrigo do qual o profissional presta ou se compromete a prestar um serviço ao consumidor e o consumidor paga ou se compromete a pagar o respectivo preço;
+5) «Contrato de compra e venda»: qualquer contrato ao abrigo do qual o profissional transfere ou se compromete a transferir a propriedade dos bens para o consumidor, incluindo qualquer contrato que tenha por objeto simultaneamente bens e serviços;
+
+6) «Contrato de prestação de serviços»: qualquer contrato, com exceção de um contrato de compra e venda, ao abrigo do qual o profissional presta ou se compromete a prestar um serviço, incluindo um serviço digital, ao consumidor;
 
 7) «Contrato à distância»: qualquer contrato celebrado entre o profissional e o consumidor no âmbito de um sistema de vendas ou prestação de serviços organizado para o comércio à distância, sem a presença física simultânea do profissional e do consumidor, mediante a utilização exclusiva de um ou mais meios de comunicação à distância até ao momento da celebração do contrato, inclusive;
 
@@ -34,7 +36,7 @@ b) Quaisquer instalações móveis de venda a retalho onde o profissional exerç
 
 10) «Suporte duradouro»: qualquer instrumento que possibilite ao consumidor ou ao profissional armazenar informações que lhe sejam pessoalmente dirigidas, de uma forma que, no futuro, lhe permita aceder às mesmas durante um período de tempo adaptado aos fins a que as informações se destinam e que possibilite a reprodução inalterada das informações armazenadas;
 
-11) «Conteúdo digital»: dados produzidos e fornecidos em formato digital;
+11) «Conteúdo digital»: conteúdo digital na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2019/770 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 12) «Serviço financeiro»: qualquer serviço bancário, de crédito, de seguros, de pensão individual, de investimento ou de pagamento;
 
@@ -42,4 +44,16 @@ b) Quaisquer instalações móveis de venda a retalho onde o profissional exerç
 
 14) «Garantia comercial»: qualquer compromisso assumido pelo profissional ou pelo produtor (o «garante») perante o consumidor, para além das suas obrigações legais no tocante à garantia de conformidade, de reembolsar o preço pago, substituir, reparar ou ocupar-se de qualquer modo de um bem, no caso de este não ser conforme com as especificações ou qualquer outro elemento não relacionado com a conformidade estabelecidos na declaração de garantia ou na respectiva publicidade divulgada aquando ou antes da celebração do contrato;
 
-15) «Contrato acessório»: contrato ao abrigo do qual o consumidor adquire bens ou serviços no âmbito de um contrato à distância ou de um contrato celebrado fora do estabelecimento comercial e estes bens ou serviços são fornecidos pelo profissional ou por um terceiro com base em acordo entre esse terceiro e o profissional.
+15) «Contrato acessório»: contrato ao abrigo do qual o consumidor adquire bens ou serviços no âmbito de um contrato à distância ou de um contrato celebrado fora do estabelecimento comercial e estes bens ou serviços são fornecidos pelo profissional ou por um terceiro com base em acordo entre esse terceiro e o profissional;
+
+16) «Serviço digital»: um serviço digital na aceção do artigo 2.º, ponto 2, da Diretiva (UE) 2019/770;
+
+17) «Mercado em linha»: um serviço com recurso a *software*, nomeadamente um sítio Web, parte de um sítio Web ou uma aplicação, explorado pelo profissional ou em seu nome, que permita aos consumidores celebrar contratos à distância com outros profissionais ou consumidores;
+
+18) «Prestador de um mercado em linha»: qualquer profissional que forneça um mercado em linha aos consumidores;
+
+19) «Compatibilidade»: compatibilidade na aceção do artigo 2.º, ponto 10, da Diretiva (UE) 2019/770;
+
+20) «Funcionalidade»: funcionalidade na aceção do artigo 2.º, ponto 11, da Diretiva (UE) 2019/770;
+
+21) «Interoperabilidade»: interoperabilidade na aceção do artigo 2.º, ponto 12, da Diretiva (UE) 2019/770.

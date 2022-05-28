@@ -80,7 +80,7 @@
 | Artigo 7.º |  | Artigos 13.º, 14.º e 15.º |
 | Artigo 8.º |  | Artigo 4.º |
 
-| Anexo do Regulamento (CE) n.º 2006/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação de defesa do consumidor («regulamento relativo à cooperação no domínio da defesa do consumidor») [(^1^)](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#E0006) | Deve ser interpretado como uma referência à |
+| Anexo do Regulamento (CE) n.º 2006/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação de defesa do consumidor («regulamento relativo à cooperação no domínio da defesa do consumidor») [(^1^)](http://publications.europa.eu/resource/cellar/51fedfcf-7025-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0010) | Deve ser interpretado como uma referência à |
 | --- | --- |
 | N.^os^ 2 e 11 | Presente directiva |
 | (^1^)JO L 364 de 9.12.2004, p. 1. |  |

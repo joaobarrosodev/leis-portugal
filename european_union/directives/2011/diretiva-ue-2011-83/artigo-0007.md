@@ -4,7 +4,7 @@
 
 2. O profissional fornece ao consumidor uma cópia do contrato assinado ou a confirmação do contrato em papel ou, se o consumidor concordar, noutro suporte duradouro, incluindo, se for caso disso, a confirmação do consentimento prévio e expresso do consumidor e o seu reconhecimento, nos termos do artigo 16.º, alínea m).
 
-3. Sempre que o consumidor pretenda que a prestação de serviços ou o fornecimento de água, gás ou electricidade, caso não sejam postos à venda em volume ou quantidade limitados, ou de aquecimento urbano se inicie durante o prazo de retractação previsto no artigo 9.º, n.º 2, o profissional deve exigir que o consumidor apresente um pedido expresso num suporte duradouro.
+3. Sempre que o consumidor pretenda que a prestação de serviços ou o fornecimento de água, gás ou eletricidade, caso não sejam postos à venda em volume ou quantidade limitados, ou de aquecimento urbano se inicie durante o prazo de retratação previsto no artigo 9.º, n.º 2, e o contrato imponha ao consumidor a obrigação de pagar, o profissional deve exigir que o consumidor apresente um pedido expresso num suporte duradouro e solicitar ao consumidor que reconheça que, se o contrato tiver sido plenamente executado pelo profissional, o consumidor perde o direito de retratação.
 
 4. Nos contratos celebrados fora do estabelecimento comercial, em que o consumidor tenha solicitado expressamente os serviços do profissional para efectuar operações de reparação ou manutenção, e ao abrigo dos quais o profissional e o consumidor executam imediatamente as suas obrigações contratuais e o montante a pagar pelo consumidor não seja superior a 200 EUR:
 
