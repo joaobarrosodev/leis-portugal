@@ -20,6 +20,8 @@
 
 [Artigo 8.º-A](artigo-0008-a.md)
 
+[Artigo 8.º-B](artigo-0008-b.md)
+
 [Artigo 9.º](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
@@ -36,10 +38,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#src.E0001)) JO n.º C 73 de 24.3.1992, p. 7.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#src.E0002)) JO n.º C 326 de 16.12.1991, p. 108 e JO n.º C 21 de 25.1.1993.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#src.E0003)) JO n.º C 159 de 17.6.1991, p. 34.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/58215d6f-381b-4ff1-8566-a32538137b22.0019.03/DOC_1#src.E0004)) JO n.º C 92 de 25.4.1975, p. 1 e JO n.º C 133 de 3.6.1981, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ca4536e5-e274-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) ^*^Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação de proteção dos consumidores e que revoga o Regulamento (CE) n.º 2006/2004 (JO L 345 de 27.12.2017, p. 1).
