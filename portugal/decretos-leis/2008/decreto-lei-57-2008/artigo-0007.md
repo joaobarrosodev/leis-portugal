@@ -22,6 +22,10 @@ a) Qualquer actividade de promoção comercial relativa a um bem ou serviço, in
 
 b) O incumprimento pelo profissional de compromisso efectivo decorrente do código de conduta a que está vinculado no caso de ter informado, na prática comercial, de que se encontrava vinculado àquele código.
 
+c) Qualquer atividade de promoção comercial de um bem como sendo idêntico a um bem comercializado noutros Estados-Membros, quando esse bem seja significativamente diferente quanto à sua composição ou características, exceto quando justificado por fatores legítimos e objetivos.
+
 3 - Nas relações entre empresas é enganosa a prática comercial que contenha informação falsa ou que, mesmo sendo factualmente correta, por qualquer razão, nomeadamente a sua apresentação geral, induza ou seja suscetível de induzir em erro em relação aos elementos identificados nas alíneas a) a d) e f) do n.º 1.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2015-70361622), em vigor a partir de 2015-09-24

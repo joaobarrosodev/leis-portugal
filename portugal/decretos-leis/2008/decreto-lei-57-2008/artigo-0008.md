@@ -22,11 +22,13 @@ i) Declarar falsamente que o bem ou serviço está disponível apenas durante um
 
 j) Comprometer-se a fornecer o serviço de assistência pós-venda numa língua, usada para comunicar antes da decisão negocial, que não seja uma das línguas oficiais do Estado membro em que o profissional se encontra estabelecido e posteriormente assegurar este serviço apenas em língua diversa, quando o profissional não anunciou de forma clara esta alteração ao consumidor antes de este se ter vinculado;
 
-l) Declarar que a compra ou venda de um bem ou a prestação de um serviço é lícita ou transmitir essa impressão quando tal não corresponda à verdade;
+k) Declarar que a compra ou venda de um bem ou a prestação de um serviço é lícita ou transmitir essa impressão quando tal não corresponda à verdade;
 
-m) Apresentar como característica distintiva da oferta do profissional direitos do consumidor previstos na lei;
+l) Apresentar como característica distintiva da oferta do profissional direitos do consumidor previstos na lei;
 
-n) Utilizar um conteúdo editado nos meios de comunicação social para promover um bem ou serviço tendo sido o próprio profissional a financiar essa promoção quando tal não for indicado claramente no conteúdo ou resultar de imagens ou sons que o consumidor possa identificar com clareza;
+m) Utilizar um conteúdo editado nos meios de comunicação social para promover um bem ou serviço tendo sido o próprio profissional a financiar essa promoção quando tal não for indicado claramente no conteúdo ou resultar de imagens ou sons que o consumidor possa identificar com clareza;
+
+n) Fornecer resultados de pesquisa em resposta a uma consulta em linha do consumidor sem revelar claramente o pagamento de publicidade ou outro pagamento efetuado especificamente para obter uma classificação superior dos produtos nos resultados da pesquisa;
 
 o) Fazer afirmações substancialmente inexactas relativas à natureza e à amplitude do risco para a segurança pessoal do consumidor ou da sua família se o consumidor não adquirir o bem ou assentir na prestação do serviço;
 
@@ -44,14 +46,22 @@ u) Alegar falsamente que o bem ou serviço é capaz de curar doenças, disfunç�
 
 v) Transmitir informações inexactas sobre as condições de mercado ou sobre a possibilidade de encontrar o bem ou serviço com a intenção de induzir o consumidor a adquirir o bem ou a contratar a prestação do serviço em condições menos favoráveis do que as condições normais de mercado;
 
-x) Declarar que se organiza um concurso ou uma promoção com prémio sem entregar os prémios descritos ou um equivalente razoável;
+w) Declarar que se organiza um concurso ou uma promoção com prémio sem entregar os prémios descritos ou um equivalente razoável;
 
-z) Descrever o bem ou serviço como «grátis», «gratuito», «sem encargos» ou equivalente se o consumidor tiver de pagar mais do que o custo indispensável para responder à prática comercial e para ir buscar o bem ou pagar pela sua entrega;
+x) Descrever o bem ou serviço como «grátis», «gratuito», «sem encargos» ou equivalente se o consumidor tiver de pagar mais do que o custo indispensável para responder à prática comercial e para ir buscar o bem ou pagar pela sua entrega;
 
-aa) Incluir no material de promoção comercial factura ou documento equiparado solicitando o pagamento, dando ao consumidor a impressão de já ter encomendado o bem ou serviço comercializado, quando tal não aconteceu;
+y) Incluir no material de promoção comercial factura ou documento equiparado solicitando o pagamento, dando ao consumidor a impressão de já ter encomendado o bem ou serviço comercializado, quando tal não aconteceu;
 
-ab) Alegar falsamente ou dar a impressão de que o profissional não está a agir para fins relacionados com a sua actividade comercial, industrial, artesanal ou profissional ou apresentar-se falsamente como consumidor;
+z) Alegar falsamente ou dar a impressão de que o profissional não está a agir para fins relacionados com a sua actividade comercial, industrial, artesanal ou profissional ou apresentar-se falsamente como consumidor;
 
-ac) Dar a impressão falsa de que o serviço pós-venda relativo ao bem ou serviço está disponível em Estado membro distinto daquele em que o bem ou serviço é vendido.
+aa) Dar a impressão falsa de que o serviço pós-venda relativo ao bem ou serviço está disponível em Estado membro distinto daquele em que o bem ou serviço é vendido.
+
+bb) Revender bilhetes para eventos aos consumidores se o profissional os tiver adquirido através de meios automatizados para contornar os limites impostos ao número de bilhetes que uma pessoa pode adquirir ou outras regras aplicáveis à sua aquisição;
+
+cc) Declarar que as avaliações de um produto são apresentadas por consumidores que o utilizaram ou adquiriram efetivamente, sem adotar medidas razoáveis e proporcionadas para verificar que essas avaliações são publicadas por esses consumidores;
+
+dd) Apresentar avaliações ou recomendações falsas de consumidores ou instruir uma terceira pessoa singular ou coletiva para apresentar avaliações ou recomendações falsas de consumidores, ou apresentar avaliações do consumidor ou recomendações nas redes sociais distorcidas, a fim de promover os produtos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2015-70361622), em vigor a partir de 2015-09-24

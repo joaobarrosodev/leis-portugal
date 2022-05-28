@@ -8,6 +8,10 @@ b) O endereço geográfico, a identidade do profissional e a sua designação co
 
 c) O preço, incluindo impostos e taxas, ou quando, devido à natureza do bem ou serviço, o preço não puder ser razoavelmente calculado de forma antecipada, o modo como o preço é calculado, bem como, se for caso disso, todos os custos suplementares de transporte, de expedição, de entrega e de serviços postais ou, quando estas despesas não puderem ser razoavelmente calculadas de forma antecipada, a indicação de que esses custos suplementares ficam a cargo do consumidor;
 
-d) As modalidades de pagamento, de expedição ou de execução e o mecanismo de tratamento das reclamações, na medida em que se afastem das obrigações de diligência profissional;
+d) As modalidades de pagamento, expedição ou execução, caso se afastem das obrigações de diligência profissional;
 
 e) A existência dos direitos de resolução ou de anulação, qualquer que seja a denominação utilizada, sempre que resultem da lei ou de contrato.
+
+f) Para os produtos oferecidos nos mercados em linha, se o terceiro que os oferece é ou não um profissional, com base nas declarações prestadas por esse terceiro ao prestador do mercado em linha.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28

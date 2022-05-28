@@ -6,7 +6,7 @@ a) «Consumidor» qualquer pessoa singular que, nas práticas comerciais abrangi
 
 b) «Profissional» qualquer pessoa singular ou colectiva que, no que respeita às práticas comerciais abrangidas pelo presente decreto-lei, actue no âmbito da sua actividade comercial, industrial, artesanal ou profissional e quem actue em nome ou por conta desse profissional;
 
-c) «Produto» qualquer bem ou serviço, incluindo bens imóveis, direitos e obrigações;
+c) «Produto» qualquer bem ou serviço, incluindo bens imóveis, conteúdos e serviços digitais, bem como direitos e obrigações;
 
 d) «Prática comercial da empresa nas relações com os consumidores, ou, abreviadamente, prática comercial» qualquer acção, omissão, conduta ou afirmação de um profissional, incluindo a publicidade e a promoção comercial, em relação directa com a promoção, a venda ou o fornecimento de um bem ou serviço ao consumidor;
 
@@ -22,6 +22,12 @@ i) «Convite a contratar» uma comunicação comercial que indica as caracterís
 
 j) «Influência indevida» a utilização pelo profissional de uma posição de poder para pressionar o consumidor, mesmo sem recurso ou ameaça de recurso à força física, de forma que limita significativamente a capacidade de o consumidor tomar uma decisão esclarecida;
 
-l) «Decisão de transacção» a decisão tomada por um consumidor sobre a questão de saber se, como e em que condições adquirir, pagar integral ou parcialmente, conservar ou alienar um produto ou exercer outro direito contratual em relação ao produto, independentemente de o consumidor decidir agir ou abster-se de agir;
+k) «Decisão de transacção» a decisão tomada por um consumidor sobre a questão de saber se, como e em que condições adquirir, pagar integral ou parcialmente, conservar ou alienar um produto ou exercer outro direito contratual em relação ao produto, independentemente de o consumidor decidir agir ou abster-se de agir;
 
-m) «Profissão regulamentada» a actividade ou o conjunto de actividades profissionais cujo acesso, exercício ou modalidade de exercício se encontram directa ou indirectamente subordinados, por disposições legislativas, regulamentares ou administrativas, à posse de determinadas qualificações profissionais.
+l) «Profissão regulamentada» a actividade ou o conjunto de actividades profissionais cujo acesso, exercício ou modalidade de exercício se encontram directa ou indirectamente subordinados, por disposições legislativas, regulamentares ou administrativas, à posse de determinadas qualificações profissionais.
+
+m) «Classificação» a importância relativa atribuída aos produtos, tal como apresentados, organizados ou comunicados pelo profissional, independentemente dos meios tecnológicos utilizados para essa apresentação, organização ou comunicação;
+
+n) «Mercado em linha» um serviço com recurso a software, nomeadamente um sítio eletrónico, parte de um sítio eletrónico ou uma aplicação, explorado pelo profissional ou em seu nome, que permita aos consumidores celebrar contratos à distância com outros profissionais ou consumidores.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
