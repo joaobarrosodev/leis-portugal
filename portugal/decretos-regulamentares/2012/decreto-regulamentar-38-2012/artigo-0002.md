@@ -24,21 +24,23 @@ i) Promover o acesso dos consumidores aos mecanismos de resolução de conflitos
 
 j) Acompanhar e fiscalizar a publicidade comercial e institucional procedendo à instrução e decisão dos correspondentes processos de contraordenação e aplicando coimas e sanções acessórias;
 
-k) Zelar pela segurança geral dos produtos não alimentares e dos serviços colocados no mercado, decidindo sobre aqueles cujo risco não é compatível com o elevado nível de proteção da saúde e segurança dos consumidores e adotando as demais ações necessárias ao cumprimento do disposto no Decreto-Lei n.º 69/2005, de 17 de março, na sua redação atual;
+k) Fiscalizar o cumprimento do disposto no Decreto-Lei n.º 446/85, de 25 de outubro, na sua redação atual, procedendo à instrução e decisão dos correspondentes processos de contraordenação e aplicando as respetivas coimas;
 
-l) Solicitar e obter dos fornecedores de produtos e prestadores de serviços, públicos e privados, mediante pedido fundamentado, as informações, os elementos e as diligências que entender necessários à salvaguarda dos direitos e interesses dos consumidores;
+l) Zelar pela segurança geral dos produtos não alimentares e dos serviços colocados no mercado, decidindo sobre aqueles cujo risco não é compatível com o elevado nível de proteção da saúde e segurança dos consumidores e adotando as demais ações necessárias ao cumprimento do disposto no Decreto-Lei n.º 69/2005, de 17 de março, na sua redação atual;
 
-m) Acompanhar a atividade das entidades reguladoras nacionais e sectoriais e das autoridades de vigilância do mercado nas áreas relacionadas com a defesa dos direitos e dos interesses dos consumidores e cooperar com estas entidades nessas matérias, designadamente através da representação dos direitos e dos interesses dos consumidores em sede de órgãos consultivos ou outros de natureza similar;
+m) Solicitar e obter dos fornecedores de produtos e prestadores de serviços, públicos e privados, mediante pedido fundamentado, as informações, os elementos e as diligências que entender necessários à salvaguarda dos direitos e interesses dos consumidores;
 
-n) Prestar apoio administrativo, técnico e logístico ao Conselho Nacional do Consumo;
+n) Acompanhar a atividade das entidades reguladoras nacionais e sectoriais e das autoridades de vigilância do mercado nas áreas relacionadas com a defesa dos direitos e dos interesses dos consumidores e cooperar com estas entidades nessas matérias, designadamente através da representação dos direitos e dos interesses dos consumidores em sede de órgãos consultivos ou outros de natureza similar;
 
-o) Colaborar na definição do serviço público de rádio e de televisão em matéria de informação e educação do consumidor;
+o) Prestar apoio administrativo, técnico e logístico ao Conselho Nacional do Consumo;
 
-p) Assegurar a gestão técnica do Fundo para a Promoção dos Direitos dos Consumidores, criado pela Portaria n.º 1340/2008, de 26 de novembro;
+p) Colaborar na definição do serviço público de rádio e de televisão em matéria de informação e educação do consumidor;
 
-q) Promover junto das entidades responsáveis pelo controlo de mercado o cumprimento da obrigação de segurança, designadamente a retirada efetiva e imediata dos produtos e serviços, ou a sua recolha junto dos consumidores e a destruição em condições adequadas;
+q) Assegurar a gestão técnica do Fundo para a Promoção dos Direitos dos Consumidores, criado pela Portaria n.º 1340/2008, de 26 de novembro;
 
-r) Propor ao Governo medidas necessárias à prevenção e à proteção contra riscos que os produtos colocados no mercado possam vir a apresentar, incluindo a proibição com caráter obrigatório geral do fabrico, importação, exportação, troca intracomunitária, comercialização ou colocação no mercado de produtos ou categorias de produtos suscetíveis de pôr em risco a saúde e segurança dos consumidores, em virtude das suas características.
+r) Promover junto das entidades responsáveis pelo controlo de mercado o cumprimento da obrigação de segurança, designadamente a retirada efetiva e imediata dos produtos e serviços, ou a sua recolha junto dos consumidores e a destruição em condições adequadas;
+
+s) Propor ao Governo medidas necessárias à prevenção e à proteção contra riscos que os produtos colocados no mercado possam vir a apresentar, incluindo a proibição com caráter obrigatório geral do fabrico, importação, exportação, troca intracomunitária, comercialização ou colocação no mercado de produtos ou categorias de produtos suscetíveis de pôr em risco a saúde e segurança dos consumidores, em virtude das suas características.
 
 3 - A DGC assegura o funcionamento do Centro Europeu do Consumidor em Portugal.
 
@@ -47,3 +49,5 @@ r) Propor ao Governo medidas necessárias à prevenção e à proteção contra 
 5 - A DGC é o ponto de contacto nacional do Sistema RAPEX - Sistema Comunitário de Troca Rápida de Informações para os produtos perigosos não alimentares e é responsável pela gestão da rede RAPEX em Portugal, onde estão integradas as entidades nacionais de controlo de mercado.
 
 6 - À DGC é reconhecida legitimidade processual e procedimental em processos principais e cautelares junto dos tribunais administrativos e judiciais, quanto aos direitos e interesses que lhe cumpre defender.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28

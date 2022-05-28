@@ -10,7 +10,7 @@ c) Formular recomendações aos operadores económicos, sempre que tal se justif
 
 d) Decidir sobre a segurança dos produtos e serviços colocados no mercado, cujo risco não é compatível com o elevado nível de proteção da saúde e segurança dos consumidores;
 
-e) Ordenar a realização de inquéritos e a abertura de processos por infração ao regime jurídico da publicidade e decidir os processos, aplicando as sanções previstas na lei e adotando as medidas cautelares necessárias ou, se for caso disso, a sua remessa às entidades competentes;
+e) Ordenar a realização de inquéritos e a abertura de processos por infração aos regimes jurídicos da publicidade e das cláusulas contratuais gerais e decidir os processos, aplicando as sanções previstas na lei e adotando as medidas cautelares necessárias ou, se for caso disso, a sua remessa às entidades competentes;
 
 f) Coordenar as relações internacionais da DGC;
 
@@ -19,3 +19,5 @@ g) Zelar pela boa gestão do Fundo para a Promoção dos Direitos dos Consumidor
 h) Representar a DGC em juízo e fora dele, nomeadamente nas comissões, grupos de trabalho ou outras atividades de organismos nacionais ou internacionais.
 
 2 - O diretor-geral identifica o titular do cargo de direção intermédia de 1.º grau que o substitui, nas suas faltas e impedimentos.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
