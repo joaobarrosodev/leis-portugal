@@ -12,7 +12,7 @@ d) Aos géneros alimentícios vendidos nos locais de produção agrícola;
 
 e) Aos produtos não alimentares vendidos em hasta pública, bem como à venda de objectos de arte e antiguidades.
 
-2 - A indicação do preço por unidade de medida a que se refere o n.º 2 do artigo 1.º não é aplicável:
+2 - A indicação do preço por unidade de medida a que se refere o n.º 3 do artigo 1.º não é aplicável:
 
 a) Aos géneros alimentícios e produtos não alimentares comercializados através de distribuidor automático;
 
@@ -33,5 +33,7 @@ h) Aos géneros alimentícios ou produtos não alimentares dispensados da indica
 i) Ao novo preço da unidade de medida dos géneros alimentícios facilmente perecíveis em caso de venda com desconto justificada pelo risco de alteração;
 
 j) Aos géneros alimentícios e produtos não alimentares quando o seu preço for idêntico ao preço de venda.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/99 - Diário da República n.º 111/1999, Série I-A de 1999-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1999-321723), em vigor a partir de 1999-05-18
