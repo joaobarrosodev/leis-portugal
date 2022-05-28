@@ -48,6 +48,8 @@
 
 [Artigo 11.º — Aplicação](artigo-0011.md)
 
+[Artigo 11.º-A — Vias de recurso](artigo-0011-a.md)
+
 [Artigo 12.º — Tribunais e autoridades administrativas: apresentação de prova das alegações](artigo-0012.md)
 
 [Artigo 13.º — Sanções](artigo-0013.md)
@@ -68,22 +70,54 @@
 
 [Artigo 21.º — Destinatários](artigo-0021.md)
 
+## ANEXO I
+
+[PRÁTICAS COMERCIAIS CONSIDERADAS DESLEAIS EM QUAISQUER CIRCUNSTÂNCIAS](anexo-i/praticas-comerciais-consideradas-desleais-em-quaisquer-circu.md)
+
+## ANEXO II
+
+[DISPOSIÇÕES COMUNITÁRIAS QUE ESTABELECEM REGRAS EM MATÉRIA DE PUBLICIDADE E COMUNICAÇÃO COMERCIAL](anexo-ii/disposicoes-comunitarias-que-estabelecem-regras-em-materia-d.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc1-L_2005149PT.01002201-E0001) [JO C 108 de 30.4.2004, p. 81](http://publications.europa.eu/resource/oj/JOC_2004_108_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 171 de 7.7.1999, p. 12.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc2-L_2005149PT.01002201-E0002) Parecer do Parlamento Europeu de 20 de Abril de 2004 ([JO C 104 E de 30.4.2004, p. 260](http://publications.europa.eu/resource/oj/JOC_2004_104_E_TOC)), posição comum do Conselho de 15 de Novembro de 2004 ([JO C 38 E de 15.2.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_038_E_TOC)) e posição do Parlamento Europeu de 24 de Fevereiro de 2005 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 12 de Abril de 2005.
+> ([^2^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2019/1150 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, relativo à promoção da equidade e da transparência para os utilizadores profissionais de serviços de intermediação em linha (JO L 186 de 11.7.2019, p. 57).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc3-L_2005149PT.01002201-E0003) [JO L 250 de 19.9.1984, p. 17](http://publications.europa.eu/resource/oj/JOL_1984_250_R_TOC). Directiva alterada pela Directiva 97/55/CE do Parlamento Europeu e do Conselho ([JO L 290 de 23.10.1997, p. 18](http://publications.europa.eu/resource/oj/JOL_1997_290_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2017/2394 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, relativo à cooperação entre as autoridades nacionais responsáveis pela aplicação da legislação de proteção dos consumidores e que revoga o Regulamento (CE) n.º 2006/2004 (JO L 345 de 27.12.2017, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc4-L_2005149PT.01002201-E0004) [JO L 144 de 4.6.1997, p. 19](http://publications.europa.eu/resource/oj/JOL_1997_144_R_TOC). Directiva alterada pela Directiva 2002/65/CE ([JO L 271 de 9.10.2002, p. 16](http://publications.europa.eu/resource/oj/JOL_2002_271_R_TOC)).
+> ([^*1^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 149 de 11.6.2005, p. 22.»
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc5-L_2005149PT.01002201-E0005) [JO L 166 de 11.6.1998, p. 51](http://publications.europa.eu/resource/oj/JOL_1998_166_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2002/65/CE.
+> ([^*2^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 149 de 11.6.2005, p. 22.».
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc6-L_2005149PT.01002201-E0006) [JO L 271 de 9.10.2002, p. 16](http://publications.europa.eu/resource/oj/JOL_2002_271_R_TOC).
+> ([^*3^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 149 de 11.6.2005, p. 22.».
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc7-L_2005149PT.01002201-E0007) [JO L 201 de 31.7.2002, p. 37](http://publications.europa.eu/resource/oj/JOL_2002_201_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 364 de 9.12.2004, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc8-L_2005149PT.01002201-E0008) [JO L 171 de 7.7.1999, p. 12](http://publications.europa.eu/resource/oj/JOL_1999_171_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Directiva 89/552/CEE do Conselho, de 3 de Outubro de 1989, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao exercício de actividades de radiodifusão televisiva (JO L 298 de 17.10.1989, p. 23). Directiva alterada pela Directiva 97/36/CE do Parlamento Europeu e do Conselho (JO L 202 de 30.7.1997, p. 60).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntc9-L_2005149PT.01002201-E0012) [JO L 364 de 9.12.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_364_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 158 de 23.6.1990, p. 59.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 280 de 29.10.1994, p. 83.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 80 de 18.3.1998, p. 27.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE (JO L 136 de 30.4.2004, p. 34).
+
+> ([^11^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 178 de 17.7.2000, p. 1.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 101 de 1.4.1998, p. 17.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0016)) JO L 41 de 13.2.2002, p. 20.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0017)) JO L 9 de 15.1.2003, p. 3.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0018)) JO L 345 de 19.12.2002, p. 1. Directiva alterada pela Directiva 2004/66/CE do Conselho (JO L 168 de 1.5.2004, p. 35).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0019)) JO L 145 de 30.4.2004, p. 1.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0020)) JO L 228 de 11.8.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE do Parlamento Europeu e do Conselho (JO L 35 de 11.2.2003, p. 1).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#src.E0021)) JO L 345 de 31.12.2003, p. 64.

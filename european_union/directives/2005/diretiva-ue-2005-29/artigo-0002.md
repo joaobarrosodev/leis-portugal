@@ -6,7 +6,7 @@ a) «Consumidor»: qualquer pessoa singular que, nas práticas comerciais abrang
 
 b) «Profissional»: qualquer pessoa singular ou colectiva que, no que respeita às práticas comerciais abrangidas pela presente directiva, actue no âmbito da sua actividade comercial, industrial, artesanal ou profissional e quem actue em nome ou por conta desse profissional;
 
-c) «Produto»: qualquer bem ou serviço, incluindo bens imóveis, direitos e obrigações;
+c) «Produto»: qualquer bem ou serviço, incluindo bens imóveis, serviços digitais e conteúdos digitais, bem como direitos e obrigações;
 
 d) «Práticas comerciais das empresas face aos consumidores» (a seguir designadas também por «práticas comerciais»): qualquer acção, omissão, conduta ou afirmação e as comunicações comerciais, incluindo a publicidade e o *marketing*, por parte de um profissional, em relação directa com a promoção, a venda ou o fornecimento de um produto aos consumidores;
 
@@ -24,4 +24,8 @@ j) «Influência indevida»: a utilização pelo profissional de uma posição d
 
 k) «Decisão de transacção»: a decisão tomada por um consumidor sobre a questão de saber se, como e em que condições adquirir, pagar integral ou parcialmente, conservar ou alienar um produto ou exercer outro direito contratual em relação ao produto, independentemente de o consumidor decidir agir ou abster-se de agir;
 
-l) «Profissão regulamentada»: a actividade ou o conjunto de actividades profissionais cujo acesso, exercício ou modalidade de exercício se encontram directa ou indirectamente subordinados, por disposições legislativas, regulamentares ou administrativas, à posse de determinadas qualificações profissionais.
+l) «Profissão regulamentada»: a actividade ou o conjunto de actividades profissionais cujo acesso, exercício ou modalidade de exercício se encontram directa ou indirectamente subordinados, por disposições legislativas, regulamentares ou administrativas, à posse de determinadas qualificações profissionais;
+
+m) «Classificação»: a importância relativa atribuída aos produtos, tal como apresentados, organizados ou comunicados pelo profissional, independentemente dos meios tecnológicos utilizados para essa apresentação, organização ou comunicação;
+
+n) «Mercado em linha»: um serviço com recurso a *software*, nomeadamente um sítio Web, parte de um sítio Web ou uma aplicação, explorado pelo profissional ou em seu nome, que permita aos consumidores celebrar contratos à distância com outros profissionais ou consumidores.

@@ -4,7 +4,7 @@
 
 2. Uma prática comercial é desleal se:
 
-a) For contrária às exigências relativas à diligência profissional; e
+a) For contrária às exigências relativas à diligência profissional;
 
 b) Distorcer ou for susceptível de distorcer de maneira substancial o comportamento económico, em relação a um produto, do consumidor médio a que se destina ou que afecta, ou do membro médio de um grupo quando a prática comercial for destinada a um determinado grupo de consumidores.
 
@@ -12,7 +12,7 @@ b) Distorcer ou for susceptível de distorcer de maneira substancial o comportam
 
 4. Em especial, são desleais as práticas comerciais:
 
-a) Enganosas, tal como definido nos artigos 6.º e 7.º; ou
+a) Enganosas, tal como definido nos artigos 6.º e 7.º;
 
 b) Agressivas, tal como definido nos artigos 8.º e 9.º
 

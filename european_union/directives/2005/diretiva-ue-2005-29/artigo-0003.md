@@ -8,9 +8,9 @@
 
 4. Em caso de conflito entre as disposições da presente directiva e outras normas comunitárias que regulem aspectos específicos das práticas comerciais desleais, estas últimas prevalecem, aplicando-se a esses aspectos específicos.
 
-5. Por um período de seis anos após 12 de Junho de 2007, os Estados-Membros podem continuar a aplicar disposições nacionais, no domínio sujeito a uma aproximação por força da presente directiva, que sejam mais restritivas ou prescritivas do que a presente directiva e que apliquem directivas que contenham cláusulas de harmonização mínima. Estas medidas devem ser fundamentais para garantir que os consumidores sejam suficientemente protegidos contra as práticas comerciais desleais e devem ser proporcionais ao objectivo perseguido. A revisão referida no artigo 18.º poderá, caso seja adequado, incluir uma proposta no sentido de prolongar a presente derrogação durante um novo período limitado.
+5. A presente diretiva não impede os Estados-Membros de adotarem disposições para proteger os legítimos interesses dos consumidores quanto a práticas comerciais ou de *marketing* agressivas ou enganosas, levadas a cabo no quadro de visitas não solicitadas de um profissional a casa de um consumidor ou de excursões organizadas por um profissional tendo por objetivo ou efeito promover ou vender produtos aos consumidores. Essas disposições devem ser proporcionadas, não discriminatórias e justificadas por motivos de defesa do consumidor.
 
-6. Os Estados-Membros devem notificar a Comissão sem demora das disposições nacionais aplicadas com base no n.º 5.
+6. Os Estados-Membros notificam a Comissão sem demora das disposições nacionais adotadas com base no n.º 5, assim como de quaisquer alterações efetuadas posteriormente. A Comissão assegura que essas informações sejam facilmente acessíveis pelos consumidores e profissionais num sítio Web específico.
 
 7. A presente directiva não prejudica as disposições que estabelecem a competência das instâncias judiciais.
 

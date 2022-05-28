@@ -14,8 +14,14 @@ b) O endereço geográfico e a identidade do profissional, tal como a sua design
 
 c) O preço, incluindo impostos e taxas, ou, quando, devido à natureza do produto, o preço não puder ser razoavelmente calculado de forma antecipada, a maneira como o preço é calculado, bem como, se for caso disso, todos os custos suplementares de transporte, de expedição e entrega e postais ou, quando estas despesas não puderem ser razoavelmente calculadas de forma antecipada, a indicação de que esses custos suplementares ficarão a cargo do consumidor;
 
-d) As modalidades de pagamento, expedição ou execução e o mecanismo de tratamento das reclamações, se se afastarem das obrigações de diligência profissional;
+d) As modalidades de pagamento, expedição ou execução, se se afastarem das obrigações de diligência profissional;
 
-e) Para os produtos e transacções que impliquem um direito de retractação ou de anulação, a existência de tal direito.
+e) Para os produtos e transacções que impliquem um direito de retractação ou de anulação, a existência de tal direito;
+
+f) Para os produtos oferecidos nos mercados em linha, se o terceiro que oferece os produtos é ou não um profissional, com base nas declarações prestadas por esse terceiro ao prestador do mercado em linha.
+
+4-A. No caso de os consumidores terem a possibilidade de procurar produtos oferecidos por diferentes profissionais ou por consumidores com base numa pesquisa sob a forma de palavra-chave, frase ou outros dados, independentemente do local onde as transações se venham finalmente a realizar, são consideradas substanciais as informações gerais, disponibilizadas numa secção específica da interface em linha que seja direta e facilmente acessível a partir da página onde os resultados da pesquisa são apresentados, sobre os principais parâmetros que determinam a classificação dos produtos apresentados ao consumidor em resultado da pesquisa e a importância relativa desses parâmetros em comparação com outros parâmetros. O presente número não se aplica a fornecedores de motores de pesquisa em linha, na aceção do artigo 2.º, ponto 6, do Regulamento (UE) 2019/1150 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0002)).
 
 5. São considerados substanciais os requisitos de informação estabelecidos pela legislação comunitária relativamente às comunicações comerciais, incluindo a publicidade ou o *marketing*, cuja lista não exaustiva, consta do anexo II.
+
+6. Caso um profissional disponibilize o acesso a avaliações de produtos efetuadas por consumidores, é considerada substancial a informação sobre se e de que forma esse profissional garante que as avaliações publicadas são efetuadas por consumidores que efetivamente utilizaram ou adquiriram o produto.

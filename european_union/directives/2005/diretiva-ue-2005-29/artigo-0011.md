@@ -4,7 +4,7 @@
 
 Estes meios devem incluir disposições legais nos termos das quais as pessoas ou organizações que, de acordo com a legislação nacional, tenham um interesse legítimo em combater as práticas comerciais desleais, incluindo os concorrentes, possam:
 
-a) Intentar uma acção judicial contra tais práticas comerciais desleais; e/ou
+a) Intentar uma acção judicial contra tais práticas comerciais desleais;
 
 b) Submetê-las a uma autoridade administrativa competente para decidir as queixas ou para mover os procedimentos legais adequados.
 
@@ -12,13 +12,13 @@ Compete a cada Estado-Membro decidir qual destas vias estará disponível e se o
 
 Compete a cada Estado-Membro decidir:
 
-a) Se as referidas acções podem ser instauradas individual ou colectivamente contra diversos profissionais do mesmo sector económico; e
+a) Se as referidas acções podem ser instauradas individual ou colectivamente contra diversos profissionais do mesmo sector económico;
 
 b) Se as referidas acções podem ser instauradas contra o titular de um código, caso o código relevante promova o não cumprimento das prescrições legais.
 
 2. No âmbito das disposições legais referidas no n.º 1, os Estados-Membros devem conferir aos tribunais ou às autoridades administrativas as competências que os habilitem, no caso em que estes considerem que estas medidas são necessárias, tendo em conta todos os interesses em jogo e, em especial, o interesse geral:
 
-a) A ordenar a cessação de uma prática comercial desleal ou a mover os procedimentos legais adequados para que seja ordenada a cessação dessa prática comercial desleal; ou
+a) A ordenar a cessação de uma prática comercial desleal ou a mover os procedimentos legais adequados para que seja ordenada a cessação dessa prática comercial desleal;
 
 b) A proibir uma prática comercial desleal ou a mover os procedimentos legais adequados para que seja ordenada a sua proibição nos casos em que esta prática não tenha ainda sido aplicada, mas essa aplicação esteja iminente;
 

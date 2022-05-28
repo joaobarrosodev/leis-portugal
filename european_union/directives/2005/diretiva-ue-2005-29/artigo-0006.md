@@ -14,14 +14,16 @@ e) A necessidade de um serviço, de uma peça, de uma substituição ou de uma r
 
 f) A natureza, os atributos e os direitos do profissional ou do seu agente, como a sua identidade e o seu património, as suas qualificações, o seu estatuto, a sua aprovação, a sua inscrição ou as suas relações e os seus direitos de propriedade industrial, comercial ou intelectual, ou os prémios e distinções que tenha recebido;
 
-g) Os direitos do consumidor, em particular o direito de substituição ou de reembolso nos termos do disposto na Directiva 1999/44/CE do Parlamento Europeu e do Conselho, de 25 de Maio de 1999, relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas [([^8])](http://publications.europa.eu/resource/cellar/7fecf696-5eda-47b3-b838-0202aca4f2dd.0017.03/DOC_1#ntr8-L_2005149PT.01002201-E0008), e os riscos a que pode estar sujeito.
+g) Os direitos do consumidor, em particular o direito de substituição ou de reembolso nos termos do disposto na Directiva 1999/44/CE do Parlamento Europeu e do Conselho, de 25 de Maio de 1999, relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas ([^1^](http://publications.europa.eu/resource/cellar/bf9a3433-702b-11ea-a07e-01aa75ed71a1.0019.03/DOC_1#E0001)), e os riscos a que pode estar sujeito.
 
 2. É considerada também enganosa uma prática comercial que, no seu contexto factual, tendo em conta todas as suas características e circunstâncias, conduza ou seja susceptível de conduzir o consumidor médio a tomar uma decisão de transacção que este não teria tomado de outro modo, e envolve:
 
 a) Qualquer actividade de *marketing* relativa a um produto, incluindo a publicidade comparativa, que crie confusão com quaisquer produtos, marcas, designações comerciais e outros sinais distintivos de um concorrente;
 
-b) Incumprimento por parte do profissional dos compromissos contidos em códigos de conduta aos quais esteja vinculado, desde que: i) o compromisso não seja uma mera aspiração mas seja firme e verificável, e que ii) o profissional indique, na prática comercial, que está vinculado pelo código.
+b) Incumprimento por parte do profissional dos compromissos contidos em códigos de conduta aos quais esteja vinculado, desde que:
 
-i) o compromisso não seja uma mera aspiração mas seja firme e verificável, e que
+i) o compromisso não seja uma mera aspiração mas seja firme e verificável,
 
-ii) o profissional indique, na prática comercial, que está vinculado pelo código.
+ii) o profissional indique, na prática comercial, que está vinculado pelo código;
+
+c) qualquer atividade de *marketing* de um bem, num Estado-Membro, como sendo idêntico a um bem comercializado noutros Estados-Membros, quando esse bem seja significativamente diferente quanto à sua composição ou características, exceto quando justificado por fatores legítimos e objetivos.
