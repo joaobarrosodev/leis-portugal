@@ -14,6 +14,10 @@
 
 [Artigo 4.º — Informação pré-contratual nos contratos celebrados à distância ou celebrados fora do estabelecimento comercial](artigo-0004.md)
 
+[Artigo 4.º-A — Requisitos adicionais específicos de informação dos contratos celebrados em mercados em linha](artigo-0004-a.md)
+
+[Artigo 4.º-B — Sistemas de avaliação](artigo-0004-b.md)
+
 [Artigo 5.º — Requisitos de forma nos contratos celebrados à distância](artigo-0005.md)
 
 [Artigo 6.º — Confirmação da celebração do contrato celebrado à distância](artigo-0006.md)

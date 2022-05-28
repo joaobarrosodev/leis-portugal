@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-29 | Lei n.º 47/2014 |
 | 2019-01-01 | Decreto-Lei n.º 78/2018 |
 | 2021-07-28 | Decreto-Lei n.º 9/2021 |
+| 2022-05-28 | Decreto-Lei n.º 109-G/2021 |

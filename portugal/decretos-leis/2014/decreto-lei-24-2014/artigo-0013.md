@@ -11,3 +11,7 @@ b) Quando o consumidor não tiver sido previamente informado pelo fornecedor do 
 3 - O consumidor deve conservar os bens de modo a poder restituí-los nas devidas condições de utilização, no prazo previsto no n.º 1, ao fornecedor ou à pessoa para tal designada no contrato.
 
 4 - O consumidor não incorre em responsabilidade alguma pelo exercício do direito de livre resolução, salvo o disposto no n.º 3 do artigo anterior.
+
+5 - Em caso de livre resolução do contrato, o consumidor deve abster-se de utilizar os conteúdos ou serviços digitais e de os colocar à disposição de terceiros.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
