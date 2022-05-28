@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Preço de referência](artigo-0005.md)
 
+[Artigo 5.º-A — Comparação real](artigo-0005-a.md)
+
 [Artigo 6.º — Afixação de preços em estabelecimentos comerciais](artigo-0006.md)
 
 [Artigo 7.º — Obrigações do comerciante](artigo-0007.md)

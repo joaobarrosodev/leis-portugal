@@ -14,13 +14,17 @@ c) «Liquidação» a venda de produtos com um carácter excepcional que se dest
 
 2 - Para efeitos de aplicação do presente decreto-lei, entende-se por:
 
-a) «Preço mais baixo anteriormente praticado», o preço mais baixo a que o produto foi vendido, fora de eventuais períodos de saldo ou de promoção, nos 90 dias anteriores ao dia em que é posto à venda em saldo ou em promoção;
+a) «Preço mais baixo anteriormente praticado», o preço mais baixo a que o produto foi vendido nos últimos 30 dias consecutivos anteriores à aplicação da redução do preço;
 
 b) «Percentagem de redução», a percentagem de redução relativamente ao preço mais baixo anteriormente praticado ou, tratando-se de um produto não comercializado anteriormente pelo agente económico naquele estabelecimento, relativamente ao preço a praticar após o período de redução.
+
+c) «Produtos agrícolas e alimentares perecíveis», os produtos agrícolas e alimentares que, pela sua natureza ou devido à sua fase de transformação, sejam suscetíveis de se tornarem impróprios para venda no prazo de 30 dias após a data de colheita, produção ou transformação.
 
 3 - Só são permitidas as práticas comerciais com redução de preço nas modalidades referidas no n.º 1.
 
 4 - É proibida a utilização de expressões similares para anunciar vendas com redução de preços que se integrem nas definições constantes do n.º 1.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 109-G/2021 - Diário da República n.º 238/2021, 1º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207), em vigor a partir de 2022-05-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109/2019 - Diário da República n.º 155/2019, Série I de 2019-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2019-123968666), em vigor a partir de 2019-10-13
 
