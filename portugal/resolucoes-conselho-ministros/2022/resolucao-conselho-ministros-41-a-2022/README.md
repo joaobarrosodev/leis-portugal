@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2022-04-21 | Resolução do Conselho de Ministros n.º 41-A/2022 |
 | 2022-05-06 | Resolução do Conselho de Ministros n.º 41-C/2022 |
+| 2022-05-31 | Resolução do Conselho de Ministros n.º 47/2022 |
