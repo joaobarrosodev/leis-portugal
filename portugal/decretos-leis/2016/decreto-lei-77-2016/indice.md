@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Designação dos membros dos Gabinetes e constituição das equipas de trabalho](artigo-0010.md)
 
-[Artigo 11.º — Reuniões dos Gabinetes da Unidade](artigo-0011.md)
+[Artigo 11.º — Reuniões da Unidade](artigo-0011.md)
 
 [Artigo 12.º — Regulamento da Unidade](artigo-0012.md)
 
@@ -33,3 +33,5 @@
 [Artigo 15.º — Prazo de funcionamento da Unidade](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
