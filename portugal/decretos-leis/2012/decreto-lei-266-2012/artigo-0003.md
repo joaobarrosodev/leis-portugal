@@ -40,6 +40,8 @@ iv) Incentivar a valorização económica do I&D empresarial;
 
 v) [Revogada];
 
+vi) Estimular a I&D colaborativa como forma de afirmação e valorização económica dos mecanismos de acumulação de conhecimentos, designadamente através da implementação de programas, estratégias ou definição de agendas enquanto instrumentos mobilizadores do desenvolvimento tecnológico;
+
 e)Nos domínios do investimento e da reestruturação empresarial:
 
 i) Executar iniciativas e políticas de apoio ao investimento empresarial,orientadas para a valorização da oferta nacional de bens e serviços transacionáveis,no âmbito definido na alínea b);
@@ -76,6 +78,12 @@ vii) Coordenar a atuação das entidades do ME, no sentido de assegurar uma inte
 
 viii) Participar em redes transnacionais de organizações congéneres, promovendo o intercâmbio específico de iniciativas a favor das PME, no âmbito das suas competências e atribuições, em articulação com as entidades públicas com atribuições na área da coordenação geral das relações internacionais.
 
+ix) Promover programas, iniciativas e serviços alinhados com as políticas públicas nacionais e comunitárias com vista a apoiar o empreendedorismo e a dinamização da inovação empresarial e da capacitação da gestão da inovação;
+
+x) Assegurar a gestão dos sistemas de incentivo ao investimento empresarial, nomeadamente nos setores da indústria, do comércio e dos serviços, à investigação e ao desenvolvimento industrial e colaborativo, bem como ao desenvolvimento de centros tecnológicos e outras estruturas de interface;
+
+xi) Desenvolver instrumentos de apoio e sistemas de incentivos, sob sua gestão, para promoção e apoio à transformação e/ou adaptação das estruturas empresariais, em linha com as metas e trajetórias definidas no âmbito do roteiro para a neutralidade carbónica 2050;
+
 g) Nos domínios da assistência técnica, financeira e logística:
 
 i) Prestar apoio técnico, através da figura do gestor de cliente,e apoio financeiro às empresas, bem como a outras entidades públicas ou privadas, com vista à realização do seu objeto estatutário;
@@ -99,6 +107,12 @@ j) No domínio das relações internacionais relativo à indústria e inovação
 i) Assegurar a participação do ME no quadro dos assuntos europeus no âmbito das suas competências, designadamente nos processos de transposição das diretivas e de execução de regulamentos, bem como dos processos de pré-contencioso e contencioso da União Europeia;
 
 ii) Propor e desenvolver atividades no âmbito da cooperação internacional, europeia e bilateral, designadamente com os países de língua oficial portuguesa, em articulação com os órgãos e serviços do Ministério dos Negócios Estrangeiros, no âmbito das suas competências.
+
+k) No domínio da transição digital, intervir na promoção, coordenação e desenvolvimento da Rede Nacional de Polos de Inovação Digital, promovendo a adoção de tecnologias digitais avançadas por parte das empresas e desenvolvendo instrumentos direcionados para a capacitação, inclusão e transformação digital do tecido empresarial, no âmbito do Plano de Ação para a Transição Digital.
+
+3 - O IAPMEI, I. P., demonstrada a prossecução do interesse público e no âmbito das suas atribuições, pode participar em associações ou colaborar com entidades nacionais e internacionais, podendo ainda, exclusivamente no âmbito da sua intervenção no Plano de Recuperação e Resiliência enquanto beneficiário, conceder apoios financeiros e celebrar protocolos de cooperação ou contratos-programa específicos com empresas públicas e entidades nacionais sem fins lucrativos, desde que desenvolvam atividades de interesse público e comum e prestem apoio ou promovam o reforço da competitividade das atividades empresariais.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 47/2019 - Diário da República n.º 72/2019, Série I de 2019-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2019-122074191), em vigor a partir de 2019-04-12
 

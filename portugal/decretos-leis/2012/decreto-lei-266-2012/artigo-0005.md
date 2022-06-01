@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Conselho diretivo
 
-1 - O conselho diretivo é composto por um presidente e por dois vogais.
+1 - O conselho diretivo é composto por um presidente, um vice-presidente e dois vogais.
 
 2 - O conselho diretivo pode ainda integrar um vogal não executivo e não remunerado, ao qual cabe assegurar a representação cruzada entre o conselho diretivo do IAPMEI, I.P.,e o conselho de administração da Agência para o Investimento e Comércio Externo de Portugal, E.P.E.
 
@@ -21,3 +21,5 @@ f)Deliberar sobre a aquisição, oneração ou alienação de quaisquer bens,mó
 g) Promover atividades de investigação com reflexo nas PME;
 
 h) Pronunciar-se sobre iniciativaslegislativas, regulamentares ou de planeamento que afetem as PME, sempre que solicitado para o efeito.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
