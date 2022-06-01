@@ -15,3 +15,5 @@ e) «Instituição de formação» a entidade autorizada, nos termos do presente
 f) «Níveis de qualificação profissional» os níveis de formação a que se refere o anexo à Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, do Conselho, de 16 de Julho, relativa à correspondência de qualificações de formação profissional entre Estados membros das Comunidades Europeias, publicada no Jornal Oficial das Comunidades Europeias, n.º L 199, de 31 de Julho de 1985;
 
 g) «Unidade de formação» a unidade de ensino, do plano de formação de um curso de especialização tecnológica, com objectivos próprios e que é objecto de avaliação traduzida numa classificação final.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

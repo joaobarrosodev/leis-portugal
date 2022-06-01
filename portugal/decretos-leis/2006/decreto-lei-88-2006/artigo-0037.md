@@ -31,3 +31,5 @@ c) A satisfação dos requisitos a que se refere o capítulo III;
 d) A existência dos recursos humanos, pedagógicos e materiais, designadamente instalações e equipamentos, indispensáveis para garantir o seu nível e a qualidade da formação e sua avaliação;
 
 e) A coordenação da oferta pública de CET, quando se trate de instituições de formação públicas, ouvida a Comissão Técnica para a Formação Tecnológica Pós-Secundária.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

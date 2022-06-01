@@ -11,3 +11,5 @@ b) As horas fixadas pelo artigo 15.º são acrescidas do número de horas necess
 3 - A formação adicional a que se refere o presente artigo é parte integrante do plano de formação do CET.
 
 4 - Aos formandos abrangidos pelo disposto no presente artigo que concluam o CET é reconhecido o nível secundário de educação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

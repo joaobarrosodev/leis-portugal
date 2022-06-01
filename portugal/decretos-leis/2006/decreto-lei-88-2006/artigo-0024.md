@@ -9,3 +9,5 @@
 4 - São igualmente competentes para conferir o diploma de especialização tecnológica nos termos do presente artigo as instituições de formação que tenham uma autorização válida para ministrar o CET conducente à atribuição do diploma de especialização tecnológica em causa e que se encontrem credenciadas, no âmbito do Sistema Nacional de Certificação Profissional e ou no âmbito do Sistema Nacional de Reconhecimento, Validação e Certificação de Competências, para desenvolver processos de reconhecimento, validação e certificação de competências do nível 4.
 
 5 - A classificação final do diploma de especialização tecnológica atribuído nos termos do presente artigo é fixada pela instituição de formação com base na apreciação realizada, tendo em consideração os princípios gerais decorrentes do artigo anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

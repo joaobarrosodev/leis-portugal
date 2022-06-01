@@ -39,3 +39,5 @@ Em ... (ver nota m).
 (nota m) Data de emissão do diploma de especialização tecnológica (dia, mês e ano).
 
 (nota n) Assinatura do órgão competente da instituição de formação, autenticada pelos meios em uso na instituição.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

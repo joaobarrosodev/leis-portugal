@@ -12,13 +12,13 @@
 
 [Artigo 4.º — Qualificação profissional do nível 4](artigo-0004.md)
 
-[Artigo 5.º — Diploma de especialização tecnológica](artigo-0005.md)
+[Artigo 5.º — Certificação](artigo-0005.md)
 
 [Artigo 6.º — Certificado de aptidão profissional](artigo-0006.md)
 
 ### Capítulo II — Acesso e ingresso
 
-[Artigo 7.º — Condições de acesso](artigo-0007.md)
+[Artigo 7.º — Destinatários](artigo-0007.md)
 
 [Artigo 8.º — Condições de ingresso](artigo-0008.md)
 
@@ -48,9 +48,11 @@
 
 [Artigo 18.º — Dispensa de unidades de formação](artigo-0018.md)
 
-### Capítulo IV — Instituições de formação
+### Capítulo IV — Entidades formadoras
 
-[Artigo 19.º — Instituições de formação](artigo-0019.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01
+
+[Artigo 19.º — Entidades formadoras](artigo-0019.md)
 
 [Artigo 20.º — Parcerias com o mercado de emprego](artigo-0020.md)
 
@@ -84,13 +86,15 @@
 
 [Artigo 32.º — Apoio técnico](artigo-0032.md)
 
-### Capítulo VIII — Criação, registo e funcionamento dos CET
+### Capítulo VIII — Funcionamento dos cursos de especialização tecnológica
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01
 
 #### Secção I — Princípios gerais
 
 [Artigo 33.º — Criação e registo de CET por estabelecimentos de ensino superior](artigo-0033.md)
 
-[Artigo 34.º — Criação e entrada em funcionamento de CET nas restantes instituições de formação](artigo-0034.md)
+[Artigo 34.º — Funcionamento dos cursos de especialização tecnológica](artigo-0034.md)
 
 [Artigo 35.º — Cancelamento](artigo-0035.md)
 
@@ -139,6 +143,8 @@
 [Artigo 52.º — CET com funcionamento autorizado](artigo-0052.md)
 
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Modelo a que se refere o n.º 1 do artigo 25.º](anexo-i/anexo.md)
 

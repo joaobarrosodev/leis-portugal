@@ -1,13 +1,17 @@
-###### Artigo 7.º — Condições de acesso
+###### Artigo 7.º — Destinatários
 
-1 - Podem candidatar-se à inscrição num CET:
+1 - São destinatários dos CET os adultos com idade igual ou superior a 18 anos à data do início da formação e que cumpram um dos seguintes requisitos:
 
-a) Os titulares de um curso de ensino secundário ou de habilitação legalmente equivalente;
+a) Sejam titulares de um curso de ensino secundário ou de habilitação legalmente equivalente e que pretendam a sua qualificação ou reconversão profissional;
 
-b) Os que tendo obtido aprovação em todas as disciplinas dos 10.º e 11.º anos e tendo estado inscritos no 12.º ano de um curso de ensino secundário ou de habilitação legalmente equivalente não o tenham concluído;
+b) Tendo concluído o nível básico de educação, estejam a frequentar uma das modalidades de educação ou formação ou um processo de RVCC, de nível secundário;
 
-c) Os titulares de uma qualificação profissional do nível 3;
+c) (Revogada.)
 
-d) Os titulares de um diploma de especialização tecnológica ou de um grau ou diploma de ensino superior que pretendam a sua requalificação profissional.
+d) Sejam titulares de um diploma ou certificado de nível 5 de qualificação do QNQ, de um diploma de especialização tecnológica ou de um grau ou diploma de ensino superior e que pretendam a sua requalificação profissional.
 
-2 - Podem igualmente candidatar-se à inscrição num CET num estabelecimento de ensino superior os indivíduos com idade igual ou superior a 23 anos, aos quais, com base na experiência, aquele reconheça capacidades e competências que os qualifiquem para o ingresso no CET em causa.
+2 - (Revogado.)
+
+3 - Para efeitos do n.º 1, podem ser admitidos, a título excecional e mediante autorização da Direção-Geral dos Estabelecimentos Escolares, candidatos abrangidos pela escolaridade obrigatória que, à data do início da formação, ainda não tenham completado 18 anos de idade, desde que nessa data cumpram um dos requisitos previstos nas alíneas a), b) e d) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01

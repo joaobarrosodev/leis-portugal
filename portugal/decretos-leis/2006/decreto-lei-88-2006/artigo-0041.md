@@ -13,3 +13,5 @@ ii) Uma entidade acreditada nos termos da alínea e) do artigo 19.º;
 c) Ao Ministério da Economia e da Inovação, caso a instituição de formação seja uma escola tecnológica.
 
 2 - Em cada um dos Ministérios a que se refere o número anterior é designado, por despacho do Ministro respectivo, o serviço competente para a instrução dos pedidos de registo de CET, adiante designado por serviço instrutor.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2022 - Diário da República n.º 105/2022, Série I de 2022-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415), em vigor a partir de 2022-06-01
