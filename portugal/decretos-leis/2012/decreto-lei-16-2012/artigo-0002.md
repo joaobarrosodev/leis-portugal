@@ -32,6 +32,10 @@ n) Gerir o parque de equipamentos e software da rede do Governo e dar apoio aos 
 
 o) Assegurar serviços electrónicos de gestão e de apoio técnico, mediante contrapartida financeira sempre que tal seja justificável, orientados para a utilização de redes globais externas, nomeadamente das infra-estruturas electrónicas comuns ao Governo e a serviços e organismos públicos, decorrentes da evolução tecnológica da Internet;
 
-p) Exercer as demais atribuições que lhe sejam cometidas por lei.
+p) Assegurar a gestão do Portal do Governo, promovendo a permanente atualização de informação e de conteúdos, garantindo os meios necessários e adequados à modernização da sua infraestrutura tecnológica;
+
+q) Exercer as demais atribuições que lhe sejam cometidas por lei.
 
 3 - No âmbito do procedimento legislativo, as atribuições referidas na alínea i) do número anterior são exercidas com autonomia em relação a todas as demais atribuições, ficando subordinadas aos princípios da neutralidade e do respeito pela separação de poderes, devendo os seus procedimentos adequar-se às determinações que, em conformidade com a lei, sejam definidas por conselho de acompanhamento interinstitucional, composto por um representante de cada um dos órgãos de soberania aderentes a convenção de certificação electrónica.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
