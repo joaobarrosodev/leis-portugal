@@ -6,7 +6,7 @@
 
 a) O presidente do conselho diretivo do IGFEJ, I. P., que preside;
 
-b) Os vogais do conselho diretivo do IGFEJ, I. P.;
+b) O vice-presidente e os vogais do conselho diretivo do IGFEJ, I. P.;
 
 c) Os dirigentes máximos dos serviços e organismos do MJ;
 
@@ -21,3 +21,5 @@ b) Pronunciar-se sobre as linhas e decisões de política de informatização pr
 c) Emitir parecer sobre quaisquer outros assuntos, nomeadamente de natureza financeira, que lhe sejam submetidos pelo conselho diretivo do IGFEJ, I. P., ou pelo seu presidente.
 
 4 - O conselho consultivo reúne semestralmente, em sessão ordinária, tendo como objeto pronunciar-se sobre a política de investimentos do MJ e proceder à avaliação da sua execução e, em sessão extraordinária, nos casos previstos na lei e no respetivo regulamento interno.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01

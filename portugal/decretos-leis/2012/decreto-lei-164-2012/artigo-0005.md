@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Conselho diretivo
 
-1 - O conselho diretivo é constituído por um presidente e por dois vogais.
+1 - O conselho diretivo é constituído por um presidente, um vice-presidente e dois vogais.
 
 2 - Sem prejuízo das competências conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao conselho diretivo, no âmbito da orientação e gestão do IGFEJ, I. P.:
 
@@ -17,3 +17,5 @@ e) Praticar todos os atos de administração e de gestão do Fundo para a Modern
 f) Praticar todos os atos de administração e de gestão do Gabinete de Administração de Bens.
 
 3 - O conselho diretivo pode delegar, com a faculdade de subdelegação, em um ou mais dos seus membros e nos dirigentes dos serviços as competências que lhe estejam atribuídas.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
