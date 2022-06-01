@@ -37,3 +37,5 @@
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
