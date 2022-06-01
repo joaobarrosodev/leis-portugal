@@ -40,4 +40,6 @@ r) Recolher e estudar as normas de direito internacional e de direito da União 
 
 3 - A DGPJ integra um Gabinete de Relações Internacionais e um Gabinete de Resolução Alternativa de Litígios.
 
-4 - A DGPJ é dirigida por um director-geral, coadjuvado por três subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+4 - A DGPJ é dirigida por um diretor-geral, coadjuvado por dois subdiretores-gerais, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
