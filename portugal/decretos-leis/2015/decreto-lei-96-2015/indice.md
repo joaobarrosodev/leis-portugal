@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 17.º)](anexo/anexo.md)
 
 [Anexo II — Dirigentes de organismos da administração indireta](anexo-ii/anexo.md)
