@@ -32,4 +32,6 @@ m) Colaborar na conceção, elaboração, definição e avaliação da política
 
 n) Realizar ações de acompanhamento, de verificação e de auditoria aos apoios, financeiros ou técnicos, concedidos no âmbito das medidas de emprego e de formação profissional de que seja executor.
 
-3 - Para prosseguir as suas atribuições quanto ao desenvolvimento dos ofícios e das microempresas artesanais, bem como as relativas ao desenvolvimento do mercado social de emprego, o IEFP, I. P., assegura a constituição das estruturas de carácter temporário que garantem a participação das entidades relevantes nas respetivas áreas, sem lugar a quaisquer encargos.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
