@@ -4,4 +4,6 @@
 
 2 - O II, I. P., prossegue atribuições do Ministério da Solidariedade e da Segurança Social (MSSS), sob superintendência e tutela do respetivo ministro.
 
-3 - A superintendência e tutela relativas ao II, I. P., são exercidas em conjunto pelos membros do Governo responsáveis pelas áreas da solidariedade, segurança social, da economia e do emprego e, em matérias relacionadas com a coleta de contribuições, das finanças.
+3 - O II, I. P.; é equiparado a entidade pública empresarial, no âmbito das suas atribuições de construção, gestão e operação de sistemas aplicacionais e de infraestruturas tecnológicas nas áreas de tecnologias de informação e comunicação dos serviços e organismos da área governativa do trabalho, solidariedade e segurança social, numa lógica de serviços comuns partilhados, para efeitos de recrutamento de trabalhadores que desempenhem funções correspondentes ao conteúdo funcional das carreiras de técnico de informática e especialista de informática.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
