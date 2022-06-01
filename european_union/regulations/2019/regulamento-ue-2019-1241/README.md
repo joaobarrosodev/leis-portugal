@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-12-30 | REGULAMENTO DELEGADO (UE) 2021/2324 |
 | 2022-02-16 | REGULAMENTO DELEGADO (UE) 2022/199 e mais 1 ato |
 | 2022-02-26 | REGULAMENTO DELEGADO (UE) 2022/303 |
+| 2022-06-01 | REGULAMENTO DELEGADO (UE) 2022/826 |
