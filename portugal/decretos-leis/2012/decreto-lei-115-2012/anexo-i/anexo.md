@@ -8,7 +8,7 @@ c) Mosteiro dos Jerónimos e Torre de Belém.
 
 d) Mosteiro de Santa Maria da Vitória (Batalha).
 
-e) Panteão Nacional, instalado na Igreja de Santa Engrácia, em Lisboa, e na Igreja de Santa Cruz, em Coimbra.
+e) Panteão Nacional, instalado na Igreja de Santa Engrácia, em Lisboa
 
 f) Palácio Nacional da Ajuda/Museu Tesouro Real.
 
@@ -32,13 +32,13 @@ o) Museu Nacional de Arqueologia.
 
 p) Museu Nacional do Azulejo.
 
-q) Museu Nacional dos Coches e Anexo em Vila Viçosa.
+q) Museu Nacional dos Coches;
 
 r) Museu Nacional de Etnologia/Museu de Arte Popular.
 
 s) Museu Nacional de Machado de Castro.
 
-t) Museu Nacional de Soares dos Reis.
+t) Museu Nacional de Soares dos Reis/Casa-Museu Fernando de Castro;
 
 u) Museu Nacional do Teatro e da Dança.
 
@@ -49,6 +49,8 @@ w) Forte de Sacavém ou Reduto do Monte Cintra, em Sacavém.
 x) Museu Nacional Frei Manuel do Cenáculo.
 
 y) Museu Nacional da Resistência e da Liberdade.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 38/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564), em vigor a partir de 2022-06-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2019 - Diário da República n.º 108/2019, Série I de 2019-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2019-122498959), em vigor a partir de 2019-06-10
 
