@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-03-10 | Decreto Regional n.º 15/78/M |
 | 1981-05-16 | Decreto Regional n.º 11/81/M |
+| 2022-06-02 | Decreto Legislativo Regional n.º 8/2022/M |
