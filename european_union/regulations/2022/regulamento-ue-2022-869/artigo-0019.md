@@ -1,0 +1,3 @@
+###### Artigo 19.º — Orientações relativas aos critérios de concessão de assistência financeira da União
+
+Os critérios específicos estabelecidos no artigo 4.º, n.º 3, do presente regulamento e os parâmetros fixados no artigo 4.º, n.º 5, do presente regulamento aplicam-se para efeitos do estabelecimento dos critérios de concessão de assistência financeira da União no Regulamento (UE) 2021/1153. No que diz respeito aos projetos de interesse comum abrangidos pelo artigo 24.º do presente regulamento, aplicam-se os critérios de integração do mercado, de segurança do abastecimento, de concorrência e de sustentabilidade.

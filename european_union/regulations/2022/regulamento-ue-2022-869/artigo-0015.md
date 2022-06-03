@@ -1,0 +1,5 @@
+###### Artigo 15.º — Partilha transfronteiriça dos custos ligados às redes ao largo para a energia de fontes renováveis
+
+1. Até 24 de junho de 2024, a Comissão, com a participação dos Estados-Membros, dos ORT competentes, da Agência e das entidades reguladoras nacionais, elabora orientações para uma metodologia específica relativa aos custos e benefícios e à partilha dos custos para a implantação dos planos de desenvolvimento da rede integrada ao largo das bacias marítimas a que se refere o artigo 14.º, n.º 2, em conformidade com os acordos não vinculativo referidos no artigo 14.º, n.º 1. Estas orientações devem ser compatíveis com o artigo 16.º, n.º 1. A Comissão atualiza as suas orientações sempre que necessário, tendo em conta os resultados da sua aplicação.
+
+2. Até 24 de junho de 2025, a REORT para a Eletricidade, com a participação dos ORT pertinentes, da Agência, das entidades reguladoras nacionais e da Comissão, deve apresentar os resultados da aplicação da metodologia relativa aos custos e benefícios e à partilha dos custos aos corredores prioritários das redes ao largo.

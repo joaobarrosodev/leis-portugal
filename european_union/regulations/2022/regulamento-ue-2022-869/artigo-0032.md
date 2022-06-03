@@ -1,0 +1,7 @@
+###### Artigo 32.º — Revogação
+
+1. O Regulamento (UE) n.º 347/2013 é revogado a partir de 23 de junho de 2022. Do presente regulamento não decorrem quaisquer direitos para os projetos enumerados nos anexos do Regulamento (UE) n.º 347/2013.
+
+2. Não obstante o disposto no n.º 1 do presente artigo, o anexo VII do Regulamento (UE) n.º 347/2013, com a redação que lhe foi dada pelo Regulamento Delegado (UE) 2022/564 da Comissão [([^34])](http://publications.europa.eu/resource/cellar/dd62a206-e2d6-11ec-a534-01aa75ed71a1.0019.03/DOC_1#ntr34-L_2022152PT.01004501-E0037), que contém a quinta lista da União de projetos de interesse comum, bem como os artigos 2.º a 10.°, os artigos 12.º, 13.° e 14.° e os anexos I a IV e VI do Regulamento (UE) n.º 347/2013, devem permanecer em vigor e produzir efeitos no que respeita aos projetos de interesse comum incluídos na quinta lista da União até à entrada em vigor da primeira lista da União de projetos de interesse comum e projetos de interesse mútuo estabelecida nos termos do presente regulamento.
+
+3. Não obstante o disposto no n.º 2 do presente artigo, os projetos incluídos na quinta lista da União de projetos de interesse comum estabelecida nos termos do Regulamento (UE) n.º 347/2013, cujo processo de candidatura tenha sido admitido a exame pela autoridade competente, devem beneficiar dos direitos e obrigações decorrentes do capítulo III do presente regulamento por um período de quatro anos a contar da data de entrada em vigor do presente regulamento.
