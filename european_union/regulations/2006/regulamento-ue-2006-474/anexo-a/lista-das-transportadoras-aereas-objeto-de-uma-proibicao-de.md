@@ -1,10 +1,10 @@
-### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/8f0f95d5-d67a-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0001))
+### LISTA DAS TRANSPORTADORAS AÉREAS OBJETO DE UMA PROIBIÇÃO DE OPERAÇÃO NA UNIÃO, COM EXCEÇÕES ([^1^](http://publications.europa.eu/resource/cellar/cb1c6dbe-f768-11ec-b94a-01aa75ed71a1.0020.02/DOC_1#E0001))
 
 | Nome da entidade jurídica da transportadora aérea, conforme consta do COA (e sua designação comercial, caso seja diferente) | Número do certificado de operador aéreo («COA») ou número da licença de exploração | Código da companhia aérea da OACI com três letras | Estado do operador |
 | --- | --- | --- | --- |
 | *AVIOR AIRLINES* | ROI-RNR-011 | ROI | Venezuela |
 | *BLUE WING AIRLINES* | SRBWA-01/2002 | BWI | Suriname |
-| *IRAN ASEMAN AIRLINES* | FS-102 | IVC | Irão |
+| *IRAN ASEMAN AIRLINES* | FS-102 | IRC | Irão |
 | *IRAQI AIRWAYS* | 001 | IAW | Iraque |
 | *MED-VIEW AIRLINE* | MVA/COA/10-12/05 | MEV | Nigéria |
 | *AIR ZIMBABWE (PVT)* | 177/04 | AZW | Zimbabué |
@@ -14,7 +14,7 @@
 | **Todas as transportadoras aéreas certificadas pelas autoridades de Angola responsáveis pela supervisão regulamentar, à exceção da *TAAG Angola Airlines* e da *Heli Malongo*, incluindo:** |  |  | **Angola** |
 | *AEROJET* | OA-008/11-07/17 TEJ | TEJ | Angola |
 | *GUICANGO* | OA-009/11-06/17 YYY | Desconhecido | Angola |
-| *AIR JET* | AO-006/11-08/18 MBC | MBC | Angola |
+| *AIR JET* | OA-006/11-08/18 MBC | MBC | Angola |
 | *BESTFLYA AIRCRAFT MANAGEMENT* | OA-015/15-06/17YYY | Desconhecido | Angola |
 | *HELIANG* | OA 007/11-08/18 YYY | Desconhecido | Angola |
 | *SJL* | OA-014/13-08/18YYY | Desconhecido | Angola |
@@ -26,7 +26,7 @@
 | *FLYONE ARMENIA* | AM COA 074 |  | Arménia |
 | *NOVAIR* | AM COA 071 | NAI | Arménia |
 | *SHIRAK AVIA* | AM COA 072 | SHS | Arménia |
-| *SKYBALL* | AM COA 073 | Não aplicável | Arménia |
+| *SKYBALL* | AM COA 073 | N/A | Arménia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades do Congo (Brazzaville) responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Congo (Brazzaville)** |
 | *CANADIAN AIRWAYS CONGO* | CG-CTA 006 | TWC | Congo (Brazzaville) |
 | *EQUAFLIGHT SERVICES* | CG-CTA 002 | EKA | Congo (Brazzaville) |
@@ -59,10 +59,10 @@
 | *AVIA TRAFFIC COMPANY* | 23 | AVJ | Quirguistão |
 | *FLYSKY AIRLINES* | 53 | FSQ | Quirguistão |
 | *HELI SKY* | 47 | HAC | Quirguistão |
-| *KAP.KG AIRCOMPANY* | 52 | KGS | Quirguistão |
+| *KAP.KG AIR COMPANY* | 52 | KGS | Quirguistão |
 | *SKY KG AIRLINES* | 41 | KGK | Quirguistão |
 | *TEZ JET* | 46 | TEZ | Quirguistão |
-| *VALOR AIR* | 7 | VAC | Quirguistão |
+| *VALOR AIR* | 07 | VAC | Quirguistão |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Libéria responsáveis pela supervisão regulamentar.** |  |  | **Libéria** |
 | **Todas as transportadoras aéreas certificadas pelas autoridades da Líbia responsáveis pela supervisão regulamentar, incluindo:** |  |  | **Líbia** |
 | *AFRIQIYAH AIRWAYS* | 007/01 | AAW | Líbia |
@@ -82,7 +82,7 @@
 | *FISHTAIL AIR* | 017/2001 | Desconhecido | Nepal |
 | *SUMMIT AIR* | 064/2010 | Desconhecido | Nepal |
 | *HELI EVEREST* | 086/2016 | Desconhecido | Nepal |
-| *HIMALAYA AIRLINES* | 084/2015 | ELE | Nepal |
+| *HIMALAYA AIRLINES* | 084/2015 | HIM | Nepal |
 | *KAILASH HELICOPTER SERVICES* | 087/2018 | Desconhecido | Nepal |
 | *MAKALU AIR* | 057A/2009 | Desconhecido | Nepal |
 | *MANANG AIR PVT* | 082/2014 | Desconhecido | Nepal |
@@ -100,7 +100,7 @@
 | *AURORA AIRLINES* | 486 | SHU | Rússia |
 | *AVIACOMPANY «AVIASTAR-TU» CO. LTD* | 458 | TUP | Rússia |
 | *IZHAVIA* | 479 | IZA | Rússia |
-| *JOINT STOCK COMPANY "AIR COMPANY «YAKUTIA»* | 464 | SYL | Rússia |
+| *JOINT STOCK COMPANY «AIR COMPANY “YAKUTIA”»* | 464 | SYL | Rússia |
 | *JOINT STOCK COMPANY «RUSJET»* | 498 | RSJ | Rússia |
 | *JOINT STOCK COMPANY «UVT AERO»* | 567 | UVT | Rússia |
 | *JOINT STOCK COMPANY SIBERIA AIRLINES* | 31 | SBI | Rússia |
@@ -113,9 +113,10 @@
 | *JSC YAMAL AIRLINES* | 142 | LLM | Rússia |
 | *LLC «NORD WIND»* | 516 | NWS | Rússia |
 | *LLC «AIRCOMPANY IKAR»* | 36 | KAR | Rússia |
+| *LTD. I FLY* | 533 | RSY | Rússia |
 | *POBEDA AIRLINES LIMITED LIABILITY COMPANY* | 562 | PBD | Rússia |
 | *PUBLIC JOINT STOCK COMPANY «AEROFLOT - RUSSIAN AIRLINES»* | 1 | AFL | Rússia |
-| *ROSSIYA AIRLINES, JOINT STOCK COMPANY* | 2 | SMD | Rússia |
+| *ROSSIYA AIRLINES, JOINT STOCK COMPANY* | 2 | SDM | Rússia |
 | *SKOL AIRLINE LLC* | 228 | CDV | Rússia |
 | *UTAIR AVIATION, JOINT-STOCK COMPANY* | 6 | UTA | Rússia |
 | **Todas as transportadoras aéreas certificadas pelas autoridades de São Tomé e Príncipe responsáveis pela supervisão regulamentar, incluindo:** |  |  | **São Tomé e Príncipe** |
