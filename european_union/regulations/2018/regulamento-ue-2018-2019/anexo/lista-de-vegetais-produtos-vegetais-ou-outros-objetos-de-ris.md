@@ -84,4 +84,4 @@ ex 0601 10 90 ex 0601 20 90 ex 0604 20 90 ex 0714 90 20 ex 1209 91 80 ex 1404 90
 
 Código NC Descrição
 
-ex 0709 99 90 *Momordica* L.
+ex 0709 99 90 [**►M8**](http://publications.europa.eu/resource/celex/32022R0853) *Momordica* L., com exceção dos frutos de *Momordica charantia* L. originários das Honduras, do México, do Seri Lanca e da Tailândia**◄**
