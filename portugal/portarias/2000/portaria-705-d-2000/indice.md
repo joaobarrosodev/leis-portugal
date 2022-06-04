@@ -2,9 +2,15 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO CONCURSO LOCAL PARA A MATRÍCULA E INSCRIÇÃO NO CURSO BIETÁPICO DE LICENCIATURA EM TEATRO E EDUCAÇÃO MINISTRADO PELA ESCOLA SUPERIOR DE EDUCAÇÃO DE COIMBRA
+
 [Artigo 1.º — Objecto e âmbito](anexo/artigo-0001.md)
 
 [Artigo 2.º — Avaliação da capacidade para a frequência](anexo/artigo-0002.md)
+
+[Artigo 2.º-A — Classificação final da prova de aptidão vocacional específica](anexo/artigo-0002-a.md)
 
 [Artigo 3.º — Validade das provas](anexo/artigo-0003.md)
 
@@ -44,6 +50,6 @@
 
 [Artigo 21.º — Exclusão de candidatos](anexo/artigo-0021.md)
 
-[Artigo 22.º — Comunicação à Direcção-Geral do Ensino Superior](anexo/artigo-0022.md)
+[Artigo 22.º — Comunicação à Direção-Geral do Ensino Superior](anexo/artigo-0022.md)
 
 [Artigo 23.º — Prazos](anexo/artigo-0023.md)
