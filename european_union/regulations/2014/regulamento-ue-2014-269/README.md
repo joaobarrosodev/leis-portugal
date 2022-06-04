@@ -35,3 +35,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-03-15 | REGULAMENTO DE EXECUÇÃO (UE) 2022/353 e mais 3 atos |
 | 2022-04-14 | REGULAMENTO (UE) 2022/580 DO CONSELHO de 8 de abril de 2022 e mais 3 atos |
 | 2022-04-21 | REGULAMENTO DE EXECUÇÃO (UE) 2022/658 |
+| 2022-06-04 | REGULAMENTO DE EXECUÇÃO (UE) 2022/878 e mais 1 ato |
