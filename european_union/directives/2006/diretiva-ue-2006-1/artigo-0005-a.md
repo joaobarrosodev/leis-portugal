@@ -1,0 +1,3 @@
+###### Artigo 5.º-A
+
+Até 7 de agosto de 2027, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho sobre a aplicação e os efeitos da presente diretiva. Esse relatório deve conter informações sobre a utilização de veículos tomados de aluguer num outro Estado-Membro que não aquele em que a empresa que o toma de aluguer se encontra estabelecida. O relatório deve prestar especial atenção ao impacto na segurança rodoviária, no ambiente, nas receitas fiscais e no cumprimento das regras relativas à cabotagem em conformidade com o Regulamento (CE) n.º 1072/2009. Com base nesse relatório, a Comissão avalia se é necessário propor medidas adicionais.

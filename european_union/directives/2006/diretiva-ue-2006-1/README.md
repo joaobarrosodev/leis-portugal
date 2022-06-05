@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-02-04 | Directiva 2006/1/CE do Parlamento Europeu e do Conselho, de 18 de Janeiro de 2006 |
+| 2022-06-05 | DIRETIVA (UE) 2022/738 |
