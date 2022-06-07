@@ -11,3 +11,5 @@ c) Provas especialmente adequadas destinadas a avaliar a capacidade para a frequ
 2 - Podem igualmente apresentar-se ao concurso os candidatos que, embora não sendo titulares de uma das habilitações a que se referem as alíneas a) e b) do n.º 1, já hajam estado legalmente matriculados e inscritos em estabelecimento e curso de ensino superior.
 
 3 - Podem apresentar-se ao concurso, a título condicional, os candidatos que, até ao final do ano lectivo anterior àquele a que aquele se reporta, possam vir a concluir uma das habilitações a que se refere o n.º 1.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 156/2022 - Diário da República n.º 109/2022, Série I de 2022-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/156-2022-184420996), em vigor a partir de 2022-06-07

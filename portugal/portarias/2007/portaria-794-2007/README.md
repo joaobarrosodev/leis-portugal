@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-07-23 | Portaria n.º 794/2007 |
+| 2022-06-07 | Portaria n.º 156/2022 |

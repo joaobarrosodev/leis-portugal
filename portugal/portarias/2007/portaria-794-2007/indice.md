@@ -44,6 +44,8 @@
 
 [Artigo 21.º — Reclamações](artigo-0021.md)
 
+[Artigo 21.º-A — Segunda fase do concurso](artigo-0021-a.md)
+
 [Artigo 22.º — Matrícula e inscrição](artigo-0022.md)
 
 [Artigo 23.º — Exclusão dos candidatos](artigo-0023.md)
