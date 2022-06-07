@@ -124,7 +124,7 @@ A eletricidade obtida a partir de combustíveis biomássicos só é tida em cont
 
 a) É produzida em instalações com uma potência térmica nominal total inferior a 50 MW;
 
-b) Para as instalações com uma potência térmica nominal total entre 50 MW e 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, respeitando os níveis de eficiência energética associados às melhores técnicas disponíveis (VEEA-MTD), na aceção da Decisão de Execução (UE) 2017/1442 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0005));
+b) Para as instalações com uma potência térmica nominal total entre 50 MW e 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, respeitando os níveis de eficiência energética associados às melhores técnicas disponíveis (VEEA-MTD), na aceção da Decisão de Execução (UE) 2017/1442 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0005));
 
 c) Para as instalações com uma potência térmica nominal total superior a 100 MW, é produzida por aplicação de tecnologias de cogeração de elevada eficiência, ou, para as instalações exclusivamente elétricas, alcançando uma eficiência elétrica líquida de pelo menos 36 %;
 

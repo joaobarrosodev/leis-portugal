@@ -108,13 +108,13 @@
 | Sistema de produção de combustíveis biomássicos | Tecnologia | VALOR TÍPICO [g CO2eq/MJ] | VALOR POR DEFEITO [g CO2eq/MJ] |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cultivo | Processamento | Emissões de gases além do CO2 provenientes do combustível em utilização | Transporte | Créditos de estrume | Cultivo | Processamento | Emissões de gases além do CO2 provenientes do combustível em utilização | Transporte | Créditos de estrume |  |  |  |
-| Estrume húmido [(^1^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0049) | caso 1 | Digestato aberto | 0,0 | 69,6 | 8,9 | 0,8 | – 107,3 | 0,0 | 97,4 | 12,5 | 0,8 | – 107,3 |
+| Estrume húmido [(^1^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0049) | caso 1 | Digestato aberto | 0,0 | 69,6 | 8,9 | 0,8 | – 107,3 | 0,0 | 97,4 | 12,5 | 0,8 | – 107,3 |
 | Digestato fechado | 0,0 | 0,0 | 8,9 | 0,8 | – 97,6 | 0,0 | 0,0 | 12,5 | 0,8 | – 97,6 |  |  |
 | caso 2 | Digestato aberto | 0,0 | 74,1 | 8,9 | 0,8 | – 107,3 | 0,0 | 103,7 | 12,5 | 0,8 | – 107,3 |  |
 | Digestato fechado | 0,0 | 4,2 | 8,9 | 0,8 | – 97,6 | 0,0 | 5,9 | 12,5 | 0,8 | – 97,6 |  |  |
 | caso 3 | Digestato aberto | 0,0 | 83,2 | 8,9 | 0,9 | – 120,7 | 0,0 | 116,4 | 12,5 | 0,9 | – 120,7 |  |
 | Digestato fechado | 0,0 | 4,6 | 8,9 | 0,8 | – 108,5 | 0,0 | 6,4 | 12,5 | 0,8 | – 108,5 |  |  |
-| Toda a planta do milho [(^2^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0050) | caso 1 | Digestato aberto | 15,6 | 13,5 | 8,9 | 0,0 [(^3^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0051) | – | 15,6 | 18,9 | 12,5 | 0,0 | — |
+| Toda a planta do milho [(^2^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0050) | caso 1 | Digestato aberto | 15,6 | 13,5 | 8,9 | 0,0 [(^3^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0051) | – | 15,6 | 18,9 | 12,5 | 0,0 | — |
 | Digestato fechado | 15,2 | 0,0 | 8,9 | 0,0 | — | 15,2 | 0,0 | 12,5 | 0,0 | — |  |  |
 | caso 2 | Digestato aberto | 15,6 | 18,8 | 8,9 | 0,0 | — | 15,6 | 26,3 | 12,5 | 0,0 | — |  |
 | Digestato fechado | 15,2 | 5,2 | 8,9 | 0,0 | — | 15,2 | 7,2 | 12,5 | 0,0 | — |  |  |

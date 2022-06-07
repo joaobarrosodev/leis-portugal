@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos da presente diretiva, aplicam-se as definições pertinentes da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0001)).
+Para efeitos da presente diretiva, aplicam-se as definições pertinentes da Diretiva 2009/72/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0001)).
 
 Além dessas definições, entende-se por:
 
@@ -16,15 +16,15 @@ Além dessas definições, entende-se por:
 
 6) «Obrigação em matéria de energia renovável»: um regime de apoio que obrigue os produtores de energia a incluírem uma determinada quota de energia de fontes renováveis na sua produção, que obrigue os fornecedores de energia a incluírem uma determinada quota de energia de fontes renováveis no seu aprovisionamento ou que obrigue os consumidores de energia a incluírem uma determinada quota de energia de fontes renováveis no seu consumo, incluindo os regimes ao abrigo dos quais estas obrigações podem ser cumpridas mediante a utilização de certificados verdes;
 
-7) «Instrumento financeiro»: um instrumento financeiro na aceção do artigo 2.º, ponto 29, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0002));
+7) «Instrumento financeiro»: um instrumento financeiro na aceção do artigo 2.º, ponto 29, do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0002));
 
-8) «PME»: uma micro, pequena ou média empresa, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0003));
+8) «PME»: uma micro, pequena ou média empresa, na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 9) «Calor e frio residuais»: o calor ou o frio inevitáveis gerados como subproduto em instalações industriais ou de produção de eletricidade, ou no setor terciário, e que, sem acesso a um sistema de aquecimento ou arrefecimento urbano, não sejam utilizados e sejam dissipados no ar ou na água, caso tenha sido utilizado ou venha a ser utilizado o processo de cogeração ou caso não seja viável a cogeração;
 
 10) «Reequipamento»: a renovação de centrais de produção de energia renovável, incluindo a substituição total ou parcial de instalações ou sistemas e equipamento de funcionamento de forma a substituir ou aumentar a capacidade da instalação ou a aumentar a sua eficiência;
 
-11) «Operador da rede de distribuição»: um operador na aceção do artigo 2.º, ponto 6, da Diretiva 2009/72/CE e do artigo 2.º, ponto 6, da Diretiva 2009/73/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0004));
+11) «Operador da rede de distribuição»: um operador na aceção do artigo 2.º, ponto 6, da Diretiva 2009/72/CE e do artigo 2.º, ponto 6, da Diretiva 2009/73/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0004));
 
 12) «Garantia de origem»: um documento eletrónico com a única função de provar ao consumidor final que uma dada quota ou quantidade de energia foi produzida a partir de fontes renováveis;
 

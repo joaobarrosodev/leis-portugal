@@ -89,11 +89,11 @@ O caso 3 refere-se a processos em que uma central de PCCE, alimentada com aparas
 
 | Sistema de produção de combustíveis biomássicos | Distância de transporte | Emissões de gases com efeito de estufa — valor típico (g CO2eq/MJ) | Emissões de gases com efeito de estufa — por defeito (g CO2eq/MJ) |
 | --- | --- | --- | --- |
-| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0052) | 1 a 500 km | 4 | 4 |
+| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^1^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0052) | 1 a 500 km | 4 | 4 |
 | 500 a 2 500 km | 8 | 9 |  |
 | 2 500 a 10 000 km | 15 | 18 |  |
 | mais de 10 000 km | 29 | 35 |  |
-| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^2^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0053) | 1 a 500 km | 4 | 4 |
+| Resíduos agrícolas com densidade < 0,2 t/m^3^ [(^2^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0053) | 1 a 500 km | 4 | 4 |
 | 500 a 2 500 km | 5 | 6 |  |
 | 2 500 a 10 000 km | 8 | 10 |  |
 | mais de 10 000 km | 15 | 18 |  |
@@ -109,8 +109,8 @@ O caso 3 refere-se a processos em que uma central de PCCE, alimentada com aparas
 | Sistema de produção de biogás | Opção tecnológica | Valor típico | Valor por defeito |  |
 | --- | --- | --- | --- | --- |
 | Emissões de gases com efeito de estufa (g CO2eq/MJ) | Emissões de gases com efeito de estufa (g CO2eq/MJ) |  |  |  |
-| Biogás para eletricidade a partir de estrume húmido | Caso 1 | Digestato aberto [(^1^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0054) | – 28 | 3 |
-| Digestato fechado [(^2^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0055) | – 88 | – 84 |  |  |
+| Biogás para eletricidade a partir de estrume húmido | Caso 1 | Digestato aberto [(^1^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0054) | – 28 | 3 |
+| Digestato fechado [(^2^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0055) | – 88 | – 84 |  |  |
 | Caso 2 | Digestato aberto | – 23 | 10 |  |
 | Digestato fechado | – 84 | – 78 |  |  |
 | Caso 3 | Digestato aberto | – 28 | 9 |  |
@@ -131,8 +131,8 @@ O caso 3 refere-se a processos em que uma central de PCCE, alimentada com aparas
 
 | Sistema de produção de biometano | Opção tecnológica | Emissões de gases com efeito de estufa — valor típico (g CO2eq/MJ) | Emissões de gases com efeito de estufa — por defeito (gCO2eq/MJ) |
 | --- | --- | --- | --- |
-| Biometano a partir de estrume húmido | Digestato aberto, sem combustão de efluentes gasosos [(^1^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0056) | – 20 | 22 |
-| Digestato aberto, com combustão de efluentes gasosos [(^2^)](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0057) | – 35 | 1 |  |
+| Biometano a partir de estrume húmido | Digestato aberto, sem combustão de efluentes gasosos [(^1^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0056) | – 20 | 22 |
+| Digestato aberto, com combustão de efluentes gasosos [(^2^)](http://publications.europa.eu/resource/cellar/92c8c969-ec25-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0057) | – 35 | 1 |  |
 | Digestato fechado, sem combustão de efluentes gasosos | – 88 | – 79 |  |
 | Digestato fechado, com combustão de efluentes gasosos | – 103 | – 100 |  |
 | Biometano a partir da planta inteira do milho | Digestato aberto, sem combustão de efluentes gasosos | 58 | 73 |
