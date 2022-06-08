@@ -14,6 +14,22 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO CONCURSO LOCAL PARA A CANDIDATURA À MATRÍCULA E INSCRIÇÃO NO CICLO DE ESTUDOS CONDUCENTE AO GRAU DE LICENCIADO EM MÚSICA NA COMUNIDADE MINISTRADO PELAS ESCOLAS SUPERIORES DE EDUCAÇÃO E DE MÚSICA DO INSTITUTO POLITÉCNICO DE LISBOA
+
+[Artigo 1.º — Objecto e âmbito](anexo/artigo-0001.md)
+
+[Artigo 2.º — Avaliação da capacidade para a frequência](anexo/artigo-0002.md)
+
+[Artigo 3.º — Prova específica](anexo/artigo-0003.md)
+
+[Artigo 4.º — Validade das provas](anexo/artigo-0004.md)
+
+[Artigo 5.º — Condições para a candidatura](anexo/artigo-0005.md)
+
+[Artigo 6.º — Vagas](anexo/artigo-0006.md)
+
 [Artigo 7.º — Local e prazo de apresentação da candidatura](anexo/artigo-0007.md)
 
 [Artigo 8.º — Apresentação da candidatura](anexo/artigo-0008.md)
