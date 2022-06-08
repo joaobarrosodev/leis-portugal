@@ -4,31 +4,27 @@
 
 Os pedidos devem descrever e justificar as alterações solicitadas.
 
-2. Sempre que a alteração envolva uma ou mais alterações ao caderno de especificações que não sejam menores, o pedido de alteração deve seguir o procedimento previsto nos artigos 49.º a 52.º.
+2. As alterações de um caderno de especificações são classificadas em duas categorias quanto à sua importância: alterações da União, que requerem um procedimento de oposição ao nível da União, e alterações normalizadas, que são tratadas ao nível do Estado-Membro ou de um país terceiro.
 
-No entanto, se as alterações propostas forem menores, a Comissão aprova ou recusa o pedido. Em caso de aprovação de alterações que impliquem uma modificação dos elementos referidos no artigo 50.º, n.º 2, a Comissão publica esses elementos no *Jornal Oficial da União Europeia*.
+Para efeitos do presente regulamento, «alteração da União» significa uma alteração a um caderno de especificações que:
 
-Para ser considerada menor no caso do regime de qualidade descrito no Título II, a alteração não pode:
+a) Inclua uma modificação do nome da denominação de origem protegida ou da indicação geográfica protegida ou da utilização desse nome;
 
-a) Visar as características essenciais do produto;
+b) Corra o risco de anular as ligações a que se refere o artigo 5.º, n.º 1, alínea b), tratando-se de denominações de origem protegidas, ou as ligações a que se refere o artigo 5.º, n.º 2, alínea b), tratando-se de indicações geográficas protegidas;
 
-b) Alterar a relação a que se refere o artigo 7.º, n.º 1, alínea f), subalíneas i) ou ii);
+c) Diga respeito a uma especialidade tradicional garantida; ou
 
-c) Incluir uma alteração da denominação do produto ou de uma parte da denominação do produto;
+d) Implique novas restrições à comercialização do produto.
 
-d) Afetar a área geográfica delimitada; nem
+«Alteração normalizada», significa qualquer alteração do caderno de especificações que não é uma alteração da União.
 
-e) Corresponder a um aumento das restrições impostas ao comércio do produto ou das suas matérias-primas.
+Uma «alteração temporária» significa uma alteração normalizada relativa a uma modificação temporária do caderno de especificações resultante da imposição de medidas sanitárias e fitossanitárias obrigatórias pelas autoridades públicas, ou uma alteração temporária necessária devido a uma catástrofe natural ou condições meteorológicas adversas formalmente reconhecidas pelas autoridades competentes.
 
-Para ser considerada menor no caso do regime de qualidade descrito no Título III, a alteração não pode:
+As alterações da União são aprovadas pela Comissão. O procedimento de aprovação segue o procedimento estabelecido nos artigos 49.º a 52.º com as devidas adaptações.
 
-a) Visar as características essenciais do produto;
+O exame do pedido centra-se na alteração proposta. Se for caso disso, a Comissão ou o Estado-Membro em causa podem convidar o requerente a alterar outros elementos do caderno de especificações.
 
-b) Introduzir modificações essenciais no método de produção, nem
-
-c) Incluir uma alteração da denominação do produto ou de uma parte da denominação do produto.
-
-O exame do pedido centra-se na alteração proposta.
+As alterações normalizadas são aprovadas pelo Estado-Membro em cujo território se situa a área geográfica do produto em causa e comunicadas à Comissão. Os países terceiros aprovam as alterações normalizadas em conformidade com a legislação neles aplicável e comunicam-nas à Comissão.
 
 3. Para facilitar o processo administrativo das alterações normalizadas e da União relativas ao caderno de especificações, inclusive se as alterações não implicarem modificações no documento único, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 56.º, que complementem as regras do procedimento dos pedidos de alteração.
 

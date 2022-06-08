@@ -8,4 +8,4 @@ A fim de ter em conta os compromissos internacionais, ou os novos métodos ou ma
 
 3. Os registos feitos nos termos do artigo 52.º não prejudicam a obrigação de os produtores respeitarem outras normas da União, em particular as respeitantes à colocação dos produtos no mercado e à rotulagem de alimentos.
 
-4. A Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0001)) não se aplica aos regimes de qualidade estabelecidos no presente regulamento.
+4. A Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/3549dc41-e295-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0001)) não se aplica aos regimes de qualidade estabelecidos no presente regulamento.

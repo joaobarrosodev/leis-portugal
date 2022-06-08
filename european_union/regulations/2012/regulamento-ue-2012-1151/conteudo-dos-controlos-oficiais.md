@@ -2,7 +2,7 @@
 
 3.
 
-Os controlos oficiais efetuados nos termos do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/65596f5a-72e5-11ec-9136-01aa75ed71a1.0020.02/DOC_1#E0004)) incluem:
+Os controlos oficiais efetuados nos termos do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/3549dc41-e295-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0004)) incluem:
 
 a) A verificação da conformidade dos produtos com o caderno de especificações correspondente; e
 
