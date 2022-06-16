@@ -224,6 +224,8 @@
 
 [Artigo 67.º — Gestão orçamental](artigo-0067.md)
 
+[Artigo 67.º-A — Gestão orçamental excecional para 2022](artigo-0067-a.md)
+
 [Artigo 68.º — Alteração das candidaturas](artigo-0068.md)
 
 [Artigo 69.º — Execução](artigo-0069.md)
