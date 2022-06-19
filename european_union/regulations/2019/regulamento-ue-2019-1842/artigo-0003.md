@@ -14,11 +14,13 @@ Os Estados-Membros podem exigir a apresentação de um relatório preliminar sob
 
 A autoridade competente pode suspender a atribuição de licenças de emissão a título gratuito a uma instalação até que determine que não é necessário ajustar a quantidade atribuída a essa instalação ou até que a Comissão adote uma decisão em conformidade com o artigo 23.º, n.º 4, do Regulamento Delegado (UE) 2019/331 relativa aos ajustamentos na atribuição de licenças de emissão à instalação em causa.
 
-A autoridade competente deve recuperar as licenças de emissão eventualmente atribuídas em excesso, em conformidade com o procedimento estabelecido no artigo 48.º, n.º 4, do Regulamento Delegado (UE) 2019/1122 da Comissão [([^5])](http://publications.europa.eu/resource/cellar/9e6c8cd2-fecf-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntr5-L_2019282PT.01002001-E0005).
+A autoridade competente deve recuperar as licenças de emissão eventualmente atribuídas em excesso, em conformidade com o procedimento estabelecido no artigo 48.º, n.º 4, do Regulamento Delegado (UE) 2019/1122 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/bf485df9-f193-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 A autoridade competente pode exigir aos operadores e verificadores que apresentem os relatórios relativos ao nível de atividade utilizando modelos eletrónicos ou formatos de ficheiro específicos.
 
-4. A autoridade competente deve analisar o relatório sobre o nível de atividade a que se referem os n.º ^s^ 1 a 3 do presente artigo em conformidade com os requisitos estabelecidos nos artigos 7.º a 12.º do Regulamento Delegado (UE) 2019/331. A autoridade competente pode efetuar uma estimativa prudente do valor de qualquer parâmetro em qualquer das seguintes situações:
+4.
+
+A autoridade competente deve analisar o relatório sobre o nível de atividade a que se referem os n.º ^s^ 1 a 3 do presente artigo em conformidade com os requisitos estabelecidos nos artigos 7.º a 12.º do Regulamento Delegado (UE) 2019/331. A autoridade competente pode efetuar uma estimativa prudente do valor de qualquer parâmetro em qualquer das seguintes situações:
 
 a) o operador não apresentou um relatório sobre o nível de atividade verificado dentro do prazo estabelecido no n.º 3 e a atribuição de licenças de emissão não foi suspensa;
 

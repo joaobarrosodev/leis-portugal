@@ -12,4 +12,4 @@ Para efeitos do presente regulamento, entende-se por:
 
 5) «Período de atribuição», um período de atribuição na aceção do artigo 2.º, ponto 15, do Regulamento Delegado (UE) 2019/331;
 
-6) «Grupo», um grupo na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho [([^4])](http://publications.europa.eu/resource/cellar/9e6c8cd2-fecf-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntr4-L_2019282PT.01002001-E0004).
+6) «Grupo», um grupo na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bf485df9-f193-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0001)).
