@@ -1,6 +1,8 @@
 ###### Artigo 6.º — Avaliação dos pedidos
 
-1. O presente artigo é aplicável sempre que se verifique uma das seguintes condições:
+1.
+
+O presente artigo é aplicável sempre que se verifique uma das seguintes condições:
 
 (a) O pedido foi validado em conformidade com o artigo 5.º;
 
@@ -10,7 +12,9 @@
 
 2. A autoridade de avaliação competente deve avaliar o pedido em conformidade com os artigos 4.º e 5.º do Regulamento (UE) n.º 528/2012, bem como, se for caso disso, qualquer proposta de adaptação dos requisitos em matéria de dados apresentada nos termos do artigo 6.º, n.º 3, do mesmo regulamento, devendo também enviar à Agência um relatório de avaliação que inclua as suas conclusões sobre a avaliação.
 
-3. Se vários participantes apoiarem a mesma combinação substância/tipo de produto, a autoridade de avaliação competente deve elaborar apenas um relatório de avaliação. O relatório de avaliação e as conclusões devem ser enviados num dos seguintes prazos, consoante aquele que for posterior:
+3.
+
+Se vários participantes apoiarem a mesma combinação substância/tipo de produto, a autoridade de avaliação competente deve elaborar apenas um relatório de avaliação. O relatório de avaliação e as conclusões devem ser enviados num dos seguintes prazos, consoante aquele que for posterior:
 
 (a) 365 dias a contar da última validação mencionada no n.º 1, alínea a), aceitação do caráter completo referido no n.º 1, alínea b), ou pagamento da taxa citada no n.º 1, alínea c), para a combinação substância/tipo de produto em causa;
 
@@ -26,9 +30,11 @@ O prazo de 365 dias referido no n.º 3 é suspenso a contar da data de envio do 
 
 (b) 180 dias, nos restantes casos.
 
-6. Se considerar que há motivos de preocupação para a saúde humana, para a saúde animal ou para o ambiente em virtude dos efeitos cumulativos decorrentes da utilização de produtos biocidas que contêm as mesmas substâncias ativas ou substâncias ativas diversas, a autoridade de avaliação competente deve documentar as suas preocupações nos termos dos requisitos aplicáveis constantes do anexo XV, secção II.3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/68145a8b-5226-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0002)) e incluir esses elementos nas suas conclusões.
+6. Se considerar que há motivos de preocupação para a saúde humana, para a saúde animal ou para o ambiente em virtude dos efeitos cumulativos decorrentes da utilização de produtos biocidas que contêm as mesmas substâncias ativas ou substâncias ativas diversas, a autoridade de avaliação competente deve documentar as suas preocupações nos termos dos requisitos aplicáveis constantes do anexo XV, secção II.3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/5b36d3e0-f19a-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0002)) e incluir esses elementos nas suas conclusões.
 
-7. Após a conclusão da sua avaliação de riscos, a autoridade de avaliação competente deve, sem demora e, o mais tardar, no momento da apresentação do relatório de avaliação, em conformidade com o n.º 3, se for caso disso:
+7.
+
+Após a conclusão da sua avaliação de riscos, a autoridade de avaliação competente deve, sem demora e, o mais tardar, no momento da apresentação do relatório de avaliação, em conformidade com o n.º 3, se for caso disso:
 
 (a) Apresentar uma proposta à Agência em conformidade com o artigo 37.º, n.º 1, do Regulamento (CE) n.º 1272/2008, se considerar que um dos critérios a que se refere o artigo 36.º, n.º 1, se encontra preenchido e não foi contemplado de forma adequada no anexo VI, parte 3, do referido regulamento;
 

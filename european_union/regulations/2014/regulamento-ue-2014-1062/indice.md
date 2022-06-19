@@ -78,9 +78,9 @@
 
 ## ANEXO II
 
-### COMBINAÇÕES SUBSTÂNCIA/TIPO DE PRODUTO INCLUÍDAS NO PROGRAMA DE ANÁLISE EM 6 DE NOVEMBRO DE 2018
+### COMBINAÇÕES SUBSTÂNCIA/TIPO DE PRODUTO INCLUÍDAS NO PROGRAMA DE ANÁLISE EM 17 DE MARÇO DE 2022
 
-[Combinações substância ativa/tipo de produto apoiadas em 6 de novembro de 2018, com exclusão de quaisquer outros nanomateriais que não os expressamente referidos nas entradas 1017 e 1023 e com exclusão de qualquer geração in situ da substância ativa, exceto quando explicitamente mencionado com referência ao(s) precursor(es) apoiado(s).](anexo-ii/combinacoes-substancia-ativa-tipo-de-produto-apoiadas-em-6-d.md)
+[Combinações substância ativa/tipo de produto apoiadas em 17 de março de 2022, com exclusão de quaisquer outros nanomateriais que não o expressamente referido na entrada 1017 e com exclusão de qualquer geração in situ da substância ativa, exceto quando explicitamente mencionado com referência ao(s) precursor(es) apoiado(s)](anexo-ii/combinacoes-substancia-ativa-tipo-de-produto-apoiadas-em-17.md)
 
 ## ANEXO III
 
@@ -88,6 +88,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/68145a8b-5226-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 564/2013 da Comissão, de 18 de junho de 2013, relativo às taxas e aos emolumentos a pagar à Agência Europeia dos Produtos Químicos nos termos do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho relativo à disponibilização no mercado e à utilização de produtos biocidas (JO L 167 de 19.6.2013, p. 17).
+> ([^1^](http://publications.europa.eu/resource/cellar/5b36d3e0-f19a-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 564/2013 da Comissão, de 18 de junho de 2013, relativo às taxas e aos emolumentos a pagar à Agência Europeia dos Produtos Químicos nos termos do Regulamento (UE) n.º 528/2012 do Parlamento Europeu e do Conselho relativo à disponibilização no mercado e à utilização de produtos biocidas (JO L 167 de 19.6.2013, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/68145a8b-5226-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia das Substâncias Químicas, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/5b36d3e0-f19a-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, relativo ao registo, avaliação, autorização e restrição de substâncias químicas (REACH), que cria a Agência Europeia das Substâncias Químicas, que altera a Diretiva 1999/45/CE e revoga o Regulamento (CEE) n.º 793/93 do Conselho e o Regulamento (CE) n.º 1488/94 da Comissão, bem como a Diretiva 76/769/CEE do Conselho e as Diretivas 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE da Comissão (JO L 396 de 30.12.2006, p. 1).
