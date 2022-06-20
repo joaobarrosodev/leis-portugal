@@ -104,7 +104,7 @@ ii) a BIR.
 
 4. Aos titulares de uma licença de piloto devem ser atribuídos créditos correspondentes aos requisitos em termos de instrução e exame teóricos para uma licença noutra categoria de aeronave em conformidade com o apêndice 1 da presente parte. Este crédito também se aplica aos requerentes de uma licença de piloto que já tenham obtido aprovação nos exames de conhecimentos teóricos para a emissão da dita licença noutra categoria de aeronave, desde que o exame de conhecimentos teóricos esteja dentro do período de validade especificado na secção FCL.025, alínea c).
 
-5. Em derrogação do disposto na alínea b), ponto 3, aos titulares de uma IR(A) que tenham concluído um curso modular IR(A) baseado nas competências só devem ser atribuídos todos os créditos correspondentes aos requisitos de instrução teórica e exame de IR noutras categorias de aeronaves quando também tiverem sido aprovados na instrução teórica e exame da Parte IFR do curso, em conformidade com a secção FCL.720.A, alínea b), ponto 2, subalínea i).
+5. Em derrogação do disposto na alínea b), ponto 3, aos titulares de uma IR(A) que tenham concluído um curso modular IR(A) baseado nas competências só devem ser atribuídos todos os créditos correspondentes aos requisitos de instrução teórica e exame de IR noutras categorias de aeronaves quando também tiverem sido aprovados na instrução teórica e exame da Parte IFR do curso, em conformidade com a secção [**►M14**](http://publications.europa.eu/resource/celex/32020R2193) FCL.720.A., alínea a), ponto 2, subalínea ii), ponto A)**◄**.
 
 O exercício dos privilégios conferidos por uma licença depende da validade das qualificações nela averbadas, se for o caso, e do certificado médico, consoante os privilégios exercidos.
 
