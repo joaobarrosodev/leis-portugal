@@ -2,7 +2,7 @@
 
 Regime linguístico
 
-1. O Regulamento n.º 1 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0010)) aplica-se à Agência.
+1. O Regulamento n.º 1 do Conselho ([^10^](http://publications.europa.eu/resource/cellar/c6be6e0d-f1a1-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0010)) aplica-se à Agência.
 
 2. Sem prejuízo de decisões tomadas nos termos do artigo 342.º do TFUE, o documento único de programação a que se refere o artigo 19.º, n.º 1, alínea r), e o relatório anual de atividades a que se refere o artigo 19.º, n.º 1, alínea t), são elaborados em todas as línguas oficiais das instituições da União.
 

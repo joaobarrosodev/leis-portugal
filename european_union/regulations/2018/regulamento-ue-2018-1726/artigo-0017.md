@@ -1,12 +1,18 @@
-###### Artigo 17.º — Estatuto jurídico e sede
+###### Artigo 17.º
+
+Estatuto jurídico e sede
 
 1. A Agência é um organismo da União dotado de personalidade jurídica.
 
 2. A Agência goza da mais ampla capacidade jurídica reconhecida às pessoas coletivas pelo direito nacional, em cada Estado-Membro. Pode, designadamente, adquirir ou alienar bens móveis e imóveis e estar em juízo.
 
-3. A Agência tem sede em Taline, na Estónia.
+3.
+
+A Agência tem sede em Taline, na Estónia.
 
 As atribuições relativas à conceção e à gestão operacional referidas no artigo 1.º, n.^os^ 4 e 5, e nos artigos 3.º, 4.º, 5.º, 6.º, 7.º, 8.º, 9.º e 11.º são desempenhadas nas instalações técnicas em Estrasburgo, França.
+
+As atribuições relacionadas com o desenvolvimento e a gestão operacional do sistema e-CODEX a que se referem o artigo 1.º, n.º 4-A, e o artigo 8.º-B são exercidas em Taline, na Estónia.
 
 Uma instalação de salvaguarda, capaz de assegurar o funcionamento de um sistema informático de grande escala no caso de uma instalação desse tipo falhar, deve ser estabelecida em Sankt Johann im Pongau, Áustria.
 

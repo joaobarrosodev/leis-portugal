@@ -2,7 +2,9 @@
 
 Grupos consultivos
 
-1. Prestam ao Conselho de Administração aconselhamento especializado respeitante aos sistemas informáticos de grande escala, em particular no contexto da elaboração do programa de trabalho anual e do relatório anual de atividades, os seguintes grupos consultivos:
+1.
+
+Prestam ao Conselho de Administração aconselhamento especializado respeitante aos sistemas informáticos de grande escala, em particular no contexto da elaboração do programa de trabalho anual e do relatório anual de atividades, os seguintes grupos consultivos:
 
 a) Grupo Consultivo do SIS II;
 
@@ -16,9 +18,13 @@ da) Grupo Consultivo do ECRIS-TCN;
 
 d-B) Grupo Consultivo da Interoperabilidade;
 
+d-C) Grupo Consultivo e-CODEX;
+
 e) Qualquer outro grupo consultivo respeitante a um sistema informático de grande escala, se previsto no ato jurídico da União aplicável que rege a criação, o desenvolvimento, o funcionamento e a utilização desse sistema informático de grande escala.
 
-2. Cada Estado-Membro vinculado, nos termos do direito da União, por qualquer ato jurídico da União que reja a criação, o desenvolvimento, o funcionamento e a utilização de um sistema informático de grande escala específico, assim como a Comissão, nomeia, por um período de quatro anos renovável, um membro para o grupo consultivo respeitante a esse sistema informático de grande escala.
+2.
+
+Cada Estado-Membro vinculado, nos termos do direito da União, por qualquer ato jurídico da União que reja a criação, o desenvolvimento, o funcionamento e a utilização de um sistema informático de grande escala específico, assim como a Comissão, nomeia, por um período de quatro anos renovável, um membro para o grupo consultivo respeitante a esse sistema informático de grande escala.
 
 Se, ao abrigo do artigo 4.º do Protocolo n.º 22, a Dinamarca decidir proceder à transposição para o seu direito interno do ato jurídico da União que rege a criação, o desenvolvimento, o funcionamento e a utilização de um sistema informático de grande escala, nomeia igualmente um membro para o grupo consultivo respeitante a esse sistema informático de grande escala.
 

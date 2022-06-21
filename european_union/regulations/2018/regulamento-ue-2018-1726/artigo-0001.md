@@ -10,11 +10,15 @@ Objeto
 
 4. A Agência é responsável pela preparação, pelo desenvolvimento e pela gestão operacional do Sistema de Entrada/Saída (SES), da DubliNet, do Sistema Europeu de Informação e Autorização de Viagem (ETIAS), do ECRIS-TCN e da aplicação de referência do ECRIS.
 
-5. À Agência pode ser igualmente conferida a responsabilidade pela conceção, pelo desenvolvimento ou pela gestão operacional de outros sistemas informáticos de grande escala no espaço de liberdade, segurança e justiça, para além dos referidos nos n.^os^ 3 e 4 do presente artigo, incluindo sistemas já existentes, mas apenas se tal estiver previsto nos atos jurídicos aplicáveis da União que regem esses sistemas, com base nos artigos 67.º a 89.º do TFUE, tendo em conta, se for caso disso, a evolução das atividades de investigação a que se refere o artigo 14.º do presente regulamento, assim como os resultados de projetos-piloto e as provas de conceito a que se refere o artigo 15.º do presente regulamento.
+4.-A A Agência é responsável pelo desenvolvimento e pela gestão operacional, incluindo evoluções técnicas, do sistema informatizado de intercâmbio eletrónico transfronteiriço de dados no domínio da cooperação judiciária em matéria civil e penal («sistema e-CODEX»).
+
+5. À Agência pode ser igualmente conferida a responsabilidade pela conceção, pelo desenvolvimento ou pela gestão operacional de outros sistemas informáticos de grande escala no espaço de liberdade, segurança e justiça, para além dos referidos nos n.^os^ 3, 4 e 4-A do presente artigo, incluindo sistemas já existentes, mas apenas se tal estiver previsto nos atos jurídicos aplicáveis da União que regem esses sistemas, com base nos artigos 67.º a 89.° do TFUE, tendo em conta, se for caso disso, a evolução das atividades de investigação a que se refere o artigo 14.º do presente regulamento, assim como os resultados de projetos-piloto e as provas de conceito a que se refere o artigo 15.º do presente regulamento.
 
 6. A gestão operacional compreende todas as tarefas necessárias para manter os sistemas informáticos de grande escala em funcionamento, de acordo com as disposições específicas aplicáveis a cada um desses sistemas, incluindo a responsabilidade pela infraestrutura de comunicação por eles utilizada. Esses sistemas informáticos de grande escala não procedem ao intercâmbio de dados nem permitem a partilha de informações e conhecimentos, salvo se tal estiver previsto num ato jurídico específico da União.
 
-7. À Agência cabe igualmente:
+7.
+
+À Agência cabe igualmente:
 
 a) Assegurar a qualidade dos dados, nos termos do artigo 12.º;
 

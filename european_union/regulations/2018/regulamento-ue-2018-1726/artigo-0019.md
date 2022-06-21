@@ -2,7 +2,9 @@
 
 Funções do Conselho de Administração
 
-1. O Conselho de Administração:
+1.
+
+O Conselho de Administração:
 
 a) Emite as orientações gerais para as atividades da Agência;
 
@@ -68,7 +70,21 @@ ee) Adota os relatórios sobre o desenvolvimento do SES, nos termos do artigo 72
 
 e-ea) Adota relatórios sobre o ponto da situação do desenvolvimento dos componentes de interoperabilidade, nos termos do artigo 78.º, n.º 2, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 2 do Regulamento (UE) 2019/818;
 
-ff) Adota relatórios sobre o funcionamento técnico do SIS, nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0007)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0008)), do VIS, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI, do SES, nos termos do artigo 72.º, n.º 4, do Regulamento (UE) 2017/2226, do ETIAS, nos termos do artigo 92.º, n.º 4, do Regulamento (UE) 2018/1240 relativo ao ECRIS-TCN e à aplicação de referência ECRIS, nos termos do artigo 36.º, n.º 8, do Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0009)) e dos componentes de interoperabilidade, nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3 do Regulamento (UE) 2019/818;
+ff) Adota relatórios sobre o funcionamento técnico:
+
+i) do SIS nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c6be6e0d-f1a1-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0008)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c6be6e0d-f1a1-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0009)),
+
+ii) do VIS nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI,
+
+iii) do SES nos termos do artigo 72.º, n.º 4, do Regulamento (UE) 2017/2226,
+
+iv) do ETIAS nos termos do artigo 92.º, n.º 4, do Regulamento (UE) 2018/1240,
+
+v) do ECRIS-TCN e da aplicação de referência do ECRIS nos termos do artigo 36.º, n.º 8, do Regulamento (UE) 2019/816,
+
+vi) dos componentes de interoperabilidade nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3, do Regulamento (UE) 2019/818,
+
+vii) do sistema e-CODEX nos termos do artigo 16.º, n.º 1, do Regulamento (UE) 2022/850;
 
 gg) Adota o relatório anual sobre as atividades do Sistema Central do Eurodac, nos termos do artigo 40.º, n.º 1, do Regulamento (UE) n.º 603/2013;
 
@@ -84,7 +100,19 @@ ll) Publica estatísticas relacionadas com o ETIAS, nos termos do artigo 84.º d
 
 ll-A) Apresenta à Comissão estatísticas relacionadas com o ECRIS-TCN e a aplicação de referência do ECRIS, nos termos do artigo 32.º, n.º 3, segundo parágrafo, do Regulamento (UE) 2019/816;
 
-mm) Assegura a publicação anual da lista das autoridades competentes autorizadas a consultar diretamente os dados no SIS, nos termos do artigo 41.º, n.º 8, do Regulamento (UE) 2018/1861 e do artigo 56.º, n.º 7, do Regulamento (UE) 2018/1862, juntamente com a lista dos gabinetes dos sistemas nacionais do SIS (N.SIS) e dos gabinetes SIRENE, em conformidade com o artigo 7.º, n.º 3, do Regulamento (UE) 2018/1861 e o artigo 7.º, n.º 3, do Regulamento (UE) 2018/1862, respetivamente, bem como a lista de autoridades competentes, nos termos do artigo 65.º, n.º 2, do Regulamento (UE) 2017/2226, a lista de autoridades competentes nos termos do artigo 87.º, n.º 2, do Regulamento (UE) 2018/1240, a lista de autoridades centrais nos termos do artigo 34.º, n.º 2, do Regulamento (UE) 2019/816 e a lista de autoridades nos termos do artigo 71.º, n.º 1, do Regulamento (UE) 2019/817 e do artigo 67.º, n.º 1 do Regulamento (UE) 2019/818;
+mm) Assegura a publicação anual:
+
+i) da lista de autoridades competentes autorizadas a consultar diretamente os dados no SIS nos termos do artigo 41.º, n.º 8, do Regulamento (UE) 2018/1861 e do artigo 56.º, n.º 7, do Regulamento (UE) 2018/1862, juntamente com a lista dos gabinetes dos sistemas nacionais do SIS (N.SIS) e dos Gabinetes SIRENE nos termos do artigo 7.º, n.º 3, do Regulamento (UE) 2018/1861 e do artigo 7.º, n.º 3, do Regulamento (UE) 2018/1862, respetivamente,
+
+ii) da lista das autoridades competentes nos termos do artigo 65.º, n.º 2, do Regulamento (UE) 2017/2226,
+
+iii) da lista das autoridades competentes nos termos do artigo 87.º, n.º 2, do Regulamento (UE) 2018/1240,
+
+iv) da lista das autoridades centrais nos termos do artigo 34.º, n.º 2, do Regulamento (UE) 2019/816,
+
+v) da lista das autoridades nos termos do artigo 71.º, n.º 1, do Regulamento (UE) 2019/817 e do artigo 67.º, n.º 1, do Regulamento (UE) 2019/818,
+
+vi) da lista dos pontos de acesso e-CODEX autorizados nos termos do artigo 7.º, n.º 1, alínea h), do Regulamento (UE)2022/850;
 
 nn) Assegura a publicação anual da lista das unidades, nos termos do artigo 27.º, n.º 2, do Regulamento (UE) n.º 603/2013;
 
@@ -94,7 +122,9 @@ pp) Desempenha outras atribuições que lhe sejam cometidas de acordo com o pres
 
 Sem prejuízo das disposições em matéria de publicação das listas das autoridades pertinentes previstas nos atos jurídicos da União, a que se refere o primeiro parágrafo, alínea mm), e sempre que esses atos jurídicos não prevejam a obrigação de publicar e atualizar continuamente essas listas no sítio Web da Agência, cabe ao Conselho de Administração assegurar a sua publicação e a sua atualização contínua.
 
-2. O Conselho de Administração adota, em conformidade com o artigo 110.º do Estatuto dos Funcionários e com base no artigo 2.º, n.º 1, do Estatuto dos Funcionários e no artigo 6.º do Regime Aplicável aos Outros Agentes, uma decisão pela qual delega no diretor-executivo os poderes pertinentes de autoridade investida do poder de nomeação e define as condições em que a delegação de poderes pode ser suspensa. O diretor-executivo deve ser autorizado a subdelegar esses poderes.
+2.
+
+O Conselho de Administração adota, em conformidade com o artigo 110.º do Estatuto dos Funcionários e com base no artigo 2.º, n.º 1, do Estatuto dos Funcionários e no artigo 6.º do Regime Aplicável aos Outros Agentes, uma decisão pela qual delega no diretor-executivo os poderes pertinentes de autoridade investida do poder de nomeação e define as condições em que a delegação de poderes pode ser suspensa. O diretor-executivo deve ser autorizado a subdelegar esses poderes.
 
 Se circunstâncias excecionais assim o impuserem, o Conselho de Administração pode, por decisão, suspender temporariamente a delegação de poderes de autoridade investida do poder de nomeação no diretor-executivo e os poderes subdelegados por este último, passando a exercê-los por si ou delegando-os num dos seus membros ou num membro do pessoal, com exceção do diretor-executivo.
 
