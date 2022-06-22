@@ -2,9 +2,14 @@
 
 | Substância sujeita a restrições | Condições de utilização | Requisitos adicionais |
 | --- | --- | --- |
+| [▼M11](http://publications.europa.eu/resource/celex/32022R0860) |  |  |
+| Monacolinas de arroz vermelho fermentado | Uma porção individual do produto para consumo diário deve fornecer menos de 3 mg de monacolinas de arroz vermelho fermentado. | O rótulo deve indicar o número de porções individuais do produto correspondente ao consumo diário máximo e uma advertência no sentido de não consumir uma quantidade diária igual ou superior a 3 mg de monacolinas de arroz vermelho fermentado. O rótulo deve indicar o teor de monacolinas por porção do produto. O rótulo deve conter as seguintes advertências: «Não deve ser consumido por mulheres grávidas ou lactantes, crianças com menos de 18 anos de idade e adultos com mais de 70 anos de idade»; «Consultar um médico sobre o consumo deste produto em caso de problemas de saúde»; «Não deve ser consumido se estiver a tomar medicamentos para reduzir o colesterol»; «Não deve ser consumido se já consumir outros produtos que contenham arroz vermelho fermentado». |
+| [▼M8](http://publications.europa.eu/resource/celex/32019R0649) |  |  |
 | **Ácidos gordos** ***trans***, com exceção dos ácidos gordos *trans* naturalmente presentes em lípidos de origem animal | *Máximo 2 gramas por 100 gramas de lípidos* nos alimentos destinados ao consumidor final e nos alimentos destinados ao abastecimento do comércio retalhista | Os operadores das empresas do setor alimentar que fornecem a outros operadores de empresas do setor alimentos que não se destinem ao consumidor final ou ao abastecimento do comércio retalhista devem assegurar que esses outros operadores recebem informações sobre a quantidade de ácidos gordos *trans*, com exceção dos ácidos gordos *trans* naturalmente presentes em lípidos de origem animal, sempre que essa quantidade for superior a 2 gramas por 100 gramas de lípidos. |
 
 Parte C — Substâncias sob controlo comunitário
+
+Monacolinas de arroz vermelho fermentado
 
 Preparações à base da casca de *Rhamnus frangula* L. ou *Rhamnus purshiana* DC. que contenham derivados de hidroxiantracenos
 
