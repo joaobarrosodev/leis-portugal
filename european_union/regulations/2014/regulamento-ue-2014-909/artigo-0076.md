@@ -10,7 +10,7 @@ Em derrogação do primeiro parágrafo do presente número, no caso de uma plata
 
 4. As medidas de disciplina da liquidação referidas no artigo 6.º, n.^os^ 1 a 4, são aplicáveis a partir da data de entrada em vigor do ato delegado adotado pela Comissão nos termos do artigo 6.º, n.º 5.
 
-5. As medidas de disciplina da liquidação referidas no artigo 7.º, n.^os^ 1 a 13, e a alteração prevista no artigo 72.º são aplicáveis a partir da data de entrada em vigor do ato delegado adotado pela Comissão nos termos do artigo 7.º, n.º 15.
+5. [**►M2**](http://publications.europa.eu/resource/celex/32022R0858) Cada uma das medidas de disciplina da liquidação a que se refere o artigo 7.º, n.^os^ 1 a 13, é aplicável a contar da data de aplicação especificada para cada medida de disciplina da liquidação no ato delegado adotado pela Comissão nos termos do artigo 7.º, n.º 15.**◄**
 
 Os MTF que satisfaçam os critérios estabelecidos no artigo 33.º, n.º 3, da Diretiva 2014/65/UE são abrangidos pelo artigo 7.º, n.º 3, segundo parágrafo, do presente regulamento:
 
