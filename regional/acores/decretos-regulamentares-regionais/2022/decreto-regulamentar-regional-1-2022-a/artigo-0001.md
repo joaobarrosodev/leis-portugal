@@ -2,7 +2,7 @@
 
 1 - O presente diploma estabelece o regime de atribuição de incentivos à fixação, aplicável ao pessoal médico, na Região Autónoma dos Açores.
 
-2 - O conjunto de incentivos referido no número anterior aplica-se a trabalhadores admitidos em qualquer modalidade de relação jurídica de emprego público, sendo extensível aos trabalhadores que sejam objeto de mobilidade.
+2 - O conjunto de incentivos referido no número anterior aplica-se a trabalhadores admitidos em qualquer modalidade de relação jurídica de emprego, sendo extensível aos trabalhadores que sejam objeto de mobilidade.
 
 3 - A atribuição dos incentivos e apoios objeto do presente diploma depende de despacho conjunto dos membros do Governo Regional com competência em matéria de finanças e de saúde.
 
@@ -15,3 +15,5 @@ a) Diferimento, total ou parcial, do cumprimento da moratória a que se refere o
 b) Atribuição de um adicional de 20 % aos incentivos pecuniários previstos e atribuídos ao abrigo do artigo 5.º, concluído o compromisso a que se refere o n.º 4 do presente artigo, precedido de proposta fundamentada da unidade de saúde interessada, designadamente em que comprovadamente possa ser colocada em causa a abertura ou o funcionamento do serviço respetivo.
 
 6 - Nas situações a que se refere a alínea a) do número anterior, o cumprimento dos compromissos decorrentes das situações de bolseiros e de beneficiários de incentivos, ao abrigo do presente diploma, são obrigatoriamente cumpridos pelos interessados, de forma temporalmente sequencial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 8/2022/A - Diário da República n.º 119/2022, Série I de 2022-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2022-185043375), em vigor a partir de 2022-06-23, produz efeitos a partir de 2022-01-22
