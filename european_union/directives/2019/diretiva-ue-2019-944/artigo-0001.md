@@ -1,0 +1,7 @@
+###### Artigo 1.º — Objeto
+
+A presente diretiva estabelece regras comuns de produção, transporte, distribuição, armazenamento de energia e de comercialização de eletricidade, bem como regras para a proteção dos consumidores, a fim de criar mercados de eletricidade verdadeiramente integrados, competitivos, centrados no consumidor, flexíveis, equitativos e transparentes na União.
+
+Ao aproveitar as vantagens de um mercado integrado, a presente diretiva visa garantir preços da energia e custos abordáveis e transparentes para os consumidores, um elevado nível de segurança do abastecimento e uma transição suave para um sistema energético sustentável e hipocarbónico. A presente diretiva estabelece as principais regras relativas à organização e ao funcionamento do setor da eletricidade na União, nomeadamente as regras aplicáveis em termos de autonomização e proteção dos consumidores e ao acesso aberto ao mercado integrado, bem como ao acesso de terceiros à infraestrutura de transporte e distribuição, requisitos em matéria de separação e regras relativas à independência das entidades reguladoras nos Estados-Membros.
+
+A presente diretiva estabelece também modos através dos quais os Estados-Membros, as entidades reguladoras e os operadores das redes de transporte, podem cooperar no sentido da criação de um mercado interno da eletricidade plenamente interligado que aumente a integração da eletricidade de fontes renováveis, a livre concorrência e a segurança do abastecimento.

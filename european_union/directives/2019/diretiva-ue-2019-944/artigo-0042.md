@@ -1,0 +1,9 @@
+###### Artigo 42.º — Poder de decisão no que diz respeito à ligação de novas centrais elétricas e de instalações de armazenamento de energia à rede de transporte
+
+1. O operador da rede de transporte deve elaborar e publicar procedimentos transparentes e eficientes para a ligação não discriminatória de novas centrais elétricas e de instalações de armazenamento de energia à rede de transporte. Tais procedimentos devem ser submetidos à aprovação das entidades reguladoras nacionais.
+
+2. O operador da rede de transporte não pode recusar a ligação de uma nova central elétrica ou de uma instalação de armazenamento de energia alegando uma eventual limitação futura da capacidade disponível da rede, como um congestionamento em partes afastadas da rede de transporte. O operador da rede de transporte deve prestar as informações necessárias.
+
+O primeiro parágrafo não prejudica a possibilidade de o operador da rede de transporte limitar a capacidade de ligação garantida ou de oferecer ligações sujeitas a limitações operacionais para assegurar a eficácia em termos económicos de novas centrais elétricas ou de instalações de armazenamento de energia, se essas limitações tiverem sido aprovadas pela entidade reguladora. A entidade reguladora assegura que todas as limitações de capacidade de ligação garantida ou as limitações operacionais são introduzidas com base em procedimentos transparentes e não discriminatórios e que não criam obstáculos indevidos à entrada no mercado. Se a central elétrica ou a instalação de armazenamento de energia suportar os custos relacionados com a garantia da ligação ilimitada, não se aplicam limitações.
+
+3. O operador da rede de transporte não pode recusar um novo ponto de ligação alegando que este acarretará custos adicionais relacionados com o necessário aumento da capacidade de elementos da rede nas imediações do ponto de ligação.

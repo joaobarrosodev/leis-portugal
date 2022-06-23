@@ -1,0 +1,5 @@
+###### Artigo 27.º — Serviço universal
+
+1. Os Estados-Membros devem garantir que todos os clientes domésticos e, nos casos em que o considerem adequado, as pequenas empresas, beneficiam de um serviço universal, nomeadamente, do direito a serem fornecidos de eletricidade de uma qualidade específica no seu território, a preços competitivos, fácil e claramente comparáveis, transparentes e não discriminatórios. Para garantir a prestação de um serviço universal, os Estados-Membros podem designar um comercializador de último recurso. Os Estados-Membros devem impor aos operadores de rede de distribuição a obrigação de ligarem os clientes às respetivas redes, de acordo com condições e tarifas estabelecidas nos termos do artigo 59.º, n.º 7. A presente diretiva não impede os Estados-Membros de reforçarem a posição de mercado dos clientes domésticos, e de clientes pequenos e médios não-domésticos, mediante a promoção das possibilidades de associação voluntária dos representantes desta categoria de clientes.
+
+2. O disposto no n.º 1 deve ser aplicado de forma transparente e não discriminatória e não deve impedir a livre escolha do comercializador prevista no artigo 4.º.

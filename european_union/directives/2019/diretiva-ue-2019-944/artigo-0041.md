@@ -1,0 +1,7 @@
+###### Artigo 41.º — Confidencialidade e requisitos de transparência aplicáveis aos operadores de redes de transporte e dos proprietários de redes de transporte
+
+1. Sem prejuízo do artigo 55.º ou de qualquer outra obrigação legal de divulgar informações, os operadores de redes de transporte e os proprietários de redes de transporte devem preservar a confidencialidade das informações comercialmente sensíveis obtidas no exercício da sua atividade e impedir a divulgação discriminatória de informações sobre as suas próprias atividades que possam ser comercialmente vantajosas. Em particular, não podem divulgar informações comercialmente sensíveis às restantes partes da empresa, a menos que tal seja necessário para a realização de transações comerciais. A fim de garantir o respeito integral das regras aplicáveis à separação de informações, os Estados-Membros devem assegurar que o proprietário da rede de transporte e a parte remanescente da empresa não utilizam serviços conjuntos, como, por exemplo, serviços jurídicos conjuntos, com exceção das funções puramente administrativas ou informáticas.
+
+2. Os operadores de redes de transporte não podem, no âmbito da compra ou venda de eletricidade por empresas coligadas, utilizar abusivamente informações comercialmente sensíveis obtidas de terceiros no âmbito do fornecimento ou da negociação do acesso à rede.
+
+3. Devem ser publicadas as informações necessárias para uma concorrência efetiva e o funcionamento eficaz do mercado, sem prejuízo da garantia da confidencialidade das informações comercialmente sensíveis.
