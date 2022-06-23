@@ -4,7 +4,9 @@
 
 2. A REORT para o Gás pode elaborar códigos de rede nos domínios mencionados no n.º 6, com vista a atingir os objectivos estabelecidos no artigo 4.º, quando esses códigos de rede não digam respeito a domínios cobertos por uma solicitação que lhe tenha sido feita pela Comissão. Esses códigos de rede são submetidos à Agência, para parecer. A REORT para o Gás tem devidamente em conta este parecer.
 
-3. A REORT para o Gás aprova:
+3.
+
+A REORT para o Gás aprova:
 
 a) Instrumentos comuns para o funcionamento da rede, a fim de assegurar a coordenação do funcionamento da rede em condições normais e de emergência, incluindo uma escala de classificação dos incidentes comuns, e planos comuns de investigação;
 
@@ -22,7 +24,9 @@ f) Perspectivas anuais de Verão e de Inverno relativas à adequação da produ�
 
 5. O programa de trabalho anual referido na alínea d) do n.º 3 deve conter uma lista e uma descrição dos códigos de rede a elaborar, um plano relativo à coordenação da exploração da rede e às actividades de investigação e desenvolvimento, a realizar no ano em causa, assim como um calendário indicativo.
 
-6. Os códigos de rede referidos nos números 1 e 2 devem abranger os seguintes domínios, tendo em conta, se for caso disso, as especificidades regionais:
+6.
+
+Os códigos de rede referidos nos números 1 e 2 devem abranger os seguintes domínios, tendo em conta, se for caso disso, as especificidades regionais:
 
 a) Regras de segurança e fiabilidade da rede;
 
@@ -54,11 +58,13 @@ l) Eficiência energética no respeitante às redes de gás.
 
 9. A REORT para o Gás deve disponibilizar todas as informações exigidas pela Agência para desempenhar as suas funções nos termos do n.º 1 do artigo 9.º.
 
-10. A REORT para o Gás deve aprovar e publicar de dois em dois anos um plano de desenvolvimento da rede à escala comunitária referido na alínea b) do n.º 3. O plano de desenvolvimento da rede à escala comunitária deve incluir a modelização da rede integrada, a elaboração de cenários, uma perspectiva de adequação da produção à escala europeia e uma avaliação da resiliência do sistema.
+10.
+
+A REORT para o Gás aprova e publica de dois em dois anos um plano de desenvolvimento da rede à escala comunitária referido no n.º 3, alínea b). O plano de desenvolvimento da rede à escala comunitária deve incluir a modelização da rede integrada, incluindo redes de hidrogénio, a elaboração de cenários, uma perspetiva de adequação da produção à escala europeia e uma avaliação da resiliência do sistema.
 
 Mais concretamente, o plano de desenvolvimento da rede à escala comunitária deve:
 
-a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias ([^1^](http://publications.europa.eu/resource/cellar/4c8384ea-3456-11e9-8d04-01aa75ed71a1.0020.03/DOC_1#E0001)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
+a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias ([^1^](http://publications.europa.eu/resource/cellar/dcbfcf49-f19d-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0001)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
 
 b) No tocante às interligações transfronteiriças, basear-se também nas necessidades razoáveis dos utilizadores da rede e incluir compromissos de longo prazo dos investidores referidos nos artigos 14.º e 22.º da Directiva 2009/73/CE; e
 

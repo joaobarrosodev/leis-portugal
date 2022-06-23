@@ -1,0 +1,61 @@
+#### 2.2. Procedimentos de gestão de congestionamentos em caso de congestionamento contratual
+
+1. As disposições do ponto 2.2 são aplicáveis aos pontos de interligação entre sistemas de entrada-saída adjacentes, independentemente de serem físicos ou virtuais, entre dois ou mais Estados-Membros ou num mesmo Estado-Membro, na medida em que os pontos estejam sujeitos a procedimentos de reserva pelos utilizadores. Podem também ser aplicáveis a pontos de entrada e de saída de/para países terceiros, sob reserva da decisão da entidade reguladora nacional competente. Os pontos de saída para consumidores finais e redes de distribuição, os pontos de entrada com origem em terminais de GNL e instalações de produção e os pontos de entrada-saída de e para instalações de armazenamento não estão sujeitos às disposições estabelecidas no ponto 2.2.
+
+2. Com base na informação publicada pelos operadores de redes de transporte em conformidade com a secção 3 do presente anexo e, quando adequado, validada pelas entidades reguladoras nacionais, a Agência deve publicar anualmente até 1 de junho, a partir do ano de 2015, um relatório de monitorização sobre o congestionamento nos pontos de interligação relativamente a produtos de capacidade firme vendidos no ano anterior, tendo em conta, na medida do possível, as transações de capacidade no mercado secundário e a utilização de capacidade interruptível.
+
+3. A capacidade adicional disponibilizada mediante a aplicação de um dos procedimentos de gestão de congestionamentos previstos nos pontos 2.2.2, 2.2.3, 2.2.4 e 2.2.5 deve ser oferecida pelo ou pelos respetivos operadores de redes de transporte no processo de atribuição regular.
+
+4. As medidas previstas nos pontos 2.2.2, 2.2.4 e 2.2.5 são aplicáveis a partir de 1 de outubro de 2013. Os pontos 2.2.3, n.º 1, a 2.2.3, n.º 5, são aplicáveis a partir de 1 de julho de 2016.
+
+1. Os operadores de redes de transporte devem propor e, após aprovação pela entidade reguladora nacional, aplicar um regime de sobrerreserva e resgate baseado em incentivos a fim de oferecer capacidade adicional numa base firme. Antes da implementação, a entidade reguladora nacional deve consultar as entidades reguladoras nacionais dos Estados-Membros adjacentes e ter em consideração os pareceres das entidades reguladoras nacionais adjacentes. Por capacidade adicional entende-se a capacidade firme oferecida para além da capacidade técnica de um ponto de interligação calculada com base do artigo 16.º, n.º 1, do presente regulamento.
+
+2. O regime de sobrerreserva e resgate deve proporcionar aos operadores de redes de transporte um incentivo para a disponibilização de capacidade adicional, tendo em conta as condições técnicas, como o poder calorífico, a temperatura e o consumo previsto, do sistema de entrada-saída relevante e as capacidades existentes em redes adjacentes. Os operadores de redes de transporte devem aplicar uma abordagem dinâmica no que diz respeito à revisão do cálculo da capacidade técnica ou adicional do sistema de entrada-saída.
+
+3. O regime de sobrerreserva e resgate deve basear-se num regime de incentivos que permita refletir os riscos em que incorrem os operadores de redes de transporte ao oferecer capacidade adicional. O regime deve ser estruturado de modo a que as receitas da venda de capacidade adicional e os custos decorrentes do regime de resgate ou das medidas ao abrigo do n.º 6 sejam partilhados entre os operadores de redes de transporte e os utilizadores da rede. As entidades reguladoras nacionais decidem a distribuição das receitas e dos custos entre o operador da rede de transporte e o utilizador da rede.
+
+4. Para fins de determinação das receitas dos operadores de redes de transporte, a capacidade técnica, em especial a capacidade cedida, bem como, quando relevante, a capacidade resultante da aplicação dos mecanismos firmes de perda da reserva de capacidade não utilizada («*use-it-or-loose-it*») com um dia de antecedência ou a longo prazo, deve ser considerada atribuída antes de qualquer capacidade adicional.
+
+5. Ao determinar a capacidade adicional, o operador de redes de transporte deve ter em conta os cenários estatísticos no que diz respeito ao volume provável de capacidade não utilizada fisicamente num dado momento em pontos de interligação. Deve também ter em conta um perfil de risco aplicável à oferta de capacidade adicional que não resulte numa obrigação de resgate excessiva. O regime de sobrerreserva e resgate deve também estimar a probabilidade e os custos de resgate de capacidade no mercado e refleti-los no volume de capacidade adicional a disponibilizar.
+
+6. Sempre que necessário para a manutenção da integridade do sistema, os operadores de redes de transporte devem aplicar um procedimento de resgate baseado no mercado no âmbito do qual os utilizadores da rede possam oferecer capacidade. Os utilizadores da rede devem ser informados sobre o procedimento de resgate aplicável. O recurso a um procedimento de resgate em nada prejudica as medidas de emergência aplicáveis.
+
+7. Os operadores de redes de transporte devem, antes de aplicar um procedimento de resgate, verificar se medidas técnicas e comerciais alternativas podem manter a integridade do sistema de um modo mais eficiente em termos de custos.
+
+8. Ao propor o regime de sobrerreserva e resgate, o operador da rede de transporte deve facultar todos os dados, estimativas e modelos relevantes à entidade reguladora nacional para que esta possa avaliar o regime. O operador da rede de transporte deve informar regularmente a entidade reguladora nacional sobre o funcionamento do regime e, a pedido desta, facultar todos os dados relevantes. A entidade reguladora nacional pode solicitar que o operador da rede de transporte proceda à revisão do regime.
+
+1. As entidades reguladoras nacionais devem exigir que os operadores de redes de transporte apliquem, pelo menos, as regras estabelecidas no n.º 3, por utilizador de rede, em pontos de interligação no que diz respeito à alteração da nomeação inicial caso, com base no relatório de monitorização anual da Agência elaborado em conformidade com o ponto 2.2.1, n.º 2, se demonstre que, nos pontos de interligação, a procura foi superior à oferta, ao preço de reserva quando há recurso a leilões, no decurso dos procedimentos de atribuição de capacidade no ano abrangido pelo relatório de monitorização relativamente a produtos para utilização quer nesse ano, quer em qualquer dos dois anos subsequentes:
+
+a) Relativamente a, pelo menos, três produtos de capacidade firme com a duração de um mês ou
+
+b) Relativamente a, pelo menos, dois produtos de capacidade firme com a duração de um trimestre ou
+
+c) Relativamente a, pelo menos, um produto de capacidade firme com uma duração igual ou superior a um ano ou
+
+d) Quando não houve oferta de nenhum produto de capacidade firme com uma duração igual ou superior a um mês.
+
+2. Se, com base no relatório de monitorização anual, se demonstrar que é improvável que ocorra novamente uma situação como a definida no n.º 1 nos três anos subsequentes, por exemplo em resultado da disponibilização de capacidade decorrente da ampliação física da rede ou do termo de contratos de longo prazo, as entidades reguladoras nacionais competentes podem decidir pôr termo ao mecanismo firme de perda de reserva de capacidade não utilizada com um dia de antecedência.
+
+3. A renomeação firme é autorizada até um máximo de 90 % e um mínimo de 10 % da capacidade contratada pelo utilizador da rede no ponto de interligação. No entanto, se a nomeação for superior a 80 % da capacidade contratada, metade do volume não nomeado pode ser renomeado para um nível superior. Se a nomeação não for superior a 20 % da capacidade contratada, metade do volume nomeado pode ser renomeado para um nível inferior. A aplicação do presente número em nada prejudica as medidas de emergência aplicáveis.
+
+4. O detentor inicial da capacidade contratada pode renomear a parte restringida da sua capacidade firme contratada em regime de interruptibilidade.
+
+5. O n.º 3 não é aplicável aos utilizadores da rede – as pessoas ou empresas e as empresas por estas controladas nos termos do artigo 3.º do Regulamento (CE) n.º 139/2004 – que detenham menos de 10 % da capacidade técnica média existente no ano anterior, no ponto de interligação.
+
+6. Nos pontos de interligação em que seja aplicado um mecanismo firme de perda de reserva de capacidade não utilizada com um dia de antecedência em conformidade com o disposto no n.º 3, a entidade reguladora nacional deve proceder a uma avaliação da relação com o regime de sobrerreserva e resgate de acordo com o estabelecido no ponto 2.2.2, que pode resultar numa decisão da entidade reguladora nacional de não aplicação das disposições do ponto 2.2.2 nesses pontos de interligação. A referida decisão deve ser notificada sem demora à Agência e à Comissão.
+
+7. A entidade reguladora nacional pode decidir aplicar um mecanismo firme de perda da reserva de capacidade não utilizada com um dia de antecedência, nos termos estabelecidos no n.º 3, num ponto de interligação. Antes de adotar a sua decisão, a entidade reguladora nacional deve consultar as entidades reguladoras nacionais dos Estados-Membros adjacentes. Antes de adotar a sua decisão, a entidade reguladora nacional deve ter em consideração os pareceres das entidades reguladoras nacionais adjacentes.
+
+Os operadores de redes de transporte devem aceitar qualquer cedência de capacidade firme que seja contratada pelo utilizador da rede num ponto de interligação, com exceção dos produtos de capacidade com uma duração igual ou inferior a um dia. O utilizador da rede conserva os seus direitos e obrigações decorrentes do contrato de capacidade até ao momento em que a capacidade seja reatribuída pelo operador da rede de transporte e na medida em que a capacidade não seja reatribuída por esse operador. A capacidade cedida é considerada reatribuída apenas depois de ter sido atribuída toda a capacidade disponível. O operador da rede de transporte deve notificar o utilizador da rede sem demora de qualquer reatribuição da sua capacidade cedida. Os termos e condições específicos da cedência de capacidade, em particular nos casos em que vários utilizadores da rede cedem a sua capacidade, devem ser aprovados pela entidade reguladora nacional.
+
+1. As entidades reguladoras nacionais devem exigir aos operadores de redes de transporte que retirem parcial ou totalmente a capacidade contratada sistematicamente subutilizada num ponto de interligação por um utilizador da rede, caso esse utilizador não tenha vendido ou oferecido, em condições razoáveis, a sua capacidade não utilizada e quando outros utilizadores da rede solicitarem capacidade firme. A capacidade contratada é considerada sistematicamente subutilizada, em especial, se:
+
+a) O utilizador da rede utilizar, em média, menos de 80 % da sua capacidade contratada, tanto no período de 1 de abril a 30 de setembro como de 1 de outubro a 31 de março, com um contrato de duração efetiva superior a um ano sem ter sido apresentada qualquer justificação adequada, ou
+
+b) O utilizador da rede nomear, de forma sistemática, perto de 100 % da sua capacidade contratada e a renomear para níveis inferiores a fim de contornar as regras estabelecidas no ponto 2.2.3, n.º 3.
+
+2. A aplicação de um mecanismo de perda da reserva de capacidade firme não utilizada com um dia de antecedência não é considerada uma justificação que evite a aplicação do disposto no n.º 1.
+
+3. A retirada tem como resultado que o utilizador da rede perde a sua capacidade contratada, na totalidade ou em parte, por um período determinado ou para o restante período contratual efetivo. O utilizador da rede conserva os seus direitos e obrigações decorrentes do contrato de capacidade até ao momento em que a capacidade seja reatribuída pelo operador da rede de transporte e na medida em que a capacidade não seja reatribuída por esse operador.
+
+4. Os operadores de redes de transporte devem fornecer regularmente às entidades reguladoras nacionais todos os dados necessários para a monitorização do nível a que são utilizadas as capacidades contratadas com um contrato de duração efetiva superior a um ano ou trimestres recorrentes que abranjam, pelo menos, dois anos.

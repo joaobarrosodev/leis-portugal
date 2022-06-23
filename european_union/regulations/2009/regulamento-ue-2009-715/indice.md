@@ -74,25 +74,11 @@
 
 [2.1. Princípios relativos aos mecanismos de atribuição de capacidade e aos procedimentos de gestão de congestionamentos aplicáveis aos operadores das redes de transporte](anexo-i/2-1-principios-relativos-aos-mecanismos-de-atribuicao-de-cap.md)
 
-### 2.2. Procedimentos de gestão de congestionamentos em caso de congestionamento contratual
-
-[2.2.1. Disposições gerais](anexo-i/2-2-1-disposicoes-gerais.md)
-
-[2.2.2. Aumento de capacidade através do regime de sobrerreserva e resgate](anexo-i/2-2-2-aumento-de-capacidade-atraves-do-regime-de-sobrerreser.md)
-
-[2.2.3. Mecanismos firmes de perda da reserva de capacidade não utilizada com um dia de antecedência](anexo-i/2-2-3-mecanismos-firmes-de-perda-da-reserva-de-capacidade-na.md)
-
-[2.2.4. Cedência de capacidade contratada](anexo-i/2-2-4-cedencia-de-capacidade-contratada.md)
-
-[2.2.5. Mecanismo de perda da reserva de capacidade não utilizada a longo prazo](anexo-i/2-2-5-mecanismo-de-perda-da-reserva-de-capacidade-nao-utiliz.md)
+[2.2. Procedimentos de gestão de congestionamentos em caso de congestionamento contratual](anexo-i/2-2-procedimentos-de-gestao-de-congestionamentos-em-caso-de.md)
 
 ### 3. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede e definição de todos os pontos relevantes em termos de requisitos de transparência, incluindo a informação a publicar em todos os pontos relevantes e o calendário de publicação dessa informação
 
-### 3.1. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede
-
-[3.1.1. Forma de publicação](anexo-i/3-1-1-forma-de-publicacao.md)
-
-[3.1.2. Conteúdo da publicação](anexo-i/3-1-2-conteudo-da-publicacao.md)
+[3.1. Definição da informação técnica necessária aos utilizadores da rede para obterem acesso efectivo à rede](anexo-i/3-1-definicao-da-informacao-tecnica-necessaria-aos-utilizado.md)
 
 [3.2. Definição de todos os pontos relevantes em termos de requisitos de transparência](anexo-i/3-2-definicao-de-todos-os-pontos-relevantes-em-termos-de-req.md)
 
@@ -106,4 +92,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4c8384ea-3456-11e9-8d04-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 115 de 25.4.2013, p. 39.
+> ([^1^](http://publications.europa.eu/resource/cellar/dcbfcf49-f19d-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 115 de 25.4.2013, p. 39.

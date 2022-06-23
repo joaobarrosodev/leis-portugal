@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-06-01 | REGULAMENTO (UE) N. o 347/2013 |
 | 2015-05-25 | DECISÃO (UE) 2015/715 DA COMISSÃO de 30 de abril de 2015 |
 | 2018-12-24 | REGULAMENTO (UE) 2018/1999 |
+| 2022-06-23 | REGULAMENTO (UE) 2022/869 |
