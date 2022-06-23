@@ -1,0 +1,9 @@
+###### Artigo 27.º — Exclusão e objeção na câmara de recurso
+
+1. Os membros da câmara de recurso não podem participar num processo de recurso caso tenham nele qualquer interesse pessoal, tenham estado anteriormente envolvidos no processo na qualidade de representantes de uma das partes ou tenham participado na decisão que é objeto de recurso.
+
+2. Se, por uma das razões referidas no n.º 1 ou por qualquer outra razão, um membro da câmara de recurso considerar que outro membro não deve participar num processo de recurso, informa desse facto a câmara de recurso. Um membro da câmara de recurso pode ser recusado por qualquer das partes no processo de recurso, por uma das razões referidas no n.º 1, ou por suspeita de parcialidade. A recusa é inadmissível se tiver por fundamento a nacionalidade dos membros ou se, tendo conhecimento de um motivo de recusa, a parte no processo de recurso tiver iniciado a tramitação processual com um passo que não seja o pedido de recusa da composição da câmara de recurso.
+
+3. A câmara de recurso, sem a participação do membro em causa, decide das medidas a tomar nas situações previstas nos n.^os^ 1 e 2. Para a adoção dessa decisão, o membro em causa é substituído na câmara de recurso pelo seu suplente, exceto se o suplente se encontrar em situação semelhante. Nesse caso, o presidente designa um substituto de entre os suplentes disponíveis.
+
+4. Os membros da câmara de recurso devem esforçar-se por agir com independência no interesse público. Para o efeito, prestam, por escrito, uma declaração de compromisso e uma declaração de interesses indicando quer a ausência de qualquer interesse que possa ser considerado prejudicial à sua independência, quer qualquer interesse direto ou indireto que possa ser considerado prejudicial à sua independência. Estas declarações são publicadas anualmente.

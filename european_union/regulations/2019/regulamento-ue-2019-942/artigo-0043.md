@@ -1,0 +1,9 @@
+###### Artigo 43.º — Acordos de cooperação
+
+1. A ACER está aberta à participação de países terceiros que tenham celebrado acordos com a União e que tenham aprovado e apliquem as regras pertinentes do direito da União no domínio da energia, nomeadamente regras sobre as autoridades reguladoras independentes, o acesso de terceiros às infraestruturas e a separação, a comercialização de energia e o funcionamento da rede e a participação e proteção dos consumidores, bem como as regras pertinentes nos domínios do ambiente e da concorrência.
+
+2. Sem prejuízo da celebração de um acordo para o efeito entre a União e os países terceiros a que se refere o n.º 1, a ACER pode também exercer as suas funções, previstas nos artigos 3.º a 13.º, relativamente a países terceiros, desde que esses países terceiros tenham adotado e apliquem as regras pertinentes, nos termos do n.º 1, e tiverem mandatado a ACER para coordenar as atividades das respetivas autoridades reguladoras com as atividades das autoridades reguladoras dos Estados-Membros. Só em tais casos as referências a questões de natureza transfronteiriça dizem respeito às fronteiras entre a União e países terceiros, e não às fronteiras entre dois Estados-Membros.
+
+3. Os acordos a que se refere o n.º 1 devem prever convenções que definam, nomeadamente, a natureza, o âmbito e as formas de participação desses países nos trabalhos da ACER, incluindo disposições relativas às contribuições financeiras e ao pessoal.
+
+4. O conselho de administração adota, após receção de um parecer positivo do conselho de reguladores, o regulamento interno aplicável às relações com os países terceiros a que se refere o n.º 1. A Comissão deve assegurar que a ACER atua nos termos do seu mandata e do quadro institucional existente através da celebração de um acordo adequado relativo à atividade do diretor da ACER.
