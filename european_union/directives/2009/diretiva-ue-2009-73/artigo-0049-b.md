@@ -6,7 +6,9 @@
 
 Essa notificação inclui a documentação pertinente e a indicação das disposições que serão tratadas nas negociações ou que serão renegociadas, os objetivos das negociações e apresentar quaisquer outras informações pertinentes, e deve ser remetida à Comissão pelo menos cinco meses antes do início previsto das negociações.
 
-3. Na sequência de uma notificação nos termos do n.º 2, a Comissão autoriza o Estado-Membro em causa a encetar negociações formais com um país terceiro no que respeita à matéria que possa afetar regras comuns da União, salvo se considerar que a abertura de tais negociações possa:
+3.
+
+Na sequência de uma notificação nos termos do n.º 2, a Comissão autoriza o Estado-Membro em causa a encetar negociações formais com um país terceiro no que respeita à matéria que possa afetar regras comuns da União, salvo se considerar que a abertura de tais negociações possa:
 
 a) Ser contrária ao direito da União noutros aspetos que não sejam as incompatibilidades decorrentes da repartição de competências entre a União e os Estados-Membros;
 
@@ -24,7 +26,7 @@ d) Ser discriminatória.
 
 7. As decisões que autorizam ou recusam autorizar um Estado-Membro a encetar negociações com vista a alterar, prorrogar, adaptar, renovar ou celebrar um acordo com um país terceiro são adotadas por meio de atos de execução, pelo procedimento a que se refere o artigo 51.º, n.º 2.
 
-8. A Comissão pode proporcionar orientações e solicitar a inclusão de cláusulas específicas no acordo previsto, a fim de assegurar a compatibilidade com o direito da União, em conformidade com a Decisão (UE) 2017/684 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0011)).
+8. A Comissão pode proporcionar orientações e solicitar a inclusão de cláusulas específicas no acordo previsto, a fim de assegurar a compatibilidade com o direito da União, em conformidade com a Decisão (UE) 2017/684 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0012)).
 
 9. A Comissão é mantida a par do andamento e dos resultados das negociações destinadas a alterar, prorrogar, adaptar, renovar ou celebrar um acordo ao longo das diferentes fases das negociações e pode pedir para participar em tais negociações entre o Estado-Membro e o país terceiro, em conformidade com a Decisão (UE) 2017/684.
 

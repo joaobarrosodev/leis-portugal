@@ -1,6 +1,8 @@
 ###### Artigo 41.º — Obrigações e competências das entidades reguladoras
 
-1. As entidades reguladoras têm as seguintes obrigações:
+1.
+
+As entidades reguladoras têm as seguintes obrigações:
 
 a) Estabelecer ou aprovar, mediante critérios transparentes, tarifas regulamentadas de transmissão ou distribuição ou as suas metodologias;
 
@@ -42,15 +44,21 @@ s) Monitorizar a correcta aplicação dos critérios que determinam se uma insta
 
 t) Monitorizar a aplicação das medidas de salvaguarda a que se refere o artigo 46.º;
 
-u) Contribuir para a compatibilidade do processo de intercâmbio de dados para os principais processos de mercado a nível regional.
+u) Contribuir para a compatibilidade do processo de intercâmbio de dados para os principais processos de mercado a nível regional; e
 
-2. Sempre que tal esteja previsto na legislação de um Estado-Membro, as obrigações de monitorização referidas no n.º 1 podem ser levadas a cabo por outras autoridades distintas da entidade reguladora. Nesse caso, as informações resultantes dessa monitorização devem ser disponibilizadas à entidade reguladora com a maior brevidade.
+v) Cumprir as obrigações previstas no artigo 3.º, no artigo 5.º, n.º 7, e nos artigos 14.º a 17.º do Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0011)).
+
+2.
+
+Sempre que tal esteja previsto na legislação de um Estado-Membro, as obrigações de monitorização referidas no n.º 1 podem ser levadas a cabo por outras autoridades distintas da entidade reguladora. Nesse caso, as informações resultantes dessa monitorização devem ser disponibilizadas à entidade reguladora com a maior brevidade.
 
 Sem prejuízo da sua independência e de acordo com a respectiva competência e o princípio «legislar melhor», a entidade reguladora deve consultar, sempre que adequado, os operadores da rede de transporte e estabelecer, sempre que adequado, uma estreita cooperação com outras autoridades nacionais relevantes ao exercer as obrigações referidas no n.º 1.
 
 Quaisquer autorizações dadas por uma entidade reguladora ou pela Agência ao abrigo da presente Directiva não prejudicam o uso devidamente justificado que a entidade reguladora possa vir a fazer das suas competências ao abrigo do presente artigo nem as sanções que possam vir a ser impostas por outras autoridades competentes ou pela Comissão.
 
-3. Para além das obrigações que lhe são impostas ao abrigo do n.º 1, se o operador da rede independente for designado nos termos do artigo 14.º, as entidades reguladoras devem:
+3.
+
+Para além das obrigações que lhe são impostas ao abrigo do n.º 1, se o operador da rede independente for designado nos termos do artigo 14.º, as entidades reguladoras devem:
 
 a) Monitorizar o cumprimento das obrigações que incumbem ao proprietário e ao operador independente da rede de transporte por força do presente artigo, aplicando sanções em caso de incumprimento, nos termos da alínea d) do n.º 4;
 
@@ -62,7 +70,9 @@ d) Assegurar que as tarifas de acesso à rede cobradas pelos operadores de rede 
 
 e) Ter competências para levar a efeito inspecções, incluindo inspecções não anunciadas, nas instalações do proprietário da rede de transporte e do operador independente;
 
-4. Os Estados-Membros devem assegurar que as entidades reguladoras sejam dotadas de competências que lhes permitam exercer de modo eficiente e rápido as obrigações a que se referem os n.^os^ 1, 3 e 6. Para o efeito, a entidade reguladora deve ter as seguintes competências mínimas:
+4.
+
+Os Estados-Membros devem assegurar que as entidades reguladoras sejam dotadas de competências que lhes permitam exercer de modo eficiente e rápido as obrigações a que se referem os n.^os^ 1, 3 e 6. Para o efeito, a entidade reguladora deve ter as seguintes competências mínimas:
 
 a) Emitir decisões vinculativas sobre as empresas de gás natural;
 
@@ -74,7 +84,9 @@ d) Impor sanções efectivas, proporcionadas e dissuasivas às empresas de gás 
 
 e) Ter o direito de conduzir inquéritos e as competências de instrução necessárias para a resolução de litígios ao abrigo dos n.^os^ 11 e 12.
 
-5. Para além das obrigações e competências que lhe são impostas e conferidas ao abrigo dos n.^os^ 1 e 4, se o operador de rede de transporte for designado nos termos do capítulo IV, devem ser atribuídas à entidade reguladora pelo menos as seguintes funções e competências:
+5.
+
+Para além das obrigações e competências que lhe são impostas e conferidas ao abrigo dos n.^os^ 1 e 4, se o operador de rede de transporte for designado nos termos do capítulo IV, devem ser atribuídas à entidade reguladora pelo menos as seguintes funções e competências:
 
 a) Impor sanções nos termos da alínea d) do n.º 4 por comportamento discriminatório a favor da empresa verticalmente integrada;
 
@@ -92,7 +104,9 @@ g) Efectuar inspecções, incluindo inspecções não anunciadas, nas instalaç�
 
 h) Atribuir todas as funções, ou funções específicas, do operador da rede de transporte a um operador de rede de transporte independente nos termos do artigo 14.º em caso de incumprimento persistente por parte do operador da rede de transporte das obrigações que lhe incumbem por força da presente directiva, em especial em caso de comportamento discriminatório persistente a favor da empresa verticalmente integrada.
 
-6. As entidades reguladoras são responsáveis por fixar ou aprovar, com um prazo suficiente, antes da sua entrada em vigor, pelo menos as metodologias a utilizar para calcular ou estabelecer os termos e condições de:
+6.
+
+As entidades reguladoras são responsáveis por fixar ou aprovar, com um prazo suficiente, antes da sua entrada em vigor, pelo menos as metodologias a utilizar para calcular ou estabelecer os termos e condições de:
 
 a) Ligação e acesso às redes nacionais, incluindo as tarifas de transporte e distribuição e as condições e tarifas de acesso às instalações de GNL. Essas tarifas ou métodos devem permitir que sejam realizados os investimentos necessários nas redes e instalações de GNL de molde a garantir a viabilidade das redes e instalações de GNL;
 

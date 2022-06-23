@@ -1,6 +1,8 @@
 ###### Artigo 17.º — Activos, equipamento, pessoal e identidade
 
-1. Os operadores das redes de transporte devem dispor de todos os recursos humanos, técnicos, materiais e financeiros necessários ao cumprimento das suas obrigações nos termos da presente directiva e ao exercício da actividade de transporte de gás, em especial:
+1.
+
+Os operadores das redes de transporte devem dispor de todos os recursos humanos, técnicos, materiais e financeiros necessários ao cumprimento das suas obrigações nos termos da presente directiva e ao exercício da actividade de transporte de gás, em especial:
 
 a) Os activos necessários à actividade de transporte de gás, incluindo a rede de transporte, são propriedade do operador da rede de transporte;
 
@@ -14,7 +16,9 @@ ii) os termos e condições da prestação destes serviços sejam aprovados pela
 
 d) Sem prejuízo das decisões do órgão de fiscalização previsto no artigo 20.º, são disponibilizados atempadamente pela empresa verticalmente integrada ao operador da rede de transporte, na sequência de um pedido adequado deste, os recursos financeiros adequados a futuros projectos de investimento ou à substituição dos activos existentes.
 
-2. A actividade de transporte de gás inclui pelo menos as seguintes actividades, para além das funções enumeradas no artigo 13.º:
+2.
+
+A actividade de transporte de gás inclui pelo menos as seguintes actividades, para além das funções enumeradas no artigo 13.º:
 
 a) Representação do operador da rede de transporte e contactos com terceiros e com as entidades reguladoras;
 
@@ -32,7 +36,7 @@ g) Criação de empresas comuns adequadas, nomeadamente dotadas de um ou mais op
 
 h) Todos os serviços empresariais, incluindo serviços jurídicos, contabilísticos e informáticos.
 
-3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o artigo 1.º da Directiva 68/151/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0007)).
+3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o artigo 1.º da Directiva 68/151/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 4. O operador da rede de transporte não deve dar azo a qualquer confusão, no que se refere à sua identidade empresarial, comunicação, marca e instalações, quanto à identidade distinta da empresa verticalmente integrada ou de qualquer parte da mesma.
 

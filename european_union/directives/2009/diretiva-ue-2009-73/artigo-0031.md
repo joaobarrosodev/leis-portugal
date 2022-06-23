@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros devem tomar as medidas necessárias para garantir que a contabilidade das empresas de gás natural seja efectuada nos termos do disposto nos n.^os^ 2 a 5. As empresas de gás natural que beneficiem de uma derrogação à presente disposição com base no n.^os^ 2 e 4 do artigo 49.º devem, pelo menos, manter a sua contabilidade interna nos termos do disposto no presente artigo.
 
-2. Independentemente do seu regime de propriedade e da sua forma jurídica, as empresas de gás natural devem elaborar, apresentar para auditoria e publicar as suas contas anuais, nos termos das normas nacionais relativas às contas anuais das sociedades de responsabilidade limitada aprovadas ao abrigo da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no n.º 2, alínea g) ([^*2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0008)), do artigo 44.º do Tratado e relativa às contas anuais de certas formas de sociedades ([^7^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0009)).
+2.
+
+Independentemente do seu regime de propriedade e da sua forma jurídica, as empresas de gás natural devem elaborar, apresentar para auditoria e publicar as suas contas anuais, nos termos das normas nacionais relativas às contas anuais das sociedades de responsabilidade limitada aprovadas ao abrigo da Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada no n.º 2, alínea g) ([^*2^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0008)), do artigo 44.º do Tratado e relativa às contas anuais de certas formas de sociedades ([^7^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0009)).
 
 As empresas que não sejam legalmente obrigadas a publicar as suas contas anuais devem manter um exemplar dessas contas à disposição do público na sua sede social.
 

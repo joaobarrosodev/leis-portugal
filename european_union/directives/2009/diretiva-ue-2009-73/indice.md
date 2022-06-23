@@ -168,32 +168,34 @@
 
 ## Notas
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) O título da Directiva 83/349/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
+> ([^*1^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O título da Directiva 83/349/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 193 de 18.7.1983, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 145 de 30.4.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 127 de 29.4.2004, p. 92.
+> ([^3^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 127 de 29.4.2004, p. 92.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
+> ([^4^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Ver página 55 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Ver página 55 do presente Jornal Oficial.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 65 de 14.3.1968, p. 8).
+> ([^6^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 65 de 14.3.1968, p. 8).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) O título da Directiva 78/660/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
+> ([^*2^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0008)) O título da Directiva 78/660/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
+> ([^7^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 204 de 21.7.1998, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 204 de 21.7.1998, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Decisão (UE) 2017/684 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, que cria um sistema de intercâmbio de informações sobre acordos intergovernamentais e instrumentos não vinculativos entre Estados-Membros e países terceiros no domínio da energia e que revoga a Decisão n.º 994/2012/UE (JO L 99 de 12.4.2017, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Decisão (UE) 2017/684 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, que cria um sistema de intercâmbio de informações sobre acordos intergovernamentais e instrumentos não vinculativos entre Estados-Membros e países terceiros no domínio da energia e que revoga a Decisão n.º 994/2012/UE (JO L 99 de 12.4.2017, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0013)) 1 JO L 144 de 4.6.1997, p. 19.
+> ([^11^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 95 de 21.4.1993, p. 29.
+> ([^12^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0014)) 1 JO L 144 de 4.6.1997, p. 19.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 115 de 17.4.1998, p. 31.
+> ([^13^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0015)) JO L 95 de 21.4.1993, p. 29.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/189e7587-f19d-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0016)) JO L 115 de 17.4.1998, p. 31.
