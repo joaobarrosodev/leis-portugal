@@ -1,0 +1,5 @@
+###### Artigo 28.º — Rede europeia dos operadores de redes de transporte de eletricidade
+
+1. Os operadores de redes de transporte cooperam a nível da União mediante o estabelecimento da REORT para a Eletricidade, a fim de promover a plena realização e o funcionamento do mercado interno da eletricidade, bem como o comércio interzonal, e de assegurar uma gestão otimizada, uma exploração coordenada e uma sólida evolução técnica da rede europeia de transporte de eletricidade.
+
+2. No exercício das suas funções ao abrigo do direito da União, a REORT para a Eletricidade deve agir com vista à concretização de um mercado interno da eletricidade funcional e integrado e contribuir para a eficiência e a sustentabilidade da realização dos objetivos definidos no quadro europeu para as políticas do clima e da energia no período 2020-2030, em especial contribuindo para a integração eficiente de eletricidade de fontes de energia renovável e a melhoria da eficiência energética, mantendo simultaneamente a segurança da rede. A REORT para a Eletricidade deve dispor de recursos humanos e financeiros adequados ao cumprimento das suas obrigações.

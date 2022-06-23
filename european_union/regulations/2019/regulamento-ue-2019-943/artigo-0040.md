@@ -1,0 +1,5 @@
+###### Artigo 40.º — Procedimento de consulta
+
+1. Os centros de coordenação regionais devem desenvolver um procedimento para organizar, no exercício das suas funções e tarefas operacionais quotidianas, a consulta adequada e regular dos operadores de redes de transporte da região de exploração da rede, de outros centros de coordenação regionais e das partes interessadas relevantes. Para garantir que possam ser abordadas questões regulamentares, as entidades reguladoras devem, sempre que necessário, ser envolvidas no processo.
+
+2. Os centros de coordenação regionais devem consultar os Estados-Membros da região de exploração da rede e, caso exista uma instância regional, as suas instâncias regionais sobre questões de relevância política que não sejam as atividades quotidianas dos centros de coordenação regionais e a execução das suas funções. Os centros de coordenação regionais devem ter devidamente em conta as recomendações formuladas pelos Estados-Membros e, se for caso disso, pelas suas instâncias regionais.

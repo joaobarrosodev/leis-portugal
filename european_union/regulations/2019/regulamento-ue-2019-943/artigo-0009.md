@@ -1,0 +1,7 @@
+###### Artigo 9.º — Mercados a prazo
+
+1. Nos termos do Regulamento (UE) 2016/1719, os operadores de redes de transporte devem emitir direitos de transporte a longo prazo ou adotar medidas equivalentes, a fim de permitir aos participantes no mercado, incluindo os proprietários de instalações de produção de energia que utilizam fontes de energia renovável, cobrir os riscos a nível de preços através das fronteiras da zona de ofertas, a menos que uma avaliação dos mercados a prazo realizada pelas entidades reguladoras competentes relativamente às fronteiras das zonas de ofertas demonstre que existem possibilidades de cobertura suficientes nas zonas de ofertas em questão.
+
+2. Os direitos de transporte a longo prazo devem ser atribuídos de forma transparente, baseada no mercado e não discriminatória, através de uma plataforma única de atribuição.
+
+3. Sem prejuízo do cumprimento do direito da concorrência da União, os operadores do mercado devem ter a liberdade de desenvolver produtos de cobertura, nomeadamente produtos de cobertura a longo prazo, para proporcionar aos participantes no mercado, incluindo os proprietários de instalações de produção de energia que utilizam fontes de energia renovável, possibilidades adequadas de cobertura dos riscos financeiros face às flutuações de preços. Os Estados-Membros não devem restringir essa atividade de cobertura às transações no interior do Estado-Membro ou da zona de ofertas.
