@@ -1,0 +1,7 @@
+## Anexo IV — Montantes indicativos e Limites de apoio Manutenção em Agricultura biológica
+
+(a que se refere o artigo 15.º)
+
+(ver documento original)
+
+> Nota: [Artigo 4.º, Portaria n.º 194-B/2023 - Diário da República n.º 131/2023, 2º Suplemento, Série I de 2023-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/194-b-2023-215375646) acrescenta ao anexo, a nota (5) com a seguinte redação: «As pastagens temporárias espontâneas e semeadas de regadio e de sequeiro, para efeitos de pagamento, são consideradas neste grupo de culturas.»

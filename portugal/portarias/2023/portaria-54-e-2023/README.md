@@ -1,0 +1,16 @@
+# Portaria n.º 54-E/2023
+
+Estabelece o regime de aplicação dos apoios a conceder ao abrigo do artigo 31.º do Regulamento (UE) 2021/2115, do
+
+- Identificador: `pt:dre:207942899:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2023-214780913)
+- Registo no leis-portugal: `data/portugal/portarias/2023/portaria-54-e-2023.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2022-06-26 | leis-portugal (ato por identificar) |
