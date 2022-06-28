@@ -34,7 +34,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o artigo 15.º)](anexo/anexo.md)
+[Anexo — CÓDIGO DO IMPOSTO SOBRE O RENDIMENTO DAS PESSOAS COLETIVAS](anexo/anexo.md)
 
 ### Capítulo I — Incidência
 

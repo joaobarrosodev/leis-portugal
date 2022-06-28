@@ -58,6 +58,8 @@ e) Os sujeitos passivos que não efetuem o pagamento até ao final do terceiro m
 
 > Nota: [Artigo 197.º, Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672) O limite mínimo de pagamento especial por conta previsto no n.º 2 do artigo 106.º do Código do IRC é reduzido progressivamente até 2019, sendo substituído por um regime adequado de apuramento da matéria coletável, nos termos previstos no artigo 90.º, através da aplicação de coeficientes técnico-económicos por atividade económica a publicar em portaria.
 
+> Revogado pelo/a Artigo 329.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
+
 > Alterado pelo/a Artigo 25.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

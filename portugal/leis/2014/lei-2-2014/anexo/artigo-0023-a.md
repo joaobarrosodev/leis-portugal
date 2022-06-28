@@ -6,7 +6,7 @@ a) O IRC, incluindo as tributações autónomas, e quaisquer outros impostos que
 
 b) As despesas não documentadas;
 
-c) Os encargos cuja documentação não cumpra o disposto nos n.os 3 e 4 do artigo 23.º, bem como os encargos evidenciados em documentos emitidos por sujeitos passivos com número de identificação fiscal inexistente ou inválido ou por sujeitos passivos cuja cessação de atividade tenha sido declarada oficiosamente nos termos do n.º 6 do artigo 8.º;
+c) Os encargos cuja documentação não cumpra o disposto nos n.os 3 e 4 do artigo 23.º, bem como os encargos evidenciados em documentos emitidos por sujeitos passivos com número de identificação fiscal inexistente ou inválido, por sujeitos passivos cuja cessação de atividade tenha sido declarada oficiosamente nos termos do n.º 6 do artigo 8.º ou por sujeitos passivos que não tenham entregue a declaração de inscrição, prevista na alínea a) do n.º 1 do artigo 117.º;
 
 d) As despesas ilícitas, designadamente as que decorram de comportamentos que fundadamente indiciem a violação da legislação penal portuguesa, mesmo que ocorridos fora do alcance territorial da sua aplicação;
 
@@ -55,6 +55,8 @@ s) A contribuição extraordinária sobre a indústria farmacêutica.
 8 - A Autoridade Tributária e Aduaneira notifica o sujeito passivo para produção da prova referida na alínea r) do n.º 1, devendo, para o efeito, ser fixado um prazo não inferior a 30 dias.
 
 9 - Tratando-se de sociedades de profissionais sujeitas ao regime de transparência fiscal, pode ser fixado por portaria do membro do Governo responsável pela área das finanças o número máximo de veículos e o respetivo valor para efeitos de dedução dos correspondentes encargos.
+
+> Alterado pelo/a Artigo 283.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

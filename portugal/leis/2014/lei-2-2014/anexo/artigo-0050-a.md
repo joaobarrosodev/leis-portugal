@@ -1,6 +1,6 @@
 ###### Artigo 50.º-A — Rendimentos de direitos de autor e de direitos de propriedade industrial
 
-1 - Concorrem para a determinação do lucro tributável em apenas metade do seu valor os rendimentos provenientes de contratos que tenham por objeto a cessão ou a utilização temporária dos seguintes direitos de autor e direitos de propriedade industrial quando registados:
+1 - Para efeitos de determinação do lucro tributável, pode ser deduzido, nos termos e até ao limite previsto no n.º 8, um montante correspondente aos rendimentos provenientes de contratos que tenham por objeto a cessão ou a utilização temporária dos seguintes direitos de propriedade industrial sujeitos a registo:
 
 a) Patentes;
 
@@ -24,7 +24,7 @@ e) O sujeito passivo a cujos rendimentos seja aplicável o disposto no n.º 1 di
 
 4 - O disposto no presente artigo não se aplica aos rendimentos decorrentes de prestações acessórias de serviços incluídas nos contratos referidos no n.º 1, os quais, para o efeito, devem ser autonomizados dos rendimentos provenientes da cessão ou da utilização temporária dos respetivos direitos.
 
-5 - Os rendimentos a que se aplique o disposto no n.º 1 são também considerados em apenas metade do seu valor para efeitos do cálculo da fração prevista na alínea b) do n.º 1 do artigo 91.º
+5 - O montante a que se refere o n.º 1 é também deduzido para efeitos do cálculo da fração prevista na alínea b) do n.º 1 do artigo 91.º
 
 6 - Para efeitos do presente artigo, considera-se rendimento proveniente de contratos que tenham por objeto a cessão ou a utilização temporária de direitos o saldo positivo entre os rendimentos e ganhos auferidos no período de tributação em causa e os gastos ou perdas incorridos ou suportados, nesse mesmo período de tributação, pelo sujeito passivo para a realização das atividades de investigação e desenvolvimento de que tenha resultado, ou que tenham beneficiado, o direito ao qual é imputável o rendimento.
 
@@ -32,7 +32,7 @@ e) O sujeito passivo a cujos rendimentos seja aplicável o disposto no n.º 1 di
 
 8 - A dedução ao lucro tributável a que se referem os números anteriores não pode exceder o montante que resulte da aplicação da seguinte fórmula:
 
-DQ / DT x RT x 50 %
+DQ/DT x RT x 85 %
 
 em que:
 
@@ -47,6 +47,8 @@ RT = 'Rendimento total derivado do ativo', o qual corresponde ao montante apurad
 a) Apenas são considerados os gastos ou perdas incorridos ou suportados que estejam diretamente relacionados com as atividades de investigação e desenvolvimento, tal como definidas no artigo 36.º do Código Fiscal ao Investimento, aprovado pelo Decreto-Lei n.º 162/2014, de 31 de outubro, alterado pela Lei n.º 7-A/2016, de 30 de março, ficando excluídos, nomeadamente, os gastos e perdas de natureza financeira tais como juros, bem como os relativos à aquisição, construção ou depreciação de imóveis;
 
 b) O montante total das 'Despesas qualificáveis incorridas para desenvolver o ativo protegido' é majorado em 30 %, tendo como limite o montante das 'Despesas totais incorridas para desenvolver o ativo protegido'.
+
+> Alterado pelo/a Artigo 283.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
