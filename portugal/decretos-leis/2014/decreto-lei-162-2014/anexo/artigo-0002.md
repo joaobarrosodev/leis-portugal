@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Âmbito objetivo
 
-1 - Até 31 de dezembro de 2021, podem ser concedidos benefícios fiscais, em regime contratual, com um período de vigência até 10 anos a contar da conclusão do projeto de investimento, aos projetos de investimento, tal como são caracterizados no presente capítulo, cujas aplicações relevantes sejam de montante igual ou superior a 3 000 000 (euro).
+1 - Até 31 de dezembro de 2027, podem ser concedidos benefícios fiscais, em regime contratual, com um período de vigência até 10 anos a contar da conclusão do projeto de investimento, aos projetos de investimento, tal como são caracterizados no presente capítulo, cujas aplicações relevantes sejam de montante igual ou superior a 3 000 000 (euro).
 
-2 - Os projetos de investimento referidos no número anterior devem ter o seu objeto compreendido, nomeadamente, nas seguintes atividades económicas, respeitando o âmbito sectorial de aplicação das orientações relativas aos auxílios com finalidade regional para o período 2014-2020, publicadas no Jornal Oficial da União Europeia, n.º C 209, de 23 de julho de 2013 (OAR) e do RGIC:
+2 - Os projetos de investimento referidos no número anterior devem ter o seu objeto compreendido, nomeadamente, nas seguintes atividades económicas, respeitando o âmbito setorial de aplicação das orientações relativas aos auxílios com finalidade regional para o período 2022-2027 (OAR), publicadas no Jornal Oficial da União Europeia, n.º C 153/1, de 29 de abril de 2021, e no RGIC:
 
 a) Indústria extrativa e indústria transformadora;
 
@@ -21,5 +21,7 @@ g) Defesa, ambiente, energia e telecomunicações;
 h) Atividades de centros de serviços partilhados.
 
 3 - Por portaria dos membros do Governo responsáveis pelas áreas das finanças e da economia são definidos os códigos de atividade económica (CAE) correspondentes às atividades referidas no número anterior.
+
+> Alterado pelo/a Artigo 306.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21
