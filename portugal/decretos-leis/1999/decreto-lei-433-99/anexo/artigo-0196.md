@@ -1,6 +1,6 @@
 ###### Artigo 196.º — Pagamento em prestações e outras medidas
 
-1 - As dívidas exigíveis em processo executivo podem ser pagas em prestações mensais e iguais, mediante requerimento a dirigir, até à marcação da venda, ao órgão da execução fiscal.
+1 - As dívidas exigíveis em processo executivo podem ser pagas em prestações mensais e iguais, mediante requerimento a dirigir, até à marcação da venda, ao órgão da execução fiscal, sem prejuízo do disposto no artigo 198.º-A.
 
 2 - O disposto no número anterior não é aplicável às dívidas resultantes da falta de entrega, dentro dos respetivos prazos legais, de imposto retido na fonte ou legalmente repercutido a terceiros, salvo em caso de falecimento do executado.
 
@@ -35,6 +35,8 @@ previstos no n.º 1 do artigo 199.º
 13 - O disposto neste artigo não poderá aplicar-se a nenhum caso de pagamento por sub-rogação
 
 > Nota: [Artigo 17.º, Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130) A Lei n.º 7/2021, de 26 de fevereiro, dispõe que o n.º 2 do artigo 196º entra em vigor a 1 de julho de 2021.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 125/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2021-176800374), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2021 - Diário da República n.º 40/2021, Série I de 2021-02-26](https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130), em vigor a partir de 2021-02-27
 

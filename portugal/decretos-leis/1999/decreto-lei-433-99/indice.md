@@ -602,6 +602,8 @@
 
 [Artigo 198.º — Requisitos do pedido](anexo/artigo-0198.md)
 
+[Artigo 198.º-A — Plano oficioso de pagamento em prestações](anexo/artigo-0198-a.md)
+
 [Artigo 199.º — Garantias](anexo/artigo-0199.md)
 
 [Artigo 199.º-A — Avaliação da garantia](anexo/artigo-0199-a.md)
