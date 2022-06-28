@@ -19,3 +19,7 @@ e) O apoio específico dirigido às jovens famílias com filhos, sendo considera
 4 - O pagamento do apoio referido no n.º 2 é da responsabilidade do órgão ou serviço de destino, no caso de mobilidade, ou do órgão ou serviço em que o trabalhador exerce funções, no caso do teletrabalho, e deve ser abonado em conjunto com a remuneração mensal a que o trabalhador tem direito.
 
 5 - A atribuição dos incentivos previstos no presente artigo depende da permanência, no órgão ou serviço, pelo período máximo legalmente previsto para as situações previstas no artigo 2.º, respetivamente, sob pena de devolução dos incentivos abonados, salvo fundadas e atendíveis razões.
+
+6 - Sobre a compensação pecuniária de caráter temporário a que se refere o n.º 2 não incide IRS nem há sujeição ao pagamento de contribuições para a segurança social.
+
+> Alterado pelo/a Artigo 319.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
