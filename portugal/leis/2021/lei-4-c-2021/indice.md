@@ -7,3 +7,5 @@
 [Artigo 2.º — Isenção temporária](artigo-0002.md)
 
 [Artigo 3.º — Vigência](artigo-0003.md)
+
+[Assinatura](assinatura.md)
