@@ -10,7 +10,7 @@ c) Os veículos declarados perdidos ou abandonados a favor do Estado ou adquirid
 
 d) Os veículos automóveis, com lotação igual ou superior a sete lugares, incluindo o do condutor, adquiridos pelos municípios e freguesias, mesmo que em sistema de leasing, para transporte de crianças em idade escolar do ensino básico.
 
-e) Os veículos adquiridos para o exercício de funções operacionais das equipas de sapadores florestais e da força de sapadores bombeiros florestais pelo Instituto da Conservação da Natureza e das Florestas, I. P., bem como os veículos adquiridos pelas corporações de bombeiros para o cumprimento das missões de proteção civil, nomeadamente socorro, assistência, apoio e combate a incêndios;
+e) Os veículos adquiridos para o exercício de funções operacionais das equipas de sapadores florestais e da força de sapadores bombeiros florestais pelo Instituto da Conservação da Natureza e das Florestas, I. P., e os veículos adquiridos para o exercício de funções operacionais da estrutura operacional e da Força Especial de Proteção Civil pela Autoridade Nacional de Emergência e Proteção Civil, bem como os veículos adquiridos pelas corporações de bombeiros para o cumprimento das missões de proteção civil, nomeadamente socorro, assistência, apoio e combate a incêndios;
 
 f) Os veículos adquiridos para o exercício de funções operacionais pela Agência para a Gestão Integrada de Fogos Rurais, I. P. (AGIF, I. P.), quando afetos exclusivamente ao apoio preventivo e combate a incêndios.
 
@@ -27,6 +27,8 @@ d) Declaração emitida pelo serviço competente do município ou freguesia acom
 e) Os veículos adquiridos para o exercício de funções operacionais das equipas de sapadores florestais pelo Instituto da Conservação da Natureza e das Florestas, I. P., bem como os veículos adquiridos pelas corporações de bombeiros para o cumprimento das missões de proteção civil, nomeadamente socorro, assistência, apoio e combate a incêndios.   f) Declaração, emitida pelo serviço respetivo, que ateste o destino a que o veículo será afeto, no caso referido na alínea f) do número anterior.
 
 3 - Os veículos referidos nas alíneas a), d), e) e f) do n.º 1 devem ostentar dizeres identificadores da entidade beneficiária, inscritos de forma permanente nas partes laterais e posterior, em dimensão não inferior à da matrícula, considerando-se de outro modo haver introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 299.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 351.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

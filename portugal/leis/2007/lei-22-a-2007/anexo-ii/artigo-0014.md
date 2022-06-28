@@ -1,6 +1,8 @@
 ###### Artigo 14.º — Taxas - categoria F
 
-A taxa aplicável aos veículos da categoria F é de 2,73 (euro)/kW.
+A taxa aplicável aos veículos da categoria F é de 2,76 (euro)/kW.
+
+> Alterado pelo/a Artigo 304.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 354.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

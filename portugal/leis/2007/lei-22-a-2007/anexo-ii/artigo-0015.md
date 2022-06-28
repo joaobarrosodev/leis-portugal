@@ -1,6 +1,8 @@
 ###### Artigo 15.º — Taxas - categoria G
 
-A taxa aplicável aos veículos da categoria G é de 0,69 (euro)/kg, tendo o imposto o limite de 12 679,93 (euro)
+A taxa aplicável aos veículos da categoria G é de 0,70 (euro)/kg, tendo o imposto o limite de 12 806,73 (euro).
+
+> Alterado pelo/a Artigo 304.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 354.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

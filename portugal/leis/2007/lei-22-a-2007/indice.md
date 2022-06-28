@@ -118,7 +118,7 @@
 
 [Artigo 34.º — Missões, estágios, estudos e trabalho transfronteiriço](anexo-i/artigo-0034.md)
 
-[Artigo 35.º — Funcionários e agentes das Comunidades Europeias e parlamentares europeus](anexo-i/artigo-0035.md)
+[Artigo 35.º — Funcionários e agentes das Comunidades Europeias](anexo-i/artigo-0035.md)
 
 [Artigo 36.º — Missões diplomáticas e consulares, agências europeias especializadas instaladas em Portugal e seus funcionários](anexo-i/artigo-0036.md)
 
@@ -198,7 +198,7 @@
 
 [Artigo 62.º — Funcionários diplomáticos e consulares portugueses](anexo-i/artigo-0062.md)
 
-[Artigo 63.º — Funcionários, agentes das Comunidades Europeias e parlamentares europeus](anexo-i/artigo-0063.md)
+[Artigo 63.º — Funcionários e agentes das Comunidades Europeias](anexo-i/artigo-0063.md)
 
 ##### Subsecção IV — Outras isenções
 

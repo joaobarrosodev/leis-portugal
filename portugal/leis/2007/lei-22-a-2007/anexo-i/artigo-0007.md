@@ -24,6 +24,8 @@ Veículos a gasóleo
 
 (ver documento original)
 
+Componente ambiental
+
 Aplicável a veículos com emissões de CO(índice 2) resultantes dos testes realizados ao abrigo do Procedimento Global de Testes Harmonizados de Veículos Ligeiros (Worldwide Harmonized Light Vehicle Test Procedure - WLTP)
 
 Veículos a gasolina
@@ -63,6 +65,8 @@ Componente cilindrada
 8 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL), gás natural ou bioetanol, são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina.
 
 9 - Os veículos que se encontrem equipados com motores preparados para o consumo, no seu sistema de propulsão, de biodiesel são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasóleo.
+
+> Alterado pelo/a Artigo 299.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 351.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
