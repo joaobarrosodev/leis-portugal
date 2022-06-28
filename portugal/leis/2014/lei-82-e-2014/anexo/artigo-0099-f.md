@@ -6,8 +6,10 @@
 
 3 - A utilização indevida das tabelas aplicáveis a «casado, único titular», implica o pagamento de juros compensatórios por parte do sujeito passivo sobre a diferença entre a retenção na fonte devida e a retenção na fonte efetuada.
 
-4 - As entidades que procedam à retenção na fonte dos rendimentos previstos no artigo 2.º-B devem aplicar a taxa de retenção que resultar do despacho previsto no n.º 1 para a totalidade dos rendimentos, incluindo os isentos, apenas à parte dos rendimentos que não esteja isenta, consoante se trate do primeiro, do segundo ou do terceiro ano de rendimentos após a conclusão de um ciclo de estudos.
+4 - As entidades que procedam à retenção na fonte dos rendimentos previstos no artigo 12.º-B devem aplicar a taxa de retenção que resultar do despacho previsto no n.º 1 para a totalidade dos rendimentos, incluindo os isentos, apenas à parte dos rendimentos que não esteja isenta, consoante o ano, após a conclusão de um ciclo de estudos a que se refere a isenção.
 
-5 - Para efeitos do disposto no número anterior, é aplicável o n.º 2 do artigo 99.º, com as necessárias adaptações, devendo os sujeitos passivos invocar, junto das entidades devedoras, a possibilidade de beneficiar do regime previsto no artigo 2.º-B, através da comprovação da conclusão de um ciclo de estudos.
+5 - Para efeitos do disposto no número anterior é aplicável o n.º 2 do artigo 99.º, com as necessárias adaptações, devendo os sujeitos passivos invocar, junto das entidades devedoras, a possibilidade de beneficiar do regime previsto no artigo 12.º-B, através da comprovação da conclusão de um ciclo de estudos.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

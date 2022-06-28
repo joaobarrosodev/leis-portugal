@@ -30,6 +30,8 @@ h) Cessão onerosa de créditos, prestações acessórias e prestações supleme
 
 i) Afetação de quaisquer bens do património particular, com exceção dos bens imóveis, a atividade empresarial e profissional exercida em nome individual pelo seu proprietário.
 
+j) Cessão onerosa de direitos sobre estruturas fiduciárias, incluindo a cessão onerosa da posição de beneficiário.
+
 2 - (Revogado.)
 
 3 - Os ganhos consideram-se obtidos no momento da prática dos atos previstos no n.º 1, sem prejuízo do disposto nas alíneas seguintes:
@@ -129,6 +131,8 @@ b) A exigência dos elementos de prova previstos nos n.os 5 e 6 do artigo 78.º 
 15 - (Revogado.)
 
 16 - Os ganhos obtidos com a alienação onerosa de direitos reais sobre bens imóveis que tenham estado afetos à atividade empresarial e profissional do sujeito passivo são tributados de acordo com as regras da categoria B, caso a alienação ocorra antes de decorridos três anos após a transferência para o património particular do sujeito passivo.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 364.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 

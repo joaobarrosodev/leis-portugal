@@ -28,7 +28,9 @@ c) À mesma pessoa coletiva de utilidade pública que desenvolva atividades de n
 
 5 - Nas atividades previstas no n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º.
 
-6 - O disposto na alínea e) do n.º 1 inclui a aquisição de medicamentos de uso veterinário, concorrendo para o limite referido no n.º 1 um montante correspondente a 22,5 % do IVA suportado por qualquer membro do agregado familiar.
+6 - O disposto na alínea e) do n.º 1 inclui a aquisição de medicamentos de uso veterinário, concorrendo para o limite referido no n.º 1 um montante correspondente a 35 % do IVA suportado por qualquer membro do agregado familiar.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 364.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 

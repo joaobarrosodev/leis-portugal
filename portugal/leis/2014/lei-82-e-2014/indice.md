@@ -98,6 +98,8 @@
 
 [Artigo 12.º-A — Regime fiscal aplicável a ex-residentes](anexo/artigo-0012-a.md)
 
+[Artigo 12.º-B — Isenção de rendimentos das categorias A e B](anexo/artigo-0012-b.md)
+
 #### Secção II — Incidência pessoal
 
 [Artigo 13.º — Sujeito passivo](anexo/artigo-0013.md)
@@ -293,6 +295,8 @@
 [Artigo 78.º-E — Dedução de encargos com imóveis](anexo/artigo-0078-e.md)
 
 [Artigo 78.º-F — Dedução pela exigência de fatura](anexo/artigo-0078-f.md)
+
+[Artigo 78.º-G — Declaração de despesas e encargos](anexo/artigo-0078-g.md)
 
 [Artigo 79.º — Deduções dos sujeitos passivos, descendentes e ascendentes](anexo/artigo-0079.md)
 

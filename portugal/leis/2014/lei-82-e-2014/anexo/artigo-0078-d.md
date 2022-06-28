@@ -32,7 +32,7 @@ iii) Que constem de outros documentos, no caso de prestações de serviços e tr
 
 6 - O disposto no número anterior é igualmente aplicável, com as necessárias adaptações, às prestações de serviços e transmissões de bens efetuadas pelas entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º, exceto quando emitam e comuniquem faturas.
 
-7 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
+7 - Os n.os 2 a 6 e 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo, sem prejuízo do disposto no artigo 78.º-G.
 
 8 - Caso as despesas de educação e formação tenham sido realizadas fora do território português, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte, sendo ainda de observar o disposto no artigo 128.º
 
@@ -53,6 +53,8 @@ b) As faturas ou outro documento que, nos termos da lei, titule o arrendamento s
 c) Para efeitos do disposto na alínea anterior, os sujeitos passivos devem, no caso de faturas comunicadas à Autoridade Tributária e Aduaneira nos termos do Decreto-Lei n.º 198/2012, de 24 de agosto, indicar no Portal das Finanças que as mesmas titulam encargos com arrendamento de estudante deslocado;
 
 d) A dedução em causa não é cumulável, em relação ao mesmo imóvel, com a dedução relativa a encargos com imóveis prevista no artigo 78.º-E.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

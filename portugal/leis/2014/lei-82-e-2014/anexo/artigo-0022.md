@@ -10,9 +10,9 @@ b) Tratando-se de rendimentos das restantes categorias, cada contitular engloba 
 
 3 - Não são englobados para efeitos da sua tributação:
 
-a) Os rendimentos auferidos por sujeitos passivos não residentes em território português, sem prejuízo do disposto nos n.os 13 e 14 do artigo 72.º;
+a) Os rendimentos auferidos por sujeitos passivos não residentes em território português, sem prejuízo do disposto nos n.os 13 e 15 do artigo 72.º;
 
-b) Os rendimentos referidos nos artigos 71.º e 72.º auferidos por residentes em território português, sem prejuízo da opção pelo englobamento neles previsto.
+b) Os rendimentos referidos nos artigos 71.º e 72.º auferidos por residentes em território português, sem prejuízo da opção pelo englobamento e do englobamento obrigatório neles previsto.
 
 4 - Ainda que não englobados para efeito da sua tributação, são sempre incluídos para efeito de determinação da taxa a aplicar aos restantes rendimentos, os rendimentos isentos, quando a lei imponha o respetivo englobamento.
 
@@ -33,6 +33,10 @@ a) Ser incluídos na declaração do agregado em que se integram, salvo o dispos
 b) Ser divididos em partes iguais a incluir, respetivamente, em cada uma das declarações dos sujeitos passivos, em caso de residência alternada estabelecida em acordo de regulação do exercício das responsabilidades parentais em vigor no último dia do ano a que o imposto respeita.
 
 9 - Para efeitos do disposto na alínea b) do número anterior, devem os sujeitos passivos, comunicar no Portal das Finanças, até 15 de fevereiro do ano seguinte àquele a que o imposto respeita, a existência de residência alternada prevista no referido acordo.
+
+> Nota: [Artigo 280.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que o disposto no presente artigo aplica-se aos rendimentos auferidos a partir de 1 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

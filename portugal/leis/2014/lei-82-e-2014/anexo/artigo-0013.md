@@ -24,7 +24,7 @@ b) Os filhos, adotados e enteados, maiores, bem como aqueles que até à maiorid
 
 c) Os filhos, adotados, enteados e os sujeitos a tutela, maiores, inaptos para o trabalho e para angariar meios de subsistência;
 
-d) Os afilhados civis.
+d) Os afilhados civis que até à maioridade estiveram sujeitos à tutela de qualquer dos sujeitos a quem incumbe a direção do agregado familiar, que não tenham mais de 25 anos nem aufiram anualmente rendimentos superiores ao valor da retribuição mínima mensal garantida.
 
 6 - O disposto no número anterior não prejudica a tributação autónoma das pessoas nele referidas, exceto se, tratando-se de filhos, adotados e enteados, menores não emancipados, bem como de menores sob tutela, a administração dos rendimentos por eles auferidos não lhes pertencer na totalidade.
 
@@ -53,6 +53,8 @@ b) Faça prova de que não dispõe de habitação própria e permanente.
 14 - A prova dos factos previstos no número anterior compete ao sujeito passivo, sendo admissíveis quaisquer meios de prova admitidos por lei.
 
 15 - Compete à Autoridade Tributária e Aduaneira demonstrar a falta de veracidade dos meios de prova mencionados no número anterior ou das informações neles constantes.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

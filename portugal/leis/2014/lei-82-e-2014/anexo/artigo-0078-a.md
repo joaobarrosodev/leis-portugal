@@ -14,7 +14,15 @@ a) (euro) 126 por cada dependente referido na alínea a) e (euro) 63 a cada suje
 
 b) (euro) 110 no caso de existir apenas um ascendente enquadrável na alínea c) nos termos previstos no número anterior.
 
-3 - No caso previsto na alínea a) do número anterior, os montantes são de 300 (euro) e 150 (euro), respetivamente, para o segundo dependente e seguintes, independentemente da idade do primeiro dependente.
+3 - Quando exista mais de um dependente, à dedução prevista nas alíneas a) e b) do n.º 1 somam-se os seguintes montantes:
+
+a) 300 (euro) e 150 (euro), respetivamente, para o segundo dependente e seguintes que não ultrapassem três anos de idade até 31 de dezembro do ano a que respeita o imposto, independentemente da idade do primeiro dependente;
+
+b) 150 (euro) e 75 (euro), respetivamente, para o segundo dependente e seguintes que, ultrapassando os três anos, não ultrapassem seis anos de idade até 31 de dezembro do ano a que respeita o imposto, independentemente da idade do primeiro dependente.
+
+4 - As deduções referidas nos n.os 2 e 3 não são cumulativas.
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

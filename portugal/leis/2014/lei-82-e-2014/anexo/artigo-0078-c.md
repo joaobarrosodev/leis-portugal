@@ -22,7 +22,7 @@ d) Que conste de faturas que titulem prestações de serviços e aquisições de
 
 3 - O disposto no número anterior é igualmente aplicável, com as necessárias adaptações, às prestações de serviços e transmissões de bens efetuadas pelas entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º, exceto quando emitam e comuniquem faturas.
 
-4 - Os n.os 2 a 8 do artigo anterior são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
+4 - Os n.os 2 a 6 e 8 do artigo anterior são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo, sem prejuízo do disposto no artigo 78.º-G.
 
 5 - Caso as despesas de saúde tenham sido realizadas fora do território português, pode o sujeito passivo comunicá-las através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte, sendo ainda de observar o disposto no artigo 128.º
 
@@ -31,6 +31,8 @@ d) Que conste de faturas que titulem prestações de serviços e aquisições de
 7 - Para efeitos do disposto na alínea d) do n.º 1 os sujeitos passivos estão obrigados a indicar no Portal das Finanças quais as faturas que titulam aquisições devidamente justificadas através de receita médica.
 
 8 - Nas atividades previstas na alínea a) do n.º 1 consideram-se abrangidas as atividades equivalentes previstas na tabela a que se refere o artigo 151.º
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
 

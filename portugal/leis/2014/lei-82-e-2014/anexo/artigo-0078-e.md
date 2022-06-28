@@ -18,7 +18,7 @@ b) Que foram comunicados utilizando os meios descritos no n.º 5 do artigo 115.�
 
 c) Que constem de outros documentos, no caso de prestações de serviços e transmissões de bens efetuadas pelas entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º
 
-3 - Os n.os 2 a 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo.
+3 - Os n.os 2 a 6 e 8 do artigo 78.º-B são aplicáveis, com as necessárias adaptações, à dedução prevista no presente artigo, sem prejuízo do disposto no artigo 78.º-G.
 
 4 - Não obstante o disposto na alínea a) do n.º 1, o limite da dedução à coleta aí previsto é elevado para os seguintes montantes, sendo o rendimento coletável, no caso de tributação conjunta, o que resultar da aplicação do divisor previsto no artigo 69.º:
 
@@ -43,6 +43,8 @@ b) Para contribuintes que tenham um rendimento coletável superior ao valor do p
 8 - Caso os encargos com imóveis tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-los através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
 
 9 - No caso do direito real de habitação duradoura, a importância suportada a título de caução inicial deve ser indicada pelo morador na declaração a que se refere o n.º 1 do artigo 57.º relativa ao ano em que seja tributável como rendimento do proprietário nos termos da alínea b) do n.º 5 do artigo 8.º
+
+> Alterado pelo/a Artigo 278.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
