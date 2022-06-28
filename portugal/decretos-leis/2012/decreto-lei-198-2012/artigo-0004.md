@@ -35,3 +35,5 @@ d) Secção S, Classe 9602 - Atividades de salões de cabeleireiro e institutos 
 10 - Este incentivo não se encontra abrangido pelos limites constantes da tabela do n.º 2 do artigo 88.º do Código do IRS.»
 
 2 - É aditado à parte ii do EBF, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho, o capítulo xii com a epígrafe «Benefícios pela exigência de fatura», constituído pelo artigo 66.º-B.
+
+> Revogado pelo/a Artigo 329.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
