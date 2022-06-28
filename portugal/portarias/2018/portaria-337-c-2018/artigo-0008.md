@@ -2,6 +2,8 @@
 
 1 - A Administração Central do Sistema de Saúde, I. P., acompanha a implementação do disposto na presente portaria, assegurando a monitorização do número de utentes, por condição clínica e região de saúde, em articulação com as Administrações Regionais de Saúde e Unidades Locais de Saúde.
 
-2 - Os resultados do projeto-piloto, objeto da presente portaria, são avaliados no terceiro trimestre de 2022, em condições a definir por despacho.
+2 - Os resultados do projeto-piloto, objeto da presente portaria, são avaliados no terceiro trimestre de 2023, em condições a definir por despacho.
+
+> Alterado pelo/a Artigo 336.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102-B/2021 - Diário da República n.º 94/2021, 2º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/portaria/102-b-2021-163393881), em vigor a partir de 2021-05-15, produz efeitos a partir de 2021-01-01
