@@ -10,11 +10,7 @@ c) Para as restantes importações, transmissões de bens e prestações de serv
 
 2 - Estão sujeitas à taxa a que se refere a alínea a) do n.º 1 as importações e transmissões de objectos de arte previstas em legislação especial.
 
-3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respetivamente, de:
-
-a) 4 %, 9 % e 18 %, relativamente às operações que, de acordo com a legislação especial, se considerem efetuadas na Região Autónoma dos Açores;
-
-b) 5 %, 12 % e 22 %, relativamente às operações que, de acordo com a legislação especial, se considerem efetuadas na Região Autónoma da Madeira.
+3 - As Assembleias Legislativas das Regiões Autónomas dos Açores e da Madeira podem, nos termos previstos na Lei das Finanças das Regiões Autónomas, aprovada pela Lei Orgânica n.º 2/2013, de 2 de setembro, fixar taxas diminuídas do IVA aplicáveis às transmissões de bens e prestações de serviços que se considerem efetuadas nas regiões autónomas e às importações cujo desembaraço alfandegário tenha lugar nessas mesmas regiões.
 
 4 - Nas transmissões de bens constituídos pelo agrupamento de várias mercadorias, formando um produto comercial distinto, aplicam-se as seguintes taxas:
 
@@ -31,6 +27,8 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 8 - Às importações de bens a que seja aplicável o regime de declaração e pagamento do IVA referido nos n.os 10 e 11 do artigo 28.º, bem como, quando não isentas ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objeto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 286.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
 

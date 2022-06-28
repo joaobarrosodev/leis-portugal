@@ -6,7 +6,7 @@
 
 3 - Quando deixarem de se verificar as condições de aplicação do regime, os sujeitos passivos são obrigados a apresentar a declaração de alterações prevista no artigo 32.º, nos seguintes prazos:
 
-a) Durante o mês de janeiro do ano seguinte àquele em que tenha sido atingido um volume de negócios relativo ao conjunto das suas operações tributáveis superior a (euro) 10 000;
+a) Durante o mês de janeiro do ano seguinte àquele em que tenha sido atingido um volume de negócios relativo ao conjunto das suas operações tributáveis superior a 12 500 (euro);
 
 b) No prazo de 15 dias a contar da fixação definitiva de um rendimento tributável em sede de IRS ou IRC baseado em volume de negócios superior ao limite referido na alínea anterior;
 
@@ -17,5 +17,7 @@ c) No prazo de 15 dias a contar do momento em que se deixar de verificar qualque
 5 - Quando em virtude do cumprimento da obrigação a que se referem os n.os 3 e 4, o sujeito passivo ficar enquadrado no regime normal de tributação, é devido imposto com referência às operações por si efetuadas a partir do mês seguinte àquele em que se torne obrigatória a entrega da declaração de alterações.
 
 6 - Nos casos em que deixem de se verificar as circunstâncias a que se refere a alínea c) do n.º 3, a aplicação do regime forfetário cessa a partir desse momento.
+
+> Alterado pelo/a Artigo 286.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Aditado pelo/a Artigo 198.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

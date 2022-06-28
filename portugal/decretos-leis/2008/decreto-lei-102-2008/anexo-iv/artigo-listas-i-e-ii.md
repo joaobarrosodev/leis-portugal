@@ -1,128 +1,122 @@
-###### Artigo Lista I — Bens e serviços sujeitos a taxa reduzida
+###### Listas I e II
+
+LISTA I
+
+Bens e serviços sujeitos a taxa reduzida
 
 1 - Produtos alimentares:
 
-1.1 - Cereais e preparados à base de cereais:
+1.1 – Cereais e preparados à base de cereais:
 
-1.1.1 - Cereais;
+1.1.1 – Cereais;
 
-1.1.2 - Arroz (em película, branqueado, polido, glaciado, estufado, convertido em trincas);
+1.1.2 – Arroz (em película, branqueado, polido, glaciado, estufado, convertido em trincas);
 
-1.1.3 - Farinhas, incluindo as lácteas e não lácteas;
+1.1.3 – Farinhas, incluindo as lácteas e não lácteas;
 
-1.1.4 - Massas alimentícias e pastas secas similares, excluindo-se as massas recheadas;
+1.1.4 – Massas alimentícias e pastas secas similares, excluindo-se as massas recheadas;
 
-1.1.5 - Pão e produtos de idêntica natureza, tais como gressinos, pães de leite, regueifas e tostas;
+1.1.5 – Pão;
 
-1.1.6 - Seitan.
+1.1.6 – Seitan, tofu, tempeh e soja texturizada.
 
-1.2 - Carnes e miudezas comestíveis, frescas ou congeladas de:
+1.2 – Carnes e miudezas comestíveis, frescas ou congeladas de:
 
-1.2.1 - Espécie bovina;
+1.2.1 – Espécie bovina;
 
-1.2.2 - Espécie suína;
+1.2.2 – Espécie suína;
 
-1.2.3 - Espécie ovina e caprina;
+1.2.3 – Espécie ovina e caprina;
 
-1.2.4 - Espécie equídea;
+1.2.4 – Espécie equídea;
 
-1.2.5 - Aves de capoeira;
+1.2.5 – Aves de capoeira;
 
-1.2.6 - Coelhos domésticos.
+1.2.6 – Coelhos domésticos.
 
-1.3 - Peixes e moluscos:
+1.3 – Peixes e moluscos:
 
-1.3.1 - Peixe fresco (vivo ou morto), refrigerado, congelado, seco, salgado ou em salmoura, com exclusão do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
+1.3.1 – Peixe fresco (vivo ou morto), refrigerado, congelado, seco, salgado ou em salmoura, com exclusão do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
 
-1.3.2 - Conservas de peixes (inteiros, em pedaços, filetes ou pasta), com excepção do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
+1.3.2 – Conservas de peixes (inteiros, em pedaços, filetes ou pasta), com exceção do peixe fumado, do espadarte, do esturjão e do salmão, quando secos, salgados ou em conserva e preparados de ovas (caviar);
 
-1.3.3 - Moluscos, com excepção das ostras, ainda que secos ou congelados.
+1.3.3 – Moluscos, ainda que secos ou congelados.
 
-1.4 - Leite e lacticínios, ovos de aves:
+1.4 – Leite e lacticínios, ovos de aves:
 
-1.4.1 - Leite em natureza, concentrado, esterilizado, evaporado, pasteurizado, ultrapasteurizado, condensado, fermentado, em blocos, em pó ou granulado e natas;
+1.4.1 – Leite em natureza, concentrado, esterilizado, evaporado, pasteurizado, ultrapasteurizado, condensado, fermentado, em blocos, em pó ou granulado e natas;
 
-1.4.2 - Leites dietéticos;
+1.4.2 – Leites dietéticos;
 
-1.4.3 - Manteiga, com ou sem adição de outros produtos;
+1.4.3 – Manteiga, com ou sem adição de outros produtos;
 
-1.4.4 - Queijos;
+1.4.4 – Queijos;
 
-1.4.5 - Iogurtes, incluindo os iogurtes pasteurizados;
+1.4.5 – Iogurtes, incluindo os iogurtes pasteurizados;
 
-1.4.6 - Ovos de aves, frescos, secos ou conservados;
+1.4.6 – Ovos de aves, frescos, secos ou conservados;
 
-1.4.7 - Leites chocolatados, aromatizados, vitaminados ou enriquecidos;
+1.4.7 – Leites chocolatados, aromatizados, vitaminados ou enriquecidos;
 
-1.4.8 - Bebidas e sobremesas lácteas;
+1.4.8 – (Revogado);
 
-1.4.9 - Bebidas, iogurtes e sobremesas de soja, incluindo tofu.
+1.4.9 – Bebidas e iogurtes de soja, incluindo tofu.
 
-1.5 - Gorduras e óleos gordos:
+1.5 – Gorduras e óleos gordos:
 
-1.5.1 - Azeite;
+1.5.1 – Azeite;
 
-1.5.2 - Banha e outras gorduras de porco.
+1.5.2 – Banha e outras gorduras de porco.
 
-1.6 - Frutas frescas, legumes e produtos hortícolas:
+1.6 - Frutas, legumes, produtos hortícolas e algas:
 
-1.6.1 - Legumes e produtos hortícolas, frescos ou refrigerados, secos ou desidratados;
+1.6.1 – Legumes e produtos hortícolas, frescos ou refrigerados, secos ou desidratados;
 
-1.6.2 - Legumes e produtos hortícolas congelados, ainda que previamente cozidos;
+1.6.2 – Legumes e produtos hortícolas congelados, ainda que previamente cozidos;
 
-1.6.3 - Legumes de vagem secos, em grão, ainda que em película, ou partidos;
+1.6.3 – Legumes de vagem secos, em grão, ainda que em película, ou partidos;
 
-1.6.4 - Frutas frescas.
+1.6.4 – Frutas, no estado natural ou desidratadas, e castanhas e frutos vermelhos congelados;
 
-1.7 - Água, incluindo aluguer de contadores:
+1.6.5. - Algas vivas, frescas ou secas.
 
-1.7.1 - Águas, com excepção das águas adicionadas de outras substâncias;
+1.7 – Água, com exceção das águas de nascente, minerais, medicinais e de mesa, águas gaseificadas ou adicionadas de gás carbónico ou de outras substâncias.
 
-1.7.2 - Águas de nascente e águas minerais, ainda que reforçadas ou adicionadas de gás carbónico, sem adição de outras substâncias.
+1.7.1 – (Revogado.)
 
-1.8 - Mel de abelhas.
+1.7.2 – (Revogado.)
 
-1.9 - Sal (cloreto de sódio):
+1.8 – Mel de abelhas e mel de cana tradicional.
 
-1.9.1 - Sal-gema;
+1.9 – Sal (cloreto de sódio):
 
-1.9.2 - Sal marinho.
+1.9.1 – Sal-gema;
 
-1.10 - Batata fresca descascada, inteira ou cortada, pré-frita, refrigerada, congelada, seca ou desidratada, ainda que em puré ou preparada por meio de cozedura ou fritura.
+1.9.2 – Sal marinho.
 
-1.11 - Refrigerantes, sumos e néctares de frutos ou de produtos hortícolas, incluindo os xaropes de sumos, as bebidas concentradas de sumos e os produtos concentrados de sumos.
+1.10 – (Revogado.)
 
-1.12 - Produtos dietéticos destinados à nutrição entérica e produtos sem glúten para doentes celíacos.
+1.11 - Sumos e néctares de frutos e de algas ou de produtos hortícolas e bebidas de cereais, amêndoa, caju e avelã sem teor alcoólico.
+
+1.12 – Produtos dietéticos destinados à nutrição entérica e produtos sem glúten para doentes celíacos.
+
+1.13 – Produtos semelhantes a queijos, sem leite e laticínios, produzidos à base de frutos secos, cereais, preparados à base de cereais, frutas, legumes ou produtos hortícolas.
 
 2 - Outros:
 
-2.1 - Jornais, revistas e outras publicações periódicas como tais consideradas na legislação que regula a matéria, de natureza cultural, educativa, recreativa ou desportiva.
+2.1 – Livros, jornais, revistas de informação geral e outras publicações periódicas que se ocupem predominantemente de matérias de caráter científico, educativo, literário, artístico, cultural, recreativo ou desportivo, em todos os suportes físicos ou por via eletrónica, ou em ambos, com exceção das publicações que consistam total ou predominantemente em conteúdos vídeo ou música.
 
-Exceptuando-se as publicações de carácter pornográfico ou obsceno, como tal consideradas na legislação sobre a matéria.
+Excetuando-se igualmente as publicações ou livros de caráter obsceno ou pornográfico, como tal considerados na legislação sobre a matéria, e as obras encadernadas em peles, tecidos de seda ou semelhante.
 
-2.2 - Contribuição para o áudio-visual cobrada para financiamento do serviço público de radiodifusão e de televisão.
+2.2 – Contribuição para o áudio-visual cobrada para financiamento do serviço público de radiodifusão e de televisão.
 
-2.3 - Papel de jornal, referido na subposição 48.01 do sistema harmonizado.
+2.3 – Papel de jornal, referido na subposição 48.01 do sistema harmonizado.
 
-2.4 - Livros, folhetos e outras publicações não periódicas de natureza cultural, educativa, recreativa e desportiva, brochados ou encadernados.
+2.4 – (Revogado.)
 
-Exceptuam-se:
+2.5 – Produtos farmacêuticos e similares e respetivas substâncias ativas a seguir indicados:
 
-a) Cadernetas destinadas a coleccionar cromos, decalcomanias, estampas ou gravuras;
-
-b) Livros e folhetos de carácter pornográfico ou obsceno;
-
-c) Obras encadernadas em peles, tecidos de seda ou semelhante;
-
-d) Calendários, horários, agendas e cadernos de escrita;
-
-e) Folhetos ou cartazes promocionais ou publicitários, incluindo os turísticos, e roteiros ou mapas de estradas e de localidades;
-
-f) Postais ilustrados.
-
-2.5 - Produtos farmacêuticos e similares e respectivas substâncias activas a seguir indicados:
-
-a) Medicamentos, especialidades farmacêuticas e outros produtos farmacêuticos destinados exclusivamente a fins terapêuticos e profilácticos;
+a) Medicamentos, especialidades farmacêuticas e outros produtos farmacêuticos destinados exclusivamente a fins terapêuticos e profiláticos;
 
 b) Preservativos;
 
@@ -130,155 +124,241 @@ c) Pastas, gazes, algodão hidrófilo, tiras e pensos adesivos e outros suportes
 
 d) Plantas, raízes e tubérculos medicinais no estado natural;
 
-e) Tiras de glicémia, de glicosúria e acetonúria, agulhas, seringas e canetas para administração de insulina utilizadas na prevenção e tratamento da Diabetes mellitus.
+e) Medidores e tiras de glicemia, de glicosúria e acetonúria, outros dispositivos para medição análogos, agulhas, seringas e canetas para administração de insulina utilizadas na prevenção e tratamento da Diabetes mellitus;
+
+f) Produtos de higiene menstrual.
 
 Compreendem-se nesta verba os resguardos e fraldas.
 
-2.6 - Aparelhos ortopédicos, cintas médico-cirúrgicas e meias medicinais, cadeiras de rodas e veículos semelhantes, accionados manualmente ou por motor, para deficientes, aparelhos, artefactos e demais material de prótese ou compensação destinados a substituir, no todo ou em parte, qualquer membro ou órgão do corpo humano ou a tratamento de fracturas e as lentes para correcção de vista, bem como calçado ortopédico, desde que prescrito por receita médica, nos termos a regulamentar pelo Governo no prazo de 30 dias.
+2.6 – Aparelhos ortopédicos, cintas médico-cirúrgicas e meias medicinais, cadeiras de rodas e veículos semelhantes, acionados manualmente ou por motor, para deficientes, aparelhos, artefactos e demais material de prótese ou compensação destinados a substituir, no todo ou em parte, qualquer membro ou órgão do corpo humano ou a tratamento de fraturas e as lentes para correção de vista, bem como calçado ortopédico, desde que prescrito por receita médica, nos termos regulamentados pelo Governo.
 
-2.7 - As prestações de serviços médicos e sanitários e operações com elas estreitamente conexas feitas por estabelecimentos hospitalares, clínicas, dispensários e similares não pertencentes a pessoas colectivas de direito público ou a instituições privadas integradas no Serviço Nacional de Saúde, quando estas renunciem à isenção, nos termos da alínea b) do n.º 1 do artigo 12.º do Código do IVA.
+2.7 – As prestações de serviços médicos e sanitários e operações com elas estreitamente conexas feitas por estabelecimentos hospitalares, clínicas, dispensários e similares, que tenham renunciado à isenção, nos termos da alínea b) do n.º 1 do artigo 12.º do Código do IVA.
 
-2.8 - Soutiens, fatos de banho ou outras peças de vestuário de uso medicinal, constituídas por bolsas interiores, destinadas à colocação de próteses utilizadas por mastectomizadas.
+2.8 – Soutiens, fatos de banho ou outras peças de vestuário de uso medicinal, constituídas por bolsas interiores, destinadas à colocação de próteses utilizadas por mastectomizadas, bem como próteses capilares destinadas a doentes oncológicos, desde que prescritas por receita médica.
 
-2.9 - Utensílios e quaisquer aparelhos ou objectos especificamente concebidos para utilização por pessoas com deficiência, desde que constem de uma lista aprovada por despacho conjunto dos Ministros das Finanças, da Solidariedade e Segurança Social e da Saúde.
+2.9 – Utensílios e quaisquer aparelhos ou objetos especificamente concebidos para utilização por pessoas com deficiência, desde que constem de uma lista aprovada por despacho conjunto dos Ministros das Finanças, da Solidariedade e Segurança Social e da Saúde.
 
-2.10 - Utensílios e outros equipamentos exclusiva ou principalmente destinados a operações de socorro e salvamento adquiridos por associações humanitárias e corporações de bombeiros, bem como pelo Instituto de Socorros a Náufragos e pelo SANAS - Corpo Voluntário de Salvadores Náuticos.
+2.10 – Utensílios e outros equipamentos exclusiva ou principalmente destinados a operações de socorro e salvamento adquiridos por associações humanitárias e corpos de bombeiros, bem como pelo Instituto de Socorros a Náufragos, pelo SANAS — Corpo Voluntário de Salvadores Náuticos e pelo Instituto Nacional de Emergência Médica, I. P.
 
-2.11 - Prestações de serviços, efectuadas no exercício das profissões de jurisconsulto, advogado e solicitador a reformados ou desempregados, identificados como tais, às pessoas que beneficiem de assistência judiciária, a trabalhadores, no âmbito dos processos judiciais de natureza laboral, e a qualquer interessado, nos processos sobre o estado das pessoas.
+2.11 – Prestações de serviços, efetuadas no exercício das profissões de jurisconsulto, advogado e solicitador a desempregados e trabalhadores no âmbito de processos judiciais de natureza laboral e a pessoas que beneficiem de assistência judiciária.
 
-2.12 - Electricidade.
+2.12 – (Revogado.)
 
-2.13 - Utensílios e outros equipamentos exclusiva ou principalmente destinados ao combate e detecção de incêndios.
+2.13 – (Revogado.)
 
-2.14 - Transporte de passageiros, incluindo aluguer de veículos com condutor.
+2.14 – Transporte de passageiros, incluindo aluguer de veículos com condutor.
 
-Compreende-se nesta verba o serviço de transporte e o suplemento de preço exigido pelas bagagens e reservas de lugar.
+Compreende-se nesta verba o serviço de transporte e o suplemento de preço exigido pelas bagagens e reservas de lugar, bem como o transporte de pessoas no âmbito de atividades marítimo-turísticas.
 
-2.15 - Espectáculos, provas e manifestações desportivas, prática de actividades físicas e desportivas e outros divertimentos públicos. Exceptuam-se:
+2.15 – (Revogado.)
 
-a) Os espectáculos de carácter pornográfico ou obsceno, como tal considerados na legislação sobre a matéria;
+2.16 – (Revogado.)
 
-b) As prestações de serviços que consistam em proporcionar a utilização de jogos mecânicos e electrónicos em estabelecimentos abertos ao público, máquinas, flippers, máquinas para jogos de fortuna e azar, jogos de tiro eléctricos, jogos de vídeo, com excepção dos jogos reconhecidos como desportivos.
+2.17 – Alojamento em estabelecimentos do tipo hoteleiro.
 
-2.16 - Gás natural.
+A taxa reduzida aplica-se exclusivamente ao preço do alojamento, incluindo o pequeno-almoço, se não for objeto de faturação separada, sendo equivalente a metade do preço da pensão completa e a três quartos do preço da meia pensão.
 
-2.17 - Alojamento em estabelecimentos do tipo hoteleiro. A taxa reduzida aplica-se exclusivamente ao preço do alojamento, incluindo o pequeno-almoço, se não for objecto de facturação separada, sendo equivalente a metade do preço da pensão completa e a três quartos do preço da meia pensão.
+2.18 – As empreitadas de construção de imóveis de habitações económicas ou de habitações de custos controlados, independentemente do promotor, desde que tal classificação esteja certificada por autoridade competente do ministério da tutela.
 
-2.18 - As empreitadas de construção de imóveis de habitações económicas ou de habitações de custos controlados, independentemente do promotor, desde que tal classificação esteja certificada por autoridade competente do ministério da tutela.
+2.19 – As empreitadas de bens imóveis em que são donos da obra autarquias locais, empresas municipais cujo objeto consista na reabilitação e gestão urbanas detidas integralmente por organismos públicos, associações de municípios, empresas públicas responsáveis pela rede pública de escolas secundárias ou associações e corporações de bombeiros, desde que, em qualquer caso, as referidas obras sejam diretamente contratadas com o empreiteiro
 
-2.19 - As empreitadas de bens imóveis em que são donos da obra autarquias locais, sociedades de reabilitação urbana, associações de municípios, organismos públicos responsáveis pela rede pública de escolas secundárias ou associações e corporações de bombeiros, desde que, em qualquer caso, as referidas obras sejam directamente contratadas com o empreiteiro.
+2.20 – Locação de áreas reservadas em parques de campismo e caravanismo, incluindo os serviços com ela estreitamente ligados.
 
-2.20 - Locação de áreas reservadas em parques de campismo e caravanismo, incluindo os serviços com ela estreitamente ligados.
+2.21 – Portagens nas travessias rodoviárias do Tejo, em Lisboa.
 
-2.21 - Portagens nas travessias rodoviárias do Tejo, em Lisboa.
+2.22 – Prestações de serviços relacionadas com a limpeza das vias públicas, bem como a recolha, armazenamento, transporte, valorização e eliminação de resíduos.
 
-2.22 - Prestações de serviços relacionadas com a limpeza das vias públicas, bem como a recolha, armazenamento, transporte, valorização e eliminação de resíduos.
+2.23 – Empreitadas de reabilitação urbana, tal como definida em diploma específico, realizadas em imóveis ou em espaços públicos localizados em áreas de reabilitação urbana (áreas críticas de recuperação e reconversão urbanística, zonas de intervenção das sociedades de reabilitação urbana e outras) delimitadas nos termos legais, ou no âmbito de operações de requalificação e reabilitação de reconhecido interesse público nacional.
 
-2.23 - Empreitadas de reabilitação urbana, tal como definida no artigo 1.º do Decreto-Lei n.º 104/2004, de 7 de Maio, realizadas em imóveis ou em espaços públicos localizados em áreas de reabilitação urbana (áreas críticas de recuperação e reconversão urbanística, zonas de intervenção das sociedades de reabilitação urbana e outras) delimitadas nos termos legais.
+2.24 – As empreitadas de reabilitação de imóveis que, independentemente da localização, sejam contratadas diretamente para o Fundo Nacional de Reabilitação do Edificado pela sua sociedade gestora, pelo Instituto da Habitação e da Reabilitação Urbana, IP (IHRU, IP), pelo Investimentos Habitacionais da Madeira, EPERAM (IHM), ou pela Direção Regional de Habitação dos Açores, bem como as que sejam realizadas no âmbito de regimes especiais de apoio financeiro ou fiscal à reabilitação de edifícios ou ao abrigo de programas apoiados financeiramente pelo IHRU, IP, pelo IHM ou pela Direção Regional de Habitação dos Açores.
 
-2.24 - As empreitadas de reabilitação de imóveis que, independentemente da localização, sejam realizadas, no âmbito de regimes especiais de apoio, financeiro ou fiscal, à reabilitação de edifícios ou ao abrigo de programas apoiados financeiramente pelo Instituto da Habitação e da Reabilitação Urbana, I. P. (IHRU, I. P.)
+2.25 – As empreitadas de construção de imóveis e os contratos de prestações de serviços com ela conexas cujos promotores sejam cooperativas de habitação e construção, incluindo as realizadas pelas uniões de cooperativas de habitação e construção económica às cooperativas suas associadas no âmbito do exercício das suas atividades estatutárias, desde que as habitações se integrem no âmbito da política social de habitação, designadamente quando respeitem o conceito e os parâmetros de habitação de custos controlados, majorados em 20%, desde que certificadas pelo Instituto Nacional de Habitação.
 
-2.25 - As empreitadas de construção de imóveis e os contratos de prestações de serviços com ela conexas cujos promotores sejam cooperativas de habitação e construção, incluindo as realizadas pelas uniões de cooperativas de habitação e construção económica às cooperativas suas associadas no âmbito do exercício das suas actividades estatutárias, desde que as habitações se integrem no âmbito da política social de habitação, designadamente quando respeitem o conceito e os parâmetros de habitação de custos controlados, majorados em 20 %, desde que certificadas pelo Instituto Nacional de Habitação.
+2.26 – As empreitadas de conservação, reparação e beneficiação dos prédios ou parte dos prédios urbanos habitacionais, propriedade de cooperativas de habitação e construção cedidos aos seus membros em regime de propriedade coletiva, qualquer que seja a respetiva modalidade.
 
-2.26 - As empreitadas de conservação, reparação e beneficiação dos prédios ou parte dos prédios urbanos habitacionais, propriedade de cooperativas de habitação e construção cedidos aos seus membros em regime de propriedade colectiva, qualquer que seja a respectiva modalidade.
+2.27 – As empreitadas de beneficiação, remodelação, renovação, restauro, reparação ou conservação de imóveis ou partes autónomas destes afetos à habitação, com exceção dos trabalhos de limpeza, de manutenção dos espaços verdes e das empreitadas sobre bens imóveis que abranjam a totalidade ou uma parte dos elementos constitutivos de piscinas, saunas, campos de ténis, golfe ou minigolfe ou instalações similares.
 
-2.27 - As empreitadas de beneficiação, remodelação, renovação, restauro, reparação ou conservação de imóveis ou partes autónomas destes afectos à habitação, com excepção dos trabalhos de limpeza, de manutenção dos espaços verdes e das empreitadas sobre bens imóveis que abranjam a totalidade ou uma parte dos elementos constitutivos de piscinas, saunas, campos de ténis, golfe ou minigolfe ou instalações similares.
+A taxa reduzida não abrange os materiais incorporados, salvo se o respetivo valor não exceder 20% do valor global da prestação de serviços.
 
-A taxa reduzida não abrange os materiais incorporados, salvo se o respectivo valor não exceder 20 % do valor global da prestação de serviços.
+2.28 – As prestações de serviços de assistência domiciliária a crianças, idosos, toxicodependentes, doentes ou deficientes, bem como as prestações de serviços de teleassistência a idosos e a doentes crónicos, prestados ao utente final ou a entidades públicas ou privadas.
 
-2.28 - As prestações de serviços de assistência domiciliária a crianças, idosos, toxicodependentes, doentes ou deficientes.
+2.29 – Cadeiras e assentos próprios para o transporte de crianças em veículos automóveis, bem como outros equipamentos de retenção para o mesmo fim.
 
-3 - Bens de produção da agricultura:
+2.30 – Prestações de serviços de locação, manutenção ou reparação de próteses, equipamentos, aparelhos, artefactos e outros bens referidos nas verbas 2.6, 2.8 e 2.9.
 
-3.1 - Adubos, fertilizantes e correctivos de solos.
+2.31 – Serviços de reparação de velocípedes.
 
-3.2 - Animais vivos, exclusiva ou principalmente destinados ao trabalho agrícola, ao abate ou à reprodução.
+2.32 – Entradas em espetáculos de canto, dança, música, teatro, cinema, circo, entradas em exposições, entradas em jardins zoológicos, botânicos e aquários públicos, desde que não beneficiem da isenção prevista no n.º 13 do artigo 9.º do Código do IVA, excetuando -se as entradas em espetáculos de caráter pornográfico ou obsceno, como tal considerados na legislação sobre a matéria.
 
-3.3 - Farinhas, resíduos e desperdícios das indústrias alimentares e quaisquer outros produtos próprios para a alimentação de gado e de outros animais, incluindo os peixes de viveiro, destinados a alimentação humana.
+2.33 - Componente fixa das tarifas de acesso às redes nos fornecimentos de eletricidade, correspondentes a uma potência contratada que não ultrapasse 3,45 kVA, e nos fornecimentos de gás natural, correspondentes a consumos em baixa pressão que não ultrapassem os 10.000 m3 anuais.
 
-3.4 - Produtos fitofarmacêuticos.
+2.34 – As prestações de serviços que consistam em proporcionar a visita, guiada ou não, a edifícios classificados de interesse nacional, público ou municipal e a museus que cumpram os requisitos previstos no artigo 3.º da Lei n.º 47/2004, de 19 de agosto, com exclusão dos fins lucrativos, e que não beneficiem da isenção prevista no n.º 13 do artigo 9.º do Código do IVA.
 
-3.5 - Sementes, bolbos e propágulos.
+2.35 – Águas residuais tratadas.
 
-3.6 - Forragens e palha.
+2.36 – As prestações de serviços de reparações de aparelhos domésticos.
 
-3.7 - Plantas vivas, de espécies florestais ou frutíferas.
+2.37 – Entrega e instalação de painéis solares térmicos e fotovoltaicos.
 
-3.8 - Bagaço de azeitona e de outras sementes oleaginosas, grainha e folhelho de uvas.
+3 – Bens utilizados normalmente no âmbito das atividades de produção agrícola e aquícola:
 
-3.9 - Sulfato cúprico, sulfato férrico e sulfato duplo de cobre e de ferro.
+3.1 – Adubos, fertilizantes e corretivos de solos.
 
-3.10 - Enxofre sublimado.
+3.2 – Animais vivos, exclusiva ou principalmente destinados ao trabalho agrícola, ao abate ou à reprodução.
 
-3.11 - Ráfia natural.
+3.3 – Farinhas, cereais e sementes, incluindo misturas, resíduos e desperdícios das indústrias alimentares e quaisquer outros produtos próprios para alimentação de gado, de aves e outros animais, referenciados no Codex Alimentarius, independentemente da raça e funcionalidade em vida, incluindo os peixes de viveiro, destinados à alimentação humana.
 
-4 - Prestações de serviços silvícolas:
+3.4 – Produtos fitofarmacêuticos.
 
-4.1 - Prestações de serviços de limpeza e de intervenção cultural nos povoamentos, realizadas em explorações agrícolas e silvícolas.
+3.5 – Sementes, bolbos e propágulos.
 
-Lista II
+3.6 – Forragens e palha;
+
+3.7 – Plantas vivas de espécies florestais, frutíferas e algas.
+
+3.8 – Bagaço de azeitona e de outras sementes oleaginosas, grainha e folhelho de uvas.
+
+3.9 – Sulfato cúprico, sulfato férrico e sulfato duplo de cobre e de ferro.
+
+3.10 – Enxofre sublimado.
+
+3.11 – (Revogado.)
+
+4 – Prestações de serviços normalmente utilizados no âmbito das atividades de produção agrícola e aquícola listados na verba 5:
+
+4.1 – Prestações de serviços de limpeza e de intervenção cultural nos povoamentos e habitats, realizadas no âmbito da agricultura, da gestão da floresta e da prevenção de incêndios.
+
+4.2 – Prestações de serviços que contribuem para a produção agrícola e aquícola, designadamente as seguintes:
+
+a) As operações de sementeira, plantio, colheita, debulha, enfardação, ceifa, recolha e transporte;
+
+b) As operações de embalagem e de acondicionamento, tais como a secagem, limpeza, trituração, desinfeção e ensilagem de produtos agrícolas;
+
+c) O armazenamento de produtos agrícolas;
+
+d) A guarda, criação e engorda de animais;
+
+e) A locação, para fins agrícolas, dos meios normalmente utilizados nas explorações agrícolas e silvícolas;
+
+f) A assistência técnica;
+
+g) A destruição de plantas e animais nocivos e o tratamento de plantas e de terrenos por pulverização;
+
+h) A exploração de instalações de irrigação e de drenagem;
+
+i) A poda de árvores, corte de madeira e outras operações silvícolas.
+
+5. – As transmissões de bens e prestações de serviços efetuadas no âmbito das seguintes atividades de produção agrícola:
+
+5.1. – Cultura propriamente dita:
+
+5.1.1. – Agricultura em geral, incluindo a viticultura;
+
+5.1.2. – Fruticultura (incluindo a oleicultura) e horticultura floral e ornamental, mesmo em estufas;
+
+5.1.3. – Produção de cogumelos, de especiarias, de sementes e de material de propagação vegetativa; exploração de viveiros.
+
+5.2. – Criação de animais conexa com a exploração do solo ou em que este tenha caráter essencial:
+
+5.2.1. – Criação de animais;
+
+5.2.2. – Avicultura;
+
+5.2.3. – Cunicultura;
+
+5.2.4. – Sericicultura;
+
+5.2.5. – Helicicultura;
+
+5.2.6. – Culturas aquícolas e piscícolas;
+
+5.2.7. – Canicultura;
+
+5.2.8. – (Revogada.)
+
+5.2.9. – Criação de animais para experiências de laboratório;
+
+5.3. – Apicultura;
+
+5.4. – Silvicultura.
+
+5.5. – São igualmente consideradas atividades de produção agrícola as atividades de transformação efetuadas por um produtor agrícola sobre os produtos provenientes, essencialmente, da respetiva produção agrícola com os meios normalmente utilizados nas explorações agrícolas e silvícolas.
+
+LISTA II
 
 Bens e serviços sujeitos a taxa intermédia
 
 1 - Produtos para alimentação humana:
 
-1.1 - Conservas de carne e miudezas comestíveis.
+1.1 (Revogado.)
 
-1.2 - Conservas de peixes e de moluscos:
+1.2 – Conservas de peixes e de moluscos:
 
-1.2.1 - Conservas de moluscos, com excepção das ostras.
+1.2.1 – Conservas de moluscos.
 
-1.3 - Frutas e frutos:
+1.3 – (Revogado.)
 
-1.3.1 - Conservas de frutas ou frutos, designadamente em molhos, salmoura ou calda e suas compotas, geleias, marmeladas ou pastas;
+1.3.1 – (Revogado.)
 
-1.3.2 - Frutas e frutos secos, com ou sem casca.
+1.3.2 – (Revogado.)
 
-1.4 - Produtos hortícolas:
+1.4 – (Revogado.)
 
-1.4.1 - Conservas de produtos hortícolas, designadamente em molhos, vinagre ou salmoura e suas compotas.
+1.4.1 – (Revogado.)
 
-1.5 - Gorduras e óleos comestíveis:
+1.5 – (Revogado.)
 
-1.5.1 - Óleos directamente comestíveis e suas misturas (óleos alimentares);
+1.5.1 – (Revogado.)
 
-1.5.2 - Margarinas de origem animal e vegetal.
+1.5.2 – (Revogado.)
 
-1.6 - Café verde ou cru, torrado, em grão ou em pó, seus sucedâneos e misturas.
+1.6 – (Revogado.)
 
-1.7 - Aperitivos à base de produtos hortícolas e sementes.
+1.7 – (Revogado.)
 
-1.8 - Produtos preparados à base de carne, peixe, legumes ou produtos hortícolas, massas recheadas, pizzas, sandes e sopas, ainda que apresentadas no estado de congelamento ou pré-congelamento e refeições prontas a consumir, nos regimes de pronto a comer e levar ou com entrega ao domicílio.
+1.8 – Refeições prontas a consumir, nos regimes de pronto a comer e levar ou com entrega ao domicílio.
 
-1.9 - Aperitivos ou snacks à base de estrudidos de milho e trigo, à base de milho moído e frito ou de fécula de batata, em embalagens individuais.
+1.9 – (Revogado.)
 
-1.10 - Vinhos comuns.
+1.10 – Vinhos comuns.
+
+1.11 – Águas de nascente, minerais, medicinais e de mesa, águas gaseificadas ou adicionadas de gás carbónico, com exceção das águas adicionadas de outras substâncias.
+
+1.12 – Flocos prensados simples de cereais e leguminosas sem adições de açúcar.
 
 2 - Outros:
 
-2.1 - Flores de corte, folhagem para ornamentação e composições florais decorativas. Exceptuam-se as flores e folhagens secas e as secas tingidas.
+2.1 – (Revogado.)
 
-2.2 - Plantas ornamentais.
+2.2 – (Revogado.)
 
-2.3 - Petróleo, gasóleo e gasóleo de aquecimento, coloridos e marcados, e fuelóleo e respectivas misturas.
+2.3 – Petróleo e gasóleo, coloridos e marcados, comercializados nas condições e para as finalidades legalmente definidas, e fuelóleo e respetivas misturas.
 
-2.4 - Aparelhos, máquinas e outros equipamentos exclusiva ou principalmente destinados a:
+2.4 – (Revogado.)
 
-a) Captação e aproveitamento de energia solar, eólica e geotérmica;
+2.5 – Utensílios e alfaias agrícolas, silos móveis, motocultivadores, motobombas, eletrobombas, tratores agrícolas, como tal classificados nos respetivos livretes, e outras máquinas e aparelhos exclusiva ou principalmente destinados à agricultura, pecuária ou silvicultura.
 
-b) Captação e aproveitamento de outras formas alternativas de energia;
+2.6 – (Revogado.)
 
-c) Produção de energia a partir da incineração ou transformação de detritos, lixo e outros resíduos;
+2.7 – Instrumentos musicais.
 
-d) Prospecção e pesquisa de petróleo e ou desenvolvimento da descoberta de petróleo e gás natural;
+2.8 – Fornecimento de eletricidade para consumo, com exclusão das suas componentes fixas, relativamente a uma potência contratada que não ultrapasse 6,90 kVA, na parte que não exceda:
 
-e) Medição e controlo para evitar ou reduzir as diversas formas de poluição.
+a) 100 kWh por período de 30 dias;
 
-2.5 - Utensílios e alfaias agrícolas, silos móveis, motocultivadores, motobombas, electrobombas, tractores agrícolas, como tal classificados nos respectivos livretes, e outras máquinas e aparelhos exclusiva ou principalmente destinados à agricultura, pecuária ou silvicultura.
+b) 150 kWh por período de 30 dias, quando adquirida para consumo de famílias numerosas, considerando -se como tais os agregados familiares constituídos por cinco ou mais pessoas.
+
+As regras a que deve obedecer a aplicação da verba, nomeadamente no que respeita à eletricidade adquirida para consumo de famílias numerosas, ao seu apuramento em tarifas multi- -horárias ou à definição das regras aplicáveis ao cálculo da proporção dos limites a que se referem as alíneas a) e b) para os casos em que se verifiquem períodos inferiores ou superiores a 30 dias, são determinadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia.
 
 3 - Prestações de serviços:
 
-3.1 - Prestações de serviços de alimentação e bebidas.
+3.1 - Prestações de serviços de alimentação e bebidas, com exclusão das bebidas alcoólicas, refrigerantes, sumos, néctares e águas gaseificadas ou adicionadas de gás carbónico ou outras substâncias.
+
+Quando o serviço incorpore elementos sujeitos a taxas distintas para o qual é fixado um preço único, o valor tributável deve ser repartido pelas várias taxas, tendo por base a relação proporcional entre o preço de cada elemento da operação e o preço total que seria aplicado de acordo com a tabela de preços ou proporcionalmente ao valor normal dos serviços que compõem a operação. Não sendo efetuada aquela repartição, é aplicável a taxa mais elevada à totalidade do serviço.
+
+> Nota: [Artigo 330.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina a seguinte produção de efeitos em matéria fiscal: o aditamento das verbas 1.13, 2.36 e 2.37 à lista I produz efeitos a partir de 1 de julho de 2022; e o aditamento da verba 2.37 cessa a sua vigência em 30 de junho de 2025.
+
+> Alterado pelo/a Artigo 287.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662)
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2020 - Diário da República n.º 187/2020, Série I de 2020-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2020-143616729), em vigor a partir de 2020-12-01
 

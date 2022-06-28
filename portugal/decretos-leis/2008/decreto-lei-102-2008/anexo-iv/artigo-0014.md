@@ -46,6 +46,12 @@ v) As transmissões de bens e as prestações de serviços destinadas às força
 
 x) As transmissões de bens efetuadas ao sujeito passivo que facilitar a sua transmissão dentro da União Europeia nas situações abrangidas pelo n.º 10 do artigo 3.º
 
+z) As transmissões de bens e as prestações de serviços efetuadas à Comissão Europeia ou a agências ou organismos estabelecidos ao abrigo do direito da União Europeia, para o exercício das funções que lhes foram legalmente atribuídas para dar resposta à pandemia da doença COVID-19;
+
+aa) As transmissões de bens e as prestações de serviços efetuadas no âmbito da política comum de segurança e defesa da União Europeia às forças armadas de outros Estados-Membros, para uso dessas forças armadas ou do elemento civil que as acompanha ou para o aprovisionamento das suas messes ou cantinas, quando as referidas forças se encontrem afetas a um esforço de defesa realizado para a execução de uma atividade da União Europeia;
+
+bb) As transmissões de bens e as prestações de serviços efetuadas no âmbito da política comum de segurança e defesa da União Europeia destinadas às forças armadas de qualquer outro Estado-Membro, que não seja o Estado-Membro para o qual os bens são expedidos ou os serviços prestados, para uso dessas forças armadas ou do elemento civil que as acompanha ou para o aprovisionamento das suas messes ou cantinas, quando as referidas forças se encontrem afetas a um esforço de defesa realizado para a execução de uma atividade da União Europeia.
+
 2 - As isenções referidas nas alíneas d), e) e h) do número anterior, no que se refere às transmissões de bebidas, efectivam-se através do exercício do direito à dedução ou da restituição do imposto, não se considerando, para o efeito, o disposto na alínea d) do n.º 1 do artigo 21.º
 
 3 - Para efeitos do estabelecido neste Código, entende-se por bens de abastecimento:
@@ -59,6 +65,14 @@ c) Os produtos acessórios destinados à preparação, tratamento e conservaçã
 4 - Para efeitos do presente artigo, é assimilado ao transporte de pessoas provenientes ou com destino ao estrangeiro o de pessoas com proveniência ou com destino às Regiões Autónomas e ainda o transporte de pessoas entre as ilhas das mesmas Regiões.
 
 5 - As isenções das alíneas d) e f) do n.º 1 não se aplicam às operações aí referidas quando se destinem ou respeitem a barcos desportivos ou de recreio.
+
+6 - A isenção referida na alínea z) do n.º 1 não é aplicável quando os bens ou serviços adquiridos sejam utilizados, imediatamente ou numa data posterior, para a realização de operações tributáveis, efetuadas a título oneroso, por parte da Comissão Europeia ou das agências ou organismos aí referidos.
+
+7 - A Comissão Europeia ou a agência ou organismo em causa informam a Autoridade Tributária e Aduaneira do facto a que se reporta o número anterior, ficando a transmissão desses bens ou a prestação desses serviços sujeita a IVA nas condições aplicáveis à data em que se verificou aquela utilização.
+
+> Nota: [Artigo 290.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina que a isenção introduzida na alínea z) do n.º 1 do presente artigo produz efeitos desde 1 de janeiro de 2021 e que alterações introduzidas nas alíneas aa) e bb) do mesmo número aplicam-se a partir de 1 de julho de 2022.
+
+> Alterado pelo/a Artigo 290.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
 
