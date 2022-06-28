@@ -12,7 +12,9 @@ c) O valor global das aquisições, líquido do IVA devido ou pago nos Estados m
 
 3 - Os sujeitos passivos abrangidos pelo disposto no n.º 1 podem optar pela aplicação do regime de tributação previsto no artigo 1.º, devendo permanecer no regime de sujeição durante um período de dois anos.
 
-4 - Não obstante o disposto no artigo 1.º, não estão sujeitas a imposto as aquisições intracomunitárias de bens cuja transmissão no território nacional seja isenta de imposto nos termos das alíneas d) a m) e v) do n.º 1 do artigo 14.º do Código do IVA.
+4 - Não obstante o disposto no artigo 1.º, não estão sujeitas a imposto as aquisições intracomunitárias de bens cuja transmissão no território nacional seja isenta de imposto nos termos das alíneas d) a m), v) e z) a bb) do n.º 1 do artigo 14.º do Código do IVA.
+
+> Alterado pelo/a Artigo 290.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
