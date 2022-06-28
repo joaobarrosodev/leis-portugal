@@ -8,6 +8,8 @@
 
 4 - Não obstante o disposto no número anterior, as prestações de serviços de transporte entre o continente e as Regiões Autónomas dos Açores e da Madeira e vice-versa são consideradas, para efeitos do presente diploma, como tributáveis no local do estabelecimento estável a partir do qual são efetuadas.
 
+> Revogado pelo/a Artigo 329.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 63-A/2015 - Diário da República n.º 125/2015, 2º Suplemento, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-a-2015-67641518), em vigor a partir de 2015-07-01
 
 > Alterado pelo/a Artigo 183.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
