@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-11-26 | Decreto-Lei n.º 296/2001 |
 | 2004-01-01 | Lei n.º 107-B/2003 |
 | 2016-08-02 | Decreto-Lei n.º 41/2016 |
+| 2022-06-28 | Lei n.º 12/2022 |
