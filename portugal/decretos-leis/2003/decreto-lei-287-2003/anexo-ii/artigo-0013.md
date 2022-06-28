@@ -4,9 +4,9 @@ a) O valor da propriedade, separada do usufruto, uso ou habitação vitalícios,
 
 (ver documento original)
 
-Se o usufruto, uso ou habitação forem temporários, deduzem-se ao valor da propriedade plena 10 % por cada período indivisível de cinco anos, conforme o tempo por que esses direitos ainda devam durar, não podendo, porém, a dedução exceder a que se faria no caso de serem vitalícios;
+Se o usufruto, uso ou habitação ou direito real de habitação duradoura forem temporários, deduzem-se ao valor da propriedade plena 10 % por cada período indivisível de cinco anos, conforme o tempo por que esses direitos ainda devam durar, não podendo, porém, a dedução exceder a que se faria no caso de serem vitalícios;
 
-b) O valor atual do usufruto obtém-se descontando ao valor da propriedade plena o valor da propriedade, calculado nos termos da regra antecedente, sendo o valor atual do uso e habitação igual a esse valor do usufruto, quando os direitos sejam renunciados, e a esse valor menos 30 %, nos demais casos e no direito real de habitação duradoura, o valor atual, no momento da constituição deste direito, corresponde sempre ao valor constante no contrato, pago pelo morador a título de caução;
+b) O valor atual do usufruto e do direito real de habitação duradoura, neste último caso apenas quando haja lugar à sua renúncia ou transmissão, obtém-se descontando ao valor da propriedade plena o valor da propriedade, calculado nos termos da regra antecedente, sendo o valor atual do uso e habitação igual a esse valor do usufruto, quando os direitos sejam renunciados, e a esse valor menos 30 %, nos demais casos;
 
 c) O valor da pensão ou renda vitalícia determina-se aplicando ao produto da pensão ou renda anual por 20 as percentagens indicadas na alínea a), conforme a idade da pessoa ou pessoas de cuja vida dependa a subsistência da pensão ou renda e, se for temporária, o seu valor actual determina-se multiplicando seis décimas partes da pensão ou renda anual pelo número de anos por que deva durar, não podendo, porém, esse valor exceder o que a pensão ou renda teria se fosse vitalícia;
 
@@ -23,6 +23,8 @@ h) O valor patrimonial tributário da propriedade do solo, quando o direito de s
 i) O valor actual do direito de superfície temporário obtém-se descontando ao valor da propriedade plena o valor da propriedade do solo, calculado nos termos da alínea anterior;
 
 j) O valor do terreno de prédio rústico sujeito a direito de superfície será o correspondente a 20% do valor patrimonial tributário.
+
+> Alterado pelo/a Artigo 303.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 353.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

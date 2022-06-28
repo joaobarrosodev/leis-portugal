@@ -18,7 +18,7 @@ d) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
 
 2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) do número anterior apenas quando estiver em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
 
-3 - Quando, relativamente às aquisições a que se referem as alíneas a) e b) do n.º 1, o valor sobre que incide o imposto for superior a (euro) 92 407, é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
+3 - Quando, relativamente às aquisições a que se referem as alíneas a) e b) do n.º 1, o valor sobre que incide o imposto for superior a 93 331 (euro), é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
 
 4 - A taxa é sempre de 10 %, não se aplicando qualquer isenção ou redução sempre que o adquirente:
 
@@ -28,15 +28,17 @@ b) Seja uma entidade dominada ou controlada, direta ou indiretamente, por entida
 
 5 - Nos casos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, a taxa aplicável aos montantes referidos na regra 18.ª do n.º 4 do artigo 12.º é a que corresponder à totalidade do preço acordado no contrato, não lhe sendo aplicável a taxa referida na alínea a) do n.º 1.
 
-6 - Para efeitos das alíneas a) e b) do n.º 1, na transmissão de partes de prédio aplicam-se as seguintes regras:
+6 - Para efeitos das alíneas a) e b) do n.º 1, na transmissão de partes de prédio, de figuras parcelares do direito de propriedade e da propriedade separada dessas figuras parcelares elencadas no artigo 13.º, aplicam-se as seguintes regras:
 
 a) Se no mesmo acto se transmitir a totalidade do prédio, a cada valor aplica-se a taxa correspondente à totalidade da transmissão;
 
-b) Se no acto não se transmitir a totalidade do prédio, ao valor tributável aplica-se a taxa correspondente ao valor global do prédio tendo em consideração a parte transmitida.
+b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem figuras parcelares do direito de propriedade, ou da propriedade separada dessas figuras parcelares, ao valor tributável aplica-se a taxa correspondente ao valor global do prédio tendo em consideração a parte ou o direito transmitidos.
 
 7 - O disposto no n.º 4 não se aplica quando o adquirente seja pessoa singular.
 
 8 - Para efeitos da alínea b) do n.º 4, considera-se haver uma situação de domínio ou controlo quando se verifique uma relação de domínio nos termos estabelecidos no artigo 486.º do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro.
+
+> Alterado pelo/a Artigo 303.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 394.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
