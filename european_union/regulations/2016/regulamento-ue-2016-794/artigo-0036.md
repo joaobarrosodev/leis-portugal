@@ -1,0 +1,7 @@
+###### Artigo 36.º — Direito de acesso do titular dos dados
+
+3. O titular de dados que pretenda, nos termos do artigo 80.º do Regulamento (UE) 2018/1725, exercer o direito de acesso a dados pessoais que lhe digam respeito pode apresentar um pedido nesse sentido à autoridade designada para o efeito no Estado-Membro da sua escolha ou à Europol. Se o pedido for apresentado a essa autoridade, esta remete o pedido à Europol sem atraso indevido no prazo de um mês a contar da sua receção.
+
+4. A Europol acusa a receção do pedido apresentado nos termos do n.º 3. A Europol responde ao pedido da autoridade nacional sem demora indevida e, em qualquer caso, no prazo de três meses a contar da receção.
+
+5. A Europol consulta as autoridades competentes dos Estados-Membros, nas condições previstas no artigo 7.º, n.º 5, e o fornecedor dos dados em causa no que diz respeito à decisão a tomar. A decisão sobre o acesso aos dados pessoais está subordinada à cooperação estreita entre a Europol e os Estados-Membros e o fornecedor dos dados diretamente relacionados com o acesso do titular dos dados a tais dados. Se um Estado-Membro ou o fornecedor de dados se opuser à resposta proposta pela Europol, notifica esta última dos motivos da sua objeção de acordo com o n.º 6 do presente artigo. A Europol tem na máxima conta essa objeção. A Europol notifica seguidamente as autoridades competentes interessadas da sua decisão, nas condições previstas no artigo 7.º, n.º 5, bem como o fornecedor de dados.

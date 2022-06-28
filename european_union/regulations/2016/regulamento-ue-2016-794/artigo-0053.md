@@ -1,0 +1,5 @@
+###### Artigo 53.º — Disposições gerais
+
+1. O Estatuto dos Funcionários e o Regime Aplicável aos Outros Agentes, bem como as regras adotadas por acordo entre as instituições da União para efeitos da aplicação dessas disposições, aplicam-se ao pessoal da Europol, com exceção do pessoal que em 1 de maio de 2017 esteja sujeito a contratos celebrados pela Europol, em conformidade com a Convenção Europol, sem prejuízo do disposto no artigo 73.º, n.º 4, do presente regulamento. Tais contratos continuam a reger-se pelo Ato do Conselho de 3 de dezembro de 1998.
+
+2. O pessoal da Europol é constituído por agentes temporários e/ou agentes contratuais. O Conselho de Administração é informado anualmente dos casos em que o diretor-executivo tenciona celebrar contratos de duração indeterminada. O Conselho de Administração decide quais os lugares temporários previstos no quadro do pessoal que só podem ser preenchidos por pessoal proveniente das autoridades competentes dos Estados-Membros. O pessoal recrutado para preencher esses lugares é composto por agentes temporários aos quais só podem ser concedidos contratos a termo, renováveis uma única vez, por um período determinado.

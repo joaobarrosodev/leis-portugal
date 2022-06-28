@@ -1,0 +1,7 @@
+###### Artigo 68.º — Avaliação e reexame
+
+1. Até 29 de junho de 2027 e, posteriormente, de cinco em cinco anos, a Comissão efetua uma avaliação, em particular, do impacto, da eficácia e da eficiência da Europol e das suas práticas de trabalho. Essa avaliação pode examinar, em particular, a eventual necessidade de alterar a estrutura, o funcionamento, o âmbito de ação e as atribuições da Europol, bem como a incidência financeira de qualquer alteração.
+
+2. A Comissão apresenta o relatório de avaliação ao Conselho de Administração, que apresenta as suas observações no prazo de três meses a contar da sua receção. A Comissão apresenta o relatório final de avaliação, juntamente com as suas conclusões e as observações do Conselho de Administração num anexo, ao Parlamento Europeu, ao Conselho, aos parlamentos nacionais e ao Conselho de Administração. Quando se justificar, os principais resultados da avaliação são tornados públicos.
+
+3. Até 29 de junho de 2025, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório em que avalie e analise o impacto operacional do exercício das funções previstas no presente regulamento, em particular no artigo 4.º, n.º 1, alínea t), no artigo 18.º, n.º 2, alínea e), no artigo 18.º, n.º 6-A, e nos artigos 18.º-A, 26.º, 26.º-A e 26.º-B, tendo em conta os objetivos da Europol. O relatório avalia o impacto do exercício dessas funções nos direitos e liberdades fundamentais consagrados na Carta dos Direitos Fundamentais. Apresenta igualmente uma análise custo-benefício do alargamento das funções da Europol.
