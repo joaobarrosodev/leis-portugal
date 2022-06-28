@@ -42,7 +42,13 @@ t) As aquisições onerosas ou a título gratuito de imóveis por entidades púb
 
 u) A constituição de garantias a favor do Estado ou das instituições de segurança social, no âmbito da aplicação do artigo 196.º do Código de Procedimento e de Processo Tributário e do Decreto-Lei n.º 42/2001, de 9 de fevereiro.
 
-2 - O disposto nas alíneas g) e h) do n.º 1 não se aplica quando qualquer dos intervenientes não tenha sede ou direcção efectiva no território nacional, com excepção das situações em que o credor tenha sede ou direcção efectiva noutro Estado membro da União Europeia ou num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, caso em que subsiste o direito à isenção, salvo se o credor tiver previamente realizado os financiamentos previstos nas alíneas g) e h) do n.º 1 através de operações realizadas com instituições de crédito ou sociedades financeiras sediadas no estrangeiro ou com filiais ou sucursais no estrangeiro de instituições de crédito ou sociedades financeiras sediadas no território nacional.
+v) As apólices de seguros de crédito à exportação, incluindo os seguros de crédito financeiros e os seguros caução na ordem externa, concedidos com ou sem garantia do Estado, desde que, em qualquer dos casos, o imposto constitua encargo do exportador e o mesmo esteja a atuar no âmbito da sua atividade de exportação;
+
+w) As garantias das obrigações, sob a forma de garantias bancárias na ordem externa ou de seguros caução na ordem externa, desde que, em qualquer dos casos, o imposto constitua encargo do exportador e o mesmo esteja a atuar no âmbito da sua atividade de exportação;
+
+x) As garantias prestadas pelo Estado, direta ou indiretamente, no âmbito de instrumentos de direito internacional ou no âmbito das apólices de seguros referidas nas alíneas v) e w), emitidas, no caso das apólices de seguros, nos termos do artigo 15.º e seguintes do Decreto-Lei n.º 183/88, de 24 de maio, na sua redação atual.
+
+2 - O disposto nas alíneas g) e h) do n.º 1 não se aplica quando qualquer dos intervenientes não tenha sede ou direção efetiva no território nacional, com exceção das situações em que o credor ou o devedor tenha sede ou direção efetiva noutro Estado-Membro da União Europeia ou num Estado em relação ao qual vigore uma convenção para evitar a dupla tributação sobre o rendimento e o capital acordada com Portugal, caso em que subsiste o direito à isenção, salvo se o credor tiver previamente realizado os financiamentos previstos nas alíneas g) e h) do n.º 1 através de operações realizadas com instituições de crédito ou sociedades financeiras sediadas no estrangeiro ou com filiais ou sucursais no estrangeiro de instituições de crédito ou sociedades financeiras sediadas no território nacional.
 
 3 - O disposto nas alíneas g), h) e i) do n.º 1 não se aplica quando qualquer das sociedades intervenientes ou o sócio, respetivamente, seja entidade domiciliada em território sujeito a regime fiscal privilegiado, a definir por portaria do membro do Governo responsável pela área das finanças.
 
@@ -55,6 +61,8 @@ u) A constituição de garantias a favor do Estado ou das instituições de segu
 7 - O disposto na alínea e) do n.º 1 apenas se aplica às garantias e operações financeiras diretamente destinadas à concessão de crédito, no âmbito da atividade exercida pelas instituições e entidades referidas naquela alínea.
 
 8 - Sem prejuízo do estabelecido nos n.os 2 e 3, para efeitos do disposto na alínea h) do n.º 1, existe relação de domínio ou grupo, quando uma sociedade, dita dominante, detém, há mais de um ano, direta ou indiretamente, pelo menos, 75 % do capital de outra ou outras sociedades ditas dominadas, desde que tal participação lhe confira mais de 50 % dos direitos de voto.
+
+> Alterado pelo/a Artigo 292.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 

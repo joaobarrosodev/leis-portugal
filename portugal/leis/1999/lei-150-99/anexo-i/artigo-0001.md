@@ -26,7 +26,7 @@ g) Aquisição derivada de invalidade, distrate, renúncia ou desistência, reso
 
 a) O abono de família em dívida à morte do titular, os créditos provenientes de seguros de vida e as pensões e subsídios atribuídos, ainda que a título de subsídio por morte, por sistemas de segurança social;
 
-b) De valores aplicados em fundos de poupança-reforma, fundos de poupança-educação, fundos de poupança-reforma-educação, fundos de poupança-ações, fundos de pensões, fundos de investimento mobiliário e imobiliário ou sociedades de investimento mobiliário e imobiliário;
+b) De valores aplicados em fundos de poupança-reforma, fundos de poupança-educação, fundos de poupança-reforma-educação, fundos de poupança-ações ou fundos de pensões;
 
 c) Donativos efectuados nos termos da Lei do Mecenato;
 
@@ -41,6 +41,8 @@ f) Bens de uso pessoal ou doméstico.
 7 - Os valores e dinheiro depositados em contas conjuntas, guardados em cofres de aluguer ou confiados a qualquer pessoa ou entidade, consideram-se pertencentes em partes iguais aos respectivos titulares, salvo prova em contrário, tanto da Fazenda Nacional como dos interessados.
 
 8 - O disposto no n.º 2 não se aplica às situações previstas na verba n.º 11.2 da Tabela Geral.
+
+> Alterado pelo/a Artigo 292.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2015 - Diário da República n.º 8/2015, Série I de 2015-01-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2015-66145328), produz efeitos a partir de 2015-07-01
 

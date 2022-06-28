@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Isenções subjectivas
 
-São isentos de imposto do selo, quando este constitua seu encargo:
+1 - São isentos de imposto do selo, quando este constitua seu encargo:
 
 a) O Estado, as Regiões Autónomas, as autarquias locais e as suas associações e federações de direito público e quaisquer dos seus serviços, estabelecimentos e organismos, ainda que personalizados, compreendidos os institutos públicos, que não tenham carácter empresarial;
 
@@ -11,6 +11,10 @@ c) As pessoas coletivas com estatuto de utilidade pública;
 d) As instituições particulares de solidariedade social e entidades a estas legalmente equiparadas;
 
 e) O cônjuge ou unido de facto, descendentes e ascendentes, nas transmissões gratuitas sujeitas à verba 1.2 da tabela geral de que são beneficiários.
+
+2 - A isenção referida no número anterior não é aplicável às instituições de crédito, sociedades financeiras, empresas de seguros e resseguros ou a outras entidades a elas legalmente equiparadas.
+
+> Alterado pelo/a Artigo 292.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), em vigor a partir de 2021-07-01
 
