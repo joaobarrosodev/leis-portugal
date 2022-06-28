@@ -1,6 +1,6 @@
 ###### Artigo 36.º-A — Regime aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de janeiro de 2015
 
-1 - Os rendimentos das entidades licenciadas para operar na Zona Franca da Madeira a partir de 1 de janeiro de 2015 e até 31 de dezembro de 2021 são tributados em IRC, até 31 de dezembro de 2027, à taxa de 5 %, nos seguintes termos:
+1 - Os rendimentos das entidades licenciadas para operar na Zona Franca da Madeira a partir de 1 de janeiro de 2015 e até 31 de dezembro de 2023 são tributados em IRC, até 31 de dezembro de 2027, à taxa de 5 % nos seguintes termos:
 
 a) As entidades licenciadas no âmbito da zona franca industrial relativamente aos rendimentos derivados do exercício das atividades de natureza industrial, previstas no n.º 1 e qualificadas nos termos dos n.os 2 e 3 do artigo 4.º do Decreto Regulamentar n.º 53/82, de 23 de agosto, e, bem assim, das atividades acessórias ou complementares daquela;
 
@@ -62,7 +62,7 @@ d) Contribuam para a melhoria das condições ambientais;
 
 e) Criem, pelo menos, 15 postos de trabalho, que devem ser mantidos durante um período mínimo de cinco anos.
 
-7 - As entidades licenciadas na Zona Franca da Madeira, a partir de 1 de janeiro de 2015 e até 31 de dezembro de 2021, podem, designadamente, exercer as seguintes atividades económicas relacionadas com:
+7 - As entidades licenciadas na Zona Franca da Madeira, a partir de 1 de janeiro de 2015 e até 31 de dezembro de 2023, podem, designadamente, exercer as seguintes atividades económicas relacionadas com:
 
 a) Indústrias transformadoras (NACE Rev. 2, secção C);
 
@@ -117,6 +117,8 @@ b) Não gozam da isenção prevista no número anterior os sócios ou acionistas
 17 - Para efeitos do n.º 3, consideram-se gerados, suportados ou realizados na Região Autónoma da Madeira os rendimentos e ganhos, bem como os gastos e perdas, imputáveis à atividade realizada pela entidade licenciada através de uma estrutura empresarial adequada localizada na Região Autónoma da Madeira.
 
 18 - O disposto no n.º 5 é aplicável, com as devidas adaptações, à criação de postos de trabalho prevista nos n.os 2 e 6 do presente artigo.
+
+> Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28, produz efeitos a partir de 2022-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 21/2021 - Diário da República n.º 76/2021, Série I de 2021-04-20](https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414), em vigor a partir de 2021-04-21, produz efeitos a partir de 2021-01-01
 

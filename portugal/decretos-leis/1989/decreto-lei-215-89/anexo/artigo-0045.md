@@ -26,6 +26,18 @@ d) Redução a metade das taxas devidas pela avaliação do estado de conservaç
 
 7 - O regime previsto no presente artigo não é cumulativo com outros benefícios fiscais de idêntica natureza, não prejudicando, porém, a opção por outro mais favorável.
 
+8 - A isenção prevista na alínea c) do n.º 2 fica sem efeito se:
+
+a) Aos imóveis for dado destino diferente daquele em que assentou o benefício, no prazo de seis anos a contar da data da transmissão; ou
+
+b) Os imóveis não forem afetos a habitação própria e permanente no prazo de seis meses a contar da data da transmissão; ou
+
+c) Os imóveis não forem objeto da celebração de um contrato de arrendamento para habitação permanente no prazo de um ano a contar da data da transmissão.
+
+9 - No caso de a isenção ficar sem efeito, nos termos do disposto no número anterior, o sujeito passivo deve solicitar à Autoridade Tributária e Aduaneira a liquidação do respetivo imposto, no prazo de 30 dias, através de declaração de modelo oficial.
+
+> Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
+
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-05

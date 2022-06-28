@@ -46,13 +46,15 @@ b) Acompanhado de documento emitido pelas autoridades competentes do respetivo E
 
 9 - Para efeitos da contagem do prazo referido no número anterior, considera-se que o mesmo se suspende sempre que o procedimento estiver parado por motivo imputável ao requerente.
 
-10 - No caso de rendimentos decorrentes de unidades de participação adquiridas em mercado secundário, o adquirente deve comunicar à entidade registadora ou depositária, ou, na ausência destas, à entidade responsável pela gestão ou ao organismo de investimento coletivo sob a forma societária, a data e o valor de aquisição.
+10 - No caso de rendimentos decorrentes de unidades de participação adquiridas em mercado secundário ou adquiridas a título gratuito, o adquirente deve comunicar à entidade registadora ou depositária, ou, na ausência destas, à entidade responsável pela gestão ou ao organismo de investimento coletivo sob a forma societária, a data e o valor de aquisição ou o valor que tenha sido considerado para efeitos de liquidação de imposto do selo ou que serviria de base à liquidação de imposto do selo, caso este fosse devido.
 
 11 - Em caso de incumprimento da obrigação prevista no número anterior, a retenção na fonte sobre os rendimentos decorrentes de resgate das unidades de participação é efetuada sobre o montante bruto do resgate.
 
 12 - As entidades responsáveis pela gestão do fundo ou sociedade, ou os próprios quando autogeridos, são responsáveis pelo cumprimento das obrigações declarativas que, nos termos dos artigos 119.º e 125.º do Código do IRS, impendem sobre as entidades registadoras ou depositárias de unidades de participação e de participações sociais, sempre que não existam estas últimas entidades.
 
 13 - Para efeitos da aplicação deste regime, os rendimentos de unidades de participação em fundos de investimento imobiliário e as participações sociais em sociedades de investimento imobiliário, incluindo as mais-valias que resultem da respetiva transmissão onerosa, resgate ou liquidação, são considerados rendimentos de bens imóveis.
+
+> Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 170.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

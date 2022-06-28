@@ -44,9 +44,13 @@ b) Os rendimentos resultantes das quotas pagas pelas cooperativas associadas e c
 
 13 - As cooperativas estão isentas de imposto do selo sobre os actos, contratos, documentos, títulos e outros factos, incluindo as transmissões gratuitas de bens, quando este imposto constitua seu encargo.
 
-14 - As isenções e demais benefícios previstos neste artigo aplicam-se às cooperativas de primeiro grau, de grau superior e às régies cooperativas, desde que constituídas, registadas e funcionando nos termos do Código Cooperativo e demais legislação aplicável.
+14 - O disposto no presente artigo não é aplicável às instituições de crédito, sociedades financeiras, empresas de seguros e resseguros ou a outras entidades a elas legalmente equiparadas.
 
 15- (Revogado).
+
+16 - As isenções e demais benefícios previstos neste artigo aplicam-se às cooperativas de primeiro grau, de grau superior e às régies cooperativas, desde que constituídas, registadas e funcionando nos termos do Código Cooperativo e demais legislação aplicável.
+
+> Alterado pelo/a Artigo 305.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
