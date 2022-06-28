@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-04-01 | Lei n.º 2/2020 |
 | 2020-08-29 | Lei n.º 49/2020 |
 | 2021-01-01 | Declaração de Retificação n.º 6/2021 e mais 1 ato |
+| 2022-06-28 | Lei n.º 12/2022 |

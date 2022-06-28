@@ -8,7 +8,7 @@
 
 4 - As taxas dos elementos específico e ad valorem são as seguintes:
 
-a) Elemento específico - 101 (euro);
+a) Elemento específico - 102,01 (euro);
 
 b) Elemento ad valorem - 14 %..
 
@@ -19,6 +19,8 @@ b) Elemento ad valorem - 14 %..
 7 - O preço médio ponderado resulta do valor de todos os cigarros introduzidos no consumo, com base no respetivo preço de venda ao público, dividido pela quantidade total dos cigarros introduzidos no consumo, no período referido no número anterior.
 
 8 - O valor do preço médio ponderado, apurado nos termos do número anterior, é arredondado, por excesso ou por defeito, à segunda casa decimal e é comunicado aos operadores económicos até ao dia 5 do mês de dezembro do ano n - 1.
+
+> Alterado pelo/a Artigo 294.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 385.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 

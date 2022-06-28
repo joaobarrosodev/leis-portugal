@@ -2,13 +2,15 @@
 
 1 - O imposto incidente sobre o líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, reveste a forma específica, sendo a unidade tributável o mililitro.
 
-2 - A taxa do imposto é de 0,32 (euro)/ml.
+2 - A taxa do imposto é de 0,323 (euro)/ml.
 
 3 - Para efeitos de determinação do imposto aplicável, caso o volume das embalagens individuais, expresso em mililitros, constitua um número decimal, esse volume é arredondado:
 
 a) Por excesso, para o número inteiro imediatamente superior, quando o algarismo da primeira casa decimal for igual ou superior a cinco;
 
 b) Por defeito, para o número inteiro imediatamente inferior, nos restantes casos.
+
+> Alterado pelo/a Artigo 294.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
