@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-11-04 | Lei n.º 70/2021 |
+| 2022-06-28 | Lei n.º 12/2022 |
