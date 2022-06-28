@@ -22,8 +22,10 @@ c) Cães que se encontrem recolhidos em instalações pertencentes a sociedades 
 
 d) Cães detidos por outras entidades públicas no quadro de políticas de sensibilização ou de educação para o bem-estar animal.
 
-8 - Ficam igualmente isentos do pagamento de taxa os titulares de canídeos em situação de insuficiência económica, bem como os detentores que tenham recolhido os cães em centros de recolha oficial de animais.
+8 - Ficam igualmente isentos do pagamento de taxa os titulares de canídeos em situação de insuficiência económica, bem como os detentores que tenham adotado os cães em centros de recolha oficial de animais ou em associações zoófilas legalmente constituídas.
 
 9 - Até à aprovação da taxa referida no n.º 6 pela assembleia de freguesia aplicam-se os valores vigentes no momento de entrada em vigor do presente decreto-lei.
+
+> Alterado pelo/a Artigo 335.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 425.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
