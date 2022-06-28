@@ -14,9 +14,11 @@ ii) Elementos do ativo fixo tangível sujeitos a deperecimento utilizados única
 
 iii) Aquisições de bens ou serviços de alimentação e bebidas no âmbito das atividades sociais desenvolvidas;
 
-d) As instituições de ensino superior e entidades sem fins lucrativos do sistema nacional de ciência e tecnologia inscritas no Inquérito ao Potencial Científico e Tecnológico Nacional (IPTCN), quanto aos instrumentos, equipamentos e reagentes adquiridos no âmbito da sua atividade de investigação e desenvolvimento (I&D), desde que o IVA das despesas não se encontre excluído do direito à dedução nos termos do artigo 21.º do Código do IVA.
+d) As instituições de ensino superior e entidades sem fins lucrativos do sistema nacional de ciência e tecnologia inscritas no inquérito ao potencial científico e tecnológico nacional (IPTCN), quanto aos instrumentos, equipamentos, reagentes, consumíveis e licenças adquiridos no âmbito da sua atividade de investigação e desenvolvimento (I&D), desde que o IVA das despesas não se encontre excluído do direito à dedução nos termos do artigo 21.º do Código do IVA.
 
 2 - Beneficiam ainda da restituição total ou parcial do montante equivalente ao IVA suportado as entidades públicas com competência para aquisições de bens ou serviços destinados exclusivamente às entidades previstas no número anterior que integrem a estrutura orgânica dos respetivos Ministérios, nos termos e com os limites aplicáveis àquelas entidades.
+
+> Alterado pelo/a Artigo 320.º do/a [Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), em vigor a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 381.º do/a [Lei n.º 75-B/2020 - Diário da República n.º 253/2020, 1º Suplemento, Série I de 2020-12-31](https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825), em vigor a partir de 2021-01-01
 
