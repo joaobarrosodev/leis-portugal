@@ -8,7 +8,7 @@ b) Os Estados estrangeiros pela aquisição de edifícios destinados exclusivame
 
 c) As constantes de acordo entre o Estado e quaisquer pessoas, de direito público ou privado, que são mantidas nos termos da respectiva lei;
 
-d) As pessoas colectivas de utilidade pública administrativa e de mera utilidade pública, quanto aos bens destinados, directa e imediatamente, à realização dos seus fins estatutários;
+d) As pessoas coletivas com estatuto de utilidade pública, quanto aos bens destinados, direta e imediatamente, à realização dos seus fins estatutários;
 
 e) As instituições particulares de solidariedade social e entidades a estas legalmente equiparadas, quanto aos bens destinados, directa e imediatamente, à realização dos seus fins estatutários;
 
@@ -25,6 +25,8 @@ j) As aquisições de prédios rústicos que se destinem à primeira instalaçã
 l) As aquisições por museus, bibliotecas, escolas, entidades públicas empresariais responsáveis pela rede pública de escolas, institutos e associações de ensino ou educação, de cultura científica, literária ou artística e de caridade, assistência ou beneficência, quanto aos bens destinados, directa ou indirectamente, à realização dos seus fins estatutários.
 
 m) Os fundos de investimento imobiliário cujas unidades de participação sejam integralmente detidas pelas entidades referidas na alínea a).
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 36/2021 - Diário da República n.º 113/2021, Série I de 2021-06-14](https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155), produz efeitos a partir de 2021-07-01
 
 > Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
