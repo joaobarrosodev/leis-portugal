@@ -22,4 +22,4 @@ No primeiro ano, os Estados-Membros podem pagar ao agrupamento ou organização 
 
 4. O apoio é limitado às taxas e montantes máximos fixados no Anexo II.
 
-5. Os Estados-Membros podem continuar a prestar apoio ao estabelecimento de agrupamentos de produtores mesmo depois de estes terem sido reconhecidos como organizações de produtores nas condições previstas no Regulamento (UE) n.º 1308/2013 ([^10^](http://publications.europa.eu/resource/cellar/ede527c5-de75-11eb-895a-01aa75ed71a1.0020.02/DOC_1#E0010)).
+5. Os Estados-Membros podem continuar a prestar apoio ao estabelecimento de agrupamentos de produtores mesmo depois de estes terem sido reconhecidos como organizações de produtores nas condições previstas no Regulamento (UE) n.º 1308/2013 ([^10^](http://publications.europa.eu/resource/cellar/3d756b69-0d0b-11ed-b11c-01aa75ed71a1.0020.02/DOC_1#E0010)).

@@ -50,6 +50,8 @@ O primeiro parágrafo não se aplica às regiões ultraperiféricas nem aos terr
 
 6.º-A. O apoio do FEADER ao abrigo do artigo 39.º-B não pode ser superior a 2 % da contribuição total do FEADER para o programa de desenvolvimento rural para os anos 2014-2020, nos termos da parte 1 do anexo I.
 
+6.º-B. O apoio do FEADER ao abrigo do artigo 39.º-C não pode ser superior a 5% da contribuição total do FEADER para o programa de desenvolvimento rural para os anos 2021-2022, nos termos da parte 2 do anexo I.
+
 7. Se um Estado-Membro apresentar um programa nacional e um conjunto de programas regionais, os n.^os^ 5 e 6 não se aplicam ao programa nacional. A contribuição do FEADER para o programa nacional é tomada em consideração para o cálculo da percentagem referida nos os n.^os^ 5 e 6 para cada programa regional, na proporção da parte do programa regional na dotação nacional.
 
 8. Uma despesa cofinanciada pelo FEADER não pode ser cofinanciada através de uma contribuição dos fundos estruturais, do Fundo de Coesão ou de qualquer outro instrumento financeiro da União.

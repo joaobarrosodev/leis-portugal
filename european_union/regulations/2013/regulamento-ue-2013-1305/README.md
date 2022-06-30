@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-06-26 | REGULAMENTO (UE) 2020/872 |
 | 2021-01-01 | REGULAMENTO (UE) 2020/2220 e mais 1 ato |
 | 2021-06-25 | REGULAMENTO DELEGADO (UE) 2021/1017 |
+| 2022-06-30 | REGULAMENTO (UE) 2022/1033 |
