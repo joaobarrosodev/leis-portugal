@@ -8,7 +8,7 @@ O certificado de teste contém as seguintes categorias de dados pessoais:
 
 a) A identidade do titular;
 
-b) Informações sobre o teste TAAN ou o teste rápido de antigénio a que o titular foi submetido;
+b) Informações sobre o teste TAAN ou o teste de antigénio a que o titular foi submetido;
 
 c) Metadados do certificado, tais como o emitente do certificado ou um identificador único do certificado.
 

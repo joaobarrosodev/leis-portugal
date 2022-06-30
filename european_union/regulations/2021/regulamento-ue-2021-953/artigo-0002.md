@@ -10,7 +10,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 4) «Teste TAAN», um teste molecular de amplificação de ácidos nucleicos, tal como a reação em cadeia da polimerase com transcrição reversa (RT-PCR), a amplificação isotérmica mediada por loop (LAMP) e a amplificação mediada por transcrição (TMA), utilizado para detetar a presença do ácido ribonucleico (ARN) do SARS-CoV-2;
 
-5) «Teste rápido de antigénio», um teste que assenta na deteção de proteínas virais (antigénios) utilizando um imunodoseamento de fluxo lateral que produz resultados em menos de 30 minutos;
+5) «Teste de antigénio», uma das seguintes categorias de teste que assentam na deteção de proteínas virais (antigénios) para detetar a presença de SARS-CoV-2:
+
+a) Testes rápidos de antigénio, como imunoensaios de fluxo lateral que produzam resultados em menos de 30 minutos;
+
+b) Testes antigénicos laboratoriais, como testes de imunoabsorção enzimática ou imunoensaios automatizados para a deteção de antigénios;
 
 6) «Teste de anticorpos», um teste laboratorial destinado a detetar se uma pessoa desenvolveu anticorpos contra o SARS-CoV-2, indicando, assim, que o titular foi exposto ao SARS-CoV-2 e desenvolveu anticorpos, independentemente de essa pessoa ter sido sintomática;
 

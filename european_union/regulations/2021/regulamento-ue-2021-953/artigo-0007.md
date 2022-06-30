@@ -2,11 +2,11 @@
 
 1. Cada Estado-Membro emite, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c), na sequência de um resultado positivo num teste TAAN realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes.
 
-Um Estado-Membro pode também emitir, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c), na sequência de um resultado positivo num teste rápido de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes.
+Os Estados-Membros podem também emitir, mediante pedido, os certificados de recuperação referidos no artigo 3.º, n.º 1, alínea c), na sequência de um resultado positivo num teste de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes.
 
-Os Estados-Membros podem emitir certificados de recuperação com base em testes rápidos de antigénio realizados em ou após 1 de outubro de 2021 por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, desde que o teste rápido de antigénio utilizado tenha sido incluído na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde no momento em que o resultado positivo do teste foi produzido.
+Os Estados-Membros podem emitir certificados de recuperação com base em testes de antigénio realizados em ou após 1 de outubro de 2021 por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, desde que o teste de antigénio utilizado tenha sido incluído na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde no momento em que o resultado positivo do teste foi produzido.
 
-Os certificados de recuperação não podem ser emitidos antes de decorridos 11 dias após a data em que a pessoa foi submetida pela primeira vez a um teste TAAN ou a um teste rápido de antigénio que tenha produzido um resultado positivo.
+Os certificados de recuperação não podem ser emitidos antes de decorridos 11 dias após a data em que a pessoa foi submetida pela primeira vez a um teste TAAN ou a um teste de antigénio que tenha produzido um resultado positivo.
 
 A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º, para alterar o número de dias decorridos a partir dos quais deve ser emitido um certificado de recuperação, com base nas orientações recebidas do Comité de Segurança da Saúde nos termos do artigo 3.º, n.º 11, ou em dados científicos revistos pelo ECDC.
 
@@ -26,7 +26,7 @@ A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º p
 
 3. O certificado de recuperação é emitido num formato seguro e interoperável, nos termos do artigo 3.º, n.º 2.
 
-4. Com base nas orientações recebidas nos termos do artigo 3.º, n.º 11, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º, para alterar o n.º 1 do presente artigo e o artigo 3.º, n.º 1, alínea c), a fim de permitir a emissão do certificado de recuperação com base num resultado positivo de um teste rápido de antigénio, com base num teste de anticorpos, incluindo um teste serológico para pesquisa de anticorpos contra o SARS-CoV-2, ou com base em qualquer outro método cientificamente validado. Esses atos delegados também alteram o ponto 3 do anexo, aditando, modificando ou suprimindo os campos de dados abrangidos pelas categorias de dados pessoais referidas no n.º 2, alíneas b) e c), do presente artigo.
+4. Com base nas orientações recebidas nos termos do artigo 3.º, n.º 11, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º, para alterar o n.º 1 do presente artigo e o artigo 3.º, n.º 1, alínea c), a fim de permitir a emissão do certificado de recuperação com base num resultado positivo de um teste de antigénio, com base num teste de anticorpos, incluindo um teste serológico para pesquisa de anticorpos contra o SARS-CoV-2, ou com base em qualquer outro método cientificamente validado. Esses atos delegados também alteram o ponto 3 do anexo, aditando, modificando ou suprimindo os campos de dados abrangidos pelas categorias de dados pessoais referidas no n.º 2, alíneas b) e c), do presente artigo.
 
 5. Após a adoção dos atos delegados referidos no n.º 4, a Comissão publica a lista dos testes de anticorpos com base nos quais pode ser emitido um certificado de recuperação, a estabelecer pelo Comité de Segurança da Saúde, incluindo atualizações.
 

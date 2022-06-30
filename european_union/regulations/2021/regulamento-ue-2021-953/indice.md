@@ -39,3 +39,7 @@
 ## ANEXO
 
 [CONJUNTOS DE DADOS DO CERTIFICADO](anexo/conjuntos-de-dados-do-certificado.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/738725cc-0266-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Recomendação (UE) 2022/107 do Conselho, de 25 de janeiro de 2022, sobre uma abordagem coordenada para facilitar a livre circulação segura durante a pandemia de COVID-19 e que substitui a Recomendação (UE) 2020/1475 (JO L 18 de 27.1.2022, p. 110).

@@ -42,7 +42,7 @@ g) Data e hora de recolha da amostra para teste;
 
 h) Resultado do teste;
 
-i) Centro ou instalação de testes (facultativo em caso de teste rápido de antigénio);
+i) Centro ou instalação de testes (facultativo em caso de teste de antigénio);
 
 j) Estado-Membro ou país terceiro no qual o teste foi realizado;
 
@@ -69,3 +69,5 @@ g) certificado válido desde;
 h) certificado válido até (não mais de 180 dias a contar da data do primeiro resultado positivo);
 
 i) identificador único do certificado.
+
+---

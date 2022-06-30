@@ -6,11 +6,11 @@ O regime relativo ao Certificado Digital COVID da UE permite a emissão, verific
 
 a) Um certificado que confirme que foi administrada ao titular uma vacina contra a COVID-19 no Estado-Membro que emite o certificado (certificado de vacinação);
 
-b) Um certificado que confirme que o titular foi sujeito a um teste TAAN ou a um teste rápido de antigénio enumerado na lista comum e atualizada de testes rápidos de antigénio para a COVID-19 estabelecida com base na Recomendação do Conselho de 21 de janeiro de 2021, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes no Estado-Membro que emite o certificado, e que indique o tipo de teste, a data em que o teste foi realizado e o resultado do teste (certificado de teste);
+b) Um certificado que confirme que o titular foi sujeito a um teste TAAN ou a um teste de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes no Estado-Membro que emite o certificado, e que indique o tipo de teste, a data em que o teste foi realizado e o resultado do teste (certificado de teste);
 
-c) Um certificado que confirme que, na sequência de um resultado positivo num teste TAAN ou num teste rápido de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, o titular recuperou de uma infeção por SARS-CoV-2 (certificado de recuperação).
+c) Um certificado que confirme que, na sequência de um resultado positivo num teste TAAN ou num teste de antigénio enumerado na lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, realizado por profissionais de saúde ou por pessoal habilitado a realizar este tipo de testes, o titular recuperou de uma infeção por SARS-CoV-2 (certificado de recuperação).
 
-A Comissão publica a lista de testes rápidos de antigénio para a COVID-19 estabelecida com base na Recomendação do Conselho de 21 de janeiro de 2021, incluindo atualizações.
+A Comissão publica a lista comum da UE de testes de antigénio para a COVID-19 acordada pelo Comité de Segurança da Saúde, incluindo atualizações.
 
 2. Os Estados-Membros, ou os organismos designados para atuar em nome dos Estados-Membros, emitem os certificados referidos no n.º 1 do presente artigo em formato digital, em papel, ou em ambos os formatos. Os futuros titulares têm o direito de receber os certificados no formato da sua escolha. Esses certificados são de fácil utilização e contêm um código de barras interoperável que permita a verificação da sua autenticidade, validade e integridade. O código de barras cumpre as especificações técnicas estabelecidas nos termos do artigo 9.º. As informações constantes dos certificados são apresentadas em formato para leitura humana e são prestadas pelo menos na língua ou línguas oficiais do Estado-Membro emissor e em inglês.
 
@@ -40,4 +40,4 @@ Antes de adotar os referidos atos de execução, a Comissão avalia se esse paí
 
 Os atos de execução a que se refere o primeiro parágrafo do presente número são adotados pelo procedimento de exame a que se refere o artigo 14.º, n.º 2.
 
-11. Caso necessário, a Comissão solicita ao Comité de Segurança da Saúde, ao ECDC ou à EMA que emitam orientações relativas aos dados científicos disponíveis sobre os efeitos de acontecimentos médicos documentados nos certificados referidos no n.º 1, em especial relativamente a novas variantes do SARS-CoV-2 que suscitem preocupação.
+11. Caso necessário, a Comissão solicita ao Comité de Segurança da Saúde, ao ECDC ou à EMA que emitam orientações relativas aos dados científicos disponíveis sobre os efeitos de acontecimentos médicos documentados nos certificados referidos no n.º 1, em especial relativamente a novas variantes do SARS-CoV-2 que suscitem preocupação, e sobre a aceitação de vacinas contra a COVID-19 submetidas a ensaios clínicos nos Estados-Membros.
