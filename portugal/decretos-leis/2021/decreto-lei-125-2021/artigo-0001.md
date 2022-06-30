@@ -8,4 +8,6 @@ b) Altera o Código de Procedimento e de Processo Tributário, aprovado pelo Dec
 
 c) Aprova um regime excecional de pagamento em prestações para dívidas tributárias em execução fiscal; e
 
-d) Aprova um regime complementar de diferimento de obrigações fiscais a cumprir no 1.º semestre de 2022.
+d) Aprova regimes complementares de diferimento de obrigações fiscais a cumprir no ano de 2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2022 - Diário da República n.º 124/2022, Série I de 2022-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2022-185390584), em vigor a partir de 2022-06-30
