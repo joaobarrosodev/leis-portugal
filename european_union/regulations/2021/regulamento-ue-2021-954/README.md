@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-06-15 | Regulamento (UE) 2021/954 do Parlamento Europeu e do Conselho de 14 de junho de 2021 |
+| 2022-06-30 | REGULAMENTO (UE) 2022/1035 |
