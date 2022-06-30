@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2022-03-25 | Decreto-Lei n.º 28-A/2022 |
 | 2022-04-19 | Decreto-Lei n.º 30-D/2022 |
+| 2022-06-30 | Decreto-Lei n.º 42/2022 |
