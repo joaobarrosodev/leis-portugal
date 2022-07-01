@@ -1,7 +1,0 @@
-###### Artigo 7.º — Tarifas grossistas para as chamadas de itinerância regulamentadas efetuadas
-
-1. Com efeito a partir de 15 de junho de 2017, o valor da tarifa grossista média que o operador de uma rede visitada pode cobrar ao prestador de serviços de itinerância pela prestação de chamadas de itinerância regulamentadas com origem nessa rede visitada, incluindo, nomeadamente, os custos de origem, trânsito e terminação, não pode exceder um limite de salvaguarda de 0,032 EUR por minuto. Sem prejuízo do artigo 19.º, essa tarifa grossista máxima deve manter-se em 0,032 EUR até 30 de junho de 2022.
-
-2. A tarifa grossista média a que se refere o n.º 1 é aplicável entre qualquer par de operadores e é calculada durante um período de 12 meses ou durante outro período mais curto remanescente até ao termo do período de vigência de um limite máximo aplicável à tarifa grossista média estabelecido nos termos do n.º 1, ou antes de 30 de junho de 2022.
-
-3. A tarifa grossista média a que se refere o n.º 1 é calculada dividindo a receita total obtida com a itinerância grossista pelo número total de minutos de itinerância grossista efetivamente utilizada na prestação do serviço de chamadas de itinerância grossista na União pelo operador em causa durante o período em causa, com agregação ao segundo, adaptada por forma a ter em conta a possibilidade de o operador da rede visitada aplicar um período inicial mínimo de faturação não superior a 30 segundos.
