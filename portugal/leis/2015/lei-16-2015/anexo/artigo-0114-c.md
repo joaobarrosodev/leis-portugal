@@ -12,11 +12,13 @@ c) A identidade e elementos de contacto das pessoas responsáveis pela gestão d
 
 3 - A autoridade competente do Estado-Membro de origem da entidade gestora de OIA comunica imediatamente à CMVM as medidas adotadas caso:
 
-a) A entidade gestora efetue uma alteração aos elementos referidos nos números anteriores a que se opôs;
+a) A entidade gestora efetue uma alteração aos elementos referidos nos números anteriores a que se opôs por a gestão do OIA ou a entidade gestora deixarem de cumprir o disposto na respetiva legislação ou regulamentação aplicável;
 
-b) Ocorra uma alteração imprevista que faça com que a gestão do OIA deixe de cumprir o disposto no presente Regime Geral ou se, por qualquer outra razão, a entidade gestora deixar de o cumprir.
+b) Ocorra uma alteração imprevista que faça com que a gestão do OIA ou a entidade gestora deixem de cumprir o disposto na legislação ou regulamentação aplicável.
 
 4 - A autoridade competente do Estado-Membro de origem informa imediatamente a CMVM da sua não oposição a alterações aos elementos referidos nos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 

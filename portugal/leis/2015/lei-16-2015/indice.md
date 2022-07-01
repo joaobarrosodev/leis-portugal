@@ -630,6 +630,8 @@
 
 [Artigo 156.º — Dever de disponibilização do documento com informações fundamentais destinadas aos investidores](anexo/artigo-0156.md)
 
+[Artigo 156.º-A — Equivalência do documento de informação fundamental](anexo/artigo-0156-a.md)
+
 ##### Subsecção II — Prospeto e regulamento de gestão
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

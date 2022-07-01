@@ -6,19 +6,19 @@ a) Com pelo menos 30 dias de antecedência em relação à data de respetiva pro
 
 b) Imediatamente, no caso de alterações imprevistas.
 
-2 - Caso, na sequência de qualquer alteração referida no número anterior, a SGOIC deixar de cumprir o disposto no presente Regime Geral relativamente à gestão de OIA, a CMVM:
-
-a) Opõe-se à alteração prevista e notifica a SGOIC, no prazo de 15 dias úteis a contar da data de receção da comunicação;
-
-b) Toma as medidas necessárias e notifica imediatamente a autoridade competente do Estado-Membro de acolhimento da sociedade gestora, caso:
-
-i) A SGOIC efetue a alteração prevista referida na alínea anterior; ou
-
-ii) Ocorra uma alteração imprevista que faça com que a gestão do OIA deixe de cumprir o disposto no presente Regime Geral ou se, por qualquer outra razão, a SGOIC deixar de o cumprir.
+2 - Caso, na sequência de qualquer alteração referida na alínea a) do número anterior, a gestão do OIA ou a SGOIC deixem de cumprir o disposto no presente Regime Geral, a CMVM opõe-se à alteração prevista e notifica a SGOIC, no prazo de 15 dias úteis a contar da data de receção da comunicação.
 
 3 - [Revogado.]
 
-4 - A CMVM informa imediatamente as autoridades competentes do Estado membro de acolhimento da SGOIC das alterações em relação às quais não se oponha.
+4 - A CMVM toma as medidas necessárias e notifica imediatamente a autoridade competente do Estado membro de acolhimento da SGOIC, caso:
+
+a) A SGOIC efetue a alteração referida no n.º 2; ou
+
+b) Ocorra uma alteração imprevista que faça com que a gestão do OIA ou a SGOIC deixem de cumprir o disposto no presente Regime Geral.
+
+5 - A CMVM informa imediatamente as autoridades competentes do Estado membro de acolhimento da SGOIC das alterações em relação às quais não se oponha.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10
 

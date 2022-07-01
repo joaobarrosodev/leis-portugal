@@ -18,6 +18,8 @@ c) Alteração ou revogação dos contratos celebrados com intermediário financ
 
 6 - A autoridade competente do Estado-Membro de origem do OICVM transmite à CMVM informações relativas às alterações aos documentos referidos na alínea b) do n.º 1 do artigo 196.º
 
-7 - Sem prejuízo das suas funções enquanto autoridade do Estado-Membro de acolhimento do OICVM, a CMVM não pode exigir, a partir da data da transmissão referida no número anterior, que a entidade gestora demonstre o cumprimento das disposições nacionais que regem os requisitos de comercialização previstos na legislação da União Europeia.
+7 - Sem prejuízo da manutenção das suas funções e poderes enquanto autoridade do Estado membro de acolhimento do OICVM, nos termos dos artigos 242.º e 245.º, a partir da data da transmissão referida no n.º 6, a CMVM não pode exigir que a entidade gestora demonstre o cumprimento das disposições nacionais que regem os requisitos de comercialização previstos na legislação da União Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-F/2021 - Diário da República n.º 237/2021, 1º Suplemento, Série I de 2021-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-f-2021-175659841), em vigor a partir de 2021-12-10

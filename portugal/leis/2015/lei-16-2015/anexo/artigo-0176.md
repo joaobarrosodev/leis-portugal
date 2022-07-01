@@ -18,7 +18,7 @@ b) 5 % do seu valor líquido global, nos outros casos.
 
 5 - O limite referido na alínea a) do n.º 1 é elevado para 35 % no caso de valores mobiliários e instrumentos do mercado monetário emitidos ou garantidos por um Estado membro, pelas suas autoridades locais ou regionais, por um terceiro Estado ou por instituições internacionais de caráter público a que pertençam um ou mais Estados membros.
 
-6 - Os limites referidos na alínea a) do n.º 1 e no n.º 3 são, respetivamente, elevados para 25 % e 80 %, no caso de obrigações garantidas por ativos que, durante todo o seu período de validade, possam cobrir direitos relacionados com as mesmas e que, no caso de falência do emitente, sejam utilizados prioritariamente para reembolsar o capital e pagar os juros vencidos, nomeadamente obrigações hipotecárias, emitidas por uma instituição de crédito com sede num Estado membro.
+6 - Os limites referidos na alínea a) do n.º 1 e no n.º 3 são, respetivamente, elevados para 25 % e 80 %, no caso de obrigações cobertas emitidas por instituições de crédito com sede num Estado-membro nos termos da legislação aplicável, incluindo obrigações hipotecárias emitidas até 8 de julho de 2022 nos termos da legislação aplicável a estas obrigações.
 
 7 - (Revogado.)
 
@@ -43,5 +43,7 @@ b) 5 % do seu valor líquido global, nos outros casos.
 17 - O Banco de Portugal transmite à CMVM as informações relevantes que tenha recebido ao abrigo do número anterior.
 
 18 - No caso de investimento em instrumentos financeiros derivados baseados num índice, os valores que o integram não contam para efeitos dos limites referidos no presente artigo e no n.º 1 do artigo 148.º desde que, quanto a este, o índice cumpra os requisitos previstos no n.º 3 do artigo 178.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
