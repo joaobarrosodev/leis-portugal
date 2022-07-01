@@ -1,4 +1,4 @@
-### 1.5. VIGILÂNCIA, RONDAS E OUTROS CONTROLOS FÍSICOS
+#### 1.5. VIGILÂNCIA, RONDAS E OUTROS CONTROLOS FÍSICOS
 
 1.5.1. A vigilância ou as rondas devem ser realizadas com o objetivo de controlar: a) Os limites entre o lado terra, o lado ar, as zonas restritas de segurança, as áreas críticas e, se aplicável, as zonas demarcadas; e b) As áreas do terminal e as zonas adjacentes de acesso público, incluindo os parques de estacionamento e as estradas; e c) A apresentação e validade dos cartões de identificação das pessoas que se encontram nas zonas restritas de segurança onde não haja passageiros; e d) A apresentação e validade dos livres-trânsitos dos veículos que circulam no lado ar; e e) A bagagem de porão, a carga e o correio, as provisões de bordo e o correio e o material da transportadora aérea guardados em áreas críticas antes de serem carregados.
 
@@ -7,3 +7,5 @@
 1.5.3. As rondas e a vigilância não devem seguir um padrão previsível. A validade dos cartões de identificação deve ser verificada de forma aleatória.
 
 1.5.4. Devem ser adotadas medidas tanto para dissuadir as pessoas de passar sem autorização os postos de controlo de segurança como para permitir que as violações das regras, quando ocorrerem, e respetivas consequências sejam rapidamente resolvidas e corrigidas.
+
+1.5.5. Devem ser estabelecidos procedimentos para lidar com bagagem não identificada e objetos suspeitos, em conformidade com uma avaliação dos riscos para a segurança efetuada ou aprovada pelas autoridades nacionais competentes.

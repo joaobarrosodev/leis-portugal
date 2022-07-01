@@ -1,9 +1,0 @@
-#### 6.5. EXPEDIDORES AVENÇADOS
-
-6.5.1. O agente reconhecido deve manter uma base de dados contendo as seguintes informações sobre qualquer expedidor avençado que ele próprio tenha designado antes de 1 de junho de 2017: a) Os dados da empresa, incluindo o seu endereço comercial *bona fide*; b) A natureza do negócio; c) Os contactos, incluindo do(s) responsável(is) pela segurança; d) O número de identificação para efeitos do IVA ou o número de registo da empresa; e) Uma «Declaração de compromisso — expedidor avençado» assinada, como constante do apêndice 6-D. Se o expedidor avençado for titular da autorização AEO referida no artigo 38.º, n.º 2, alínea b), do Regulamento (UE) n.º 952/2013 e no artigo 33.º do Regulamento de Execução (UE) 2015/2447, o número dessa autorização deve ser conservado na base de dados referida no primeiro parágrafo. A base de dados deve estar disponível para inspeção pela autoridade competente.
-
-6.5.2. Se, durante um período de dois anos, não for registada qualquer atividade de movimentação de carga ou correio aéreo por conta do expedidor avençado, extingue-se o estatuto de expedidor avençado.
-
-6.5.3. Se a autoridade competente ou o agente reconhecido considerar que o expedidor avençado deixou de cumprir as instruções contidas no apêndice 6-D, o agente reconhecido deve retirar-lhe imediatamente o estatuto de expedidor avençado. O estatuto de qualquer expedidor avençado designado por um agente reconhecido terminará em 30 de junho de 2021.
-
-6.5.4 Se, por qualquer motivo, os controlos de segurança especificados nas «Instruções de segurança da aviação para expedidores avençados» não tiverem sido aplicados a uma remessa, ou se a remessa não for originária do próprio expedidor avençado, este deve assinalar claramente este facto ao agente reconhecido de modo a que possa ser aplicado o ponto 6.3.2.3.

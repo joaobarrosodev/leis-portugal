@@ -8,7 +8,7 @@
 
 9.0.4. [**►C1**](http://publications.europa.eu/resource/celex/32015R1998R%2801%29) A lista de artigos proibidos nas provisões do aeroporto é a mesma que consta do apêndice 1-A.**◄** Os artigos proibidos devem ser tratados em conformidade com o disposto no ponto 1.6.
 
-9.1.1.1. As provisões do aeroporto devem ser rastreadas antes de ser autorizada a sua entrada nas zonas restritas de segurança, exceto se: a) Tiverem sido submetidas aos controlos de segurança necessários por um operador aeroportuário que as entrega ao seu próprio aeroporto e tiverem sido protegidas contra interferências não autorizadas desde o momento em que estes controlos foram efetuados até à entrega na zona restrita de segurança; ou b) Tiverem sido submetidas aos controlos de segurança necessários por um fornecedor conhecido ou por um fornecedor reconhecido e tiverem sido protegidas contra interferências não autorizadas desde o momento em que esses controlos foram efetuados até à entrega na zona restrita de segurança.
+9.1.1.1. [**►M15**](http://publications.europa.eu/resource/celex/32022R1174) As provisões do aeroporto devem ser rastreadas por ou em nome de um operador aeroportuário ou de um fornecedor reconhecido antes de serem levadas para uma zona restrita de segurança, exceto se:**◄** a) Tiverem sido submetidas aos controlos de segurança necessários por um operador aeroportuário que as entrega ao seu próprio aeroporto e tiverem sido protegidas contra interferências não autorizadas desde o momento em que estes controlos foram efetuados até à entrega na zona restrita de segurança; ou b) Tiverem sido submetidas aos controlos de segurança necessários por um fornecedor conhecido ou por um fornecedor reconhecido e tiverem sido protegidas contra interferências não autorizadas desde o momento em que esses controlos foram efetuados até à entrega na zona restrita de segurança.
 
 9.1.1.2. As provisões do aeroporto que têm origem na zona restrita de segurança podem ser isentas destes controlos de segurança.
 
@@ -22,7 +22,7 @@
 
 9.1.3.1. Qualquer entidade («fornecedor») que garanta os controlos de segurança previstos no ponto 9.1.4 e entregue provisões do aeroporto deve ser designada como fornecedor conhecido pelo operador aeroportuário.
 
-9.1.3.2. Para ser designado como fornecedor conhecido, o fornecedor deve apresentar ao operador aeroportuário: a) A «Declaração de compromisso — fornecedor conhecido de provisões do aeroporto» que consta do apêndice 9-A, devidamente assinada pelo representante legal; e b) O programa de segurança, que deve incluir os controlos de segurança referidos no ponto 9.1.4.
+9.1.3.2. Para ser designado como fornecedor conhecido, o fornecedor deve apresentar ao operador aeroportuário: [▼M15](http://publications.europa.eu/resource/celex/32022R1174) a) A «Declaração de compromisso — fornecedor conhecido de provisões do aeroporto» que consta do apêndice 9-A. Esta declaração deve indicar claramente a localização da instalação ou das instalações a que se refere e ser assinada pelo representante legal; e [▼B](http://publications.europa.eu/resource/celex/32015R1998) b) O programa de segurança, que deve incluir os controlos de segurança referidos no ponto 9.1.4.
 
 9.1.3.3. Todos os fornecedores conhecidos devem ser designados com base em validações do seguinte: a) A relevância e exaustividade do programa de segurança no que respeita ao ponto 9.1.4; e b) A execução do programa de segurança sem deficiências. Se a autoridade competente ou o operador aeroportuário considerar que o fornecedor conhecido deixou de cumprir os requisitos do ponto 9.1.4, o operador aeroportuário deve retirar-lhe imediatamente o estatuto de fornecedor conhecido.
 
@@ -34,7 +34,7 @@
 
 9.1.3.7. O operador aeroportuário deve conservar: a) Uma lista de todos os fornecedores conhecidos designados, indicando o prazo de validade da respetiva designação, e b) A declaração assinada, uma cópia do programa de segurança e eventuais relatórios sobre a respetiva execução para cada fornecedor conhecido, pelo menos até 6 meses após o termo da validade da sua designação. Estes documentos devem ser apresentados a pedido da autoridade competente para efeitos de controlo do cumprimento.
 
-9.1.4.1. Um fornecedor conhecido de provisões do aeroporto ou um operador aeroportuário que entrega provisões na zona restrita de segurança deve: a) Designar um responsável pela segurança na empresa; e b) Assegurar que as pessoas com acesso às provisões do aeroporto recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7, antes de terem acesso a essas provisões; e c) Impedir o acesso não autorizado às suas instalações e às provisões do aeroporto; e d) Assegurar, de forma razoável, que não são ocultados artigos proibidos nas provisões do aeroporto; e e) Aplicar selos invioláveis em todos os veículos e/ou contentores que transportam provisões do aeroporto, ou protegê-los fisicamente. O disposto na alínea e) não é aplicável durante o transporte no lado ar.
+9.1.4.1. Um fornecedor conhecido de provisões do aeroporto ou um operador aeroportuário que entrega provisões na zona restrita de segurança deve: a) Designar um responsável pela segurança na empresa; e [▼M15](http://publications.europa.eu/resource/celex/32022R1174) b) Assegurar que as pessoas com acesso às provisões do aeroporto recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7, antes de terem acesso a essas provisões; Além disso, devem assegurar que as pessoas que realizam o rastreio das provisões do aeroporto recebem formação em conformidade com o ponto 11.2.3.3 e que as pessoas que realizam outros controlos de segurança relacionados com as provisões do aeroporto recebem formação em conformidade com o ponto 11.2.3.10; e [▼B](http://publications.europa.eu/resource/celex/32015R1998) c) Impedir o acesso não autorizado às suas instalações e às provisões do aeroporto; e d) Assegurar, de forma razoável, que não são ocultados artigos proibidos nas provisões do aeroporto; e e) Aplicar selos invioláveis em todos os veículos e/ou contentores que transportam provisões do aeroporto, ou protegê-los fisicamente. O disposto na alínea e) não é aplicável durante o transporte no lado ar.
 
 9.1.4.2. Se recorrer a outra empresa que não seja um fornecedor conhecido do operador aeroportuário para o transporte de provisões do aeroporto, o fornecedor conhecido deve garantir a realização de todos os controlos de segurança referidos neste ponto.
 
@@ -46,7 +46,7 @@ As disposições específicas relativas à proteção das provisões do aeroport
 
 9.3.3. As disposições específicas relativas às disposições adicionais de segurança para as provisões de líquidos, aerossóis e géis e de sacos invioláveis são estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0024)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0024)) e com os respetivos atos de execução,
 
 Declaro que,
 
@@ -54,7 +54,7 @@ Declaro que,
 
 a) Nomeará um responsável pela segurança na empresa; e
 
-b) Assegurará que as pessoas com acesso às provisões do aeroporto recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7 do anexo do Regulamento de Execução (UE) 2015/1998, antes de terem acesso a essas provisões. Além disso, compromete-se a assegurar que as pessoas que realizam o rastreio das provisões do aeroporto recebem formação em conformidade com o ponto 11.2.3.3 do anexo do Regulamento de Execução (UE) 2015/1998 e que as pessoas que efetuam outros controlos de segurança relacionados com as provisões do aeroporto recebem formação em conformidade com o ponto 11.2.3.10 do anexo do Regulamento de Execução (UE) 2015/1998; e
+b) Assegurará que as pessoas com acesso às provisões do aeroporto recebem formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7, antes de terem acesso a essas provisões. Além disso, compromete-se a assegurar que as pessoas que realizam controlos de segurança além do rastreio das provisões do aeroporto recebem formação em conformidade com o ponto 11.2.3.10; e
 
 c) Impedirá o acesso não autorizado às suas instalações e às provisões do aeroporto; e
 

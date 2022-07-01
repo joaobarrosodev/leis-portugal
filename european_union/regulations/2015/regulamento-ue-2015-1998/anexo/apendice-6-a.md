@@ -1,6 +1,6 @@
 #### APÊNDICE 6-A
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0010)) relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010)) relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e com os respetivos atos de execução,
 
 Declaro que,
 
@@ -12,7 +12,7 @@ Declaro que,
 
 — [nome da empresa] comunicará a [nome da autoridade competente] por escrito:
 
-a) Quaisquer alterações menores do seu programa de segurança, como sejam o nome da empresa, o nome do responsável pela segurança ou os dados de contacto, a mudança da pessoa que requer acesso à base de dados da União relativa à segurança da cadeia de abastecimento, rapidamente e no prazo máximo de 10 dias úteis; e
+a) Quaisquer alterações menores previstas ao seu programa de segurança, como sejam o nome da empresa, o endereço da empresa, o nome do responsável pela segurança ou os dados de contacto, a mudança da pessoa que requer acesso à base de dados da União relativa à segurança da cadeia de abastecimento, rapidamente e no prazo máximo de 7 dias úteis anteriores à data das alterações previstas; e
 
 b) Quaisquer grandes alterações previstas, como sejam novos procedimentos de rastreio, grandes obras de construção que possam afetar o cumprimento da legislação aplicável da União ou a mudança de instalações/endereço, com uma antecedência mínima de 15 dias úteis em relação à data de início/da alteração prevista,
 

@@ -38,7 +38,7 @@ h) Equipamento de deteção de vapores de explosivos (DVEX).
 
 12.0.3.1. O equipamento de segurança enumerado no ponto 12.0.2.1 ao qual tenha sido concedido o «Selo UE» deve ser registado na «base de dados da União relativa à segurança da cadeia de abastecimento — equipamento de segurança».
 
-12.0.3.2. O «Selo UE» deve ser aposto pelos fabricantes em equipamentos de segurança aprovados pela Comissão e visível de um lado.
+12.0.3.2. O «Selo UE» deve ser aposto pelos fabricantes em equipamentos de segurança aprovados pela Comissão e visível de um lado ou no ecrã.
 
 12.0.3.3. O equipamento marcado com o «Selo UE» deve ser instalado com versões de *hardware* e *software* correspondentes à sua descrição na «base de dados da União relativa à segurança da cadeia de abastecimento — equipamento de segurança».
 
@@ -112,11 +112,13 @@ g) A data de emissão do estatuto do equipamento.
 
 12.1.1.7. O alarme visual deve indicar a intensidade do sinal detetado pelo PDM.
 
-12.1.2.1. Existem duas normas aplicáveis aos PDM. Os requisitos específicos destas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
+12.1.2.1. Existem quatro normas aplicáveis aos PDM. Os requisitos específicos dessas normas são estabelecidos na Decisão de Execução C(2015) 8005.
 
 12.1.2.2. Todos os PDM exclusivamente utilizados no rastreio das pessoas que não sejam passageiros devem cumprir, no mínimo, a norma 1.
 
 12.1.2.3. Todos os PDM utilizados no rastreio dos passageiros devem cumprir a norma 2.
+
+12.1.2.4. Todos os PDM instalados a partir de 1 de julho de 2023 devem cumprir a norma 1.1 ou a norma 2.1.
 
 Todos os PDM cujo contrato de instalação tiver sido celebrado após 5 de janeiro de 2007 devem ser capazes de:
 
@@ -137,8 +139,6 @@ d) Calcular o número de alarmes em percentagem do número de pessoas rastreadas
 12.2.2. Os meios para ajustar os parâmetros de sensibilidade dos DMM devem ser protegidos e de acesso exclusivo a pessoas autorizados.
 
 12.2.3. Os DMM devem emitir um alarme sonoro quando detetam objetos metálicos. O alarme deve ser percetível num raio de 1 metro.
-
-12.2.4. O desempenho dos DMM não deve ser afetado por qualquer fonte de interferência.
 
 12.2.5. Os DMM devem ter um indicador visual para assinalar que o equipamento está em funcionamento.
 
@@ -198,7 +198,7 @@ d) Categoria IV — outros aeroportos.
 
 A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
-12.5.1.1. O sistema de projeção de imagens de ameaça (PIA) deve ser capaz de projetar combinações de imagens de ameaça (CTI) ou imagens de ameaça fictícias (FTI). As CTI são imagens de raios X de peças de bagagem ou outras remessas que contêm artigos que representam uma ameaça. As FTI são imagens de raios X de artigos que representam uma ameaça e que são projetadas nas imagens de raios X de peças de bagagem ou outras remessas sujeitas a rastreio. Os artigos que representam uma ameaça devem aparecer na imagem de raios X das peças de bagagem e das outras remessas distribuídos de forma uniforme e não numa posição fixa. Deve ser possível definir a percentagem de CTI e FTI a projetar. Caso sejam utilizadas CTI: a) O conceito de operação deve assegurar que o operador responsável pelo rastreio não consegue ver as peças de bagagem ou outras remessas introduzidas no equipamento de raios X ou SDE nem determinar se uma CTI é ou pode ser projetada; e b) O sistema PIA e as dimensões do arquivo devem oferecer garantias razoáveis de que o operador responsável pelo rastreio não é novamente exposto à mesma CTI num período de 12 meses. [▼M5](http://publications.europa.eu/resource/celex/32019R0103) Caso o sistema de projeção de CTI seja utilizado em combinação com SDE exclusivamente usado para o rastreio de bagagem de porão, o requisito constante da alínea b) apenas é aplicável a partir de 1 de setembro de 2020. [▼B](http://publications.europa.eu/resource/celex/32015R1998)
+12.5.1.1. O sistema de projeção de imagens de ameaça (PIA) deve ser capaz de projetar combinações de imagens de ameaça (CTI) ou imagens de ameaça fictícias (FTI). As CTI são imagens de raios X de peças de bagagem ou outras remessas que contêm artigos que representam uma ameaça. As FTI são imagens de raios X de artigos que representam uma ameaça e que são projetadas nas imagens de raios X de peças de bagagem ou outras remessas sujeitas a rastreio. Os artigos que representam uma ameaça devem aparecer na imagem de raios X das peças de bagagem e das outras remessas distribuídos de forma uniforme e não numa posição fixa. Deve ser possível definir a percentagem de CTI e FTI a projetar. Caso sejam utilizadas CTI: a) O conceito de operação deve assegurar que o operador responsável pelo rastreio não consegue ver as peças de bagagem ou outras remessas introduzidas no equipamento de raios X ou SDE nem determinar se uma CTI é ou pode ser projetada; e b) O sistema PIA e as dimensões do arquivo devem oferecer garantias razoáveis de que o operador responsável pelo rastreio não é novamente exposto à mesma CTI num período de 12 meses. [▼M15](http://publications.europa.eu/resource/celex/32022R1174) ————— [▼B](http://publications.europa.eu/resource/celex/32015R1998)
 
 12.5.1.2. O sistema PIA não deve prejudicar o desempenho nem o normal funcionamento do equipamento de raios X ou SDE. Não deve ser dada nenhuma indicação ao operador responsável pelo rastreio de que foi ou está prestes a ser projetada uma CTI ou uma FTI, até surgir uma mensagem de acordo com o ponto 12.5.2.2.
 
@@ -222,8 +222,6 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 
 12.6.2. A norma respeitante ao equipamento DVE que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014.
 
-12.6.3. A autoridade competente pode autorizar a continuação da utilização, até 1 de julho de 2021, o mais tardar, de equipamento DVE não abrangido por um certificado de conformidade com o apêndice 12-L que tenha sido instalado antes de 1 de julho de 2014 e que utilize amostras de partículas.
-
 12.7.1.1. O equipamento SDEL deve ser capaz de detetar e assinalar, por meio de um alarme, a presença nos LAG de quantidades individuais especificadas e maiores de materiais que representam uma ameaça.
 
 12.7.1.2. O equipamento deve ser usado de forma a garantir que a posição e orientação da embalagem permitem o aproveitamento pleno das capacidades de deteção.
@@ -233,8 +231,6 @@ A qualidade de imagem dos SDE deve cumprir os requisitos específicos estabeleci
 12.7.2.1. Existem três normas aplicáveis ao equipamento SDEL. Os requisitos específicos destas normas são estabelecidos na Decisão de Execução C(2015) 8005 da Comissão.
 
 12.7.2.2. Todos os equipamentos SDEL devem satisfazer a norma 2.
-
-O equipamento aprovado pela autoridade competente de um Estado-Membro, ou em nome desta, para cumprir as normas estabelecidas na Decisão de Execução C(2015) 8005 da Comissão deve ser reconhecido pelos outros Estados-Membros como cumprindo estas normas. Os Estados-Membros devem comunicar à Comissão o nome e, se solicitados, outros dados relevantes dos organismos designados para a aprovação do equipamento. A Comissão deve informar os outros Estados-Membros dos organismos em questão.
 
 12.8.1. Um Estado-Membro pode autorizar um método de rastreio que utilize novas tecnologias diferentes das previstas no presente regulamento, desde que: a) Sirva para avaliar um novo método de rastreio; e b) Não afete negativamente o nível global de segurança pretendido; e c) As pessoas afetadas, incluindo os passageiros, sejam devidamente informados de que o método se encontra em fase de experiência.
 
@@ -262,7 +258,7 @@ O equipamento aprovado pela autoridade competente de um Estado-Membro, ou em nom
 
 12.9.1.6. Para ser certificada, uma equipa cinotécnica para deteção de explosivos, composta por um CDE e pelo(s) tratador(es), deve ter concluído com aproveitamento um curso de formação.
 
-12.9.1.7. Uma equipa cinotécnica para deteção de explosivos deve ser certificada pela autoridade competente, ou em nome desta, de acordo com os apêndices 12-E e 12-F da Decisão de Execução C(2015) 8005 da Comissão.
+12.9.1.7. Uma equipa cinotécnica para deteção de explosivos deve ser certificada pela autoridade competente, ou em nome desta, de acordo com os apêndices 12-E e 12-F da Decisão de Execução C(2015) 8005. A autoridade competente pode autorizar o destacamento e a utilização de equipas cinotécnicas para deteção de explosivos formadas e/ou certificadas pela autoridade competente de outro Estado-Membro, desde que tenham sido acordadas formalmente com a autoridade de certificação as respetivas funções e responsabilidades para garantir o cumprimento de todos os requisitos estabelecidos no capítulo 12.9 do presente anexo, em conformidade com o apêndice 12-P do presente anexo. Na ausência de tal acordo, a plena responsabilidade pelo cumprimento de todos os requisitos estabelecidos no capítulo 12.9 do presente anexo continua a incumbir à autoridade competente do Estado-Membro em que a equipa cinotécnica para deteção de explosivos é destacada e utilizada.
 
 12.9.1.8. Após a certificação pela autoridade competente, uma equipa cinotécnica para deteção de explosivos pode ser utilizada em rastreios de segurança, recorrendo aos métodos de deteção com cães sem trela ou de deteção remota de cheiro a explosivos.
 
@@ -284,7 +280,7 @@ O equipamento aprovado pela autoridade competente de um Estado-Membro, ou em nom
 
 12.9.3.1. A formação de uma equipa cinotécnica para deteção de explosivos deve ter uma componente teórica, uma prática e uma de formação em contexto real de trabalho.
 
-12.9.3.2. O conteúdo dos cursos de formação deve ser especificado ou aprovado pela autoridade competente.
+12.9.3.2 O conteúdo dos cursos de formação deve ser especificado ou aprovado pela autoridade competente. A formação teórica do tratador deve incluir as disposições estabelecidas no capítulo 11.2 para o rastreio da área ou áreas específicas em que a equipa cinotécnica para deteção de explosivos está certificada.
 
 12.9.3.3. A formação deve ser ministrada pela autoridade competente, ou em nome desta, utilizando instrutores qualificados em conformidade com o ponto 11.5.
 
@@ -348,7 +344,7 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0030)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^26^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0029)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^27^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0030)).
 
 Os requisitos de desempenho para scâneres de segurança são estabelecidos no apêndice 12-K, que deve ser classificado «CONFIDENTIEL UE/EU CONFIDENTIAL» e tratado em conformidade com a Decisão (UE, Euratom) 2015/444.
 
@@ -437,5 +433,35 @@ As disposições específicas relativas aos requisitos de desempenho para ACS en
 As disposições específicas relativas aos requisitos de desempenho para DEC encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
 
 As disposições específicas relativas aos requisitos de desempenho para DVEX encontram-se estabelecidas na Decisão de Execução C(2015) 8005 da Comissão.
+
+A presente carta de entendimento é estabelecida entre as seguintes partes:
+
+A autoridade competente que recebe apoio para o destacamento de equipas cinotécnicas para deteção de explosivos:
+
+…
+
+A autoridade ou autoridades competentes que prestam apoio ao destacamento de equipas cinotécnicas para deteção de explosivos:
+
+…
+
+Para a identificação das seguintes funções ([^28^](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0031)), a fim de assegurar que o destacamento de equipas cinotécnicas para deteção de explosivos cumpre os requisitos da UE:
+
+Autoridade competente responsável pela especificação ou aprovação do conteúdo dos cursos de formação:
+
+…
+
+Autoridade competente responsável pela certificação das equipas cinotécnicas para deteção de explosivos:
+
+…
+
+Autoridade competente responsável pelo controlo externo da qualidade:
+
+…
+
+Para o seguinte período de validade:
+
+Data:
+
+Assinaturas:
 
 ---

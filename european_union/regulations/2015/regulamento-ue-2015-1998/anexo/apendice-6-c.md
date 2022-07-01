@@ -67,7 +67,9 @@ Descrever:
 | 3.3. **O processo de nomeação da pessoa designada como responsável pela realização e supervisão dos controlos de segurança nas instalações inclui uma exigência de inquérito pessoal, nomeadamente uma verificação do registo criminal, em conformidade com o ponto 11.1.3 do anexo do Regulamento de Execução (UE) 2015/1998.** |  |
 | **SIM ou NÃO** |  |
 | Em caso afirmativo, descrever. |  |
-| 3.4. **O pessoal com acesso a carga aérea/correio aéreo identificável recebe formação de sensibilização para a segurança, em conformidade com o ponto 11.2.7 do anexo do Regulamento de Execução (UE) 2015/1998, antes de lhe ser concedido acesso a carga aérea/correio aéreo identificável? O pessoal responsável pela realização dos controlos de segurança no respeitante às provisões recebe formação em conformidade com o capítulo 11 do anexo do Regulamento de Execução (UE) 2015/1998.** |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32022R1174) |  |
+| 3.4. O pessoal que tem acesso sem supervisão a carga/correio aéreos identificáveis e o pessoal responsável pela realização dos controlos de segurança recebe formação no domínio da segurança em conformidade com o ponto 11.2.3.9 antes de lhe ser concedido acesso sem supervisão a carga/correio aéreos identificáveis? |  |
+| [▼B](http://publications.europa.eu/resource/celex/32015R1998) |  |
 | **SIM ou NÃO** |  |
 | Em caso afirmativo, descrever. |  |
 | 3.5. **O pessoal (a que se refere o ponto acima) frequentou cursos de atualização com a frequência estabelecida para esta formação?** |  |

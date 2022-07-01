@@ -1,10 +1,10 @@
 #### APÊNDICE 6-E
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [(21)](http://publications.europa.eu/resource/cellar/d85d7faa-d050-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0021) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho [()](http://publications.europa.eu/resource/cellar/cd02cb34-22e9-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0021) e com os respetivos atos de execução,
 
 Confirmo que, na recolha, transporte, armazenamento e entrega de carga aérea/correio aéreo submetido aos controlos de segurança [por conta de *nome do agente reconhecido/da transportadora aérea que realiza controlos de segurança da carga ou do correio/do expedidor conhecido/do expedidor avençado*], serão aplicados os seguintes procedimentos de segurança:
 
-— Todo o pessoal que transporta carga aérea/correio aéreo terá recebido formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7 do anexo do Regulamento de Execução (UE) 2015/1998;
+— Todo o pessoal que efetua o transporte de carga e correio terá recebido formação de sensibilização em matéria de segurança geral, em conformidade com o ponto 11.2.7. Além disso, se esse pessoal também tiver acesso não supervisionado à carga e ao correio submetidos aos controlos de segurança necessários, terá recebido formação em matéria de segurança em conformidade com o ponto 11.2.3.9;
 
 — Será verificada a idoneidade de todo o pessoal recrutado com acesso a carga aérea/correio aéreo. Esta verificação deve incluir, pelo menos, um controlo de identidade (se possível, por meio de bilhete de identidade, carta de condução ou passaporte com fotografia) e uma confirmação do currículo e/ou das referências facultadas;
 
