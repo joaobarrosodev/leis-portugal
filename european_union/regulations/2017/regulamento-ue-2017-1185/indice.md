@@ -144,7 +144,13 @@
 
 ### Requisitos aplicáveis às notificações de informações sobre a produção e o mercado, a que se refere o artigo 12.º, alínea b)
 
-[1. Arroz](anexo-iii/1-arroz.md)
+[1-A. Arroz](anexo-iii/1-a-arroz.md)
+
+[1-B. Cereais](anexo-iii/1-b-cereais.md)
+
+[1-C. Sementes de oleaginosas](anexo-iii/1-c-sementes-de-oleaginosas.md)
+
+[1-D. Sementes certificadas](anexo-iii/1-d-sementes-certificadas.md)
 
 ### 2. Açúcar
 
@@ -180,4 +186,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e994cc94-f185-11ec-a534-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/891 da Comissão, de 13 de março de 2017, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante aos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante às sanções a aplicar nesses setores, e altera o Regulamento de Execução (UE) n.º 543/2011 da Comissão (JO L 138 de 25.5.2017, p. 4).
+> ([^1^](http://publications.europa.eu/resource/cellar/0d74dda5-07ae-11ed-acce-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento Delegado (UE) 2017/891 da Comissão, de 13 de março de 2017, que complementa o Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no respeitante aos setores das frutas e produtos hortícolas e das frutas e produtos hortícolas transformados, complementa o Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no respeitante às sanções a aplicar nesses setores, e altera o Regulamento de Execução (UE) n.º 543/2011 da Comissão (JO L 138 de 25.5.2017, p. 4).
