@@ -14,4 +14,4 @@ Sem prejuízo do disposto noprimeiro parágrafo, alínea d), no que respeita às
 
 Se, durante um ano civil, tiver sido excedido o limiar fixado no segundo parágrafo, esse parágrafo não se aplica a partir dessa data e até que as condições nele previstas sejam novamente cumpridas.
 
-O contravalor em moeda nacional do montante é calculado aplicando a taxa de câmbio publicada pelo Banco Central Europeu na data de adoção do Regulamento de Execução (UE) 2017/2459 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bcad9661-ba9c-11ec-b6f4-01aa75ed71a1.0019.02/DOC_1#E0003)).
+O contravalor em moeda nacional do montante é calculado aplicando a taxa de câmbio publicada pelo Banco Central Europeu na data de adoção do Regulamento de Execução (UE) 2017/2459 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d337c8b9-f187-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0003)).
