@@ -25,3 +25,5 @@ a) Não conformidade dos instrumentos de medição fabricados com o modelo aprov
 b) Defeito de ordem geral dos instrumentos de medição que os torne impróprios para o fim a que se destinam.
 
 7 - Os instrumentos de medição em utilização cuja aprovação de modelo não seja renovada ou tenha sido revogada podem permanecer em utilização desde que satisfaçam as operações de verificação aplicáveis.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 29/2022 - Diário da República n.º 69/2022, Série I de 2022-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), em vigor a partir de 2022-07-01

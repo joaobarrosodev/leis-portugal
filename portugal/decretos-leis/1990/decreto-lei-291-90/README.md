@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-09-20 | Decreto-Lei n.º 291/90 |
 | 2021-07-28 | Decreto-Lei n.º 9/2021 |
+| 2022-07-01 | Decreto-Lei n.º 29/2022 |

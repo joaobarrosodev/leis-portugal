@@ -20,4 +20,6 @@ c) 20% para o Instituto Português da Qualidade;
 
 d) 60% para o Orçamento do Estado.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 29/2022 - Diário da República n.º 69/2022, Série I de 2022-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), em vigor a partir de 2022-07-01
+
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 9/2021 - Diário da República n.º 20/2021, Série I de 2021-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595), em vigor a partir de 2021-07-28

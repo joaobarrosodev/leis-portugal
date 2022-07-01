@@ -19,3 +19,5 @@
 9 - Dos quantitativos arrecadados nos termos do número anterior serão consignados 80% aos serviços de metrologia intervenientes e os restantes 20% ao Instituto Português da Qualidade, como receitas próprias, sendo a sua movimentação efectuada nos termos legais.
 
 10 - Da receita das taxas das operações de controlo metrológico, quando efectuadas pelos serviços municipais de aferição, é atribuído ao Instituto Português da Qualidade o montante equivalente a 10%, o qual deverá ser remetido ao Instituto Português da Qualidade no segundo mês seguinte ao da respectiva cobrança.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 29/2022 - Diário da República n.º 69/2022, Série I de 2022-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), em vigor a partir de 2022-07-01

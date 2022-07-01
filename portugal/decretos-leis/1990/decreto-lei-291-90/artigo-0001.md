@@ -19,3 +19,5 @@ d) Verificação extraordinária.
 5 - Os instrumentos de medição que satisfaçam o controlo CEE são considerados como satisfazendo, para as mesmas operações, o controlo metrológico nacional.
 
 6 - Podem ser comercializados os instrumentos de medição acompanhados de certificado emitido, com base em especificações e procedimentos que assegurem uma qualidade metrológica equivalente à visada pelo presente diploma, por organismo reconhecido segundo critérios equivalentes aos utilizados no âmbito do Sistema Nacional de Gestão da Qualidade, a que se refere o Decreto-Lei n.º 165/83, de 27 de Abril.
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 29/2022 - Diário da República n.º 69/2022, Série I de 2022-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2022-181756966), em vigor a partir de 2022-07-01
