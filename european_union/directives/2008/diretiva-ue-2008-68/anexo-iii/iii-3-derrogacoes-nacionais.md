@@ -28,6 +28,6 @@ Referência inicial à legislação nacional: *Gefahrgut-Ausnahmeverordnung – 
 
 Observações: n.º 6* na lista.
 
-Data do termo de validade: 30 de junho de 2027
+Data de vencimento: 30 de junho de 2027.
 
 ---
