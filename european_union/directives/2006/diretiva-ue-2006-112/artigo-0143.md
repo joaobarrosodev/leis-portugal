@@ -6,7 +6,7 @@ Os Estados-Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^4^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0005)), 83/181/CEE ([^5^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0006)) e 2006/79/CE ([^6^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^4^](http://publications.europa.eu/resource/cellar/917bf5e7-077d-11ed-acce-01aa75ed71a1.0019.02/DOC_2#E0005)), 83/181/CEE ([^5^](http://publications.europa.eu/resource/cellar/917bf5e7-077d-11ed-acce-01aa75ed71a1.0019.02/DOC_2#E0006)) e 2006/79/CE ([^6^](http://publications.europa.eu/resource/cellar/917bf5e7-077d-11ed-acce-01aa75ed71a1.0019.02/DOC_2#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -23,6 +23,8 @@ f-A) As importações de bens pela Comunidade Europeia, pela Comunidade Europeia
 f-B) As importações de bens pela Comissão ou por uma agência ou organismo estabelecido ao abrigo do direito da União, no caso de as mesmas importarem esses bens no desempenho das funções que lhe foram conferidas pelo direito da União para dar resposta à pandemia de COVID-19, exceto no caso em que os bens importados são utilizados, imediatamente ou numa data posterior, para fins de entregas posteriores a título oneroso por parte da Comissão ou da referida agência ou organismo;
 
 g) As importações de bens efectuadas por organismos internacionais diferentes dos referidos na alínea f-A) reconhecidos como tais pelas autoridades públicas do Estado–Membro de acolhimento, e bem assim pelos membros desses organismos, dentro dos limites e nas condições fixados nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
+
+(g-A) As importações de bens nos Estados-Membros efetuadas pelas forças armadas de outros Estados-Membros, para utilização dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afetas a um esforço de defesa realizado para a execução de uma atividade da União no âmbito da política comum de segurança e defesa;
 
 h) As importações de bens efectuadas nos Estados-Membros partes no Tratado do Atlântico Norte pelas forças armadas dos outros Estados partes no referido Tratado, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afectas ao esforço comum de defesa;
 

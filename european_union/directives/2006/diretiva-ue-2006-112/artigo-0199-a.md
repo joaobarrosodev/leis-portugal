@@ -2,9 +2,9 @@
 
 1.
 
-[**►M19**](http://publications.europa.eu/resource/celex/32018L1695) Até 30 de junho de 2022, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
+[**►M30**](http://publications.europa.eu/resource/celex/32022L0890) Até 31 de dezembro de 2026, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^9^](http://publications.europa.eu/resource/cellar/05a64e51-db59-11ec-a95f-01aa75ed71a1.0019.02/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^9^](http://publications.europa.eu/resource/cellar/917bf5e7-077d-11ed-acce-01aa75ed71a1.0019.02/DOC_2#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva;
 
@@ -39,17 +39,3 @@ b) As medidas tomadas no sentido de informar os sujeitos passivos em causa do in
 c) Os critérios de avaliação para permitir a comparação, antes e depois da aplicação do mecanismo, das atividades fraudulentas relacionadas com os bens e serviços enumerados no n.º 1, das atividades fraudulentas relacionadas com outros bens e serviços e de qualquer aumento de outros tipos de atividades fraudulentas;
 
 d) A data de início e período de vigência da medida de aplicação do mecanismo.
-
-3. [**►M12**](http://publications.europa.eu/resource/celex/32013L0043) Os Estados-Membros que apliquem o mecanismo previsto no n.º 1 devem, com base nos critérios de avaliação previstos no n.º 2, alínea c), apresentar um relatório à Comissão o mais tardar em 30 de junho de 2017.**◄** O relatório deve indicar claramente as informações que devem ser objecto de tratamento confidencial e as informações que podem ser publicadas.
-
-O relatório deve incluir uma avaliação pormenorizada da eficácia e eficiência globais da medida, em especial no que diz respeito aos seguintes aspectos:
-
-a) Impacto nas atividades fraudulentas relacionadas com as entregas de bens ou prestações de serviços abrangidos pela medida;
-
-b) Possível deslocação das actividades fraudulentas para bens ou para outros serviços;
-
-c) Custos de cumprimento da medida para os sujeitos passivos.
-
-4. Cada Estado-Membro que tenha detetado uma alteração nas tendências das atividades fraudulentas no seu território relacionadas com os bens ou serviços abrangidos pelo n.º 1, desde a entrada em vigor do presente artigo no que respeita a esses bens ou serviços, deve apresentar à Comissão um relatório a esse respeito o mais tardar em 30 de junho de 2017.
-
-5. Antes de 1 de janeiro de 2018, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório de avaliação global dos efeitos do mecanismo previsto no n.º 1 na luta contra a fraude.

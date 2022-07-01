@@ -8,7 +8,7 @@ a) O fornecedor ou prestador está estabelecido ou, na falta de estabelecimento,
 
 b) Os serviços são prestados a pessoas que não são sujeitos passivos que estejam estabelecidas, tenham o seu domicílio ou residam habitualmente em qualquer Estado-Membro com exceção do Estado-Membro a que se refere a alínea a), ou os bens são expedidos ou transportados para um Estado-Membro, com exceção do Estado-Membro a que se refere a alínea a); e
 
-c) O valor total, líquido de IVA, das prestações referidas na alínea b) não é superior, no ano civil em curso, a 10 000 EUR, ou o seu contravalor em moeda nacional, nem superior a esse limiar no decurso do ano civil anterior.
+c) O valor total, líquido de IVA, das prestações, expedição ou transporte referidos na alínea b) não é superior, no ano civil em curso, a 10 000 EUR, ou o seu contravalor em moeda nacional, nem superior a esse limiar no decurso do ano civil anterior.
 
 2. Se, no decurso de um ano civil, for excedido o limiar referido no n.º 1, alínea c), o disposto no artigo 33.º, n.º 1, alínea a), e no artigo 58.º é aplicável a partir dessa data.
 
