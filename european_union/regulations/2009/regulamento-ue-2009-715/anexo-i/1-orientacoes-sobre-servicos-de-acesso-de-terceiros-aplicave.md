@@ -1,6 +1,6 @@
 ### 1. Orientações sobre serviços de acesso de terceiros aplicáveis aos operadores da rede de transportes
 
-1. Os operadores da rede de transporte devem oferecer serviços firmes e interruptíveis de duração não inferior a um dia.
+1. Serviços de acesso de terceiros aplicáveis aos operadores da rede de transportes.
 
 2. Os contratos harmonizados de transporte e o código de rede comum são concebidos de modo a facilitar as transacções e a reutilização de capacidade contratada pelos utilizadores da rede sem comprometer a cessão de capacidade.
 

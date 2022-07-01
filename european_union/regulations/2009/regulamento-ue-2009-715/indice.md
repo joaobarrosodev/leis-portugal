@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Certificação dos Operadores das Redes de Transporte](artigo-0003.md)
 
+[Artigo 3.º-A — Certificação dos operadores das redes de armazenamento](artigo-0003-a.md)
+
 [Artigo 4.º — Rede europeia dos operadores das redes de transporte de gás](artigo-0004.md)
 
 [Artigo 5.º — Instituição da REORT para o Gás](artigo-0005.md)
@@ -66,7 +68,7 @@
 
 ## ANEXO I
 
-### GUIDELINES ON
+### ORIENTAÇÕES SOBRE
 
 [1. Orientações sobre serviços de acesso de terceiros aplicáveis aos operadores da rede de transportes](anexo-i/1-orientacoes-sobre-servicos-de-acesso-de-terceiros-aplicave.md)
 
@@ -92,4 +94,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dcbfcf49-f19d-11ec-a534-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 115 de 25.4.2013, p. 39.
+> ([^1^](http://publications.europa.eu/resource/cellar/d8870f8e-2302-11ed-8fa0-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (UE) 2017/1938 do Parlamento Europeu e do Conselho, de 25 de outubro de 2017, relativo a medidas destinadas a garantir a segurança do aprovisionamento de gás e que revoga o Regulamento (UE) n.º 994/2010 (JO L 280 de 28.10.2017, p. 1).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/d8870f8e-2302-11ed-8fa0-01aa75ed71a1.0020.02/DOC_2#src.E0002)) JO L 115 de 25.4.2013, p. 39.
