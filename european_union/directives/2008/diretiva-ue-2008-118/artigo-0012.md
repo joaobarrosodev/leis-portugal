@@ -1,10 +1,14 @@
 ###### Artigo 12.º
 
-1. Os produtos sujeitos a impostos especiais de consumo ficam isentos destes impostos sempre que se destinem a ser utilizados:
+1.
+
+Os produtos sujeitos a impostos especiais de consumo ficam isentos destes impostos sempre que se destinem a ser utilizados:
 
 a) No âmbito das relações diplomáticas ou consulares;
 
 b) Por organizações internacionais reconhecidas como tal pelas autoridades públicas do Estado-Membro de acolhimento, bem como pelos membros dessas organizações, dentro dos limites e nas condições fixados pelas convenções internacionais que criam essas organizações ou pelos acordos de sede;
+
+b-A) Pelas forças armadas de qualquer Estado-Membro que não seja o Estado-Membro no qual o imposto é exigível, para utilização dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afetas a um esforço de defesa realizado para a execução de uma atividade da União no âmbito da política comum de segurança e defesa;
 
 c) Pelas forças armadas de qualquer Estado parte no Tratado do Atlântico Norte que não seja o Estado-Membro no qual o imposto é exigível, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas;
 
