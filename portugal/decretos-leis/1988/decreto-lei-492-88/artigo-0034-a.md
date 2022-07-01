@@ -18,6 +18,8 @@
 
 8 - O disposto do presente artigo não é aplicável às dívidas por falta de entrega dentro dos respectivos prazos legais de quaisquer retenções de imposto.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 125/2021 - Diário da República n.º 252/2021, Série I de 2021-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2021-176800374), em vigor a partir de 2022-07-01
+
 > Alterado pelo/a Artigo 15.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 184.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
