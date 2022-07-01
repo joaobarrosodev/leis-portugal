@@ -88,7 +88,7 @@ aa) «Linhas de negócio estratégicas», as linhas de negócio e os serviços a
 
 bb) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas na aceção do artigo 2.º do anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, alterado pelo Decreto-Lei n.º 143/2009, de 16 de junho;
 
-cc) «Obrigações cobertas», as obrigações, nomeadamente hipotecárias, emitidas por uma instituição de crédito sediada num Estado membro da União Europeia, quando resulte das suas condições de emissão que o valor por elas representado está garantido por ativos que cubram completamente, até ao vencimento das obrigações, os compromissos daí decorrentes e que sejam afetos por privilégio ao reembolso do capital e ao pagamento dos juros devidos em caso de incumprimento do emitente;
+cc) «Obrigação coberta», um valor mobiliário representativo de dívida, incluindo uma obrigação hipotecária, emitido por uma instituição de crédito e que é garantido por ativos de cobertura aos quais os titulares de obrigações têm direito de recurso direto na qualidade de credores privilegiados, nos termos da legislação aplicável;
 
 dd) «Participação», os direitos no capital social de outras empresas, representados ou não por ações ou títulos, desde que criem ligações duradouras com estas e se destinem a contribuir para a atividade da empresa, sendo sempre considerada uma participação a detenção, direta ou indireta, de pelo menos 20 % do capital social ou dos direitos de voto de uma empresa;
 
@@ -137,6 +137,8 @@ jj) «Sociedades em relação de grupo», sociedades coligadas entre si nos term
 kk) «Sociedades financeiras», as empresas, com exceção das instituições de crédito e das empresas de investimento, tenham como atividade principal exercer, pelo menos, uma das atividades permitidas aos bancos, com exceção da receção de depósitos ou outros fundos reembolsáveis do público;
 
 ll) «Sucursal», o estabelecimento de uma empresa desprovido de personalidade jurídica e que efetue diretamente, no todo ou em parte, operações inerentes à atividade da empresa de que faz parte.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 109-H/2021 - Diário da República n.º 238/2021, 2º Suplemento, Série I de 2021-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218), em vigor a partir de 2022-02-01
 
