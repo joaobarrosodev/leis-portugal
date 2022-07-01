@@ -1,43 +1,37 @@
-## ANEXO — >REFERÊNCIA A UMA IMAGEN>
+## ANEXO
 
->REFERÊNCIA A UMA IMAGEN>
+**Notas explicativas**
 
-Notas explicativas
+1. Para o depositário autorizado, o presente certificado serve de documento comprovativo da isenção fiscal da expedição de bens destinados aos organismos/pessoas elegíveis referidos no ponto 12, n.º 1, da Diretiva 2008/118/CE. Por conseguinte, deve ser estabelecido um certificado para cada depositário. Além disso, o depositário deve conservar este certificado no seu arquivo, de acordo com as disposições legais aplicáveis no respetivo Estado-Membro.
 
-1. Para o depositário autorizado, o presente certificado constitui um documento justificativo da isenção fiscal aplicável à expedição de bens para as instituições/pessoas singulares beneficiárias, referidas no nº 1 do artigo 23º da Directiva 92/12/CEE. Assim, será emitido um certificado para cada depositário. Além disso, o depositário deve conservar este certificado nos seus arquivos, de acordo com as disposições legais aplicáveis no seu Estado-membro.
+a) O papel a utilizar deve respeitar as especificações gerais que figuram no *Jornal Oficial das Comunidades Europeias* n.º C 164 de 1 de julho de 1989.
 
-2. a) As especificações gerais do papel a utilizar são as fixadas no Jornal Oficial das Comunidades Europeias nº C 164 de 1 de Julho de 1989, página 3.
+i) o primeiro exemplar deve ser conservado pelo expedidor,
 
-O papel deve ser em branco, para todos os exemplares, e deverá ter as dimensões de 210 milímetros por 297 milímetros, com uma tolerância máxima de 5 milímetros, para menos, e 8 milímetros, para mais, relativamente ao comprimento.
+ii) o segundo exemplar deve ser anexo ao documento administrativo de acompanhamento.
 
-O certificado de isenção será emitido em duplicado:
+b) O espaço não utilizado no campo 5.B deve ser inutilizado, a fim de impedir qualquer aditamento.
 
-- um exemplar será conservado pelo expedidor,
+c) O documento deve ser preenchido de forma legível e indelével. Não pode conter rasuras ou emendas. Deve ser preenchido numa língua reconhecida pelo Estado-Membro de acolhimento.
 
-- o outro exemplar deverá ser junto ao documento administrativo de acompanhamento.
+d) Caso a descrição dos bens (campo 5.B do certificado) refira uma nota de encomenda redigida numa língua não reconhecida pelo Estado-Membro de acolhimento, o organismo/pessoa elegível deve juntar a respetiva tradução.
 
-b) Qualquer espaço não utilizado na casa 5.B deverá ser riscado, de forma a impedir qualquer aditamento.
+e) Além disso, caso o certificado seja redigido numa língua não reconhecida pelo Estado-Membro do depositário, o organismo/pessoa elegível deve juntar a tradução das informações respeitantes aos bens descritos no campo 5.B.
 
-c) O documento dever ser preenchido de modo legível e de forma a que as inscrições nele contidas sejam indeléveis. Não será permitida qualquer rasura ou emenda, devendo ser preenchido numa língua reconhecida pelo Estado-membro de acolhimento.
+f) Por «língua reconhecida» entende-se uma das línguas oficialmente utilizadas no Estado-Membro ou qualquer outra língua da União que o Estado-Membro declare poder ser utilizada para esse efeito.
 
-d) Caso a descrição dos bens (casa 5.B do certificado) faça referência a uma nota de encomenda redigida numa língua não reconhecida pelo Estado-membro de acolhimento, a instituição/pessoa singular beneficiária deverá juntar uma tradução.
+3. Através da declaração feita no campo 3 do certificado, o organismo/pessoa elegível presta as informações necessárias para avaliar o pedido de isenção no Estado-Membro de acolhimento.
 
-e) Além disso, caso o certificado seja redigido numa língua não reconhecida pelo Estado-membro do depositário, a instituição/pessoa singular beneficiária deverá juntar uma tradução das informações respeitantes aos bens constantes da casa 5.B.
+4. Através da declaração feita no campo 4 do certificado, o organismo confirma as informações do campo 1 e da alínea a) do campo 3 do documento e certifica que a pessoas elegível é membro do pessoal da instituição.
 
-f) Por língua reconhecida, entende-se uma das línguas oficialmente utilizadas no Estado-membro ou qualquer outra língua oficial da Comunidade, que o Estado-membro declare poder ser utilizada para este efeito.
+a) A referência à nota de encomenda (campo 5.B do certificado) deve mencionar, pelo menos, a data e o número da nota. A nota de encomenda deve incluir todos os elementos constantes do campo 5 do certificado. Se o certificado tiver de ser carimbado pela autoridade competente do Estado-Membro de acolhimento, a nota de encomenda é igualmente carimbada.
 
-3. Através da sua declaração na casa 3 do certificado, a instituição/pessoa singular beneficiária presta as informações necessárias para a avaliação do pedido de isenção no Estado-membro de acolhimento.
+b) A indicação do número de registo para efeitos de impostos especiais de consumo (IEC) do depositário autorizado, como definido no n.º 2, alínea a), do artigo 19.º do Regulamento (UE) n.º 389/2012 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d005e5d5-fcaa-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0001)), é facultativa.
 
-4. Através da sua declaração na casa 4 do certificado, a instituição confirma as informações da casa 1 e da alínea a) da casa 3 do documento e certifica que a pessoa singular beneficiária é um membro do pessoal da instituição.
+c) As divisas devem ser indicadas utilizando o código de três letras em conformidade com a norma ISO 4217 da Organização Internacional de Normalização.
 
-5. a) A referência a uma nota de encomenda (casa 5.B do certificado) deve conter pelo menos a data e número da nota. A nota de encomenda deve conter todos os elementos constantes da casa 5 do certificado. No caso de o certificado dever ser carimbado pela autoridade competente do Estado-membro de acolhimento, a nota de encomenda deverá igualmente ser carimbada.
+6. A declaração acima referida do organismo/pessoa elegível deve ser autenticada no campo 6, por meio de carimbo da autoridade competente do Estado-Membro de acolhimento. Essa autoridade pode sujeitar a sua aprovação ao acordo de outra autoridade do mesmo Estado-Membro. Incumbe à autoridade fiscal competente obter esse acordo.
 
-b) A indicação do número de registo para efeitos de impostos especiais de consumo do depositário autorizado, definido no nº 2, alínea a), do artigo 15ºA da Directiva 92/12/CEE, é facultativa.
+7. Para fins de simplificação processual, a autoridade competente pode dispensar o organismo elegível da obrigação de solicitar o carimbo, no caso de isenção para utilização oficial. O organismo elegível deve mencionar essa dispensa no campo 7 do certificado.
 
-c) As moedas devem ser indicadas através de um código de três letras em conformidade com a norma ISOIDIS 4127 da Organização Internacional de Normalização (1).
-
-6. A declaração acima referida da instituição/pessoa singular beneficiária será autenticada na casa 6, através de carimbo da autoridade competente do Estado-membro de acolhimento. Essa autoridade pode condicionar a sua aprovação ao acordo de outra autoridade do seu Estado-membro. Competirá à autoridade fiscal competente obter esse acordo.
-
-7. Para fins de simplificação processual, a autoridade competente pode dispensar as instituições beneficiárias de solicitar o carimbo, no caso de uma isenção para utilização oficial. A instituição beneficiária deverá mencionar esta dispensa na casa 7 do certificado.
-
-(1) A título exemplificativo apresentam-se alguns códigos referentes a moedas correntemente usadas: BEF (franco belga), DEM (marco alemão), DKK (coroa dinamarquesa), ESP (peseta espanhola), FRF (franco francês), GBP (libra esterlina), GRD (dracma grega), IEP (libra irlandesa), ITL (lira italiana), LUF (franco luxemburguês), NLG (florim neerlandês), PTE (escudo português), ATS (xelim austríaco), FIM (marco finlandês), SEK (coroa sueca) e USD (dólar dos Estados Unidos).
+---
