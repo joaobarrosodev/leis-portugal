@@ -19,3 +19,5 @@ A fim de cumprir a obrigação prevista no artigo 5.º, n.º 1, Malta e Chipre p
 2. As obrigações relacionadas com o trabalho dos grupos de risco previstas nos artigos 7.º e 8.º relativamente aos grupos de risco do Corredor de Gás Meridional e do Mediterrâneo Oriental começam a ser aplicáveis a partir da data em que se iniciarem os ensaios das grandes infraestruturas/gasoduto.
 
 3. Enquanto a Suécia apenas tiver acesso ao gás através de interligações exclusivamente a partir da Dinamarca, que constitui a sua única fonte de gás e o único prestador possível de solidariedade, a Dinamarca e a Suécia ficam isentas da obrigação prevista no artigo 13.º, n.º 10, de celebrar acordos sobre medidas técnicas, jurídicas e financeiras para a Suécia prestar solidariedade à Dinamarca. Tal não afeta a obrigação da Dinamarca de prestar solidariedade e de celebrar acordos sobre medidas técnicas, jurídicas e financeiras necessárias para esse efeito nos termos do artigo 13.º.
+
+4. Os artigos 6.º-A a 6.º-D não são aplicáveis à Irlanda, a Chipre ou Malta enquanto estes países não estiverem diretamente ligados à rede de gás interligada de quaisquer outros Estados-Membros.

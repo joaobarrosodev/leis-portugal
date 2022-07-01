@@ -62,4 +62,24 @@ b) Um serviço social essencial, se se tratar de um «cliente protegido» no Est
 
 25) «Utilizador de rede» significa utilizador de rede, na aceção do artigo 2.º, ponto 23, da Diretiva 2009/73/CE;
 
-26) «Serviços auxiliares» significa serviços auxiliares, na aceção do artigo 2.º, ponto 14, da Diretiva 2009/73/CE.
+26) «Serviços auxiliares» significa serviços auxiliares, na aceção do artigo 2.º, ponto 14, da Diretiva 2009/73/CE;
+
+27) «Trajetória de enchimento», uma série de metas intermédias para as instalações de armazenamento subterrâneo de gás de cada Estado-Membro, enumeradas no anexo I-A para 2022 e, para os anos seguintes, estabelecidas em conformidade com o artigo 6.º-A;
+
+28) «Meta de enchimento», uma meta vinculativa para o nível de enchimento agregado das instalações de armazenamento subterrâneo de gás;
+
+29) «Armazenamento estratégico», armazenamento subterrâneo ou parte de armazenamento subterrâneo de gás natural não liquefeito adquirido, gerido e armazenado por operadores de rede de transporte, por uma entidade designada pelos Estados-Membros ou por uma empresa, e que apenas pode ser libertado após notificação prévia ou autorização das autoridades públicas para libertação, e que é geralmente libertado em caso de:
+
+a) Escassez grave do aprovisionamento;
+
+b) Uma perturbação do aprovisionamento; ou
+
+c) A declaração de uma emergência conforme referido no artigo 11.º, n.º 1, alínea c);
+
+30) «Reservas de compensação», o gás natural não liquefeito que é:
+
+a) Adquirido, gerido e armazenado no subsolo por operadores de rede de transporte ou por uma entidade designada pelo Estado-Membro, somente para o desempenho de funções de operadores de rede de transporte e para a segurança do aprovisionamento de gás; e
+
+b) Despachado apenas caso tal seja necessário para manter a rede em funcionamento em condições seguras e fiáveis, em conformidade com o artigo 13.º da Diretiva 2009/73/CE e com os artigos 8.º e 9.º do Regulamento (UE) 312/2014;
+
+31) «Instalação de armazenamento subterrâneo de gás», uma instalação de armazenamento, na aceção do artigo 2.º, ponto 9, da Diretiva 2009/73/CE, que é utilizada para o armazenamento de gás natural e incluindo de reservas de compensação e que está ligada a uma rede de transporte ou de distribuição, excluindo as instalações de armazenamento esféricas ou de armazenamento na rede (linepack) à superfície.

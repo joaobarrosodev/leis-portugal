@@ -14,6 +14,14 @@
 
 [Artigo 6.º — Normas de aprovisionamento de gás](artigo-0006.md)
 
+[Artigo 6.º-A — Metas de enchimento e trajetórias de enchimento](artigo-0006-a.md)
+
+[Artigo 6.º-B — Execução das metas de enchimento](artigo-0006-b.md)
+
+[Artigo 6.º-C — Acordos em matéria de armazenamento e mecanismo de partilha dos encargos](artigo-0006-c.md)
+
+[Artigo 6.º-D — Monitorização e Cumprimento](artigo-0006-d.md)
+
 [Artigo 7.º — Avaliação dos riscos](artigo-0007.md)
 
 [Artigo 8.º — Elaboração dos planos preventivos de ação e dos planos de emergência](artigo-0008.md)
@@ -36,7 +44,11 @@
 
 [Artigo 17.º — Monitorização pela Comissão](artigo-0017.md)
 
+[Artigo 17.º-A — Relatórios da Comissão](artigo-0017-a.md)
+
 [Artigo 18.º — Notificações](artigo-0018.md)
+
+[Artigo 18.º-A — Procedimento de comité](artigo-0018-a.md)
 
 [Artigo 19.º — Exercício da delegação](artigo-0019.md)
 
@@ -49,6 +61,14 @@
 ## ANEXO I
 
 [Cooperação regional](anexo-i/cooperacao-regional.md)
+
+## ANEXO I-A ([^6^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#E0006))
+
+[Trajetória de enchimento com metas intermédias e metas de enchimento para 2022 para os Estados-Membros com instalações de armazenamento subterrâneo de gás](anexo-i-a-6/trajetoria-de-enchimento-com-metas-intermedias-e-metas-de-en.md)
+
+## ANEXO I-B
+
+[Responsabilidade partilhada pela meta de enchimento e pela trajetória de enchimento](anexo-i-b/responsabilidade-partilhada-pela-meta-de-enchimento-e-pela-t.md)
 
 ## ANEXO II
 
@@ -134,7 +154,7 @@
 
 [1. Definição de níveis de crise](anexo-vii/1-definicao-de-niveis-de-crise.md)
 
-[2. Medidas a adotar por nível de crise (^17^)](anexo-vii/2-medidas-a-adotar-por-nivel-de-crise-17.md)
+[2. Medidas a adotar por nível de crise (^22^)](anexo-vii/2-medidas-a-adotar-por-nivel-de-crise-22.md)
 
 [3. Medidas específicas para a eletricidade e o aquecimento urbano](anexo-vii/3-medidas-especificas-para-a-eletricidade-e-o-aquecimento-ur.md)
 
@@ -158,38 +178,50 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias e que revoga a Decisão n.º 1364/2006/CE e altera os Regulamentos (CE) n.º 713/2009, (CE) n.º 714/2009 e (CE) n.º 715/2009 (JO L 115 de 25.4.2013, p. 39).
+> ([^1^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0001)) Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias e que revoga a Decisão n.º 1364/2006/CE e altera os Regulamentos (CE) n.º 713/2009, (CE) n.º 714/2009 e (CE) n.º 715/2009 (JO L 115 de 25.4.2013, p. 39).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos responsáveis pela preparação da presente avaliação dos riscos em nome dessa autoridade.
+> ([^2^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0002)) Regulamento (UE) 2017/459 da Comissão, de 16 de março de 2017, que institui um código de rede para os mecanismos de atribuição de capacidade em redes de transporte de gás e que revoga o Regulamento (UE) n.º 984/2013 (JO L 72 de 17.3.2017, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Para a primeira avaliação, incluir os dados dos últimos dois anos. Para as atualizações, incluir os dados dos últimos quatro anos.
+> ([^3^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0003)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Incluindo os consumidores industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de consumidores aqui incluído). Indique também o volume de consumo dos clientes protegidos.
+> ([^4^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0004)) Regulamento (UE) 2022/869 do Parlamento Europeu e do Conselho, de 30 de maio de 2022, relativo às orientações para as infraestruturas energéticas transeuropeias, que altera os Regulamentos (CE) n.º 715/2009, (UE) 2019/942 e (UE) 2019/943 e as Diretivas 2009/73/CE e (UE) 2019/944 e que revoga o Regulamento (UE) n.º 347/2013 (JO L 152 de 3.6.2022, p. 45).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Descreva a metodologia aplicada.
+> ([^5^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos que responsáveis pela preparação da presente avaliação dos riscos em nome dessa autoridade.
+> ([^6^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0006)) O presente anexo está sujeito às obrigações *pro rata* de cada Estado-Membro por força do presente regulamento, nomeadamente dos artigos 6.º-A, 6.º-B e 6.º-C.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Para efeitos de simplificação, apresente as informações ao mais alto nível dos grupos de risco, se possível, e agrupe informações adicionais, se necessário.
+> Para os Estados-Membros abrangidos pelo artigo 6.º-A, n.º 2, a meta intermédia *pro rata* é calculada multiplicando o valor indicado no quadro pelo limite de 35% e dividindo o resultado por 80%.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Para a primeira avaliação, incluir os dados dos últimos dois anos. Para as atualizações, incluir os dados dos últimos quatro anos.
+> ([^7^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0007)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos responsáveis pela preparação da presente avaliação dos riscos em nome dessa autoridade.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Incluindo os clientes industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de clientes aqui incluído). Indique também o volume de consumo dos clientes protegidos.
+> ([^8^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0008)) Para a primeira avaliação, incluir os dados dos últimos dois anos. Para as atualizações, incluir os dados dos últimos quatro anos.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Descreva a metodologia aplicada.
+> ([^9^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0009)) Incluindo os consumidores industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de consumidores aqui incluído). Indique também o volume de consumo dos clientes protegidos.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos responsáveis pela na preparação do presente plano em nome dessa autoridade.
+> ([^10^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0010)) Descreva a metodologia aplicada.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Para efeitos de simplificação, apresente as informações ao mais alto nível dos grupos de risco, se possível, e agrupe informações adicionais, conforme necessário.
+> ([^11^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0011)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos que responsáveis pela preparação da presente avaliação dos riscos em nome dessa autoridade.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Para o primeiro plano, inclua os dados dos últimos dois anos. Para as atualizações, inclua os dados dos últimos quatro anos.
+> ([^12^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0012)) Para efeitos de simplificação, apresente as informações ao mais alto nível dos grupos de risco, se possível, e agrupe informações adicionais, se necessário.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Incluindo os clientes industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de clientes aqui incluído).
+> ([^13^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0013)) Para a primeira avaliação, incluir os dados dos últimos dois anos. Para as atualizações, incluir os dados dos últimos quatro anos.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Descreva a metodologia aplicada.
+> ([^14^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0014)) Incluindo os clientes industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de clientes aqui incluído). Indique também o volume de consumo dos clientes protegidos.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Se esta missão tiver sido delegada por uma autoridade competente, indique o nome dos organismos responsáveis pela preparação do presente plano em nome dessa autoridade.
+> ([^15^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0015)) Descreva a metodologia aplicada.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Inclua medidas regionais e nacionais.
+> ([^16^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0016)) Se esta missão tiver sido delegada por uma autoridade competente, indicar o nome dos organismos responsáveis pela na preparação do presente plano em nome dessa autoridade.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/d57220fa-d06a-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#src.E0018)) Diretiva 2009/119/CE do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e/ou de produtos petrolíferos (JO L 265 de 9.10.2009, p. 9).
+> ([^17^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0017)) Para efeitos de simplificação, apresente as informações ao mais alto nível dos grupos de risco, se possível, e agrupe informações adicionais, conforme necessário.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0018)) Para o primeiro plano, inclua os dados dos últimos dois anos. Para as atualizações, inclua os dados dos últimos quatro anos.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0019)) Incluindo os clientes industriais, a produção de eletricidade, o aquecimento urbano, o setor residencial e de serviços e outros (especifique o tipo de clientes aqui incluído).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0020)) Descreva a metodologia aplicada.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0021)) Se esta missão tiver sido delegada por uma autoridade competente, indique o nome dos organismos responsáveis pela preparação do presente plano em nome dessa autoridade.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0022)) Inclua medidas regionais e nacionais.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/101c95c3-0ceb-11ed-b11c-01aa75ed71a1.0020.02/DOC_2#src.E0023)) Diretiva 2009/119/CE do Conselho, de 14 de setembro de 2009, que obriga os Estados-Membros a manterem um nível mínimo de reservas de petróleo bruto e/ou de produtos petrolíferos (JO L 265 de 9.10.2009, p. 9).
