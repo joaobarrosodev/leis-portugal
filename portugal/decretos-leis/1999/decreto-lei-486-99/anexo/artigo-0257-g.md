@@ -30,7 +30,7 @@ b) À CMVM, enquanto autoridade competente da plataforma de negociação, quando
 
 6 - O reporte referido no n.º 4 é efetuado nos termos definidos na legislação da União Europeia.
 
-7 - O reporte referido no n.º 4 é efetuado nos termos definidos em regulamentação e atos delegados da Diretiva 2014/65/EU, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, do artigo 26.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e, quando aplicável, nos termos do artigo 8.º da Regulamento (UE) n.º 1227/2011, do Parlamento Europeu e do Conselho, de 25 de outubro de 2011.
+7 - O reporte referido no n.º 5 é efetuado nos termos definidos na legislação e regulamentação da União Europeia.
 
 8 - Os membros ou participantes de uma plataforma de negociação comunicam diariamente, à respetiva entidade gestora, informação sobre as posições detidas em instrumentos financeiros derivados de mercadorias ou licenças de emissão e respetivos derivados negociados nessa plataforma, incluindo posições de clientes até ao respetivo beneficiário efetivo.
 
@@ -45,6 +45,8 @@ c) Outras instituições financeiras, incluindo empresas de seguros e empresas d
 d) Empresas comerciais;
 
 e) No caso de licenças de emissão e respetivos derivados, os operadores sujeitos a obrigações de conformidade ao abrigo da Diretiva 2003/87/CE, do Parlamento Europeu e do Conselho, de 13 de outubro de 2003.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 31/2022 - Diário da República n.º 88/2022, Série I de 2022-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2022-183079162), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 99-A/2021 - Diário da República n.º 253/2021, 1º Suplemento, Série I de 2021-12-31](https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512), em vigor a partir de 2022-01-01
 
