@@ -1,6 +1,6 @@
-### 5. Conformidade das emissões de CO2 certificadas e das propriedades relativas ao consumo de combustível
+#### 5. Conformidade das emissões de CO2 certificadas e das propriedades relativas ao consumo de combustível
 
-5.1. Todos os tipos de eixos homologados em conformidade com o presente anexo devem ser fabricados de molde a ser conformes ao tipo homologado no que se refere à descrição dada no formulário de certificação e seus anexos. Os procedimentos de certificação das emissões de CO2 e das propriedades relativas ao consumo de combustível devem estar em conformidade com as disposições do artigo 12.º da Diretiva 2007/46/CE.
+5.1. Todos os tipos de eixos homologados em conformidade com o presente anexo devem ser fabricados de molde a ser conformes ao tipo homologado no que se refere à descrição dada no formulário de certificação e seus anexos. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A conformidade dos procedimentos relacionados com as propriedades certificadas relativas às emissões de CO2 e ao consumo de combustível deve cumprir o disposto no artigo 31.º do Regulamento (UE) 2018/858.**◄**
 
 5.2. A conformidade dos certificados das emissões de CO2 e das propriedades relativas ao consumo de combustível deve ser verificada com base na descrição constante do certificado referido no apêndice 1 do presente anexo e nas condições específicas estipuladas no presente ponto.
 

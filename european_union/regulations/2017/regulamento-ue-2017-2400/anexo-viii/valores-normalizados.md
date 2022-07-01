@@ -1,43 +1,155 @@
 ### Valores normalizados
 
-1. Os valores normalizados da resistência aerodinâmica declarada *Cd · Adeclared* são definidos de acordo com o quadro 18. Se forem aplicados valores normalizados, não devem ser introduzidos na ferramenta de simulação dados de entrada sobre a resistência aerodinâmica. Neste caso, os valores normalizados são automaticamente atribuídos pela ferramenta de simulação.
+O presente apêndice descreve os valores normalizados para o valor declarado da resistência aerodinâmica *Cd·Adeclared*. Se forem aplicados valores normalizados, não devem ser introduzidos na ferramenta de simulação dados de entrada sobre a resistência aerodinâmica. Neste caso, os valores normalizados são automaticamente atribuídos pela ferramenta de simulação.
 
-Grupo de veículos Valor normalizado *Cd* · *Adeclared* [m^2^]
+1. Os valores normalizados para os camiões pesados são definidos em conformidade com o quadro 18.
 
-**1** 7,1
+Grupo de veículos Valor normalizado *Cd·Adeclared* [m^2^]
 
-**2** 7,2
+1, 1s 7,1
 
-**3** 7,4
+2 7,2
 
-**4** 8,4
+3 7,4
 
-**5** 8,7
+4 8,4
 
-**9** 8,5
+5 8,7
 
-**10** 8,8
+9 8,5
 
-**11** 8,5
+10 8,8
 
-**12** 8,8
+11 8,5
 
-**16** 9,0
+12 8,8
 
-2. Para as configurações de veículos «camião rígido + reboque», a resistência aerodinâmica do conjunto é calculada pela ferramenta de simulação, adicionando os valores delta normalizados correspondentes à influência do reboque, tal como especificado no quadro 19, ao valor *Cd · Adeclared* do camião rígido.
+16 9,0
 
-Reboque Valores delta normalizados da resistência aerodinâmica correspondentes à influência do reboque [m^2^]
+2. —
 
-**T1** 1,3
+3. —
 
-**T2** 1,5
+4. Os valores normalizados para os autocarros pesados são definidos em conformidade com o quadro 21. Para os grupos de veículos para os quais não é permitida qualquer medição da resistência aerodinâmica (em conformidade com o apêndice 5, ponto 7.3, do presente anexo), os valores normalizados não são relevantes.
 
-3. Para as configurações de veículos EMS, o valor da resistência aerodinâmica da configuração geral do veículo é calculado pela ferramenta de simulação, adicionando os valores delta normalizados correspondentes à influência do EMS, tal como especificado no quadro 20, ao valor da resistência aerodinâmica para a configuração do veículo de referência.
+Subgrupo de parâmetros do veículo Valor normalizado *Cd·Adeclared* [m^2^]
 
-Configuração EMS Valores delta normalizados da resistência aerodinâmica correspondentes à influência do EMS [m^2^]
+31a Não pertinente
 
-**(Trator da classe 5 + ST1) + T2** 1,5
+31b1 Não pertinente
 
-**(Camião da classe 9/11) + dóli + ST 1** 2,1
+31b2 4,9
 
-**(Trator da classe 10/12 + ST1) + T2** 1,5
+31c Não pertinente
+
+31d Não pertinente
+
+31e Não pertinente
+
+32a 4,6
+
+32b 4,6
+
+32c 4,6
+
+32d 4,6
+
+32e 5,2
+
+32f 5,2
+
+33a Não pertinente
+
+33b1 Não pertinente
+
+33b2 5,0
+
+33c Não pertinente
+
+33d Não pertinente
+
+33e Não pertinente
+
+34a 4,7
+
+34b 4,7
+
+34c 4,7
+
+34d 4,7
+
+34e 5,3
+
+34f 5,3
+
+35a Não pertinente
+
+35b1 Não pertinente
+
+35b2 5,1
+
+35c Não pertinente
+
+36a 4,8
+
+36b 4,8
+
+36c 4,8
+
+36d 4,8
+
+36e 5,4
+
+36f 5,4
+
+37a Não pertinente
+
+37b1 Não pertinente
+
+37b2 5,1
+
+37c Não pertinente
+
+37d Não pertinente
+
+37e Não pertinente
+
+38a 4,8
+
+38b 4,8
+
+38c 4,8
+
+38d 4,8
+
+38e 5,4
+
+38f 5,4
+
+39a Não pertinente
+
+39b1 Não pertinente
+
+39b2 5,2
+
+39c Não pertinente
+
+40a 4,9
+
+40b 4,9
+
+40c 4,9
+
+40d 4,9
+
+40e 5,5
+
+40f 5,5
+
+5. Os valores normalizados para os camiões médios são definidos em conformidade com o quadro 22.
+
+Grupo de veículos Valor normalizado *Cd·Adeclared* [m^2^]
+
+53 5,8
+
+54 2,5

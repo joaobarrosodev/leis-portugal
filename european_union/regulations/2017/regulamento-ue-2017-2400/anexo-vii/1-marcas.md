@@ -1,4 +1,4 @@
-### 1. Marcas
+#### 1. Marcas
 
 No caso de um eixo ser homologado de acordo com o presente anexo, o eixo deve ostentar:
 
@@ -8,7 +8,7 @@ No caso de um eixo ser homologado de acordo com o presente anexo, o eixo deve os
 
 1.3 A marca de certificação, constituída por: um retângulo dentro do qual está colocada a letra «e» minúscula, seguida pelo número distintivo do Estado-Membro que concedeu o certificado:
 
-1.4 A marca de certificação deve também incluir, na proximidade do retângulo, o «número de certificação de base» especificado na secção 4 do número de homologação referido no anexo VII da Diretiva 2007/46/CE, precedido do número de ordem de dois algarismos atribuído à mais recente alteração técnica significativa do presente regulamento e do caráter «L», indicando que o certificado foi concedido relativamente a um eixo. O número de ordem correspondente ao presente regulamento é 00. 1.4.1 **Exemplo e dimensões da marca de certificação** A marca de certificação acima afixada num eixo indica que o tipo em questão foi homologado na Polónia (e20), nos termos do presente regulamento. Os dois primeiros algarismos (00) indicam o número de ordem atribuído à mais recente alteração técnica do presente regulamento. A letra seguinte indica que o certificado foi concedido relativamente a um eixo (L). Os quatro últimos algarismos (0004) são os algarismos atribuídos pela entidade homologadora ao eixo como número de certificação de base.
+1.4 [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A marca de certificação deve também incluir, junto ao retângulo, o «número de certificação de base», conforme especificado na secção 4 do número de homologação previsto no anexo IV do Regulamento (UE) 2020/683, precedido do número de ordem de dois algarismos atribuído à mais recente alteração técnica deste regulamento e por uma letra «L» indicando que o certificado foi concedido para um eixo. O número de ordem correspondente ao presente regulamento é 02. **◄** [▼M3](http://publications.europa.eu/resource/celex/32022R1379) 1.4.1 **Exemplo e dimensões da marca de certificação** A marca de certificação acima, afixada num eixo, indica que o tipo em questão foi homologado na Polónia (e20), nos termos do presente regulamento. Os dois primeiros algarismos (02) indicam o número de ordem atribuído à mais recente alteração técnica do presente regulamento. A letra seguinte indica que o certificado foi concedido relativamente a um eixo (L). Os cinco últimos algarismos (00005) são os atribuídos pela entidade homologadora ao eixo como número de certificação de base. [▼B](http://publications.europa.eu/resource/celex/32017R2400)
 
 1.5 A pedido do requerente de um certificado e após acordo prévio com a entidade homologadora, podem ser utilizadas outras dimensões para além das indicadas no ponto 1.4.1. As outras dimensões devem também ser claramente legíveis.
 

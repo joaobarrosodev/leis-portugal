@@ -1,10 +1,10 @@
-### 1. Ventoinha
+#### 1. Ventoinha
 
 O binário do motor devem ser medido com o motor em rotação com e sem ventoinha com base no seguinte procedimento:
 
 i. Instalar a ventoinha de acordo com as instruções do produto antes do início do ensaio.
 
-ii. Fase de aquecimento: Aquecer o motor de acordo com a recomendação do fabricante e as boas práticas de engenharia (por exemplo, operando o motor no modo 9 durante 20 minutos, tal como definido no quadro 1 do ponto 7.2.2 do anexo 4 do Regulamento n.º 49, rev. 06, da UNECE).
+ii. Fase de aquecimento: Aquecer o motor de acordo com a recomendação do fabricante e as boas práticas de engenharia (por exemplo, operando o motor no modo 9 durante 20 minutos, tal como definido no quadro 1 do ponto 7.2.2 do anexo 4 do [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Regulamento n.º 49 da ONU**◄**).
 
 iii. Fase de estabilização: Concluído o aquecimento ou passo de aquecimento facultativo (v), o motor deve ser operado com solicitação mínima do operador (*motoring*), à velocidade do motor npref durante 130 ± 2 segundos, com a ventoinha desligada (nfan_disengage < 0,75 * nengine * rfan). Os primeiros 60 ± 1 segundos deste período são considerados um período de estabilização, durante o qual a velocidade efetiva do motor deve ser mantida dentro de um intervalo de ± 5 min^- 1^ de npref.
 

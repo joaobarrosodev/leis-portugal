@@ -1,16 +1,24 @@
 ###### Artigo 15.º — Conceito de família relativamente aos componentes, unidades técnicas e sistemas que utilizem valores certificados
 
-1. Sob reserva do disposto nos n.^os^ 3 a 6, os valores certificados determinados para um componente de referência, unidade técnica de referência ou sistema de referência são válidos, sem necessidade de ensaios complementares, para todos os membros da família, em conformidade com a definição de família, tal como estabelecido no:
+1.
+
+Sob reserva do disposto nos n.^os^ 3 a 6, os valores certificados determinados para um componente de referência, unidade técnica de referência ou sistema de referência são válidos, sem necessidade de ensaios complementares, para todos os membros da família, em conformidade com a definição de família, tal como estabelecido no:
 
 — Apêndice 6 do anexo VI no que diz respeito ao conceito de família de transmissões, conversores de binário, outros componentes de transferência do binário e componentes adicionais da transmissão;
 
 — Apêndice 4 do anexo VII no que diz respeito ao conceito de família de eixos;
 
-— Apêndice 5 do anexo VIII no que diz respeito ao conceito de família para efeitos da determinação da resistência aerodinâmica.
+— Apêndice 5 do anexo VIII no que diz respeito ao conceito de família para efeitos da determinação da resistência aerodinâmica;
 
-2. Não obstante o disposto no n.º 1, para os motores, os valores certificados para todos os membros de uma família de motores, criados em conformidade com a definição de família conforme estabelecido no apêndice 3 do anexo V, devem ser calculados de acordo com os n.^os^ 4, 5 e 6 do anexo V.
+— No anexo V, apêndice 3, no que diz respeito aos motores, os valores certificados para os membros de uma família de motores criada de acordo com a definição de família devem ser calculados de acordo com o anexo V, pontos 4, 5 e 6;
+
+— No anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, os valores certificados para os membros de uma família criados em conformidade com a definição de família de sistemas de máquinas elétricas devem ser determinados em conformidade com o anexo X-B, ponto 4.
+
+2. Para os motores, os valores certificados para os membros de uma família de motores devem ser calculados de acordo com o anexo V, pontos 4, 5 e 6.
 
 Para os pneus, uma família consiste em apenas um tipo de pneu.
+
+No caso dos sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, os valores certificados para os membros de uma família de sistemas de máquinas elétricas devem ser determinados em conformidade com o anexo X-B, ponto 4.
 
 3. As propriedades relacionadas com as emissões de CO2 e o consumo de combustível do componente de referência, unidade técnica de referência ou sistema de referência não devem ser melhores do que as propriedades de qualquer membro da mesma família.
 

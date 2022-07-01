@@ -4,14 +4,16 @@
 
 Se o fabricante demonstrar que é necessário mais tempo para a apresentação do plano de medidas corretivas, a entidade homologadora pode conceder uma prorrogação de, no máximo, 30 dias.
 
-2. O plano de medidas corretivas deve aplicar-se a todas as famílias de componentes, famílias de unidades técnicas ou famílias de sistemas que tenham sido indicadas pela entidade homologadora no seu pedido.
+2. O plano de medidas corretivas deve aplicar-se a todos os componentes, unidades técnicas e sistemas ou, se aplicável, respetivas famílias que tenham sido indicados pela entidade homologadora no seu pedido.
 
 3. A entidade homologadora deve aprovar, ou rejeitar, o plano de medidas corretivas no prazo de 30 dias a contar da sua receção. A entidade homologadora deve notificar o fabricante e todos os outros Estados-Membros da sua decisão de aprovar, ou rejeitar, o plano de medidas corretivas.
 
-A entidade homologadora pode exigir que os fabricantes de veículos que procederam à instalação de componentes, unidades técnicas e sistemas em causa nos seus veículos emitam um ficheiro de registos do fabricante, ficheiro de informações ao cliente e certificado de conformidade novos com base nas propriedades relacionadas com as emissões de CO2 e o consumo de combustível desses componentes, unidades técnicas e sistemas obtidos por meio das medidas referidas no artigo 22.º, n.º 1.
+A entidade homologadora pode exigir que o fabricante dos veículos emita um ficheiro de registos do fabricante, um ficheiro de informações ao cliente, um ficheiro de informações do veículo e um certificado de conformidade novos, com base numa nova determinação das emissões de CO2 e do consumo de combustível, que reflitam as alterações implementadas em conformidade com o plano de medidas corretivas aprovado.
 
 4. O fabricante é responsável pela execução do plano de medidas corretivas aprovado.
 
-5. O fabricante deve manter um registo de todos os componentes, unidades técnicas ou sistemas recolhidos e reparados ou modificados, bem como da oficina que procedeu à reparação. A entidade homologadora deve, a pedido, ter acesso a esses registos durante a execução do plano de medidas corretivas e por um período de 5 anos a contar da conclusão da sua execução.
+5. O fabricante deve manter um registo de todos os componentes, unidades técnicas ou sistemas recolhidos e reparados ou modificados, bem como da oficina que procedeu à reparação ou modificação. A entidade homologadora deve, a pedido, ter acesso a esses registos durante a execução do plano de medidas corretivas e por um período de cinco anos a contar da conclusão da sua execução.
 
-6. Caso o plano de medidas corretivas tenha sido rejeitado pela entidade homologadora, ou a mesma concluir que as medidas corretivas não estão a ser corretamente aplicadas, deve tomar as medidas necessárias para garantir a conformidade das propriedades relacionadas com as emissões de CO2 e o consumo de combustível da família do componente, da família da unidade técnica e da família do sistema em causa, ou retirar o certificado relativo às propriedades relacionadas com as emissões de CO2 e o consumo de combustível.
+O fabricante deve conservar esses registos durante dez anos.
+
+6. Caso o plano de medidas corretivas tenha sido rejeitado pela entidade homologadora, ou a mesma concluir que as medidas corretivas não estão a ser corretamente aplicadas, deve tomar as medidas necessárias para garantir a conformidade das propriedades relacionadas com as emissões de CO2 e o consumo de combustível do componente, unidade técnica e sistema em causa ou, se aplicável, respetivas famílias, ou retirar o certificado relativo às propriedades relacionadas com as emissões de CO2 e o consumo de combustível.

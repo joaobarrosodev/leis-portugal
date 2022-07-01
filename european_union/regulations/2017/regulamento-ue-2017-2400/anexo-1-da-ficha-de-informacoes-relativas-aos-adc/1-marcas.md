@@ -1,4 +1,4 @@
-### 1. Marcas
+#### 1. Marcas
 
 No caso de um componente ser certificado em conformidade com o presente anexo, o componente deve ostentar:
 
@@ -8,7 +8,7 @@ No caso de um componente ser certificado em conformidade com o presente anexo, o
 
 1.3 A marca de certificação (se aplicável) no forma de um retângulo envolvendo a letra «e» minúscula, seguida do número distintivo do Estado-Membro que concedeu o certificado: 1 para a Alemanha; 2 para a França; 3 para a Itália; 4 para os Países Baixos; 5 para a Suécia; 6 para a Bélgica; 7 para a Hungria; 8 para a República Checa; 9 para a Espanha; 11 para o Reino Unido; 12 para a Áustria; 13 para o Luxemburgo; 17 para a Finlândia; 18 para a Dinamarca; 19 para a Roménia, 20 para a Polónia; 21 para Portugal; 23 para a Grécia; 24 para a Irlanda; 25 para a Croácia; 26 para a Eslovénia; 27 para a Eslováquia; 29 para a Estónia; 32 para a Letónia; 34 para a Bulgária; 36 para a Lituânia; 49 para Chipre; 50 para Malta
 
-| 1.4 | A marca de certificação deve também incluir, na proximidade do retângulo, o «número de homologação de base» especificado na secção 4 do número de homologação referido no anexo VII da Diretiva 2007/46/CE, precedido do número sequencial de dois algarismos atribuído à mais recente alteração técnica significativa do presente regulamento e do caráter alfabético, indicando a parte relativamente à qual a homologação foi concedida. O número de ordem correspondente ao presente regulamento é 00. No âmbito do presente regulamento, os carateres alfabéticos são os estabelecidos no quadro 1. *Quadro 1* [▼M1](http://publications.europa.eu/resource/celex/32019R0318) G Transmissão [▼B](http://publications.europa.eu/resource/celex/32017R2400) C Conversor de binário (TC) O Outros componentes de transferência do binário (OTTC) D Componentes adicionais da transmissão (ADC) |
+| 1.4 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A marca de certificação deve também incluir, junto ao retângulo, o «número de homologação de base», conforme especificado na secção 4 do número de homologação previsto no anexo IV do Regulamento (UE) 2020/683, precedido do número de ordem de dois algarismos atribuído à mais recente alteração técnica do presente regulamento e por uma letra indicando a parte para a qual o certificado foi concedido.**◄** O número de ordem correspondente ao presente regulamento é [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) 02**◄**. No âmbito do presente regulamento, os carateres alfabéticos são os estabelecidos no quadro 1. *Quadro 1* [▼M1](http://publications.europa.eu/resource/celex/32019R0318) G Transmissão [▼B](http://publications.europa.eu/resource/celex/32017R2400) C Conversor de binário (TC) O Outros componentes de transferência do binário (OTTC) D Componentes adicionais da transmissão (ADC) |
 | --- | --- |
 | [▼M1](http://publications.europa.eu/resource/celex/32019R0318) |  |
 | G | Transmissão |
@@ -17,7 +17,7 @@ No caso de um componente ser certificado em conformidade com o presente anexo, o
 | O | Outros componentes de transferência do binário (OTTC) |
 | D | Componentes adicionais da transmissão (ADC) |
 
-1.5 Exemplo da marca de certificação A marca de certificação acima, aposta numa transmissão, num conversor de binário (TC), noutro componente de transferência do binário (OTTC) ou em componentes adicionais da transmissão (ADC), indica que o tipo em questão foi certificado na Polónia (e20) nos termos do presente regulamento. Os dois primeiros dígitos (00) indicam o número de ordem atribuído à mais recente alteração técnica do presente regulamento. O dígito seguinte indica que a certificação foi concedida para uma transmissão (G). Os quatro últimos dígitos (0004) são os atribuídos à transmissão pela entidade homologadora como número de homologação de base.
+1.5 Exemplo da marca de certificação A marca de certificação acima, aposta a uma transmissão, a um conversor de binário (TC), a outro componente de transferência do binário (OTTC) ou a componentes adicionais do sistema de tração (ADC), indica que o tipo em questão foi certificado na Polónia (e20), nos termos do presente regulamento. Os dois primeiros algarismos (02) indicam o número de ordem atribuído à mais recente alteração técnica do presente regulamento. O dígito seguinte indica que a certificação foi concedida para uma transmissão (G). Os cinco últimos algarismos (00005) são os atribuídos pela entidade homologadora à transmissão como número de homologação de base.
 
 1.6 A pedido do requerente de certificado e após acordo prévio com a entidade homologadora, podem ser usados outros tamanhos de letra além dos indicados no ponto 1.5. As outras dimensões devem também ser claramente legíveis.
 

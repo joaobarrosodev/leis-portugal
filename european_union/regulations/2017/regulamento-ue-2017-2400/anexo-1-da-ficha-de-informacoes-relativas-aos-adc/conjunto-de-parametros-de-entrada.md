@@ -7,14 +7,17 @@
 | CertificationNumber | P207 | token | [-] |  |
 | Date | P208 | dateTime | [-] | Data e hora de criação do valor da dispersão do componente |
 | AppVersion | P209 | token | [-] |  |
-| TransmissionType | P076 | string | [-] | Valores autorizados [(^1^)](http://publications.europa.eu/resource/cellar/6dd4bd95-fcda-11ea-b44f-01aa75ed71a1.0019.02/DOC_1#E0014): «SMT», «AMT», «APT-S», «APT-P» |
+| TransmissionType | P076 | string | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Valores admitidos [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0039): «SMT», «AMT», «APT-S», «APT-P», «APT-N», «IHPC Type 1»**◄** |
 | MainCertificationMethod | P254 | string | [-] | Valores admitidos: «Option 1», «Option 2», «Option 3», «Standard values» |
-| (^1^)O DCT deve ser declarado como tipo de transmissão AMT. |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32022R1379) |  |  |  |  |
+| DifferentialIncluded | P353 | boolean | [-] |  |
+| AxlegearRatio | P150 | double, 3 | [-] | Facultativo, apenas exigido no caso de «DifferentialIncluded» ser verdadeiro. |
+| (^1^) O DCT deve ser declarado como tipo de transmissão AMT. |  |  |  |  |
 
 | Parameter name | Param ID | Type | Unit | Descrição/referência |
 | --- | --- | --- | --- | --- |
 | GearNumber | P199 | número inteiro | [-] |  |
-| Ratio | P078 | double, 3 | [-] |  |
+| Ratio | P078 | double, 3 | [-] | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Em caso de transmissão com diferencial incluído, a relação de transmissão só deve ser indicada sem considerar a relação de transmissão do eixo.**◄** |
 | MaxTorque | P157 | número inteiro | [Nm] | facultativo |
 | MaxSpeed | P194 | número inteiro | [1/min] | facultativo |
 

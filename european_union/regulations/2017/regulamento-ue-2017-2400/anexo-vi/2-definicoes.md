@@ -1,4 +1,4 @@
-### 2. Definições
+#### 2. Definições
 
 Para efeitos do presente anexo, entende-se por:
 
@@ -32,21 +32,21 @@ Para efeitos do presente anexo, entende-se por:
 
 (15) «Mecanismo de acionamento da tomada de força», um dispositivo instalado numa transmissão que permite a instalação de uma tomada de força (PTO);
 
-(16) «Embraiagem de bloqueio», uma embraiagem de atrito instalada num conversor de binário hidrodinâmico; pode ligar os lados de entrada e de saída, eliminando assim o deslizamento;
+(16) «Embraiagem de bloqueio», uma embraiagem de atrito instalada num conversor de binário hidrodinâmico; pode ligar os lados de entrada e de saída, eliminando assim o deslizamento. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Em alguns casos, o deslizamento permanente para velocidades fixas destina-se, por exemplo, a evitar vibrações;**◄**
 
-(17) «Embraiagem de arranque», uma embraiagem que adapta a velocidade entre o motor e as rodas motrizes quando o veículo arranca. Está normalmente situada entre o motor e a transmissão;
+(17) [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) «Embraiagem de arranque», uma embraiagem que adapta a velocidade entre o motor e as rodas motrizes quando o veículo arranca.**◄** Está normalmente situada entre o motor e a transmissão;
 
 (18) «Transmissão Manual Sincronizada» (SMT)», uma transmissão operada manualmente com duas ou mais relações de velocidade selecionáveis que se obtêm através de sincronizadores. A mudança de razão é normalmente efetuada durante uma desconexão temporária da transmissão em relação ao motor, através de uma embraiagem (normalmente, a embraiagem de arranque do veículo);
 
 (19) «Transmissão manual automatizada (AMT)», uma transmissão com mudança automática de velocidades com duas ou mais relações de velocidade selecionáveis obtidas através de embraiagens de dentes (sincronizadas ou não sincronizadas). A mudança de razão é efetuada durante a desconexão temporária da transmissão em relação ao motor. As mudanças de razão são desempenhadas por um sistema de controlo eletrónico que gere o momento exato da mudança, o funcionamento da embraiagem entre o motor e a caixa de velocidades, bem como a velocidade e o binário do motor. O sistema seleciona e engata automaticamente a velocidade em marcha avante mais adequada que, através do modo manual, o condutor pode alterar;
 
-(20) «Transmissão com embraiagem dupla (DCT)», uma transmissão com mudança automática de velocidades com duas embraiagens de atrito e várias relações de velocidade selecionáveis obtidas pela utilização de embraiagens de dentes. As mudanças de razão são desempenhadas por um sistema de controlo eletrónico que gere o momento exato da mudança, o funcionamento das embraiagens, bem como a velocidade e o binário do motor. O sistema seleciona automaticamente a velocidade mais adequada que o condutor pode, no entanto, alterar através do modo manual;
+(20) «Transmissão com embraiagem dupla (DCT)», uma transmissão com mudança automática de velocidades com duas embraiagens de atrito e várias relações de velocidade selecionáveis obtidas pela utilização de embraiagens de dentes. As mudanças de razão são desempenhadas por um sistema de controlo eletrónico que gere o momento exato da mudança, o funcionamento das embraiagens, bem como a velocidade e o binário do motor. O sistema seleciona automaticamente a velocidade mais adequada que o condutor pode, no entanto, alterar através do modo manual. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Em alguns casos, o deslizamento permanente para velocidades fixas destina-se, por exemplo, a evitar vibrações;**◄**
 
 (21) «Retardador», um dispositivo de travagem auxiliar instalado no grupo motopropulsor de um veículo; destina-se à travagem permanente;
 
-(22) «Caso S», a configuração de série de um conversor de binário e as partes mecânicas conectadas da transmissão;
+(22) «Caso S», uma transmissão com mudanças rápidas de velocidade automáticas (APT) com a configuração de série de um conversor de binário e as partes mecânicas conectadas da transmissão;
 
-(23) «Caso P», a configuração paralela de um conversor de binário e as partes mecânicas conectadas da transmissão (por exemplo, nas instalações com divisão de energia);
+(23) «Caso P», uma APT com a configuração paralela de um conversor de binário e as partes mecânicas conectadas da transmissão (por exemplo, nas instalações com divisão de energia);
 
 (24) «Transmissão com mudanças rápidas de velocidade automáticas (APT)», uma transmissão com mudança automática de velocidades com mais de duas embraiagens de atrito e várias relações de velocidade selecionáveis obtidas, principalmente, pela utilização dessas embraiagens de atrito. As mudanças de razão são desempenhadas por um sistema de controlo eletrónico que gere o momento exato da mudança, o funcionamento das embraiagens, bem como a velocidade e o binário do motor. O sistema seleciona automaticamente a velocidade mais adequada que o condutor pode, no entanto, alterar através do modo manual. As mudanças são normalmente efetuadas sem interrupção da tração (embraiagem de atrito com embraiagem de atrito);
 
@@ -62,4 +62,8 @@ Para efeitos do presente anexo, entende-se por:
 
 (30) «Sistema de velocidades», a disposição dos veios, das rodas dentadas e das embraiagens de uma transmissão;
 
-(31) «Fluxo de energia», a via de transferência de energia numa transmissão, da entrada para a saída, através de veios, rodas dentadas e embraiagens.
+(31) «Fluxo de energia», a via de transferência de energia numa transmissão, da entrada para a saída, através de veios, rodas dentadas e embraiagens;
+
+(32) «Diferencial», um dispositivo que divide o binário em dois ramos, por exemplo, para as rodas do lado esquerdo e do lado direito, permitindo que esses ramos rodem a velocidades desiguais. A função de repartição do binário pode ser enviesada ou desativada através de um dispositivo de travagem diferencial ou de blocagem de diferencial (se aplicável);
+
+(33) «Caso N», um APT sem conversor de binário.

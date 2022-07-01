@@ -40,3 +40,5 @@ Valores de recurso, calculados com base no binário nominal máximo da transmiss
 
 | Tmax,in,gear | = | Binário de entrada máximo permitido para cada velocidade, em que velocidade = 1, 2, 3,… velocidade mais elevada); no caso das transmissões com conversor de binário hidrodinâmico, este binário de entrada deve ser o binário à entrada da transmissão antes do conversor de binário. |
 | --- | --- | --- |
+
+Para transmissões com diferencial integrado, o diferencial integrado deve ser tratado como uma transmissão angular. Por conseguinte, as expressões para *Tadd0*, *Tadd1000* e *fTadd* acima devem ser utilizadas para calcular T *l,in*.

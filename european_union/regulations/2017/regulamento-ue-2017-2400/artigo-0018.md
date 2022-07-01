@@ -1,14 +1,18 @@
 ###### Artigo 18.º — Extensão para incluir um componente, uma unidade técnica ou sistema novos numa família de componente, família de unidade técnica ou família de sistema
 
-1. A pedido do fabricante e mediante acordo da entidade homologadora, um componente, uma unidade técnica ou sistema novos pode ser incluído como um membro de uma família de componente, família de unidade técnica ou família de sistema certificados se cumprirem os critérios para a definição de família definidos no:
+1.
 
-— Apêndice 3 do anexo V, no que diz respeito ao conceito de família de motores;
+A pedido do fabricante e mediante acordo da entidade homologadora, um componente, uma unidade técnica ou sistema novos pode ser incluído como um membro de uma família de componente, família de unidade técnica ou família de sistema certificados se cumprirem os critérios para a definição de família definidos no:
+
+— Anexo V, apêndice 3, no que diz respeito ao conceito de família de motores, tendo em conta os requisitos do artigo 15.º, n.º 2;
 
 — Apêndice 6 do anexo VI no que diz respeito ao conceito de família de transmissões, conversores de binário, outros componentes de transferência do binário e componentes adicionais da transmissão;
 
 — Apêndice 4 do anexo VII no que diz respeito ao conceito de família de eixos;
 
-— Apêndice 5 do anexo VIII no que diz respeito ao conceito de família para efeitos da determinação da resistência aerodinâmica.
+— Apêndice 5 do anexo VIII no que diz respeito ao conceito de família para efeitos da determinação da resistência aerodinâmica;
+
+— Anexo X-B, apêndice 13, no que diz respeito ao conceito de família de sistemas de máquinas elétricas ou componentes de grupos motopropulsores elétricos integrados, tendo em conta os requisitos do artigo 15.º, n.º 2.
 
 Nestes casos, a entidade homologadora deve emitir um certificado revisto, ao qual atribui um número de extensão.
 

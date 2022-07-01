@@ -1,12 +1,14 @@
-### Configurações da carroçaria-padrão e dos semirreboques-padrão
+### Configurações da carroçaria-padrão e dos semirreboques-padrão para camiões rígidos e tratores
 
-1. Os veículos medidos no ensaio a velocidade constante, de acordo com a secção 3 do presente anexo, têm de cumprir os requisitos respeitantes às carroçarias-padrão e aos semirreboques-padrão normalizados descritos no presente apêndice.
+1. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Os camiões rígidos médios e pesados sujeitos à determinação da resistência aerodinâmica têm de cumprir os requisitos relativos às carroçarias-padrão descritos no presente apêndice. Os tratores têm de cumprir os requisitos aplicáveis aos semirreboques-padrão descritos no presente apêndice.**◄**
 
 2. A carroçaria-padrão ou o semirreboque-padrão devem ser determinados a partir do quadro 8.
 
-Grupo de veículos Carroçaria-padrão ou reboque-padrão
+Grupos de veículos Carroçaria-padrão ou reboque-padrão
 
-1 B1
+51, 53, 55 B-II
+
+1s/1 B1
 
 2 B2
 
@@ -16,11 +18,11 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 
 5 ST1
 
-9 em função do peso bruto máximo do veículo: 7,5 – 10t: B1 > 10 – 12t: B2 > 12 – 16t: B3 > 16t: B5
+9 Dependendo da massa máxima em carga tecnicamente admissível: 7,5 – 10 t: B1 > 10 – 12 t: B2 > 12 – 16 t: B3 > 16 t: B5
 
 10 ST1
 
-3. As carroçarias-padrão B1, B2, B3, B4 e B5 devem ser construídas como carroçaria rígida na forma de caixa para carga seca. Devem estar equipadas com duas portas traseiras e sem portas laterais. As carroçarias-padrão não devem ser equipadas com plataformas elevatórias, defletores dianteiros ou carenagens laterais para reduzir a resistência aerodinâmica ao avanço. As especificações das carroçarias-padrão são indicadas:
+3. As carroçarias-padrão B-II, B1, B2, B3, B4 e B5 devem ser construídas como carroçaria rígida na forma de caixa para carga seca. Devem estar equipadas com duas portas traseiras e sem portas laterais. As carroçarias-padrão não devem ser equipadas com plataformas elevatórias, defletores dianteiros ou carenagens laterais para reduzir a resistência aerodinâmica. As especificações das carroçarias-padrão são indicadas:
 
 4. Os requisitos respeitantes ao tipo e ao quadro para o semirreboque-padrão ST1 figuram no quadro 14. As especificações são indicadas no quadro 15.
 
@@ -34,7 +36,17 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 | Lado do raio das arestas e tejadilho com painel frontal | [mm] | 50 – 80 |  |
 | Lado do raio das arestas com painel de teto | [mm] | 50 – 80 |  |
 | Restantes arestas | [mm] | biselada com raio ≤ 10 |  |
-| Massa | [kg] | 1 600 | não foi verificada durante os ensaios de resistência aerodinâmica |
+| Massa | [kg] | 1 600 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica**◄** |
+
+| Especificação | Unidade | Dimensão externa (tolerância) | Observações |
+| --- | --- | --- | --- |
+| Comprimento | mm | 4 500 (± 10) |  |
+| Largura | mm | 2 300 (± 10) |  |
+| Altura | mm | 2 500 (± 10) | Caixa: altura exterior: 2 380 Longarina: 120 |
+| Lado do raio do canto e tejadilho com painel frontal | mm | 30 - 80 |  |
+| Lado do raio do canto com painel de teto | mm | 30 - 80 |  |
+| Restantes cantos | mm | Arredondados com raio ≤ 10 |  |
+| Massa | [kg] | 800 | A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica |
 
 | Especificação | Unit | Dimensão externa (tolerância) | Observações |
 | --- | --- | --- | --- |
@@ -44,7 +56,7 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 | Lado do raio das arestas e tejadilho com painel frontal | [mm] | 50 – 80 |  |
 | Lado do raio das arestas com painel de teto | [mm] | 50 – 80 |  |
 | Restantes arestas | [mm] | biselada com raio ≤ 10 |  |
-| Massa | [kg] | 1 900 | não foi verificada durante os ensaios de resistência aerodinâmica |
+| Massa | [kg] | 1 900 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica**◄** |
 
 | Especificação | Unit | Dimensão externa (tolerância) | Observações |
 | --- | --- | --- | --- |
@@ -54,7 +66,7 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 | Lado do raio das arestas e tejadilho com painel frontal | [mm] | 50 – 80 |  |
 | Lado do raio das arestas com painel de teto | [mm] | 50 – 80 |  |
 | Restantes arestas | [mm] | biselada com raio ≤ 10 |  |
-| Massa | [kg] | 2 000 | não foi verificada durante os ensaios de resistência aerodinâmica |
+| Massa | [kg] | 2 000 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica**◄** |
 
 | Especificação | Unit | Dimensão externa (tolerância) | Observações |
 | --- | --- | --- | --- |
@@ -64,7 +76,7 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 | Lado do raio das arestas e tejadilho com painel frontal | [mm] | 50 – 80 |  |
 | Lado do raio das arestas com painel de teto | [mm] | 50 – 80 |  |
 | Restantes arestas | [mm] | biselada com raio ≤ 10 |  |
-| Massa | [kg] | 2 100 | não foi verificada durante os ensaios de resistência aerodinâmica |
+| Massa | [kg] | 2 100 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica**◄** |
 
 | Especificação | Unit | Dimensão externa (tolerância) | Observações |
 | --- | --- | --- | --- |
@@ -74,7 +86,7 @@ Grupo de veículos Carroçaria-padrão ou reboque-padrão
 | Lado do raio das arestas e tejadilho com painel frontal | [mm] | 50 – 80 |  |
 | Lado do raio das arestas com painel de teto | [mm] | 50 – 80 |  |
 | Restantes arestas | [mm] | biselada com raio ≤ 10 |  |
-| Massa | [kg] | 2 200 | não foi verificada durante os ensaios de resistência aerodinâmica |
+| Massa | [kg] | 2 200 | [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A massa é utilizada como valor genérico no instrumento de simulação e não precisa de ser verificada para o ensaio da resistência aerodinâmica**◄** |
 
 Tipo de reboque Semirreboque de 3 eixos sem eixo(s) direcional(ais)
 

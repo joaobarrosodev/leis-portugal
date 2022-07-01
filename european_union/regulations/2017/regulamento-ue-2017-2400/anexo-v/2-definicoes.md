@@ -1,6 +1,6 @@
-### 2. Definições
+#### 2. Definições
 
-Para efeitos do presente anexo, são aplicáveis as definições do Regulamento n.º 49, rev. 06, da UNECE, bem como:
+Para efeitos do presente anexo, são aplicáveis as definições constantes do Regulamento n.º 49 ([^12^](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0031)) da ONU, bem como:
 
 (1) «família de motores CO2», um grupo de motores, determinado pelo fabricante, conforme definido no ponto 1 do apêndice 3;
 
@@ -14,6 +14,18 @@ Para efeitos do presente anexo, são aplicáveis as definições do Regulamento 
 
 (6) «FCMC», ciclo de mapeamento do consumo de combustível;
 
-(7) «plena carga», o binário/potência do motor fornecida a uma determinada velocidade, quando o motor funciona em procura máxima do operador.
+(7) «plena carga», o binário/potência do motor fornecida a uma determinada velocidade, quando o motor funciona em procura máxima do operador;
 
-Não são aplicáveis as definições dos pontos 3.1.5 e 3.1.6. do anexo 4 do Regulamento n.º 49, rev.06, da UNECE.
+(8) «Sistema de recuperação de calor residual» ou «sistema WHR» (*Waste Heat Recovery*), todos os dispositivos que convertem a energia proveniente dos gases de escape ou dos fluidos de funcionamento dos sistemas de arrefecimento do motor em energia elétrica ou mecânica;
+
+(9) «Sistema WHR sem saída externa» ou «WHR_no_ext», um sistema WHR que gera energia mecânica e está ligado mecanicamente à cambota do motor a fim de transferir a sua energia gerada diretamente de volta para a cambota do motor;
+
+(10) «Sistema WHR com saída mecânica externa» ou «WHR_mech», um sistema WHR que gera energia mecânica e transfere-a para outros elementos do sistema de tração do veículo que não o motor ou para um sistema recarregável de armazenamento;
+
+(11) «Sistema WHR com saída elétrica externa» ou «WHR_elec», um sistema WHR que gera energia elétrica e transfere-a para o circuito elétrico do veículo ou para um sistema recarregável de armazenamento;
+
+(12) «P_WHR_net», a potência útil gerada por um sistema WHR em conformidade com o ponto 3.1.6;
+
+(13) «E_WHR_net», a energia líquida gerada por um sistema WHR durante um certo período de tempo determinado pela integração de P_WHR_net;
+
+Não são aplicáveis as definições estabelecidas no anexo 4, pontos 3.1.5 e 3.1.6., do Regulamento n.º 49 da ONU.

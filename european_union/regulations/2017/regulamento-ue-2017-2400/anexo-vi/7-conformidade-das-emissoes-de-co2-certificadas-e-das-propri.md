@@ -1,6 +1,6 @@
-### 7. Conformidade das emissões de CO2 certificadas e das propriedades relativas ao consumo de combustível
+#### 7. Conformidade das emissões de CO2 certificadas e das propriedades relativas ao consumo de combustível
 
-7.1. Todas as transmissões, conversores de binário (TC), outros componentes de transferência do binário (OTTC) e componentes adicionais da transmissão (ADC) devem ser fabricados em conformidade com o modelo homologado no que se refere à descrição incluída no certificado e seus anexos. Os procedimentos de certificação das emissões de CO2 e das propriedades relativas ao consumo de combustível devem estar em conformidade com as disposições do artigo 12.º da Diretiva 2007/46/CE.
+7.1. Todas as transmissões, conversores de binário (TC), outros componentes de transferência do binário (OTTC) e componentes adicionais da transmissão (ADC) devem ser fabricados em conformidade com o modelo homologado no que se refere à descrição incluída no certificado e seus anexos. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) A conformidade dos procedimentos relacionados com as propriedades certificadas relativas às emissões de CO2 e ao consumo de combustível deve cumprir as disposições relativas à conformidade constantes do artigo 31.º do Regulamento (UE) 2018/858.**◄**
 
 7.2 Conversores de binário (TC), outros componentes de transferência do binário (OTTC) e componentes adicionais da transmissão (ADC) estão excluídos das disposições de ensaio de conformidade da produção incluídas na secção 8 do presente anexo.
 

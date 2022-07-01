@@ -1,10 +1,10 @@
-### 2. Definições
+#### 2. Definições
 
 Para efeitos do presente anexo, entende-se por:
 
 (1) «Eixo de redução simples (SR)», um eixo motor com apenas uma desmultiplicação, normalmente uma engrenagem cónica, com ou sem compensação por hipóide.
 
-(2) «Eixo-pórtico simples (SP)», um eixo, que tem geralmente uma compensação vertical entre o eixo de rotação da engrenagem em coroa e o eixo da roda, devido à necessidade de uma maior distância ao solo ou de distância reduzida a fim de possibilitar um conceito de piso rebaixado para autocarros urbanos. Normalmente, a primeira redução é uma engrenagem cónica e a segunda uma engrenagem cilíndrica com compensação vertical próxima das rodas.
+(2) «Eixo-pórtico simples (SP)», um eixo, que tem geralmente uma compensação vertical entre o eixo de rotação da engrenagem em coroa e o eixo da roda, devido à necessidade de uma maior distância ao solo ou de distância reduzida a fim de possibilitar um conceito de piso rebaixado para autocarros urbanos. [**►M3**](http://publications.europa.eu/resource/celex/32022R1379) Normalmente, a primeira redução é uma engrenagem cónica e a segunda uma engrenagem cilíndrica (ou helicoidal) com compensação vertical próxima das rodas.**◄**
 
 (3) «Eixo de redução no cubo das rodas (HR)», um eixo motor com duas desmultiplicações. A primeira é, normalmente, uma engrenagem cónica, com ou sem compensação por hipóide. A outra é uma engrenagem planetária, que é, geralmente, colocada na área dos cubos das rodas.
 

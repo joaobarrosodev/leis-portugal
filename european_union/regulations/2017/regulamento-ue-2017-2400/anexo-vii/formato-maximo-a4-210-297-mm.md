@@ -1,8 +1,8 @@
 #### Formato máximo: A4 (210 × 297 mm)
 
-| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/6dd4bd95-fcda-11ea-b44f-01aa75ed71a1.0019.02/DOC_1#E0015) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/6dd4bd95-fcda-11ea-b44f-01aa75ed71a1.0019.02/DOC_1#E0015) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/6dd4bd95-fcda-11ea-b44f-01aa75ed71a1.0019.02/DOC_1#E0015) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/6dd4bd95-fcda-11ea-b44f-01aa75ed71a1.0019.02/DOC_1#E0015) | Comunicação relativa a: |
+| Carimbo da administração — concessão [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0040) — extensão [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0040) — recusa [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0040) — retirada [(^1^)](http://publications.europa.eu/resource/cellar/4d5b7210-4434-11ed-92ed-01aa75ed71a1.0022.02/DOC_1#E0040) | Comunicação relativa a: |
 | --- | --- |
-| (^1^)Suprimir o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada) |  |
+| (^1^) Suprimir o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada) |  |
 
 de um certificado relativo às emissões de CO2 e às propriedades relativas ao consumo de combustível de uma família de eixos, em conformidade com o Regulamento (UE) 2017/2400 da Comissão.
 

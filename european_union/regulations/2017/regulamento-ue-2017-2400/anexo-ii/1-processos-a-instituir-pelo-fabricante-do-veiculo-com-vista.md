@@ -1,4 +1,4 @@
-### 1. Processos a instituir pelo fabricante do veículo com vista à utilização da ferramenta de simulação
+#### 1. Processos a instituir pelo fabricante do veículo com vista à utilização da ferramenta de simulação
 
 1.1. O fabricante deve instituir, no mínimo, os seguintes processos:
 
@@ -8,7 +8,7 @@ a) assegurar a aplicação de informação de entrada e dados de entrada correto
 
 b) garantir um cálculo e aplicação corretos dos valores normalizados;
 
-c) verificar, através da comparação de valores da dispersão criptográficos, se os ficheiros de entrada das famílias de componentes, famílias de unidades técnicas independentes e famílias de sistemas, que são utilizados para a simulação, correspondem aos dados de entrada das famílias de componentes, famílias de unidades técnicas independentes e famílias de sistemas para as quais tenha sido concedida a certificação;
+c) verificar, através da comparação de dispersões criptográficas, se os ficheiros de entrada de componentes, unidades técnicas e sistemas ou, se aplicável, respetivas famílias, que são utilizados para a simulação, correspondem aos dados de entrada do componente, unidade técnica, sistemas ou, se aplicável, respetiva família, para o qual foi concedida a certificação;
 
 d) incluir uma base de dados protegida para armazenar os dados de entrada relativos às famílias de componentes, famílias de unidades técnicas independentes ou famílias de sistemas e os certificados correspondentes relativos às propriedades relacionadas com as emissões de CO2 e o consumo de combustível;
 

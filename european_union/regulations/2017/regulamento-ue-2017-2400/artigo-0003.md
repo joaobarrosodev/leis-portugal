@@ -22,28 +22,68 @@ Para efeitos do presente regulamento, entende-se por:
 
 9) «Componente adicional da transmissão» ou «ADC», um componente rotativo da transmissão que transfere ou distribui potência a outros componentes da transmissão e produz perdas de binário dependentes da sua própria velocidade de rotação;
 
-10) «Eixo», o veio central de uma roda rotativa ou engrenagem como eixo motor de um veículo;
+10) «Eixo»,um componente que inclui todas as partes rotativas da linha de transmissão que transferem o binário proveniente do veio de transmissão para as rodas e muda o binário e a velocidade com uma relação fixa, incluindo as funções de um diferencial;
 
-11) «Resistência aerodinâmica», uma característica de uma configuração do veículo no que diz respeito à força aerodinâmica que atua no veículo no sentido oposto de circulação do fluxo de ar e determinada como um produto do coeficiente da resistência e da secção transversal para as condições de vento lateral zero;
+11) «Resistência aerodinâmica», uma característica de uma configuração do veículo no que diz respeito à força aerodinâmica que atua no veículo no sentido de circulação do fluxo de ar e é determinada como um produto do coeficiente da resistência e da secção transversal para as condições de vento lateral zero;
 
-12) «Dispositivos auxiliares», os componentes do veículo incluindo a ventoinha do motor, sistema de direção, sistema elétrico, sistema pneumático e sistema de ar condicionado (AC) cujas propriedades de emissões de CO2 e consumo de combustível foram definidas no anexo IX;
+12) «Dispositivos auxiliares», os componentes do veículo incluindo a ventoinha do motor, sistema de direção, sistema elétrico, sistema pneumático e sistema de aquecimento, ventilação e ar condicionado (AVAC) cujas propriedades de emissões de CO2 e consumo de combustível foram definidas no anexo IX;
 
 13) «Família de componente», «família de unidade técnica» ou «família de sistema», um agrupamento pelo fabricante de componentes, unidades técnicas ou sistemas, respetivamente, que pela sua conceção têm propriedades similares relacionadas com emissões de CO2 e consumo de combustível;
 
 14) «Componente de referência», «unidade técnica de referência» ou «sistema de referência», um componente, unidade técnica ou sistema, respetivamente, selecionados a partir de um componente, uma unidade técnica ou uma família de sistema, respetivamente, de modo que as propriedades relacionadas com as suas emissões de CO2 e o consumo de combustível sejam a hipótese mais desfavorável para essa família de componente, família de unidade técnica ou família de sistema;
 
-15) «Veículo pesado de emissões zero» ou «ZE-HDV», um veículo pesado sem motor de combustão interna ou com um motor de combustão interna que emita menos de 1 g de CO2/kWh;
+15) «Veículo pesado de emissões zero» (Ze-HDV), «veículo pesado com nível nulo de emissões», conforme definido no artigo 3.º, ponto 11), do Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho;
 
-16) «Veículo profissional», um veículo pesado não destinado à entrega de mercadorias e para o qual é utilizado um dos seguintes dígitos para completar os códigos de carroçaria, constantes do apêndice 2 do anexo II da Diretiva 2007/46/CE: 09, 10, 15, 16, 18, 19, 20, 23, 24, 25, 26, 27, 28, 31; ou um trator com uma velocidade máxima não superior a 79 km/h;
+16) «Veículo profissional», um veículo pesado não destinado à entrega de mercadorias e para o qual é utilizado um dos seguintes dígitos para completar os códigos de carroçaria, constantes do anexo I, apêndice 2, do Regulamento (UE) 2018/858: 09, 10, 15, 16, 18, 19, 20, 23, 24, 25, 26, 27, 28, 31; ou um trator com uma velocidade máxima não superior a 79 km/h;
 
-17) «Camião rígido», um camião não concebido nem construído para rebocar semirreboques;
+17) «Camião rígido», um «camião» na aceção do anexo I, parte C, ponto 4.1, do Regulamento (UE) 2018/858, com exceção dos camiões concebidos ou construídos para rebocar um semirreboque;
 
-18) «Trator», uma unidade de tração concebida e construída exclusiva ou principalmente para rebocar semirreboques;
+18) «Trator», uma «unidade de tração para semirreboques», tal como definida no anexo I, parte C, ponto 4.3, do Regulamento (UE) 2018/858;
 
 19) «Cabina-cama», uma cabina que dispõe de um compartimento atrás do lugar do condutor destinado a ser utilizado para dormir;
 
-20) «Veículo pesado híbrido elétrico» ou «He-HDV», um veículo como definido no artigo 3.º, n.º 15, da Diretiva 2007/46/CE;
+20) «Veículo pesado híbrido elétrico» (He-HDV), um veículo pesado híbrido que, para efeitos de propulsão mecânica, extrai energia de ambas as seguintes fontes de energia ou potência armazenadas a bordo do veículo: i) um combustível consumível e ii) um dispositivo de armazenagem de energia ou potência elétrica;
 
-21) «Veículo com duplo combustível», um veículo como definido no artigo 2.º, n.º 48, do Regulamento (UE) n.º 582/2011.
+21) «Veículo com duplo combustível», um veículo como definido no artigo 2.º, n.º 48, do Regulamento (UE) n.º 582/2011;
 
-No que respeita aos veículos He-HDV, os artigos 5.º, n.º 3, 9.º, n.º 1, e 12.º, n.º 1, são aplicáveis apenas aos veículos He-HDV em que a segunda potência útil máxima de todos os conversores de energia seja inferior a 10 % da potência útil máxima mais elevada de todos os conversores de energia. Os conversores de energia utilizados apenas para o arranque não são, a este respeito, tidos em consideração.
+22) «Veículo primário», um autocarro pesado em condições de montagem virtual determinado para efeitos de simulação, para o qual são utilizados os dados e informações de entrada previstos no anexo III;
+
+23) «Ficheiro de registos do fabricante», um ficheiro produzido pela ferramenta de simulação que contém informações relacionadas com o fabricante, documentação dos dados de entrada e das informações de entrada para a ferramenta de simulação e os resultados das emissões de CO2 e do consumo de combustível;
+
+24) «Ficheiro de informações ao cliente», um ficheiro produzido pela ferramenta de simulação que contém um conjunto definido de informações relativas ao veículo e os resultados das emissões de CO2 e do consumo de combustível, tal como definido no anexo II, parte IV;
+
+25) «Ficheiro de informações do veículo» (FIV), um ficheiro produzido pela ferramenta de simulação para autocarros pesados para transferir os dados de entrada, as informações de entrada e os resultados de simulação pertinentes para fases de fabrico subsequentes, seguindo o método descrito no anexo I, ponto 2;
+
+26) «Camião médio», um veículo da categoria N2, tal como definida no artigo 4.º, n.º 1, alínea b), subalínea ii), do Regulamento (UE) 2018/858, com uma massa máxima em carga tecnicamente admissível superior a 5 000 kg e não superior a 7 400 kg;
+
+27) «Camião pesado», um veículo da categoria N2, tal como definida no artigo 4.º, n.º 1, alínea b), subalínea ii), do Regulamento (UE) 2018/858, com uma massa máxima em carga tecnicamente admissível superior a 7 400 kg e um veículo da categoria N3, tal como definida no artigo 4.º, n.º 1, alínea b), subalínea iii), desse regulamento;
+
+28) «Autocarro pesado», um veículo da categoria M3, tal como definida no artigo 4.º, n.º 1, alínea a), subalínea iii), do Regulamento (UE) 2018/858, com uma massa máxima em carga tecnicamente admissível superior a 7 500 kg;
+
+29) «Fabricante do veículo primário», o fabricante responsável pelo veículo primário;
+
+30) «Veículo intermédio», qualquer acabamento posterior de um veículo primário em que seja adicionado e/ou modificado um subconjunto de dados de entrada e informações de entrada conforme definido para o veículo completo ou completado em conformidade com os quadros 1 e 3-A do anexo III;
+
+31) «Fabricante do veículo intermédio», o fabricante responsável pelo veículo intermédio;
+
+32) «Veículo incompleto», um «veículo incompleto» na aceção do artigo 3.º, ponto 25, do Regulamento (UE) 2018/858;
+
+33) «Veículo completado», um «veículo completado» na aceção do artigo 3.º, ponto 26, do Regulamento (UE) 2018/858;
+
+34) «Veículo completo», um «veículo completo» na aceção do artigo 3.º, ponto 27, do Regulamento (UE) 2018/858;
+
+35) «Valor normalizado», dados de entrada para a ferramenta de simulação de um componente em que é aplicável a certificação de dados de entrada, mas que não foi testado para determinar um valor específico e que refletem o desempenho mais desfavorável de um componente;
+
+36) «Valor genérico», os dados utilizados na ferramenta de simulação para componentes ou parâmetros do veículo em que não está previsto nenhum ensaio de componentes ou uma declaração de valores específicos e que refletem o desempenho da tecnologia média dos componentes ou das especificações típicas do veículo;
+
+37) «Furgão», um «furgão» na aceção do anexo I, parte C, ponto 4.2, do Regulamento (UE) 2018/858;
+
+38) «Caso de aplicação», os diferentes cenários a seguir no caso de um camião médio, camião pesado ou autocarro pesado que seja um veículo primário, de um autocarro pesado que seja um veículo intermédio ou de um autocarro pesado que seja um veículo completo ou um veículo completado, para o qual sejam aplicáveis diferentes disposições e funções do fabricante na ferramenta de simulação;
+
+39) «Camião de base», um camião médio ou pesado equipado, pelo menos, com:
+
+— um quadro, motor, transmissão, eixos e pneus, no caso de veículos exclusivamente equipados com motores de combustão interna,
+
+— um quadro, sistema de máquina elétrica e/ou componente do grupo motopropulsor elétrico integrado, sistema(s) de bateria e/ou sistema(s) de condensador e pneus, no caso de veículos exclusivamente elétricos,
+
+— um quadro, motor, sistema de máquina elétrica e/ou componente do grupo motopropulsor elétrico integrado e/ou componente do grupo motopropulsor híbrido elétrico integrado do tipo 1, sistema(s) de bateria e/ou sistema(s) de condensador e pneus, no caso de veículos pesados híbridos elétricos.
