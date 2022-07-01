@@ -18,11 +18,13 @@ f) Noutras situações clínicas devidamente justificadas pelo médico assistent
 
 3 - As situações de prestação de cuidados de saúde de forma prolongada e continuada nos termos referidos nos números anteriores deverá ser objeto de prescrição única.
 
-4 - O transporte não urgente de doentes nos casos previstos nos n.os 1 e 2 é efetuado em ambulância ou em VTSD de acordo com o disposto nos n.os 2 e 3 do artigo 3.º
+4 - O transporte não urgente de doentes nos casos previstos nos n.os 1 e 2 é efetuado em ambulância ou em VDTD, de acordo com o disposto nos n.os 2 e 3 do artigo 3.º.
 
 5 - (Revogado).
 
 6 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 165/2022 - Diário da República n.º 124/2022, Série I de 2022-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/165-2022-185390585), em vigor a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 194/2017 - Diário da República n.º 118/2017, Série I de 2017-06-21](https://diariodarepublica.pt/dr/detalhe/portaria/194-2017-107541410), em vigor a partir de 2017-07-03
 
