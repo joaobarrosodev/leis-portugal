@@ -1,12 +1,20 @@
 ###### Artigo 25.º — Conselho de Administração
 
-1. O Conselho de Administração é constituído por 14 membros designados pelo Conselho, em consulta com o Parlamento Europeu, a partir de uma lista estabelecida pela Comissão que incluirá um número de candidatos substancialmente superior ao número de membros a designar, assim como por um representante da Comissão. Quatro dos membros devem possuir experiência em organizações que representem os consumidores e outros interesses na cadeia alimentar.
+1. Cada Estado-Membro designa um membro e um membro suplente como seus representantes no Conselho de Administração. Os membros e membros suplentes assim designados são nomeados pelo Conselho e têm direito de voto.
 
-A lista estabelecida pela Comissão, acompanhada da documentação pertinente, será transmitida ao Parlamento Europeu. Com a maior brevidade possível, e no prazo de três meses a contar da data dessa transmissão, o Parlamento Europeu poderá submeter os seus pontos de vista à apreciação do Conselho, que seguidamente procederá à nomeação do Conselho de Administração.
+1-A.
 
-O Conselho de Administração deve ser constituído de modo a assegurar o mais elevado nível de competência, um vasto leque de conhecimentos especializados e, tendo presentes estes critérios, a mais ampla distribuição geográfica possível dentro da União.
+Além dos membros e dos membros suplentes a que se refere o n.º 1, o Conselho de Administração é composto por:
 
-2. O mandato dos membros terá a duração de quatro anos e poderá ser renovado uma vez. Todavia, no que diz respeito ao primeiro mandato, este período será de seis anos para metade dos membros.
+a) Dois membros e dois membros suplentes nomeados pela Comissão como seus representantes, com direito de voto;
+
+b) Dois membros nomeados pelo Parlamento Europeu, com direito de voto;
+
+c) Quatro membros e quatro membros suplentes com direito de voto como representantes dos interesses da sociedade civil e da cadeia alimentar. Um membro e um membro suplente, nomeadamente, por cada uma das seguintes organizações: organizações de consumidores, organizações ambientais não governamentais, organizações de agricultores, e organizações industriais.
+
+1-B. Os membros e os membros suplentes do Conselho de Administração são designados e nomeados com base na sua experiência e conhecimentos especializados pertinentes nos domínios da legislação e da política relativas à segurança da cadeia alimentar, nomeadamente na avaliação de risco, garantindo-se ao mesmo tempo que dispõem de conhecimentos especializados pertinentes de gestão administrativa, financeira e jurídica, no Conselho de Administração.
+
+2. O mandato dos membros e dos membros suplentes tem a duração de quatro anos e pode ser renovado. Todavia, o mandato dos membros e dos membros suplentes a que se refere o n.º 1-A, primeiro parágrafo, alínea c), só pode ser renovado uma única vez.
 
 3. O Conselho de Administração aprovará o regulamento interno da Autoridade, com base numa proposta do Director Executivo. Este regulamento será tornado público.
 
@@ -14,7 +22,7 @@ O Conselho de Administração deve ser constituído de modo a assegurar o mais e
 
 5. O Conselho de Administração adoptará o seu regulamento interno.
 
-Salvo disposição em contrário, o Conselho de Administração deliberará por maioria dos seus membros.
+Salvo disposição em contrário, o Conselho de Administração delibera por maioria dos seus membros. Os membros suplentes representam os membros na sua ausência e votam em seu nome.
 
 6. O Conselho de Administração reunir-se-á a convite do Presidente ou a pedido de, pelo menos, um terço dos seus membros.
 
@@ -24,6 +32,6 @@ Salvo disposição em contrário, o Conselho de Administração deliberará por 
 
 Até 30 de Março de cada ano, o Conselho de Administração aprovará o relatório geral das actividades da Autoridade relativo ao ano anterior.
 
-9. Após consulta à Comissão, o Conselho de Administração aprovará a regulamentação financeira aplicável à Autoridade. Esta regulamentação só poderá divergir do disposto no Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^7^](http://publications.europa.eu/resource/cellar/277fee8c-bd79-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0007)), se as exigências específicas do funcionamento da Autoridade o impuserem e desde que a Comissão dê previamente o seu acordo.
+9. Após consulta à Comissão, o Conselho de Administração aprovará a regulamentação financeira aplicável à Autoridade. Esta regulamentação só poderá divergir do disposto no Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^7^](http://publications.europa.eu/resource/cellar/2b57d654-f17f-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0007)), se as exigências específicas do funcionamento da Autoridade o impuserem e desde que a Comissão dê previamente o seu acordo.
 
 10. O Director Executivo participará nas reuniões do Conselho de Administração, sem direito a voto, e assegurará o respectivo secretariado. O Conselho de Administração convidará o Presidente do Comité Científico a participar nas suas reuniões, sem direito de voto.
