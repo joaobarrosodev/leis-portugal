@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [ANEXO — ESTATUTOS DO BANCO PORTUGUÊS DE FOMENTO, S. A.](anexo/anexo.md)
 
 ### Capítulo I — Denominação, sede e objeto social

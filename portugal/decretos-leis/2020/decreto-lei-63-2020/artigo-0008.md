@@ -1,7 +1,9 @@
 ###### Artigo 8.º — Remuneração dos membros do órgão de administração
 
-1 - As remunerações dos membros do órgão de administração do BPF, a fixar de acordo com o previsto no artigo 9.º dos respetivos Estatutos, são fixadas nos termos previstos na Resolução do Conselho de Ministros n.º 16/2012, de 14 de fevereiro, na sua redação atual, no EGP e no RGICSF.
+1 - As remunerações dos membros do órgão de administração do BPF são fixadas pela respetiva assembleia geral, nos termos previstos no RGICSF, tendo em conta, designadamente, a natureza e finalidade do BPF.
 
-2 - Os membros do órgão de administração do BPF podem exercer o direito de opção ao abrigo do n.º 9 do artigo 28.º do EGP.
+2 - Aos membros do órgão de administração do BPF não se aplica o capítulo vi do EGP.
 
-3 - Para os efeitos do disposto na Resolução do Conselho de Ministros n.º 16/2012, de 14 de fevereiro, na sua redação atual, o BPF é classificado como de grupo A.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2022 - Diário da República n.º 126/2022, Série I de 2022-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2022-185504367), em vigor a partir de 2022-07-02
