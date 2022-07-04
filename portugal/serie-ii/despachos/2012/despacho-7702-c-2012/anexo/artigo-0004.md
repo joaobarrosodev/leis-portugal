@@ -26,6 +26,8 @@ b) Todas as requisições de transporte são efetuadas e autorizadas previamente
 
 c) Todos os agendamentos de transportes tenham sempre as respetivas datas e horas associadas, de modo a permitir os agrupamentos de doentes em transportes múltiplos;
 
-d) É utilizado, preferencialmente, o transporte múltiplo e em veículo de transporte simples de doentes, VTSD, sempre que possível;
+d) É utilizado, preferencialmente, o transporte múltiplo e o transporte em VDTD;
 
 e) Existe criação automática de agrupamentos, no caso de transportes múltiplos, de modo a que seja utilizada a capacidade máxima do veículo, tendo em conta o destino e a hora das respetivas prestações de cuidados de saúde, e demais características da prescrição.
+
+> Alterado pelo/a [Despacho n.º 7980-B/2022 - Diário da República n.º 124/2022, 1º Suplemento, Série II de 2022-06-29](https://diariodarepublica.pt/dr/detalhe/despacho/7980-b-2022-185390578), em vigor a partir de 2022-07-04, com efeitos a partir de 2022-07-01.

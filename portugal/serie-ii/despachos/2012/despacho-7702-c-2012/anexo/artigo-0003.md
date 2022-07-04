@@ -24,7 +24,7 @@ g) Identificação do médico prescritor, da qual constem obrigatoriamente o nom
 
 h) Justificação da necessidade de acompanhante, caso seja prescrito;
 
-i) Modalidade de transporte requisitado e motivos determinantes da escolha do tipo de transporte quando diferente de veículo de transporte simples de doentes e de transporte múltiplo de doentes;
+i) Modalidade de transporte requisitado e motivos determinantes da escolha do tipo de transporte quando diferente de veículo dedicado ao transporte de doentes (VDTD) e de transporte múltiplo de doentes;
 
 j) Agendamento do número de deslocações mensais previstas;
 
@@ -74,10 +74,12 @@ iii) Hora de entrada do doente no local de prestação dos cuidados de saúde e 
 
 11 - A requisição deve ser disponibilizada ao transportador através da AGIT, antes da realização do transporte.
 
-12 - A requisição deve ainda ser disponibilizada à entidade prestadora dos cuidados de saúde, através da AGIT, nos termos dos n.os 4 e 5 do presente artigo.
+12 - A requisição deve ainda ser disponibilizada à entidade prestadora dos cuidados de saúde, através da AGIT, nos termos dos n.ºs 4 e 5 do presente artigo.
 
 13 - Para garantir a integridade da informação, deve existir uma interligação entre as diferentes aplicações informáticas, nomeadamente entre o software de apoio à atividade médica e a AGIT.
 
 14 - A AGIT deve possibilitar o acesso da entidade requisitante, do transportador, da entidade prestadora de serviço e da entidade supervisora.
 
 15 - Só são válidas as requisições de transporte efetuadas através de AGIT, sendo apenas admissível a emissão manual de requisição de transporte no caso de inoperacionalidade do sistema informático ou nos cuidados prestados no domicílio, obrigando nestas situações à transcrição posterior da requisição para AGIT.
+
+> Alterado pelo/a [Despacho n.º 7980-B/2022 - Diário da República n.º 124/2022, 1º Suplemento, Série II de 2022-06-29](https://diariodarepublica.pt/dr/detalhe/despacho/7980-b-2022-185390578), em vigor a partir de 2022-07-04, com efeitos a partir de 2022-07-01.
