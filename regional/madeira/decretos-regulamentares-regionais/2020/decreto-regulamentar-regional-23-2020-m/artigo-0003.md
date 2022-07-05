@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Missão
 
-A DRAS tem por missão apoiar a definição e execução das políticas do Governo Regional em matéria de cidadania e responsabilidade social, de relações com as instituições da economia social, de inclusão e apoio social, igualdade de género, igualdade perante o trabalho e combate às discriminações, defesa do consumidor e voluntariado.
+A DRAS, tem por missão apoiar a definição e execução das políticas do Governo Regional em matéria de cidadania e responsabilidade social, de inclusão e apoio social, na relação com as instituições da economia social e do desenvolvimento local, nos domínios da igualdade de género e combate às discriminações, defesa do consumidor, voluntariado e desenvolvimento local.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05

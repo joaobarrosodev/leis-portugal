@@ -28,4 +28,6 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de cargos dirigentes a que se refere o artigo 7.º](anexo/anexo.md)

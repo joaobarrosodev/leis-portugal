@@ -2,22 +2,26 @@
 
 Para a prossecução da sua missão, a DRAS tem como atribuições:
 
-a) Coadjuvar e apoiar o Secretário Regional na definição, implementação e estruturação das políticas, prioridades e objetivos da SRIC, em matéria de cidadania e responsabilidade social, inclusão e apoio social, igualdade de género, igualdade perante o trabalho e combate às discriminações, defesa do consumidor e do voluntariado;
+a) Coadjuvar e apoiar o Secretário Regional na definição, implementação e estruturação das políticas, prioridades e objetivos da SRIC, em matéria de cidadania e responsabilidade social, de inclusão e apoio social, na relação com as instituições da economia social e do desenvolvimento local, nos domínios da igualdade de género e combate às discriminações, defesa do consumidor, voluntariado e desenvolvimento local;
 
 b) Propor, executar e apoiar iniciativas que promovam a cidadania e a consciencialização cívica nos seus vários domínios, a inclusão e o apoio social, bem como a igualdade de oportunidades;
 
-c) Estudar e propor medidas orientadas para a promoção da economia social, bem como assegurar a cooperação e o apoio às respetivas instituições;
+c) Estudar e propor medidas orientadas para a promoção da economia social e do desenvolvimento local, bem como assegurar a cooperação e o apoio às respetivas instituições;
 
 d) Promover, coordenar e dinamizar as ações tendentes à concretização das políticas de defesa dos consumidores, nas suas várias vertentes, no âmbito regional, nacional e europeu;
 
 e) Apoiar o desenvolvimento das ações indispensáveis à promoção e qualificação do voluntariado;
 
-f) Propor e elaborar projetos e propostas de diplomas legais ou regulamentares, no âmbito das suas atribuições ou emitir parecer sobre os mesmos;
+f) Apoiar o funcionamento e o exercício das atividades das casas do povo, das suas associações e de outras entidades sem fins lucrativos numa perspetiva integrada de desenvolvimento local e coesão social;
 
-g) Emitir pareceres no âmbito das suas atribuições quando solicitado pelas entidades públicas ou privadas ou por imperativo legal;
+g) Propor e elaborar projetos e propostas de diplomas legais ou regulamentares, no âmbito das suas atribuições ou emitir parecer sobre os mesmos;
 
-h) Elaborar, difundir e apoiar a criação de estudos e documentos de planeamento e de informação no âmbito das suas atribuições;
+h) Emitir pareceres no âmbito das suas atribuições quando solicitado pelas entidades públicas ou privadas ou por imperativo legal;
 
-i) Promover formas de cooperação, no âmbito das suas atribuições, em matérias de interesse comum, com entidades públicas e privadas, de âmbito regional, nacional e internacional;
+i) Elaborar, difundir e apoiar a criação de estudos e documentos de planeamento e de informação no âmbito das suas atribuições;
 
-j) Prosseguir as demais atribuições que lhe forem conferidas por lei ou regulamento.
+j) Promover formas de cooperação, no âmbito das suas atribuições, em matérias de interesse comum, com entidades públicas e privadas, de âmbito regional, nacional e internacional;
+
+k) Prosseguir as demais atribuições que lhe forem conferidas por lei ou regulamento.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05
