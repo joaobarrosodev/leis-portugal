@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
@@ -29,6 +31,8 @@
 [Artigo 5.º — Organização interna](anexo/artigo-0005.md)
 
 [Artigo 6.º — Dotação de cargos de direção](anexo/artigo-0006.md)
+
+[Artigo 6.º-A — Estatuto remuneratório dos chefes de equipa multidisciplinar](anexo/artigo-0006-a.md)
 
 [Artigo 7.º — Receitas](anexo/artigo-0007.md)
 

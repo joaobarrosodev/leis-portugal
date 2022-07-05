@@ -12,7 +12,7 @@ c) Transmitir instruções de caráter geral e obrigatório sobre matérias da s
 
 d) Articular com outros organismos do Governo Regional a implementação das medidas que consubstanciam as atribuições e responsabilidades desta Direção Regional;
 
-e) Exercer, por inerência, em representação da DRPPIL ou da Vice-Presidência do Governo e dos Assuntos Parlamentares, o desempenho de funções em conselhos consultivos, comissões ou outros órgãos colegiais no âmbito das suas atribuições.
+e) Exercer, por inerência, em representação da DRPPIL ou da Secretaria Regional de Inclusão Social e Cidadania, o desempenho de funções em conselhos consultivos, comissões ou outros órgãos colegiais no âmbito das suas atribuições.
 
 3 - É delegada no diretor regional, que a poderá subdelegar, a competência para, em representação da Região Autónoma da Madeira, requerer, assinar e praticar todos os atos necessários à celebração de acordos, convenções e contratos tendo por objeto a prestação de cuidados continuados integrados de saúde e de apoio social, nos termos das normas e princípios aplicáveis à REDE.
 
@@ -21,3 +21,5 @@ e) Exercer, por inerência, em representação da DRPPIL ou da Vice-Presidência
 5 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências em titulares de cargos de direção intermédia.
 
 6 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, por um titular de cargo de direção intermédia de 1.º grau a designar.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05
