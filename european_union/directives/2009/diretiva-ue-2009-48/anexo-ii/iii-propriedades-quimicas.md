@@ -2,7 +2,7 @@
 
 1. Os brinquedos devem ser projectados e fabricados de modo a não apresentarem riscos de efeitos nocivos para a saúde humana devido à exposição a substâncias ou misturas químicas que contenham ou entrem na sua composição, quando forem utilizados conforme previsto no primeiro parágrafo do n.º 2 do artigo 10.º
 
-2. Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^1^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0001)), na Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^2^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0002)), e no Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^3^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0003)), conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
+2. Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^1^](http://publications.europa.eu/resource/cellar/67283b32-f19a-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0001)), na Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^2^](http://publications.europa.eu/resource/cellar/67283b32-f19a-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0002)), e no Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^3^](http://publications.europa.eu/resource/cellar/67283b32-f19a-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0003)), conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
 
 3. Sem prejuízo da aplicação das restrições previstas no segundo parágrafo do ponto 1, as substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), categoria 1A, 1B ou 2 nos termos do disposto no Regulamento (CE) n.º 1272/2008 não devem ser utilizadas em brinquedos, na composição de componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta.
 
@@ -40,7 +40,7 @@ ii) a utilização da substância ou mistura em artigos para os consumidores nã
 
 9. A Comissão avalia sistemática e regularmente a presença de substâncias ou materiais perigosos nos brinquedos. Estas avaliações têm em conta os relatórios dos órgãos de fiscalização do mercado e as preocupações expressas pelos Estados-Membros e os intervenientes envolvidos.
 
-10. Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos ([^4^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0004)).
+10. Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos ([^4^](http://publications.europa.eu/resource/cellar/67283b32-f19a-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0004)).
 
 11. Os brinquedos não podem conter as seguintes fragrâncias alergénicas:
 
@@ -101,20 +101,91 @@ ii) a utilização da substância ou mistura em artigos para os consumidores nã
 | 53) | Isoeugenol | 97-54-1 |
 | 54) | Extractos de musgo de carvalho | 90028-68-5 |
 | 55) | Extractos de musgo de árvore | 90028-67-4 |
+| [▼M16](http://publications.europa.eu/resource/celex/32020L2089) |  |  |
+| 56) | Atranol (2,6-di-hidroxi-4-metilbenzaldeído) | 526-37-4 |
+| 57) | Cloroatranol (3-cloro-2,6-di-hidroxi-4-metilbenzaldeído) | 57074-21-2 |
+| 58) | Carbonato de metil-heptino | 111-12-6 |
+| [▼B](http://publications.europa.eu/resource/celex/32009L0048) |  |  |
 
 | N.º | Nome da fragrância alergénica | Número CAS |
 | --- | --- | --- |
 | 1) | Álcool anisílico | 105-13-5 |
 | 2) | Benzoato de benzilo | 120-51-4 |
 | 3) | Cinamato de benzilo | 103-41-3 |
-| 4) | Citronelol | 106-22-9 |
+| [▼M15](http://publications.europa.eu/resource/celex/32020L2088) |  |  |
+| 4) | Citronelol | 106-22-9; 1117-61-9; 7540-51-4 |
+| [▼B](http://publications.europa.eu/resource/celex/32009L0048) |  |  |
 | 5) | Farnesol | 4602-84-0 |
 | 6) | Hexilcinamaldeído | 101-86-0 |
 | 7) | Lilial | 80-54-6 |
 | 8) | d-Limoneno | 5989-27-5 |
 | 9) | Linalol | 78-70-6 |
-| 10) | Carbonato de metil-heptino | 111-12-6 |
+| [▼M16](http://publications.europa.eu/resource/celex/32020L2089) ————— |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009L0048) |  |  |
 | 11) | 3-metil-4-(2,6,6-tri-metil-2-ciclohexeno-1-il)-3-buteno-2-ona | 127-51-5 |
+| [▼M15](http://publications.europa.eu/resource/celex/32020L2088) |  |  |
+| 12) | Acetilcedreno | 32388-55-9 |
+| 13) | Salicilato de amilo | 2050-08-0 |
+| 14) | trans-Anetol; | 4180-23-8 |
+| 15) | Benzaldeído [aldeído benzoico] | 100-52-7 |
+| 16) | Cânfora | 76-22-2; 464-49-3 |
+| 17) | Carvona | 99-49-0; 6485-40-1; 2244-16-8 |
+| 18) | beta-Cariofileno (ox.) | 87-44-5 |
+| 19) | Cetona-4 de rosas (Damascenona) | 23696-85-7 |
+| 20) | alfa-Damascona (TMCHB) | 43052-87-5; 23726-94-5 |
+| 21) | cis-beta-Damascona | 23726-92-3 |
+| 22) | delta-Damascona | 57378-68-4 |
+| 23) | Acetato de dimetilbenzil-carbinilo (DMBCA) | 151-05-3 |
+| 24) | Hexadecanolactona | 109-29-5 |
+| 25) | Hexametilindanopirano | 1222-05-5 |
+| 26) | (DL)-Limoneno | 138-86-3 |
+| 27) | Acetato de linalilo | 115-95-7 |
+| 28) | Mentol | 1490-04-6; 89-78-1; 2216-51-5 |
+| 29) | Salicilato de metilo | 119-36-8 |
+| 30) | 3-metil-5-(2,2,3-trimetil-3-ciclopenteno-1-il)pent-4-eno-2-ol | 67801-20-1 |
+| 31) | alfa-Pineno | 80-56-8 |
+| 32) | beta-Pineno | 127-91-3 |
+| 33) | Propilidenoftalida | 17369-59-4 |
+| 34) | Salicilaldeído | 90-02-8 |
+| 35) | alfa-Santalol | 115-71-9 |
+| 36) | beta-Santalol | 77-42-9 |
+| 37) | Esclareol | 515-03-7 |
+| 38) | alfa-Terpineol | 10482-56-1; 98-55-5 |
+| 39) | Terpineol (mistura de isómeros) | 8000-41-7 |
+| 40) | Terpinoleno | 586-62-9 |
+| 41) | Tetrametilacetilocta-hidronaftalenos | 54464-57-2; 54464-59-4; 68155-66-8; 68155-67-9 |
+| 42) | Trimetilbenzenopropanol (Majantol) | 103694-68-4 |
+| 43) | Vanilina | 121-33-5 |
+| 44) | Óleo de *Cananga odorata* e de ilangue-ilangue | 83863-30-3; 8006-81-3 |
+| 45) | Óleo de casca de Cedrus atlantica | 92201-55-3; 8000-27-9 |
+| 46) | Óleo de folhas de Cinnamomum cassia | 8007-80-5 |
+| 47) | Óleo de casca de Cinnamomum zeylanicum | 84649-98-9 |
+| 48) | Óleo de flores de Citrus aurantium amara | 8016-38-4 |
+| 49) | Óleo de casca de Citrus aurantium amara | 72968-50-4 |
+| 50) | Óleo de casca de *Citrus bergamia* obtido por expressão | 89957-91-5 |
+| 51) | Óleo de casca de *Citrus limonum* obtido por expressão | 84929-31-7 |
+| 52) | Óleo de casca de *Citrus sinensis* (sin.: *Aurantium dulcis*) obtido por expressão | 97766-30-8; 8028-48-6 |
+| 53) | Óleos de Cymbopogon citratus/schoenanthus | 89998-14-1; 8007-02-01; 89998-16-3 |
+| 54) | Óleo de folhas de *Eucalyptus* spp. | 92502-70-0; 8000-48-4 |
+| 55) | Óleo de folhas/flores de Eugenia caryophyllus | 8000-34-8 |
+| 56) | Jasminum grandiflorum/officinale | 84776-64-7; 90045-94-6; 8022-96-6 |
+| 57) | Juniperus virginiana | 8000-27-9; 85085-41-2 |
+| 58) | Óleo de frutos de Laurus nobilis | 8007-48-5 |
+| 59) | Óleo de folhas de Laurus nobilis | 8002-41-3 |
+| 60) | Óleo de sementes de Laurus nobilis | 84603-73-6 |
+| 61) | Lavandula hybrida | 91722-69-9 |
+| 62) | Lavandula officinalis | 84776-65-8 |
+| 63) | Mentha piperita | 8006-90-4; 84082-70-2 |
+| 64) | Mentha spicata | 84696-51-5 |
+| 65) | *Narcissus* spp. | Diversos, incluindo 90064-25-8 |
+| 66) | Pelargonium graveolens | 90082-51-2; 8000-46-2 |
+| 67) | Pinus mugo | 90082-72-7 |
+| 68) | Pinus pumila | 97676-05-6 |
+| 69) | Pogostemon cablin | 8014-09-3; 84238-39-1 |
+| 70) | Óleo de flores de rosas (*Rosa* spp.) | Diversos, incluindo 8007-01-0, 93334-48-6, 84696-47-9, 84604-12-6, 90106-38-0, 84604-13-7, 92347-25-6 |
+| 71) | Santalum album | 84787-70-2; 8006-87-9 |
+| 72) | Terebintina (óleo) | 8006-64-2; 9005-90-7; 8052-14-0 |
+| [▼B](http://publications.europa.eu/resource/celex/32009L0048) |  |  |
 
 12. A utilização das fragrâncias referidas nos pontos 41 a 55 da lista constante do primeiro parágrafo do ponto 11 e das fragrâncias referidas nos pontos 1 a 11 da lista constante do terceiro parágrafo do referido ponto é autorizada nos jogos de mesa olfactivos, nos estojos para preparação de cosméticos e nos jogos de paladar, desde que:
 

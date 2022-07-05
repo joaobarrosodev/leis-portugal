@@ -24,7 +24,7 @@ Sem prejuízo da aplicação de disposições previstas na legislação comunit�
 
 Além das indicações previstas no primeiro parágrafo, os brinquedos químicos devem apresentar na embalagem o seguinte aviso:
 
-«Contra-indicado para crianças com menos de ([^*1^](http://publications.europa.eu/resource/cellar/89afc564-b269-11eb-8aca-01aa75ed71a1.0019.02/DOC_1#E0005)) anos. A utilizar sob a vigilância de adultos.»
+«Contra-indicado para crianças com menos de ([^*1^](http://publications.europa.eu/resource/cellar/67283b32-f19a-11ec-a534-01aa75ed71a1.0020.02/DOC_1#E0005)) anos. A utilizar sob a vigilância de adultos.»
 
 São considerados, nomeadamente, como brinquedos químicos: estojos de experiências de química, caixas de encaixar plásticas, ateliers miniatura de cerâmica, esmaltagem, fotografia e brinquedos análogos que dêem azo a uma reacção química ou a uma alteração análoga das substâncias aquando da sua utilização.
 
