@@ -36,7 +36,9 @@
 
 [Artigo 11.º — Direção Regional do Trabalho e da Ação Inspetiva](artigo-0011.md)
 
-[Artigo 12.º — Direção Regional dos Assuntos Sociais](artigo-0012.md)
+[Artigo 12.º — Direção Regional da Cidadania e dos Assuntos Sociais](artigo-0012.md)
+
+[Artigo 12.º-A — Direção Regional para as Políticas Públicas Integradas e Longevidade](artigo-0012-a.md)
 
 ##### Subsecção III — Órgão consultivo
 
@@ -73,6 +75,8 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Cargos de direção superior da administração direta](anexo-i/anexo.md)
 

@@ -1,5 +1,7 @@
 ###### Artigo 13.º — Conselho Regional de Inclusão Social e Cidadania
 
-1 - O Conselho Regional de Inclusão Social e Cidadania, abreviadamente designado por CRI, tem por missão emitir pareceres, no âmbito da definição, coordenação, execução e avaliação da política regional, nos setores da cidadania e responsabilidade social, solidariedade e segurança social, emprego, habitação, trabalho, inspeção do trabalho, concertação social, relações com as instituições da economia social, promoção e proteção social da família, crianças e jovens em risco, pessoas com deficiência e idosos, políticas de inclusão social, igualdade de género, igualdade perante o trabalho e combate às discriminações, defesa do consumidor, natalidade e voluntariado.
+1 - O Conselho Regional de Inclusão Social e Cidadania, abreviadamente designado por CRI, é um órgão consultivo da SRIC que tem por missão emitir pareceres no âmbito da definição, implementação e acompanhamento das políticas de inclusão social e cidadania, por solicitação do Secretário Regional, órgão que é presidido por este.
 
 2 - A composição, a forma de designação dos membros e o regime de funcionamento do CRI constam de portaria do Secretário Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05

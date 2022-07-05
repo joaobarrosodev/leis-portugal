@@ -8,11 +8,11 @@ b) Assegurar as ações necessárias à definição, coordenação, execução e
 
 c) Promover o crescimento e a qualidade do emprego, através da implementação de programas e medidas ativas;
 
-d) Assegurar as ações necessárias à concretização de uma política de proximidade no domínio habitacional social, garantindo a implementação de programas e projetos de cariz social, na perspetiva da criação de melhores condições de habitabilidade para a população;
+d) Assegurar as ações necessárias à conceção, promoção e avaliação das políticas públicas para a longevidade, bem como a implementação de medidas integradas destinadas a garantir a proteção na fragilidade relacionada com o envelhecimento;
 
 e) Promover a valorização do trabalho, o diálogo e a concertação social, através de um adequado relacionamento institucional entre os parceiros sociais e os departamentos laborais, visando a criação de condições para a paz, estabilidade e justiça social;
 
-f) Orientar e superintender as relações coletivas de trabalho, as condições de trabalho, a higiene, segurança e saúde no trabalho, a política para a igualdade e a elaboração de estudos e de estatísticas laborais;
+f) Orientar e superintender as relações coletivas de trabalho, as condições de trabalho, segurança e saúde no trabalho, a política para a igualdade perante o trabalho e a elaboração de estudos e de estatísticas laborais;
 
 g) Promover a inspeção das condições de trabalho, através da verificação do cumprimento das normas em matéria laboral, no âmbito das relações laborais privadas e, ainda, assegurar a observância da legislação relativa à segurança e saúde no trabalho, em todos os setores de atividade e nos serviços e organismos da administração pública regional e local, incluindo os institutos públicos, nas modalidades de serviços personalizados ou de fundos públicos;
 
@@ -22,18 +22,22 @@ i) Promover e desenvolver as ações necessárias à proteção social da famíl
 
 j) Assegurar o desenvolvimento funcional e integral de competências a pessoas com deficiência, numa perspetiva de inclusão, de reabilitação, de apoio psicossocial e familiar, propiciador de bem-estar, de saúde geral, de envelhecimento ativo e de qualidade;
 
-k) Assegurar as ações necessárias à definição, coordenação, execução e avaliação da política regional nos domínios da inclusão social, igualdade de género, igualdade perante o trabalho e do combate às discriminações;
+k) Assegurar as ações necessárias à definição, coordenação, execução e avaliação da política regional nos domínios da inclusão social, igualdade de género e do combate às discriminações;
 
-l) Promover e desenvolver as ações necessárias à defesa do consumidor, garantindo um elevado nível de proteção dos direitos e interesses dos consumidores;
+l) Promover uma política adequada de intervenção local, em articulação com as associações de desenvolvimento local, nomeadamente casas do povo, estabelecendo medidas e atividades em favor das comunidades locais, numa perspetiva integrada de desenvolvimento local e coesão social;
 
-m) Assegurar as ações necessárias a uma política de promoção da natalidade e da família, da proteção da parentalidade e da promoção de medidas de compatibilização da vida profissional e familiar;
+m) Promover e desenvolver as ações necessárias à defesa do consumidor, garantindo um elevado nível de proteção dos direitos e interesses dos consumidores;
 
-n) Promover o voluntariado e o serviço à comunidade, como elemento essencial na cidadania ativa, através da dinamização de polos de desenvolvimento social;
+n) Assegurar as ações necessárias a uma política de promoção da natalidade e da família, da proteção da parentalidade e da promoção de medidas de compatibilização da vida profissional e familiar;
 
-o) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais, europeias e internacionais nos domínios sob a sua tutela;
+o) Promover o voluntariado e o serviço à comunidade, como elemento essencial na cidadania ativa, através da dinamização de polos de desenvolvimento social;
 
-p) Planear, conceber, gerir e monitorizar os programas e os projetos da sua responsabilidade, financiados ou cofinanciados por fundos ou instrumentos financeiros europeus no âmbito dos domínios sob a sua tutela;
+p) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais, europeias e internacionais nos domínios sob a sua tutela;
 
-q) Promover a informação, sensibilização e formação nos domínios sob a sua tutela;
+q) Planear, conceber, gerir e monitorizar os programas e os projetos da sua responsabilidade, financiados ou cofinanciados por fundos ou instrumentos financeiros europeus no âmbito dos domínios sob a sua tutela;
 
-r) Exercer as funções de direção, regulamentação, planeamento, financiamento, orientação, acompanhamento, avaliação, auditoria, inspeção e fiscalização, na execução do referido nas alíneas anteriores, nos termos da lei.
+r) Promover a informação, sensibilização e formação nos domínios sob a sua tutela;
+
+s) Exercer as funções de direção, regulamentação, planeamento, financiamento, orientação, acompanhamento, avaliação, auditoria, inspeção e fiscalização, na execução do referido nas alíneas anteriores, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2022/M - Diário da República n.º 127/2022, Série I de 2022-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685), em vigor a partir de 2022-07-05
