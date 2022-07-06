@@ -16,7 +16,7 @@
 | 44A | Massas e dimensões | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1230/2012 |
 | 45A | Materiais das vidraças de segurança e sua instalação nos veículos | Regulamento (CE) n.º 661/ Regulamento n.º 43 da ONU Limitado às disposições incluídas no anexo 21 |
 | 46A | Montagem dos pneus | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 458/2011 |
-| [▼M1](http://publications.europa.eu/resource/celex/32021R1445) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32021R1445) |  |  |
 | 46B | Determinação da resistência ao rolamento | Regulamento (UE) 2017/2400, anexo X |
 | [▼B](http://publications.europa.eu/resource/celex/32018R0858) |  |  |
 | 48A | Massas e dimensões | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1230/2012 |

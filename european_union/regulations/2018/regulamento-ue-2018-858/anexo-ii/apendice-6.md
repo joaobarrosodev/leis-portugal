@@ -3,68 +3,70 @@
 | Elemento | Assunto | Referência do ato regulamentar | N3 | O4 |
 | --- | --- | --- | --- | --- |
 | 1 | Nível sonoro admissível | Diretiva 70/157/CEE | T |  |
-| 3A | Prevenção dos riscos de incêndio (reservatórios de combustível líquido) | Regulamento (CE) n.º 661/2009 Regulamento n.º 34 da ONU | X | X |
-| 3B | Dispositivos de proteção à retaguarda contra o encaixe (RUPD) e respetiva instalação; proteção à retaguarda contra o encaixe (RUP) | Regulamento (CE) n.º 661/2009 Regulamento n.º 58 da ONU | A | A |
-| 4A | Espaço para a montagem e a fixação das chapas de matrícula da retaguarda | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1003/2010 | X | A + R |
-| 5A | Dispositivos de direção | Regulamento (CE) n.º 661/2009 Regulamento n.º 79 da ONU | X Direção caranguejo admitida | X |
-| 6A | Acesso ao veículo e manobrabilidade (degraus, estribos e pegas) | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 130/2012 | X |  |
-| 7A | Avisadores e sinais sonoros | Regulamento (CE) n.º 661/2009 Regulamento n.º 28 da ONU | X |  |
-| 8A | Dispositivos para visão indireta e respetiva instalação | Regulamento (CE) n.º 661/2009 Regulamento n.º 46 da ONU | X |  |
-| 9A | Travagem dos veículos e dos reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 13 da ONU | U (^3^) | X (^3^) |
-| 10A | Compatibilidade eletromagnética | Regulamento (CE) n.º 661/2009 Regulamento n.º 10 da ONU | X | X |
-| 13A | Proteção dos veículos a motor contra a utilização não autorizada | Regulamento (CE) n.º 661/2009 Regulamento n.º 18 da ONU | X (^4a^) |  |
-| 15A | Bancos, suas fixações e apoios de cabeça | Regulamento (CE) n.º 661/2009 Regulamento n.º 17 da ONU | X |  |
-| 17A | Acesso ao veículo e manobrabilidade (marcha-atrás) | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 130/2012 | X |  |
-| 17B | Aparelho indicador de velocidade e sua instalação | Regulamento (CE) n.º 661/2009 Regulamento n.º 39 da ONU | X |  |
-| 18A | Chapa regulamentar do fabricante e NIV | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 19/2011 | X | X |
-| 19A | Fixações dos cintos de segurança, sistemas de fixação ISOFIX e pontos de fixação dos tirantes superiores ISOFIX | Regulamento (CE) n.º 661/2009 Regulamento n.º 14 da ONU | X |  |
-| 20A | Instalação de dispositivos de iluminação e de sinalização luminosa nos veículos | Regulamento (CE) n.º 661/2009 Regulamento n.º 48 da ONU | X | A + N |
-| 21A | Dispositivos retrorrefletores para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 3 da ONU | X | X |
-| 22A | Luzes de presença da frente e da retaguarda, luzes de travagem e luzes delimitadoras de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 7 da ONU | X | X |
-| 22B | Luzes de circulação diurna dos veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 87 da ONU | X |  |
-| 22C | Luzes de presença laterais para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 91 da ONU | X | X |
-| 23A | Indicadores de mudança de direção para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 6 da ONU | X | X |
-| 24A | Dispositivo de iluminação da chapa de matrícula da retaguarda de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 4 da ONU | X | X |
-| 25A | Faróis selados de veículos a motor que emitem um feixe de cruzamento assimétrico europeu ou um feixe de estrada, ou ambos | Regulamento (CE) n.º 661/2009 Regulamento n.º 31 da ONU | X |  |
-| 25B | Lâmpadas de incandescência a utilizar em luzes homologadas de veículos a motor e dos seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 37 da ONU | X | X |
-| 25C | Faróis de veículos a motor equipados com fontes luminosas de descarga num gás | Regulamento (CE) n.º 661/2009 Regulamento n.º 98 da ONU | X |  |
-| 25D | Fontes luminosas de descarga num gás a utilizar em luzes de descarga num gás homologadas de veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 99 da ONU | X |  |
-| 25E | Faróis destinados a veículos a motor que emitem um feixe assimétrico de cruzamento ou de estrada, ou ambos, equipados com lâmpadas de incandescência e/ou módulos LED | Regulamento (CE) n.º 661/2009 Regulamento n.º 112 da ONU | X |  |
-| 25F | Sistemas de iluminação frontal adaptáveis (AFS) para veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 123 da ONU | X |  |
-| 26A | Luzes de nevoeiro da frente de veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 19 da ONU | X |  |
-| 27A | Dispositivo de reboque | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1005/2010 | A |  |
-| 28A | Luzes de nevoeiro da retaguarda de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 38 da ONU | X | X |
-| 29A | Luzes de marcha-atrás para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento n.º 23 da ONU | X | X |
-| 30A | Luzes de estacionamento dos veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 77 da ONU | X |  |
-| 31A | Cintos de segurança, sistemas de retenção, sistemas de retenção para crianças e sistemas ISOFIX de retenção para crianças | Regulamento (CE) n.º 661/2009 Regulamento n.º 16 da ONU | X |  |
-| 33A | Localização e identificação dos comandos manuais, avisadores e indicadores | Regulamento (CE) n.º 661/2009 Regulamento n.º 121 da ONU | X |  |
-| 34A | Dispositivos de degelo e de desembaciamento do para-brisas | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 672/2010 | (^5^) |  |
-| 35A | Dispositivos limpa-para-brisas e lava-para-brisas | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1008/2010 | (^6^) |  |
-| 36A | Sistemas de aquecimento | Regulamento (CE) n.º 661/2009 Regulamento n.º 122 da ONU | X |  |
+| 3A | Prevenção dos riscos de incêndio (reservatórios de combustível líquido) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 34 da ONU | X | X |
+| 3B | Dispositivos de proteção à retaguarda contra o encaixe (RUPD) e respetiva instalação; proteção à retaguarda contra o encaixe (RUP) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 58 da ONU | A | A |
+| 4A | Espaço para a montagem e a fixação das chapas de matrícula da retaguarda | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 1003/2010 | X | A + R |
+| 5A | Dispositivos de direção | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 79 da ONU | X Direção caranguejo admitida | X |
+| 6A | Acesso ao veículo e manobrabilidade (degraus, estribos e pegas) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 130/2012 | X |  |
+| 7A | Avisadores e sinais sonoros | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 28 da ONU | X |  |
+| 8A | Dispositivos para visão indireta e respetiva instalação | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 46 da ONU | X |  |
+| 9A | Travagem dos veículos e dos reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 13 da ONU | U (^3^) | X (^3^) |
+| 10A | Compatibilidade eletromagnética | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 10 da ONU | X | X |
+| 13A | Proteção dos veículos a motor contra a utilização não autorizada | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 18 da ONU | X (^4a^) |  |
+| 15A | Bancos, suas fixações e apoios de cabeça | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 17 da ONU | X |  |
+| 17A | Acesso ao veículo e manobrabilidade (marcha-atrás) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 130/2012 | X |  |
+| 17B | Aparelho indicador de velocidade e sua instalação | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 39 da ONU | X |  |
+| 18A | Chapa regulamentar do fabricante e NIV | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 19/2011 | X | X |
+| 19A | Fixações dos cintos de segurança, sistemas de fixação ISOFIX e pontos de fixação dos tirantes superiores ISOFIX | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 14 da ONU | X |  |
+| 20A | Instalação de dispositivos de iluminação e de sinalização luminosa nos veículos | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 48 da ONU | X | A + N |
+| 21A | Dispositivos retrorrefletores para veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 3 da ONU | X | X |
+| 22A | Luzes de presença da frente e da retaguarda, luzes de travagem e luzes delimitadoras de veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 7 da ONU | X | X |
+| 22B | Luzes de circulação diurna dos veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 87 da ONU | X |  |
+| 22C | Luzes de presença laterais para veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 91 da ONU | X | X |
+| 23A | Indicadores de mudança de direção para veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 6 da ONU | X | X |
+| 24A | Dispositivo de iluminação da chapa de matrícula da retaguarda de veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 4 da ONU | X | X |
+| 25A | Faróis selados de veículos a motor que emitem um feixe de cruzamento assimétrico europeu ou um feixe de estrada, ou ambos | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 31 da ONU | X |  |
+| 25B | Lâmpadas de incandescência a utilizar em luzes homologadas de veículos a motor e dos seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 37 da ONU | X | X |
+| 25C | Faróis de veículos a motor equipados com fontes luminosas de descarga num gás | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 98 da ONU | X |  |
+| 25D | Fontes luminosas de descarga num gás a utilizar em luzes de descarga num gás homologadas de veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 99 da ONU | X |  |
+| 25E | Faróis destinados a veículos a motor que emitem um feixe assimétrico de cruzamento ou de estrada, ou ambos, equipados com lâmpadas de incandescência e/ou módulos LED | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 112 da ONU | X |  |
+| 25F | Sistemas de iluminação frontal adaptáveis (AFS) para veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 123 da ONU | X |  |
+| 26A | Luzes de nevoeiro da frente de veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 19 da ONU | X |  |
+| 27A | Dispositivo de reboque | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 1005/2010 | A |  |
+| 28A | Luzes de nevoeiro da retaguarda de veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 38 da ONU | X | X |
+| 29A | Luzes de marcha-atrás para veículos a motor e seus reboques | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 23 da ONU | X | X |
+| 30A | Luzes de estacionamento dos veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 77 da ONU | X |  |
+| 31A | Cintos de segurança, sistemas de retenção, sistemas de retenção para crianças e sistemas ISOFIX de retenção para crianças | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 16 da ONU | X |  |
+| 33A | Localização e identificação dos comandos manuais, avisadores e indicadores | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 121 da ONU | X |  |
+| 34A | Dispositivos de degelo e de desembaciamento do para-brisas | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 672/2010 | (^5^) |  |
+| 35A | Dispositivos limpa-para-brisas e lava-para-brisas | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 1008/2010 | (^6^) |  |
+| 36A | Sistemas de aquecimento | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 122 da ONU | X |  |
 | 41A | Emissões (Euro VI) dos veículos pesados/acesso à informação | Regulamento (CE) n.º 595/2009 | X (^9^) |  |
-| 42A | Proteção lateral dos veículos de transporte de mercadorias | Regulamento (CE) n.º 661/2009 Regulamento n.º 73 da ONU | X | A |
-| 43A | Sistemas antiprojeção | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 109/2011 | X | A |
+| 42A | Proteção lateral dos veículos de transporte de mercadorias | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 73 da ONU | X | A |
+| 43A | Sistemas antiprojeção | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 109/2011 | X | A |
 | 45 | Vidraças de segurança | Diretiva 92/22/CEE | X |  |
-| 45A | Materiais das vidraças de segurança e sua instalação nos veículos | Regulamento (CE) n.º 661/2009 Regulamento n.º 43 da ONU | X |  |
-| 46A | Montagem dos pneus | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 458/2011 | X | I |
-| 46C | Pneus para veículos comerciais e seus reboques (classes C2 e C3) | Regulamento (CE) n.º 661/2009 Regulamento n.º 54 da ONU | X | I |
-| 46D | Ruído de rolamento, aderência em pavimento molhado e resistência ao rolamento dos pneus (classes C1, C2 e C3) | Regulamento (CE) n.º 661/2009 Regulamento n.º 117 da ONU | X | I |
-| 47A | Dispositivos de limitação da velocidade nos veículos | Regulamento (CE) n.º 661/2009 Regulamento n.º 89 da ONU | X |  |
-| 48A | Massas e dimensões | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1230/2012 | A | A |
-| 49A | Veículos comerciais no que se refere às suas saliências exteriores à frente da parede posterior da cabina | Regulamento (CE) n.º 661/2009 Regulamento n.º 61 da ONU | A |  |
-| 50A | Componentes dos engates mecânicos de combinações de veículos | Regulamento (CE) n.º 661/2009 Regulamento n.º 55 da ONU | X (^10^) | X |
-| 50B | Dispositivo de engate curto (DEC); montagem de um tipo de DEC homologado | Regulamento (CE) n.º 661/2009 Regulamento n.º 102 da ONU | X (^10^) | X (^10^) |
-| 56A | Veículos destinados ao transporte de mercadorias perigosas | Regulamento (CE) n.º 661/2009 Regulamento n.º 105 da ONU | X (^13^) | X (^13^) |
-| 57A | Dispositivos de proteção à frente contra o encaixe (FUPD) e respetiva instalação; proteção à frente contra o encaixe (FUP) | Regulamento (CE) n.º 661/2009 Regulamento n.º 93 da ONU | A |  |
-| 62 | Sistema para hidrogénio | Regulamento (CE) n.º 79/2009 | X |  |
-| 63 | Segurança geral | Regulamento (CE) n.º 661/2009 | X (^15^) | X (^15^) |
-| 65 | Sistema avançado de travagem de emergência | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 347/2012 | N/A (^16^) |  |
-| 66 | Sistema de aviso de afastamento da faixa de rodagem | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 351/2012 | N/A (^17^) |  |
-| 67 | Componentes específicos para gases de petróleo liquefeitos (GPL) e sua instalação em veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 67 da ONU | X |  |
-| 69 | Segurança elétrica | Regulamento (CE) n.º 661/2009 Regulamento n.º 100 da ONU | X |  |
-| 70 | Componentes específicos para gás natural comprimido (GNC) e sua instalação em veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento n.º 110 da ONU | X |  |
+| 45A | Materiais das vidraças de segurança e sua instalação nos veículos | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 43 da ONU | X |  |
+| 46A | Montagem dos pneus | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 458/2011 | X | I |
+| 46C | Pneus para veículos comerciais e seus reboques (classes C2 e C3) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 54 da ONU | X | I |
+| 46D | Ruído de rolamento, aderência em pavimento molhado e resistência ao rolamento dos pneus (classes C1, C2 e C3) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 117 da ONU | X | I |
+| 47A | Dispositivos de limitação da velocidade nos veículos | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 89 da ONU | X |  |
+| 48A | Massas e dimensões | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento (UE) n.º 1230/2012 | A | A |
+| 49A | Veículos comerciais no que se refere às suas saliências exteriores à frente da parede posterior da cabina | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 61 da ONU | A |  |
+| 50A | Componentes dos engates mecânicos de combinações de veículos | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 55 da ONU | X (^10^) | X |
+| 50B | Dispositivo de engate curto (DEC); montagem de um tipo de DEC homologado | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 102 da ONU | X (^10^) | X (^10^) |
+| 56A | Veículos destinados ao transporte de mercadorias perigosas | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 105 da ONU | X (^13^) | X (^13^) |
+| 57A | Dispositivos de proteção à frente contra o encaixe (FUPD) e respetiva instalação; proteção à frente contra o encaixe (FUP) | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 93 da ONU | A |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32019R2144) |  |  |  |  |
+| 62 | Sistema para hidrogénio | Regulamento (UE) 2019/2144 Regulamento n.º 134 da ONU | X |  |
+| 63 | Segurança geral | Regulamento (UE) 2019/2144 | X(^15^) | X(^15^) |
+| 65 | Sistema avançado de travagem de emergência | Regulamento (UE) 2019/2144 Regulamento n.º 131 da ONU | N/A |  |
+| 66 | Sistema de aviso de afastamento da faixa de rodagem | Regulamento (UE) 2019/2144 Regulamento n.º 130 da ONU | N/A |  |
+| [▼B](http://publications.europa.eu/resource/celex/32018R0858) |  |  |  |  |
+| 67 | Componentes específicos para gases de petróleo liquefeitos (GPL) e sua instalação em veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 67 da ONU | X |  |
+| 69 | Segurança elétrica | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 100 da ONU | X |  |
+| 70 | Componentes específicos para gás natural comprimido (GNC) e sua instalação em veículos a motor | [**►M1**](http://publications.europa.eu/resource/celex/32019R2144) Regulamento (UE) 2019/2144**◄** Regulamento n.º 110 da ONU | X |  |
 
-X São aplicáveis os requisitos estabelecidos no ato regulamentar aplicável. As séries de alterações dos regulamentos da ONU aplicáveis a título obrigatório são enumeradas no anexo IV do Regulamento (CE) n.º 661/2009. As séries de alterações adotadas posteriormente são aceites como alternativa. Os Estados-Membros podem conceder extensões de homologações válidas conferidas ao abrigo de diretivas revogadas pelo Regulamento (CE) n.º 661/2009 nas condições estabelecidas no artigo 13.º, n.º 14, do mesmo regulamento.
+X São aplicáveis os requisitos estabelecidos no ato regulamentar aplicável.
 
 N/A O ato regulamentar não é aplicável a este veículo (nenhuns requisitos).
 
@@ -72,9 +74,9 @@ N/A O ato regulamentar não é aplicável a este veículo (nenhuns requisitos).
 
 (^2^) No caso dos veículos equipados com uma instalação GPL ou GNC, é exigida a homologação de um modelo de veículo nos termos dos Regulamentos n.º 67 ou n.º 110 da ONU.
 
-(^3^) É exigida a instalação de um ESC em conformidade com o artigo 12.º e o artigo 13.º do Regulamento (CE) n.º 661/2009. Todavia, em conformidade com o Regulamento n.º 13 da ONU, não é exigida a instalação de um sistema ESC nos veículos para fins especiais das categorias M2, M3, N2 e N3, nem nos veículos para o transporte de cargas excecionais e reboques com áreas destinadas a passageiros em pé. Os veículos da categoria N1 podem ser homologados em conformidade com os Regulamentos n.º 13 ou n.º 13-H da ONU.
+(^3^) A instalação da função de estabilidade do veículo é exigida nos termos do artigo 4.º, n.º 5, do Regulamento (UE) 2019/2144.
 
-(^4^) É exigida a instalação de um sistema ESC em conformidade com o artigo 12.º e o artigo 13.º do Regulamento (CE) n.º 661/2009. Por conseguinte, devem ser cumpridos os requisitos previstos no anexo 9, parte A, do Regulamento n.º 13-H da ONU. Os veículos da categoria N1 podem ser homologados em conformidade com os Regulamentos n.º 13 ou n.º 13-H da ONU.
+(^4^) A instalação de um sistema de controlo eletrónico da estabilidade é exigida nos termos do artigo 4.º, n.º 5, do Regulamento (UE) 2019/2144.
 
 (^4a^) Se instalado, o dispositivo de proteção deve cumprir os requisitos do Regulamento n.º 18 da ONU.
 
@@ -88,7 +90,7 @@ N/A O ato regulamentar não é aplicável a este veículo (nenhuns requisitos).
 
 (^9^) Para veículos com uma massa de referência superior a 2 610 kg não homologados (a pedido do fabricante e desde que a sua massa de referência não exceda 2 840 kg) nos termos do Regulamento (CE) n.º 715/2007. Relativamente às outras partes, à exceção do veículo de base, basta que o fabricante faculte o acesso às informações relativas à reparação e à manutenção do veículo de um modo fácil e rápido.
 
-(^9a^) Aplicável unicamente se os veículos em causa estiverem equipados com equipamento abrangido pelo Regulamento n.º 64 da ONU. O sistema de controlo da pressão dos pneus é obrigatório para os veículos M1 em conformidade com o artigo 9.º, n.º 2, do Regulamento (CE) n.º 661/2009.
+(^9a^) Aplicável unicamente se os veículos estiverem equipados com equipamento abrangido pelo Regulamento n.º 64 da ONU. No entanto, o sistema de controlo da pressão dos pneus é obrigatório nos termos do artigo 5.º, n.º 1, do Regulamento (UE) 2019/2144.
 
 (^10^) Aplicável unicamente aos veículos equipados com engate(s).
 
@@ -100,11 +102,7 @@ N/A O ato regulamentar não é aplicável a este veículo (nenhuns requisitos).
 
 (^14^) Aplicável unicamente aos veículos da categoria N1, classe I (massa de referência ≤ 1 305 kg).
 
-(^15^) A pedido do fabricante, a homologação pode ser concedida ao abrigo deste elemento, em alternativa à obtenção de homologações ao abrigo de cada elemento abrangido pelo Regulamento (CE) n.º 661/2009.
-
-(^16^) A instalação de um sistema avançado de travagem de emergência não é exigida para veículos para fins especiais, em conformidade com o artigo 1.º do Regulamento (UE) n.º 347/2012.
-
-(^17^) A instalação de um sistema de aviso de afastamento da faixa de rodagem não é exigido para veículos para fins especiais, em conformidade com o artigo 1.º do Regulamento (UE) n.º 351/2012.
+(^15^) A conformidade com o Regulamento (UE) 2019/2144 é obrigatória. No entanto, a homologação nos termos do presente elemento específico não está prevista, uma vez que representa apenas a recolha de elementos isolados mencionados noutra parte do quadro pertinente.
 
 (^18^) A nota G pode ser aplicada aos arranjos no interior do veículo que não sejam significativamente afetados pela modificação, todavia, quaisquer arranjos incorporados ou modificados no interior devem cumprir os requisitos aplicáveis aos veículos da categoria M1.
 
