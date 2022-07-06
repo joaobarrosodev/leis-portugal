@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-01-12 | Regulamento (UE) n. ° 19/2011 da Comissão, de 11 de Janeiro de 2011 |
+| 2022-07-06 | leis-portugal (ato por identificar) |
