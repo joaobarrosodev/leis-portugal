@@ -6,11 +6,11 @@ a) «Animal de referência» um bovino ou cinco ovinos ou caprinos financeiramen
 
 b) «Animal elegível para intervenção sanitária» o que será intervencionado de acordo com os planos de erradicação aplicáveis e com a classificação sanitária da exploração e da região;
 
-c) «Animal financeiramente elegível» o que se encontre em exploração de reprodução ou de recria para reprodução quando seja efectuado o primeiro controlo sanitário anual e que, no caso dos:
+c) «Animal financeiramente elegível» o que se encontre em exploração enquadrada nos planos de erradicação e vigilância quando seja efetuado o primeiro controlo sanitário anual e que, no caso dos:
 
-i) Bovinos, tenha mais de seis semanas e não se encontre em fase de engorda ou acabamento;
+i) Bovinos, tenha mais de seis semanas;
 
-ii) Ovinos e caprinos, tenha identificação individual e cuja identificação individual seja requerida de acordo com o Decreto-Lei n.º 142/2006, de 27 de Julho;
+ii) Ovinos e caprinos, tenha identificação individual;
 
 d) «Animal reprodutor» o das espécies bovina, ovina ou caprina destinado a reprodução ou recria para reprodução;
 
@@ -33,3 +33,5 @@ m) «Médicos veterinários coordenadores e médicos veterinários executores» 
 n) «Programa sanitário» o programa anual que estabelece as intervenções sanitárias a executar nas explorações, detalhado por espécie e de acordo com os programas de erradicação em vigor, baseado, nomeadamente, na classificação sanitária das explorações e das regiões envolvidas;
 
 o) «Protocolo» o documento pelo qual a DGV e as OPP estabelecem as cláusulas que regem os direitos e as obrigações de ambas as partes na execução das acções do programa sanitário anual.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 175/2022 - Diário da República n.º 129/2022, Série I de 2022-07-06](https://diariodarepublica.pt/dr/detalhe/portaria/175-2022-185667613), em vigor a partir de 2022-07-07
