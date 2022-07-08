@@ -34,7 +34,7 @@ a) Ativos emitidos por uma instituição de crédito, salvo se satisfizerem uma 
 
 i) são obrigações elegíveis para o tratamento previsto no artigo 129.º, n.^os^ 4 ou 5, ou instrumentos garantidos por ativos se se demonstrar que são da mais elevada qualidade de crédito, conforme estabelecida pela EBA segundo os critérios constantes do artigo 509.º, n.^os^ 3, 4 e 5,
 
-ii) são obrigações a que se refere o artigo 52.º, n.º 4, da Diretiva 2009/65/CE, com exceção daquelas a que se refere a subalínea i) da presente alínea,
+ii) são obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162, com exceção daquelas a que se refere a subalínea i) da presente alínea,
 
 iii) a instituição de crédito foi constituída por uma administração central ou regional de um Estado-Membro e essa administração tem a obrigação de proteger a base económica da instituição e de manter a sua viabilidade durante a vida desta; ou o ativo é explicitamente garantido por essa administração; ou pelo menos 90 % dos empréstimos concedidos pela instituição são direta ou indiretamente garantidos por essa administração e o ativo é predominantemente utilizado para financiar empréstimos de fomento concedidos de forma não competitiva, sem fins lucrativos, a fim de promover os objetivos de ordem pública dessa administração;
 

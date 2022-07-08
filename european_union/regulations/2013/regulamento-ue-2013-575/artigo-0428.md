@@ -40,7 +40,7 @@ i) garantidos por imóveis para fins comerciais,
 
 ii) garantidos por imóveis destinados à habitação,
 
-iii) cofinanciados (pass-through) através de obrigações elegíveis para o tratamento previsto no artigo 129.º, n.^os^ 4 ou 5, ou através das obrigações a que se refere o artigo 52.º, n.º, da Diretiva 2009/65/CE;
+iii) cofinanciados (*pass-through*) através de obrigações elegíveis para o tratamento previsto no artigo 129.º, n.º 4 ou n.º 5, do presente regulamento, ou através de obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162;
 
 i) Derivados a receber;
 

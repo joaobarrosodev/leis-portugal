@@ -24,7 +24,7 @@ a) Não representam um crédito sobre uma EOET, uma instituição ou uma empresa
 
 b) São obrigações elegíveis para o tratamento previsto no artigo 129.º, n.º 4, ou n.º 5;
 
-c) São obrigações a que se refere o artigo 52.º, n.º 4, da Diretiva 2009/65/CE, diferentes daquelas a que se refere a alínea b) do presente ponto;
+c) São obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162, com exceção daquelas a que se refere a alínea b) do presente ponto;
 
 7. Valores mobiliários diferentes daqueles a que se referem os pontos 3 a 6, que sejam elegíveis para um ponderador de risco de 50 % ou mais favorável nos termos da parte III, título II, capítulo 2, ou sejam considerados na notação interna como tendo uma qualidade de crédito equivalente, e que não representem um crédito sobre uma EOET, uma instituição ou uma empresa de investimento nem sobre qualquer das entidades a elas associadas;
 

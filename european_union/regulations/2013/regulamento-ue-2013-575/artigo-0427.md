@@ -36,7 +36,7 @@ ix) em separado, para os montantes abrangidos pelas subalíneas vii) e viii), re
 
 — garantidos por quaisquer outros ativos,
 
-x) passivos resultantes de valores mobiliários emitidos elegíveis para o tratamento previsto no artigo 129.º, n.^os^ 4 ou 5, ou a que se refere o artigo 52.º, n.º 4, da Diretiva 2009/65/CE,
+x) passivos resultantes de valores mobiliários emitidos elegíveis para o tratamento previsto no artigo 129.º, n.º 4 ou n.º 5, do presente regulamento, ou de obrigações cobertas na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162,
 
 xi) outros passivos a seguir indicados, resultantes de valores mobiliários emitidos que não sejam abrangidos pela alínea a):
 

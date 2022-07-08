@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-06-29 | REGULAMENTO (UE) 2021/558 e mais 1 ato |
 | 2021-09-30 | REGULAMENTO DELEGADO (UE) 2021/424 |
 | 2022-04-10 | leis-portugal (ato por identificar) |
+| 2022-07-08 | REGULAMENTO (UE) 2019/2160 |

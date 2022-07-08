@@ -1,6 +1,6 @@
 ### Cálculos e reporte para efeitos do Regulamento (UE) n.º 575/2013
 
-1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^*1^](http://publications.europa.eu/resource/cellar/5afd2f84-e8cb-11ec-a534-01aa75ed71a1.0008.03/DOC_1#E0031)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
+1. Para efeitos do artigo 308.º do Regulamento (UE) n.º 575/20123 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento ([^*1^](http://publications.europa.eu/resource/cellar/9ca1fafc-1278-11ed-8fa0-01aa75ed71a1.0012.02/DOC_1#E0032)), uma CCP calcula o KCCP tal como especificado no n.º 2 do presente artigo para todos os contratos e operações que compensa em relação a todos os seus membros compensadores abrangidos pela cobertura do fundo de proteção.
 
 2.
 

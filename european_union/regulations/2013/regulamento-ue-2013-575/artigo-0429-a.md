@@ -46,7 +46,7 @@ l) Caso uma instituição reconheça, ao abrigo do quadro contabilístico aplic�
 
 m) As posições em risco titularizadas decorrentes de titularizações tradicionais que satisfaçam as condições para a transferência significativa de risco previstas no artigo 244.º, n.º 2;
 
-n) [▼M10](http://publications.europa.eu/resource/celex/32020R0873)
+n) [▼M11](http://publications.europa.eu/resource/celex/32020R0873)
 
 As seguintes posições em risco sobre o banco central da instituição, sob reserva das condições definidas nos n.^os^ 5 e 6:
 
@@ -72,7 +72,7 @@ c) O seu objetivo não é maximizar o lucro ou a quota de mercado;
 
 d) Sob reserva das regras da União em matéria de auxílios estatais, a administração central, a administração regional ou a autoridade local têm a obrigação de proteger a viabilidade da instituição de crédito ou garantem, direta ou indiretamente, pelo menos 90 % dos seus requisitos de fundos próprios, requisitos de financiamento ou empréstimos de fomento concedidos;
 
-e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/5afd2f84-e8cb-11ec-a534-01aa75ed71a1.0008.03/DOC_1#E0023)).
+e) Não aceita depósitos cobertos na aceção do artigo 2.º, n.º 1, ponto 5, da Diretiva 2014/49/UE ou do direito nacional que transpõe aquela diretiva que possam ser classificados como depósitos a prazo fixo ou depósitos de poupança dos consumidores na aceção do artigo 3.º, alínea a), da Diretiva 2008/48/CE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/9ca1fafc-1278-11ed-8fa0-01aa75ed71a1.0012.02/DOC_1#E0024)).
 
 Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas públicas podem incluir a concessão de financiamento para fins de fomento ou de desenvolvimento a setores económicos ou áreas geográficas específicas do Estado-Membro em questão.
 
@@ -84,7 +84,7 @@ Para efeitos do primeiro parágrafo, alínea b), os objetivos das políticas pú
 
 5.
 
-[**►M10**](http://publications.europa.eu/resource/celex/32020R0873) As instituições podem excluir as posições em risco enumeradas no n.º 1, alínea n), se estiverem cumpridas todas as seguintes condições:**◄**
+[**►M11**](http://publications.europa.eu/resource/celex/32020R0873) As instituições podem excluir as posições em risco enumeradas no n.º 1, alínea n), se estiverem cumpridas todas as seguintes condições:**◄**
 
 a) A autoridade competente da instituição determinou, após consulta do banco central relevante, que existem circunstâncias excecionais que justificavam a exclusão a fim de facilitar a aplicação das políticas monetárias, e tornou pública a existência de tais circunstâncias excecionais;
 
