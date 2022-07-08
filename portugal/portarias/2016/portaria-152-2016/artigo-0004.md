@@ -38,7 +38,7 @@ m) «Grupo de ação local (GAL)», a parceria formada por representantes locais
 
 n) «Membro do agregado familiar», a pessoa que vive em economia comum com o titular da exploração agrícola, ligados por relação familiar jurídica ou união de facto;
 
-o) «Mercados locais», os espaços edificados, públicos ou privados, de acesso público, para venda de produtos locais agrícolas, agroalimentares e artesanais, com a atividade devidamente licenciada ou registada, incluindo os mercados de produtores regulados pelo Decreto-Lei n.º 85/2015, de 21 de maio, localizados no território de intervenção do respetivo GAL;
+o) 'Mercados locais', os espaços públicos ou privados, de acesso público, para venda de produtos locais agrícolas, pecuários, agroalimentares e artesanais, com a atividade devidamente licenciada ou registada, incluindo os mercados de produtores regulados pelo Decreto-Lei n.º 85/2015, de 21 de maio, localizados no território de intervenção do respetivo GAL;
 
 p) «Pontos de venda coletivos», os espaços comerciais ou inseridos em zonas comerciais, destinados à comercialização de produtos locais agrícolas e agroalimentares, localizados nos concelhos da área geográfica correspondente aos territórios de intervenção dos GAL, ou ainda, no caso de estruturas móveis, na área dos concelhos limítrofes;
 
@@ -57,6 +57,8 @@ v) «Vendas de proximidade», as vendas efetuadas pelos produtores agrícolas ou
 w) 'Membro de agrupamento ou organização de produtores reconhecidos', a pessoa singular ou coletiva associada da entidade reconhecida como agrupamento ou organização de produtores ou, ainda, no caso do setor leiteiro, os associados de cooperativas associadas da entidade reconhecida.
 
 x) 'Pontos específicos', os pontos destinados à concentração da entrega de produtos locais agrícolas e agroalimentares, sob a gestão de uma entidade diversa do consumidor final e que comprova a entrega, localizados nos concelhos da área geográfica correspondente aos territórios de intervenção do GAL, ou ainda, no caso de estruturas móveis, na área dos concelhos limítrofes e dos concelhos que integram a mesma comunidade intermunicipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 177/2022 - Diário da República n.º 130/2022, Série I de 2022-07-07](https://diariodarepublica.pt/dr/detalhe/portaria/177-2022-185719069), em vigor a partir de 2022-07-08, produz efeitos a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 187/2021 - Diário da República n.º 174/2021, Série I de 2021-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/187-2021-170880299), em vigor a partir de 2021-09-08
 
