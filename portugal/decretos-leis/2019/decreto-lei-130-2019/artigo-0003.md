@@ -2,4 +2,6 @@
 
 1 - As entidades que já procederam à comunicação prévia nos termos do artigo 8.º do Decreto-Lei n.º 193/95, de 28 de julho, na sua redação atual, têm o prazo de 90 dias, a contar da entrada em vigor do presente decreto-lei, para apresentar a declaração prevista no n.º 6 do artigo 8.º do Decreto-Lei n.º 193/95, de 28 de julho, na redação introduzida pelo presente decreto-lei, sob pena de caducidade do registo e eliminação da lista a que se reporta o n.º 8 deste artigo.
 
-2 - Para efeitos do disposto no artigo 199.º do Decreto-Lei n.º 80/2015, de 14 de maio, os prazos previstos no n.º 5 do artigo 15.º-A do Decreto-Lei n.º 193/95, de 28 de julho, na redação introduzida pelo presente decreto-lei, aplicam-se até um ano após a data de deliberação municipal ou intermunicipal que determina o início do procedimento.
+2 - Para efeitos do disposto no artigo 199.º do Decreto-Lei n.º 80/2015, de 14 de maio, na sua redação atual, os prazos previstos no n.º 5 do artigo 15.º-A do Decreto-Lei n.º 193/95, de 28 de julho, na redação introduzida pelo presente decreto-lei, não são aplicáveis.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 45/2022 - Diário da República n.º 131/2022, Série I de 2022-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2022-185838982), em vigor a partir de 2022-07-09

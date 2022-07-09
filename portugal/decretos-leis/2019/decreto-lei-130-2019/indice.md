@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REPUBLICAÇÃO DO DECRETO-LEI N.º 193/95, DE 28 DE JULHO](anexo/anexo.md)
 
 [Artigo 1.º — Objeto e âmbito](anexo/artigo-0001.md)
