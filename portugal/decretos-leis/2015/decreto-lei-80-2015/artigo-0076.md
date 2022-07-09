@@ -12,6 +12,8 @@
 
 6 - O prazo de elaboração dos planos municipais pode ser prorrogado, por uma única vez, por um período máximo igual ao previamente estabelecido.
 
-7 - O não cumprimento dos prazos estabelecidos determina a caducidade do procedimento.
+7 - O não cumprimento dos prazos estabelecidos determina a caducidade do procedimento, sem prejuízo da possibilidade de aproveitamento dos atos e formalidades praticados no âmbito do mesmo, mediante deliberação da câmara municipal.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 45/2022 - Diário da República n.º 131/2022, Série I de 2022-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2022-185838982) Determina que o disposto nos n.os 6 e 7 do artigo do presente artigo, não é aplicável aos procedimentos de elaboração, alteração ou revisão de planos municipais ou intermunicipais para efeitos do disposto no artigo 199.º do mesmo decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2022 - Diário da República n.º 131/2022, Série I de 2022-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2022-185838982), em vigor a partir de 2022-07-09
