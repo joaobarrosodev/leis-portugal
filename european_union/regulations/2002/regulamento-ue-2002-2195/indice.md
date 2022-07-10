@@ -72,16 +72,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0001)) JO C 25 E de 29.1.2002, p. 1.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0002)) JO C 48 de 21.2.2002, p. 9.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0003)) JO C 192 de 12.8.2002, p. 50.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 13 de Março de 2002 (ainda não publicado no Jornal Oficial) posição comum do Conselho de 7 de Junho de 2002 (JO C 281 E de 19.11.2002, p. 1) e decisão do Parlamento Europeu de 25 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0005)) JO L 222 de 3.9.1996, p. 10.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#src.E0007)) JO L 185 de 16.8.1971, p. 15.
+> ([^1^](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 185 de 16.8.1971, p. 15.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-12-20 | REGULAMENTO (CE) N. o 2151/2003 |
 | 2008-09-15 | REGULAMENTO (CE) N. o 213/2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
+| 2022-07-10 | M4 |

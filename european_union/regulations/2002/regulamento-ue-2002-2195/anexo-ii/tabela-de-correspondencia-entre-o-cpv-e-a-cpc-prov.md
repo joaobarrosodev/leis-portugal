@@ -2,7 +2,7 @@
 
 | Directiva 2004/18/CE |  | CPC Prov. | CPV |  |
 | --- | --- | --- | --- | --- |
-| Categorias | Designação dos serviços/Número de referência CPC | Código CPC [(^1^)](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0014) | Código CPV | Descrição |
+| Categorias | Designação dos serviços/Número de referência CPC | Código CPC [(^*1^)](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0008) | Código CPV | Descrição |
 | 1 | Serviços de manutenção e de reparação |  |  |  |
 |  | 6112, 6122, 633, 886 |  |  |  |
 |  |  | 61120, 61220, 88670, 88680, 63309, 84250, 84500, 88650, 88620, 88660, 88610, 88640, 63301, 63303, 63304 | 50000000-5 | Serviços de reparação e manutenção |
@@ -173,8 +173,8 @@
 |  |  | 88640 | 50730000-1 | Serviços de reparação e manutenção de grupos de refrigeração |
 |  |  | 88640 | 50740000-4 | Serviços de reparação e manutenção de escadas rolantes |
 |  |  | 88640 | 50750000-7 | Serviços de manutenção de elevadores |
-|  |  | 63309, 88610-88650 | 50760000-0 | Reparação e manutenção de sanitários públicos |
-|  |  | 63301, 63303, 63304, 63309, 88610-88650 | 50800000-3 | Serviços de reparação e manutenção diversos |
+|  |  | 63309, 88610 -88650 | 50760000-0 | Reparação e manutenção de sanitários públicos |
+|  |  | 63301, 63303, 63304, 63309, 88610 -88650 | 50800000-3 | Serviços de reparação e manutenção diversos |
 |  |  | 63303 | 50810000-6 | Serviços de reparação de artigos de joalharia |
 |  |  | 63301 | 50820000-9 | Serviços de reparação de artigos pessoais em couro |
 |  |  | 63301 | 50821000-6 | Serviços de reparação de botas |
@@ -186,12 +186,12 @@
 |  |  | 63309 | 50850000-8 | Serviços de reparação e manutenção de mobiliário |
 |  |  | 63309 | 50860000-1 | Serviços de reparação e manutenção de instrumentos musicais |
 |  |  | 88610 | 50870000-4 | Serviços de reparação e manutenção de equipamento para áreas de recreação |
-|  |  | 63309, 88610-88650 | 50880000-7 | Serviços de reparação e manutenção de equipamento para hotelaria e restauração |
-|  |  | 88610-88650 | 50881000-4 | Serviços de reparação e manutenção de equipamento para hotelaria |
-|  |  | 88610-88650 | 50882000-1 | Serviços de reparação e manutenção de equipamento para restauração |
-|  |  | 88610-88650 | 50883000-8 | Serviços de reparação e manutenção de equipamento para fornecimento de refeições (*catering*) |
+|  |  | 63309, 88610 -88650 | 50880000-7 | Serviços de reparação e manutenção de equipamento para hotelaria e restauração |
+|  |  | 88610 -88650 | 50881000-4 | Serviços de reparação e manutenção de equipamento para hotelaria |
+|  |  | 88610 -88650 | 50882000-1 | Serviços de reparação e manutenção de equipamento para restauração |
+|  |  | 88610 -88650 | 50883000-8 | Serviços de reparação e manutenção de equipamento para fornecimento de refeições (*catering*) |
 |  |  | 63309 | 50884000-5 | Serviços de reparação e manutenção de equipamento para campismo |
-|  |  | 61120, 61220, 88610-88680 | 51000000-9 | Serviços de instalação (excepto *software*) |
+|  |  | 61120, 61220, 88610 -88680 | 51000000-9 | Serviços de instalação (excepto *software*) |
 |  |  | 61120, 61220, 88610, 88620, 88640, 88670, 88680 | 51100000-3 | Serviços de instalação de equipamento eléctrico e mecânico |
 |  |  | 88640 | 51110000-6 | Serviços de instalação de equipamento eléctrico |
 |  |  | 88640 | 51111000-3 | Serviços de instalação de motores eléctricos, geradores e transformadores |
@@ -301,14 +301,14 @@
 |  |  | 88610 | 51810000-3 | Serviços de instalação de tanques |
 |  |  | 88610 | 51820000-6 | Serviços de instalação de reservatórios |
 |  |  | 88640 | 51900000-1 | Serviços de instalação de sistemas de guiamento e controlo |
-| 2 | Serviços de transporte terrestre [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015), incluindo os serviços de veículos blindados e os serviços de mensagens, com excepção do transporte de correio |  |  |  |
-|  | 712 (com excepção do 71235), 7512, 87304 |  |  |  |
+| 2 | Serviços de transporte terrestre [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009), incluindo os serviços de veículos blindados e os serviços de mensagens, com excepção do transporte de correio |  |  |  |
+|  | 712 (com excepção do 71235 ), 7512, 87304 |  |  |  |
 |  |  | 71000 | 60000000-8 | Serviços de transporte (excl. transporte de resíduos) |
 |  |  | 71200 | 60100000-9 | Serviços de transporte rodoviário |
-|  |  | 71211, 71213 | 60112000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte público rodoviário |
+|  |  | 71211, 71213 | 60112000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte público rodoviário |
 |  |  | 71221 | 60120000-5 | Serviços de táxis |
-|  |  | 71219, 71221-71229 | 60130000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte rodoviário de passageiros com finalidade específica |
-|  |  | 71221-71229 | 60140000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Transportes não regulares de passageiros |
+|  |  | 71219, 71221 -71229 | 60130000-8 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte rodoviário de passageiros com finalidade específica |
+|  |  | 71221 -71229 | 60140000-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Transportes não regulares de passageiros |
 |  |  | 71224 | 60150000-4 | Transporte de passageiros em veículos de tracção animal |
 |  |  | 71222, 71223 | 60170000-0 | Aluguer de veículos para transporte de passageiros com condutor |
 |  |  | 71222 | 60171000-7 | Aluguer de automóveis de passageiros com condutor |
@@ -317,8 +317,8 @@
 |  |  | 71240 | 60181000-0 | Aluguer de camiões com condutor |
 |  |  | 71240 | 60182000-7 | Aluguer de veículos industriais com condutor |
 |  |  | 71240 | 60183000-4 | Aluguer de camionetas com condutor |
-|  |  | 711, 71211 | 60200000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte ferroviário |
-|  |  | 711, 71211 | 60210000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte público ferroviário |
+|  |  | 711, 71211 | 60200000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte ferroviário |
+|  |  | 711, 71211 | 60210000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte público ferroviário |
 |  |  | 71300 | 60300000-1 | Serviços de transporte por condutas de longa distância |
 |  |  | 75121, 75129 | 64120000-3 | Serviços de correio rápido |
 |  |  | 75121 | 64121000-0 | Serviços postais multimodais |
@@ -328,8 +328,8 @@
 | 3 | Serviços de transporte aéreo: transporte de passageiros e de mercadorias, com excepção do transporte de correio |  |  |  |
 |  | 73 (com excepção do 7321 |  |  |  |
 |  |  | 73000 | 60400000-2 | Serviços de transporte aéreo |
-|  |  | 73110, 73220-73290 | 60410000-5 | Serviços de transporte aéreo regular |
-|  |  | 73120, 73220-73400 | 60420000-8 | Serviços de transporte aéreo não regular |
+|  |  | 73110, 73220 -73290 | 60410000-5 | Serviços de transporte aéreo regular |
+|  |  | 73120, 73220 -73400 | 60420000-8 | Serviços de transporte aéreo não regular |
 |  |  | 73120, 73220 | 60423000-9 | Serviços *charter* |
 |  |  | 73400 | 60424000-6 | Aluguer de equipamento para transporte aéreo, com tripulação |
 |  |  | 73400 | 60424100-7 | Aluguer de aeronaves, com tripulação |
@@ -346,7 +346,7 @@
 |  |  | 73300 | 60500000-3 | Serviços de transporte espacial |
 |  |  | 73300 | 60510000-6 | Serviços de lançamento de satélites |
 |  |  | 73300 | 60520000-9 | Serviços de carga útil experimental |
-| 4 | Transporte terrestre [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) e aéreo de correio |  |  |  |
+| 4 | Transporte terrestre [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) e aéreo de correio |  |  |  |
 |  | 71235, 7321 |  |  |  |
 |  |  | 71235 | 60160000-7 | Transporte rodoviário de correio |
 |  |  | 71235 | 60161000-4 | Serviços de transporte de encomendas |
@@ -354,8 +354,8 @@
 |  |  | 73210 | 60421000-5 | Serviços de transporte de correio aéreo não regular |
 | 5 | Serviços de telecomunicações |  |  |  |
 |  | 752 |  |  |  |
-|  |  | 75211-75299 | 64200000-8 | Serviços de telecomunicações |
-|  |  | 75211-75232 | 64210000-1 | Serviços telefónicos e de transmissão de dados |
+|  |  | 75211 -75299 | 64200000-8 | Serviços de telecomunicações |
+|  |  | 75211 -75232 | 64210000-1 | Serviços telefónicos e de transmissão de dados |
 |  |  | 75211, 75212 | 64211000-8 | Serviços relacionados com telefones públicos |
 |  |  | 75211 | 64211100-9 | Serviços telefónicos locais |
 |  |  | 75212 | 64211200-0 | Serviços telefónicos de longa distância |
@@ -384,17 +384,17 @@
 |  |  | 75232 | 64216200-5 | Serviços de informação electrónica |
 |  |  | 75232 | 64216210-8 | Serviços de informação de valor acrescentado |
 |  |  | 75211 | 64216300-6 | Serviços de teletexto |
-|  |  | 75221-75299 | 64220000-4 | Serviços de telecomunicações excepto serviços telefónicos e de transmissão de dados |
+|  |  | 75221 -75299 | 64220000-4 | Serviços de telecomunicações excepto serviços telefónicos e de transmissão de dados |
 |  |  | 75250 | 64221000-1 | Serviços de interconexão |
-|  |  | 75221-75232, 75250-75299 | 64222000-8 | Serviços de teletrabalho |
+|  |  | 75221 -75232, 75250 -75299 | 64222000-8 | Serviços de teletrabalho |
 |  |  | 75291 | 64223000-5 | Serviços de chamada de pessoas (*paging*) |
 |  |  | 75292 | 64224000-2 | Serviços de teleconferência |
 |  |  | 75299 | 64225000-9 | Serviços de telecomunicações ar-terra |
 |  |  | 75231, 75232 | 64226000-6 | Serviços de telemática |
 |  |  | 75260 | 64227000-3 | Serviços integrados de telecomunicações |
-|  |  | 75241, 75242 | 64228000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de transmissão de programas televisivos e emissões de rádio |
-|  |  | 75241 | 64228100-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de transmissão de programas televisivos |
-|  |  | 75242 | 64228200-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de transmissão de emissões de rádio |
+|  |  | 75241, 75242 | 64228000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de transmissão de programas televisivos e emissões de rádio |
+|  |  | 75241 | 64228100-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de transmissão de programas televisivos |
+|  |  | 75242 | 64228200-2 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de transmissão de emissões de rádio |
 |  |  | 75231 | 72318000-7 | Serviços de transmissão de dados |
 |  |  | 75430 | 72400000-4 | Serviços de Internet |
 |  |  | 75430 | 72410000-7 | Serviços de fornecimento |
@@ -410,39 +410,39 @@
 |  |  | 75231,75232 | 72720000-3 | Serviços de rede de área global |
 | 6 | Serviços financeiros: |  |  |  |
 |  | a) serviços de seguros |  |  |  |
-|  | b) serviços bancários e de investimento [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) |  |  |  |
+|  | b) serviços bancários e de investimento [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) |  |  |  |
 |  | ex 81, 812, 814 |  |  |  |
 |  |  | 81000 | 66000000-0 | Serviços de finanças e seguros |
-|  |  | 81100 | 66100000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de banca e investimentos |
-|  |  | 81100 | 66110000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de banca |
-|  |  | 81111-81114 | 66111000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços prestados por bancos centrais |
-|  |  | 81115, 81116, 81119 | 66112000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de depósitos |
-|  |  | 81131-81139 | 66113000-5 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de concessão de crédito |
-|  |  | 81139 | 66113100-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de concessão de microcrédito |
-|  |  | 81120 | 66114000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de *leasing* financeiro |
-|  |  | 81119 | 66115000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de pagamentos internacionais |
-|  |  | 81199 | 66120000-7 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de banca de investimentos e serviços afins |
-|  |  | 81199 | 66121000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de fusões e aquisições |
-|  |  | 81199 | 66122000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de financiamento de empresas e de capital de risco |
-|  |  | 81321-81329 | 66130000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de corretagem e serviços relacionados com títulos e mercadorias |
-|  |  | 81321 | 66131000-7 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de corretagem de títulos |
-|  |  | 81321 | 66131100-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de investimento em pensões |
-|  |  | 81322 | 66132000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de corretagem de mercadorias |
-|  |  | 81322, 81329 | 66133000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de processamento e de compensação |
-|  |  | 81191-81193, 81212, 81319, 81323 | 66140000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de gestão de carteiras |
-|  |  | 81212 | 66141000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de gestão de fundos de pensões |
-|  |  | 81311-81319 | 66150000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de administração de mercados financeiros |
-|  |  | 81311 | 66151000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços operacionais de mercados financeiros |
-|  |  | 81311 | 66151100-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de retalho no mercado electrónico |
-|  |  | 81312 | 66152000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços reguladores de mercados financeiros |
-|  |  | 81191-81193, 81319 | 66160000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços fiduciários e de custódia |
-|  |  | 81191-81193 | 66161000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços fiduciários |
-|  |  | 81319 | 66162000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de custódia |
-|  |  | 81332, 81339 | 66170000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de consultoria financeira, de processamento de transacções financeiras e das câmaras de compensação |
-|  |  | 81332 | 66171000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de consultoria financeira |
-|  |  | 81339 | 66172000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de processamento de transacções financeiras e serviços das câmaras de compensação |
-|  |  | 81333 | 66180000-5 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de câmbio de divisas |
-|  |  | 81331 | 66190000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0017) | Serviços de corretagem de empréstimos |
+|  |  | 81100 | 66100000-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de banca e investimentos |
+|  |  | 81100 | 66110000-4 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de banca |
+|  |  | 81111 -81114 | 66111000-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços prestados por bancos centrais |
+|  |  | 81115, 81116, 81119 | 66112000-8 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de depósitos |
+|  |  | 81131 -81139 | 66113000-5 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de concessão de crédito |
+|  |  | 81139 | 66113100-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de concessão de microcrédito |
+|  |  | 81120 | 66114000-2 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de *leasing* financeiro |
+|  |  | 81119 | 66115000-9 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de pagamentos internacionais |
+|  |  | 81199 | 66120000-7 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de banca de investimentos e serviços afins |
+|  |  | 81199 | 66121000-4 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de fusões e aquisições |
+|  |  | 81199 | 66122000-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de financiamento de empresas e de capital de risco |
+|  |  | 81321 -81329 | 66130000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de corretagem e serviços relacionados com títulos e mercadorias |
+|  |  | 81321 | 66131000-7 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de corretagem de títulos |
+|  |  | 81321 | 66131100-8 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de investimento em pensões |
+|  |  | 81322 | 66132000-4 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de corretagem de mercadorias |
+|  |  | 81322, 81329 | 66133000-1 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de processamento e de compensação |
+|  |  | 81191 -81193, 81212, 81319, 81323 | 66140000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de gestão de carteiras |
+|  |  | 81212 | 66141000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de gestão de fundos de pensões |
+|  |  | 81311 -81319 | 66150000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de administração de mercados financeiros |
+|  |  | 81311 | 66151000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços operacionais de mercados financeiros |
+|  |  | 81311 | 66151100-4 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de retalho no mercado electrónico |
+|  |  | 81312 | 66152000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços reguladores de mercados financeiros |
+|  |  | 81191 -81193, 81319 | 66160000-9 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços fiduciários e de custódia |
+|  |  | 81191 -81193 | 66161000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços fiduciários |
+|  |  | 81319 | 66162000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de custódia |
+|  |  | 81332, 81339 | 66170000-2 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de consultoria financeira, de processamento de transacções financeiras e das câmaras de compensação |
+|  |  | 81332 | 66171000-9 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de consultoria financeira |
+|  |  | 81339 | 66172000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de processamento de transacções financeiras e serviços das câmaras de compensação |
+|  |  | 81333 | 66180000-5 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de câmbio de divisas |
+|  |  | 81331 | 66190000-8 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0011) | Serviços de corretagem de empréstimos |
 |  |  | 81331 | 66500000-5 | Serviços de seguros e pensões |
 |  |  | 81331 | 66510000-8 | Serviços de seguros |
 |  |  | 81211 | 66511000-5 | Serviços de seguros de vida |
@@ -454,17 +454,17 @@
 |  |  | 81299, 81295 | 66513000-9 | Serviços de seguros de protecção jurídica e de seguros contra todos os riscos |
 |  |  | 81299 | 66513100-0 | Serviços de seguros de despesas processuais |
 |  |  | 81295 | 66513200-1 | Serviços de seguros de empreitada contra todos os riscos |
-|  |  | 81292-81294 | 66514000-6 | Serviços de seguros de carga e serviços de seguros relacionados com transportes |
-|  |  | 81292-81294 | 66514100-7 | Seguros relacionados com transportes |
+|  |  | 81292 -81294 | 66514000-6 | Serviços de seguros de carga e serviços de seguros relacionados com transportes |
+|  |  | 81292 -81294 | 66514100-7 | Seguros relacionados com transportes |
 |  |  | 81292 | 66514110-0 | Serviços de seguro automóvel |
 |  |  | 81293 | 66514120-3 | Serviços de seguros marítimos, aéreos e de outro tipo de transporte |
 |  |  | 81293 | 66514130-6 | Serviços de seguros ferroviários |
 |  |  | 81293 | 66514140-9 | Serviços de seguros de aeronaves |
 |  |  | 81293 | 66514150-2 | Serviços de seguros de embarcações |
 |  |  | 81294 | 66514200-8 | Serviços de seguros de frete |
-|  |  | 81292-81299 | 66515000-3 | Serviços de seguros contra danos ou perdas |
+|  |  | 81292 -81299 | 66515000-3 | Serviços de seguros contra danos ou perdas |
 |  |  | 81295 | 66515100-4 | Serviços de seguros de incêndios |
-|  |  | 81291-81299 | 66515200-5 | Serviços de seguros de bens |
+|  |  | 81291 -81299 | 66515200-5 | Serviços de seguros de bens |
 |  |  | 81296, 81299 | 66515300-6 | Serviços de seguros contra as intempéries e perdas financeiras |
 |  |  | 81299 | 66515400-7 | Serviços de seguros contra as intempéries |
 |  |  | 81296 | 66515410-0 | Serviços de seguros de perdas financeiras |
@@ -483,7 +483,7 @@
 |  |  | 81401 | 66518100-5 | Serviços de corretagem em matéria de seguros |
 |  |  | 81401 | 66518200-6 | Serviços de agentes de seguros |
 |  |  | 81409 | 66518300-7 | Serviços de regularização de sinistros |
-|  |  | 81299, 81402-81405 | 66519000-1 | Serviços de seguros contra riscos técnicos, de seguro complementar, de avarias, de perdas, actuariais e de salvados |
+|  |  | 81299, 81402 -81405 | 66519000-1 | Serviços de seguros contra riscos técnicos, de seguro complementar, de avarias, de perdas, actuariais e de salvados |
 |  |  | 81299 | 66519100-2 | Serviços de seguros de plataformas petrolíferas ou de gás |
 |  |  | 81299 | 66519200-3 | Serviços de seguros de riscos técnicos |
 |  |  | 81299 | 66519300-4 | Serviços de seguro complementar |
@@ -498,7 +498,7 @@
 |  |  | 81402 | 66523000-2 | Serviços de consultoria em matéria de fundos de pensões |
 |  |  | 81405 | 66523100-3 | Serviços de administração de fundos de pensões |
 |  |  | 81119, 81339 | 66600000-6 | Serviços de tesouraria |
-|  |  | 81211, 81292-81299 | 66700000-7 | Serviços de resseguros |
+|  |  | 81211, 81292 -81299 | 66700000-7 | Serviços de resseguros |
 |  |  | 81211 | 66710000-0 | Serviços de resseguros de vida |
 |  |  | 81291 | 66720000-3 | Serviços de resseguros de acidentes e de saúde |
 | 7 | Serviços informáticos e afins |  |  |  |
@@ -545,7 +545,7 @@
 |  |  | 84100 | 72130000-5 | Serviços de consultoria em matéria de planeamento de locais informáticos |
 |  |  | 84100 | 72140000-8 | Serviços de consultoria em matéria de testes de aceitação de *hardware* |
 |  |  | 84100 | 72150000-1 | Serviços de consultoria em matéria de auditoria informática e de *hardware* |
-|  |  | 84210-84250, 84990 | 72200000-7 | Serviços de consultoria e de programação de *software* |
+|  |  | 84210 -84250, 84990 | 72200000-7 | Serviços de consultoria e de programação de *software* |
 |  |  | 84240 | 72210000-0 | Serviços de programação de pacotes de *software* |
 |  |  | 84240 | 72211000-7 | Serviços de programação de sistemas e de *software* para o utilizador |
 |  |  | 84240 | 72212000-4 | Serviços de programação de *software* de aplicação |
@@ -687,14 +687,14 @@
 |  |  | 84240 | 72212985-7 | Serviços de desenvolvimento de *software* para depuração (*debugging*) |
 |  |  | 84240 | 72212990-5 | Serviços de desenvolvimento de *software* para folhas de cálculo e melhorias |
 |  |  | 84240 | 72212991-2 | Serviços de desenvolvimento de *software* para folhas de cálculo |
-|  |  | 84210-84250 | 72220000-3 | Serviços de consultoria técnica e em matéria de sistemas |
+|  |  | 84210 -84250 | 72220000-3 | Serviços de consultoria técnica e em matéria de sistemas |
 |  |  | 84220 | 72221000-0 | Serviços de consultoria em matéria de análise de gestão |
 |  |  | 84210, 84220 | 72222000-7 | Serviços de planeamento e de análise estratégica em matéria de sistemas ou de tecnologias da informação |
 |  |  | 84220 | 72222100-8 | Serviços de análise estratégica em matéria de sistemas ou de tecnologias da informação |
 |  |  | 84210 | 72222200-9 | Serviços de planeamento em matéria de sistemas ou de tecnologias da informação |
 |  |  | 84220 | 72222300-0 | Serviços relacionados com as tecnologias da informação |
 |  |  | 84220 | 72223000-4 | Serviços de análise das exigências em tecnologias da informação |
-|  |  | 84220-84240 | 72224000-1 | Serviços de consultoria em gestão de projectos |
+|  |  | 84220 -84240 | 72224000-1 | Serviços de consultoria em gestão de projectos |
 |  |  | 84240 | 72224100-2 | Serviços de planeamento em matéria de implementação de sistemas |
 |  |  | 84230 | 72224200-3 | Serviços de planeamento em matéria de garantias da qualidade dos sistemas |
 |  |  | 84230 | 72225000-8 | Serviços de análise e avaliação em matéria de garantias da qualidade dos sistemas |
@@ -719,7 +719,7 @@
 |  |  | 84250 | 72253200-5 | Serviços de apoio a sistemas |
 |  |  | 84240, 84250 | 72254000-0 | Ensaio de *software* |
 |  |  | 84240 | 72254100-1 | Serviços de ensaio de sistemas |
-|  |  | 84210-84250, 84990 | 72260000-5 | Serviços relacionados com *software* |
+|  |  | 84210 -84250, 84990 | 72260000-5 | Serviços relacionados com *software* |
 |  |  | 84250 | 72261000-2 | Serviços de assistência em matéria de *software* |
 |  |  | 84240 | 72262000-9 | Serviços de desenvolvimento de *software* |
 |  |  | 84240 | 72263000-6 | Serviços de implementação de *software* |
@@ -730,8 +730,8 @@
 |  |  | 84250 | 72267100-0 | Manutenção de *software* para as tecnologias da infomação |
 |  |  | 84250 | 72267200-1 | Reparação de *software* para as tecnologias da informação |
 |  |  | 84990 | 72268000-1 | Serviços de fornecimento de *software* |
-|  |  | 84250,84310-84400, 84990 | 72300000-8 | Serviços relacionados com dados |
-|  |  | 84250, 84310-84390, 84990 | 72310000-1 | Serviços de processamento de dados |
+|  |  | 84250,84310 -84400, 84990 | 72300000-8 | Serviços relacionados com dados |
+|  |  | 84250, 84310 -84390, 84990 | 72310000-1 | Serviços de processamento de dados |
 |  |  | 84320, 84330 | 72311000-8 | Serviços informáticos de tabulação |
 |  |  | 84320 | 72311100-9 | Serviços de conversão de dados |
 |  |  | 84320 | 72311200-0 | Serviços de processamento por lotes |
@@ -755,10 +755,10 @@
 |  |  | 84240 | 72421000-7 | Serviços de desenvolvimento de aplicações para clientes de Internet ou intranet |
 |  |  | 84240 | 72422000-4 | Serviços de desenvolvimento de aplicações para servidores de Internet ou intranet |
 |  |  | 84240 | 72500000-0 | Serviços relacionados com a informática |
-|  |  | 84100-84990 | 72510000-3 | Serviços de gestão relacionados com a informática |
-|  |  | 84210-84250 | 72511000-0 | Serviços de *software* de gestão de rede |
+|  |  | 84100 -84990 | 72510000-3 | Serviços de gestão relacionados com a informática |
+|  |  | 84210 -84250 | 72511000-0 | Serviços de *software* de gestão de rede |
 |  |  | 84990 | 72512000-7 | Serviços de gestão de documentos |
-|  |  | 84100-84990 | 72513000-4 | Serviços de burótica |
+|  |  | 84100 -84990 | 72513000-4 | Serviços de burótica |
 |  |  | 84990 | 72514000-1 | Serviços de gestão de instalações informáticas |
 |  |  | 84990 | 72514100-2 | Serviços de gestão de instalações envolvendo a operação de computadores |
 |  |  | 84990 | 72514200-3 | Serviços de gestão de instalações para desenvolvimento de sistemas informáticos |
@@ -766,11 +766,11 @@
 |  |  | 84250,845 | 72540000-2 | Serviços de actualização informática |
 |  |  | 84250,845 | 72541000-9 | Serviços de expansão informática |
 |  |  | 84250,845 | 72541100-0 | Serviços de expansão de memória |
-|  |  | 84100-84990 | 72590000-7 | Serviços de informática prestados por profissionais |
+|  |  | 84100 -84990 | 72590000-7 | Serviços de informática prestados por profissionais |
 |  |  | 84990 | 72591000-4 | Desenvolvimento de contratos de níveis de serviços |
-|  |  | 84100-84990 | 72600000-6 | Serviços de consultoria e assistência informáticas |
-|  |  | 84100-84990 | 72610000-9 | Serviços de assistência informática |
-|  |  | 84100-84990 | 72611000-6 | Serviços de assistência técnica informática |
+|  |  | 84100 -84990 | 72600000-6 | Serviços de consultoria e assistência informáticas |
+|  |  | 84100 -84990 | 72610000-9 | Serviços de assistência informática |
+|  |  | 84100 -84990 | 72611000-6 | Serviços de assistência técnica informática |
 |  |  | 84250,845 | 72800000-8 | Serviços de auditoria informática e de ensaio informático |
 |  |  | 84220, 84990 | 72810000-1 | Serviços de auditoria informática |
 |  |  | 84100, 84240 | 72820000-4 | Serviços de ensaio informático |
@@ -778,15 +778,15 @@
 |  |  | 84250 | 72910000-2 | Serviços informáticos de segurança |
 |  |  | 84250 | 72920000-5 | Serviços informáticos de conversão de catálogos |
 |  |  | 84990 | 79342410-4 | Serviços de leilão por via electrónica |
-| 8 | Serviços de investigação e desenvolvimento [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0018) |  |  |  |
+| 8 | Serviços de investigação e desenvolvimento [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0012) |  |  |  |
 |  | 85 |  |  |  |
-|  |  | 85101-85109, 85201-85209, 85300 | 73000000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0018) | Serviços de investigação e desenvolvimento e serviços de consultoria conexos |
-|  |  | 85101-85109, 85201-85209, 85300 | 73100000-3 | Serviços de desenvolvimento experimental e de investigação |
-|  |  | 85101-85109, 85201-85209, 85300 | 73110000-6 | Serviços de investigação |
-|  |  | 85101-85109, 85300 | 73111000-3 | Serviços relacionados com laboratórios de investigação |
+|  |  | 85101 -85109, 85201 -85209, 85300 | 73000000-2 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0012) | Serviços de investigação e desenvolvimento e serviços de consultoria conexos |
+|  |  | 85101 -85109, 85201 -85209, 85300 | 73100000-3 | Serviços de desenvolvimento experimental e de investigação |
+|  |  | 85101 -85109, 85201 -85209, 85300 | 73110000-6 | Serviços de investigação |
+|  |  | 85101 -85109, 85300 | 73111000-3 | Serviços relacionados com laboratórios de investigação |
 |  |  | 85102 | 73112000-0 | Serviços de investigação marinha |
-|  |  | 85101-85109, 85201-85209, 85300 | 73120000-9 | Serviços de desenvolvimento experimental |
-|  |  | 85101-85300 | 73300000-5 | Concepção e execução em matéria de investigação e desenvolvimento |
+|  |  | 85101 -85109, 85201 -85209, 85300 | 73120000-9 | Serviços de desenvolvimento experimental |
+|  |  | 85101 -85300 | 73300000-5 | Concepção e execução em matéria de investigação e desenvolvimento |
 |  |  | 85102, 85103 | 73400000-6 | Serviços de investigação e desenvolvimento sobre material de segurança e defesa |
 |  |  | 85102, 85103, 85300 | 73410000-9 | Investigação e tecnologia no domínio militar |
 |  |  | 85103, 85300 | 73420000-2 | Estudo de pré-viabilidade e demonstração tecnológica |
@@ -807,7 +807,7 @@
 |  | 862 |  |  |  |
 |  |  | 86000 | 79000000-4 | Serviços a empresas: direito, comercialização, consultoria, recrutamento, impressão e segurança |
 |  |  | 86200, 86300 | 79200000-6 | Serviços de contabilidade, de auditoria e fiscais |
-|  |  | 86211-86220 | 79210000-9 | Serviços de contabilidade e auditoria |
+|  |  | 86211 -86220 | 79210000-9 | Serviços de contabilidade e auditoria |
 |  |  | 86212, 86213, 86219 | 79211000-6 | Serviços de contabilidade |
 |  |  | 86219, 86220 | 79211100-7 | Serviços de escrituração contabilística |
 |  |  | 86219 | 79211110-0 | Serviços de gestão de folhas de pagamento |
@@ -845,7 +845,7 @@
 |  |  | 86401 | 79342310-9 | Serviços de estudo da clientela |
 |  |  | 86401 | 79342311-6 | Estudo do índice de satisfação da clientela |
 |  |  | 86401 | 79342400-7 | Serviços de leilão |
-| 11 | Serviços de consultoria em gestão [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0018) [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0019) e afins |  |  |  |
+| 11 | Serviços de consultoria em gestão [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0012) [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0013) e afins |  |  |  |
 |  | 865, 866, 91270 |  |  |  |
 |  |  | 86509 | 73200000-4 | Serviços de consultoria em matéria de investigação e desenvolvimento |
 |  |  | 86509 | 73210000-7 | Serviços de consultoria em matéria de investigação |
@@ -856,8 +856,8 @@
 |  |  | 86503 | 79342300-6 | Serviços prestados a clientes |
 |  |  | 86503 | 79342320-2 | Serviços de atendimento a clientes |
 |  |  | 86503 | 79342321-9 | Programa de fidelização da clientela |
-|  |  | 86501-86739 | 79400000-8 | Serviços de consultoria em matéria comercial e de gestão e serviços conexos |
-|  |  | 86501-86509 | 79410000-1 | Serviços de consultoria em matéria comercial e de gestão |
+|  |  | 86501 -86739 | 79400000-8 | Serviços de consultoria em matéria comercial e de gestão e serviços conexos |
+|  |  | 86501 -86509 | 79410000-1 | Serviços de consultoria em matéria comercial e de gestão |
 |  |  | 86501, 86509 | 79411000-8 | Serviços gerais de consultoria em matéria de gestão geral |
 |  |  | 86501, 86509 | 79411100-9 | Serviços de consultoria no desenvolvimento de empresas |
 |  |  | 86502 | 79412000-5 | Serviços de consultoria em matéria de gestão financeira |
@@ -875,7 +875,7 @@
 |  |  | 86601 | 79421000-1 | Serviços de gestão de projectos, excepto projectos de construção |
 |  |  | 86601 | 79421100-2 | Serviços de supervisão de projectos, excepto projectos de construção |
 |  |  | 86601 | 79421200-3 | Serviços de concepção de projectos, excepto projectos de construção |
-|  |  | 86120, 91270 | 79422000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0019) | Serviços de arbitragem e conciliação |
+|  |  | 86120, 91270 | 79422000-8 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0013) | Serviços de arbitragem e conciliação |
 |  |  | 86609 | 79430000-7 | Serviços de gestão de crises |
 |  |  | 86609 | 79910000-6 | Serviços de gestão de sociedades de participações financeiras (*holdings*) |
 |  |  | 86505 | 79991000-7 | Serviços de controlo de existências |
@@ -883,8 +883,8 @@
 | 12 | Serviços de arquitectura; serviços de engenharia e serviços de engenharia integrados; serviços de planeamento urbano e de arquitectura paisagística; serviços afins de consultoria científica e técnica; serviços técnicos de ensaio e de análise |  |  |  |
 |  | 867 |  |  |  |
 |  |  | 86700 | 71000000-8 | Serviços de arquitectura, construção, engenharia e inspecção |
-|  |  | 86711-86754 | 71200000-0 | Serviços de arquitectura e afins |
-|  |  | 86711-86719 | 71210000-3 | Serviços de assessoria em matéria de arquitectura |
+|  |  | 86711 -86754 | 71200000-0 | Serviços de arquitectura e afins |
+|  |  | 86711 -86719 | 71210000-3 | Serviços de assessoria em matéria de arquitectura |
 |  |  | 86711, 86712, 86714, 86719 | 71220000-6 | Serviços de design arquitectónico |
 |  |  | 86711, 86712, 86714, 86719 | 71221000-3 | Serviços de arquitectura para edifícios |
 |  |  | 86711, 86712, 86714, 86719 | 71222000-0 | Serviços de arquitectura para exteriores |
@@ -892,19 +892,19 @@
 |  |  | 86740 | 71222200-2 | Serviços de cartografia de zonas rurais |
 |  |  | 86711, 86712, 86714, 86719 | 71223000-7 | Serviços de arquitectura para trabalhos de ampliação de edifícios |
 |  |  | 86711 | 71230000-9 | Serviços de organisação de concursos de concepção de design de arquitectura |
-|  |  | 86711-86741 | 71240000-2 | Serviços de arquitectura, engenharia e planeamento |
+|  |  | 86711 -86741 | 71240000-2 | Serviços de arquitectura, engenharia e planeamento |
 |  |  | 86711 | 71241000-9 | Estudo de viabilidade, serviço consultivo, análise |
 |  |  | 86712 | 71242000-6 | Preparação de projecto e concepção, estimativa de custos |
 |  |  | 86712 | 71243000-3 | Esboços (sistemas e integração) |
-|  |  | 86711-86713 | 71244000-0 | Cálculo de custos, controlo de custos |
+|  |  | 86711 -86713 | 71244000-0 | Cálculo de custos, controlo de custos |
 |  |  | 86712, 86714, 86719 | 71245000-7 | Planos para aprovação, peças desenhadas e especificações |
 |  |  | 86712 | 71246000-4 | Determinação e listagem de quantidades em construção |
 |  |  | 86713, 86719 | 71247000-1 | Supervisão de trabalhos de construção |
 |  |  | 86713, 86714, 86719 | 71248000-8 | Supervisão de projecto e documentação |
-|  |  | 86711-86739, 86753, 86754 | 71250000-5 | Serviços de arquitectura, engenharia e levantamento topográfico |
-|  |  | 86711-86719 | 71251000-2 | Serviços de arquitectura e inspecção de edifícios |
-|  |  | 86721-86739 | 71300000-1 | Serviços de engenharia |
-|  |  | 86711-86739 | 71310000-4 | Serviços de consultoria em matéria de engenharia e construção |
+|  |  | 86711 -86739, 86753, 86754 | 71250000-5 | Serviços de arquitectura, engenharia e levantamento topográfico |
+|  |  | 86711 -86719 | 71251000-2 | Serviços de arquitectura e inspecção de edifícios |
+|  |  | 86721 -86739 | 71300000-1 | Serviços de engenharia |
+|  |  | 86711 -86739 | 71310000-4 | Serviços de consultoria em matéria de engenharia e construção |
 |  |  | 86721, 86724, 86731, 86732 | 71311000-1 | Serviços de consultoria em matéria de engenharia civil |
 |  |  | 86721, 86724, 86731, 86732 | 71311100-2 | Serviços auxiliares da engenharia civil |
 |  |  | 86721, 86724, 86731 | 71311200-3 | Serviços de consultoria em sistemas de transportes |
@@ -913,7 +913,7 @@
 |  |  | 86721, 86724, 86731 | 71311230-2 | Serviços de construção ferroviária |
 |  |  | 86721, 86724, 86731 | 71311240-5 | Serviços de construção de aeroportos |
 |  |  | 86721 | 71311300-4 | Serviços de consultoria em matéria de infra-estruturas |
-|  |  | 86721-86729, 86733, 86739 | 71312000-8 | Serviços de consultoria em matéria de arquitectura industrial |
+|  |  | 86721 -86729, 86733, 86739 | 71312000-8 | Serviços de consultoria em matéria de arquitectura industrial |
 |  |  | 86721, 86729 | 71313000-5 | Serviços de consultoria em matéria de engenharia do ambiente |
 |  |  | 86721, 86729 | 71313100-6 | Serviços de consultoria em matéria de controlo do ruído |
 |  |  | 86721, 86729 | 71313200-7 | Serviços de consultoria em matéria de insonorização e acústica interior |
@@ -923,27 +923,27 @@
 |  |  | 86721, 86729 | 71313430-8 | Análise de indicadores ambientais para construção |
 |  |  | 86721, 86729 | 71313440-1 | Serviços de avaliação do impacto ambiental (AIA) para construção |
 |  |  | 86721, 86729 | 71313450-4 | Monitorização ambiental para construção |
-|  |  | 86721,86723-86726 | 71314000-2 | Serviços relacionados com a energia e afins |
-|  |  | 86721, 86723-86726 | 71314100-3 | Serviços de electricidade |
+|  |  | 86721,86723 -86726 | 71314000-2 | Serviços relacionados com a energia e afins |
+|  |  | 86721, 86723 -86726 | 71314100-3 | Serviços de electricidade |
 |  |  | 86721, 86725 | 71314200-4 | Serviços de gestão da energia |
 |  |  | 86721, 86725 | 71314300-5 | Serviços de consultoria em matéria de rendimento energético |
 |  |  | 86721, 86725 | 71314310-8 | Serviços de engenharia térmica de edifícios |
-|  |  | 86711-86723, 86727, 86733, 86739 | 71315000-9 | Instalações técnicas em edifícios |
-|  |  | 86711-86723, 86727, 86733, 86739 | 71315100-0 | Serviços de consultoria na construção de edifícios |
-|  |  | 86711-86723, 86727, 86733, 86739 | 71315200-1 | Serviços de consultoria relacionados com edifícios |
-|  |  | 86711-86723, 86727, 86733, 86739 | 71315210-4 | Serviços de consultoria em matéria de instalações técnicas em edifícios |
+|  |  | 86711 -86723, 86727, 86733, 86739 | 71315000-9 | Instalações técnicas em edifícios |
+|  |  | 86711 -86723, 86727, 86733, 86739 | 71315100-0 | Serviços de consultoria na construção de edifícios |
+|  |  | 86711 -86723, 86727, 86733, 86739 | 71315200-1 | Serviços de consultoria relacionados com edifícios |
+|  |  | 86711 -86723, 86727, 86733, 86739 | 71315210-4 | Serviços de consultoria em matéria de instalações técnicas em edifícios |
 |  |  | 86722, 86727 | 71315300-2 | Serviços de medição de edifícios |
 |  |  | 86711, 86721 | 71315400-3 | Serviços de inspecção e verificação de edifícios |
 |  |  | 86711, 86721 | 71315410-6 | Inspecção de sistema de ventilação |
 |  |  | 86721 | 71316000-6 | Serviços de consultoria em matéria de telecomunicações |
-|  |  | 86712, 86721-86739 | 71317000-3 | Serviços de consultoria em matéria de controlo e protecção contra os riscos potenciais |
+|  |  | 86712, 86721 -86739 | 71317000-3 | Serviços de consultoria em matéria de controlo e protecção contra os riscos potenciais |
 |  |  | 86721 | 71317100-4 | Serviços de consultoria em matéria de controlo e protecção contra incêndios e explosões |
-|  |  | 86712, 86721-86739 | 71317200-5 | Serviços de saúde e segurança |
+|  |  | 86712, 86721 -86739 | 71317200-5 | Serviços de saúde e segurança |
 |  |  | 86721 | 71317210-8 | Serviços de consultoria em matéria de saúde e segurança |
 |  |  | 86721 | 71318000-0 | Serviços de consultoria e assessoria em matéria de engenharia |
 |  |  | 86721 | 71318100-1 | Serviços de iluminação natural e artificial |
 |  |  | 86721 | 71319000-7 | Serviços de consultoria de peritos |
-|  |  | 86721-86739 | 71320000-7 | Serviços de concepção técnica |
+|  |  | 86721 -86739 | 71320000-7 | Serviços de concepção técnica |
 |  |  | 86721,86723, 86729 | 71321000-4 | Serviços de concepção técnica para instalações mecânicas e eléctricas em edifícios |
 |  |  | 86721, 86729 | 71321100-5 | Serviços de economia da construção |
 |  |  | 86723 | 71321200-6 | Serviços de concepção de sistemas de aquecimento |
@@ -955,24 +955,24 @@
 |  |  | 86724 | 71322300-4 | Serviços de concepção de pontes |
 |  |  | 86724 | 71322400-5 | Serviços de concepção de barragens |
 |  |  | 86726 | 71322500-6 | Serviços de concepção técnica de infra-estruturas para tráfego |
-|  |  | 86723-86726 | 71323000-8 | Serviços de concepção técnica para produção e processos industriais |
-|  |  | 86723-86726 | 71323100-9 | Serviços de concepção de sistemas de energia eléctrica |
+|  |  | 86723 -86726 | 71323000-8 | Serviços de concepção técnica para produção e processos industriais |
+|  |  | 86723 -86726 | 71323100-9 | Serviços de concepção de sistemas de energia eléctrica |
 |  |  | 86725 | 71323200-0 | Serviços de concepção técnica de instalações |
-|  |  | 86722-86739 | 71324000-5 | Serviços de medições |
+|  |  | 86722 -86739 | 71324000-5 | Serviços de medições |
 |  |  | 86722 | 71325000-2 | Serviços de concepção de fundações |
-|  |  | 86722, 86723, 86725-86729, 86733, 86739 | 71326000-9 | Serviços auxiliares de edifícios |
+|  |  | 86722, 86723, 86725 -86729, 86733, 86739 | 71326000-9 | Serviços auxiliares de edifícios |
 |  |  | 86726 | 71327000-6 | Serviços de concepção de estruturas para suporte de carga |
 |  |  | 86726 | 71328000-3 | Serviços de verificação da concepção de estruturas para suporte de carga |
-|  |  | 86721-86739 | 71330000-0 | Serviços diversos de engenharia |
+|  |  | 86721 -86739 | 71330000-0 | Serviços diversos de engenharia |
 |  |  | 86725 | 71331000-7 | Serviços de engenharia em matéria de lamas de perfuração |
 |  |  | 86729 | 71332000-4 | Serviços de engenharia geotécnica |
-|  |  | 86722-86739 | 71333000-1 | Serviços de engenharia mecânica |
-|  |  | 86722-86739 | 71334000-8 | Serviços de engenharia mecânica e eléctrica |
+|  |  | 86722 -86739 | 71333000-1 | Serviços de engenharia mecânica |
+|  |  | 86722 -86739 | 71334000-8 | Serviços de engenharia mecânica e eléctrica |
 |  |  | 86721 | 71335000-5 | Estudos de engenharia |
 |  |  | 86729,86739 | 71336000-2 | Serviços de apoio em matéria de engenharia |
 |  |  | 86729 | 71337000-9 | Serviços de engenharia da corrosão |
-|  |  | 86731-86739 | 71340000-3 | Serviços integrados de engenharia |
-|  |  | 86721-86739, 86751-86754 | 71350000-6 | Serviços técnicos e científicos relacionados com a engenharia |
+|  |  | 86731 -86739 | 71340000-3 | Serviços integrados de engenharia |
+|  |  | 86721 -86739, 86751 -86754 | 71350000-6 | Serviços técnicos e científicos relacionados com a engenharia |
 |  |  | 86751 | 71351000-3 | Serviços de prospecção geológica e geofísica e outros serviços de prospecção científica |
 |  |  | 86751 | 71351100-4 | Serviços de preparação e análise de amostras de perfuração |
 |  |  | 86751 | 71351200-5 | Serviços de consultoria em matéria de geologia e geofísica |
@@ -1023,28 +1023,28 @@
 |  |  | 86754 | 71355000-1 | Serviços de levantamento topográfico |
 |  |  | 86754 | 71355100-2 | Serviços de fotogrametria |
 |  |  | 86754 | 71355200-3 | Serviços de topografia cadastral |
-|  |  | 86721-86739 | 71356000-8 | Serviços técnicos |
-|  |  | 86721-86739 | 71356100-9 | Serviços de controlo técnico |
-|  |  | 86721-86739 | 71356200-0 | Serviços de assistência técnica |
-|  |  | 86721-86739 | 71356300-1 | Serviços de apoio técnico |
-|  |  | 86721-86739 | 71356400-2 | Serviços de planeamento técnico |
+|  |  | 86721 -86739 | 71356000-8 | Serviços técnicos |
+|  |  | 86721 -86739 | 71356100-9 | Serviços de controlo técnico |
+|  |  | 86721 -86739 | 71356200-0 | Serviços de assistência técnica |
+|  |  | 86721 -86739 | 71356300-1 | Serviços de apoio técnico |
+|  |  | 86721 -86739 | 71356400-2 | Serviços de planeamento técnico |
 |  |  | 86741, 86742 | 71400000-2 | Serviços de arquitectura paisagística e planeamento urbano |
 |  |  | 86741 | 71410000-5 | Serviços de planeamento urbano |
 |  |  | 86742 | 71420000-8 | Serviços de arquitectura paisagística |
 |  |  | 86742 | 71421000-5 | Serviços de jardinagem paisagística |
-|  |  | 86711-86742 | 71500000-3 | Serviços relacionados com a construção |
+|  |  | 86711 -86742 | 71500000-3 | Serviços relacionados com a construção |
 |  |  | 86711, 86721 | 71510000-6 | Serviços de inspecção do local |
-|  |  | 86713-86719, 86727 | 71520000-9 | Serviços de supervisão da construção |
-|  |  | 86713-86719, 86727 | 71521000-6 | Serviços de supervisão do local para construção |
+|  |  | 86713 -86719, 86727 | 71520000-9 | Serviços de supervisão da construção |
+|  |  | 86713 -86719, 86727 | 71521000-6 | Serviços de supervisão do local para construção |
 |  |  | 86711, 86721 | 71530000-2 | Serviços de consultoria em matéria de construção |
-|  |  | 86711-86742 | 71540000-5 | Serviços de gestão de obras |
-|  |  | 86711-86742 | 71541000-2 | Serviços de gestão de projectos de construção |
+|  |  | 86711 -86742 | 71540000-5 | Serviços de gestão de obras |
+|  |  | 86711 -86742 | 71541000-2 | Serviços de gestão de projectos de construção |
 |  |  | 86729 | 71550000-8 | Serviços de ferraria |
-|  |  | 86761-86769 | 71600000-4 | Serviços técnicos de ensaio, análise e consultoria |
+|  |  | 86761 -86769 | 71600000-4 | Serviços técnicos de ensaio, análise e consultoria |
 |  |  | 86761 | 71610000-7 | Serviços de ensaio e análise da composição e da pureza |
-|  |  | 86761-86769 | 71620000-0 | Serviços de análise |
-|  |  | 86761-86769 | 71621000-7 | Serviços técnicos de análise ou consultoria |
-|  |  | 86761-86769 | 71630000-3 | Serviços técnicos de inspecção e ensaio |
+|  |  | 86761 -86769 | 71620000-0 | Serviços de análise |
+|  |  | 86761 -86769 | 71621000-7 | Serviços técnicos de análise ou consultoria |
+|  |  | 86761 -86769 | 71630000-3 | Serviços técnicos de inspecção e ensaio |
 |  |  | 86764 | 71631000-0 | Serviços técnicos de inspecção |
 |  |  | 86764 | 71631100-1 | Serviços de inspecção de máquinas |
 |  |  | 86764 | 71631200-2 | Serviços técnicos de inspecção automóvel |
@@ -1058,28 +1058,28 @@
 |  |  | 86764 | 71631470-5 | Serviços de inspecção de vias férreas |
 |  |  | 86764 | 71631480-8 | Serviços de inspecção de estradas |
 |  |  | 86764 | 71631490-1 | Serviços de inspecção de pistas aeroportuárias |
-|  |  | 86761-86763, 86769 | 71632000-7 | Serviços técnicos de ensaio |
+|  |  | 86761 -86763, 86769 | 71632000-7 | Serviços técnicos de ensaio |
 |  |  | 86763 | 71632100-8 | Serviços de ensaio de válvulas |
-|  |  | 86761-86763, 86769 | 71632200-9 | Serviços de ensaio não destrutivo |
-|  |  | 86761-86763, 86769 | 71700000-5 | Serviços de controlo e monitorização |
-|  |  | 86761-86763, 86769 | 71730000-4 | Serviços de inspecção industrial |
-|  |  | 86761-86763, 86769 | 71731000-1 | Serviços de controlo da qualidade industrial |
-|  |  | 86761-86769 | 71800000-6 | Serviços de consultaria sobre abastecimento de água e resíduos |
-|  |  | 86761-86769 | 71900000-7 | Serviços laboratoriais |
+|  |  | 86761 -86763, 86769 | 71632200-9 | Serviços de ensaio não destrutivo |
+|  |  | 86761 -86763, 86769 | 71700000-5 | Serviços de controlo e monitorização |
+|  |  | 86761 -86763, 86769 | 71730000-4 | Serviços de inspecção industrial |
+|  |  | 86761 -86763, 86769 | 71731000-1 | Serviços de controlo da qualidade industrial |
+|  |  | 86761 -86769 | 71800000-6 | Serviços de consultaria sobre abastecimento de água e resíduos |
+|  |  | 86761 -86769 | 71900000-7 | Serviços laboratoriais |
 |  |  | 86713 | 79994000-8 | Serviços de gestão de contratos |
 | 13 | Serviços publicitários |  |  |  |
 |  | 871 |  |  |  |
-|  |  | 86401, 86503, 86506, 87110-87190 | 79340000-9 | Serviços de publicidade e *marketing* |
-|  |  | 87110-87190 | 79341000-6 | Serviços de publicidade |
+|  |  | 86401, 86503, 86506, 87110 -87190 | 79340000-9 | Serviços de publicidade e *marketing* |
+|  |  | 87110 -87190 | 79341000-6 | Serviços de publicidade |
 |  |  | 87120 | 79341100-7 | Serviços de consultoria em matéria de publicidade |
 |  |  | 87120 | 79341200-8 | Serviços de gestão publicitária |
 |  |  | 87120 | 79341400-0 | Serviços de campanhas publicitárias |
 |  |  | 87120 | 79341500-1 | Serviços de publicidade por meios aéreos |
 |  |  | 87190 | 79342200-5 | Serviços de promoção |
 | 14 | Serviços de limpeza de edifícios e serviços de gestão de propriedades |  |  |  |
-|  | 874, 82201-82206 |  |  |  |
-|  |  | 82201-82206 | 70300000-4 | Serviços de mediação imobiliária à comissão ou por contrato |
-|  |  | 82201-82203, 82205 | 70310000-7 | Serviços de venda ou arrendamento de edifícios |
+|  | 874, 82201 -82206 |  |  |  |
+|  |  | 82201 -82206 | 70300000-4 | Serviços de mediação imobiliária à comissão ou por contrato |
+|  |  | 82201 -82203, 82205 | 70310000-7 | Serviços de venda ou arrendamento de edifícios |
 |  |  | 82201, 82203 | 70311000-4 | Serviços de venda ou arrendamento de edifícios residenciais |
 |  |  | 82201, 82202, 82204, 82206 | 70320000-0 | Serviços de venda ou arrendamento de terrenos |
 |  |  | 82201, 82202 | 70321000-7 | Serviços de arrendamento de terrenos |
@@ -1102,14 +1102,14 @@
 |  |  | 87401 | 90913100-1 | Serviços de limpeza de tanques |
 |  |  | 87402 | 90913200-2 | Serviços de limpeza de reservatórios |
 |  |  | 87409 | 90914000-7 | Serviços de limpeza de parques de estacionamento |
-|  |  | 87401-87409 | 90915000-4 | Serviços de limpeza de chaminés e fornos |
+|  |  | 87401 -87409 | 90915000-4 | Serviços de limpeza de chaminés e fornos |
 |  |  | 87409 | 90919000-2 | Serviços de limpeza de escritórios, de escolas e de equipamento de escritório |
 |  |  | 87409 | 90919200-4 | Serviços de limpeza de escritórios |
 |  |  | 87409 | 90919300-5 | Serviços de limpeza de escolas |
 |  |  | 87403 | 90921000-9 | Serviços de desinfecção e exterminação |
 |  |  | 87409 | 90922000-6 | Serviços de tratamento antiparasitário |
-|  |  | 87401-87409 | 90923000-3 | Serviços de desratização |
-|  |  | 87401-87409 | 90924000-0 | Serviços de fumigação |
+|  |  | 87401 -87409 | 90923000-3 | Serviços de desratização |
+|  |  | 87401 -87409 | 90924000-0 | Serviços de fumigação |
 | 15 | Serviços de edição e de impressão à obra ou de forma continuada |  |  |  |
 |  | 88 442 |  |  |  |
 |  |  | 88442 | 79800000-2 | Serviços de impressão e afins |
@@ -1199,7 +1199,7 @@
 |  |  | 94020 | 90531000-8 | Serviços de gestão de aterros sanitários |
 |  |  | 94020 | 90532000-5 | Serviços de gestão de depósitos de resíduos de carvão |
 |  |  | 94020 | 90533000-2 | Serviços de gestão de depósitos de resíduos |
-|  |  | 94010-94050, 94090 | 90600000-3 | Serviços de saneamento e limpeza em áreas urbanas ou rurais, e serviços conexos |
+|  |  | 94010 -94050, 94090 | 90600000-3 | Serviços de saneamento e limpeza em áreas urbanas ou rurais, e serviços conexos |
 |  |  | 94030 | 90610000-6 | Serviços de limpeza e varrimento de ruas |
 |  |  | 94030 | 90611000-3 | Serviços de limpeza de ruas |
 |  |  | 94030 | 90612000-0 | Serviços de varredela de ruas |
@@ -1210,45 +1210,45 @@
 |  |  | 94010 | 90642000-9 | Serviços de esvaziamento de sarjetas |
 |  |  | 94020 | 90650000-8 | Serviços de remoção de amianto |
 |  |  | 94020, 94040 | 90660000-1 | Serviços de remoção de chumbo |
-|  |  | 94010-94050, 94090 | 90670000-4 | Serviços de desinfecção e exterminação em áreas urbanas ou rurais |
+|  |  | 94010 -94050, 94090 | 90670000-4 | Serviços de desinfecção e exterminação em áreas urbanas ou rurais |
 |  |  | 94020, 94030 | 90680000-7 | Serviços de limpeza de praias |
 |  |  | 94060 | 90690000-0 | Serviços de remoção de pichagens e *graffiti* |
-|  |  | 94020, 94040-94090 | 90700000-4 | Serviços ambientais |
-|  |  | 94020, 94040-94090 | 90710000-7 | Gestão ambiental |
-|  |  | 94020, 94040-94090 | 90711000-4 | Avaliação do impacto ambiental fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90711100-5 | Avaliação de riscos fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90711200-6 | Normas ambientais fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90711300-7 | Análise de indicadores ambientais fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90711400-8 | Serviços de avaliação do impacto ambiental (AIA) fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90711500-9 | Monitorização ambiental fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90712000-1 | Planeamento ambiental |
-|  |  | 94020, 94040-94090 | 90712100-2 | Planeamento do desenvolvimento ambiental urbano |
-|  |  | 94020, 94040-94090 | 90712200-3 | Planeamento estratégico da conservação florestal |
-|  |  | 94020, 94040-94090 | 90712300-4 | Planeamento estratégico da conservação marinha |
-|  |  | 94020, 94040-94090 | 90712400-5 | Serviços de planeamento estratégico para a gestão ou conservação dos recursos naturais |
-|  |  | 94020, 94040-94090 | 90712500-6 | Criação ou planeamento de instituições ambientais |
-|  |  | 94040-94090 | 90713000-8 | Serviços de consultoria sobre questões ambientais |
+|  |  | 94020, 94040 -94090 | 90700000-4 | Serviços ambientais |
+|  |  | 94020, 94040 -94090 | 90710000-7 | Gestão ambiental |
+|  |  | 94020, 94040 -94090 | 90711000-4 | Avaliação do impacto ambiental fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90711100-5 | Avaliação de riscos fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90711200-6 | Normas ambientais fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90711300-7 | Análise de indicadores ambientais fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90711400-8 | Serviços de avaliação do impacto ambiental (AIA) fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90711500-9 | Monitorização ambiental fora do âmbito da construção |
+|  |  | 94020, 94040 -94090 | 90712000-1 | Planeamento ambiental |
+|  |  | 94020, 94040 -94090 | 90712100-2 | Planeamento do desenvolvimento ambiental urbano |
+|  |  | 94020, 94040 -94090 | 90712200-3 | Planeamento estratégico da conservação florestal |
+|  |  | 94020, 94040 -94090 | 90712300-4 | Planeamento estratégico da conservação marinha |
+|  |  | 94020, 94040 -94090 | 90712400-5 | Serviços de planeamento estratégico para a gestão ou conservação dos recursos naturais |
+|  |  | 94020, 94040 -94090 | 90712500-6 | Criação ou planeamento de instituições ambientais |
+|  |  | 94040 -94090 | 90713000-8 | Serviços de consultoria sobre questões ambientais |
 |  |  | 94010, 94060, 94090 | 90713100-9 | Serviços de consultoria em matéria de abastecimento de água e de águas residuais fora do âmbito da construção |
-|  |  | 94020, 94040-94090 | 90714000-5 | Auditorias ambientais |
-|  |  | 94020, 94040-94090 | 90714100-6 | Sistemas de informação ambiental |
-|  |  | 94020, 94040-94090 | 90714200-7 | Serviços de auditoria ambiental colectiva |
-|  |  | 94020, 94040-94090 | 90714300-8 | Serviços de auditoria ambiental sectorial |
-|  |  | 94020, 94040-94090 | 90714400-9 | Serviços de auditoria ambiental para actividade específica |
-|  |  | 94020, 94040-94090 | 90714500-0 | Serviços de controlo da qualidade ambiental |
-|  |  | 94020, 94040-94090 | 90714600-1 | Serviços de controlo de segurança ambiental |
-|  |  | 94020, 94040-94090 | 90715000-2 | Serviços de investigação da poluição |
-|  |  | 94020, 94040-94090 | 90715100-3 | Serviços de investigação da poluição por produtos químicos e petrolíferos |
-|  |  | 94020, 94040-94090 | 90715110-6 | Investigação de instalações de gás |
-|  |  | 94020, 94040-94090 | 90715120-9 | Investigação de depósitos de resíduos provenientes de instalações químicas ou de refinarias petrolíferas |
-|  |  | 94020, 94040-94090 | 90715200-4 | Outros serviços de investigação da poluição |
-|  |  | 94020, 94040-94090 | 90715210-7 | Investigação de depósitos ou terminais de produtos petrolíferos |
-|  |  | 94020, 94040-94090 | 90715220-0 | Investigação de zonas industriais |
-|  |  | 94020, 94040-94090 | 90715230-3 | Investigação de depósitos de resíduos industriais |
-|  |  | 94020, 94040-94090 | 90715240-6 | Investigação de instalações de tratamento de madeiras |
-|  |  | 94020, 94040-94090 | 90715250-9 | Investigação de instalações de limpeza a seco |
-|  |  | 94020, 94040-94090 | 90715260-2 | Investigação de instalações de fundição |
-|  |  | 94020, 94040-94090 | 90715270-5 | Investigação de instalações de reciclagem |
-|  |  | 94020, 94040-94090 | 90715280-8 | Investigação de instalações de transformação de produtos alimentares |
+|  |  | 94020, 94040 -94090 | 90714000-5 | Auditorias ambientais |
+|  |  | 94020, 94040 -94090 | 90714100-6 | Sistemas de informação ambiental |
+|  |  | 94020, 94040 -94090 | 90714200-7 | Serviços de auditoria ambiental colectiva |
+|  |  | 94020, 94040 -94090 | 90714300-8 | Serviços de auditoria ambiental sectorial |
+|  |  | 94020, 94040 -94090 | 90714400-9 | Serviços de auditoria ambiental para actividade específica |
+|  |  | 94020, 94040 -94090 | 90714500-0 | Serviços de controlo da qualidade ambiental |
+|  |  | 94020, 94040 -94090 | 90714600-1 | Serviços de controlo de segurança ambiental |
+|  |  | 94020, 94040 -94090 | 90715000-2 | Serviços de investigação da poluição |
+|  |  | 94020, 94040 -94090 | 90715100-3 | Serviços de investigação da poluição por produtos químicos e petrolíferos |
+|  |  | 94020, 94040 -94090 | 90715110-6 | Investigação de instalações de gás |
+|  |  | 94020, 94040 -94090 | 90715120-9 | Investigação de depósitos de resíduos provenientes de instalações químicas ou de refinarias petrolíferas |
+|  |  | 94020, 94040 -94090 | 90715200-4 | Outros serviços de investigação da poluição |
+|  |  | 94020, 94040 -94090 | 90715210-7 | Investigação de depósitos ou terminais de produtos petrolíferos |
+|  |  | 94020, 94040 -94090 | 90715220-0 | Investigação de zonas industriais |
+|  |  | 94020, 94040 -94090 | 90715230-3 | Investigação de depósitos de resíduos industriais |
+|  |  | 94020, 94040 -94090 | 90715240-6 | Investigação de instalações de tratamento de madeiras |
+|  |  | 94020, 94040 -94090 | 90715250-9 | Investigação de instalações de limpeza a seco |
+|  |  | 94020, 94040 -94090 | 90715260-2 | Investigação de instalações de fundição |
+|  |  | 94020, 94040 -94090 | 90715270-5 | Investigação de instalações de reciclagem |
+|  |  | 94020, 94040 -94090 | 90715280-8 | Investigação de instalações de transformação de produtos alimentares |
 |  |  | 94060 | 90720000-0 | Protecção ambiental |
 |  |  | 94060 | 90721000-7 | Serviços de segurança ambiental |
 |  |  | 94060 | 90721100-8 | Serviços de protecção da paisagem |
@@ -1320,9 +1320,9 @@
 |  |  | 94030 | 90920000-2 | Serviços de saneamento de instalações |
 | 17 | Serviços de hotelaria e restauração |  |  |  |
 |  | 64 |  |  |  |
-|  |  | 64110-64320 | 55000000-0 | Serviços de hotelaria, restauração e comércio a retalho |
+|  |  | 64110 -64320 | 55000000-0 | Serviços de hotelaria, restauração e comércio a retalho |
 |  |  | 64110 | 55100000-1 | Serviços de hotelaria |
-|  |  | 64191-64199 | 55200000-2 | Parques de campismo e outros tipos de alojamento não hoteleiro |
+|  |  | 64191 -64199 | 55200000-2 | Parques de campismo e outros tipos de alojamento não hoteleiro |
 |  |  | 64194 | 55210000-5 | Serviços de pousadas de juventude |
 |  |  | 64195 | 55220000-8 | Serviços relacionados com parques de campismo |
 |  |  | 64195 | 55221000-5 | Serviços relacionados com parques de caravanismo |
@@ -1343,7 +1343,7 @@
 |  |  | 64290 | 55330000-2 | Serviços de cafetaria |
 |  |  | 64310, 64320 | 55400000-4 | Serviços de provimento de bebidas |
 |  |  | 64310, 64320 | 55410000-7 | Serviços de gestão de bares |
-|  |  | 64210-64290 | 55500000-5 | Serviços de cantinas e de fornecimento de refeições (*catering*) |
+|  |  | 64210 -64290 | 55500000-5 | Serviços de cantinas e de fornecimento de refeições (*catering*) |
 |  |  | 64220 | 55510000-8 | Serviços de cantinas |
 |  |  | 64220 | 55511000-5 | Serviços de cantinas e outros serviços de cafetaria de clientela restrita |
 |  |  | 64220 | 55512000-2 | Serviços de gestão de cantinas |
@@ -1355,21 +1355,21 @@
 |  |  | 64230 | 55523000-2 | Serviços de fornecimento de refeições (*catering*) a outras empresas e instituições |
 |  |  | 64230 | 55523100-3 | Serviços de cantinas escolares |
 |  |  | 64230 | 55524000-9 | Serviços de fornecimento de refeições (*catering*) a escolas |
-|  |  | 64110-64199, 82102 | 98340000-8 | Serviços de escritório e de alojamento |
-|  |  | 64110-64199 | 98341000-5 | Serviços de alojamento |
-|  |  | 64110-64199 | 98341100-6 | Serviços de gestão de alojamentos |
+|  |  | 64110 -64199, 82102 | 98340000-8 | Serviços de escritório e de alojamento |
+|  |  | 64110 -64199 | 98341000-5 | Serviços de alojamento |
+|  |  | 64110 -64199 | 98341100-6 | Serviços de gestão de alojamentos |
 | 18 | Serviços de transporte ferroviário |  |  |  |
 |  | 711 |  |  |  |
-|  |  | 711, 71211 | 60200000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte ferroviário |
-|  |  | 711, 71211 | 60210000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0015) | Serviços de transporte público ferroviário |
+|  |  | 711, 71211 | 60200000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte ferroviário |
+|  |  | 711, 71211 | 60210000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009) | Serviços de transporte público ferroviário |
 |  |  | 71124 | 60220000-6 | Transporte ferroviário de correio |
 | 19 | Serviços de transporte marítimo e fluvial |  |  |  |
 |  | 72 |  |  |  |
-|  |  | 72111-72240 | 60600000-4 | Transporte por vias navegáveis |
+|  |  | 72111 -72240 | 60600000-4 | Transporte por vias navegáveis |
 |  |  | 72111, 72211 | 60610000-7 | Serviços de transporte por barcos de passagem (*ferries*) |
 |  |  | 72129, 72229 | 60620000-0 | Transporte de correio por vias navegáveis |
 |  |  | 72130 | 60630000-3 | Serviços de barcos lança-cabos |
-|  |  | 72121-72129, 72221-72229 | 60640000-6 | Operações marítimas |
+|  |  | 72121 -72129, 72221 -72229 | 60640000-6 | Operações marítimas |
 |  |  | 72130, 72230 | 60650000-9 | Aluguer de equipamento de transporte por vias navegáveis, com tripulação |
 |  |  | 72130, 72230 | 60651000-6 | Aluguer de embarcações, com tripulação |
 |  |  | 72130 | 60651100-7 | Aluguer de embarcações marítimas, com tripulação |
@@ -1384,16 +1384,16 @@
 |  |  | 72140, 72240 | 63727200-3 | Serviços de tracção |
 | 20 | Serviços de transporte de apoio e auxiliares |  |  |  |
 |  | 74 |  |  |  |
-|  |  | 72140, 72240, 74110-74900, 91136 | 63000000-9 | Serviços anexos e auxiliares dos transportes; serviços de agências de viagens |
-|  |  | 74110-74290 | 63100000-0 | Serviços de movimentação e armazenagem de carga |
+|  |  | 72140, 72240, 74110 -74900, 91136 | 63000000-9 | Serviços anexos e auxiliares dos transportes; serviços de agências de viagens |
+|  |  | 74110 -74290 | 63100000-0 | Serviços de movimentação e armazenagem de carga |
 |  |  | 74110, 74190 | 63110000-3 | Serviços de movimentação de carga |
 |  |  | 74110 | 63111000-0 | Serviços de movimentação de contentores |
 |  |  | 74190 | 63112000-7 | Serviços de movimentação de bagagens |
 |  |  | 74190 | 63112100-8 | Serviços de movimentação de bagagens de passageiros |
 |  |  | 74190 | 63112110-1 | Serviços de recolha de bagagens |
-|  |  | 74210-74290 | 63120000-6 | Serviços de armazenagem e depósito |
-|  |  | 74210-74290 | 63121000-3 | Serviços de armazenagem e recuperação |
-|  |  | 74210-74290 | 63121100-4 | Serviços de armazenagem |
+|  |  | 74210 -74290 | 63120000-6 | Serviços de armazenagem e depósito |
+|  |  | 74210 -74290 | 63121000-3 | Serviços de armazenagem e recuperação |
+|  |  | 74210 -74290 | 63121100-4 | Serviços de armazenagem |
 |  |  | 74220 | 63121110-7 | Serviços de armazenagem de gás |
 |  |  | 74290 | 63122000-0 | Serviços de depósito |
 |  |  | 74710, 74720, 74800, 74900, 91136 | 63500000-4 | Serviços de agências de viagens, de operadores turísticos e de assistência a turistas |
@@ -1409,12 +1409,12 @@
 |  |  | 74590, 74800 | 63522000-4 | Serviços de corretagem marítima |
 |  |  | 74800 | 63523000-1 | Serviços de agências portuárias e de expedição |
 |  |  | 74900 | 63524000-8 | Serviços de preparação dos documentos de transporte |
-|  |  | 74300-74490, 72140, 72240, 74510-74590, 74610-74690 | 63700000-6 | Serviços de apoio a transportes por terra, água e ar |
-|  |  | 74300-74490 | 63710000-9 | Serviços auxiliares dos transportes terrestres |
+|  |  | 74300 -74490, 72140, 72240, 74510 -74590, 74610 -74690 | 63700000-6 | Serviços de apoio a transportes por terra, água e ar |
+|  |  | 74300 -74490 | 63710000-9 | Serviços auxiliares dos transportes terrestres |
 |  |  | 74300 | 63711000-6 | Serviços auxiliares dos transportes ferroviários |
 |  |  | 74300 | 63711100-7 | Serviços de controlo da circulação de comboios |
 |  |  | 74300 | 63711200-8 | Serviços de oficinas ambulantes |
-|  |  | 74410-74490 | 63712000-3 | Serviços auxiliares dos transportes rodoviários |
+|  |  | 74410 -74490 | 63712000-3 | Serviços auxiliares dos transportes rodoviários |
 |  |  | 74410 | 63712100-4 | Serviços de terminais de autocarros |
 |  |  | 74420 | 63712200-5 | Serviços de exploração de auto-estradas |
 |  |  | 74420 | 63712210-8 | Serviços de portagem em auto-estradas |
@@ -1428,7 +1428,7 @@
 |  |  | 74490 | 63712600-9 | Serviços de reabastecimento de veículos |
 |  |  | 74490 | 63712700-0 | Serviços de controlo do tráfego |
 |  |  | 74490 | 63712710-3 | Serviços de monitorização do tráfego |
-|  |  | 72140, 72240, 74510-74590 | 63720000-2 | Serviços auxiliares dos transportes por vias navegáveis |
+|  |  | 72140, 72240, 74510 -74590 | 63720000-2 | Serviços auxiliares dos transportes por vias navegáveis |
 |  |  | 74510, 74590 | 63721000-9 | Serviços de exploração de portos e vias navegáveis e serviços conexos |
 |  |  | 74510 | 63721100-0 | Serviços de reabastecimento |
 |  |  | 74510 | 63721200-1 | Serviços de exploração de portos |
@@ -1460,7 +1460,7 @@
 |  |  | 74590 | 63726700-1 | Serviços de barcos de pesca |
 |  |  | 74590 | 63726800-2 | Serviços de barcos de prospecção |
 |  |  | 74510 | 63726900-3 | Serviços de ancoragem |
-|  |  | 74610-74690 | 63730000-5 | Serviços auxiliares dos transportes aéreos |
+|  |  | 74610 -74690 | 63730000-5 | Serviços auxiliares dos transportes aéreos |
 |  |  | 74610 | 63731000-2 | Serviços de exploração de aeroportos |
 |  |  | 74610 | 63731100-3 | Serviços de coordenação de faixas horárias em aeroportos |
 |  |  | 74620 | 63732000-9 | Serviços de controlo do tráfego aéreo |
@@ -1470,11 +1470,11 @@
 | 21 | Serviços jurídicos |  |  |  |
 |  | 861 |  |  |  |
 |  |  | 86000 | 79000000-4 | Serviços a empresas: direito, comercialização, consultoria, recrutamento, impressão e segurança |
-|  |  | 86111-86190 | 79100000-5 | Serviços jurídicos |
-|  |  | 86111-86120, 86190 | 79110000-8 | Serviços de assessoria e representação jurídicas |
-|  |  | 86111-86120, 86190 | 79111000-5 | Serviços de assessoria jurídica |
-|  |  | 86111-86120 | 79112000-2 | Serviços de representação jurídica |
-|  |  | 86111-86120 | 79112100-3 | Serviços de representação |
+|  |  | 86111 -86190 | 79100000-5 | Serviços jurídicos |
+|  |  | 86111 -86120, 86190 | 79110000-8 | Serviços de assessoria e representação jurídicas |
+|  |  | 86111 -86120, 86190 | 79111000-5 | Serviços de assessoria jurídica |
+|  |  | 86111 -86120 | 79112000-2 | Serviços de representação jurídica |
+|  |  | 86111 -86120 | 79112100-3 | Serviços de representação |
 |  |  | 86119 | 79120000-1 | Serviços de consultoria em matéria de direitos de autor e patentes |
 |  |  | 86119 | 79121000-8 | Serviços de consultoria em matéria de direitos de autor |
 |  |  | 86119 | 79121100-9 | Serviços de consultoria em matéria de direitos de autor de *software* |
@@ -1482,39 +1482,39 @@
 |  |  | 86130 | 79131000-1 | Serviços de documentação |
 |  |  | 86130 | 79132000-8 | Serviços de certificação |
 |  |  | 86130 | 79132100-9 | Serviços de certificação de assinaturas electrónicas |
-|  |  | 86111-86120, 86190 | 79140000-7 | Serviços de assessoria e informação jurídicas |
-| 22 | Serviços de colocação e de fornecimento de pessoal [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0020) |  |  |  |
+|  |  | 86111 -86120, 86190 | 79140000-7 | Serviços de assessoria e informação jurídicas |
+| 22 | Serviços de colocação e de fornecimento de pessoal [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0014) |  |  |  |
 |  | 872 |  |  |  |
-|  |  | 87201 | 79600000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0020) | Serviços de recrutamento |
-|  |  | 87202 | 79610000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0020) | Serviços de colocação de pessoal |
+|  |  | 87201 | 79600000-0 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0014) | Serviços de recrutamento |
+|  |  | 87202 | 79610000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0014) | Serviços de colocação de pessoal |
 |  |  | 87202 | 79612000-7 | Serviços de colocação de pessoal auxiliar de escritório |
 |  |  | 87201 | 79613000-4 | Serviços de recolocação de empregados |
-|  |  | 87201-87209 | 79620000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0020) | Serviços de fornecimento de pessoal, inclusive temporário |
+|  |  | 87201 -87209 | 79620000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0014) | Serviços de fornecimento de pessoal, inclusive temporário |
 |  |  | 87203, 87205 | 79621000-3 | Serviços de fornecimento de pessoal de escritório |
 |  |  | 87204 | 79622000-0 | Serviços de fornecimento de pessoal auxiliar doméstico |
 |  |  | 87203, 87205 | 79623000-7 | Serviços de fornecimento de trabalhadores para comércio ou indústria |
 |  |  | 87206 | 79624000-4 | Serviços de fornecimento de pessoal de enfermagem |
 |  |  | 87206, 87209 | 79625000-1 | Serviços de fornecimento de pessoal médico |
-|  |  | 87201-87209, 87909 | 79630000-9 | Serviços relacionados com o pessoal excepto serviços de colocação e fornecimento de pessoal |
+|  |  | 87201 -87209, 87909 | 79630000-9 | Serviços relacionados com o pessoal excepto serviços de colocação e fornecimento de pessoal |
 |  |  | 87202 | 79631000-6 | Serviços relacionados com o pessoal e os salários |
 |  |  | 87202 | 79632000-3 | Serviços de formação de pessoal |
 |  |  | 87202 | 79633000-0 | Serviços de desenvolvimento do pessoal |
 |  |  | 87202 | 79634000-7 | Serviços de orientação da carreira |
 |  |  | 87202 | 79635000-4 | Serviços de avaliação para recrutamento |
-|  |  | 87201-87209 | 98500000-8 | Residências particulares com empregados domésticos |
-|  |  | 87202-87203, 87205 | 98510000-1 | Serviços dos trabalhadores do comércio e da indústria |
-|  |  | 87202-87203, 87205 | 98511000-8 | Serviços dos trabalhadores do comércio |
+|  |  | 87201 -87209 | 98500000-8 | Residências particulares com empregados domésticos |
+|  |  | 87202 -87203, 87205 | 98510000-1 | Serviços dos trabalhadores do comércio e da indústria |
+|  |  | 87202 -87203, 87205 | 98511000-8 | Serviços dos trabalhadores do comércio |
 |  |  | 87205 | 98512000-5 | Serviços dos trabalhadores da indústria |
-|  |  | 87201-87209 | 98513000-2 | Serviços de fornecimento de pessoal para agregados familiares |
+|  |  | 87201 -87209 | 98513000-2 | Serviços de fornecimento de pessoal para agregados familiares |
 |  |  | 87202, 87203, 87205 | 98513100-3 | Serviços de agências de pessoal para agregados familiares |
 |  |  | 87203 | 98513200-4 | Serviços de empregados para agregados familiares |
-|  |  | 87203-87209 | 98513300-5 | Pessoal temporário para agregados familiares |
+|  |  | 87203 -87209 | 98513300-5 | Pessoal temporário para agregados familiares |
 |  |  | 87204 | 98513310-8 | Serviços de assistência ao domicílio |
 |  |  | 87204 | 98514000-9 | Serviços domésticos |
 | 23 | Serviços de investigação e de segurança, com excepção dos serviços de veículos blindados |  |  |  |
 |  | 873 (com excepção do 87304 |  |  |  |
-|  |  | 87301-87309 | 79700000-1 | Serviços de investigação e segurança |
-|  |  | 87302-87309 | 79710000-4 | Serviços de segurança |
+|  |  | 87301 -87309 | 79700000-1 | Serviços de investigação e segurança |
+|  |  | 87302 -87309 | 79710000-4 | Serviços de segurança |
 |  |  | 87303 | 79711000-1 | Serviços de controlo de alarmes |
 |  |  | 87305 | 79713000-5 | Serviços de guarda |
 |  |  | 87309 | 79714000-2 | Serviços de vigilância |
@@ -1531,12 +1531,12 @@
 |  |  | 92 | 80000000-4 | Serviços de ensino e formação |
 |  |  | 92110, 92190 | 80100000-5 | Serviços de ensino primário |
 |  |  | 92110 | 80110000-8 | Serviços de ensino pré-escolar |
-|  |  | 92210-92240 | 80200000-6 | Serviços de ensino secundário |
+|  |  | 92210 -92240 | 80200000-6 | Serviços de ensino secundário |
 |  |  | 92230, 92240 | 80210000-9 | Serviços de ensino secundário técnico e profissional |
 |  |  | 92230, 92240 | 80211000-6 | Serviços de ensino secundário técnico |
 |  |  | 92230, 92240 | 80212000-3 | Serviços de ensino secundário profissional |
-|  |  | 92310-92390 | 80300000-7 | Serviços de ensino superior |
-|  |  | 92110-92390 | 80310000-0 | Serviços de formação de jovens |
+|  |  | 92310 -92390 | 80300000-7 | Serviços de ensino superior |
+|  |  | 92110 -92390 | 80310000-0 | Serviços de formação de jovens |
 |  |  | 92310, 92390 | 80320000-3 | Serviços de ensino médico |
 |  |  | 92310, 92390 | 80330000-6 | Serviços de ensino em matéria de segurança |
 |  |  | 92240 | 80340000-9 | Serviços de ensino especial |
@@ -1550,21 +1550,21 @@
 |  |  | 92400 | 80414000-9 | Serviços das escolas de mergulho |
 |  |  | 92400 | 80415000-6 | Serviços das escolas de esqui |
 |  |  | 92400 | 80420000-4 | Serviços de aprendizagem electrónica (*e-learning*) |
-|  |  | 92310-92400 | 80430000-7 | Serviços de ensino de nível superior para adultos |
+|  |  | 92310 -92400 | 80430000-7 | Serviços de ensino de nível superior para adultos |
 |  |  | 92400 | 80490000-5 | Exploração de um centro de ensino |
-|  |  | 92230-92900 | 80500000-9 | Serviços de formação |
-|  |  | 92310-92900 | 80510000-2 | Serviços de formação especializada |
+|  |  | 92230 -92900 | 80500000-9 | Serviços de formação |
+|  |  | 92310 -92900 | 80510000-2 | Serviços de formação especializada |
 |  |  | 92400, 92900 | 80511000-9 | Serviços de formação de quadros |
 |  |  | 92900 | 80512000-6 | Serviços de treino de cães |
 |  |  | 92900 | 80513000-3 | Serviços de equitação |
 |  |  | 92900 | 80520000-5 | Instalações para formação |
 |  |  | 92900 | 80521000-2 | Serviços relacionados com programas de formação |
-|  |  | 92310-92900 | 80522000-9 | Seminários de formação |
-|  |  | 92230-92900 | 80530000-8 | Serviços de formação profissional |
-|  |  | 92230-92310 | 80531000-5 | Serviços de formação industrial e técnica |
-|  |  | 92230-92310 | 80531100-6 | Serviços de formação industrial |
-|  |  | 92230-92310 | 80531200-7 | Serviços de formação técnica |
-|  |  | 92310-92900 | 80532000-2 | Serviços de formação em matéria de gestão |
+|  |  | 92310 -92900 | 80522000-9 | Seminários de formação |
+|  |  | 92230 -92900 | 80530000-8 | Serviços de formação profissional |
+|  |  | 92230 -92310 | 80531000-5 | Serviços de formação industrial e técnica |
+|  |  | 92230 -92310 | 80531100-6 | Serviços de formação industrial |
+|  |  | 92230 -92310 | 80531200-7 | Serviços de formação técnica |
+|  |  | 92310 -92900 | 80532000-2 | Serviços de formação em matéria de gestão |
 |  |  | 92900 | 80533000-9 | Serviços de familiarização e formação para o utilizador de informática |
 |  |  | 92900 | 80533100-0 | Serviços de formação em matéria de informática |
 |  |  | 92220, 92310, 92390, 92900 | 80533200-1 | Cursos de informática |
@@ -1573,8 +1573,8 @@
 |  |  | 92310, 92390, 92900 | 80560000-7 | Serviços de formação em matéria de saúde e primeiros socorros |
 |  |  | 92310, 92390 | 80561000-4 | Serviços de formação em matéria de saúde |
 |  |  | 92900 | 80562000-1 | Serviços de formação em matéria de primeiros socorros |
-|  |  | 92310-92400 | 80570000-0 | Serviços de formação para aperfeiçoamento pessoal |
-|  |  | 92210, 92220, 92390-92900 | 80580000-3 | Cursos de línguas |
+|  |  | 92310 -92400 | 80570000-0 | Serviços de formação para aperfeiçoamento pessoal |
+|  |  | 92210, 92220, 92390 -92900 | 80580000-3 | Cursos de línguas |
 |  |  | 92900, 98000 | 80590000-6 | Serviços de tutoria |
 |  |  | 92230, 92310, 92900, 92390 | 80600000-0 | Serviços de formação em material de defesa e segurança |
 |  |  | 92230, 92310, 92900, 92391 | 80610000-3 | Formação e simulação em equipamento de segurança |
@@ -1583,13 +1583,13 @@
 |  |  | 92230, 92310, 92900, 92394 | 80640000-2 | Formação e simulação em vasos de guerra |
 |  |  | 92230, 92310, 92900, 92395 | 80650000-5 | Formação e simulação em aeronaves, mísseis e naves espaciais militares |
 |  |  | 92230, 92310, 92900, 92396 | 80660000-8 | Formação e simulação em sistemas electrónicos militares |
-| 25 | Serviços de saúde e de carácter social [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0020) |  |  |  |
+| 25 | Serviços de saúde e de carácter social [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0014) |  |  |  |
 |  | 93 |  |  |  |
 |  |  | 93324, 93329 | 79611000-0 | Serviços de procura de emprego |
-|  |  | 93110-93329 | 85000000-9 | Serviços de saúde e acção social |
-|  |  | 93110-93199 | 85100000-0 | Serviços de saúde |
-|  |  | 93110-93192, 93199 | 85110000-3 | Serviços hospitalares e afins |
-|  |  | 93110-93192, 93199 | 85111000-0 | Serviços hospitalares |
+|  |  | 93110 -93329 | 85000000-9 | Serviços de saúde e acção social |
+|  |  | 93110 -93199 | 85100000-0 | Serviços de saúde |
+|  |  | 93110 -93192, 93199 | 85110000-3 | Serviços hospitalares e afins |
+|  |  | 93110 -93192, 93199 | 85111000-0 | Serviços hospitalares |
 |  |  | 93110 | 85111100-1 | Serviços hospitalares de cirurgia |
 |  |  | 93110 | 85111200-2 | Serviços hospitalares de medicina |
 |  |  | 93110 | 85111300-3 | Serviços hospitalares de ginecologia |
@@ -1606,7 +1606,7 @@
 |  |  | 93110, 93199 | 85112000-7 | Serviços de assistência hospitalar |
 |  |  | 93199 | 85112100-8 | Serviços de fornecimento de roupa de cama a hospitais |
 |  |  | 93110, 93199 | 85112200-9 | Serviços de cuidados a doentes ambulatórios |
-|  |  | 93110, 93121, 93122, 93191-93199 | 85120000-6 | Serviços de prática médica e serviços conexos |
+|  |  | 93110, 93121, 93122, 93191 -93199 | 85120000-6 | Serviços de prática médica e serviços conexos |
 |  |  | 93121, 93122 | 85121000-3 | Serviços de prática médica |
 |  |  | 93121 | 85121100-4 | Serviços de médicos de clínica geral |
 |  |  | 93121 | 85121200-5 | Serviços de medicina especializada |
@@ -1633,7 +1633,7 @@
 |  |  | 93123 | 85131000-6 | Serviços de medicina dentária |
 |  |  | 93123 | 85131100-7 | Serviços de ortodôncia |
 |  |  | 93123 | 85131110-0 | Serviços cirúrgicos de ortodôncia |
-|  |  | 93121, 93122, 93191-93199 | 85140000-2 | Serviços de saúde diversos |
+|  |  | 93121, 93122, 93191 -93199 | 85140000-2 | Serviços de saúde diversos |
 |  |  | 93121, 93122, 93191 | 85141000-9 | Serviços prestados pelo pessoal médico |
 |  |  | 93191 | 85141100-0 | Serviços prestados por parteiras |
 |  |  | 93121, 93122, 93191 | 85141200-1 | Serviços prestados pelo pessoal de enfermagem |
@@ -1662,13 +1662,13 @@
 |  |  | 93191 | 85172000-5 | Serviços de quiropraxia |
 |  |  | 93201, 93209 | 85200000-1 | Serviços de veterinária |
 |  |  | 93201, 93209 | 85210000-3 | Instalações para criação de animais domésticos |
-|  |  | 93311-93329 | 85300000-2 | Serviços de acção social e serviços conexos |
-|  |  | 93311-93329 | 85310000-5 | Serviços de acção social |
-|  |  | 93311-93319 | 85311000-2 | Serviços de acção social com alojamento |
+|  |  | 93311 -93329 | 85300000-2 | Serviços de acção social e serviços conexos |
+|  |  | 93311 -93329 | 85310000-5 | Serviços de acção social |
+|  |  | 93311 -93319 | 85311000-2 | Serviços de acção social com alojamento |
 |  |  | 93311 | 85311100-3 | Serviços de assistência social a pessoas idosas |
 |  |  | 93311 | 85311200-4 | Serviços de assistência social a pessoas com deficiência |
 |  |  | 93312 | 85311300-5 | Serviços de assistência social a crianças e jovens |
-|  |  | 93321-93329 | 85312000-9 | Serviços de acção social sem alojamento |
+|  |  | 93321 -93329 | 85312000-9 | Serviços de acção social sem alojamento |
 |  |  | 93321 | 85312100-0 | Serviços de centros de dia |
 |  |  | 93321 | 85312110-3 | Serviços de centros de dia para crianças |
 |  |  | 93321 | 85312120-6 | Serviços de centros de dia para crianças e jovens com deficiência |
@@ -1677,22 +1677,22 @@
 |  |  | 93322, 93323 | 85312310-5 | Serviços de orientação |
 |  |  | 93322, 93323 | 85312320-8 | Serviços de aconselhamento |
 |  |  | 93322 | 85312330-1 | Serviços de planeamento familiar |
-|  |  | 93321-93329 | 85312400-3 | Serviços de assistência social não prestados por instituições que fornecem alojamento |
+|  |  | 93321 -93329 | 85312400-3 | Serviços de assistência social não prestados por instituições que fornecem alojamento |
 |  |  | 93324, 93329 | 85312500-4 | Serviços de reabilitação |
 |  |  | 93324 | 85312510-7 | Serviços de reabilitação profissional |
-|  |  | 93311-93329 | 85320000-8 | Serviços sociais |
-|  |  | 93311-93329 | 85321000-5 | Serviços sociais administrativos |
-|  |  | 93311-93329 | 85322000-2 | Programa de acção comunitária |
-|  |  | 93110-93199, 93311-93329 | 85323000-9 | Serviços comunitários de saúde |
-| 26 | Serviços de carácter recreativo, cultural e desportivo [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) |  |  |  |
+|  |  | 93311 -93329 | 85320000-8 | Serviços sociais |
+|  |  | 93311 -93329 | 85321000-5 | Serviços sociais administrativos |
+|  |  | 93311 -93329 | 85322000-2 | Programa de acção comunitária |
+|  |  | 93110 -93199, 93311 -93329 | 85323000-9 | Serviços comunitários de saúde |
+| 26 | Serviços de carácter recreativo, cultural e desportivo [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) |  |  |  |
 |  | 96 |  |  |  |
 |  |  | 96311, 96312 | 79995000-5 | Serviços de gestão de bibliotecas |
 |  |  | 96312 | 79995100-6 | Serviços de arquivo |
 |  |  | 96312 | 79995200-7 | Serviços de catalogação |
-|  |  | 75300, 96111-96499 | 92000000-1 | Serviços recreativos, culturais e desportivos |
-|  |  | 96111-96122 | 92100000-2 | Serviços cinematográficos e de vídeo |
-|  |  | 96111-96122 | 92110000-5 | Serviços de produção de filmes e fitas de vídeo e afins |
-|  |  | 96111-96122 | 92111000-2 | Serviços de produção cinematográfica e de vídeo |
+|  |  | 75300, 96111 -96499 | 92000000-1 | Serviços recreativos, culturais e desportivos |
+|  |  | 96111 -96122 | 92100000-2 | Serviços cinematográficos e de vídeo |
+|  |  | 96111 -96122 | 92110000-5 | Serviços de produção de filmes e fitas de vídeo e afins |
+|  |  | 96111 -96122 | 92111000-2 | Serviços de produção cinematográfica e de vídeo |
 |  |  | 96112 | 92111100-3 | Produção de filmes e videocassetes para formação |
 |  |  | 96112 | 92111200-4 | Produção de filmes e videocassetes para publicidade, propaganda e informação |
 |  |  | 96112 | 92111210-7 | Produção de filmes publicitários |
@@ -1710,16 +1710,16 @@
 |  |  | 96113, 96114 | 92122000-2 | Serviços de distribuição de filmes |
 |  |  | 96121 | 92130000-1 | Serviços de projecção de filmes |
 |  |  | 96122 | 92140000-4 | Serviços de projecção de videocassetes |
-|  |  | 75300, 96131-96133 | 92200000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de rádio e televisão |
-|  |  | 96131, 75242 | 92210000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de rádio |
-|  |  | 96131 | 92211000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de produção radiofónica |
+|  |  | 75300, 96131 -96133 | 92200000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de rádio e televisão |
+|  |  | 96131, 75242 | 92210000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de rádio |
+|  |  | 96131 | 92211000-3 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de produção radiofónica |
 |  |  | 96131 | 92213000-7 | Serviços de sistemas radiofónicos a pequena escala |
 |  |  | 96131 | 92214000-4 | Serviços de estúdios ou equipamentos radiofónicos |
 |  |  | 96131 | 92215000-1 | Serviços GMRS (General Mobile Radio Services) |
 |  |  | 96131 | 92216000-8 | Serviços FRS (Family Radio Services) |
 |  |  | 96131 | 92217000-5 | Serviços GMRS/FRS (General Mobile Radio Services/Family Radio Services) |
-|  |  | 96132, 96133, 75241 | 92220000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de televisão |
-|  |  | 96132, 96133 | 92221000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0016) | Serviços de produção televisiva |
+|  |  | 96132, 96133, 75241 | 92220000-9 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de televisão |
+|  |  | 96132, 96133 | 92221000-6 [()](http://publications.europa.eu/resource/cellar/3309a7b7-1d85-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0010) | Serviços de produção televisiva |
 |  |  | 96132, 96133 | 92222000-3 | Serviços de televisão em circuito fechado |
 |  |  | 96132, 96133, 75241 | 92224000-7 | Televisão digital |
 |  |  | 96132, 96133, 75242 | 92225000-4 | Televisão interactiva |
@@ -1728,10 +1728,10 @@
 |  |  | 96132, 96133, 75241, 75242 | 92230000-2 | Serviços de rádio e de televisão por cabo |
 |  |  | 96132, 96133, 75241, 75242 | 92231000-9 | Serviços bilaterais internacionais e linhas alugadas privadas internacionais |
 |  |  | 96132, 96133, 75241 | 92232000-6 | TV por cabo |
-|  |  | 96121, 96122, 96191-96199, 96491, 96492, 96499 | 92300000-4 | Serviços recreativos |
-|  |  | 96191-96193 | 92310000-7 | Serviços de criação e interpretação artísticas e literárias |
-|  |  | 96191-96193 | 92311000-4 | Obras de arte |
-|  |  | 96191-96193 | 92312000-1 | Serviços relacionados com arte |
+|  |  | 96121, 96122, 96191 -96199, 96491, 96492, 96499 | 92300000-4 | Serviços recreativos |
+|  |  | 96191 -96193 | 92310000-7 | Serviços de criação e interpretação artísticas e literárias |
+|  |  | 96191 -96193 | 92311000-4 | Obras de arte |
+|  |  | 96191 -96193 | 92312000-1 | Serviços relacionados com arte |
 |  |  | 96191 | 92312100-2 | Serviços recreativos de produtores teatrais, grupos de cantores, bandas de música e orquestras |
 |  |  | 96191 | 92312110-5 | Serviços recreativos dos produtores teatrais |
 |  |  | 96191 | 92312120-8 | Serviços recreativos dos grupos de cantores |
@@ -1747,14 +1747,14 @@
 |  |  | 96192 | 92312240-5 | Serviços prestados por artistas |
 |  |  | 96192 | 92312250-8 | Serviços prestados por artistas individuais |
 |  |  | 96192 | 92312251-5 | Serviços de dj (*disc-jockey*) |
-|  |  | 96121, 96122, 96191-96195 | 92320000-0 | Serviços de exploração de instalações para fins artísticos |
+|  |  | 96121, 96122, 96191 -96195 | 92320000-0 | Serviços de exploração de instalações para fins artísticos |
 |  |  | 96194, 96491 | 92330000-3 | Serviços relacionados com zonas de recreio |
 |  |  | 96194 | 92331000-0 | Serviços de feiras de atracções e de parques de diversões |
 |  |  | 96194 | 92331100-1 | Serviços de feiras de atracções |
 |  |  | 96194 | 92331200-2 | Serviços de parques de diversões |
 |  |  | 96194 | 92331210-5 | Serviços de entretenimento de crianças |
 |  |  | 96491 | 92332000-7 | Serviços relacionados com praias |
-|  |  | 96191-96199 | 92340000-6 | Serviços de espectáculos recreativos e de dança |
+|  |  | 96191 -96199 | 92340000-6 | Serviços de espectáculos recreativos e de dança |
 |  |  | 96194 | 92341000-3 | Serviços de circo |
 |  |  | 96195 | 92342000-0 | Serviços de ensino de dança |
 |  |  | 96195 | 92342100-1 | Serviços de ensino de danças de salão |
@@ -1768,8 +1768,8 @@
 |  |  | 96492 | 92352200-5 | Serviços de corretagem de apostas |
 |  |  | 96499 | 92360000-2 | Serviços de pirotecnia |
 |  |  | 96199 | 92370000-5 | Técnico de som |
-|  |  | 96211-96290 | 92400000-5 | Serviços das agências noticiosas |
-|  |  | 96311-96332 | 92500000-6 | Serviços de bibliotecas, arquivos e museus e outros serviços culturais |
+|  |  | 96211 -96290 | 92400000-5 | Serviços das agências noticiosas |
+|  |  | 96311 -96332 | 92500000-6 | Serviços de bibliotecas, arquivos e museus e outros serviços culturais |
 |  |  | 96311, 96312 | 92510000-9 | Serviços de bibliotecas e arquivos |
 |  |  | 96311 | 92511000-6 | Serviços das bibliotecas |
 |  |  | 96312 | 92512000-3 | Serviços dos arquivos |
@@ -1788,10 +1788,10 @@
 |  |  | 96331 | 92532000-9 | Serviços relacionados com jardins zoológicos |
 |  |  | 96332 | 92533000-6 | Serviços relacionados com reservas naturais |
 |  |  | 96332 | 92534000-3 | Serviços de preservação da vida selvagem |
-|  |  | 96411-96419 | 92600000-7 | Serviços de desporto |
+|  |  | 96411 -96419 | 92600000-7 | Serviços de desporto |
 |  |  | 96413 | 92610000-0 | Serviços de exploração de instalações desportivas |
-|  |  | 96411-96419 | 92620000-3 | Serviços relacionados com o desporto |
+|  |  | 96411 -96419 | 92620000-3 | Serviços relacionados com o desporto |
 |  |  | 96411 | 92621000-0 | Serviços de promoção de manifestações desportivas |
 |  |  | 96412 | 92622000-7 | Serviços de organização de manifestações desportivas |
 |  |  | 96499 | 92700000-8 | Serviços de cibercafé |
-| (^1^)A correspondência entre as categorias de serviço indicadas na primeira coluna e os códigos CPC prov. indicados na segunda coluna foi estabelecida com base nos Anexos 1A e 1B da Directiva 2004/18/CE. A terceira e a quarta coluna dão uma correspondência indicativa entre os códigos CPC prov. e CPV. (^2^)Directiva 2004/18/CE: com exclusão dos serviços de transporte ferroviário visado na categoria 18 da CPC prov. (^3^)Directiva 2004/18/CE: com exclusão dos contratos que tenham por objecto a aquisição, o desenvolvimento, a produção ou a co-produção de programas por parte de organismos de radiodifusão, ou sejam relativos a tempos de antena. (^4^)Directiva 2004/18/CE: com exclusão dos contratos respeitantes a serviços financieros relativos à emissão, compra, venda e transferência de títulos ou de outros instrumentos financeiros, bem como a serviços fornecidos por bancos centrais. Estão também excluídos os contratos de aquisição ou locação, sejam quais forem as respectivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou relativos a direitos sobre esses bens; no entanto, são abrangidos pela presente directiva os contratos de prestação de serviços financeiros celebrados paralelamente, antes ou depois do contrato de aquisição ou locação, sob qualquer forma. (^5^)Directiva 2004/18/CE: com exclusão dos outros contratos de prestação de serviços de investigação e desenvolvimento para além daqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria actividade, desde que a prestação do serviço seja inteiramente remunerada pela referida entidade. (^6^)Directiva 2004/18/CE: com exclusão dos serviços de arbitragem e conciliação. (^7^)Directiva 2004/18/CE: com exclusão dos contratos de trabalho. |  |  |  |  |
+| (^*1^) A correspondência entre as categorias de serviço indicadas na primeira coluna e os códigos CPC prov. indicados na segunda coluna foi estabelecida com base nos Anexos 1A e 1B da Directiva 2004/18/CE. A terceira e a quarta coluna dão uma correspondência indicativa entre os códigos CPC prov. e CPV. (^1^) Directiva 2004/18/CE: com exclusão dos serviços de transporte ferroviário visado na categoria 18 da CPC prov. Directiva 2004/17/CE: com exclusão dos serviços de transporte ferroviário abrangidos na categoria 18 da CPC prov. (^2^) Directiva 2004/18/CE: com exclusão dos contratos que tenham por objecto a aquisição, o desenvolvimento, a produção ou a co-produção de programas por parte de organismos de radiodifusão, ou sejam relativos a tempos de antena. (^3^) Directiva 2004/18/CE: com exclusão dos contratos respeitantes a serviços financieros relativos à emissão, compra, venda e transferência de títulos ou de outros instrumentos financeiros, bem como a serviços fornecidos por bancos centrais. Estão também excluídos os contratos de aquisição ou locação, sejam quais forem as respectivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou relativos a direitos sobre esses bens; no entanto, são abrangidos pela presente directiva os contratos de prestação de serviços financeiros celebrados paralelamente, antes ou depois do contrato de aquisição ou locação, sob qualquer forma. Directiva 2004/17/CE: com exclusão dos contratos relativos à emissão, aquisição, venda e transferência de títulos ou de outros instrumentos financeiros. Estão também excluídos os contratos que tenham por objecto a aquisição ou locação, sejam quais forem as respectivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou sejam relativos a direitos sobre esses bens; no entanto, são abrangidos pela presente directiva os contratos de prestação de serviços financeiros celebrados paralelamente, antes ou depois do contrato de aquisição ou locação, sob qualquer forma. (^4^) Directiva 2004/18/CE: com exclusão dos outros contratos de prestação de serviços de investigação e desenvolvimento para além daqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria actividade, desde que a prestação do serviço seja inteiramente remunerada pela referida entidade. Directiva 2004/17/CE: com exclusão dos outros contratos de prestação de serviços de investigação e desenvolvimento para além daqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria actividade, desde que a prestação do serviço seja inteiramente remunerada pela referida entidade. (^5^) Directiva 2004/18/CE: com exclusão dos serviços de arbitragem e conciliação. Directiva 2004/17/CE: com exclusão dos serviços de arbitragem e conciliação. (^6^) Directiva 2004/18/CE: com exclusão dos contratos de trabalho. Directiva 2004/17/CE: com exclusão dos contratos de trabalho. |  |  |  |  |
