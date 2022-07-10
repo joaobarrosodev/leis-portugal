@@ -2,9 +2,9 @@
 
 1 - A responsabilidade pelo pagamento dos encargos com transporte, nos termos previstos na Portaria n.º 142-B/2012, de 15 de maio, é das entidades referidas no seu artigo 8.º, sem prejuízo do regime previsto no n.º 5 do seu artigo 4.º
 
-2 - O «tempo de espera» é contabilizado, apenas nas deslocações superiores a 15 km ou 20 km, conforme se trate de transporte em VDTD ou em ambulância, por agrupamento de doentes e não por cada doente, não sendo contabilizada a primeira hora de espera.
+2 - O «tempo de espera» é contabilizado, apenas nas deslocações superiores a 15 km, por agrupamento de doentes e não por cada doente, não sendo contabilizada a primeira hora de espera.
 
-3 - O valor da segunda hora e subsequentes de tempo de espera, nas deslocações superiores a 15 km ou 20 km, conforme se trate de transporte em VDTD ou em ambulância, é calculado, por parte da transportadora, por frações de minutos, do seguinte modo:
+3 - O valor da segunda hora e subsequentes de tempo de espera, nas deslocações superiores a 15 km, é calculado, por parte da transportadora, por frações de minutos, do seguinte modo:
 
 ([hora de saída do último doente no prestador de serviços clínicos - hora de entrada do último doente de um prestador de serviços clínicos] - a primeira hora de espera) x (o preço da hora de espera)
 
@@ -14,13 +14,13 @@
 
 6 - A faturação relativa à ministração de produtos ou procedimentos clínicos só é aceite se prescrita previamente pelo médico, a não ser que tenha ocorrido um caso excecional devidamente justificado e aprovado, pelo órgão de gestão da entidade responsável pelo encargo, para efeitos de faturação.
 
-7 - No caso de existir faturação por «taxa de saída», apenas para deslocações iguais ou inferiores a 15 km ou 20 km, conforme se trate de transporte em VDTD ou em ambulância, a mesma não pode ser efetuada com junção de quilómetros e vice-versa.
+7 - No caso de existir faturação por «taxa de saída», apenas para deslocações iguais ou inferiores a 15 km, a mesma não pode ser efetuada com junção de quilómetros e vice-versa.
 
 8 - A regra de cálculo da distância percorrida em quilómetros está associada ao doente, em transporte múltiplo, que efetuou um maior trajeto até ao seu destino, designado «primeiro doente».
 
 9 - No cálculo do valor relativo ao acompanhante, quando prescrito, não se aplica o disposto no número anterior, mas apenas a distância associada ao doente concreto que foi acompanhado.
 
-10 - O valor da «taxa de saída» aplicado apenas para deslocações iguais ou inferiores a 15 km ou 20 km, conforme se trate de transporte em VDTD ou em ambulância, é o seguinte:
+10 - O valor da «taxa de saída» aplicado apenas para deslocações iguais ou inferiores a 15 km é o seguinte:
 
 a) Por cada doente e acompanhante transportado, quando efetuado em ambulâncias do Tipo A1 (singular) e Tipo A2 (múltiplo), até ao limite da lotação do veículo: (euro) 10;
 
@@ -53,6 +53,8 @@ b) Caso não seja possível no ato da requisição/agendamento do transporte apu
 21 - O fecho contabilístico do mês ocorre até ao dia 10 do mês seguinte.
 
 22 - A faturação pendente não pode exceder os 180 dias para ser apresentada e ou justificada junto dos respetivos serviços do SNS. Para além desse prazo, será devolvida às transportadoras em causa.
+
+> Alterado pelo/a [Despacho n.º 8150-B/2022 - Diário da República n.º 128/2022, 1º Suplemento, Série II de 2022-07-05](https://diariodarepublica.pt/dr/detalhe/despacho/8150-b-2022-185715788), em vigor a partir de 2022-07-10, com efeitos a partir de 2022-07-01.
 
 > Alterado pelo/a [Despacho n.º 7980-B/2022 - Diário da República n.º 124/2022, 1º Suplemento, Série II de 2022-06-29](https://diariodarepublica.pt/dr/detalhe/despacho/7980-b-2022-185390578), em vigor a partir de 2022-07-04, com efeitos a partir de 2022-07-01.
 

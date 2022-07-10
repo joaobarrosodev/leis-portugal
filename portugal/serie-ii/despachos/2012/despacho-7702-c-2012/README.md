@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-06-04 | Despacho n.º 7702-C/2012 |
 | 2012-07-04 | leis-portugal (ato por identificar) |
 | 2022-07-04 | Despacho n.º 7980-B/2022 - 2.ª Série |
+| 2022-07-10 | Despacho n.º 8150-B/2022 - 2.ª Série |
