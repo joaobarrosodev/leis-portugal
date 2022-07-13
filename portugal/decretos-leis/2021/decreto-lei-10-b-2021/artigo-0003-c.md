@@ -18,6 +18,8 @@ c) Para efeitos de melhoria de nota da classificação final da disciplina.
 
 6 - Cabe ao Governo regulamentar as situações previstas na alínea c) do n.º 3.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 48/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2022-185971763), em vigor a partir de 2022-07-13
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31-A/2021 - Diário da República n.º 101/2021, 1º Suplemento, Série I de 2021-05-25](https://diariodarepublica.pt/dr/detalhe/lei/31-a-2021-163994107), em vigor a partir de 2021-05-26
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22-D/2021 - Diário da República n.º 56/2021, 1º Suplemento, Série I de 2021-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-d-2021-159869158), em vigor a partir de 2021-03-23

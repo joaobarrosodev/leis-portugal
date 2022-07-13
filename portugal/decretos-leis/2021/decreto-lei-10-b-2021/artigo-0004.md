@@ -13,3 +13,7 @@
 a) As resultantes de uma não colocação na reserva de recrutamento, referentes ao mesmo horário;
 
 b) As resultantes de uma não aceitação, referentes ao mesmo horário, nas colocações da reserva de recrutamento.
+
+> Nota: [Artigo 17.º, Decreto-Lei n.º 104/2021 - Diário da República n.º 230-A/2021, Série I de 2021-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500) É prorrogado, até ao final do ano letivo 2021/2022, o período de vigência do n.º 5 do artigo 4.º do Decreto-Lei n.º 10-B/2021, de 4 de fevereiro, na sua redação atual.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 48/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2022-185971763), em vigor a partir de 2022-07-13

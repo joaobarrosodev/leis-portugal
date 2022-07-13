@@ -20,4 +20,6 @@
 
 10 - O processo de faturação dos manuais escolares adotados pelos estabelecimentos de ensino público e pelos estabelecimentos de ensino particular e cooperativo com contrato de associação é centralizado no Instituto de Gestão Financeira da Educação, I. P., que emite os compromissos aos fornecedores e efetua o correspondente pagamento a estes.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 48/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2022-185971763), em vigor a partir de 2022-07-13
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30, produz efeitos a partir de 2021-06-01
