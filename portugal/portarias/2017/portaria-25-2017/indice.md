@@ -50,6 +50,8 @@
 
 [Artigo 18.º — Entrada em vigor e produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Densidades mínimas aplicáveis nos casos em que o PGF não seja obrigatório](anexo-i/anexo.md)
 
 [Anexo II — 8.1.2, «Instalação de sistemas agroflorestais»](anexo-ii/anexo.md)
