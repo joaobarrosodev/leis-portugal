@@ -38,7 +38,7 @@
 
 [Artigo 16.º — Notificações e processos das variedades](artigo-0016.md)
 
-[Capítulo III](capitulo-iii.md)
+[Capítulo III — Produção, controlo, certificação e comercialização de sementes de espécies agrícolas e de espécies hortícolas](capitulo-iii.md)
 
 #### Secção I — Disposições gerais
 

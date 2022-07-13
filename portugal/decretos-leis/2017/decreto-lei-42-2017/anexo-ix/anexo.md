@@ -73,3 +73,5 @@ O peso líquido ou bruto declarado ou o número de sementes puras ou se adequado
 No caso de indicação do peso e da utilização de produtos fitofarmacêuticos granulados, de substâncias de revestimento ou de outros aditivos sólidos, a indicação da natureza do aditivo, bem como a relação aproximada entre o peso de sementes puras ou, se for adequado, de gomérulos e o peso total.
 
 4 - Qualquer tratamento químico deve ser mencionado na etiqueta referida no número anterior, sobre a embalagem ou dentro dela.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13

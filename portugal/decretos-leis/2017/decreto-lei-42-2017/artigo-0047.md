@@ -6,7 +6,7 @@
 
 3 - As sementes importadas de países terceiros devem ser oficialmente certificadas, ou certificadas sob supervisão oficial, no caso de lotes da categoria certificada, sendo as suas embalagens fechadas e etiquetadas de acordo com os esquemas de certificação da OCDE, constantes do anexo VIII ao presente decreto-lei.
 
-4 - Quando nas etiquetas oficiais OCDE não esteja impressa a menção «Regras e normas UE», o lote de sementes deve ser acompanhado de um certificado internacional de ensaio de sementes da ISTA ou, no caso dos Estados Unidos da América e do Canadá, da AOSA.
+4 - Os lotes de sementes de espécies agrícolas ou de semente certificada de espécies hortícolas devem ser acompanhados de um certificado internacional de ensaio de sementes da ISTA ou, no caso dos Estados Unidos da América e do Canadá, da AOSA.
 
 5 - Sem prejuízo da livre circulação de sementes na UE, para a comercialização de sementes importadas de países terceiros, devem ser prestadas à DGAV, para emissão de parecer, mediante preenchimento do formulário próprio, nomeadamente, as seguintes informações:
 
@@ -27,3 +27,5 @@ g) Quantidade de semente importada;
 h) Se for o caso, o nome do produto fitofarmacêutico utilizado no tratamento da semente, e o respetivo nome da ou das suas substâncias ativas.
 
 6 - Para efeitos do disposto na alínea h) do número anterior, em matéria de etiquetagem aplica-se à semente importada para uso ou comercialização o procedimento referido nos n.os 4 a 6 do artigo 38.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13

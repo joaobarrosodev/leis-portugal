@@ -327,3 +327,5 @@ Região de produção (para o caso de se tratar de variedades locais);
 Declaração de reacondicionamento, se for o caso.
 
 «Regras e Normas UE», se for o caso.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13

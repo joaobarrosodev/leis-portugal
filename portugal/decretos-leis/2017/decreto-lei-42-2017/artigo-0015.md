@@ -13,3 +13,7 @@ b) Ensaios oficiais, realizados em Portugal, demonstrarem que a variedade não p
 c) Existam razões suficientes para considerar que a variedade representa um risco para a saúde humana ou para o ambiente.
 
 4 - Sempre que uma variedade constitua um caso efetivo de risco iminente de disseminação de organismos prejudiciais ou um risco para o ambiente ou saúde humana, a DGAV pode decidir a interdição ou restrição da comercialização desta variedade, na sequência de autorização da Comissão Europeia nos termos da legislação europeia aplicável.
+
+5 - A DGAV pode autorizar uma variedade que tenha sido retirada do Catálogo Comum de um Estado-Membro desde que os critérios de inscrição continuem a ser mantidos e seja assegurada a sua seleção de manutenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13

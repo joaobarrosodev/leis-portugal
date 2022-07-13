@@ -89,3 +89,5 @@ Pequenas embalagens UE de sementes monogérmicas ou de precisão, que não exced
 Pequenas embalagens UE de sementes que não sejam monogérmicas ou de precisão, que não excedem um peso liquido de 10 kg, com exclusão, se for o caso, dos produtos fitofarmacêuticos granulados, das substâncias de revestimento ou de outros aditivos sólidos.
 
 2 - As etiquetas ou inscrições nas pequenas embalagens UE devem cumprir o disposto no anexo VIII ao presente decreto-lei.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13

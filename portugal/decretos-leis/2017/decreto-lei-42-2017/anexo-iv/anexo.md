@@ -280,6 +280,8 @@ Em «pequena embalagem UE B», ou seja, quando a embalagem contém sementes de e
 
 2 - As etiquetas ou inscrições nas pequenas embalagens UE devem cumprir o disposto do anexo VIII ao presente decreto-lei.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 47/2022 - Diário da República n.º 133/2022, Série I de 2022-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2022-185971762), em vigor a partir de 2022-07-13
+
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960), em vigor a partir de 2020-09-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2017 - Diário da República n.º 175/2017, Série I de 2017-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2017-108125021), em vigor a partir de 2017-09-12
