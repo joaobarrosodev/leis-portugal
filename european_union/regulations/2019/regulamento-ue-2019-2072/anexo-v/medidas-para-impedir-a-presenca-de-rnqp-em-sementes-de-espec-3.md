@@ -33,19 +33,19 @@ A autoridade competente, ou o operador profissional sob a supervisão oficial da
 
 a) As sementes de *Helianthus annuus* L. são originárias de áreas reconhecidas como indemnes de *Plasmopara halstedii*;
 
-b) Não foram observados sintomas de *Plasmopara halstedii* no local de produção em, pelo menos, duas inspeções em alturas adequadas durante a estação vegetativa;
+b) Não foram observados sintomas de *Plasmopara halstedii* no sítio de produção em, pelo menos, duas inspeções em alturas adequadas durante a estação vegetativa;
 
-c)
+c) [**►C1**](http://publications.europa.eu/resource/celex/32019R2072R%2808%29)
 
-i) o local de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas para a deteção da praga durante a estação vegetativa, e
+i) o sítio de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas para a deteção da praga durante a estação vegetativa, e
 
 ii) não mais de 5 % dos vegetais apresentaram sintomas de *Plasmopara halstedii* durante as inspeções de campo, e todos os vegetais que apresentaram sintomas de *Plasmopara halstedii* foram removidos e destruídos imediatamente após a inspeção, e
 
 iii) na inspeção final não foram encontrados vegetais com sintomas de *Plasmopara halstedii*;
 
-d)
+d) [**►C1**](http://publications.europa.eu/resource/celex/32019R2072R%2808%29)
 
-i) o local de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas durante a estação vegetativa, e
+i) o sítio de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas durante a estação vegetativa, e
 
 ii) todos os vegetais que apresentaram sintomas de *Plasmopara halstedii* foram removidos e destruídos imediatamente após a inspeção, e
 

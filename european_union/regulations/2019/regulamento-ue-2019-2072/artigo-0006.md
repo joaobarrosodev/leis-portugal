@@ -2,17 +2,21 @@
 
 1. As medidas para impedir a presença de RNQP no que diz respeito à circulação e à introdução na União de vegetais específicos para plantação, tal como referido no artigo 37.º, n.º 4, do Regulamento (UE) 2016/2031, são estabelecidas no anexo V do presente regulamento.
 
-2. A lista estabelecida no anexo IV do presente regulamento e o seu anexo V não afetam as medidas adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 98/56/CE, 1999/105/CE, 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE no que diz respeito:
+2.
+
+A lista estabelecida no anexo IV do presente regulamento e o seu anexo V não afetam as medidas adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 98/56/CE, 1999/105/CE, 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE no que diz respeito:
 
 a) Às inspeções, amostragem e testagem dos vegetais para plantação em causa ou dos vegetais de que são originários;
 
-b) À origem dos respetivos vegetais para plantação de áreas ou locais que estão indemnes das RNQP em causa ou dispõem de proteção física contra essas RNQP;
+b) À origem dos respetivos vegetais para plantação de áreas ou sítios que estão indemnes das RNQP em causa ou dispõem de proteção física contra essas RNQP;
 
 c) Aos tratamentos dos vegetais para plantação em causa ou dos vegetais de que são originários;
 
 d) À produção de vegetais para plantação.
 
-3. Além disso, a lista constante do anexo IV do presente regulamento e o seu anexo V não afetam as exceções aplicáveis aos vegetais para plantação, adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 98/56/CE, 1999/105/CE, 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE, respeitantes aos requisitos de comercialização estabelecidos nessas diretivas, incluindo:
+3.
+
+Além disso, a lista constante do anexo IV do presente regulamento e o seu anexo V não afetam as exceções aplicáveis aos vegetais para plantação, adotadas nos termos das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 98/56/CE, 1999/105/CE, 2002/54/CE, 2002/55/CE, 2002/56/CE, 2002/57/CE, 2008/72/CE e 2008/90/CE, respeitantes aos requisitos de comercialização estabelecidos nessas diretivas, incluindo:
 
 a) Exceções relativas ao fornecimento de vegetais para plantação a organismos oficiais de testagem e inspeção;
 
