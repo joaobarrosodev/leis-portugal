@@ -14,6 +14,6 @@ e) A data de produção ou, se o documento de informação fundamental tiver sid
 
 A informação contida na secção a que se refere o primeiro parágrafo deve incluir também a advertência relativa à compreensão a que se refere o artigo 8.º, n.º 3, alínea b), do Regulamento (UE) n.º 1286/2014, caso o PRIIP preencha uma das seguintes condições:
 
-a) Trata-se de um produto de investimento com base em seguros que não reúne as condições previstas no artigo 30.º, n.º 3, alínea a), da Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c29366ed-7e31-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#E0001));
+a) Trata-se de um produto de investimento com base em seguros que não reúne as condições previstas no artigo 30.º, n.º 3, alínea a), da Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0001));
 
-b) Trata-se de um PRIIP que não preenche as condições previstas no artigo 25.º, n.º 4, alínea a), subalíneas i) a vi) da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c29366ed-7e31-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#E0002));
+b) Trata-se de um PRIIP que não preenche as condições previstas no artigo 25.º, n.º 4, alínea a), subalíneas i) a vi) da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0002));

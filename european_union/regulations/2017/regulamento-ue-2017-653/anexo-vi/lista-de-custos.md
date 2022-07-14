@@ -110,7 +110,7 @@ b) Juros transitados tal como referido no ponto 25 do presente anexo.
 
 9. Aquando do cálculo dos custos de transação incorridos pelo PRIIP ao longo dos três anos anteriores, os custos de transação efetivos devem ser calculados através da metodologia descrita nos pontos 12 a 18 do presente anexo para os investimentos nos seguintes instrumentos:
 
-a) Valores mobiliários tal como definidos no artigo 2.º da Diretiva 2007/16/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/c29366ed-7e31-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#E0011));
+a) Valores mobiliários tal como definidos no artigo 2.º da Diretiva 2007/16/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0011));
 
 b) Outros instrumentos que oferecem oportunidades frequentes de alienação, resgate ou outra forma de liquidação a preços que são disponibilizados publicamente aos participantes no mercado, e que são ou preços de mercado ou preços disponibilizados, ou validados, por sistemas de avaliação independentes do emitente.
 

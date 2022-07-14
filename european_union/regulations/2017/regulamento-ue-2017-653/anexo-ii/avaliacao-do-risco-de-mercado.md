@@ -26,7 +26,7 @@ Classe de MRM [**►C3**](http://publications.europa.eu/resource/celex/32017R065
 
 a) Os PRIIP em que os investidores poderão perder um valor superior ao montante investido;
 
-b) Os PRIIP que são abrangidos por uma das categorias a que se referem os pontos 4 a 10 da secção C, do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c29366ed-7e31-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#E0004));
+b) Os PRIIP que são abrangidos por uma das categorias a que se referem os pontos 4 a 10 da secção C, do anexo I da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0004));
 
 c) Os PRIIP ou os investimentos subjacentes dos PRIIP cujo preço é calculado com periodicidade superior a um mês, ou que não têm um índice de referência ou indicador de substituição adequado, ou cujo índice de referência ou indicador de substituição adequado tem um preço que é calculado com periodicidade superior a um mês.
 
