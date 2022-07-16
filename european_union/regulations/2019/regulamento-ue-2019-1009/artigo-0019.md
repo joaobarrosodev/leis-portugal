@@ -1,0 +1,3 @@
+###### Artigo 19.º — Fim do estatuto de resíduo
+
+O presente regulamento estabelece critérios segundo os quais os materiais que constituem resíduos, na aceção da Diretiva 2008/98/CE, podem deixar de o ser, se forem integrados num produto fertilizante UE conforme. Nesses casos, a operação de valorização nos termos do presente regulamento deve ser realizada antes de o material perder o estatuto de resíduo, e o material deve ser considerado conforme com as condições estabelecidas no artigo 6.º da referida diretiva, deixando de constituir um resíduo a partir da data em que é elaborada a declaração UE de conformidade.
