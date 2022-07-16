@@ -11,3 +11,5 @@ b) Aprovar, sob proposta da sociedade gestora, os projectos que sejam objecto de
 c) Aprovar, até ao final do primeiro trimestre de cada ano, o relatório de actividades e a prestação anual de contas apresentada pela sociedade gestora e submetê-los aos participantes do Fundo.
 
 3 - A comissão conjunta reúne, ordinariamente, com uma periodicidade mínima trimestral e, extraordinariamente, sempre que convocada por qualquer dos seus membros.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 181/2022 - Diário da República n.º 136/2022, Série I de 2022-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/181-2022-186166483), em vigor a partir de 2022-07-16

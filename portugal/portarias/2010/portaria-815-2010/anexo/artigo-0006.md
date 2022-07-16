@@ -21,3 +21,5 @@ g) Demonstração de fluxos de caixa.
 3 - A sociedade gestora submete ao membro do Governo responsável pela área das finanças, para aprovação, o relatório e as contas do Fundo, acompanhados da certificação do revisor oficial de contas e demais elementos exigidos por lei.
 
 4 - Em caso de transferência, parcial ou total, das unidades de participação do Fundo, nos termos do disposto no n.º 5 do artigo 4.º do Decreto-Lei n.º 42/2010, de 30 de Abril, a aprovação do relatório e das contas do Fundo compete à respectiva assembleia de participantes.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 181/2022 - Diário da República n.º 136/2022, Série I de 2022-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/181-2022-186166483), em vigor a partir de 2022-07-16

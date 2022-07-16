@@ -19,3 +19,5 @@ g) Manter em ordem a documentação e a contabilidade do Fundo;
 h) Transmitir informações aos participantes, designadamente as informações relativas aos investimentos realizados e às responsabilidades em carteira do Fundo.
 
 2 - Compete à entidade gestora praticar todos os actos e operações necessários ou convenientes à boa administração do Fundo, de acordo com critérios de elevada diligência e competência profissional.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 181/2022 - Diário da República n.º 136/2022, Série I de 2022-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/181-2022-186166483), em vigor a partir de 2022-07-16
