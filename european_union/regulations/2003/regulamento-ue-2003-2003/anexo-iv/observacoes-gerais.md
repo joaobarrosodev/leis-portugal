@@ -1,5 +1,0 @@
-#### Observações gerais
-
-O material corrente de laboratório não foi especificado aquando da descrição dos métodos, salvo no que se refere à capacidade dos balões e das pipetas. De modo geral, este material deve estar bem limpo, sobretudo quando as determinações incidem sobre quantidades muito pequenas do elemento a analisar.
-
-Antes de se proceder às análises é necessário controlar o bom funcionamento da aparelhagem e a execução correcta das técnicas analíticas, utilizando compostos químicos de composição bem definida (por exemplo, sulfato de amónio, fosfato monopotássico, etc.). Contudo, os resultados das análises dos adubos podem indicar uma composição química errada se a técnica analítica não for rigorosamente seguida. Por outro lado, um certo número de determinações são empíricas e relativas a produtos de composição química complexa. É por isso que, na medida em que o laboratório possa dispor de amostras de referência de composição ou especificações bem definidas, se recomenda que as mesmas sejam utilizadas.
