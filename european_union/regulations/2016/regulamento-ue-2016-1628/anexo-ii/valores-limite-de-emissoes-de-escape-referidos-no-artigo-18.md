@@ -3,7 +3,7 @@
 | Fase de emissões | Subcategoria de motores | Gama de potência | Tipo de ignição | CO | HC | NOx | PM | PN | A |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | kW |  | g/kWh | g/kWh | g/kWh | g/kWh | g/kWh |  |
-| Fase V | NRE-v-1 NRE-c-1 | 0 < P <8 | CI | 8,00 | (HC + NOx ≤ 7,50) | 0,40 [(^1^)](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0013) | — | 1,10 |  |
+| Fase V | NRE-v-1 NRE-c-1 | 0 < P <8 | CI | 8,00 | (HC + NOx ≤ 7,50) | 0,40 [(^1^)](http://publications.europa.eu/resource/cellar/9d2d217c-07bc-11ed-acce-01aa75ed71a1.0020.02/DOC_2#E0013) | — | 1,10 |  |
 | Fase V | NRE-v-2 NRE-c-2 | 8 ≤ P < 19 | CI | 6,60 | (HC + NOx ≤ 7,50) | 0,40 | — | 1,10 |  |
 | Fase V | NRE-v-3 NRE-c-3 | 19 ≤ P < 37 | CI | 5,00 | (HC + NOx ≤ 4,70) | 0,015 | 1 × 10^12^ | 1,10 |  |
 | Fase V | NRE-v-4 NRE-c-4 | 37 ≤ P < 56 | CI | 5,00 | (HC + NOx ≤ 4,70) | 0,015 | 1 × 10^12^ | 1,10 |  |
@@ -29,7 +29,7 @@
 | Fase V | NRS-vr-1a NRS-vi-1a | 0 < P < 19 | SI | 610 | 10 |
 | Fase V | NRS-vr-1b NRS-vi-1b | 610 | 8 |  |  |
 | Fase V | NRS-v-2a | 19 ≤ P < 30 | 610 | 8 |  |
-| Fase V | NRS-v-2b NRS-v-3 | 19 ≤ P < 56 | 4,40 [(^*1^)](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0014) | 2,70 [(^*1^)](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0014) |  |
+| Fase V | NRS-v-2b NRS-v-3 | 19 ≤ P < 56 | 4,40 [(^*1^)](http://publications.europa.eu/resource/cellar/9d2d217c-07bc-11ed-acce-01aa75ed71a1.0020.02/DOC_2#E0014) | 2,70 [(^*1^)](http://publications.europa.eu/resource/cellar/9d2d217c-07bc-11ed-acce-01aa75ed71a1.0020.02/DOC_2#E0014) |  |
 | (^*1^) A título opcional, como alternativa, qualquer combinação de valores que respeite a equação (HC + NOX) × CO^0.784^ ≤ 8,57, bem como as seguintes condições: CO ≤ 20,6 g/kWh e (HC + NOX) ≤ 2,7 g/kWh. |  |  |  |  |  |
 
 | Fase de emissões | Subcategoria de motores | Gama de potência | Tipo de ignição | CO | HC | NOx | PM | PN | A |

@@ -12,7 +12,7 @@ Nesses casos, as autoridades nacionais não podem proibir, restringir ou impedir
 
 4. Os motores que em 5 de outubro de 2016 não estavam abrangidos pelo âmbito de aplicação da Diretiva 97/68/CE podem continuar a ser colocados no mercado com base nas legislações nacionais em vigor, caso estas existam, até às datas de colocação no mercado dos motores estabelecidas no anexo III.
 
-5. Sem prejuízo do disposto no artigo 5.º, n.º 3, no artigo 18.º, n.º 2, e, se aplicável, na Diretiva 2008/57/CE e no Regulamento (UE) n.º 1302/2014 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/186bcd61-f46e-11eb-aeb9-01aa75ed71a1.0020.02/DOC_1#E0008)), os motores de transição e, se for caso disso, as máquinas móveis não rodoviárias nas quais esses motores estiverem instalados podem continuar a ser colocados no mercado durante o período de transição desde que a máquina na qual o motor de transição esteja instalado tenha uma data de produção não posterior a 18 meses após o início do período de transição.
+5. Sem prejuízo do disposto no artigo 5.º, n.º 3, no artigo 18.º, n.º 2, e, se aplicável, na Diretiva 2008/57/CE e no Regulamento (UE) n.º 1302/2014 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/9d2d217c-07bc-11ed-acce-01aa75ed71a1.0020.02/DOC_2#E0008)), os motores de transição e, se for caso disso, as máquinas móveis não rodoviárias nas quais esses motores estiverem instalados podem continuar a ser colocados no mercado durante o período de transição desde que a máquina na qual o motor de transição esteja instalado tenha uma data de produção não posterior a 18 meses após o início do período de transição.
 
 No caso dos motores das subcategorias da categoria NRE para os quais a data fixada no anexo III para a colocação no mercado de motores da fase V seja 1 de janeiro de 2020, os Estados-Membros autorizam uma prorrogação do período de transição e do período de 18 meses a que se refere o primeiro parágrafo por um período adicional de 12 meses para os OEM com uma produção total anual inferior a 100 unidades de máquinas móveis não rodoviárias, equipadas com motores de combustão interna. Para efeitos do cálculo dessa produção total anual, todos os OEM sob o controlo da mesma pessoa singular ou coletiva são considerados como um único OEM.
 
@@ -22,7 +22,7 @@ No caso dos motores da categoria NRS com uma potência inferior a 19 kW utilizad
 
 No caso dos motores de todas as subcategorias para os quais a data fixada no anexo III para a colocação no mercado de motores da fase V seja 1 de janeiro de 2019, excetuando os motores referidos no quarto parágrafo, o período de transição e o período de 18 meses a que se refere o primeiro parágrafo são prorrogados por 12 meses.
 
-No caso dos motores de todas as subcategorias para os quais a data fixada no anexo III para a colocação no mercado de motores da fase V seja 1 de janeiro de 2020, excetuando os motores referidos no segundo e no terceiro parágrafos, o período de transição e o período de 18 meses a que se refere o primeiro parágrafo são prorrogados por seis meses.
+No caso dos motores de todas as subcategorias para os quais a data fixada no anexo III para a colocação no mercado de motores da fase V seja 1 de janeiro de 2020, excetuando os motores referidos no segundo e no terceiro parágrafos, o período de transição é prorrogado por nove meses e o período de 18 meses a que se refere o primeiro parágrafo é prorrogado por seis meses.
 
 6.
 
