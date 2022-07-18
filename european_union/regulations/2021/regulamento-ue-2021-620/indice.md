@@ -78,7 +78,7 @@
 
 ### PARTE I
 
-[Estados-Membros ou respetivas zonas com o estatuto de indemnidade de CMTB](anexo-ii/estados-membros-ou-respetivas-zonas-com-o-estatuto-de-indemn.md)
+[Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo CMTB](anexo-ii/estados-membros-ou-respetivas-zonas-com-o-estatuto-de-indemn.md)
 
 ### PARTE II
 
@@ -316,4 +316,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.
+> ([^1^](http://publications.europa.eu/resource/cellar/4d6cd7e5-126c-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Em conformidade com o Acordo sobre a Saída do Reino Unido da Grã-Bretanha e da Irlanda do Norte da União Europeia e da Comunidade Europeia da Energia Atómica, nomeadamente o artigo 5.º, n.º 4, do Protocolo relativo à Irlanda/Irlanda do Norte, em conjugação com o seu anexo 2, para efeitos do presente regulamento, as referências aos Estados-Membros incluem o Reino Unido no que diz respeito à Irlanda do Norte.

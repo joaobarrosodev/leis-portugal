@@ -1,6 +1,6 @@
 ### Estados-Membros ou respetivas zonas com o estatuto de indemnidade de infeção pelo VDA
 
-| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/089ae0a1-a505-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0007) | Território |
+| Estado-Membro [(^*1^)](http://publications.europa.eu/resource/cellar/4d6cd7e5-126c-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007) | Território |
 | --- | --- |
 | Bélgica | Todo o território |
 | Chéquia | Todo o território |
