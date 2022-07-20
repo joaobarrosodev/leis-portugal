@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-19 | Declaração de Retificação n.º 2/2012 e mais 1 ato |
 | 2016-07-29 | Decreto-Lei n.º 39/2016 |
 | 2021-03-23 | Decreto-Lei n.º 22-C/2021 |
+| 2022-07-20 | Decreto-Lei n.º 50/2022 |

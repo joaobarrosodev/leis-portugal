@@ -16,9 +16,11 @@
 
 8 - Mediante autorização expressa no ato de designação ou eleição, os gestores podem optar pelo vencimento do lugar de origem, não podendo, todavia, exceder, salvo no caso do número seguinte, o vencimento mensal do Primeiro-Ministro.
 
-9 - Nos casos previstos nos artigos 16.º e 17.º, quando se trate de empresas cuja principal função seja a produção de bens e serviços mercantis, incluindo serviços financeiros, e relativamente à qual se encontrem em regime de concorrência no mercado, mediante autorização expressa do membro do Governo responsável pela área das finanças, os gestores podem optar por valor com o limite da remuneração média dos últimos três anos do lugar de origem, aplicado o coeficiente de atualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, devendo ser objeto de despacho fundamentado e publicado no Diário da República.
+9 - Nos casos previstos nos artigos 16.º e 17.º, quando se trate de empresas cuja principal função seja a produção de bens e serviços mercantis, incluindo serviços financeiros, e relativamente à qual se encontrem em regime de concorrência no mercado, mediante autorização expressa do membro do Governo responsável pela área das finanças, os gestores podem optar por valor com o limite da sua remuneração média dos últimos três anos, aplicado o coeficiente de atualização resultante das correspondentes taxas de variação média anual do índice de preços no consumidor apurado pelo Instituto Nacional de Estatística, I. P., devendo ser objeto de despacho fundamentado e publicado no Diário da República.
 
 10 - Nos casos em que seja exercido o direito de opção referido no número anterior, os gestores não auferem o abono mensal para despesas de representação a que se refere o n.º 2 nas situações em que o respetivo vencimento mensal ultrapasse o limite fixado pelo n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 50/2022 - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2022-186307879), em vigor a partir de 2022-07-20
 
 > Retificado pelo/a [Declaração de Retificação n.º 2/2012 - Diário da República n.º 18/2012, Série I de 2012-01-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2012-544418), em vigor a partir de 2012-01-19
 
