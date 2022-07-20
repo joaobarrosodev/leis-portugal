@@ -477,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0038), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -1204,6 +1204,9 @@
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 170 | Carbonato de cálcio | 70 000 | (*) |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
+| [▼M100](http://publications.europa.eu/resource/celex/32022R1023) |  |  |  |  |  |
+| E 322a | Lecitina de aveia | 20 000 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 330 | Ácido cítrico | 5 000 |  |  |  |
 | [▼M90](http://publications.europa.eu/resource/celex/32020R0351) |  |  |  |  |  |
 | E 330 | Ácido cítrico | 10 000 |  | Unicamente chocolate de leite |  |
@@ -3419,6 +3422,8 @@
 | E 962 | Sal de aspartame-acessulfame | 450 | (11)a (49) (50) |  |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 960 | Advantame | 10 |  |  |  |
+| [▼M102](http://publications.europa.eu/resource/celex/32022R1038) |  |  |  |  |  |
+| E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente em comprimidos e drageias |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -3584,6 +3589,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 350 | (3) | Unicamente concentrados à base de sumos de frutos que contenham, no mínimo, 2,5 % de cevada (*barley water*) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Unicamente outros produtos concentrados à base de sumos de frutos e de frutos liquefeitos; capilé, groselha |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
+| [▼M101](http://publications.europa.eu/resource/celex/32022R1037) |  |  |  |  |  |
+| E 246 | Glicolípidos | 50 |  | Exceto bebidas de base láctea |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente pós instantâneos para bebidas à base de frutos |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 700 | (1) (4) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 500 | (1) (4) | Unicamente bebidas para desportistas |  |
@@ -3660,6 +3668,9 @@
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 600 | (1) (2) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente chá líquido concentrado |  |
+| [▼M101](http://publications.europa.eu/resource/celex/32022R1037) |  |  |  |  |  |
+| E 246 | Glicolípidos | 20 | (93) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente produtos instantâneos para preparação de infusões de plantas e chás aromatizados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente bebidas à base de café destinadas a máquinas de distribuição automática; chás instantâneos e infusões de plantas instantâneas |  |
 | E 355-357 | Ácido adípico – adipatos | 10 000 | (1) | Unicamente substâncias em pó para preparação caseira de bebidas |  |
@@ -3696,6 +3707,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 |  | Unicamente cerveja com segunda fermentação no barril |  |
+| [▼M101](http://publications.europa.eu/resource/celex/32022R1037) |  |  |  |  |  |
+| E 246 | Glicolípidos | 50 |  | Unicamente cerveja sem álcool e bebidas à base de malte |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |

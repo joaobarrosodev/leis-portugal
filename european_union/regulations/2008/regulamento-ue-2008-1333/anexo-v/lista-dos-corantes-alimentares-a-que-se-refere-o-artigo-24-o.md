@@ -2,12 +2,12 @@
 
 | Géneros alimentícios que contêm um ou mais dos seguintes corantes alimentares: | Informações |
 | --- | --- |
-| Amarelo-sol (E 110) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) | «nome ou número E do(s) corante(s): pode causar efeitos negativos na actividade e na atenção das crianças». |
-| Amarelo de quinoleína (E 104) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
-| Carmosina (E 122) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
-| Vermelho allura (E129) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
-| Tartarazina (E 102) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
-| Ponceau 4R (E 124) [(^*1^)](http://publications.europa.eu/resource/cellar/cbdbb91a-db6f-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
+| Amarelo-sol (E 110) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) | «nome ou número E do(s) corante(s): pode causar efeitos negativos na actividade e na atenção das crianças». |
+| Amarelo de quinoleína (E 104) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
+| Carmosina (E 122) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
+| Vermelho allura (E129) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
+| Tartarazina (E 102) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
+| Ponceau 4R (E 124) [(^*1^)](http://publications.europa.eu/resource/cellar/4bbe65ed-0784-11ed-acce-01aa75ed71a1.0020.02/DOC_1#E0047) |  |
 | (^*1^) [**►M1**](http://publications.europa.eu/resource/celex/32010R0238) À excepção de: a) géneros alimentícios em que os corantes foram utilizados para fins de marcações de saúde ou outras, no âmbito dos produtos à base de carne, ou de carimbagem ou decoração nas cascas de ovos e b) bebidas com um teor de álcool superior a 1,2 % em volume. **◄** |  |
 
 ---
