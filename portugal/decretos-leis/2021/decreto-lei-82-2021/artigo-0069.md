@@ -12,8 +12,12 @@ b) Dispositivos de retenção de faíscas ou faúlhas, exceto no caso de motosse
 
 a) O uso de equipamentos diretamente associados às situações de emergência, nomeadamente de combate a incêndios nos territórios rurais;
 
-b) Os trabalhos associados à alimentação, abeberamento e gestão de animais, ao tratamento fitossanitário ou de fertilização, regas, podas, colheita e transporte de culturas agrícolas, desde que as mesmas sejam de caráter essencial e inadiável e se desenvolvam em territórios agrícolas ou florestais, e das quais não decorra perigo de ignição;
+b) Os trabalhos associados à alimentação, abeberamento e gestão de animais, ao tratamento fitossanitário ou de fertilização, regas, podas, colheita, transporte de culturas agrícolas e ações de preparação do solo, bem como a realização de operações de exploração florestal de corte e rechega, desde que as mesmas sejam de caráter essencial e inadiável e se desenvolvam em territórios agrícolas ou florestais, e desde que adotadas as necessárias condições de segurança, designadamente as previstas no n.º 1;
 
-c) A extração de cortiça por métodos manuais e a cresta de mel, desde que não utilize métodos de fumigação obtidos por material incandescente ou gerador de temperatura.
+c) A extração de cortiça por métodos manuais e a cresta de mel, desde que não utilize métodos de fumigação obtidos por material incandescente ou gerador de temperatura;
 
-4 - Nos territórios rurais dos concelhos em que se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», nos termos do artigo 43.º, das 11 horas até ao pôr-do-sol, é proibida a utilização de máquinas agrícolas e florestais com alfaias ou componentes metálicos em contacto direto com o solo, bem como a realização de operações de exploração florestal de corte e rechega.
+d) Utilização de motorroçadoras que utilizam cabeças de corte com recurso a dispositivos não metálicos.
+
+4 - Nos territórios rurais dos concelhos em que se verifique um nível de perigo de incêndio rural «muito elevado» ou «máximo», nos termos do artigo 43.º, do pôr do sol até às 11 horas, é permitida a utilização de máquinas agrícolas e florestais e respetivas alfaias, desde que adotadas as necessárias condições de segurança, designadamente as previstas no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2022 - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2022-186307878), em vigor a partir de 2022-07-20
