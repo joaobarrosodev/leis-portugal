@@ -22,6 +22,10 @@
 
 [Artigo 6.º-C](artigo-0006-c.md)
 
+[Artigo 6.º-D](artigo-0006-d.md)
+
+[Artigo 6.º-E](artigo-0006-e.md)
+
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)
@@ -57,3 +61,9 @@
 ## ANEXO II
 
 [Sítios Internet para a informação sobre as autoridades competentes e endereço da Comissão Europeia para o envio das notificações](anexo-ii/sitios-internet-para-a-informacao-sobre-as-autoridades-compe.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/06fa6724-140c-11ed-8fa0-01aa75ed71a1.0019.03/DOC_2#src.E0001)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/06fa6724-140c-11ed-8fa0-01aa75ed71a1.0019.03/DOC_2#src.E0002)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
