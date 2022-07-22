@@ -18,4 +18,6 @@
 
 [Artigo 8.º — Início de funcionamento do curso](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
