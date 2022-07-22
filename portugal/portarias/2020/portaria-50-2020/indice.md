@@ -140,6 +140,8 @@
 
 [Artigo 55.º — Produção de efeitos](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 42.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 42.º)](anexo-ii/anexo.md)
