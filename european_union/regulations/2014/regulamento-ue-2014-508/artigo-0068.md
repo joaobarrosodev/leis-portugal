@@ -16,7 +16,7 @@ iii) os produtos da pesca e da aquicultura obtidos por métodos de reduzido impa
 
 c) Promover a qualidade e o valor acrescentado, facilitando:
 
-i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0021)),
+i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0021)),
 
 ii) a certificação e a promoção de produtos da pesca e da aquicultura sustentáveis, incluindo de produtos provenientes da pequena pesca costeira, e de métodos de transformação respeitadores do ambiente,
 
@@ -35,3 +35,9 @@ g) Realizar campanhas regionais, nacionais ou transnacionais de comunicação e 
 2. As operações referidas no n.º 1 podem incluir as atividades de produção, transformação e comercialização ao longo da cadeia de abastecimento.
 
 As operações referidas no n.º 1, alínea g), não podem visar marcas comerciais.
+
+3. O FEAMP pode apoiar a compensação financeira aos operadores do setor da pesca e da aquicultura pela perda de rendimentos e pelos custos adicionais suportados devido à perturbação do mercado causada pela guerra de agressão da Rússia contra a Ucrânia e os seus efeitos na cadeia de abastecimento de produtos da pesca e da aquicultura.
+
+Nos termos do artigo 65.º, n.º 9, segundo parágrafo, do Regulamento (UE) n.º 1303/2013, as despesas relativas a operações apoiadas ao abrigo do primeiro parágrafo do presente número são elegíveis desde 24 de fevereiro de 2022.
+
+A compensação referida no primeiro parágrafo do presente número é calculada nos termos do artigo 96.º

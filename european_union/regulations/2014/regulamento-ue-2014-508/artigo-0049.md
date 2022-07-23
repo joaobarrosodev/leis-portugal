@@ -14,7 +14,7 @@ Os serviços de aconselhamento referidos no n.º 1, alínea b), abrangem:
 
 a) As necessidades de gestão que permitam às empresas de aquicultura cumprir a legislação ambiental nacional e da União, bem como as exigências em matéria de ordenamento do espaço marítimo;
 
-b) A avaliação de impacto ambiental referida na Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0015)) e na Diretiva 92/43/CEE;
+b) A avaliação de impacto ambiental referida na Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0015)) e na Diretiva 92/43/CEE;
 
 c) As necessidades de gestão que permitam às empresas de aquicultura cumprir a legislação nacional e da União relativa à saúde e ao bem-estar dos animais aquáticos ou à saúde pública;
 

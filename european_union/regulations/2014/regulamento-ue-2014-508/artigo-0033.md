@@ -8,11 +8,13 @@ a) Aplicação de medidas da Comissão ou de medidas de emergência dos Estados�
 
 b) Não renovação de acordos de parceria de pesca sustentável ou de protocolos aos mesmos;
 
-c) Se a cessação temporária das atividades de pesca estiver prevista num plano de gestão adotado em conformidade com o Regulamento (CE) n.º 1967/2006 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0009)) ou num plano plurianual adotado ao abrigo dos artigos 9.º e 10.º do Regulamento (UE) n.º 1380/2013, caso, segundo os pareceres científicos, seja necessária uma redução do esforço de pesca para alcançar os objetivos referidos no artigo 2.º, n.º 2 e n.º 5, alínea a), do Regulamento (UE) n.º 1380/2013;
+c) Se a cessação temporária das atividades de pesca estiver prevista num plano de gestão adotado em conformidade com o Regulamento (CE) n.º 1967/2006 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0009)) ou num plano plurianual adotado ao abrigo dos artigos 9.º e 10.º do Regulamento (UE) n.º 1380/2013, caso, segundo os pareceres científicos, seja necessária uma redução do esforço de pesca para alcançar os objetivos referidos no artigo 2.º, n.º 2 e n.º 5, alínea a), do Regulamento (UE) n.º 1380/2013;
 
-d) Se a cessação temporária das atividades de pesca ocorrer entre 1 de fevereiro e 31 de dezembro de 2020 em consequência do surto de COVID-19, incluindo para os navios que operam ao abrigo de um acordo de parceria de pesca sustentável.
+d) se a cessação temporária das atividades de pesca ocorrer entre 1 de fevereiro e 31 de dezembro de 2020 em consequência do surto de COVID-19, incluindo para os navios que operam ao abrigo de um acordo de parceria de pesca sustentável, ou se ocorrer em ou após 24 de fevereiro de 2022 em consequência da guerra de agressão da Rússia contra a Ucrânia que compromete a segurança das atividades de pesca ou impede a viabilidade económica das operações de pesca.
 
-2. O apoio referido no n.º 1, primeiro parágrafo, alíneas a), b) e c), pode ser concedido durante um prazo máximo de seis meses por navio no período compreendido entre 2014 e 2020. Esse prazo máximo não se aplica ao apoio referido na alínea d) desse parágrafo.
+Nos termos do artigo 65.º, n.º 9, segundo parágrafo, do Regulamento (UE) n.º 1303/2013 e em derrogação do primeiro parágrafo dessa mesma disposição, as despesas relativas às operações apoiadas ao abrigo do primeiro parágrafo, alínea d), do presente número são elegíveis desde 1 de fevereiro de 2020 se forem consequência do surto de COVID-19, ou desde 24 de fevereiro de 2022 se forem consequência da guerra de agressão da Rússia contra a Ucrânia que compromete a segurança das atividades de pesca ou impede a viabilidade económica das operações de pesca.
+
+2. O apoio referido no n.º 1, primeiro parágrafo, alíneas a), b) e c), pode ser concedido durante um prazo máximo de seis meses por navio no período de elegibilidade referido no artigo 65.º, n.º 2, do Regulamento (UE) n.º 1303/2013. Esse prazo máximo não se aplica ao apoio referido na alínea d) desse parágrafo.
 
 3.
 

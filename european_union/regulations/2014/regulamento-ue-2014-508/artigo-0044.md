@@ -22,7 +22,7 @@ f) Em portos de pesca, abrigos e locais de desembarque nos termos do artigo 43.�
 
 4. A fim de promover a diversificação das atividades dos pescadores da pesca interior, o FEAMP pode apoiar a diversificação das atividades da pesca interior para atividades complementares, nas condições estabelecidas no artigo 30.º.
 
-4-A. O FEAMP pode apoiar medidas de cessação temporária das atividades de pesca causadas pelo surto de COVID-19, nos termos do artigo 33.º, n.º 1, alínea d), nas condições estabelecidas no artigo 33.º.
+4-A. O FEAMP pode apoiar medidas de cessação temporária das atividades de pesca causadas pelo surto de COVID-19 ou pela guerra de agressão da Rússia contra a Ucrânia que compromete a segurança das atividades de pesca ou impede a viabilidade económica das operações de pesca, nos termos do artigo 33.º, n.º 1, primeiro parágrafo, alínea d), nas condições estabelecidas no artigo 33.º.
 
 5.
 
@@ -36,7 +36,7 @@ b) As referências feitas no artigo 38.º ao meio marinho devem entender-se como
 
 A fim de proteger e desenvolver a fauna e a flora aquáticas, o FEAMP pode apoiar:
 
-a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0014)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
+a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0014)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
 
 b) A construção, modernização ou instalação de dispositivos fixos ou móveis destinados a proteger e revitalizar a fauna e a flora aquáticas, incluindo a sua preparação científica, acompanhamento e avaliação.
 

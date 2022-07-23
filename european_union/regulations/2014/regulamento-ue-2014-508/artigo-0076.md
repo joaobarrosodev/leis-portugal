@@ -26,7 +26,7 @@ i) A análise de custo/benefício e as avaliações das auditorias realizadas e 
 
 j) As iniciativas, incluindo a organização de seminários e a utilização dos meios de comunicação, destinadas a sensibilizar melhor os pescadores e outras partes interessadas, nomeadamente inspetores, representantes do ministério público e juízes, assim como o público em geral, para a necessidade de lutar contra a pesca ilegal, não declarada e não regulamentada e para a execução das regras da PCP;
 
-k) Os custos operacionais decorrentes do controlo reforçado das unidades populacionais sujeitas a programas específicos de controlo e inspeção estabelecidos nos termos do artigo 95.º do Regulamento (CE) n.º 1224/2009 e sujeitas à coordenação do controlo nos termos do artigo 15.º do Regulamento (CE) n.º 768/2005 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0022));
+k) Os custos operacionais decorrentes do controlo reforçado das unidades populacionais sujeitas a programas específicos de controlo e inspeção estabelecidos nos termos do artigo 95.º do Regulamento (CE) n.º 1224/2009 e sujeitas à coordenação do controlo nos termos do artigo 15.º do Regulamento (CE) n.º 768/2005 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0022));
 
 l) Os programas relacionados com a execução de um plano de ação estabelecido em conformidade com o artigo 102.º, n.º 4, do Regulamento (CE) n.º 1224/2009, incluindo quaisquer custos operacionais daí decorrentes.
 

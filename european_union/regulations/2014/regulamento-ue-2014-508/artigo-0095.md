@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros devem aplicar uma intensidade máxima de ajuda pública de 50 % das despesas totais elegíveis da operação.
 
-2. Em derrogação do n.º 1, os Estados-Membros podem aplicar uma intensidade de ajuda pública de 100 % das despesas elegíveis da operação, caso:
+2.
+
+Em derrogação do n.º 1, os Estados-Membros podem aplicar uma intensidade de ajuda pública de 100 % das despesas elegíveis da operação, caso:
 
 a) O beneficiário seja um organismo de direito público ou uma empresa encarregada da gestão de serviços de interesse económico geral, na aceção do artigo 106.º, n.º 2, do TFUE, sempre que a ajuda for concedida para a gestão desses serviços;
 
@@ -12,11 +14,13 @@ c) A operação esteja relacionada com o regime de compensação referido no art
 
 d) A operação esteja relacionada com a recolha de dados referida no artigo 77.º;
 
-e) A operação esteja relacionada com o apoio ao abrigo dos artigos 33.º ou 34.º ou com a compensação ao abrigo do artigo 54.º, do artigo 55.º, do artigo 56.º ou do artigo 69.º, n.º 3;
+e) A operação esteja relacionada com o apoio ao abrigo dos artigos 33.º ou 34.° ou com a compensação ao abrigo do artigo 54.º, do artigo 55.º, do artigo 56.º, do artigo 68.º, n.º 3 ou do artigo 69.º, n.º 3;
 
 f) A operação esteja relacionada com as medidas da PMI a que se refere o artigo 80.º.
 
-3. Em derrogação do n.º 1, os Estados-Membros podem aplicar uma intensidade de ajuda pública compreendida entre 50 % e 100 % das despesas totais elegíveis, caso:
+3.
+
+Em derrogação do n.º 1, os Estados-Membros podem aplicar uma intensidade de ajuda pública compreendida entre 50 % e 100 % das despesas totais elegíveis, caso:
 
 a) A operação seja executada ao abrigo do Título V, Capítulos I, II ou IV, e satisfaça cumulativamente os seguintes critérios:
 

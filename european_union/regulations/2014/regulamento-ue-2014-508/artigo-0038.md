@@ -10,7 +10,7 @@ b) A bordo ou em equipamentos que eliminem as devoluções evitando e reduzindo 
 
 c) Em equipamentos que limitem e, quando possível, eliminem os impactos físicos e biológicos da pesca no ecossistema ou no fundo do mar;
 
-d) Em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0012)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
+d) Em equipamentos que protejam as artes de pesca e as capturas contra os mamíferos e aves protegidos pela Diretiva 92/43/CEE do Conselho e pela Diretiva 2009/147/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0012)), desde que tal não comprometa a seletividade das artes de pesca e desde que sejam introduzidas todas as medidas adequadas para evitar danos físicos aos predadores.
 
 2. Em derrogação do artigo 11.º, alínea a), nas regiões ultraperiféricas, o apoio referido no n.º 1 pode ser concedido a dispositivos de concentração de peixe ancorados, desde que esses dispositivos contribuam para uma pesca sustentável e seletiva.
 

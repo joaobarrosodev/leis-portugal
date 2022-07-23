@@ -16,7 +16,7 @@ a) Proprietários de navios de pesca da União registados como navios ativos e q
 
 b) Pescadores que tenham trabalhado no mar durante pelo menos 90 dias por ano nos dois anos civis anteriores à data de apresentação do pedido de apoio a bordo de um navio de pesca da União abrangido pela cessação definitiva.
 
-No entanto, no caso do bacalhau do Báltico Oriental conforme referido no artigo 1.º, n.º 1, alínea b), do Regulamento (UE) 2016/1139 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0010)), os dois anos civis a que se referem as alíneas a) e b) do primeiro parágrafo do presente número são 2017 e 2018.
+No entanto, no caso do bacalhau do Báltico Oriental conforme referido no artigo 1.º, n.º 1, alínea b), do Regulamento (UE) 2016/1139 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0010)), os dois anos civis a que se referem as alíneas a) e b) do primeiro parágrafo do presente número são 2017 e 2018.
 
 3. Os pescadores em causa cessam efetivamente todas as atividades de pesca. Os beneficiários devem fornecer à autoridade competente a prova da cessação efetiva das atividades de pesca. A compensação é reembolsada *pro rata temporis* sempre que o pescador retome uma atividade de pesca num prazo inferior a dois anos a contar da data de apresentação do pedido de apoio.
 
@@ -24,7 +24,7 @@ No entanto, no caso do bacalhau do Báltico Oriental conforme referido no artigo
 
 O apoio ao abrigo do presente artigo pode ser concedido até 31 de dezembro de 2017, salvo nos casos em que as medidas de cessação definitiva forem adotadas a fim de atingir os objetivos dos planos plurianuais seguintes:
 
-a) Plano plurianual para a conservação e a exploração sustentável das unidades populacionais demersais no mar Mediterrâneo Ocidental, estabelecido pelo Regulamento (UE) 2019/1022 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4c2120c5-3eee-11eb-b27b-01aa75ed71a1.0021.02/DOC_1#E0011));
+a) Plano plurianual para a conservação e a exploração sustentável das unidades populacionais demersais no mar Mediterrâneo Ocidental, estabelecido pelo Regulamento (UE) 2019/1022 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/ff0d6196-0d13-11ed-b11c-01aa75ed71a1.0020.03/DOC_1#E0011));
 
 b) Plano plurianual para as unidades populacionais de bacalhau, arenque e espadilha do mar Báltico e para as pescarias que exploram essas unidades populacionais, estabelecido pelo Regulamento (UE) 2016/1139, no que respeita a navios que tenham dirigido as pescas para o bacalhau do Báltico Oriental, o bacalhau do Báltico Ocidental ou o arenque do Báltico Ocidental, conforme previsto no artigo 8.º-A do mesmo regulamento.
 
