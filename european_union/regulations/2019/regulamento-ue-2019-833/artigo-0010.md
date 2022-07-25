@@ -18,7 +18,7 @@ e) Os Estados-Membros inspecionam todos os desembarques de alabote-da-gronelând
 
 Aos navios autorizados que tenham a bordo no total mais de 50 toneladas, em peso vivo, de capturas efetuadas fora da Área de Regulamentação e que entrem nesta para pescar alabote-da-gronelândia aplicam-se os procedimentos seguintes:
 
-a) Pelo menos 72 horas antes da entrada do navio na Área de Regulamentação, o capitão do navio notifica o secretário executivo da NAFO, por correio eletrónico ou fax, da quantidade das capturas a bordo, do local (latitude e longitude) em que pretende iniciar as operações de pesca, da hora prevista de chegada a esse local, e dos meios de contacto do navio de pesca (por exemplo, rádio, telefone via satélite ou correio eletrónico);
+a) Pelo menos 72 horas antes da entrada do navio na Área de Regulamentação, o capitão do navio notifica o secretário executivo da NAFO e o seu CVP de pavilhão, por correio eletrónico ou fax, da quantidade das capturas a bordo, do local (latitude e longitude) em que pretende iniciar as operações de pesca, da hora prevista de chegada a esse local e dos meios de contacto do navio de pesca (por exemplo, rádio, telefone via satélite ou correio eletrónico);
 
 b) Um navio de inspeção que pretenda inspecionar um navio de pesca antes de este iniciar a pesca do alabote-da-gronelândia deve notificá-lo, bem como ao secretário executivo da NAFO, das coordenadas de um ponto de inspeção designado situado a, no máximo, 60 milhas marítimas do local em que o capitão do navio estima que as operações de pesca terão início e informar os outros navios que possam estar em atividade na Área de Regulamentação;
 
