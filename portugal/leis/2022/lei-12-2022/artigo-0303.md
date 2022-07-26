@@ -142,11 +142,11 @@ Artigo 17.º
 
 a) ...
 
-(ver documento original)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2022/07/14300/0000300004.pdf)
 
 b) ...
 
-(ver documento original)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2022/07/14300/0000300004.pdf)
 
 c) ...
 
@@ -169,3 +169,5 @@ b) Se no ato não se transmitir a totalidade do prédio ou se se transmitirem fi
 7 - ...
 
 8 - ...»
+
+> Alterado pelo/a [Declaração de Retificação n.º 19/2022](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2022-186663180), publicado em 2022-07-26.
