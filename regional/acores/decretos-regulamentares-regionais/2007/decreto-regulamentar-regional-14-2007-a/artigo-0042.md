@@ -4,6 +4,8 @@
 
 2 - São conservatórios regionais não integrados:
 
-a) Conservatório Regional da Horta;
+a) (Revogada.)
 
 b) Conservatório Regional de Ponta Delgada.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 18/2011/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/18-2011-669860), publicado em 2011-08-10.
