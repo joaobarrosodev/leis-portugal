@@ -58,6 +58,8 @@
 
 [16. ACESSO À INFORMAÇÃO RELATIVA À REPARAÇÃO E MANUTENÇÃO DE VEÍCULOS](anexo-i/16-acesso-a-informacao-relativa-a-reparacao-e-manutencao-de.md)
 
+[17. SISTEMA DE CONDUÇÃO AUTOMATIZADA (ADS): sim/não (^4^)](anexo-i/17-sistema-de-conducao-automatizada-ads-sim-nao-4.md)
+
 ## ANEXO II
 
 [MINUTA DE FICHA DE INFORMAÇÕES PARA EFEITOS DE HOMOLOGAÇÃO UE MULTIFASEADA DE UM VEÍCULO COMPLETO](anexo-ii/minuta-de-ficha-de-informacoes-para-efeitos-de-homologacao-u.md)
@@ -199,3 +201,7 @@
 #### PARTE II
 
 [VEÍCULOS INCOMPLETOS](anexo-viii/veiculos-incompletos.md)
+
+## Notas
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/f5299baa-2e41-11ed-975d-01aa75ed71a1.0003.02/DOC_1#src.E0001)) JO L 107 de 6.4.2022, p. 18.

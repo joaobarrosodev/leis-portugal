@@ -93,8 +93,14 @@ Velocímetro:
 
 4.11.1. Indicação sonora disponível, sim/não (^4^). Se sim, descrição do som e indicação do nível sonoro à altura do ouvido do condutor em dB(A). (Indicação sonora sempre comutável ligada/desligada)
 
-4.11.2. Informação nos termos do ponto 4.6 do anexo I do Regulamento (UE) n.º 65/2012 (^79^) (valor declarado pelo fabricante)
+4.11.2. Informações a que se refere o anexo IX, parte 2, ponto 7.6, do Regulamento de Execução (UE) 2021/535 (valor declarado pelo fabricante):
 
 4.11.3. Fotografias e/ou desenhos do indicador de mudança de velocidades e breve descrição dos componentes do sistema e do funcionamento:
+
+4.11.4. Informações a que se refere o anexo IX, parte 2, ponto 6.1.1, do Regulamento de Execução (UE) 2021/535: …
+
+4.11.5. Informações a que se refere o anexo IX, parte 2, ponto 6.1.2, do Regulamento de Execução (UE) 2021/535: …
+
+4.11.6. Informações sobre o indicador de mudança de velocidades no manual de instruções do veículo: …
 
 4.12. Lubrificante da caixa de velocidades: … W …

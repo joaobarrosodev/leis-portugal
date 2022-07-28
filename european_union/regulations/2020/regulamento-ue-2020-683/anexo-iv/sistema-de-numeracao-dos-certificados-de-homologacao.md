@@ -40,7 +40,7 @@ a) O número do regulamento delegado da Comissão que for aplicável e que compl
 
 b) O número do regulamento do Parlamento Europeu e do Conselho que estabelece os requisitos aplicáveis;
 
-c) O número do regulamento da Comissão adotado ao abrigo do artigo 14.º, n.º 1, alíneas a) a e), do Regulamento (CE) n.º 661/2009 e que estabelece os requisitos aplicáveis.
+c) O número do regulamento da Comissão adotado nos termos do Regulamento (UE) 2019/2144 e que estabelece os requisitos aplicáveis.
 
 2.3. Secção 3: (aplicável a todas as homologações): Ou o número do regulamento do Parlamento Europeu e do Conselho, da diretiva do Parlamento Europeu e do Conselho, do regulamento delegado da Comissão ou do regulamento de execução da Comissão que estabelece os requisitos aplicáveis, ou, caso tenha sido alterado, o mais recente regulamento/diretiva que altera o referido regulamento/diretiva.
 
@@ -64,9 +64,9 @@ a) Em conformidade com o Regulamento (CE) n.º 715/2007 e o Regulamento (UE) 201
 
 b) Em conformidade com o Regulamento (CE) n.º 595/2009 e o Regulamento (UE) n.º 582/2011, com a redação que lhe foi dada pelo Regulamento (UE) 2018/932 (regulamento com datas de aplicação diferentes):
 
-c) Em conformidade com o Regulamento (CE) n.º 1008/2010 da Comissão (^122^):
+c) Em conformidade com o anexo XI do Regulamento de Execução (UE) 2021/535 (^14^):
 
-d) Em conformidade com o Regulamento (UE) n.º 19/2011 da Comissão (^123^), com a última redação que lhe foi dada pelo Regulamento (UE) n.º 249/2012 da Comissão (^124^)
+d) Em conformidade com o Regulamento de Execução (UE) 2021/646 (^122^):
 
 3.2. Exemplo de uma segunda extensão da quarta homologação UE de um veículo completo concedida pela Irlanda em conformidade com o Regulamento (UE) 2018/858:
 
@@ -82,7 +82,7 @@ d) Em conformidade com o Regulamento (UE) n.º 19/2011 da Comissão (^123^), com
 
 4.1. Secção 1: O ponto 2.1 do presente anexo é aplicável.
 
-4.2. Secção 2: O número do Regulamento (CE) n.º 661/2009 (a saber, «661/2009»)
+4.2. Secção 2: O número do Regulamento (UE) 2019/2144 (a saber, «2019/2144»)
 
 4.3. Secção 3: A secção 3 é composta pelos seguintes elementos, pela seguinte ordem:
 

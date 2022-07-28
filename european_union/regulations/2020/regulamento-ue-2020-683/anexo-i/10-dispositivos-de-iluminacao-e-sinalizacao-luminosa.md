@@ -2,6 +2,8 @@
 
 10.1. Quadro de todos os dispositivos: número, marca, modelo, marca de homologação, intensidade máxima das luzes de estrada, cor, avisador: …
 
+10.1.1. Sinal de travagem de emergência (ESS): sim/não (^4^)
+
 10.2. Desenho da localização dos dispositivos de iluminação e sinalização luminosa: …
 
 10.3. Para cada luz e refletor especificados no Regulamento n.º 48 da Comissão Económica das Nações Unidas para a Europa (UNECE) (^92^), deve fornecer as seguintes informações (por escrito e/ou através de um diagrama):

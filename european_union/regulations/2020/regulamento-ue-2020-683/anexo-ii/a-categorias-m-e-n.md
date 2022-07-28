@@ -140,7 +140,7 @@ a) Mínima e máxima para cada variante: …
 
 b) Massa de cada versão (deve ser fornecida uma matriz): …
 
-2.6.2. Massa do equipamento facultativo [ver definição do artigo 2.º, n.º 5, no Regulamento (UE) n.º 1230/2012]: …
+2.6.2. Massa do equipamento opcional [ver definição constante do Regulamento de Execução (UE) 2021/535, anexo XIII, parte 2, secção A, ponto 1.4]: …
 
 2.6.4. Massa adicional para propulsão alternativa: … kg
 
@@ -431,7 +431,7 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 
 4.11.1. Indicação sonora disponível, sim/não (^4^)
 
-4.11.2. Informação nos termos do ponto 4.6 do anexo I do Regulamento (UE) n.º 65/2012 (valor declarado pelo fabricante):
+4.11.2. Informações a que se refere o anexo IX, parte 2, ponto 7.6, do Regulamento de Execução (UE) 2021/535 (valor declarado pelo fabricante):
 
 5.1. Descrição de cada eixo: …
 
@@ -477,6 +477,10 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 
 6.6.2.2. Eixo 2: …
 
+6.7. Sistema de controlo da pressão dos pneus (TPMS)
+
+6.7.1. Presença: sim/não (^4^)
+
 7.2. Transmissão e comando
 
 7.2.1. Tipo de transmissão da direção (especificar para a frente e a retaguarda, se aplicável): …
@@ -485,11 +489,27 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 
 7.2.3. Método de assistência, se existir: …
 
+7.4. Sistema de emergência de manutenção na via de trânsito (ELKS)
+
+7.4.1. Presença: sim/não (^4^)
+
+7.5. Sistema de Aviso de Afastamento da Via de Trânsito (LDWS)
+
+7.5.1. Presença: sim/não (^4^)
+
+7.6. Função de controlo corretivo da direção (CDCF)
+
+7.6.1. Presença: sim/não (^4^)
+
 8.5. Sistema de travagem antibloqueio: sim/não/opcional (^4^)
 
 8.9. Breve descrição do sistema de travagem, em conformidade com o anexo 2, ponto 12, do Regulamento n.º 13 da ONU: …
 
 8.11. Pormenores do(s) tipo(s) de sistema(s) de travagem auxiliar(es): …
+
+8.12. Sistema avançado de travagem de emergência (AEBS)
+
+8.12.1. Presença: sim/não (^4^)
 
 9.1. Tipo de carroçaria com utilização dos códigos definidos no Regulamento (UE) 2018/858, anexo I, parte C, ou, no caso de uma entidade com objeto específico, os códigos definidos na parte A, ponto 5, desse anexo: …
 
@@ -547,7 +567,7 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 
 9.17.3. Fotografias e/ou desenhos do número de identificação do veículo (exemplo, completado com dimensões): …
 
-9.17.4.1. O significado dos carateres da secção descritiva do veículo (VDS) prevista no anexo I, parte B, ponto 2.1, do Regulamento (UE) n.º 19/2011, e, se aplicável, da secção informativa do veículo (VIS) deve ser explicado, a fim de cumprir os requisitos da secção 5.3 da Norma ISO 3779:2009: …
+9.17.4.1. O significado dos carateres da secção descritiva do veículo (VDS) do número de identificação do veículo (VIN) e, se aplicável, da secção informativa do veículo (VIS) deve ser explicado, a fim de cumprir os requisitos da secção 5.3 da Norma ISO 3779:2009: …
 
 9.17.4.2. Se forem utilizados carateres na segunda secção descritiva do veículo para cumprir os requisitos da secção 5.4 da Norma ISO 3779:2009, esses carateres devem ser indicados: …
 
@@ -573,6 +593,14 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 
 11.5. Número(s) do(s) certificado(s) de homologação: …
 
+12.2.4. Pré-instalação de dispositivos de bloqueio da ignição sensíveis ao álcool (AIF)
+
+12.2.4.1. Declaração de conformidade do fabricante, em conformidade com o anexo I do Regulamento Delegado (UE) 2021/1243 da Comissão (^123^): …
+
+12.6.5. Sistema de adaptação inteligente da velocidade (ISA)
+
+12.6.5.1. Presença: sim/não (^4^)
+
 12.7.1. Veículo equipado com equipamentos de radar de curto alcance na banda dos 24 GHz: sim/não (^4^)
 
 12.8. Sistema eCall
@@ -584,6 +612,26 @@ b) Massa de cada versão (deve ser fornecida uma matriz): …
 12.9.1. O número do certificado de homologação emitido com base nos requisitos estabelecidos no Regulamento n.º 138 da Comissão Económica das Nações Unidas para a Europa (UNECE):
 
 12.9.2. Referência completa aos resultados dos ensaios dos níveis de emissões sonoras do AVAS, medidos em conformidade com o Regulamento (UE) n.º 540/2014 do Parlamento Europeu e do Conselho.
+
+12.11. Sistema avisador da sonolência e da perda da atenção do condutor (DDAW)
+
+12.11.1. Presença: sim/não (^4^)
+
+12.12. Sistema avançado de aviso da distração do condutor (ADDW)
+
+12.12.1. Presença: sim/não (^4^)
+
+12.13. Sistema de informação sobre o ângulo morto (BSIS)
+
+12.13.1. Presença: sim/não (^4^)
+
+12.16. Aparelho de registo de eventos (EDR)
+
+12.16.1. Presença: sim/não (^4^)
+
+12.17. Sistema de controlo da disponibilidade do condutor (DAM)
+
+12.17.1. Presença: sim/não (^4^)
 
 13.1. Classe do veículo: classe I/classe II/classe III/classe A/classe B (^4^)
 

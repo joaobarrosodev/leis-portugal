@@ -892,7 +892,7 @@
 
 3.2.18. Sistema de alimentação a hidrogénio: sim/não (^4^)
 
-3.2.18.1. O número do certificado de homologação UE emitido nos termos do Regulamento (CE) n.º 79/2009 do Parlamento Europeu e do Conselho (^55^): …
+3.2.18.1. O número do(s) certificado(s) de homologação: …
 
 3.2.18.2. Unidade de controlo eletrónico de gestão do motor para a alimentação a hidrogénio:
 

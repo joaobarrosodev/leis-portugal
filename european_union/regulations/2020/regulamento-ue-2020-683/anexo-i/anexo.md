@@ -34,11 +34,11 @@ NOTAS EXPLICATIVAS
 
 (^11^) O equipamento facultativo que afeta as dimensões do veículo deve ser especificado.
 
-(^12^) Em conformidade com as definições 25 (distância entre eixos) e 26 (espaçamento dos eixos) do Regulamento (UE) n.º 1230/2012, respetivamente. Nota: Para os reboques de eixo central, o eixo do acoplamento deve der considerado como o eixo mais à frente
+(^12^) Em conformidade com as definições constantes do anexo XIII, parte 2, secção A, pontos 1.24 (distância entre eixos) e 1.25 (espaçamento entre os eixos), do Regulamento de Execução (UE) 2021/535 da Comissão, de 31 de março de 2021, que estabelece as normas de execução do Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho no que se refere a procedimentos e especificações técnicas uniformes para a homologação de veículos e dos sistemas, componentes e unidades técnicas destinados a serem utilizados nesses veículos, no que se refere às suas características gerais de construção e segurança (JO L 117 de 6.4.2021, p. 1). Para os reboques de eixo central, o eixo do acoplamento deve der considerado como o eixo mais à frente.
 
 (^13^) O espaçamento total dos eixos é a soma de cada espaçamento dos eixos, do eixo mais à frente ao eixo mais à retaguarda.
 
-(^14^) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
+(^14^) Regulamento de Execução (UE) 2021/535 da Comissão, de 31 de março de 2021, que estabelece as normas de execução do Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho no que se refere a procedimentos e especificações técnicas uniformes para a homologação de veículos e dos sistemas, componentes e unidades técnicas destinados a serem utilizados nesses veículos, no que se refere às suas características gerais de construção e segurança (JO L 117 de 6.4.2021, p. 1).
 
 (^15^) Termo n.º 6.19.2.
 
@@ -46,13 +46,13 @@ NOTAS EXPLICATIVAS
 
 (^17^) Termo n.º 6.5.
 
-(^18^) Termo n.º 6.1 e quanto aos veículos que não pertençam à categoria M1: Anexo I, apêndice 1, do Regulamento (UE) n.º 1230/2012. No caso de reboques, os comprimentos devem ser especificados segundo o termo n.º 6.1.2 da Norma ISO 612:1978.
+(^18^) Termo n.º 6.1 e quanto aos veículos que não pertençam à categoria M1: Regulamento de Execução (UE) 2021/535, anexo XIII, parte 2, secção F. No caso de reboques, os comprimentos devem ser especificados segundo o termo n.º 6.1.2 da Norma ISO 612:1978.
 
 (^19^) Termo n.º 6.17.
 
-(^20^) Termo n.º 6.2 e quanto aos veículos que não pertençam à categoria M1: Anexo I, apêndice 1, do Regulamento (UE) n.º 1230/2012.
+(^20^) Termo n.º 6.2 e quanto aos veículos que não pertençam à categoria M1: Regulamento de Execução (UE) 2021/535, anexo XIII, parte 2, secção F.
 
-(^21^) Termo n.º 6.3 e quanto aos veículos que não pertençam à categoria M1: Anexo I, apêndice 1, do Regulamento (UE) n.º 1230/2012.
+(^21^) Termo n.º 6.3 e quanto aos veículos que não pertençam à categoria M1: Regulamento de Execução (UE) 2021/535, anexo XIII, parte 2, secção F.
 
 (^22^) No caso de um veículo incompleto.
 
@@ -70,9 +70,7 @@ NOTAS EXPLICATIVAS
 
 (^29^) Diretiva 96/53/CE do Conselho, de 25 de julho de 1996, que fixa as dimensões máximas autorizadas no tráfego nacional e internacional e os pesos máximos autorizados no tráfego internacional para certos veículos rodoviários em circulação na Comunidade (JO L 235 de 17.9.1996, p. 59).
 
-(^30^) Como definido no Regulamento (UE) n.º 1230/2012.
-
-(^31^) Regulamento (UE) n.º 1230/2012 da Comissão, de 12 de dezembro de 2012, que dá execução ao Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que respeita aos requisitos de homologação para massas e dimensões dos veículos a motor e seus reboques e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 353 de 21.12.2012, p. 31).
+(^30^) Conforme definido no anexo XIII, parte 2, secção A, ponto 1.3, do Regulamento de Execução (UE) 2021/535.
 
 (^32^) Para os reboques ou semirreboques e para os veículos ligados a um reboque ou semirreboque que exerçam uma carga vertical significativa sobre o dispositivo de engate ou o prato de engate, esta carga, dividida pelo valor normalizado da aceleração da gravidade, é incluída na massa máxima tecnicamente admissível.
 
@@ -120,8 +118,6 @@ NOTAS EXPLICATIVAS
 
 (^54^) Regulamento n.º 110 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de: I. Componentes específicos dos veículos a motor que utilizam gás natural comprimido (GNC) e/ou gás natural liquefeito (GNL) no seu sistema de propulsão; II. Veículos no que respeita à instalação dos componentes específicos de um tipo homologado para utilização de gás natural comprimido (GNC) e/ou gás natural liquefeito (GNL) no seu sistema de propulsão [2015/999] (JO L 166 de 30.6.2015, p. 1).
 
-(^55^) Regulamento (CE) n.º 79/2009 do Parlamento Europeu e do Conselho, de 14 de janeiro de 2009, relativo à homologação de veículos a motor movidos a hidrogénio e que altera a Diretiva 2007/46/CE (JO L 35 de 4.2.2009, p. 32).
-
 (^56^) Determina-se nos termos dos requisitos previstos no Regulamento n.º 101 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos de passageiros movidos exclusivamente por um motor de combustão interna, ou movidos por um grupo motopropulsor híbrido-elétrico no que diz respeito à medição das emissões de dióxido de carbono e do consumo de combustível e/ou à medição do consumo de energia elétrica e autonomia elétrica, e de veículos das categorias M1 e N1 movidos exclusivamente por um grupo motopropulsor elétrico no que diz respeito à medição do consumo de energia elétrica e da autonomia (JO L 138 de 26.5.2012, p. 1).
 
 (^57^) Exceto para motores ou veículos com duplo combustível.
@@ -168,8 +164,6 @@ NOTAS EXPLICATIVAS
 
 (^78^) Regulamento n.º 39 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que se refere ao aparelho indicador de velocidade, incluindo a sua instalação (JO L 302 de 28.11.2018, p. 106).
 
-(^79^) Regulamento (UE) n.º 65/2012 da Comissão, de 24 de janeiro de 2012, que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que se refere aos indicadores de mudança de velocidades e altera a Diretiva 2007/46/CE do Parlamento Europeu e do Conselho (JO L 28 de 31.1.2012, p. 24).
-
 (^80^) Para os pneus da categoria Z destinados a instalação em veículos cuja velocidade máxima ultrapassa os 300 km/hora, deve ser fornecida informação equivalente.
 
 (^81^) Regulamento n.º 21 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que respeita ao seu arranjo interior (JO L 188 de 16.7.2018, p. 32).
@@ -187,12 +181,6 @@ NOTAS EXPLICATIVAS
 (^87^) Regulamento n.º 14 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Disposições uniformes referentes à homologação de veículos no que se refere a fixações dos cintos de segurança e sistemas de fixação ISOFIX e pontos de fixação dos tirantes superiores ISOFIX e lugares sentados i-Size [2015/1406] (JO L 218 de 19.8.2015, p. 27).
 
 (^88^) Relativamente aos símbolos e marcas a usar, consultar o ponto 5.3.4 do Regulamento n.º 16 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de: I. Cintos de segurança, sistemas de retenção, sistemas de retenção para crianças e sistemas ISOFIX de retenção para crianças para ocupantes de veículos a motor; II. Veículos equipados com cintos de segurança, avisadores de cinto de segurança, sistemas de retenção, sistemas de retenção para crianças, sistemas ISOFIX de retenção para crianças e sistemas «i-Size» de retenção para crianças [2018/629] (JO L 109 de 27.4.2018, p. 1) No caso dos cintos do tipo «S», especificar a natureza do(s) tipo(s).
-
-(^89^) Regulamento (UE) n.º 1009/2010 da Comissão, de 9 de novembro de 2010, relativo às prescrições para homologação dos dispositivos de recobrimento das rodas de determinados veículos a motor e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 292 de 10.11.2010, p. 21).
-
-(^90^) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação do veículo de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
-
-(^91^) Regulamento (UE) n.º 109/2011 da Comissão, de 27 de janeiro de 2011, que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho no que diz respeito às prescrições para homologação de determinadas categorias de veículos a motor e seus reboques no que se refere aos sistemas antiprojeção (JO L 34 de 9.2.2011, p. 2).
 
 (^92^) Regulamento n.º 48 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos no que diz respeito à instalação de dispositivos de iluminação e sinalização luminosa (JO L 14 de 16.1.2019, p. 42).
 
@@ -252,11 +240,11 @@ NOTAS EXPLICATIVAS
 
 (^121^) Só se aplica se o veículo for homologado em conformidade com o Regulamento (CE) n.º 595/2009 e tiver sido elaborado um ficheiro de informações do cliente em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento (UE) 2017/2400.
 
-(^122^) Regulamento (UE) n.º 1008/2010 da Comissão, de 9 de novembro de 2010, relativo aos requisitos de homologação dos dispositivos limpa-para-brisas e lava-para-brisas de determinados veículos a motor e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 292 de 10.11.2010, p. 2).
+(^122^) Regulamento de Execução (UE) 2021/646 da Comissão, de 19 de abril de 2021, que estabelece regras de aplicação do Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho no que se refere a procedimentos e especificações técnicas uniformes para a homologação de veículos a motor no que diz respeito aos seus sistemas de emergência de manutenção na via de trânsito (ELKS) (JO L 133 de 20.4.2021, p. 31).
 
-(^123^) Regulamento (UE) n.º 19/2011 da Comissão, de 11 de janeiro de 2011, relativo às prescrições para homologação das chapas regulamentares do fabricante e do número de identificação do veículo de veículos a motor e seus reboques e que aplica o Regulamento (CE) n.º 661/2009 do Parlamento Europeu e do Conselho relativo às prescrições para homologação no que se refere à segurança geral dos veículos a motor, seus reboques e sistemas, componentes e unidades técnicas a eles destinados (JO L 8 de 12.1.2011, p. 1).
+(^123^) Regulamento Delegado (UE) 2021/1243 da Comissão, de 19 de abril de 2021, que complementa o Regulamento (UE) 2019/2144 do Parlamento Europeu e do Conselho estabelecendo regras pormenorizadas relativas à pré-instalação de dispositivos de bloqueio da ignição sensíveis ao álcool e alterando o anexo II do mesmo regulamento (JO L 272 de 30.7.2021, p. 11).
 
-(^124^) Regulamento (UE) n.º 249/2012 da Comissão, de 21 de março de 2012, que altera o Regulamento (UE) n.º 19/2011 no que diz respeito às prescrições para homologação da chapa regulamentar do fabricante dos veículos a motor e seus reboques (JO L 82 de 22.3.2012, p. 1).
+(^124^) Regulamento n.º 13 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação dos veículos das categorias M, N e O no que diz respeito à travagem [2016/194] (JO L 42 de 18.2.2016, p. 1).
 
 (^125^) Regulamento n.º 13-H da Comissão Económica das Nações Unidas para a Europa (UNECE) - Prescrições uniformes relativas à homologação dos automóveis de passageiros no que diz respeito ao sistema de travagem [2015/2364] (JO L 335 de 22.12.2015, p. 1).
 
@@ -326,7 +314,7 @@ NOTAS EXPLICATIVAS
 
 (^156^) Esta declaração não restringe o direito dos Estados-Membros de exigirem adaptações técnicas a fim de autorizar a matrícula de um veículo num Estado-Membro diferente daquele a que o veículo se destina quando a circulação se faz pelo lado oposto da estrada.
 
-(^157^) As entradas 4 e 4.1 devem ser preenchidas em conformidade com as definições 25 (distância entre eixos) e 26 (espaçamento dos eixos) do Regulamento (UE) n.º 1230/2012, respetivamente.
+(^157^) As entradas 4 e 4.1 devem ser preenchidas em conformidade com as definições estabelecidas nos pontos 1.24 (distância entre eixos) e 1.25 (espaçamento entre eixos), respetivamente, do Regulamento de Execução (UE) 2021/535, anexo XIII, parte 2, secção A.
 
 (^158^) As massas devem ser arredondadas para o algarismo inteiro mais próximo.
 
@@ -360,4 +348,6 @@ NOTAS EXPLICATIVAS
 
 (^173^) Regulamento n.º 105 da Comissão Económica das Nações Unidas para a Europa (UNECE) — Prescrições uniformes relativas à homologação de veículos destinados ao transporte de mercadorias perigosas no que diz respeito às suas características específicas de construção (JO L 230 de 31.8.2010, p. 253).
 
-(^174^) Sobre o termo «ponto de engate 0», ver o anexo I, parte A, ponto 3.1.2, do Regulamento (UE) n.o 19/2011.
+(^174^) Sobre o termo «ponto de engate 0», ver o anexo II, parte 2, secção A, ponto 1.3.1.2, do Regulamento de Execução (UE) 2021/535.
+
+(^181^) sistemas homologados em conformidade com os requisitos estabelecidos nos atos regulamentares enumerados no anexo II do Regulamento (UE) 2018/858. Os acrónimos correspondem aos sistemas referidos nos pontos 6.7, 7.4, 8.12, 10.1.1, 12.2.4, 12.6.5, 12.8, 12.11, 12.12, 12.13, 12.16, 12.17 e 17.
