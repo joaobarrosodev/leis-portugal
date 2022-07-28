@@ -38,6 +38,8 @@ n) Da alteração de responsabilidade da execução da despesa relativa a ajusta
 
 o) De ajustamentos orçamentais relativos a despesas afetas à gestão do espaço florestal e conservação da natureza.
 
+p) De ajustamentos orçamentais afetos a encargos decorrentes do conflito Rússia-Ucrânia e do choque geopolítico.
+
 3 - Nos casos de mobilidade ou afetação de trabalhadores entre serviços da administração direta, entre serviços da administração indireta ou entre serviços da administração direta e indireta da Região Autónoma da Madeira, com exceção do Instituto de Segurança Social da Madeira, IP-RAM, previstos na alínea a) do n.º 2 deste artigo, a alteração orçamental é assegurada através da transferência da verba referente ao encargo com a respetiva remuneração, do orçamento do serviço de origem para o orçamento do serviço de destino.
 
 4 - O Governo Regional, através do membro do Governo Regional responsável pela área das finanças em conjunto com o membro do Governo Regional responsável pelo orçamento objeto de alteração, fica ainda autorizado a:
@@ -45,3 +47,5 @@ o) De ajustamentos orçamentais relativos a despesas afetas à gestão do espaç
 a) Proceder à inscrição ou reforço de dotações orçamentais afetas a projetos decorrentes da intempérie de 20 de fevereiro de 2010, dos incêndios de agosto de 2016 e da COVID-19, de projetos financiados pelo fundo de coesão para as regiões ultraperiféricas a que se refere o artigo 49.º da Lei Orgânica n.º 2/2013, de 2 de setembro, alterada pela Lei n.º 82-B/2014, de 31 de dezembro, de projetos financiados pela Assistência à Recuperação para a Coesão e os Territórios da Europa (REACT-EU) e o Plano de Recuperação e Resiliência (PRR) e ao pagamento de dívidas vencidas de anos anteriores na sequência do aumento da previsão de receitas, decorrente da obtenção de fundos adicionais, de saldos não utilizados de anos anteriores e de saldos bancários não consignados a outras despesas, que não aquelas objeto de inscrição ou de reforço;
 
 b) Proceder à inscrição ou reforço de dotações orçamentais, na receita e na despesa, decorrentes de alterações à legislação em vigor, designadamente na lei do Orçamento do Estado, com impacto no Orçamento da Região Autónoma da Madeira e não contempladas no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 14/2022/M - Diário da República n.º 144/2022, Série I de 2022-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2022-186721644), em vigor a partir de 2022-07-28

@@ -50,6 +50,8 @@
 
 [Artigo 19.º — Derrama regional](artigo-0019.md)
 
+[Artigo 19.º-A — Taxa de IRC aplicável à Região Autónoma da Madeira no âmbito do n.º 5 do artigo 41.º-B do Estatuto dos Benefícios Fiscais](artigo-0019-a.md)
+
 [Artigo 20.º — Revisão do Código Fiscal de Investimento](artigo-0020.md)
 
 ### Capítulo VI — Execução orçamental
@@ -237,3 +239,5 @@
 [Artigo 100.º — Alteração e prorrogação de efeitos do Decreto Legislativo Regional n.º 30/2013/M, de 10 de dezembro](artigo-0100.md)
 
 [Artigo 101.º — Entrada em vigor](artigo-0101.md)
+
+[Assinatura](assinatura.md)
