@@ -148,7 +148,7 @@ Há lugar a uma redução de 10 % na comparticipação familiar mensal quando o 
 
 11.1.2 - O valor da comparticipação familiar mensal determina-se pela aplicação de uma percentagem ao rendimento per capita mensal do agregado familiar, definida pela instituição no respetivo regulamento interno, e quando o mesmo for omisso, aplicam-se supletivamente as seguintes percentagens:
 
-11.1.3 - Nas respostas sociais Creche e Creche Familiar o pagamento devido pelos agregados familiares que se enquadram nos 1.º e 2.º escalões de rendimentos da comparticipação familiar é suportado pelo Instituto da Segurança Social, I. P., nos termos definidos através de portaria específica.
+11.1.3 - Nas respostas sociais creche e creche familiar o pagamento devido pelos agregados familiares das crianças cujas famílias que se enquadram nos 1.º e 2.º escalões de rendimentos da comparticipação familiar, bem como de todas as crianças nascidas após 1 de setembro de 2021, inclusive, é suportado pelo Instituto da Segurança Social, I. P.
 
 (ver documento original)
 
@@ -179,6 +179,8 @@ Há lugar a uma redução de 10 % na comparticipação familiar mensal quando o 
 11.3.4 - Para efeitos da comparticipação familiar nas respostas sociais de natureza residencial/internamento considera-se, enquanto rendimento do agregado familiar e para determinação do respetivo montante, 80 % do montante da Prestação Social para a Inclusão (PSI) recebida pelo utente, salvo na situação de frequência de residência autónoma em que é considerado 50 % do montante da PSI recebida pelo utente.
 
 11.3.5 - Para efeitos da comparticipação familiar nas respostas sociais não enquadradas no número anterior considera-se, enquanto rendimento do agregado familiar e para determinação do respetivo montante, 50 % do montante da Prestação Social para a Inclusão recebida pelo utente.
+
+> Alterado pelo/a Artigo 13.º do/a [Portaria n.º 198/2022 - Diário da República n.º 144/2022, Série I de 2022-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2022-186721643), em vigor a partir de 2022-07-28, produz efeitos a partir de 2022-09-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 199/2021 - Diário da República n.º 184/2021, Série I de 2021-09-21](https://diariodarepublica.pt/dr/detalhe/portaria/199-2021-171672325), em vigor a partir de 2021-09-22, produz efeitos a partir de 2021-09-01
 
