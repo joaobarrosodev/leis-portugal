@@ -40,4 +40,6 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de cargos dirigentes a que se refere o artigo 7.º](anexo/anexo.md)

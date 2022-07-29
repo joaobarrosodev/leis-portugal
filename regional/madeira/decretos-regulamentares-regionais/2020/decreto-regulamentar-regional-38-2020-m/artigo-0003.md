@@ -26,26 +26,28 @@ k) Planear, coordenar e promover a execução da formação profissional destina
 
 l) Realizar o processo atinente à concessão do passaporte eletrónico português (PEP) comum, especial e temporário na Região;
 
-m) Promover a implementação de medidas que potenciem a modernização administrativa no âmbito da organização e gestão dos serviços da administração pública regional;
+m) Revogada;
 
-n) Contribuir para a definição das linhas estratégicas e das políticas gerais relacionadas com a administração eletrónica, a simplificação administrativa e a distribuição de serviços públicos, incluindo a interoperabilidade na Administração Pública;
+n) Revogada;
 
-o) Promover a modernização da prestação e distribuição de serviços públicos orientados para a satisfação das necessidades dos cidadãos e das empresas;
+o) Revogada;
 
-p) Dinamizar, através do Gabinete para a Modernização Administrativa, a execução e revisão do Programa de Modernização Administrativa (APR 2.0), aprovado pela Resolução n.º 328/2017, de 22 de maio;
+p) Revogada;
 
-q) Efetuar a coordenação geral e a definição das estratégias de evolução do portal SIMplifica, em matéria de conteúdos, gestão do catálogo de serviços eletrónicos nele disponibilizados e serviços de help-desk à sua utilização;
+q) Revogada;
 
-r) Efetuar, em articulação e com o suporte da Direção Regional de Informática, a gestão técnica do portal SIMplifica;
+r) Revogada;
 
-s) Propor a criação e dirigir equipas de projeto, de natureza transitória e interdepartamental, para concretização, desenvolvimento e avaliação de ações de modernização e da simplificação administrativa;
+s) Revogada;
 
 t) Organizar o registo das associações cuja constituição e estatutos sejam comunicados ao Governo Regional ao abrigo do n.º 2 do artigo 168.º do Código Civil;
 
 u) Assegurar a representação interna e estabelecer relações de cooperação no âmbito das suas atribuições com outras entidades;
 
-v) Emitir parecer prévio e acompanhar os projetos em matéria de investimento público (PIDDAR), no contexto da modernização e simplificação administrativa;
+v) Revogada;
 
 w) Promover e executar as atividades inerentes ao funcionamento do Jornal Oficial da Região Autónoma da Madeira (JORAM);
 
 x) Dinamizar e coordenar a implementação do Orçamento Participativo da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 15/2022/M - Diário da República n.º 145/2022, Série I de 2022-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2022-186771210), em vigor a partir de 2022-07-29
