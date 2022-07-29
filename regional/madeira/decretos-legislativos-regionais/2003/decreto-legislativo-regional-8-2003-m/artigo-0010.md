@@ -11,3 +11,5 @@ a) Assegurar a gestão e direcção dos recursos humanos que constituem a unidad
 b) Gerir o património e os recursos materiais, garantindo e acompanhando a execução de obras, a operacionalidade e manutenção dos equipamentos e a reposição dos materiais necessários ao normal funcionamento da actividade prosseguida na respectiva loja;
 
 c) Assegurar a supervisão dos procedimentos operacionais da loja.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 15/2022/M - Diário da República n.º 145/2022, Série I de 2022-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2022-186771210), em vigor a partir de 2022-07-29

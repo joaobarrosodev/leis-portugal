@@ -13,3 +13,5 @@ b) Os procedimentos de ingresso e acesso devem garantir o respeito pelos princí
 c) As remunerações serão fixadas em montantes idênticos aos que vigoram na Administração Pública, atento o respectivo enquadramento profissional.
 
 4 - O quadro de pessoal do GGLC será aprovado pelo Vice-Presidente do Governo Regional e pelo secretário regional com a tutela das finanças e constará do mapa anexo ao diploma referido no artigo 17.º
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 15/2022/M - Diário da República n.º 145/2022, Série I de 2022-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2022-186771210), em vigor a partir de 2022-07-29
