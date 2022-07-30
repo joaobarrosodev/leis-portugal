@@ -24,6 +24,8 @@
 
 [Artigo 8.º — Estradas regionais complementares](artigo-0008.md)
 
+[Artigo 8.º-A — Estradas regionais agrícolas](artigo-0008-a.md)
+
 #### Secção II — Rede municipal
 
 [Artigo 9.º — Categorias](artigo-0009.md)
@@ -33,6 +35,8 @@
 [Artigo 11.º — Estradas municipais secundárias](artigo-0011.md)
 
 [Artigo 12.º — Caminhos municipais](artigo-0012.md)
+
+[Artigo 12.º-A — Estradas municipais florestais](artigo-0012-a.md)
 
 #### Secção III — Rede florestal
 
@@ -99,3 +103,5 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
