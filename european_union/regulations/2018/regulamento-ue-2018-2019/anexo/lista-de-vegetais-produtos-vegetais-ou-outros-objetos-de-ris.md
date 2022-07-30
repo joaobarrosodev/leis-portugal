@@ -50,7 +50,7 @@ ex 06 02 *Ligustrum* L.
 
 ex 06 02 *Lonicera* L.
 
-ex 06 02 [**►M3**](http://publications.europa.eu/resource/celex/32020R1361) *Malus* Mill., com exceção de vegetais para plantação com um a dois anos, com a raiz nua, em dormência, enxertados, de *Malus domestica* originários da Sérvia**◄**
+ex 06 02 [**►M9**](http://publications.europa.eu/resource/celex/32022R1309) *Malus* Mill., com exceção de: — vegetais para plantação enxertados, com um a dois anos, com a raiz nua, em dormência, sem folhas, de *Malus domestica* originários da Sérvia; — porta-enxertos até três anos, com a raiz nua, em dormência, sem folhas, de *Malus domestica* originários da Ucrânia; e — vegetais para plantação enxertados, até três anos, com a raiz nua, em dormência, sem folhas, de *Malus domestica* originários da Ucrânia **◄**
 
 ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Nerium* L., com exceção de vegetais para plantação com um máximo de quatro anos de *Nerium oleander* L. originários da Turquia**◄**
 
