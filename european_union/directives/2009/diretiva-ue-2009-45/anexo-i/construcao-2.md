@@ -72,7 +72,7 @@
 
 1. Os navios devem conservar a bordo os desenhos de construção definitivos, bem como os planos das alterações estruturais posteriormente efetuadas. Remete-se para a circular MSC/Circ.1135 da IMO, «As-built construction drawings to be maintained on board the ship and ashore».
 
-2. A companhia, conforme definida no Regulamento (CE) n.º 336/2006 ([^8^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0022)), na versão em vigor, deve conservar em terra um duplicado dos referidos desenhos e planos.
+2. A companhia, conforme definida no Regulamento (CE) n.º 336/2006 ([^8^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0022)), na versão em vigor, deve conservar em terra um duplicado dos referidos desenhos e planos.
 
 1. Os navios devem ser providos de meios, equipamentos e acessórios capazes de operar com uma carga de serviço suficiente para permitir a condução segura das operações de reboque e amarração associadas ao serviço normal do navio.
 
@@ -96,7 +96,7 @@
 
 3a Relativamente aos navios não abrangidos pelo ponto anterior, devem ser tomadas medidas para reduzir a níveis aceitáveis o ruído produzido pelas máquinas nos espaços de máquinas e, tal como previsto no capítulo II-2, em espaços de carga ro-ro e espaços de categoria especial. Na impossibilidade de o reduzir suficientemente, a fonte de ruído excessivo deve ser convenientemente insonorizada ou isolada, ou deve ser previsto um refúgio insonorizado, se esse espaço tiver de ser assistido. Devem ser fornecidos protetores auriculares ao pessoal que tiver de entrar nesses espaços.
 
-Os navios devem aplicar as prescrições constantes das disposições adequadas do capítulo II-I, partes B a B-4, da Convenção SOLAS, conforme alteradas.
+Os navios devem aplicar as prescrições constantes das disposições adequadas do capítulo II-1, partes B a B-4, da SOLAS, na sua última redação, com exceção da regra 8-1.
 
 1. As máquinas, caldeiras e outros equipamentos sob pressão, bem como os sistemas de encanamentos e os acessórios correspondentes, devem ser instalados e protegidos de forma a reduzir ao mínimo qualquer perigo para a segurança das pessoas a bordo, tendo em conta as partes móveis, as superfícies quentes e outros riscos.
 
@@ -369,7 +369,7 @@ As fontes de energia elétrica de emergência, as bombas de incêndio de emergê
 
 .3 Seja garantida a segurança dos passageiros, dos tripulantes e do navio contra acidentes de origem elétrica.
 
-2. A Administração do Estado de bandeira deve tomar as medidas adequadas para garantir a implementação e aplicação uniformes das disposições da presente parte no que diz respeito às instalações elétricas ([^9^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0023)).
+2. A Administração do Estado de bandeira deve tomar as medidas adequadas para garantir a implementação e aplicação uniformes das disposições da presente parte no que diz respeito às instalações elétricas ([^9^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0023)).
 
 1. Nos navios das classes C e D em que a energia elétrica seja o único meio de assegurar o funcionamento dos serviços auxiliares indispensáveis à segurança do navio e nos navios da classe B em que a energia elétrica seja o único meio de assegurar o funcionamento dos serviços auxiliares indispensáveis à segurança e à propulsão do navio deve haver dois ou mais grupos geradores principais, com uma potência que permita assegurar o funcionamento dos referidos serviços mesmo com um dos grupos parado.
 

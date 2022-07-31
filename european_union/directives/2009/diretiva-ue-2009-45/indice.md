@@ -128,22 +128,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios (JO L 131 de 28.5.2009, p. 11).
+> ([^1^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativo às regras comuns para as organizações de vistoria e inspeção de navios (JO L 131 de 28.5.2009, p. 11).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2014/90/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativa aos equipamentos marítimos e que revoga a Diretiva 96/98/CE do Conselho (JO L 257 de 28.8.2014, p. 146).
+> ([^2^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2014/90/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativa aos equipamentos marítimos e que revoga a Diretiva 96/98/CE do Conselho (JO L 257 de 28.8.2014, p. 146).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2009/15/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa às regras comuns para as organizações de vistoria e inspeção de navios e para as atividades relevantes das administrações marítimas (JO L 131 de 28.5.2009, p. 47).
+> ([^3^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2009/15/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa às regras comuns para as organizações de vistoria e inspeção de navios e para as atividades relevantes das administrações marítimas (JO L 131 de 28.5.2009, p. 47).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Os algarismos árabes que se seguem à letra «C» nas notações das linhas de carga de compartimentação podem ser substituídos por algarismos romanos ou letras se a Administração do Estado de bandeira o considerar necessário para os distinguir das notações internacionais das linhas de carga de compartimentação.
+> ([^5^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Os algarismos árabes que se seguem à letra «C» nas notações das linhas de carga de compartimentação podem ser substituídos por algarismos romanos ou letras se a Administração do Estado de bandeira o considerar necessário para os distinguir das notações internacionais das linhas de carga de compartimentação.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Ver «Code on Noise Levels on Board Ships», adotado por meio da Resolução IMO A.468 (XII).
+> ([^6^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Ver «Code on Noise Levels on Board Ships», adotado por meio da Resolução IMO A.468 (XII).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Ver as recomendações publicadas pela Comissão Eletrotécnica Internacional, em particular a série 60092 — Instalações elétricas em navios.
+> ([^7^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Ver as recomendações publicadas pela Comissão Eletrotécnica Internacional, em particular a série 60092 — Instalações elétricas em navios.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 64 de 4.3.2006, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0022)) JO L 64 de 4.3.2006, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Ver as recomendações publicadas pela Comissão Eletrotécnica Internacional, em particular a série 60092 — Instalações elétricas em navios.
+> ([^9^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0023)) Ver as recomendações publicadas pela Comissão Eletrotécnica Internacional, em particular a série 60092 — Instalações elétricas em navios.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Esta circular deve também ser tida em conta nos espaços abertos de carga ro-ro, conforme adequado.
+> ([^10^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0024)) Esta circular deve também ser tida em conta nos espaços abertos de carga ro-ro, conforme adequado.

@@ -60,7 +60,7 @@ t) «Administração do Estado de bandeira», as autoridades competentes do Esta
 
 u) «Estado do porto», um Estado-Membro de ou para cujo porto ou portos um navio ou uma embarcação que arvora bandeira de outro Estado-Membro efetuam viagens domésticas;
 
-v) «Organização reconhecida», uma organização reconhecida nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0001));
+v) «Organização reconhecida», uma organização reconhecida nos termos do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 w) «Uma milha», 1 852 metros;
 

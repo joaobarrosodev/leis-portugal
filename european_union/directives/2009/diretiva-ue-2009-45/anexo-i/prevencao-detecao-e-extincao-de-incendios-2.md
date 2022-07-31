@@ -1744,7 +1744,7 @@ Sem prejuízo do disposto na regra II-2/C/9, ponto 2.2, nos navios que transport
 
 6.1.4. Dadas as graves perdas de estabilidade que podem resultar da acumulação de grandes quantidades de água no pavimento, ou pavimentos, em consequência do funcionamento da instalação fixa de água pulverizada sob pressão, devem estar disponíveis:
 
-1.1. Nos espaços de categoria especial e espaços de carga ro-ro acima do pavimento das anteparas, os embornais devem ser montados de modo a garantir que a água em causa seja rapidamente descarregada diretamente borda fora, tendo em conta as diretrizes da circular MSC.1/Circ.1320 da IMO, intitulada «Drainage of fire-fighting water from enclosed vehicle and ro-ro spaces and special category spaces for passenger and cargo ships», na versão alterada ([^10^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0024)).
+1.1. Nos espaços de categoria especial e espaços de carga ro-ro acima do pavimento das anteparas, os embornais devem ser montados de modo a garantir que a água em causa seja rapidamente descarregada diretamente borda fora, tendo em conta as diretrizes da circular MSC.1/Circ.1320 da IMO, intitulada «Drainage of fire-fighting water from enclosed vehicle and ro-ro spaces and special category spaces for passenger and cargo ships», na versão alterada ([^10^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0024)).
 
 .1.2.1 As válvulas de descarga de embornais equipadas com meios diretos de obturação, manobráveis de um ponto acima do pavimento das anteparas em conformidade com as prescrições da Convenção Internacional das Linhas de Carga em vigor, devem manter-se abertas enquanto o navio se encontra no mar;
 

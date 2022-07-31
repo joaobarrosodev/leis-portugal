@@ -4,7 +4,7 @@
 
 Relativamente aos navios de passageiros novos e existentes das classes A, B, C e D:
 
-a) A construção e a manutenção do casco, as máquinas principais e auxiliares e as instalações elétricas e automáticas devem satisfazer as normas especificadas para classificação nas regras de uma organização reconhecida, ou regras equivalentes utilizadas por uma administração nos termos do artigo 11.º, n.º 2, da Diretiva 2009/15/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0003));
+a) A construção e a manutenção do casco, as máquinas principais e auxiliares e as instalações elétricas e automáticas devem satisfazer as normas especificadas para classificação nas regras de uma organização reconhecida, ou regras equivalentes utilizadas por uma administração nos termos do artigo 11.º, n.º 2, da Diretiva 2009/15/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0003));
 
 b) São aplicáveis as disposições do capítulo IV, incluindo as alterações de 1988 relativas ao GMDSS, e dos capítulos V e VI da Convenção SOLAS de 1974, na sua última redacção.
 

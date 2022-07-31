@@ -263,7 +263,7 @@ O fator de subdivisão deve ser: 1,0
 | Destinados a carga ou provisões | 60 |
 | Ocupados por alojamentos | 95 |
 | Ocupados por maquinaria | 85 |
-| Destinados a líquidos | 0 ou 95 [(^*1^)](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0005) |
+| Destinados a líquidos | 0 ou 95 [(^*1^)](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0005) |
 | (^*1^) O que resultar em prescrições mais rigorosas. |  |
 
 .4 Devem considerar-se as seguintes extensões de avaria:
@@ -942,7 +942,7 @@ Devem ser adotadas medidas para reduzir o ruído das máquinas nos espaços de m
 
 .3 Seja garantida a segurança dos passageiros, dos tripulantes e do navio contra acidentes de origem elétrica.
 
-.2 A Administração do Estado de bandeira deve tomar as medidas adequadas para garantir a implementação e aplicação uniformes das disposições da presente parte no que diz respeito às instalações elétricas ([^7^](http://publications.europa.eu/resource/cellar/9400f332-0fda-11ec-9151-01aa75ed71a1.0019.02/DOC_1#E0008)).
+.2 A Administração do Estado de bandeira deve tomar as medidas adequadas para garantir a implementação e aplicação uniformes das disposições da presente parte no que diz respeito às instalações elétricas ([^7^](http://publications.europa.eu/resource/cellar/0e75a8e3-1257-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0008)).
 
 .1 Nos navios novos das classes C e D em que a energia elétrica seja o único meio de assegurar o funcionamento dos serviços auxiliares indispensáveis à segurança do navio e nos navios novos e existentes da classe B em que a energia elétrica seja o único meio de assegurar o funcionamento dos serviços auxiliares indispensáveis à segurança e à propulsão do navio deve haver dois ou mais grupos geradores principais, com uma potência que permita assegurar o funcionamento dos referidos serviços mesmo com um dos grupos parado.
 
