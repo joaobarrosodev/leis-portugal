@@ -282,7 +282,7 @@ a) estabelecer procedimentos de manobra das aeronaves e designar as rotas a util
 
 b) assegurar o fornecimento de orientações adequadas e apropriadas durante as operações de reboque;
 
-c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0008));
+c) assegurar que as aeronaves rebocadas têm as luzes acesas durante as operações de reboque, em conformidade com as disposições da secção SERA.3215 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0008));
 
 d) estabelecer e aplicar procedimentos para assegurar uma comunicação e coordenação adequadas entre a organização que executa a operação de reboque, o órgão de serviços de gestão da placa de estacionamento e o órgão dos serviços de tráfego aéreo, conforme adequado à operação de reboque;
 
@@ -332,7 +332,17 @@ h) O operador de aeródromo pode emitir uma autorização a uma pessoa que não 
 
 2) 7 de janeiro de 2023 no que diz respeito a qualquer língua que não seja a língua inglesa.
 
-a) O operador do aeródromo deve garantir que o aeródromo dispõe de um sistema de controlo e guiamento de movimentos no solo.
+a) O operador do aeródromo deve garantir que o aeródromo dispõe de um sistema de controlo e orientação do movimento de superfície (SMGCS). O SMGCS deve:
+
+1. ter em conta as características de projeto e as condições operacionais e meteorológicas do aeródromo, bem como os princípios relativos aos fatores humanos;
+
+2. ser projetado para assistir na prevenção de:
+
+i) incursões involuntárias de aeronaves e veículos numa pista ativa; e
+
+ii) colisões entre aeronaves e entre aeronaves e veículos ou objetos em qualquer parte da área de movimento; e
+
+3. ser apoiado por meios e procedimentos adequados.
 
 b) Como parte do sistema de controlo e orientação do movimento de superfície, o operador de aeródromo deve, em coordenação com o prestador de serviços de tráfego aéreo, avaliar a necessidade de estabelecer rotas normalizadas para as aeronaves em rolagem no aeródromo. Sempre que há rotas normalizadas, o operador de aeródromo deve:
 
@@ -345,6 +355,8 @@ c) Sempre que a operação do sistema de controlo e orientação do movimento de
 1) os procedimentos operacionais pertinentes do transponder que devem ser cumpridos pelos operadores de aeronaves;
 
 2) a disponibilização de informações relevantes ao prestador de serviços de informação aeronáutica para publicação na AIP.
+
+d) O operador de aeródromo deve coordenar com o prestador de serviços de tráfego aéreo o desenvolvimento dos procedimentos SMGCS no aeródromo.
 
 a) Os veículos e o órgão dos serviços de tráfego aéreo devem comunicar em conformidade com os requisitos aplicáveis da secção 14 do anexo do Regulamento de Execução (UE) n.º 923/2012.
 
@@ -438,9 +450,21 @@ c) utilizar os reportes aéreos especiais para desencadear a reavaliação do RW
 
 O operador do aeródromo deve assegurar o estabelecimento e a aplicação de meios e procedimentos com vista a garantir a segurança operacional das operações noturnas do aeródromo.
 
-a) O operador do aeródromo deve assegurar o estabelecimento e a aplicação de meios e procedimentos com vista a garantir a segurança operacional das operações do aeródromo em condições de baixa visibilidade.
+a) O operador de aeródromo deve assegurar que o aeródromo dispõe de equipamento e instalações adequados e que são estabelecidos e aplicados procedimentos adequados de baixa visibilidade sempre que se destine a ser utilizado para qualquer das seguintes operações:
 
-b) Os procedimentos com baixa visibilidade exigem a aprovação prévia da autoridade competente.
+1. descolagens com baixa visibilidade;
+
+2. operações de aproximação e aterragem com condições de visibilidade inferiores a 550 m de alcance visual de pista (RVR) ou com uma altura de decisão (DH) inferior a 200 pés (60 m);
+
+3. operações com créditos operacionais em que o RVR efetivo é inferior a 550 m.
+
+b) O operador de aeródromo deve estabelecer e aplicar os procedimentos com baixa visibilidade em cooperação com o prestador de serviços de tráfego aéreo. Os procedimentos com baixa visibilidade devem incluir critérios para a sua preparação, início e cessação. Os critérios devem basear-se nos valores de RVR e de teto das nuvens.
+
+c) O operador de aeródromo deve informar o prestador de serviços de informação aeronáutica e o prestador de serviços de tráfego aéreo, consoante o caso, de qualquer alteração do estatuto do equipamento e das instalações do aeródromo que tenha impacto nas operações de baixa visibilidade.
+
+d) O operador de aeródromo deve fornecer informações sobre os procedimentos com baixa visibilidade ao prestador de serviços de informação aeronáutica, para publicação nas AIP.
+
+e) Estes procedimentos ou alterações aos mesmos requerem a aprovação prévia da autoridade competente.
 
 O operador do aeródromo deve assegurar o estabelecimento e a aplicação de meios e procedimentos com vista a garantir a segurança operacional das operações do aeródromo em condições meteorológicas adversas.
 

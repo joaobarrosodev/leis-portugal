@@ -82,7 +82,7 @@ b) O operador do aeródromo deve assegurar que sejam tidos em conta, pelo menos,
 
 6) dependências da posição de estacionamento da aeronave;
 
-O operador do aeródromo deve assegurar que a prestação de serviços de orientação de aeronaves por sinaleiro se processa utilizando os sinais de orientação por sinaleiro de aeronaves em conformidade com o apêndice 1 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0009)).
+O operador do aeródromo deve assegurar que a prestação de serviços de orientação de aeronaves por sinaleiro se processa utilizando os sinais de orientação por sinaleiro de aeronaves em conformidade com o apêndice 1 do anexo do Regulamento de Execução (UE) n.º 923/2012 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0009)).
 
 O operador do aeródromo deve estabelecer e aplicar procedimentos para garantir que:
 
@@ -212,7 +212,7 @@ a) O operador do aeródromo deve estabelecer e assegurar a execução de um prog
 
 1) serviços de orientação por sinaleiro;
 
-2) orientações»FOLLOW-ME”.
+2) orientações«FOLLOW-ME».
 
 b) O programa de formação deve ser implementado em conformidade com a secção ADR.OR.D.017 do anexo III.
 

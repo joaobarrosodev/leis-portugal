@@ -54,7 +54,7 @@ a) utilizar técnicas de deteção de erros nos dados digitais durante a transmi
 
 b) assegurar que a transferência de dados aeronáuticos obedece a um processo de autenticação adequado, de molde a que os destinatários possam confirmar que as informações ou os dados foram transmitidos por uma fonte autorizada.
 
-Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os dados aeronáuticos referidos no apêndice 1 do anexo III (Parte ATM/ANS.ºR) do Regulamento de Execução (UE) 2017/373 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0007)) cumprem as especificações do catálogo de dados.
+Ao originar, processar ou transmitir dados ao prestador de AIS, o operador do aeródromo deve assegurar que os dados aeronáuticos referidos no apêndice 1 do anexo III (Parte ATM/ANS.ºR) do Regulamento de Execução (UE) 2017/373 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0007)) cumprem as especificações do catálogo de dados.
 
 Ao originar, processar ou transmitir dados ao prestador do serviços de informação aeronáutica (AIS), o operador do aeródromo deve assegurar que são utilizadas técnicas de validação e verificação de modo a que os dados aeronáuticos satisfaçam os requisitos de qualidade de dados (RQD) relevantes. Além disso:
 
@@ -241,3 +241,39 @@ c) A notificação da condição da superfície da pista deve continuar a reflet
 d) Não são notificadas as medições de atrito.
 
 e) Sempre que uma pista pavimentada ou parte dela estiver escorregadia, o operador de aeródromo deve disponibilizar essas informações aos utilizadores do aeródromo pertinentes. Tal deve ser feito ao dar-se origem a um NOTAM com a descrição da localização da parte afetada.
+
+O operador do aeródromo deve comunicar aos serviços de informação aeronáutica as informações sobre as partes do sistema de iluminação do aeródromo em que as unidades luminosas são constituídas por luzes de díodos emissores de luz (LED).
+
+O operador do aeródromo, quer diretamente quer através de acordos com terceiros, deve assegurar que as cartas relevantes para o aeródromo são publicadas na AIP pelo prestador de serviços de informação aeronáutica.
+
+a) O operador do aeródromo deve assegurar, diretamente ou através de acordos com terceiros, que são fornecidas aos serviços de informação aeronáutica informações sobre as ajudas à radionavegação e à aterragem associadas à aproximação por instrumentos e aos procedimentos de área terminal no aeródromo.
+
+b) As informações referidas na alínea a) devem incluir os seguintes elementos:
+
+1. Tipos de ajudas;
+
+2. Variação magnética até ao grau mais próximo, consoante for adequado;
+
+3. Tipo de operação apoiada para ILS/MLS/GLS, GNSS básico e SBAS;
+
+4. Classificação para ILS;
+
+5. Classificação da instalação e designação(ões) de instalações de aproximação para GBAS;
+
+6. No caso do VOR/ILS/MLS, também a declinação da estação ao grau mais próximo utilizado para o alinhamento técnico da ajuda;
+
+7. Identificação, se requerida;
+
+8. Frequências, número de canais, prestador do serviço e identificador do canal de referência (RPI), conforme adequado;
+
+9. Período de funcionamento, se aplicável;
+
+10. Coordenadas geográficas em graus, minutos, segundos e décimas de segundo da posição da antena transmissora, conforme adequado;
+
+11. Elevação da antena transmissora DME arredondada aos 30 metros (100 pés) mais próximos e do equipamento de medição de distância de precisão (DME/P) aos 3 metros (10 pés) mais próximos, elevação do ponto de referência GBAS arredondada ao metro ou pé mais próximo e altura elipsoidal do ponto arredondada ao metro ou pé mais próximo; para o SBAS, a altura elipsoidal do ponto da soleira de aterragem (LTP) ou do ponto da soleira fictícia (FTP) arredondada ao metro ou pé mais próximo;
+
+12. Raio de volume do serviço do ponto de referência GBAS arredondado ao quilómetro ou à milha marítima mais próxima; e
+
+13. Observações.
+
+O operador do aeródromo deve assegurar, diretamente ou através de acordos com terceiros, que são fornecidas aos serviços de informação aeronáutica informações sobre a penetração da superfície do segmento visual, incluindo os mínimos de procedimento e os procedimentos afetados.

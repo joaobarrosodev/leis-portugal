@@ -60,6 +60,8 @@ Para efeitos do presente regulamento, entende-se por:
 
 16) «Mercadorias perigosas», os artigos ou substâncias suscetíveis de constituírem um risco para a saúde, a segurança, os bens ou o ambiente, enumerados na lista de mercadorias perigosas constante das instruções técnicas ou classificados em conformidade com as referidas instruções;
 
+16-A) «Altitude de decisão» («DA») ou «altura de decisão» («DH»), uma altitude ou altura especificada numa operação de aproximação por instrumentos 3D à qual deve ser iniciado um procedimento de aproximação falhada se a referência visual necessária para continuar a aproximação não tiver sido estabelecida;
+
 17) «Qualidade dos dados», grau ou nível de confiança de que os dados apresentados cumprem as exigências do seu utilizador em termos de exatidão, resolução e integridade;
 
 17-A) «Conjunto de dados», uma recolha identificável de dados;
@@ -92,7 +94,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 3. «Pista de aproximação de precisão, categoria II»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT II;
 
-4. «Pista de aproximação de precisão, categoria III»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT IIIA, IIIB ou IIIC para a superfície e ao longo da pista;
+4. «Pista de aproximação de precisão, categoria III»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT III;
 
 23) «Integridade», grau de segurança operacional de que um dado aeronáutico ou o seu valor não foram perdidos nem alterados desde a originação do dado ou a sua alteração autorizada;
 
@@ -102,11 +104,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 24-B) «Indicadores de localização», a última edição efetiva dos «indicadores de localização» (Doc. 7910), aprovada e publicada pela Organização da Aviação Civil Internacional;
 
-25) «Procedimentos com baixa visibilidade», os procedimentos aplicados num aeródromo a fim de garantir a operação segura durante aproximações de Categoria I abaixo da norma, de Categoria II distintas da norma e de Categoria II e III, e descolagens com baixa visibilidade;
+24-C) «Operações de baixa visibilidade (LVO)», operações de aproximação ou descolagem numa pista com um alcance visual de pista inferior a 550 m ou uma altura de decisão inferior a 60 m (200 pés);
 
-26) «Descolagem com baixa visibilidade» (LVTO), uma descolagem com um alcance visual de pista (RVR) inferior a 400 m, mas não inferior a 75 m;
+25) «Procedimentos com baixa visibilidade», os procedimentos aplicados num aeródromo para garantir a segurança durante as operações de baixa visibilidade;
 
-27) «Operação de Categoria I abaixo da norma», uma operação de aproximação e aterragem por instrumentos de Categoria I, que utiliza uma altura de decisão (DH) de Categoria I, com um alcance visual de pista (RVR) inferior ao normalmente associado à altura de decisão (DH) aplicável, mas não inferior a 400 m;
+26) «Descolagem com baixa visibilidade (LVTO)», uma descolagem com um alcance visual de pista inferior a 550 m;
 
 28) «Área de manobra», parte de um aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, excluindo as placas de estacionamento;
 
@@ -126,11 +128,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 34-B) «Código NOTAM», o código constante da última edição efetiva dos «Procedimentos para serviços de navegação aérea — abreviaturas e códigos da OACI» (PANS-ABC - Doc 8400), aprovado e publicado pela Organização da Aviação Civil Internacional;
 
-35) «Operação de Categoria II distinta da norma», uma operação de aproximação e aterragem de precisão por instrumentos com ILS ou MLS até uma pista em que uma parte ou a totalidade dos elementos do sistema de iluminação para aproximações de precisão da Categoria II não está disponível, e com:
+34-C) «Operação com créditos operacionais», uma operação que utiliza uma aeronave ou equipamento de terra específicos, ou uma combinação de aeronaves e equipamento de terra que permite um dos seguintes elementos:
 
-— uma altura de decisão (DH) inferior a 60 m (200 pés), mas não inferior a 30 m (100 pés); e
+a) A aplicação de mínimos de operação de aeródromo inferiores aos normais para uma determinada classificação de operação;
 
-— um alcance visual de pista (RVR) igual ou superior a 350 m;
+b) Os requisitos de visibilidade podem ser satisfeitos ou reduzidos;
+
+c) São necessárias menos instalações no solo;
 
 36) «Ciclo de planeamento da supervisão», um período de tempo em que a continuidade do cumprimento é verificada;
 
@@ -138,25 +142,25 @@ Para efeitos do presente regulamento, entende-se por:
 
 38) «Pista», área retangular definida num aeródromo terrestre, preparada para a aterragem e a descolagem de aeronaves;
 
-38-A) “Matriz de avaliação do estado da pista (RCAM)”, uma matriz que permite a avaliação do código de condição da pista (RWYCC) recorrendo a procedimentos associados, a partir de um conjunto de condições da superfície da pista observadas e um relatório-piloto da ação de travagem;
+38-A) «Matriz de avaliação do estado da pista (RCAM)», uma matriz que permite a avaliação do código de condição da pista (RWYCC) recorrendo a procedimentos associados, a partir de um conjunto de condições da superfície da pista observadas e um relatório-piloto da ação de travagem;
 
-38-B) “Código de Condição da Pista (RWYCC)”, um número a utilizar no relatório sobre o estado da pista (RCR), que descreve o efeito das condições da superfície da pista sobre o desempenho do avião em termos de desaceleração e controlo lateral;
+38-B) «Código de Condição da Pista (RWYCC)», um número a utilizar no relatório sobre o estado da pista (RCR), que descreve o efeito das condições da superfície da pista sobre o desempenho do avião em termos de desaceleração e controlo lateral;
 
-38-C) “Relatório sobre o estado da pista (RCR)”, um relatório exaustivo normalizado sobre as condições da superfície da pista e os seus efeitos sobre o desempenho à aterragem e à descolagem do avião, descritos por meio do códigos relativos às condições da pista;
+38-C) «Relatório sobre o estado da pista (RCR)», um relatório exaustivo normalizado sobre as condições da superfície da pista e os seus efeitos sobre o desempenho à aterragem e à descolagem do avião, descritos por meio do códigos relativos às condições da pista;
 
-38-D) “Área de segurança no fim da pista (RESA)”, uma área simétrica em relação à linha central da pista e adjacente ao fim da faixa, destinada principalmente a reduzir o risco de danos para um avião em caso de aterragens antes da pista ou de transposição da mesma;
+38-D) «Área de segurança no fim da pista (RESA)», uma área simétrica em relação à linha central da pista e adjacente ao fim da faixa, destinada principalmente a reduzir o risco de danos para um avião em caso de aterragens antes da pista ou de transposição da mesma;
 
-38-E) “Posição de espera na pista”, posição designada destinada a proteger uma pista, uma superfície limitadora de obstáculos ou uma área sensível/crítica de um sistema de aterragem por instrumentos (ILS) ou de um sistema de aterragem por microondas (MLS), na qual as aeronaves em rolagem e os veículos têm de parar e esperar, salvo indicação em contrário da torre de controlo do aeródromo;
+38-E) «Posição de espera na pista», posição designada destinada a proteger uma pista, uma superfície limitadora de obstáculos ou uma área sensível/crítica de um sistema de aterragem por instrumentos (ILS) ou de um sistema de aterragem por microondas (MLS), na qual as aeronaves em rolagem e os veículos têm de parar e esperar, salvo indicação em contrário da torre de controlo do aeródromo;
 
-38-F) “Faixa de pista”, uma área definida que inclui a pista e a área de paragem, se existente, destinada a:
+38-F) «Faixa de pista», uma área definida que inclui a pista e a área de paragem, se existente, destinada a:
 
 a) reduzir o risco de danos causados à aeronave em caso de saída lateral da pista;
 
 b) proteger as aeronaves que sobrevoem a pista durante operações de descolagem e aterragem;
 
-38-G) “Condições da superfície da pista”, uma descrição do estado da superfície da pista utilizada no RCR que constitui a base para a determinação do RWYCC para efeitos de desempenho do avião;
+38-G) «Condições da superfície da pista», uma descrição do estado da superfície da pista utilizada no RCR que constitui a base para a determinação do RWYCC para efeitos de desempenho do avião;
 
-38-H) “Descritores das condições da superfície da pista”, uma das substâncias seguintes presentes na superfície da pista:
+38-H) «Descritores das condições da superfície da pista», uma das substâncias seguintes presentes na superfície da pista:
 
 a) neve compactada: neve que tenha sido compactada numa massa sólida de modo a que os pneus do avião, à pressão e à carga operacionais, deslizarão à superfície sem mais compactação ou remoção significativas da superfície;
 
@@ -174,29 +178,29 @@ g) gelo molhado: gelo com água por cima ou gelo a derreter;
 
 h) neve molhada: neve com água suficiente para fazer uma bola bem compactada e sólida, mas em que a água não escorra para fora;
 
-39) “Tipo de pista”, uma pista por instrumento ou uma pista não-instrumentos;
+39) «Tipo de pista», uma pista por instrumento ou uma pista não-instrumentos;
 
-40) “Alcance visual da pista” (RVR), a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
+40) «Alcance visual da pista» (RVR), a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
-41) “Sistema de gestão de segurança operacional”, uma abordagem sistemática da gestão da segurança operacional, incluindo as estruturas organizativas, as responsabilidades, as políticas e os procedimentos necessários;
+41) «Sistema de gestão de segurança operacional», uma abordagem sistemática da gestão da segurança operacional, incluindo as estruturas organizativas, as responsabilidades, as políticas e os procedimentos necessários;
 
-41-A) “Pista molhada escorregadia”, uma pista molhada cujas características de atrito da superfície numa parte significativa da pista tenham sido determinadas degradadas;
+41-A) «Pista molhada escorregadia», uma pista molhada cujas características de atrito da superfície numa parte significativa da pista tenham sido determinadas degradadas;
 
-41-B) “SNOWTAM”,
+41-B) «SNOWTAM»,
 
 a) com efeitos a partir de 7 de janeiro de 2021 até 12 de agosto de 2021, série especial de NOTAM a notificar a presença ou a cessação de condições perigosas devido a neve, gelo, neve fundida ou águas paradas associadas a neve, neve fundida e gelo na área de movimento, através de um formato específico;
 
 b) com efeitos a partir de 12 de agosto de 2021, uma série especial de NOTAM, num formato normalizado, que reportam um estado da superfície, notificando a presença ou a cessação de condições perigosas devido a neve, gelo, neve fundida, geada ou água associada com neve, neve fundida, gelo ou geada na área de movimento;
 
-41-C) “Pista de inverno especialmente preparada”, uma pista com uma superfície seca de neve ou gelo compactos, tratada com areia ou gravilha, ou tratada mecanicamente para melhorar o atrito da pista;
+41-C) «Pista de inverno especialmente preparada», uma pista com uma superfície seca de neve ou gelo compactos, tratada com areia ou gravilha, ou tratada mecanicamente para melhorar o atrito da pista;
 
-42) “Área de paragem”, uma área retangular definida no solo no final da pista disponível para a corrida de descolagem, preparada como uma área adequada na qual uma aeronave pode ser imobilizada em caso de falha na descolagem;
+42) «Área de paragem», uma área retangular definida no solo no final da pista disponível para a corrida de descolagem, preparada como uma área adequada na qual uma aeronave pode ser imobilizada em caso de falha na descolagem;
 
-43) “Distância disponível para descolagem” (TODA), o comprimento de pista disponível para a corrida de descolagem, acrescido do comprimento da área livre de obstáculos, se existente;
+43) «Distância disponível para descolagem» (TODA), o comprimento de pista disponível para a corrida de descolagem, acrescido do comprimento da área livre de obstáculos, se existente;
 
-44) “Distância disponível para a corrida de descolagem” (TORA), o comprimento de pista que é declarado disponível e adequado para a corrida no solo de um avião a descolar;
+44) «Distância disponível para a corrida de descolagem» (TORA), o comprimento de pista que é declarado disponível e adequado para a corrida no solo de um avião a descolar;
 
-45) “Caminho de circulação”, a via definida num aeródromo terrestre destinada à circulação de aeronaves e que visa estabelecer a ligação entre uma parte do aeródromo e outra, incluindo:
+45) «Caminho de circulação», a via definida num aeródromo terrestre destinada à circulação de aeronaves e que visa estabelecer a ligação entre uma parte do aeródromo e outra, incluindo:
 
 — caminho de circulação até à posição de estacionamento da aeronave;
 
@@ -204,9 +208,9 @@ b) com efeitos a partir de 12 de agosto de 2021, uma série especial de NOTAM, n
 
 — caminho de circulação de saída rápida;
 
-46) “Instruções Técnicas” (TI), a última edição efetiva das “Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea” (Doc. 9284-AN/905), incluindo o suplemento e qualquer adenda, aprovadas e publicadas pela Organização da Aviação Civil Internacional;
+46) «Instruções Técnicas» (TI), a última edição efetiva das «Instruções Técnicas para o Transporte Seguro de Mercadorias Perigosas por Via Aérea» (Doc. 9284-AN/905), incluindo o suplemento e qualquer adenda, aprovadas e publicadas pela Organização da Aviação Civil Internacional;
 
-47) “Termos do certificado”,
+47) «Termos do certificado»,
 
 — indicadores de localização da OACI,
 
@@ -228,20 +232,16 @@ b) com efeitos a partir de 12 de agosto de 2021, uma série especial de NOTAM, n
 
 — nível de proteção para salvamento e combate a incêndios;
 
-47-A) “Operação de aproximação por instrumentos de tipo A”, uma operação de aproximação por instrumentos com uma altura mínima de descida ou altura de decisão igual ou superior a 75 m (250 pés);
+47-A) «Operação de aproximação por instrumentos de tipo A», uma operação de aproximação por instrumentos com uma altura mínima de descida ou altura de decisão igual ou superior a 75 m (250 pés);
 
-47-B) “Operação de aproximação por instrumentos de tipo B”, uma operação de aproximação por instrumentos com uma altura de decisão inferior a 75 m (250 pés). As operações de aproximação por instrumentos de tipo B são classificadas do seguinte modo:
+47-B) «Operação de aproximação por instrumentos de tipo B», uma operação de aproximação por instrumentos com uma altura de decisão inferior a 75 m (250 pés), categorizada da seguinte maneira:
 
 1. Categoria I (CAT I): Uma altura de decisão não inferior a 60 m (200 pés) e com uma visibilidade não inferior a 800 m ou um alcance visual de pista não inferior a 550 m;
 
 2. Categoria II (CAT II): Uma altura de decisão inferior a 60 m (200 pés) mas não inferior a 30 m (100 pés) e um alcance visual de pista não inferior a 300 m;
 
-3. Categoria IIIA (CAT IIIA): Uma altura de decisão inferior a 30 m (100 pés), ou sem altura de decisão e com um alcance visual de pista não inferior a 175 m;
+3. Categoria III (CAT III): Uma altura de decisão inferior a 30 m (100 pés), ou sem altura de decisão e com um alcance visual de pista inferior a 300 m, ou sem limitações de alcance visual de pista;
 
-4. Categoria IIIB (CAT IIIB): Uma altura de decisão inferior a 15 m (50 pés), ou sem altura de decisão e com um alcance visual de pista inferior a 175 m mas não inferior a 50 m;
+48) «Ajudas visuais», os indicadores e dispositivos de sinalização, marcações, luzes, painéis e marcadores ou combinações dos mesmos;
 
-5. Categoria IIIC (CAT IIIC): Sem altura de decisão e sem limitações de alcance visual da pista;
-
-48) “Ajudas visuais”, os indicadores e dispositivos de sinalização, marcações, luzes, painéis e marcadores ou combinações dos mesmos;
-
-49) “Pista molhada”, uma pista cuja superfície está coberta de humidade visível ou água até 3 mm inclusive na zona que se destina a ser utilizada.
+49) «Pista molhada», uma pista cuja superfície está coberta de humidade visível ou água até 3 mm inclusive na zona que se destina a ser utilizada.

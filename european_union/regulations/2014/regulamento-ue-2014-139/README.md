@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-01-27 | REGULAMENTO DE EXECUÇÃO (UE) 2020/469 |
 | 2022-03-20 | REGULAMENTO DELEGADO (UE) 2020/1234 |
 | 2022-05-24 | M6 |
+| 2022-08-01 | REGULAMENTO DELEGADO (UE) 2022/208 |

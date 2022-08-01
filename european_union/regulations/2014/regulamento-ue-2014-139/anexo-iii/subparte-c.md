@@ -26,6 +26,8 @@ c) O operador do aeródromo deve estabelecer uma coordenação com a autoridade 
 
 d) Se existir uma condição de insegurança no aeródromo, o operador do aeródromo deve adotar imediatamente todas as medidas necessárias para garantir que as partes do aeródromo suscetíveis de pôr em perigo a segurança operacional não são utilizadas pelas aeronaves.
 
+e) A fim de assegurar a operação segura das aeronaves no aeródromo, o operador de aeródromo deve fornecer e manter, diretamente ou através de acordos com terceiros, ajudas visuais e não visuais, equipamento meteorológico e qualquer outro equipamento proporcional ao tipo de operações realizadas no aeródromo.
+
 Para efeitos de verificação do cumprimento dos requisitos pertinentes do Regulamento (UE) 2018/1139 e dos atos delegados e de execução com base nele adotados, o operador do aeródromo deve permitir que qualquer pessoa autorizada pela autoridade competente:
 
 a) aceda às suas instalações, documentos, registos, dados, procedimentos ou qualquer outro material relevante para as suas atividades sujeitas a certificação ou declaração, contratadas ou não; e
@@ -42,11 +44,11 @@ c) demonstrar que tomou todas as medidas corretivas prescritas pela autoridade c
 
 Um operador de aeródromo deve aplicar todas as medidas de segurança, incluindo diretivas de segurança operacional, adotadas pela autoridade competente, em conformidade com a secção ADR.AR.A.030, alínea c), e a secção ADR.AR.A.040 do anexo II.
 
-a) O operador de aeródromo comunica à autoridade competente e a qualquer outra organização que o Estado do aeródromo considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0004)) e no Regulamento (UE) n.º 376/2014.
+a) O operador de aeródromo comunica à autoridade competente e a qualquer outra organização que o Estado do aeródromo considere dever ser informada, todos os acidentes, incidentes graves e ocorrências, conforme definidos no Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0004)) e no Regulamento (UE) n.º 376/2014.
 
 b) Sem prejuízo do disposto na alínea a), o operador comunicará à autoridade competente e à organização responsável pela conceção do equipamento do aeródromo qualquer avaria, defeito técnico, desrespeito das limitações técnicas, ocorrência ou outras circunstâncias irregulares que tenham ou possam ter colocado em risco a segurança operacional e que não tenham resultado num acidente ou incidente grave.
 
-c) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010, na Diretiva 2003/42/CE, no Regulamento (CE) n.º 1321/2007 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0005)) e no Regulamento (CE) n.º 1330/2007 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/d42838bb-fc7d-11ec-b94a-01aa75ed71a1.0019.02/DOC_1#E0006)), as comunicações referidas nas alíneas a) e b) serão efetuadas conforme estabelecido pela autoridade competente e conterão todas as informações pertinentes sobre as anomalias que são do conhecimento do operador do aeródromo ou do prestador de serviços de gestão da placa de estacionamento.
+c) Sem prejuízo do disposto no Regulamento (UE) n.º 996/2010, na Diretiva 2003/42/CE, no Regulamento (CE) n.º 1321/2007 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0005)) e no Regulamento (CE) n.º 1330/2007 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/0e3486b1-126a-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0006)), as comunicações referidas nas alíneas a) e b) serão efetuadas conforme estabelecido pela autoridade competente e conterão todas as informações pertinentes sobre as anomalias que são do conhecimento do operador do aeródromo ou do prestador de serviços de gestão da placa de estacionamento.
 
 d) As comunicações devem ser efetuadas pelo operador do aeródromo no prazo máximo de 72 horas após a identificação da anomalia a que a comunicação se refere, salvo se for impedido por circunstâncias excecionais.
 
