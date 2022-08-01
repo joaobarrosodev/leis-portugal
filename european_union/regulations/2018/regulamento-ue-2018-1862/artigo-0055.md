@@ -62,6 +62,14 @@ a) Quando expirar a indicação, nos termos do artigo 53.º; ou
 
 b) Por decisão de supressão das indicações, tomada pela autoridade competente do Estado-Membro autor da indicação.
 
+4-A.
+
+As indicações de informação introduzidas nos termos do artigo 37.º-A são suprimidas:
+
+a) quando expirar a indicação, nos termos do artigo 53.º; ou
+
+b) por decisão de supressão das mesmas tomada pela autoridade competente do Estado-Membro autor da indicação, incluindo, se adequado, sob proposta da Europol.
+
 5.
 
 As indicações relativas a objetos para efeitos de apreensão ou de utilização como prova em processos penais, nos termos do artigo 38.º, são suprimidas:
@@ -82,4 +90,4 @@ b) Quando expirar a indicação, nos termos do artigo 53.º; ou
 
 c) Por decisão de supressão das indicações, tomada pela autoridade competente do Estado-Membro autor da indicação.
 
-7. Caso estejam ligadas a uma indicação relativa a uma pessoa, as indicações relativas a objetos introduzidas nos termos dos artigos 26.º, 32.º, 34.º e 36.º são suprimidas quando a indicação sobre essa pessoa for suprimida nos termos do presente artigo.
+7. Caso esteja ligada a uma indicação relativa a uma pessoa, uma indicação relativa a um objeto introduzida nos termos dos artigos 26.º, 32.º, 34.º, 36.º e 37.º-A é suprimida quando a indicação relativa à pessoa for suprimida em conformidade com o presente artigo.

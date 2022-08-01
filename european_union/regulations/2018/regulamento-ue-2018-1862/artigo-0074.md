@@ -10,6 +10,8 @@
 
 5. Estas informações incluem estatísticas separadas sobre o número de consultas efetuadas por ou em nome dos serviços dos Estados-Membros competentes para a emissão dos certificados de matrícula dos veículos e dos serviços dos Estados-Membros competentes para a emissão dos certificados de registo ou a gestão do tráfego de embarcações, incluindo motores de embarcações; aeronaves, incluindo motores de aeronaves; e armas de fogo. As estatísticas indicam também o número de respostas positivas obtidas por categoria de indicações.
 
+5-A. Os Estados-Membros, a Europol e a eu-LISA transmitem à Comissão as informações necessárias a fim de contribuir para a avaliação e o relatório referidos no artigo 68.º do Regulamento (UE) 2016/794.
+
 6. A eu-LISA transmite ao Parlamento Europeu, ao Conselho, aos Estados-Membros, à Comissão, à Europol, à Eurojust, à Agência Europeia da Guarda de Fronteiras e Costeira e à Autoridade Europeia para a Proteção de Dados os relatórios estatísticos que elaborar.
 
 A fim de controlar a aplicação dos atos jurídicos da União, inclusive para efeitos do Regulamento (UE) n.º 1053/2013, a Comissão pode solicitar à eu-LISA a transmissão de outros relatórios estatísticos específicos, de forma periódica ou pontual, sobre o desempenho do SIS, a utilização do SIS e o intercâmbio de informações suplementares.

@@ -2,7 +2,9 @@
 
 1. O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
 
-2. Até 28 de dezembro de 2021, a Comissão adota uma decisão que fixa a data de entrada em funcionamento do SIS nos termos do presente regulamento, após ter sido verificado que estão preenchidas as seguintes condições:
+2.
+
+Até 28 de dezembro de 2021, a Comissão adota uma decisão que fixa a data de entrada em funcionamento do SIS nos termos do presente regulamento, após ter sido verificado que estão preenchidas as seguintes condições:
 
 a) Os atos de execução necessários para a aplicação do presente regulamento foram adotados;
 
@@ -25,5 +27,17 @@ b) O artigo 77.º, pontos 7 e 8, é aplicável a partir de 28 de dezembro de 201
 c) O artigo 77.º, ponto 6, é aplicável a partir de 28 de dezembro de 2020.
 
 6. A decisão da Comissão a que se refere o n.º 2 é publicada no *Jornal Oficial da União Europeia*.
+
+7.
+
+A Comissão adota uma decisão que fixa a data a partir da qual os Estados-Membros podem começar a introduzir, atualizar e suprimir indicações de informação no SIS, em conformidade com o artigo 37.º-A do presente regulamento, após ter sido verificado que estão preenchidas as seguintes condições:
+
+a) os atos de execução adotados nos termos do presente regulamento foram alterados na medida do necessário para a aplicação do presente regulamento, conforme alterado pelo Regulamento (UE) 2022/1190 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e392bb56-335e-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0013));
+
+b) os Estados-Membros e a Europol notificaram a Comissão de que tomaram as disposições técnicas e processuais necessárias para efetuar o tratamento de dados do SIS e proceder ao intercâmbio de informações suplementares nos termos do presente regulamento, conforme alterado pelo Regulamento (UE) 2022/1190;
+
+c) a eu-LISA notificou a Comissão da conclusão com êxito de todas as atividades de teste relativas ao CS-SIS e à interação entre o CS-SIS e o N.SIS.
+
+A referida decisão da Comissão é publicada no *Jornal Oficial da União Europeia*.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável nos Estados-Membros em conformidade com os Tratados.

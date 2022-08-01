@@ -4,7 +4,7 @@
 
 2. Sempre que uma consulta efetuada por um membro nacional da Eurojust revele a existência de uma indicação no SIS, esse membro nacional informa o Estado-Membro autor da indicação. A Eurojust só comunica essas informações obtidas com essa consulta a países e organismos terceiros com o consentimento do Estado-Membro autor da indicação e no pleno respeito do direito da União em matéria de proteção de dados.
 
-3. O presente artigo não prejudica o disposto no Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c6f38875-f5fa-11eb-9037-01aa75ed71a1.0020.02/DOC_2#E0009)) e no Regulamento (UE) 2018/1725 no que diz respeito à proteção de dados e à responsabilidade pelo tratamento não autorizado ou incorreto desses dados pelos membros nacionais da Eurojust ou pelos seus assistentes, nem os poderes da Autoridade Europeia para a Proteção de Dados nos termos desses regulamentos.
+3. O presente artigo não prejudica o disposto no Regulamento (UE) 2018/1727 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e392bb56-335e-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0009)) e no Regulamento (UE) 2018/1725 no que diz respeito à proteção de dados e à responsabilidade pelo tratamento não autorizado ou incorreto desses dados pelos membros nacionais da Eurojust ou pelos seus assistentes, nem os poderes da Autoridade Europeia para a Proteção de Dados nos termos desses regulamentos.
 
 4. Para efeitos de verificação da licitude do tratamento de dados, de autocontrolo e de garantia da adequada integridade e segurança dos dados, a Eurojust conserva registos de cada acesso e consulta no SIS por membros nacionais da Eurojust ou seus assistentes nos termos do artigo 12.º.
 

@@ -8,7 +8,9 @@
 
 4. A utilização pela Europol das informações obtidas através de uma consulta no SIS ou do tratamento de informações suplementares está sujeita ao consentimento do Estado-Membro autor da indicação. Se este autorizar a utilização de tais informações, o seu tratamento pela Europol rege-se pelo disposto no Regulamento (UE) 2016/794. A Europol só comunica essas informações a países e organismos terceiros com o consentimento do Estado-Membro autor da indicação e no pleno respeito do direito da União em matéria de proteção de dados.
 
-5. A Europol:
+5.
+
+A Europol:
 
 a) Sem prejuízo dos n.^os^ 4 e 6, abstém-se de ligar partes do SIS a outro sistema de recolha e tratamento de dados gerido pela Europol, ou que funcione nas suas instalações, bem como de transferir para esse sistema os dados nelas contidos a que tenha acesso, e de descarregar ou copiar por outros meios qualquer parte do SIS;
 
@@ -26,6 +28,14 @@ f) Sem prejuízo do disposto no Regulamento (UE) 2016/794, permite que a Autorid
 
 7. Para efeitos de verificação da licitude do tratamento de dados, de autocontrolo e de garantia da adequada integridade e segurança dos dados, a Europol conserva registos de cada acesso e consulta no SIS nos termos do artigo 12.º. Esses registos e documentação não são considerados descarregamentos ou cópias ilícitos de parte do SIS.
 
-8. Os Estados-Membros informam a Europol através do intercâmbio de informações suplementares sobre toda e qualquer resposta positiva para indicações relacionadas com infrações terroristas. Os Estados-Membros podem excecionalmente não informar a Europol se tal puder comprometer investigações em curso ou a segurança de uma pessoa ou ser contrário aos interesses de segurança essenciais do Estado-Membro autor da indicação.
+8.
 
-9. O n.º 8 aplica-se a partir da data em que a Europol possa receber informações suplementares em conformidade com o n.º 1.
+Os Estados-Membros informam a Europol, através do intercâmbio de informações suplementares, sobre o seguinte:
+
+a) toda e qualquer resposta positiva para indicações de informação introduzidas no SIS ao abrigo do artigo 37.º-A;
+
+b) o facto de a pessoa visada na indicação de informação ter sido localizada no território do Estado-Membro autor da indicação, em conformidade com o artigo 37.º-B, n.º 3; e
+
+c) toda e qualquer resposta positiva para indicações relacionadas com infrações terroristas que não sejam introduzidas no SIS ao abrigo do artigo 37.º-A.
+
+Os Estados-Membros podem excecionalmente não informar a Europol sobre respostas positivas para as indicações previstas na alínea c) do presente número se tal puder comprometer investigações em curso ou a segurança de uma pessoa ou ser contrário aos interesses de segurança essenciais do Estado-Membro autor da indicação.

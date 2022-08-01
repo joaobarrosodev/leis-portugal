@@ -1,14 +1,18 @@
 ###### Artigo 20.º — Categorias de dados
 
-1. Sem prejuízo do disposto no artigo 8.º, n.º 1, ou das disposições do presente regulamento que preveem o armazenamento de dados suplementares, constam do SIS exclusivamente as categorias de dados transmitidas por cada um dos Estados-Membros e necessárias para os fins previstos nos artigos 26.º, 32.º, 34.º, 36.º, 38.º e 40.º.
+1. Sem prejuízo do disposto no artigo 8.º, n.º 1, ou das disposições do presente regulamento que preveem o armazenamento de dados suplementares, constam do SIS exclusivamente as categorias de dados transmitidas por cada Estado-Membro e necessárias para os fins previstos nos artigos 26.º, 32.º, 34.º, 36.º, 37.º-A, 38.º e 40.º.
 
-2. As categorias de dados são as seguintes:
+2.
+
+As categorias de dados são as seguintes:
 
 a) Informações sobre pessoas relativamente às quais tenha sido introduzida uma indicação;
 
-b) Informações sobre os objetos a que se referem os artigos 26.º, 32.º, 34.º, 36.º e 38.º.
+b) Informações sobre os objetos a que se referem os artigos 26.º, 32.º, 34.º, 36.º, 37.º-A e 38.º.
 
-3. Qualquer indicação no SIS que inclua informações sobre pessoas contém exclusivamente os seguintes dados:
+3.
+
+Qualquer indicação no SIS que inclua informações sobre pessoas contém exclusivamente os seguintes dados:
 
 a) Apelidos;
 

@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Disposições gerais sobre a aposição de referências
 
-1. Se um Estado-Membro considerar que dar execução a uma indicação introduzida nos termos do artigo 26.º, do artigo 32.º ou do artigo 36.º não é compatível com o seu direito nacional, as suas obrigações internacionais ou interesses nacionais essenciais, pode solicitar que seja aposta nessa indicação uma referência que assinale que as medidas a tomar com base na indicação não serão executadas no seu território. Essa referência é aposta pelo Gabinete SIRENE do Estado-Membro autor da indicação.
+1. Se um Estado-Membro considerar que dar execução a uma indicação introduzida nos termos do artigo 26.º, do artigo 32.º, do artigo 36.º ou do artigo 37.º-A não é compatível com o seu direito nacional, as suas obrigações internacionais ou os seus interesses nacionais essenciais, pode solicitar que seja aposta nessa indicação uma referência que assinale que as medidas a tomar com base na indicação não serão executadas no seu território. Essa referência é aposta pelo Gabinete SIRENE do Estado-Membro autor da indicação.
 
 2. Para permitir aos Estados-Membros solicitar a aposição de referências em indicações introduzida nos termos do artigo 26.º, todos os Estados-Membros são informados automaticamente, através do intercâmbio de informações suplementares, de qualquer nova indicação dessa categoria.
 

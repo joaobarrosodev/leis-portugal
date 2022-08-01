@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Tratamento dos dados do SIS
 
-1. Os Estados-Membros tratam apenas os dados referidos no artigo 20.º para os efeitos previstos para cada uma das categorias de indicações referidas nos artigos 26.º, 32.º, 34.º, 36.º, 38.º e 40.º.
+1. Os Estados-Membros tratam apenas os dados referidos no artigo 20.º para os efeitos previstos para cada uma das categorias de indicações referidas nos artigos 26.º, 32.º, 34.º, 36.º, 37.º-A, 38.º e 40.º.
 
 2. Os dados só são copiados para fins técnicos, se essa cópia for necessária para uma consulta direta pelas autoridades competentes referidas no artigo 44.º. O presente regulamento é aplicável às referidas cópias. Os Estados-Membros não podem copiar os dados das indicações nem dados suplementares introduzidos por outro Estado-Membro a partir do seu N.SIS ou do CS-SIS para outros ficheiros de dados nacionais.
 
@@ -10,7 +10,7 @@ Os Estados-Membros mantêm um inventário atualizado dessas cópias, disponibili
 
 4. O acesso aos dados no SIS pelas autoridades nacionais competentes a que se refere o artigo 44.º é autorizado apenas nos limites da respetiva competência, e apenas ao pessoal devidamente autorizado.
 
-5. No que respeita às indicações previstas nos artigos 26.º, 32.º, 34.º, 36.º, 38.º e 40.º do presente regulamento, o tratamento das informações no SIS para finalidades diferentes daquelas para as quais foram introduzidas no SIS tem de estar relacionado com um processo específico e ser justificado pela necessidade de prevenir uma ameaça grave e iminente para a ordem e a segurança públicas, por motivos graves de segurança nacional ou para evitar um crime grave. Para este efeito, é necessário obter a autorização prévia do Estado-Membro autor da indicação.
+5. No que respeita às indicações previstas nos artigos 26.º, 32.º, 34.º, 36.º, 37.º-A, 38.º e 40.º, o tratamento das informações no SIS para finalidades diferentes daquelas para as quais foram introduzidas no SIS tem de estar relacionado com um caso específico e ser justificado pela necessidade de prevenir uma ameaça grave e iminente para a ordem e a segurança públicas, por motivos graves de segurança nacional ou para evitar um crime grave. Para este efeito, é necessário obter a autorização prévia do Estado-Membro autor da indicação.
 
 6. A utilização de dados do SIS que não cumpra o disposto nos n.^os^ 1 a 5 do presente artigo é considerada abusiva por força do direito nacional de cada Estado-Membro e passível de sanções nos termos do artigo 73.º.
 
