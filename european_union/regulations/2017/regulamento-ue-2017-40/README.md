@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-01-10 | Regulamento Delegado (UE) 2017/40 da Comissão, de 3 de novembro de 2016 |
 | 2020-09-04 | REGULAMENTO DELEGADO (UE) 2020/1238 |
 | 2022-02-25 | REGULAMENTO DELEGADO (UE) 2022/245 |
+| 2022-08-01 | leis-portugal (ato por identificar) |

@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Condições gerais para a concessão da ajuda e a seleção dos requerentes da ajuda](artigo-0005.md)
 
-[Artigo 6.º — Condições de aprovação dos requerentes da ajuda](artigo-0006.md)
+[Artigo 6.º — Condições de aprovação dos requerentes de ajuda](artigo-0006.md)
 
 [Artigo 7.º — Suspensão e revogação da aprovação](artigo-0007.md)
 
@@ -46,4 +46,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/757d7d57-a4a5-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2017/39 da Comissão, de 3 de novembro de 2016, que estabelece as normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à ajuda da União ao fornecimento de fruta e produtos hortícolas, bananas e leite nos estabelecimentos de ensino (ver página 1 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/889ef90a-025c-11ed-acce-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento de Execução (UE) 2017/39 da Comissão, de 3 de novembro de 2016, que estabelece as normas de execução do Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho no que se refere à ajuda da União ao fornecimento de fruta e produtos hortícolas, bananas e leite nos estabelecimentos de ensino (ver página 1 do presente Jornal Oficial).
