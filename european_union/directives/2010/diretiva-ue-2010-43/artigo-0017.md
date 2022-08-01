@@ -1,6 +1,8 @@
 ###### Artigo 17.º — Critérios de identificação de conflitos de interesses
 
-1. Os Estados-Membros asseguram, para efeitos de identificação dos tipos de conflitos de interesses que surgem no decurso da prestação de serviços e actividades e cuja existência pode prejudicar os interesses de um OICVM, que as sociedades gestoras tomem em conta, com base em critérios mínimos, a questão de se saber se a sociedade gestora, uma pessoa relevante ou uma pessoa directa ou indirectamente ligada à sociedade gestora através de uma relação de controlo se encontra numa das seguintes situações, em resultado do fornecimento das actividades de gestão colectiva de carteiras ou por qualquer outro motivo:
+1.
+
+Os Estados-Membros asseguram, para efeitos de identificação dos tipos de conflitos de interesses que surgem no decurso da prestação de serviços e actividades e cuja existência pode prejudicar os interesses de um OICVM, que as sociedades gestoras tomem em conta, com base em critérios mínimos, a questão de se saber se a sociedade gestora, uma pessoa relevante ou uma pessoa directa ou indirectamente ligada à sociedade gestora através de uma relação de controlo se encontra numa das seguintes situações, em resultado do fornecimento das actividades de gestão colectiva de carteiras ou por qualquer outro motivo:
 
 a) A sociedade gestora ou essa pessoa é susceptível de obter um ganho financeiro, ou de evitar uma perda financeira, em detrimento do OICVM;
 
@@ -12,8 +14,12 @@ d) A sociedade gestora ou essa pessoa desenvolve as mesmas actividades para um O
 
 e) A sociedade gestora ou essa pessoa recebe ou receberá de uma pessoa distinta do OICVM um incentivo relativo às actividades de gestão colectiva de carteiras prestadas ao OICVM, sob forma de numerário, bens ou serviços, que não a comissão ou a remuneração normal desse serviço.
 
-2. Os Estados-Membros exigem que, na identificação dos tipos de conflitos de interesses, as sociedades gestoras considerem:
+2.
+
+Os Estados-Membros exigem que, na identificação dos tipos de conflitos de interesses, as sociedades gestoras considerem:
 
 a) Os interesses da sociedade gestora, incluindo os decorrentes de pertencer a um grupo ou da prestação de serviços e actividades, os interesses dos clientes e o dever da sociedade gestora em relação ao OICVM;
 
 b) Os interesses de dois ou mais OICVM geridos.
+
+3. Os Estados-Membros asseguram que, quando procedem à identificação dos tipos de conflitos de interesses cuja existência possa lesar os interesses de um OICVM, as sociedades gestoras incluem nos mesmos os tipos de conflitos de interesses que possam resultar da integração dos riscos de sustentabilidade nos seus processos, sistemas e controlos internos.

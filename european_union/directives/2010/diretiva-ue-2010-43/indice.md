@@ -26,6 +26,8 @@
 
 [Artigo 5.º — Recursos](artigo-0005.md)
 
+[Artigo 5.º-A — Obrigação de as sociedades de investimento integrarem os riscos de sustentabilidade na gestão dos OICVM](artigo-0005-a.md)
+
 ## SECÇÃO 2
 
 ### Procedimentos administrativos e contabilísticos
@@ -186,18 +188,4 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc1-L_2010176PT.01004201-E0001) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc2-L_2010176PT.01004201-E0002) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc3-L_2010176PT.01004201-E0003) [JO L 241 de 2.9.2006, p. 26](http://publications.europa.eu/resource/oj/JOL_2006_241_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc4-L_2010176PT.01004201-E0004) Ver página 1 do presente Jornal Oficial.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc5-L_2010176PT.01004201-E0005) [JO L 96 de 12.4.2003, p. 16](http://publications.europa.eu/resource/oj/JOL_2003_096_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc6-L_2010176PT.01004201-E0006) [JO L 177 de 4.7.2008, p. 6](http://publications.europa.eu/resource/oj/JOL_2008_177_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc7-L_2010176PT.01004201-E0007) [JO L 79 de 20.3.2007, p. 11](http://publications.europa.eu/resource/oj/JOL_2007_079_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/6798cf7f-22ce-432a-9206-779e3e934866.0018.02/DOC_1#ntc8-L_2010176PT.01004201-E0008) [JO L 25 de 29.1.2009, p. 18](http://publications.europa.eu/resource/oj/JOL_2009_025_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/f40877df-07a4-11ed-acce-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).

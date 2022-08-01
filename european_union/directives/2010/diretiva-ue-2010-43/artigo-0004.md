@@ -1,6 +1,8 @@
 ###### Artigo 4.º — Requisitos gerais em matéria de procedimentos e de organização
 
-1. Os Estados-Membros exigem às sociedades gestoras o cumprimento dos seguintes requisitos:
+1.
+
+Os Estados-Membros exigem às sociedades gestoras o cumprimento dos seguintes requisitos:
 
 a) Estabelecer, aplicar e manter procedimentos de tomada de decisão e uma estrutura organizativa que especifique de modo claro e documentado os canais de comunicação e que assegure a atribuição de funções e responsabilidades;
 
@@ -13,6 +15,8 @@ d) Estabelecer, aplicar e manter um sistema eficaz de transmissão da informaç�
 e) Manter registos adequados e metódicos das suas actividades e organização interna.
 
 Os Estados-Membros asseguram que as sociedades gestoras tenham em conta a natureza, a escala e a complexidade do seu negócio, bem como a natureza e a gama de serviços e actividades realizadas no decurso desse negócio.
+
+Os Estados-Membros asseguram que as sociedades gestoras tenham em conta os riscos de sustentabilidade quando cumprem os requisitos estabelecidos no primeiro parágrafo.
 
 2. Os Estados-Membros exigem que as sociedades gestoras estabeleçam, apliquem e mantenham sistemas e procedimentos adequados para salvaguardar a segurança, integridade e confidencialidade das informações, tendo em conta a natureza das informações em questão.
 

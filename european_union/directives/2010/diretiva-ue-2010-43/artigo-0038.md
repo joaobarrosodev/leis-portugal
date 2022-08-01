@@ -1,8 +1,10 @@
 ###### Artigo 38.º — Política de gestão de riscos
 
-1. Os Estados-Membros exigem que as sociedades gestoras estabeleçam, apliquem e mantenham uma política de gestão de riscos adequada e documentada, que identifique os riscos a que os OICVM que gerem estão ou poderão estar expostos.
+1.
 
-A política de gestão de riscos deve incluir os procedimentos necessários para permitir à sociedade gestora avaliar, para cada OICVM que gere, a exposição desse OICVM aos riscos de mercado, de liquidez e de contraparte, bem como a exposição a todos os outros riscos, designadamente os riscos operacionais, que possam ser significativos para cada um dos OICVM que gere.
+Os Estados-Membros exigem que as sociedades gestoras estabeleçam, apliquem e mantenham uma política de gestão de riscos adequada e documentada, que identifique os riscos a que os OICVM que gerem estão ou poderão estar expostos.
+
+A política de gestão de riscos deve incluir os procedimentos necessários para permitir à sociedade gestora avaliar, para cada OICVM que gere, a exposição desse OICVM aos riscos de mercado, de liquidez, de sustentabilidade e de contraparte, bem como a exposição a todos os outros riscos, designadamente os riscos operacionais, que possam ser significativos para cada um dos OICVM que gere.
 
 Os Estados-Membros exigem que as sociedades gestoras incluam na política de gestão de riscos referida no n.º 1 pelo menos os seguintes elementos:
 

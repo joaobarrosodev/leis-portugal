@@ -2,7 +2,9 @@
 
 1. Os Estados-Membros exigem que as sociedades gestoras assegurem, no quadro da atribuição de funções a nível interno, que os seus quadros superiores e, se adequado, a função de supervisão, sejam responsáveis por assegurar que a empresa respeita as suas obrigações nos termos da Directiva 2009/65/CE.
 
-2. A sociedade gestora deve assegurar que os seus quadros superiores:
+2.
+
+A sociedade gestora deve assegurar que os seus quadros superiores:
 
 a) São responsáveis pela execução da política geral de investimento de cada OICVM que gere, tal como descrito, quando relevante, no prospecto, no regulamento de gestão do fundo ou nos documentos constitutivos da sociedade de investimento;
 
@@ -14,9 +16,13 @@ d) Asseguram e verificam regularmente que a política geral de investimento, as 
 
 e) Aprovam e revêem regularmente a adequação dos processos internos de tomada de decisões de investimento de cada OICVM gerido, de forma a garantir que tais decisões são consonantes com as estratégias de investimento aprovadas;
 
-f) Aprovam e revêem regularmente a política de gestão de riscos e os mecanismos, processos e técnicas de execução desta política, como referido no artigo 38.º, incluindo o sistema de limitação do risco de cada OICVM gerido.
+f) Aprovam e revêem regularmente a política de gestão de riscos e os mecanismos, processos e técnicas de execução desta política, como referido no artigo 38.º, incluindo o sistema de limitação do risco de cada OICVM gerido;
 
-3. A sociedade gestora deve assegurar-se igualmente de que os seus quadros superiores e, quando apropriado, a sua função de supervisão:
+g) São responsáveis pela integração dos riscos de sustentabilidade nas atividades referidas nas alíneas a) a f).
+
+3.
+
+A sociedade gestora deve assegurar-se igualmente de que os seus quadros superiores e, quando apropriado, a sua função de supervisão:
 
 a) Avaliam e revêem regularmente a eficácia das políticas, mecanismos e procedimentos aplicados para dar cumprimento às obrigações previstas na Directiva 2009/65/CE,
 

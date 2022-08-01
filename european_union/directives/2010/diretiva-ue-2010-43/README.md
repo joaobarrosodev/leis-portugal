@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-07-10 | Directiva n. ° 2010/43/UE da Comissão de 1 de Julho de 2010 |
+| 2022-08-01 | DIRETIVA DELEGADA (UE) 2021/1270 |
