@@ -50,6 +50,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Condições gerais do edificado](anexo-i/anexo.md)
 
 [Anexo II — CI com alojamento em unidades funcionais autónomas](anexo-ii/anexo.md)

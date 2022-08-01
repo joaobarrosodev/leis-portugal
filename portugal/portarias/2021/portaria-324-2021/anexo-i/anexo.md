@@ -160,9 +160,9 @@ Ficha 8 - Área de alojamento e convívio
 
 8.2 - A área funcional de alojamento deve integrar os seguintes espaços:
 
-a) Quartos com uma capacidade para uma ou duas ou três pessoas, com a área mínima de 6,5 m2, 9 m2 ou 12 m2, respetivamente, em cumprimento do RGEU;
+a) Quartos individuais ou duplos, com a área mínima de 10 m2 e 16 m2, respetivamente;
 
-b) Instalação sanitária completa com uma sanita, um lavatório, bidé e uma base de chuveiro, por cada seis utentes;
+b) Instalação sanitária completa com uma sanita, um lavatório e uma base de chuveiro, por cada seis utentes;
 
 c) Sala de convívio com a área mínima de 1,5 m2/utente, para uma utilização, em simultâneo, no mínimo de 80 % dos utentes e 16 m2.
 
@@ -177,3 +177,5 @@ c) Sala de convívio com a área mínima de 1,5 m2/utente, para uma utilização
 8.7 - Pelo menos um dos quartos deve garantir a acessibilidade a pessoas com mobilidade condicionada e ficar provido de equipamentos móveis acessíveis, nomeadamente cama e armário.
 
 8.8 - O quarto referido no número anterior deve possuir na sua proximidade instalação sanitária acessível, equipada com aparelhos sanitários acessíveis, nomeadamente sanita, lavatório e duche embutido ou nivelado com o pavimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 199/2022 - Diário da República n.º 146/2022, Série I de 2022-07-29](https://diariodarepublica.pt/dr/detalhe/portaria/199-2022-186831379), em vigor a partir de 2022-08-01
