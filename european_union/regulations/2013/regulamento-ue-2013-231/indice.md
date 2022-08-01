@@ -374,26 +374,36 @@
 
 [Artigo 117.º — Entrada em vigor](artigo-0117.md)
 
+## ANEXO I
+
+[Métodos de aumento da exposição de um FIA](anexo-i/metodos-de-aumento-da-exposicao-de-um-fia.md)
+
+## ANEXO II
+
+[Métodos de conversão a aplicar aos instrumentos derivados](anexo-ii/metodos-de-conversao-a-aplicar-aos-instrumentos-derivados.md)
+
+## ANEXO III
+
+[Regras de compensação com base na duração](anexo-iii/regras-de-compensacao-com-base-na-duracao.md)
+
+## ANEXO IV
+
+### Modelos de relatórios: GFIA
+
+[(artigo 3.º, n.º 3, alínea d), e artigo 24.º da Diretiva 2011/61/UE)](anexo-iv/artigo-3-o-n-o-3-alinea-d-e-artigo-24-o-da-diretiva-2011-61.md)
+
+### Modelos de relatórios: FIA
+
+[(artigo 3.º, n.º 3, alínea d), e artigo 24.º da Diretiva 2011/61/UE)](anexo-iv/artigo-3-o-n-o-3-alinea-d-e-artigo-24-o-da-diretiva-2011-61-2.md)
+
+[Resultados dos testes de esforço](anexo-iv/resultados-dos-testes-de-esforco.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc1-L_2013083PT.01000101-E0001) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativo à divulgação de informações relacionadas com a sustentabilidade no setor dos serviços financeiros (JO L 317 de 9.12.2019, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc2-L_2013083PT.01000101-E0002) COM(2010) 284.
+> ([^2^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Comité das Autoridades Europeias de Supervisão Bancária, Orientações relativas ao artigo 122.º-A da Diretiva Requisitos de Fundos Próprios, de 31 de dezembro de 2010, http://www.eba.europa.eu/cebs/media/Publications/Standards%20and%20Guidelines/2010/Application%20of%20Art.%20122a%20of%20the%20CRD/Guidelines.pdf
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc3-L_2013083PT.01000101-E0003) [JO L 241 de 2.9.2006, p. 26](http://publications.europa.eu/resource/oj/JOL_2006_241_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 96 de 12.4.2003, p. 16.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc4-L_2013083PT.01000101-E0004) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc5-L_2013083PT.01000101-E0005) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc6-L_2013083PT.01000101-E0006) [JO L 176 de 10.7.2010, p. 42](http://publications.europa.eu/resource/oj/JOL_2010_176_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc7-L_2013083PT.01000101-E0007) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc8-L_2013083PT.01000101-E0008) Comité das Autoridades Europeias de Supervisão Bancária, *Guidelines to Article 122a of the Capital Requirements Directive of 31 December 2010*, http://www.eba.europa.eu/cebs/media/Publications/Standards%20and%20Guidelines/2010/Application%20of%20Art.%20122a%20of%20the%20CRD/Guidelines.pdf
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc9-L_2013083PT.01000101-E0009) Comité das Autoridades Europeias de Supervisão Bancária, Orientações relativas ao artigo 122.º-A da Diretiva Requisitos de Fundos Próprios, de 31 de dezembro de 2010, http://www.eba.europa.eu/cebs/media/Publications/Standards%20and%20Guidelines/2010/Application%20of%20Art.%20122a%20of%20the%20CRD/Guidelines.pdf
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc10-L_2013083PT.01000101-E0010) [JO L 96 de 12.4.2003, p. 16](http://publications.europa.eu/resource/oj/JOL_2003_096_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/63d9dce8-92c9-11e2-b5c3-01aa75ed71a1.0018.04/DOC_6#ntc11-L_2013083PT.01000101-E0011) [JO L 79 de 20.3.2007, p. 11](http://publications.europa.eu/resource/oj/JOL_2007_079_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/54b76ddc-073d-11ed-acce-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 79 de 20.3.2007, p. 11.

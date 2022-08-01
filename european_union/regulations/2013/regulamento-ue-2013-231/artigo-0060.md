@@ -2,7 +2,9 @@
 
 1. Sempre que os GFIA afetam funções a nível interno, devem assegurar que o órgão de gestão, a direção e, se existir, a função de supervisão são responsáveis pelo cumprimento das obrigações do GFIA ao abrigo da Diretiva 2011/61/UE.
 
-2. Os GFIA devem assegurar que a sua direção:
+2.
+
+Os GFIA devem assegurar que a sua direção:
 
 a) Seja responsável pela execução da política geral de investimento de cada FIA gerido, tal como descrito, sempre que relevante, no regulamento, nos instrumentos constitutivos, no prospeto ou nos documentos de oferta do fundo;
 
@@ -18,9 +20,13 @@ f) Aprove e reveja periodicamente a adequação dos procedimentos internos de to
 
 g) Aprove e analise periodicamente a política de gestão dos riscos e os mecanismos, processos e técnicas para a aplicação dessa política, incluindo o sistema de limites em matéria de risco para cada um dos FIA que gere;
 
-h) Seja responsável pela criação e aplicação de uma política de remuneração em conformidade com o anexo II da Diretiva 2011/61/UE.
+h) Seja responsável pela criação e aplicação de uma política de remuneração em conformidade com o anexo II da Diretiva 2011/61/UE;
 
-3. Os GFIA devem também assegurar que a sua direção e, se for caso disso, o seu órgão de gestão ou função de supervisão:
+i) seja responsável pela integração dos riscos de sustentabilidade nas atividades referidas nas alíneas a) a h).
+
+3.
+
+Os GFIA devem também assegurar que a sua direção e, se for caso disso, o seu órgão de gestão ou função de supervisão:
 
 a) Avaliem e revejam periodicamente a eficácia das políticas, mecanismos e procedimentos aplicados para dar cumprimento às obrigações previstas na Diretiva 2011/61/UE;
 

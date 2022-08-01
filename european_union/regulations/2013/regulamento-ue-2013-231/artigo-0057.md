@@ -1,6 +1,8 @@
 ###### Artigo 57.º — Requisitos gerais
 
-1. Os GFIA devem:
+1.
+
+Os GFIA devem:
 
 a) Estabelecer, aplicar e manter procedimentos de tomada de decisão e uma estrutura organizativa que especifique de modo claro e documentado os canais de comunicação e que assegure uma clara atribuição das funções e responsabilidades;
 
@@ -13,6 +15,8 @@ d) Estabelecer, aplicar e manter uma prestação e comunicação efetivas de inf
 e) Manter registos adequados e metódicos das suas atividades e organização interna.
 
 Os GFIA devem ter em conta a natureza, dimensão e complexidade das suas atividades e a natureza e gama dos serviços prestados e das ações realizadas no decurso dessas atividades.
+
+Os GFIA devem ter em conta os riscos de sustentabilidade quando cumprem os requisitos estabelecidos no primeiro parágrafo.
 
 2. Os GFIA devem estabelecer, aplicar e manter sistemas e procedimentos que sejam adequados para salvaguardar a segurança, integridade e confidencialidade das informações, tendo em conta a natureza das informações em questão.
 

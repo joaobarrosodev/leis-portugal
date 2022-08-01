@@ -2,9 +2,11 @@
 
 1. Os GFIA devem estabelecer, aplicar e manter uma política de gestão de riscos adequada e documentada que identifique todos os riscos relevantes a que os FIA que gere estão ou podem vir a estar expostos.
 
-2. A política de gestão de riscos deve incluir todos os procedimentos necessários para permitir ao GFIA avaliar, para cada FIA que gere, a exposição aos riscos de mercado, de liquidez e de contraparte, bem como a exposição a todos os demais riscos relevantes, incluindo os riscos operacionais, que possam ser significativos para cada um dos FIA que gere.
+2. A política de gestão de riscos deve incluir os procedimentos necessários para permitir ao GFIA avaliar, para cada FIA que gere, a exposição aos riscos de mercado, de liquidez, de sustentabilidade e de contraparte, bem como a exposição a todos os demais riscos relevantes, incluindo os riscos operacionais, que possam ser significativos para cada um dos FIA que gere.
 
-3. O GFIA deve ter em conta pelo menos os seguintes elementos da política de gestão de riscos:
+3.
+
+O GFIA deve ter em conta pelo menos os seguintes elementos da política de gestão de riscos:
 
 a) As técnicas, instrumentos e mecanismos que lhe permitem respeitar o disposto no artigo 45.º;
 
@@ -16,7 +18,9 @@ d) Os limites fixados em conformidade com o artigo 44.º do presente regulamento
 
 e) As condições, conteúdo, frequência e destinatários das informações comunicadas pela função permanente de gestão dos riscos referida no artigo 39.º.
 
-4. A política de gestão dos riscos deve incluir uma descrição das salvaguardas referidas no artigo 43.º, em especial:
+4.
+
+A política de gestão dos riscos deve incluir uma descrição das salvaguardas referidas no artigo 43.º, em especial:
 
 a) A natureza dos potenciais conflitos de interesses;
 

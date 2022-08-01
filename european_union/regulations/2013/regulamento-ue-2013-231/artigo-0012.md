@@ -2,13 +2,15 @@
 
 1. Os riscos de responsabilidade profissional a cobrir nos termos do artigo 9.º, n.º 7, da Diretiva 2011/61/UE consistem em riscos de perdas ou danos causados por uma pessoa relevante por via de um desempenho negligente de atividades pelas quais o GFIA tem responsabilidade jurídica.
 
-2. Os riscos de responsabilidade profissional, tal como definidos no n.º 1, incluem nomeadamente:
+2.
+
+Os riscos de responsabilidade profissional, tal como definidos no n.º 1, incluem nomeadamente:
 
 a) Perda de documentos que comprovam a titularidade dos ativos do FIA;
 
 b) Declarações incorretas ou enganosas ao FIA ou aos seus investidores;
 
-c) Atos, erros ou omissões de que resulte uma violação: i) de obrigações legais e regulamentares, ii) de obrigações de competência e zelo para com o FIA e os respetivos investidores, iii) de obrigações fiduciárias, iv) de obrigações de confidencialidade, v) do regulamento ou dos instrumentos constitutivos dos FIA, vi) das condições de nomeação do GFIA pelo FIA;
+c) Atos, erros ou omissões de que resulte uma violação:
 
 i) de obrigações legais e regulamentares,
 

@@ -2,13 +2,15 @@
 
 1. Os GFIA devem apresentar ao depositário, quando este inicia as suas funções e numa base contínua, todas as informações relevantes de que o depositário necessita para poder cumprir as obrigações que lhe incumbem nos termos do artigo 21.º, n.º 8, alínea b), da Diretiva 2011/61/UE, assim como assegurar que terceiros disponibilizem ao depositário todas as informações relevantes.
 
-2. A fim de cumprir as obrigações previstas no artigo 21.º, n.º 8, alínea b), da Diretiva 2011/61/UE, o depositário deve pelo menos:
+2.
+
+A fim de cumprir as obrigações previstas no artigo 21.º, n.º 8, alínea b), da Diretiva 2011/61/UE, o depositário deve pelo menos:
 
 a) Ter rapidamente acesso a todas as informações relevantes de que necessita para poder cumprir as suas obrigações em matéria de verificação da propriedade e conservação de registos, incluindo as informações relevantes a fornecer ao depositário por terceiros;
 
 b) Dispor de informações suficientes e fiáveis para poder estar certo do direito de propriedade sobre os ativos do FIA ou do GFIA atuando em nome do FIA;
 
-c) Manter um registo dos ativos relativamente aos quais está certo de que o FIA ou o GFIA atuando em nome do FIA possui a propriedade. A fim de dar cumprimento a esta obrigação, o depositário deve: i) inscrever nos seus registos, em nome do FIA, os ativos, incluindo os respetivos montantes nocionais, relativamente aos quais está certo de que o FIA ou o GFIA atuando em nome do FIA possui a propriedade, ii) poder apresentar em qualquer momento um inventário exaustivo e atualizado dos ativos do FIA, incluindo os respetivos montantes nocionais.
+c) Manter um registo dos ativos relativamente aos quais está certo de que o FIA ou o GFIA atuando em nome do FIA possui a propriedade. A fim de dar cumprimento a esta obrigação, o depositário deve:
 
 i) inscrever nos seus registos, em nome do FIA, os ativos, incluindo os respetivos montantes nocionais, relativamente aos quais está certo de que o FIA ou o GFIA atuando em nome do FIA possui a propriedade,
 
