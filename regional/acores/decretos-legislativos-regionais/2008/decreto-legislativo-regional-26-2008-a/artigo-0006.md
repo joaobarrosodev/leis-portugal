@@ -24,7 +24,13 @@
 
 12 - No caso previsto no n.º 9, a ponderação para a valoração final dos métodos de seleção, prova de conhecimentos e avaliação curricular, não pode ser inferior, respetivamente, a 50 % e 30 %.
 
-13 - Na tramitação do procedimento concursal não se aplica o disposto na alínea d) do n.º 1 do artigo 54.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+13 - Para efeitos de correção da prova de conhecimentos prevista no n.º 8, na forma escrita, é garantido o anonimato da mesma.
+
+14 - Na tramitação do procedimento concursal não se aplica o disposto na alínea d) do n.º 1 do artigo 54.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+
+> Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 19/2022/A - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051) determina que o disposto no n.º 13 do presente artigo aplica-se aos procedimentos concursais que venham a ser desencadeados após 02-08-2022.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 19/2022/A - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2018/A - Diário da República n.º 203/2018, Série I de 2018-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928), em vigor a partir de 2018-10-23
 
