@@ -6,4 +6,4 @@ Separação e desagregação de dados de mercado
 
 1. Os APA e os CTP devem disponibilizar os dados de mercado sem os agregarem a outros serviços.
 
-2. Os preços dos dados de mercado devem ser cobrados com base no nível de desagregação dos dados de mercado previsto no artigo 12.º, n.º 1, do Regulamento (UE) n.º 600/2014 e conforme especificado mais pormenorizadamente nos artigos do Regulamento Delegado (UE) 2017/572 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/be3dde89-0106-11ec-8f47-01aa75ed71a1.0019.02/DOC_1#E0013)).
+2. Os preços dos dados de mercado devem ser cobrados com base no nível de desagregação dos dados de mercado previsto no artigo 12.º, n.º 1, do Regulamento (UE) n.º 600/2014 e conforme especificado mais pormenorizadamente nos artigos do Regulamento Delegado (UE) 2017/572 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/b472d2e1-0777-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0015)).

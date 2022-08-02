@@ -4,9 +4,11 @@ Gestão dos riscos
 
 (Artigo 16.º, n.º 5, da Diretiva 2014/65/UE)
 
-1. As empresas de investimento devem tomar as seguintes medidas relativas à gestão dos riscos:
+1.
 
-a) Estabelecer, aplicar e manter políticas e procedimentos adequados em matéria de gestão dos riscos, que identifiquem os riscos relacionados com as atividades, procedimentos e sistemas da empresa e, se for caso disso, que fixem o nível de risco tolerado pela empresa;
+As empresas de investimento devem tomar as seguintes medidas relativas à gestão dos riscos:
+
+a) Estabelecer, aplicar e manter políticas e procedimentos adequados em matéria de gestão dos riscos, que identifiquem os riscos relacionados com as atividades, procedimentos e sistemas da empresa e, se for caso disso, que fixem o nível de risco tolerado pela empresa. Ao fazê-lo, as empresas de investimento devem ter em conta os riscos de sustentabilidade;
 
 b) Adotar disposições, processos e mecanismos eficazes para gerir os riscos relacionados com as atividades, procedimentos e sistemas da empresa, à luz desse nível de tolerância face ao risco;
 
@@ -18,7 +20,9 @@ ii) o nível de cumprimento, por parte da empresa de investimento e das suas pes
 
 iii) a adequação e a eficácia das medidas tomadas para corrigir eventuais deficiências verificadas nessas políticas, procedimentos, disposições, processos e mecanismos, incluindo quaisquer situações de incumprimento por parte das pessoas relevantes relativamente a essas disposições, processos e mecanismos ou à observância dessas políticas e procedimentos.
 
-2. As empresas de investimento devem, sempre que adequado e proporcional, tendo em conta a natureza, a dimensão e a complexidade das suas atividades e a natureza e a gama dos serviços e atividades de investimento realizados no decurso dessas atividades, estabelecer e manter uma função de gestão dos riscos, que seja operada de modo independente e que assegure as seguintes funções:
+2.
+
+As empresas de investimento devem, sempre que adequado e proporcional, tendo em conta a natureza, a dimensão e a complexidade das suas atividades e a natureza e a gama dos serviços e atividades de investimento realizados no decurso dessas atividades, estabelecer e manter uma função de gestão dos riscos, que seja operada de modo independente e que assegure as seguintes funções:
 
 a) Aplicação da política e procedimentos referidos no n.º 1;
 

@@ -4,7 +4,9 @@ Requisitos gerais em matéria de organização
 
 (Artigo 16.º, n.^os^ 2 a 10, da Diretiva 2014/65/UE)
 
-1. As empresas de investimento devem cumprir os seguintes requisitos em matéria de organização:
+1.
+
+As empresas de investimento devem cumprir os seguintes requisitos em matéria de organização:
 
 a) Estabelecer, aplicar e manter procedimentos de tomada de decisão e uma estrutura organizativa que especifique de modo claro e documentado os canais de comunicação e que assegure a afetação de funções e responsabilidades;
 
@@ -19,6 +21,8 @@ e) Estabelecer, aplicar e prosseguir efetivamente a prestação de informações
 f) Manter registos adequados e metódicos das suas atividades e organização interna;
 
 g) Assegurar que a realização de múltiplas funções pelas suas pessoas relevantes não impedirá essas pessoas de executarem qualquer função específica de modo eficaz, honesto e profissional.
+
+As empresas de investimento devem ter em conta os riscos de sustentabilidade quando cumprem os requisitos estabelecidos no presente número.
 
 Ao cumprirem os requisitos estabelecidos no presente número, as empresas de investimento devem ter em conta a natureza, a dimensão e a complexidade das atividades da empresa, bem como a natureza e a gama dos serviços e atividades de investimento realizados no decurso dessas atividades.
 

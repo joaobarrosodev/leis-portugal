@@ -24,8 +24,20 @@ b) Um filho ou enteado a cargo da pessoa relevante;
 
 c) Qualquer outro parente da pessoa relevante que tenha partilhado o mesmo lar que essa pessoa durante, pelo menos, um ano à data da transação pessoal em causa;
 
-4) «Operação de financiamento através de valores mobiliários», uma operação de financiamento através de valores mobiliários tal como definida no artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/be3dde89-0106-11ec-8f47-01aa75ed71a1.0019.02/DOC_1#E0002));
+4) «Operação de financiamento através de valores mobiliários», uma operação de financiamento através de valores mobiliários tal como definida no artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b472d2e1-0777-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0002));
 
 5) «Remuneração», todas as formas de pagamentos ou benefícios financeiros ou não financeiros concedidos, direta ou indiretamente, por empresas a pessoas relevantes na prestação de serviços de investimento ou serviços auxiliares a clientes;
 
-6) «Mercadoria», quaisquer bens de natureza fungível suscetíveis de ser entregues, incluindo metais e seus minérios e ligas, produtos agrícolas e produtos energéticos, tais como a eletricidade.
+6) «Mercadoria», quaisquer bens de natureza fungível suscetíveis de ser entregues, incluindo metais e seus minérios e ligas, produtos agrícolas e produtos energéticos, tais como a eletricidade;
+
+7) «Preferências em matéria de sustentabilidade», a escolha feita por um cliente ou potencial cliente de integrar ou não um ou diversos dos seguintes instrumentos financeiros na sua estratégia de investimento e, em caso afirmativo, em que medida:
+
+a) um instrumento financeiro relativamente ao qual o cliente ou potencial cliente determina que uma proporção mínima será aplicada em investimentos sustentáveis do ponto de vista ambiental na aceção do artigo 2.º, ponto 1, do Regulamento (UE) 2020/852 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b472d2e1-0777-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0003));
+
+b) um instrumento financeiro relativamente ao qual o cliente ou potencial cliente determina que uma proporção mínima será aplicada em investimentos sustentáveis na aceção do artigo 2.º, ponto 17, do Regulamento (UE) 2019/2088 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b472d2e1-0777-11ed-acce-01aa75ed71a1.0019.02/DOC_1#E0004));
+
+c) um instrumento financeiro que considera os principais impactos negativos sobre os fatores de sustentabilidade, sendo os elementos qualitativos ou quantitativos que demonstram essa consideração determinados pelo cliente ou potencial cliente;
+
+8) «Fatores de sustentabilidade», fatores de sustentabilidade na aceção do artigo 2.º, ponto 24, do Regulamento (UE) 2019/2088;
+
+9) «Riscos de sustentabilidade», riscos em matéria de sustentabilidade na aceção do artigo 2.º, ponto 22, do Regulamento (UE) 2019/2088.
