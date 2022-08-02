@@ -1,6 +1,4 @@
-## Anexo — [a que se refere alínea b) do n.º 8]
-
-Regulamento do Programa «EstágiAP XXI»
+## Anexo — Regulamento do Programa «EstágiAP XXI»
 
 1 - Destinatários:
 
@@ -42,7 +40,7 @@ e) Média do ensino secundário ou equivalente;
 
 iii) Quanto às vagas de estágios:
 
-a) Identificação das vagas de estágio a que pretende concorrer, no limite de 10 opções, por referência à licenciatura e área de educação e formação, à Entidade Promotora e ao Distrito;
+a) Identificação da totalidade das vagas de estágio a que se pretende concorrer por referência à área de educação e formação, à Entidade Promotora e ao Distrito;
 
 b) Ordenação das vagas selecionadas, por ordem decrescente de preferência.
 
@@ -114,7 +112,7 @@ h) Os candidatos que tenham submetido primeiro a candidatura, considerando-se co
 
 6.1 - Os candidatos selecionados são colocados nas entidades promotoras por ordem decrescente de classificação, considerando as preferências manifestadas.
 
-6.2 - As vagas não ocupadas por não aceitação ou desistência, que ocorram até ao final dos primeiros 15 dias de estágio, podem ser distribuídas, numa segunda fase, pelos candidatos admitidos que não foram colocados anteriormente, atendendo às preferências já manifestadas.
+6.2 - As vagas não ocupadas por não aceitação ou por não celebração do contrato podem ser distribuídas pelos candidatos admitidos que não foram colocados anteriormente, atendendo às preferências já manifestadas.
 
 6.3 - No caso de não se verificar o preenchimento total das vagas nos termos do disposto no número anterior, ou não existirem candidatos admitidos e não colocados em número suficiente para as vagas de determinada área de formação, pode ser desencadeada uma nova edição de candidaturas para as vagas não ocupadas, seguindo-se o disposto no n.º 3 e seguintes do presente regulamento, com as necessárias adaptações.
 
@@ -138,21 +136,21 @@ Os contratos de estágio podem ser celebrados a tempo completo ou a tempo parcia
 
 9.1 - Aos estagiários é concedida uma bolsa de estágio que inclui:
 
-a) Um montante pecuniário correspondente à primeira posição remuneratória da carreira de técnico superior e nível remuneratório 11 da Tabela Remuneratória Única (TRU) na sua versão atualizada, por cada um dos meses de duração do estágio;
+a) Um montante pecuniário correspondente à primeira posição remuneratória da carreira de técnico superior, por cada um dos meses de duração do estágio;
 
 b) Subsídio de refeição de valor correspondente ao praticado para a generalidade dos trabalhadores que exercem funções públicas;
 
 c) Seguro que cubra os riscos de eventualidades que possam ocorrer durante e por causa das atividades correspondentes ao estágio profissional, bem como nas deslocações entre a residência e o local de estágio.
 
-9.2 - A bolsa de estágio concedida não pode resultar em montante pecuniário bruto superior à remuneração auferida por técnico superior na primeira posição remuneratória da carreira de técnico superior e nível remuneratório 11 da TRU, na sua versão atualizada.
+9.2 - (Revogado.)
 
 9.3 - No caso de contrato de estágio celebrado a tempo parcial, o montante da bolsa é fixado na proporção do respetivo período normal de trabalho semanal, tendo como referência o montante pecuniário referido na alínea a) do ponto 9.1.
 
 10 - Contrato de estágio:
 
-10.1 - Os contratos de estágio devem ser celebrados no prazo máximo de 15 dias úteis após a homologação da lista de colocação, devendo as entidades proceder ao seu registo na plataforma no prazo máximo de 5 dias úteis.
+10.1 - Os contratos de estágio devem ser celebrados no prazo máximo de 10 dias úteis após a aceitação por parte do candidato, devendo as entidades proceder ao seu registo na plataforma eletrónica no prazo máximo de 5 dias úteis.
 
-10.2 - O início do estágio deve ocorrer impreterivelmente até 15 dias úteis, após a celebração do contrato.
+10.2 - O início do estágio deve ocorrer impreterivelmente até 10 dias úteis, após a celebração do contrato.
 
 10.3 - A relação jurídica decorrente da celebração de um contrato de estágio ao abrigo do presente regulamento não corresponde a vínculo de emprego público e é equiparada, para efeitos de segurança social, a trabalho por conta de outrem, observando-se, ainda, o disposto no Código do Imposto sobre o Rendimentos das Pessoas Singulares, aprovado pelo Decreto-Lei n.º 442-A/88, de 30 de novembro, na sua redação atual.
 
@@ -199,3 +197,5 @@ d) Efetuar o controlo da pontualidade e da assiduidade dos estagiários, dando c
 Em tudo o que não seja incompatível com o presente regulamento, ao Programa aplica-se o disposto na Portaria n.º 175/2015, de 12 de junho, com as necessárias adaptações.
 
 114855922
+
+> Alterado pelo/a Anexo do/a [Resolução do Conselho de Ministros n.º 68/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/68-2022-186869047), em vigor a partir de 2022-08-02

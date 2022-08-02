@@ -2,4 +2,6 @@
 
 [Diploma](preambulo.md)
 
-[Anexo — [a que se refere alínea b) do n.º 8]](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — Regulamento do Programa «EstágiAP XXI»](anexo/anexo.md)

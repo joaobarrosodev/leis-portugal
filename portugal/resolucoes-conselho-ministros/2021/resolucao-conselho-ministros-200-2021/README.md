@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-31 | Resolução do Conselho de Ministros n.º 200/2021 |
+| 2022-08-02 | Resolução do Conselho de Ministros n.º 68/2022 |
