@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-31 | Lei n.º 30/2017 |
 | 2021-12-24 | Lei n.º 79/2021 |
 | 2022-01-30 | Lei n.º 99-A/2021 |
+| 2022-08-02 | Lei n.º 13/2022 |

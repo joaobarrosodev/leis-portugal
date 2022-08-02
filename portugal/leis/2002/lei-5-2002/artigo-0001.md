@@ -24,11 +24,11 @@ j) Associação criminosa;
 
 l) Pornografia infantil e lenocínio de menores;
 
-m) Dano relativo a programas ou outros dados informáticos e a sabotagem informática, nos termos dos artigos 4.º e 5.º da Lei n.º 109/2009, de 15 de setembro, e ainda o acesso ilegítimo a sistema informático, se tiver produzido um dos resultados previstos no n.º 4 do artigo 6.º daquela lei, for realizado com recurso a um dos instrumentos referidos ou integrar uma das condutas tipificadas no n.º 2 do mesmo artigo;
+m) Contrafação, uso e aquisição de cartões ou outros dispositivos de pagamento contrafeitos e respetivos atos preparatórios, aquisição de cartões ou outros dispositivos de pagamento obtidos mediante crime informático, dano relativo a programas ou outros dados informáticos e sabotagem informática, nos termos dos artigos 3.º-A, 3.º-B, 3.º-C, 3.º-D, 3.º-E, 4.º e 5.º da Lei n.º 109/2009, de 15 de setembro, e ainda o acesso ilegítimo a sistema informático, se tiver produzido um dos resultados previstos nas alíneas a) e b) do n.º 5 do artigo 6.º daquela lei, for realizado com recurso a um dos instrumentos referidos no n.º 2 do mesmo artigo, ou integrar uma das condutas aí tipificadas;
 
 n) Tráfico de pessoas;
 
-o) Contrafação, uso e aquisição de cartões ou outros dispositivos de pagamento contrafeitos e respetivos atos preparatórios, aquisição de cartões ou outros dispositivos de pagamento obtidos mediante crime informático, dano relativo a programas ou outros dados informáticos e sabotagem informática, nos termos dos artigos 3.º-A, 3.º-B, 3.º-C, 3.º-D, 3.º-E, 4.º e 5.º da Lei n.º 109/2009, de 15 de setembro, e ainda o acesso ilegítimo a sistema informático, se tiver produzido um dos resultados previstos nas alíneas a) e b) do n.º 5 do artigo 6.º daquela lei, for realizado com recurso a um dos instrumentos referidos no n.º 2 do mesmo artigo, ou integrar uma das condutas aí tipificadas;
+o) Contrafação de moeda e de títulos equiparados a moeda;
 
 p) Lenocínio;
 
@@ -41,6 +41,8 @@ r) Tráfico e viciação de veículos furtados;
 3 - O disposto nos capítulos II e III é ainda aplicável aos demais crimes referidos no n.º 1 do artigo 1.º da Lei n.º 36/94, de 29 de Setembro.
 
 4 - O disposto na secção ii do capítulo iv é ainda aplicável aos crimes previstos na Lei n.º 109/2009, de 15 de setembro, quando não abrangidos pela alínea m) do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 13/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/lei/13-2022-186869046), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2021 - Diário da República n.º 228/2021, Série I de 2021-11-24](https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631), em vigor a partir de 2021-12-24
 
