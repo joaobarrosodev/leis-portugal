@@ -28,4 +28,8 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 
 (13) ex 12 13: Hay
 
+(14) ex 0307 11: Ostras vivas
+
+(15) ex 0307 31: Mexilhões vivos
+
 ---
