@@ -16,7 +16,7 @@ d) De que o incumprimento do disposto nas alíneas anteriores legitima a sua rep
 
 e) De que, em caso de condenação, o termo de identidade e residência só se extinguirá com a extinção da pena.
 
-4 - No caso de pessoa coletiva ou entidade equiparada, o termo deve conter a sua identificação social, a sede ou local de funcionamento da administração e o seu representante designado nos termos dos n.os 4 a 9 do artigo 57.º
+4 - No caso de pessoa coletiva ou entidade equiparada, o termo deve conter a sua identificação social, a sede ou local de funcionamento da administração e o seu representante designado nos termos dos n.os 4 a 8 do artigo 57.º
 
 5 - Do termo prestado pela pessoa coletiva ou entidade equiparada, deve ainda constar que foi dado conhecimento:
 
@@ -37,6 +37,8 @@ f) De que, em caso de condenação, o termo só se extingue com a extinção da 
 7 - No caso de cisão ou fusão da pessoa coletiva ou entidade equiparada, os representantes legais das novas pessoas ou entidades devem prestar novo termo.
 
 8 - A aplicação da medida referida neste artigo é sempre cumulável com qualquer outra das previstas no presente livro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/lei/13-2022-186869046), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

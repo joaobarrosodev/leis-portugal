@@ -6,7 +6,9 @@
 
 3 - Sempre que o arguido se encontrar em prisão preventiva ou com obrigação de permanência na habitação, a data da audiência é fixada com precedência sobre qualquer outro julgamento.
 
-4 - O tribunal marca a data da audiência de modo a que não ocorra sobreposição com outros atos judiciais a que os advogados ou defensores tenham a obrigação de comparecer, aplicando-se o disposto no artigo 155.º do Código de Processo Civil.
+4 - O tribunal marca a data da audiência de modo a que não ocorra sobreposição com outros atos judiciais a que os advogados ou defensores tenham obrigação de comparecer, aplicando-se o disposto no artigo 151.º do Código de Processo Civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/lei/13-2022-186869046), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 

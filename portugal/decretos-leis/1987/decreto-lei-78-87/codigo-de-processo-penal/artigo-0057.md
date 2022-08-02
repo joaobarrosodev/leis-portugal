@@ -6,9 +6,9 @@
 
 3 - É correspondentemente aplicável o disposto nos n.os 2 a 6 do artigo seguinte.
 
-4 - A pessoa coletiva ou entidade equiparada pode ser constituída arguida, sendo representada por quem a pessoa coletiva designar ou, na ausência de tal designação, por quem a lei designar.
+4 - A pessoa coletiva ou entidade equiparada pode ser constituída arguida.
 
-5 - A entidade que careça de personalidade jurídica é representada pela pessoa que aja como diretor, gerente ou administrador e, na sua falta, por pessoa escolhida pela maioria dos associados.
+5 - A pessoa coletiva é representada por quem legal ou estatutariamente a deva representar e a entidade que careça de personalidade jurídica é representada pela pessoa que aja como diretor, gerente ou administrador e, na sua falta, por pessoa escolhida pela maioria dos associados.
 
 6 - No caso de cisão da pessoa coletiva ou entidade equiparada, a representação cabe aos representantes das pessoas cindidas.
 
@@ -16,7 +16,9 @@
 
 8 - No caso de extinção e quando tenha sido declarada a insolvência e até ao encerramento da liquidação, mantém-se o representante à data da extinção ou da declaração de insolvência.
 
-9 - Em caso algum a pessoa coletiva ou entidade equiparada arguida pode ser representada pela pessoa singular que também tenha a qualidade de arguido relativamente aos factos que são objeto do processo.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2022 - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/lei/13-2022-186869046), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 94/2021 - Diário da República n.º 245/2021, Série I de 2021-12-21](https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804), em vigor a partir de 2022-03-21
 
