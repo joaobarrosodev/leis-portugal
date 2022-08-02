@@ -28,6 +28,8 @@
 
 [Artigo 6.º — Conselho diretivo](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Casa de função](anexo/artigo-0006-a.md)
+
 [Artigo 7.º — Fiscal único](anexo/artigo-0007.md)
 
 [Artigo 8.º — Inspecção Regional de Bombeiros](anexo/artigo-0008.md)

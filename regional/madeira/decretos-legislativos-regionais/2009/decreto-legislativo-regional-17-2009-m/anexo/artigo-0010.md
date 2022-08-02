@@ -8,7 +8,7 @@
 
 a) O presidente do conselho diretivo do SRPC, IP-RAM, que preside;
 
-b) O vogal do conselho diretivo do SRPC, IP-RAM;
+b) Os vogais do SRPC, IP-RAM;
 
 c) O inspector regional de Bombeiros;
 
@@ -37,6 +37,8 @@ n) O presidente do Conselho de Administração dos Portos da Região Autónoma d
 o) O presidente da Comissão Directiva dos Aeroportos da Madeira;
 
 p) O Presidente da Direcção do Sanas Madeira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 17/2022/M - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2022-186869052), em vigor a partir de 2022-08-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2013/M - Diário da República n.º 59/2013, Série I de 2013-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2013-259386), em vigor a partir de 2013-03-26
 
