@@ -4,13 +4,15 @@
 
 a) O Departamento dos Bens Culturais;
 
-b) O Departamento de Museus, Conservação e Credenciação;
+b) O Departamento de Museus, Monumentos e Palácios (DMMP);
 
-c) O Departamento de Estudos, Projetos, Obras e Fiscalização;
+c) O Departamento de Estudos, Projetos e Obras (DEPO);
 
 d) O Departamento de Planeamento, Gestão e Controlo.
 
-e) O Departamento de Apoio à Gestão de Museus, Monumentos e Palácios.
+e) O Departamento de Modernização e Transição Digital (DMTD);
+
+f) O Departamento do Fundo de Salvaguarda do Património Cultural (DFSPC).
 
 2 - Integram a estrutura nuclear da DGPC os seguintes serviços dependentes:
 
@@ -42,13 +44,13 @@ m) Museu Nacional de Arqueologia;
 
 n) Museu Nacional do Azulejo;
 
-o) Museu Nacional dos Coches e anexo em Vila Viçosa;
+o) Museu Nacional dos Coches;
 
 p) Museu Nacional de Etnologia/Museu de Arte Popular;
 
 q) Museu Nacional de Machado de Castro;
 
-r) Museu Nacional de Soares dos Reis;
+r) Museu Nacional de Soares dos Reis/Casa-Museu Fernando de Castro;
 
 s) Museu Nacional do Teatro e da Dança;
 
@@ -59,5 +61,7 @@ u) Museu Nacional Frei Manuel do Cenáculo, que tem como anexo a Igreja das Merc
 v) Museu Nacional da Resistência e da Liberdade.
 
 3 - Os departamentos e os serviços dependentes enunciados no número anterior são dirigidos, respetivamente, por diretores de serviços e diretores, cargos de direção intermédia do 1.º grau.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2022 - Diário da República n.º 149/2022, Série I de 2022-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/201-2022-186995873), em vigor a partir de 2022-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 263/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/263-2019-124171141), em vigor a partir de 2019-08-27

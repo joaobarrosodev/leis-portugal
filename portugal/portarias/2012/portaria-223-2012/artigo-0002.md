@@ -4,25 +4,19 @@
 
 a) Monitorizar a aplicação das convenções internacionais no âmbito das áreas das atribuições e competências da DGPC, nomeadamente da UNESCO e do Conselho da Europa, e em particular a Convenção para a Proteção do Património Mundial, Cultural e Natural, através da aplicação das suas orientações técnicas;
 
-b) Assegurar a implementação dos planos anuais de atividades dos palácios e dos monumentos inscritos na lista do património mundial afetos à DGPC, organizando e tratando a respetiva informação, bem como dinamizar e acompanhar a execução de atividades de cooperação dos palácios e monumentos afetos à DGPC com outras entidades, públicas e privadas, nacionais e estrangeiras;
+b) Promover e desenvolver, em articulação com o DMMP e com o DEPO, projetos internacionais, designadamente junto dos países de língua oficial portuguesa, de intercâmbio de saberes e práticas entre profissionais das áreas disciplinares no âmbito das competências da DGPC;
 
-c) Assegurar, em articulação com o Departamento de Estudos, Projetos, Obras e Fiscalização (DEPOF), a renovação e requalificação das instalações e a aquisição de equipamentos para os palácios e monumentos afetos à DGPC;
+c) Pronunciar-se, no âmbito das competências do Departamento, sobre o interesse cultural de atividades ou sobre a utilidade pública de entidades com intervenção no setor da DGPC;
 
-d) Promover e desenvolver, em articulação com o Departamento de Museus, Conservação e Credenciação (DMCC) e com o DEPOF, projetos internacionais, designadamente junto dos países de língua oficial portuguesa, de intercâmbio de saberes e práticas entre profissionais das áreas disciplinares no âmbito das competências da DGPC;
+d) Propor normas e orientações técnicas para a salvaguarda, conservação e valorização de monumentos, conjuntos, sítios, bens imóveis classificados ou em vias de classificação, bem como dos imóveis situados em zonas de proteção;
 
-e) Pronunciar-se, no âmbito das competências do Departamento, sobre o interesse cultural de atividades ou sobre a utilidade pública de entidades com intervenção no setor da DGPC;
+e) Pronunciar-se sobre as alterações da legislação no domínio do património arquitetónico e arqueológico e propor normas e orientações técnicas para as suas práticas;
 
-f) Propor normas e orientações técnicas para a salvaguarda, conservação e valorização de monumentos, conjuntos, sítios, bens imóveis classificados ou em vias de classificação, bem como dos imóveis situados em zonas de proteção;
+f) Promover, em articulação com o DEPO, o plano regional de intervenções prioritárias em matéria de estudo e salvaguarda do património arquitetónico e arqueológico classificado, bem como os programas e projetos anuais e plurianuais para a sua conservação, restauro e valorização, assegurando a respetiva promoção e execução nos imóveis afetos à DGPC na circunscrição territorial que corresponde ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS), estabelecida pelo Decreto-Lei n.º 46/89, de 15 de fevereiro, para o território continental de Lisboa e Vale do Tejo;
 
-g) Pronunciar-se sobre as alterações da legislação no domínio do património arquitetónico e arqueológico e propor normas e orientações técnicas para as suas práticas;
+g) Propor a suspensão ou o embargo administrativo de trabalhos licenciados ou efetuados em desconformidade com a lei ou em desrespeito pelo respetivo ato permissivo, bem como propor a sua demolição total ou parcial se for caso disso;
 
-h) Promover, em articulação com o DEPOF, o plano regional de intervenções prioritárias em matéria de estudo e salvaguarda do património arquitetónico e arqueológico classificado, bem como os programas e projetos anuais e plurianuais para a sua conservação, restauro e valorização, assegurando a respetiva promoção e execução nos imóveis afetos à DGPC na circunscrição territorial que corresponde ao nível ii da Nomenclatura das Unidades Territoriais para Fins Estatísticos (NUTS), estabelecida pelo Decreto-Lei n.º 46/89, de 15 de fevereiro, para o território continental de Lisboa e Vale do Tejo;
-
-i) Propor a suspensão ou o embargo administrativo de trabalhos licenciados ou efetuados em desconformidade com a lei ou em desrespeito pelo respetivo ato permissivo, bem como propor a sua demolição total ou parcial se for caso disso;
-
-j) Prestar serviços de consultoria ou de apoio técnico, tanto a entidades públicas como privadas, referente ao património classificado e em vias de classificação, bem como ao património cultural de origem portuguesa, designadamente às ações de salvaguarda do património cultural;
-
-k) Participar na preparação e execução de acordos culturais no domínio das atribuições da DGPC, em articulação com o Gabinete de Estratégia, Planeamento e Avaliação Culturais (GEPAC), no caso de acordos internacionais.
+h) Participar na preparação e execução de acordos culturais no domínio das atribuições da DGPC, em articulação com o Gabinete de Estratégia, Planeamento e Avaliação Culturais (GEPAC), no caso de acordos internacionais.
 
 2 - São competências do DBC, na área do património arquitetónico:
 
@@ -34,7 +28,7 @@ c) Pronunciar-se sobre planos, projetos, trabalhos e ações de iniciativa de en
 
 d) Pronunciar-se sobre a expropriação ou sobre o exercício do direito de preferência por parte do Estado sobre bens imóveis classificados ou em vias de classificação, bem como sobre os situados nas zonas de proteção localizadas na circunscrição territorial da NUTS II de Lisboa e Vale do Tejo;
 
-e) Propor, em articulação com o DEPOF e com as DRC, orientações e medidas preventivas visando a conservação preventiva do património cultural arquitetónico e arqueológico.
+e) Propor, em articulação com o DEPO e com as DRC, orientações e medidas preventivas visando a conservação preventiva do património cultural arquitetónico e arqueológico.
 
 3 - São competências do DBC, na área do património arqueológico:
 
@@ -46,13 +40,11 @@ c) Propor a autorização, fiscalizar tecnicamente e acompanhar a realização d
 
 d) Credenciar, nos termos a definir em diploma próprio, entidades empresariais que exerçam a sua atividade no domínio da arqueologia;
 
-e) Promover a avaliação de bens provenientes de trabalhos arqueológicos ou achados fortuitos, bem como as medidas necessárias à sua conservação e propor o seu local de recolha e depósito provisório;
+e) Propor, em articulação com o DEPO e com as DRC, orientações e medidas preventivas visando a conservação preventiva do património cultural arquitetónico e arqueológico.
 
 f) Acompanhar o depósito de bens arqueológicos e precaver a respetiva inventariação e classificação, promovendo a constituição de uma rede nacional de depósitos de bens provenientes de trabalhos arqueológicos ou achados fortuitos e propor as incorporações definitivas, em articulação com a Divisão de Museus e Certificação;
 
-g) Pronunciar-se sobre os programas de atividades dos museus e sítios arqueológicos e assegurar a respetiva articulação, no âmbito da valorização e da divulgação;
-
-h) Promover a salvaguarda, estudo e valorização dos bens arqueológicos náuticos e subaquáticos, móveis e imóveis, classificados ou em vias de classificação, bem como os não classificados, situados ou não em reservas arqueológicas de proteção, designadamente através de ações e programas a desenvolver por imperativos de emergência, de ordem preventiva e de acompanhamento, ou com vista à verificação, conservação, monitorização, caracterização e avaliação de descobertas fortuitas, oficialmente declaradas ou não, ou ainda através de projetos fundamentados no seu manifesto e prioritário interesse para o avanço dos conhecimentos sobre o património cultural náutico e subaquático.
+g) Promover a salvaguarda, estudo e valorização dos bens arqueológicos náuticos e subaquáticos, móveis e imóveis, classificados ou em vias de classificação, bem como os não classificados, situados ou não em reservas arqueológicas de proteção, designadamente através de ações e programas a desenvolver por imperativos de emergência, de ordem preventiva e de acompanhamento, ou com vista à verificação, conservação, monitorização, caracterização e avaliação de descobertas fortuitas, oficialmente declaradas ou não, ou ainda através de projetos fundamentados no seu manifesto e prioritário interesse para o avanço dos conhecimentos sobre o património cultural náutico e subaquático.
 
 4 - São competências do DBC, na área dos bens imóveis:
 
@@ -62,32 +54,22 @@ b) Sistematizar, desenvolver, organizar e manter atualizado o Inventário Geral 
 
 c) Assegurar os registos patrimoniais de classificação e de inventário.
 
-5 - São competências do DBC, na área dos bens móveis:
+5 - São competências do DBC, na área de estudos patrimoniais e arqueociências:
 
-a) Instruir os processos de classificação e desclassificação de bens culturais móveis, nos termos da lei, e pronunciar-se sobre as propostas de classificação ou de inventariação de bens culturais móveis que não integrem o acervo dos museus e serviços dependentes da DGPC;
+a) Incentivar o recurso a unidades de investigação em ciências naturais e exatas aplicadas à arqueologia, mantendo e desenvolvendo coleções de referência e promovendo ações de apoio e qualificação da investigação arqueológica;
 
-b) Organizar e manter atualizado o sistema de informação dos bens culturais móveis, classificados ou em vias de classificação, e proceder à disponibilização dessa informação, assegurando o respeito pelos direitos consagrados na Constituição e estabelecidos em matéria de proteção de dados pessoais;
+b) Promover a qualificação da atividade arqueológica nas suas diferentes vertentes, através da introdução de novas práticas e metodologias de trabalho e pesquisa, e promover a sua divulgação;
 
-c) Assegurar os serviços de inspeção de bens culturais móveis classificados e propor as medidas necessárias à salvaguarda de bens culturais móveis, classificados ou em vias de classificação, e adotar as providências previstas na lei, de forma a assegurar a sua adequada proteção e salvaguarda;
+c) Realizar, conjuntamente com outras entidades, públicas ou privadas, ações que promovam a atividade arqueológica preventiva;
 
-d) (Revogada);
+d) Apoiar e desenvolver linhas de intervenção prioritárias para o património arqueológico, nomeadamente o Plano Nacional de Trabalhos Arqueológicos;
 
-e) (Revogada);
+e) Apoiar e acompanhar o desenvolvimento da atividade arqueológica, no âmbito das DRC;
 
-f) (Revogada).
+f) Manter atualizada a pesquisa das técnicas construtivas, de experimentação e metodologias de intervenção em património arquitetónico e arqueológico, promovendo as parcerias necessárias, designadamente com estabelecimentos de ensino superior, centros de investigação e laboratórios públicos e privados, nacionais e estrangeiros, acolhendo e enquadrando estágios na área da sua intervenção;
 
-6 - São competências do DBC, na área dos bens imateriais:
+g) Promover a realização de estudos propondo metodologias de intervenção, orientações e medidas preventivas visando a conservação do património cultural arquitetónico e arqueológico.
 
-a) Realizar a inventariação sistemática e atualizada dos bens que integram o património cultural imaterial, submetendo superiormente o registo patrimonial de inventário dos bens imateriais objeto de proteção legal;
-
-b) Promover o estudo e a salvaguarda do património cultural imaterial, bem como a valorização e a divulgação dos bens culturais imateriais;
-
-c) Apoiar programas e projetos de proteção das expressões orais de transmissão cultural e das técnicas e saberes tradicionais;
-
-d) Promover o registo gráfico, sonoro, audiovisual ou outro das realidades sem suporte material para efeitos do seu conhecimento, preservação e valorização, bem como o registo dos bens culturais móveis ou imóveis associados ao património imaterial, sempre que aplicável;
-
-e) Cooperar com centros de investigação, estabelecimentos de ensino superior, autarquias e particulares com vista ao registo e divulgação dos bens imateriais;
-
-f) Assegurar a articulação e o apoio técnico às DRC e a outras entidades públicas ou privadas em matéria de defesa e valorização dos bens imateriais representativos das comunidades, incluindo das minorias étnicas.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2022 - Diário da República n.º 149/2022, Série I de 2022-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/201-2022-186995873), em vigor a partir de 2022-08-04
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 263/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/263-2019-124171141), em vigor a partir de 2019-08-27

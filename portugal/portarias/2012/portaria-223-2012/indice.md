@@ -6,13 +6,15 @@
 
 [Artigo 2.º — Departamento de Bens Culturais](artigo-0002.md)
 
-[Artigo 3.º — Departamento de Museus, Conservação e Credenciação](artigo-0003.md)
+[Artigo 3.º — Departamento de Museus, Monumentos e Palácios](artigo-0003.md)
 
-[Artigo 4.º — Departamento de Estudos, Projetos, Obras e Fiscalização](artigo-0004.md)
+[Artigo 4.º — Departamento de Estudos, Projetos e Obras](artigo-0004.md)
 
 [Artigo 5.º — Departamento de Planeamento, Gestão e Controlo](artigo-0005.md)
 
-[Artigo 5.º-A — Departamento de Apoio à Gestão de Museus, Monumentos e Palácios](artigo-0005-a.md)
+[Artigo 5.º-A — Departamento do Fundo de Salvaguarda do Património Cultural](artigo-0005-a.md)
+
+[Artigo 5.º-B — Departamento de Modernização e Transição Digital](artigo-0005-b.md)
 
 [Artigo 6.º — Serviços dependentes](artigo-0006.md)
 

@@ -1,12 +1,12 @@
-###### Artigo 4.º — Departamento de Estudos, Projetos, Obras e Fiscalização
+###### Artigo 4.º — Departamento de Estudos, Projetos e Obras
 
-1 - Ao Departamento de Estudos, Projetos, Obras e Fiscalização, abreviadamente designado por DEPOF, compete:
+Ao Departamento de Estudos, Projetos e Obras, abreviadamente designado por DEPO, compete:
 
 a) Monitorizar o estado de conservação dos monumentos, conjuntos e sítios, integrados na circunscrição territorial da NUTS II de Lisboa e Vale do Tejo e propor as medidas adequadas à sua salvaguarda;
 
 b) Promover, em articulação com o DBC, na circunscrição territorial da NUTS II de Lisboa e Vale do Tejo, o plano regional de intervenções prioritárias em matéria de estudo e salvaguarda do património arquitetónico e arqueológico classificado, bem como os programas e projetos anuais e plurianuais para a sua conservação, restauro e valorização, assegurando a respetiva execução nos imóveis afetos à DGPC;
 
-c) Estudar o património cultural integrado nos imóveis afetos à DGPC e articular com o DMCC as ações de conservação e restauro desses bens, de acordo com uma ordem de prioridades anual e plurianual;
+c) Estudar o património cultural integrado nos imóveis afetos à DGPC e articular com o DMMP as ações de conservação e restauro desses bens, de acordo com uma ordem de prioridades anual e plurianual;
 
 d) Elaborar pareceres, recomendações e especificações técnicas de projetos de construção, ampliação ou adaptação de imóveis destinados à instalação de museus, à interpretação e apresentação de coleções e à atualização de equipamentos, prestando apoio técnico a museus da RPM e a outras entidades, públicas e privadas;
 
@@ -30,18 +30,6 @@ m) Identificar, programar e fiscalizar intervenções nos imóveis afetos à DGP
 
 n) Aplicar e executar os procedimentos necessários à seleção e contratação das equipas de projeto, de empreitada, de fiscalização e de coordenação de segurança e saúde, em intervenções em imóveis, na área de intervenção da DGPC.
 
-2 - São competências do DEPOF, na área de estudos patrimoniais e arqueociências:
+o) Acompanhar, monitorizar e fiscalizar a execução das intervenções realizadas na recuperação, conservação, salvaguarda e requalificação no património imóvel classificado propriedade do Estado, financiadas ao abrigo do Plano de Recuperação e Resiliência (PRR) aprovado pela Comissão Europeia e com contratualização entre a Estrutura de Missão «Recuperar Portugal» propondo recomendações e medidas de proteção que considerem adequadas.
 
-a) Incentivar o recurso a unidades de investigação em ciências naturais e exatas aplicadas à arqueologia, mantendo e desenvolvendo coleções de referência e promovendo ações de apoio e qualificação da investigação arqueológica;
-
-b) Promover a qualificação da atividade arqueológica nas suas diferentes vertentes, através da introdução de novas práticas e metodologias de trabalho e pesquisa, e promover a sua divulgação;
-
-c) Realizar, conjuntamente com outras entidades, públicas ou privadas, ações que promovam a atividade arqueológica preventiva;
-
-d) Apoiar e desenvolver linhas de intervenção prioritárias para o património arqueológico, nomeadamente o Plano Nacional de Trabalhos Arqueológicos;
-
-e) Apoiar e acompanhar o desenvolvimento da atividade arqueológica, no âmbito das DRC;
-
-f) Manter atualizada a pesquisa das técnicas construtivas, de experimentação e metodologias de intervenção em património arquitetónico e arqueológico, promovendo as parcerias necessárias, designadamente com estabelecimentos de ensino superior, centros de investigação e laboratórios públicos e privados, nacionais e estrangeiros, acolhendo e enquadrando estágios na área da sua intervenção;
-
-g) Em articulação com o DBC, promover a realização de estudos propondo metodologias de intervenção, orientações e medidas preventivas visando a conservação do património cultural arquitetónico e arqueológico.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 201/2022 - Diário da República n.º 149/2022, Série I de 2022-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/201-2022-186995873), em vigor a partir de 2022-08-04
