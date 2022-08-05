@@ -30,6 +30,8 @@ f) Pessoal com destino ao exercício de funções de secretariado clínico.
 
 9 - A Administração Central do Sistema de Saúde, I. P., consolida trimestralmente a informação em relatório que envia aos membros do Governo responsáveis pelas áreas da saúde, das finanças e da Administração Pública.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 276-A/2007 - Diário da República n.º 146/2007, 1º Suplemento, Série I de 2007-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-a-2007-569685), em vigor a partir de 2007-08-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 68/2000 - Diário da República n.º 97/2000, Série I-A de 2000-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2000-521598), em vigor a partir de 2000-04-27

@@ -12,4 +12,6 @@
 
 6 - A responsabilidade por encargos relativos a prestações de saúde pode ser transferida para entidades públicas ou privadas, mediante uma comparticipação financeira a estabelecer em protocolo com o IGIF, nos termos e montantes a definir em portaria do Ministro da Saúde.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo Único do/a [Decreto-Lei n.º 401/98 - Diário da República n.º 290/1998, Série I-A de 1998-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/401-1998-191553), em vigor a partir de 1998-12-22

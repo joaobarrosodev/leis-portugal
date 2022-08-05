@@ -26,7 +26,11 @@
 
 ## Anexo — Estatuto do Serviço Nacional de Saúde
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 ### Capítulo I — Natureza e objectivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
@@ -34,7 +38,11 @@
 
 ### Capítulo II — Organização e funcionamento
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 #### Secção I — Organização
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 3.º — Níveis de organização](anexo/artigo-0003.md)
 
@@ -62,11 +70,15 @@
 
 #### Secção II — Gestão e funcionamento
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 15.º — Aprovação dos planos e programas de acção](anexo/artigo-0015.md)
 
 [Artigo 16.º — Gestão das instituições e dos serviços](anexo/artigo-0016.md)
 
 ### Capítulo III — Recursos humanos
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 17.º — Política de recursos humanos](anexo/artigo-0017.md)
 
@@ -92,6 +104,8 @@
 
 ### Capítulo IV — Recursos financeiros
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 23.º — Responsabilidade pelos encargos](anexo/artigo-0023.md)
 
 [Artigo 24.º — Seguro alternativo de saúde](anexo/artigo-0024.md)
@@ -103,6 +117,8 @@
 [Artigo 27.º — Despesas do SNS](anexo/artigo-0027.md)
 
 ### Capítulo V — Contrato de gestão, convenção e contrato-programa
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 28.º — Gestão de instituições e serviços do SNS por outras entidades](anexo/artigo-0028.md)
 
@@ -119,6 +135,8 @@
 [Artigo 34.º — Contratos-programa](anexo/artigo-0034.md)
 
 ### Capítulo VI — Articulação do SNS com outras entidades
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 35.º — Cooperação entre o SNS e instituições ou serviços de segurança social](anexo/artigo-0035.md)
 

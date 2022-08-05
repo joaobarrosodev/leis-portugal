@@ -20,4 +20,6 @@ f) Um representante dos interesses dos utentes, eleito pela assembleia municipal
 
 4 - O presidente é eleito pelos membros da comissão, nos termos do respectivo regulamento.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 222/2007 - Diário da República n.º 103/2007, Série I de 2007-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), em vigor a partir de 2007-06-01

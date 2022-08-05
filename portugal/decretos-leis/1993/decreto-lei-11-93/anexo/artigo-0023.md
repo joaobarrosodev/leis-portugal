@@ -15,3 +15,5 @@ e) Os responsáveis por infracção às regras de funcionamento do sistema ou po
 2 - São isentos de pagamento de encargos os utentes que se encontrem em situações clínicas ou pertençam a grupos sociais de risco ou financeiramente mais desfavorecidos, constantes de relação a estabelecer em decreto-lei.
 
 3 - A demonstração das condições económicas e sociais dos utentes é feita segundo regras a estabelecer em portaria do Ministro da Saúde, podendo ser considerados os elementos definidores da sua situação fiscal.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

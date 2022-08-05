@@ -22,4 +22,6 @@ c) A cumprir as orientações emitidas pelas ARS.
 
 5 - (Revogado).
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 97/98 - Diário da República n.º 91/1998, Série I-A de 1998-04-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1998-174849), em vigor a partir de 1998-04-23
