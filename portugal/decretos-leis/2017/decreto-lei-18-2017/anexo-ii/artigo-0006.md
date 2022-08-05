@@ -7,3 +7,5 @@
 3 - A designação dos membros do conselho de administração observa o disposto nos artigos 12.º e 13.º do Estatuto do Gestor Público.
 
 4 - O mandato dos membros do conselho de administração tem a duração de três anos renovável, uma única vez, permanecendo aqueles no exercício das suas funções até à designação dos novos titulares, sem prejuízo da renúncia a que houver lugar.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

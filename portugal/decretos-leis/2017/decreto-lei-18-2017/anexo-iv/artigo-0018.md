@@ -21,3 +21,5 @@ g) Dois elementos, escolhidos pelo conselho diretivo do hospital SPA, que sejam 
 3 - O mandato dos membros do conselho consultivo tem a duração de três anos, sem prejuízo da possibilidade da sua substituição, a todo o tempo, pelas entidades que os designaram ou elegeram.
 
 4 - O exercício do cargo de membro do conselho consultivo não é remunerado, sendo as ajudas de custo a que legalmente possa haver lugar suportadas pelos organismos públicos que designaram os seus representantes e, nos restantes casos, suportadas pelo hospital SPA.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

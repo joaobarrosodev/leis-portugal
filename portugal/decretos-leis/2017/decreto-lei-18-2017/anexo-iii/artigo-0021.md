@@ -33,3 +33,5 @@ l) Dois profissionais de saúde, sem vínculo à ULS, E. P. E., designados pelo 
 4 - O mandato dos membros do conselho consultivo tem a duração de três anos, sem prejuízo da possibilidade da sua substituição, a todo o tempo, pelas entidades que os designaram ou elegeram.
 
 5 - O exercício do cargo de membro do conselho consultivo não é remunerado, sendo as ajudas de custo a que houver lugar suportadas pelos organismos públicos que designaram os seus representantes e, nos restantes casos, suportadas pela ULS, E. P. E.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

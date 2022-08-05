@@ -13,3 +13,5 @@
 6 - A remuneração do fiscal único é fixada no despacho de designação a que se refere o n.º 2, atendendo ao grau de complexidade e exigência inerente ao exercício do cargo.
 
 7 - Os critérios de avaliação do grau de complexidade e exigência a que se refere o número anterior são fixados e enquadrados por despacho do membro do Governo responsável pela área das finanças.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

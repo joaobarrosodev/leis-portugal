@@ -41,3 +41,5 @@ r) Tomar as providências necessárias à conservação do património afeto ao 
 2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém, ainda, as competências legalmente atribuídas aos titulares dos cargos de direção superior do 1.º grau da administração central do Estado, relativamente aos trabalhadores da Administração Pública.
 
 3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direção e chefia, incluindo os diretores dos Centros de Responsabilidade Integrada, com exceção das previstas nas alíneas a) a j) do n.º 1, definindo em ata os limites e condições do seu exercício.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

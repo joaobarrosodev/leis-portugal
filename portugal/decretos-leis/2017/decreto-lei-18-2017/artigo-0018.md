@@ -7,3 +7,5 @@
 3 - O regime fixado no presente decreto-lei e nos Estatutos a ele anexos tem caráter especial relativamente ao disposto no regime jurídico do setor público empresarial, que é subsidiariamente aplicável, com as devidas adaptações.
 
 4 - Às E. P. E., integradas no SNS aplicam-se as especificidades estatutárias previstas no anexo I ao presente decreto-lei, designadamente quanto à denominação, sede e capital estatutário.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

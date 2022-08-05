@@ -7,3 +7,5 @@
 3 - Se à hora indicada não existir quórum, a reunião efetua-se uma hora depois, podendo o conselho deliberar por maioria dos votos dos membros presentes.
 
 4 - As demais regras de funcionamento do conselho consultivo são definidas em regulamento próprio, o qual deve incluir a previsão da substituição dos seus membros em situações de falta ou impedimento.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

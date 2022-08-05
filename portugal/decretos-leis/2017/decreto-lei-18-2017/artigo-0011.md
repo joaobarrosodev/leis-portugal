@@ -27,3 +27,5 @@ j) Controlo da utilização dos recursos humanos e materiais que lhe estão afet
 k) Contratualização através da celebração, entre os diretores do CRI e o conselho de administração, de contratos-programa anuais que fixam os objetivos e os meios necessários para os atingir e definem os mecanismos de avaliação periódica, que incluem, entre outros, o plano de atividades anual do CRI, o projeto de orçamento-programa anual, o plano de investimentos e o plano de formação e investigação;
 
 l) O contrato-programa referido na alínea anterior deve ter em conta os objetivos gerais do hospital e os definidos pela tutela, nomeadamente, no que respeita aos indicadores de produção, de serviço e de qualidade assistencial estabelecidos no contrato-programa da entidade.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

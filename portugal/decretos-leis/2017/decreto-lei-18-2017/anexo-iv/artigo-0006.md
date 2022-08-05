@@ -33,3 +33,5 @@ n) Acompanhar a execução do orçamento, aplicando as medidas destinadas a corr
 o) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento da despesa do hospital SPA;
 
 p) Tomar as providências necessárias à conservação do património afeto ao desenvolvimento da sua atividade e autorizar as despesas inerentes, previstas no plano de investimentos.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

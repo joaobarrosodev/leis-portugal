@@ -43,3 +43,5 @@ b) Inscrição no organismo nacional que regule a atividade de auditoria interna
 14 - O serviço de auditoria interna depende, em termos orgânicos, do presidente do conselho de administração.
 
 15 - No sentido de obter informação adequada para o desenvolvimento das suas competências, o serviço de auditoria interna tem acesso livre a registos, documentação, computadores, instalações e pessoal do hospital, com exceção dos registos clínicos individuais dos utentes.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

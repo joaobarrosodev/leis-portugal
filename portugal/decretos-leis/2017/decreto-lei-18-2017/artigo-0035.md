@@ -9,3 +9,5 @@ b) No caso de revestirem a natureza de entidades privadas constituídas sob a fo
 c) No caso de revestirem a natureza de entidades privadas sem fins lucrativos, pelo disposto nos respetivos diplomas orgânicos e pela lei aplicável.
 
 2 - O disposto no número anterior não prejudica o cumprimento das disposições gerais constantes do capítulo I, que lhe sejam aplicáveis face à sua natureza e ao contrato celebrado.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

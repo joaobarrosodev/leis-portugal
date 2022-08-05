@@ -25,3 +25,5 @@ j) Velar pela constante atualização do pessoal médico;
 k) Acompanhar e avaliar sistematicamente outros aspetos relacionados com o exercício da medicina, investigação e com a formação dos médicos;
 
 l) Desenvolver e analisar estatísticas de saúde.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

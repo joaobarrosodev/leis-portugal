@@ -7,3 +7,5 @@
 3 - O regulamento interno do CRI é aprovado pelo conselho de administração no ato da nomeação prevista no número anterior, de acordo com o modelo definido pelo membro do Governo responsável pela área da saúde.
 
 4 - Os CRI asseguram preferencialmente a produção adicional no âmbito do Sistema Integrado de Gestão do Acesso.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

@@ -27,3 +27,5 @@ j) Elaborar relatórios sobre os relatórios trimestrais de execução orçament
 k) Pronunciar-se sobre assuntos que lhe sejam submetidos pelo conselho de administração, pelo Tribunal de Contas e pelas entidades que integram o controlo estratégico do sistema de controlo interno da administração financeira do Estado;
 
 l) Verificar se os critérios valorimétricos adotados pela ULS, E. P. E., conduzem a uma correta avaliação do património e dos resultados.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

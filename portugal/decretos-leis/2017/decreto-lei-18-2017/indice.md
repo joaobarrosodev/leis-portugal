@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Natureza jurídica](artigo-0002.md)
@@ -34,7 +36,11 @@
 
 ### Capítulo II — Entidades públicas empresariais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 15.º — Objeto e âmbito](artigo-0015.md)
 
@@ -43,6 +49,8 @@
 [Artigo 17.º — Registos](artigo-0017.md)
 
 #### Secção II — Regime jurídico
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 18.º — Natureza e regime](artigo-0018.md)
 
@@ -58,6 +66,8 @@
 
 #### Secção III — Regime financeiro
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 24.º — Controlo financeiro](artigo-0024.md)
 
 [Artigo 25.º — Financiamento](artigo-0025.md)
@@ -65,6 +75,8 @@
 [Artigo 26.º — Modelo de acompanhamento](artigo-0026.md)
 
 #### Secção IV — Recursos humanos
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 27.º — Trabalhadores](artigo-0027.md)
 
@@ -78,7 +90,11 @@
 
 ### Capítulo III — Hospitais do setor público administrativo
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 #### Secção I — Estabelecimentos públicos
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 32.º — Objeto e âmbito](artigo-0032.md)
 
@@ -88,9 +104,13 @@
 
 ### Capítulo IV — Entidades de saúde com quem sejam celebrados contratos que tenham por objeto a realização de prestações de saúde através de um estabelecimento de saúde integrado ou a integrar no Serviço Nacional de Saúde em regime de parcerias público-privadas
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 35.º — Regime](artigo-0035.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 36.º — Hospitais com ensino universitário e politécnico](artigo-0036.md)
 
@@ -110,6 +130,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 1.º — Natureza e duração](anexo-ii/artigo-0001.md)
 
 [Artigo 2.º — Objeto](anexo-ii/artigo-0002.md)
@@ -121,6 +143,8 @@
 [Capítulo II — Órgãos](anexo-ii/capitulo-ii.md)
 
 #### Secção I — Conselho de administração
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 6.º — Composição e mandato](anexo-ii/artigo-0006.md)
 
@@ -142,6 +166,8 @@
 
 #### Secção II — Órgão de fiscalização
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 15.º — Conselho fiscal e revisor oficial de contas](anexo-ii/artigo-0015.md)
 
 [Artigo 16.º — Competências](anexo-ii/artigo-0016.md)
@@ -152,11 +178,15 @@
 
 #### Secção III — Serviço de auditoria interna
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 19.º — Serviço de auditoria interna](anexo-ii/artigo-0019.md)
 
 [Artigo 20.º — Sistema de controlo interno e de comunicação de irregularidades](anexo-ii/artigo-0020.md)
 
 #### Secção IV — Conselho consultivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 21.º — Composição do conselho consultivo](anexo-ii/artigo-0021.md)
 
@@ -166,9 +196,13 @@
 
 #### Secção V — Comissões de apoio técnico
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 24.º — Comissões de apoio técnico](anexo-ii/artigo-0024.md)
 
 ### Capítulo III — Avaliação, controlo e prestação de contas
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 25.º — Instrumentos de gestão previsional](anexo-ii/artigo-0025.md)
 
@@ -182,6 +216,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 1.º — Natureza e duração](anexo-iii/artigo-0001.md)
 
 [Artigo 2.º — Objeto](anexo-iii/artigo-0002.md)
@@ -193,6 +229,8 @@
 [Capítulo II — Órgãos](anexo-iii/capitulo-ii.md)
 
 #### Secção I — Conselho de administração
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 6.º — Composição e mandato](anexo-iii/artigo-0006.md)
 
@@ -214,6 +252,8 @@
 
 #### Secção II — Órgão de fiscalização
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 15.º — Conselho fiscal e revisor oficial de contas](anexo-iii/artigo-0015.md)
 
 [Artigo 16.º — Competências](anexo-iii/artigo-0016.md)
@@ -224,11 +264,15 @@
 
 #### Secção III — Serviço de auditoria interna
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 19.º — Serviço de auditoria interna](anexo-iii/artigo-0019.md)
 
 [Artigo 20.º — Sistema de controlo interno e de comunicação de irregularidades](anexo-iii/artigo-0020.md)
 
 #### Secção IV — Conselho consultivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 21.º — Composição do conselho consultivo](anexo-iii/artigo-0021.md)
 
@@ -238,13 +282,19 @@
 
 #### Secção V — Comissões de apoio técnico
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 24.º — Comissões de apoio técnico](anexo-iii/artigo-0024.md)
 
 ### Capítulo III — Estrutura organizacional
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 25.º — Unidades funcionais, serviços e departamentos](anexo-iii/artigo-0025.md)
 
 ### Capítulo IV — Avaliação, controlo e prestação de contas
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 26.º — Instrumentos de gestão previsional](anexo-iii/artigo-0026.md)
 
@@ -258,6 +308,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 1.º — Natureza e duração](anexo-iv/artigo-0001.md)
 
 [Artigo 2.º — Fins](anexo-iv/artigo-0002.md)
@@ -267,6 +319,8 @@
 [Capítulo II — Organização](anexo-iv/capitulo-ii.md)
 
 #### Secção I — Conselho diretivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 5.º — Composição e mandato](anexo-iv/artigo-0005.md)
 
@@ -288,17 +342,23 @@
 
 #### Secção II — Fiscal único
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 14.º — Fiscal único](anexo-iv/artigo-0014.md)
 
 [Artigo 15.º — Competências](anexo-iv/artigo-0015.md)
 
 #### Secção III — Serviço de auditoria interna
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 16.º — Serviço de auditoria interna](anexo-iv/artigo-0016.md)
 
 [Artigo 17.º — Sistema de controlo interno e de comunicação de irregularidades](anexo-iv/artigo-0017.md)
 
 #### Secção IV — Conselho consultivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 18.º — Composição do conselho consultivo](anexo-iv/artigo-0018.md)
 
@@ -308,9 +368,13 @@
 
 ### Capítulo III — Serviços e departamentos
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 21.º — Estrutura dos serviços, departamentos e unidades funcionais](anexo-iv/artigo-0021.md)
 
 ### Capítulo IV — Gestão económico-financeira
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 22.º — Regime orçamental e financeiro](anexo-iv/artigo-0022.md)
 

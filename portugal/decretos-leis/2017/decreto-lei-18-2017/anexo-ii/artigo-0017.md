@@ -13,3 +13,5 @@
 6 - Cessando o mandato, o fiscal único mantém-se em exercício de funções até à designação de novo titular ou à declaração ministerial de cessação de funções.
 
 7 - A remuneração do fiscal único é fixada no despacho a que se refere o n.º 2, atendendo ao grau de complexidade e de exigência inerente ao exercício do respetivo cargo e tendo em conta os critérios de classificação do hospital E. P. E., fixados na resolução do Conselho de Ministros a que se refere o n.º 4 do artigo 28.º do Estatuto do Gestor Público.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

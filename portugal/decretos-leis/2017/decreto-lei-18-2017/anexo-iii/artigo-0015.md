@@ -11,3 +11,5 @@
 5 - A remuneração do conselho fiscal é fixada no despacho a que se refere o n.º 3, atendendo ao grau de complexidade e de exigência inerente ao exercício do respetivo cargo e tendo em conta os critérios de classificação da ULS, E. P. E., fixados na resolução do Conselho de Ministros a que se refere o n.º 4 do artigo 28.º do Estatuto do Gestor Público.
 
 6 - Cessando o mandato do conselho fiscal e do revisor oficial de contas, mantém-se os titulares em exercício de funções até à designação de novos ou à declaração ministerial de cessação de funções.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

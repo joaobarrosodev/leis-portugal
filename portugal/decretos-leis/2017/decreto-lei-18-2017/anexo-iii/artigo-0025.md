@@ -15,3 +15,5 @@ b) Os serviços funcionam autonomamente ou integrados em departamentos.
 5 - A ULS, E. P. E., pode adotar formas complementares de organização funcional, nomeadamente que induzam maior articulação e coordenação entre profissionais a nível dos programas de saúde, de doenças ou de utentes específicos.
 
 6 - A estrutura, organização e funcionamento da ULS, E. P. E., consta de regulamento interno.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
