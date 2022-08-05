@@ -14,4 +14,6 @@
 
 7 - A UCC criada nos termos do n.º 5 fica vinculada aos objetivos do ACES respetivo e às regras relativas à sua execução.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), em vigor a partir de 2015-10-19

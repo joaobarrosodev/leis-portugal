@@ -26,4 +26,6 @@ l) Um representante da Comissão de Protecção de Crianças e Jovens.
 
 2 - Sem prejuízo do disposto na alínea e) do número anterior, os membros do conselho da comunidade são designados por um período de três anos, renovável por iguais períodos, sem prejuízo da sua substituição, a todo o tempo, pelas entidades que os designaram.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 20/2008 - Diário da República n.º 79/2008, Série I de 2008-04-22](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2008-249857), em vigor a partir de 2008-02-27

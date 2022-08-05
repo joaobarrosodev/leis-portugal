@@ -26,6 +26,8 @@ d) A denominação do ACES;
 
 e) A identificação das instalações onde o ACES tem sede.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 102/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), em vigor a partir de 2009-05-16

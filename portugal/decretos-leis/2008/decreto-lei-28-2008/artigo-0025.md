@@ -24,6 +24,8 @@ c) Um técnico superior de saúde ou do serviço social ou técnico de diagnóst
 
 7 - Os membros do conselho clínico devem possuir conhecimentos técnicos em cuidados de saúde primários, prática em processos de garantia de qualidade dos cuidados e em processos de auditoria, bem como dominar as técnicas de gestão do risco.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2015 - Diário da República n.º 201/2015, Série I de 2015-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2015-70686133), em vigor a partir de 2015-10-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28

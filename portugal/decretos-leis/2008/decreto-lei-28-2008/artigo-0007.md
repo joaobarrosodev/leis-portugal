@@ -17,3 +17,5 @@ f) Outras unidades ou serviços, propostos pela respectiva ARS, I. P., e aprovad
 2 - Em cada centro de saúde componente de um ACES funciona, pelo menos, uma USF ou UCSP e uma UCC ou serviços desta.
 
 3 - Cada ACES tem somente uma USP e uma URAP.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

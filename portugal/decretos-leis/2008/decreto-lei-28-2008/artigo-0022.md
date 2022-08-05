@@ -15,3 +15,5 @@ e) Por deliberação do conselho directivo da ARS, I. P., com fundamento em incu
 2 - Verificando-se o previsto na alínea a) do número anterior, o director executivo mantém-se em funções até nova designação.
 
 3 - A renúncia produz efeito 30 dias após a recepção da carta, salvo se entretanto for designado outro director executivo.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05

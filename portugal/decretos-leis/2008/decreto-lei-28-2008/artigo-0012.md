@@ -10,4 +10,6 @@
 
 5 - O coordenador da USP indica, de entre os profissionais de saúde pública dos ACES, e sempre que solicitado, o seu representante nos órgãos municipais com responsabilidades de saúde.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2013 - Diário da República n.º 193/2013, Série I de 2013-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2013-500071), em vigor a partir de 2013-10-12

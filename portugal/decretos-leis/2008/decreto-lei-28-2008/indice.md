@@ -4,6 +4,8 @@
 
 ### Capítulo I — Caracterização geral e criação dos agrupamentos de centros de saúde
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Natureza jurídica](artigo-0002.md)
@@ -17,6 +19,8 @@
 [Artigo 6.º — Funcionamento](artigo-0006.md)
 
 ### Capítulo II — Unidades funcionais de prestação de cuidados de saúde
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 7.º — Unidades funcionais](artigo-0007.md)
 
@@ -42,11 +46,17 @@
 
 ### Capítulo III — Órgãos do ACES e serviços de apoio
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 #### Secção I — Órgãos de administração e fiscalização
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 18.º — Órgãos](artigo-0018.md)
 
 ##### Subsecção I — Director executivo
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 19.º — Designação](artigo-0019.md)
 
@@ -58,11 +68,15 @@
 
 ##### Subsecção II — Conselho executivo
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 23.º — Composição](artigo-0023.md)
 
 [Artigo 24.º — Competência](artigo-0024.md)
 
 ##### Subsecção III — Conselho clínico e de saúde
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 253/2012 - Diário da República n.º 229/2012, Série I de 2012-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/253-2012-191138), em vigor a partir de 2012-11-28
 
@@ -80,6 +94,8 @@
 
 ##### Subsecção IV — Conselho da Comunidade
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 31.º — Composição e designação](artigo-0031.md)
 
 [Artigo 32.º — Competência](artigo-0032.md)
@@ -89,6 +105,8 @@
 [Artigo 34.º — Funcionamento](artigo-0034.md)
 
 #### Secção II — Serviços de apoio
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 35.º — Serviços](artigo-0035.md)
 
@@ -100,11 +118,15 @@
 
 ### Capítulo IV — Instrumentos de gestão
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 [Artigo 38.º — Instrumentos de gestão](artigo-0038.md)
 
 [Artigo 39.º — Contratos-programa](artigo-0039.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
 
 [Artigo 40.º — Cessação de comissões de serviço](artigo-0040.md)
 

@@ -24,4 +24,6 @@ j) Apresentar proposta e dar parecer sobre as necessidades de formação especí
 
 k) Dinamizar associações e redes de utentes promotoras de equipas de voluntariado.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881), em vigor a partir de 2022-08-05
+
 > Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 23/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2019-118748850), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
