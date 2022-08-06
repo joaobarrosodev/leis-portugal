@@ -7,7 +7,7 @@
 | Sargo-bicudo (*Diplodus puntazzo*) | 18 cm |
 | Sargo-legítimo (*Diplodus sargus*) | 23 cm |
 | Sargo-safia (*Diplodus vulgaris*) | 18 cm |
-| Biqueirão (*Engraulis encrasicolus*) | 9 cm [(^1^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0055) |
+| Biqueirão (*Engraulis encrasicolus*) | 9 cm [(^1^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0055) |
 | Garoupas e meros (*Epinephelus* spp.) | 45 cm |
 | Ferreira (*Lithognathus mormyrus*) | 20 cm |
 | Pescada (*Merluccius merluccius*) | 20 cm |
@@ -17,17 +17,17 @@
 | Bica (*Pagellus erythrinus*) | 15 cm |
 | Goraz comum (*Pagrus pagrus*) | 18 cm |
 | Cherne-comum (*Polyprion americanus*) | 45 cm |
-| Sardinha (*Sardina pilchardus*) | 11 cm [(^2^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0056), [(^4^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0058) |
+| Sardinha (*Sardina pilchardus*) | 11 cm [(^2^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0056), [(^4^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0058) |
 | Sarda/cavala (*Scomber* spp.) | 18 cm |
 | Linguado-legítimo (*Solea vulgaris*) | 20 cm |
 | Dourada (*Sparus aurata*) | 20 cm |
 | Carapaus (*Trachurus* spp.) | 15 cm |
-| Lagostim (*Nephrops norvegicus*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |
-| 70 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |  |
-| Lavagante (*Homarus gammarus*) | 105 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |
-| 300 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |  |
-| Lagostas (*Palinuridae*) | 90 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |
-| Gamba-branca (*Parapenaeus longisrostris*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0057) |
+| Lagostim (*Nephrops norvegicus*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |
+| 70 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |  |
+| Lavagante (*Homarus gammarus*) | 105 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |
+| 300 mm CT [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |  |
+| Lagostas (*Palinuridae*) | 90 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |
+| Gamba-branca (*Parapenaeus longisrostris*) | 20 mm CC [(^3^)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0057) |
 | Vieira (*Pecten jacobeus*) | 10 cm |
 | Ameijoas (*Venerupis* spp.) | 25 mm |
 | Venerídeos (*Venus* spp.) | 25 mm |

@@ -22,7 +22,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 
 | Zona | Arte |
 | --- | --- |
-| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0062) |
+| A oeste e a leste da restinga Ryf Mew (baía de Puck interior e exterior, dentro e fora do sítio Natura 2000 «Zatoka Pucka Półwysep Helski» (PLH220032)) A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0062) |
 | — 54,606030°N | — 18,803830°E |
 | — 54,631210°N | — 18,772230°E |
 | — 54,681520°N | — 18,711720°E |
@@ -49,7 +49,7 @@ b) a todos os navios utilizar as artes de pesca nas áreas específicas abaixo d
 | — 54,510950°N | — 18,543760°E |
 | — 54,486220°N | — 18,564530°E |
 | — 54,592910°N | — 18,808350°E |
-| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0062) |
+| No sítio Natura 2000 «Sydvästskånes utsjövatten» (SE0430187), esta proibição é aplicável de 1 de maio a 31 de outubro. A zona é definida como a zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: | Redes fixas [()](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0062) |
 | — 55,35106°N | — 12,97893°E |
 | — 55,22202°N | — 13,53572°E |
 | — 55,01445°N | — 13,39068°E |
@@ -102,7 +102,7 @@ Divisões CIEM 3b, 3c e 3d Redes de emalhar fundeadas ou redes de enredar com ma
 
 — 56,145°N — 17,710°E
 
-3.2. É proibida a pesca com todos os tipos de redes fixas ([^20^](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0063)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
+3.2. É proibida a pesca com todos os tipos de redes fixas ([^20^](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0063)) nas zonas seguintes delimitadas pelas linhas de rumo que unem sequencialmente as seguintes coordenadas, medidas em conformidade com o sistema WGS84:
 
 — 55,64194°N — 17,55060°E
 
@@ -146,7 +146,7 @@ A zona «Midsjöbank» do sul é definida como a parte sueca do «Midsjöbank» 
 
 — 55,797°N — 18,037°E
 
-3.3. É proibida a pesca com redes fixas [(20)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0063) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, entre 1 de novembro e 31 de janeiro:
+3.3. É proibida a pesca com redes fixas [(20)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0063) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, entre 1 de novembro e 31 de janeiro:
 
 — 55,035336°N — 14,459815°E
 
@@ -460,7 +460,7 @@ A zona marítima delimitada pelas linhas de rumo que unem sequencialmente as seg
 
 — 54,12576°N — 14,23746°E
 
-3.4. É proibida a pesca com redes fixas [(20)](http://publications.europa.eu/resource/cellar/cb597901-f1ac-11ec-a534-01aa75ed71a1.0019.02/DOC_2#E0063) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
+3.4. É proibida a pesca com redes fixas [(20)](http://publications.europa.eu/resource/cellar/c73a50e4-29f4-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0063) nas zonas delimitadas pelas linhas de rumo que unem sequencialmente as seguintes séries de coordenadas, de 1 de novembro a 30 de abril.
 
 — 55,35106°N — 12,97893°E
 
