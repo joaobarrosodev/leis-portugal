@@ -1,0 +1,7 @@
+###### Artigo 8.º — Monitorização e cumprimento
+
+1. A autoridade competente de cada Estado-Membro é responsável por monitorizar a aplicação das medidas de redução da procura no seu território. Os Estados-Membros comunicam à Comissão, de dois em dois meses, e o mais tardar até ao dia 15 do mês seguinte, a redução da procura alcançada. Os grupos de risco e o GCG assistem a Comissão na monitorização das medidas de redução voluntária e obrigatória da procura.
+
+2. Se, com base nos valores de redução da procura comunicados, a Comissão detetar que um Estado-Membro está em risco de não conseguir alcançar a redução obrigatória da procura imposta nos termos do artigo 5.º, a Comissão solicita ao Estado-Membro em causa que apresente um plano no qual defina uma estratégia para efetivamente atingir a obrigação de redução da procura. A Comissão solicita igualmente a qualquer Estado-Membro que solicite uma medida de solidariedade nos termos do artigo 13.º do Regulamento (UE) 2017/1938 a apresentação de um plano no qual defina a estratégia para alcançar reduções adicionais da procura de gás, em conformidade com o artigo 10.º, n.º 2, do Regulamento (UE) 2017/1938. Em ambos os casos, a Comissão emite um parecer, do qual dá conhecimento ao Conselho, com observações e sugestões sobre o plano apresentado. O Estado-Membro em causa deve ter devidamente em conta o parecer da Comissão.
+
+3. A Comissão mantém o Parlamento Europeu e o Conselho regularmente informados sobre a aplicação do presente regulamento.

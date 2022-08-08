@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto e âmbito de aplicação
+
+O presente regulamento estabelece regras para dar resposta a uma situação de graves dificuldades no aprovisionamento de gás, com vista a garantir a segurança do aprovisionamento de gás na União, num espírito de solidariedade. Essas regras incluem melhorias na coordenação, na monitorização e na comunicação de medidas nacionais de redução da procura de gás e a possibilidade do Conselho, sob proposta da Comissão, declarar um alerta da União como um nível de crise próprio da União, desencadeando uma redução obrigatória da procura à escala da União.
