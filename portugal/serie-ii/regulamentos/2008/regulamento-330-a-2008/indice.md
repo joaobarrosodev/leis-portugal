@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Preenchimento dos lotes de processos](artigo-0006.md)
 
-[Artigo 7.º — Causas de exclusão](artigo-0007.md)
+[Artigo 7.º — Exclusão do sistema](artigo-0007.md)
 
 [Artigo 8.º — Saída do sistema](artigo-0008.md)
 
@@ -36,13 +36,17 @@
 
 [Artigo 12.º — Pagamento de honorários](artigo-0012.md)
 
+[Artigo 12.º-A — Adiantamento do pagamento de despesas nas Regiões Autónomas](artigo-0012-a.md)
+
+[Artigo 12.º-B — Reembolso de despesas](artigo-0012-b.md)
+
 [Artigo 13.º — Conta Corrente do Advogado](artigo-0013.md)
 
 [Artigo 14.º — Conta Corrente do Advogado Estagiário](artigo-0014.md)
 
 ### CAPÍTULO VI — Dos Recursos
 
-[Artigo 15.º — Prazo](artigo-0015.md)
+[Artigo 15.º — Recursos](artigo-0015.md)
 
 [Artigo 16.º — Forma](artigo-0016.md)
 

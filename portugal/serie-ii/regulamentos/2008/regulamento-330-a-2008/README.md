@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-24 | Regulamento n.º 330-A/2008 |
+| 2022-08-10 | Deliberação n.º 1733/2010 e mais 2 atos |
