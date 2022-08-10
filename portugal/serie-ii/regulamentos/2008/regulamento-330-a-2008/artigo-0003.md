@@ -2,62 +2,58 @@
 
 1 - Os Advogados e Advogados Estagiários que pretendam participar no sistema de acesso ao direito e aos tribunais devem apresentar candidatura junto da Ordem dos Advogados, através do preenchimento electrónico de Formulário de Inscrição disponibilizado pelo Conselho Geral, na área reservada do portal da Ordem dos Advogados.
 
-2 - No momento da inscrição os Advogados devem indicar obrigatoriamente os seguintes dados:
+2 - O Formulário de Inscrição encontra-se pré preenchido com os dados referentes ao nome, cédula e domicílio profissionais e conta de correio eletrónico da OA, constantes na base de dados da Ordem dos Advogados.
 
-a) Nome profissional;
+3 - No momento da inscrição os Advogados devem indicar obrigatoriamente os seguintes dados:
 
-b) Domicílio profissional;
+a) Telefone;
 
-c) Número e data de validade da Cédula Profissional;
+b) Telemóvel profissional;
 
-d) Telefone;
+c) Área(s) preferencial(ais) de intervenção;
 
-e) Fax;
+d) Indicação da modalidade de participação no sistema, nos termos do disposto no n.º 1, do artigo 18.º da Portaria n.º 10/2008, de 3 de janeiro;
 
-f) Telemóvel;
+e) Indicação da composição dos lotes, nos termos do disposto nos n.os 2 e 3, do artigo 18.º da Portaria n.º 10/2008, de 3 de janeiro;
 
-g) Endereço de correio electrónico (Conta de E-mail O.A.);
+f) N.º de Identificação Fiscal;
 
-h) Área(s) preferencial(ais) de intervenção;
+g) N.º de Identificação Bancária;
 
-i) Indicação da modalidade de participação no sistema, nos termos do disposto no n.º 1, do artigo 18.º da Portaria n.º 10/2008, de 3 de Janeiro;
+h) Enquadramento fiscal em sede de IVA e IRS;
 
-j) Indicação da composição dos lotes, nos termos do disposto nos n.os 2 e 3, do artigo 18.º da Portaria n.º 10/2008, de 3 de Janeiro;
+i) Local de obtenção de rendimentos.
 
-k) N.º de Identificação Fiscal;
+j) Declaração, sob compromisso de honra, de não prestar a sua atividade em regime de subordinação e em exclusividade, ao serviço de quaisquer serviços ou entidades que possuam natureza pública ou prossigam finalidades de interesse público;
 
-l) N.º de Identificação Bancária;
+k) Declaração, sob compromisso de honra, de efetiva atividade forense, em Portugal, nos dezoito meses anteriores ao início do período de inscrição;
 
-m) Enquadramento fiscal em sede de IVA e IRS.
+l) Declaração, sob compromisso de honra, de ter residência habitual em Portugal;
 
-3 - No momento da inscrição os Advogados Estagiários devem indicar obrigatoriamente os seguintes dados:
+m) Declaração, sob compromisso de honra, de prestação de consentimento à Ordem dos Advogados para verificação da veracidade e autenticidade dos dados transmitidos.
 
-a) Nome profissional;
+4 - No momento da inscrição os Advogados Estagiários devem indicar obrigatoriamente os seguintes dados:
 
-b) Indicação do Patrono;
+a) Indicação do Patrono;
 
-c) Domicílio profissional;
+b) Telefone;
 
-d) Número e data de validade da Cédula Profissional de Advogado Estagiário;
+c) Telemóvel profissional;
 
-e) Telefone;
+d) N.º de Identificação Fiscal;
 
-f) Fax;
+e) N.º de Identificação Bancária;
 
-g) Telemóvel;
+f) Enquadramento fiscal em sede de IVA e IRS;
 
-h) Endereço de correio electrónico (Conta de E-mail O.A.);
+g) Local de obtenção de rendimentos.
 
-i) N.º de Identificação Fiscal;
+5 - Os Advogados e Advogados Estagiários comprometem-se a manter atualizados todos os dados referidos nos números anteriores, sendo da sua única e exclusiva responsabilidade a veracidade e autenticidade dos mesmos.
 
-j) N.º de Identificação Bancária;
+6 - Os dados referidos nos n.os 3 e 4, do presente artigo são objeto de registo na base de dados da Ordem dos Advogados.
 
-k) Enquadramento fiscal em sede de IVA e IRS.
+7 - A inscrição no sistema é acompanhada de declaração de autorização do interessado para o tratamento informatizado dos seus dados pessoais e profissionais.
 
-4 - Os Advogados e Advogados Estagiários comprometem-se a manter actualizados todos os dados referidos nos números anteriores, sendo da sua única e exclusiva responsabilidade a veracidade e autenticidade dos mesmos.
+8 - O processo de participação no sistema do acesso ao direito e aos tribunais é efetuado, pelo menos, uma vez em cada ano civil, em data e termos a definir por deliberação do Conselho Geral.
 
-5 - Os dados referidos nos n.os 2 e 3, do presente artigo são objecto de registo na base de dados da Ordem dos Advogados.
-
-6 - A inscrição no sistema é acompanhada de declaração de autorização do interessado para o tratamento informatizado dos seus dados pessoais e profissionais.
-
-7 - O processo de participação no sistema de acesso ao direito e aos tribunais é efectuado pelo menos duas vezes em cada ano civil, em data e termos a definir por deliberação do Conselho Geral, sem prejuízo da obrigação dos advogados de acompanharem os processos para os quais tenham sido nomeados até final.
+> Alterado pelo/a [Deliberação n.º 907/2022](https://diariodarepublica.pt/dr/detalhe/deliberacao/907-2022-187258583), publicado em 2022-08-10.
