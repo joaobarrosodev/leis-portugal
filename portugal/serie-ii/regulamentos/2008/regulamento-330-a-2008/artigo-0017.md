@@ -1,5 +1,5 @@
 ###### Artigo 17.º — Prazos de decisão
 
-1 - A decisão do recurso deverá ser proferida em 15 (quinze) dias, a contar da data da sua distribuição.
+(Revogado.)
 
-2 - Por razões de especial complexidade pode a decisão ser proferida em prazo alargado e desse facto deverá ser lavrado despacho justificativo.
+> Revogado pelo/a Artigo 2.º do/a [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), publicado em 2015-08-06.

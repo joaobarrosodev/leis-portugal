@@ -1,9 +1,5 @@
 ###### Artigo 16.º — Forma
 
-1 - O requerimento de interposição de recurso é sempre motivado, sob pena de não admissão do mesmo.
+(Revogado.)
 
-2 - Interposto o recurso, o órgão recorrido notifica, através de e-mail, o recorrente, designadamente, de:
-
-a) Não admissão do recurso por falta de fundamentação;
-
-b) Admissão e subida do recurso para o Bastonário ou para o Conselho Geral.
+> Revogado pelo/a Artigo 2.º do/a [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), publicado em 2015-08-06.

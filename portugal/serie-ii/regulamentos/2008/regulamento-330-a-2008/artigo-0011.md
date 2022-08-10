@@ -8,4 +8,6 @@ b) Prestar com rigor, verdade e atempadamente todas as informações sobre os el
 
 c) Confirmar na área reservada do portal da Ordem dos Advogados, no prazo máximo de 5 (cinco) dias após a prestação da consulta jurídica, os elementos referentes à consulta, para efeitos de corporização da informação com vista à transmissão e processamento dos honorários;
 
-d) Enviar o recibo para o Instituto de Gestão Financeira e de Infra-Estruturas da Justiça, I.P., no prazo de 30 (trinta) dias a contar da data em que foi dado conhecimento ao advogado estagiário da realização do pagamento, por transferência bancária.
+d) Emitir recibo ao Instituto de Gestão Financeira e Equipamentos da Justiça, I. P., nos prazos estabelecidos na legislação fiscal.
+
+> Alterado pelo/a [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), publicado em 2015-08-06.

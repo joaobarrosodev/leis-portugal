@@ -10,7 +10,7 @@
 
 5 - O Presidente do Conselho Distrital pode delegar a competência definida no número anterior em algum ou alguns dos seus membros.
 
-6 - Da decisão prevista no n.º 4 do presente artigo cabe recurso para o Bastonário.
+6 - (Revogado.)
 
 7 - Após a saída do sistema a substituição integral do lote será assegurada por Advogado inscrito para a mesma modalidade de prestação de serviços.
 
@@ -18,4 +18,8 @@
 
 9 - Não se revelando possível a substituição integral num lote ou sendo julgada injustificada a saída do sistema, o Advogado restituirá todas as quantias entregues por conta de cada processo ou diligência em curso.
 
-10 - O Advogado procederá à restituição de todas as quantias recebidas por conta de cada processo ou diligência em curso ao Instituto de Gestão Financeira e de Infra-Estruturas da Justiça, IP, no prazo de 30 (30 dias) a contar da notificação da decisão final.
+10 - O Advogado procederá à restituição de todas as quantias recebidas por conta de cada processo ou diligência em curso ao Instituto de Gestão Financeira e Equipamentos da Justiça, IP, no prazo de 30 (trinta dias) a contar da notificação da decisão final.
+
+> Revogado pelo/a Artigo 2.º do/a [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), publicado em 2015-08-06.
+
+> Alterado pelo/a [Deliberação n.º 1551/2015](https://diariodarepublica.pt/dr/detalhe/deliberacao/1551-2015-69955561), publicado em 2015-08-06.
