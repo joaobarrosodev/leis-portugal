@@ -6,4 +6,4 @@
 
 3. Os Estados-Membros podem não aplicar o presente capítulo caso uma ou várias das sociedades que são incorporadas ou que se extinguem sejam objeto de um processo de insolvência, de concordata, ou de um processo análogo.
 
-4. Os Estados-Membros asseguram que o presente capítulo não seja aplicável à empresa ou empresas que sejam objeto da aplicação dos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE.
+4. Os Estados-Membros asseguram que o presente capítulo não seja aplicável às sociedades que sejam objeto da aplicação dos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE ou no título V do Regulamento (UE) 2021/23.

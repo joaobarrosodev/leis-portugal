@@ -12,7 +12,7 @@ Os Estados-Membros asseguram que o presente capítulo não se aplique às socied
 
 a) A sociedade está em liquidação e começou a distribuir ativos aos seus sócios;
 
-b) A sociedade é objeto de instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE.
+b) A sociedade é objeto de instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE ou no título V do Regulamento (UE) 2021/23.
 
 5.
 
@@ -22,4 +22,4 @@ a) Sujeitas a processos de insolvência ou regimes de reestruturação preventiv
 
 b) Sujeitas a processos de liquidação diferentes dos contemplados no n.º 4, alínea a); ou
 
-c) Sujeitas a medidas de prevenção de crises na aceção do artigo 2.º, n.º 1, ponto 101, da Diretiva 2014/59/UE.
+c) Sujeitas a medidas de prevenção de crises tal como definidas no artigo 2.º, n.º 1, ponto 101, da Diretiva 2014/59/UE ou do artigo 2.º, ponto 48, do Regulamento (UE) 2021/23.
