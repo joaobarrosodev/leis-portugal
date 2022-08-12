@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-30 | leis-portugal (ato por identificar) |
 | 2020-12-28 | REGULAMENTO (UE) 2019/877 |
 | 2021-06-26 | REGULAMENTO (UE) 2019/2033 |
+| 2022-08-12 | REGULAMENTO (UE) 2021/23 |

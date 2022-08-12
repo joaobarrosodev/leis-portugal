@@ -130,11 +130,11 @@ b) instituições de crédito que estejam associadas de modo permanente a um org
 
 51) «Instrumentos de capital relevantes», os instrumentos de fundos próprios adicionais de nível 1 e os instrumentos de fundos próprios de nível 2;
 
-52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1d48519b-c866-11eb-a925-01aa75ed71a1.0020.02/DOC_1#E0001));
+52) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f4fe20ae-1db3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0001));
 
 53) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1d48519b-c866-11eb-a925-01aa75ed71a1.0020.02/DOC_1#E0002));
+54) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/f4fe20ae-1db3-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0002));
 
 55) «Requisito combinado de reservas de fundos próprios», o requisito combinado de reservas de fundos próprios, na aceção do artigo 128.º, ponto 6, da Diretiva 2013/36/UE.
 
