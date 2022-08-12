@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-05-17 | Lei n.º 27/2021 |
 | 2021-07-16 | Declaração de Retificação n.º 18/2021 |
+| 2022-08-12 | Lei n.º 15/2022 |
