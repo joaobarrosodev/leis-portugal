@@ -16,10 +16,14 @@ As CCPs devem divulgar publicamente os volumes de transações compensados em ca
 
 6. As CCPs devem facultar aos seus membros compensadores um instrumento de simulação que lhes permita determinar o montante, em termos brutos, da margem inicial adicional que a CCP pode exigir aquando da compensação de uma nova transação. Esse instrumento só deve ser disponibilizado através de acesso seguro, não sendo vinculativos os resultados da simulação.
 
-7. As CCPs devem prestar aos seus membros compensadores informações sobre os modelos de margem inicial que utilizam. Essas informações devem:
+7.
+
+As CCPs devem prestar aos seus membros compensadores informações sobre os modelos de margem inicial que utilizam. Essas informações devem:
 
 a) Explicar claramente a conceção do modelo de margem inicial, bem como o seu funcionamento;
 
 b) Descrever claramente os principais pressupostos e limitações do modelo de margem inicial, bem como as circunstâncias nas quais esses pressupostos deixam de ser válidos;
 
 c) Ser documentadas.
+
+8. Os membros compensadores da CCP devem informar claramente os seus clientes existentes e potenciais das eventuais perdas ou de outros custos que possam ter de suportar em resultado da aplicação dos procedimentos de gestão do incumprimento e dos mecanismos de repartição das perdas e posições previstos nas regras de funcionamento da CCP, indicando o tipo de indemnização que podem receber, tendo em conta o artigo 48.º, n.º 7. Os clientes devem receber informações suficientemente pormenorizadas para assegurar que fiquem a par das perdas ou outros custos que possam ter de suportar no cenário mais pessimista, caso a CCP adote medidas de recuperação.

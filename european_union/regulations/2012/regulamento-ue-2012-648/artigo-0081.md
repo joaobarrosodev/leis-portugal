@@ -20,19 +20,19 @@ e) As autoridades competentes que supervisionam as CCP com acesso aos repositór
 
 f) As autoridades competentes que supervisionam as plataformas de negociação dos contratos comunicados;
 
-g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0019));
+g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0020));
 
 h) As autoridades competentes de países terceiros que tenham celebrado acordos internacionais com a União nos termos do artigo 75.º;
 
-i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0020));
+i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0021));
 
 j) As autoridades relevantes dos valores mobiliários e dos mercados da União com responsabilidades e mandatos no domínio da supervisão dos contratos, dos mercados, dos participantes e dos subjacentes abrangidos pelo âmbito de aplicação do presente regulamento;
 
 k) As autoridades competentes de países terceiros que tenham celebrado acordos de cooperação com a ESMA nos termos do artigo 76.º;
 
-l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0021))
+l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0022))
 
-m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0022));
+m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^23^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0023));
 
 n) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014;
 
@@ -40,9 +40,11 @@ o) As autoridades competentes ou as autoridades nacionais competentes na aceçã
 
 p) As autoridades competentes designadas nos termos do artigo 10.º, n.º 5, do presente regulamento;
 
-q) As autoridades relevantes de um país terceiro em relação ao qual tenha sido adotado um ato de execução nos termos do artigo 76.º-A.
+q) As autoridades relevantes de um país terceiro em relação ao qual tenha sido adotado um ato de execução nos termos do artigo 76.º-A;
 
-Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 ([^23^](http://publications.europa.eu/resource/cellar/8491a790-db65-11eb-895a-01aa75ed71a1.0020.02/DOC_2#E0023)).
+r) As autoridades de resolução designadas nos termos do artigo 3.º do Regulamento (UE) 2021/23.
+
+Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 ([^24^](http://publications.europa.eu/resource/cellar/cf67ec04-230b-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0024)).
 
 4. A ESMA partilha com outras autoridades relevantes da União as informações necessárias ao exercício das competências dessas autoridades.
 

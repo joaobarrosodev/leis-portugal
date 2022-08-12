@@ -2,7 +2,9 @@
 
 1. A ESMA cria um comité interno permanente, nos termos do artigo 41.º do Regulamento (UE) n.º 1095/2010, para efeitos de elaboração de projetos de decisões para adoção pelo Conselho de Supervisores e de exercício das competências estabelecidas nos n.^os^ 7, 9 e 10 do presente artigo («Comité de Supervisão das CCPs»).
 
-2. O Comité de Supervisão das CCPs é composto:
+2.
+
+O Comité de Supervisão das CCPs é composto:
 
 a) Pelo presidente, com direito de voto;
 
@@ -38,11 +40,13 @@ Nem os Estados-Membros, nem as instituições ou organismos da União, nem nenhu
 
 Nos termos do Estatuto a que se refere o artigo 68.º do Regulamento (UE) n.º 1095/2010, o presidente e os membros independentes do Comité de Supervisão das CCPs continuam, após a cessação das suas funções, vinculados aos deveres de integridade e discrição no que respeita à aceitação de certas nomeações ou benefícios.
 
-7. Em relação às CCPs autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º do presente regulamento, o Comité de Supervisão das CCPs elabora, para efeitos do artigo 23.º-A, n.º 1, do presente regulamento, as decisões e desempenha as funções atribuídas à ESMA no artigo 23.º-A, n.º 2, do presente regulamento, e nas seguintes alíneas:
+7.
+
+Em relação às CCPs autorizadas ou que tenham apresentado um pedido de autorização nos termos do artigo 14.º do presente regulamento, o Comité de Supervisão das CCPs elabora, para efeitos do artigo 23.º-A, n.º 1, do presente regulamento, as decisões e desempenha as funções atribuídas à ESMA no artigo 23.º-A, n.º 2, do presente regulamento, e nas seguintes alíneas:
 
 a) Pelo menos anualmente, efetua uma avaliação entre pares das atividades de supervisão de todas as autoridades competentes em relação à autorização e à supervisão de CCPs, nos termos do artigo 30.º do Regulamento (UE) n.º 1095/2010;
 
-b) Pelo menos anualmente, organiza e coordena avaliações, à escala da União, da resiliência das CCPs a uma evolução desfavorável dos mercados, nos termos do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1095/2010;
+b) Pelo menos anualmente, organiza e coordena avaliações, à escala da União, da resiliência das CCP a uma evolução desfavorável dos mercados, nos termos do artigo 32.º, n.º 2, do Regulamento (UE) n.º 1095/2010, tendo em conta, se possível, o efeito agregado dos mecanismos de recuperação e resolução das CCP na estabilidade financeira da União;
 
 c) Promove o intercâmbio e o debate regulares entre as autoridades competentes designadas nos termos do artigo 22.º, n.º 1, do presente regulamento, relacionados com:
 
@@ -60,7 +64,9 @@ Para efeitos do primeiro parágrafo, alíneas a) a d), as autoridades competente
 
 8. Se as atividades ou o intercâmbio a que se refere o n.º 7, alíneas a) a d), evidenciarem uma falta de convergência e de coerência na aplicação do presente regulamento, a ESMA emite as orientações ou recomendações necessárias nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010, ou emite pareceres nos termos do artigo 29.º do Regulamento (UE) n.º 1095/2010. Caso as avaliações a que se refere o n.º 7, alínea b), evidenciem lacunas a nível da resiliência de uma ou mais CCPs, a ESMA emite as recomendações necessárias, nos termos do artigo 16.º do Regulamento (UE) n.º 1095/2010.
 
-9. Além disso, o Comité de Supervisão das CCPs pode:
+9.
+
+Além disso, o Comité de Supervisão das CCPs pode:
 
 a) Com base nas suas atividades nos termos do n.º 7, alíneas a) a d), pedir ao Conselho de Supervisores que pondere se é necessária a adoção de orientações, recomendações e pareceres da ESMA para corrigir a falta de convergência e as incoerências na aplicação do presente regulamento entre as autoridades competentes e os colégios. O Comité de Supervisores tem devidamente em conta tais pedidos e dá uma resposta adequada;
 
@@ -70,7 +76,9 @@ b) Apresentar ao Conselho de Supervisores pareceres sobre as decisões a tomar n
 
 11. O Comité de Supervisão das CCPs deve, em relação às CCPs de países terceiros, partilhar com o colégio de CCPs de países terceiros a que se refere o artigo 25.º-C as ordens do dia das suas reuniões antes de se realizarem, as atas das reuniões, os projetos de decisões completos que submeter ao Conselho de Supervisores e as decisões finais adotadas pelo Conselho de Supervisores.
 
-12. O Comité de Supervisão das CCPs é apoiado por pessoal específico da ESMA com conhecimentos, competências e experiência suficientes, a fim de:
+12.
+
+O Comité de Supervisão das CCPs é apoiado por pessoal específico da ESMA com conhecimentos, competências e experiência suficientes, a fim de:
 
 a) Preparar as reuniões do Comité de Supervisão das CCPs;
 
