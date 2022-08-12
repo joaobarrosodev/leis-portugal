@@ -1,8 +1,10 @@
 ###### Artigo 15.º — Reutilização de instrumentos financeiros recebidos no âmbito de um acordo de garantia
 
-1. O direito das contrapartes a reutilizarem os instrumentos financeiros recebidos a título de garantia fica sujeito pelo menos à observância das seguintes condições, cumulativamente consideradas:
+1.
 
-a) A contraparte que presta a garantia foi devidamente informada por escrito pela contraparte que recebe essa garantia dos riscos e consequências que podem ser inerentes a uma das seguintes situações: i) concessão do direito de disposição da garantia ao abrigo de um acordo de garantia com constituição de penhor nos termos do artigo 5.º da Diretiva 2002/47/CE, ii) celebração de um acordo de garantia com transferência de titularidade;
+O direito das contrapartes a reutilizarem os instrumentos financeiros recebidos a título de garantia fica sujeito pelo menos à observância das seguintes condições, cumulativamente consideradas:
+
+a) A contraparte que presta a garantia foi devidamente informada por escrito pela contraparte que recebe essa garantia dos riscos e consequências que podem ser inerentes a uma das seguintes situações:
 
 i) concessão do direito de disposição da garantia ao abrigo de um acordo de garantia com constituição de penhor nos termos do artigo 5.º da Diretiva 2002/47/CE,
 
@@ -12,7 +14,9 @@ b) A contraparte que presta a garantia deu o seu consentimento prévio expresso,
 
 No que diz respeito à alínea a) do primeiro parágrafo, a contraparte que presta a garantia é pelo menos informada por escrito dos riscos e das consequências que podem sobrevir em caso de incumprimento da contraparte que recebe a garantia.
 
-2. O exercício do direito das contrapartes à reutilização fica sujeito pelo menos à observância das seguintes condições, cumulativamente consideradas:
+2.
+
+O exercício do direito das contrapartes à reutilização fica sujeito pelo menos à observância das seguintes condições, cumulativamente consideradas:
 
 a) A reutilização é efetuada nos termos especificados no acordo de garantia a que se refere o n.º 1, alínea b);
 

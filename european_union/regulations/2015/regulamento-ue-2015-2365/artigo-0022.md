@@ -12,7 +12,9 @@ As autoridades competentes podem cooperar com as autoridades competentes de outr
 
 As autoridades competentes podem também cooperar com as autoridades competentes de outros Estados-Membros a fim de facilitar a cobrança de coimas.
 
-4. Os Estados-Membros conferem às autoridades competentes, em conformidade com o direito nacional, o poder de aplicar pelo menos as seguintes sanções administrativas e outras medidas administrativas no caso das infrações a que se refere o n.º 1:
+4.
+
+Os Estados-Membros conferem às autoridades competentes, em conformidade com o direito nacional, o poder de aplicar pelo menos as seguintes sanções administrativas e outras medidas administrativas no caso das infrações a que se refere o n.º 1:
 
 a) Uma injunção que exija à pessoa responsável pela infração que cesse a essa conduta e se abstenha de a repetir;
 
@@ -26,7 +28,7 @@ e) Coimas máximas correspondentes pelo menos ao triplo do montante dos lucros o
 
 f) No que diz respeito às pessoas singulares, coimas máximas de pelo menos 5 000 000 de EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 12 de janeiro de 2016;
 
-g) No que diz respeito às pessoas coletivas, coimas máximas de pelo menos: i) 5 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 12 de janeiro de 2016, ou de um montante que poderá ir até 10 % do volume de negócios anual total da pessoa coletiva de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração por infração ao artigo 4.º, ii) 15 000 000 EUR, ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 12 de janeiro de 2016, ou de um montante que poderá ir até 10 % do volume de negócios anual total da pessoa coletiva de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração por infração ao artigo 15.º.
+g) No que diz respeito às pessoas coletivas, coimas máximas de pelo menos:
 
 i) 5 000 000 EUR ou, nos Estados-Membros cuja moeda oficial não seja o euro, de valor correspondente na moeda nacional em 12 de janeiro de 2016, ou de um montante que poderá ir até 10 % do volume de negócios anual total da pessoa coletiva de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração por infração ao artigo 4.º,
 

@@ -1,8 +1,10 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1. O presente regulamento é aplicável:
+1.
 
-a) Às contrapartes numa OFVM estabelecidas: i) na União, incluindo todas as suas sucursais, independentemente do local em que estejam situadas, ii) num país terceiro, se a OFVM for realizada no âmbito das atividades de uma sucursal na União dessa contraparte;
+O presente regulamento é aplicável:
+
+a) Às contrapartes numa OFVM estabelecidas:
 
 i) na União, incluindo todas as suas sucursais, independentemente do local em que estejam situadas,
 
@@ -12,21 +14,25 @@ b) Às sociedades gestoras de organismos de investimento coletivo em valores mob
 
 c) Aos gestores de fundos de investimento alternativos («GFIA») autorizados nos termos da Diretiva 2011/61/UE;
 
-d) Às contrapartes que procedam à reutilização, estabelecidas: i) Na União, incluindo todas as suas sucursais, independentemente do local em que estejam situadas; ii) Num país terceiro, se: — a reutilização for efetuada no âmbito das operações de uma sucursal na União dessa contraparte, ou — a reutilização disser respeito a instrumentos financeiros fornecidos no âmbito de um acordo de garantia por uma contraparte estabelecida na União ou por uma sucursal na União de uma contraparte estabelecida num país terceiro.
+d) Às contrapartes que procedam à reutilização, estabelecidas:
 
 i) Na União, incluindo todas as suas sucursais, independentemente do local em que estejam situadas;
 
-ii) Num país terceiro, se: — a reutilização for efetuada no âmbito das operações de uma sucursal na União dessa contraparte, ou — a reutilização disser respeito a instrumentos financeiros fornecidos no âmbito de um acordo de garantia por uma contraparte estabelecida na União ou por uma sucursal na União de uma contraparte estabelecida num país terceiro.
+ii) Num país terceiro, se:
 
 — a reutilização for efetuada no âmbito das operações de uma sucursal na União dessa contraparte, ou
 
 — a reutilização disser respeito a instrumentos financeiros fornecidos no âmbito de um acordo de garantia por uma contraparte estabelecida na União ou por uma sucursal na União de uma contraparte estabelecida num país terceiro.
 
-2. Os artigos 4.º e 15.º não são aplicáveis:
+2.
+
+Os artigos 4.º e 15.º não são aplicáveis:
 
 a) Aos membros do Sistema Europeu de Bancos Centrais (SEBC), a outros organismos dos Estados-Membros que desempenhem funções similares nem, a outros organismos públicos da União responsáveis pela gestão da dívida pública ou que participem nessa gestão;
 
-b) Ao Banco de Pagamentos Internacionais.
+b) Ao Banco de Pagamentos Internacionais;
+
+c) Ao banco central e aos outros organismos que desempenhem funções similares e a outros organismos públicos responsáveis pela gestão da dívida pública ou que participem nessa gestão no Reino Unido da Grã-Bretanha e da Irlanda do Norte.
 
 3. O artigo 4.º não é aplicável a operações que tenham como contraparte um membro do SEBC.
 

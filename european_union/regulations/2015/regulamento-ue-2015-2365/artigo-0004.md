@@ -4,7 +4,7 @@
 
 A obrigação de notificação referida no primeiro parágrafo aplica-se às OFVM:
 
-a) Realizadas antes da data pertinente de início da aplicação a que se refere o artigo 33.º, n.º 2, alínea a), e ainda em curso nessa data, se: i) a maturidade residual dessas OFVM nessa data exceder 180 dias, ou ii) essas OFVM tiverem maturidade aberta e estiverem ainda em curso 180 dias após essa data;
+a) Realizadas antes da data pertinente de início da aplicação a que se refere o artigo 33.º, n.º 2, alínea a), e ainda em curso nessa data, se:
 
 i) a maturidade residual dessas OFVM nessa data exceder 180 dias, ou
 
@@ -16,7 +16,7 @@ As OFVM a que se refere a alínea a) do segundo parágrafo são notificadas 190 
 
 2. As contrapartes sujeitas à obrigação de notificação podem delegar a notificação dos elementos das OFVM.
 
-3. Caso uma contraparte financeira realize uma OFVM com uma contraparte não financeira que, à data do balanço, não exceda os limites de pelo menos dois dos três critérios definidos no artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/b73101cd-a953-11e5-b528-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2015337PT.01000101-E0023), a contraparte financeira é responsável pela notificação em nome de ambas as contrapartes.
+3. Caso uma contraparte financeira realize uma OFVM com uma contraparte não financeira que, à data do balanço, não exceda os limites de pelo menos dois dos três critérios definidos no artigo 3.º, n.º 3, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/bf2d867b-22da-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007)), a contraparte financeira é responsável pela notificação em nome de ambas as contrapartes.
 
 Caso a contraparte das OFVM seja um OICVM gerido por uma sociedade gestora, a sociedade gestora é responsável pela notificação, em nome desse OICVM.
 
@@ -34,13 +34,15 @@ Nesses casos, a ESMA assegura que todas as entidades relevantes a que se refere 
 
 8. A entidade que comunica as informações e os respetivos administradores e empregados não incorrem em qualquer responsabilidade por esse facto.
 
-9. A fim de assegurar uma aplicação coerente do presente artigo e a coerência com a comunicação de informações efetuada nos termos do artigo 9.º do Regulamento (UE) n.º 648/2012 e com as normas acordadas a nível internacional, a ESMA elabora, em estreita cooperação com o SEBC e tendo em conta as necessidades deste último, projetos de normas técnicas de regulamentação que especifiquem os elementos das notificações a que se referem os n.^os^ 1 e 5 do presente artigo para os diferentes tipos de OFVM incluindo, pelo menos:
+9.
+
+A fim de assegurar uma aplicação coerente do presente artigo e a coerência com a comunicação de informações efetuada nos termos do artigo 9.º do Regulamento (UE) n.º 648/2012 e com as normas acordadas a nível internacional, a ESMA elabora, em estreita cooperação com o SEBC e tendo em conta as necessidades deste último, projetos de normas técnicas de regulamentação que especifiquem os elementos das notificações a que se referem os n.^os^ 1 e 5 do presente artigo para os diferentes tipos de OFVM incluindo, pelo menos:
 
 a) As partes na OFVM e, se forem diferentes, os beneficiários dos direitos e obrigações dela decorrentes;
 
 b) O montante de capital; a moeda; os ativos utilizados como garantia e o tipo, qualidade e valor dos mesmos; o método utilizado para constituir a garantia; a possibilidade de reutilização da garantia; nos casos em que a garantia possa ser distinguida de outros ativos, a sua eventual reutilização anterior; qualquer substituição da garantia; a taxa de recompra, a taxa de empréstimo ou a taxa marginal de crédito; os fatores de desconto; a data-valor; a data de vencimento; a primeira data em que o resgate é possível; e o segmento de mercado;
 
-c) Consoante as OFVM, elementos relativos ao seguinte: i) reinvestimento das garantias em numerário, ii) valores mobiliários ou mercadorias emprestados ou tomados de empréstimo.
+c) Consoante as OFVM, elementos relativos ao seguinte:
 
 i) reinvestimento das garantias em numerário,
 

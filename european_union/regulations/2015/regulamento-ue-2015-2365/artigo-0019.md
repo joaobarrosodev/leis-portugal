@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Equivalência e reconhecimento dos repositórios de transações
 
-1. A Comissão pode adotar atos de execução que determinem que o enquadramento legal e de supervisão de um país terceiro assegura que:
+1.
+
+A Comissão pode adotar atos de execução que determinem que o enquadramento legal e de supervisão de um país terceiro assegura que:
 
 a) Os repositórios de transações autorizados nesse país terceiro cumprem requisitos juridicamente vinculativos equivalentes aos estabelecidos no presente regulamento;
 
@@ -18,17 +20,21 @@ O ato de execução a que se refere o primeiro parágrafo do presente número é
 
 3. Os repositórios de transações estabelecidos em países terceiros só podem prestar serviços e exercer atividades junto de entidades estabelecidas na União para efeitos do artigo 4.º após o seu reconhecimento pela ESMA nos termos dos requisitos estabelecidos no n.º 4 do presente artigo.
 
-4. Os repositórios de transações a que se refere o n.º 3 apresentam à ESMA:
+4.
+
+Os repositórios de transações a que se refere o n.º 3 apresentam à ESMA:
 
 a) Os pedidos de reconhecimento, ou
 
 b) Os pedidos de extensão do registo para efeitos do artigo 4.º do presente regulamento, no caso dos repositórios de transações já reconhecidos nos termos do Regulamento (UE) n.º 648/2012.
 
-5. Os pedidos a que se refere o n.º 4 são acompanhados de todas as informações necessárias, inclusive pelo menos as destinadas a verificar se os repositórios de transações estão autorizados e sujeitos a supervisão efetiva num país terceiro que satisfaça cumulativamente os seguintes critérios:
+5.
+
+Os pedidos a que se refere o n.º 4 são acompanhados de todas as informações necessárias, inclusive pelo menos as destinadas a verificar se os repositórios de transações estão autorizados e sujeitos a supervisão efetiva num país terceiro que satisfaça cumulativamente os seguintes critérios:
 
 a) A Comissão determinou, através de um ato de execução por força do n.º 1, que o país terceiro possui e aplica um quadro regulador e de supervisão equivalente;
 
-b) As autoridades relevantes do país terceiro terem celebrado acordos de cooperação com a ESMA que especifiquem pelo menos: i) os mecanismos de troca de informações entre a ESMA e qualquer outra autoridade da União que exerça responsabilidades em resultado de uma eventual delegação de competências por força do artigo 9.º, n.º 1, por um lado, e as autoridades competentes relevantes do país terceiro em causa, por outro, e ii) os procedimentos relativos à coordenação das atividades de supervisão.
+b) As autoridades relevantes do país terceiro terem celebrado acordos de cooperação com a ESMA que especifiquem pelo menos:
 
 i) os mecanismos de troca de informações entre a ESMA e qualquer outra autoridade da União que exerça responsabilidades em resultado de uma eventual delegação de competências por força do artigo 9.º, n.º 1, por um lado, e as autoridades competentes relevantes do país terceiro em causa, por outro, e
 

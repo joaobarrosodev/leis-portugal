@@ -12,7 +12,7 @@ a) Difere a publicação da decisão até ao momento em que deixem de existir as
 
 b) Publica a decisão em regime de anonimato, nos termos do direito nacional, se essa publicação garantir a proteção eficaz dos dados pessoais em causa e, se necessário, adia a publicação dos dados relevantes por um período de tempo razoável caso seja previsível que, durante esse período, deixarão de existir as razões para a publicação anónima;
 
-c) Não publica a decisão no caso de a autoridade competente considerar que a publicação nos termos das alíneas a) ou b) é insuficiente para assegurar: i) que não seja comprometida a estabilidade dos mercados financeiros, ou ii) a proporcionalidade da publicação dessas decisões relativamente a medidas consideradas de menor gravidade.
+c) Não publica a decisão no caso de a autoridade competente considerar que a publicação nos termos das alíneas a) ou b) é insuficiente para assegurar:
 
 i) que não seja comprometida a estabilidade dos mercados financeiros, ou
 
