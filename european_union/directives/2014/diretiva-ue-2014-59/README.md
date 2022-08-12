@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-12-28 | DIRETIVA (UE) 2017/2399 |
 | 2020-01-07 | DIRETIVA (UE) 2019/879 e mais 1 ato |
 | 2021-06-26 | DIRETIVA (UE) 2019/2034 |
+| 2022-08-12 | REGULAMENTO (UE) 2021/23 |
