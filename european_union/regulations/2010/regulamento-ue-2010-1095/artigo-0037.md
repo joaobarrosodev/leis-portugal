@@ -1,10 +1,14 @@
 ###### Artigo 37.º — Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados
 
-1. Para ajudar a facilitar a consulta com os interessados nos domínios relevantes para as atribuições da Autoridade, é criado um Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados deve ser consultado sobre as medidas tomadas nos termos dos artigos 10.º a 15.º no que se refere às normas técnicas de regulamentação e de execução e, na medida em que estas não se refiram a intervenientes individuais nos mercados financeiros, do artigo 16.º no que se refere às orientações e recomendações. Se for urgente tomar medidas e a consulta se tornar impossível, o Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados deve ser informado o mais cedo possível.
+1.
+
+Para ajudar a facilitar a consulta com os interessados nos domínios relevantes para as atribuições da Autoridade, é criado um Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados deve ser consultado sobre as medidas tomadas nos termos dos artigos 10.º a 15.º no que se refere às normas técnicas de regulamentação e de execução e, na medida em que estas não se refiram a intervenientes individuais nos mercados financeiros, do artigo 16.º no que se refere às orientações e recomendações. Se for urgente tomar medidas e a consulta se tornar impossível, o Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados deve ser informado o mais cedo possível.
 
 O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados reúne pelo menos quatro vezes por ano.
 
-2. O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados é composto por 30 membros. Esses membros são compostos por:
+2.
+
+O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados é composto por 30 membros. Esses membros são compostos por:
 
 a) 13 membros que representam de forma equilibrada os intervenientes nos mercados financeiros que operam na União
 
@@ -18,7 +22,9 @@ c) quatro dos seus membros que são personalidades académicas independentes de 
 
 O Parlamento Europeu pode convidar o presidente do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados a proferir uma declaração perante o Parlamento Europeu e a responder às perguntas dos seus deputados, sempre que solicitado.
 
-4. A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e garante um apoio de secretariado adequado ao Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados. Deve ser prevista uma compensação adequada para os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados que representem organizações sem fins lucrativos, excetuando os representantes do setor. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^11^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0011)) do Conselho (o «Estatuto»). O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados pode criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
+4.
+
+A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e garante um apoio de secretariado adequado ao Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados. Deve ser prevista uma compensação adequada para os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados que representem organizações sem fins lucrativos, excetuando os representantes do setor. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^12^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0012)) do Conselho (o «Estatuto»). O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados pode criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
 
 Os membros do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados podem ser nomeados para dois mandatos consecutivos.
 

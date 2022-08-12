@@ -12,4 +12,6 @@ i) as autoridades competentes e/ou autoridades de supervisão definidas na legis
 
 ii) no que respeita à Diretiva 2002/65/CE, as autoridades e organismos competentes para assegurar o cumprimento dos requisitos estabelecidos nessa diretiva por parte das empresas que prestam serviços de investimento e dos organismos de investimento coletivo que comercializam as suas ações ou unidades de participação,
 
-iii) no que respeita aos regimes de indemnização dos investidores, os organismos que gerem os regimes nacionais de indemnização nos termos da Directiva 97/9/CE ou, nos casos em que o funcionamento do regime de indemnização dos investidores seja administrado por uma empresa privada, a autoridade pública responsável pela sua supervisão nos termos da mesma directiva.
+iii) no que respeita aos regimes de indemnização dos investidores, os organismos que gerem os regimes nacionais de indemnização nos termos da Directiva 97/9/CE ou, nos casos em que o funcionamento do regime de indemnização dos investidores seja administrado por uma empresa privada, a autoridade pública responsável pela sua supervisão nos termos da mesma directiva,
+
+iv) no que respeita ao Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0009)), as autoridades de resolução tal como definidas no artigo 2.º, ponto 3, desse regulamento.

@@ -2,15 +2,17 @@
 
 1. A Autoridade faz parte integrante de um sistema europeu de supervisão financeira (SESF). O principal objetivo do SESF é assegurar que as regras aplicáveis ao setor financeiro são aplicadas adequadamente para preservar a estabilidade financeira e garantir a confiança no sistema financeiro no seu conjunto e uma proteção eficaz e suficiente aos clientes de serviços financeiros.
 
-2. O SESF compreende:
+2.
 
-a) O Comité Europeu do Risco Sistémico (ESRB), para o exercício das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0006)) e no presente regulamento;
+O SESF compreende:
+
+a) O Comité Europeu do Risco Sistémico (ESRB), para o exercício das atribuições especificadas no Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0006)) e no presente regulamento;
 
 b) A Autoridade;
 
-c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0007));
+c) A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0007));
 
-d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0008));
+d) A Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/da1aef6b-1d79-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0008));
 
 e) O Comité Conjunto das Autoridades Europeias de Supervisão (Comité Conjunto), para o exercício das atribuições especificadas nos artigos 54.º a 57.º do presente regulamento, do Regulamento (UE) n.º 1093/2010 e do Regulamento (UE) n.º 1094/2010;
 
