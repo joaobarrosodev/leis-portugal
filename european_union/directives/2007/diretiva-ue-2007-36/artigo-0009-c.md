@@ -1,6 +1,8 @@
 ###### Artigo 9.º-C — Transparência e aprovação das transações com partes relacionadas
 
-1. Os Estados-Membros devem definir as transações relevantes para efeitos do presente artigo, tendo em conta:
+1.
+
+Os Estados-Membros devem definir as transações relevantes para efeitos do presente artigo, tendo em conta:
 
 a) A influência que as informações sobre a transação podem ter sobre as decisões económicas dos acionistas da sociedade;
 
@@ -36,7 +38,9 @@ Os Estados-Membros podem autorizar que o acionista que seja uma parte relacionad
 
 No entanto, os Estados-Membros podem prever que as sociedades apliquem os requisitos previstos nos n.^os^ 2, 3 ou 4 às transações realizadas no quadro da atividade corrente e celebradas em condições normais de mercado.
 
-6. Os Estados-Membros podem isentar ou autorizar as sociedades a isentar dos requisitos previstos nos n.^os^ 2, 3 e 4:
+6.
+
+Os Estados-Membros podem isentar ou autorizar as sociedades a isentar dos requisitos previstos nos n.^os^ 2, 3 e 4:
 
 a) As transações realizadas entre a sociedade e as suas filiais, desde que estas sejam totalmente detidas pela sociedade ou que nenhuma outra parte relacionada da sociedade tenha interesses na filial ou que o direito nacional preveja uma proteção adequada dos interesses da sociedade, da filial e dos seus acionistas que não sejam partes relacionadas, incluindo os acionistas minoritários, nessas transações;
 
@@ -52,4 +56,4 @@ e) As transações propostas a todos os acionistas nos mesmos termos em que a ig
 
 8. Os Estados-Membros devem assegurar que as transações com a mesma parte relacionada celebradas durante qualquer período de 12 meses ou durante o mesmo exercício, e que não tenham sido sujeitas às obrigações previstas nos n.^os^ 2, 3 e 4, sejam agregadas para efeitos desses números.
 
-9. O presente artigo é aplicável sem prejuízo das regras relativas à divulgação pública de informação privilegiada referidas no artigo 17.º do Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2fdfda5f-22c0-4ca7-bfa3-c14e9c425ad0.0015.02/DOC_1#E0015)).
+9. O presente artigo é aplicável sem prejuízo das regras relativas à divulgação pública de informação privilegiada referidas no artigo 17.º do Regulamento (UE) n.º 596/2014 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0016)).

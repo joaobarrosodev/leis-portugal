@@ -8,7 +8,7 @@ a) A remuneração total discriminada pelos diferentes componentes, a proporçã
 
 b) A variação anual da remuneração, do desempenho da sociedade e da remuneração média em termos de equivalente a tempo inteiro dos empregados da sociedade, excluindo os administradores, durante os últimos cinco exercícios, apresentadas em conjunto de modo a permitir a sua comparação;
 
-c) As remunerações provenientes de sociedades pertencentes ao mesmo grupo, na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/2fdfda5f-22c0-4ca7-bfa3-c14e9c425ad0.0015.02/DOC_1#E0013));
+c) As remunerações provenientes de sociedades pertencentes ao mesmo grupo, na aceção do artigo 2.º, ponto 11, da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0014));
 
 d) O número de ações e de opções sobre ações concedidas ou oferecidas, e as principais condições para o exercício dos direitos, incluindo o preço e a data desse exercício e qualquer alteração dessas condições;
 
@@ -16,7 +16,7 @@ e) Informações sobre a possibilidade de solicitar a restituição de uma remun
 
 f) Informações sobre qualquer afastamento do procedimento de aplicação da política de remuneração referido no artigo 9.º-A, n.º 6, e sobre as derrogações aplicadas nos termos do artigo 9.º-A, n.º 4, incluindo a explicação da natureza das circunstâncias excecionais e a indicação dos elementos específicos objeto de derrogação.
 
-2. Os Estados-Membros devem assegurar que as sociedades não incluam no relatório sobre as remunerações categorias especiais de dados pessoais dos administradores, na aceção do artigo 9.º, n.º 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/2fdfda5f-22c0-4ca7-bfa3-c14e9c425ad0.0015.02/DOC_1#E0014)), nem dados pessoais referentes à sua situação familiar.
+2. Os Estados-Membros devem assegurar que as sociedades não incluam no relatório sobre as remunerações categorias especiais de dados pessoais dos administradores, na aceção do artigo 9.º, n.º 1, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0015)), nem dados pessoais referentes à sua situação familiar.
 
 3. As sociedades devem tratar os dados pessoais incluídos no relatório sobre as remunerações nos termos do presente artigo, a fim de aumentar a transparência das sociedades quanto à remuneração dos administradores para reforçar a responsabilização dos administradores e a supervisão dos acionistas sobre a remuneração dos administradores.
 

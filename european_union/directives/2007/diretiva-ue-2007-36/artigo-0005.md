@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Informação prévia à assembleia-geral
 
-1. Sem prejuízo do n.º 4 do artigo 9.º e do n.º 4 do artigo 11.º da Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^12^](http://publications.europa.eu/resource/cellar/2fdfda5f-22c0-4ca7-bfa3-c14e9c425ad0.0015.02/DOC_1#E0012)), os Estados-Membros devem assegurar que a sociedade emite a convocatória para a assembleia-geral numa das formas previstas no n.º 2 do presente artigo, até ao vigésimo primeiro dia que antecede o dia da assembleia-geral.
+1. Sem prejuízo do n.º 4 do artigo 9.º e do n.º 4 do artigo 11.º da Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^13^](http://publications.europa.eu/resource/cellar/e9f02a39-1d85-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0013)), os Estados-Membros devem assegurar que a sociedade emite a convocatória para a assembleia-geral numa das formas previstas no n.º 2 do presente artigo, até ao vigésimo primeiro dia que antecede o dia da assembleia-geral.
 
 Os Estados-Membros podem determinar que, se as sociedades derem a todos os accionistas a possibilidade de votação por via electrónica, a assembleia-geral de accionistas possa decidir emitir a convocatória para uma assembleia-geral, que não seja a anual, numa das formas previstas no n.º 2 do presente artigo, até ao décimo quarto dia que antecede o dia da assembleia. Essa decisão deve ser tomada por uma maioria não inferior a dois terços dos votos correspondentes às acções ou ao capital subscrito representado e por um prazo que não ultrapasse a data da assembleia-geral anual seguinte.
 
@@ -12,7 +12,9 @@ O Estado-Membro não é obrigado a aplicar o primeiro parágrafo às sociedades 
 
 Em qualquer dos casos, a sociedade não pode cobrar despesas específicas por emitir a convocatória do modo prescrito.
 
-3. Da convocatória referida no n.º 1 devem constar, pelo menos:
+3.
+
+Da convocatória referida no n.º 1 devem constar, pelo menos:
 
 a) A hora e o local exactos da assembleia-geral e a respectiva ordem de trabalhos proposta;
 
@@ -30,7 +32,9 @@ d) O local e a forma como pode ser obtido o texto integral, não resumido, dos d
 
 e) O endereço do sítio internet em que serão facultadas as informações referidas no n.º 4.
 
-4. Os Estados-Membros devem assegurar que, num prazo contínuo, com início até ao vigésimo primeiro dia que antecede o dia da assembleia-geral e que inclua o dia da assembleia, a sociedade faculte aos seus accionistas no seu sítio internet, pelo menos, a seguinte informação:
+4.
+
+Os Estados-Membros devem assegurar que, num prazo contínuo, com início até ao vigésimo primeiro dia que antecede o dia da assembleia-geral e que inclua o dia da assembleia, a sociedade faculte aos seus accionistas no seu sítio internet, pelo menos, a seguinte informação:
 
 a) A convocatória referida no n.º 1;
 
@@ -46,6 +50,6 @@ Sempre que, por motivos técnicos, os formulários referidos na alínea e) não 
 
 Sempre que, ao abrigo do n.º 4 do artigo 9.º ou do n.º 4 do artigo 11.º da Directiva 2004/25/CE, ou do segundo parágrafo do n.º 1 do presente artigo, a convocatória da assembleia-geral for emitida mais tarde do que o vigésimo primeiro dia que antecede o da assembleia, o prazo especificado no presente número deve ser reduzido em conformidade.
 
-5. Os Estados-Membros asseguram que, para efeitos da Diretiva 2014/59/UE, a assembleia geral possa, por maioria de dois terços dos votos validamente expressos, convocar uma assembleia geral ou alterar os estatutos para estabelecer que seja convocada uma assembleia geral, num prazo mais curto do que o previsto no n.º 1 do presente artigo, para determinar um aumento de capital, desde que essa assembleia seja realizada mais de dez dias após a data da convocatória, que estejam preenchidas as condições previstas nos artigos 27.º ou 29.º da Diretiva 2014/59/UE, e que o aumento de capital seja necessário para evitar as condições para resolução previstas nos artigos 32.º e 33.º dessa diretiva.
+5. Os Estados-Membros asseguram que, para efeitos da Diretiva 2014/59/UE e do Regulamento (UE) 2021/23, a assembleia geral possa, por maioria de dois terços dos votos validamente expressos, convocar uma assembleia geral ou alterar os estatutos para estabelecer que seja convocada uma assembleia geral, num prazo mais curto do que o previsto no n.º 1 do presente artigo, para determinar um aumento de capital, desde que essa assembleia seja realizada mais de dez dias após a data da convocatória, que estejam preenchidas as condições previstas nos artigos 27.º ou 29.° da Diretiva 2014/59/UE, ou no artigo 18.º do Regulamento (UE) 2021/23, e que o aumento de capital seja necessário para evitar as condições para desencadear a resolução previstas nos artigos 32.º e 33.° da Diretiva 2014/59/UE ou no artigo 22.º do Regulamento (UE) 2021/23.
 
 6. Para efeitos do n.º 5, a obrigação que incumbe aos Estados-Membros de fixar um prazo único, prevista no artigo 6.º, n.º 3, a obrigação de assegurar que seja facultada com antecedência a ordem de trabalhos revista, prevista no artigo 6.º, n.º 4, e a obrigação que incumbe aos Estados-Membros de estabelecer uma data de registo única, prevista no artigo 7.º, n.º 3, não se aplicam.
