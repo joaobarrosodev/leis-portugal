@@ -1,6 +1,8 @@
 ###### Artigo 10.º — Informação sobre as sociedades referidas no n.º 1 do artigo 1.º
 
-1. O Estados-Membros asseguram que as sociedades referidas no n.º 1 do artigo 1.º publiquem informações pormenorizadas sobre os seguintes domínios:
+1.
+
+O Estados-Membros asseguram que as sociedades referidas no n.º 1 do artigo 1.º publiquem informações pormenorizadas sobre os seguintes domínios:
 
 a) A estrutura de capital, incluindo os valores mobiliários não admitidos à negociação num mercado regulamentado de um Estado-Membro, devendo ser indicados, se for caso disso, as diferentes categorias de acções e, em relação a cada categoria de acções, os direitos e obrigações inerentes às mesmas e a percentagem de capital social que representam;
 
@@ -24,6 +26,6 @@ j) Os acordos significativos em que a sociedade seja parte e que entrem em vigor
 
 k) Os acordos entre a sociedade e os membros do órgão de administração ou trabalhadores que prevejam indemnizações em caso de pedido de demissão do trabalhador, despedimento sem justa causa ou cessação da relação de trabalho na sequência de uma oferta pública de aquisição.
 
-2. As informações previstas no n.º 1 devem ser publicadas no relatório de gestão da sociedade a que se refere o artigo 46.º da Directiva 78/660/CEE ([^14^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#E0014)) e o artigo 36.º da Directiva 83/349/CEE ([^15^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#E0015)).
+2. As informações previstas no n.º 1 devem ser publicadas no relatório de gestão da sociedade a que se refere o artigo 46.º da Directiva 78/660/CEE ([^5^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0005)) e o artigo 36.º da Directiva 83/349/CEE ([^6^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 3. Os Estados-Membros asseguram que, nas sociedades cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado de um Estado-Membro, o órgão de administração apresente um relatório explicativo sobre as matérias a que se refere o n.º 1 à assembleia geral anual de accionistas.

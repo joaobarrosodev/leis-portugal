@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | Directiva 2004/25/CE do Parlamento Europeu e do Conselho de 21 de Abril de 2004 |
 | 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
 | 2014-07-02 | DIRETIVA 2014/59/UE |
+| 2022-08-12 | REGULAMENTO (UE) 2021/23 |

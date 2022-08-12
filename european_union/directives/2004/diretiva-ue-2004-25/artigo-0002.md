@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos da presente directiva, entende-se por:
+1.
+
+Para efeitos da presente directiva, entende-se por:
 
 a) «Oferta pública de aquisição» ou «oferta»: uma oferta pública (que não pela sociedade visada) feita aos titulares de valores mobiliários de uma sociedade para adquirir a totalidade ou uma parte desses valores mobiliários, independentemente de essa oferta ser obrigatória ou voluntária, na condição de ser subsequente à aquisição do controlo da sociedade visada ou ter como objectivo essa aquisição do controlo nos termos do direito nacional;
 
@@ -16,4 +18,4 @@ f) «Partes na oferta»: o oferente, os membros do órgão de administração do
 
 g) «Valores mobiliários com voto plural»: valores mobiliários pertencentes a uma categoria distinta e separada e com direito a mais de um voto.
 
-2. Para efeitos do disposto na alínea d) do n.º 1, as pessoas controladas por outra pessoa, na acepção do artigo 87.º da Directiva 2001/34/CE ([^12^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#E0012)), são consideradas pessoas que actuam em concertação com essa pessoa e entre si.
+2. Para efeitos do disposto na alínea d) do n.º 1, as pessoas controladas por outra pessoa, na acepção do artigo 87.º da Directiva 2001/34/CE ([^2^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0002)), são consideradas pessoas que actuam em concertação com essa pessoa e entre si.

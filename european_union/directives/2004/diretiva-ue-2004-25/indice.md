@@ -50,32 +50,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0001)) JO C 45 E de 25.2.2003, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários (JO L 141 de 11.6.1993, p. 27). Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE do Parlamento Europeu e do Conselho (JO L 35 de 11.2.2003, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 55.
+> ([^2^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Directiva 2001/34/CE do Parlamento Europeu e do Conselho, de 28 de Maio de 2001, relativa à admissão de valores mobiliários à cotação oficial de uma bolsa de valores e à informação a publicar sobre esses valores (JO L 184 de 6.7.2001, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2003/71/CE (JO L 345 de 31.12.2003, p. 64).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 16 de Dezembro de 2003 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 30de Março de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um quadro para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012, do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0004)) JO L 254 de 30.9.1994, p. 64. Directiva alterada pela Directiva 97/74/CE (JO L 10 de 16.1.1998, p. 22).
+> ([^4^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) 2021/23 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2020, relativo ao regime da recuperação e resolução das contrapartes centrais e que altera os Regulamentos (UE) n.º 1095/2010, (UE) n.º 648/2012, (UE) n.º 600/2014, (UE) n.º 806/2014 e (UE) 2015/2365 e as Diretivas 2002/47/CE, 2004/25/CE, 2007/36/CE, 2014/59/UE e (UE) 2017/1132 (JO L 022 de 22.1.2021, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0005)) JO L 225 de 12.8.1998, p. 16.
+> ([^5^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades (JO L 222 de 14.8.1978, p. 11). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0006)) JO L 294 de 10.11.2001, p. 22.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0007)) JO L 80 de 23.3.2002, p. 29.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0008)) JO L 96 de 12.4.2003, p. 16.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0009)) JO L 191 de 13.7.2001, p. 45. Decisão alterada pela Decisão 2004/8/CE (JO L 3 de 7.1.2004, p. 33).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0011)) Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários (JO L 141 de 11.6.1993, p. 27). Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE do Parlamento Europeu e do Conselho (JO L 35 de 11.2.2003, p. 1).
-
-> ([^12^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0012)) Directiva 2001/34/CE do Parlamento Europeu e do Conselho, de 28 de Maio de 2001, relativa à admissão de valores mobiliários à cotação oficial de uma bolsa de valores e à informação a publicar sobre esses valores (JO L 184 de 6.7.2001, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2003/71/CE (JO L 345 de 31.12.2003, p. 64).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0013)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0014)) Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades (JO L 222 de 14.8.1978, p. 11). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/7c742985-adfe-468b-9140-7e2f838e098b.0015.02/DOC_1#src.E0015)) Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas (JO L 193 de 18.7.1983, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/d5c18eda-1dc8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas (JO L 193 de 18.7.1983, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
