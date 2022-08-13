@@ -1,4 +1,4 @@
-###### Artigo 2.º — Aquisição de participações sociais, direitos económicos e prestações acessórias relativas à TAP SGPS e regime aplicável à empresa
+###### Artigo 2.º — Aquisição de participações sociais, direitos económicos e prestações acessórias relativas à TAP SGPS e regime aplicável
 
 1 - Fica o Estado autorizado a adquirir, através da Direção-Geral do Tesouro e Finanças, pelo montante de 55 milhões de euros, as participações sociais, os direitos económicos e as prestações acessórias da atual acionista Atlantic Gateway, SGPS, Lda. (Atlantic Gateway), nos seguintes termos:
 
@@ -10,8 +10,12 @@ c) A totalidade das prestações acessórias de que a Atlantic Gateway seja titu
 
 2 - O pagamento do valor da aquisição referida no número anterior é assegurado através de verbas do Capítulo 60, gerido pela Direção-Geral do Tesouro e Finanças.
 
-3 - Não se aplicam à TAP SGPS nem às sociedades por si, direta ou indiretamente, detidas:
+3 - Não se aplicam à TAP SGPS, à Transportes Aéreos Portugueses, S. A. (TAP, S. A.), nem às sociedades por aquelas, direta ou indiretamente, detidas:
 
 a) Os artigos 27.º e 29.º do Decreto-Lei n.º 133/2013, de 3 de outubro, na sua redação atual; e
 
 b) O artigo 12.º, os n.os 3 a 5 do artigo 13.º e o capítulo vi do Decreto-Lei n.º 71/2007, de 27 de março, na sua redação atual.
+
+4 - Para efeitos do disposto no artigo 20.º do Decreto-Lei n.º 71/2007, de 27 de março, na sua redação atual, é cumulável o exercício de funções executivas na TAP SGPS e na TAP, S. A.
+
+> Alterado pelo/a Artigo 156.º do/a [Decreto-Lei n.º 53/2022 - Diário da República n.º 156/2022, Série I de 2022-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), em vigor a partir de 2022-08-13, produz efeitos a partir de 2022-06-28
