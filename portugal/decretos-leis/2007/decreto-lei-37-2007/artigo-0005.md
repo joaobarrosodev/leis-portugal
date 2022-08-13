@@ -10,7 +10,7 @@ b) Adjudicação de propostas relativas a obras, a bens móveis e a serviços, e
 
 3 - A intervenção da ANCP e das UMC, nos termos do n.º 1, é repartida segundo categorias de obras, bens e serviços, a definir por portaria do membro do Governo responsável pela área das finanças e por portaria dos membros do Governo responsáveis pelas áreas das finanças e do sector, respectivamente.
 
-4 - A contratação centralizada de bens e serviços, nos termos do n.º 1, é obrigatória para as entidades compradoras vinculadas, sendo-lhes proibida a adopção de procedimentos tendentes à contratação directa de obras, de bens móveis e de serviços abrangidos pelas categorias definidas nos termos do n.º 3, salvo autorização prévia expressa do membro do Governo responsável pela área das finanças, precedida de proposta fundamentada da entidade compradora interessada.
+4 - A contratação centralizada de bens e serviços, nos termos do n.º 1, é obrigatória para as entidades compradoras vinculadas, sendo-lhes proibida a adoção de procedimentos tendentes à contratação direta de obras, de bens móveis e de serviços abrangidos pelas categorias definidas nos termos do n.º 3, salvo autorização prévia expressa do membro do Governo responsável pela área dos serviços partilhados da Administração Pública, precedida de proposta fundamentada da entidade compradora interessada.
 
 5 - A competência do membro do Governo responsável pela área das finanças pode ser delegada no conselho de administração da ANCP.
 
@@ -19,5 +19,7 @@ b) Adjudicação de propostas relativas a obras, a bens móveis e a serviços, e
 7 - O disposto nos números anteriores não prejudica a observância das exigências legais decorrentes do regime de realização de despesas públicas ou da contratação pública, incluindo a legislação especial aplicável a determinados bens e serviços, designadamente material e equipamento militares e serviços associados.
 
 8 - Aos procedimentos que envolvam despesas com a aquisição ou aluguer de bens e serviços ao abrigo de acordo quadro celebrado pela ANCP, que dêem lugar a encargo orçamental em mais de um ano económico ou em ano que não seja o da sua realização que não exceda o limite de (euro) 100 000 em cada um dos anos económicos seguintes ao da sua contratação, não é aplicável o disposto no artigo 22.º do Decreto-Lei n.º 197/99, de 8 de Junho.
+
+> Alterado pelo/a Artigo 152.º do/a [Decreto-Lei n.º 53/2022 - Diário da República n.º 156/2022, Série I de 2022-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), em vigor a partir de 2022-08-13, produz efeitos a partir de 2022-06-28
 
 > Alterado pelo/a Artigo 146.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
