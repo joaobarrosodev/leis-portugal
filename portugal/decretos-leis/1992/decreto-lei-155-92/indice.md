@@ -6,6 +6,8 @@
 
 [Capítulo I — Regime financeiro dos serviços e organismos da Administração Pública](capitulo-i.md)
 
+##### Divisão I — Regime geral - autonomia administrativa
+
 #### Secção I — Princípios gerais
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -102,8 +104,6 @@
 
 #### Secção VI — Reposição de dinheiros públicos
 
-##### Divisão II — Regime excepcional - autonomia administrativa e financeira
-
 [Artigo 36.º — Formas de reposição](artigo-0036.md)
 
 [Artigo 37.º — Mínimo de reposição](artigo-0037.md)
@@ -114,11 +114,13 @@
 
 [Artigo 40.º — Prescrição](artigo-0040.md)
 
-[Artigo 42.º — Pagamento](artigo-0042.md)
-
 [Artigo 41.º — Emissão de guias](artigo-0041.md)
 
+[Artigo 42.º — Pagamento](artigo-0042.md)
+
 [Artigo 42.º-A — Pessoas coletivas](artigo-0042-a.md)
+
+##### Divisão II — Regime excepcional - autonomia administrativa e financeira
 
 #### Secção I — Princípios gerais
 
@@ -146,6 +148,8 @@
 
 [Artigo 52.º — Aplicação de normas do regime geral](artigo-0052.md)
 
+##### Divisão I — Regime geral - autonomia administrativa
+
 ### Capítulo II — Controlo orçamental
 
 [Artigo 53.º — Formas de controlo](artigo-0053.md)
@@ -161,3 +165,5 @@
 [Artigo 57.º — Revogação](artigo-0057.md)
 
 [Artigo 58.º](artigo-0058.md)
+
+[Assinatura](assinatura.md)

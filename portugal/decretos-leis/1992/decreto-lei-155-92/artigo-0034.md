@@ -7,3 +7,9 @@
 3 - O pagamento das obrigações resultantes das despesas a que se refere o presente artigo prescreve no prazo de três anos a contar da data em que se constituiu o efectivo dever de pagar, salvo se não resultar da lei outro prazo mais curto.
 
 4 - O decurso do prazo a que se refere o número anterior interrompe-se ou suspende-se por acção das causas gerais de interrupção ou suspensão da prescrição.
+
+5 - A autorização para o pagamento de encargos relativos a anos anteriores é da competência do membro do Governo da respetiva tutela.
+
+6 - O disposto no número anterior aplica-se aos serviços aos quais ainda sejam aplicáveis os diplomas elencados no n.º 1 do artigo 57.º
+
+> Alterado pelo/a Artigo 151.º do/a [Decreto-Lei n.º 53/2022 - Diário da República n.º 156/2022, Série I de 2022-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), em vigor a partir de 2022-08-13, produz efeitos a partir de 2022-06-28
