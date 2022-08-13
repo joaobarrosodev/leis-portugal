@@ -44,4 +44,6 @@ Planta 5 - Prédio em Faro
 
 (ver documento original)
 
-113559906
+6 - Prédio composto por uma parcela de terreno com a área de 12 000 m2, sito em Vale da Amoreira, Estrada da Penha, freguesia da Sé, concelho de Faro, inscrito na matriz predial rústica sob o artigo n.º 41-Secção B, da União de Freguesias de Faro (Sé e São Pedro) e descrito na Conservatória do Registo Predial de Faro, sob o n.º 206, da freguesia da Sé.
+
+> Alterado pelo/a Artigo 157.º do/a [Decreto-Lei n.º 53/2022 - Diário da República n.º 156/2022, Série I de 2022-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2022-187413389), em vigor a partir de 2022-08-13, produz efeitos a partir de 2022-06-28
