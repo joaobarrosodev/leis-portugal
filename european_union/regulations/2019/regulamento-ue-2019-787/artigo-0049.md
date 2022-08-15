@@ -8,7 +8,7 @@ Não obstante o disposto no n.º 1:
 
 a) O artigo 17.º, n.º 2, do Regulamento (CE) n.º 110/2008 continua a ser aplicável até 25 de maio de 2021;
 
-b) O artigo 20.º do Regulamento (CE) n.º 110/2008 e, sem prejuízo da aplicação de outras disposições do Regulamento de Execução (UE) n.º 716/2013da Comissão ([^13^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0013)), o artigo 9.º desse regulamento de execução continuam a ser aplicáveis até à conclusão dos procedimentos previstos no artigo 9.º desse regulamento de execução, mas, em caso algum, após 25 de maio de 2021; e
+b) O artigo 20.º do Regulamento (CE) n.º 110/2008 e, sem prejuízo da aplicação de outras disposições do Regulamento de Execução (UE) n.º 716/2013da Comissão ([^13^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0013)), o artigo 9.º desse regulamento de execução continuam a ser aplicáveis até à conclusão dos procedimentos previstos no artigo 9.º desse regulamento de execução, mas, em caso algum, após 25 de maio de 2021; e
 
 c) O anexo III do Regulamento (CE) n.º 110/2008 continua a ser aplicável até que seja criado o registo a que se refere o artigo 33.º do presente regulamento.
 

@@ -230,7 +230,7 @@
 
 ## ANEXO III
 
-[PROCESSO DE ENVELHECIMENTO DINÂMICO OU « CRIADERAS Y SOLERA » OU « SOLERA Y CRIADERAS »](anexo-iii/processo-de-envelhecimento-dinamico-ou-criaderas-y-solera-ou.md)
+[PROCESSO DE ENVELHECIMENTO DINÂMICO OU «CRIADERAS Y SOLERA» OU «SOLERA Y CRIADERAS»](anexo-iii/processo-de-envelhecimento-dinamico-ou-criaderas-y-solera-ou.md)
 
 ## ANEXO IV
 
@@ -238,28 +238,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32).
+> ([^1^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Diretiva 2009/54/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à exploração e à comercialização de águas minerais naturais (JO L 164 de 26.6.2009, p. 45).
+> ([^2^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Diretiva 2009/54/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à exploração e à comercialização de águas minerais naturais (JO L 164 de 26.6.2009, p. 45).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Diretiva 2001/111/CE do Conselho, de 20 de dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 53).
+> ([^3^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Diretiva 2001/111/CE do Conselho, de 20 de dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 53).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
+> ([^4^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2001/110/CE do Conselho, de 20 de dezembro de 2001, relativa ao mel (JO L 10 de 12.1.2002, p. 47).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
+> ([^6^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (JO L 347 de 20.12.2013, p. 671).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (UE) n.º 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1601/91 do Conselho (JO L 84 de 20.3.2014, p. 14).
+> ([^7^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (UE) n.º 251/2014 do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas e que revoga o Regulamento (CEE) n.º 1601/91 do Conselho (JO L 84 de 20.3.2014, p. 14).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (CE) n.º 684/2009 da Comissão, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto (JO L 197 de 29.7.2009, p. 24).
+> ([^8^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (CE) n.º 684/2009 da Comissão, de 24 de julho de 2009, que aplica a Diretiva 2008/118/CE do Conselho no que diz respeito aos processos informatizados para a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto (JO L 197 de 29.7.2009, p. 24).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (JO L 165 de 30.4.2004, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Diretiva (UE) 2015/2436 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2015, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 336 de 23.12.2015, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Diretiva (UE) 2015/2436 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2015, que aproxima as legislações dos Estados-Membros em matéria de marcas (JO L 336 de 23.12.2015, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, sobre a marca da União Europeia (JO L 154 de 16.6.2017, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (UE) 2017/1001 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, sobre a marca da União Europeia (JO L 154 de 16.6.2017, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Como referido no anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
+> ([^12^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0012)) Como referido no anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Regulamento de Execução (UE) n.º 716/2013 da Comissão, de 25 de julho de 2013, que estabelece as regras de execução do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 201 de 26.7.2013, p. 21).
+> ([^13^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Regulamento de Execução (UE) n.º 716/2013 da Comissão, de 25 de julho de 2013, que estabelece as regras de execução do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho relativo à definição, designação, apresentação, rotulagem e proteção das indicações geográficas das bebidas espirituosas (JO L 201 de 26.7.2013, p. 21).

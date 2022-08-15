@@ -44,6 +44,6 @@ e) Não se classifica nos códigos NC 2203, 2204, 2205, 2206 e 2207;
 
 f) Se na sua produção tiver sido adicionada água – que pode ser destilada, desmineralizada, sujeita a um processo de permuta iónica ou amaciada:
 
-i) a qualidade dessa água deve cumprir a Diretiva 98/83/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0001)) e a Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/963953d8-f45c-11eb-aeb9-01aa75ed71a1.0019.02/DOC_1#E0002)), e
+i) a qualidade dessa água deve cumprir a Diretiva 98/83/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0001)) e a Diretiva 2009/54/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/6f49caae-1de0-11ed-8fa0-01aa75ed71a1.0020.02/DOC_1#E0002)), e
 
 ii) o título alcoométrico da bebida espirituosa, após a adição da água, deve continuar a cumprir o título alcoométrico volúmico mínimo previsto na alínea c) do presente artigo ou na categoria aplicável de bebidas espirituosas constante do anexo I.
