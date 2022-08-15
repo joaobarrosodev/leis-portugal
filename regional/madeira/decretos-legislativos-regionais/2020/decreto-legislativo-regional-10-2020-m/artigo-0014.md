@@ -17,3 +17,5 @@ a) Com rendimentos anuais brutos inferiores ou superiores aos fixados na portari
 b) Integrados por elementos que sejam titulares de direitos sobre bens imóveis em condições de constituir residência permanente.
 
 4 - Em qualquer momento, pode a IHM, EPERAM, solicitar documentação adicional, para efeitos do completo esclarecimento dos termos da candidatura.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15

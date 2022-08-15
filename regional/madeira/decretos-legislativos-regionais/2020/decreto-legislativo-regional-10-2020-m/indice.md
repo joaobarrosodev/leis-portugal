@@ -10,7 +10,7 @@
 
 ### Capítulo II — Apoio à aquisição de habitação
 
-[Artigo 3.º — Fogos para apoio à aquisição](artigo-0003.md)
+[Artigo 3.º — Beneficiários do apoio à aquisição](artigo-0003.md)
 
 [Artigo 4.º — Prazo de manutenção de propostas de venda](artigo-0004.md)
 
@@ -20,7 +20,7 @@
 
 [Artigo 7.º — Encaminhamento de beneficiários de aquisição](artigo-0007.md)
 
-[Artigo 8.º — Contrato de compra e venda](artigo-0008.md)
+[Artigo 8.º — Contrato-promessa e contrato de compra e venda](artigo-0008.md)
 
 [Artigo 9.º — Ónus de intransmissibilidade e de residência permanente](artigo-0009.md)
 
@@ -28,7 +28,9 @@
 
 [Artigo 11.º — Registo predial](artigo-0011.md)
 
-### Capítulo III — Apoio ao arrendamento de habitação, de fogos a indicar pela IHM, EPERAM
+### Capítulo III — Apoio ao arrendamento de habitação relativo a contratos em vigor celebrados entre senhorios e arrendatários sem indicação da IHM, EPERAM
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15
 
 [Artigo 12.º — Fogos para apoio ao arrendamento](artigo-0012.md)
 
@@ -52,7 +54,9 @@
 
 [Artigo 22.º — Reavaliação dos pressupostos](artigo-0022.md)
 
-### Capítulo IV — Apoio ao arrendamento de habitação relativo a contratos em vigor celebrados entre senhorios e arrendatários, sem indicação da IHM, EPERAM
+### Capítulo IV — Disposições finais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15
 
 [Artigo 23.º — Penalizações](artigo-0023.md)
 
@@ -67,3 +71,5 @@
 [Artigo 28.º — Regulamentação](artigo-0028.md)
 
 [Artigo 29.º — Entrada em vigor e período de vigência](artigo-0029.md)
+
+[Assinatura](assinatura.md)

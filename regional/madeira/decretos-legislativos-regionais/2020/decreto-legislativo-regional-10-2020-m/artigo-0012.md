@@ -13,3 +13,5 @@ d) Estar desocupados de pessoas na data do seu arrendamento ao beneficiário ind
 2 - Só serão aceites propostas de fogos que apresentem preços de renda que não excedam os limites máximos a fixar na portaria a que se refere o artigo 28.º
 
 3 - As propostas de arrendamento por parte dos proprietários dos fogos, a apresentar em formulário próprio a disponibilizar pela IHM, EPERAM, devem ser apresentadas a esta entidade nos períodos e termos a fixar pela portaria a que se refere o artigo 28.º, que fixa os termos da sua análise e admissão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15

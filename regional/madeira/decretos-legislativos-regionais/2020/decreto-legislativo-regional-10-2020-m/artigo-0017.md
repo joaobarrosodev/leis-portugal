@@ -9,3 +9,5 @@
 4 - No prazo de 5 dias a contar da celebração do contrato, o beneficiário deverá entregar cópia do mesmo à IHM, EPERAM.
 
 5 - Para os efeitos do presente diploma, só será aceite contrato do qual conste expressamente o cumprimento das inerentes obrigações fiscais.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2022/M - Diário da República n.º 154/2022, Série I de 2022-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595), em vigor a partir de 2022-08-15
