@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-04-04 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 2 de abril de 2013 |
 | 2013-08-28 | DIRETIVA DE EXECUÇÃO 2013/45/UE |
 | 2020-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/990 |
+| 2022-08-16 | DECISÃO DE EXECUÇÃO (UE) 2022/1400 |
