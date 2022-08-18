@@ -1,7 +1,9 @@
 ###### Artigo 23.º — Afectação do produto das coimas
 
-O produto das coimas constitui receita dos seguintes organismos:
+O produto das coimas constitui receita da Região Autónoma dos Açores.
 
-a) 60 % para os cofres da Região;
+a) (Revogada.)
 
-b) 40 % para a entidade que levanta o auto, caso esta não seja da administração regional autónoma.
+b) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 17/2022/A - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2022-186307881), em vigor a partir de 2022-08-18

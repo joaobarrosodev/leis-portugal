@@ -12,11 +12,13 @@
 
 #### Secção I — Registos
 
-[Artigo 3.º — Introdução de espécies apícolas](artigo-0003.md)
+[Artigo 3.º — Introdução e deslocação de espécies apícolas](artigo-0003.md)
 
-[Artigo 4.º — Registo da actividade apícola e declaração de existências](artigo-0004.md)
+[Artigo 4.º — Registo inicial da atividade apícola e declaração de existências](artigo-0004.md)
 
-[Artigo 5.º — Registo e condições do comércio de cera de abelha](artigo-0005.md)
+[Artigo 5.º — Registo do comércio de cera de abelha](artigo-0005.md)
+
+[Artigo 5.º-A — Condições sanitárias da cera de abelha](artigo-0005-a.md)
 
 #### Secção II — Localização dos apiários
 
@@ -28,7 +30,7 @@
 
 [Artigo 8.º — Base de dados](artigo-0008.md)
 
-[Artigo 9.º — Comunicações](artigo-0009.md)
+[Artigo 9.º — Deslocação de apiários](artigo-0009.md)
 
 ### Capítulo III — Medidas sanitárias e zonas controladas
 
@@ -36,7 +38,7 @@
 
 [Artigo 10.º — Doenças de declaração obrigatória](artigo-0010.md)
 
-[Artigo 11.º — Programa sanitário e de bem-estar animal](artigo-0011.md)
+[Artigo 11.º — Programa sanitário](artigo-0011.md)
 
 [Artigo 12.º — Indemnização](artigo-0012.md)
 
@@ -48,7 +50,17 @@
 
 [Artigo 15.º — Revogação do reconhecimento de zona controlada](artigo-0015.md)
 
-### Capítulo IV — Produção, transformação e comercialização de mel
+[Artigo 15.º-A — Locais de extração e processamento de mel e produtos apícolas](artigo-0015-a.md)
+
+[Artigo 15.º-B — Registo e condições de funcionamento das unidades de produção primária](artigo-0015-b.md)
+
+[Artigo 15.º-C — Licenciamento de estabelecimentos](artigo-0015-c.md)
+
+[Artigo 15.º-D — Comercialização](artigo-0015-d.md)
+
+### Capítulo IV — Produção, transformação e comercialização de mel e produtos apícolas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 17/2022/A - Diário da República n.º 138/2022, Série I de 2022-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2022-186307881), em vigor a partir de 2022-08-18
 
 [Artigo 16.º — Análises ao mel](artigo-0016.md)
 
@@ -72,9 +84,13 @@
 
 [Artigo 25.º — Exclusão de benefícios](artigo-0025.md)
 
+[Artigo 25.º-A — Sensibilização para a importância da apicultura](artigo-0025-a.md)
+
 ### Capítulo VI — Disposições finais
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Doenças de declaração obrigatória](anexo-i/anexo.md)
 
@@ -83,3 +99,5 @@
 [Anexo III — Mel para uso industrial](anexo-iii/anexo.md)
 
 [Anexo IV — Critérios de composição dos méis](anexo-iv/anexo.md)
+
+[Anexo IV-A — Relação entre o número de colónias e o número de apiários autorizados](anexo-iv-a/anexo.md)
