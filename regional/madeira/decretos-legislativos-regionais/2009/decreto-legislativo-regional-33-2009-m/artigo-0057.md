@@ -15,3 +15,5 @@ e) Revelem capacidade suficiente de interpretação e execução das normas téc
 f) Possuam capacidade de trabalho não inferior a 30 % nem superior a 75 % da capacidade normal de trabalho de um trabalhador nas mesmas funções profissionais.
 
 2 - O trabalho em regime de emprego protegido e ou apoiado poderá ser prestado em centros próprios ou no domicílio da pessoa com deficiência ou incapacidade.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 21/2022/M - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2022-187538044), em vigor a partir de 2022-08-18

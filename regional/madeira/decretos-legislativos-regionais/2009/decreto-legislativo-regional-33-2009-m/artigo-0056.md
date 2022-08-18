@@ -11,3 +11,5 @@ b) Apoio ao suporte, entrega ou transferência do teletrabalho;
 c) Apoio na definição e execução de uma política de segurança, higiene e saúde, proporcionando exames médicos periódicos e equipamentos de protecção visual;
 
 d) Apoio na formação específica para efeitos de utilização e manuseamento das tecnologias de informação e de comunicação necessárias ao exercício da prestação laboral.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 21/2022/M - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2022-187538044), em vigor a partir de 2022-08-18

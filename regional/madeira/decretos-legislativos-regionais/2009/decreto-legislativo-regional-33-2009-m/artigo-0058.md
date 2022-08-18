@@ -11,3 +11,5 @@
 5 - Os CEP organizam-se e funcionam em moldes empresariais comuns, com as adaptações exigidas quer pela natureza dos trabalhadores que ocupa, quer pela necessidade de apoios complementares e pelos fins que prossegue.
 
 6 - O número de postos de trabalho ocupados por trabalhadores não abrangidos pelo regime de emprego protegido não pode ultrapassar 30 % do número global de postos de trabalho do CEP, excepto nos CEP com um número global de postos de trabalho não superior a 10, situação em que aquela percentagem é de 40 %.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 21/2022/M - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2022-187538044), em vigor a partir de 2022-08-18
