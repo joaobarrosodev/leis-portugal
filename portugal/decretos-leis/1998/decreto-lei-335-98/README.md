@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-12-25 | Decreto-Lei n.º 334/2001 |
 | 2002-04-01 | Decreto-Lei n.º 46/2002 |
 | 2022-03-05 | Decreto-Lei n.º 24/2022 |
+| 2022-08-18 | Decreto-Lei n.º 55/2022 |

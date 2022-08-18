@@ -40,7 +40,9 @@ Ponto Q (-46624,0) e (+169518,0), que delimita o domínio público marítimo.
 
 3 - As atribuições referentes à gestão de água, incluindo a supervisão da sua qualidade dentro da área de jurisdição da APDL, S. A., competem ao Instituto da Água e à Direcção Regional do Ambiente - Norte.
 
-4 - A APDL, S. A., prossegue o seu objeto e as suas atribuições, igualmente, nas áreas de jurisdição identificadas no artigo 5.º do Decreto-Lei n.º 83/2015, de 21 de maio, e no artigo 3.º do Decreto-Lei n.º 24/2022, de 4 de março.
+4 - A APDL, S. A., prossegue o seu objeto e as suas atribuições, igualmente, nas áreas de jurisdição identificadas no artigo 5.º do Decreto-Lei n.º 83/2015, de 21 de maio, no artigo 3.º do Decreto-Lei n.º 24/2022, de 4 de março, e no artigo 3.º do Decreto-Lei n.º 55/2022, de 17 de agosto.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 55/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2022-187538043), em vigor a partir de 2022-08-18
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 24/2022 - Diário da República n.º 45/2022, Série I de 2022-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2022-179993083), em vigor a partir de 2022-03-05
 
