@@ -8,11 +8,11 @@
 
 2.º escalão - rendimentos superiores a 0,5 e iguais ou inferiores a 1;
 
-3.º escalão - rendimentos superiores a 1 e iguais ou inferiores a 1,5;
+3.º escalão - rendimentos superiores a 1 e iguais ou inferiores a 1,7;
 
-4.º escalão - rendimentos superiores a 1,5 e iguais ou inferiores a 2,5;
+4.º escalão - rendimentos superiores a 1,7 e iguais ou inferiores a 2,5;
 
-5.º escalão - rendimentos superiores a 2,5;
+5.º escalão - rendimentos superiores a 2,5.
 
 3 - O valor anual dos rendimentos a considerar para efeitos do número anterior corresponde a 14 vezes o valor do IAS.
 
@@ -25,6 +25,10 @@
 7 - Após apresentação da prova anual, sempre que haja modificação dos rendimentos ou da composição do agregado familiar que determine a alteração dos rendimentos de referência, o escalão de rendimentos de que depende a modulação dos montantes do abono de família para crianças e jovens pode ser reavaliado, em termos a definir em diploma próprio.
 
 8 - Os efeitos decorrentes da reavaliação, prevista no número anterior, produzem-se a partir do mês seguinte àquele em que ocorreram os factos determinantes da alteração do escalão.
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136) determina que o disposto no presente artigo, com a redação introduzida pelo decreto-lei n.º 56/2022, de 19 de agosto: a) se aplica às prestações familiares em curso e aos requerimentos que estejam dependentes de decisão por parte da entidade gestora, à data da entrada em vigor do presente decreto-lei; b) Implica a reavaliação oficiosa dos escalões de rendimentos dos agregados familiares dos titulares das prestações familiares.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2022 - Diário da República n.º 160/2022, Série I de 2022-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2022-192209136), em vigor a partir de 2022-08-20, produz efeitos a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 337.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
