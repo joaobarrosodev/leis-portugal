@@ -6,7 +6,7 @@ Ministry of Industry and Commerce
 
 Phonxay road, Saisettha District
 
-Vientiane, RPD Laos
+Vienciana, RPD Laos
 
 P.O Box: 4107
 

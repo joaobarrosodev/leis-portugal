@@ -2,7 +2,7 @@
 
 U.A.E. Kimberley Process Office
 
-Dubai Multi Commodities Centre
+Dubai Multi Commodities Center
 
 Dubai Airport Free Zone
 

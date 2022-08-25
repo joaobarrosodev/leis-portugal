@@ -8,6 +8,6 @@ Ministry of Economy, Trade and Industry
 
 1-3-1 Kasumigaseki, Chiyoda-ku
 
-100-8901 Tóquio, Japão
+100-8901 Tóquio
 
 Japão

@@ -1,11 +1,9 @@
 ### COSTA DO MARFIM
 
-Ministère de l’Industrie et des Mines
+Ministère des Mines et de la Géologie
 
 Secrétariat Permanent de la Représentation en Côte d’Ivoire du Processus de Kimberley (SPRPK-CI)
 
-Abidjan-Plateau, Immeuble les Harmonies II
-
-Abidjã
+BP 65 Abidjã
 
 Costa do Marfim

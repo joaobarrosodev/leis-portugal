@@ -6,6 +6,6 @@ Minerals and Mines Departments, Third Floor Lilunga Building (West Wing),
 
 Somhlolo Road,
 
-Mbabane
+Mebabane
 
 Essuatíni

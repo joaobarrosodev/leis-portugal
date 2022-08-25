@@ -1,6 +1,6 @@
 ### COREIA, República da
 
-Ministério dos Negócios Estrangeiros
+Ministry of Foreign Affairs
 
 United Nations Division 60 Sajik-ro 8-gil
 

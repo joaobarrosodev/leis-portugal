@@ -10,4 +10,4 @@ B.P. 284/576
 
 Libreville
 
-Gâmbia
+Gabão

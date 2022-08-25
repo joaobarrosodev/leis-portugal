@@ -6,6 +6,6 @@ Ministry of Economy
 
 M. Mkrtchyan 5
 
-Erevan
+Erevã
 
 Arménia

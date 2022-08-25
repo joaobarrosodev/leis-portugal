@@ -1,6 +1,6 @@
 ### CONGO, República do
 
-Centre d’Expertise, d’Evaluation et de Certification des Substances Minérales Précieuses (BEEC)
+Bureau d’Expertise, d’Évaluation et de Certification des Substances Minérales Précieuses (BEEC)
 
 BP 2787
 

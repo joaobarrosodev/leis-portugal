@@ -2,10 +2,12 @@
 
 Import Division
 
-Ministry of Industry, Commerce & Consumer Protection 4th Floor, Anglo Mauritius Building
+Ministry of Industry, Commerce & Consumer Protection
 
-Intendance Street
+2nd Floor, SICOM Tower
 
-Porto Luís
+Wall Street
+
+Ebene
 
 Maurícia

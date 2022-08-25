@@ -2,7 +2,7 @@
 
 Government of India, Ministry of Commerce & Industry
 
-Udyog Bhawan
+Udyg Bhawan
 
 Nova Déli 110 011
 
@@ -18,6 +18,6 @@ Tower A, AW-1010, Baharat Diamond Bourse
 
 Opp NABARD Bank, Bandra Kurla Complex
 
-Bandra (E), Mumbai – 400 051
+Bandra (E), Mumbai — 400 051
 
 Índia

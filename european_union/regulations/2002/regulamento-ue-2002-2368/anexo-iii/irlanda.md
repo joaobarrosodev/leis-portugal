@@ -2,9 +2,9 @@
 
 The Kimberley Process and Responsible Minerals Authority
 
-Geoscience Regulation Office
+Exploration and Mining Division
 
-Department of Environment, Climate and Communications
+Department of Communications, Climate Action and Environment
 
 29–31 Adelaide Road
 
@@ -14,6 +14,6 @@ D02 X285
 
 Irlanda
 
-Tel. 353 1 678 2000
+Telefone: +353 1 678 2000
 
-Endereço de correio eletrónico: KPRMA@DECC.gov.ie
+Correio eletrónico: KPRMA@DCCAE.gov.ie

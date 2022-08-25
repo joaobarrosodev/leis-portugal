@@ -2,7 +2,7 @@
 
 Autoritatea Națională pentru Protecția Consumatorilor
 
-(Autoridade nacional para a proteção do consumidor)
+(National Authority for Consumer Protection)
 
 1 Bd. Aviatorilor Nr. 72, sectorul 1 București, Roménia
 

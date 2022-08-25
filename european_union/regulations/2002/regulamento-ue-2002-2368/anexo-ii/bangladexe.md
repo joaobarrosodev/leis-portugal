@@ -1,4 +1,4 @@
-### BANGLADECHE
+### BANGLADEXE
 
 Export Promotion Bureau
 
@@ -8,4 +8,4 @@ TCB Bhaban
 
 Daca
 
-Bangladeche
+Bangladexe

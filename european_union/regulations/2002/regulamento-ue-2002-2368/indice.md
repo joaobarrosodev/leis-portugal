@@ -168,7 +168,7 @@
 
 ## ANEXO II
 
-### Lista dos participantes no sistema de certificação do Processo de Kimberley e das respetivas autoridades competentes devidamente designadas, tal como referidos nos artigos 2.º, 3.°, 8.°, 9.°, 12.°, 17.°, 18.°, 19.° e 20.°
+### Lista dos participantes no sistema de certificação do Processo de Kimberley e das respetivas autoridades competentes, tal como referidos nos artigos 2.º, 3.º, 8.º, 9.º, 12.º, 17.º, 18.º, 19.º e 20.º
 
 [ANGOLA](anexo-ii/angola.md)
 
@@ -176,7 +176,7 @@
 
 [AUSTRÁLIA](anexo-ii/australia.md)
 
-[BANGLADECHE](anexo-ii/bangladeche.md)
+[BANGLADEXE](anexo-ii/bangladexe.md)
 
 [BIELORRÚSSIA](anexo-ii/bielorrussia.md)
 
@@ -198,7 +198,7 @@
 
 [MACAU, Região Administrativa Especial da República Popular da China](anexo-ii/macau-regiao-administrativa-especial-da-republica-popular-da.md)
 
-[CONGO, República Democrática do](anexo-ii/congo-republica-democratica-do.md)
+[República Democrática do CONGO](anexo-ii/republica-democratica-do-congo.md)
 
 [CONGO, República do](anexo-ii/congo-republica-do.md)
 
@@ -228,6 +228,8 @@
 
 [COREIA, República da](anexo-ii/coreia-republica-da.md)
 
+[QUIRGUISTÃO](anexo-ii/quirguistao.md)
+
 [LAOS, República Democrática Popular do](anexo-ii/laos-republica-democratica-popular-do.md)
 
 [LÍBANO](anexo-ii/libano.md)
@@ -244,6 +246,10 @@
 
 [MÉXICO](anexo-ii/mexico.md)
 
+[SHCP-AGA. Strategic Planning and Coordination](anexo-ii/shcp-aga-strategic-planning-and-coordination.md)
+
+[MOÇAMBIQUE](anexo-ii/mocambique.md)
+
 [NAMÍBIA](anexo-ii/namibia.md)
 
 [NOVA ZELÂNDIA](anexo-ii/nova-zelandia.md)
@@ -251,6 +257,8 @@
 [NORUEGA](anexo-ii/noruega.md)
 
 [PANAMÁ](anexo-ii/panama.md)
+
+[CATAR](anexo-ii/catar.md)
 
 [FEDERAÇÃO DA RÚSSIA](anexo-ii/federacao-da-russia.md)
 
@@ -290,11 +298,11 @@
 
 ## ANEXO III
 
-### Lista das autoridades competentes dos Estados-Membros e respetivas funções, tal como previsto nos artigos 2.º e 19.°
+### Lista das autoridades competentes dos Estados-Membros e respetivas funções, tal como previsto nos artigos 2.º e 19.º
 
 [BÉLGICA](anexo-iii/belgica.md)
 
-[REPÚBLICA CHECA](anexo-iii/republica-checa.md)
+[CHÉQUIA](anexo-iii/chequia.md)
 
 [ALEMANHA](anexo-iii/alemanha.md)
 
@@ -326,8 +334,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/18c9dabc-5bfc-11eb-b487-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2700/2000 (JO L 311 de 12.12.2000, p. 17).
+> ([^1^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2700/2000 (JO L 311 de 12.12.2000, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/18c9dabc-5bfc-11eb-b487-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Com efeitos desde 1 de dezembro de 2009, o Tratado sobre o Funcionamento da União Europeia introduziu determinadas alterações terminológicas, nomeadamente a substituição de «Comunidade» por «União».
+> ([^2^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Com efeitos desde 1 de dezembro de 2009, o Tratado sobre o Funcionamento da União Europeia introduziu determinadas alterações terminológicas, nomeadamente a substituição de «Comunidade» por «União».
 
-> ([^3^](http://publications.europa.eu/resource/cellar/18c9dabc-5bfc-11eb-b487-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Sem prejuízo da aplicação do Regulamento (CE) n.º 2368/2002 ao Reino Unido e no Reino Unido no que respeita à Irlanda do Norte, em conformidade com o artigo 5.º, n.º 4, em conjugação com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte do Acordo de Saída, a partir de 1 de janeiro de 2021 (JO L 29 de 31.1.2020, p. 7).
+> ([^3^](http://publications.europa.eu/resource/cellar/99b85029-29f6-11ed-975d-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Sem prejuízo da aplicação do Regulamento (CE) n.º 2368/2002 ao Reino Unido e no Reino Unido no que respeita à Irlanda do Norte, em conformidade com o artigo 5.º, n.º 4, em conjugação com o anexo 2, ponto 47, do Protocolo relativo à Irlanda/Irlanda do Norte do Acordo de Saída, a partir de 1 de janeiro de 2021 (JO L 29 de 31.1.2020, p. 7).

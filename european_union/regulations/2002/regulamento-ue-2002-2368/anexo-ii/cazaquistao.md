@@ -1,11 +1,9 @@
 ### CAZAQUISTÃO
 
-Ministry for Investments and Development of the Republic of Kazakhstan
+Ministry of Industry and Infrastructural Development of the Republic of Kazakhstan
 
-Committee for Technical Regulation and Metrology
+Industrial Development Committee
 
-11, Mangilik el street
-
-Nur-Sultan
+32/1 Kabanbai Batyr Ave. Nur-Sultã
 
 República do Cazaquistão

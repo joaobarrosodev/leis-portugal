@@ -6,7 +6,7 @@ Ministry of Mines and Mining Development
 
 6th Floor, ZIMRE Centre
 
-Cnr L.Takawira St/K. Nkrumah Ave.
+CNR L.Takawira St/K. Nkrumah Ave.
 
 Harare
 
@@ -16,7 +16,7 @@ Autoridade de importação e exportação:
 
 Zimbabwe Revenue Authority
 
-Block E 5th Floor, Mhlahlandlela Complex
+E 5th Floor, Mhlahlandlela Complex
 
 Cnr Basch Street/10th Avenue
 
