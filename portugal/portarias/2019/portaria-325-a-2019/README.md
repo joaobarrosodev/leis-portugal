@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-10-26 | Portaria n.º 387-A/2019 |
 | 2021-06-18 | Portaria n.º 122-B/2021 |
 | 2022-06-16 | Portaria n.º 160/2022 |
+| 2022-08-25 | Portaria n.º 213/2022 |

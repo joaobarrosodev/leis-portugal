@@ -14,4 +14,8 @@
 
 7 - A título excecional, para o ano apícola de 2021 apenas pode ser apresentado um pedido de pagamento, até 23 de agosto de 2021, relativo às candidaturas apresentadas ao abrigo do n.º 5 do artigo 63.º
 
+8 - A título excecional, e em derrogação do n.º 5 do presente artigo, para o ano apícola de 2022, no que respeita à despesa executada e paga referente à ação n.º 1.1, 'Assistência técnica aos apicultores', no período compreendido entre 1 de agosto e 31 de dezembro de 2022, pode ser submetido um pedido de pagamento intermédio adicional, até 25 de outubro de 2022, e o pedido final, até 25 de janeiro de 2023.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 213/2022 - Diário da República n.º 163/2022, Série I de 2022-08-24](https://diariodarepublica.pt/dr/detalhe/portaria/213-2022-200200941), em vigor a partir de 2022-08-25
+
 > Alterado pelo/a [Portaria n.º 122-B/2021 - Diário da República n.º 116/2021, 1º Suplemento, Série I de 2021-06-17](https://diariodarepublica.pt/dr/detalhe/portaria/122-b-2021-165373326), em vigor a partir de 2021-06-18
