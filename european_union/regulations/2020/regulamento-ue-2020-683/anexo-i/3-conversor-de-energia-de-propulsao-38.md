@@ -1244,6 +1244,12 @@
 
 3.5.10. Valores máximos declarados das emissões em condições reais de condução (RDE, sigla inglesa) (se aplicável)
 
+3.5.11. Avaliação do desempenho ambiental de reboques pesados, conforme especificado no artigo 3.º do Regulamento de Execução (UE) 2022/1362 (^176^)
+
+3.5.11.1. Número de licença da ferramenta de simulação:…
+
+3.5.11.2. Veículo pesado de mercadorias para grandes volumes: sim/não (^4^) (^176^)
+
 3.6.1. Sistema de arrefecimento
 
 3.6.1.1. Arrefecimento por líquido

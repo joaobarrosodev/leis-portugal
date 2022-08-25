@@ -361,7 +361,7 @@ Parte 2
 | Autonomia elétrica: |  | ... km |
 | Autonomia elétrica (cidade) |  | ... km |
 
-5.2 Veículos híbridos elétricos OVC
+5.2. Veículos híbridos elétricos OVC
 
 | Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
 | --- | --- | --- |
@@ -629,7 +629,7 @@ Parte 2
 | Autonomia elétrica: |  | ... km |
 | Autonomia elétrica (cidade) |  | ... km |
 
-5.2 Veículos híbridos elétricos OVC
+5.2. Veículos híbridos elétricos OVC
 
 | Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
 | --- | --- | --- |
@@ -1057,7 +1057,7 @@ Parte 2
 | Autonomia elétrica: |  | ... km |
 | Autonomia elétrica (cidade) |  | ... km |
 
-5.2 Veículos híbridos elétricos OVC (^4^) ou (se aplicável)
+5.2. Veículos híbridos elétricos OVC (^4^) ou (se aplicável)
 
 | Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
 | --- | --- | --- |
@@ -1323,7 +1323,7 @@ Parte 2
 | Autonomia elétrica: |  | ... km |
 | Autonomia elétrica (cidade) |  | ... km |
 
-5.2 Veículos híbridos elétricos OVC (^4^) ou (se aplicável)
+5.2. Veículos híbridos elétricos OVC (^4^) ou (se aplicável)
 
 | Consumo de energia elétrica (ECAC, weighted): |  | … Wh/km |
 | --- | --- | --- |
@@ -1765,6 +1765,26 @@ Parte 2
 44. Número do certificado de homologação ou marca de homologação do dispositivo de engate (se instalado): …
 
 45.1. Valores característicos (^4^): D: …/V: …/S: …/U: …
+
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante:… (^177^)
+
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente:… (^178^)
+
+49.6. Valor ponderado da carga útil… t (^179^)
+
+49.7. Grupo de veículos… (^182^)
+
+49.9. Volume da carga… m^3^ (^183^)
+
+49.10. Para grandes volumes:sim/não (^4^) (^176^)
+
+49.11. Rácios de eficiência:… (^180^)
+
+49.11.1. Rácio de eficiência — baseado na quilometragem:…
+
+49.11.2. Rácio de eficiência — baseado em toneladas-quilómetro:…
+
+49.11.3. Rácio de eficiência — baseado em m^3^-quilómetro:…
 
 50. Homologados em conformidade com os requisitos de construção relativos ao transporte de mercadorias perigosas previstos no Regulamento n.º 105 da Comissão Económica das Nações Unidas para a Europa (UNECE): sim/classe(s): …/não (^4^):
 

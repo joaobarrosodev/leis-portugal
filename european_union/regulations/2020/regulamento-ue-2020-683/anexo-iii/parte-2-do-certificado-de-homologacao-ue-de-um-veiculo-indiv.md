@@ -1104,6 +1104,26 @@ Consumo de energia elétrica (ECAC,weighted): … Wh/km
 
 45.1. Valores característicos (^4^): D: …/V: …/S: …/U: …
 
+49.1. Valor de dispersão criptográfico do ficheiro de registos do fabricante:… (^177^)
+
+49.4. Valor de dispersão criptográfico do ficheiro de informações ao cliente:… (^178^)
+
+49.6. Valor ponderado da carga útil… t (^179^)
+
+49.7. Grupo de veículos… (^182^)
+
+49.9. Volume da carga… m^3^ (^183^)
+
+49.10. Para grandes volumes:sim/não (^4^) (^176^)
+
+49.11. Rácios de eficiência:… (^180^)
+
+49.11.1 Rácio de eficiência — baseado na quilometragem (-)…
+
+49.11.2. Rácio de eficiência — baseado em toneladas-quilómetro (-)…
+
+49.11.3. Rácio de eficiência — baseado em m^3^-quilómetro:…
+
 50. Homologado de acordo com os requisitos de projeto para o transporte de mercadorias perigosas: sim/classe(s): …/não (^4^):
 
 51. Para os veículos para fins especiais: designação nos termos do anexo I, parte A, ponto 5, do Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho: …

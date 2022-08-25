@@ -350,4 +350,20 @@ NOTAS EXPLICATIVAS
 
 (^174^) Sobre o termo «ponto de engate 0», ver o anexo II, parte 2, secção A, ponto 1.3.1.2, do Regulamento de Execução (UE) 2021/535.
 
-(^181^) sistemas homologados em conformidade com os requisitos estabelecidos nos atos regulamentares enumerados no anexo II do Regulamento (UE) 2018/858. Os acrónimos correspondem aos sistemas referidos nos pontos 6.7, 7.4, 8.12, 10.1.1, 12.2.4, 12.6.5, 12.8, 12.11, 12.12, 12.13, 12.16, 12.17 e 17.
+(^175^) Regulamento de Execução (UE) 2022/1362 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/94617845-49b4-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0001)).
+
+(^176^) Na aceção do anexo I, ponto 6, do Regulamento de Execução (UE) 2022/1362.
+
+(^177^) Obtido em conformidade com o modelo estabelecido no anexo IV, parte I, do Regulamento de Execução (UE) 2022/1362.
+
+(^178^) Obtido em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento de Execução (UE) 2022/1362.
+
+(^179^) Tal como indicado no ponto 3.1 do ficheiro de informações ao cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento de Execução (UE) 2022/1362.
+
+(^180^) Tal como indicado no ponto 3.4 do ficheiro de informações ao cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento de Execução (UE) 2022/1362.
+
+(^181^) Tal como indicado no ponto 1.2.5 do ficheiro de informações ao cliente elaborado em conformidade com o modelo estabelecido no anexo IV, parte II, do Regulamento de Execução (UE) 2022/1362.
+
+(^182^) Em conformidade com os quadros constantes do anexo I do Regulamento de Execução (UE) 2022/1362.
+
+(^183^) sistemas homologados em conformidade com os requisitos estabelecidos nos atos regulamentares enumerados no anexo II do Regulamento (UE) 2018/858. Os acrónimos correspondem aos sistemas referidos nos pontos 6.7, 7.4, 8.12, 10.1.1, 12.2.4, 12.6.5, 12.8, 12.11, 12.12, 12.13, 12.16, 12.17 e 17.
