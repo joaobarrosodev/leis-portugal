@@ -6,6 +6,12 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+## ANEXO — Regulamento do Regime de Compensação aos Operadores do Sector das Pescas e da Aquicultura
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Objetivos](anexo/artigo-0002.md)
+
 [Artigo 3.º — Definições](anexo/artigo-0003.md)
 
 [Artigo 4.º — Elegibilidade das operações](anexo/artigo-0004.md)
