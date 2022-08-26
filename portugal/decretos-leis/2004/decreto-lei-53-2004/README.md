@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-03-03 | Lei n.º 8/2018 |
 | 2019-06-29 | Decreto-Lei n.º 84/2019 |
 | 2022-01-30 | Lei n.º 99-A/2021 |
+| 2022-08-26 | Decreto-Lei n.º 57/2022 |

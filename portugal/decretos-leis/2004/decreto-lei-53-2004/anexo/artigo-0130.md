@@ -4,4 +4,6 @@
 
 2 - Relativamente aos credores avisados por carta registada, o prazo de 10 dias conta-se a partir do 3.º dia útil posterior à data da respectiva expedição.
 
-3 - Se não houver impugnações, é de imediato proferida sentença de verificação e graduação dos créditos, em que, salvo o caso de erro manifesto, se homologa a lista de credores reconhecidos elaborada pelo administrador da insolvência e se graduam os créditos em atenção ao que conste dessa lista.
+3 - Se não houver impugnações, é de imediato proferida sentença de verificação e graduação dos créditos, em que, salvo o caso de erro manifesto, se homologa a lista de credores reconhecidos elaborada pelo administrador da insolvência e se graduam os créditos em atenção ao que conste dessa lista, podendo o juiz, caso concorde com a proposta de graduação elaborada pelo administrador da insolvência, homologar a mencionada proposta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2022-200268065), em vigor a partir de 2022-08-26
