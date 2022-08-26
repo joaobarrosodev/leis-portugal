@@ -18,10 +18,12 @@ d) Não tenham sido condenados em pena ou penas que, isolada ou cumulativamente,
 
 5 - Não é renovada a autorização de residência a qualquer cidadão estrangeiro declarado contumaz, enquanto o mesmo não fizer prova de que tal declaração caducou.
 
-6 - No caso de indeferimento do pedido deve ser enviada cópia da decisão, com os respectivos fundamentos, ao ACIDI, I. P., e ao Conselho Consultivo.
+6 - No caso de indeferimento do pedido deve ser enviada cópia da decisão, com os respetivos fundamentos, ao ACM, I. P., e ao Conselho para as Migrações.
 
 7 - O recibo do pedido de renovação de autorização de residência produz os mesmos efeitos do título de residência durante um prazo de 60 dias, renovável.
 
 8 - O SEF pode celebrar protocolos com as autarquias locais, bem como com os órgãos e serviços das Regiões Autónomas, com vista a facilitar e simplificar os procedimentos de recepção e encaminhamento de pedidos de renovação de autorização de residência e respectivos títulos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

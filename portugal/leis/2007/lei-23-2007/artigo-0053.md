@@ -16,4 +16,12 @@ b) Quando tal for determinado por razões de interesse nacional, por motivos de 
 
 6 - Os pareceres necessários à concessão de vistos, quando negativos, são vinculativos, sendo emitidos no prazo de sete dias, no caso dos vistos de curta duração ou de 20 dias, nos restantes casos, findo o qual a ausência de emissão corresponde a parecer favorável.
 
+7 - Nos casos previstos no número anterior, os serviços competentes comunicam imediatamente a concessão de visto ao SEF.
+
+8 - Sem prejuízo do disposto na alínea b) do n.º 1, a concessão de visto de residência para frequência de programa de estudos de ensino superior, não carece de parecer prévio do SEF, desde que o requerente se encontre admitido em instituição de ensino superior em território nacional.
+
+9 - Nos casos previstos no n.º 2, a entidade competente para a decisão de indeferimento do visto, é a autoridade consular.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

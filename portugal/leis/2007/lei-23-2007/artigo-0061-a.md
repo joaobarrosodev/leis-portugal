@@ -12,4 +12,6 @@ c) No caso de profissão não regulamentada, seja titular de qualificações pro
 
 3 - Quando exista dúvida quanto ao enquadramento da atividade e para efeitos de verificação da adequação da experiência profissional do nacional de Estado terceiro, os ministérios responsáveis pelas áreas do emprego e da educação e ciência emitem parecer prévio à concessão do visto.
 
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064)
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

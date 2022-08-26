@@ -10,14 +10,16 @@
 
 5 - O membro do Governo responsável pela área da ciência e ensino superior mantém junto do SEF uma lista atualizada dos centros de investigação e instituições aprovadas para efeitos do disposto na presente lei.
 
-6 - A autorização de residência concedida a investigadores tem validade de um ano, renovável nos termos do artigo 78.º, desde que se mantenham as condições de concessão.
+6 - A autorização de residência concedida a investigadores é válida por dois anos, renovável por iguais períodos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos.
 
-7 - A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, se esta for inferior, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.
+7 - A autorização de residência concedida a investigadores abrangidos por programas da União Europeia ou multilaterais, que incluam medidas de mobilidade, é de dois anos ou tem a duração da convenção de acolhimento, caso esta seja inferior a dois anos, exceto nos casos em que os investigadores não reúnam as condições do artigo 62.º à data da concessão, devendo neste âmbito ter a duração de um ano.
 
 8 - A convenção de acolhimento caduca se o investigador não for admitido em território nacional ou se cessar a relação jurídica entre o centro ou a instituição e o investigador.
 
 9 - Sempre que tenha entrado legalmente em território nacional, o investigador é dispensado do visto de residência emitido ao abrigo do artigo 62.º
 
 10 - O investigador titular de autorização de residência emitida ao abrigo do presente artigo tem direito ao reagrupamento familiar nos termos da subsecção IV.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26

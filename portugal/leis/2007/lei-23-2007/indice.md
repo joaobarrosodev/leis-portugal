@@ -80,15 +80,25 @@
 
 [Artigo 30.º — Saída de estudantes residentes no País](artigo-0030.md)
 
-#### Secção VI — Entrada e saída de menores
+#### Secção VI — Entrada e saída de menores e adultos vulneráveis impedidos de viajar ou com indicação de interdição de saída do território
 
-[Artigo 31.º — Entrada e saída de menores](artigo-0031.md)
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
-#### Secção VII — Recusa de entrada
+[Artigo 31.º — Entrada e saída de menores e adultos vulneráveis impedidos de viajar ou com indicação de interdição de saída do território](artigo-0031.md)
+
+[Artigo 31.º-A — Indicações relativas à saída do território ou a impedimentos de viajar](artigo-0031-a.md)
+
+#### Secção VII — Recusa de entrada e de permanência
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 [Artigo 32.º — Recusa de entrada](artigo-0032.md)
 
-[Artigo 33.º — Indicação para efeitos de não admissão](artigo-0033.md)
+[Artigo 33.º — Indicação para efeitos de recusa de entrada e de permanência](artigo-0033.md)
+
+[Artigo 33.º-A — Indicações para efeitos de regresso e para efeitos de recusa de entrada e de permanência](artigo-0033-a.md)
+
+[Artigo 33.º-B — Disposições comuns às indicações](artigo-0033-b.md)
 
 [Artigo 34.º — Apreensão de documentos de viagem](artigo-0034.md)
 
@@ -136,6 +146,8 @@
 
 [Artigo 52.º — Condições gerais de concessão de vistos de residência, de estada temporária e de curta duração](artigo-0052.md)
 
+[Artigo 52.º-A — Condições especiais de concessão de vistos a cidadãos nacionais de Estados membros da Comunidade dos Países de Língua Portuguesa](artigo-0052-a.md)
+
 [Artigo 53.º — Formalidades prévias à concessão de vistos](artigo-0053.md)
 
 ##### Subsecção I — Visto de estada temporária
@@ -162,7 +174,15 @@
 
 [Artigo 57.º — Visto de estada temporária para actividade de investigação ou altamente qualificada](artigo-0057.md)
 
-##### Subsecção II — Visto de residência
+##### Subsecção II — Visto para procura de trabalho
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
+
+[Artigo 57.º-A — Visto para procura de trabalho](artigo-0057-a.md)
+
+##### Subsecção iii — Visto de residência
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 [Artigo 58.º — Visto de residência](artigo-0058.md)
 
@@ -174,13 +194,15 @@
 
 [Artigo 61.º-A — Visto de residência para atividade altamente qualificada exercida por trabalhador subordinado](artigo-0061-a.md)
 
+[Artigo 61.º-B — Visto de residência para o exercício de atividade profissional prestada de forma remota para fora do território nacional](artigo-0061-b.md)
+
 [Artigo 62.º — Visto de residência para investigação, estudo, intercâmbio de estudantes do ensino secundário, estágio e voluntariado](artigo-0062.md)
 
 [Artigo 63.º — Mobilidade de estudantes do ensino superior](artigo-0063.md)
 
 [Artigo 64.º — Visto de residência para efeitos de reagrupamento familiar](artigo-0064.md)
 
-[Artigo 65.º — Comunicação e notificação](artigo-0065.md)
+[Artigo 65.º — Comunicação e notificação do deferimento de pedido de agrupamento e reagrupamento familiar](artigo-0065.md)
 
 #### Secção II — Vistos concedidos em postos de fronteira
 
@@ -239,6 +261,8 @@
 [Artigo 86.º — Registo de residentes](artigo-0086.md)
 
 [Artigo 87.º — Estrangeiros dispensados de autorização de residência](artigo-0087.md)
+
+[Artigo 87.º-A — Autorização de residência para cidadãos da Comunidade dos Países de Língua Portuguesa](artigo-0087-a.md)
 
 #### Secção II — Autorização de residência
 
@@ -314,7 +338,7 @@
 
 [Artigo 106.º — Indeferimento do pedido](artigo-0106.md)
 
-[Artigo 107.º — Residência dos membros da família](artigo-0107.md)
+[Artigo 107.º — Âmbito de aplicação](artigo-0107.md)
 
 [Artigo 108.º — Cancelamento da autorização de residência](artigo-0108.md)
 
@@ -456,7 +480,7 @@
 
 [Artigo 143.º — País de destino](artigo-0143.md)
 
-[Artigo 144.º — Prazo de interdição de entrada](artigo-0144.md)
+[Artigo 144.º — Prazo e âmbito territorial do dever de abandono e da interdição de entrada e de permanência](artigo-0144.md)
 
 #### Secção II — Afastamento coercivo determinado por autoridade administrativa
 
@@ -520,7 +544,7 @@
 
 [Artigo 166.º — Recurso](artigo-0166.md)
 
-[Artigo 167.º — Interdição de entrada](artigo-0167.md)
+[Artigo 167.º — Interdição de entrada e de permanência](artigo-0167.md)
 
 [Artigo 168.º — Readmissão passiva](artigo-0168.md)
 
@@ -628,7 +652,9 @@
 
 [Artigo 210.º — Isenção ou redução de taxas](artigo-0210.md)
 
-### Capítulo XII — Disposições finais
+### Capítulo XII — Disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 [Artigo 211.º — Alteração da nacionalidade](artigo-0211.md)
 

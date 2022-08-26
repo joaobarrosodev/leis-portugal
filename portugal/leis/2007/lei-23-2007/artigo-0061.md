@@ -18,6 +18,8 @@ e) Carta convite emitida por centro de investigação.
 
 4 - Aos nacionais de Estados terceiros abrangidos pelo presente artigo não é aplicável o regime previsto no artigo 59.º
 
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064)
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2015-07-01

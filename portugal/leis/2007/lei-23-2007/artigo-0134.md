@@ -16,8 +16,12 @@ f) Em relação ao qual existam sérias razões para crer que cometeu atos crimi
 
 g) Que seja detentor de um título de residência válido ou de outro título que lhe confira direito de permanência em outro Estado membro e não cumpra a obrigação de se dirigir, imediatamente, para esse Estado membro.
 
+h) Que tenha contornado ou tentado contornar as normas aplicáveis em matéria de entrada e de permanência, em território nacional ou no dos Estados membros da União Europeia ou dos Estados onde vigore a Convenção de Aplicação, nomeadamente pela utilização ou recurso a documentos de identidade ou de viagem, títulos de residência, vistos ou documentos comprovativos do cumprimento das condições de entrada falsos ou falsificados.
+
 2 - O disposto no número anterior não prejudica a responsabilidade criminal em que o estrangeiro haja incorrido.
 
 3 - Aos refugiados aplica-se o regime mais benéfico resultante de lei ou convenção internacional a que o Estado Português esteja obrigado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

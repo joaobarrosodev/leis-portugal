@@ -10,9 +10,11 @@ c) Regularizem a estada em Portugal dentro do prazo de 90 dias a contar da data 
 
 d) Preencham os requisitos estabelecidos na alínea d) do n.º 1 do artigo 3.º
 
-2 - É renovada a autorização de residência por períodos de dois anos, nos termos da presente lei, desde que o requerente comprove manter qualquer um dos requisitos da alínea d) do artigo 3.º
+2 - É renovada a autorização de residência por períodos de dois anos, nos termos da presente lei, desde que o requerente comprove manter qualquer um dos requisitos da alínea d) do n.º 1 do artigo 3.º
 
 3 - Revogado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2022 - Diário da República n.º 164/2022, Série I de 2022-08-25](https://diariodarepublica.pt/dr/detalhe/lei/18-2022-200268064), em vigor a partir de 2022-08-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2021 - Diário da República n.º 30/2021, Série I de 2021-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2021-157236756), em vigor a partir de 2022-01-01
 
