@@ -54,6 +54,6 @@ ii) inclui uma componente aleatória, e
 
 iii) fornece a amostra de controlo para abranger pelo menos 1 % dos beneficiários referidos no n.º 1;
 
-e) No que diz respeito às obrigações de condicionalidade relacionadas com a Diretiva 96/22/CE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/8c701a34-9eec-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0011)), consideram que a aplicação de um determinado nível de amostragem dos planos de acompanhamento satisfaz o requisito da taxa mínima estabelecida na alínea d) do presente número;
+e) No que diz respeito às obrigações de condicionalidade relacionadas com a Diretiva 96/22/CE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f8e9ce5e-2e35-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0011)), consideram que a aplicação de um determinado nível de amostragem dos planos de acompanhamento satisfaz o requisito da taxa mínima estabelecida na alínea d) do presente número;
 
 f) Podem decidir, ao utilizar o sistema de controlo simplificado referido no n.º 2, excluir das verificações no local a que se refere a alínea a) do presente número a verificação do cumprimento das obrigações referidas nessa alínea, se puder ser provado que os casos de incumprimento por parte dos beneficiários em causa não podiam ter consequências significativas para a consecução dos objetivos dos atos jurídicos e das normas em causa.

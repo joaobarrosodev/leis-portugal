@@ -14,7 +14,7 @@ a) «Pedido geoespacial», um formulário de pedido eletrónico que inclui uma a
 
 b) «Sistema de vigilância de superfícies», um procedimento de observação regular e sistemático, de acompanhamento e avaliação das atividades agrícolas e práticas em superfícies agrícolas por dados dos satélites Sentinels do Copernicus ou outros dados de valor pelo menos equivalente;
 
-c) «Sistema de identificação e registo de animais», o regime de identificação e registo de animais terrestres detidos estabelecido na parte IV, título I, capítulo 2, secção 1, do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/8c701a34-9eec-11ec-83e1-01aa75ed71a1.0020.02/DOC_1#E0007));
+c) «Sistema de identificação e registo de animais», o regime de identificação e registo de animais terrestres detidos estabelecido na parte IV, título I, capítulo 2, secção 1, do Regulamento (UE) 2016/429 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/f8e9ce5e-2e35-11ed-975d-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 d) «Parcela agrícola», uma unidade, definida pelos Estados-Membros, de superfície agrícola tal como determinada nos termos do artigo 4.º, n.º 3, do Regulamento (UE) 2021/2115;
 

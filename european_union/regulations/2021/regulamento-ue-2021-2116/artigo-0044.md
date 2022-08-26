@@ -12,6 +12,12 @@ b) Pagar, antes de 1 de dezembro, adiantamentos até 75 %, no que diz respeito a
 
 3. Os Estados-Membros podem decidir pagar adiantamentos até 50 % no âmbito das intervenções referidas nos artigos 73.º e 77.º do Regulamento (UE) 2021/2115.
 
+3-A. Os Estados-Membros podem decidir pagar adiantamentos aos beneficiários das intervenções referidas no título III, capítulo III, do Regulamento (UE) 2021/2115, sob reserva das condições específicas estabelecidas no n.º 5.
+
+3-B. Os Estados-Membros podem decidir pagar adiantamentos ao abrigo do regime de ajuda estabelecido na parte II, título I, capítulo II, secção 1, do Regulamento (UE) n.º 1308/2013, no respeitante à ajuda para o ano letivo de 2023/2024 e para os anos letivos seguintes, sob reserva das condições específicas estabelecidas no n.º 5.
+
+3-C. Os Estados-Membros podem decidir pagar adiantamentos aos beneficiários de medidas de apoio aos mercados agrícolas adotadas ao abrigo dos artigos 219.º, 220.° e 221.° do Regulamento (UE) n.º 1308/2013, sob reserva das condições específicas estabelecidas no n.º 5.
+
 4. A fim de assegurar o pagamento dos adiantamentos de forma coerente e não discriminatória, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 102.º que alterem o presente artigo aditando regras que permitam aos Estados-Membros pagar adiantamentos relativos às intervenções referidas no título III, capítulo III, do Regulamento (UE) 2021/2115 e relativos às medidas que regulam ou apoiam os mercados agrícolas, previstas no Regulamento (UE) n.º 1308/2013.
 
 5. A fim de assegurar o pagamento dos adiantamentos de forma coerente e não discriminatória, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 102.º que complementem o presente regulamento estabelecendo condições específicas para o pagamento de adiantamentos.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2021-12-06 | leis-portugal (ato por identificar) |
+| 2022-08-26 | REGULAMENTO DELEGADO (UE) 2022/1408 |
