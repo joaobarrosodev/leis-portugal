@@ -2,9 +2,11 @@
 
 1 - Os artigos 26.º, 28.º-A e 28.º-B vigoram até ao dia 31 de dezembro de 2020.
 
-2 - O artigo 20.º vigora até ao dia 30 de junho de 2022.
+2 - O artigo 20.º vigora até ao dia 30 de setembro de 2022.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 42-A/2022 - Diário da República n.º 125/2022, 1º Suplemento, Série I de 2022-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2022-185452470), produz efeitos a partir de 2022-07-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
 
