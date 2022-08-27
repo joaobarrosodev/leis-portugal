@@ -8,7 +8,19 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 4.º — Título de reconhecimento e validade](artigo-0004.md)
+[Artigo 4.º — Título de reconhecimento](artigo-0004.md)
+
+[Artigo 4.º-A — Pedido de reconhecimento](artigo-0004-a.md)
+
+[Artigo 4.º-B — Análise e decisão](artigo-0004-b.md)
+
+[Artigo 4.º-C — Validade e renovação do título](artigo-0004-c.md)
+
+[Artigo 4.º-D — Revogação do título](artigo-0004-d.md)
+
+[Artigo 4.º-E — Fiscalização](artigo-0004-e.md)
+
+[Artigo 4.º-F — Fiscalização](artigo-0004-f.md)
 
 [Artigo 5.º — Condições de atribuição](artigo-0005.md)
 
@@ -20,6 +32,12 @@
 
 [Artigo 9.º — Integração, promoção e divulgação do Estatuto](artigo-0009.md)
 
+[Artigo 9.º-A — Relatório anual](artigo-0009-a.md)
+
 [Artigo 10.º — Norma de prevalência](artigo-0010.md)
 
+[Artigo 10.º-A — Norma revogatória](artigo-0010-a.md)
+
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)

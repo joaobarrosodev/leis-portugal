@@ -2,10 +2,12 @@
 
 1 - Constituem obrigações do titular do Estatuto:
 
-a) Permitir o acesso à exploração agrícola e a facultar os documentos necessários ao acompanhamento e controlo do respetivo reconhecimento;
+a) Permitir o acesso à exploração agrícola, facultar os documentos necessários ao acompanhamento e controlo do respetivo reconhecimento e colaborar com o departamento do Governo Regional competente em matéria de agricultura na realização dos controlos que vierem a ser determinados;
 
-b) Comunicar ao departamento do Governo Regional competente em matéria de agricultura, no prazo de 10 dias úteis, qualquer alteração às condições previstas no artigo 5.º;
+b) Comunicar ao departamento do Governo Regional competente em matéria de agricultura, no prazo de 10 dias úteis, qualquer alteração das condições de atribuição previstas no presente diploma;
 
-c) Colaborar com o departamento do Governo Regional competente em matéria de agricultura na realização dos controlos que vierem a ser determinados com vista a comprovar o cumprimento das condições previstas no artigo 5.º
+c) (Revogada.)
 
-2 - O departamento do Governo Regional competente em matéria de agricultura promoverá a revogação do título de reconhecimento do Estatuto em caso de incumprimento das obrigações previstas no número anterior e no artigo 5.º, bem como nos casos de utilização abusiva ou fraudulenta do título para efeitos de atribuição de benefícios.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 22/2022/A - Diário da República n.º 165/2022, Série I de 2022-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2022-200308689), em vigor a partir de 2022-08-27
