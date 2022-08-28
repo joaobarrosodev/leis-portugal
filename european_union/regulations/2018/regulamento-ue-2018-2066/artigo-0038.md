@@ -28,4 +28,4 @@ O cumprimento dos critérios estabelecidos no artigo 29.º, n.^os^ 2 a 7 e 10, d
 
 Caso a biomassa utilizada para combustão não cumpra o disposto no presente número, o seu teor de carbono é considerado carbono fóssil.
 
-6. Em derrogação do n.º 5, primeiro parágrafo, de 1 de janeiro de 2022 a 31 de dezembro de 2022, os Estados-Membros ou as autoridades competentes, consoante o caso, podem considerar os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa referidos nesse número cumpridos no que respeita aos biocombustíveis, biolíquidos e combustíveis de biomassa utilizados para combustão.
+6. Em derrogação do n.º 5, primeiro parágrafo, os Estados-Membros ou as autoridades competentes, consoante o caso, podem considerar cumpridos os critérios de sustentabilidade e de redução das emissões de gases com efeito de estufa referidos nesse número no que respeita aos biocombustíveis, biolíquidos e combustíveis de biomassa utilizados para combustão entre 1 de janeiro e 31 de dezembro de 2022.

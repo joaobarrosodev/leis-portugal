@@ -48,7 +48,7 @@
 | Gases de aterro | — | 50,4 | Orientações IPCC 2006 (só PCI) |
 | Gases de lamas de depuração | — | 50,4 | Orientações IPCC 2006 (só PCI) |
 | Outros biogases | — | 50,4 | Orientações IPCC 2006 (só PCI) |
-| Pneumáticos usados | 85,0 [(^1^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0013) | n.a. | Conselho Empresarial Mundial para o Desenvolvimento Sustentável (WBCSD) e Iniciativa para a Sustentabilidade do Cimento (CSI) |
-| Monóxido de carbono | 155,2 [(^2^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0014) | 10,1 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
-| Metano | 54,9 [(^3^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0015) | 50,0 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
+| Pneumáticos usados | 85,0 [(^1^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0013) | n.a. | Conselho Empresarial Mundial para o Desenvolvimento Sustentável (WBCSD) e Iniciativa para a Sustentabilidade do Cimento (CSI) |
+| Monóxido de carbono | 155,2 [(^2^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0014) | 10,1 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
+| Metano | 54,9 [(^3^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0015) | 50,0 | J. Falbe e M. Regitz, *Römpp Chemie Lexikon*, Estugarda, 1995. |
 | (^1^) Este valor é o fator de emissão preliminar, ou seja, antes da aplicação de uma eventual fração de biomassa. (^2^) Com base num PCI de 10,12 TJ/t. (^3^) Com base num PCI de 50,01 TJ/t. |  |  |  |

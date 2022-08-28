@@ -18,7 +18,7 @@ a) A substituição de valores por defeito por valores baseados em análises, pa
 
 b) Um aumento do número de análises por fluxo-fonte;
 
-c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^4^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0004)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
+c) Caso a função de medição específica não esteja abrangida pelo controlo metrológico legal nacional, a substituição dos instrumentos de medição por outros que cumpram os requisitos aplicáveis do controlo metrológico legal do Estado-Membro em utilizações semelhantes, ou por instrumentos de medição conformes com as regras nacionais adotadas nos termos da Diretiva 2014/31/UE ([^4^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0004)) ou da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho;
 
 d) A redução dos intervalos de calibração e de manutenção dos instrumentos de medição;
 

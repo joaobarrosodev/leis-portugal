@@ -15,7 +15,7 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | Depuração: gesso (método B) | Quantidade de gesso produzido [t] | ± 7,5 % |  |  |  |
 | Depuração: ureia | Quantidade de ureia consumida | ± 7,5 % |  |  |  |
 | **Refinação de óleos minerais** |  |  |  |  |  |
-| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0009) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
+| Regeneração por craqueamento catalítico [(^*1^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0009) | Os requisitos de incerteza aplicam-se separadamente a cada fonte de emissões | ± 10 % | ± 7,5 % | ± 5 % | ± 2,5 % |
 | **Produção de coque** |  |  |  |  |  |
 | Metodologia de balanço de massas | Cada matéria entrada ou saída [t] | ± 7,5 % | ± 5 % | ± 2,5 % | ± 1,5 % |
 | **Ustulação e sinterização de minério metálico** |  |  |  |  |  |
@@ -27,12 +27,12 @@ No tocante às atividades enumeradas no anexo I da Diretiva 2003/87/CE não incl
 | **Produção de clínquer** |  |  |  |  |  |
 | Com base na entrada no forno (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Produção de clínquer (método B) | Clínquer produzido [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0010) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento | Poeiras de forno de cimento ou poeiras de derivação [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0010) | ± 7,5 % |  |  |
 | Carbono em formas não carbonatadas | Cada matéria-prima [t] | ± 15 % | ± 7,5 % |  |  |
 | **Produção de cal e calcinação de dolomite e de magnesite** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (método A) | Cada entrada pertinente no forno [t] | ± 7,5 % | ± 5 % | ± 2,5 % |  |
 | Óxidos alcalino-terrosos (método B) | Cal produzida [t] | ± 5 % | ± 2,5 % |  |  |
-| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0010) | ± 7,5 % |  |  |
+| Poeiras de forno de cimento (método B) | Poeiras de forno de cimento [t] | n.a. [(^*2^)](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0010) | ± 7,5 % |  |  |
 | **Fabrico de vidro e de lã mineral** |  |  |  |  |  |
 | Carbonatos e outras matérias utilizadas no processo (entradas) | Cada matéria-prima carbonatada ou aditivos associados a emissões de CO2 [t] | ± 2,5 % | ± 1,5 % |  |  |
 | **Fabrico de produtos cerâmicos** |  |  |  |  |  |

@@ -24,7 +24,7 @@ d) Uma descrição dos procedimentos escritos relativos às atividades de fluxo 
 
 e) Uma descrição dos procedimentos escritos relativos às atividades de controlo estabelecidas em conformidade com o artigo 59.º;
 
-f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0008)), de sistemas abrangidos pela norma harmonizada ISO 14001:2004 e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
+f) Quando aplicável, informação sobre ligações significativas a atividades realizadas no âmbito do Sistema Comunitário de Ecogestão e Auditoria (EMAS) estabelecido nos termos do Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0008)), de sistemas abrangidos pela norma harmonizada ISO 14001:2004 e de outros sistemas de gestão ambiental, nomeadamente sobre procedimentos e controlos pertinentes para efeitos de monitorização e comunicação das emissões de gases com efeito de estufa;
 
 g) O número de versão do plano de monitorização e a data a partir da qual essa versão é aplicável;
 

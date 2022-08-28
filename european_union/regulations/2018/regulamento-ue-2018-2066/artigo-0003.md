@@ -64,7 +64,7 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 24) «Controlo metrológico legal»: o controlo, por razões de interesse público, saúde, ordem e segurança públicas, proteção do ambiente, cobrança de impostos e taxas, defesa dos consumidores e práticas leais de comércio, das funções de medição que se presente que um instrumento de medição realize;
 
-25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
+25) «Erro máximo admissível»: o erro de medição permitido, especificado no anexo I e nos anexos relativos a instrumentos específicos da Diretiva 2014/32/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0001)), ou na legislação nacional relativa ao controlo metrológico legal, conforme os casos;
 
 26) «Atividades de fluxo de dados»: atividades de aquisição e tratamento de dados necessárias para elaborar um relatório sobre as emissões com base em dados de fontes primárias;
 
@@ -102,7 +102,7 @@ b) Um tipo específico de combustível, matéria-prima ou produto que contém ca
 
 43) «Ponto de medição»: a fonte de emissões na qual são utilizados sistemas de medição contínua de emissões (CEMS) para fins de medição das emissões, ou a secção de um sistema de condutas no qual o fluxo de CO2 é determinado utilizando sistemas de medição contínua;
 
-44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/0fb35a06-e980-11eb-93a8-01aa75ed71a1.0019.02/DOC_2#E0002)), ou em regulamentação internacional equivalente;
+44) «Documentação sobre massa e centragem»: a documentação especificada na aplicação nacional e internacional das normas e práticas recomendadas (SARP), prevista no anexo 6 da Convenção sobre a Aviação Civil Internacional, assinada em Chicago em 7 de dezembro de 1944 e especificada no anexo IV, subparte C, secção 3, do Regulamento (UE) n.º 965/2012 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/9a074883-2e16-11ed-975d-01aa75ed71a1.0021.02/DOC_1#E0002)), ou em regulamentação internacional equivalente;
 
 45) «Distância»: a distância ortodrómica entre o aeródromo de partida e o aeródromo de chegada, à qual se adiciona um fator fixo de 95 km;
 
