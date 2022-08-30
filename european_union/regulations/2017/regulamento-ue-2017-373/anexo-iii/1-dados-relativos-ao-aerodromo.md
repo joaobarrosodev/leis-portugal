@@ -1,19 +1,19 @@
 #### 1. Dados relativos ao aeródromo
 
-| Domínio | Propriedade | Subpropriedade | Tipo | Descrição | Nota | Exatidão | Integridade | Tipo de orig. | Pub. Res. | Resolução da carta |
+| Domínio | Propriedade | Subpropriedade | Tipo | Descrição | Nota | Exatidão | Integridade | Tipo de orig. | Pub. Res. | Res. da carta |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Aeródromo/Heliporto |  |  |  | Uma área definida no solo ou na água (incluindo edifícios, instalações e equipamentos), que se destine a ser total ou parcialmente utilizada para a chegada, partida e movimento no solo de aeronaves e/ou helicópteros. |  |  |  |  |  |  |
-|  | Designador |  |  | Designador do aeródromo/heliporto |  |  |  |  |  |  |
+| Aeródromo/ Heliporto |  |  |  | Uma área definida no solo ou na água (incluindo edifícios, instalações e equipamentos), que se destine a ser total ou parcialmente utilizada para a chegada, partida e movimento no solo de aeronaves e/ou helicópteros. |  |  |  |  |  |  |
+|  | Designador |  |  | Designador do aeródromo/ heliporto |  |  |  |  |  |  |
 |  |  | Indicador de localização da ICAO | Texto | Indicador de posição da ICAO de quatro letras, para o aeródromo/heliporto, em conformidade com a lista que consta do Doc. 7910 da ICAO, «Indicadores de posição» | Se for caso disso |  |  |  |  |  |
 |  |  | Designador da IATA | Texto | O identificador atribuído a uma posição em conformidade com as regras da IATA (Resolução 767) | Se for caso disso |  |  |  |  |  |
-|  |  | Outro | Texto | Identificador de aeroporto definido localmente, caso não seja um indicador de posição da ICAO |  |  |  |  |  |  |
-|  | Designação |  | Texto | Principal nome oficial de um aeródromo, tal como designado pela autoridade competente |  |  |  |  |  |  |
-|  | Cidade servida |  | Texto | Nome completo (texto livre) da cidade ou aglomeração servida pelo aeródromo/heliporto |  |  |  |  |  |  |
+|  |  | Outros | Texto | Identificador de aeroporto definido localmente, caso não seja um indicador de posição da ICAO |  |  |  |  |  |  |
+|  | Nome |  | Texto | Principal nome oficial de um aeródromo, tal como designado pela autoridade competente |  |  |  |  |  |  |
+|  | Cidade servida |  | Texto | Nome completo (texto livre) da cidade ou aglomeração servida pelo aeródromo/ heliporto |  |  |  |  |  |  |
 |  | Tipo de tráfego autorizado |  |  |  |  |  |  |  |  |  |
-|  |  | Internacional/nacional | Lista de códigos | Indicação da possibilidade de voos internacionais e/ou nacionais no aeródromo/heliporto |  |  |  |  |  |  |
-|  |  | Regras de voo por instrumentos (IFR)/ Regras de voo visual (VFR) | Lista de códigos | Indicação da possibilidade de voos IFR e/ou VFR no aeródromo/heliporto |  |  |  |  |  |  |
-|  |  | Civis/militares | Lista de códigos | Indicação da possibilidade de voos regulares e/ou não regulares no aeródromo/heliporto |  |  |  |  |  |  |
-|  |  | Civis/militares | Lista de códigos | Indicação da possibilidade de aviação civil comercial e/ou aviação geral e/ou voos militares no aeródromo/heliporto |  |  |  |  |  |  |
+|  |  | Internacional/nacional | Lista de códigos | Indicação da possibilidade de voos internacionais e/ou nacionais no aeródromo/ heliporto |  |  |  |  |  |  |
+|  |  | Regras de voo por instrumentos (IFR)/Regras de voo visual (VFR) | Lista de códigos | Indicação da possibilidade de voos IFR e/ou VFR no aeródromo/ heliporto |  |  |  |  |  |  |
+|  |  | Regulares/não regulares | Lista de códigos | Indicação da possibilidade de voos regulares e/ou não regulares no aeródromo/heliporto |  |  |  |  |  |  |
+|  |  | Civis/militares | Lista de códigos | Indicação da possibilidade de aviação civil comercial e/ou aviação geral e/ou voos militares no aeródromo/ heliporto |  |  |  |  |  |  |
 |  |  | Restrições de utilização | Texto | Indicação sobre se um aeródromo ou um heliporto não está aberto ao público (utilização exclusiva pelos proprietários) |  |  |  |  |  |  |
 |  | Tipo de heliporto |  | Texto | Tipo de heliporto (à superfície, elevado, a bordo ou num convés) |  |  |  |  |  |  |
 |  | Tipo de controlo |  | Texto | Indicação sobre se um aeródromo está sob controlo civil, militar ou conjunto |  |  |  |  |  |  |
@@ -27,10 +27,10 @@
 |  | Temperatura média mais baixa |  | Valor | A temperatura média mais baixa do mês mais frio do ano, para os últimos cinco anos dos dados relativos à elevação do aeródromo |  | 5 graus |  |  |  |  |
 |  | Variação magnética |  |  | Diferença angular entre o norte geográfico e o norte magnético |  |  |  |  |  |  |
 |  |  | Ângulo | Ângulo | O valor do ângulo da variação magnética |  | 1 grau | Essencial | Vistoriada | 1 grau | 1 grau |
-|  |  | Data | Data | Data em que a variação magnética registou o valor correspondente |  |  |  |  |  |  |
+|  |  | Data | Data | A data em que a variação magnética registou o valor correspondente |  |  |  |  |  |  |
 |  |  | Variação anual | Valor | Taxa de variação anual da variação magnética |  |  |  |  |  |  |
 |  | Ponto de referência |  |  | Localização geográfica designada de um aeródromo |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização geográfica do ponto de referência do aeródromo |  | 30 m | Ensaio | Vistoriada/calculada | 1 segundo | 1 segundo |
+|  |  | Posição | Ponto | Localização geográfica do ponto de referência do aeródromo |  | 30 m | Rotina | Vistoriado/calculado | 1 seg. | 1 seg. |
 |  |  | Local | Texto | Localização do ponto de referência no aeródromo |  |  |  |  |  |  |
 |  |  | Direção | Texto | Direção do ponto de referência do aeródromo a partir do centro da cidade ou da localidade servida pelo aeródromo |  |  |  |  |  |  |
 |  |  | Distância | Distância | Distância do ponto de referência do aeródromo a partir do centro da cidade ou ou da localidade servida pelo aeródromo. |  |  |  |  |  |  |
@@ -43,20 +43,20 @@
 | Anemómetro |  |  |  | Dispositivo utilizado para medir a velocidade do vento |  |  |  |  |  |  |
 |  | Localização |  | Texto | Localização do anemómetro |  |  |  |  |  |  |
 |  | Iluminação |  | Texto | Iluminação do anemómetro | Se for caso disso |  |  |  |  |  |
-| Farol de aeródromo (ABN)/farol de identificação (IBN) |  |  |  | Farol de aeródromo/farol de identificação utilizado para indicar a localização de um aeródromo a partir do ar |  |  |  |  |  |  |
+| Farol de aeródromo (ABN)/ farol de identificação (IBN) |  |  |  | Farol de aeródromo/farol de identificação utilizado para indicar a localização de um aeródromo a partir do ar |  |  |  |  |  |  |
 |  | Localização |  | Texto | Localização do farol de aeródromo/farol de identificação do aeródromo | Se for caso disso |  |  |  |  |  |
 |  | Características |  | Texto | Descrição do farol de aeródromo/farol de identificação do aeródromo |  |  |  |  |  |  |
 |  | Período de funcionamento |  | Horário | Horário de funcionamento do farol do aeródromo/farol de identificação do aeródromo |  |  |  |  |  |  |
 | Indicador de direção do vento |  |  |  |  |  |  |  |  |  |  |
 |  | Localização |  | Texto | Localização do indicador de direção do vento |  |  |  |  |  |  |
 |  | Iluminação |  | Texto | Iluminação do indicador de direção do vento |  |  |  |  |  |  |
-| Zona de observação do alcance visual da pista (RVR) |  |  |  | Zona de observação RVR. |  |  |  |  |  |  |
+| Zona de observação do alcance visual da pista (RVR) |  |  |  | Zona de observação RVR |  |  |  |  |  |  |
 |  | Posição |  | Ponto | Localização geográfica das zonas de observação RVR |  |  |  |  |  |  |
 | Área de frequência |  |  |  | A parte designada de uma área de movimento de superfície na qual o ATC ou o controlo no solo requer uma frequência específica. |  |  |  |  |  |  |
 |  | Estação |  | Texto | Nome da estação que presta o serviço |  |  |  |  |  |  |
 |  | Frequência |  | Valor | Frequência da estação que presta o serviço |  |  |  |  |  |  |
 |  | Delimitação |  | Polígono | Delimitação da zona de frequência |  |  |  |  |  |  |
-| Ponto crítico (*Hot spot*) |  |  |  | Um local numa área de movimento do aeródromo com um historial, ou um risco potencial, de colisão ou de incursão na pista (RWY), que requer especial atenção por parte dos pilotos/condutores. |  |  |  |  |  |  |
+| Ponto crítico (Hot spot) |  |  |  | Um local numa área de movimento do aeródromo com um historial, ou um risco potencial, de colisão ou de incursão na pista (RWY), que requer especial atenção por parte dos pilotos/condutores. |  |  |  |  |  |  |
 |  | Identificador |  | Texto | Identificador do ponto crítico |  |  |  |  |  |  |
 |  | Comentário |  | Texto | Informações adicionais sobre o ponto crítico |  |  |  |  |  |  |
 |  | Geometria |  | Polígono | Área geográfica do ponto crítico |  |  |  |  |  |  |
@@ -65,15 +65,15 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RWY |  |  |  | Uma área retangular definida num aeródromo/heliporto prevista para a aterragem e descolagem de aeronaves. |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo da RWY, utilizado para a identificar de forma única uma RWY num aeródromo/heliporto (por exemplo, 09/27, 02R/20L, RWY 1) |  |  |  |  |  |  |
-|  | Comprimento nominal |  | Distância | A extensão longitudinal declarada da RWY para cálculos operacionais (de desempenho). |  | 1 m | Crítica | Vistoriada | 1 m ou 1 pé | 1 m |
+|  | Comprimento nominal |  | Distância | A extensão longitudinal declarada da RWY para cálculos operacionais (de desempenho). |  | 1 m | Crítico | Vistoriada | 1 m ou 1 pé | 1 m |
 |  | Largura nominal |  | Distância | A extensão transversal declarada da RWY para cálculos operacionais (de desempenho). |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pé | 1 m |
-|  | Geometria |  | Polígono | Geometria do elemento RWY, da área deslocada da RWY e da interseção da RWY |  |  |  |  |  |  |
+|  | Geometria |  | Polígono | Geometria do elemento RWY, da área deslocada da RWY e da interceção da RWY |  |  |  |  |  |  |
 |  | Pontos da linha central |  |  |  |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica da linha central da RWY em cada uma das suas extremidades, na área de paragem (SWY), e no início de cada área da trajetória de descolagem, bem como em cada alteração significativa no declive da RWY e da SWY | Definição do anexo 4 3.8.4.2 | 1 m | Crítica | Vistoriada |  |  |
 |  |  | Elevação | Elevação | Elevação do ponto correspondente da linha central. Para aproximações de não precisão, devem ser medidos quaisquer pontos intermédios significativos, altos ou baixos, ao longo da pista, com a precisão de meio metro ou pé, |  | 0,25 m | Crítica | Vistoriada |  |  |
 |  |  | Ondulação geóide | Altura | Ondulação geóide no ponto correspondente da linha central |  |  |  |  |  |  |
 |  | Linha de saída da pista |  |  |  |  |  |  |  |  |  |
-|  |  | Linha de guiamento de saída | Linha | Localização geográfica da linha de saída da RWY |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 segundo |
+|  |  | Linha de guiamento de saída | Linha | Localização geográfica da linha de saída da RWY |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 seg. |
 |  |  | Cor | Texto | Cor da linha de saída da RWY |  |  |  |  |  |  |
 |  |  | Estilo | Texto | Estilo da linha de saída da RWY |  |  |  |  |  |  |
 |  |  | Direcionalidade | Lista de códigos | Direcionalidade da linha de saída da RWY (unidirecional ou bidirecional) |  |  |  |  |  |  |
@@ -84,7 +84,7 @@
 |  |  | Categoria de superfície | Texto | Categoria de resistência da superfície da RWY |  |  |  |  |  |  |
 |  |  | Pressão máxima admissível | Texto | Categoria de pressão máxima admissível ou valor de pressão pneumática máxima admissível |  |  |  |  |  |  |
 |  |  | Método de avaliação | Texto | Método de avaliação utilizado |  |  |  |  |  |  |
-|  | Faixa |  |  | Uma área definida, incluindo a RWY e a SWY, se for caso disso: a) para reduzir o risco de danos causados à aeronave em caso de saída lateral da RWY; e b) para proteger as aeronaves que sobrevoem a RWY durante operações de descolagem e aterragem |  |  |  |  |  |  |
+|  | Faixa |  |  | Uma área definida, incluindo a RWY e a SWY, se for caso disso: para reduzir o risco de danos causados à aeronave em caso de saída lateral da RWY; e para proteger as aeronaves que sobrevoem a RWY durante operações de descolagem e aterragem |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | Extensão longitudinal da faixa da RWY |  |  |  |  |  |  |
 |  |  | Largura | Distância | Extensão transversal da faixa da RWY |  |  |  |  |  |  |
 |  |  | Tipo de superfície | Texto | Tipo de superfície da faixa da RWY |  |  |  |  |  |  |
@@ -97,7 +97,7 @@
 |  | Zona livre de obstáculos |  | Texto | Existência de uma zona livre de obstáculos para uma aproximação de precisão da RWY de categoria I | Se for caso disso |  |  |  |  |  |
 |  | Marcação da RWY |  |  |  |  |  |  |  |  |  |
 |  |  | Tipo | Texto | Tipo de marcação da RWY |  |  |  |  |  |  |
-|  |  | Descrição | Texto | Descrição da marcação da RWY |  |  |  |  |  |  |
+|  |  | Descrição | Texto | Descrição da marcação do RWY |  |  |  |  |  |  |
 |  |  | Geometria | Polígono | Localização geográfica da marcação da RWY |  |  |  |  |  |  |
 |  | LGT da linha central da RWY |  |  |  |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | Extensão longitudinal das luzes da linha central da RWY |  |  |  |  |  |  |
@@ -118,15 +118,15 @@
 | Direção da pista |  |  |  |  |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo da área de aproximação final e descolagem — exemplos: 27, 35L, 01R |  |  |  |  |  |  |
 |  | Marcação verdadeira |  | Azimute | A marcação verdadeira da RWY |  | 1/100 graus | Rotina | Vistoriada | 1/100 graus | 1 grau |
-|  | Tipo |  | Texto | Tipo de RWY: precisão (Cat I, II, III)/não precisão/não instrumentos |  |  |  |  |  |  |
+|  | Tipo |  | Texto | Tipo de RWY: precisão (Cat I, II, III)/não-precisão/não-instrumentos |  |  |  |  |  |  |
 |  | Soleira |  |  | O início da parte da RWY que pode ser utilizada para a aterragem |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização geográfica da soleira da RWY |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 segundo |
-|  |  | Elevação | Elevação | Elevação da soleira da RWY |  | Ver Nota 1 |  |  |  |  |
-|  |  | Ondulação geóide | Altura | Ondulação geóide do WGS-84 na posição de soleira da RWY |  | Ver Nota 2 |  |  |  |  |
+|  |  | Posição | Ponto | Localização geográfica da soleira da RWY |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 seg. |
+|  |  | Elevação | Elevação | Elevação da soleira da RWY |  | Ver nota 1 |  |  |  |  |
+|  |  | Ondulação geóide | Altura | Ondulação geóide do WGS-84 na posição de soleira da RWY |  | Ver nota 2 |  |  |  |  |
 |  |  | Tipo | Texto | Indicação se a soleira é deslocada ou não deslocada; Uma soleira deslocada não se situa na extremidade da RWY |  |  |  |  |  |  |
 |  |  | Deslocamento | Distância | Distância da soleira deslocada | Se a soleira for deslocada | 1 m | Rotina | Vistoriada |  |  |
 |  | Fim de RWY |  |  | Fim de RWY (ponto de alinhamento da trajetória de voo) |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização do fim da RWY na direção de partida |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 segundo |
+|  |  | Posição | Ponto | Localização do fim da RWY na direção de partida |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 seg. |
 |  |  | Elevação | Elevação | Elevação da posição de fim da RWY |  | Ver os pontos da linha central da RWY |  |  |  |  |
 |  | Zona da RWY para partida (DER) |  |  | O fim da área declarada adequada para a descolagem (isto é, o fim da RWY ou, caso seja prevista uma área livre de obstáculos, o fim da área livre de obstáculos) | Início do procedimento de partida |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica da DER |  |  |  |  |  |  |
@@ -147,7 +147,7 @@
 |  |  | Comprimento | Distância | Extensão longitudinal da SWY | Se for caso disso | 1 m | Crítica | Vistoriada | 1 m ou 1 pé | 1 m |
 |  |  | Largura | Distância | A largura da SWY |  | 1 m | Crítica | Vistoriada | 1 m ou 1 pé | 1 m |
 |  |  | Geometria | Polígono | Localização geográfica da SWY |  |  |  |  |  |  |
-|  |  | Declive | Valor | O declive da SWY |  |  |  |  |  |  |
+|  |  | Declive | Valor | Declive da SWY |  |  |  |  |  |  |
 |  |  | Tipo de superfície | Texto | O tipo de superfície da SWY |  |  |  |  |  |  |
 |  | Zona livre de obstáculos |  |  | Uma área retangular em terra ou na água, controlada pela autoridade competente, selecionada ou preparada como área adequada sobre a qual um avião pode realizar uma parte da sua subida inicial até determinada altitude |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | Extensão longitudinal da zona livre de obstáculos |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
@@ -172,9 +172,9 @@
 |  |  | Cor | Texto | Cor das luzes da SWY |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica de cada luz do sistema de luzes da SWY |  |  |  |  |  |  |
 |  | Sistema de luzes de aproximação |  |  |  |  |  |  |  |  |  |
-|  |  | Tipo | Texto | Classificação do sistema de luzes de aproximação, com base nos critérios definidos no Regulamento (UE) n.º 139/2014 e no CS-ADR, nomeadamente o CS ADR-DSN.M.625 e o CS ADR-DSN.M.626 |  |  |  |  |  |  |
+|  |  | Tipo | Texto | Classificação do sistema de luzes de aproximação, com base nos critérios definidos no Regulamento (UE) n.º 139/2014 e no CS-ADR-DSN, nomeadamente o CS ADR-DSN.M.625 e o CS ADR-DSN.M.626 |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | A extensão longitudinal do sistema de luzes de aproximação. |  |  |  |  |  |  |
-|  |  | Intensidade | Texto | Um código indicativo da intensidade do sistema de luzes de aproximação. |  |  |  |  |  |  |
+|  |  | Intensidade | Texto | Um código indicativo da intensidade do sistema de luzes de aproximação |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica de cada luz do sistema de luzes de aproximação |  |  |  |  |  |  |
 |  | Luzes da soleira da RWY |  |  |  |  |  |  |  |  |  |
 |  |  | Cor | Texto | Cor das luzes da soleira da RWY |  |  |  |  |  |  |
@@ -187,13 +187,13 @@
 |  |  | Altura mínima dos olhos acima do limiar (Minimum eye height over the threshold - MEHT) | Altura | MEHT |  |  |  |  |  |  |
 |  |  | Localização | Ponto | Localização geográfica do sistema indicador da ladeira de aproximação visual |  |  |  |  |  |  |
 |  |  | Ângulo | Ângulo | Ângulo(s) de inclinação nominal(ais) |  |  |  |  |  |  |
-|  |  | Tipo | Texto | O tipo de indicador visual da trajetória de planeio (VGSI), de indicador de aproximação visual (VASI), de indicador de trajetória de aproximação de precisão (PAPI), etc. |  |  |  |  |  |  |
-|  |  | Ângulo de deslocamento | Ângulo | A parte do eixo do sistema que não é paralela à linha central da RWY, o ângulo de deslocamento e a direção do deslocamento, ou seja, para a esquerda ou para a direita |  |  |  |  |  |  |
+|  |  | Tipo | Texto | Tipo de sistema de indicadores de aproximação visual (PAPI, A-PAPI. etc.) |  |  |  |  |  |  |
+|  |  | Ângulo de deslocamento | Ângulo | A parte do eixo do sistema que não é paralela ao eixo central da pista, o ângulo de deslocamento e a direção do deslocamento, ou seja, para a esquerda ou para a direita |  |  |  |  |  |  |
 |  |  | Direção do deslocamento | Texto | A parte do eixo do sistema que não é paralela ao eixo central da pista, o ângulo de deslocamento e a direção do deslocamento, ou seja, para a esquerda ou para a direita |  |  |  |  |  |  |
 |  | Cabo de retenção |  | Linha | Localização geográfica do cabo de retenção perpendicularmente à RWY |  |  |  |  |  |  |
 |  | Sistema de retenção |  |  | Material de alta absorção de energia, localizado no fim da RWY ou da SWY, concebido para suportar o peso de um avião, ao serem exercidas forças de desaceleração nos trens de aterragem da aeronave |  |  |  |  |  |  |
 |  |  | Geometria | Polígono | Localização geográfica do sistema de retenção |  |  |  |  |  |  |
-|  |  | Redução automática da potência (setback) do sistema de retenção | Distância | *Setback* do sistema de retenção |  |  |  |  |  |  |
+|  |  | Redução automática da potência (setback) do sistema de retenção | Distância | Setback do sistema de retenção |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | Extensão longitudinal do sistema de retenção |  |  |  |  |  |  |
 |  |  | Largura | Distância | Extensão transversal do sistema de retenção |  |  |  |  |  |  |
 | Área de radioaltímetro |  |  |  |  |  |  |  |  |  |  |
@@ -209,11 +209,11 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Área de aproximação final e de descolagem (FATO) |  |  |  | Uma área definida sobre a qual é concluída a fase final da manobra de aproximação antes do voo estacionário ou da aterragem e a partir da qual se inicia a manobra de descolagem; No caso dos helicópteros que realizam operações da classe de desempenho 1 na FATO, a área definida inclui a área disponível para a descolagem interrompida. |  |  |  |  |  |  |
 |  | Soleira da pista |  |  | O início da parte da FATO que pode ser utilizada para a aterragem |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização geográfica da soleira da FATO |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 segundo |
-|  |  | Elevação | Elevação | Elevação da soleira da FATO |  | Ver Nota 1 |  |  |  |  |
-|  |  | Ondulação geóide | Altura | Ondulação geóide do WGS-84 na soleira da FATO |  | Ver Nota 2 |  |  |  |  |
+|  |  | Posição | Ponto | Localização geográfica da soleira da FATO |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 seg. |
+|  |  | Elevação | Elevação | Elevação da soleira da FATO |  | Ver nota 1 |  |  |  |  |
+|  |  | Ondulação geóide | Altura | Ondulação geóide do WGS-84 na posição de soleira da FATO |  | Ver nota 2 |  |  |  |  |
 |  | DER |  |  | O fim da área declarada adequada para a descolagem (isto é, o fim da RWY ou, se for caso disso, da zona livre de obstáculos ou da FATO) |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização geográfica da DER |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 segundo |
+|  |  | Posição | Ponto | Localização geográfica da DER |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 seg. |
 |  |  | Elevação | Elevação | A maior elevação do princípio e do fim da RWY/FATO |  |  |  |  |  |  |
 |  | Tipo |  | Texto | Tipo de FATO |  |  |  |  |  |  |
 |  | Designação |  | Texto | Designador textual completo da área de aproximação final e de descolagem. |  |  |  |  |  |  |
@@ -222,7 +222,7 @@
 |  | Geometria |  | Polígono | Localização geográfica do elemento FATO |  |  |  |  |  |  |
 |  | Declive |  | Valor | Declive da FATO |  |  |  |  |  |  |
 |  | Tipo de superfície |  | Texto | O tipo de superfície da FATO |  |  |  |  |  |  |
-|  | Marcação verdadeira |  | Azimute | A marcação verdadeira da RWY |  | 1/100 graus | Rotina | Vistoriada | 1/100 graus |  |
+|  | Marcação verdadeira |  | Azimute | A marcação verdadeira da FATO |  | 1/100 graus | Rotina | Vistoriada | 1/100 graus |  |
 |  | Distâncias declaradas |  |  |  |  |  |  |  |  |  |
 |  |  | Distância disponível para descolagem (TODAH) | Distância | Comprimento da FATO acrescido do comprimento da zona livre de obstáculos do helicóptero (se disponível) | E, se aplicáveis, as distâncias declaradas reduzidas alternativas | 1 m | Crítica | Vistoriada | 1 m ou 1 pé |  |
 |  |  | Distância disponível para a descolagem interrompida (RTODAH) | Distância | O comprimento da FATO, declarado disponível e adequado, para que os helicópteros da classe 1 de desempenho possam completar uma descolagem interrompida |  | 1 m | Crítica | Vistoriada | 1 m ou 1 pé |  |
@@ -231,7 +231,7 @@
 |  | Marcação da FATO |  |  |  |  |  |  |  |  |  |
 |  |  | Descrição | Texto | Descrição da marcação da FATO |  |  |  |  |  |  |
 |  | Sistema de luzes de aproximação |  |  |  |  |  |  |  |  |  |
-|  |  | Tipo | Texto | Classificação do sistema de luzes de aproximação, com base nos critérios definidos no Regulamento (UE) n.º 139/2014 e no CS-ADR, nomeadamente o CS ADR-DSN.M.625 e o CS ADR-DSN.M.626 |  |  |  |  |  |  |
+|  |  | Tipo | Texto | Classificação do sistema de luzes de aproximação, com base nos critérios definidos no Regulamento (UE) n.º 139/2014 e no CS-ADR-DSN, especificamente o CS ADR-DSN.M.625 e o CS ADR-DSN.M.626 |  |  |  |  |  |  |
 |  |  | Comprimento | Distância | A extensão longitudinal do sistema de luzes de aproximação. |  |  |  |  |  |  |
 |  |  | Intensidade | Texto | Um código indicativo da intensidade do sistema de luzes de aproximação |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica de cada luz do sistema de luzes de aproximação |  |  |  |  |  |  |
@@ -241,12 +241,12 @@
 |  | Luzes que incidem sobre um ponto específico |  |  |  |  |  |  |  |  |  |
 |  |  | Descrição | Texto | Descrição das luzes que incidem sobre um ponto específico |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica de cada luz do sistema de luzes que incidem sobre um ponto específico |  |  |  |  |  |  |
-| Área de toque e descolagem (TLOF) |  |  |  | Área em que um helicóptero pode tocar ou levantar |  |  |  |  |  |  |
+| Área de tocar e de descolagem (TLOF) |  |  |  | Área em que um helicóptero pode tocar ou levantar |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo da TLOF |  |  |  |  |  |  |
 |  | Ponto central |  |  |  |  |  |  |  |  |  |
-|  |  | Posição | Ponto | Localização geográfica da soleira da TLOF |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 segundo |
-|  |  | Elevação | Elevação | Elevação da soleira da TLOF |  | Ver Nota 1 |  |  |  |  |
-|  |  | Ondulação geóide | Altura | A posição do ponto central da TLOF da ondulação geoide do WGS-84 |  | Ver Nota 2 |  |  |  |  |
+|  |  | Posição | Ponto | Localização geográfica da soleira da TLOF |  | 1 m | Crítica | Vistoriada | 1/100 segundos | 1 seg. |
+|  |  | Elevação | Elevação | Elevação da soleira da TLOF |  | Ver nota 1 |  |  |  |  |
+|  |  | Ondulação geóide | Altura | A posição do ponto central da TLOF da ondulação geoide do WGS-84 |  | Ver nota 2 |  |  |  |  |
 |  | Comprimento |  | Distância | A extensão longitudinal da TLOF |  | 1 m | Crítica | Vistoriada | 1 m ou 1 pé | 1 m |
 |  | Largura |  | Distância | A extensão longitudinal da TLOF |  | 1 m | Crítica | Vistoriada | 1 m ou 1 pé | 1 m |
 |  | Geometria |  | Polígono | A localização geográfica do elemento TLOF |  |  |  |  |  |  |
@@ -263,16 +263,16 @@
 | Zona livre de obstáculos para os helicópteros |  |  |  | «Zona livre de obstáculos», um espaço retangular no solo ou na água, controlado pela autoridade competente, selecionado ou preparado para que um helicóptero possa acelerar e atingir uma determinada altitude |  |  |  |  |  |  |
 |  | Comprimento |  | Distância | Extensão longitudinal da zona livre de obstáculos do helicóptero |  |  |  |  |  |  |
 |  | Perfil do solo |  | Valor | O perfil vertical (ou declive) da zona livre de obstáculos do helicóptero |  |  |  |  |  |  |
-|  |  |  | Nota 1 | A soleira da FATO para heliportos com ou sem uma aproximação *Point-in-Space* (PinS) |  | 0,5 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
-|  |  |  |  | A soleira da FATO para heliportos que se pretende sejam postos a funcionar |  | 0,25 m | Crítica | Vistoriada | 1 m ou 1 pé (não precisão) 0,1 m ou 0,1 pé (precisão) |  |
-|  |  |  | Nota 2 | A ondulação geóide do WGS-84 na soleira da FATO e no centro geométrico da TLOF para heliportos com ou sem aproximação PinS |  | 0,5 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
+|  |  |  | Nota 1 | A soleira da FATO para heliportos com ou sem uma aproximação Point-in-Space (PinS) |  | 0,5 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
+|  |  |  |  | A soleira da FATO para heliportos que se pretende sejam postos a funcionar |  | 0,25 m | Crítica | Vistoriada | 1 m ou 1 pés (de não precisão) 0,1 m ou 0,1 pés (precisão) |  |
+|  |  |  | Nota 2 | A ondulação geóide do WGS-84 na soleira da FATO e no centro geométrico da TLOF para heliportos com ou sem aproximação PinS |  | 0,5 m | Essencial | Vistoriada | 1 m ou 1 pés |  |
 |  |  |  |  | A ondulação geóide do WGS-84 na soleira da FATO e no centro geométrico da TLOF, para heliportos que se pretende sejam postos a funcionar. |  | 0,25 m | Crítica | Vistoriada | 1 m ou 1 pés (de não precisão)/0,1 m ou 0,1 pés (precisão) |  |
 
 | Domínio | Propriedade | Subpropriedade | Tipo | Descrição | Nota | Exatidão | Integridade | Tipo de orig. | Pub. Res. | Res. da carta |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plataforma de estacionamento |  |  |  | Uma área definida, destinada a acomodar aeronaves para embarcar e desembarcar passageiros, correio ou carga, abastecimento de combustível, parqueamento ou manutenção |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo utilizado para identificar a plataforma de estacionamento num aeródromo/heliporto |  |  |  |  |  |  |
-|  | Geometria |  | Polígono | A localização geográfica da plataforma de estacionamento |  | 1 m | Rotina | Vistoriada | 1/10 segundos | 1 segundo |
+|  | Geometria |  | Polígono | A localização geográfica da plataforma de estacionamento |  | 1 m | Rotina | Vistoriada | 1/10 segundos | 1 seg. |
 |  | Tipo |  | Texto | Classificação da utilização primária da plataforma de estacionamento |  |  |  |  |  |  |
 |  | Restrição de aeronaves |  | Texto | Restrição de utilização (proibição) para um tipo específico de aeronave |  |  |  |  |  |  |
 |  | Tipo de superfície |  | Texto | Tipo de superfície da plataforma de estacionamento |  |  |  |  |  |  |
@@ -285,7 +285,7 @@
 |  | Elevação |  | Elevação | Elevação da plataforma de estacionamento |  |  |  |  |  |  |
 | TWY (Caminho de rolagem) |  |  |  | A via definida num aeródromo terrestre destinada à rolagem de aeronaves e que visa estabelecer a ligação entre diferentes partes do aeródromo |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo do TWY |  |  |  |  |  |  |
-|  | Largura |  | Distância | Extensão transversal do TWY |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
+|  | Largura |  | Distância | Extensão transversal do TWY |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pés |  |
 |  | Geometria |  | Polígono | A localização geográfica do TWY |  |  |  |  |  |  |
 |  | Ponte |  | Texto | Tipo de ponte (nenhuma, passagem superior ou inferior) |  |  |  |  |  |  |
 |  | Tipo de superfície |  | Texto | Tipo de superfície do TWY |  |  |  |  |  |  |
@@ -297,13 +297,14 @@
 |  |  | Método de avaliação | Texto | Método de avaliação utilizado para determinar a resistência do caminho de rolagem |  |  |  |  |  |  |
 |  | Restrições de aeronaves |  | Texto | Restrição de utilização (proibição) para um tipo específico de aeronave |  |  |  |  |  |  |
 |  | Letra do código de referência |  | Lista de códigos | Uma letra com base na envergadura de asa do avião e na amplitude do pneu exterior do trem de aterragem principal |  |  |  |  |  |  |
+|  | Localização da extensão das pontas das asas |  | Ponto/polígono | No caso dos aeródromos que acolhem aviões com pontas de asas rebatíveis, o local onde devem ser alargadas as pontas das asas |  |  |  |  |  |  |
 |  | Pontos da linha central |  |  |  |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Coordenadas geográficas dos pontos da linha central do TWY |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1/100 segundos |
 |  |  | Elevação | Elevação | Elevação dos pontos da linha central do caminho de rolagem |  | 1 m | Essencial | Vistoriada |  |  |
 |  | Berma |  |  | Uma área adjacente ao bordo de um pavimento, destinada a proporcionar uma zona de transição entre o pavimento e a superfície adjacente |  |  |  |  |  |  |
 |  |  | Geometria | Polígono | A localização geográfica da berma do TWY |  |  |  |  |  |  |
 |  |  | Tipo de superfície | Texto | Tipo de superfície da berma do TWY |  |  |  |  |  |  |
-|  |  | Largura | Distância | Largura da berma do TWY |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pé |  |
+|  |  | Largura | Distância | A largura da berma da TWY |  | 1 m | Essencial | Vistoriada | 1 m ou 1 pés |  |
 |  | Linhas de orientação |  |  |  |  |  |  |  |  |  |
 |  |  | Geometria | Linha | Localização geográfica das linhas de guiamento |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1/100 segundos |
 |  |  | Cor | Texto | Cor das linhas de guiamento do TWY |  |  |  |  |  |  |
@@ -311,7 +312,7 @@
 |  |  | Envergadura da asa | Valor | Envergadura da asa |  |  |  |  |  |  |
 |  |  | Velocidade máxima | Valor | Velocidade máxima |  |  |  |  |  |  |
 |  |  | Direção | Texto | Direção |  |  |  |  |  |  |
-|  | Marcação linear da posição de espera intermédia |  | Linha | Marcação linear da posição de espera intermédia |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 segundo |
+|  | Marcação linear da posição de espera intermédia |  | Linha | Marcação linear da posição de espera intermédia |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 seg. |
 |  | Marcação do caminho de rolagem |  |  |  |  |  |  |  |  |  |
 |  |  | Descrição | Texto | Descrição da marcação do TWY |  |  |  |  |  |  |
 |  | Luzes da berma do TWY |  |  |  |  |  |  |  |  |  |
@@ -328,18 +329,18 @@
 |  |  | Localização | Ponto | Localização da barra de stop | Configuração A |  |  |  |  |  |
 |  |  | Localização | Linha | Localização da barra de stop | Configuração B |  |  |  |  |  |
 |  | Posição de espera da pista |  |  | Uma posição designada, destinada a proteger uma RWY, uma superfície de limitação de obstáculos de obstáculos ou uma área sensível/crítica de um sistema de aterragem por instrumentos (ILS) ou de um sistema de aterragem por microondas (MLS), na qual as aeronaves em rolagem e os veículos são obrigados a parar e esperar, salvo indicação em contrário da torre de controlo do aeródromo |  |  |  |  |  |  |
-|  |  | Geometria | Linha | Localização geográfica da posição de espera da RWY |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 segundo |
+|  |  | Geometria | Linha | Localização geográfica da posição de espera da RWY |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 seg. |
 |  |  | Pista protegida | Texto | Designador de RWY protegida |  |  |  |  |  |  |
 |  |  | Cat stop | Lista de códigos | Categoria (CAT) da RWY (0, I, II, III) |  |  |  |  |  |  |
 |  |  | Texto RWY AHEAD | Texto | Texto como na marcação; por exemplo, «RWY AHEAD» ou «RUNWAY AHEAD» |  |  |  |  |  |  |
 |  | Posição intermédia de espera | Geometria | Linha | Localização geográfica da posição de espera intermédia — uma posição designada, para efeitos de controlo do tráfego, na qual as aeronaves e os veículos em rolagem são obrigados a parar e esperar até serem autorizados a avançar quando a torre de controlo do aeródromo der instruções nesse sentido. |  |  |  |  |  |  |
 | TWY no solo destinado a helicópteros |  |  |  | TWY no solo destinado ao movimento no solo de helicópteros com trem de aterragem com rodas. |  |  |  |  |  |  |
 |  | Designador |  | Texto | Designador textual completo do TWY destinado a helicópteros |  |  |  |  |  |  |
-|  | Pontos da linha central |  | Ponto | Localização geográfica dos pontos da linha central do TWY destinado a helicópteros |  | 0,5 m | Essencial | Prospetada |  |  |
+|  | Pontos da linha central |  | Ponto | Localização geográfica dos pontos da linha central do TWY destinado a helicópteros |  | 0,5 m | Essencial | Vistoriada/calculada |  |  |
 |  | Elevação |  | Elevação | Elevação do TWY no solo destinado a helicópteros |  | 1 m | Essencial | Vistoriada |  |  |
 |  | Largura |  | Distância | Extensão transversal do TWY no solo destinado a helicópteros |  | 1 m | Essencial | Vistoriada |  |  |
 |  | Tipo de superfície |  | Texto | O tipo de superfície do TWY no solo destinado a helicópteros |  |  |  |  |  |  |
-|  | Linha de marcação da interseção |  | Linha | Linha de marcação da interseção do TWY no solo destinado a helicópteros |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 segundo |
+|  | Linha de marcação da interceção |  | Linha | Linha de marcação da interseção do TWY no solo destinado a helicópteros |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos | 1 seg. |
 |  | Iluminação |  |  |  |  |  |  |  |  |  |
 |  |  | Descrição | Texto | Descrição das luzes do TWY no solo destinado a helicópteros |  |  |  |  |  |  |
 |  |  | Posição | Ponto | Localização geográfica de cada uma das luzes do sistema de luzes do TWY no solo destinado a helicópteros |  |  |  |  |  |  |
@@ -347,7 +348,7 @@
 |  |  | Descrição | Texto | Descrição da marcação do TWY no solo destinado a helicópteros |  |  |  |  |  |  |
 | TWY aéreo destinado a helicópteros |  |  |  | Uma trajetória definida na superfície, estabelecida para a rolagem aérea de helicópteros |  |  |  |  |  |  |
 |  | Designador |  |  | Designador textual completo do TWY aéreo destinado a helicópteros |  |  |  |  |  |  |
-|  | Pontos da linha central |  | Ponto | Localização geográfica dos pontos da linha central do TWY aéreo destinado a helicópteros |  | 0,5 m | Essencial | Prospetada |  |  |
+|  | Pontos da linha central |  | Ponto | Localização geográfica dos pontos da linha central do TWY aéreo destinado a helicópteros |  | 0,5 m | Essencial | Vistoriada/calculada |  |  |
 |  | Elevação |  | Elevação | Elevação do TWY aéreo destinado a helicópteros |  | 1 m | Essencial | Vistoriada |  |  |
 |  | Largura |  | Distância | A extensão transversal do TWY aéreo destinado a helicópteros |  | 1 m | Essencial | Vistoriada |  |  |
 |  | Tipo de superfície |  | Texto | Tipo de superfície do TWY aéreo destinado a helicópteros |  |  |  |  |  |  |
@@ -369,7 +370,7 @@
 |  | Localização |  | Ponto | Localização geográfica dos pontos de verificação do altímetro |  |  |  |  |  |  |
 |  | Elevação |  | Elevação | Elevação dos pontos de verificação do altímetro |  |  |  |  |  |  |
 | Posição de estacionamento para aeronaves |  |  |  | uma área designada numa plataforma de estacionamento para efeitos de estacionamento de uma aeronave |  |  |  |  |  |  |
-|  | Designação |  | Texto | Designação da posição de estacionamento para aeronaves |  |  |  |  |  |  |
+|  | Nome |  | Texto | Designação da posição de estacionamento para aeronaves |  |  |  |  |  |  |
 |  | Posições de estacionamento para aeronaves | Localização | Ponto | Localização geográfica da posição de estacionamento para aeronaves |  | 0,5 m | Rotina | Vistoriada | 1/100 segundos | 1/100 segundos |
 |  |  | Tipos de aeronaves | Lista de códigos | Tipos de aeronaves |  |  |  |  |  |  |
 |  | Sinal de identificação |  | Texto | Descrição do sinal de identificação da posição de estacionamento para aeronaves |  |  |  |  |  |  |
@@ -391,11 +392,11 @@
 |  |  | Cor | Lista de códigos | Cor da linha de guiamento da posição de estacionamento |  |  |  |  |  |  |
 |  |  | Estilo | Lista de códigos | Estilo da linha de guiamento da posição de estacionamento |  |  |  |  |  |  |
 | Posição de estacionamento para helicópteros |  |  |  | Uma área destinada ao estacionamento de um helicóptero, e na qual são efetuadas operações de rolagem no solo, ou na qual o helicóptero toca a pista ou descola para efeitos de operações de rolagem aérea. |  |  |  |  |  |  |
-|  | Designação |  | Texto | Designação da posição de estacionamento para helicópteros |  |  |  |  |  |  |
+|  | Nome |  | Texto | Designação da posição de estacionamento para helicópteros |  |  |  |  |  |  |
 |  | Localização |  | Ponto | Localização geográfica da posição de estacionamento/dos pontos de verificação INS para helicópteros |  | 0,5 m | Essencial | Vistoriada | 1/100 segundos |  |
 | Área de degelo |  |  |  | Uma instalação na qual a geada, o gelo ou a neve são removidos do avião para limpar as superfícies e/ou na qual as superfícies limpas do avião são protegidas (proteção antigelo) contra a formação de geada ou gelo e contra a acumulação de neve ou neve com lama durante um período de tempo limitado |  |  |  |  |  |  |
 |  | Identificador |  | Texto | Identificador da área de degelo |  |  |  |  |  |  |
-|  | Geometria |  | Polígono | Localização geográfica da área de degelo |  | 1 m | Rotina | Vistoriada | 1/10 segundos | 1 segundo |
+|  | Geometria |  | Polígono | Localização geográfica da área de degelo |  | 1 m | Rotina | Vistoriada | 1/10 segundos | 1 seg. |
 |  | Tipo de superfície |  | Texto | Tipo de superfície da área de degelo |  |  |  |  |  |  |
 |  | Base de identificação |  | Texto | Designação do TWY associado, da posição ou da plataforma de estacionamento |  |  |  |  |  |  |
 |  | Restrição de aeronaves |  | Texto | Restrição de utilização (proibição) para um tipo específico de aeronave |  |  |  |  |  |  |

@@ -263,19 +263,33 @@ Descrição pormenorizada das instalações de comunicação ATS implantadas no 
 
 Descrição pormenorizada das ajudas à radionavegação e à aterragem associados à aproximação por instrumentos e aos procedimentos na área do terminal no heliporto, incluindo:
 
-1) Tipo de ajudas, variação magnética (para o VOR, declinação da estação utilizada para o alinhamento técnico da ajuda) arredondada ao grau mais próximo e tipo de operação para ILS, MLS, GNSS básico, SBAS e GBAS;
+1.
 
-2) Identificação, se requerida;
+a) Tipos de ajudas;
 
-3) As frequências, conforme adequado;
+b) Variação magnética até ao grau mais próximo, consoante for adequado;
 
-4) Período de funcionamento, se aplicável;
+c) Tipo de operação apoiada para ILS/MLS/GLS, GNSS básico e SBAS;
 
-5) Coordenadas geográficas em graus, minutos, segundos e décimas de segundo da posição da antena transmissora, conforme adequado;
+d) Classificação para ILS;
 
-6) Elevação da antena transmissora DME arredondada aos 30 metros (100 pés) mais próximos e do equipamento de medição de distância de precisão (DME/P) aos 3 metros (10 pés) mais próximos; e
+e) Classificação da instalação e designação(ões) de instalações de aproximação para GBAS;
 
-7) Observações.
+f) No caso do VOR/ILS/MLS, também a declinação da estação ao grau mais próximo utilizado para o alinhamento técnico da ajuda;
+
+2. Identificação, se requerida;
+
+3. Frequências, número de canais, prestador do serviço e identificador do canal de referência (RPI), conforme adequado;
+
+4. Período de funcionamento, se aplicável;
+
+5. Coordenadas geográficas em graus, minutos, segundos e décimas de segundo da posição da antena transmissora, conforme adequado;
+
+6. Elevação da antena transmissora DME arredondada aos 30 metros (100 pés) mais próximos e do equipamento de medição de distância de precisão (DME/P) aos 3 metros (10 pés) mais próximos, elevação do ponto de referência GBAS arredondada ao metro ou pé mais próximo e altura elipsoidal do ponto arredondada ao metro ou pé mais próximo; para o SBAS, a altura elipsoidal do ponto da soleira de aterragem (LTP) ou do ponto da soleira fictícia (FTP) arredondada ao metro ou pé mais próximo;
+
+7. Raio de volume do serviço do ponto de referência GBAS arredondado ao quilómetro ou à milha marítima mais próxima;
+
+8. Observações.
 
 Sempre que a mesma ajuda é utilizada para fins de rota e de heliporto, deve ser dada igualmente uma descrição na secção ENR 4. Se o GBAS servir mais de um heliporto, deve ser fornecida uma descrição da ajuda para cada heliporto. Se a autoridade responsável pela operação da instalação for diferente da autoridade designada, o nome da primeira deve ser indicado nas observações. A cobertura da instalação deve ser indicada nas observações.
 

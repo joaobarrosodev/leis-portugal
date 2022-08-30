@@ -274,9 +274,15 @@
 
 ## Apêndice 3
 
-### FORMATO SNOWTAM
+### Formato SNOWTAM
 
-[INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO SNOWTAM](anexo-vi/instrucoes-para-o-preenchimento-do-formato-snowtam.md)
+### INSTRUÇÕES PARA O PREENCHIMENTO DO FORMATO SNOWTAM
+
+[1. Disposições gerais](anexo-vi/1-disposicoes-gerais.md)
+
+[2) Secção de cálculo do desempenho do avião](anexo-vi/2-seccao-de-calculo-do-desempenho-do-aviao.md)
+
+[3. Secção relativa ao conhecimento da situação](anexo-vi/3-seccao-relativa-ao-conhecimento-da-situacao.md)
 
 ## Apêndice 4
 
@@ -442,12 +448,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0001)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
+> ([^1^](http://publications.europa.eu/resource/cellar/35df55cc-4efb-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 376/2014 do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativo à comunicação, à análise e ao seguimento de ocorrências na aviação civil, que altera o Regulamento (UE) n.º 996/2010 do Parlamento Europeu e do Conselho e revoga a Diretiva 2003/42/CE do Parlamento Europeu e do Conselho, e os Regulamentos (CE) n.º 1321/2007 e (CE) n.º 1330/2007 da Comissão (JO L 122 de 24.4.2014, p. 18).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0007)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/35df55cc-4efb-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento de Execução (UE) n.º 390/2013 da Comissão, de 3 de maio de 2013, que estabelece um sistema de desempenho para os serviços de navegação aérea e as funções da rede (JO L 128 de 9.5.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0008)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/35df55cc-4efb-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0046)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
+> ([^4^](http://publications.europa.eu/resource/cellar/35df55cc-4efb-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0046)) Regulamento (UE) n.º 255/2010 da Comissão, de 25 de março de 2010, que estabelece regras comuns de gestão do fluxo de tráfego aéreo (JO L 80 de 26.3.2010, p. 10).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/73372ad3-83bf-11ec-8c40-01aa75ed71a1.0019.02/DOC_2#src.E0047)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).
+> ([^5^](http://publications.europa.eu/resource/cellar/35df55cc-4efb-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0047)) Regulamento (CE) n.º 2150/2005 da Comissão, de 23 de dezembro de 2005, que estabelece regras comuns para a utilização flexível do espaço aéreo (JO L 342 de 24.12.2005, p. 20).

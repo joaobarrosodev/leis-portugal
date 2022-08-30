@@ -82,6 +82,8 @@ b) uma organização formalmente reconhecida pela autoridade pública para produ
 
 38) «Transporte aéreo comercial», uma operação realizada por uma aeronave para transportar passageiros, carga ou correio, mediante remuneração ou outra retribuição;
 
+38-A) «Rota de navegação convencional», uma rota ATS estabelecida por referência às ajudas à navegação terrestres;
+
 39) «Área de controlo», espaço aéreo controlado que se prolonga no sentido ascendente até um limite especificado, a partir do solo;
 
 40) «Stresse provocado por incidentes críticos», a manifestação de reações emocionais, físicas e/ou comportamentais anormais e/ou extremas de um indivíduo na sequência de um acontecimento ou incidente;
@@ -458,7 +460,9 @@ c) «Procedimento de aproximação de precisão (PA)», um procedimento de aprox
 
 205) «Condições meteorológicas de voo por instrumentos (IMC)», condições meteorológicas expressas em termos de visibilidade, distância às nuvens e teto de nuvens, inferiores aos mínimos especificados para as condições meteorológicas de voo visual;
 
-206) «Operações de baixa visibilidade (LVO)», operações de aproximação ou de descolagem numa pista com um alcance visual (RVR) inferior a 550 m ou de rolagem num aeródromo em que o RVR seja inferior a 550 m;
+206) «Operações de baixa visibilidade (LVO)», operações de aproximação ou descolagem numa pista com um alcance visual de pista (RVR) inferior a 550 m ou com uma altura de decisão (DH) inferior a 200 pés;
+
+206-A) «Procedimentos com baixa visibilidade», os procedimentos aplicados num aeródromo para garantir a segurança durante as operações de baixa visibilidade;
 
 207) «Área de manobra», parte de um aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, excluindo as placas de estacionamento;
 
@@ -471,6 +475,14 @@ c) «Procedimento de aproximação de precisão (PA)», um procedimento de aprox
 211) «Modo de radar secundário de vigilância (SSR)», o identificador convencional relacionado com funções específicas dos sinais de interrogação transmitidos por um interrogador SSR. Existem quatro modos especificados no anexo 10 da ICAO: A, C, S e intermodo;
 
 212) «Pista quase paralela», pistas que não se intersectam cujos prolongamentos das linhas centrais têm um ângulo de convergência/divergência inferior ou equivalente a 15 graus;
+
+212-A) «Operação com créditos operacionais», uma operação que utiliza uma aeronave ou equipamento de terra específicos, ou uma combinação de aeronaves e equipamento de terra que permite um dos seguintes elementos:
+
+a) A aplicação de mínimos de operação de aeródromo inferiores aos normais para uma determinada classificação de operação;
+
+b) Os requisitos de visibilidade podem ser satisfeitos ou reduzidos;
+
+c) São necessários menos equipamentos terrestres;
 
 213) «Piloto-comandante», o piloto designado pelo operador ou, no caso da aviação geral, o proprietário, que assume o comando e é responsável pela realização segura do voo;
 
@@ -508,7 +520,7 @@ c) «Procedimento de aproximação de precisão (PA)», um procedimento de aprox
 
 230) «Zona sensível», uma zona fora da área crítica em que o estacionamento ou a circulação de aeronaves ou veículos poderá afetar o sinal de guiamento em tal medida que possa constituir uma perturbação inaceitável para as aeronaves que utilizem esse sinal;
 
-231) «SNOWTAM», uma série especial de avisos NOTAM, num formato normalizado, que reportam um estado da superfície, notificando a existência ou a cessação de condições perigosas devido a neve, gelo, neve com lama, geada ou água associada com neve, neve com lama, gelo ou geada na área de movimento;
+231) «SNOWTAM», uma série especial de avisos NOTAM, num formato normalizado, que reportam um estado da superfície, notificando a existência ou a cessação de condições perigosas devido a neve, gelo, neve com lama, geada, águas paradas ou água associada com neve, neve com lama, gelo ou geada na área de movimento;
 
 232) «Ponto significativo», localização geográfica especificada, utilizada para definir uma rota ATS ou a trajetória de voo de uma aeronave e para outros fins de navegação e serviços de tráfego aéreo;
 

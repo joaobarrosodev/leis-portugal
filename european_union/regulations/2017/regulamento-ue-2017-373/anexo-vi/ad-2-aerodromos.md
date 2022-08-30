@@ -91,13 +91,19 @@ Descrição pormenorizada dos RFF disponíveis no aeródromo, incluindo:
 
 4) Observações.
 
+Informações sobre a avaliação e comunicação das condições da superfície da pista.
+
 Descrição detalhada do equipamento e das prioridades operacionais estabelecidas para a limpeza das áreas de movimento dos aeródromos, incluindo:
 
-1) Tipo(s) de equipamento(s) de limpeza;
+1. Tipo(s) de equipamento(s) de limpeza;
 
-2) Prioridades de limpeza;
+2. Prioridades de limpeza;
 
-3) Observações.
+3. Utilização de material para o tratamento da superfície da área de movimento;
+
+4. Pistas de inverno especialmente preparadas;
+
+5. Observações.
 
 Detalhes relativos às características físicas das placas de estacionamento, dos caminhos de rolagem e das localizações/posições dos pontos de verificação designados, incluindo:
 
@@ -333,37 +339,47 @@ Descrição pormenorizada das instalações de comunicação ATS implantadas no 
 
 Descrição pormenorizada das ajudas à radionavegação e à aterragem associados à aproximação por instrumentos e aos procedimentos na área do terminal no aeródromo, incluindo:
 
-1) Tipo de ajudas, variação magnética arredondada ao grau mais próximo, conforme adequado, e tipo de operação apoiada para sistema de aterragem por instrumentos (ILS)/sistema de aterragem por microondas (MLS), GNSS básico, sistema de melhoramento de sinal baseado em satélite (SBAS), e sistema de melhoramento de sinal do sistema GNSS (GBAS) e para VOR/ILS/MLS igualmente declinação da estação arredondada ao grau mais próximo, utilizada para o alinhamento técnico da ajuda;
+1.
 
-2) Identificação, se requerida;
+a) Tipos de ajudas;
 
-3) Frequências, número de canais, prestador do serviço e identificador do canal de referência (RPI), conforme adequado;
+b) Variação magnética até ao grau mais próximo, consoante for adequado;
 
-4) Período de funcionamento, se aplicável;
+c) Tipo de operação apoiada para ILS/MLS/GLS, GNSS básico e SBAS;
 
-5) Coordenadas geográficas em graus, minutos, segundos e décimas de segundo da posição da antena transmissora, conforme adequado;
+d) Classificação para ILS;
 
-6) Elevação da antena transmissora DME arredondada aos 30 metros (100 pés) mais próximos e do equipamento de medição de distância de precisão (DME/P) aos 3 metros (10 pés) mais próximos, elevação do ponto de referência GBAS arredondada ao metro ou pé mais próximo e altura elipsoidal do ponto arredondada ao metro ou pé mais próximo; para o SBAS, a altura elipsoidal do ponto da soleira de aterragem (LTP) ou do ponto da soleira fictícia (FTP) arredondada ao metro ou pé mais próximo;
+e) Classificação da instalação e designação(ões) de instalações de aproximação para GBAS;
 
-7) Raio de volume do serviço do ponto de referência GBAS arredondado ao quilómetro ou à milha marítima mais próxima; e
+f) No caso do VOR/ILS/MLS, também a declinação da estação ao grau mais próximo utilizado para o alinhamento técnico da ajuda;
 
-8) Observações.
+2. Identificação, se requerida;
 
-Sempre que a mesma ajuda é utilizada para fins de rota e de aeródromo, deve ser dada igualmente uma descrição na secção ENR 4. Se o sistema de melhoramento de sinal do sistema GNSS (GBAS) servir mais de um aeródromo, deve ser fornecida uma descrição da ajuda para cada aeródromo. Se a autoridade responsável pela operação da instalação for diferente da autoridade designada, o nome da primeira deve ser indicado nas observações. A cobertura da instalação deve ser indicada nas observações.
+3. Frequências, número de canais, prestador do serviço e identificador do canal de referência (RPI), conforme adequado;
+
+4. Período de funcionamento, se aplicável;
+
+5. Coordenadas geográficas em graus, minutos, segundos e décimas de segundo da posição da antena transmissora, conforme adequado;
+
+6. Elevação da antena transmissora DME arredondada aos 30 metros (100 pés) mais próximos e do equipamento de medição de distância de precisão (DME/P) aos 3 metros (10 pés) mais próximos, elevação do ponto de referência GBAS arredondada ao metro ou pé mais próximo e altura elipsoidal do ponto arredondada ao metro ou pé mais próximo; para o SBAS, a altura elipsoidal do ponto da soleira de aterragem (LTP) ou do ponto da soleira fictícia (FTP) arredondada ao metro ou pé mais próximo;
+
+7. Raio de volume do serviço do ponto de referência GBAS arredondado ao quilómetro ou à milha marítima mais próxima;
+
+8. Observações.
 
 Descrição pormenorizada da regulamentação aplicável à utilização do aeródromo, incluindo a aceitabilidade de voos de treino, de aeronaves ultraleves e sem rádio e similares, e às manobras no solo e parqueamento, mas excluindo os procedimentos de voo.
 
 Descrição pormenorizada dos procedimentos de atenuação do ruído implementados no aeródromo.
 
-Descrição pormenorizada das condições e procedimentos de voo, incluindo os procedimentos de radar e/ou ADS-B, implementados com base na organização do espaço aéreo no aeródromo. Quando implementados, descrição pormenorizada dos procedimentos com baixa visibilidade no aeródromo, incluindo:
+Descrição pormenorizada das condições e procedimentos de voo, incluindo os procedimentos de radar e/ou ADS-B, implementados com base na organização do espaço aéreo no aeródromo. Quando estabelecidos, descrição pormenorizada dos LVP utilizados no aeródromo, incluindo:
 
-1) Pistas e equipamento associado de utilização autorizada nos procedimentos com baixa visibilidade;
+1. Pista(s) e equipamento associado de utilização autorizada com LVP, incluindo para operações com créditos operacionais com RVR inferior a 550 m, se aplicável;
 
-2) Condições meteorológicas definidas em que o início, o uso e a cessação dos procedimentos com baixa visibilidade seriam praticados;
+2. Condições meteorológicas definidas para realização de início, utilização e termo de LVP;
 
-3) Descrição da marcação/iluminação no solo para uso nos procedimentos com baixa visibilidade; e
+3. Descrição das marcações/iluminação no solo para utilização com LVP;
 
-4) Observações.
+4. Observações.
 
 Informações complementares no aeródromo, como, por exemplo, a indicação das concentrações de aves no aeródromo, juntamente com uma indicação do seu movimento diário significativo entre as áreas de repouso e de alimentação, na medida do possível.
 
@@ -410,3 +426,5 @@ Devem ser incluídas as cartas aeronáuticas relativas a um aeródromo na ordem 
 14) Concentrações de aves nas imediações do aeródromo.
 
 Se algumas das cartas aeronáuticas não forem apresentadas, deve ser fornecida uma declaração para esse efeito na secção GEN 3.2 «Cartas aeronáuticas».
+
+Penetração da superfície do segmento visual (VSS), incluindo procedimento e mínimos de procedimento afetados.
