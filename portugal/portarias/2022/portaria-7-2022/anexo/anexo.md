@@ -1,6 +1,6 @@
-## Anexo — [a que se refere a alínea b) do n.º 1 do artigo 4.º]
+## Anexo — Requisitos do sistema informático para publicidade dos horários de trabalho
 
-Requisitos do sistema informático para publicidade dos horários de trabalho
+[a que se refere a alínea b) do n.º 1 do artigo 4.º]
 
 Caraterísticas gerais
 
@@ -38,7 +38,7 @@ Identificações
 
 O sistema de informação deve conter ou registar as seguintes identificações e informações:
 
-Do produtor do sistema informático, da entidade que o homologou, endereços, data de homologação e colocação no mercado;
+Do produtor do sistema informático, da entidade que o certificou, endereços, data de certificação e colocação no mercado;
 
 Do empregador ou do dador de trabalho: nome completo, domicílio ou sede, número de telefone, endereço eletrónico, estabelecimento a que o trabalhador utilizador do sistema informático está afeto;
 
@@ -119,3 +119,5 @@ Antes de iniciar o descarregamento de dados, o sistema atualiza os dados memoriz
 As solicitações ou observações das autoridades de fiscalização, conteúdo, data, hora e local, podem ser registadas no sistema.
 
 114863463
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2022 - Diário da República n.º 20/2022, Série I de 2022-01-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2022-178264071), em vigor a partir de 2022-01-01
