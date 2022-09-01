@@ -3,7 +3,7 @@
 | Espécies | Peso máximo de um lote (t) | Peso mínimo de uma amostra a colher num lote (g) | Peso da amostra para as contagens referidas nas colunas 4 a 10 do ponto 2, parte A, do anexo II e no ponto 3 do anexo II (g) |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
-| [**►M44**](http://publications.europa.eu/resource/celex/32021L2171) *Avena nuda*, *Avena sativa*, *Avena strigosa*, *Hordeum vulgare*, *Triticum aestivum* subsp. *aestivum*, *Triticum turgidum* subsp. *durum*, *Triticum aestivum* subsp. *spelta, Secale cereale, xTriticosecale* **◄** | 30 | 1 000 | 500 |
+| [**►M46**](http://publications.europa.eu/resource/celex/32021L2171) *Avena nuda*, *Avena sativa*, *Avena strigosa*, *Hordeum vulgare*, *Triticum aestivum* subsp. *aestivum*, *Triticum turgidum* subsp. *durum*, *Triticum aestivum* subsp. *spelta, Secale cereale, xTriticosecale* **◄** | 30 | 1 000 | 500 |
 | *Phalaris canariensis* | 10 | 400 | 200 |
 | *Oryza sativa* | 30 | 500 | 500 |
 | [▼M38](http://publications.europa.eu/resource/celex/32012L0037) |  |  |  |
