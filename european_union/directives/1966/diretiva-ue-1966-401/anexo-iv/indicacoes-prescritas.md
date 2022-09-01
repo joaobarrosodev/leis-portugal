@@ -36,7 +36,7 @@ b) Para as sementes comerciais:
 
 5. Nº de referência, caso o número de ordem oficial não permita identificar o lote controlado.
 
-6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/4bb9c98b-67f8-11ec-9136-01aa75ed71a1.0019.02/DOC_1#E0007)) [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
+6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/9c7d2187-1dac-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0007)) [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
 
 7. «Sementes comerciais»
 
