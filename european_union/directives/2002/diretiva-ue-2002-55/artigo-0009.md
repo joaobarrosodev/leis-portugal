@@ -8,7 +8,9 @@ Se se sabe que as sementes ou propágulos de uma variedade são comercializadas 
 
 No caso de variedades derivadas de outras cuja admissão oficial tenha sido determinada nos termos do segundo e terceiro parágrafos do n.º 3 do artigo 12.º, e que tenham sido admitidas num ou vários Estados-Membros em execução das medidas oficiais referidas nesta disposição, pode decidir-se, nos termos do procedimento referido no n.º 2 do artigo 46.º, que todos os Estados-Membros que tenham procedido a esta admissão assegurem que essas variedades tenham nomes fixados segundo o mesmo procedimento e sejam conformes aos princípios acima enunciados.
 
-3. Os Estados-Membros, tendo em conta as informações disponíveis, zelarão, além disso, para que uma variedade que não se distingue claramente:
+3.
+
+Os Estados-Membros, tendo em conta as informações disponíveis, zelarão, além disso, para que uma variedade que não se distingue claramente:
 
 — de uma variedade que era anteriormente autorizada no Estado-Membro em causa ou noutro Estado-Membro, ou
 
@@ -20,6 +22,6 @@ utilize a denominação desta variedade. Esta disposição não será aplicável
 
 5. Os Estados-Membros velarão por que as variedades geneticamente modificadas que foram admitidas sejam claramente indicadas como tais no catálogo de variedades. Velarão igualmente por que qualquer pessoa que comercialize tais variedades indique claramente no seu catálogo de vendas que se trata de uma variedade geneticamente modificada.
 
-6. Sempre que esteja em causa a adequação da denominação de uma variedade, é aplicável o artigo 63.º do Regulamento (CE) n.º 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais ([^3^](http://publications.europa.eu/resource/cellar/e8b9ef27-aa70-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0003)).
+6. Sempre que esteja em causa a adequação da denominação de uma variedade, é aplicável o artigo 63.º do Regulamento (CE) n.º 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais ([^3^](http://publications.europa.eu/resource/cellar/2b52634f-22e8-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 As regras de execução relativas à adequação das denominações de certas variedades podem ser adoptadas nos termos do procedimento referido no n.º 2 do artigo 46.º
