@@ -1,6 +1,10 @@
 ###### Artigo 3.º
 
-1. Os Estados-Membros determinarão que as sementes de:
+1.
+
+Os Estados-Membros determinarão que as sementes de:
+
+*Brassica napus* L. (*partim*), *Brassica rapa* L. var. *silvestris* (Lam.) Briggs *Cannabis sativa* L. *Carthamus tinctorius* L. *Carum carvi* L. *Gossypium* spp. *Helianthus annuus* L. *Linum usitatissimum* L. (*partim*)/Linho têxtil
 
 só podem ser comercializadas se tiverem sido oficialmente certificadas «sementes de base» ou «sementes certificadas».
 
