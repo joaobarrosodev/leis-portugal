@@ -67,8 +67,8 @@
 | Artigo 22.ºA, n.º 1 | Artigo 30.º, n.º 1 |
 | Artigo 22.ºA, n.º 2, alínea i) | Artigo 30.º, n.º 2, alínea a) |
 | Artigo 22.ºA, n.º 2, alínea ii) | Artigo 30.º, n.º 2, alínea b) |
-| — | Artigo 31.º [(^1^)](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#E0007) |
-| — | Artigo 32.º [(^2^)](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#E0008) |
+| — | Artigo 31.º [(^1^)](http://publications.europa.eu/resource/cellar/36cf3f87-22ff-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0007) |
+| — | Artigo 32.º [(^2^)](http://publications.europa.eu/resource/cellar/36cf3f87-22ff-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0008) |
 | — | Artigo 33.º |
 | — | Artigo 34.º |
 | — | Artigo 35.º |
@@ -105,6 +105,6 @@
 | Anexo IV | Anexo IV |
 | — | Anexo V |
 | — | Anexo VI |
-| (^1^)98/95/CE, artigo 9.º, n.º 2, e 98/96/CE, artigo 8.º, n.º 2. (^2^)98/96/CE artigo 9.º |  |
+| (^1^) 98/95/CE, artigo 9.º, n.º 2, e 98/96/CE, artigo 8.º, n.º 2. (^2^) 98/96/CE artigo 9.º |  |
 
 ---

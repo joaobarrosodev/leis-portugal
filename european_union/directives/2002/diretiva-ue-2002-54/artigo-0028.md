@@ -1,6 +1,6 @@
 ###### Artigo 28.º
 
-1. A Comissão é assistida pelo Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pela Decisão 66/399/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f71de4f3-a929-49bd-b293-f17872c38935.0015.02/DOC_1#E0002)).
+1. A Comissão é assistida pelo Comité Permanente das Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pela Decisão 66/399/CEE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/36cf3f87-22ff-11ed-8fa0-01aa75ed71a1.0019.02/DOC_1#E0002)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE.
 
