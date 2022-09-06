@@ -1,8 +1,10 @@
 ## Anexo II — Retribuições mínimas
 
-Tabela de retribuições mínimas mensais
+Tabela de remunerações mínimas mensais
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2022 - Diário da República n.º 169/2022, Série I de 2022-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/218-2022-200477769), em vigor a partir de 2022-09-06, produz efeitos a partir de 2022-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/portaria/292-2021-175780033), em vigor a partir de 2021-12-18, produz efeitos a partir de 2021-10-01
 
