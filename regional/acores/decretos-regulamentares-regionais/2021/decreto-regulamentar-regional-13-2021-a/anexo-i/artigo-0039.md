@@ -14,7 +14,7 @@ d) Desenvolver e executar o plano regional de melhoramento florestal, promover a
 
 e) Assegurar a gestão das matas públicas regionais e das áreas pertencentes aos perímetros florestais, submetidas aos Regimes Florestais Total e Parcial, de acordo com a legislação aplicável, nomeadamente das Reservas Florestais de Recreio, das áreas de pastagem baldia e dos viveiros florestais públicos;
 
-f) Garantir a manutenção e gestão da Rede Viária Rural e Florestal por intermédio de meios de administração direta;
+f) Garantir a manutenção e gestão da Rede Viária Rural e Florestal, bem como de todos os bens imóveis sob sua gestão;
 
 g) Assegurar a gestão dos recursos cinegéticos e o exercício da caça, bem como a gestão dos recursos piscícolas e a pesca desportiva nas águas interiores, de acordo com os regimes jurídicos aplicáveis;
 
@@ -39,5 +39,7 @@ b) Divisão Administrativa, Financeira e de Planeamento
 4 - A DRRF é dirigida por um diretor regional, cargo de direção superior de 1.º grau.
 
 5 - No âmbito das suas competências, a DRRF é apoiada pelos serviços florestais de ilha, que funcionam na dependência do diretor regional dos Recursos Florestais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 16/2022/A - Diário da República n.º 173/2022, Série I de 2022-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2022-200734332), em vigor a partir de 2022-09-08
 
 > Alterado pelo/a [Decreto Regulamentar Regional n.º 22/2021/A - Diário da República n.º 171/2021, Série I de 2021-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/22-2021-170654201), em vigor a partir de 2021-09-03
