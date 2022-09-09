@@ -8,6 +8,12 @@ b) «grande avião», uma aeronave que, na sua base de certificação, tem as es
 
 c) «grande helicóptero», uma aeronave que, na sua base de certificação, tem as especificações de certificação de grandes helicópteros «CS-29» ou equivalente;
 
+c-A) «pequeno helicóptero», um helicóptero que, na sua base de certificação, tem as especificações de certificação de pequenas aeronaves de asas rotativas (CS-27) ou equivalente;
+
+c-B) «pequeno helicóptero de categoria A», um pequeno helicóptero com todas as características da categoria A, tal como definidas no anexo I, ponto 17, do Regulamento (UE) n.º 965/2012 e que, na sua base de certificação, possui as especificações adicionais estabelecidas nas especificações de certificação para grandes aeronaves de asas rotativas (CS-29), aplicáveis por força da referência constante do apêndice C das CS-27, ou equivalente;
+
+c-C) «Condições marítimas substanciadas», as condições marítimas que foram selecionadas pelo requerente para um certificado-tipo ou um certificado-tipo suplementar contra as quais a resistência da aeronave de asas rotativas à capotagem foi demonstrada e subsequentemente certificada para disposições de amaragem ou de flutuação de emergência;
+
 d) «avião de baixa ocupação», uma aeronave com uma configuração operacional máxima de lugares de passageiros de:
 
 1) até 19 lugares, ou;
