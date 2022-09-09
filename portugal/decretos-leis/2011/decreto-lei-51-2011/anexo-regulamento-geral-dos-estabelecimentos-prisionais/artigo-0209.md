@@ -1,6 +1,6 @@
 ###### Artigo 209.º — Contactos telefónicos
 
-1 - O director do estabelecimento prisional pode autorizar o recluso, a expensas deste, a efectuar dois telefonemas por semana em telefone da rede fixa, com duração não superior a dez minutos cada.
+1 - O diretor do estabelecimento prisional pode autorizar o recluso, a expensas deste, a efetuar três telefonemas por semana em telefone da rede fixa, com duração não superior a 10 minutos cada.
 
 2 - O recluso efectua pedido específico para utilização do telefone, do qual conste o número de destino e o nome do destinatário, com a antecedência mínima de 24 horas.
 
@@ -11,3 +11,5 @@
 5 - Por razões de ordem e segurança, o director do estabelecimento prisional pode determinar o controlo auditivo da conversa telefónica, por funcionário designado para o efeito, disso dando prévio conhecimento ao recluso, procedendo-se ao registo no diário de ocorrências.
 
 6 - O recluso não pode receber telefonemas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58/2022 - Diário da República n.º 174/2022, Série I de 2022-09-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2022-200789571), em vigor a partir de 2022-09-09

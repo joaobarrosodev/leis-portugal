@@ -350,6 +350,8 @@
 
 [Artigo 135.º — Controlo dos contactos telefónicos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0135.md)
 
+[Artigo 135.º-A — Comunicações por videochamada](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0135-a.md)
+
 [Artigo 136.º — Outros meios de comunicação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0136.md)
 
 [Artigo 137.º — Contactos com órgãos de comunicação social](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0137.md)
