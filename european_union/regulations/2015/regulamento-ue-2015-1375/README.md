@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-11-04 | leis-portugal (ato por identificar) |
 | 2021-04-21 | REGULAMENTO DE EXECUÇÃO (UE) 2021/519 |
+| 2022-09-12 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1418 |

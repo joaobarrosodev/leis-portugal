@@ -36,6 +36,6 @@ b) As carcaças provenientes de suínos domésticos podem ser cortadas em mais p
 
 i) o procedimento seja aprovado pela autoridade competente,
 
-ii) o corte a quente seja necessário para a produção de produtos específicos,
+ii) a desmancha ou a desossa, antes de atingir a temperatura referida no anexo III, secção I, capítulo V, ponto 2, alínea b), do Regulamento (CE) n.º 853/2004, é realizada em conformidade com o anexo III, secção I, capítulo V, ponto 4, do referido regulamento,
 
 iii) no caso de um resultado positivo, todas as partes sejam declaradas impróprias para consumo humano.

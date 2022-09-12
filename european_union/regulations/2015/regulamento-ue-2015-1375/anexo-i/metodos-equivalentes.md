@@ -20,7 +20,7 @@ i) Funis com diâmetro interno de pelo menos 12 cm, destinados a receber as pene
 
 j) Provetas graduadas de 100 ml em vidro.
 
-k) Um termómetro com uma precisão de 0,5°C na gama de 1° a 100°C.
+k) Um termómetro com uma precisão de 0,5 °C na gama de 20 ° a 70 °C.
 
 l) Um vibrador, por exemplo uma máquina de barbear elétrica sem cabeça.
 
@@ -28,17 +28,21 @@ m) Um interruptor que acenda e apague de minuto a minuto.
 
 n) Um triquinoscópio provido de uma mesa horizontal ou um estereomicroscópio com uma fonte de luz subplatina de intensidade ajustável.
 
-o) Uma bacia para a contagem das larvas e uma série de placa de Petri de 9 cm de diâmetro, como descrito no capítulo I, n.º 1, alíneas l) e m).
+o) Placas de Petri com cerca de 90 mm de diâmetro, com um fundo quadriculado cujas arestas meçam cerca de 1 cm, ou equipamento equivalente para a contagem de larvas, conforme previsto no ponto 6.14 da norma ISO 18743:2015.
 
 p) Ácido clorídrico a 17,5 %.
 
-q) Pepsina, em concentração 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
+q) Pepsina com a seguinte concentração:
+
+— granular ou em pó: 1:10 000 NF (US National Formulary) correspondendo a 1:12 500 BP (British Pharmacopoea) e a 2 000 FIP (Fédération internationale de pharmacie), ou
+
+— líquida: pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
 
 r) Vários recipientes de 10 litros a utilizar para a descontaminação dos aparelhos e utensílios com, por exemplo, formol e para o restante fluido de digestão, sempre que as amostras apresentem um resultado positivo.
 
-s) Uma balança com uma precisão de 0,1 g.
+s) Uma balança de precisão para a pesagem de amostras e/ou pepsina (precisão de ±0,1 g).
 
-Tal como estabelecido no capítulo I, n.º 2.
+Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
 
 Triturar previamente as amostras de carne num triturador melhorará a qualidade da digestão. Caso se utilize um misturador elétrico, este deve ser posto em funcionamento três a quatro vezes durante, aproximadamente, um segundo.
 
@@ -78,33 +82,33 @@ v) Tirar o saco de plástico do Stomacher, filtrar o fluido de digestão por mei
 
 vi) Lavar o saco de plástico com cerca de 100 ml de água (a uma temperatura de 25° a 30°C), que são em seguida utilizados para enxaguar a peneira e acrescentados ao filtrado contido no copo.
 
-— juntar gelo ao fluido de digestão (300 a 400 g de gelo em palhetas ou de gelo picado) para se obter um volume de cerca de dois litros. Agitar o fluido de digestão até o gelo derreter. No caso de grupos mais pequenos [ver ponto II, alínea b)], a quantidade de gelo deve ser reduzida em conformidade;
+— juntar gelo ao fluido de digestão (300 a 400 gramas de gelo em palhetas ou de gelo picado) para se obter um volume de cerca de dois litros. Agitar o líquido de digestão até o gelo derreter. No caso de grupos mais pequenos [ver ponto II, alínea b)], a quantidade de gelo deve ser reduzida em conformidade,
 
-— transferir o fluido de digestão arrefecido para uma ampola de decantação de dois litros munida de um vibrador fixado por uma pinça suplementar;
+— transferir o fluido de digestão arrefecido para uma ampola de decantação de 2 litros munida de um vibrador fixado por uma pinça suplementar,
 
-— para a sedimentação, deixar o fluido na ampola de decantação durante 30 minutos, alternando um minuto de vibração e um minuto de repouso;
+— para a sedimentação, deixar o fluido na ampola de decantação durante 30 minutos, alternando um minuto de vibração e um minuto de repouso,
 
-— depois de 30 minutos, introduzir rapidamente 60 ml de sedimento numa proveta graduada de 100 ml (depois da utilização, enxaguar o funil com uma solução detergente);
+— depois de 30 minutos, introduzir rapidamente 60 ml de sedimento numa proveta graduada de 100 ml (depois da utilização, enxaguar o funil com uma solução detergente),
 
-— deixar repousar a amostra de 60 ml durante, pelo menos, 10 minutos, aspirar o sobrenadante até ficar na proveta um volume de 15 ml, que será examinado para a deteção da presença de larvas;
+— deixar repousar a amostra de 60 ml durante, pelo menos, 10 minutos, aspirar o sobrenadante até ficar na proveta um volume de 15 ml, que será examinado para a deteção da presença de larvas,
 
-— para a aspiração, pode-se utilizar uma seringa descartável, munida de um tubo de plástico. O comprimento deste deverá ser tal que fiquem 15 ml de líquido na proveta graduada quando a parte superior da seringa se encontrar ao nível do bordo do cilindro;
+— para a aspiração, pode-se utilizar uma seringa descartável, munida de um tubo de plástico. O comprimento deste deve ser tal que fiquem 15 ml de líquido na proveta graduada quando a parte superior da seringa se encontrar ao nível do bordo do cilindro,
 
-— introduzir os restantes 15 ml na bacia para a contagem das larvas ou em duas placas de Petri e examiná-los ao triquinoscópio ou ao estereomicroscópio;
+— introduzir os restantes 15 ml numa placa de Petri ou num equipamento equivalente para a contagem de larvas e examinar com um triquinoscópio ou um microscópio estereoscópio,
 
-— lavar a proveta graduada com 5 a 10 ml de água da torneira e juntar o líquido obtido à amostra;
+— lavar a proveta graduada com 5 a 10 ml de água da torneira e juntar o líquido obtido à amostra,
 
-— os fluidos de digestão devem ser examinados mal estejam prontos. Em caso algum se deverá adiar o exame para o dia seguinte.
+— os fluidos de digestão devem ser examinados mal estejam prontos. Em caso algum se deve adiar o exame para o dia seguinte.
 
-Sempre que os fluidos de digestão não forem límpidos, ou não forem examinados num prazo de 30 minutos a seguir à sua preparação, devem ser clarificados do seguinte modo:
+Sempre que os fluidos de digestão não forem translúcidos, devem ser clarificados do seguinte modo:
 
-— verter a amostra final de 60 ml para uma proveta graduada e deixar repousar durante 10 minutos; retirar 45 ml do sobrenadante por aspiração e juntar aos 15 ml restantes água da torneira até obter um volume total de 45 ml;
+— verter a amostra final de 60 ml para uma proveta graduada e deixar repousar durante 10 minutos, retirar 45 ml do sobrenadante por aspiração e juntar aos 15 ml restantes água da torneira até obter um volume total de 45 ml,
 
-— depois de um novo período de repouso de 10 minutos, retirar 30 ml do fluido sobrenadante por aspiração, verter os 15 ml remanescentes numa placa de Petri ou numa bacia para a contagem de larvas, para se proceder ao exame;
+— depois de um novo período de repouso de 10 minutos, retirar 30 ml do fluido sobrenadante por aspiração, verter os 15 ml remanescentes numa placa de Petri ou num equipamento equivalente para a contagem de larvas e proceder ao exame ao triquinoscópio ou microscópio estereoscópico,
 
-— lavar a proveta graduada com 10 ml de água da torneira e juntar o líquido obtido à amostra na placa de Petri ou na bacia para a contagem de larvas para se proceder ao exame.
+— lavar a proveta graduada com 10 ml de água da torneira e juntar o líquido obtido à amostra na placa de Petri ou no equipamento equivalente para a contagem de larvas e proceder ao exame ao triquinoscópio ou microscópio estereoscópico. IV. Resultados positivos ou duvidosos
 
-Sempre que o resultado seja positivo ou duvidoso, são aplicáveis as disposições do capítulo I, n.º 3, ponto III.
+Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B). As amostras de 20 g provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no presente capítulo. Deste modo, serão examinadas amostras de 20 grupos de cinco suínos. Se forem detetadas triquinas numa amostra combinada proveniente de cinco suínos, devem ser colhidas novas amostras de 20 g de cada suíno no grupo amostrado a serem examinadas separadamente, segundo o método descrito no presente capítulo. As amostras de parasitas devem ser mantidas em álcool etílico a 70-90% (concentração final) para conservação e identificação ao nível da espécie no laboratório de referência nacional ou da UE. Para o procedimento de descontaminação, consultar o ponto 12 da norma ISO 18743:2015.
 
 Tal como estabelecido no ponto A, n.º 1.
 
@@ -124,7 +128,7 @@ f) Equipamento para fechar sacos de plástico;
 
 g) Renilase em concentração 1:150 000 unidades Soxhlet por grama.
 
-Tal como estabelecido no capítulo I, n.º 2.
+Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
 
 Triturar previamente as amostras de carne num triturador melhorará a qualidade da digestão. Caso se utilize um misturador elétrico, este deve ser posto em funcionamento três a quatro vezes durante, aproximadamente, um segundo.
 
@@ -148,13 +152,13 @@ f) Fechar o saco de plástico com soldagem dupla e colocá-lo no Stomacher entre
 
 g) Triturar no Stomacher durante três minutos, por exemplo, quer se trate de um grupo completo ou incompleto de amostras.
 
-h) Passados 3 minutos, tirar do Stomacher o saco de plástico que contém o disco filtrante e a solução de renilase e abri-lo por meio de tesouras. Verter o líquido para uma bacia para a contagem de larvas ou uma placa de Petri. Lavar o saco com 5 a 10 ml de água, que são em seguida introduzidos na bacia para a contagem de larvas, para exame por triquinoscopia, ou numa placa de Petri, para exame no estereomicroscópio.
+h) Passados 3 minutos, tirar do Stomacher o saco de plástico que contém o disco filtrante e a solução de renilase e abri-lo por meio de tesouras. Verter o líquido para uma placa de Petri ou equipamento equivalente para a contagem de larvas. Lavar o saco com 5 a 10 ml de água, que são em seguida introduzidos na placa de Petri ou em equipamento equivalente para a contagem de larvas, para exame ao triquinoscópio ou microscópio estereoscópico.
 
 i) Os fluidos de digestão devem ser examinados logo que estejam prontos. Em caso algum se deverá adiar o exame para o dia seguinte.
 
 *Nota:* Não utilizar nunca discos filtrantes que não estejam perfeitamente limpos. Nunca secar os discos filtrantes se não estiverem limpos. Os discos podem ser limpos deixando-os numa solução de renilase durante a noite. Antes de serem utilizados devem ser lavados no Stomacher com uma solução de renilase.
 
-Sempre que o resultado seja positivo ou duvidoso, são aplicáveis as disposições do capítulo I, n.º 3, ponto III.
+Em conformidade com o estabelecido na secção A.3, ponto IV.
 
 a) Uma faca ou tesoura para cortar as amostras.
 
@@ -166,9 +170,13 @@ d) Ácido clorídrico a 8,5 % ±0,5 % em peso.
 
 e) Filtros de membrana de policarbonato transparente com um diâmetro de 50 mm, com poros de 14 mícrones.
 
-f) Pepsina em concentração 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
+f) Pepsina com a seguinte concentração:
 
-g) Uma balança com uma precisão de 0,1 g.
+— granular ou em pó: 1:10 000 NF (US National Formulary) correspondendo a 1:12 500 BP (British Pharmacopoea) e a 2 000 FIP (Fédération internationale de pharmacie), ou
+
+— líquida: pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
+
+g) Uma balança de precisão para a pesagem de amostras e/ou pepsina (precisão de ±0,1 g).
 
 h) Pinças com uma extremidade plana.
 
@@ -180,9 +188,9 @@ k) Um caixote para recolha de resíduos líquidos.
 
 l) Vários recipientes de 10 litros a utilizar para a descontaminação dos aparelhos e utensílios com, por exemplo, formol e para o restante fluido de digestão, sempre que as amostras apresentem um resultado positivo.
 
-m) Um termómetro com uma precisão de 0,5 °C na gama de 1° a 100°C.
+m) Um termómetro com uma precisão de 0,5 °C na gama de 20 ° a 70 °C.
 
-Tal como estabelecido no capítulo I, n.º 2.
+Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
 
 a) Colocar o misturador com dispositivo de filtração, ligar o tubo de descarga e colocar o tubo no caixote para recolha de resíduos.
 
@@ -236,7 +244,7 @@ g) Se a câmara estiver vazia, remover o suporte do filtro e transferir o filtro
 
 h) Examinar os dois filtros de membrana, tal como descrito no ponto II. Se os filtros não puderem ser examinados, repetir todo o processo de digestão com um período de digestão mais longo, em conformidade com o ponto I.
 
-Sempre que o resultado seja positivo ou duvidoso, são aplicáveis as disposições do capítulo I, n.º 3, ponto III.
+Em conformidade com o estabelecido na secção A.3, ponto IV.
 
 ***Este método é considerado como equivalente apenas para o teste de carne de suínos domésticos.***
 
@@ -264,11 +272,15 @@ k) Folha de alumínio.
 
 l) Ácido clorídrico a 25 %.
 
-m) Pepsina em concentração: 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
+m) Pepsina com a seguinte concentração:
+
+— granular ou em pó: 1:10 000 NF (US National Formulary) correspondendo a 1:12 500 BP (British Pharmacopoea) e a 2 000 FIP (Fédération internationale de pharmacie), ou
+
+— líquida: pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
 
 n) Água da torneira aquecida de 46° a 48°C.
 
-o) Uma balança com uma precisão de 0,1 g.
+o) Uma balança de precisão para a pesagem de amostras e/ou pepsina (precisão de ±0,1 g).
 
 p) Pipetas de diferentes tamanhos (1, 10 e 25 ml), micropipetas de acordo com as instruções do fabricante dos testes da aglutinação em látex e suportes de pipetas.
 
@@ -280,7 +292,7 @@ s) Frascos cónicos de 15 ml.
 
 t) Um almofariz com uma ponta cónica em aço ou teflon adaptado aos frascos cónicos.
 
-u) Um termómetro com uma precisão de 0,5°C na gama de 1° a 100°C.
+u) Um termómetro com uma precisão de 0,5 °C na gama de 20 ° a 70 °C.
 
 v) Cartões de aglutinação em látex do *kit* de ensaio Trichin-L, Antigen, validado com o código n.º EURLP_D_001/2011.
 
@@ -294,7 +306,7 @@ z) Tampão com partículas de poliestireno revestidas com anticorpos completado 
 
 aa) Bastões descartáveis.
 
-Tal como estabelecido no capítulo I, n.º 2.
+Tal como estabelecido no ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B).
 
 a) adicionar 16 ± 0,5 ml de ácido clorídrico a 25 % (0,2 % final) para dentro de um copo de 3 litros contendo 2,0 litros ± 200 ml de água da torneira, pré-aquecida a 46°-48°C; colocar uma vareta agitadora no copo, colocar o copo na placa pré-aquecida e iniciar o processo de agitação;
 
@@ -332,17 +344,17 @@ q) o cartão de aglutinação é colocado no agitador rotativo tridimensional e 
 
 r) após o período estabelecido pelas instruções do fabricante, interrompe-se a agitação e coloca-se o cartão de aglutinação numa superfície plana, lendo-se imediatamente os resultados da reação, de acordo com as instruções do fabricante. No caso de uma amostra positiva, têm de aparecer agregados de esferas. No caso de uma amostra negativa, a suspensão permanece homogénea sem agregados de esferas.
 
-Para grupos de menos de 100 g, deve ser seguido o procedimento estipulado no capítulo I, n.º 3, ponto II.
+Se necessário, podem ser adicionados 15 g, no máximo, a um grupo total de 100 g e examinados juntamente com estas amostras, de acordo com o procedimento descrito no ponto I. Quando o peso for superior a 15 g, deve proceder-se a exame enquanto grupo completo. Para grupos não superiores a 50 g, o fluido de digestão e os ingredientes podem ser reduzidos para um litro de água, 8 ml de ácido clorídrico e 5 g de pepsina.
 
-Sempre que o exame de uma amostra combinada revele um resultado positivo ou duvidoso no teste de aglutinação em látex, deve ser colhida de cada suíno uma nova amostra de 20 g, de acordo com as indicações previstas no capítulo I, n.º 2, alínea a). As amostras de 20 gramas provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no ponto I. Deste modo, têm de ser examinadas amostras de 20 grupos de cinco suínos.
+Sempre que o exame de uma amostra combinada produzir um resultado positivo ou duvidoso, deve ser colhida uma nova amostra de 20 g de cada suíno, em conformidade com o ponto 4.2 da norma ISO 18743:2015 (para mais pormenores, ver também os anexos A e B). As amostras de 20 gramas provenientes de cinco suínos devem ser reunidas e examinadas segundo o método descrito no ponto I. Deste modo, têm de ser examinadas amostras de 20 grupos de cinco suínos.
 
 Quando se obtiver uma aglutinação em látex positiva de um grupo de cinco suínos, devem ser colhidas novas amostras de 20 g de cada suíno que pertença a este grupo e examinadas separadamente com recurso ao método descrito no ponto I.
 
-Quando se obtiver um resultado positivo ou incerto no ensaio de aglutinação em látex, devem ser enviadas, pelo menos, 20 g de músculo de suíno para o laboratório nacional de referência para confirmação, recorrendo-se a um dos métodos descritos no capítulo I.
+Quando se obtiver um resultado positivo ou incerto no teste de aglutinação em látex, devem ser enviadas, pelo menos, 20 g de músculo de suíno para o laboratório nacional de referência para confirmação, recorrendo-se ao estabelecido na norma ISO 18743:2015 ou a um dos métodos equivalentes descritos acima.
 
-As amostras de parasitas têm de ser mantidas em álcool etílico a 90 % para conservação e identificação a nível da espécie no laboratório da UE ou nacional de referência.
+As amostras de parasitas devem ser mantidas em álcool etílico a 70-90% (concentração final) para conservação e identificação ao nível da espécie no laboratório de referência nacional ou da UE.
 
-Após a colheita de parasitas, os fluidos positivos têm de ser descontaminados por aquecimento a, pelo menos, 60°C.
+Após a colheita de parasitas, os fluidos positivos têm de ser descontaminados por aquecimento a, pelo menos, 60 °C.
 
 Sempre que o exame de uma amostra coletiva ou individual produzir um resultado positivo ou duvidoso ao teste de aglutinação em látex, todo o material em contacto com carne (taça e lâmina do misturador, haste de ponta cónica, copo de vidro, vareta agitadora, sensor de temperatura, funil cónico de filtração, peneira e fórceps) deve ser cuidadosamente descontaminado por imersão durante alguns segundos em água quente (65°C a 90°C). Os resíduos de carne ou larvas inativadas que possam ficar na sua superfície podem ser eliminados com uma esponja limpa e água da torneira. Se necessário, podem adicionar-se algumas gotas de detergente para desengordurar o equipamento. Recomenda-se depois enxaguar várias vezes cada elemento para remover todos os vestígios de detergente.
 
