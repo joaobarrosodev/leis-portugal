@@ -180,7 +180,21 @@ A isenção caduca a 15 de julho de 2023.
 
 Caduca a 31 de março de 2027.
 
+45 - Ftalato de bis(2-etil-hexilo) (DEHP) em elétrodos seletivos de iões usados na análise, junto do doente, de substâncias iónicas presentes nos fluidos corporais humanos e/ou nas soluções de diálise.
+
+Caduca em 21 de julho de 2028.
+
+46 - Ftalato de bis(2-etil-hexilo) (DEHP) em componentes plásticos de bobinas de deteção para IRM.
+
+Caduca em 1 de janeiro de 2024.
+
+47 - Ftalato de bis(2-etil-hexilo) (DEHP), ftalato de benzilo e butilo (BBP), ftalato de dibutilo (DBP) e ftalato de di-isobutilo (DIBP) em peças sobresselentes recuperadas de dispositivos médicos, incluindo dispositivos médicos de diagnóstico in vitro, e de acessórios destes, e utilizadas para a reparação ou renovação desses equipamentos, desde que a reutilização ocorra em sistemas fechados de retorno interempresas, passíveis de controlo, e que o cliente seja informado de cada reutilização de peças.
+
+Caduca em 21 de julho de 2028.
+
 > Nota: [Artigo 4.º, Decreto-Lei n.º 86/2020 - Diário da República n.º 200/2020, Série I de 2020-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2020-145359680) os n.ºs 37 e 41 do anexo ii do Decreto-Lei n.º 79/2013, de 11 de junho, com a redação introduzida pelo presente decreto-lei, produzem efeitos no dia 31 de março de 2021.
+
+> Alterado pelo/a ANEXO do/a [Decreto-Lei n.º 60/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2022-201054617), em vigor a partir de 2022-09-15, produz efeitos a partir de 2021-07-21
 
 > Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 100/2021 - Diário da República n.º 223/2021, Série I de 2021-11-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2021-174480991), em vigor a partir de 2021-11-18, produz efeitos a partir de 2019-07-01
 
