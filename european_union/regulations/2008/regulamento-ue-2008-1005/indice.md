@@ -172,7 +172,9 @@
 
 [Artigo 57.º](artigo-0057.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
+
+[Lista dos produtos excluídos da definição de «produtos da pesca» que consta do ponto 8 do artigo 2.º](anexo-i/lista-dos-produtos-excluidos-da-definicao-de-produtos-da-pes.md)
 
 ## ANEXO II
 
@@ -191,25 +193,5 @@
 [Declaração a que se refere o n.º 2 do artigo 14.º do Regulamento (CE) n.º 1005/2008 do Conselho, de 29 de Setembro de 2008, que estabelece um regime comunitário para prevenir, impedir e eliminar a pesca ilegal, não declarada e não regulamentada](anexo-iv/declaracao-a-que-se-refere-o-n-o-2-do-artigo-14-o-do-regulam.md)
 
 ## Notas
-
-> () Parecer de 23 de Maio de 2008 (ainda não publicado no Jornal Oficial).
-
-> () Parecer de 29 de Maio de 2008 (ainda não publicado no Jornal Oficial). Parecer emitido na sequência de consulta não obrigatória.
-
-> () JO L 358 de 31.12.2002, p. 59.
-
-> () JO L 261 de 20.10.1993, p. 1.
-
-> () JO L 184 de 17.7.1999, p. 23.
-
-> () JO L 8 de 12.1.2001, p. 1.
-
-> () Regulamento (CE) n.º 1093/94 do Conselho, de 6 de Maio de 1994, que estabelece as condições em que os navios de pesca de países terceiros podem desembarcar directamente e comercializar as suas capturas nos portos da Comunidade (JO L 121 de 12.5.1994, p. 3).
-
-> () Regulamento (CE) n.º 1447/1999, de 24 de Junho de 1999, que fixa uma lista dos tipos de comportamento que infringem gravemente as regras da política comum da pesca (JO L 167 de 2.7.1999, p. 5).
-
-> () Regulamento (CE) n.º 1936/2001 do Conselho, de 27 de Setembro de 2001, que estabelece certas medidas de controlo aplicáveis às actividades de pesca de determinadas unidades populacionais de grandes migradores (JO L 263 de 3.10.2001, p. 1).
-
-> () Regulamento (CE) n.º 601/2004 do Conselho, de 22 de Março de 2004, que fixa determinadas medidas de controlo aplicáveis às actividades de pesca na zona da Convenção sobre a conservação da fauna e da flora marinhas da Antárctida (JO L 97 de 1.4.2004, p. 16).
 
 > () JO L 256 de 7.9.1987, p. 1.

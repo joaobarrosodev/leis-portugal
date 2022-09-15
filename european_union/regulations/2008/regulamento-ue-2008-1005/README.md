@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-03-09 | leis-portugal (ato por identificar) |
+| 2022-09-15 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1479 |
