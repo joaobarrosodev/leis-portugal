@@ -26,6 +26,8 @@ iii) A quota detida pela embarcação recetora não ultrapasse 6,5 % da quota de
 
 4 - Uma embarcação, organização de produtores ou associação de profissionais da pesca que receba quotas por transferência não pode ser responsabilizada por quantidades capturadas em excesso pela parte que tenha efetuado a cedência.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 237/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/237-2022-201054619), em vigor a partir de 2022-09-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2016 - Diário da República n.º 177/2016, Série I de 2016-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/247-2016-75307951), em vigor a partir de 2016-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 119/2014 - Diário da República n.º 106/2014, Série I de 2014-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/119-2014-25345928), em vigor a partir de 2014-06-04

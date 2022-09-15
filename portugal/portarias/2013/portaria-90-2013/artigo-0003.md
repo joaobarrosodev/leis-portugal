@@ -18,4 +18,6 @@ c) Detenham licença para palangre de superfície e não se encontrem abrangidos
 
 4 - As embarcações licenciadas ao abrigo das alíneas b) e c) do n.º 2, que não apresentem capturas de espadarte durante dois anos consecutivos, perdem a possibilidade de captura desta espécie nos termos das referidas alíneas.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 237/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/237-2022-201054619), em vigor a partir de 2022-09-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2016 - Diário da República n.º 177/2016, Série I de 2016-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/247-2016-75307951), em vigor a partir de 2016-09-15

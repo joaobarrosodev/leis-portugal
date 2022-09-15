@@ -12,4 +12,6 @@ b) No prazo de 20 dias úteis contados a partir da data da comunicação à DGRM
 
 4 - Os membros de organizações de produtores ou de associações de profissionais da pesca que optem pela gestão conjunta não estão sujeitos ao limite da quota individual atribuída nos termos do disposto nos Anexos I e II.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 237/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/237-2022-201054619), em vigor a partir de 2022-09-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 247/2016 - Diário da República n.º 177/2016, Série I de 2016-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/247-2016-75307951), em vigor a partir de 2016-09-15

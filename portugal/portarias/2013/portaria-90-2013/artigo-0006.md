@@ -14,6 +14,8 @@
 
 7 - As embarcações referidas no número anterior, caso saiam da gestão conjunta, ficam obrigadas a compensar a organização de produtores ou associação de profissionais, no ano ou anos seguintes, nas condições fixadas por despacho do Diretor-geral da DGRM.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 237/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/237-2022-201054619), em vigor a partir de 2022-09-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 274/2021 - Diário da República n.º 231/2021, Série I de 2021-11-29](https://diariodarepublica.pt/dr/detalhe/portaria/274-2021-175043513), em vigor a partir de 2021-11-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2020 - Diário da República n.º 208/2020, Série I de 2020-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/254-2020-146244168), em vigor a partir de 2020-10-27

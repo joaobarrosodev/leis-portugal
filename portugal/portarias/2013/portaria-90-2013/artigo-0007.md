@@ -16,6 +16,8 @@ d) Quando, tratando-se de embarcações referidas no n.º 2 do artigo 2.º, haja
 
 4 - Sempre que a pesca de espadarte tenha sido aberta ao abrigo do disposto no n.º 4 do artigo 6.º, as capturas não descarregadas até 31 de dezembro por qualquer embarcação são imputadas à quota da mesma do ano seguinte, exceto se a quota da embarcação não estiver integrada na gestão conjunta ou, estando, as capturas realizadas em cada ano não ultrapassem a sua quota individual ou a quota do grupo a que pertença.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 237/2022 - Diário da República n.º 178/2022, Série I de 2022-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/237-2022-201054619), em vigor a partir de 2022-09-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2020 - Diário da República n.º 208/2020, Série I de 2020-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/254-2020-146244168), em vigor a partir de 2020-10-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 271-A/2018 - Diário da República n.º 189/2018, 1º Suplemento, Série I de 2018-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/271-a-2018-116576561), em vigor a partir de 2018-10-02
