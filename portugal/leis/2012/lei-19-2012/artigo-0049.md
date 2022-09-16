@@ -1,4 +1,4 @@
-###### Artigo 49.º — Instrução do procedimento
+###### Artigo 49 — Instrução do procedimento
 
 1 - A Autoridade da Concorrência conclui a instrução do procedimento no prazo de 30 dias úteis contados da data de produção de efeitos da notificação.
 
@@ -10,4 +10,6 @@
 
 5 - No decurso da instrução, a Autoridade da Concorrência pode solicitar a quaisquer outras entidades, públicas ou privadas, as informações que considere convenientes para a decisão do processo, que são transmitidas nos prazos por aquela fixados.
 
-6 - Sem prejuízo do disposto na alínea i) do n.º 1 do artigo 68.º, as informações obtidas em momento posterior ao decurso do prazo fixado no número anterior ainda podem ser consideradas pela Autoridade da Concorrência, quando tal não comprometa a adoção de uma decisão no prazo legalmente fixado para a conclusão do procedimento.
+6 - Sem prejuízo do disposto na alínea h) do n.º 1 do artigo 68.º, as informações obtidas em momento posterior ao decurso do prazo fixado no número anterior ainda podem ser consideradas pela AdC, quando tal não comprometa a adoção de uma decisão no prazo legalmente fixado para a conclusão do procedimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16.

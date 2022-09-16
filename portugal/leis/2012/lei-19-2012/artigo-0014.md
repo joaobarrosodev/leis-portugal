@@ -4,8 +4,10 @@
 
 2 - Na fixação dos prazos que, nos termos da lei, dependam de decisão da Autoridade da Concorrência, serão considerados os critérios do tempo razoavelmente necessário para a elaboração das observações ou comunicações a apresentar, bem como a urgência na prática do ato.
 
-3 - Os prazos fixados legalmente ou por decisão da Autoridade da Concorrência podem ser prorrogados, por igual período, mediante requerimento fundamentado, apresentado antes do termo do prazo.
+3 - Os prazos fixados legalmente ou por decisão da AdC podem ser prorrogados, por uma única vez e pelo período máximo de 30 dias, mediante requerimento fundamentado, apresentado antes do termo do prazo.
 
-4 - A Autoridade da Concorrência recusa a prorrogação de prazo sempre que entenda, fundamentadamente, que o requerimento tem intuito meramente dilatório.
+4 - A AdC recusa a prorrogação de prazo sempre que entenda, fundamentadamente, que o requerimento tem intuito meramente dilatório ou não está suficientemente fundamentado.
 
 5 - A decisão de recusa prevista no número anterior não é passível de recurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

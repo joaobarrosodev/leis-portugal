@@ -10,9 +10,13 @@
 
 [Artigo 3.º — Noção de empresa](artigo-0003.md)
 
+[Artigo 3.º-A — Definições](artigo-0003-a.md)
+
 [Artigo 4.º — Serviços de interesse económico geral](artigo-0004.md)
 
 [Artigo 5.º — Autoridade da Concorrência](artigo-0005.md)
+
+[Artigo 5.º-A — Utilização de meios eletrónicos](artigo-0005-a.md)
 
 [Artigo 6.º — Escrutínio pela Assembleia da República](artigo-0006.md)
 
@@ -22,7 +26,9 @@
 
 ### Capítulo II — Práticas restritivas da concorrência
 
-#### Secção I — Tipos de práticas restritivas
+#### Secção I — Tipos de práticas restritivas da concorrência
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16
 
 [Artigo 9.º — Acordos, práticas concertadas e decisões de associações de empresas](artigo-0009.md)
 
@@ -32,7 +38,9 @@
 
 [Artigo 12.º — Abuso de dependência económica](artigo-0012.md)
 
-#### Secção II — Processo sancionatório relativo a práticas restritivas
+#### Secção II — Processo sancionatório relativo a práticas restritivas da concorrência
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16
 
 [Artigo 13.º — Normas aplicáveis](artigo-0013.md)
 
@@ -44,41 +52,55 @@
 
 [Artigo 17.º — Abertura do inquérito](artigo-0017.md)
 
-[Artigo 18.º — Poderes de inquirição, busca e apreensão](artigo-0018.md)
+[Artigo 17.º-A — Poderes de inquirição](artigo-0017-a.md)
+
+[Artigo 18.º — Poderes de busca, exame, recolha e apreensão](artigo-0018.md)
 
 [Artigo 19.º — Busca domiciliária](artigo-0019.md)
 
 [Artigo 20.º — Apreensão](artigo-0020.md)
 
-[Artigo 21.º — Competência territorial](artigo-0021.md)
+[Artigo 21 — Competência territorial](artigo-0021.md)
 
-[Artigo 22.º — Procedimento de transação no inquérito](artigo-0022.md)
+[Artigo 22 — Procedimento de transação no inquérito](artigo-0022.md)
 
-[Artigo 23.º — Arquivamento mediante imposição de condições no inquérito](artigo-0023.md)
+[Artigo 23 — Decisão de imposição de condições no inquérito](artigo-0023.md)
 
-[Artigo 24.º — Decisão do inquérito](artigo-0024.md)
+[Artigo 24 — Decisão do inquérito](artigo-0024.md)
 
-[Artigo 25.º — Instrução do processo](artigo-0025.md)
+[Artigo 25 — Instrução do processo](artigo-0025.md)
 
 [Artigo 26.º — Audição oral](artigo-0026.md)
 
-[Artigo 27.º — Procedimento de transação na instrução](artigo-0027.md)
+[Artigo 27 — Procedimento de transação na instrução](artigo-0027.md)
 
-[Artigo 28.º — Arquivamento mediante imposição de condições na instrução](artigo-0028.md)
+[Artigo 28 — Decisão de imposição de condições na instrução](artigo-0028.md)
 
-[Artigo 29.º — Conclusão da instrução](artigo-0029.md)
+[Artigo 29 — Conclusão da instrução](artigo-0029.md)
 
-[Artigo 30.º — Segredos de negócio](artigo-0030.md)
+[Artigo 30 — Segredos de negócio](artigo-0030.md)
 
-[Artigo 31.º — Prova](artigo-0031.md)
+[Artigo 30.º-A — Dados pessoais](artigo-0030-a.md)
 
-[Artigo 32.º — Publicidade do processo e segredo de justiça](artigo-0032.md)
+[Artigo 31 — Prova](artigo-0031.md)
 
-[Artigo 33.º — Acesso ao processo](artigo-0033.md)
+[Artigo 32 — Publicidade do processo e segredo de justiça](artigo-0032.md)
 
-[Artigo 34.º — Medidas cautelares](artigo-0034.md)
+[Artigo 33 — Acesso ao processo](artigo-0033.md)
 
-[Artigo 35.º — Articulação com autoridades reguladoras setoriais no âmbito de práticas restritivas de concorrência](artigo-0035.md)
+[Artigo 34 — Medidas cautelares](artigo-0034.md)
+
+[Artigo 35 — Articulação com autoridades reguladoras setoriais no âmbito de práticas restritivas de concorrência](artigo-0035.md)
+
+[Artigo 35.º-A — Cooperação entre autoridades nacionais de concorrência no âmbito de diligências relativas a práticas restritivas da concorrência](artigo-0035-a.md)
+
+[Artigo 35.º-B — Notificação de objeções preliminares e de outros documentos a pedido de autoridade nacional de concorrência](artigo-0035-b.md)
+
+[Artigo 35.º-C — Execução das decisões de aplicação de coimas ou sanções pecuniárias compulsórias a pedido de autoridade nacional de concorrência](artigo-0035-c.md)
+
+[Artigo 35.º-D — Princípios gerais de cooperação relativos à notificação e execução das decisões de aplicação de coimas ou sanções pecuniárias compulsórias a pedido de autoridade nacional de concorrência](artigo-0035-d.md)
+
+[Artigo 35.º-E — Litígios relativos à notificação e execução das decisões de aplicação de coimas ou sanções pecuniárias compulsórias no âmbito da cooperação entre autoridades nacionais de concorrência](artigo-0035-e.md)
 
 ### Capítulo III — Operações de concentração de empresas
 
@@ -112,7 +134,7 @@
 
 [Artigo 48.º — Direito à informação](artigo-0048.md)
 
-[Artigo 49.º — Instrução do procedimento](artigo-0049.md)
+[Artigo 49 — Instrução do procedimento](artigo-0049.md)
 
 [Artigo 50.º — Decisão](artigo-0050.md)
 
@@ -186,13 +208,23 @@
 
 [Artigo 77.º — Dispensa da coima](artigo-0077.md)
 
-[Artigo 78.º — Redução da coima](artigo-0078.md)
+[Artigo 78 — Redução da coima](artigo-0078.md)
 
 [Artigo 79.º — Titulares](artigo-0079.md)
 
 #### Secção III — Procedimento e decisão
 
 [Artigo 80.º — Procedimento](artigo-0080.md)
+
+[Artigo 80.º-A — Pedido de dispensa ou redução da coima](artigo-0080-a.md)
+
+[Artigo 80.º-B — Pedido sumário de dispensa ou redução da coima](artigo-0080-b.md)
+
+[Artigo 80.º-C — Instrução do pedido de dispensa da coima](artigo-0080-c.md)
+
+[Artigo 80.º-D — Instrução do pedido de redução da coima](artigo-0080-d.md)
+
+[Artigo 80.º-E — Instrução do pedido sumário](artigo-0080-e.md)
 
 [Artigo 81.º — Documentação confidencial](artigo-0081.md)
 
@@ -210,19 +242,25 @@
 
 [Artigo 86.º — Recurso de medidas cautelares](artigo-0086.md)
 
+[Artigo 86.º-A — Reação a decisões no âmbito de diligências de busca e apreensão](artigo-0086-a.md)
+
 [Artigo 87.º — Recurso da decisão final](artigo-0087.md)
 
 [Artigo 88.º — Controlo pelo tribunal competente](artigo-0088.md)
 
 [Artigo 89.º — Recurso da decisão judicial](artigo-0089.md)
 
+[Artigo 89.º-A — Execução de decisões sancionatórias](artigo-0089-a.md)
+
 [Artigo 90.º — Divulgação de decisões](artigo-0090.md)
+
+[Artigo 90.º-A — Informação da Autoridade da Concorrência pelos tribunais](artigo-0090-a.md)
 
 #### Secção II — Procedimentos administrativos
 
 [Artigo 91.º — Regime processual](artigo-0091.md)
 
-[Artigo 92.º — Tribunal competente e efeitos do recurso](artigo-0092.md)
+[Artigo 92.º — Tribunal competente e efeitos da impugnação](artigo-0092.md)
 
 [Artigo 93.º — Recurso de decisões judiciais](artigo-0093.md)
 

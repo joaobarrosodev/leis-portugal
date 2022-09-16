@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Autoridade da Concorrência
 
-1 - O respeito pelas regras de promoção e defesa da concorrência é assegurado pela Autoridade da Concorrência, que, para o efeito, dispõe dos poderes sancionatórios, de supervisão e de regulamentação estabelecidos na presente lei e nos seus estatutos.
+1 - O respeito pelas regras de promoção e defesa da concorrência é assegurado pela Autoridade da Concorrência (AdC), que, para o efeito, dispõe dos poderes sancionatórios, de supervisão e de regulamentação estabelecidos na presente lei e nos seus estatutos.
 
 2 - Os estatutos da Autoridade da Concorrência são aprovados por decreto-lei.
 
@@ -10,8 +10,10 @@
 
 5 - Anualmente, a Autoridade da Concorrência elabora o respetivo relatório de atividades e de exercício dos seus poderes e competências sancionatórias, de supervisão e de regulamentação, bem como o balanço e as contas anuais de gerência, relativos ao ano civil anterior.
 
-6 - O relatório e demais documentos referidos no número anterior, uma vez aprovados pelo conselho da Autoridade da Concorrência e com o parecer do fiscal único, são remetidos ao Governo até 30 de abril de cada ano, que, por sua vez, os envia à Assembleia da República.
+6 - O relatório e demais documentos referidos no número anterior, uma vez aprovados pelo conselho da AdC e com o parecer do fiscal único, são remetidos ao Governo e à Assembleia da República até 30 de abril de cada ano.
 
-7 - Na falta de despacho dos membros do Governo responsáveis pelas áreas da economia e das finanças, o relatório, o balanço e as contas consideram-se aprovados decorridos 90 dias após a data da sua receção.
+7 - Na falta de despacho dos membros do Governo responsáveis pelas áreas das finanças e da economia, o relatório, o balanço e as contas consideram-se aprovados decorridos 60 dias após a data da sua receção.
 
 8 - O relatório, o balanço e as contas são publicados no Diário da República e na página eletrónica da Autoridade da Concorrência, no prazo de 30 dias após a sua aprovação, expressa ou tácita.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

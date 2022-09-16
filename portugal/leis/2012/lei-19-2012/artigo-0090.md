@@ -4,6 +4,10 @@
 
 2 - A Autoridade da Concorrência pode publicar na sua página eletrónica a versão não confidencial das decisões proferidas nos termos das alíneas h) a k) do n.º 1 do artigo 68.º, referindo se as mesmas estão pendentes de recurso judicial.
 
-3 - A Autoridade da Concorrência deve ainda publicar na sua página eletrónica decisões judiciais de recursos instaurados nos termos do n.º 1 do artigo 84.º e do n.º 1 do artigo 89.º
+3 - A AdC pode publicar na sua página eletrónica a versão não confidencial das decisões proferidas nos termos do n.º 4 do artigo 8.º, que contribuam para a disseminação de uma cultura de concorrência, referindo se as mesmas estão pendentes de recurso judicial.
 
-4 - A Autoridade da Concorrência pode também publicar, na sua página eletrónica, as decisões judiciais de recursos instaurados nos termos do n.º 1 do artigo 92.º e dos n.os 1 a 3 do artigo 93.º
+4 - A Autoridade da Concorrência deve ainda publicar na sua página eletrónica decisões judiciais de recursos instaurados nos termos do n.º 1 do artigo 84.º e do n.º 1 do artigo 89.º
+
+5 - A Autoridade da Concorrência pode também publicar, na sua página eletrónica, as decisões judiciais de recursos instaurados nos termos do n.º 1 do artigo 92.º e dos n.os 1 a 3 do artigo 93.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

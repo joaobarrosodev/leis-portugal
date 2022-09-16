@@ -2,10 +2,12 @@
 
 1 - Cabe recurso das decisões proferidas pela Autoridade da Concorrência cuja irrecorribilidade não estiver expressamente prevista na presente lei.
 
-2 - Não é admissível recurso de decisões de mero expediente e de decisões de arquivamento, com ou sem imposição de condições.
+2 - Não é admissível recurso de decisões de mero expediente e de decisões de arquivamento, com ou sem imposição de condições, exceto quando expressamente previsto na presente lei.
 
 3 - Das decisões proferidas pela Autoridade da Concorrência cabe recurso para o Tribunal da Concorrência, Regulação e Supervisão.
 
-4 - O recurso tem efeito meramente devolutivo, exceto no que respeita a decisões que apliquem medidas de caráter estrutural determinadas nos termos do n.º 4 do artigo 29.º, cujo efeito é suspensivo.
+4 - O recurso, incluindo o de decisão interlocutória, tem efeito meramente devolutivo, exceto no que respeita a decisões que imponham medidas de caráter estrutural determinadas nos termos do n.º 4 do artigo 29.º, cujo efeito é suspensivo.
 
-5 - No caso de decisões que apliquem coimas ou outras sanções previstas na lei, o visado pode requerer, ao interpor o recurso, que o mesmo tenha efeito suspensivo quando a execução da decisão lhe cause prejuízo considerável e se ofereça para prestar caução em substituição, ficando a atribuição desse efeito condicionada à efetiva prestação de caução no prazo fixado pelo tribunal.
+5 - No caso de decisões que apliquem coimas ou outras sanções previstas na lei, o visado pode requerer, ao interpor o recurso, que o mesmo tenha efeito suspensivo quando se ofereça para prestar caução, no prazo de 20 dias, no valor de metade da coima aplicada, ficando a atribuição desse efeito condicionada à efetiva prestação de caução.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

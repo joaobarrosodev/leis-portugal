@@ -6,4 +6,6 @@
 
 3 - A Autoridade da Concorrência assegura o cumprimento da obrigação prevista no n.º 2 do artigo 15.º, do Regulamento (CE) n.º 1/2003, de 16 de dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 81.º e 82.º do Tratado e procede à divulgação no seu sítio de Internet das sentenças, acórdãos ou decisões referidas no número anterior.
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16
+
 > Aditado pelo/a Artigo 21.º do/a [Lei n.º 23/2018 - Diário da República n.º 107/2018, Série I de 2018-06-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2018-115456103), em vigor a partir de 2018-08-04

@@ -1,21 +1,25 @@
-###### Artigo 24.º — Decisão do inquérito
+###### Artigo 24 — Decisão do inquérito
 
-1 - O inquérito deve ser encerrado, sempre que possível, no prazo máximo de 18 meses a contar do despacho de abertura do processo.
+1 - O inquérito deve ser encerrado, sempre que possível, no prazo máximo de 18 meses a contar da decisão de abertura do processo.
 
-2 - Sempre que se verificar não ser possível o cumprimento do prazo referido no número anterior, o conselho da Autoridade da Concorrência dá conhecimento ao visado pelo processo dessa circunstância e do período necessário para a conclusão do inquérito.
+2 - Sempre que se verificar não ser possível o cumprimento do prazo referido no número anterior, o conselho de administração da AdC dá conhecimento ao visado dessa circunstância e do período necessário para a conclusão do inquérito.
 
 3 - Terminado o inquérito, a Autoridade da Concorrência decide:
 
-a) Dar início à instrução, através de notificação de nota de ilicitude ao visado, sempre que conclua, com base nas investigações realizadas, que existe uma possibilidade razoável de vir a ser proferida uma decisão condenatória;
+a) Dar início à instrução, através de notificação de nota de ilicitude, sempre que conclua, com base nas investigações realizadas, que existe uma possibilidade razoável de vir a ser proferida uma decisão que declare a existência de uma infração;
 
-b) Proceder ao arquivamento do processo, quando as investigações realizadas não permitam concluir pela possibilidade razoável de vir a ser proferida uma decisão condenatória;
+b) Proceder ao arquivamento do processo, quando as investigações realizadas permitam concluir que não existem motivos para lhe dar seguimento, nomeadamente por considerar o processo de investigação não prioritário ou por não existir uma possibilidade razoável de vir a ser proferida uma decisão que declare a existência de uma infração;
 
-c) Pôr fim ao processo, por decisão condenatória, em procedimento de transação;
+c) Constatar a existência de uma infração, aplicando sanções em procedimento de transação;
 
-d) Proceder ao arquivamento do processo mediante imposição de condições, nos termos previstos no artigo anterior.
+d) Pôr fim ao processo mediante aceitação de compromissos e imposição de condições, nos termos previstos no artigo anterior.
 
-4 - Caso o inquérito tenha sido originado por denúncia, a Autoridade da Concorrência, quando considere, com base nas informações de que dispõe, que não existe a possibilidade razoável de vir a ser proferida decisão condenatória, informa o denunciante das respetivas razões e fixa prazo razoável, não inferior a 10 dias úteis, para que este apresente, por escrito, as suas observações.
+4 - Caso o inquérito tenha sido originado por denúncia, a AdC, quando considere, com base nas informações de que dispõe, que não existem motivos para dar seguimento à investigação, informa o denunciante das respetivas razões e fixa prazo razoável, não inferior a 10 dias úteis, para que este apresente, por escrito, as suas observações.
 
-5 - Se o denunciante apresentar as suas observações dentro do prazo fixado e a Autoridade da Concorrência considerar que as mesmas não revelam, direta ou indiretamente, uma possibilidade razoável de vir a ser proferida uma decisão condenatória, o processo é arquivado mediante decisão expressa, da qual cabe recurso para o Tribunal da Concorrência, Regulação e Supervisão.
+5 - Se o denunciante apresentar as suas observações dentro do prazo fixado e a AdC considerar que as mesmas não revelam, direta ou indiretamente, motivos suficientes para dar seguimento à investigação, o processo é arquivado mediante decisão expressa, da qual cabe impugnação contenciosa para o Tribunal da Concorrência, Regulação e Supervisão, a ser tramitada como ação administrativa, nos termos dos artigos 91.º a 93.º
 
-6 - A decisão de arquivamento do processo é notificada ao visado e, caso exista, ao denunciante.
+6 - As decisões de arquivamento e de imposição de condições e compromissos são notificadas ao visado e, caso exista, ao denunciante.
+
+7 - Sempre que forem investigadas infrações ao disposto nos artigos 101.º e 102.º do TFUE, a AdC informa a Comissão Europeia das decisões referidas nas alíneas b), c) e d) do n.º 3 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042).

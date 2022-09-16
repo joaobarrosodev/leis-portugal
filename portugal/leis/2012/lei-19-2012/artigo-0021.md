@@ -1,5 +1,5 @@
-###### Artigo 21.º — Competência territorial
+###### Artigo 21 — Competência territorial
 
-É competente para autorizar as diligências previstas nas alíneas c) e d) do n.º 1 do artigo 18.º e nos artigos 19.º e 20.º o Ministério Público ou, quando expressamente previsto, o juiz de instrução, ambos da área da sede da Autoridade da Concorrência.
+É competente para autorizar as diligências previstas nas alíneas a) a d) do n.º 1 do artigo 18.º e nos artigos 19.º e 20.º a autoridade judiciária competente da área da sede da AdC.
 
-> Nota: [Acórdão (extrato) n.º 314/2023 - Diário da República n.º 132/2023, Série II de 2023-07-10](https://diariodarepublica.pt/dr/detalhe/acordao-extrato/314-2023-215371742) Declara a inconstitucionalidade da norma contida na alínea c) do n.º 1 e n.º 2 do artigo 18.º, no n.º 1 do artigo 20.º e no presente artigo do Novo Regime Jurídico da Concorrência, aprovado pela Lei n.º 19/2012, de 8 de maio, na interpretação segundo a qual se admite o exame, recolha e apreensão de mensagens de correio eletrónico em processo de contraordenação da concorrência, desde que autorizado pelo Ministério Público, não sendo necessário despacho judicial prévio, por violação do disposto nos artigos 32.º, n.º 4, e 34.º, n.os 1 e 4, este conjugado com o artigo 18.º, n.º 2, todos da Constituição.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042).
