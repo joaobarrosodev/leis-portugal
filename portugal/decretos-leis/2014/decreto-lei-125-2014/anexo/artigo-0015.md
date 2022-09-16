@@ -10,7 +10,7 @@ a) Morte ou incapacidade física ou psíquica permanente ou com uma duração qu
 
 b) Renúncia, através de declaração escrita apresentada ao membro do Governo responsável pela área da economia;
 
-c) Incompatibilidade superveniente;
+c) Incompatibilidade originária, detetada após designação, ou superveniente;
 
 d) Condenação, por sentença transitada em julgado, em crime doloso que ponha em causa a idoneidade para o exercício do cargo;
 
@@ -20,7 +20,9 @@ f) Dissolução do conselho de administração ou destituição dos seus membros
 
 g) Extinção da AdC.
 
-4 - A dissolução do conselho de administração e a destituição de qualquer dos seus membros só podem ocorrer mediante resolução do Conselho de Ministros assente em motivo justificado.
+h) Prestação de falsas declarações no processo de designação ou na proposta de designação.
+
+4 - A dissolução do conselho de administração e a destituição de qualquer dos seus membros só pode ocorrer mediante resolução do Conselho de Ministros, oficiosamente ou tendo em conta recomendação da Assembleia da República, e sempre fundamentada em motivo justificado.
 
 5 - Para efeitos do disposto no número anterior, entende-se que existe motivo justificado sempre que se verifique falta grave, individual ou coletiva, apurada em inquérito instruído por entidade independente do Governo, precedido de audição da comissão parlamentar competente, nomeadamente em caso de:
 
@@ -33,3 +35,5 @@ c) Incumprimento substancial e injustificado do plano de atividades ou do orçam
 6 - Nas situações de cessação do mandato pelo decurso do respetivo prazo e de renúncia, os membros do conselho de administração mantêm-se no exercício das suas funções até à sua efetiva substituição.
 
 7 - No caso de vacatura por um dos motivos previstos nos números anteriores, a vaga é preenchida no prazo máximo de 45 dias após a sua verificação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

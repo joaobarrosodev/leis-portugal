@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DA AUTORIDADE DA CONCORRÊNCIA
 
 ### Capítulo I — Disposições gerais
@@ -84,7 +86,7 @@
 
 #### Secção IV — Organização, trabalhadores e prestadores de serviços
 
-[Artigo 29.º — Serviços](anexo/artigo-0029.md)
+[Artigo 29.º — Organização](anexo/artigo-0029.md)
 
 [Artigo 30.º — Trabalhadores e titulares de cargos de direção ou equiparados](anexo/artigo-0030.md)
 

@@ -56,8 +56,12 @@ e) No caso da ERS, anualmente, até ao final do mês de julho.
 
 a) Quaisquer outros proventos, rendimentos ou valores que resultem da sua atividade, designadamente a venda de publicações ou de outros documentos, ou que por lei ou contrato lhe venham a pertencer ou a ser atribuídos, bem como quaisquer doações, legados ou outras formas de apoio financeiro;
 
-b) 40 % do produto das coimas aplicadas pelos ilícitos que lhe compete investigar ou sancionar, revertendo os 60 % remanescentes para o Estado;
+b) (Revogada.)
 
 c) Extraordinariamente, na medida necessária a assegurar o cabal desempenho das suas atribuições, as dotações do Orçamento do Estado, inscritas para o efeito no orçamento do ministério responsável pela área da economia;
 
 d) Outras receitas definidas nos termos da lei.
+
+8 - O montante das coimas aplicadas pela AdC reverte em 80 % para o Estado e em 20 % para o Fundo para a Promoção dos Direitos dos Consumidores, a que se refere o Decreto-Lei n.º 195/99, de 8 de junho.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16

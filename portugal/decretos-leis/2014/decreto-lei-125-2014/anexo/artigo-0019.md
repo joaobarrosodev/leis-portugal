@@ -26,9 +26,11 @@ k) Apresentar-se perante a comissão parlamentar competente para prestar informa
 
 l) Propor ao Governo quaisquer alterações legislativas ou regulamentares que contribuam para o aperfeiçoamento do regime jurídico de defesa e promoção da concorrência;
 
-m) Aprovar regulamentos, incluindo, nomeadamente, os regulamentos que definem os termos de fixação, liquidação e cobrança de taxas;
+m) Adotar e dirigir recomendações a organismos públicos sobre medidas legislativas, regulamentares e administrativas que possam ter impacto no funcionamento da concorrência, bem como promover a sensibilização do público para as regras de concorrência;
 
-n) Praticar os demais atos integrados na esfera das atribuições e competências da AdC relativos à aplicação das normas de promoção e defesa da concorrência.
+n) Aprovar regulamentos, incluindo, nomeadamente, os regulamentos que definem os termos de fixação, liquidação e cobrança de taxas;
+
+o) Praticar os demais atos integrados na esfera das atribuições e competências da AdC relativos à aplicação das normas de promoção e defesa da concorrência.
 
 2 - Compete ao conselho de administração no que respeita à orientação, organização e gestão da AdC:
 
@@ -71,3 +73,5 @@ e) Aceitar doações, heranças ou legados a benefício de inventário;
 f) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
 
 g) Exercer os demais poderes no domínio da gestão financeira e patrimonial previstos na lei e nestes estatutos e que não estejam atribuídos a outro órgão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 17/2022 - Diário da República n.º 158/2022, Série I de 2022-08-17](https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042), em vigor a partir de 2022-09-16
