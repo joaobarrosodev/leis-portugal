@@ -34,4 +34,6 @@ n) «Programa sanitário» o programa anual que estabelece as intervenções san
 
 o) «Protocolo» o documento pelo qual a DGV e as OPP estabelecem as cláusulas que regem os direitos e as obrigações de ambas as partes na execução das acções do programa sanitário anual.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523), em vigor a partir de 2022-09-17
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 175/2022 - Diário da República n.º 129/2022, Série I de 2022-07-06](https://diariodarepublica.pt/dr/detalhe/portaria/175-2022-185667613), em vigor a partir de 2022-07-07

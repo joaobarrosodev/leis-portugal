@@ -13,3 +13,5 @@ d) A cada médico veterinário executor de uma OPP deve ser atribuído, pelo mé
 2 - Os médicos veterinários executores, para exercerem as acções constantes de um programa sanitário, devem estar acreditados pela DGV para tal efeito.
 
 3 - O número máximo de animais por ano a considerar no programa de cada médico veterinário executor é determinado pela DGV, depois de consultadas as organizações representativas das OPP.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523), em vigor a partir de 2022-09-17

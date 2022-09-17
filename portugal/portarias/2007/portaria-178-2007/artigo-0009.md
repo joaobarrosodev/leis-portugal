@@ -17,3 +17,5 @@ f) Manter em funcionamento, devidamente actualizada, a aplicação informática 
 g) Colocar à disposição do médico veterinário coordenador os meios indispensáveis à elaboração do relatório técnico, de forma a permitir a correcta avaliação da aplicação dos programas sanitários;
 
 h) Comunicar à DGV as irregularidades sanitárias observadas e zelar pela melhoria do estatuto sanitário das explorações e da sua área de intervenção, propondo medidas tendentes à melhoria da classificação sanitária da região.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523), em vigor a partir de 2022-09-17

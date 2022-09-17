@@ -9,3 +9,5 @@ b) Dar conhecimento ao médico veterinário executor ou coordenador de qualquer 
 c) Só adquirir animais com origem em efectivos com classificações sanitárias iguais ou superiores à do seu efectivo;
 
 d) Reportar ao médico veterinário executor ou coordenador todos os abortos ocorridos nas espécies bovina, ovina e caprina da sua exploração.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523), em vigor a partir de 2022-09-17

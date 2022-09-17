@@ -7,3 +7,5 @@
 3 - As OPP que se agrupem nos termos do número anterior devem designar um representante responsável pela gestão e cumprimento, designadamente financeiro, do protocolo, bem como o médico veterinário coordenador responsável pela execução do programa sanitário.
 
 4 - Em caso de agrupamento, a responsabilidade das OPP é solidária.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 239/2022 - Diário da República n.º 180/2022, Série I de 2022-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/239-2022-201115523), em vigor a partir de 2022-09-17
