@@ -60,3 +60,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-11-17 | REGULAMENTO (UE) 2021/616 DA COMISSÃO de 13 de abril de 2021 e mais 10 atos |
 | 2022-02-14 | REGULAMENTO (UE) 2021/1110 DA COMISSÃO de 6 de julho de 2021 e mais 3 atos |
 | 2022-05-16 | REGULAMENTO (UE) 2021/1841 e mais 4 atos |
+| 2022-09-19 | REGULAMENTO (UE) 2022/78 e mais 4 atos |
