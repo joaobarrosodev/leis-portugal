@@ -36,4 +36,6 @@ c) Revogada;
 
 d) Em zonas balneares, durante a respectiva época, não é permitido pescar a menos de 300 m da linha da praia.
 
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 238/2022 - Diário da República n.º 179/2022, Série I de 2022-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/238-2022-201089600), em vigor a partir de 2022-09-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 483/2007 - Diário da República n.º 77/2007, Série I de 2007-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/483-2007-519400), em vigor a partir de 2007-05-01

@@ -17,3 +17,5 @@ d) Cana de pesca e linha de mão;
 e) Cinchorro (para a captura de enguia e tainha).
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Revogado pelo/a Artigo 13.º do/a [Portaria n.º 238/2022 - Diário da República n.º 179/2022, Série I de 2022-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/238-2022-201089600), em vigor a partir de 2022-09-20
