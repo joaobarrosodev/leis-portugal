@@ -14,7 +14,7 @@ e) Fiscalização, coordenação de segurança e assistência técnica;
 
 f) Testes e ensaios;
 
-g) Revisões de preços decorrentes da legislação aplicável e do contrato, até ao limite de 5 % do valor elegível dos trabalhos efetivamente executados;
+g) Revisões de preços decorrentes da legislação aplicável e do contrato que incidam sobre o valor elegível dos trabalhos efetivamente executados;
 
 h) Ações de informação, de divulgação, de sensibilização e de publicidade que se revelem necessárias para a prossecução dos objetivos da operação;
 
@@ -79,5 +79,7 @@ c) A amortização referir-se exclusivamente ao período de cofinanciamento da o
 a) Funcionamento, manutenção ou reparação ligadas à exploração das infraestruturas;
 
 b) Intervenções de reconversão que alterem o uso das infraestruturas cofinanciadas há menos de 10 anos, salvo disposições mais restritivas previstas nas secções específicas do presente regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 240/2022 - Diário da República n.º 182/2022, Série I de 2022-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/240-2022-201276030), em vigor a partir de 2022-09-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
