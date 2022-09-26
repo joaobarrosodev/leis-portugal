@@ -33,3 +33,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-12-03 | REGULAMENTO (UE) 2020/1681 |
 | 2021-10-10 | REGULAMENTO (UE) 2021/1532 |
 | 2021-11-24 | REGULAMENTO (UE) 2021/1916 e mais 1 ato |
+| 2022-09-26 | REGULAMENTO (UE) 2022/1465 e mais 1 ato |
