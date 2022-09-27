@@ -1,4 +1,4 @@
-### II. Calibração do equipamento de medição
+#### II. Calibração do equipamento de medição
 
 Período máximo entre duas calibrações sucessivas, salvo especificação em contrário na legislação da União aplicável:
 
@@ -34,12 +34,12 @@ iii) Medição de emissões gasosas: 12 meses.
 |  | Até 3 500 kg, inclusive | N1 | D | x | x |  | x |  |  |  |  | x |  | x | x | x | x |  |
 |  | > 3 500 kg | N2, N3 | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
 |  | > 3 500 kg | N2, N3 | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
-| 4. Veículos especiais derivados de veículos da categoria N, T5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 4. [**►M1**](http://publications.europa.eu/resource/celex/32021L1717) Veículos especiais derivados de veículos das categorias N, T1b, T2b, T3b, T4.1b, T4.2b e T4.3b**◄** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Até 3 500 kg, inclusive | N1 | G | x | x |  | x |  |  |  |  | x | x |  | x | x | x | x |
 |  | Até 3 500 kg, inclusive | N1 | D | x | x |  | x |  |  |  |  | x |  | x | x | x | x |  |
-|  | > 3 500 kg | N2, N3, T5 | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
-|  | > 3 500 kg | N2, N3, T5 | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
+|  | > 3 500 kg | N2, N3, [**►M1**](http://publications.europa.eu/resource/celex/32021L1717) T1b, T2b, T3b, T4.1b, T4.2b e T4.3b**◄** | G | x | x | x |  | x | x | x | x | x | x |  | x | x | x | x |
+|  | > 3 500 kg | N2, N3, [**►M1**](http://publications.europa.eu/resource/celex/32021L1717) T1b, T2b, T3b, T4.1b, T4.2b e T4.3b**◄** | D | x | x | x |  | x | x | x | x | x |  | x | x | x | x |  |
 | 5. Reboques | Até 750 kg, inclusive | O1 |  | x |  |  |  |  |  |  |  |  |  |  |  | x |  |  |
 |  | 750 kg e ≤ 3 500 kg | O2 |  | x | x |  | x |  |  |  |  |  |  |  |  | x |  |  |
 |  | > 3 500 kg | O3,O4 |  | x | x | x |  |  | x | x | x |  |  |  |  | x |  |  |
-| (^1^)As categorias de veículos não abrangidas pela presente diretiva estão incluídas a título de orientação. ^1^ G: motor a gasolina (ignição comandada); D: motor diesel (ignição por compressão). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (^1^) As categorias de veículos não abrangidas pela presente diretiva estão incluídas a título de orientação. ^1^ G: motor a gasolina (ignição comandada); D: motor diesel (ignição por compressão). |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

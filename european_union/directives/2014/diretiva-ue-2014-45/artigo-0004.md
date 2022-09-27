@@ -4,7 +4,9 @@
 
 2. As inspeções técnicas devem ser efetuadas pelo Estado-Membro de matrícula do veículo ou por um organismo público por ele incumbido dessa função, ou por organismos ou estabelecimentos designados e supervisionados pelo referido Estado-Membro, incluindo organismos privados aprovados.
 
-3. De acordo com os princípios estabelecidos nos Regulamentos (CE) n.º 715/2007 ([^1^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#E0001)) e (CE) n.º 595/2009 ([^2^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#E0002)) do Parlamento Europeu e do Conselho, a Comissão deve adotar, através de atos de execução e antes de 20 de maio de 2018:
+3.
+
+De acordo com os princípios estabelecidos nos Regulamentos (CE) n.º 715/2007 ([^4^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0004)) e (CE) n.º 595/2009 ([^5^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0005)) do Parlamento Europeu e do Conselho, a Comissão deve adotar, através de atos de execução e antes de 20 de maio de 2018:
 
 a) Um conjunto de informações técnicas relativas aos dispositivos de travagem, à direção, à visibilidade, às luzes, aos refletores, ao equipamento elétrico, aos eixos, às rodas, aos pneus, à suspensão, ao quadro, aos acessórios do quadro, a outros equipamentos e ao nível sonoro, necessárias para a inspeção dos itens a inspecionar e relativas à aplicação dos métodos de inspeção recomendados, nos termos do Anexo I, ponto 3, e
 

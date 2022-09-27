@@ -1,4 +1,4 @@
-### I. Instalações e equipamento
+#### I. Instalações e equipamento
 
 As inspeções técnicas realizadas de acordo com os métodos recomendados e especificados no anexo I devem ser efetuadas em instalações e com equipamentos apropriados. Tal poderá incluir, se aplicável, a utilização de unidades de inspeção móveis. O equipamento necessário depende das categorias de veículos inspecionados, conforme descrito no Quadro I. As instalações e o equipamento devem satisfazer os seguintes requisitos mínimos:
 
@@ -30,7 +30,7 @@ c) Para veículos com uma massa máxima superior a 3,5 toneladas, as placas sati
 
 9) Sonómetro de classe II, se o nível sonoro for medido;
 
-10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#E0003));
+10) Analisador de quatro gases conforme com a Diretiva 2004/22/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 11) Opacímetro com exatidão suficiente;
 

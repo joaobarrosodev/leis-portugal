@@ -92,90 +92,6 @@
 
 [3. OBJETO E MÉTODOS DE INSPEÇÃO, AVALIAÇÃO DAS DEFICIÊNCIAS DOS VEÍCULOS](anexo-i/3-objeto-e-metodos-de-inspecao-avaliacao-das-deficiencias-do.md)
 
-[0. IDENTIFICAÇÃO DO VEÍCULO](anexo-i/0-identificacao-do-veiculo.md)
-
-### 1. EQUIPAMENTO DE TRAVAGEM
-
-[1.1. Estado mecânico e funcionamento](anexo-i/1-1-estado-mecanico-e-funcionamento.md)
-
-[1.2. Comportamento funcional e eficiência dos travões de serviço](anexo-i/1-2-comportamento-funcional-e-eficiencia-dos-travoes-de-serv.md)
-
-[1.3. Comportamento funcional e eficiência dos travões de emergência (secundários) (se constituírem um dispositivo separado)](anexo-i/1-3-comportamento-funcional-e-eficiencia-dos-travoes-de-emer.md)
-
-[1.4. Comportamento funcional e eficiência do travão de estacionamento](anexo-i/1-4-comportamento-funcional-e-eficiencia-do-travao-de-estaci.md)
-
-### 2. DIREÇÃO
-
-[2.1. Estado mecânico](anexo-i/2-1-estado-mecanico.md)
-
-[2.2. Volante, coluna da direção e guiador](anexo-i/2-2-volante-coluna-da-direcao-e-guiador.md)
-
-[3. VISIBILIDADE](anexo-i/3-visibilidade.md)
-
-### 4. LUZES, REFLETORES E EQUIPAMENTO ELÉTRICO
-
-[4.1. Faróis](anexo-i/4-1-farois.md)
-
-[4.2. Luzes de presença dianteiras e traseiras, luzes de presença laterais, luzes delimitadoras do veículo e luzes diurnas](anexo-i/4-2-luzes-de-presenca-dianteiras-e-traseiras-luzes-de-presen.md)
-
-[4.3. Luzes de travagem](anexo-i/4-3-luzes-de-travagem.md)
-
-[4.4. Luzes indicadoras de mudança de direção e luzes de perigo](anexo-i/4-4-luzes-indicadoras-de-mudanca-de-direcao-e-luzes-de-perig.md)
-
-[4.5. Luzes de nevoeiro dianteiras e traseiras](anexo-i/4-5-luzes-de-nevoeiro-dianteiras-e-traseiras.md)
-
-[4.6. Luzes de marcha-atrás](anexo-i/4-6-luzes-de-marcha-atras.md)
-
-[4.7. Luz da placa de matrícula da retaguarda](anexo-i/4-7-luz-da-placa-de-matricula-da-retaguarda.md)
-
-[4.8. Retrorrefletores, marcações (retrorrefletoras) de conspicuidade e placas indicadoras à retaguarda](anexo-i/4-8-retrorrefletores-marcacoes-retrorrefletoras-de-conspicui.md)
-
-[4.9. Avisadores obrigatórios para o equipamento de iluminação](anexo-i/4-9-avisadores-obrigatorios-para-o-equipamento-de-iluminacao.md)
-
-### 5. EIXOS, RODAS, PNEUS E SUSPENSÃO
-
-[5.1. Eixos](anexo-i/5-1-eixos.md)
-
-[5.2. Rodas e pneus](anexo-i/5-2-rodas-e-pneus.md)
-
-[5.3. Sistema de suspensão](anexo-i/5-3-sistema-de-suspensao.md)
-
-### 6. QUADRO E ACESSÓRIOS DO QUADRO
-
-[6.1. Quadro (ou estrutura) e acessórios do quadro](anexo-i/6-1-quadro-ou-estrutura-e-acessorios-do-quadro.md)
-
-[6.2. Cabina e carroçaria](anexo-i/6-2-cabina-e-carrocaria.md)
-
-### 7. OUTROS EQUIPAMENTOS
-
-[7.1. Cintos de segurança, fechos e sistemas de retenção](anexo-i/7-1-cintos-de-seguranca-fechos-e-sistemas-de-retencao.md)
-
-### 8. EMISSÕES
-
-[8.1. Ruído](anexo-i/8-1-ruido.md)
-
-### 8.2. Emissões de escape
-
-[8.2.1. Emissões de motores de ignição comandada](anexo-i/8-2-1-emissoes-de-motores-de-ignicao-comandada.md)
-
-[8.2.2. Emissões de motores de ignição por compressão](anexo-i/8-2-2-emissoes-de-motores-de-ignicao-por-compressao.md)
-
-[8.3. Supressão de interferências eletromagnéticas](anexo-i/8-3-supressao-de-interferencias-eletromagneticas.md)
-
-[8.4. Outros itens relativos ao ambiente](anexo-i/8-4-outros-itens-relativos-ao-ambiente.md)
-
-### 9. INSPEÇÕES COMPLEMENTARES AOS VEÍCULOS DE TRANSPORTE DE PASSAGEIROS DAS CATEGORIAS M2 E M3
-
-[9.1. Portas](anexo-i/9-1-portas.md)
-
-[9.4. Bancos](anexo-i/9-4-bancos.md)
-
-[9.10. Requisitos relativos ao transporte de crianças (X)^1^](anexo-i/9-10-requisitos-relativos-ao-transporte-de-criancas-x-1.md)
-
-[9.11. Requisitos relativos ao transporte de pessoas com mobilidade reduzida (X)^1^](anexo-i/9-11-requisitos-relativos-ao-transporte-de-pessoas-com-mobil.md)
-
-[9.12. Outros equipamentos especiais (X)^1^](anexo-i/9-12-outros-equipamentos-especiais-x-1.md)
-
 ## ANEXO II
 
 [ELEMENTOS MÍNIMOS DOS CERTIFICADOS DE INSPEÇÃO TÉCNICA](anexo-ii/elementos-minimos-dos-certificados-de-inspecao-tecnica.md)
@@ -196,10 +112,6 @@
 
 [2. Formação inicial e de atualização](anexo-iv/2-formacao-inicial-e-de-atualizacao.md)
 
-[a) Formação inicial ou exames adequados](anexo-iv/a-formacao-inicial-ou-exames-adequados.md)
-
-[b) Formação de atualização ou exames adequados](anexo-iv/b-formacao-de-atualizacao-ou-exames-adequados.md)
-
 [3. Certificado de qualificação](anexo-iv/3-certificado-de-qualificacao.md)
 
 ## ANEXO V
@@ -214,8 +126,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#src.E0001)) Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho, de 20 de junho de 2007, relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 171 de 29.6.2007, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#src.E0002)) Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativo à homologação de veículos a motor e de motores no que se refere às emissões dos veículos pesados (Euro VI) e ao acesso às informações relativas à reparação e manutenção dos veículos, que altera o Regulamento (CE) n.º 715/2007 e a Diretiva 2007/46/CE e revoga as Diretivas 80/1269/CEE, 2005/55/CE e 2005/78/CE (JO L 188 de 18.7.2009, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 168/2013 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2013, relativo à homologação e fiscalização do mercado dos veículos de duas ou três rodas e dos quadriciclos (JO L 60 de 2.3.2013, p. 52).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a432da23-0872-4234-b0e1-4a8ccb099c9c.0019.03/DOC_1#src.E0003)) Diretiva 2004/22/CE do Parlamento Europeu e do Conselho de 31 de março de 2004 relativa aos instrumentos de medição (JO L 135 de 30.4.2004, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009 e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).;
+
+> ([^4^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (CE) n.º 715/2007 do Parlamento Europeu e do Conselho, de 20 de junho de 2007, relativo à homologação dos veículos a motor no que respeita às emissões dos veículos ligeiros de passageiros e comerciais (Euro 5 e Euro 6) e ao acesso à informação relativa à reparação e manutenção de veículos (JO L 171 de 29.6.2007, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (CE) n.º 595/2009 do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativo à homologação de veículos a motor e de motores no que se refere às emissões dos veículos pesados (Euro VI) e ao acesso às informações relativas à reparação e manutenção dos veículos, que altera o Regulamento (CE) n.º 715/2007 e a Diretiva 2007/46/CE e revoga as Diretivas 80/1269/CEE, 2005/55/CE e 2005/78/CE (JO L 188 de 18.7.2009, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/fa7e7b1f-3e67-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2004/22/CE do Parlamento Europeu e do Conselho de 31 de março de 2004 relativa aos instrumentos de medição (JO L 135 de 30.4.2004, p. 1).
