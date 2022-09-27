@@ -10,6 +10,10 @@
 
 5 - Estão ainda incluídos no objeto da IP, S. A., as atividades de exploração do domínio público ferroviário e rodoviário do Estado, e do seu património autónomo, designadamente a exploração de áreas de serviço, de parques de estacionamento, bem como dos sistemas de informação e gestão de tráfego, dos sistemas de segurança ferroviária e rodoviária, do canal técnico e das redes de comunicações entre infraestruturas ou entre estas e os veículos, as estações, os terminais e outras instalações ferroviárias.
 
-6 - A IP, S. A., pode exercer também quaisquer atividades complementares ou subsidiárias do seu objeto principal, relativas, designadamente, à exploração do conhecimento, da inovação, da tecnologia e dos ativos materiais e imateriais da IP, S. A., em regime comercial ou concorrencial, no país ou no estrangeiro, bem como a exploração de outros ramos de atividades comercial ou industrial deles acessórios que não prejudiquem e não colidam com a prossecução do mesmo.
+6 - Estão ainda incluídas no objeto da IP, S. A., as atividades de conceção, projeto, construção, exploração, operação e manutenção, em regime de concessão, com faculdade de subconcessão, do sistema de cabos submarinos de comunicações eletrónicas entre o território de Portugal continental e os arquipélagos dos Açores e da Madeira.
+
+7 - A IP, S. A., pode exercer também quaisquer atividades complementares ou subsidiárias do seu objeto principal, relativas, designadamente, à exploração do conhecimento, da inovação, da tecnologia e dos ativos materiais e imateriais da IP, S. A., em regime comercial ou concorrencial, no país ou no estrangeiro, bem como a exploração de outros ramos de atividades comercial ou industrial deles acessórios que não prejudiquem e não colidam com a prossecução do mesmo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2022 - Diário da República n.º 186/2022, Série I de 2022-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2022-201450532), em vigor a partir de 2022-09-27
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
