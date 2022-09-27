@@ -84,30 +84,50 @@
 
 [Artigo 29.º — Destinatários](artigo-0029.md)
 
+## ANEXO I
+
+[ELEMENTOS DO SISTEMA DE CLASSIFICAÇÃO POR NÍVEL DE RISCO](anexo-i/elementos-do-sistema-de-classificacao-por-nivel-de-risco.md)
+
+## ANEXO II
+
+### ÂMBITO DA INSPEÇÃO TÉCNICA NA ESTRADA
+
+[1. PONTOS A INSPECIONAR](anexo-ii/1-pontos-a-inspecionar.md)
+
+[2. REQUISITOS RELATIVOS À INSPEÇÃO](anexo-ii/2-requisitos-relativos-a-inspecao.md)
+
+[3. OBJETO E MÉTODOS DE INSPEÇÃO, AVALIAÇÃO DAS DEFICIÊNCIAS DOS VEÍCULOS](anexo-ii/3-objeto-e-metodos-de-inspecao-avaliacao-das-deficiencias-do.md)
+
+## ANEXO III
+
+[I. Princípios da imobilização da carga](anexo-iii/i-principios-da-imobilizacao-da-carga.md)
+
+### II. Inspeção da imobilização da carga
+
+[1. Classificação das deficiências](anexo-iii/1-classificacao-das-deficiencias.md)
+
+[2. Métodos De Inspeção](anexo-iii/2-metodos-de-inspecao.md)
+
+[3. Avaliação das deficiências](anexo-iii/3-avaliacao-das-deficiencias.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
+## ANEXO V
+
+[MODELO NORMALIZADO DO RELATÓRIO A APRESENTAR À COMISSÃO](anexo-v/modelo-normalizado-do-relatorio-a-apresentar-a-comissao.md)
+
+### Quadro recapitulativo
+
+[de todas as inspeções (iniciais e minuciosas)](anexo-v/de-todas-as-inspecoes-iniciais-e-minuciosas.md)
+
+[Resultados de inspeções minuciosas](anexo-v/resultados-de-inspecoes-minuciosas.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc1-L_2014127PT.01013401-E0001) [JO C 44 de 15.2.2013, p. 128](http://publications.europa.eu/resource/oj/JOC_2013_044_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/d55c5c21-3355-11ed-975d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 167/2013 do Parlamento Europeu e do Conselho, de 5 de fevereiro de 2013, relativo à homologação e fiscalização do mercado de tratores agrícolas e florestais (JO L 60 de 2.3.2013, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc2-L_2014127PT.01013401-E0002) Posição do Parlamento Europeu de 11 de março de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 24 de março de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/d55c5c21-3355-11ed-975d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009 e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1);
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc3-L_2014127PT.01013401-E0003) Regulamento (CE) n.º 1071/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns no que se refere aos requisitos para o exercício da atividade de transportador rodoviário e que revoga a Diretiva 96/26/CE do Conselho ([JO L 300 de 14.11.2009, p. 51](http://publications.europa.eu/resource/oj/JOL_2009_300_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/d55c5c21-3355-11ed-975d-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Transposto pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas (JO L 260 de 30.9.2008, p. 13), com a redação que lhe foi dada pela Diretiva 2012/45/UE da Comissão (JO L 332 de 4.12.2012, p. 18).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc4-L_2014127PT.01013401-E0004) Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece um quadro para a homologação dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a serem utilizados nesses veículos ([JO L 263 de 9.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_263_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc5-L_2014127PT.01013401-E0005) Diretiva 2000/30/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2000, relativa à inspeção técnica na estrada dos veículos comerciais que circulam na Comunidade ([JO L 203 de 10.8.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_203_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc6-L_2014127PT.01013401-E0006) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CEE) n.º 3820/85 e (CEE) n.º 3821/85 do Conselho, quanto às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho ([JO L 102 de 11.4.2006, p. 35](http://publications.europa.eu/resource/oj/JOL_2006_102_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc7-L_2014127PT.01013401-E0007) Diretiva 2014/45/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014, relativa à inspeção técnica periódica dos veículos a motor e seus reboques e que revoga a Diretiva 2009/40/CE (ver página 51do presente Jornal Oficial).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc8-L_2014127PT.01013401-E0008) Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários, que altera os Regulamentos (CEE) n.º 3821/85 e (CEE) n.º 2135/98 do Conselho e revoga o Regulamento (CEE) n.º 3820/85 do Conselho ([JO L 102 de 11.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_102_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc9-L_2014127PT.01013401-E0009) Regulamento (CEE) n.º 3821/85 do Conselho, de 20 de dezembro de 1985, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários ([JO L 370 de 31.12.1985, p. 8](http://publications.europa.eu/resource/oj/JOL_1985_370_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc10-L_2014127PT.01013401-E0010) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 28 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc11-L_2014127PT.01013401-E0011) Recomendação 2010/379/UE da Comissão, de 5 de julho de 2010, relativa à avaliação do risco de deficiências detetadas durante a inspeção técnica na estrada (de veículos comerciais) em conformidade com a Diretiva 2000/30/CE ([JO L 173 de 8.7.2010, p. 97](http://publications.europa.eu/resource/oj/JOL_2010_173_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc12-L_2014127PT.01013401-E0012) Diretiva 2003/37/CE do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativa à homologação de tratores agrícolas ou florestais, seus reboques e máquinas intermutáveis rebocadas, e dos sistemas, componentes e unidades técnicas destes veículos e que revoga a Diretiva 74/150/CEE ([JO L 171 de 9.7.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_171_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/ef65b25e-cf66-11e3-b682-01aa75ed71a1.0018.04/DOC_1#ntc13-L_2014127PT.01013401-E0013) Transposto pela Diretiva 2008/68/CE do Parlamento Europeu e do Conselho, de 24 de setembro de 2008, relativa ao transporte terrestre de mercadorias perigosas ([JO L 260 de 30.9.2008, p. 13](http://publications.europa.eu/resource/oj/JOL_2008_260_R_TOC)), com a redação que lhe foi dada pela Diretiva 2012/45/UE da Comissão ([JO L 332 de 4.12.2012, p. 18](http://publications.europa.eu/resource/oj/JOL_2012_332_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/d55c5c21-3355-11ed-975d-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Diretiva 95/50/CE do Conselho, de 6 de outubro de 1995, relativa a procedimentos uniformes de controlo do transporte rodoviário de mercadorias perigosas (JO L 249 de 17.10.1995, p. 35).

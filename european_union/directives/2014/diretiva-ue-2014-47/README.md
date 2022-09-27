@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-04-29 | Diretiva 2014/47/UE do Parlamento Europeu e do Conselho, de 3 de abril de 2014 |
+| 2022-09-27 | DIRETIVA DELEGADA (UE) 2021/1716 |
