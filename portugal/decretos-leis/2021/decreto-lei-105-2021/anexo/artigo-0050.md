@@ -12,10 +12,12 @@ b) Recibo eletrónico ou fatura-recibo eletrónico sem retenção na fonte, semp
 
 4 - As contribuições devidas são calculadas pela aplicação da respetiva taxa contributiva sobre o valor de 70 % ou 20 %, consoante se trate de prestação de serviço ou produção e venda de bens, de cada recibo ou fatura-recibo eletrónica emitida.
 
-5 - As contribuições devidas pelo trabalhador independente abrangido pelo regime de contabilidade organizada previsto no Código do IRS são calculadas pela aplicação da taxa contributiva estabelecida no artigo anterior sobre o duodécimo do lucro coletável apurado no ano imediatamente anterior.
+5 - Sem prejuízo da aplicação do n.º 2 do artigo anterior, as contribuições devidas pelo trabalhador independente abrangido pelo regime de contabilidade organizada são calculadas, nos termos dos números anteriores, pela aplicação da contribuição correspondente a 3,8 pontos percentuais a que se refere a alínea c) do n.º 3 do artigo 35.º, exclusivamente para efeitos da proteção garantida pelo Fundo, mantendo-se em simultâneo, para efeitos do regime dos trabalhadores independentes, a aplicação integral do regime previsto no Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
 6 - O trabalhador independente abrangido pelo n.º 1 está sujeito ao pagamento de contribuições pelo valor mínimo previsto no n.º 2 do artigo 163.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social.
 
 7 - O disposto no número anterior aplica-se durante os meses de atribuição do subsídio por suspensão da atividade cultural.
 
 8 - A contribuição devida pela entidade beneficiária da prestação é calculada pela aplicação da taxa aplicável ao valor de 70 % ou 20 % de cada recibo ou fatura-recibo eletrónica emitida pelos trabalhadores em cada mês, exclusivamente no que respeita à prestação de serviço ou produção e venda de bens da área da cultura, respetivamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2022 - Diário da República n.º 187/2022, Série I de 2022-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2022-201509698), em vigor a partir de 2022-09-28

@@ -1,9 +1,11 @@
-###### Artigo 75.º — Suspensão e retoma da prestação social para a inclusão
+###### Artigo 75.º — Prestação social para inclusão
 
-1 - Nas situações em que o profissional da área da cultura com deficiência, titular da prestação social para a inclusão (PSI), venha a auferir rendimentos de trabalho ou profissionais decorrentes do exercício de atividade da área da cultura superiores ao limiar mensal, suspende-se o pagamento da PSI durante o período de exercício daquela atividade, se da reavaliação da prestação resultar a sua perda.
+1 - Nas situações em que o profissional da área da cultura com deficiência, titular da prestação social para a inclusão, venha a auferir rendimentos de trabalho decorrentes do exercício de atividade da área da cultura que, em acumulação com a componente base da prestação, sejam superiores ao limiar de acumulação da componente base, é aplicável o regime previsto no Decreto-Lei n.º 126-A/2017, de 6 de outubro, na sua redação atual.
 
-2 - A cessação da atividade da área da cultura superior ao limiar mensal determina o direito ao reinício do pagamento da PSI, a partir do mês seguinte àquele em que ocorra a cessação, desde que esta seja comunicada pelo interessado aos serviços da segurança social, no prazo de 10 dias após a data da cessação da atividade da área da cultura.
+2 - (Revogado.)
 
-3 - Na falta de cumprimento do prazo estabelecido no número anterior, o reinício da prestação terá efeitos a partir do mês imediato àquele em que o interessado comunique ao serviço de segurança social competente a cessação da atividade da área da cultura.
+3 - (Revogado.)
 
-4 - A situação é comprovada pelo registo de remunerações do trabalhador.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2022 - Diário da República n.º 187/2022, Série I de 2022-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2022-201509698), em vigor a partir de 2022-09-28

@@ -6,12 +6,14 @@
 
 3 - Constituem receitas do Fundo:
 
-a) A contribuição correspondente a 7,5 % da taxa contributiva devida pelas entidades empregadoras no regime de contrato de muito curta duração a que se refere o artigo 45.º;
+a) A contribuição correspondente a 7,5 pontos percentuais da taxa contributiva devida pelas entidades empregadoras no regime de contrato de muito curta duração a que se refere o artigo 45.º;
 
-b) A contribuição correspondente a 5,1 % da taxa contributiva devida pelas entidades beneficiárias da prestação a que se refere o artigo 49.º;
+b) A contribuição correspondente a 5,1 pontos percentuais da taxa contributiva devida pelas entidades beneficiárias da prestação a que se refere o artigo 49.º;
 
-c) A contribuição correspondente a 3,8 % da taxa contributiva devida pelos trabalhadores independentes a que se refere o artigo 49.º;
+c) A contribuição correspondente a 3,8 pontos percentuais da taxa contributiva devida pelos trabalhadores independentes a que se refere o artigo 49.º;
 
 d) A afetação do produto das coimas laborais nos termos previstos no presente Estatuto;
 
 e) Quaisquer receitas que legalmente lhe venham a ser atribuídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2022 - Diário da República n.º 187/2022, Série I de 2022-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2022-201509698), em vigor a partir de 2022-09-28

@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatuto dos Profissionais da Área da Cultura
 
 ### Capítulo I — Disposições gerais
@@ -158,7 +160,7 @@
 
 [Artigo 52.º — Pagamento das contribuições na modalidade de recibo eletrónico ou fatura-recibo eletrónico sem retenção](anexo/artigo-0052.md)
 
-[Artigo 53.º — Conversão do valor do recibo eletrónico em dias de trabalho](anexo/artigo-0053.md)
+[Artigo 53.º — Conversão do valor dos recibos ou faturas-recibos eletrónicos em dias de trabalho](anexo/artigo-0053.md)
 
 ##### Subsecção III — Profissionais da área da cultura em trabalho intelectual
 
@@ -210,7 +212,7 @@
 
 #### Secção V — Prestação social para a inclusão
 
-[Artigo 75.º — Suspensão e retoma da prestação social para a inclusão](anexo/artigo-0075.md)
+[Artigo 75.º — Prestação social para inclusão](anexo/artigo-0075.md)
 
 #### Secção VI — Regime complementar
 
