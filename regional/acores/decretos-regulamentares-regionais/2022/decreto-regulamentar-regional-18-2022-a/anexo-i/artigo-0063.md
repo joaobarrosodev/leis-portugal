@@ -1,0 +1,11 @@
+###### Artigo 63.º — Livre-trânsito e uso de porte de arma
+
+1 - O pessoal dirigente e das carreiras de inspeção da IRT goza, para além dos direitos gerais atribuídos aos trabalhadores em funções públicas, dos direitos específicos seguintes:
+
+a) Do uso do cartão de livre-trânsito do modelo aprovado por portaria dos membros do Governo Regional com competência nas áreas da administração pública e do trabalho;
+
+b) Do direito a possuir e usar arma de todas as classes previstas na Lei n.º 5/2006, de 23 de fevereiro, alterada e republicada pela Lei n.º 50/2019, de 24 de julho, com exceção da classe A, distribuídas pelo Estado, com dispensa da respetiva licença de uso e porte de arma, valendo como tal o respetivo cartão de identificação profissional;
+
+c) De receber auxílio de quaisquer autoridades ou agentes de autoridade para o desempenho das missões que lhe forem confiadas.
+
+2 - O pessoal referido no número anterior é investido em poderes de autoridade pública, não lhe podendo ser impedida a entrada nos lugares, sujeitos à competência de intervenção inspetiva, desde que identificado pela exibição do cartão de livre-trânsito.
