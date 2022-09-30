@@ -1,4 +1,4 @@
-### 2. Minerais
+#### 2. Minerais
 
 Cálcio (mg)
 
@@ -6,7 +6,7 @@ Magnésio (mg)
 
 Ferro (mg)
 
-Cobre (μg)
+Cobre (mg)
 
 Iodo (μg)
 
