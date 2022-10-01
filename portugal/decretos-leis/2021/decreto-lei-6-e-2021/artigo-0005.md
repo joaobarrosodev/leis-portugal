@@ -11,3 +11,5 @@ b) Realizar a gestão da ocupação destas vagas, privilegiando o acolhimento de
 3 - Esta autorização provisória de funcionamento cessa a 31 de dezembro de 2021, após a qual deve ser retomado e concluído o procedimento de autorização de funcionamento, salvaguardando-se, nos termos legais e sempre que possível, a continuidade da atividade já iniciada.
 
 4 - Durante aquele período pode haver lugar a alteração transitória da utilização do espaço do edificado relativamente ao atualmente estabelecido, quer nos equipamentos sociais referidos no n.º 1, quer nos que se encontram em funcionamento, licenciados e/ou com acordo de cooperação.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

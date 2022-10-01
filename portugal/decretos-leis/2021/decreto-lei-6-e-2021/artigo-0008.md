@@ -21,3 +21,5 @@
 9 - Para efeitos do disposto no número anterior, a ERSE apura o valor total correspondente ao apoio até ao dia 10 do mês subsequente ao mês abrangido pelo apoio e comunica-o à entidade gestora do fundo ambiental, que o transfere para o operador da rede de distribuição em alta tensão (AT) ou média tensão (MT) no prazo de cinco dias.
 
 10 - O presente regime de apoio é aplicável em todo o território continental, pelo período em que vigorar o confinamento geral.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

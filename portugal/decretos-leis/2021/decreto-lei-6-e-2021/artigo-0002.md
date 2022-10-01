@@ -10,4 +10,6 @@ b) O direito a desistir do período remanescente do apoio extraordinário à ret
 
 3 - Nas situações referidas nos n.os 1 e 2, é conferido aos membros de órgãos estatutários que exerçam funções de gerência, com declarações de remunerações e registo de contribuições na segurança social e com trabalhadores a seu cargo, o direito a recorrer ao apoio extraordinário à manutenção do contrato de trabalho em situação de crise empresarial, nos termos dos artigos 5.º e 6.º do Decreto-Lei n.º 10-G/2020, de 26 de março, na sua redação atual.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25

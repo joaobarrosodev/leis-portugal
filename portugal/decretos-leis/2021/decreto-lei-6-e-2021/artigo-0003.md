@@ -16,6 +16,10 @@
 
 8 - Para efeitos do cálculo do apoio conferido no âmbito do apoio extraordinário à redução de atividade económica do trabalhador independente, previsto no n.º 1, e da medida extraordinária de incentivo à atividade profissional, é considerado o rendimento médio anual mensualizado do trabalhador no ano de 2019.
 
+> Nota: [Acórdão do Tribunal Constitucional n.º 545/2021 - Diário da República n.º 181/2021, Série I de 2021-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/545-2021-171441502) É declarada a inconstitucionalidade, com força obrigatória geral, da norma contida no artigo 2.º da Lei n.º 15/2021, de 7 de abril, que alterou, em sede de apreciação parlamentar, o n.º 6 do artigo 3.º do Decreto-Lei n.º 6-E/2021, de 15 de janeiro
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56-A/2021 - Diário da República n.º 129/2021, 1º Suplemento, Série I de 2021-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-a-2021-166579339), em vigor a partir de 2021-07-07
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2021 - Diário da República n.º 67/2021, Série I de 2021-04-07](https://diariodarepublica.pt/dr/detalhe/lei/15-2021-160994171), em vigor a partir de 2021-04-08

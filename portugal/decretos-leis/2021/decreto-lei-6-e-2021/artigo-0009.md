@@ -11,3 +11,5 @@
 5 - Caso não seja apresentado o relatório de inspeção ou declaração nos termos referidos no número anterior, o centro eletroprodutor cessa a sua atividade até à emissão do certificado de exploração.
 
 6 - A apresentação do comprovativo da entrega na Direção-Geral de Energia e Geologia do documento referido no n.º 1 substitui, para efeito de celebração de contrato de aquisição de energia elétrica pelo comercializador de último recurso, o certificado de exploração.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
