@@ -15,3 +15,5 @@ e) À equiparação da formação contínua à distância a formação presencia
 f) À renovação da inscrição no registo dos agentes desportivos de alto rendimento, prevista no n.º 3 do artigo 4.º do Decreto-Lei n.º 272/2009, de 1 de outubro;
 
 g) À renovação dos exames médico-desportivos, prevista no n.º 3 do Despacho n.º 11318/2009, publicado no Diário da República, 2.ª série, n.º 89, de 8 de maio de 2009.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

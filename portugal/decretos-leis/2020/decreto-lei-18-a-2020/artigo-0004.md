@@ -5,3 +5,5 @@
 2 - A deliberação prevista no número anterior prorroga os mandatos em curso para efeitos do disposto no artigo 50.º do RJFD.
 
 3 - Os mandatos dos titulares dos órgãos das federações desportivas decorrentes de eleições realizadas nos termos previstos nos números anteriores, a partir da data de entrada em vigor do presente decreto-lei concluem-se no termo do próximo ciclo olímpico.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
