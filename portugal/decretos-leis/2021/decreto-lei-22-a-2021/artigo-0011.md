@@ -10,4 +10,6 @@ b) A despesa a realizar pelo Instituto da Segurança Social, I. P., com a aquisi
 
 3 - Os protocolos a que se refere a alínea a) do n.º 1 vigoram até 30 de junho de 2021.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 78-A/2021 - Diário da República n.º 190/2021, 1º Suplemento, Série I de 2021-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527), em vigor a partir de 2021-09-30, produz efeitos a partir de 2021-10-01

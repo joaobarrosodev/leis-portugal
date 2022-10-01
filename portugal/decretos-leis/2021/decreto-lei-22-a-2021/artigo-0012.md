@@ -33,3 +33,5 @@ Prorrogação de prazos para os trabalhos de gestão de combustível
 3 - Até 15 de maio de 2021, as entidades gestoras ou, na sua inexistência ou não cumprimento da obrigação, as câmaras municipais garantem a realização dos trabalhos de gestão de combustível nos parques de campismo, nos parques e polígonos industriais, nas plataformas de logística e nos aterros sanitários inseridos ou confinantes com espaços florestais previamente definidos no PMDFCI, bem como a manutenção de uma faixa envolvente com uma largura mínima não inferior a 100 m.
 
 4 - Os PMDFCI devem estar aprovados ou atualizados até 31 de maio de 2021.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

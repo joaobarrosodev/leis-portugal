@@ -55,3 +55,5 @@ Artigo 35.º-N
 1 - É prorrogada, até 1 de julho de 2021, a obrigação de os prestadores de serviços de restauração e de bebidas se adaptarem às disposições da Lei n.º 76/2019, de 2 de setembro, prevista no n.º 1 do artigo 10.º daquela lei.
 
 2 - [...]»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
