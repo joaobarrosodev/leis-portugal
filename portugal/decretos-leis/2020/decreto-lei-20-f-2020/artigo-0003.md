@@ -7,3 +7,5 @@
 3 - Para efeitos do n.º 1 considera-se existir uma redução substancial da atividade quando o tomador de seguro esteja em situação de crise empresarial, incluindo quando registe uma quebra abrupta e acentuada de, pelo menos, 40 % da faturação.
 
 4 - O disposto no presente artigo não é aplicável aos seguros de grandes riscos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

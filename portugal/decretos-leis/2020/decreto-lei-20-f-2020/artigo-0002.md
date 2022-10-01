@@ -13,3 +13,5 @@
 6 - A cessação do contrato de seguro por efeito do não pagamento do prémio, ou de parte ou fração deste, até ao final do período de 60 dias previsto no n.º 3 não exonera o tomador do seguro da obrigação de pagamento do prémio correspondente ao período em que o contrato haja vigorado.
 
 7 - O montante do prémio em dívida nos termos do número anterior pode ser deduzido de qualquer prestação pecuniária devida pelo segurador ao tomador do seguro, designadamente por ocorrência de sinistro no período em que o contrato haja vigorado.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
