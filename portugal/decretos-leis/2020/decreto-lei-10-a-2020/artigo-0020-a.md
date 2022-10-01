@@ -16,4 +16,6 @@ c) Declaração da entidade empregadora comprovativa da situação profissional 
 
 5 - Para efeitos do disposto no presente artigo consideram-se, com as devidas adaptações, os enfermeiros e os técnicos de emergência médica pré-hospitalar, os trabalhadores civis do HFAR, os profissionais dos serviços médico-legais do INMLCF, I. P., e os trabalhadores das unidades e serviços de saúde prisionais da DGRSP, vinculados por contrato de trabalho em funções públicas ou contrato de trabalho celebrado ao abrigo do Código do Trabalho, que tenham praticado atos diretamente relacionados com pessoas suspeitas e doentes infetados por SARS-CoV-2.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821), em vigor a partir de 2020-12-31

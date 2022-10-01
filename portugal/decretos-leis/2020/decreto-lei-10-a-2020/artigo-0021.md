@@ -8,4 +8,6 @@
 
 4 - O número de dias de atribuição de um dos subsídios referidos no n.º 1 não releva para o cômputo do período máximo de atribuição em cada ano civil.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62-A/2020 - Diário da República n.º 172/2020, 1º Suplemento, Série I de 2020-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-a-2020-141967954), em vigor a partir de 2020-09-04, produz efeitos a partir de 2020-07-25

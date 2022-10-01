@@ -18,4 +18,6 @@ d) Relativas à articulação com as autarquias no que se refere aos serviços p
 
 5 - Os membros do Governo responsáveis pelas áreas da Administração Pública e do trabalho, solidariedade e segurança social, com faculdade de delegação, definem as orientações que se revelem necessárias no âmbito da frequência de ações de formação à distância.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03

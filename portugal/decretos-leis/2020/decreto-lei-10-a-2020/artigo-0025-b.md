@@ -14,6 +14,8 @@ b) Realizar a gestão da ocupação destas vagas, privilegiando o acolhimento de
 
 5 - Em obediência das regras e orientações da Direção-Geral da Saúde, e para os efeitos das medidas previstas no presente artigo, pode ainda ser redefinida a capacidade de cada estabelecimento.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30

@@ -26,4 +26,6 @@ f) Serviços de logística e transporte, incluindo aéreo, relacionados com as a
 
 7 - O disposto no artigo 2.º do Decreto-Lei n.º 10-E/2020, de 24 de março, aplica-se às aquisições efetuadas nos termos deste artigo.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2020 - Diário da República n.º 80/2020, Série I de 2020-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2020-132332505), em vigor a partir de 2020-04-24, produz efeitos a partir de 2020-03-13

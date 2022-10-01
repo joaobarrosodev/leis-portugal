@@ -20,4 +20,8 @@
 
 10 - Independentemente do preço contratual, a prestação da caução pode não ser exigida.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 18/2020 - Diário da República n.º 80/2020, Série I de 2020-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2020-132332505) Os procedimentos promovidos antes da publicação do presente decreto-lei que não tenham observado, no todo ou em parte, o regime previsto no artigo 2.º do Decreto-Lei n.º 10-A/2020, de 13 de março, consideram-se realizados, para todos os efeitos, ao abrigo do regime previsto no artigo 2.º-A do mesmo decreto-lei, na redação dada pelo presente decreto-lei.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 4-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2020-131193439), em vigor a partir de 2020-04-07, produz efeitos a partir de 2020-03-12

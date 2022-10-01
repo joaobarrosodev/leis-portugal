@@ -50,4 +50,6 @@ j) Outras áreas e matérias que cumpram objetivos similares.
 
 6 - A conceção, realização e produção de ações de publicidade institucional a difundir no espaço adquirido é da responsabilidade isolada de cada área governativa, aplicando-se, na respetiva contratualização e com as devidas adaptações, o disposto nos artigos 2.º, 3.º e 4.º
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20-A/2020 - Diário da República n.º 88/2020, 1º Suplemento, Série I de 2020-05-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-a-2020-133161452), em vigor a partir de 2020-05-07

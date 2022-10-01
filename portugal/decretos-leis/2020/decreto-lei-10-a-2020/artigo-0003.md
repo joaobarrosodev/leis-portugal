@@ -13,3 +13,5 @@ d) As alterações orçamentais que envolvam reforço, por contrapartida de outr
 e) Nos casos devidamente justificados, quando seja necessária a descativação de verbas para o cumprimento dos objetivos estabelecidos no presente decreto-lei, a mesma considera-se tacitamente deferida logo que decorridos três dias após a apresentação do respetivo pedido.
 
 2 - É aprovada por despacho dos membros do Governo responsáveis pelas áreas das finanças e do respetivo setor de atividade a lista de bens e serviços elegíveis para efeitos da alínea c) do número anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

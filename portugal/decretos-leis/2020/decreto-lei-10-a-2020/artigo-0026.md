@@ -40,6 +40,8 @@ a) Ao valor da remuneração registada como base de incidência contributiva, na
 
 b) A dois terços do valor da remuneração registada como base de incidência contributiva, nas situações em que o valor da remuneração registada é superior ou igual a 1,5 IAS.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12, produz efeitos a partir de 2020-05-03
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25, produz efeitos a partir de 2020-03-12

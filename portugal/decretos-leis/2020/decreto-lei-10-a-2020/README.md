@@ -50,3 +50,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-02-19 | Decreto-Lei n.º 23-A/2022 |
 | 2022-04-22 | Decreto-Lei n.º 30-E/2022 |
 | 2022-08-27 | Decreto-Lei n.º 57-A/2022 |
+| 2022-10-01 | Decreto-Lei n.º 66-A/2022 |

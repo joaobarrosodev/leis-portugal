@@ -6,4 +6,6 @@
 
 3 - Para efeitos de incumprimento e restituição do apoio extraordinário à manutenção de contrato de trabalho em empresa em situação de crise empresarial, previsto no artigo 5.º do Decreto-Lei n.º 10-G/2020, de 26 de março, na sua redação atual, não é aplicável a alínea e) do n.º 1 do artigo 303.º do Código do Trabalho, aprovado em anexo à Lei n.º 7/2009, de 12 de fevereiro, na sua redação atual, na parte referente às renovações de contratos.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03

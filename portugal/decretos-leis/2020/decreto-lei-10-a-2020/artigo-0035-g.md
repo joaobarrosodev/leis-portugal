@@ -12,6 +12,8 @@ c) Até 31 de dezembro de 2021, no caso dos contratos cujo limite de duração n
 
 3 - Caso, durante o período correspondente à prorrogação excecional, se verifique alguma das situações previstas no n.º 2 do artigo 18.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Diferentes Regimes de Contrato e no Regime de Voluntariado, aprovado em anexo Decreto-Lei n.º 76/2018, de 11 de outubro, a prestação pecuniária a que se refere o n.º 2 do mesmo artigo é limitada ao montante que seria devido à data da cessação do serviço efetivo em regime de contrato caso não tivesse havido prorrogação ao abrigo do n.º 1 do presente artigo.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 53-A/2021 - Diário da República n.º 115/2021, 1º Suplemento, Série I de 2021-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-a-2021-165228627), em vigor a partir de 2021-06-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 94-A/2020 - Diário da República n.º 214/2020, 1º Suplemento, Série I de 2020-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-a-2020-147533155), em vigor a partir de 2020-11-04

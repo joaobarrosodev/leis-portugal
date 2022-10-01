@@ -14,6 +14,8 @@
 
 7 - Para efeitos do disposto no presente artigo, a impossibilidade de realização de teletrabalho é atestada por uma declaração da entidade patronal.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 6-A/2022 - Diário da República n.º 5/2022, 1º Suplemento, Série I de 2022-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-a-2022-177363491), em vigor a partir de 2022-01-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821), em vigor a partir de 2020-12-31

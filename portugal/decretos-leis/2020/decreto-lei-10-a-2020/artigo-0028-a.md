@@ -14,6 +14,8 @@ c) Estejam isentos do pagamento de contribuições por força do disposto na al�
 
 4 - O valor da média da faturação determinante do cálculo do apoio é transmitido pela Autoridade Tributária e Aduaneira à Segurança Social.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12, produz efeitos a partir de 2020-05-08
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 20-C/2020 - Diário da República n.º 89/2020, 1º Suplemento, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-c-2020-133321093), em vigor a partir de 2020-05-09
