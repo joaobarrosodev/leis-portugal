@@ -37,3 +37,5 @@ Enquadramento de situações de desproteção social
 6 - A atribuição da prestação obriga o trabalhador à declaração de início ou reinício de atividade independente junto da administração fiscal, a produção de efeitos do correspondente enquadramento no regime de segurança social dos trabalhadores independentes e da manutenção do exercício de atividade por um período mínimo de 24 meses após a cessação do pagamento da prestação.
 
 7 - A declaração de cessação de atividade antes de terminado o período identificado no número anterior determina a restituição dos valores das prestações pagas.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
