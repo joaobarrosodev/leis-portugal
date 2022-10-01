@@ -17,3 +17,9 @@
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
+
+[ANEXO I — Aprovação dos novos modelos a que se referem as alíneas a) a i) do n.º 1 e o n.º 2 da Portaria n.º 338/2015, de 8 de outubro](anexo-anexo-i/anexo.md)
+
+[ANEXO II — Aprovação dos novos modelos a que se referem as alíneas j) a o) do n.º 1 e o n.º 2 da Portaria n.º 338/2015, de 8 de outubro](anexo-ii/anexo.md)
