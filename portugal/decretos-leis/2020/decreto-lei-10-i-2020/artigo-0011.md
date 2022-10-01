@@ -22,6 +22,8 @@ c) As entidades promotoras tivessem comunicado por escrito ao agente cultural a 
 
 8 - O disposto no presente artigo aplica-se, igualmente, com as necessárias adaptações, a eventos que se repetem anualmente, relativamente aos quais não tenha sido possível, seja porque razão for, iniciar o procedimento de formação do respetivo contrato.8 - O disposto no presente artigo aplica-se, igualmente, com as necessárias adaptações, a eventos que se repetem anualmente, relativamente aos quais não tenha sido possível, seja porque razão for, iniciar o procedimento de formação do respetivo contrato.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26-A/2021 - Diário da República n.º 65/2021, 3º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2021-160923378), em vigor a partir de 2021-04-10, produz efeitos a partir de 2021-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/19-2020-134762426), em vigor a partir de 2020-05-30

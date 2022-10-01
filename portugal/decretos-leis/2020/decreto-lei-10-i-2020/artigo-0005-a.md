@@ -42,6 +42,8 @@ e) O local, físico ou eletrónico, o modo e o prazo de reembolso do vale não u
 
 > Nota: [Artigo 10.º, Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968) A proibição consagrada no n.º 1 do presente artigo é prorrogada até 31 de dezembro de 2020.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26-A/2021 - Diário da República n.º 65/2021, 3º Suplemento, Série I de 2021-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2021-160923378), em vigor a partir de 2021-04-10, produz efeitos a partir de 2021-04-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 19/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/19-2020-134762426), em vigor a partir de 2020-05-30

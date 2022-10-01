@@ -4,4 +4,6 @@
 
 2 - Nos casos de reagendamento, os pagamentos referidos no número anterior são havidos como sinal e princípio de pagamento da prestação a efetuar na data para a qual o espetáculo vier a ser reagendado.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 11.º do/a [Lei n.º 7/2020 - Diário da República n.º 71-A/2020, Série I de 2020-04-10](https://diariodarepublica.pt/dr/detalhe/lei/7-2020-131338917), em vigor a partir de 2020-04-11
