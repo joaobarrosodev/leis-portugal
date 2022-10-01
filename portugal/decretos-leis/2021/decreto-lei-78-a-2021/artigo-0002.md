@@ -36,9 +36,9 @@ h) Locais em que tal seja determinado em normas da Direção-Geral da Saúde.
 
 7 - A obrigatoriedade referida nos n.os 1, 2 e 4 é dispensada mediante a apresentação de:
 
-a) [...]
+a) [Anterior alínea a) do n.º 6.]
 
-b) [...]
+b) [Anterior alínea b) do n.º 6.]
 
 8 - (Anterior n.º 7.)
 
@@ -75,3 +75,7 @@ Artigo 37.º-A
 2 - O artigo 20.º vigora até ao dia 31 de dezembro de 2021.
 
 3 - [...]»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2021 - Diário da República n.º 199/2021, Série I de 2021-10-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2021-172745164), em vigor a partir de 2021-09-30

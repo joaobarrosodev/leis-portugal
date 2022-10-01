@@ -15,3 +15,5 @@ e) O Decreto-Lei n.º 14-A/2021, de 12 de fevereiro, na sua redação atual;
 f) O artigo 11.º do Decreto-Lei n.º 22-A/2021, de 17 de março;
 
 g) A alínea d) do artigo 5.º do Decreto-Lei n.º 35-A/2021, de 18 de maio.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

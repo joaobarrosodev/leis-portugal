@@ -25,3 +25,5 @@ Gratuitidade de manuais escolares
 9 - No início do ano letivo 2021/2022, são distribuídos gratuitamente manuais escolares novos a todos os alunos do 1.º ciclo do ensino básico da rede pública do Ministério da Educação.
 
 10 - O processo de faturação dos manuais escolares adotados pelos estabelecimentos de ensino público e pelos estabelecimentos de ensino particular e cooperativo com contrato de associação é centralizado no Instituto de Gestão Financeira da Educação, I. P., que emite os compromissos aos fornecedores e efetua o correspondente pagamento a estes.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
