@@ -15,3 +15,5 @@ d) Isenção temporária do pagamento de contribuições para a Segurança Socia
 3 - As medidas previstas nas alíneas a) e d) do n.º 1 têm a duração de um mês, sendo, excecionalmente, prorrogáveis mensalmente, até ao máximo de três meses.
 
 4 - As medidas previstas no presente decreto-lei são cumuláveis com outros apoios.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

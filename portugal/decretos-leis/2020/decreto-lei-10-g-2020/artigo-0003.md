@@ -21,3 +21,5 @@ b) Declaração de Imposto Sobre o Valor Acrescentado (IVA) referente ao mês do
 c) Para os efeitos da segunda parte da subalínea i) da alínea b) do n.º 1, documentos demonstrativos do cancelamento de encomendas ou de reservas, dos quais resulte que a utilização da empresa ou da unidade afetada será reduzida em mais de 40 % da sua capacidade de produção ou de ocupação no mês seguinte ao do pedido de apoio; e
 
 d) Elementos comprovativos adicionais a fixar por despacho do membro do Governo responsável pela área do trabalho e da segurança social.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

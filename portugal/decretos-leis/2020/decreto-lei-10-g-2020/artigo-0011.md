@@ -13,3 +13,5 @@
 6 - A isenção do pagamento de contribuições aplicável aos trabalhadores independentes não afasta a obrigação de entrega da declaração trimestral.
 
 7 - A isenção do pagamento de contribuições relativamente aos trabalhadores abrangidos é reconhecida oficiosamente, designadamente com base na informação transmitida pelo IEFP, I. P.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
