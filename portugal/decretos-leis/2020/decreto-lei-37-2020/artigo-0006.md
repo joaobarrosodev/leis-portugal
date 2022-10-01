@@ -21,3 +21,5 @@ c) Prossigam estudos no ano letivo 2020/2021 em ciclos superiores de estudo, est
 a) Os estudantes e jovens que reúnam as condições para ser bolseiros de iniciação à investigação ou de investigação nos termos do Regulamento de Bolsas da FCT, I. P., assim como os estudantes bolseiros da ação social escolar;
 
 b) As instituições do ensino superior e seus institutos, laboratórios do Estado e outras instituições públicas de investigação, sociedades científicas ou associações científicas sem fins lucrativos, instituições públicas ou privadas sem fins lucrativos, ou entidades empresarias em parceria com instituições de investigação.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

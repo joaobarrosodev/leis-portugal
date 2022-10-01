@@ -4,9 +4,13 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 ### Capítulo II — Medidas de apoio social no âmbito do Programa de Estabilização Económica e Social
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 2.º — Prestação complementar de abono de família para crianças e jovens](artigo-0002.md)
 
@@ -20,6 +24,8 @@
 
 ### Capítulo III — Medidas excecionais de capacitação social e simplificação de procedimentos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 7.º — Apoio a medidas de prevenção nas respostas sociais e unidades prestadoras de apoio social](artigo-0007.md)
 
 [Artigo 8.º — Linha de financiamento ao setor social](artigo-0008.md)
@@ -27,6 +33,8 @@
 [Artigo 9.º — Simplificação do licenciamento dos estabelecimentos de apoio social](artigo-0009.md)
 
 ### Capítulo IV — Disposições complementares e finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 10.º — Alteração ao Decreto-Lei n.º 20-C/2020, de 7 de maio](artigo-0010.md)
 

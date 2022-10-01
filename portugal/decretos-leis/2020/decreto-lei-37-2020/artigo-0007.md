@@ -16,4 +16,6 @@ b) A despesa a realizar, até 31 de dezembro de 2020, nos termos dos protocolos 
 
 6 - A despesa realizada nos termos do disposto nos n.os 2 e 3 é suportada por verbas inscritas no orçamento da segurança social com fonte de financiamento resultante do disposto no n.º 5 do artigo 3.º do Decreto-Lei n.º 56/2006, de 15 de março, na sua redação atual, e deve ser reembolsada caso venha a ser financiada por fundos europeus.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30
