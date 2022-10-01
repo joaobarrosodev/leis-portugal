@@ -8,4 +8,6 @@
 
 4 - Nos casos em que o regime de horário acrescido não seja assegurado pelo período completo de um mês, o suplemento referido no número anterior é proporcional ao número de horas que excedam as correspondentes ao tempo completo.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2021 - Diário da República n.º 67/2021, Série I de 2021-04-07](https://diariodarepublica.pt/dr/detalhe/lei/17-2021-160994173), em vigor a partir de 2021-04-08

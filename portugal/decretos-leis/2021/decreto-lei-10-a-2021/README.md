@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-02-02 | Decreto-Lei n.º 10-A/2021 |
 | 2021-04-08 | Lei n.º 17/2021 |
+| 2022-10-01 | Decreto-Lei n.º 66-A/2022 |

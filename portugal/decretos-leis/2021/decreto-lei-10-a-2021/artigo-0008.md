@@ -45,3 +45,5 @@ iii) Trabalho noturno aos sábados, domingos e feriados - (euro) 242,17.
 4 - Nas situações em que os turnos abranjam tipologias de horários distintas, é considerado, para efeitos de pagamento, o montante que corresponda ao maior número de horas realizadas.
 
 5 - O pagamento dos turnos realizados por profissionais vinculados ao SNS, nos termos previstos no n.º 2, é assegurado pela entidade a que o respetivo profissional se encontra vinculado, com direito de regresso sobre a entidade que dele beneficia.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
