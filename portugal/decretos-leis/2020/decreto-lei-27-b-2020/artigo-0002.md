@@ -17,3 +17,5 @@ O artigo 20.º do Decreto-Lei n.º 10-G/2020, de 26 de março, na sua redação 
 5 - As empresas que tenham recorrido ao apoio extraordinário à manutenção de contrato de trabalho em situação de crise empresarial previsto na alínea a) do n.º 1 do artigo 4.º e que tenham atingido o limite de renovações previsto no n.º 3 do artigo 4.º até 30 de junho de 2020 podem beneficiar da prorrogação desse apoio até 31 de julho de 2020.
 
 6 - Nas situações previstas nos n.os 3 a 5 é aplicável o disposto no artigo 11.º do presente diploma.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

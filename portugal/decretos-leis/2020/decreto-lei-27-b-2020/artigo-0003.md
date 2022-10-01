@@ -12,4 +12,6 @@
 
 6 - Para efeitos de verificação da diferença referida no n.º 2, o período de 30 dias seguidos é contado a partir do primeiro dia em que o trabalhador esteve abrangido por uma das medidas referidas no n.º 1.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58-A/2020 - Diário da República n.º 158/2020, 2º Suplemento, Série I de 2020-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-a-2020-140431112), em vigor a partir de 2020-08-15

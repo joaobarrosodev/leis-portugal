@@ -45,3 +45,5 @@ c) O empregador fica sujeito ao dever de manutenção do nível de emprego alcan
 11 - A dispensa parcial do pagamento de contribuições para a segurança social a cargo da entidade empregadora prevista no n.º 4, bem como a isenção do pagamento de contribuições para a segurança social a cargo da entidade empregadora prevista no n.º 8, é reconhecida oficiosamente, designadamente com base na troca de informação entre o IEFP, I. P., e o ISS, I. P.
 
 12 - O incentivo extraordinário à normalização da atividade empresarial previsto no presente decreto-lei é regulamentado por portaria do membro do Governo responsável pela área do trabalho.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
