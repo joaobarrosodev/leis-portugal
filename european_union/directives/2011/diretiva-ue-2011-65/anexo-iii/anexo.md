@@ -2,43 +2,62 @@
 
 | Isenção | Âmbito e período de aplicação |  |
 | --- | --- | --- |
-| 1 | Mercúrio em lâmpadas fluorescentes de casquilho simples (compactas) – quantidade máxima (por elemento luminoso): |  |
-| 1 a) | Para iluminação geral (< 30 W): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 3,5 mg por elemento luminoso de 1 de Janeiro de 2012 até 31 de Dezembro de 2012; podem utilizar-se 2,5 mg por elemento luminoso a partir de 1 de Janeiro de 2013 |
-| 1 b) | Para iluminação geral (≥ 30 W e < 50 W): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 3,5 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 1 c) | Para iluminação geral (≥ 50 W e < 150 W): 5 mg |  |
-| 1 d) | Para iluminação geral (≥ 150 W): 15 mg |  |
-| 1 e) | De forma circular ou quadrada e tubo de diâmetro não superior a 17 mm, para iluminação geral | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 7 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 1 f) | Para fins especiais: 5 mg |  |
-| [▼M16](http://publications.europa.eu/resource/celex/32014L0014) |  |  |
-| 1 g) | Para iluminação geral (< 30 W e vida útil igual ou superior a 20 000 h): 3,5 mg | Caduca em 31 de dezembro de 2017 |
+| [▼M69](http://publications.europa.eu/resource/celex/32022L0276) |  |  |
+| 1 | Mercúrio em lâmpadas fluorescentes de casquilho simples (compactas) — quantidade máxima (por elemento luminoso): |  |
+| 1 a) | Para iluminação geral (< 30 W): 2,5 mg | Caduca em 24 de fevereiro de 2023 |
+| 1 b) | Para iluminação geral (≥ 30 W e < 50 W): 3,5 mg | Caduca em 24 de fevereiro de 2023 |
+| 1 c) | Para iluminação geral (≥ 50 W e < 150 W): 5 mg | Caduca em 24 de fevereiro de 2023 |
+| 1 d) | Para iluminação geral (≥ 150 W): 15 mg | Caduca em 24 de fevereiro de 2023 |
+| 1 e) | De forma circular ou quadrada e tubo de diâmetro não superior a 17 mm, para iluminação geral: 5 mg | Caduca em 24 de fevereiro de 2023 |
+| [▼M74](http://publications.europa.eu/resource/celex/32022L0281) |  |  |
+| 1 f)-I | Para as lâmpadas concebidas para emitir principalmente luz no espetro ultravioleta: 5 mg | Caduca em 24 de fevereiro de 2027 |
+| 1 f)-II | Para fins especiais: 5 mg | Caduca em 24 de fevereiro de 2025 |
+| [▼M70](http://publications.europa.eu/resource/celex/32022L0277) |  |  |
+| 1 g) | Para iluminação geral (< 30 W e vida útil igual ou superior a 20 000 h): 3,5 mg | Caduca em 24 de agosto de 2023 |
+| [▼M77](http://publications.europa.eu/resource/celex/32022L0284) |  |  |
+| 2 a) | Mercúrio em lâmpadas fluorescentes lineares de casquilho duplo, para iluminação geral — quantidade máxima (por lâmpada): |  |
+| 2 a) 1) | Fósforo tribanda com vida útil normal e tubo de diâmetro inferior a 9 mm (p. ex. T2): 4 mg | Caduca em 24 de fevereiro de 2023 |
+| 2 a) 2) | Fósforo tribanda com vida útil normal e tubo de diâmetro não inferior a 9 mm e não superior a 17 mm (p. ex. T5): 3 mg | Caduca em 24 de agosto de 2023 |
+| 2 a) 3) | Fósforo tribanda com vida útil normal e tubo de diâmetro superior a 17 mm mas não superior a 28 mm (p. ex. T8): 3,5 mg | Caduca em 24 de agosto de 2023 |
+| 2 a) 4) | Fósforo tribanda com vida útil normal e tubo de diâmetro superior a 28 mm (p. ex. T12): 3,5 mg | Caduca em 24 de fevereiro de 2023 |
+| 2 a) 5) | Fósforo tribanda com vida útil longa (≥ 25 000 h): 5 mg. | Caduca em 24 de fevereiro de 2023 |
 | [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
-| 2 a) | Mercúrio em lâmpadas fluorescentes lineares de casquilho duplo, para iluminação geral – quantidade máxima (por lâmpada): |  |
-| 2 a) 1) | Fósforo tribanda com vida útil normal e tubo de diâmetro inferior a 9 mm (p. ex. T2): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 4 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 2 a) 2) | Fósforo tribanda com vida útil normal e tubo de diâmetro não inferior a 9 mm e não superior a 17 mm (p. ex. T5): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 3 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 2 a) 3) | Fósforo tribanda com vida útil normal e tubo de diâmetro superior a 17 mm mas não superior a 28 mm (p. ex. T8): 5 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 3,5 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 2 a) 4) | Fósforo tribanda com vida útil normal e tubo de diâmetro superior a 28 mm (p. ex. T12): 5 mg | Caduca em 31 de Dezembro de 2012; podem utilizar-se 3,5 mg por lâmpada a partir de 1 de Janeiro de 2013 |
-| 2 a) 5) | Fósforo tribanda com vida útil longa (≥ 25 000 h): 8 mg | Caduca em 31 de Dezembro de 2011; podem utilizar-se 5 mg por lâmpada a partir de 1 de Janeiro de 2012 |
 | 2 b) | Mercúrio em outras lâmpadas fluorescentes – quantidade máxima (por lâmpada): |  |
 | 2 b) 1) | Lâmpadas lineares de halosfosfato com tubo de diâmetro superior a 28 mm (p. ex. T10 e T12): 10 mg | Caduca em 13 de Abril de 2012 |
 | 2 b) 2) | Lâmpadas não-lineares de halosfosfato (todos os diâmetros): 15 mg | Caduca em 13 de Abril de 2016 |
-| 2 b) 3) | Lâmpadas não-lineares de fósforo tribanda com tubo de diâmetro superior a 17 mm (p. ex. T9) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 15 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 2 b) 4) | Lâmpadas para outros fins de iluminação geral e para fins especiais (p. ex. lâmpadas de indução) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 15 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 3 | Mercúrio em lâmpadas fluorescentes de cátodo frio e lâmpadas fluorescentes de eléctrodo externo (CCFL e EEFL) para fins especiais – quantidade máxima (por lâmpada): |  |
-| 3 a) | Curtas (≤ 500 mm) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 3,5 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 3 b) | Médias (> 500 mm e ≤ 1 500 mm) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 5 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 3 c) | Longas (> 1 500 mm) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 13 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 4 a) | Mercúrio em outras lâmpadas de descarga de baixa pressão – quantidade máxima (por lâmpada) | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 15 mg por lâmpada a partir de 1 de Janeiro de 2012 |
-| 4 b) | Mercúrio em lâmpadas de vapor de sódio de alta pressão, para iluminação geral – quantidade máxima (por elemento luminoso) em lâmpadas com índice de reprodução cromática elevado, Ra > 60 |  |
-| 4 b)-I | P ≤ 155 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 30 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 4 b)-II | 155 W < P ≤ 405 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 40 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 4 b)-III | P > 405 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 40 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 4 c) | Mercúrio em outras lâmpadas de vapor de sódio de alta pressão, para iluminação geral – quantidade máxima (por elemento luminoso): |  |
-| 4 c)-I | P ≤ 155 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 25 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 4 c)-II | 155 W < P ≤ 405 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 30 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
-| 4 c)-III | P > 405 W | Sem limite de utilização até 31 de Dezembro de 2011; podem utilizar-se 40 mg por elemento luminoso a partir de 1 de Janeiro de 2012 |
+| [▼M75](http://publications.europa.eu/resource/celex/32022L0282) |  |  |
+| 2 b) 3) | Lâmpadas não lineares de fósforo tribanda com tubo de diâmetro superior a 17 mm (p. ex., T9): 15 mg | Caduca em 24 de fevereiro de 2023; podem ser utilizados 10 mg por lâmpada de 25 de fevereiro de 2023 até 24 de fevereiro de 2025 |
+| [▼M78](http://publications.europa.eu/resource/celex/32022L0287) |  |  |
+| 2 b) 4)-I | Lâmpadas para outros fins de iluminação geral e para fins especiais (p. ex., lâmpadas de indução): 15 mg | Caduca em 24 de fevereiro de 2025 |
+| 2 b) 4)-II | Lâmpadas que emitem principalmente luz no espetro ultravioleta: 15 mg | Caduca em 24 de fevereiro de 2027 |
+| 2 b) 4)-III | Lâmpadas de emergência: 15 mg | Caduca em 24 de fevereiro de 2027 |
+| [▼M67](http://publications.europa.eu/resource/celex/32022L0274) |  |  |
+| 3 | Mercúrio em lâmpadas fluorescentes de cátodo frio e lâmpadas fluorescentes de elétrodo externo (CCFL e EEFL) para fins especiais utilizadas em EEE colocados no mercado antes de 24 de fevereiro de 2022 — quantidade máxima (por lâmpada): |  |
+| 3 a) | Curtas (≤ 500 mm): 3,5 mg | Caduca em 24 de fevereiro de 2025 |
+| 3 b) | Médias (> 500 mm e ≤ 1 500 mm) 5 mg | Caduca em 24 de fevereiro de 2025 |
+| 3 c) | Longas (> 1 500 mm): 13 mg | Caduca em 24 de fevereiro de 2025 |
+| [▼M73](http://publications.europa.eu/resource/celex/32022L0280) |  |  |
+| 4 a) | Mercúrio em outras lâmpadas de descarga de baixa pressão — quantidade máxima (por lâmpada): 15 mg | Caduca em 24 de fevereiro de 2023 |
+| 4 a)-I | Mercúrio em lâmpadas de descarga não fosfatadas de baixa pressão, em que a aplicação exige que a gama principal da saída espetral da lâmpada se situe no espetro ultravioleta: pode utilizar-se até 15 mg de mercúrio por lâmpada | Caduca em 24 de fevereiro de 2027 |
+| [▼M76](http://publications.europa.eu/resource/celex/32022L0283) |  |  |
+| 4 b) | Mercúrio em lâmpadas de vapor de sódio de alta pressão, para iluminação geral — quantidade máxima (por elemento luminoso) em lâmpadas com índice de reprodução cromática elevado, Ra > 80: P ≤ 105 W: podem ser utilizados 16 mg por elemento luminoso | Caduca em 24 de fevereiro de 2027 |
+| 4 b)-I | Mercúrio em lâmpadas de vapor de sódio de alta pressão, para iluminação geral — quantidade máxima (por elemento luminoso) em lâmpadas com índice de reprodução cromática elevado, Ra > 60: P ≤ 155 W: podem ser utilizados 30 mg por elemento luminoso | Caduca em 24 de fevereiro de 2023 |
+| 4 b)-II | Mercúrio em lâmpadas de vapor de sódio de alta pressão, para iluminação geral — quantidade máxima (por elemento luminoso) em lâmpadas com índice de reprodução cromática elevado, Ra > 60: 155 W < P ≤ 405 W: podem ser utilizados 40 mg por elemento luminoso | Caduca em 24 de fevereiro de 2023 |
+| 4 b)-III | Mercúrio em lâmpadas de vapor de sódio de alta pressão, para iluminação geral — quantidade máxima (por elemento luminoso) em lâmpadas com índice de reprodução cromática elevado, Ra > 60: P > 405 W: podem ser utilizados 40 mg por elemento luminoso | Caduca em 24 de fevereiro de 2023 |
+| [▼M68](http://publications.europa.eu/resource/celex/32022L0275) |  |  |
+| 4 c) | Mercúrio em outras lâmpadas de vapor de sódio de alta pressão, para iluminação geral — quantidade máxima (por elemento luminoso): |  |
+| 4 c)-I | P ≤ 155 W: 20 mg | Caduca em 24 de fevereiro de 2027 |
+| 4 c)-II | 155 W < P ≤ 405 W: 25 mg | Caduca em 24 de fevereiro de 2027 |
+| 4 c)-III | P > 405 W: 25 mg | Caduca em 24 de fevereiro de 2027 |
+| [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
 | 4 d) | Mercúrio em lâmpadas de vapor de mercúrio de alta pressão (HPMV) | Caduca em 13 de Abril de 2015 |
-| 4 e) | Mercúrio em lâmpadas de halogeneto de metal (MH) |  |
-| 4 f) | Mercúrio em outras lâmpadas de descarga para fins especiais não referidas especificamente no presente anexo |  |
+| [▼M71](http://publications.europa.eu/resource/celex/32022L0278) |  |  |
+| 4 e) | Mercúrio em lâmpadas de halogeneto de metal (MH) | Caduca em de 24 de fevereiro de 2027 |
+| [▼M72](http://publications.europa.eu/resource/celex/32022L0279) |  |  |
+| 4 f)-I | Mercúrio em outras lâmpadas de descarga para fins especiais não referidas especificamente no presente anexo | Caduca em 24 de fevereiro de 2025 |
+| 4 f)-II | Mercúrio em lâmpadas de vapor de mercúrio de alta pressão utilizadas em projetores em que é necessária uma potência de luz de saída ≥ 2000 lúmenes ANSI | Caduca em 24 de fevereiro de 2027 |
+| 4 f)-III | Mercúrio em lâmpadas de vapor de sódio de alta pressão utilizadas para iluminação de horticultura | Caduca em 24 de fevereiro de 2027 |
+| 4 f)-IV | Mercúrio em lâmpadas que emitem luz no espetro ultravioleta. | Caduca em 24 de fevereiro de 2027 |
 | [▼M26](http://publications.europa.eu/resource/celex/32014L0076) |  |  |
 | 4 g) | [**►C8**](http://publications.europa.eu/resource/celex/32014L0076R%2801%29) Mercúrio em tubos luminosos de descarga artesanais para anúncios, iluminação decorativa ou arquitetónica, iluminação especializada e iluminação artística, com os seguintes teores máximos: a) 20 mg por par de elétrodos + 0,3 mg por centímetro de comprimento do tubo, sem, contudo, exceder 80 mg, para aplicações em espaços exteriores e em espaços interiores expostos a temperaturas inferiores a 20.ºC; **◄** b) 15 mg por par de elétrodos + 0,24 mg por centímetro de comprimento do tubo, sem, contudo, exceder 80 mg, para todas as outras aplicações em espaços interiores. | Caduca em 31 de dezembro de 2018 |
 | [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
@@ -117,7 +136,7 @@
 | 26 | Óxido de chumbo no vidro das lâmpadas BLB (*Black Light Blue*) | Caduca em 1 de Junho de 2011 |
 | 27 | Ligas de chumbo como soldas para transdutores utilizados em altifalantes de alta potência (destinados a funcionar várias horas a potências sonoras iguais ou superiores a 125 db SPL) | Caducou em 1 de Julho de 2010 |
 | [▼M50](http://publications.europa.eu/resource/celex/32019L0174) |  |  |
-| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Diretiva 69/493/CEE do Conselho [()](http://publications.europa.eu/resource/cellar/15649369-ec34-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0005) | Caduca em: — 21 de julho de 2021, para as categorias 1 a 7 e 10; — 21 de julho de 2021, para as categorias 8 e 9, com exceção dos dispositivos médicos de diagnóstico *in vitro* e dos instrumentos industriais de monitorização e controlo; — 21 de julho de 2023, para os dispositivos médicos de diagnóstico *in vitro* da categoria 8; — 21 de julho de 2024, para os instrumentos industriais de monitorização e controlo da categoria 9 e para a categoria 11. |
+| 29 | Chumbo do vidro cristal conforme definido no anexo I (categorias 1, 2, 3 e 4) da Diretiva 69/493/CEE do Conselho [()](http://publications.europa.eu/resource/cellar/d291da6e-3369-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0004) | Caduca em: — 21 de julho de 2021, para as categorias 1 a 7 e 10; — 21 de julho de 2021, para as categorias 8 e 9, com exceção dos dispositivos médicos de diagnóstico *in vitro* e dos instrumentos industriais de monitorização e controlo; — 21 de julho de 2023, para os dispositivos médicos de diagnóstico *in vitro* da categoria 8; — 21 de julho de 2024, para os instrumentos industriais de monitorização e controlo da categoria 9 e para a categoria 11. |
 | [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
 | 30 | Ligas de cádmio como juntas de soldadura eléctrica/mecânica para condutores eléctricos situados directamente nas bobinas de som de transdutores utilizados em altifalantes de alta potência com níveis de pressão acústica iguais ou superiores a 100 dB (A) |  |
 | 31 | Chumbo nos materiais de soldadura das lâmpadas fluorescentes planas sem mercúrio (utilizadas, por exemplo, em ecrãs de cristais líquidos ou em iluminação decorativa ou industrial) |  |
@@ -138,14 +157,14 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32012L0051) |  |  |
 | 40 | Cádmio em fotorresistências para acopladores óticos analógicos aplicados em equipamento áudio profissional | Caduca em 31 de dezembro de 2013 |
 | [▼M60](http://publications.europa.eu/resource/celex/32020L0365) |  |  |
-| 41 | Chumbo em soldas e acabamentos de componentes elétricos e eletrónicos e em acabamentos de placas de circuitos impressos utilizadas em módulos de ignição e em outros sistemas elétricos e eletrónicos de controlo de motores, que, por razões técnicas, tenham de ser montados diretamente no cárter ou no cilindro de motores de combustão portáteis (classes SH:1, SH:2, SH:3 da Diretiva 97/68/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/15649369-ec34-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0004)) | Aplica-se a todas as categorias e caduca: — em 31 de março de 2022, no caso das categorias 1 a 7, 10 e 11, — em 21 de julho de 2021, no caso das categorias 8 e 9, exceto dispositivos médicos de diagnóstico *in vitro* e instrumentos industriais de monitorização e controlo, — em 21 de julho de 2023, no caso dos dispositivos médicos de diagnóstico *in vitro* da categoria 8, — em 21 de julho de 2024, no caso dos instrumentos industriais de monitorização e controlo da categoria 9. |
+| 41 | Chumbo em soldas e acabamentos de componentes elétricos e eletrónicos e em acabamentos de placas de circuitos impressos utilizadas em módulos de ignição e em outros sistemas elétricos e eletrónicos de controlo de motores, que, por razões técnicas, tenham de ser montados diretamente no cárter ou no cilindro de motores de combustão portáteis (classes SH:1, SH:2, SH:3 da Diretiva 97/68/CE do Parlamento Europeu e do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/d291da6e-3369-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0003)) | Aplica-se a todas as categorias e caduca: — em 31 de março de 2022, no caso das categorias 1 a 7, 10 e 11, — em 21 de julho de 2021, no caso das categorias 8 e 9, exceto dispositivos médicos de diagnóstico *in vitro* e instrumentos industriais de monitorização e controlo, — em 21 de julho de 2023, no caso dos dispositivos médicos de diagnóstico *in vitro* da categoria 8, — em 21 de julho de 2024, no caso dos instrumentos industriais de monitorização e controlo da categoria 9. |
 | [▼M54](http://publications.europa.eu/resource/celex/32019L0178) |  |  |
 | 42 | Chumbo em chumaceiras e buchas de motores de combustão interna a gasóleo ou a gás incorporados em equipamentos profissionais não-rodoviários: — com cilindrada total do motor ≥ 15 litros; — ou — com cilindrada total do motor < 15 litros, destinando-se o motor a aplicações nas quais o tempo decorrido entre o sinal de arranque e a carga máxima tenha de ser inferior a 10 segundos, ou cuja manutenção seja normalmente efetuada num ambiente exterior adverso e sujo, como em minas, obras ou atividades agrícolas. | É aplicável à categoria 11, estando excluídas as aplicações abrangidas pela entrada 6 c) do presente anexo. Caduca em 21 de julho de 2024. |
 | [▼M55](http://publications.europa.eu/resource/celex/32019L1845) |  |  |
 | 43 | Ftalato de bis(2-etil-hexilo) em componentes de borracha de sistemas de motor concebidos para utilização em equipamentos que não se destinam a ser utilizados exclusivamente pelos consumidores, desde que nenhum material plastificado entre em contacto com as mucosas humanas ou em contacto prolongado com a pele humana, e desde que o valor de concentração de ftalato de bis(2-etil-hexilo) não exceda: a) 30 % em massa da borracha, no caso de: i) revestimentos de juntas, ii) juntas de borracha maciça, iii) componentes de borracha incluídos em conjuntos de pelo menos três componentes que utilizem energia elétrica, mecânica ou hidráulica para efetuar trabalho e estejam ligados ao motor; b) 10 % em massa da borracha, no caso de componentes de borracha não referidos na alínea a). Para efeitos do presente ponto, entende-se por «contacto prolongado com a pele humana» um contacto contínuo de duração superior a 10 minutos ou um contacto intermitente ao longo de um período de 30 minutos, por dia. | Aplica-se à categoria 11 e caduca em 21 de julho de 2024 |
 | [▼M56](http://publications.europa.eu/resource/celex/32019L1846) |  |  |
-| 44 | Chumbo em soldas de sensores, atuadores e unidades de controlo de motores de combustão abrangidos pelo âmbito de aplicação do Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho [(^4^)](http://publications.europa.eu/resource/cellar/15649369-ec34-11ec-a534-01aa75ed71a1.0019.02/DOC_1#E0006), instalados em equipamentos utilizados em posições fixas durante o funcionamento, destinados a profissionais, mas também utilizados por utilizadores não profissionais | Aplica-se à categoria 11 e caduca em 21 de julho de 2024 |
+| 44 | Chumbo em soldas de sensores, atuadores e unidades de controlo de motores de combustão abrangidos pelo âmbito de aplicação do Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho [(^3^)](http://publications.europa.eu/resource/cellar/d291da6e-3369-11ed-975d-01aa75ed71a1.0019.02/DOC_1#E0005), instalados em equipamentos utilizados em posições fixas durante o funcionamento, destinados a profissionais, mas também utilizados por utilizadores não profissionais | Aplica-se à categoria 11 e caduca em 21 de julho de 2024 |
 | [▼M62](http://publications.europa.eu/resource/celex/32021L0647) |  |  |
 | 45 | Diazida de chumbo, estifnato de chumbo, dipicramato de chumbo, mínio-laranja (tetróxido de chumbo) e dióxido de chumbo, em iniciadores elétricos e eletrónicos de explosivos para utilização civil (profissional), e cromato de bário nas cargas retardadoras de iniciadores elétricos de explosivos para utilização civil (profissional) | Aplica-se à categoria 11 e caduca em 20 de abril de 2026. |
 | [▼B](http://publications.europa.eu/resource/celex/32011L0065) |  |  |
-| (^1^) JO L 326 de 29.12.1969, p. 36. [**►M22**](http://publications.europa.eu/resource/celex/32014L0072) (^2^) Diretiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1997, relativa à aproximação das legislações dos Estados-Membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias (JO L 59 de 27.2.1998, p. 1). **◄** [**►M50**](http://publications.europa.eu/resource/celex/32019L0174) (^3^) Diretiva 69/493/CEE do Conselho, de 15 de dezembro de 1969, relativa à aproximação das legislações dos Estados-Membros respeitantes ao vidro cristal (JO L 326 de 29.12.1969, p. 36). **◄** [**►M56**](http://publications.europa.eu/resource/celex/32019L1846) (^4^) Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo aos requisitos respeitantes aos limites de emissão de gases e partículas poluentes e à homologação de motores de combustão interna para máquinas móveis não rodoviárias, que altera os Regulamentos (UE) n.º 1024/2012 e (UE) n.º 167/2013 e que altera e revoga a Diretiva 97/68/CE (JO L 252 de 16.9.2016, p. 53). **◄** |  |  |
+| [**►M22**](http://publications.europa.eu/resource/celex/32014L0072) (^1^) Diretiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1997, relativa à aproximação das legislações dos Estados-Membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias (JO L 59 de 27.2.1998, p. 1). **◄** [**►M50**](http://publications.europa.eu/resource/celex/32019L0174) (^2^) Diretiva 69/493/CEE do Conselho, de 15 de dezembro de 1969, relativa à aproximação das legislações dos Estados-Membros respeitantes ao vidro cristal (JO L 326 de 29.12.1969, p. 36). **◄** [**►M56**](http://publications.europa.eu/resource/celex/32019L1846) (^3^) Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo aos requisitos respeitantes aos limites de emissão de gases e partículas poluentes e à homologação de motores de combustão interna para máquinas móveis não rodoviárias, que altera os Regulamentos (UE) n.º 1024/2012 e (UE) n.º 167/2013 e que altera e revoga a Diretiva 97/68/CE (JO L 252 de 16.9.2016, p. 53). **◄** |  |  |
