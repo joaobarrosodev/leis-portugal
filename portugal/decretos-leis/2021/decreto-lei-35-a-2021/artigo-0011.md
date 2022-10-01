@@ -5,3 +5,5 @@
 2 - A área útil da zona destinada ao uso balnear é calculada a partir da extensão da frente de praia e de uma faixa de profundidade da área utilizável, contada a partir do limite do espraiamento das vagas, no caso das praias costeiras, ou da oscilação do nível da água, no caso das águas de transição e interiores, e excetuando as áreas abrangidas por faixas de salvaguarda ao risco costeiro, quando aplicável.
 
 3 - O despacho previsto no n.º 1 deve ser publicado no prazo máximo de 10 dias a contar da data da publicação do presente decreto-lei.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

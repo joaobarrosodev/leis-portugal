@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -20,6 +22,8 @@
 
 ### Capítulo II — Gestão dos estacionamentos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 8.º — Interdições](artigo-0008.md)
 
 [Artigo 9.º — Delimitação do espaço de estacionamento](artigo-0009.md)
@@ -27,6 +31,8 @@
 [Artigo 10.º — Regras de higiene e segurança](artigo-0010.md)
 
 ### Capítulo III — Acessos às praias de banhos
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 11.º — Capacidade potencial de ocupação](artigo-0011.md)
 
@@ -37,6 +43,8 @@
 [Artigo 14.º — Zonas de passagem](artigo-0014.md)
 
 ### Capítulo IV — Circulação, acessos e estabelecimentos de praia e gestão de resíduos
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 15.º — Regras de circulação nas passadeiras, paredão e marginal](artigo-0015.md)
 
@@ -54,6 +62,8 @@
 
 ### Capítulo V — Regras de utilização de espaços e equipamentos
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 22.º — Utilização do areal ou da área definida para uso balnear](artigo-0022.md)
 
 [Artigo 23.º — Toldos, colmos e barracas de praia](artigo-0023.md)
@@ -70,6 +80,8 @@
 
 ### Capítulo VI — Assistência e fiscalização
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 29.º — Assistência a banhistas](artigo-0029.md)
 
 [Artigo 30.º — Acompanhamento e fiscalização](artigo-0030.md)
@@ -79,6 +91,8 @@
 [Artigo 32.º — Interdição de praias](artigo-0032.md)
 
 ### Capítulo VII — Disposição final
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
 

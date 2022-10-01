@@ -19,3 +19,5 @@ b) Um metro e meio entre os limites das barracas, contados a partir do limite ex
 7 - As entidades concessionárias devem disponibilizar, de forma clara e acessível, informação sobre comportamentos a adotar na utilização dos toldos, colmos e barracas.
 
 8 - A entidade concessionária deve proceder à limpeza dos toldos, colmos e barracas sempre que se regista mudança de utente.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

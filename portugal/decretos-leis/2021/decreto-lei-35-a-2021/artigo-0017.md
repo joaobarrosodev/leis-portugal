@@ -9,3 +9,5 @@
 4 - Nos casos em que seja aumentada a área nos termos do número anterior, fica a entidade concessionária isenta do pagamento de taxa de recursos hídricos na área da esplanada que resulte desse aumento.
 
 5 - Os estabelecimentos referidos no presente artigo regem-se, supletivamente, pelas regras aplicáveis aos bares, restaurantes e esplanadas fora dos espaços balneares.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
