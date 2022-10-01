@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Secretaria-Geral
 
-1 - A Secretaria-Geral, abreviadamente designada por SG, tem por missão assegurar o apoio técnico e administrativo aos gabinetes dos membros do Governo integrados no MS e aos demais órgãos, serviços e organismos deste ministério que não integram o SNS, nos domínios da gestão de recursos internos, do apoio técnico-jurídico e contencioso, da documentação e informação e da comunicação e relações públicas.
+1 - A Secretaria-Geral, abreviadamente designada por SG, tem por missão assegurar o apoio técnico e administrativo aos gabinetes dos membros do Governo integrados no MS e aos demais órgãos, serviços e organismos deste ministério que não integram o SNS, nos domínios da gestão de recursos internos, do apoio técnico-jurídico e contencioso, da documentação e informação e da comunicação e relações públicas e, ainda, a coordenação dos assuntos europeus e relações internacionais do MS.
 
 2 - A SG prossegue, designadamente, as seguintes atribuições:
 
@@ -8,7 +8,7 @@ a) Prestar o apoio administrativo, técnico, jurídico e de contencioso aos gabi
 
 b) Assegurar as actividades do MS no âmbito do atendimento e informação ao público, da comunicação e relações públicas, bem como proceder à recolha, tratamento e difusão de informação de carácter geral ou especializado, facilitando o seu acesso aos cidadãos e profissionais da saúde, designadamente privilegiando os meios electrónicos;
 
-c) Promover boas práticas de gestão de documentos nos serviços e organismos do MS, bem como organizar e manter um serviço de documentação;
+c) Promover boas práticas de gestão de documentos nos serviços e organismos do MS;
 
 d) Coordenar as acções referentes à organização e preservação do património e arquivo histórico e proceder à recolha, tratamento, conservação e comunicação dos arquivos, que deixem de ser de uso corrente nos respectivos organismos produtores;
 
@@ -18,8 +18,14 @@ f) Estudar, programar e coordenar a aplicação de medidas tendentes a promover 
 
 g) Assegurar as funções de unidade ministerial de compras em relação aos bens e serviços cuja contratação não seja da competência da entidade pública prestadora de serviços partilhados ao MS;
 
-h) Assegurar o normal funcionamento do ministério nas áreas que não sejam da competência específica de outros serviços.
+h) Coordenar a atividade do MS no domínio dos assuntos europeus e relações internacionais, assegurando a sua articulação com os serviços do Ministério dos Negócios Estrangeiros no âmbito das suas atribuições próprias, garantindo a coerência das intervenções operacionais dos serviços e organismos do MS;
+
+i) Assegurar o apoio, coordenação e acompanhamento do Subsistema de Avaliação do Desempenho dos Serviços da Administração Pública (SIADAP 1) no âmbito dos órgãos, serviços e organismos do MS que não integram o SNS;
+
+j) Assegurar o normal funcionamento do ministério nas áreas que não sejam da competência específica de outros serviços.
 
 3 - A SG é dirigida por um secretário-geral, cargo de direcção superior de 1.º grau.
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019) a alteração ao presente artigo, produz efeitos com a entrada em vigor da Lei do Orçamento do Estado para 2023
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 61/2022 - Diário da República n.º 185/2022, Série I de 2022-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019), em vigor a partir de 2022-10-01

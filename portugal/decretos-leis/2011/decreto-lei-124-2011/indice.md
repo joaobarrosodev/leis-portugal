@@ -38,6 +38,8 @@
 
 [Artigo 13.º-A — Direção-Geral de Proteção Social aos Trabalhadores em Funções Públicas](artigo-0013-a.md)
 
+[Artigo 13.º-B — Direção Executiva do Serviço Nacional de Saúde, I. P.](artigo-0013-b.md)
+
 #### Secção II — Organismos da administração indirecta do Estado
 
 [Artigo 14.º — Administração Central do Sistema de Saúde, I. P.](artigo-0014.md)
