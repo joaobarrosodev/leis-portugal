@@ -11,3 +11,5 @@ Adiamento excecional do início de planos de formação
 2 - Na situação referida no número anterior, após apresentação do comprovativo de deferimento do apoio extraordinário à retoma progressiva por parte da segurança social, o empregador tem direito ao pagamento adiantado de 85 % do valor da bolsa de formação aprovada em candidatura antes do início da formação.
 
 3 - O incumprimento do disposto no n.º 1 implica a imediata cessação do pagamento da bolsa por trabalhador abrangido e a restituição dos montantes já recebidos a título de adiantamento.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

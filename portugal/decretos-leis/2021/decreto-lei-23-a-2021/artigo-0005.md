@@ -33,3 +33,5 @@ c) Na sequência de despedimento com justa causa promovido pelo empregador.
 8 - O empregador que requeira o incentivo tem, ao final de três meses, o direito a desistir do mesmo e a requerer subsequentemente o apoio à retoma progressiva previsto no Decreto-Lei n.º 46-A/2020, de 30 de julho, na sua redação atual, sem necessidade de devolução dos montantes já recebidos, mas tendo apenas direito ao incentivo no valor máximo de uma RMMG, por trabalhador abrangido, e à dispensa parcial de 50 % do pagamento de contribuições para a segurança social a cargo da entidade empregadora, durante os primeiros dois meses do incentivo.
 
 9 - O incentivo financeiro previsto no presente artigo é regulamentado por portaria do membro do Governo responsável pela área do trabalho, designadamente no que respeita aos procedimentos, condições e termos de acesso.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

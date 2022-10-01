@@ -105,3 +105,5 @@ c) Manter, durante o período de concessão do apoio, bem como nos 90 dias segui
 10 - Só pode beneficiar do apoio previsto no presente artigo o empregador que, no primeiro trimestre de 2021, não tenha beneficiado do apoio extraordinário à manutenção de contrato de trabalho, nos termos do artigo 2.º do Decreto-Lei n.º 6-E/2021, de 15 de janeiro, na sua redação atual, ou do apoio extraordinário à retoma progressiva de atividade previsto no artigo 4.º do presente decreto-lei.
 
 11 - (Anterior n.º 9.)»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
