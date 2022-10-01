@@ -27,3 +27,5 @@ b) Da existência de lugares disponíveis no mapa de pessoal da entidade.
 8 - A tramitação dos procedimentos concursais referidos no n.º 2 é regulamentada por portaria do membro do Governo responsável pela área da saúde.
 
 9 - Sem prejuízo do disposto no n.º 2, os contratos de trabalho em funções públicas a termo resolutivo certo em execução à data de entrada em vigor do presente decreto-lei, consideram-se automaticamente renovados até ao termo dos referidos procedimentos concursais, sem sujeição a limite máximo de renovações.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
