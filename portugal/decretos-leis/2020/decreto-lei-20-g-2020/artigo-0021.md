@@ -15,3 +15,5 @@ Procedimentos de análise, seleção e decisão das candidaturas das pequenas e 
 6 - A decisão de aprovação caduca caso não seja assinado o termo de aceitação no prazo máximo de 30 dias úteis, a contar da data da notificação da decisão, salvo motivo justificado, não imputável ao candidato e devidamente aceite pelo respetivo organismo.
 
 7 - As Autoridades de Gestão podem suspender ou cancelar a receção de candidaturas em função do esgotamento da dotação prevista no aviso para apresentação de candidaturas, através de comunicação prévia a publicar no portal Portugal 2020 com uma antecedência mínima de 24 horas em relação à data estabelecida para a suspensão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

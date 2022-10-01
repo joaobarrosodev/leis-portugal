@@ -17,3 +17,5 @@ f) Não ser uma empresa em dificuldade, de acordo com a definição prevista no 
 g) Declarar que não se trata de uma empresa sujeita a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão que declara um auxílio ilegal e incompatível com o mercado interno, conforme previsto na alínea a) do n.º 4 do artigo 1.º do Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014.
 
 2 - A verificação do disposto no número anterior é feita no momento da apresentação da candidatura, sempre que possível através de procedimentos automáticos do Balcão do Portugal 2020.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

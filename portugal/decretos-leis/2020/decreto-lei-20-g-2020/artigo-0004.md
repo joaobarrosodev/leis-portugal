@@ -12,4 +12,6 @@ d) «Microempresa», empresa que emprega menos de 10 pessoas e cujo volume de ne
 
 e) «Pequenas e médias empresas» ou «PME», empresa que emprega menos de 250 pessoas e cujo volume de negócios anual não excede 50 milhões de euros ou cujo balanço total anual não excede 43 milhões de euros e que detenha a correspondente Certificação Eletrónica, prevista no Decreto-Lei n.º 372/2007, de 6 de novembro, na sua redação atual.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 103/2020 - Diário da República n.º 242/2020, Série I de 2020-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2020-151064868), em vigor a partir de 2020-12-16

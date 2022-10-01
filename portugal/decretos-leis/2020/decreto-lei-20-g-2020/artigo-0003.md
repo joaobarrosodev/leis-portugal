@@ -15,3 +15,5 @@ i) Financeiras e de seguros - divisões 64 a 66;
 ii) Defesa - subclasses 25402 e 30400;
 
 iii) Lotarias e outros jogos de aposta - divisão 92.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

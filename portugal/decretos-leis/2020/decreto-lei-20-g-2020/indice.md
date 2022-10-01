@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito territorial](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Definições](artigo-0004.md)
 
 ### Capítulo II — Apoios às microempresas
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 5.º — Microempresas beneficiárias](artigo-0005.md)
 
@@ -33,6 +37,8 @@
 [Artigo 13.º — Enquadramento europeu de auxílios de Estado a microempresas beneficiárias](artigo-0013.md)
 
 ### Capítulo III — Apoios às pequenas e médias empresas
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 14.º — Pequenas e médias empresas beneficiárias](artigo-0014.md)
 
@@ -58,6 +64,8 @@
 
 ### Capítulo IV — Disposições comuns
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 25.º — Acompanhamento e controlo](artigo-0025.md)
 
 [Artigo 26.º — Cobertura orçamental](artigo-0026.md)
@@ -65,6 +73,8 @@
 [Artigo 27.º — Cumulação de auxílios](artigo-0027.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 28.º — Direito subsidiário](artigo-0028.md)
 

@@ -9,3 +9,5 @@
 a) É processado um adiantamento automático inicial após a validação do termo de aceitação, no montante equivalente a 50 % do incentivo aprovado;
 
 b) O pedido de pagamento final deve ser apresentado pelo beneficiário no prazo máximo de 30 dias úteis após a data de conclusão do projeto.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

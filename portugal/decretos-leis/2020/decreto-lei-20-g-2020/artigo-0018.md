@@ -21,3 +21,5 @@ h) Aquisição de serviços de consultoria especializada para a adaptação do m
 i) Custos iniciais associados à domiciliação de aplicações, adesão inicial a plataformas eletrónicas, subscrição inicial de aplicações em regimes de «software as a service», criação e publicação inicial de novos conteúdos eletrónicos, bem como a inclusão ou catalogação em diretórios ou motores de busca;
 
 j) Despesas com a intervenção de contabilistas certificados ou revisores oficiais de contas, na validação da despesa dos pedidos de pagamento.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
