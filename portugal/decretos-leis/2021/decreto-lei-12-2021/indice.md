@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Comunicação de documentos eletrónicos](artigo-0005.md)
 
+[Artigo 5.º-A — Força probatória das cópias digitalizadas e das fotocópias](artigo-0005-a.md)
+
 ### Capítulo III — Funções das entidades e organismos nacionais
 
 [Artigo 6.º — Entidade supervisora](artigo-0006.md)
