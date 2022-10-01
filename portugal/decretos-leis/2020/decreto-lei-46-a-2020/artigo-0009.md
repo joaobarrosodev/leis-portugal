@@ -20,6 +20,8 @@ b) Igual ou superior a 75 %, tem direito à dispensa parcial de 50 % do pagament
 
 8 - A Classificação Portuguesa das Atividades Económicas das empresas abrangidas pelo n.º 4 é definida por portaria dos membros do Governo responsáveis pelas áreas da economia, das finanças, da cultura e da segurança social.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 6-C/2021 - Diário da República n.º 10/2021, 1º Suplemento, Série I de 2021-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310), em vigor a partir de 2021-01-20, produz efeitos a partir de 2021-01-01

@@ -26,6 +26,8 @@ b) Programa Operacional Competitividade e Internacionalização (POCI).
 
 11 - Para efeitos do número anterior, consideram-se como principais mercados emissores de turistas os definidos, mediante despacho, pelos membros do Governo responsáveis pelas áreas da economia, das finanças e do trabalho, solidariedade e segurança social.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71-A/2021 - Diário da República n.º 157/2021, 1º Suplemento, Série I de 2021-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-a-2021-169529634), em vigor a partir de 2021-08-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23-A/2021 - Diário da República n.º 58/2021, 1º Suplemento, Série I de 2021-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401), em vigor a partir de 2021-03-25
