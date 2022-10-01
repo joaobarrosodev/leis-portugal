@@ -4,13 +4,19 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 ### Capítulo II — Obrigações fiscais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 2.º — Entrega do Imposto sobre o Valor Acrescentado e das retenções na fonte de Imposto sobre Rendimento das Pessoas Singulares e Imposto sobre o Rendimento das Pessoas Coletivas](artigo-0002.md)
 
 ### Capítulo III — Contribuições sociais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 3.º — Entidades abrangidas pelo diferimento do pagamento de contribuições](artigo-0003.md)
 

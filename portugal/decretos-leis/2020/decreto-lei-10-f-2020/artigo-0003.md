@@ -22,4 +22,6 @@ iii) A atividade dessas entidades empregadoras tenha sido suspensa, por determin
 
 5 - Para efeitos do disposto nas alíneas b) e c) do n.º 1, quando a comunicação dos elementos das faturas através do E-Fatura não reflita a totalidade das operações praticadas sujeitas a IVA, ainda que isentas, relativas a transmissão de bens e prestações de serviços, relativas aos períodos em análise, a aferição da quebra de faturação deve ser efetuada com referência ao volume de negócios, com a respetiva certificação de contabilista certificado.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Retificado pelo/a [Declaração de Retificação n.º 13/2020 - Diário da República n.º 62-A/2020, Série I de 2020-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2020-130835103), em vigor a partir de 2020-03-27
