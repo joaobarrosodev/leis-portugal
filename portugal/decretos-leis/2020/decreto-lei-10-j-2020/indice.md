@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposição geral
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Capítulo II](capitulo-ii.md)
 
 #### Secção I — Medidas de apoio e condições de acesso
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 2.º — Entidades beneficiárias](artigo-0002.md)
 
@@ -32,6 +36,8 @@
 
 #### Secção II — Fiscalização e regime sancionatório
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 7.º — Acesso indevido a medidas de proteção](artigo-0007.md)
 
 [Artigo 8.º — Supervisão e sanções](artigo-0008.md)
@@ -42,15 +48,21 @@
 
 ### Capítulo III — Regime especial de garantias pessoais do Estado
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 11.º — Garantias pessoais](artigo-0011.md)
 
 [Artigo 12.º — Procedimento de concessão de garantias do Estado em caso de emergência económica nacional](artigo-0012.md)
 
 ### Capítulo IV — Concessão de garantia mútua
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 13.º — Regime especial de concessão de garantia mútua](artigo-0013.md)
 
 ### Capítulo V — Disposições interpretativas e vigência
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17
 

@@ -16,4 +16,6 @@ b) Operações contratadas pelas entidades beneficiárias cuja atividade princip
 
 4 - As entidades que pretendam beneficiar da prorrogação prevista no presente artigo devem comunicar às instituições esse facto no prazo mínimo de 20 dias anteriores à data de cessação da medida de apoio de que beneficiam.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 50/2021 - Diário da República n.º 147/2021, Série I de 2021-07-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2021-168697985), em vigor a partir de 2021-07-31

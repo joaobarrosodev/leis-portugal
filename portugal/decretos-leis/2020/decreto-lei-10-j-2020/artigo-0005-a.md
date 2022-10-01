@@ -14,6 +14,8 @@ b) Operações contratadas pelas entidades beneficiárias cuja atividade princip
 
 5 - As entidades beneficiárias que não pretendam beneficiar da prorrogação prevista no n.º 1 devem comunicar às instituições esse facto no prazo previsto no n.º 7 do artigo 4.º
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 78-A/2020 - Diário da República n.º 190/2020, 1º Suplemento, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2020-144010968), em vigor a partir de 2020-09-30, produz efeitos a partir de 2020-09-30
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17

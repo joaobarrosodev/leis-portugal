@@ -44,6 +44,8 @@ b) As demais empresas independentemente da sua dimensão, que, à data de public
 
 5 - As empresas, pessoas singulares e outras entidades previstas nos números anteriores são adiante designadas de «entidades beneficiárias».
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17

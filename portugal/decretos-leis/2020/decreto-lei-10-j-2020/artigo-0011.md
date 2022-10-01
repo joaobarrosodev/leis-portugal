@@ -8,6 +8,8 @@
 
 4 - À prestação de garantias ao abrigo dos números anteriores é aplicável, subsidiariamente, o disposto na Lei n.º 112/97, de 16 de setembro, na sua redação atual, com as necessárias adaptações, salvo as disposições que, atentas as circunstâncias excecionais e temporárias, se revelem incompatíveis, designadamente o disposto nos artigos 9.º, 13.º, 14.º, 16.º e 19.º, devendo ser observado o procedimento previsto no artigo seguinte, bem como, quando respeite a seguros, o Decreto-Lei n.º 183/88, de 24 de maio, na sua redação atual, com as necessárias adaptações e salvo as disposições que, atentas as circunstâncias excecionais e temporárias, se revelem incompatíveis.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2021 - Diário da República n.º 145/2021, Série I de 2021-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2021-168475292), em vigor a partir de 2021-07-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17

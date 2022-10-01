@@ -20,6 +20,8 @@
 
 10 - As operações a realizar pelo Fundo de Contragarantia Mútuo que requeiram garantia pessoal do Estado para cobertura das suas responsabilidades estão sujeitas a despacho prévio de autorização da garantia pessoal do Estado por parte do membro do Governo responsável pela área das finanças, nos termos do presente decreto-lei.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2021 - Diário da República n.º 145/2021, Série I de 2021-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2021-168475292), em vigor a partir de 2021-07-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 22-C/2021 - Diário da República n.º 56/2021, 1º Suplemento, Série I de 2021-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-c-2021-159869157), em vigor a partir de 2021-03-23
