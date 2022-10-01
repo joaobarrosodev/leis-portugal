@@ -22,4 +22,6 @@ d) Indicação das novas matérias-primas a utilizar no processo produtivo, dos 
 
 5 - As autorizações relativas às alterações aos estabelecimentos industriais efetuadas ao abrigo do presente artigo caducam 30 dias após a revogação do presente decreto-lei.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 36/2020 - Diário da República n.º 136/2020, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2020-137939968), em vigor a partir de 2020-07-16, produz efeitos a partir de 2020-03-13
