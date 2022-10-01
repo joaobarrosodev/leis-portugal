@@ -4,15 +4,21 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Comunicações eletrónicas](artigo-0002.md)
 
 ### Capítulo II — Julgados de paz
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 3.º — Processos nos julgados de paz](artigo-0003.md)
 
 ### Capítulo III — Registos
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 4.º — Pedido de registo por meios eletrónicos](artigo-0004.md)
 
@@ -38,11 +44,15 @@
 
 ### Capítulo IV — Instituto Nacional da Propriedade Industrial, I. P.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 [Artigo 14.º — Serviços online](artigo-0014.md)
 
 [Artigo 15.º — Notificações do Instituto Nacional da Propriedade Industrial, I. P.](artigo-0015.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
