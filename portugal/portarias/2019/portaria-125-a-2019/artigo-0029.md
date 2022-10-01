@@ -17,3 +17,5 @@ e) Não compareçam à outorga do contrato ou à aceitação, no prazo legal, po
 f) Não preencham os requisitos de admissão à data da constituição do vínculo de emprego público.
 
 3 - Os candidatos que se encontrem nas situações referidas no número anterior são retirados da lista unitária de ordenação final.
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01

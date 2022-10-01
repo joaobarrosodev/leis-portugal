@@ -4,11 +4,15 @@
 
 ### Capítulo I — Objeto e definições
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais e comuns
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 3.º — Modalidades do procedimento concursal](artigo-0003.md)
 
@@ -28,11 +32,17 @@
 
 ### Capítulo III — Procedimento concursal comum
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 #### Secção I — Publicitação do procedimento
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 11.º — Publicitação do procedimento](artigo-0011.md)
 
 #### Secção II — Júri
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 12.º — Júri](artigo-0012.md)
 
@@ -46,6 +56,8 @@
 
 #### Secção III — Candidatura
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 [Artigo 17.º — Requisitos de admissão](artigo-0017.md)
 
 [Artigo 18.º — Prazo de candidatura](artigo-0018.md)
@@ -58,6 +70,8 @@
 
 #### Secção IV — Exclusão e notificação de candidatos
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 [Artigo 22.º — Exclusão e notificação](artigo-0022.md)
 
 [Artigo 23.º — Audiência prévia](artigo-0023.md)
@@ -65,6 +79,8 @@
 [Artigo 24.º — Início da utilização dos métodos de seleção](artigo-0024.md)
 
 #### Secção V — Resultados, ordenação final e recrutamento dos candidatos
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 25.º — Publicitação dos resultados dos métodos de seleção](artigo-0025.md)
 
@@ -80,13 +96,19 @@
 
 #### Secção VI — Garantias
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 [Artigo 31.º — Impugnação administrativa](artigo-0031.md)
 
 ### Capítulo IV — Procedimento concursal para constituição de reservas de recrutamento em órgão ou serviço
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 [Artigo 32.º — Reservas de recrutamento em órgão ou serviço](artigo-0032.md)
 
 ### Capítulo V — Procedimento de recrutamento centralizado
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 33.º — Entidade Centralizada de Recrutamento](artigo-0033.md)
 
@@ -115,6 +137,8 @@
 [Artigo 45.º — Comunicação de início de funções](artigo-0045.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
 
 [Artigo 46.º — Aplicação de métodos de seleção pela ECR](artigo-0046.md)
 

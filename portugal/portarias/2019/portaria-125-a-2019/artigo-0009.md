@@ -23,3 +23,5 @@ b) Na última fase do método, para os candidatos que o tenham completado, ou qu
 9 - Cada um dos métodos de seleção, bem como cada uma das fases que comportem, é eliminatório pela ordem enunciada na lei, quanto aos obrigatórios, e pela ordem constante na publicitação, quanto aos facultativos.
 
 10 - É excluído do procedimento o candidato que tenha obtido uma valoração inferior a 9,5 valores num dos métodos ou fases, não lhe sendo aplicado o método ou fase seguintes.
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01

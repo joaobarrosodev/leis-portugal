@@ -29,3 +29,5 @@ k) Garantir aos candidatos o acesso às atas e aos documentos e a emissão de ce
 l) Submeter a homologação do dirigente máximo do órgão ou serviço a lista unitária de ordenação final dos candidatos aprovados e demais deliberações do júri ou da entidade responsável pela realização do procedimento.
 
 3 - Os elementos referidos na alínea c) do número anterior são definidos em momento anterior à publicitação do procedimento.
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01

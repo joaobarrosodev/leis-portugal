@@ -14,4 +14,6 @@
 
 7 - Caso tenha sido admitida a apresentação de candidaturas sem recurso a suporte eletrónico, nos termos do n.º 3 do artigo 19.º, a convocatória referida no n.º 3 do presente artigo é feita presencialmente ou por intermédio de carta registada, aos concorrentes que não tenham utilizado o suporte eletrónico.
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12

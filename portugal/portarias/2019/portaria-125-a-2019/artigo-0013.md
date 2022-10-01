@@ -23,3 +23,5 @@
 11 - A composição do júri pode ser alterada por motivos de força maior, devidamente fundamentados, nomeadamente em caso de falta de quórum, sendo assumidas e dada continuidade a todas as operações já efetuadas no procedimento.
 
 12 - No caso previsto no número anterior, a identificação do novo júri é publicitada no sítio da Internet da entidade e notificada a todos os candidatos.
+
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01

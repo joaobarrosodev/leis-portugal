@@ -18,4 +18,6 @@ d) Da data da publicação do aviso na 2.ª série do Diário da República.
 
 5 - As alegações a apresentar pelos candidatos e a deliberação a proferir sobre as mesmas podem ter por suporte um formulário tipo.
 
+> Revogado pelo/a Artigo 44.º do/a [Portaria n.º 233/2022 - Diário da República n.º 175/2022, Série I de 2022-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990), em vigor a partir de 2022-10-01
+
 > Revogado pelo/a Artigo 3.º do/a [Portaria n.º 12-A/2021 - Diário da República n.º 6/2021, 1º Suplemento, Série I de 2021-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418), em vigor a partir de 2021-01-12
