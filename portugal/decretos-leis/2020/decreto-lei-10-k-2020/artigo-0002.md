@@ -26,4 +26,6 @@ c) As motivadas pela prestação de socorro ou transporte, no âmbito da pandemi
 
 10 - Os estabelecimentos a que se refere o n.º 1 do artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, asseguram o acolhimento dos beneficiários indicados na mesma disposição durante o período de interrupção letiva.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 8-B/2021 - Diário da República n.º 15/2021, 1º Suplemento, Série I de 2021-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-b-2021-154946852), em vigor a partir de 2021-01-27, produz efeitos a partir de 2021-01-22
