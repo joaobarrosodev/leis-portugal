@@ -22,4 +22,6 @@ c) Se não for utilizado até 31 de dezembro de 2021, o viajante tem direito ao 
 
 6 - Até ao dia 30 de setembro de 2020, os viajantes que se encontrem em situação de desemprego podem pedir o reembolso da totalidade do valor despendido, a efetuar no prazo de 14 dias.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 62-A/2020 - Diário da República n.º 172/2020, 1º Suplemento, Série I de 2020-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-a-2020-141967954), em vigor a partir de 2020-09-04

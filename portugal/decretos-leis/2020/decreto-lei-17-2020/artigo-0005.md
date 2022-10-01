@@ -7,3 +7,5 @@
 3 - Caso o empreendimento turístico ou o estabelecimento de alojamento local não tenha disponibilidade para múltiplas datas solicitadas pela agência de viagens e turismo ou pelo operador de animação turística até ao dia 31 de dezembro de 2021, a agência de viagens e turismo ou o operador de animação turística podem requerer a devolução do crédito a efetuar no prazo de 14 dias.
 
 4 - Se a agência de viagens e turismo ou o operador de animação turística não conseguirem efetuar nova reserva de serviço de alojamento em empreendimento turístico ou em estabelecimento de alojamento local situados em Portugal, até ao dia 31 de dezembro de 2021, o valor do depósito deve ser devolvido no prazo de 14 dias após esta data.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

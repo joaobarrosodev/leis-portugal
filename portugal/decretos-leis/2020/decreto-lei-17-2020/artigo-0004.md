@@ -25,3 +25,5 @@ c) Caso não seja utilizado até 31 de dezembro de 2021, o hóspede tem direito 
 7 - O disposto no n.º 1 aplica-se às reservas de serviços de alojamento em empreendimentos turísticos e em estabelecimentos de alojamento local situados em Portugal, com ou sem serviços complementares, efetuadas através de agências de viagens e turismo que não estejam abrangidas nos termos do artigo anterior.
 
 8 - Até ao dia 30 de setembro de 2020, os hóspedes que se encontrem em situação de desemprego podem pedir o reembolso da totalidade do valor despendido, a efetuar no prazo de 14 dias.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
