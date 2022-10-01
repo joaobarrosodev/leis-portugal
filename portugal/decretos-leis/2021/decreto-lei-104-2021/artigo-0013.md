@@ -5,3 +5,5 @@
 2 - A celebração de contratos de trabalho nos termos previstos nos números anteriores é comunicada à Administração Central do Sistema de Saúde, I. P., e à Direção-Geral do Orçamento, no prazo máximo de 10 dias úteis a contar da data da produção de efeitos do respetivo contrato.
 
 3 - Os atos praticados em violação do disposto no presente artigo são nulos e fazem incorrer os seus autores em responsabilidade financeira.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

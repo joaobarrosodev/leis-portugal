@@ -41,3 +41,5 @@ Artigo 5.º
 1 - As compensações relativas à venda do passe 4_18@escola.tp, do passe sub23@superior.tp e do passe Social+ referentes aos 2.º, 3.º e 4.º trimestres de 2020, ano de 2021 e até ao final do 1.º semestre de 2022 são pagas aos operadores de transporte com base no histórico de compensações dos meses homólogos de 2019.
 
 2 - ...»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

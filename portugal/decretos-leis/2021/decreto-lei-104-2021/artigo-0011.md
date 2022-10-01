@@ -45,3 +45,5 @@ d) Num jornal diário de âmbito nacional e numa publicação periódica local o
 2 - Da decisão condenatória publicitada não devem constar dados pessoais relativos à morada e aos números de identificação civil e fiscal do infrator, nem, no caso de pessoas singulares, quaisquer outros elementos pessoais que sejam irrelevantes para a finalidade visada com a publicidade da decisão.
 
 3 - Quando a publicidade tenha lugar através de sítios na Internet, nos termos das alíneas a) e b) do n.º 1, a mesma é, sempre que possível, feita de forma desindexada dos motores de busca.»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

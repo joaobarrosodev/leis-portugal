@@ -6,4 +6,6 @@
 
 3 - Sem prejuízo dos números anteriores, pode realizar-se em regime presencial a formação prática em contexto de trabalho que não possa ter lugar no regime de formação a distância, por requerer a utilização de espaços, instrumentos ou equipamentos específicos, incluindo no âmbito de planos de formação aprovados ao abrigo do Decreto-Lei n.º 46-A/2020, de 30 de julho, na sua redação atual, desde que sejam cumpridas as regras relativas a organização desfasada das horas de entrada e saída dos locais de trabalho e a adoção de medidas técnicas e organizacionais que garantam o distanciamento físico e a proteção dos formandos e dos trabalhadores em vigor.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
