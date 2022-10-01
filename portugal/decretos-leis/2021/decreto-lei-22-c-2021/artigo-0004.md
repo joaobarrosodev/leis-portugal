@@ -15,3 +15,5 @@ O artigo 29.º do Decreto-Lei n.º 71/2007, de 27 de março, na sua redação at
 4 - Caso não exerça funções executivas, o presidente do órgão de administração das empresas referidas no número anterior tem direito a uma remuneração fixa global até ao limite de três quartos da remuneração fixa estabelecida para os administradores executivos.
 
 5 - (Anterior n.º 3.)»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

@@ -17,3 +17,5 @@
 8 - Ao incumprimento por parte das instituições bancárias do estabelecido no número anterior aplicam-se as disposições previstas no n.º 2 do artigo 8.º do Decreto-Lei n.º 10-J/2020, de 26 de março, na sua redação atual.
 
 9 - Compete aos membros do Governo responsáveis pelas áreas da economia e das finanças, mediante despacho, a identificação dos Protocolos abrangidos pelo presente regime.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
