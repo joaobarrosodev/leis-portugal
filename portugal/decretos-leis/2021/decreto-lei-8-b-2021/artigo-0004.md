@@ -8,4 +8,6 @@
 
 4 - Sem prejuízo do apoio previsto no n.º 4 do artigo 9.º do Decreto-Lei n.º 10-A/2020, de 13 de março, os agrupamentos de escolas e escolas não agrupadas da rede pública de ensino tomam as medidas necessárias para a prestação de apoios alimentares a todos os alunos beneficiários do escalão C da ação social escolar e aos alunos que, não sendo beneficiários dos apoios alimentares no âmbito da ação social escolar, necessitem desse apoio.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2021 - Diário da República n.º 67/2021, Série I de 2021-04-07](https://diariodarepublica.pt/dr/detalhe/lei/16-2021-160994172), em vigor a partir de 2021-04-08

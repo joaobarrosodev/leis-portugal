@@ -50,4 +50,8 @@ Artigo 24.º
 
 9 - (Anterior n.º 7.)'
 
+> Nota: [Acórdão do Tribunal Constitucional n.º 545/2021 - Diário da República n.º 181/2021, Série I de 2021-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/545-2021-171441502) declara a inconstitucionalidade, com força obrigatória geral, da norma contida no artigo 3.º da Lei n.º 16/2021, de 7 de abril, na parte em que adita o artigo 4.º-C ao Decreto-Lei n.º 8-B/2021, de 22 de janeiro e, através deste, altera os n.os 2 e 3 do artigo 24.º do Decreto-Lei n.º 10-A/2020, de 13 de março; ressalva os efeitos produzidos pela norma declarada inconstitucional, até à publicação do Acórdão.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 16/2021 - Diário da República n.º 67/2021, Série I de 2021-04-07](https://diariodarepublica.pt/dr/detalhe/lei/16-2021-160994172), em vigor a partir de 2021-04-08

@@ -40,6 +40,8 @@ b) Em períodos inferiores a quatro dias, um dos progenitores beneficie do apoio
 
 > Nota: [Acórdão do Tribunal Constitucional n.º 545/2021 - Diário da República n.º 181/2021, Série I de 2021-09-16](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/545-2021-171441502) declara a inconstitucionalidade, com força obrigatória geral, da norma contida no artigo 2.º da Lei n.º 16/2021, de 7 de abril, na parte em que altera o n.º 2 do artigo 3.º do Decreto-Lei n.º 8-B/2021, de 22 de janeiro; ressalva os efeitos produzidos pela norma declarada inconstitucional, até à publicação do Acórdão.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619), em vigor a partir de 2021-12-23
