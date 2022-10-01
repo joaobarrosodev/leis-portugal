@@ -9,3 +9,5 @@ b) À terceira alteração à Lei n.º 4-B/2020, de 6 de abril, que estabelece u
 c) À terceira alteração à Lei n.º 6/2020, de 10 de abril, que estabelece um regime excecional para promover a capacidade de resposta das autarquias locais no âmbito da pandemia da doença COVID-19;
 
 d) À vigésima sexta alteração ao Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, que estabelece medidas excecionais e temporárias relativas à situação epidemiológica do novo coronavírus - COVID-19.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
