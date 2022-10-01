@@ -11,3 +11,5 @@
 5 - O pagamento da retribuição, conjuntamente com a compensação retributiva, é efetuado pelo empregador na respetiva data de vencimento.
 
 6 - O pagamento do apoio financeiro referido no n.º 1 é efetuado obrigatoriamente por transferência bancária.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

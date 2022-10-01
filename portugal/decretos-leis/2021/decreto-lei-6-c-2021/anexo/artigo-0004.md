@@ -25,3 +25,5 @@ b) Programa Operacional Competitividade e Internacionalização (POCI).
 9 - Aos membros de órgãos estatutários a que se refere o número anterior são aplicados os limites de redução do PNT das alíneas a) a c) do n.º 1 do artigo 5.º, até ao limite da redução do PNT aplicável aos trabalhadores a seu cargo.
 
 10 - Independentemente da data de apresentação do pedido de apoio previsto no presente artigo, o empregador só pode beneficiar desse apoio até 30 de junho de 2021.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

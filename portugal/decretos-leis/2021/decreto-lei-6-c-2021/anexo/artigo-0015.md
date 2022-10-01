@@ -13,3 +13,5 @@
 6 - (Revogado.)
 
 7 - Ao empregador que tenha recorrido à aplicação das medidas de redução ou suspensão previstas nos artigos 298.º e seguintes do Código do Trabalho e que pretenda aceder aos apoios previstos no presente decreto-lei não se aplica o disposto no artigo 298.º-A do Código do Trabalho.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

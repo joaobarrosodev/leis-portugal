@@ -25,3 +25,5 @@ b) Exigir a prestação de trabalho a trabalhador abrangido pela redução do PN
 4 - A violação do disposto nos números anteriores implica a imediata cessação dos apoios previstos nos artigos 7.º a 10.º e a restituição ou pagamento, conforme o caso, ao serviço competente da segurança social, ou ao IEFP, I. P., dos montantes já recebidos ou isentados.
 
 5 - Sem prejuízo do disposto no número anterior, a prestação de falsas declarações para a obtenção dos apoios previstos no presente decreto-lei pode configurar responsabilidade civil e criminal, nos termos legalmente aplicáveis.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

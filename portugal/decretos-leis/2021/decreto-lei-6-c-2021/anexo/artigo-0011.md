@@ -27,3 +27,5 @@
 13 - Sem prejuízo do disposto nos números anteriores, noutros casos em que, durante o período de concessão do apoio extraordinário à retoma progressiva de atividade e respetivas prorrogações, sejam feitos pagamentos que venham a revelar-se indevidos há lugar a compensação dos mesmos nos valores de apoios que o empregador esteja ou venha a receber, nos termos previstos no Decreto-Lei n.º 133/88, de 20 de abril, na sua redação atual.
 
 14 - Sem prejuízo dos necessários acertos a realizar em sede contributiva, no caso de a quebra de faturação indicada no requerimento ser superior à apurada nos termos do n.º 10, mas permita o acesso ao apoio em modalidade diferente, pode o empregador submeter novo requerimento, comprovando a devolução à segurança social da parcela do valor indevidamente recebido.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

@@ -45,3 +45,5 @@ c) No mesmo âmbito, os parceiros sociais com assento na comissão permanente de
 10 - Pode ainda ser desenvolvido um plano de formação aprovado no âmbito dos apoios concedidos pelo POCI, conforme previsto na alínea b) do n.º 5 do artigo 4.º, em articulação com os apoios previstos nos números anteriores, nas condições que vierem a ser definidas em aviso a publicar no Balcão 2020.
 
 11 - Os planos de formação referidos nas alíneas a) e b) do n.º 5 do artigo 4.º podem ser acumulados.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

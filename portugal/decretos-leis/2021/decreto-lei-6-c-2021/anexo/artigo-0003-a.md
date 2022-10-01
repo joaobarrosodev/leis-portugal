@@ -11,3 +11,5 @@ b) Até ao limite máximo de redução do PNT correspondente ao escalão de queb
 3 - O pedido de apoio financeiro a que se refere o n.º 1 é requerido nos termos do artigo 11.º, com as devidas adaptações.
 
 4 - A situação prevista no n.º 1 é atestada por declaração do empregador sob compromisso de honra.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01

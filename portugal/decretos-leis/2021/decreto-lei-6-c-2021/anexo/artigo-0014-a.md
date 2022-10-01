@@ -29,3 +29,5 @@ c) Na sequência de despedimento com justa causa promovido pelo empregador.
 8 - A violação do disposto no presente artigo implica a imediata cessação do apoio e a restituição ou pagamento, conforme o caso, ao IEFP, I. P., dos montantes já recebidos.
 
 9 - O apoio financeiro previsto no presente artigo é regulamentado por portaria do membro do Governo responsável pela área do trabalho, designadamente no que respeita aos procedimentos, condições e termos de acesso.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
