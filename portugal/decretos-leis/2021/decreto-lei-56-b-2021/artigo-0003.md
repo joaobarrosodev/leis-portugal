@@ -26,6 +26,8 @@ b) A suspensão temporária de contratos de telecomunicações, sem penalizaçõ
 
 7 - Nos casos em que seja aplicável a proibição de suspensão do fornecimento dos serviços essenciais prevista no n.º 1, considera-se igualmente suspenso, durante a respetiva vigência, o prazo de prescrição previsto no artigo 10.º da Lei n.º 23/96, de 26 de julho, na sua redação atual.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 119-B/2021 - Diário da República n.º 247/2021, 1º Suplemento, Série I de 2021-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-b-2021-176492316), em vigor a partir de 2021-12-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 70-A/2021 - Diário da República n.º 152/2021, 1º Suplemento, Série I de 2021-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-a-2021-169269295), em vigor a partir de 2021-08-11, produz efeitos a partir de 2021-07-01

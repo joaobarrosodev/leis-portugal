@@ -43,3 +43,5 @@ Artigo 14.º
 3 - Os empréstimos já concedidos ou em avaliação junto do IHRU, I. P., desde que elegíveis e apresentados até 1 de julho de 2021, podem ser atribuídos até três meses depois da cessação do regime previsto no número anterior.
 
 4 - (Anterior n.º 3.)»
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66-A/2022 - Diário da República n.º 190/2022, 1º Suplemento, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286), em vigor a partir de 2022-10-01
