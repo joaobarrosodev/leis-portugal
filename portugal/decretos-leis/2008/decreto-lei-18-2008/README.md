@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-12-05 | Decreto-Lei n.º 170/2019 |
 | 2020-03-19 | Resolução da Assembleia da República n.º 16/2020 |
 | 2021-06-20 | Declaração de Retificação n.º 25/2021 e mais 1 ato |
+| 2022-10-02 | Decreto-Lei n.º 78/2022 |

@@ -22,7 +22,7 @@ b) Sanção pecuniária de montante inferior ou igual ao preço contratual.
 
 4 - A decisão referida no número anterior não pode afastar o efeito anulatório com base na ponderação do interesse económico diretamente relacionado com o contrato em causa, quando tal interesse assente, designadamente, nos custos resultantes de atraso na execução do contrato, de abertura de um novo procedimento de formação do contrato, de mudança do cocontratante ou de obrigações legais resultantes da anulação.
 
-5 - (Revogado).
+> Alterado pelo/a [Declaração de Retificação n.º 25/2021 - Diário da República n.º 140/2021, Série I de 2021-07-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2021-167923975), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 

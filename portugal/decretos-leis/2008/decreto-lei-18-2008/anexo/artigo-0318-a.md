@@ -16,7 +16,7 @@
 
 8 - A posição contratual do cocontratante nos subcontratos por si celebrados transmite-se automaticamente para a entidade cessionária, salvo em caso de recusa por parte desta.
 
-9 - A cessão da posição contratual nos termos do presente artigo constitui uma circunstância imprevisível para efeitos do disposto na subalínea ii) da alínea c) do do n.º 2 do artigo 370.º
+> Alterado pelo/a [Declaração de Retificação n.º 25/2021 - Diário da República n.º 140/2021, Série I de 2021-07-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2021-167923975), em vigor a partir de 2021-06-20
 
 > Alterado pelo/a Artigo 21.º do/a [Lei n.º 30/2021 - Diário da República n.º 99/2021, Série I de 2021-05-21](https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569), em vigor a partir de 2021-06-20
 
