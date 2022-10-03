@@ -28,7 +28,7 @@ f) A Autoridade Tributária e Aduaneira.
 
 8 - O Ministro das Finanças exerce a superintendência e tutela sobre a Entidade de Serviços Partilhados da Administração Pública, I. P., relativamente às suas atribuições referentes à prestação de serviços partilhados nos domínios da gestão orçamental e de recursos financeiros.
 
-9 - O Ministro das Finanças, conjuntamente com a Ministra da Saúde, exerce a tutela sobre o Serviço de Utilização Comum dos Hospitais.
+9 - O Ministro das Finanças, conjuntamente com o Ministro da Saúde, exerce a tutela sobre o Serviço de Utilização Comum dos Hospitais.
 
 10 - O Ministro das Finanças assegura a coordenação e gestão do Programa de Remoção do Amianto, em articulação com as demais áreas governativas.
 
@@ -37,3 +37,5 @@ f) A Autoridade Tributária e Aduaneira.
 12 - O Ministro das Finanças exerce ainda os poderes que lhe são conferidos pelos n.os 7, 9 e 10 do artigo 13.º, pelos n.os 10 e 21 do artigo 20.º, pelo n.º 5 do artigo 21.º, pelo n.º 8 do artigo 24.º, pelo n.º 5 do artigo 25.º, pelo n.º 6 do artigo 26.º, pelos n.os 5 e 6 do artigo 27.º e pelos n.os 8, 11 e 12 do artigo 29.º
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739) A alteração introduzida ao presente artigo produz efeitos, na parte relativa aos membros do Governo a que diga respeito, a partir de 16 de setembro, considerando-se ratificados todos os atos entretanto praticados e cuja regularidade dependa da sua conformidade com o Decreto-Lei n.º 65/2022.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2022 - Diário da República n.º 188/2022, Série I de 2022-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2022-201509739), em vigor a partir de 2022-10-03
