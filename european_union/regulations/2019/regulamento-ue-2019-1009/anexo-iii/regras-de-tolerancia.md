@@ -6,13 +6,13 @@
 
 3. Em derrogação do ponto 1, o teor real de um componente num produto fertilizante UE cujo teor mínimo ou máximo esteja especificado no anexo I ou no anexo II nunca pode ser inferior ao teor mínimo nem superior ao teor máximo.
 
-Aplicam-se as seguintes regras de tolerância aos adubos que contêm inibidores da nitrificação, inibidores da desnitrificação ou inibidores da urease, tal como especificado na CMC 1, anexo II, parte II:
+Aplicam-se as seguintes regras de tolerância aos adubos que contêm compostos inibidores da nitrificação, da desnitrificação ou da urease, tal como especificado na CMC 1, no anexo II, parte II:
 
-Inibidores Tolerância admissível para o teor declarado de inibidores
+Compostos inibidores Tolerância admissível para o teor declarado de compostos inibidores
 
-Concentração inferior ou igual a 2 % ± 20 % do valor declarado
+Concentração inferior ou igual a 2% ±20% do valor declarado
 
-Concentração superior a 2 % ± 0,3 pontos percentuais em termos absolutos
+Concentração superior a 2% ±0,3 pontos percentuais em termos absolutos
 
 Formas do nutriente declarado e outros parâmetros declarados Tolerância admissível para o teor declarado de nutrientes e para outros parâmetros declarados
 
@@ -150,11 +150,11 @@ A quantidade de um bioestimulante para plantas pode desviar-se ± 5 % em relaç�
 
 A concentração de microrganismos no produto pode apresentar desvios no máximo até 15 % do valor(es) declarado(s).
 
-Quando a combinação de produtos fertilizantes contém um ou mais bioestimulantes para plantas da CFP 6, aplicam-se as tolerâncias que se seguem à concentração declarada de cada bioestimulante para plantas:
-
 **Parâmetro declarado** **Tolerância admissível do parâmetro declarado**
 
 Quantidade a tolerância é a soma da proporção relativa de cada componente do produto fertilizante UE multiplicada pela tolerância da CFP para esse produto fertilizante. Se a proporção de cada produto fertilizante UE na combinação de produtos fertilizantes não puder ser determinada, a tolerância é a da CFP com o valor de tolerância mais rigoroso em termos de quantidade.
+
+Quando a combinação de produtos fertilizantes contém um ou mais bioestimulantes para plantas da CFP 6, aplicam-se as tolerâncias que se seguem à concentração declarada de cada bioestimulante para plantas:
 
 Concentração declarada em g/kg ou g/l a 20 °C Tolerância admissível
 

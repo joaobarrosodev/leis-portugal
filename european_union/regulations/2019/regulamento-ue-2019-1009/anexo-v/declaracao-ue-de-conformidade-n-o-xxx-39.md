@@ -1,4 +1,4 @@
-### Declaração UE de conformidade (n.º XXX) ([^44^](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0046))
+### Declaração UE de conformidade (n.º XXX) ([^39^](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0042))
 
 1. Produto fertilizante UE (número do produto, do lote ou do tipo):
 
@@ -10,7 +10,7 @@
 
 5. O objeto da declaração acima mencionada está em conformidade com:
 
-— Regulamento (UE) 2019/1009 ([^45^](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0047)),
+— Regulamento (UE) 2019/1009 ([^40^](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0043)),
 
 — Outra legislação de harmonização da União, se aplicável.
 

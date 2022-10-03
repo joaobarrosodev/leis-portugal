@@ -4,15 +4,15 @@
 
 2. Se o azoto (N) ou o fósforo (P) não forem nutrientes declarados, o conteúdo de azoto (N) ou de fósforo na forma de pentóxido de fósforo (P2O5) deve ser indicado se for superior a 0,5 % em massa. Esta informação deve estar separada da declaração de nutrientes.
 
-3. As regras seguintes aplicam-se aos adubos que contêm inibidores, tal como especificado na CMC 1, anexo II, parte II:
+3. As regras seguintes aplicam-se aos adubos que contêm compostos inibidores, tal como especificado na CMC 1, no anexo II, parte II:
 
-a) O rótulo deve incluir a expressão «inibidor da nitrificação», «inibidor de desnitrificação» ou «inibidor da urease», conforme o caso;
+a) O rótulo deve incluir a expressão «inibidor da nitrificação», «inibidor da desnitrificação» ou «inibidor da urease», conforme o caso;
 
-b) O teor do inibidor da nitrificação deve ser expresso em percentagem da massa do azoto total (N) presente como azoto amoniacal (NH4 ^+^) e azoto ureico (CH4N2O);
+b) O teor do composto inibidor da nitrificação deve ser expresso em% da massa do azoto (N) total presente como azoto amoniacal (NH4 ^+^) e azoto ureico (CH4N2O);
 
-c) O conteúdo do inibidor de desnitrificação deve ser expresso em percentagem da massa do nitrato (NO3-) presente;
+c) O conteúdo do composto inibidor da desnitrificação deve ser expresso em% da massa dos nitratos (NO3 ^-^) presentes;
 
-d) O teor do inibidor da urease deve ser expresso em percentagem da massa do azoto total (N) presente como azoto ureico (CH4N2O).
+d) O teor do composto inibidor da urease deve ser expresso em% da massa do azoto (N) total presente como azoto ureico CH4N2O).
 
 4. O termo «adubo mineral» só pode ser utilizado se o fertilizante pertencer à CFP 1(C) e preencher as seguintes condições adicionais:
 
@@ -20,7 +20,7 @@ a) O adubo mineral não pode conter mais de 1 % em massa de carbono orgânico (C
 
 i) agentes quelatantes ou complexantes a que se refere o ponto 3 da CMC 1, anexo II, parte II,
 
-ii) inibidores de nitrificação, inibidores de desnitrificação ou inibidores de urease a que se refere o ponto 4 da CMC 1, anexo II, parte II,
+ii) compostos inibidores da nitrificação, da desnitrificação ou da urease a que se refere o ponto 4 da CMC 1, no anexo II, parte II,
 
 iii) agentes de revestimento a que se refere o ponto 1, alínea a), da CMC 9, anexo II, parte II,
 
@@ -441,7 +441,25 @@ Os parâmetros seguintes devem ser declarados pela seguinte ordem:
 
 — Data de fabrico.
 
-Todos os ingredientes devem ser declarados por peso ou volume do produto por ordem descendente de grandeza.
+1. Todos os ingredientes devem ser declarados por peso ou volume do produto por ordem descendente de grandeza.
+
+2. Deve ser declarado o teor do(s) composto(s) inibidor(es) em% da massa ou do volume.
+
+3. As instruções de utilização referidas na parte I, ponto 1, alínea d), do presente anexo devem conter informações sobre:
+
+a) Os tipos de produtos fertilizantes UE com os quais o inibidor pode ser misturado, nomeadamente:
+
+i) para o inibidor da nitrificação referido na CFP 5(A), no anexo I, parte II, um produto fertilizante UE em que, pelo menos, 50% do teor total de azoto (N) consistam nas formas de azoto (N) amoníaco (NH4 ^+^) e ureia (CH4N2O),
+
+ii) para o inibidor da urease referido na CFP 5(C), no anexo I, parte II, um produto fertilizante UE em que, pelo menos, 50% do teor total de azoto (N) consistam na forma de azoto (N) ureia (CH4N2O);
+
+b) As concentrações mínima e máxima recomendadas para o(s) composto(s) inibidor(es), quando misturado(s) com um adubo antes da sua utilização:
+
+i) para o inibidor da nitrificação referido na CFP 5(A), no anexo I, parte II, devem ser expressas em% da massa do azoto (N) total presente como azoto amoniacal (NH4 ^+^) e azoto ureico (CH4N2O),
+
+ii) para o inibidor da desnitrificação referido na CFP 5(B), no anexo I, parte II, devem ser expressas em% da massa dos nitratos (NO3 ^-^) presentes,
+
+iii) para o inibidor da urease referido na CFP 5(C), no anexo I, parte II, devem ser expressas em% da massa do azoto (N) total presente como azoto ureico (CH4N2O).
 
 Devem ser fornecidos os seguintes elementos:
 
@@ -462,3 +480,5 @@ O rótulo deve comportar a seguinte indicação: «Os microrganismos podem provo
 Todos os requisitos de rotulagem aplicáveis a cada um dos produtos fertilizantes UE que fazem parte da combinação são também aplicáveis à combinação de produtos fertilizantes e devem ser expressos em relação à combinação final de produtos fertilizantes.
 
 Quando a combinação de produtos fertilizantes contém um ou mais bioestimulantes para plantas da CFP 6, a concentração de cada bioestimulante para plantas deve ser indicada em g/kg ou g/l a 20 °C.
+
+Quando a combinação de produtos fertilizantes contém um ou mais inibidores pertencentes à CFP 5, não devem ser aditadas as instruções de utilização referidas no ponto 3 da CFP 5 na parte II do presente anexo.

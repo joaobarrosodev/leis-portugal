@@ -8,11 +8,11 @@
 
 4. Sempre que a conformidade com um dado requisito (como a inexistência de um determinado contaminante) decorrer certa e incontestavelmente da natureza ou do processo de fabrico de um produto fertilizante UE, essa conformidade pode ser presumida na avaliação do processo de conformidade, sem necessidade de verificação (por exemplo, mediante teste), sob responsabilidade do fabricante.
 
-5. Só podem estar presentes resíduos de uma substância farmacologicamente ativa, na aceção do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0002)), num produto fertilizante UE se essa substância:
+5. Só podem estar presentes resíduos de uma substância farmacologicamente ativa, na aceção do Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0002)), num produto fertilizante UE se essa substância:
 
-— constar do quadro 1 do anexo do Regulamento (UE) n.º 37/2010 ([^2^](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0003)) da Comissão, ou
+— constar do quadro 1 do anexo do Regulamento (UE) n.º 37/2010 ([^2^](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0003)) da Comissão, ou
 
-— tiver tido um valor de referência para a tomada de medidas estabelecido em conformidade com o Regulamento (UE) 2019/1871 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0004)), e a substância ou os respetivos resíduos estiverem presentes no produto fertilizante UE num nível inferior a esse valor de referência.
+— tiver tido um valor de referência para a tomada de medidas estabelecido em conformidade com o Regulamento (UE) 2019/1871 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0004)), e a substância ou os respetivos resíduos estiverem presentes no produto fertilizante UE num nível inferior a esse valor de referência.
 
 5-A. Um produto fertilizante UE só pode conter uma substância ativa na aceção do artigo 2.º, n.º 2, do Regulamento (CE) n.º 1107/2009 se esse produto fertilizante UE não tiver uma função fitofarmacêutica na aceção do artigo 2.º, n.º 1, desse regulamento.
 
@@ -214,7 +214,7 @@ c) 2 %, em massa, de óxido de potássio (K2O) total.
 
 — agentes quelatantes ou complexantes a que se refere o ponto 3 da categoria de materiais componentes (CMC) 1, anexo II, parte II,
 
-— inibidores de nitrificação, inibidores de desnitrificação ou inibidores de urease a que se refere o ponto 4 da CMC 1, anexo II, parte II,
+— compostos inibidores da nitrificação, da desnitrificação ou da urease a que se refere o ponto 4 da CMC 1, no anexo II, parte II;
 
 — agentes de revestimento a que se refere o ponto 1, alínea a), da CMC 10, anexo II, parte II,
 
@@ -457,7 +457,7 @@ Níquel (Ni) 2 000
 | Adubo de micronutrientes em suspensão | Uma suspensão de diferentes formas de adubo inorgânico elementar de micronutrientes | 2 %, em massa, de um adubo de micronutrientes em suspensão é constituído por um micronutriente |
 | Adubo de micronutrientes quelatado | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de um adubo de micronutrientes quelatado é constituído por um micronutriente solúvel em água, e — pelo menos 80 % do micronutriente solúvel em água deve ser quelatado por um agente quelatante que satisfaça os requisitos da CMC 1, anexo II, parte II |
 | [▼M1](http://publications.europa.eu/resource/celex/32021R1768) |  |  |
-| Quelatos de micronutrientes de UVCB [(^1^)](http://publications.europa.eu/resource/cellar/abefb3f5-7e4c-11ec-8c40-01aa75ed71a1.0020.02/DOC_3#E0005) | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de quelatos de micronutrientes de UVCB constituído por um micronutriente solúvel em água, e pelo menos 80 % do micronutriente solúvel em água deve ser quelatado (fração quelatada) e pelo menos 50 % do micronutriente solúvel em água deve ser quelatado por agentes quelatantes específicos que satisfaçam os requisitos da CMC 1, anexo II, parte II |
+| Quelatos de micronutrientes de UVCB [(^1^)](http://publications.europa.eu/resource/cellar/34194e22-55d2-11ed-92ed-01aa75ed71a1.0020.02/DOC_1#E0005) | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes quelatantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de quelatos de micronutrientes de UVCB constituído por um micronutriente solúvel em água, e pelo menos 80 % do micronutriente solúvel em água deve ser quelatado (fração quelatada) e pelo menos 50 % do micronutriente solúvel em água deve ser quelatado por agentes quelatantes específicos que satisfaçam os requisitos da CMC 1, anexo II, parte II |
 | [▼B](http://publications.europa.eu/resource/celex/32019R1009) |  |  |
 | Adubo de micronutriente complexado | Um adubo inorgânico elementar sólido de micronutrientes solúvel em água em que o micronutriente declarado é combinado quimicamente com um ou vários agentes complexantes que satisfaçam os requisitos da CMC 1, anexo II, parte II | — 5 %, em massa, de um adubo micronutriente complexado é constituído por um micronutriente solúvel em água, e — pelo menos 80 % do micronutriente solúvel em água deve estar complexado por um agente complexante que satisfaça os requisitos da CMC 1, anexo II, parte II |
 | (^1^) UVBC: substâncias de composição desconhecida ou variável, produtos de reação complexos ou materiais biológicos. |  |  |
@@ -717,7 +717,9 @@ f) Arsénio inorgânico (As): 40 mg/kg de matéria seca.
 
 2. A combinação não pode modificar a natureza de cada um dos produtos fertilizantes UE que a compõem e não pode ter um efeito adverso para a saúde humana ou animal ou para a fitossanidade, a segurança ou o ambiente, em condições razoavelmente previsíveis de armazenamento ou de utilização da combinação de produtos fertilizantes.
 
-3. O fabricante da combinação deve avaliar a conformidade da mesma com os requisitos previstos nos pontos 1 e 2 da presente CFP, assegurar a conformidade da combinação com os requisitos de rotulagem estabelecidos no anexo III e assumir a responsabilidade, nos termos do artigo 16.º, n.º 4, do presente regulamento, pela conformidade da combinação com os requisitos deste regulamento:
+2-A. Um composto inibidor numa combinação deve estar presente numa concentração dentro do intervalo de concentrações que garante a obtenção das taxas de redução nas condições referidas, respetivamente, na CFP 5, na parte II do presente anexo, e no ponto 4 da CMC 1, na parte II do anexo II, ao nível da combinação.
+
+3. [**►M6**](http://publications.europa.eu/resource/celex/32022R1519) O fabricante da combinação deve avaliar a conformidade da mesma com os requisitos previstos nos pontos 1, 2 e 2-A da presente CFP, assegurar a conformidade da combinação com os requisitos de rotulagem estabelecidos no anexo III e assumir a responsabilidade, nos termos do artigo 16.º, n.º 4, do presente regulamento, pela conformidade da combinação com os requisitos deste regulamento:**◄**
 
 a) Elaborando uma declaração UE de conformidade para a combinação de produtos fertilizantes, em conformidade com o artigo 6.º, n.º 2, do presente regulamento, e
 

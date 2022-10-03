@@ -4,7 +4,7 @@ A presente parte estabelece as disposições de aplicação dos módulos de proc
 
 1.1 O módulo A pode ser utilizado para um produto fertilizante UE que seja constituído exclusivamente por um ou mais dos seguintes componentes:
 
-a) Substâncias ou misturas à base de matérias virgens, tal como especificadas na CMC 1, anexo II, parte II, com exceção de um inibidor da nitrificação, um inibidor da desnitrificação ou um inibidor da urease;
+a) Substâncias ou misturas à base de matérias virgens, tal como especificadas na CMC 1, no anexo II, parte II, com exceção de um composto inibidor da nitrificação, da desnitrificação ou da urease;
 
 b) Digerido de culturas energéticas frescas, tal como especificado na CMC 4, anexo II, parte II;
 
@@ -28,7 +28,7 @@ O módulo A1 deve ser utilizado para um adubo inorgânico sólido, elementar ou 
 
 3.1. O módulo B, seguido do módulo C, pode ser utilizado para um produto fertilizante UE que seja constituído exclusivamente por um ou mais dos seguintes componentes:
 
-a) Inibidores da nitrificação, inibidores da desnitrificação ou inibidores da urease, tal como especificados na CMC 1, anexo II, parte II;
+a) Compostos inibidores da nitrificação, da desnitrificação ou da urease, tal como especificados na CMC 1, no anexo II, parte II;
 
 b) Plantas, partes de plantas ou extratos de plantas, conforme especificados na CMC 2, anexo II, parte II;
 
