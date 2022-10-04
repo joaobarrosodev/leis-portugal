@@ -13,3 +13,5 @@
 6. A requerimento da maioria dos vogais do CRAFDR, podem participar nas reuniões, em função da respetiva agenda e sem direito a voto, representantes de entidades públicas ou privadas, bem como especialistas ou peritos, em número não superior a dois em cada reunião.
 
 7. O CRAFDR poderá funcionar em comissões especializadas, em termos a definir no respetivo regimento.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04

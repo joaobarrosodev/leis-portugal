@@ -15,3 +15,5 @@ e) Requerer a inclusão de assuntos na agenda das reuniões ou a convocação de
 2. Os vogais do CRAFDR, no exercício das suas funções, designadamente para a participação em reuniões plenárias e grupos de trabalho a que pertençam, são dispensados das suas atividades profissionais, mediante aviso antecipado às respetivas entidades empregadoras.
 
 3. As despesas decorrentes da participação dos vogais e personalidades convidadas são suportadas pelo departamento do Governo Regional competente em matéria de agricultura e florestas.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04

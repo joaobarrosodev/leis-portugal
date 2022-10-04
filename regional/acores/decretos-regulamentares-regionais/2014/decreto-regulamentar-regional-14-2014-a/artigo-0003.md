@@ -21,3 +21,5 @@ b) Emitir os pareceres em matéria da sua competência que lhe sejam especificam
 c) Aprovar o seu plano anual de atividades e o correspondente relatório anual;
 
 d) Aprovar as normas reguladoras do seu funcionamento interno que considere necessárias.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04

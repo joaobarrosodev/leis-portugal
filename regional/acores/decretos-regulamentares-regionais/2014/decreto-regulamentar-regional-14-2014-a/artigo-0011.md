@@ -11,3 +11,5 @@ a) Organizar e orientar as atividades do grupo e presidir às respetivas reuniõ
 b) Assegurar o cumprimento dos prazos para as tarefas atribuídas, elaborar o respetivo relatório e apresentar os resultados ao plenário;
 
 c) Informar, sempre que solicitado pelo presidente, sobre a evolução das atividades do grupo.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04

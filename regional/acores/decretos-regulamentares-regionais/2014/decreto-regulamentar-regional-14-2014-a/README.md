@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-08-19 | Decreto Regulamentar Regional n.º 14/2014/A |
 | 2017-07-20 | Decreto Regulamentar Regional n.º 5/2017/A |
+| 2022-10-04 | Decreto Regulamentar Regional n.º 19/2022/A |

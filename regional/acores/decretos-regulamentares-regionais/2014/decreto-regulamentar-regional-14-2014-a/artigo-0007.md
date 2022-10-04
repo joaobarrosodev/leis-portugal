@@ -19,3 +19,5 @@ f) Levar ao conhecimento e submeter à aprovação do presidente as medidas que 
 g) Acompanhar o desenvolvimento e a atualização do sítio na internet do CRAFDR.
 
 3. As funções de secretário-geral são exercidas, em regime de acumulação, por um trabalhador que exerça funções públicas no departamento do Governo Regional com competência em matéria de agricultura, florestas e desenvolvimento rural.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04

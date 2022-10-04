@@ -38,4 +38,6 @@ o) Um representante da Delegação Regional dos Açores da Associação Nacional
 
 4. Os convidados a que se refere o número anterior participam nas reuniões do CRAFDR, sem direito a voto, e em número que, em cada reunião, não pode ser superior a cinco.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto Regulamentar Regional n.º 19/2022/A - Diário da República n.º 191/2022, Série I de 2022-10-03](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2022-201755756), em vigor a partir de 2022-10-04
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 5/2017/A - Diário da República n.º 138/2017, Série I de 2017-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2017-107709513), em vigor a partir de 2017-07-20
