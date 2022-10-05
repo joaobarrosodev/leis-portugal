@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-12-28 | Resolução do Conselho de Ministros n.º 208/2017 |
 | 2020-02-12 | Resolução do Conselho de Ministros n.º 6/2020 |
 | 2021-12-15 | Resolução do Conselho de Ministros n.º 167/2021 |
+| 2022-10-05 | Resolução do Conselho de Ministros n.º 85/2022 |
