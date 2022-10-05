@@ -20,7 +20,7 @@ h) Promover a homologação de produtos cartográficos da Região Autónoma dos 
 
 i) Promover a execução, renovação e conservação do cadastro predial, bem como a referenciação e identificação dos prédios existentes no território regional e proceder à emissão dos cartões de identificação predial;
 
-j) Assegurar a implementação do Sistema de Registo e Gestão de Informação Cadastral, bem como verificar a conformidade técnica dos dados e validar os elementos cadastrais;
+j) Assegurar a implementação do SiRGIC, bem como verificar a conformidade técnica dos dados e validar os elementos cadastrais;
 
 k) Realizar trabalhos necessários à execução, conservação e renovação do cadastro predial, à reposição de estremas e à correta identificação dos prédios;
 
@@ -35,3 +35,5 @@ o) Colaborar no apoio técnico, no âmbito das suas atribuições e sempre que s
 p) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 2 - A DGCC é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

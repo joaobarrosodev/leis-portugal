@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Orgânica da Secretaria Regional do Ambiente e Alterações Climáticas
 
 ### Capítulo I — Missão, atribuições e competências
@@ -80,7 +82,9 @@
 
 [Artigo 21.º — Estrutura](anexo-i/artigo-0021.md)
 
-[Artigo 22.º — Divisão de Ordenamento do Território](anexo-i/artigo-0022.md)
+[Artigo 21.º-A — Direção de Serviços do Território e da Água](anexo-i/artigo-0021-a.md)
+
+[Artigo 22.º — Divisão de Gestão Territorial](anexo-i/artigo-0022.md)
 
 [Artigo 23.º — Divisão de Geodesia, Cartografia e Cadastro](anexo-i/artigo-0023.md)
 

@@ -16,8 +16,14 @@ f) Proteção e gestão dos recursos hídricos;
 
 g) Ordenamento, gestão, conservação e proteção do património natural e paisagístico;
 
-h) Proteção e valorização da biodiversidade;
+h) Ordenamento, gestão e proteção da orla costeira das ilhas do arquipélago dos Açores, em cooperação com as demais entidades competentes;
 
-i) Prevenção e gestão dos resíduos;
+i) Licenciamento de atividades na área de intervenção do domínio público marítimo;
 
-j) Inspeção de ambiente.
+j) Proteção e valorização da biodiversidade;
+
+k) Prevenção e gestão dos resíduos;
+
+l) Inspeção de ambiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

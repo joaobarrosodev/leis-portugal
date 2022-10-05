@@ -12,23 +12,29 @@ d) Assegurar o controlo da legalidade e a fiscalização nos domínios da sua mi
 
 e) Exercer as funções de autoridade administrativa da água, nos termos do artigo 8.º da Lei da Água, aprovada pela Lei n.º 58/2005, de 29 de dezembro, na sua redação em vigor;
 
-f) Promover a monitorização qualitativa e quantitativa dos recursos hídricos e a gestão da rede hidrográfica, assegurando a qualidade das massas de água interiores, superficiais e subterrâneas, e de transição, bem como promover a recuperação dos meios hídricos degradados;
+f) Promover a monitorização qualitativa e quantitativa dos recursos hídricos e a gestão da rede hidrográfica, assegurando a qualidade das massas de água interiores, superficiais e subterrâneas, de transição e costeiras, bem como promover a recuperação dos meios hídricos degradados;
 
-g) Promover sistemas de monitorização e prevenção de riscos naturais;
+g) Promover a resiliência do território aos efeitos das alterações climáticas, através da identificação e monitorização de riscos naturais e das ações que garantam a minimização dos seus efeitos, visando a proteção de pessoas e bens;
 
 h) Desenvolver um sistema de gestão territorial coerente e integrador das diferentes políticas públicas com incidência no território, que assegure a correta ocupação e utilização do território e que promova e valorize o aproveitamento racional dos recursos naturais e a salvaguarda do património natural e cultural e da paisagem;
 
-i) Promover e coordenar a elaboração, avaliação, alteração e revisão do Plano Regional do Ordenamento do Território dos Açores, dos planos especiais de ordenamento do território e dos planos setoriais nos domínios da sua missão, bem como acompanhar os processos de avaliação, alteração e revisão de outros dos planos especiais de ordenamento do território e planos setoriais, bem como dos planos municipais e intermunicipais de ordenamento do território;
+i) Promover e coordenar a elaboração, avaliação, alteração e revisão dos instrumentos de gestão territorial nos domínios da sua missão, bem como acompanhar os processos de elaboração, alteração e revisão de outros instrumentos de gestão territorial sobre a alçada de outros departamentos da administração regional ou da administração local;
 
-j) Promover a elaboração do cadastro predial e de cartografia de base e temática, em articulação com os demais organismos competentes;
+j) Assegurar a gestão da utilização do domínio público marítimo;
 
-k) Promover a investigação científica e a inovação e desenvolvimento tecnológico, nos domínios da sua missão, em articulação com os demais organismos competentes;
+k) Assegurar a gestão e proteção da orla costeira regional de forma integrada e sustentável, promovendo a implementação de ações e medidas indispensáveis à sua requalificação, visando a salvaguarda de pessoas e bens e a preservação dos valores ambientais em presença;
 
-l) Assegurar a divulgação generalizada de informação e o acesso público a serviços de interesse para os cidadãos e outras entidades, nos domínios da sua missão;
+l) Cooperar com a autoridade marítima nacional nos domínios das suas competências;
 
-m) Contribuir para a formulação de legislação e regulamentação regional e pronunciar-se sobre documentação e legislação, nacional e comunitária, nos domínios da sua missão;
+m) Assegurar a produção de cartografia de base e temática para a Região Autónoma dos Açores, bem como garantir a elaboração e atualização do cadastro predial, em articulação com os demais organismos competentes;
 
-n) Assegurar a representação, nos domínios da sua missão, junto de outros organismos e serviços, e promover ligações com organismos regionais, nacionais, comunitários e internacionais em áreas relevantes para desempenho das suas atribuições.
+n) Promover a investigação científica e a inovação e desenvolvimento tecnológico, nos domínios da sua missão, em articulação com os demais organismos competentes;
+
+o) Assegurar a divulgação generalizada de informação e o acesso público a serviços de interesse para os cidadãos e outras entidades, nos domínios da sua missão;
+
+p) Contribuir para a formulação de legislação e regulamentação regional e pronunciar-se sobre documentação e legislação, nacional e comunitária, nos domínios da sua missão;
+
+q) Assegurar a representação, nos domínios da sua missão, junto de outros organismos e serviços, e promover ligações com organismos regionais, nacionais, comunitários e internacionais em áreas relevantes para desempenho das suas atribuições.
 
 2 - A DROTRH é dirigida por um diretor regional, cargo de direção superior de 1.º grau, ao qual compete:
 
@@ -41,3 +47,5 @@ c) Dirigir, coordenar e orientar os serviços que integram a DROTRH, bem como ap
 d) Assegurar a realização de outras tarefas que, no âmbito da sua área de competências, lhe sejam distribuídas ou cometidas à sua responsabilidade.
 
 3 - O diretor regional pode delegar ou subdelegar competências nos dirigentes das unidades orgânicas sob a sua dependência hierárquica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05

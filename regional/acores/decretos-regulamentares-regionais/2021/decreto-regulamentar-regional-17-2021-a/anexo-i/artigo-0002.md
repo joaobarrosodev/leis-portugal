@@ -22,10 +22,16 @@ i) Coordenar, executar e fiscalizar as ações de planeamento e ordenamento terr
 
 j) Promover a proteção, a conservação, a valorização e a utilização dos recursos hídricos, visando um desenvolvimento sustentável, promovendo o desenvolvimento económico e social da Região Autónoma dos Açores;
 
-k) Exercer funções de licenciamento e de gestão no domínio público hídrico, com exceção do domínio público marítimo, da responsabilidade da Região Autónoma dos Açores;
+k) Exercer funções de licenciamento e de gestão no domínio público hídrico da responsabilidade da Região Autónoma dos Açores;
 
-l) Gerir e desenvolver as ações específicas de conservação, monitorização e gestão de espécies e habitats, bem como a salvaguarda e valorização da biodiversidade, do património paisagístico, geológico, geomorfológico e paleontológico;
+l) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais e internacionais na área do domínio público marítimo;
 
-m) Definir e coordenar a execução das políticas em matérias de resíduos, promovendo a elaboração de objetivos e estratégias para a sua adequada gestão;
+m) Assegurar o ordenamento e gestão da orla costeira das ilhas do arquipélago dos Açores;
 
-n) Promover o controlo, a auditoria, a regulação e a fiscalização em matéria de ambiente e ordenamento do território.
+n) Gerir e desenvolver as ações específicas de conservação, monitorização e gestão de espécies e habitats, bem como a salvaguarda e valorização da biodiversidade, do património paisagístico, geológico, geomorfológico e paleontológico;
+
+o) Definir e coordenar a execução das políticas em matérias de resíduos, promovendo a elaboração de objetivos e estratégias para a sua adequada gestão;
+
+p) Promover o controlo, a auditoria, a regulação e a fiscalização em matéria de ambiente e ordenamento do território.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 20/2022/A - Diário da República n.º 192/2022, Série I de 2022-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2022-201838713), em vigor a partir de 2022-10-05
