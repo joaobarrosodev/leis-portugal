@@ -14,9 +14,11 @@ d) As pessoas singulares ou coletivas, entidades ou organismos que prestem apoio
 
 e) As pessoas singulares ou coletivas, entidades ou organismos que realizam transações com os grupos separatistas na região de Donbass, na Ucrânia;
 
-f) As pessoas singulares ou coletivas, entidades ou organismos que prestem apoio, material ou financeiro, ao Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia, ou que obtenham benefícios desse Governo; ou
+f) As pessoas singulares ou coletivas, entidades ou organismos que prestem apoio, material ou financeiro, ao Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia, ou que obtenham benefícios desse Governo;
 
-g) Os proeminentes homens de negócios ou pessoas coletivas, entidades ou organismos envolvidos em setores económicos que representam uma fonte substancial de receitas para o Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia,
+g) Os proeminentes homens de negócios ou pessoas coletivas, entidades ou organismos envolvidos em setores económicos que representam uma fonte substancial de receitas para o Governo da Federação da Rússia, que é responsável pela anexação da Crimeia e pela desestabilização da Ucrânia; ou
+
+h) Pessoas singulares ou coletivas, entidades ou organismos que facilitem a violação da proibição contra o contornamento das disposições do presente regulamento, dos Regulamentos (UE) n.º 692/2014 ([^1^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0001)), (UE) n.º 833/2014 ([^2^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0002)) ou (UE) 2022/263 ([^3^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0003)) do Conselho, ou das Decisões 2014/145/PESC ([^4^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0004)), 2014/386/PESC ([^5^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0005)), 2014/512/PESC ([^6^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0006)) ou (PESC) 2022/266 ([^7^](http://publications.europa.eu/resource/cellar/1145754c-5133-11ed-92ed-01aa75ed71a1.0019.03/DOC_1#E0007)) do Conselho.
 
 e as pessoas singulares ou coletivas, entidades ou organismos a eles associados.
 
