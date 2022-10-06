@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-10-01 | leis-portugal (ato por identificar) |
 | 2022-03-01 | REGULAMENTO (UE) 2021/1902 e mais 1 ato |
 | 2022-07-31 | REGULAMENTO (UE) 2022/1176 DA COMISSÃO de 7 de julho de 2022 e mais 1 ato |
+| 2022-10-06 | REGULAMENTO (UE) 2022/1531 |
