@@ -1,0 +1,3 @@
+### C. «Utilizadores profissionais ativos»
+
+O número de «utilizadores únicos» em relação aos «utilizadores profissionais ativos» é determinado, quando aplicável, ao nível da conta, sendo que cada conta comercial distinta associada à utilização de um serviço essencial de plataforma prestado pela empresa corresponde a um utilizador profissional único desse serviço essencial de plataforma. Se o conceito de «conta comercial» não se aplicar a um determinado serviço essencial de plataforma, a empresa que presta serviços essenciais de plataforma em causa deverá determinar o número de utilizadores profissionais únicos por referência à empresa em causa.

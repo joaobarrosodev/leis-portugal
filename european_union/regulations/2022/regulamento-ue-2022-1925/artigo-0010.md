@@ -1,0 +1,11 @@
+###### Artigo 10.º — Isenção por razões de saúde pública e de segurança pública
+
+1. A Comissão pode, por sua própria iniciativa ou no seguimento de um pedido fundamentado apresentado por um controlador de acesso, adotar um ato de execução que estabeleça a sua decisão de isentar, total ou parcialmente, esse controlador de acesso do cumprimento de uma obrigação específica aplicável, nos termos dos artigos 5.º, 6.º ou 7.º, a um serviço essencial de plataforma enumerado na decisão de designação nos termos do artigo 3.º, n.º 9, desde que a isenção se justifique com base nos motivos enunciados no n.º 3 do presente artigo («decisão de isenção»). A Comissão adota a decisão de isenção no prazo de três meses após a receção de um pedido fundamentado completo e apresenta uma declaração fundamentada, explicando os motivos da isenção. O referido ato de execução é adotado pelo procedimento consultivo a que se refere o artigo 50.º, n.º 2.
+
+2. Sempre que for concedida uma isenção nos termos do n.º 1, a Comissão reexamina a sua decisão de isenção se o motivo para a isenção tiver deixado de existir, ou pelo menos uma vez por ano. Na sequência desse reexame, a Comissão levanta a isenção, no todo ou em parte, ou conclui que as condições indicadas no n.º 1 continuam a verificar-se.
+
+3. A isenção prevista no n.º 1 só pode ser concedida por motivos de saúde pública ou de segurança pública.
+
+4. Em casos urgentes, a Comissão pode, por sua própria iniciativa ou no seguimento de um pedido fundamentado apresentado por um controlador de acesso, suspender temporariamente a aplicação de uma obrigação específica a que se refere o n.º 1 a um ou mais serviços essenciais de plataforma individuais ainda antes de adotar uma decisão ao abrigo do referido número. Estes pedidos podem ser apresentados e deferidos em qualquer momento, até que a Comissão conclua a sua apreciação nos termos do n.º 1.
+
+5. Na apreciação do pedido a que se referem os n.^os^ 1 e 4, a Comissão tem particularmente em conta o impacto do cumprimento da obrigação específica nos motivos previstos no n.º 3, bem como os efeitos sobre o controlador de acesso em causa e sobre terceiros. A Comissão pode sujeitar a suspensão a condições e obrigações, a fim de assegurar um equilíbrio justo entre as finalidades subjacentes aos motivos previstos no n.º 3 e os objetivos do presente regulamento.
