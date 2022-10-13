@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2021-01-01 | M220 e mais 2 atos |
 | 2022-01-01 | M224 |
 | 2022-06-22 | REGULAMENTO DE EXECUÇÃO (UE) 2022/859 |
+| 2022-10-13 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1638 |

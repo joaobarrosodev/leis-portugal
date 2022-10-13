@@ -87,7 +87,7 @@ b) Os reguladores automáticos de grandezas elétricas, bem como os reguladores 
 | **9002 11 00** | **– – Para câmaras, para projetores ou para aparelhos fotográficos ou cinematográficos, de ampliação ou de redução** | 6,7 | p/st |
 | **9002 19 00** | **– – Outras** | Isenção | p/st |
 | **9002 20 00** | **– Filtros** | Isenção | p/st |
-| **9002 90 00** | **– Outros** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0199) | — |
+| **9002 90 00** | **– Outros** | 1,7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0199) | — |
 | **9003** | **Armações para óculos e artigos semelhantes, e suas partes** **:** |  |  |
 |  | **– Armações** **:** |  |  |
 | **9003 11 00** | **– – De plástico** | 2,2 | p/st |
@@ -470,7 +470,7 @@ g) Os artigos do Capítulo 85, ainda não montados entre si ou com outros elemen
 | **9111 10 00** | **– Caixas de metais preciosos ou de metais folheados ou chapeados de metais preciosos (plaqué)** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 20 00** | **– Caixas de metais comuns, mesmo dourados ou prateados** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
 | **9111 80 00** | **– Outras caixas** | 0,5 € p/st MIN 2,7 MAX 4,6 | p/st |
-| **9111 90 00** | **– Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0200) |
+| **9111 90 00** | **– Partes** | 0,5 € p/st MIN 2,7 MAX 4,6 | — [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0200) |
 | **9112** | **Caixas e semelhantes de artigos de relojoaria, e suas partes** **:** |  |  |
 | **9112 20 00** | **– Caixas e semelhantes** | 2,7 | p/st |
 | **9112 90 00** | **– Partes** | 2,7 | — |

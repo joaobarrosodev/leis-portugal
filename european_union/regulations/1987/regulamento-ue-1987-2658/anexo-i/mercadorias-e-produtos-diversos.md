@@ -261,31 +261,22 @@ b) As máquinas de jogos de vídeo com ecrã (tela) incorporado, portáteis ou n
 
 *1.* *A subposição 9505 10 compreende:*
 
-**a)** **Os artigos que são geralmente reconhecidos como tradicionalmente utilizados em festas de Natal e exclusivamente fabricados e concebidos como artigos para festas de Natal.**
-
-**A saber:**
-
-**1) Os artigos associados ao Natal (por exemplo, artigos para o presépio tradicional de Natal), tais como, figuras e animais para o presépio, estrelas de Belém, os três reis magos e presépios;**
-
-**2) Os artigos reconhecidos como sendo utilizados em festas de Natal devido a tradições nacionais de longa data, tais como:**
-
-**— árvores de Natal artificiais,**
-
-**— meias de Natal,**
-
-**— imitações de troncos de Natal,**
-
-**— «Christmas crackers»,**
-
-**— pais natais com ou sem trenó,**
-
-**— anjos de Natal.**
-
-**A subposição não compreende os artigos da época de inverno que sejam adequados para uma utilização mais geral como elementos decorativos durante essa época, devido às suas características objetivas que indicam que não são unicamente utilizados em festas de Natal, mas sobretudo como elementos decorativos durante a época de inverno, tais como estalactites de gelo, cristais de neve, estrelas, renas, piscos-de-peito-ruivo, bonecos de neve e outras imagens associadas ao inverno, mesmo se as cores ou outros elementos sugiram uma ligação ao Natal.**
-
-**b)** **Os artigos de decoração para árvores de Natal.**
-
-**São artigos concebidos para serem pendurados na árvore de Natal (a saber, artigos leves, geralmente de material não duradouro, concebidos para decorar a árvore de Natal). Os artigos devem ter uma ligação com o Natal.**
+| **a)** | **Os artigos que são geralmente reconhecidos como tradicionalmente utilizados em festas de Natal e exclusivamente fabricados e concebidos como artigos para festas de Natal.** |
+| --- | --- |
+|  | **A saber:** |
+|  | **1) Os artigos associados ao Natal (por exemplo, artigos para o presépio tradicional de Natal), tais como, figuras e animais para o presépio, estrelas de Belém, os três reis magos e presépios;** |
+|  | **2) Os artigos reconhecidos como sendo utilizados em festas de Natal devido a tradições nacionais de longa data, tais como:** |
+|  | **— árvores de Natal artificiais,** |
+|  | **— meias de Natal,** |
+|  | **— imitações de troncos de Natal,** |
+|  | **— «Christmas crackers»,** |
+|  | **— pais natais com ou sem trenó,** |
+|  | **— anjos de Natal.** |
+|  | **A subposição não compreende os artigos da época de inverno que sejam adequados para uma utilização mais geral como elementos decorativos durante essa época, devido às suas características objetivas que indicam que não são unicamente utilizados em festas de Natal, mas sobretudo como elementos decorativos durante a época de inverno, tais como estalactites de gelo, cristais de neve, estrelas, renas, piscos-de-peito-ruivo, bonecos de neve e outras imagens associadas ao inverno, mesmo se as cores ou outros elementos sugiram uma ligação ao Natal.** |
+| [▼M226](http://publications.europa.eu/resource/celex/32022R1638) |  |
+| **b)** | **Os artigos de decoração para árvores de Natal.** |
+|  | **São artigos concebidos para serem pendurados na árvore de Natal (a saber, artigos leves, geralmente de material não duradouro, concebidos para decorar a árvore de Natal).** |
+| [▼C60](http://publications.europa.eu/resource/celex/32021R1832R%2801%29) |  |
 
 |  | Designação das mercadorias | Taxas dos direitos convencionais (%) | Unidade suplementar |
 | --- | --- | --- | --- |
@@ -532,18 +523,18 @@ c) *Uma camada exterior (por exemplo, plástico) para evitar qualquer fuga dos f
 | **9617 00 00** | **Garrafas térmicas e outros recipientes isotérmicos, montados, com isolamento produzido pelo vácuo, e suas partes (exceto ampolas de vidro)** | 6,7 | — |
 | **9618 00 00** | **Manequins e artigos semelhantes; autómatos e cenas animadas, para vitrinas e mostruários** | 1,7 | — |
 | **9619 00** | **Pensos (Absorventes) e tampões higiénicos, cueiros, fraldas e artigos higiénicos semelhantes, de qualquer matéria** **:** |  |  |
-| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0201) | — |
+| **9619 00 30** | – De pastas (*ouates*) de matérias têxteis | [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0201) | — |
 |  | – De outras matérias têxteis: |  |  |
-| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0202) | — |
-| **9619 00 50** | – – Fraldas para bebés e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0203) | — |
+| **9619 00 40** | – – Pensos, tampões higiénicos e artigos semelhantes | [(^2^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0202) | — |
+| **9619 00 50** | – – Fraldas para bebés e artigos semelhantes | [(^3^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0203) | — |
 |  | – De outras matérias: |  |  |
 |  | – – Pensos, tampões higiénicos e artigos semelhantes: |  |  |
-| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0204) | — |
-| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0204) | — |
-| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0204) | — |
+| **9619 00 71** | – – – Pensos higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0204) | — |
+| **9619 00 75** | – – – Tampões higiénicos | [(^4^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0204) | — |
+| **9619 00 79** | – – – Outros | [(^4^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0204) | — |
 |  | – – Fraldas para bebés e artigos semelhantes: |  |  |
-| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0204) | — |
-| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0204) | — |
+| **9619 00 81** | – – – Fraldas para bebés | [(^4^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0204) | — |
+| **9619 00 89** | – – – Outros (por exemplo, artigos para incontinência) | [(^4^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0204) | — |
 | **9620 00** | **Monopés, bipés, tripés e artigos semelhantes** **:** |  |  |
 | **9620 00 10** | – Do tipo utilizado com as câmaras fotográficas ou de vídeo, digitais, as câmaras e projetores cinematográficos; do tipo utilizado com outros aparelhos do Capítulo 90 | 3,7 | — |
 |  | – Outros: |  |  |

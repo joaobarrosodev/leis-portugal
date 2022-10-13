@@ -264,18 +264,18 @@ e) Aço siliciomanganês:
 | **7202 11 80** | – – – Outro | 2,7 | — |
 | **7202 19 00** | **– – Outra** | 2,7 | — |
 |  | **– Ferrossilício** **:** |  |  |
-| **7202 21 00** | **– – Que contenha, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
+| **7202 21 00** | **– – Que contenha, em peso, mais de 55 % de silício** | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
 | **7202 29** | **– – Outra** **:** |  |  |
-| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
-| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
-| **7202 30 00** | **– Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
+| **7202 29 10** | – – – Que contenham, em peso, 4 % ou mais, mas não mais de 10 % de magnésio | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
+| **7202 29 90** | – – – Outras | 5,7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
+| **7202 30 00** | **– Ferrossiliciomanganês** | 3,7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
 |  | **– Ferrocrómio** **:** |  |  |
 | **7202 41** | **– – Que contenha, em peso, mais de 4 % de carbono** **:** |  |  |
 | **7202 41 10** | – – – Que contenham, em peso, mais de 4 %, mas não mais de 6 % de carbono | 4 | — |
 | **7202 41 90** | – – – Que contenham, em peso, mais de 6 % de carbono | 4 | — |
 | **7202 49** | **– – Outra** **:** |  |  |
-| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
-| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0175) | — |
+| **7202 49 10** | – – – Que contenham, em peso, 0,05 % ou menos de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
+| **7202 49 50** | – – – Que contenham, em peso, mais de 0,05 %, mas não mais de 0,5 % de carbono | 7 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0175) | — |
 | **7202 49 90** | – – – Que contenham, em peso, mais de 0,5 %, mas não mais de 4 % de carbono | 7 | — |
 | **7202 50 00** | **– Ferrossiliciocrómio** | 2,7 | — |
 | **7202 60 00** | **– Ferroníquel** | Isenção | — |
@@ -958,7 +958,7 @@ e) Aço siliciomanganês:
 | **7308** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, comportas, torres, pórticos, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, portas de correr, balaustradas), de ferro fundido, ferro ou aço, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de ferro fundido, ferro ou aço, próprios para construções** **:** |  |  |
 | **7308 10 00** | **– Pontes e elementos de pontes** | Isenção | — |
 | **7308 20 00** | **– Torres e pórticos** | Isenção | — |
-| **7308 30 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0176) |
+| **7308 30 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | Isenção | p/st [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0176) |
 | **7308 40 00** | **– Material para andaimes, para cofragens ou para escoramentos** | Isenção | — |
 | **7308 90** | **– Outros** **:** |  |  |
 |  | – – Única ou principalmente em chapa: |  |  |
@@ -1197,7 +1197,7 @@ a) Cobre refinado (afinado):
 | Te | Telúrio | 0,8 |
 | Zn | Zinco | 1 |
 | Zr | Zircónio | 0,3 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0177), cada um | 0,3 |  |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0177), cada um | 0,3 |  |
 | (^1^) Outros elementos, por exemplo, Al, Be, Co, Fe, Mn, Ni, Si. |  |  |
 
 b) Ligas de cobre:
@@ -1384,7 +1384,7 @@ a) Alumínio não ligado:
 | Elemento | Teor limite % em peso |
 | --- | --- |
 | Fe + Si (total de ferro e silício) | 1 |
-| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0178), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0179) |
+| Outros elementos [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0178), cada um | 0,1 [(^2^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0179) |
 | (^1^) Outros elementos, por exemplo, Cr, Cu, Mg, Mn, Ni, Zn. (^2^) Admite-se um teor de cobre superior a 0,1 %, mas não superior a 0,2 % desde que o teor de crómio e o de manganês não exceda 0,05 %. |  |
 
 b) Ligas de alumínio:
@@ -1415,7 +1415,7 @@ b) Ligas de alumínio:
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
 | **7601** | **Alumínio em formas brutas** **:** |  |  |
-| **7601 10 00** | **– Alumínio não ligado** | 6 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0180) | — |
+| **7601 10 00** | **– Alumínio não ligado** | 6 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0180) | — |
 | **7601 20** | **– Ligas de alumínio** **:** |  |  |
 | **7601 20 20** | – – Chapas e *billets* | 6 | — |
 | **7601 20 80** | – – Outros | 6 | — |
@@ -1491,7 +1491,7 @@ b) Ligas de alumínio:
 | **7608 20 89** | – – – Outros | 7,5 | — |
 | **7609 00 00** | **Acessórios para tubos (por exemplo, uniões, cotovelos, mangas (luvas)), de alumínio** | 5,9 | — |
 | **7610** | **Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções pré-fabricadas da posição 9406; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções** **:** |  |  |
-| **7610 10 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0181) |
+| **7610 10 00** | **– Portas e janelas, e seus caixilhos, alizares e soleiras** | 6 | p/st [(^2^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0181) |
 | **7610 90** | **– Outros** **:** |  |  |
 | **7610 90 10** | – – Pontes e elementos de pontes, torres, pórticos ou pilones | 7 | — |
 | **7610 90 90** | – – Outros | 6 | — |
@@ -1544,9 +1544,9 @@ b) Ligas de alumínio:
 | **7801** | **Chumbo em formas brutas** **:** |  |  |
 | **7801 10 00** | **– Chumbo refinado (afinado)** | 2,5 | — |
 |  | **– Outro** **:** |  |  |
-| **7801 91 00** | **– – Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0182) | — |
+| **7801 91 00** | **– – Que contenha antimónio como segundo elemento predominante em peso** | 2,5 [(^1^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0182) | — |
 | **7801 99** | **– – Outro** **:** |  |  |
-| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/ebaeb7e1-0218-11ed-acce-01aa75ed71a1.0014.02/DOC_1#E0183) | Isenção | — |
+| **7801 99 10** | – – – Que contenha, em peso, mais de 0,02 % de prata e destinado a ser afinado (refinado) (chumbo de obra) [(^2^)](http://publications.europa.eu/resource/cellar/870b278f-49a5-11ed-92ed-01aa75ed71a1.0018.02/DOC_1#E0183) | Isenção | — |
 | **7801 99 90** | – – – Outros | 2,5 | — |
 | **7802 00 00** | **Desperdícios e resíduos, e sucata, de chumbo** | Isenção | — |
 | **[7803 ]** |  |  |  |
