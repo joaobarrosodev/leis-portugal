@@ -44,7 +44,7 @@ ex 06 02 *Hamamelis* L.
 
 ex 06 02 [**►M4**](http://publications.europa.eu/resource/celex/32021R0419) *Jasminum* L., exceto estacas não enraizadas de vegetais para plantação de *Jasminum polyanthum* Franchet originárias de Israel;**◄**
 
-ex 06 02 [**►M7**](http://publications.europa.eu/resource/celex/32022R0490) *Juglans* L., com exceção de vegetais para plantação com um máximo de dois anos, com a raiz nua, sem folhas e com um diâmetro máximo de 2 cm na base do caule, de *Juglans regia* L. originários da Turquia**◄**
+ex 06 02 [**►M11**](http://publications.europa.eu/resource/celex/32022R1916) *Juglans* L., com exceção de: — vegetais para plantação, até dois anos, com a raiz nua, sem folhas e com um diâmetro máximo de 2 cm na base do caule, de *Juglans regia* L. originários da Turquia; e — vegetais para plantação enxertados e porta-enxertos, até dois anos, com a raiz nua, em dormência, sem folhas, de *Juglans regia* L. originários da Moldávia **◄**
 
 ex 06 02 *Ligustrum* L.
 
