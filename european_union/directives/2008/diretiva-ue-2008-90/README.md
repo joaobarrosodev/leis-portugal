@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-12-16 | DECISÃO DA COMISSÃO de 15 de Dezembro de 2010 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
 | 2019-01-28 | DECISÃO DE EXECUÇÃO (UE) 2019/120 |
+| 2022-10-13 | DECISÃO DE EXECUÇÃO (UE) 2022/1933 |

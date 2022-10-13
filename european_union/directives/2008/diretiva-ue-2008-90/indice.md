@@ -84,7 +84,7 @@
 
 ## ANEXO I
 
-[Lista de géneros e espécies a que é aplicável a presente directiva](anexo-i/lista-de-generos-e-especies-a-que-e-aplicavel-a-presente-dir.md)
+### Lista de géneros e espécies a que é aplicável a presente directiva
 
 ## ANEXO II
 
@@ -104,6 +104,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4b7cb59f-4676-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/b353c718-6504-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4b7cb59f-4676-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^2^](http://publications.europa.eu/resource/cellar/b353c718-6504-11ed-9f85-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
