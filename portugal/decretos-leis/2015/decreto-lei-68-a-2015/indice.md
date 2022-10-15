@@ -142,6 +142,8 @@
 
 [Anexo III — Teor de energia dos combustíveis selecionados para utilização final](anexo-iii/anexo.md)
 
+[Anexo III-A — (a que se refere o n.º 5 do artigo 5.º)](anexo-iii-a/anexo.md)
+
 [Anexo IV — Critérios mínimos aplicáveis às auditorias energéticas, incluindo as realizadas no âmbito dos sistemas de gestão da energia](anexo-iv/anexo.md)
 
 [Anexo V — Requisitos mínimos em matéria de faturação e informações sobre a faturação com base no consumo efetivo](anexo-v/anexo.md)

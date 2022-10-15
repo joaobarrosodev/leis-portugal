@@ -8,4 +8,10 @@
 
 4 - Para o período 2021-2030 o objetivo cumulativo de economias de energia definido no PNEC é obtido através da implementação das medidas e ações específicas aí enumeradas, bem como das medidas tangíveis e intangíveis implementadas no âmbito dos PPEC, previstos nos Regulamentos Tarifários dos setores energético e do gás, aprovados pela ERSE.
 
+5 - Para efeitos do disposto no número anterior, as medidas políticas devem respeitar os requisitos previstos no anexo iii-A ao presente decreto-lei e do qual faz parte integrante.
+
+6 - A autoridade responsável pelo acompanhamento de uma medida política deve elaborar e divulgar ao público um relatório anual sobre as economias de energia obtidas através da sua adoção, bem como dados sobre as tendências anuais das economias de energia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2022 - Diário da República n.º 199/2022, Série I de 2022-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2022-202233712), em vigor a partir de 2022-10-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2020 - Diário da República n.º 177/2020, Série I de 2020-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103), em vigor a partir de 2020-09-11

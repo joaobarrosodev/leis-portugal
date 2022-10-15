@@ -26,4 +26,12 @@ f) Em 2020, 1,5 % de novas de economias de energia, o que, cumulado com as perce
 
 5 - Entre de 1 de janeiro de 2021 e 31 de dezembro de 2030, devem ser alcançadas, anualmente, novas economias de energia que ascendam a 0,8 % do consumo anual de energia final, calculadas com base na média do último período de três anos anterior a 1 de janeiro de 2019.
 
+6 - As economias de energia realizadas após 31 de dezembro de 2020 não são contabilizadas para os objetivos cumulativos referidos nos n.os 1 e 4.
+
+7 - As economias de energia que decorrem do cumprimento da legislação europeia de aplicação direta não são declaradas para efeitos do presente artigo, sem prejuízo da possibilidade de consideração das economias de energia decorrentes da renovação de edifícios existentes ao abrigo do disposto no Decreto-Lei n.º 101-D/2020, de 7 de dezembro, na sua redação atual, e respetivo quadro regulamentar.
+
+8 - É proibida a dupla contabilização de economias de energia em caso de sobreposição do impacto das respetivas medidas políticas e ações específicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2022 - Diário da República n.º 199/2022, Série I de 2022-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2022-202233712), em vigor a partir de 2022-10-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2020 - Diário da República n.º 177/2020, Série I de 2020-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103), em vigor a partir de 2020-09-11
