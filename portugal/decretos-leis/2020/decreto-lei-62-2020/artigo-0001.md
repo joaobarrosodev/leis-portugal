@@ -12,6 +12,8 @@
 
 6 - O presente decreto-lei incorpora, ainda, a disciplina do Decreto-Lei n.º 92/2010, de 26 de julho, na sua redação atual.
 
-7 - O presente decreto-lei estabelece o regime aplicável à injeção de outros gases na rede nacional de gás, atendendo às metas constantes do Plano Nacional de Energia e Clima (PNEC) e do Roteiro Nacional para o Carbono (RNC).
+7 - O presente decreto-lei estabelece o regime aplicável à injeção de outros gases na rede nacional de gás, atendendo às metas constantes do Plano Nacional de Energia e Clima (PNEC) e do Roteiro para a Neutralidade Carbónica (RNC).
 
-8 - O presente decreto-lei procede ainda à décima segunda alteração ao Decreto-Lei n.º 172/2006, de 23 de agosto, alterado pelos Decretos-Leis n.os 237-B/2006, de 18 de dezembro, 199/2007, de 18 de maio, 264/2007, de 24 de julho, 23/2009, de 20 de janeiro, 104/2010, de 29 de setembro, e 215-B/2012, de 8 de outubro, pela Lei n.º 7-A/2016, de 30 de março, e pelos Decretos-Leis n.os 38/2017, de 31 de março, e 152-B/2017, de 11 de dezembro, e pela Lei n.º 114/2017, de 29 de dezembro, e pelo Decreto-Lei n.º 76/2019, de 3 de junho, que desenvolve os princípios gerais relativos à organização e ao funcionamento do Sistema Elétrico Nacional (SEN).
+8 - O presente decreto-lei procede ainda à décima segunda alteração ao Decreto-Lei n.º 172/2006, de 23 de agosto, alterado pelos Decretos-Leis n.ºs 237-B/2006, de 18 de dezembro, 199/2007, de 18 de maio, 264/2007, de 24 de julho, 23/2009, de 20 de janeiro, 104/2010, de 29 de setembro, e 215-B/2012, de 8 de outubro, pela Lei n.º 7-A/2016, de 30 de março, e pelos Decretos-Leis n.ºs 38/2017, de 31 de março, e 152-B/2017, de 11 de dezembro, e pela Lei n.º 114/2017, de 29 de dezembro, e pelo Decreto-Lei n.º 76/2019, de 3 de junho, que desenvolve os princípios gerais relativos à organização e ao funcionamento do Sistema Elétrico Nacional (SEN).
+
+> Retificado pelo/a [Declaração de Retificação n.º 40-C/2020 - Diário da República n.º 209/2020, 3º Suplemento, Série I de 2020-10-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-c-2020-146805481), com efeitos a partir de 2020-08-29.

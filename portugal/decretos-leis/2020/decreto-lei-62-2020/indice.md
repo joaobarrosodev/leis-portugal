@@ -116,6 +116,30 @@
 
 #### Secção III — Comercialização de gás
 
+[Artigo 48.º — Regime de exercício](artigo-0048.md)
+
+[Artigo 49.º — Reconhecimento de comercializadores](artigo-0049.md)
+
+[Artigo 50.º — Conteúdo do registo de comercialização](artigo-0050.md)
+
+[Artigo 51.º — Procedimento de registo](artigo-0051.md)
+
+[Artigo 52.º — Listagem de comercializadores de gás registados](artigo-0052.md)
+
+[Artigo 53.º — Prazo, transmissão e extinção do título de registo de comercializador de gás](artigo-0053.md)
+
+[Artigo 54.º — Direitos e deveres dos comercializadores de gás](artigo-0054.md)
+
+[Artigo 55.º — Informação sobre preços de comercialização de gás](artigo-0055.md)
+
+[Artigo 56.º — Relacionamento dos comercializadores de gás](artigo-0056.md)
+
+[Artigo 57.º — Relações com os clientes](artigo-0057.md)
+
+[Artigo 58.º — Reclamações e pedidos de clientes](artigo-0058.md)
+
+[Artigo 59.º — Leilões de gás](artigo-0059.md)
+
 ##### Subsecção I — Comercializador do Sistema Nacional de Gás
 
 [Artigo 60.º — Atividade do comercializador do Sistema Nacional de Gás](artigo-0060.md)
@@ -226,6 +250,20 @@
 
 [Artigo 102.º — Obrigações dos operadores da Rede Nacional de Transporte, Infraestruturas de Armazenamento e Terminais de GNL em matéria de segurança do abastecimento](artigo-0102.md)
 
+[Artigo 102.º-A — Constituição, manutenção e gestão da reserva estratégica](artigo-0102-a.md)
+
+[Artigo 102.º-B — Armazenamento da reserva estratégica](artigo-0102-b.md)
+
+[Artigo 102.º-C — Prestações devidas pelos comercializadores registados](artigo-0102-c.md)
+
+[Artigo 102.º-D — Regime de aquisição de reservas e contratos conexos](artigo-0102-d.md)
+
+[Artigo 102.º-E — Mobilização de reservas](artigo-0102-e.md)
+
+[Artigo 102.º-F — Alienação parcial da reserva estratégica](artigo-0102-f.md)
+
+[Artigo 102.º-G — Registo e informação](artigo-0102-g.md)
+
 ### Capítulo V — Regulação
 
 #### Secção I — Disposições e atribuições gerais
@@ -283,6 +321,20 @@
 [Artigo 124.º — Separação jurídica das atividades de armazenamento subterrâneo de gás em regime de acesso regulado e negociado](artigo-0124.md)
 
 #### Secção II — Transporte
+
+[Artigo 125.º — Separação jurídica e patrimonial da atividade de transporte](artigo-0125.md)
+
+[Artigo 126.º — Aprovação, designação e certificação do operador da Rede Nacional de Transporte de Gás](artigo-0126.md)
+
+[Artigo 127.º — Reapreciação das condições de certificação do operador da Rede Nacional de Transporte de Gás](artigo-0127.md)
+
+[Artigo 128.º — Certificação relativamente a países terceiros à União Europeia](artigo-0128.md)
+
+[Artigo 129.º — Recusa de certificação relativamente a países terceiros](artigo-0129.md)
+
+[Artigo 130.º — Reapreciação da certificação relativamente a países terceiros](artigo-0130.md)
+
+[Artigo 131.º — Modelos alternativos de separação](artigo-0131.md)
 
 ##### Subsecção I — Operador de transporte independente
 
@@ -355,6 +407,8 @@
 [Artigo 160.º — Norma revogatória](artigo-0160.md)
 
 [Artigo 161.º — Entrada em vigor](artigo-0161.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Bases da concessão da atividade de transporte de gás através da Rede Nacional de Transporte de Gás](anexo-i/anexo.md)
 
