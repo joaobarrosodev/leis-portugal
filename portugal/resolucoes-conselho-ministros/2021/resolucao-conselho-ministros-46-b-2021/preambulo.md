@@ -102,4 +102,8 @@ b) Têm direito a ajudas de custo e de deslocação, nos termos previstos nas di
 
 21 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
+> Nota: [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718) produz efeitos a 1 de setembro de 2022, com exceção da alteração introduzida no n.º 25 da presente Resolução do conselho de Ministros, que produz efeitos a 28 de maio de 2022 e sem prejuízo dos atos praticados pela Agência para o Desenvolvimento e Coesão, I. P., no âmbito do apoio logístico à «Recuperar Portugal» até 19 de outubro de 2022.
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 169/2021 - Diário da República n.º 239/2021, Série I de 2021-12-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/169-2021-175780028), em vigor a partir de 2021-12-14
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 93/2022 - Diário da República n.º 201/2022, Série I de 2022-10-18](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/93-2022-202345718), em vigor a partir de 2022-10-19

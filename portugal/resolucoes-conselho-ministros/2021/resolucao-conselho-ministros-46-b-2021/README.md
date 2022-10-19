@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2021-05-04 | Resolução do Conselho de Ministros n.º 46-B/2021 |
 | 2021-12-14 | Resolução do Conselho de Ministros n.º 169/2021 |
+| 2022-10-19 | Resolução do Conselho de Ministros n.º 93/2022 |
