@@ -14,7 +14,7 @@
 
 36. Para efeitos da avaliação do risco de crédito, presume-se que os investimentos ou as exposições subjacentes a derivados negociados em bolsa ou a instrumentos derivados do mercado de balcão que são objeto de compensação não implicam um risco de crédito. Considera-se que não existe risco de crédito caso uma exposição esteja total e devidamente garantida, ou caso as exposições não garantidas que comportam risco de crédito sejam inferiores a 10 % do total de ativos ou do valor do PRIIP.
 
-37. Sempre que possível, o produtor de PRIIP deve definir, previamente, uma ou mais instituições externas de avaliação de crédito (ECAI) certificadas ou registadas junta da Autoridade Europeia dos Valores Mobiliários e dos Mercados (ESMA) nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0005)) cujas avaliações de crédito serão referidas de forma coerente para efeitos da avaliação do risco de crédito. Caso se encontrem disponíveis diversas avaliações de acordo com essa política, deve ser utilizada a notação mediana, ou, caso exista um número par de avaliações, o mais baixo dos dois valores centrais.
+37. Sempre que possível, o produtor de PRIIP deve definir, previamente, uma ou mais instituições externas de avaliação de crédito (ECAI) certificadas ou registadas junta da Autoridade Europeia dos Valores Mobiliários e dos Mercados (ESMA) nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0005)) cujas avaliações de crédito serão referidas de forma coerente para efeitos da avaliação do risco de crédito. Caso se encontrem disponíveis diversas avaliações de acordo com essa política, deve ser utilizada a notação mediana, ou, caso exista um número par de avaliações, o mais baixo dos dois valores centrais.
 
 38. O nível de risco de crédito do PRIIP e de cada devedor relevante devem ser avaliados, consoante o caso:
 
@@ -24,7 +24,7 @@ b) Com base na avaliação de crédito atribuída ao devedor relevante por uma E
 
 c) Na ausência de uma avaliação de crédito nos termos da alínea a) ou b) ou de ambas, com base numa avaliação de crédito por defeito, conforme previsto no ponto 43 do presente anexo.
 
-39. A correspondência das avaliações de crédito das ECAI com uma escala objetiva de níveis de qualidade de crédito deve basear-se no Regulamento de Execução da Comissão (UE) 2016/1800 ([^6^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0006)).
+39. A correspondência das avaliações de crédito das ECAI com uma escala objetiva de níveis de qualidade de crédito deve basear-se no Regulamento de Execução da Comissão (UE) 2016/1800 ([^6^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0006)).
 
 40. No caso dos riscos de crédito avaliados numa base de transparência, o nível de qualidade de crédito atribuído deve corresponder à média ponderada dos níveis de qualidade de crédito de cada devedor relevante em relação ao qual deve ser efetuada uma avaliação de crédito, na proporção do total de ativos que representam, respetivamente.
 
@@ -72,7 +72,7 @@ Nível de qualidade de crédito ajustado Medida do risco de crédito
 
 a) forem sempre equivalentes, até ao vencimento, às obrigações de pagamento do PRIIP aos seus investidores;
 
-b) forem detidos por uma parte terceira numa conta separada, em termos e condições equivalentes aos estabelecidos na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0007)) ou na Diretiva 2014/91/UE ([^8^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0008)); e
+b) forem detidos por uma parte terceira numa conta separada, em termos e condições equivalentes aos estabelecidos na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0007)) ou na Diretiva 2014/91/UE ([^8^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0008)); e
 
 c) não se encontrarem acessíveis, em nenhum caso, a quaisquer outros credores do produtor, por força da legislação aplicável.
 
@@ -80,7 +80,7 @@ c) não se encontrarem acessíveis, em nenhum caso, a quaisquer outros credores 
 
 a) forem sempre equivalentes, até ao vencimento, às obrigações de pagamento do PRIIP aos seus investidores;
 
-b) forem identificáveis e detidos em contas ou registos, com base na legislação aplicável, nomeadamente os artigos 275.º e 276.º da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0009)); e
+b) forem identificáveis e detidos em contas ou registos, com base na legislação aplicável, nomeadamente os artigos 275.º e 276.º da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0009)); e
 
 c) forem tais que os créditos dos investidores não profissionais tenham prioridade em relação aos créditos de outros credores do produtor do PRIIP ou da parte que deve, direta ou indiretamente, efetuar os pagamentos relevantes ao investidor.
 
@@ -90,4 +90,4 @@ c) forem tais que os créditos dos investidores não profissionais tenham priori
 
 50. A CRM atribuída nos termos do ponto 45 do presente anexo será aumentada para o segundo valor superior se os créditos dos investidores não profissionais estiverem subordinados aos créditos dos credores preferenciais.
 
-51. A CRM atribuída nos termos do ponto 45 do presente anexo será aumentada para o terceiro valor superior se o PRIIP fizer parte dos fundos próprios do devedor do PRIIP, tal como definidos no artigo 4.º, n.º 1, alínea 118, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/bcd520f5-0ced-11ed-b11c-01aa75ed71a1.0019.02/DOC_1#E0010)) ou no artigo 93.º da Diretiva 2009/138/UE.
+51. A CRM atribuída nos termos do ponto 45 do presente anexo será aumentada para o terceiro valor superior se o PRIIP fizer parte dos fundos próprios do devedor do PRIIP, tal como definidos no artigo 4.º, n.º 1, alínea 118, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ad8b6201-4eea-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0010)) ou no artigo 93.º da Diretiva 2009/138/UE.
