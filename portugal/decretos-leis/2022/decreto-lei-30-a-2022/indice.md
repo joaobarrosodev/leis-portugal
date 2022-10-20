@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Procedimentos de controlo prévio aplicáveis às atividades de produção, armazenamento, autoconsumo de eletricidade](artigo-0004.md)
 
+[Artigo 4.º-A — Procedimento de controlo prévio de operações urbanísticas](artigo-0004-a.md)
+
+[Artigo 4.º-B — Compensação aos municípios](artigo-0004-b.md)
+
 [Artigo 5.º — Regras técnicas a observar na instalação de centros eletroprodutores de fontes de energia renováveis e de unidades de produção para autoconsumo](artigo-0005.md)
 
 [Artigo 6.º — Projeto de envolvimento das comunidades locais](artigo-0006.md)
@@ -23,3 +27,5 @@
 [Artigo 10.º — Acompanhamento](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor e vigência](artigo-0011.md)
+
+[Assinatura](assinatura.md)
