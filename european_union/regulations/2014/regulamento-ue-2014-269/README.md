@@ -41,3 +41,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2022-09-01 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1446 |
 | 2022-09-16 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1529 |
 | 2022-10-06 | REGULAMENTO (UE) 2022/1905 e mais 1 ato |
+| 2022-10-20 | REGULAMENTO DE EXECUÇÃO (UE) 2022/1985 |
