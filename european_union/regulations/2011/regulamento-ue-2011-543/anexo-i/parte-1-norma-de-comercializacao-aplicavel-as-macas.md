@@ -42,7 +42,7 @@ Para verificar as características mínimas de maturação, podem ter-se em cons
 
 As maçãs são classificadas nas três categorias a seguir definidas:
 
-As maçãs classificadas nesta categoria devem ser de qualidade superior. apresentar as características da variedade ([^8^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0025)) e estar providas de um pedúnculo intacto.
+As maçãs classificadas nesta categoria devem ser de qualidade superior. apresentar as características da variedade ([^8^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0025)) e estar providas de um pedúnculo intacto.
 
 As maçãs devem apresentar, no mínimo, a seguinte coloração da superfície característica da variedade:
 
@@ -60,13 +60,13 @@ Não devem apresentar defeitos, com exceção de alterações muito ligeiras e s
 
 — defeitos muito ligeiros da epiderme,
 
-— carepa muito ligeira ([^9^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0026)), tal como:
+— carepa muito ligeira ([^9^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0026)), tal como:
 
 — manchas acastanhadas que não podem exceder a cavidade peduncular e não podem ser rugosas e/ou
 
 — ligeiras marcas isoladas de carepa.
 
-As maçãs classificadas nesta categoria devem ser de boa qualidade. apresentar as características da variedade ([^10^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0027)).
+As maçãs classificadas nesta categoria devem ser de boa qualidade. apresentar as características da variedade ([^10^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0027)).
 
 As maçãs devem apresentar, no mínimo, a seguinte coloração da superfície característica da variedade:
 
@@ -96,7 +96,7 @@ Podem, no entanto, apresentar os ligeiros defeitos a seguir indicados, desde que
 
 — 1 cm^2^ de superfície total para os outros defeitos, exceto no caso do pedrado (*Venturia inaequalis*), cuja superfície, no conjunto, não deve exceder 0,25 cm^2^,
 
-— carepa ligeira ([^11^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0028)), tal como:
+— carepa ligeira ([^11^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0028)), tal como:
 
 — manchas acastanhadas que podem exceder ligeiramente a cavidade peduncular ou pistilar mas não podem ser rugosas e/ou
 
@@ -128,7 +128,7 @@ Podem apresentar os defeitos a seguir indicados, desde que mantenham as caracter
 
 — 2,5 cm^2^ de superfície total para os outros defeitos, exceto no caso do pedrado (*Venturia inaequalis*), cuja superfície, no conjunto, não deve exceder 1 cm^2^,
 
-— carepa ligeira ([^12^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0029)), tal como:
+— carepa ligeira ([^12^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0029)), tal como:
 
 — manchas acastanhadas que podem exceder a cavidade peduncular ou pistilar e podem ser ligeiramente rugosas e/ou
 
@@ -140,7 +140,7 @@ Podem apresentar os defeitos a seguir indicados, desde que mantenham as caracter
 
 O calibre é determinado pelo diâmetro máximo da secção equatorial ou pelo peso.
 
-O calibre mínimo é de 60 mm, se for medido pelo diâmetro, ou de 90 g, se for medido pelo peso. Podem ser admitidos frutos de calibres inferiores, se a graduação Brix ([^13^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0030)) do produto for igual ou superior a 10,5° Brix e o calibre não for inferior a 50 mm ou 70 g.
+O calibre mínimo é de 60 mm, se for medido pelo diâmetro, ou de 90 g, se for medido pelo peso. Podem ser admitidos frutos de calibres inferiores, se a graduação Brix ([^13^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0030)) do produto for igual ou superior a 10,5° Brix e o calibre não for inferior a 50 mm ou 70 g.
 
 A fim de garantir um calibre homogéneo, a diferença de calibre entre produtos da mesma embalagem não pode exceder:
 
@@ -178,7 +178,7 @@ Amplitude (g) Homogeneidade (g)
 
 No caso dos frutos da categoria II, apresentados em embalagens de venda ou a granel na própria embalagem, não é exigido um calibre homogéneo.
 
-As variedades de maçãs-miniatura, assinaladas com um «M» no apêndice da presente norma, estão isentas das disposições relativas à calibragem. Essas variedades-miniatura devem ter uma graduação Brix ([^14^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0031)) mínima de 12°.
+As variedades de maçãs-miniatura, assinaladas com um «M» no apêndice da presente norma, estão isentas das disposições relativas à calibragem. Essas variedades-miniatura devem ter uma graduação Brix ([^14^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0031)) mínima de 12°.
 
 Em todos os estádios de comercialização, são admitidas em cada lote tolerâncias de qualidade e de calibre no que respeita a produtos que não satisfazem os requisitos da categoria indicada.
 
@@ -210,7 +210,7 @@ Os rótulos apostos individualmente nos produtos não devem, ao ser retirados, d
 
 As embalagens devem estar isentas de corpos estranhos.
 
-As embalagens ([^15^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0032)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
+As embalagens ([^15^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0032)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
 
 Nome e morada do embalador e/ou expedidor (por exemplo, rua/cidade/região/código postal e país, se for diferente do país de origem).
 
@@ -224,13 +224,13 @@ Esta menção pode ser substituída:
 
 — Nome da variedade. No caso das misturas de variedades distintamente diferentes de maçãs, os nomes das diferentes variedades;
 
-— O nome da variedade pode ser substituído por um sinónimo. A marca comercial ([^16^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0033)) só pode ser indicada como complemento do nome da variedade ou do sinónimo.
+— O nome da variedade pode ser substituído por um sinónimo. A marca comercial ([^16^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0033)) só pode ser indicada como complemento do nome da variedade ou do sinónimo.
 
 — No caso dos mutantes com proteção varietal, o nome dessa variedade pode substituir o nome da variedade de base. Em caso de mutantes sem proteção varietal, o nome do mutante só pode ser indicado em complemento do nome da variedade de base.
 
 — «Variedade miniatura», quando aplicável.
 
-País de origem ([^17^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0034)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
+País de origem ([^17^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0034)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
 
 No caso das misturas de variedades distintamente diferentes de maçãs de diferentes origens, a indicação de cada um dos países de origem deve figurar na proximidade imediata da variedade correspondente.
 

@@ -38,7 +38,7 @@ O desenvolvimento e o estado das uvas de mesa devem permitir-lhes:
 
 — chegar ao lugar de destino em condições satisfatórias.
 
-O sumo dos frutos deve ter um índice refratométrico ([^41^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0060)) correspondente, pelo menos, a:
+O sumo dos frutos deve ter um índice refratométrico ([^41^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0060)) correspondente, pelo menos, a:
 
 — 12 ºBrix no caso das variedades Alphonse Lavallée, Cardinal e Victoria,
 

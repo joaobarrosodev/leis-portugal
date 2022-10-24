@@ -36,7 +36,7 @@ O desenvolvimento e o estado dos quivis devem permitir-lhes:
 
 Os quivis devem apresentar um desenvolvimento suficiente e encontrar-se num estado de maturação satisfatório.
 
-Para respeitarem esta disposição, os frutos devem, aquando do acondicionamento, ter atingido um grau de maturação de pelo menos 6,2 °Brix ([^23^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0042)) ou 15% de teor médio de matéria seca, devendo alcançar 9,5 °Brix^21^ aquando da entrada na cadeia de distribuição.
+Para respeitarem esta disposição, os frutos devem, aquando do acondicionamento, ter atingido um grau de maturação de pelo menos 6,2 °Brix ([^23^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0042)) ou 15% de teor médio de matéria seca, devendo alcançar 9,5 °Brix^21^ aquando da entrada na cadeia de distribuição.
 
 Os quivis são classificados nas três categorias a seguir definidas:
 

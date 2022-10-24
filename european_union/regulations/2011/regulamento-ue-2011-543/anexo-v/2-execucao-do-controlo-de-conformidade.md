@@ -6,7 +6,7 @@ O controlo de conformidade pode ser efectuado durante a embalagem, no local de e
 
 Se o organismo de controlo não efectuar o controlo de conformidade em locais do próprio organismo, o operador deve disponibilizar instalações nas quais esse controlo possa ser efectuado.
 
-A identificação dos lotes é efectuada em função da sua marcação ou de outros critérios, tais como as menções estabelecidas em conformidade com a Directiva 89/396/CEE do Conselho ([^47^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0068)). No caso de remessas constituídas por vários lotes, o inspector deve formar uma impressão de conjunto da remessa, por meio dos documentos de acompanhamento ou declarações relativos à mesma. O inspector determina então o grau de conformidade dos lotes com as indicações constantes desses documentos.
+A identificação dos lotes é efectuada em função da sua marcação ou de outros critérios, tais como as menções estabelecidas em conformidade com a Directiva 89/396/CEE do Conselho ([^47^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0068)). No caso de remessas constituídas por vários lotes, o inspector deve formar uma impressão de conjunto da remessa, por meio dos documentos de acompanhamento ou declarações relativos à mesma. O inspector determina então o grau de conformidade dos lotes com as indicações constantes desses documentos.
 
 Caso os produtos se destinem a ser ou tenham sido carregados num meio de transporte, o número de matrícula deste último deve servir para identificar a remessa.
 

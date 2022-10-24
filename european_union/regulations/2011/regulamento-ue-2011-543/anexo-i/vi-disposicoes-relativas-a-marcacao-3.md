@@ -1,6 +1,6 @@
 #### VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO
 
-As embalagens ([^26^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0045)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
+As embalagens ([^26^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0045)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
 
 Nome e morada do embalador e/ou expedidor (por exemplo, rua/cidade/região/código postal e país, se for diferente do país de origem).
 
@@ -18,7 +18,7 @@ Esta menção pode ser substituída:
 
 — «Mistura de alfaces/chicórias frisadas/escarolas», ou denominação equivalente, no caso das misturas de alfaces e/ou chicórias frisadas e/ou escarolas de variedades, tipos comerciais e/ou colorações distintamente diferentes. Se os produtos não forem visíveis do exterior, devem ser indicadas as variedades, tipos comerciais e/ou colorações e a quantidade de cada produto presente na embalagem.
 
-— País de origem ([^27^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0046)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
+— País de origem ([^27^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0046)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
 
 — No caso das misturas de variedades, tipos comerciais e/ou colorações distintamente diferentes de alfaces e/ou chicórias frisadas e/ou escarolas de diferentes origens, a indicação de cada um dos países de origem deve figurar na proximidade imediata da variedade, tipo comercial e/ou coloração correspondente.
 

@@ -1,6 +1,6 @@
 #### VI. DISPOSIÇÕES RELATIVAS À MARCAÇÃO
 
-As embalagens ([^29^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0048)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
+As embalagens ([^29^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0048)) devem incluir, em carateres legíveis, indeléveis, visíveis do exterior e agrupados do mesmo lado, as seguintes menções:
 
 Nome e morada do embalador e/ou expedidor (por exemplo, rua/cidade/região/código postal e país, se for diferente do país de origem).
 
@@ -16,7 +16,7 @@ Esta menção pode ser substituída:
 
 — Nome da variedade (facultativo).
 
-País de origem ([^30^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0049)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
+País de origem ([^30^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0049)) e, eventualmente, zona de produção ou denominação nacional, regional ou local.
 
 — Categoria;
 

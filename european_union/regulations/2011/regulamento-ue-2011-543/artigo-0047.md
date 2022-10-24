@@ -32,7 +32,7 @@ Sob reserva do disposto no n.º 4 do presente artigo, a participação da União
 
 a) Aos agrupamentos de produtores dos Estados-Membros que aderiram à União Europeia em 1 de maio de 2004 ou posteriormente não se aplica qualquer limite máximo nos primeiros dois anos de execução do plano de reconhecimento, aplicando-se um limite máximo de 70 %, 50 % e 20 % do valor da produção comercializada nos terceiro, quarto e quinto anos, respetivamente, de execução do plano;
 
-b) Aos agrupamentos de produtores nas regiões ultraperiféricas da União referidas no artigo 349.º do Tratado ou nas ilhas menores do mar Egeu referidas no artigo 1.º, n.º 2, do Regulamento (CE) n.º 1405/2006 ([^4^](http://publications.europa.eu/resource/cellar/49d46b73-5784-11ec-91ac-01aa75ed71a1.0019.02/DOC_1#E0005)), a participação da União limita-se a 25 %, 20 %, 15 %, 10 % e 5 % nos primeiro, segundo, terceiro, quarto e quinto anos, respetivamente, de execução do plano de reconhecimento.
+b) Aos agrupamentos de produtores nas regiões ultraperiféricas da União referidas no artigo 349.º do Tratado ou nas ilhas menores do mar Egeu referidas no artigo 1.º, n.º 2, do Regulamento (CE) n.º 1405/2006 ([^4^](http://publications.europa.eu/resource/cellar/d62b63a6-54a8-11ed-92ed-01aa75ed71a1.0019.02/DOC_1#E0005)), a participação da União limita-se a 25 %, 20 %, 15 %, 10 % e 5 % nos primeiro, segundo, terceiro, quarto e quinto anos, respetivamente, de execução do plano de reconhecimento.
 
 4. A despesa total da participação da União nas ajudas referidas no artigo 103.º-A do Regulamento (CE) n.º 1234/2007 não pode exceder 10 000 000 de EUR por ano civil.
 
