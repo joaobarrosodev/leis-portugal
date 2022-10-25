@@ -51,13 +51,3 @@ b) O número de camas em UCI ocupadas por pessoas infetadas por SARS-CoV-2 ser i
 12 - Determinar que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
 
 Presidência do Conselho de Ministros, 21 de abril de 2022. - O Primeiro-Ministro, António Luís Santos da Costa.
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 41-C/2022 - Diário da República n.º 87/2022, 2º Suplemento, Série I de 2022-05-05](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/41-c-2022-183099982), em vigor a partir de 2022-05-06
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 47/2022 - Diário da República n.º 104/2022, Série I de 2022-05-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/47-2022-184108565), em vigor a partir de 2022-05-31
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 51-A/2022 - Diário da República n.º 125/2022, 1º Suplemento, Série I de 2022-06-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/51-a-2022-185452471), em vigor a partir de 2022-07-01
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 67-A/2022 - Diário da República n.º 146/2022, 1º Suplemento, Série I de 2022-07-29](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/67-a-2022-186865388), em vigor a partir de 2022-07-30
-
-> Alterado pelo/a [Resolução do Conselho de Ministros n.º 73-A/2022 - Diário da República n.º 165/2022, 1º Suplemento, Série I de 2022-08-26](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/73-a-2022-200363307), em vigor a partir de 2022-08-27

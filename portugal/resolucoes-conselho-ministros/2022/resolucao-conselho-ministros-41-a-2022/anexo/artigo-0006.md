@@ -41,3 +41,5 @@ c) Os cidadãos nacionais e os cidadãos estrangeiros com residência legal em t
 8 - Os regimes que possam vir a ser definidos ao abrigo do presente artigo podem ser aplicáveis, com as necessárias adaptações, ao embarque e desembarque de passageiros e tripulações de navios de cruzeiro em portos localizados em território nacional continental, bem como aos cidadãos que entrem em território nacional por via terrestre ou fluvial, em termos a concretizar pelo mesmo despacho.
 
 115254336
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
