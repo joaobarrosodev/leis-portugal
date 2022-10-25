@@ -58,6 +58,8 @@
 
 #### Secção II — Disponibilização e avaliação dos apoios
 
+[Artigo 20.º-A — Procedimento especial simplificado](artigo-0020-a.md)
+
 [Artigo 21.º — Disponibilização dos apoios](artigo-0021.md)
 
 [Artigo 22.º — Acompanhamento e fiscalização](artigo-0022.md)
