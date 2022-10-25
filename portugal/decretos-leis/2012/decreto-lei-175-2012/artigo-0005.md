@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Conselho diretivo
 
-1 - O conselho diretivo é composto por um presidente e por dois vogais, nomeados por Resolução do Conselho de Ministros, devendo o perfil, experiência profissional e competências de gestão de um dos vogais ser obrigatoriamente na área financeira.
+1 - O conselho diretivo é composto por um presidente, um vice-presidente e dois vogais, nomeados por Resolução do Conselho de Ministros, devendo o perfil, experiência profissional e competências de gestão de um dos vogais ser obrigatoriamente na área financeira.
 
 2 - Sem prejuízo dos poderes necessários à prossecução das competências conferidas por lei ao IHRU, I. P., ou que nele sejam delegadas ou subdelegadas, compete em especial ao conselho diretivo:
 
@@ -25,6 +25,8 @@ h) Aprovar os regulamentos internos que, nos termos da lei, não sejam de compet
 4 - No exercício das competências próprias de representação que lhe são atribuídas por lei, compete, nomeadamente, ao presidente do conselho diretivo assinar, em nome deste, os contratos de financiamento, nomeadamente de concessão ou contração de empréstimos, bem como os acordos de colaboração e os contratos-programa em que o IHRU, I. P., seja parte, com possibilidade de delegação.
 
 5 - Por razões de urgência devidamente fundamentadas, o presidente do conselho diretivo, ou quem o substituir, pode praticar atos da competência daquele órgão, os quais devem ser sujeitos a ratificação na reunião ordinária subsequente à prática dos mesmos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
 
