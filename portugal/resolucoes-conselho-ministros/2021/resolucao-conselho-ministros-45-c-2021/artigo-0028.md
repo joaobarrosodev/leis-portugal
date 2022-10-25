@@ -17,3 +17,5 @@ d) Outros eventos, sejam realizados em interior ou ao ar livre, com diminuição
 4 - Os eventos com público realizados fora de estabelecimentos destinados para o efeito devem ser precedidos de avaliação de risco, pelas autoridades de saúde locais, para determinação da viabilidade e condições da sua realização.
 
 5 - O disposto nos números anteriores não prejudica a realização de eventos em formato digital ou através de meios telemáticos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

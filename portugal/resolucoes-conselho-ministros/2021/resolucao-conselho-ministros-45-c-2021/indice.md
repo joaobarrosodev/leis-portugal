@@ -4,13 +4,19 @@
 
 ### Capítulo I — Objeto e âmbito de aplicação
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação territorial](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais aplicáveis a todo o território nacional continental
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
+
 #### Secção I — Medidas sanitárias e de saúde pública
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 [Artigo 3.º — Confinamento obrigatório](artigo-0003.md)
 
@@ -27,6 +33,8 @@
 [Artigo 9.º — Participação das Forças Armadas em inquéritos epidemiológicos e rastreio de contactos de doentes](artigo-0009.md)
 
 #### Secção II — Medidas aplicáveis a atividades, estabelecimentos, serviços, empresas ou equiparados
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 [Artigo 10.º — Instalações e estabelecimentos encerrados](artigo-0010.md)
 
@@ -55,6 +63,8 @@
 [Artigo 22.º — Funerais](artigo-0022.md)
 
 #### Secção III — Medidas aplicáveis em matéria de tráfego aéreo, aeroportos e fronteiras terrestres e fluviais
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 [Artigo 23.º — Regras gerais aplicáveis ao tráfego aéreo e aos aeroportos](artigo-0023.md)
 
@@ -90,7 +100,11 @@
 
 ### Capítulo III — Disposições especiais aplicáveis a determinados municípios
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
+
 #### Secção I — Medidas aplicáveis a municípios de nível 2
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 [Artigo 38.º — Encerramento de instalações e estabelecimentos em municípios de nível 2](artigo-0038.md)
 
@@ -103,6 +117,8 @@
 [Artigo 42.º — Atividade física e desportiva em municípios de nível 2](artigo-0042.md)
 
 #### Secção II — Medidas aplicáveis a municípios de nível 3
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 > Revogado pelo/a [Resolução do Conselho de Ministros n.º 70-A/2021 - Diário da República n.º 108/2021, 1º Suplemento, Série I de 2021-06-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/70-a-2021-164712103), em vigor a partir de 2021-06-05
 
@@ -123,6 +139,8 @@
 [Artigo 48.º — Eventos em municípios de nível 3](artigo-0048.md)
 
 #### Secção III — Medidas aplicáveis a municípios de nível 4
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
 
 [Artigo 49.º — Limitação à circulação em municípios de nível 4](artigo-0049.md)
 

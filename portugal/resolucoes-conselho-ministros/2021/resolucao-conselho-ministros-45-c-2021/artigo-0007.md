@@ -37,3 +37,5 @@ b) No caso da alínea f), em que o é por determinação da autoridade de saúde
 3 - Os encargos com os testes de diagnóstico de SARS-CoV-2 a que se refere a alínea f) do n.º 1 são da responsabilidade da empresa utilizadora ou beneficiária final dos serviços prestados.
 
 4 - Nos casos em que o resultado dos testes efetuados ao abrigo dos números anteriores impossibilite o acesso de um trabalhador ao respetivo local de trabalho, considera-se a falta justificada.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

@@ -23,3 +23,5 @@ f) Coloquem barreiras nas áreas de bilheteira e atendimento ao público.
 2 - A admissão dos visitantes deve ser realizada de forma livre ou por conjunto de pessoas, dependendo da área do referido equipamento cultural, devendo ser assegurada a regra de ocupação máxima indicativa de 0,05 pessoas por metro quadrado de área.
 
 3 - Nas áreas de consumo de cafetaria, restauração e bebidas destes equipamentos culturais devem respeitar-se as disposições do presente regime, bem como as orientações definidas pela DGS para o setor da restauração.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

@@ -18,4 +18,6 @@ c) Se desloquem exclusivamente para a prática de atividades desportivas integra
 
 6 - No âmbito da fiscalização do cumprimento do disposto no presente artigo, compete ao SEF, com base numa análise de risco, verificar o país de origem dos passageiros ou onde estes realizaram o teste molecular por RT-PCR, disponibilizando-o informaticamente às autoridades de saúde.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15

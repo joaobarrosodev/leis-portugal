@@ -10,4 +10,6 @@
 
 5 - O disposto nos n.os 1 e 2 do artigo 23.º, no n.º 1 do artigo 24.º e nos n.os 1 a 3 do artigo 25.º é aplicável, com as necessárias adaptações, ao embarque e desembarque de passageiros e tripulações de navios de cruzeiro em portos localizados em território nacional continental, em termos a concretizar por despacho dos membros do Governo responsáveis pelas áreas da defesa nacional, da administração interna, da saúde e das infraestruturas.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
+
 > Alterado pelo/a [Resolução do Conselho de Ministros n.º 59-B/2021 - Diário da República n.º 94/2021, 4º Suplemento, Série I de 2021-05-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/59-b-2021-163442517), produz efeitos a partir de 2021-05-15
