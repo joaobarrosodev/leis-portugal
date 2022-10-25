@@ -22,8 +22,10 @@ c) Considerar o pedido como candidatura individualizada.
 
 8 - As candidaturas apresentadas diretamente ao IHRU, I. P., que sejam por este aprovadas e registadas na plataforma eletrónica do 1.º Direito, são consideradas, para todos os efeitos, apoiadas ao abrigo deste programa como uma solução habitacional promovida no âmbito da ELH do correspondente município.
 
-9 - A pessoa ou o agregado que, na sequência da comunicação referida no n.º 4, não apresentar candidatura no prazo de 18 meses perde direito a aceder a uma solução habitacional no âmbito das candidaturas apresentadas pelo município ao abrigo da sua ELH, sem prejuízo de este as poder sinalizar novamente em período subsequente.
+9 - Os agregados que não apresentem candidatura dentro do prazo de 18 meses referido no n.º 5 não perdem o direito a fazê-lo sempre que o município confirme que a instrução da candidatura está em curso.
 
 > Nota: [Artigo 13.º, Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578) O disposto nos n.os 4 a 9 do artigo 59.º do Decreto-Lei n.º 37/2018, de 4 de junho, na redação dada pelo presente decreto-lei, é aplicável no caso da Estratégia Local de Habitação cuja concordância, à data de entrada em vigor do presente decreto-lei, já tenha sido aprovada pelo IHRU, I. P., devendo a comunicação aos beneficiários diretos prevista no n.º 4 desse artigo 59.º ser efetuada pelos municípios abrangidos no prazo máximo de 120 dias a contar da referida data.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

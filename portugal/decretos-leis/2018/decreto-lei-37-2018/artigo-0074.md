@@ -2,12 +2,14 @@
 
 1 - Os regimes especiais de afetação e de alienação estão sujeitos a inscrição no registo predial, a requerer pelo IHRU, I. P., na qualidade de interessado.
 
-2 - No caso do regime especial de afetação o registo é requerido, com base em cópia simples do primeiro contrato de arrendamento ou do primeiro contrato de constituição do regime de propriedade resolúvel, devendo, para o efeito, os beneficiários remeter ao IHRU, I. P., por via eletrónica, as cópias dos mesmos no prazo máximo de 10 dias úteis após a respetiva celebração, sob pena de se considerar incumprido definitivamente o financiamento concedido, com as inerentes consequências legais e contratuais.
+2 - No caso do regime especial de afetação o registo é requerido através de declaração do IHRU, I. P., elaborada com base em cópia simples do primeiro contrato de arrendamento, ou outro que titule a cedência, ou do primeiro contrato de constituição do regime de propriedade resolúvel, devendo, para o efeito, ser remetidas ao IHRU, I. P., por via eletrónica, as cópias dos mesmos no prazo máximo de 20 dias úteis após a respetiva celebração, sob pena de se considerar incumprido definitivamente o financiamento concedido, com as inerentes consequências legais e contratuais.
 
 3 - No caso de unidades residenciais sujeitas ao regime especial de afetação ou no caso do regime especial de alienação, o registo é requerido com base em declaração emitida pelo IHRU, I. P., para o efeito.
 
 4 - O custo dos registos referidos nos números anteriores é considerado despesa elegível dos beneficiários nos termos da alínea d) do n.º 1 do artigo 14.º
 
 5 - É registada oficiosamente a caducidade do registo dos regimes especiais de afetação e de alienação pelo decurso do respetivo prazo, mas o respetivo cancelamento por outras causas de extinção só pode ser efetuado com base em declaração emitida pelo IHRU, I. P., para o efeito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

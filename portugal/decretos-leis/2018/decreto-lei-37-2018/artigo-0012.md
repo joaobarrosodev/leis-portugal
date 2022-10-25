@@ -14,6 +14,12 @@
 
 7 - Quando, por aplicação do disposto na parte final do número anterior, o montante total anual das rendas pagas pelo morador for inferior ao encargo anual suportado pelo proprietário com o reembolso do empréstimo relativo à respetiva reabilitação, este pode solicitar apoio para suportar a diferença entre aqueles montantes.
 
-8 - Sempre que, no âmbito de uma intervenção de reabilitação num núcleo degradado, exista prédio ou fração que deva ser demolido ou reconfigurado e daí decorra uma redução do número de habitações preexistentes, além da aplicação pelo município dos mecanismos de perequação entre proprietários, as pessoas e os agregados residentes nesse núcleo que devam ser realojados podem aceder a uma habitação adequada através de uma solução financiada ao abrigo do 1.º Direito.
+8 - A intervenção num núcleo degradado deve preferencialmente abranger a totalidade do mesmo e, sempre que, no âmbito da mesma, exista prédio ou fração devoluto ou que deva ser demolido ou reconfigurado, são de considerar as seguintes condições:
+
+a) Se da intervenção resultar a existência de prédio ou frações vagos, estes devem ser destinados a pessoas e agregados sinalizados na ELH do município; ou
+
+b) Se daí decorrer uma redução do número de habitações preexistentes, além da aplicação pelo município dos mecanismos de perequação entre proprietários, as pessoas e os agregados residentes nesse núcleo que devam ser realojados podem aceder a uma habitação adequada através de uma solução financiada ao abrigo do 1.º Direito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Retificado pelo/a [Declaração de Retificação n.º 25/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2018-115879181), produz efeitos a partir de 2018-06-05

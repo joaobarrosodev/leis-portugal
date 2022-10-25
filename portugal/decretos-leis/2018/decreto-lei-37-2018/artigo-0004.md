@@ -10,7 +10,7 @@ c) «Dependente», o menor de idade e a pessoa que, não tendo mais de 25 anos o
 
 d) «Deficiência» ou «incapacidade», a situação da pessoa com grau de incapacidade permanente igual ou superior a 60 %, devidamente comprovado com atestado médico de incapacidade multiúso;
 
-e) «Situação de carência financeira», a situação da pessoa ou do agregado habitacional que detém um património mobiliário de valor inferior a 7,5 % do limite do estabelecido nos termos dos n.ºs 4 e 5 do artigo 2.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, e cujo rendimento médio mensal é inferior a quatro vezes o indexante dos apoios sociais (IAS);
+e) «Situação de carência financeira», a situação da pessoa ou do agregado habitacional cujo rendimento médio mensal seja inferior a 4 vezes o indexante dos apoios sociais (IAS) e, no caso dos beneficiários diretos a que se refere o artigo 25.º, que detenham um património mobiliário de valor inferior a 60 vezes o IAS;
 
 f) «Pessoa em situação de sem-abrigo», aquela que se encontre:
 
@@ -51,5 +51,7 @@ u) «Soluções de sustentabilidade ambiental», as medidas construtivas, os equ
 v) «Autopromoção», a promoção pelo próprio agregado elegível ao abrigo do 1.º Direito, através de empreitada contratada diretamente pelo mesmo, da construção de prédio unifamiliar destinado a proporcionar-lhe uma habitação adequada;
 
 w) «Divisão habitável», divisão cuja área é de pelo menos 4 m2.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

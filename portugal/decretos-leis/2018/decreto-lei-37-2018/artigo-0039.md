@@ -4,7 +4,7 @@
 
 2 - A comparticipação ao arrendamento para subarrendamento é concedida por um prazo máximo de 10 anos e é no montante correspondente:
 
-a) Nos primeiros cinco anos, a 50 % da diferença referida no número anterior, até um valor máximo de referência correspondente a 40 % do último valor mediano das rendas por m2 de alojamentos familiares (euro) do concelho de localização da habitação, divulgado pelo INE, I. P., podendo ainda ser objeto da comparticipação 50 % do montante da caução que seja devida pelo beneficiário com o contrato;
+a) Nos primeiros cinco anos, a 50 % da diferença referida no número anterior, até um valor máximo de referência correspondente a 40 % do último valor mediano das rendas por m2 de alojamentos familiares (euro) da freguesia ou, no caso de não estar disponível, do concelho de localização da habitação, ou, no caso de não estar disponível, da NUTS III de localização da habitação, divulgado pelo INE, I. P., podendo ainda ser objeto da comparticipação 50 % do montante da caução que seja devida pelo beneficiário com o contrato;
 
 b) Até 25 % da referida diferença nos restantes anos, até ao último, com o máximo de 20 % do valor mediano das rendas referido na alínea anterior.
 
@@ -15,5 +15,7 @@ b) Até 25 % da referida diferença nos restantes anos, até ao último, com o m
 5 - Quando as habitações se situem em concelhos não identificados na informação do INE, I. P., a que se refere a alínea a) do n.º 2, o limite máximo de referência é o correspondente ao valor mediano da NUTS III ou, se esse não estiver disponível, da NUTS II.
 
 6 - Em qualquer dos casos a que se refere o n.º 1 do presente artigo, a comparticipação é calculada em relação ao valor total da diferença verificada durante cada período de um ano e é disponibilizada, no início do ano subsequente, após a transferência para o IHRU, I. P., das verbas das receitas gerais do Orçamento do Estado destinadas ao 1.º Direito.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

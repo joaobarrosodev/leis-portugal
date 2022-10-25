@@ -14,6 +14,8 @@ c) 2,5 %, quando se verifique até 31 de dezembro de 2023.
 
 4 - A parte da comparticipação correspondente à majoração prevista no número anterior não conta para o limite estabelecido no n.º 5 do artigo 19.º e é disponibilizada com a conclusão da solução habitacional, considerando-se como tal a data do início do processo de atribuição das habitações às pessoas e agregados habitacionais a que essa solução habitacional se destina.
 
-5 - A contratação de comparticipações ao abrigo do 1.º Direito após 31 de dezembro de 2024 está sujeita ao procedimento concursal a que se refere o artigo 64.º
+5 - Nos investimentos financiados pelo Plano de Recuperação e Resiliência, ao programa regulado no presente decreto-lei é aplicado com as condições especiais constantes da Portaria n.º 138-C/2021, de 30 de junho, o Aviso de Publicitação n.º 01/CO2-i01/2021, de 27 de dezembro.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02

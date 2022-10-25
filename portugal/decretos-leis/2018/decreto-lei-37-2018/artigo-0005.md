@@ -2,7 +2,7 @@
 
 Vivem em condições indignas as pessoas que não dispõem de uma habitação adequada, residindo de forma permanente, nomeadamente, em situação de:
 
-a) Precariedade, considerando-se como tais as situações de pessoas sem abrigo, tal como definidas nos termos da alínea f) do artigo anterior, bem como os casos de pessoas sem solução habitacional alternativa ao local que usam como residência permanente, quando têm de o desocupar por causa relacionada com a declaração de insolvência de elementos do agregado, com situações de violência doméstica, com operações urbanísticas de promoção municipal ou com a não renovação de contrato de arrendamento nos casos de agregados unititulados, agregados que integram pessoas com deficiência ou arrendatários com idade superior a 65 anos;
+a) Precariedade, considerando-se como tais as pessoas em situação de sem-abrigo, tal como definidas nos termos da alínea f) do artigo anterior, bem como os casos de pessoas sem solução habitacional alternativa ao local que usam como residência permanente, nomeadamente quando têm de o desocupar por causa relacionada com a declaração de insolvência de elementos do agregado ou do proprietário do imóvel onde o agregado reside, com situações de violência doméstica, com operações urbanísticas de promoção municipal ou com a não renovação de contrato de arrendamento;
 
 b) Insalubridade e insegurança, nos casos em que a pessoa ou o agregado vive em local, construído ou não, destituído de condições básicas de salubridade, segurança estrutural, estanquidade e higiene ou por ser uma edificação sem condições mínimas de habitabilidade;
 
@@ -13,5 +13,7 @@ d) Inadequação, por incompatibilidade das condições da habitação com carac
 i) Tem barreiras no acesso ao piso em que se situa; e ou
 
 ii) As medidas dos vãos e áreas interiores impedem uma circulação e uma utilização ajustadas às características específicas das pessoas que nelas residem.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578), em vigor a partir de 2020-11-02
