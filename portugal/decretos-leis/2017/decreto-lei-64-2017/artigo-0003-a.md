@@ -1,5 +1,9 @@
 ###### Artigo 3.º-A — Aprovisionamento das centrais a biomassa
 
-A aplicação do critério previsto na alínea c) do n.º 2 do artigo 3.º é sustentado em estudo, a elaborar pelo Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), em articulação com a Agência para a Gestão Integrada de Fogos Rurais, no prazo de cinco meses a contar da data da publicação do presente decreto-lei, que procede ao levantamento e mapeamento da quantidade de biomassa disponível para fins energéticos, com a prova de conceito através da aplicação em zonas piloto.
+1 - O cumprimento do requisito previsto na alínea c) do n.º 2 do artigo anterior é demonstrado mediante parecer vinculativo do Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), a solicitar pela DGEG, no prazo de três dias após a receção do pedido referido no artigo 2.º-A.
+
+2 - O parecer referido no número anterior é emitido no prazo de 30 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23

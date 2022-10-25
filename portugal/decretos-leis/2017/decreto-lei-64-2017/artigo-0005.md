@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Licença de produção e licença de exploração
 
-1 - O pedido de atribuição de licença de produção é precedido da obtenção de título de reserva de capacidade de injeção na RESP, nos termos estabelecidos no Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual.
+1 - O pedido de atribuição de licença de produção é precedido da obtenção de título de reserva de capacidade de injeção na RESP, nos termos estabelecidos no Decreto-Lei n.º 15/2022, de 14 de janeiro.
 
 2 - A atribuição de licença de exploração é efetuada nos termos previstos no artigo 20.º do Decreto-Lei n.º 23/2010, de 25 de março, na sua redação atual, podendo a vistoria aí prevista ser, por opção do requerente, realizada por entidade acreditada para o efeito.
 
@@ -8,6 +8,8 @@
 
 4 - (Revogado.)
 
-5 - Por portaria do membro do Governo responsável pela área da energia são fixados os elementos instrutórios do pedido de licença de produção e de licença de exploração, bem como o procedimento de licitação previsto no n.º 3 do artigo 3.º
+5 - Por portaria dos membros do Governo responsáveis pelas áreas da energia e das florestas são fixados os elementos instrutórios do pedido de licença de produção e de licença de exploração, incluindo o disposto no artigo 6.º-B, os elementos necessários à emissão do parecer previsto no artigo 3.º-A, bem como do procedimento de licitação previsto no n.º 3 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23

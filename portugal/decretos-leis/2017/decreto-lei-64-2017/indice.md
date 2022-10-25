@@ -20,6 +20,8 @@
 
 [Artigo 6.º-A — Venda da energia](artigo-0006-a.md)
 
+[Artigo 6.º-B — Sistema de captura e utilização de carbono](artigo-0006-b.md)
+
 [Artigo 7.º — Controlo e fiscalização](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)

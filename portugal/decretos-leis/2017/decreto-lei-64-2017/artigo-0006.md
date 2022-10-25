@@ -4,7 +4,7 @@
 
 a) Um prémio de mercado, expresso em Euros por MWh injetado, devido desde o início da produção e diferenciado em função da potência instalada;
 
-b) Um prémio por MWh no âmbito do contributo dado pela central para a gestão integrada de fogos rurais e para a proteção da floresta, devido no ano seguinte ao do início da produção e apenas nos casos em que o aprovisionamento da biomassa utilizada é efetuado nas zonas críticas definidas na alínea c) do artigo 2.º
+b) Um prémio por MWh no âmbito do contributo dado pela central para a gestão integrada de fogos rurais e para a proteção da floresta, devido no ano seguinte ao do início da produção e apenas nos casos em que se verifique que o aprovisionamento da biomassa florestal residual utilizada é proveniente dos territórios vulneráveis.
 
 2 - Os suplementos remuneratórios referidos no número anterior vigoram pelo prazo de 15 anos, findo o qual a remuneração aplicável é correspondente ao preço de mercado.
 
@@ -17,6 +17,8 @@ b) Um prémio por MWh no âmbito do contributo dado pela central para a gestão 
 6 - Os suplementos remuneratórios referidos no n.º 1 são suspensos durante o período em que se verifique a situação prevista no número anterior ou se verifique o incumprimento das obrigações constantes dos n.os 2 e 3 do artigo 7.º
 
 7 - O preço da energia térmica produzida pelas centrais a biomassa é o que resultar dos contratos livremente celebrados entre o produtor e os terceiros adquirentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2022-202552706), em vigor a partir de 2022-10-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23
 
