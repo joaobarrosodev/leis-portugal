@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-07-20 | Resolução do Conselho de Ministros n.º 53-D/2020 |
+| 2022-10-25 | Resolução do Conselho de Ministros n.º 96/2022 |
