@@ -15,3 +15,5 @@ e) Seguimento clínico de doentes COVID-19 cuja situação clínica não exija i
 f) Operacionalização de equipas de intervenção rápida, de base distrital, compostas por técnicos de ação direta, auxiliares de serviços gerais, enfermeiros, psicólogos e médicos com capacidade de ação imediata na contenção e estabilização de surtos da doença COVID-19;
 
 g) Manutenção do acompanhamento pelas equipas multidisciplinares.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

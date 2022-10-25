@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-11-02 | Resolução do Conselho de Ministros n.º 92-A/2020 |
 | 2020-11-13 | Resolução do Conselho de Ministros n.º 96-B/2020 |
+| 2022-10-25 | Resolução do Conselho de Ministros n.º 96/2022 |

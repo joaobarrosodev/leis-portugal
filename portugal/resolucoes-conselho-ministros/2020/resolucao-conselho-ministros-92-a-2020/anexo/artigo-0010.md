@@ -33,3 +33,5 @@ i) Áreas de serviço e postos de abastecimento de combustíveis.
 7 - Os estabelecimentos de comércio a retalho ou de prestação de serviços podem encerrar em determinados períodos do dia para assegurar operações de limpeza e desinfeção dos funcionários, dos produtos ou do espaço.
 
 8 - A presente resolução não prejudica os atos que tenham sido adotados por presidentes de câmaras municipais ao abrigo do n.º 9 do artigo 5.º do regime anexo à Resolução do Conselho de Ministros n.º 55-A/2020, de 31 de julho, na redação dada pelas Resoluções do Conselho de Ministros n.os 63-A/2020, de 14 de agosto, 68-A/2020, de 28 de agosto, e 70-A/2020, de 11 de setembro, desde que sejam compatíveis com os limites fixados no n.º 3.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

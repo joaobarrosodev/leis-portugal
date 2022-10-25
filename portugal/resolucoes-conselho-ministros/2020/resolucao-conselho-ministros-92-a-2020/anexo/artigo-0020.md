@@ -27,3 +27,5 @@ g) Privilegie a realização de transações por TPA.
 3 - A ocupação ou o serviço em esplanadas dos equipamentos culturais apenas é permitida desde que sejam respeitadas, com as necessárias adaptações, as orientações da DGS para o setor da restauração.
 
 4 - Nas áreas de consumo de restauração e bebidas dos equipamentos culturais devem respeitar-se as orientações definidas pela DGS para o setor da restauração.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

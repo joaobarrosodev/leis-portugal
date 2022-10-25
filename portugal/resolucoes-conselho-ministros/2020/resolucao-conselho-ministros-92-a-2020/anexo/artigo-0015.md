@@ -15,3 +15,5 @@
 7 - Os passageiros a que se refere o n.º 2, bem como aqueles a quem seja detetada uma temperatura corporal igual ou superior a 38º C e que realizem o teste molecular por RT-PCR para despiste da infeção por SARS-CoV-2, podem abandonar o aeroporto desde que disponibilizem os seus dados de contacto e permaneçam em isolamento e confinamento obrigatórios nos seus locais de destino, nos termos do artigo 2.º, até à receção do resultado do referido teste laboratorial.
 
 8 - O disposto nos n.os 4 a 7 não se aplica aos aeroportos das Regiões Autónomas da Madeira e dos Açores.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25

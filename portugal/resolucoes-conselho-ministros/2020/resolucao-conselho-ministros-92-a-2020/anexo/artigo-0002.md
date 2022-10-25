@@ -9,3 +9,5 @@ b) Os cidadãos relativamente a quem a autoridade de saúde ou outros profission
 2 - As autoridades de saúde comunicam às forças e serviços de segurança do local de residência a aplicação das medidas de confinamento obrigatório.
 
 3 - De acordo com a avaliação da situação epidemiológica e do risco concreto, da responsabilidade da administração regional de saúde e do departamento de saúde pública territorialmente competentes, os cidadãos sujeitos a confinamento obrigatório podem ser acompanhados para efeitos de provisão de necessidades sociais e de saúde, mediante visita conjunta da proteção civil municipal, dos serviços de ação social municipais, dos serviços de ação social do Instituto da Segurança Social, I. P., ou de outros com as mesmas competências, das autoridades de saúde pública, das unidades de cuidados e das forças de segurança.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 96/2022 - Diário da República n.º 205/2022, Série I de 2022-10-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/96-2022-202552708), em vigor a partir de 2022-10-25
