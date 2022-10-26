@@ -12,7 +12,7 @@ ii) uma transportadora aérea que solicite uma série de faixas horárias para u
 
 iii) uma transportadora aérea que solicite uma série de faixas horárias num aeroporto para um serviço regular de passageiros sem escalas entre esse aeroporto e um aeroporto regional, caso nenhuma outra transportadora explore um serviço regular directo de passageiros entre esses aeroportos ou sistemas de aeroportos nesse mesmo dia, e que, caso o seu pedido seja aceite, disponha de menos de cinco faixas horárias nesse mesmo aeroporto e nesse mesmo dia, para esse serviço sem escalas.
 
-b-A) durante o período referido no artigo 10.º-A, n.º 3, entende-se por «novo operador»:
+b-A) [**►M10**](http://publications.europa.eu/resource/celex/32022R2038) durante o período compreendido entre 30 de outubro de 2022 e 28 de outubro de 2023, entende-se por «novo operador»:**◄**
 
 i) uma transportadora aérea que solicite, como parte de uma série de faixas horárias, que lhe seja atribuída uma faixa horária num aeroporto para um determinado dia e que, caso o seu pedido seja aceite, disporia no total de menos de sete faixas horárias nesse mesmo aeroporto e nesse mesmo dia; ou
 
@@ -22,11 +22,11 @@ c) «Serviço aéreo directo», um serviço entre dois aeroportos, incluindo esc
 
 d) «Período de programação de horários», tanto a estação de Verão como a de Inverno, tal como constam dos horários das transportadoras aéreas;
 
-e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0001));
+e) «Transportadora aérea comunitária», uma transportadora aérea detentora de uma licença de exploração válida emitida por um Estado-membro nos termos do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^1^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0001));
 
 f)
 
-i) «transportadora aérea»: uma empresa de transporte aéreo titular de uma licença de exploração válida ou equivalente, o mais tardar em 31 de Janeiro para a época de Verão seguinte ou em 31 de Agosto para a época de Inverno seguinte. Para efeitos do disposto nos artigos 4.º, 8.º, 8.ºA e 10.º, a definição de transportadora aérea incluirá também os operadores de voos privados de empresas, sempre que operem serviços regulares; para efeitos dos artigos 7.º e 14.º, a definição de transportadora aérea também incluirá todos os operadores de aeronaves civis,
+i) [**►M10**](http://publications.europa.eu/resource/celex/32022R2038) «transportadora aérea»: uma empresa de transporte aéreo titular de uma licença de exploração válida ou equivalente, o mais tardar em 31 de janeiro para o período de programação de horários de verão seguinte ou em 31 de agosto para o período de programação de horários de inverno seguinte; para efeitos do disposto nos artigos 4.º, 8.°, 8.°-A, 10.° e 10.°-A, a definição de transportadora aérea inclui também os operadores de voos privados de empresas, sempre que operem serviços regulares; para efeitos dos artigos 7.º e 14.°, a definição de transportadora aérea também inclui todos os operadores de aeronaves civis;**◄**
 
 ii) «grupo de transportadoras aéreas»: duas ou mais transportadoras aéreas que, entre si, realizem operações conjuntas, operações de franquia ou de partilha de códigos para efeitos de operação de um serviço aéreo específico;
 

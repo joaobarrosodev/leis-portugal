@@ -2,7 +2,7 @@
 
 1. A Comissão é assistida por um comité.
 
-2. Sempre que se faça referência ao presente número, aplicam-se os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^3^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#E0003)), tendo-se em conta o disposto no seu artigo 8.º
+2. Sempre que se faça referência ao presente número, aplicam-se os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#E0004)), tendo-se em conta o disposto no seu artigo 8.º
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 

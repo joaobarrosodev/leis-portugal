@@ -28,7 +28,7 @@
 
 [Artigo 10.º — Reserva de faixas horárias](artigo-0010.md)
 
-[Artigo 10.º-A — Atribuição de faixas horárias em resposta à crise de COVID-19](artigo-0010-a.md)
+[Artigo 10.º-A — Atribuição de faixas horárias em resposta a determinadas situações de crise](artigo-0010-a.md)
 
 [Artigo 11.º — Reclamações e direito de recurso](artigo-0011.md)
 
@@ -50,8 +50,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO n.º L 240 de 24.8.1992, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO n.º L 240 de 24.8.1992, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 395 de 30.12.1989, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1310/97 (JO L 180 de 9.7.1997, p. 1). Nova publicação (texto integral): JO L 257/90.
+> ([^2^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 395 de 30.12.1989, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1310/97 (JO L 180 de 9.7.1997, p. 1). Nova publicação (texto integral): JO L 257/90.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5e23e949-a4f4-11ec-83e1-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (CE) n.º 474/2006 da Comissão, de 22 de março de 2006, que estabelece a lista comunitária das transportadoras aéreas que são objeto de uma proibição de operação na Comunidade, prevista no Capítulo II do Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho (JO L 84 de 23.3.2006, p. 14).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/f9d749ad-7025-11ed-9887-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23.
