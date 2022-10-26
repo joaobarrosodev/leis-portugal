@@ -18,6 +18,6 @@ f) Disponibilidade de dados históricos no que diz respeito a todas as informaç
 
 g) Disponibilidade de uma assinatura eletrónica obrigatória na aceção do Regulamento (UE) n.º 910/2014, que será reconhecida como prova em processos judiciais.
 
-1.3. Garantir uma política de segurança das tecnologias de informação para o SFC2021 aplicável ao pessoal que utiliza o sistema, em conformidade com as regras vigentes da União, em especial a Decisão (UE, Euratom) 2017/46 da Comissão ([^41^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0187)) e as suas regras de execução.
+1.3. Garantir uma política de segurança das tecnologias de informação para o SFC2021 aplicável ao pessoal que utiliza o sistema, em conformidade com as regras vigentes da União, em especial a Decisão (UE, Euratom) 2017/46 da Comissão ([^46^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0192)) e as suas regras de execução.
 
 1.4. Designar uma ou várias pessoas responsáveis por definir, manter e assegurar a correta aplicação da política de segurança ao SFC2021.

@@ -1,6 +1,6 @@
 ### Adiantamentos pagos no âmbito de um auxílio estatal (artigo 91.º, n.º 5) e incluídos nos pedidos de pagamento (cumulativos desde o início do programa)
 
-| Prioridade | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0225) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do ano de pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
+| Prioridade | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0230) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do ano de pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
 | --- | --- | --- | --- |
 | (A) | (B) | (C) |  |
 | Prioridade 1 |  |  |  |
@@ -28,7 +28,7 @@
 
 O modelo é automaticamente adaptado em função do CCI. Por exemplo, no caso de programas que não incluam categorias de regiões (Fundo de Coesão, FTJ, objetivo de Cooperação Territorial Europeia (Interreg), FEAMPA), o quadro terá a seguinte estrutura:
 
-| Prioridade | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0226) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
+| Prioridade | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0231) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
 | --- | --- | --- | --- |
 | (A) | (B) | (C) |  |
 | Prioridade 1 | <type="Cu" input="M"> | <type="Cu" input="M"> | <type="Cu" input="M"> |
@@ -41,7 +41,7 @@ Ou
 
 Aplicável ao FAMI, ao FSI e ao IGFV
 
-| Objetivo específico | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0227) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
+| Objetivo específico | Montante total pago a título de adiantamentos [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0232) | Montante coberto pelas despesas pagas pelos beneficiários no prazo de três anos a contar do pagamento do adiantamento | Montante não coberto pelas despesas pagas pelos beneficiários e para o qual o prazo de três anos ainda não expirou |
 | --- | --- | --- | --- |
 | (A) | (B) | (C) |  |
 | Objetivo específico 1 |  |  |  |

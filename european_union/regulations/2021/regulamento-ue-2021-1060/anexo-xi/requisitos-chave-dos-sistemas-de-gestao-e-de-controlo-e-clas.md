@@ -2,7 +2,7 @@
 
 |  | Organismos/autoridades em causa |  |
 | --- | --- | --- |
-| 1 | Separação adequada de funções e estabelecimento por escrito de disposições para a apresentação de relatórios, a supervisão e o acompanhamento no que respeita às tarefas delegadas num organismo intermédio | Autoridade de gestão [(^1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0182) |
+| 1 | Separação adequada de funções e estabelecimento por escrito de disposições para a apresentação de relatórios, a supervisão e o acompanhamento no que respeita às tarefas delegadas num organismo intermédio | Autoridade de gestão [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0187) |
 | 2 | Critérios e procedimentos adequados para a seleção das operações | Autoridade de gestão |
 | 3 | Informação adequada aos beneficiários sobre as condições aplicáveis para o apoio às operações selecionadas | Autoridade de gestão |
 | 4 | Verificações de gestão adequadas, incluindo procedimentos adequados para verificar o cumprimento das condições aplicáveis ao financiamento não associado aos custos e às opções de custos simplificados | Autoridade de gestão |

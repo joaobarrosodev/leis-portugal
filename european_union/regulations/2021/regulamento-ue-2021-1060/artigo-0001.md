@@ -20,13 +20,13 @@ b) Disposições comuns aplicáveis ao FEDER, ao FSE+, ao Fundo de Coesão, ao F
 
 Os regulamentos específicos dos Fundos enumerados em seguida podem estabelecer regras complementares ao presente regulamento, desde que não estejam em contradição com o presente regulamento:
 
-a) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0001)) («Regulamento FEDER e FC»);
+a) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0001)) («Regulamento FEDER e FC»);
 
-b) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0002)) («Regulamento FSE+»);
+b) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0002)) («Regulamento FSE+»);
 
-c) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0003)) («Regulamento Interreg»);
+c) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0003)) («Regulamento Interreg»);
 
-d) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0004)) («Regulamento FTJ»);
+d) Regulamento (UE) 2021/1060 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0004)) («Regulamento FTJ»);
 
 e) Regulamento do Parlamento Europeu e do Conselho que cria o Fundo Europeu dos Assuntos Marítimos, das Pescas e da Aquicultura e que altera o Regulamento (UE) 2017/1004 («Regulamento FEAMPA»);
 

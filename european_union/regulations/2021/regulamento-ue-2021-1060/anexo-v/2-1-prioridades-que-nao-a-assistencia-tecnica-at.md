@@ -3,8 +3,8 @@
 | □ Prioridade específica dedicada ao emprego dos jovens |
 | --- |
 | □ Prioridade específica dedicada às ações sociais inovadoras |
-| □ Prioridade específica dedicada ao apoio às pessoas mais carenciadas, ao abrigo do objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+ [(^*1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0091) |
-| □ Prioridade específica dedicada ao apoio às pessoas mais carenciadas, ao abrigo do objetivo específico definido no artigo 4.º, n.º 1, alínea l), do Regulamento FSE+ [(^1^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0092) |
+| □ Prioridade específica dedicada ao apoio às pessoas mais carenciadas, ao abrigo do objetivo específico definido no artigo 4.º, n.º 1, alínea m), do Regulamento FSE+ [(^*1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0096) |
+| □ Prioridade específica dedicada ao apoio às pessoas mais carenciadas, ao abrigo do objetivo específico definido no artigo 4.º, n.º 1, alínea l), do Regulamento FSE+ [(^1^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0097) |
 | □ Prioridade específica dedicada ao objetivo específico de mobilidade urbana definido no artigo 3.º, n.º 1, alínea b), subalínea viii), do Regulamento FEDER e Fundo de Coesão |
 | □ Prioridade específica dedicada ao objetivo específico de conectividade digital definido no artigo 3.º, n.º 1, alínea a), subalínea v), do Regulamento FEDER e Fundo de Coesão |
 | (^*1^) Se esta casa for assinalada, passar para a secção 2.1.1.2. (^1^) Caso os recursos ao abrigo do objetivo específico definido no artigo 4.º, n.º 1, alínea l), do Regulamento FSE+ sejam tidos em conta para efeitos do artigo 7.º, n.º 4, do Regulamento FSE+. |
@@ -91,7 +91,7 @@ Descrição dos sistemas nacionais ou regionais de apoio
 | Campo de texto [2 000 ] |
 | --- |
 
-Critérios para a seleção das operações ([^30^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0096))
+Critérios para a seleção das operações ([^35^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0101))
 
 | Campo de texto [4 000 ] |
 | --- |

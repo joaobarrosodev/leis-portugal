@@ -1,4 +1,4 @@
-### 4. Transferências ([^25^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0055))
+### 4. Transferências ([^30^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0060))
 
 | O Estado-Membro solicita | □ uma transferência entre categorias de região |
 | --- | --- |

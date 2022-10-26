@@ -43,3 +43,11 @@ c) 50 % para as regiões mais desenvolvidas.
 5. As taxas máximas de cofinanciamento indicadas nos n.^os^ 3 e 4 são majoradas de dez pontos percentuais para as prioridades inteiramente concretizadas através do desenvolvimento local de base comunitária.
 
 6. As medidas de assistência técnica executadas por iniciativa da Comissão, ou em seu nome, podem ser financiadas à taxa de 100 %.
+
+7. Caso seja estabelecida uma prioridade separada no âmbito de um programa de apoio a operações que promovam a integração socioeconómica de nacionais de países terceiros, é aplicada uma taxa de cofinanciamento de até 100 % às despesas declaradas nos pedidos de pagamento até ao final do exercício contabilístico cujo termo é 30 de junho de 2024. Após essa data, é aplicável a taxa de cofinanciamento estabelecida no programa, em conformidade com as taxas máximas de cofinanciamento estabelecidas nos n.^os^ 3 e 4.
+
+O montante total programado no âmbito dessas prioridades num Estado-Membro não deve exceder 5 % da dotação nacional inicial proveniente do FEDER e do FSE+ combinados.
+
+A Comissão revê a taxa de cofinanciamento até 30 de junho de 2024.
+
+Pelo menos 30 % da dotação financeira dessa prioridade separada devem ser atribuídos a operações cujos beneficiários sejam autoridades locais ou organizações da sociedade civil que operem em comunidades locais. Os Estados-Membros devem comunicar o cumprimento dessa condição no relatório final de execução previsto no artigo 43.º. Se a condição não for cumprida, o reembolso pela Comissão a título do eixo prioritário em causa será reduzido proporcionalmente, a fim de assegurar o respeito dessa condição no cálculo do saldo final a pagar ao programa.

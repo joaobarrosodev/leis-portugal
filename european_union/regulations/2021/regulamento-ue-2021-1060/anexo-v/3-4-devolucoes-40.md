@@ -1,4 +1,4 @@
-#### 3.4. Devoluções ([^35^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0118))
+#### 3.4. Devoluções ([^40^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0123))
 
 | Transferência de | Transferência para | Repartição por ano |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23,5 +23,5 @@
 | Instrumento 1 |  |  |  |  |  |  |  |  |
 | Instrumento 2 |  |  |  |  |  |  |  |  |
 | Instrumento 3 |  |  |  |  |  |  |  |  |
-| Instrumento 4 [(^*2^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0120) |  |  |  |  |  |  |  |  |
+| Instrumento 4 [(^*2^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0125) |  |  |  |  |  |  |  |  |
 | (^*1^) Montantes cumulativos de todas as transferências efetuadas através de alterações ao programa durante o período de programação. Para cada novo pedido de transferência, a alteração ao programa indica os montantes totais transferidos em cada ano, por Fundo e por categoria de região. (^*2^) As transferências podem ser efetuadas para qualquer outro instrumento em regime de gestão direta ou indireta, quando o ato de base prevê essa possibilidade. O número e os nomes dos instrumentos da União em causa serão especificados em conformidade. |  |  |  |  |  |  |  |  |

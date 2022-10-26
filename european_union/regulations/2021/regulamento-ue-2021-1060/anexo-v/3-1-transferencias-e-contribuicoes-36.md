@@ -1,4 +1,4 @@
-#### 3.1. Transferências e contribuições ([^31^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0099))
+#### 3.1. Transferências e contribuições ([^36^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0104))
 
 Referência: artigos 14.º, 26.º e 27.º do RDC
 
@@ -49,7 +49,7 @@ Referência: artigos 14.º, 26.º e 27.º do RDC
 | Fundo de Coesão | Não aplicável |  |  |  |  |  |  |  |  |  |
 | FEAMPA | Não aplicável |  |  |  |  |  |  |  |  |  |
 
-| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0103) | Total |
+| Fundo | Categoria de região | Instrumento 1 | Instrumento 2 | Instrumento 3 | Instrumento 4 | Instrumento 5 [(^*2^)](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0108) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | a) | b) | c) | d) | e) | f)=a)+b)+c)+d)+e) |
 | FEDER | Mais desenvolvidas |  |  |  |  |  |  |

@@ -1,6 +1,6 @@
 ### 1. INTRODUÇÃO
 
-Eu, abaixo assinado/a, em representação do/a [designação da autoridade de auditoria], independente na aceção do artigo 71.º, n.º 2, do Regulamento (UE) n.º 2021/1060 do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/c9a16b07-e6b9-11ec-a534-01aa75ed71a1.0010.02/DOC_2#E0197)), auditei
+Eu, abaixo assinado/a, em representação do/a [designação da autoridade de auditoria], independente na aceção do artigo 71.º, n.º 2, do Regulamento (UE) n.º 2021/1060 do Parlamento Europeu e do Conselho ([^48^](http://publications.europa.eu/resource/cellar/a8ab82e1-66a6-11ed-b14f-01aa75ed71a1.0009.03/DOC_1#E0202)), auditei
 
 i) as contas relativas ao exercício contabilístico iniciado em 1 de julho de … [ano] e encerrado em 30 de junho de … [ano+1], e datadas de … [data das contas apresentadas à Comissão] (a seguir designadas por "as contas"),
 

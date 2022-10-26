@@ -161,6 +161,7 @@ que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolviment
 | Artigo 116.º | Reapreciação |
 | Artigo 117.º | Disposições transitórias |
 | Artigo 118.º | Condições aplicáveis às operações sujeitas a execução faseada |
+| Artigo 118.º-A | Condições aplicáveis às operações sujeitas a execução faseada selecionadas para apoio antes de 29 de junho de 2022 ao abrigo do Regulamento (UE) n.º 1303/2013 |
 | Artigo 119.º | Entrada em vigor |
 | ANEXO I | DIMENSÕES E CÓDIGOS DOS TIPOS DE INTERVENÇÃO DO FEDER, DO FSE+, DO FUNDO DE COESÃO E DO FTJ — Artigo 22.º, N.º 5 |
 | ANEXO II | MODELO DE ACORDO DE PARCERIA — Artigo 10.º, N.º 6 |
