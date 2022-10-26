@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-12-30 | Resolução do Conselho de Ministros n.º 84-Q/2016 |
 | 2019-07-22 | Resolução do Conselho de Ministros n.º 113/2019 |
+| 2022-10-26 | Resolução do Conselho de Ministros n.º 94/2022 |
