@@ -18,27 +18,25 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º e dos artigos 109.º, 130.º e 131.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar o conselho diretivo do Instituto da Segurança Social, I. P., a realizar a despesa relativa à aquisição de bens alimentares até ao montante máximo global de (euro) 92 142 122,48, acrescido de imposto sobre o valor acrescentado (IVA) à taxa legal em vigor.
+1 - Autorizar o conselho diretivo do Instituto da Segurança Social, I. P., a realizar a despesa relativa à aquisição de bens alimentares com recurso ao Programa Operacional de Apoio às Pessoas Mais Carenciadas (2014-2020), até ao montante máximo global de (euro) 98 580 825,33, acrescido de IVA à taxa legal em vigor.
 
 2 - Determinar o recurso a procedimento pré-contratual de concurso público, com publicação de anúncio no Jornal Oficial da União Europeia, para a aquisição dos bens referidos no número anterior.
 
 3 - Determinar que os encargos resultantes do disposto no n.º 1 não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 
-a) 2019: (euro) 8 215 068,78;
+a) 2019: (euro) 0,00;
 
-b) 2020: (euro) 32 860 275,11;
+b) 2020: (euro) 17 180 176,45;
 
-c) 2021: (euro) 32 860 275,11;
+c) 2021: (euro) 26 845 745,19;
 
-d) 2022: (euro) 19 968 809,10;
+d) 2022: (euro) 35 607 263,67;
 
-e) 2023: (euro) 26 366 107,31;
-
-f) 2024: (euro) 1 781 284,43.
+e) 2023: (euro) 18 947 640,02.
 
 4 - Estabelecer que a importância fixada para cada ano económico pode ser acrescida do saldo apurado no ano que lhe antecede.
 
-5 - Estabelecer que os encargos financeiros decorrentes da presente resolução são suportados por verbas a inscrever no orçamento da segurança social, passíveis de cofinanciamento pelo Programa Operacional de Apoio às Pessoas Mais Carenciadas, no âmbito do Portugal 2020, para o período de 2019 a 2023, e pelo Programa Demografia, Qualificações e Inclusão, no âmbito do Portugal 2030, para o período 2023 e 2024.
+5 - Estabelecer que os encargos financeiros decorrentes da presente resolução são suportados por verbas do Programa Operacional de Apoio às Pessoas Mais Carenciadas financiado pelo Fundo de Auxílio Europeu às Pessoas Mais Carenciadas, a inscrever nos orçamentos da segurança social para os anos referidos no n.º 3.
 
 6 - Delegar, com a faculdade de subdelegação, no Ministro do Trabalho, Solidariedade e Segurança Social, a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
@@ -47,3 +45,5 @@ f) 2024: (euro) 1 781 284,43.
 Presidência do Conselho de Ministros, 10 de janeiro de 2019. - O Primeiro-Ministro, António Luís Santos da Costa.
 
 111987648
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 94/2022 - Diário da República n.º 204/2022, Série I de 2022-10-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/94-2022-202455962), em vigor a partir de 2022-10-26, produz efeitos a partir de 2022-10-13
