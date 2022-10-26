@@ -8,8 +8,12 @@
 
 4. As operações destinadas a fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia podem ser financiadas pelo FEDER ou pelo FSE com base nas regras aplicáveis ao outro Fundo.
 
+Além disso, essas operações podem também ser financiadas pelo Fundo de Coesão com base em regras aplicáveis quer ao FEDER quer ao FSE.
+
 Nesses casos, essas operações devem ser programadas no âmbito de um eixo prioritário específico desse outro Fundo que contribua para as suas prioridades de investimento correspondentes.
 
-Caso seja necessário comunicar dados sobre os participantes para as operações ao abrigo do eixo prioritário específico a que se refere o segundo parágrafo, esses dados devem basear-se em estimativas informadas e limitar-se ao número total de pessoas apoiadas e ao número de crianças com menos de 18 anos de idade.
+Sempre que um eixo prioritário específico recorra à possibilidade prevista no primeiro e segundo parágrafos, pelo menos 30 % da dotação financeira desse eixo prioritário devem ser atribuídos a operações cujos beneficiários sejam autoridades locais ou organizações da sociedade civil que operem em comunidades locais, ou a ambas. Os Estados-Membros devem comunicar o cumprimento dessa condição no relatório final de execução previsto no artigo 50.º, n.º 1, e no artigo 111.º. Se a condição não for cumprida, o reembolso pela Comissão a título do eixo prioritário em causa será reduzido proporcionalmente, a fim de assegurar o respeito da condição no cálculo do saldo final a pagar ao programa.
+
+Caso seja necessário comunicar dados sobre os participantes para as operações ao abrigo do eixo prioritário a que se refere o terceiro parágrafo, esses dados devem basear-se em estimativas informadas e limitar-se ao número total de pessoas apoiadas e ao número de crianças com menos de 18 anos de idade. Os mesmos requisitos de comunicação são igualmente aplicáveis a outros eixos prioritários apoiados pelo FSE que apenas apoiem operações destinadas a fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia.
 
 O disposto no presente número não é aplicável aos programas no âmbito do objetivo da Cooperação Territorial Europeia.

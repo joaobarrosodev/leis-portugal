@@ -1,6 +1,8 @@
 ###### Artigo 96.º — Conteúdo, adoção e alteração dos programas operacionais do objetivo de Investimento no Crescimento e no Emprego
 
-1. Os programas operacionais são constituídos por eixos prioritários. Cada eixo prioritário diz respeito a um Fundo e a uma determinada categoria de região, exceto no que respeita ao Fundo de Coesão, e corresponde, sem prejuízo do disposto no artigo 59.º, a um objetivo temático, incluindo uma ou várias prioridades de investimento desse objetivo temático, em conformidade com as regras específicas dos Fundos. Se apropriado, e a fim de aumentar o seu impacto e a sua eficácia no âmbito de uma abordagem integrada e coerente do ponto de vista temático, um eixo prioritário pode:
+1.
+
+Os programas operacionais são constituídos por eixos prioritários. Cada eixo prioritário diz respeito a um Fundo e a uma determinada categoria de região, exceto no que respeita ao Fundo de Coesão, e corresponde, sem prejuízo do disposto no artigo 59.º, a um objetivo temático, incluindo uma ou várias prioridades de investimento desse objetivo temático, em conformidade com as regras específicas dos Fundos. Se apropriado, e a fim de aumentar o seu impacto e a sua eficácia no âmbito de uma abordagem integrada e coerente do ponto de vista temático, um eixo prioritário pode:
 
 a) Dizer respeito a mais do que uma categoria de regiões;
 
@@ -12,7 +14,9 @@ d) No que se refere ao FSE, combinar prioridades de investimento de diferentes o
 
 Os Estados-Membros podem combinar duas ou mais das opções referidas nas alíneas a) a d).
 
-2. Um programa operacional contribui para a estratégia da União para um crescimento inteligente, sustentável e inclusivo e para alcançar a coesão económica, social e territorial, e inclui:
+2.
+
+Um programa operacional contribui para a estratégia da União para um crescimento inteligente, sustentável e inclusivo e para alcançar a coesão económica, social e territorial, e inclui:
 
 a) Uma justificação da escolha dos objetivos temáticos, prioridades de investimento que lhes correspondam e dotações financeiras respeitantes ao acordo de parceria, com base na identificação das necessidades regionais e, se for o caso, nacionais, nomeadamente da necessidade de fazer face aos desafios identificados nas recomendações específicas relevantes formuladas para cada país adotadas nos termos do artigo 121.º, n.º 2, do TFUE e nas recomendações pertinentes do Conselho adotadas nos termos do artigo 148.º, n.º 4, do TFUE, tendo em conta a avaliação *ex ante* nos termos do artigo 55.º;
 
@@ -52,7 +56,9 @@ ii) um quadro que especifique, para a totalidade do período de programação, p
 
 e) Uma lista dos grandes projetos cuja execução está prevista durante o período de programação.
 
-3. Um programa operacional descreve, em função do seu conteúdo e objetivos, a abordagem integrada em relação ao desenvolvimento territorial, tendo em conta o acordo de parceria, indicando a forma como o programa operacional contribui para a consecução dos seus objetivos dos e dos resultados esperados, especificando, se necessário:
+3.
+
+Um programa operacional descreve, em função do seu conteúdo e objetivos, a abordagem integrada em relação ao desenvolvimento territorial, tendo em conta o acordo de parceria, indicando a forma como o programa operacional contribui para a consecução dos seus objetivos dos e dos resultados esperados, especificando, se necessário:
 
 a) A abordagem a seguir no que respeita à utilização dos instrumentos de desenvolvimento local de base comunitária e os princípios aplicáveis à identificação das áreas em que será aplicada;
 
@@ -64,13 +70,17 @@ d) Os mecanismos para a realização de ações inter-regionais e transnacionais
 
 e) Caso os Estados-Membros e as regiões participem nas estratégias macrorregionais ou nas estratégias da bacia marítima, em função das necessidades da área do programa identificadas pelo Estado-Membro, o contributo das intervenções planeadas ao abrigo do programa para as referidas estratégias.
 
-4. Além disso, o programa operacional indica o seguinte:
+4.
+
+Além disso, o programa operacional indica o seguinte:
 
 a) Se e de que forma atende às necessidades específicas das áreas geográficas mais afetadas pela pobreza ou de grupos-alvo em risco mais elevado de discriminação ou exclusão social, dando especial atenção às comunidades marginalizadas e às pessoas com deficiência, e, eventualmente, de que forma contribui para a abordagem integrada estabelecida no acordo de parceria;
 
 b) Se e de que forma atende aos desafios demográficos das regiões ou às necessidades específicas das áreas com limitações naturais ou demográficas graves e permanentes, a que se refere o artigo 174.º do TFUE, e de que forma contribui para a abordagem integrada definida para o efeito no acordo de parceria.
 
-5. O programa operacional identifica:
+5.
+
+O programa operacional identifica:
 
 a) A autoridade de gestão, a autoridade de certificação, quando aplicável, e a autoridade de auditoria;
 
@@ -78,7 +88,9 @@ b) O organismo junto do qual a Comissão efetua os pagamentos;
 
 c) As ações destinadas a envolver os parceiros relevantes referidos no artigo 5.º na elaboração do programa operacional e o papel por eles desempenhado na sua execução, acompanhamento e avaliação.
 
-6. O programa operacional deve ainda estabelecer, em função do conteúdo do acordo de parceria, e tendo em conta o sistema institucional e jurídico dos Estados-Membros:
+6.
+
+O programa operacional deve ainda estabelecer, em função do conteúdo do acordo de parceria, e tendo em conta o sistema institucional e jurídico dos Estados-Membros:
 
 a) Os mecanismos de coordenação entre os Fundos, o FEADER, o FEAMP e outros instrumentos financeiros da União e nacionais, e com o BEI, tendo em conta as disposições pertinentes definidas no QEC;
 
@@ -86,7 +98,9 @@ b) Para cada condicionalidade *ex ante*, estabelecida em conformidade com o arti
 
 c) Um resumo da avaliação dos encargos administrativos para os beneficiários e, quando necessário, das ações previstas para reduzir esses encargos, acompanhadas de um prazo indicativo.
 
-7. Cada programa operacional, com exceção daqueles em que a assistência técnica é prestada no âmbito de um programa operacional específico, deve incluir, sob reserva da avaliação devidamente justificada feita pelo Estado-Membro acerca da sua relevância para o conteúdo e os objetivos dos programas operacionais, uma descrição:
+7.
+
+Cada programa operacional, com exceção daqueles em que a assistência técnica é prestada no âmbito de um programa operacional específico, deve incluir, sob reserva da avaliação devidamente justificada feita pelo Estado-Membro acerca da sua relevância para o conteúdo e os objetivos dos programas operacionais, uma descrição:
 
 a) Das ações específicas destinadas a garantir que os requisitos de proteção ambiental, eficiência dos recursos, redução e adaptação às alterações climáticas, resistência às situações de catástrofe, prevenção e gestão de riscos, sejam tidos em conta na seleção das operações;
 
@@ -100,6 +114,6 @@ Os Estados-Membros podem apresentar um parecer dos organismos nacionais competen
 
 9. O programa operacional é elaborado de acordo com o modelo. A fim de assegurar condições uniformes para a execução do presente artigo, a Comissão adota, por meio de um ato de execução, esse modelo. Esse ato de execução é adotado pelo procedimento de consulta a que se refere o artigo 150.º, n.º 2.
 
-10. Sem prejuízo do artigo 30.º, n.º 5, a Comissão adota, por meio de um ato de execução, uma decisão que aprove todos os elementos, incluindo eventuais alterações do programa operacional abrangido pelo presente artigo, com exceção dos elementos referidos no n.º 2, primeiro parágrafo, alínea b), subalínea vi), alínea c), subalínea v), e alínea e), nos n.^os^ 4 e 5, no n.º 6, alíneas a) e c), e no n.º 7, que continuam a ser da responsabilidade dos Estados-Membros.
+10. Sem prejuízo do artigo 30.º, n.^os^ 5, 6 e 7, a Comissão adota, por meio de um ato de execução, uma decisão que aprove todos os elementos, incluindo eventuais alterações do programa operacional abrangido pelo presente artigo, com exceção dos elementos referidos no n.º 2, primeiro parágrafo, alínea b), subalínea vi), alínea c), subalínea v), e alínea e), nos n.^os^ 4 e 5, no n.º 6, alíneas a) e c), e no n.º 7, que continuam a ser da responsabilidade dos Estados-Membros.
 
 11. No prazo de um mês a contar da data da decisão, a autoridade de gestão comunica à Comissão qualquer decisão de alteração dos elementos do programa operacional não abrangidos pela decisão da Comissão a que se refere o n.º 10. Essa decisão de alteração especifica a data da sua entrada em vigor, que não pode ser anterior à data de adoção.

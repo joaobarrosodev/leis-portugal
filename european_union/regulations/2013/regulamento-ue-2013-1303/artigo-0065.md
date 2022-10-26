@@ -50,4 +50,10 @@ Em derrogação do n.º 9, as despesas relativas a ações destinadas a promover
 
 Em derrogação do disposto no n.º 9, as despesas relativas a operações destinadas a fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia são elegíveis a partir de 24 de fevereiro de 2022.
 
+10-A. O n.º 6 não se aplica às operações destinadas a fazer face aos desafios migratórios resultantes da agressão militar por parte da Federação da Rússia.
+
+O n.º 6 também não se aplica às operações apoiadas pelo FEAMP destinadas a fazer face às consequências dessa agressão no setor das pescas e da aquicultura.
+
+Em derrogação do artigo 125.º, n.º 3, alínea b), essas operações podem ser selecionadas para apoio pelo FEDER, pelo FSE, pelo Fundo de Coesão ou pelo FEAMP antes da aprovação do programa alterado.
+
 11. Uma operação pode receber apoio de um ou vários FEEI ou de um ou vários programas e de outros instrumentos da União, desde que a despesa declarada no pedido de pagamento para um dos FEEI não seja declarada para apoio de outro Fundo ou instrumento da União, nem para apoio do mesmo Fundo no âmbito de outro programa. O montante das despesas a inscrever no pedido de pagamento de um FEEI pode ser calculado para cada FEEI e para o programa ou programas em causa numa base proporcional de acordo com o documento que indica as condições de apoio.

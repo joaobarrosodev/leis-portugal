@@ -1,3 +1,3 @@
 ###### Artigo 146.º — Obrigações dos Estados-Membros
 
-A aplicação de uma correção financeira pela Comissão não prejudica a obrigação que incumbe ao Estado-Membro de proceder à cobrança nos termos do artigo 143.º, n.º 2, do presente regulamento, e de recuperar os auxílios estatais na aceção do artigo 107.º, n.º 1, do TFUE, e nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho ([^31^](http://publications.europa.eu/resource/cellar/9f6ab950-d052-11ec-a95f-01aa75ed71a1.0020.02/DOC_1#E0031)).
+A aplicação de uma correção financeira pela Comissão não prejudica a obrigação que incumbe ao Estado-Membro de proceder à cobrança nos termos do artigo 143.º, n.º 2, do presente regulamento, e de recuperar os auxílios estatais na aceção do artigo 107.º, n.º 1, do TFUE, e nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho ([^31^](http://publications.europa.eu/resource/cellar/0ccf0e60-6518-11ed-9f85-01aa75ed71a1.0020.02/DOC_1#E0031)).
