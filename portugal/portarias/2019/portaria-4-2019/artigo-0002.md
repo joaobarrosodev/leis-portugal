@@ -4,4 +4,6 @@
 
 2 - A captura, manutenção a bordo e descarga de raia curva (Raja undulata), ainda que a título experimental, não é permitida durante os meses de maio, junho e julho.
 
-3 - É proibida a manutenção a bordo, a descarga e a venda de raia curva (Raja undulata) com tamanho inferior a 780 mm e superior a 970 mm, medido em conformidade com a figura anexa à Portaria n.º 27/2001, de 15 de janeiro, na última redação que lhe foi dada pela Portaria n.º 170/2014, de 22 de agosto.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 255/2022 - Diário da República n.º 207/2022, Série I de 2022-10-26](https://diariodarepublica.pt/dr/detalhe/portaria/255-2022-202709177), em vigor a partir de 2022-10-27
