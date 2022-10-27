@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-02-23 | Portaria n.º 82/2011 |
 | 2014-08-23 | Portaria n.º 170/2014 |
 | 2020-03-08 | Portaria n.º 56/2020 |
+| 2022-10-27 | leis-portugal (ato por identificar) |
