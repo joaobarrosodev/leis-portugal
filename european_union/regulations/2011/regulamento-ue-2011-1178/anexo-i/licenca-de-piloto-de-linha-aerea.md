@@ -52,29 +52,33 @@ A prova de perícia será realizada no avião ou num FFS devidamente certificado
 
 Os requerentes de uma ATPL(H) devem:
 
-a) Ser titulares de uma CPL(H) e de uma qualificação de tipo de helicóptero multipiloto e ter recebido instrução em MCC;
+a) ser titulares de pelo menos uma CPL(H);
 
-b) Ter realizado, como piloto de helicópteros, um mínimo de 1 000 horas de voo, incluindo pelo menos:
+b) ter recebido instrução em MCC em conformidade com a secção FCL.735.H;
 
-1. 350 horas em helicópteros multipiloto;
+c) ter realizado, como piloto de helicóptero, um mínimo de 1 000 horas de voo, incluindo pelo menos:
 
-2.
+1) 350 horas em operações multipiloto em helicópteros;
 
-i) 250 horas como PIC, ou
+2)
 
-ii) 100 horas como PIC e 150 horas como PIC sob supervisão, ou
+i) 250 horas como PIC; ou
+
+ii) 100 horas como PIC e 150 horas como PIC sob supervisão; ou
 
 iii) 250 horas como PIC sob supervisão em helicópteros multipiloto; neste caso, os privilégios ATPL(H) serão limitados apenas a operações multipiloto, até à realização de 100 horas como PIC;
 
-3. 200 horas de voo de navegação, das quais pelo menos 100 horas como PIC ou como PIC sob supervisão;
+3) 200 horas de voo de navegação, das quais pelo menos 100 horas como PIC ou como PIC sob supervisão;
 
-4. 30 horas de instrumentos, das quais não mais do que 10 horas podem ser tempo de instrumentos em terra; e
+4) 30 horas de instrumentos, das quais não mais do que 10 horas podem ser tempo de instrumentos em terra; e
 
-5. 100 horas de voo nocturno como PIC ou como co-piloto.
+5) 100 horas de voo noturno como PIC ou como co-piloto.
 
-c) O tempo de voo em aviões será creditado até 50 % nos requisitos de tempo de voo da alínea b).
+d) o tempo de voo em aviões será creditado até 50% nos requisitos de tempo de voo da alínea c);
 
-d) A experiência requerida em b) deve ser completada antes da realização da prova de perícia para uma ATPL(H).
+e) a experiência requerida em c) deve ser completada antes da realização da prova de perícia para uma ATPL(H);
+
+f) os requerentes de uma ATPL(H) recebem um crédito total para efeitos do requisito da alínea b) se cumprirem o disposto na secção FCL.720.H, alínea a), ponto 2, subalínea ii), e, além disso, tiverem recebido formação numa ATO para cumprirem as normas necessárias para a conclusão com êxito do curso, em conformidade com a secção FCL.735.H.
 
 Os requerentes de uma ATPL(H) devem passar uma prova de perícia, em conformidade com o Apêndice 9 da presente parte, para demonstrar a sua aptidão para executar, como PIC num helicóptero multipiloto, os procedimentos e manobras pertinentes com a competência adequada aos privilégios concedidos.
 

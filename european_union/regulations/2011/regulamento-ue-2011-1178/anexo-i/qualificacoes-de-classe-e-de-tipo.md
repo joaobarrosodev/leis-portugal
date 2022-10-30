@@ -28,7 +28,7 @@ b) Exame de conhecimentos teóricos. O requerente de uma qualificação de class
 
 c) Prova de perícia. Um requerente de uma qualificação de classe ou de tipo terá de passar uma prova de perícia, em conformidade com o Apêndice 9 da presente parte, a fim de demonstrar a aptidão necessária para a operação segura da classe ou do tipo de aeronave aplicáveis. O requerente deve passar a prova de perícia no prazo de seis meses após o início do curso de formação para a qualificação de classe ou de tipo e no prazo de seis meses anterior ao pedido de emissão da qualificação de classe ou de tipo;
 
-d) Um requerente que já seja titular de uma qualificação de tipo para um determinado tipo de aeronave, com o privilégio de operações quer monopiloto quer multipiloto, será considerado como tendo já cumprido os requisitos teóricos se solicitar o aditamento do privilégio para a outra forma de operação no mesmo tipo de aeronave. Deve completar uma formação de voo adicional para outra forma de operação numa ATO ou num titular de um COA especificamente autorizado pela autoridade competente para dispensar essa formação. A forma de operação deve ser indicada na licença.
+d) Operação monopiloto e multipiloto 1. Um piloto que já seja titular de uma qualificação de tipo para um determinado tipo de aeronave, com o privilégio de operações quer monopiloto quer multipiloto, será considerado como tendo já cumprido os requisitos teóricos se solicitar o aditamento do privilégio para a outra forma de operação no mesmo tipo de aeronave. 2. Esse piloto deve realizar formação de voo adicional para a outra forma de operação no tipo pertinente, em conformidade com o apêndice 9 do presente anexo, salvo especificação em contrário nos dados de adequação operacional estabelecidos em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 da Comissão. Esta formação deve ser concluída: i) numa ATO; ii) numa organização à qual se aplica o anexo III (parte ORO) do Regulamento (UE) n.º 965/2012 e que está habilitada a ministrar essa formação com base numa aprovação ou, no caso de helicópteros monopiloto, numa declaração. 3. Com exceção dos helicópteros monopiloto, a forma de operação deve ser indicada na licença. 4. No caso de helicópteros monopiloto, são aplicáveis todas as seguintes condições: i) no caso de uma prova de perícia ou de uma verificação de proficiência para uma qualificação de tipo não complexa para helicópteros monopiloto ter sido concluída apenas em operações multipiloto, deve ser averbada uma restrição à operação multipiloto com a qualificação de tipo na licença. Este averbamento deve ser retirado quando o requerente concluir uma verificação de proficiência que inclua os elementos necessários para a operação monopiloto, conforme especificado no apêndice 9 do presente anexo. ii) em todos os restantes casos, a forma de operação não deve ser indicada na licença. O piloto está habilitado a exercer os privilégios da qualificação de tipo: A) em operações monopiloto, desde que a prova de perícia ou a verificação de proficiência: 1. foi concluída em operação monopiloto; ou 2. foi concluída em operação multipiloto e continha elementos adicionais para operações monopiloto, tal como especificado no apêndice 9 do presente anexo; B) em operações multipiloto, em todas as seguintes condições: 1. o piloto cumpre o disposto na secção FCL.720.H, alínea a), ponto 2; 2. os privilégios são exercidos apenas em conformidade com o anexo III (parte ORO) do Regulamento (UE) n.º 965/2012; 3. a prova de perícia ou a verificação de proficiência foi concluída em operação multipiloto.
 
 e) Não obstante as alíneas precedentes, os pilotos titulares de uma qualificação de [**►C1**](http://publications.europa.eu/resource/celex/32011R1178R%2805%29) voos de ensaio**◄** emitida em conformidade com o preceituado em FCL.820 e que estiveram envolvidos em voos de ensaio para desenvolvimento, certificação e produção de um tipo de aeronave, e que tenham realizado ou um total de 50 horas de voo ou 10 horas de voo como PIC em voos de ensaio no mesmo tipo de aeronave, podem requerer a emissão da qualificação de tipo pertinente, desde que cumpram os requisitos de experiência e os pré-requisitos para a emissão dessa qualificação de tipo, como preceituado na presente subparte para a categoria de aeronave pertinente.
 
@@ -156,9 +156,9 @@ a) O curso avançado de UPRT deve ser realizado numa ATO e incluir, pelo menos:
 
 b) Após a conclusão da UPRT, a ATO deve emitir aos requerentes um certificado de conclusão.
 
-Salvo especificação em contrário nos dados de adequação operacional estabelecidos em conformidade com a Parte 21, um requerente da emissão de uma primeira qualificação de tipo de helicóptero terá de cumprir os seguintes requisitos e pré-requisitos de experiência para a emissão da qualificação em causa:
+Salvo especificação em contrário nos dados de adequação operacional estabelecidos em conformidade com o Anexo I (Parte 21) do Regulamento (UE) n.º 748/2012, o requerente da emissão da primeira qualificação de tipo em helicóptero terá de cumprir os seguintes requisitos e pré-requisitos de experiência para a emissão da qualificação pertinente:
 
-a) Helicópteros multipiloto. Um requerente do curso de primeira qualificação de tipo para um helicóptero multipiloto deve:
+a) helicópteros multipiloto. Um requerente de uma qualificação de tipo para um tipo de helicóptero multipiloto deve, antes de iniciar o curso de formação para qualificação de tipo:
 
 1. Ter pelo menos 70 horas como PIC em helicópteros;
 
@@ -166,19 +166,17 @@ a) Helicópteros multipiloto. Um requerente do curso de primeira qualificação 
 
 i) possuir um certificado de conclusão satisfatória de um curso MCC em helicópteros, ou
 
-ii) ter pelo menos 500 horas como piloto em aviões multipiloto, ou
-
-iii) ter pelo menos 500 horas como piloto em operações multipiloto em helicópteros multimotor;
+ii) ter completado pelo menos 500 horas de voo como piloto em operações multipiloto em qualquer categoria de aeronave;
 
 3. ter passado os exames de conhecimentos teóricos ATPL(H).
 
-b) Um requerente do curso de primeira qualificação de tipo para um tipo de helicóptero multipiloto que seja diplomado de um curso integrado ATP(H)IR, ATP(H), CPL(H)IR ou CPL(H) e não cumpra os requisitos da alínea a), ponto 1, obterá uma qualificação de tipo cujos privilégios estarão limitados ao exercício de funções co-piloto unicamente. Esta restrição será eliminada quando o piloto tiver:
+b) [**►M16**](http://publications.europa.eu/resource/celex/32021R2227) Um diplomado de um curso integrado ATP(H)/IR, ATP(H), CPL(H)/IR ou CPL(H) que não cumpra o requisito da alínea a), ponto 1, tem direito a frequentar o curso de formação para qualificação de tipo para uma qualificação de tipo em helicóptero multipiloto e deve ter a qualificação de tipo emitida com privilégios limitados ao exercício de funções apenas de copiloto. A limitação deve ser suprimida logo que o piloto tenha cumprido todos os seguintes requisitos:**◄**
 
 1. Realizado 70 horas como PIC ou piloto comandante sob supervisão em helicópteros;
 
 2. Passado a prova de perícia multipiloto como PIC no tipo de helicóptero aplicável.
 
-c) Helicópteros monopiloto multimotor. Um requerente de uma primeira qualificação de tipo para um helicóptero monopiloto multimotor deve:
+c) [**►M16**](http://publications.europa.eu/resource/celex/32021R2227) Helicópteros multipiloto. Um requerente de uma primeira qualificação de tipo em helicóptero multimotor deve:**◄**
 
 1. Antes de iniciar o treino de voo:
 

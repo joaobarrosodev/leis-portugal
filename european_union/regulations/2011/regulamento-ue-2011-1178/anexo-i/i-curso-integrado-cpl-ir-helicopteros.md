@@ -1,4 +1,4 @@
-### I. Curso integrado CPL/IR – Helicópteros
+#### I. Curso integrado CPL/IR – Helicópteros
 
 1. O objectivo de um curso integrado CPL(H)/IR consiste em treinar pilotos com o nível de proficiência necessário para operarem helicópteros monopiloto multimotor e para obterem uma CPL(H)/IR para helicópteros multimotor.
 
@@ -56,4 +56,4 @@ i) 10 horas de tempo de instrução básica de instrumentos, e
 
 ii) 40 horas de treino IR, das quais pelo menos 10 horas num helicóptero multimotor certificado IFR.
 
-9. Após a conclusão do respectivo treino de voo, o requerente terá de realizar a prova de perícia para a CPL(H) num helicóptero multimotor ou monomotor e a prova de perícia para a IR num helicóptero multimotor certificado IFR.
+9. Após a conclusão do respetivo treino de voo, o requerente terá de realizar a prova de perícia para a CPL(H) quer num helicóptero multimotor ou monomotor e a prova de perícia para a IR num helicóptero certificado IFR.

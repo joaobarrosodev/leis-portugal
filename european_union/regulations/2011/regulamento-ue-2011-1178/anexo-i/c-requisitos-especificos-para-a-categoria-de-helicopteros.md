@@ -145,3 +145,19 @@ H = Helicóptero
 | 5.8 | Recuperação de atitudes não usuais | P* | ---->* |  | M* |  |
 | SECÇÃO 6 — Utilização de equipamentos opcionais |  |  |  |  |  |  |
 | 6 | Utilização de equipamentos opcionais | P | ----> |  |  |  |
+
+13. Os requerentes da emissão, revalidação ou renovação de uma qualificação de tipo em helicópteros monopiloto devem:
+
+a) se forem solicitados privilégios para operações monopiloto, concluir a prova de perícia ou a verificação de proficiência numa operação monopiloto;
+
+b) se forem solicitados privilégios para operações multipiloto, concluir a prova de perícia ou a verificação de proficiência em operação multipiloto;
+
+c) se forem solicitados privilégios tanto para privilégios monopiloto como multipiloto, concluir a prova de perícia ou a verificação de proficiência em operação multipiloto e, adicionalmente, as seguintes manobras e procedimentos em operação monopiloto:
+
+1. para helicópteros monomotor: 2.1 descolagem e 2.6 e 2.6.1 descida e aterragem autorotativa;
+
+2. para helicópteros multimotor: 2.1 descolagem e 2.4 e 2.4.1 avarias de motores pouco antes e pouco depois de atingirem o TDP;
+
+3. para privilégios IR, para além dos pontos 1 ou 2, conforme aplicável, uma aproximação da secção 5, a menos que estejam preenchidos os critérios do apêndice 8 do presente anexo;
+
+d) a fim de eliminar uma restrição a operações multipiloto de uma qualificação de tipo não complexa para helicópteros monopiloto, realizar uma verificação de proficiência que inclua as manobras e os procedimentos referidos na alínea c), ponto 1, ou c), ponto 2, consoante o caso.

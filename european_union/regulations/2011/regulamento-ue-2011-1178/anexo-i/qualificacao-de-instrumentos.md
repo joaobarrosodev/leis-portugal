@@ -2,13 +2,17 @@
 
 Salvaguardando as disposições de FCL.835, as operações em IFR num avião, helicóptero, aeróstato ou aeronave de descolagem vertical apenas podem ser conduzidas por titulares de uma PPL, CPL, MPL e ATPL que tenha averbada uma IR adequada à categoria de aeronave ou, se não estiver disponível uma IR adequada à categoria de aeronave, apenas aquando da realização de uma prova de perícia ou instrução em duplo comando.
 
-a) Os privilégios de um titular de uma IR habilitam-no a pilotar aeronaves segundo as regras IFR, incluindo em operações PBN, com uma altura de decisão mínima não inferior a 200 pés (60 m);
+a) Privilégios
 
-b) No caso de uma IR multimotor, estes privilégios podem estender-se a alturas de decisão inferiores a 200 pés (60 m) quando o requerente realizar formação específica numa ATO e passar a secção 6 da prova de perícia, prevista no Apêndice 9 da presente parte, numa aeronave multipiloto;
+1) não inferior a 200 pés (60 m);
 
-c) Os titulares de uma IR podem exercer os seus privilégios em conformidade com as condições estabelecidas no Apêndice 8 da presente parte;
+2) inferior a 200 pés (60 m), desde que estejam autorizados a fazê-lo em conformidade com o anexo V (Parte-SPA) do Regulamento (UE) n.º 965/2012.
 
-d) Apenas helicópteros. Para exercer privilégios como PIC em IFR em helicópteros multipiloto, o titular de uma IR(H) deve ter, pelo menos, 70 horas de instrumentos, das quais até 30 horas podem ser tempo de instrumentos em terra.
+b) Condições
+
+1. Os titulares de uma IR podem exercer os seus privilégios em conformidade com as condições estabelecidas no Apêndice 8 do presente anexo.
+
+2. Para exercer privilégios como PIC em IFR em helicópteros multipiloto, os titulares de uma IR(H) devem ter, pelo menos, 70 horas de tempo de instrumentos, das quais até 30 horas podem ser tempo de instrumentos em terra.
 
 Os requerentes de uma IR devem:
 
@@ -48,11 +52,7 @@ Os requerentes devem demonstrar um nível de conhecimentos teóricos adequado ao
 
 7) Comunicações.
 
-a) Os requerentes de uma IR devem passar uma prova de perícia, em conformidade com o Apêndice 7 da presente parte, para demonstrar a sua aptidão para executarem os procedimentos e manobras pertinentes com um grau de competência adequado aos privilégios concedidos;
-
-b) Para uma IR multimotor, a prova de perícia será realizada numa aeronave multimotor. Para uma IR monomotor, a prova de perícia será realizada numa aeronave monomotor. Um avião multimotor de impulso axial será considerado um avião monomotor para efeitos da presente alínea.
-
-c) Aos requerentes que tenham concluído uma prova de perícia para uma IR multimotor num avião monopiloto multimotor para o qual seja necessária uma qualificação de classe também será emitida uma qualificação IR monomotor para as qualificações de classe ou de tipo de aviões monomotor que possuam.
+Os requerentes de uma IR devem passar uma prova de perícia, em conformidade com o Apêndice 7 do presente anexo, para demonstrar a sua aptidão para executarem os procedimentos e manobras pertinentes com um grau de competência adequado aos privilégios concedidos.
 
 a) Validade
 
@@ -86,6 +86,10 @@ e) Os titulares de uma IR válida numa licença de piloto emitida por um país t
 
 f) A verificação de proficiência referida na alínea c), ponto 3, pode ser combinada com uma verificação de proficiência realizada para efeitos de renovação da qualificação de tipo ou de classe pertinente.
 
+a) no que se refere à IR(A) multimotor, a prova de perícia é realizada num avião multimotor. Para uma IR(A) monomotor, a prova é realizada num avião monomotor. Um avião multimotor de impulso axial será considerado um avião monomotor para efeitos da presente alínea.
+
+b) aos requerentes que tenham concluído uma prova de perícia para uma IR(A) multimotor num avião monopiloto multimotor para o qual seja necessária uma qualificação de classe também será emitida uma qualificação IR(A) monomotor para as qualificações de classe ou de tipo de aviões monomotor que possuam.
+
 a) Revalidação. Para revalidar uma IR(A), os requerentes devem: 1. Ser titulares da qualificação de tipo ou de classe pertinente, salvo se a revalidação da IR for combinada com a renovação da qualificação de classe ou de tipo pertinente; [▼M14](http://publications.europa.eu/resource/celex/32020R2193) 2. Superar uma verificação de proficiência em conformidade com o apêndice 9 do presente anexo ou completar uma avaliação prática da EBT em conformidade com o apêndice 10, caso a revalidação da IR seja combinada com a revalidação de uma qualificação de classe ou de tipo; [▼M11](http://publications.europa.eu/resource/celex/32019R1747) 3. quando a revalidação da IR não for combinada com a revalidação de uma qualificação de classe ou de tipo: i) para aviões monopiloto, realizar a secção 3b e as partes da secção 1 pertinentes para o voo pretendido da verificação de proficiência prevista no apêndice 9 do presente anexo; ii) para aviões multimotor, realizar a secção 6 da verificação de proficiência para aviões monopiloto, em conformidade com o apêndice 9 do presente anexo, apenas por referência a instrumentos. [▼M14](http://publications.europa.eu/resource/celex/32020R2193) 4. No caso da revalidação constante do ponto 3, pode ser utilizado um FNPT II ou um FFS que represente a classe ou o tipo de aeronave pertinente, desde que uma de cada duas verificações de proficiência para a revalidação de uma IR(A) seja realizada num avião.
 
 b) Será atribuída equivalência de créditos, em conformidade com o Apêndice 8 da presente parte.
@@ -102,11 +106,9 @@ b) Pode ser utilizado um FTD 2/3 ou um FFS que represente o tipo de helicóptero
 
 c) Será atribuída equivalência de créditos, em conformidade com o apêndice 8 do presente anexo.
 
-Os titulares de uma IR(H) válida para helicópteros monomotor que pretendam estendê-la pela primeira vez a IR(H) para helicópteros multimotor devem realizar:
+Salvo especificação em contrário nos dados de adequação operacional estabelecidos em conformidade com o anexo I (parte 21) do Regulamento (UE) n.º 748/2012 da Comissão, os titulares de uma IR(H) que pretendam alargar os seus privilégios IR(H) a outros tipos de helicóptero devem, para além do curso de formação de qualificação de tipo pertinente, realizar numa ATO 2 horas de treino de voo no tipo relevante por referência exclusiva a instrumentos de acordo com as IFR que possam ser realizadas num FFS ou num FTD que represente adequadamente o tipo pertinente para a operação em IFR.
 
-a) Um curso de formação numa ATO que consista em pelo menos cinco horas de instrução em duplo comando de instrumentos, das quais três horas podem ser num FFS ou FTD 2/3 ou FNPT II/III; e
-
-b) A secção 5 da prova de perícia em conformidade com o Apêndice 9 da presente parte em helicópteros multimotor.
+No que se refere à IR(As) multimotor, a prova de perícia é realizada num aeróstato multimotor. No que se refere à IR(As) monomotor, a prova é realizada num aeróstato monomotor.
 
 Os requerentes da revalidação de uma IR(As):
 

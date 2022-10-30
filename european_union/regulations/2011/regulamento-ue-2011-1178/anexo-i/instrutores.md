@@ -70,7 +70,7 @@ b) Além dos elementos específicos estabelecidos no presente anexo (parte FCL) 
 
 a) Exceto para instrutor de cooperação em tripulação múltipla (MCCI), instrutor de treino artificial (STI), instrutor de voo de montanha (MI) e instrutor de prova de voo (FTI), um requerente de um certificado de instrutor terá de passar uma avaliação de competência na categoria de aeronave adequada, na classe ou no tipo pertinentes ou no FSTD adequado, para demonstrar a um examinador qualificado, em conformidade com a subparte K do presente anexo, a capacidade para instruir um aluno piloto ao nível exigido para a emissão da licença, qualificação ou certificado pertinente;
 
-b) Esta avaliação incluirá: 1. A demonstração de competências descrita em FCL.920, durante a instrução sobre procedimentos pré-voo, pós-voo e teórica; 2. Exames teóricos orais em terra, «briefings»/balanços antes e depois do voo e demonstrações em voo na classe ou no tipo de aeronave, ou FSTD da aeronave, adequada; 3. Exercícios adequados para avaliar as competências do instrutor;
+b) Esta avaliação incluirá: 1. A demonstração de competências descrita em FCL.920, durante a instrução sobre procedimentos pré-voo, pós-voo e teórica; 2. Exames teóricos orais em terra,«briefings»/balanços antes e depois do voo e demonstrações em voo na classe ou no tipo de aeronave, ou FSTD da aeronave, adequada; 3. Exercícios adequados para avaliar as competências do instrutor;
 
 c) A avaliação será efectuada na mesma classe ou no mesmo tipo de aeronave ou FSTD utilizado para a instrução de voo;
 
@@ -252,9 +252,7 @@ iii) O curso MPL nas fases básica, intermédia e avançada, desde que, para a f
 
 i) A emissão, revalidação e renovação de qualificações de tipo para helicópteros;
 
-ii) Formação MCC, desde que seja titular de uma qualificação de tipo multipiloto para helicópteros;
-
-iii) A extensão da IR(H) monomotor à IR(H) multimotor;
+ii) formação MCC, desde que tenha completado pelo menos 350 horas de voo como piloto em operações multipiloto em qualquer categoria de aeronave;
 
 6) No caso de um TRI para aeronaves de descolagem vertical:
 
@@ -290,7 +288,9 @@ ii) efetuado nos 12 meses anteriores ao requerimento pelo menos 10 horas no tipo
 
 iii) passado as secções pertinentes da avaliação de competência, em conformidade com o disposto na secção FCL.935, demonstrando a um FIE ou a um TRE qualificados em conformidade com a subparte K do presente anexo a sua aptidão para ministrar instrução a um piloto ao nível exigido para a emissão de uma qualificação de tipo, incluindo instrução sobre os procedimentos antes e após o voo e instrução teórica.
 
-2. Para que os privilégios monopiloto de um TRI(H) sejam alargados a privilégios multipiloto no mesmo tipo de helicópteros, o titular deve ter cumprido pelo menos 100 horas em operações multipiloto no referido tipo.
+2. A fim de alargar os privilégios de uma TRI(H) a operações multipiloto no mesmo tipo de helicópteros monopiloto, o titular deve ter pelo menos 350 horas de voo como piloto em operações multipiloto em qualquer categoria de aeronave ou ter pelo menos 100 horas de voo como piloto em operações multipiloto no tipo específico nos últimos dois anos.
+
+3. Antes de os privilégios de uma TRI(H) serem alargados dos helicópteros monopiloto aos helicópteros multipiloto, o titular deve cumprir o disposto na secção FCL.915.TRI, alínea d), ponto 3.
 
 d) Não obstante o disposto nas alíneas *supra*, os titulares de um certificado TRI a quem tenha sido emitida uma qualificação de tipo em conformidade com o disposto na secção FCL.725, alínea e), estão autorizados a estender os seus privilégios TRI a esse novo tipo de aeronave.
 
@@ -316,19 +316,21 @@ i) ter completado pelo menos 500 horas de voo como piloto em aviões, incluindo 
 
 ii) ser ou ter sido titular de um certificado FI para aviões multimotor com privilégios IR(A);
 
-d) Para um TRI(H):
+d) para uma TRI(H):
 
-1. Para um certificado TRI(H) para helicópteros monopiloto e monomotor, ter completado 250 horas como piloto em helicópteros;
+1) para um certificado TRI(H) para helicópteros monopiloto monomotor:
 
-2. Para um certificado TRI(H) para helicópteros monopiloto e multimotor, ter completado 500 horas como piloto em helicópteros, incluindo 100 horas como PIC em helicópteros monopiloto multimotor;
+i) ter completado 250 horas de voo como pilotos em helicópteros; ou
 
-3. Para um certificado TRI(H) para helicópteros multipiloto, ter completado 1 000 horas de voo como piloto em helicópteros, incluindo:
+ii) ser titulares de um certificado FI(H);
 
-i) 350 horas como piloto em helicópteros multipiloto, ou
+2) para um certificado TRI(H) para helicópteros monopiloto monomotor, quer:
 
-ii) para requerentes que já seja titulares de um certificado TRI(H) para helicópteros monopiloto e multimotor, 100 horas como piloto no referido tipo em operações multipiloto.
+i) ter completado 500 horas como piloto de helicóptero, incluindo 100 horas como PIC em helicópteros monopiloto multimotor; ou
 
-4. Os titulares de um certificado FI(H) receberão os créditos totais correspondentes aos requisitos dos pontos 1 e 2 para o helicóptero monopiloto pertinente;
+ii) ser titulares de um certificado de FI(H) e ter completado 100 horas de voo como piloto em helicópteros multimotor;
+
+3) Para um certificado TRI(H) para helicópteros multipiloto, ter completado 1 000 horas de voo como piloto de helicóptero e ter quer 350 horas em operações multipiloto em qualquer categoria de aeronave ou 100 horas de voo como piloto em operações multipiloto no tipo para o qual é solicitado o certificado TRI(H);
 
 e) Para um TRI(PL):
 
@@ -454,7 +456,7 @@ b) Para um certificado IRI(H):
 
 2. Prestar formação num helicóptero, ter completado pelo menos 500 horas de voo em IFR, das quais pelo menos 250 horas devem ser de tempo de voo por instrumentos em helicópteros; e
 
-3. Para requerer um certificado IR(H) para helicópteros multimotor, cumprir os requisitos previstos na secção FCL.905.FI, alínea h), ponto 2;
+3. ao pretender privilégios para ministrar formação em helicópteros multimotor, cumprir os requisitos das secções FCL.910.TRI, alínea c), ponto 1, e FCL.915.TRI, alínea d), ponto 2;
 
 c) Os requerentes a um certificado IRI(As) devem ter completado pelo menos 300 horas de voo em IFR, das quais pelo menos 100 horas por instrumentos em aeróstatos.
 
@@ -494,7 +496,7 @@ d) Os privilégios dos SFI para helicópteros habilitam-nos a ministrar instruç
 
 1. A emissão, revalidação e renovação de qualificações de tipo para helicópteros;
 
-2. Formação MCC, quando o SFI possuir privilégios para ministrar instrução para helicópteros multipiloto.
+2. formação MCC, desde que tenha completado pelo menos 350 horas de voo como piloto em operações multipiloto em qualquer categoria de aeronave.
 
 e) Os privilégios de um SRI incluem privilégios para realizar avaliações práticas da EBT junto de um operador EBT, desde que o instrutor cumpra os requisitos do anexo III (parte ORO) do Regulamento (UE) n.º 965/2012 relativos à estandardização de instrutores de EBT junto de um operador de EBT.
 
@@ -538,11 +540,13 @@ e) Adicionalmente, para um SFI(H):
 
 1. Ter efectuado, como piloto ou como observador, pelo menos uma hora de voo na cabina de pilotagem do tipo aplicável, nos 12 meses anteriores ao requerimento; e
 
-2. No caso de helicópteros multipiloto, pelo menos 1 000 horas de experiência de voo como piloto em helicópteros, incluindo pelo menos 350 horas como piloto em helicópteros multipiloto;
+2. No caso de helicópteros multipiloto, pelo menos 1 000 horas de experiência de voo como piloto em helicópteros, incluindo pelo menos 350 horas em operações multipiloto em qualquer categoria de aeronave;
 
 3. No caso de helicópteros monopiloto e multimotor, ter efectuado 500 horas como piloto de helicópteros, incluindo 100 horas como PIC em helicópteros monopiloto multimotor;
 
-4. No caso de helicópteros monopiloto monomotor, ter efectuado 250 horas como piloto em helicópteros.
+4. No caso de helicópteros monopiloto monomotor, ter efetuado 250 horas como piloto em helicópteros;
+
+5. no caso de helicópteros monopiloto em operações multipiloto, ter realizado pelo menos 350 horas em operações multipiloto em qualquer categoria de aeronave.
 
 a) O curso de formação para um SFI incluirá: 1) O conteúdo FSTD do curso de qualificação de tipo aplicável; 2) As partes pertinentes da formação técnica e o teor FSTD do programa de instrução de voo do curso de formação TRI aplicável; 3) 25 horas de instrução de ensino e aprendizagem.
 
@@ -580,11 +584,11 @@ Um requerente de um certificado MCCI deve:
 
 a) Ser ou ter sido titular de uma CPL, MPL ou ATPL na categoria de aeronave adequada;
 
-b) Ter pelo menos:
+b) pelo menos:
 
-1. No caso de aviões, aeróstatos e aeronaves de descolagem vertical, 1 500 horas de experiência de voo como piloto em operações multipiloto;
+1) no caso de aviões, aeróstatos e aeronaves de descolagem vertical, 1 500 horas de experiência de voo como piloto em operações multipiloto, das quais pelo menos 350 horas na categoria de aeronave apropriada;
 
-2. No caso de helicópteros, 1 000 horas de experiência de voo como piloto em operações de tripulação múltipla, das quais pelo menos 350 horas em helicópteros multipiloto.
+2) no caso de helicópteros, 1 000 horas de experiência de voo como piloto em operações multipiloto, das quais pelo menos 350 horas em helicópteros.
 
 a) O curso de formação para um MCCI incluirá pelo menos: 1. 25 horas de instrução de ensino e aprendizagem; 2. Formação técnica relacionada com o tipo de FSTD em que o requerente pretende dar instrução; 3. Três horas de instrução prática, que pode ser instrução de voo ou instrução MCC no FNPT II/III MCC, FTD 2/3 ou FFS pertinente, sob a supervisão de um TRI, SFI ou MCCI nomeado pela ATO para esse efeito. Estas horas de instrução de voo sob supervisão incluirão a avaliação da competência do requerente como preceituado em FCL.920;
 
