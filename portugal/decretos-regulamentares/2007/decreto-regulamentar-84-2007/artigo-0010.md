@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Pedido de visto
 
-1 - O pedido de visto que, por força da legislação aplicável, deva ser apresentado num posto consular e numa secção consular da embaixada a que se referem, respetivamente, as alíneas a) e b) do n.º 1 e o n.º 3 do artigo 2.º do Regulamento Consular, aprovado pelo Decreto-Lei n.º 71/2009, de 31 de março, na sua redação atual, é formulado em impresso próprio, assinado pelo requerente e instruído com toda a documentação necessária.
+1 - O pedido de visto que, por força da legislação aplicável, deva ser apresentado num posto consular e numa secção consular da embaixada a que se referem, respetivamente, os n.os 2 e 5 do artigo 3.º e o artigo 67.º do Regulamento Consular, aprovado em anexo ao Decreto-Lei n.º 51/2021, de 15 de junho, é formulado em impresso próprio, assinado pelo requerente e instruído com toda a documentação necessária.
 
 2 - Salvo razões atendíveis, o pedido deve ser apresentado pelo requerente no país da sua residência habitual ou no país da área da jurisdição consular do Estado da sua residência.
 
@@ -12,7 +12,7 @@
 
 6 - Encontram-se dispensados de presença para apresentação do pedido de visto:
 
-a) O requerente de visto de residência, nacional de Estado terceiro de língua oficial portuguesa, admitido em instituição de ensino superior;
+a) O requerente de visto de residência e estada temporária, nacional de um Estado em que esteja em vigor o Acordo sobre a Mobilidade entre os Estados-Membros da Comunidade dos Países de Língua Portuguesa celebrado em Luanda, a 17 de julho de 2021 (Acordo CPLP), ou nacional de outro Estado a quem se estenda esta dispensa por acordo internacional;
 
 b) O requerente de visto de residência para os imigrantes empreendedores, ao abrigo da alínea c) do n.º 2 do artigo 60.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual;
 
@@ -22,10 +22,12 @@ c) O requerente de visto de residência para atividade docente, altamente qualif
 
 8 - São fixados, por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e da administração interna, os critérios de acreditação das entidades idóneas, a que se refere o número anterior.
 
-9 - A recolha de identificadores biométricos, quando aplicável, deve ser efetuada nos postos consulares e nas secções consulares das embaixadas a que se referem, respetivamente as alíneas a) e b) do n.º 1 e o n.º 3 do artigo 2.º do Regulamento Consular, aprovado pelo Decreto-Lei n.º 71/2009, de 31 de março, na sua redação atual, exceto no âmbito de prestador de serviços externos.
+9 - A recolha de identificadores biométricos, quando aplicável, deve ser efetuada nos postos consulares e nas secções consulares das embaixadas a que se referem, respetivamente, os n.os 2 e 5 do artigo 3.º e o artigo 67.º do Regulamento Consular, aprovado em anexo ao Decreto-Lei n.º 51/2021, de 15 de junho, exceto no âmbito de prestador de serviços externos.
 
 10 - A apresentação do pedido de visto pode dar lugar à aposição, no passaporte do requerente, desde que solicitada pelo próprio, de um carimbo contendo os elementos respeitantes à data, embaixada, posto consular de carreira ou secção consular onde foi solicitado, salvo nos casos de passaportes diplomáticos ou de serviço.
 
 11 - O modelo de impresso previsto no n.º 1 está também disponível em suporte electrónico no sítio da Internet disponibilizado pelo Ministério dos Negócios Estrangeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01

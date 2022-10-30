@@ -1,9 +1,11 @@
 ###### Artigo 23.º-B — Visto de estada temporária para frequência de curso em estabelecimento de ensino ou de formação profissional
 
-O pedido de visto de estada temporária para frequência de curso em estabelecimento de ensino ou formação profissional previsto na alínea i) do n.º 1 do artigo 54.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, deve ser acompanhado dos seguintes documentos:
+O pedido de visto de estada temporária para frequência de curso em estabelecimento de ensino ou formação profissional previsto na alínea k) do n.º 1 do artigo 54.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, deve ser acompanhado dos seguintes documentos:
 
 a) Documento emitido por estabelecimento de ensino ou de formação profissional oficialmente reconhecidos que comprove a admissão do requerente a curso de duração inferior a um ano.
 
 b) Comprovativo de meios de subsistência e de alojamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01

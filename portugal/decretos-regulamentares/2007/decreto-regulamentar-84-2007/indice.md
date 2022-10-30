@@ -20,6 +20,12 @@
 
 [Artigo 8.º — Entrada e saída de menores](artigo-0008.md)
 
+[Artigo 8.º-A — Acesso ao procedimento de asilo e proteção subsidiária](artigo-0008-a.md)
+
+[Artigo 8.º-B — Proteção de menores e adultos vulneráveis](artigo-0008-b.md)
+
+[Artigo 8.º-C — Menores sem documentos](artigo-0008-c.md)
+
 [Artigo 9.º — Transmissão de dados](artigo-0009.md)
 
 ### Capítulo II — Vistos
@@ -48,6 +54,10 @@
 
 [Artigo 18.º — Visto de estada temporária para tratamento médico e para acompanhamento familiar](artigo-0018.md)
 
+[Artigo 18.º-A — Visto de estada temporária para acompanhamento de requerente de visto de estada temporária](artigo-0018-a.md)
+
+[Artigo 18.º-B — Visto de estada temporária para o exercício de atividade profissional prestada de forma remota para fora do território nacional](artigo-0018-b.md)
+
 [Artigo 19.º — Visto de estada temporária no âmbito da transferência de trabalhadores](artigo-0019.md)
 
 [Artigo 19.º-A — Visto de estada temporária para exercício de uma atividade profissional independente de carácter temporário](artigo-0019-a.md)
@@ -64,7 +74,13 @@
 
 [Artigo 23.º-B — Visto de estada temporária para frequência de curso em estabelecimento de ensino ou de formação profissional](artigo-0023-b.md)
 
+[Artigo 23.º-C — Visto para procura de trabalho](artigo-0023-c.md)
+
 [Artigo 24.º — Visto de residência](artigo-0024.md)
+
+[Artigo 24.º-A — Visto de estada temporária, visto para procura de trabalho e visto de residência a cidadãos nacionais de Estados-Membros da Comunidade dos Países de Língua Portuguesa](artigo-0024-a.md)
+
+[Artigo 24.º-B — Visto de residência para acompanhamento de requerente de visto de residência](artigo-0024-b.md)
 
 [Artigo 25.º — Instrumentos bilaterais de simplificação](artigo-0025.md)
 
@@ -79,6 +95,8 @@
 [Artigo 30.º — Visto de residência para o exercício de actividade profissional subordinada](artigo-0030.md)
 
 [Artigo 31.º — Visto de residência para o exercício de actividade profissional independente ou para imigrantes empreendedores](artigo-0031.md)
+
+[Artigo 31.º-A — Visto de residência para o exercício de atividade profissional prestada de forma remota para fora do território nacional](artigo-0031-a.md)
 
 [Artigo 32.º — Visto de residência para atividade docente, altamente qualificada ou cultural](artigo-0032.md)
 
@@ -96,7 +114,7 @@
 
 [Artigo 37.º — Prazo para emissão dos vistos consulares](artigo-0037.md)
 
-[Artigo 38.º — Relação de vistos concedidos](artigo-0038.md)
+[Artigo 38.º — Relação de vistos concedidos e comunicação da emissão dos vistos concedidos com dispensa de parecer obrigatório do Serviço de Estrangeiros e Fronteiras](artigo-0038.md)
 
 [Artigo 39.º — Sistema nacional de vistos](artigo-0039.md)
 
@@ -124,6 +142,8 @@
 
 [Artigo 49.º — Prorrogação de visto de estada temporária](artigo-0049.md)
 
+[Artigo 49.º-A — Prorrogação de visto para procura de trabalho](artigo-0049-a.md)
+
 [Artigo 50.º — Prorrogação de visto de residência](artigo-0050.md)
 
 ### Capítulo IV — Autorização de residência e cartão azul UE.
@@ -133,6 +153,8 @@
 #### Secção I — Disposições gerais
 
 [Artigo 51.º — Formulação e tramitação do pedido](artigo-0051.md)
+
+[Artigo 51.º-A — Autorização de residência a cidadãos nacionais de Estados-Membros da Comunidade dos Países de Língua Portuguesa](artigo-0051-a.md)
 
 [Artigo 52.º — Competência](artigo-0052.md)
 
@@ -270,13 +292,19 @@
 
 [Artigo 90.º — Taxas e encargos](artigo-0090.md)
 
-### Capítulo VIII — Disposições transitórias e finais
+### Capítulo VIII — disposições complementares, transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
 
 [Artigo 91.º — Disposição transitória](artigo-0091.md)
 
 [Artigo 92.º — Monitorização e fiscalização](artigo-0092.md)
 
 [Artigo 92.º-A — Acompanhamento pelo Alto Comissariado para as Migrações, I. P.](artigo-0092-a.md)
+
+[Artigo 92.º-B — Comunicação entre serviços e entidades públicas](artigo-0092-b.md)
+
+[Artigo 92.º-C — Identificação de estrangeiros](artigo-0092-c.md)
 
 [Artigo 93.º — Norma revogatória](artigo-0093.md)
 

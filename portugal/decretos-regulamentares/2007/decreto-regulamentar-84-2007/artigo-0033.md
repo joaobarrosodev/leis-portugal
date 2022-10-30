@@ -4,14 +4,18 @@
 
 2 - (Revogado.)
 
-3 - O requerente de visto de residência para atividade de investigação ou frequência do ensino superior está dispensado da apresentação de documentos comprovativos da sua admissão em centro de investigação ou instituição de ensino superior e da prova de suficiência dos meios de subsistência, sempre que sejam beneficiários de bolsa de estudo ou de investigação, e informem os postos consulares e as secções consulares das embaixadas a que se referem respetivamente as alíneas a) e b) do n.º 1 e o n.º 3 do artigo 2.º do Regulamento Consular, aprovado pelo Decreto-Lei n.º 71/2009, de 31 de março, na sua redação atual, onde é apresentado o visto.
+3 - O requerente de visto de residência para atividade de investigação ou frequência do ensino superior está dispensado da apresentação de documentos comprovativos da sua admissão em centro de investigação ou instituição de ensino superior e da prova de suficiência dos meios de subsistência, sempre que sejam beneficiários de bolsa de estudo ou de investigação, e informem os postos consulares e as secções consulares das embaixadas a que se referem, respetivamente, os n.os 2 e 5 do artigo 3.º do Regulamento Consular, aprovado em anexo ao Decreto-Lei n.º 51/2021, de 15 de junho, onde é apresentado o visto.
 
-4 - O requerente de visto de residência para efeitos de frequência do ensino superior, secundário ou profissional está dispensado da apresentação dos documentos comprovativos da sua admissão em instituição de ensino superior, secundário ou profissional e da prova de suficiência dos meios de subsistência quando sejam beneficiários de bolsas atribuídas pelo Camões - Instituto da Cooperação e da Língua, I. P., e informem os postos consulares e as secções consulares das embaixadas a que se referem respetivamente as alíneas a) e b) do n.º 1 e o n.º 3 do artigo 2.º do Regulamento Consular, aprovado pelo Decreto-Lei n.º 71/2009, de 31 de março, na sua redação atual, onde é apresentado o visto.
+4 - O requerente de visto de residência para efeitos de frequência do ensino superior, secundário ou profissional está dispensado da apresentação dos documentos comprovativos da sua admissão em instituição de ensino superior, secundário ou profissional e da prova de suficiência dos meios de subsistência quando sejam beneficiários de bolsas atribuídas pelo Camões - Instituto da Cooperação e da Língua, I. P., e informem os postos consulares e as secções consulares das embaixadas a que se referem, respetivamente, os n.os 2 e 5 do artigo 3.º do Regulamento Consular, aprovado em anexo ao Decreto-Lei n.º 51/2021, de 15 de junho, onde é apresentado o visto.
 
 5 - (Revogado.)
 
 6 - O requerente de visto de residência para efeitos de frequência do ensino superior, está dispensado da apresentação de documentos comprovativos do pagamento de propinas e de meios de subsistência quando admitido em instituição de ensino superior aprovada para efeitos de aplicação da Lei n.º 23/2007, de 4 de julho, na sua redação atual, nos termos do n.º 5 do artigo 91.º da mesma lei.
 
-7 - O parecer prévio previsto no n.º 1 do artigo 53.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, pode ser substituído por comunicação prévia ao Serviço de Estrangeiros e Fronteiras, quando o requerente de visto de residência para efeitos de frequência do ensino superior seja nacional de Estado Terceiro de língua oficial portuguesa.
+7 - (Revogado.)
+
+8 - A autoridade consular comunica imediatamente ao SEF a concessão de visto de residência para frequência de programa de estudos de ensino superior, nos termos do n.º 8 do artigo 53.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01

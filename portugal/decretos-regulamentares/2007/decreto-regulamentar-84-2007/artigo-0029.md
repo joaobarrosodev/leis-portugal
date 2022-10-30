@@ -7,3 +7,5 @@
 3 - Nas situações excepcionais previstas no n.º 7 do artigo 59.º da Lei n.º 23/2007, de 4 de Julho, as entidades empregadoras devem requerer junto do IEFP declaração comprovativa de que a oferta de emprego não foi preenchida por trabalhador que goze de preferência nos termos do n.º 1 do mesmo artigo, a emitir 30 dias após a apresentação da mesma oferta.
 
 4 - Todos os procedimentos referidos nos números anteriores são efectuados por comunicação electrónica, através de sítio próprio do IEFP na Internet.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30

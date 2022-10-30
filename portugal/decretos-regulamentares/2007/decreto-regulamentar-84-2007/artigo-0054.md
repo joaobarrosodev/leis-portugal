@@ -20,6 +20,8 @@ b) Razões pessoais ou profissionais atendíveis.
 
 5 - Os representantes no conselho consultivo para os assuntos da imigração de cada uma das comunidades de imigrantes submetem à aprovação do conselho a lista das associações que relevam para os efeitos previstos na alínea a) do n.º 2 do artigo 88.º da Lei n.º 23/2007, de 4 de Julho, a qual vigora durante o período correspondente ao do respectivo mandato.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2022 - Diário da República n.º 190/2022, Série I de 2022-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171), em vigor a partir de 2022-10-30
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19
